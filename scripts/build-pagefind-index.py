@@ -54,7 +54,12 @@ MANIFEST_NAME = "eligible-manifest.json"
 # sitewide Explorar dialog, footer). <nav>/<footer>/<script>/<form> are
 # already skipped by Pagefind itself; `<dialog>` is not, and without this
 # every single search result would also match "Explorar" navigation text.
-EXCLUDE_SELECTORS = "header.site-header, dialog.explore-dialog, footer.site-footer"
+# `ul.catalogue-author-books` is the list of book cards on author, publisher
+# and genre pages: each card repeats the title and blurb of a book page that
+# is already indexed on its own, so indexing it again only duplicated
+# results and pushed pagefind/ past its size budget once every author with
+# ≥2 books got a page (tests/test_zone_pagefind_artifact_budget.py).
+EXCLUDE_SELECTORS = "header.site-header, dialog.explore-dialog, footer.site-footer, ul.catalogue-author-books"
 
 class RobotsMetaParser(HTMLParser):
     """Read noindex tokens regardless of HTML attribute order or quoting."""

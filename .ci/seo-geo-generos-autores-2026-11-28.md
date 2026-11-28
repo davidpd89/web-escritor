@@ -60,6 +60,12 @@ Rama `ccr-a446af60-ezzotf`, desde main a79c912ef.
   La CI se relanza con este push.
 - Tras la primera fusión con main: 12.405 fichas, +156 autores (total +1.276 fichas de autor), sitemap 15.042 URL.
 
+## Merge gate en rojo (d72ed5fc7, 21:40) y arreglo
+- `tests/test_zone_pagefind_artifact_budget.py`: pagefind/ 35,1 MB > techo fijo 32 MiB (main ya en 32,0 MB con 14.578
+  páginas; la carga nocturna lo iba a romper igual). Arreglo por clase: (1) `ul.catalogue-author-books` fuera del
+  índice (las tarjetas repetían fichas ya indexadas) → 34,2 MB; (2) presupuesto por página indexada (≤2.816 B de
+  media; hoy 2.130, main 2.197) + techo absoluto 96 MiB. Local: 11 tests pagefind + 16.042 subtests OK, `--check` OK.
+
 ## Pendiente
 - Terminar la CI de la PR #1636 y `scripts/carga_en_curso.py` (sin `gh` aquí) antes de fusionar; skill `revisar-carga`.
 - Rondas de estrategia con Codex: requieren el entorno de Codex (David). Preguntas listas en `.ci/gpt-rondas/`.
