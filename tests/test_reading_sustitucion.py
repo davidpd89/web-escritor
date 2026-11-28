@@ -48,6 +48,20 @@ class SustitucionTest(unittest.TestCase):
         nuevo = libro(9, 'Ana Gil', f'Precio {R} 20')
         self.assertEqual(n.reparar_sustitucion(self.catalogo() + [nuevo]), 0)
 
+    def test_autor_repetido_tras_reparar(self):
+        nuevo = {'id': 'isbn-9', 'titulo': 'Libro', 'autores': ['José Gil', f'Jos{R} Gil']}
+        n.normalizar(self.catalogo() + [libro(8, 'José Gil'), nuevo])
+        self.assertEqual(nuevo['autores'], ['José Gil'])
+        self.assertEqual(n.normalizar([nuevo]), 0, 'idempotente')
+
+    def test_tirada_larga_es_lineal(self):
+        import time
+        nuevo = libro(9, 'Platón', 'a' * 200000 + f' Plat{R}n')
+        inicio = time.perf_counter()
+        n.reparar_sustitucion(self.catalogo() + [nuevo])
+        self.assertLess(time.perf_counter() - inicio, 2)
+        self.assertTrue(nuevo['descripcion_breve'].endswith(' Platón'))
+
     def test_sin_roturas_no_cambia_nada(self):
         libros = self.catalogo()
         self.assertEqual(n.reparar_sustitucion(libros), 0)

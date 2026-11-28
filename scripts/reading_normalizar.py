@@ -150,7 +150,7 @@ FUNCIONES = (normalizar_autores, normalizar_titulo, normalizar_isbn, normalizar_
 
 SUSTITUCION = '�'
 PALABRA = re.compile(r'[^\W\d_]+')
-PALABRA_ROTA = re.compile(rf'(?:[^\W\d_]|{SUSTITUCION})*{SUSTITUCION}(?:[^\W\d_]|{SUSTITUCION})*')
+TIRADA = re.compile(rf'(?:[^\W\d_]|{SUSTITUCION})+')  # una pasada lineal; solo se toca la que lleva «�»
 NO_ASCII = '[^\\W\\d_a-zA-Z]'  # la «�» de una decodificación fallida solo sustituye letras no ASCII
 
 
@@ -204,12 +204,16 @@ def reparar_sustitucion(libros):
         return elegidas[rota]
 
     def cambiar(texto):
-        return PALABRA_ROTA.sub(lambda m: elegir(m.group()), texto) if SUSTITUCION in texto else texto
+        if SUSTITUCION not in texto:
+            return texto
+        return TIRADA.sub(lambda m: elegir(m.group()) if SUSTITUCION in m.group() else m.group(), texto)
 
     cambios = 0
     for libro in rotos:
         for clave, valor in list(libro.items()):
             nuevo = _reescribir(valor, cambiar)
+            if clave == 'autores' and isinstance(nuevo, list):  # «José» y «Jos�» eran la misma persona
+                nuevo = [a for i, a in enumerate(nuevo) if a not in nuevo[:i]]
             cambios += _set(libro, clave, nuevo)
     return cambios
 
