@@ -368,9 +368,33 @@ class MainJsonSizeGuardTests(unittest.TestCase):
 
 class CoverResolverTests(unittest.TestCase):
     @staticmethod
-    def response(kind, size, code=200):
+    def response(kind, size, code=200, image=True):
+        """Respuesta con `size` bytes: una imagen PNG real (rellena hasta el tamaño) o basura si image=False."""
+        from io import BytesIO
         from unittest.mock import Mock
-        return Mock(status_code=code, headers={"Content-Type": kind}, content=b"x" * size)
+
+        from PIL import Image
+
+        body = b""
+        if image and size:
+            out = BytesIO()
+            Image.new("RGB", (4, 6), "white").save(out, "PNG")
+            body = out.getvalue()
+        body += bytes(1) * max(0, size - len(body))
+        return Mock(status_code=code, headers={"Content-Type": kind}, content=body)
+
+    def test_image_content_type_with_non_image_bytes_is_a_broken_cover(self):
+        """CodeRabbit #1617: un 200 image/jpeg con 20 KB que no son imagen no puede pasar por portada buena."""
+        from reading_telegram_worker import cover_resolver
+        fixes = []
+        own = "https://davidpd89.github.io/web-escritor-portadas/isbn-9788401042751.webp"
+        get = lambda url, **kw: (self.response("image/jpeg", 20000, image=False) if url == own
+                                 else self.response("image/jpeg", 40000))
+        book = {"id": "x", "title": "Libro", "asin": "8401042755", "isbn13": "9788401042751", "cover_url": own}
+        url = cover_resolver(fixes, get=get, fetch_json=lambda url: {})(book)
+        self.assertNotEqual(url, own)
+        self.assertTrue(fixes[0]["caida"])
+        self.assertEqual(fixes[0]["verdict"], "portada caída: sustituida")
 
     def test_real_amazon_cover_replaces_typographic_and_is_reported_once(self):
         from reading_telegram_worker import cover_resolver
