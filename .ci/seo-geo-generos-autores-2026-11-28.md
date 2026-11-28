@@ -52,8 +52,16 @@ Rama `ccr-a446af60-ezzotf`, desde main a79c912ef.
 - `check-image-format-ladder`: 1 incumplimiento también en main (no es de esta PR).
 - QA de navegador local imposible (Playwright fijado sin su Chromium aquí): lo cubre la CI.
 
+## Estado CI (head d5445c6, 19:10 UTC)
+- 52 de 54 checks en verde, 0 en rojo (python-tests y los 8 reflow + reflow-sitewide ya pasan): recommendations y sitewide-console-errors (0/1/2) ya pasan (el 502 del almacén de
+  portadas se recuperó). En curso: Required merge gate y «Main congelado por carga» (espera a la carga nocturna).
+- 19:47: main avanzó (#1642/#1643) y la PR quedó en conflicto → `merge-main.py` (2cafc3513) + 150 autores nuevos
+  con ficha; local: catálogo 0 pendientes, sitemap 16.202 URL, Pagefind 16.038, Atlas OK, 13 tests de hubs/autores OK.
+  La CI se relanza con este push.
+- Tras la primera fusión con main: 12.405 fichas, +156 autores (total +1.276 fichas de autor), sitemap 15.042 URL.
+
 ## Pendiente
-- CI verde de la PR #1636 y `scripts/carga_en_curso.py` (sin `gh` aquí) antes de fusionar; skill `revisar-carga`.
+- Terminar la CI de la PR #1636 y `scripts/carga_en_curso.py` (sin `gh` aquí) antes de fusionar; skill `revisar-carga`.
 - Rondas de estrategia con Codex: requieren el entorno de Codex (David). Preguntas listas en `.ci/gpt-rondas/`.
 - Fichas de libro finas (≈90 % sin sinopsis): decidir enriquecer/consolidar/noindex; no se ha tocado.
 - Bing Webmaster Tools (AI Performance) y Search Console: alta y medición, requiere a David.
