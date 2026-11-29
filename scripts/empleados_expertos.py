@@ -241,6 +241,8 @@ def seguridad(base):
     try:
         h = cabeceras(base)
         out += [f'- {c}: {h[c][:160] if c in h else "FALTA"}' for c in CABECERAS]
+        # Sin esto el modelo propone reglas de Cloudflare para una portada que sirve GitHub Pages (29/11).
+        out.append(f"- servida por: {h.get('server', '?')}, {'con' if 'cf-ray' in h else 'SIN'} proxy de Cloudflare delante")
     except Exception as e:  # noqa: BLE001 - informe, no fallo
         out.append(f'- ERROR {type(e).__name__}')
     out += ['', '## Bots de IA en robots.txt (un bloqueo quita visibilidad en buscadores de IA)']
@@ -257,19 +259,19 @@ def seguridad(base):
     return '\n'.join(out)
 
 
-# --- Experto LLM gratuito: GitHub Models con el GITHUB_TOKEN del run (permiso `models: read`, sin coste) ---
+# --- Experto LLM: GPT web desde el PC (scripts/expertos_gpt.py). GitHub Models se retiró el 30/07/2026 ---
 # Claude por la cuenta queda para emergencias (autorreparación de la carga y las publicaciones), no para rondas diarias.
-MODELOS_URL = 'https://models.github.ai/inference/chat/completions'
-MODELOS = ('openai/gpt-4.1', 'openai/gpt-4.1-mini')   # el segundo si el primero agota su cuota diaria
-MAX_DATOS = 14000        # el nivel gratuito admite unos 8000 tokens de entrada por petición
+MAX_DATOS = 14000        # pregunta corta: datos resumidos, no volcados
 MAX_ISSUES = 3
 REPO_TEMAS = ('seo', 'web-performance', 'accessibility', 'structured-data', 'github-actions-security',
               'link-checker', 'static-site', 'llms-txt')
 
 
 def _gh(*args):
-    r = subprocess.run(['gh', *args], capture_output=True, text=True, check=False, timeout=120)
-    return r.stdout if r.returncode == 0 else ''
+    r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', check=False, timeout=120)
+    if r.returncode:   # callado, un fallo al crear la issue pasaba por publicada y uno al buscar, por «sin datos»
+        raise RuntimeError(f'gh {" ".join(args[:2])}: {r.stderr[:300]}')
+    return r.stdout
 
 
 def datos_rol(rol, hoy=None):
@@ -310,27 +312,22 @@ def prompt_experto(rol, datos):
             {'role': 'user', 'content': f'# Equipo actual (resumen)\n{equipo}\n\n# Datos de hoy\n{datos[:MAX_DATOS]}'}]
 
 
-def _pedir_modelo(mensajes, modelo, token):
-    cuerpo = json.dumps({'model': modelo, 'messages': mensajes, 'temperature': 0.2, 'max_tokens': 3000,
-                         'response_format': {'type': 'json_object'}}).encode()
-    req = urllib.request.Request(MODELOS_URL, data=cuerpo, method='POST', headers={
-        'Authorization': f'Bearer {token}', 'Content-Type': 'application/json', 'Accept': 'application/json'})
-    with urllib.request.urlopen(req, timeout=120) as r:  # noqa: S310 - URL fija de GitHub Models
-        crudo = r.read()
-    try:
-        return json.loads(crudo)['choices'][0]['message']['content']
-    except ValueError as e:  # 21/11: ambos modelos devolvían un cuerpo que no era JSON; sin verlo no se podía diagnosticar
-        raise ValueError(f'cuerpo no JSON ({e}): {crudo[:200]!r}') from e
+def objeto_json(texto):
+    """El objeto JSON de la respuesta, aunque venga entre vallas o con una frase delante."""
+    ini, fin = texto.find('{'), texto.rfind('}')
+    datos = json.loads(texto[ini:fin + 1]) if ini >= 0 and fin > ini else None
+    if not isinstance(datos, dict):
+        raise ValueError('la respuesta no contiene un objeto JSON')
+    return datos
 
 
 def propuestas(texto):
     """Lista de issues válidas del JSON del modelo; lo que no tenga las cuatro partes se descarta."""
-    try:
-        datos = json.loads(texto)
-    except ValueError:
-        return []
+    datos = objeto_json(texto)
+    if not isinstance(datos.get('issues'), list):   # `{"issues": []}` es «sin hallazgos»; otra cosa no es una respuesta
+        raise ValueError('la respuesta no trae la lista `issues`')
     salida = []
-    for p in (datos.get('issues') if isinstance(datos, dict) else None) or []:
+    for p in datos['issues']:
         if not isinstance(p, dict):
             continue
         campos = [str(p.get(k) or '').strip() for k in ('titulo', 'evidencia', 'impacto', 'arreglo', 'comprobar')]
@@ -347,7 +344,7 @@ def cuerpo_issue(p, rol, modelo):
     return _sin_menciones(
         f"**Evidencia**\n\n{p['evidencia'][:3000]}\n\n**Impacto**\n\n{p['impacto'][:1500]}\n\n"
         f"**Arreglo propuesto**\n\n{p['arreglo'][:3000]}\n\n**Cómo comprobarlo**\n\n{p['comprobar'][:1500]}\n\n"
-        f"_Experto automático `{rol}` ({modelo}, GitHub Models gratuito). Equipo: `.ci/empleados-expertos.md`._")
+        f"_Experto automático `{rol}` ({modelo}). Equipo: `.ci/empleados-expertos.md`._")
 
 
 def publicar(props, rol, modelo, dry=False):
@@ -360,35 +357,29 @@ def publicar(props, rol, modelo, dry=False):
         if titulo in abiertas:
             continue
         if not dry:
-            f = ruta_segura(DATOS / f'issue-{len(creadas)}.md')
-            f.write_text(cuerpo_issue(p, rol, modelo), encoding='utf-8')
-            _gh('issue', 'create', '--label', 'experto', '--label', f'rol:{rol}', '--title', titulo, '--body-file', str(f))
+            # Por fichero: ningún texto del modelo llega a la línea de órdenes (Sonar S8705).
+            f = ruta_segura(DATOS / f'issue-{len(creadas)}.json')
+            f.write_text(json.dumps({'title': titulo, 'body': cuerpo_issue(p, rol, modelo),
+                                     'labels': ['experto', f'rol:{rol}']}), encoding='utf-8')
+            _gh('api', '-X', 'POST', 'repos/{owner}/{repo}/issues', '--input', str(f))
         creadas.append(titulo)
     return creadas
 
 
-def experto(rol, dry=False):
-    datos = '\n\n'.join(f.read_text(encoding='utf-8', errors='replace')
-                        for f in sorted(DATOS.glob('*.md')) if not f.name.startswith('issue-'))
-    datos += '\n\n' + datos_rol(rol)
+def preparar(rol):
+    """Escribe la pregunta del rol con los datos medidos hoy; la responde `expertos_gpt.py` en el PC."""
+    partes = [f.read_text(encoding='utf-8', errors='replace')
+              for f in sorted(DATOS.glob('*.md')) if not f.name.startswith('issue-')]
+    muestra = DATOS / 'muestra.txt'
+    if rol == 'ux' and muestra.exists():
+        partes.insert(0, '# Páginas de la muestra\n' + muestra.read_text(encoding='utf-8'))
+    datos = '\n\n'.join([*partes, datos_rol(rol)])
     if not datos.strip():
-        print('sin datos: no se consulta al modelo')
-        return []
-    token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN', '')
-    for modelo in MODELOS:
-        try:
-            texto = _pedir_modelo(prompt_experto(rol, datos), modelo, token)
-        except urllib.error.HTTPError as e:
-            print(f'{modelo}: HTTP {e.code}')   # 429 = cuota diaria agotada: siguiente modelo
-            continue
-        except (urllib.error.URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as e:
-            print(f'{modelo}: respuesta no válida ({type(e).__name__}: {str(e)[:300]})')   # sin JSON de chat: siguiente modelo
-            continue
-        ruta_segura(DATOS / 'respuesta-modelo.json').write_text(texto, encoding='utf-8')
-        creadas = publicar(propuestas(texto), rol, modelo, dry)
-        print(f'{modelo}: {len(creadas)} issues', *creadas, sep='\n- ')
-        return creadas
-    raise SystemExit('ningún modelo respondió')
+        raise SystemExit('sin datos que consultar: las herramientas no han medido nada')
+    DATOS.mkdir(parents=True, exist_ok=True)
+    texto = '\n\n'.join(m['content'] for m in prompt_experto(rol, datos))
+    ruta_segura(DATOS / 'pregunta.txt').write_text(texto, encoding='utf-8')
+    print(f'pregunta de {rol}: {len(texto)} caracteres')
 
 
 def main(argv=None):
@@ -411,9 +402,8 @@ def main(argv=None):
     s = sub.add_parser('seguridad')
     s.add_argument('--base', required=True)
     s.add_argument('--salida', required=True)
-    x = sub.add_parser('experto')
+    x = sub.add_parser('preparar')
     x.add_argument('--rol', required=True)
-    x.add_argument('--dry', action='store_true')
     a = p.parse_args(argv)
 
     if a.orden == 'elegir':
@@ -439,9 +429,9 @@ def main(argv=None):
         ruta_segura(a.salida).write_text(geo(url_segura(a.base), muestra), encoding='utf-8')
     elif a.orden == 'seguridad':
         ruta_segura(a.salida).write_text(seguridad(url_segura(a.base)), encoding='utf-8')
-    elif a.orden == 'experto':
+    elif a.orden == 'preparar':
         DATOS.mkdir(parents=True, exist_ok=True)
-        experto(elegir(a.rol), a.dry)
+        preparar(elegir(a.rol))
     return 0
 
 
