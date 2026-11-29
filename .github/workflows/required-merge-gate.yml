@@ -18,21 +18,18 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  required-merge-gate:
-    name: Required merge gate
+  # La espera va en un job propio: dentro de la puerta, 301 min de carga más ~60 de pruebas pasaban de los 360 min que
+  # dura como mucho un job en un runner de GitHub (#1620, run 46205615492) y la PR salía roja sin ningún fallo.
+  espera:
+    name: Espera a la carga
     runs-on: ubuntu-latest
-    # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
-    timeout-minutes: 400
+    timeout-minutes: 330
     steps:
       - name: Checkout
         uses: actions/checkout@v7
         with:
           filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !/assets/no usadas/
-          fetch-depth: 0
+          sparse-checkout: scripts
 
       # Congelación de main: una PR ajena a la carga espera aquí (sin gastar CI) mientras haya una carga de libros o un
       # refresco del radar en marcha. Falla abierta y con tope; exentas: automation/, revision/ y la etiqueta sin-congelar.
@@ -44,6 +41,31 @@ jobs:
           HEAD_REF: ${{ github.event.pull_request.head.ref }}
           ETIQUETAS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
         run: python3 scripts/congelar_main.py
+
+  required-merge-gate:
+    name: Required merge gate
+    needs: espera
+    if: always()
+    runs-on: ubuntu-latest
+    # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      # `always()` evita que el job quede saltado (GitHub da por aprobado un obligatorio saltado) si la espera falla
+      # o se cancela; este paso lo deja en rojo en segundos, sin gastar la batería.
+      - name: Exigir que la espera acabara bien
+        env:
+          ESPERA: ${{ needs.espera.result }}
+        run: test "$ESPERA" = success
 
       # A [skip ci] marker in any PR commit ends up in the squash commit and
       # silently prevents Deploy Pages on push to main.
