@@ -71,9 +71,30 @@ jobs:
             schedule:*:'17 0 * * *'|schedule:*:'47 1 * * *'|schedule:*:'17 3 * * *') python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
             *) echo run=false >> "$GITHUB_OUTPUT" ;;
           esac
-  intake:
+  contratos:
+    # Espera a main-contratos.yml aquí y no dentro de intake: el 29/11 (46310246396) esperó más de 35 min dentro y los
+    # restó de los 230 min de la carga. Solo espera: si falla o se agota, intake sigue y decide con su propia comprobación.
     needs: clock
-    if: needs.clock.outputs.run == 'true' && vars.READING_INTAKE_ENABLED == 'true' && (github.ref == 'refs/heads/main' || inputs.dry_run)
+    if: needs.clock.outputs.run == 'true' && vars.READING_INTAKE_ENABLED == 'true' && github.ref == 'refs/heads/main' && !inputs.dry_run
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    timeout-minutes: 55
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+          filter: blob:none
+      - name: Wait for the main contracts outside the intake budget
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 scripts/main_verde.py --esperar
+  intake:
+    needs: [clock, contratos]
+    if: ${{ !cancelled() && needs.clock.outputs.run == 'true' && vars.READING_INTAKE_ENABLED == 'true' && (github.ref == 'refs/heads/main' || inputs.dry_run) }}
     runs-on: ubuntu-latest
     permissions:
       contents: write

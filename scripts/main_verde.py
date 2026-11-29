@@ -84,25 +84,33 @@ def anotar(firmas, entorno):
         pass
 
 
-def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejecutar, dormir=time.sleep,
-              reloj=time.monotonic, imprimir=print, entorno=None, existe=None):
-    """0 si la carga puede seguir; 1 si main falla de verdad en su HEAD (con la firma anotada)."""
-    entorno = os.environ if entorno is None else entorno
-    existe = existe or (lambda f: Path(f).is_file())
+def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=print):
+    """('en_curso' si se agota ESPERA_MIN, o el estado final, run). None si no hay forma de saberlo."""
     limite = reloj() + ESPERA_MIN * 60
     while True:
         try:
             situacion, run = estado(consulta())
         except Exception as exc:  # noqa: BLE001 - gh caído o sin el flujo: como antes
             imprimir(f'::warning::Sin estado de {FLUJO} ({exc}): la carga sigue.')
-            return 0
+            return None
         if situacion != 'en_curso':
-            break
+            return situacion, run
         if reloj() >= limite:
             imprimir(f'::warning::{FLUJO} sigue en curso tras {ESPERA_MIN} min (run {run.get("databaseId")}): la carga sigue.')
-            return 0
+            return situacion, run
         imprimir(f'{FLUJO} en curso (run {run.get("databaseId")}): espero {CADA_S}s.')
         dormir(CADA_S)
+
+
+def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejecutar, dormir=time.sleep,
+              reloj=time.monotonic, imprimir=print, entorno=None, existe=None):
+    """0 si la carga puede seguir; 1 si main falla de verdad en su HEAD (con la firma anotada)."""
+    entorno = os.environ if entorno is None else entorno
+    existe = existe or (lambda f: Path(f).is_file())
+    final = esperar(consulta, dormir, reloj, imprimir)
+    if final is None or final[0] == 'en_curso':
+        return 0
+    situacion, run = final
     if situacion != 'rojo':
         imprimir(f'main: {situacion} en {FLUJO}' + (f' (run {run["databaseId"]}).' if run else '.'))
         return 0
@@ -140,4 +148,7 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
 
 
 if __name__ == '__main__':
+    if '--esperar' in sys.argv[1:]:  # job aparte: solo espera, no decide (reading-catalogue-sync.yml)
+        esperar()
+        sys.exit(0)
     sys.exit(comprobar())

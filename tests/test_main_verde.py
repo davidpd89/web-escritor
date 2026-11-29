@@ -127,10 +127,31 @@ class MainVerdeTest(unittest.TestCase):
                     os.environ['RUNNER_TEMP'] = viejo
         self.assertEqual((clase, firma), (noche.DETERMINISTA, 'main rojo: tests/test_roto.py'))
 
+    def test_la_espera_no_gasta_el_tiempo_de_la_carga(self):
+        sync = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
+        espera, carga = sync.split('\n  contratos:\n', 1)[1].split('\n  intake:\n', 1)
+        self.assertIn('main_verde.py --esperar', espera)
+        self.assertIn('continue-on-error: true', espera)
+        self.assertNotIn('PUBLICAR_HASTA', espera)
+        self.assertIn('needs: [clock, contratos]', carga)
+        # Sin !cancelled(), un ensayo (contratos saltado) dejaría intake saltado.
+        self.assertRegex(carga, r'if: \$\{\{ !cancelled\(\) && needs\.clock')
+
+    def test_esperar_no_decide(self):
+        rojo = [dict(databaseId=1, status='completed', conclusion='failure', createdAt='a')]
+        curso = [dict(databaseId=1, status='in_progress', conclusion='', createdAt='a')]
+        dormido, lecturas = [], [curso, rojo]
+        self.assertEqual(mv.esperar(lambda: lecturas.pop(0), dormido.append, lambda: 0, lambda *_: None)[0], 'rojo')
+        self.assertEqual(dormido, [mv.CADA_S])
+
+        def caido():
+            raise OSError('gh')
+        self.assertIsNone(mv.esperar(caido, dormido.append, lambda: 0, lambda *_: None))
+
     def test_cableado_antes_de_consultar_las_fuentes(self):
         sync = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
         self.assertIn('python scripts/main_verde.py', sync)
-        orden = [sync.index(x) for x in ('noche.py abrir', 'npm ci', 'main_verde.py', 'refresh-reading-catalogue.py --publish')]
+        orden = [sync.index(x) for x in ('noche.py abrir', 'npm ci', 'main_verde.py\n', 'refresh-reading-catalogue.py --publish')]
         self.assertEqual(orden, sorted(orden))
         paso = sync.split('name: Main must pass its contracts', 1)[1].split('- name:', 1)[0]
         self.assertIn("steps.libro.outputs.cargar == 'true'", paso)
