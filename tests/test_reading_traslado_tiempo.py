@@ -66,93 +66,65 @@ class TrasladoSinTiempo(unittest.TestCase):
         amazon.assert_not_called()
 
 
+def falso_gh(main_files, llamadas, run_list=None, cancel=None):
+    """gh de una PR de datos con la CI de la cabeza vieja en marcha y main con `main_files` cambiados."""
+    def gh(*args):
+        llamadas.append(args)
+        if args[:2] == ('repo', 'view'):
+            return 'owner/repo'
+        if args[:3] == ('api', '--paginate', '--slurp'):
+            return json.dumps([[{'filename': 'data/x.json'}]])
+        if args[:2] == ('pr', 'view'):
+            return json.dumps({'number': 7, 'headRefOid': 'old', 'baseRefName': 'main', 'baseRefOid': 'b',
+                               'state': 'OPEN'})
+        if args[0] == 'api' and '/compare/' in args[1]:
+            return json.dumps({'ahead_by': 1, 'files': [{'filename': f} for f in main_files]})
+        if args[:2] == ('run', 'list'):
+            if run_list:
+                run_list(args)
+            return json.dumps([{'databaseId': 5, 'headSha': 'old', 'status': 'in_progress', 'conclusion': None}])
+        if args[:2] == ('run', 'cancel'):
+            if cancel:
+                cancel()
+            return ''
+        raise AssertionError(args)
+    return gh
+
+
 class CiSoltaEnCuantoMainCambia(unittest.TestCase):
-    def test_entrada_de_main_corta_la_espera_y_libera_la_cola(self):
+    def publicar(self, gh, workflows, timeout):
         reloj = {'t': 0.0}
+        with patch.object(publication, 'gh', gh),              patch.object(publication.time, 'sleep', lambda s: reloj.__setitem__('t', reloj['t'] + s)),              patch.object(publication.time, 'monotonic', lambda: reloj['t']),              patch.dict(publication.os.environ, {'PUBLICAR_HASTA': ''}),              patch.object(publication, 'report_job', lambda *a, **k: None):
+            try:
+                publication.publish_generated('automation/x', lambda p: True, workflows, pr_wait=0, timeout=timeout)
+            finally:
+                self.reloj = reloj['t']
+
+    def test_entrada_de_main_corta_la_espera_y_libera_la_cola(self):
         llamadas = []
-
-        def gh(*args):
-            llamadas.append(args)
-            if args[:2] == ('repo', 'view'):
-                return 'owner/repo'
-            if args[:3] == ('api', '--paginate', '--slurp'):
-                return json.dumps([[{'filename': 'data/x.json'}]])
-            if args[:2] == ('pr', 'view'):
-                return json.dumps({'number': 7, 'headRefOid': 'old', 'baseRefName': 'main', 'baseRefOid': 'b',
-                                   'state': 'OPEN'})
-            if args[0] == 'api' and '/compare/' in args[1]:
-                return json.dumps({'ahead_by': 1, 'files': [{'filename': 'data/reading-catalogue.json'}]})
-            if args[:2] == ('run', 'list'):  # la CI de la cabeza vieja sigue en marcha
-                return json.dumps([{'databaseId': 5, 'headSha': 'old', 'status': 'in_progress', 'conclusion': None}])
-            if args[:2] == ('run', 'cancel'):
-                return ''
-            raise AssertionError(args)
-
-        def dormir(segundos):
-            reloj['t'] += segundos
-
-        with patch.object(publication, 'gh', gh), patch.object(publication.time, 'sleep', dormir), \
-             patch.object(publication.time, 'monotonic', lambda: reloj['t']), \
-             patch.dict(publication.os.environ, {'PUBLICAR_HASTA': ''}), \
-             patch.object(publication, 'report_job', lambda *a, **k: None):
-            with self.assertRaises(publication.StaleMerge) as caught:
-                publication.publish_generated('automation/x', lambda p: True, ('qa.yml',), pr_wait=0, timeout=5400)
+        with self.assertRaises(publication.StaleMerge) as caught:
+            self.publicar(falso_gh(['data/reading-catalogue.json'], llamadas), ('qa.yml',), 5400)
         self.assertIn('sin esperar al final de la CI', str(caught.exception))
-        self.assertLess(reloj['t'], publication.VIGILAR_MAIN + 120)  # no esperó los 90 min de la CI
+        self.assertLess(self.reloj, publication.VIGILAR_MAIN + 120)  # no esperó los 90 min de la CI
         self.assertIn(('run', 'cancel', '5'), llamadas)
 
     def test_fallo_al_cancelar_no_tapa_la_regeneracion(self):
         """CodeRabbit #1648: un listado o una cancelación que fallan no cambian StaleMerge por un error de la API."""
-        reloj = {'t': 0.0, 'listados': 0}
-
-        def gh(*args):
-            if args[:2] == ('repo', 'view'):
-                return 'owner/repo'
-            if args[:3] == ('api', '--paginate', '--slurp'):
-                return json.dumps([[{'filename': 'data/x.json'}]])
-            if args[:2] == ('pr', 'view'):
-                return json.dumps({'number': 7, 'headRefOid': 'old', 'baseRefName': 'main', 'baseRefOid': 'b',
-                                   'state': 'OPEN'})
-            if args[0] == 'api' and '/compare/' in args[1]:
-                return json.dumps({'ahead_by': 1, 'files': [{'filename': 'data/reading-catalogue.json'}]})
-            if args[:2] == ('run', 'list'):
-                reloj['listados'] += 1
-                if reloj['t'] >= publication.VIGILAR_MAIN and args[3] == 'b.yml':
-                    raise publication.subprocess.TimeoutExpired('gh', 60)
-                return json.dumps([{'databaseId': 5, 'headSha': 'old', 'status': 'in_progress', 'conclusion': None}])
-            if args[:2] == ('run', 'cancel'):
+        def listar(args):
+            if args[3] == 'b.yml' and any(c[:2] == ('api', 'repos/owner/repo/compare/old...main') for c in llamadas):
                 raise publication.subprocess.TimeoutExpired('gh', 60)
-            raise AssertionError(args)
 
-        with patch.object(publication, 'gh', gh),              patch.object(publication.time, 'sleep', lambda s: reloj.__setitem__('t', reloj['t'] + s)),              patch.object(publication.time, 'monotonic', lambda: reloj['t']),              patch.dict(publication.os.environ, {'PUBLICAR_HASTA': ''}),              patch.object(publication, 'report_job', lambda *a, **k: None):
-            with self.assertRaises(publication.StaleMerge):
-                publication.publish_generated('automation/x', lambda p: True, ('a.yml', 'b.yml'), pr_wait=0,
-                                              timeout=5400)
+        def cancelar():
+            raise publication.subprocess.TimeoutExpired('gh', 60)
+
+        llamadas = []
+        with self.assertRaises(publication.StaleMerge):
+            self.publicar(falso_gh(['data/reading-catalogue.json'], llamadas, listar, cancelar), ('a.yml', 'b.yml'),
+                          5400)
 
     def test_main_sin_entradas_sigue_esperando(self):
-        reloj = {'t': 0.0}
-
-        def gh(*args):
-            if args[:2] == ('repo', 'view'):
-                return 'owner/repo'
-            if args[:3] == ('api', '--paginate', '--slurp'):
-                return json.dumps([[{'filename': 'data/x.json'}]])
-            if args[:2] == ('pr', 'view'):
-                return json.dumps({'number': 7, 'headRefOid': 'old', 'baseRefName': 'main', 'baseRefOid': 'b',
-                                   'state': 'OPEN'})
-            if args[0] == 'api' and '/compare/' in args[1]:
-                return json.dumps({'ahead_by': 1, 'files': [{'filename': '.ci/social/snapshot.json'}]})
-            if args[:2] == ('run', 'list'):
-                return json.dumps([{'databaseId': 5, 'headSha': 'old', 'status': 'in_progress', 'conclusion': None}])
-            raise AssertionError(args)
-
-        with patch.object(publication, 'gh', gh), \
-             patch.object(publication.time, 'sleep', lambda s: reloj.__setitem__('t', reloj['t'] + s)), \
-             patch.object(publication.time, 'monotonic', lambda: reloj['t']), \
-             patch.dict(publication.os.environ, {'PUBLICAR_HASTA': ''}), \
-             patch.object(publication, 'report_job', lambda *a, **k: None):
-            with self.assertRaises(publication.PrAbierta):  # llega al plazo de la CI, como antes
-                publication.publish_generated('automation/x', lambda p: True, ('qa.yml',), pr_wait=0, timeout=1800)
+        with self.assertRaises(publication.PrAbierta):  # llega al plazo de la CI, como antes
+            self.publicar(falso_gh(['.ci/social/snapshot.json'], []), ('qa.yml',), 1800)
 
 
 if __name__ == '__main__':
