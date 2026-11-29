@@ -24,7 +24,7 @@ import reading_quarantine
 import catalogo_estado as estado
 import presupuesto_sitio as presupuesto
 import materializar_generados as materializar
-from reading_intake_pipeline import ingest
+from reading_intake_pipeline import ingest, sinopsis_de_respaldo, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
 from reading_ratings_refresh import refresh as refresh_ratings, google_response, hardcover_response, write_changed
 
@@ -482,6 +482,8 @@ def refresh(*, publish=False):
     write_if_changed(ROOT / '.ci/reading-intake/publisher-report.json', report)
     print(json.dumps(report['stats'], ensure_ascii=True), flush=True)
     if not publish:
+        if amazon:
+            sinopsis_refresh(config, publish=False)
         return
     # Un fallo de precios o portadas (API caída, respuesta rara de un libro) no puede llevarse las altas: antes
     # tumbaba la carga antes de save_checkpoint y la noche se perdía. Se deshace solo lo escrito por el mercado.
@@ -500,6 +502,17 @@ def refresh(*, publish=False):
         # refresh_offers no lanza si el proveedor cae: devuelve el estado. Cuenta como fase fallida (los grupos ya
         # guardados se quedan, no se deshacen), para que ningún aviso diga que se publicaron los precios (CodeRabbit #1595).
         market_failure = RuntimeError(f"proveedor de precios: {MARKET_STATUS['precios']}")
+    # Las altas de Amazon llegan sin sinopsis y `ingest` (que las completaba) no corre en esta ruta: fase propia, con
+    # la misma regla que el mercado (si falla, se deshace solo lo suyo). Entre el 17/11 y el 29/11 no corrió ninguna noche.
+    synopsis_failure = None
+    if amazon:
+        antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+        try:
+            changed = sinopsis_refresh(config, publish=True) or changed
+        except (Exception, SystemExit) as exc:  # noqa: BLE001
+            synopsis_failure = exc
+            print(f'::error::Sinopsis fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
+            git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
     follow_main()
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     saved = save_checkpoint(day)
@@ -519,6 +532,7 @@ def refresh(*, publish=False):
     both = failure is not None and market_failure is not None
     degrade('altas de Amazon', failure, 'tampoco se renovaron precios' if both else 'precios y portadas sí se publicaron')
     degrade('precios y portadas', market_failure, 'tampoco hubo altas' if both else 'las altas sí se publicaron')
+    degrade('sinopsis', synopsis_failure, 'el resto de la carga siguió')
     if both:
         raise failure  # nada se publicó: en rojo para que entre el reintento (puede ser la red o el proveedor)
     if aplazada:
@@ -610,6 +624,40 @@ def amazon_intake(config, publish):
     write_if_changed(ROOT / '.ci/reading-intake/amazon-catalogo.json', summary)
     return {'new_books': new, 'updated_books': [], 'stats': {'accepted': len(new), 'fuente': 'amazon_catalogo',
                                                                'regresion': bool(code)}}
+
+
+CATALOGO_MAXIMO = 90 * 1024 * 1024   # GitHub rechaza ficheros de 100 MB; las sinopsis no pueden dejar la carga sin push
+RESERVA_PUBLICAR = 120 * 60          # construir, CI de la PR (~75 min) y Pages caben después de la fase
+SINOPSIS_ENSAYO = 5
+
+
+def sinopsis_refresh(config, *, publish):
+    """Sinopsis de las fichas que no la tienen (todostuslibros y Google Books). Devuelve si cambió algún libro o el
+    registro de intentos. En prueba consulta unas pocas y no escribe: el ensayo comprueba la fase de verdad."""
+    path, state_path = ROOT / 'data/reading-catalogue.json', ROOT / 'data/reading-intake-state.json'
+    stats = {}
+    if path.stat().st_size >= CATALOGO_MAXIMO:
+        print('::warning::El catálogo roza el límite de GitHub por fichero: sin sinopsis nuevas', flush=True)
+        return False
+    books = read_json(path)
+    state = read_json(state_path, {'schema_version': 1, 'items': {}})
+    sin = [b for b in books['libros'] if not b.get('sinopsis_breve')]
+    limite = publisher.publication.limite_del_job()
+    if not publish:
+        config = {**config, 'max_ttl_synopsis': SINOPSIS_ENSAYO, 'max_google_synopsis': SINOPSIS_ENSAYO}
+    sinopsis_de_respaldo(books, state, config, datetime.now(ZoneInfo('Europe/Madrid')).date(), stats,
+                         parar=lambda: limite is not None and limite - time.monotonic() < RESERVA_PUBLICAR)
+    # Solo las recién puestas: no se toca el texto ya publicado de ningún otro libro.
+    for book in sin:
+        for field in ('sinopsis_breve', 'sinopsis_completa'):
+            if book.get(field):
+                book[field] = tidy_prose(book[field])
+    print('Sinopsis: ' + json.dumps(stats, ensure_ascii=True), flush=True)
+    write_if_changed(ROOT / '.ci/reading-intake/sinopsis-report.json', stats)
+    if not publish:
+        return False
+    changed = write_changed(path, books)
+    return write_changed(state_path, state) or changed
 
 
 PROVIDER_DOWN = ('provider_unavailable', 'pending_amazon_eligibility')
