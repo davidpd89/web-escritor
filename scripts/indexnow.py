@@ -130,14 +130,12 @@ def derive_changed_urls(
     before = registry_routes(before_registry)
     after = registry_routes(after_registry)
     changed: set[str] = set()
-    added: set[str] = set()
     counts = {"added": 0, "modified": 0, "deleted": 0}
 
     for route in sorted(set(before) | set(after)):
         if route not in before:
             artifact_digest(after_dist, after[route])
             changed.add(ORIGIN + route)
-            added.add(ORIGIN + route)
             counts["added"] += 1
             continue
         if route not in after:
@@ -149,14 +147,7 @@ def derive_changed_urls(
             changed.add(ORIGIN + route)
             counts["modified"] += 1
 
-    # Un despliegue grande (una regeneración del catálogo cambia >10.000 fichas) no debe quedarse sin avisar: antes se
-    # lanzaba un error y el deploy publicaba con la lista vacía. Se envían primero las URL nuevas y después el resto,
-    # hasta el máximo del protocolo; lo recortado se cuenta y se rastrea por el sitemap.
-    urls = sorted(added) + sorted(changed - added)
-    if len(urls) > MAX_URLS:
-        counts["truncated"] = len(urls) - MAX_URLS
-        urls = urls[:MAX_URLS]
-    return sorted(urls), counts
+    return sorted(changed), counts
 
 
 def validate_url(url: str) -> None:
@@ -173,8 +164,6 @@ def load_url_file(path: Path) -> list[str]:
     if not isinstance(urls, list) or not all(isinstance(u, str) for u in urls):
         raise ValueError("URL file must contain a JSON array field named 'urls'")
     urls = sorted(set(urls))
-    if len(urls) > MAX_URLS:
-        raise ValueError(f"too many URLs: {len(urls)} > {MAX_URLS}")
     for url in urls:
         validate_url(url)
     return urls
@@ -187,6 +176,12 @@ def read_key(path: Path) -> str:
     if path.name != f"{key}.txt":
         raise ValueError(f"root key filename must be {key}.txt, got {path.name}")
     return key
+
+
+def batches(urls: list[str]) -> list[list[str]]:
+    # El máximo del protocolo es por petición, no por despliegue: una regeneración del catálogo (>10.000 fichas) se
+    # parte en lotes y no se pierde ninguna URL, tampoco las borradas (que ya no están en el sitemap).
+    return [urls[i:i + MAX_URLS] for i in range(0, len(urls), MAX_URLS)]
 
 
 def payload_for(urls: list[str], key: str) -> dict:
@@ -275,22 +270,27 @@ def cmd_submit(args: argparse.Namespace) -> int:
         print("INDEXNOW SUBMIT: no changed public indexable URLs; nothing to send")
         return 0
     key = read_key(Path(args.key_file))
-    payload = payload_for(urls, key)
-    if args.dry_run:
-        safe = {**payload, "key": "<public-key-redacted-from-log>"}
-        print(json.dumps(safe, ensure_ascii=False, indent=2))
-        print("INDEXNOW SUBMIT: dry-run; no network request sent")
-        return 0
-
-    status, text = submit_payload(payload, args.endpoint, args.retries, args.timeout)
-    if status == 200:
-        print(f"INDEXNOW SUBMIT: RECEIVED ({status}) — {len(urls)} URL(s)")
-        return 0
-    if status == 202:
-        print(f"INDEXNOW SUBMIT: RECEIVED_KEY_VALIDATION_PENDING ({status}) — {len(urls)} URL(s)")
-        return 0
-    print(f"INDEXNOW SUBMIT: FAILED HTTP {status}: {text[:500]}")
-    return 1
+    failed = 0
+    for batch in batches(urls):
+        payload = payload_for(batch, key)
+        if args.dry_run:
+            safe = {**payload, "key": "<public-key-redacted-from-log>"}
+            print(json.dumps(safe, ensure_ascii=False, indent=2))
+            print("INDEXNOW SUBMIT: dry-run; no network request sent")
+            continue
+        # Un lote que falla no impide intentar los demás; el resultado final sí sale en rojo.
+        try:
+            status, text = submit_payload(payload, args.endpoint, args.retries, args.timeout)
+        except RuntimeError as exc:
+            status, text = 0, str(exc)
+        if status == 200:
+            print(f"INDEXNOW SUBMIT: RECEIVED ({status}) — {len(batch)} URL(s)")
+        elif status == 202:
+            print(f"INDEXNOW SUBMIT: RECEIVED_KEY_VALIDATION_PENDING ({status}) — {len(batch)} URL(s)")
+        else:
+            failed += 1
+            print(f"INDEXNOW SUBMIT: FAILED HTTP {status}: {text[:500]}")
+    return 1 if failed else 0
 
 
 def parser() -> argparse.ArgumentParser:

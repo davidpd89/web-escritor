@@ -45,6 +45,12 @@ class CatalogueGEO(unittest.TestCase):
         self.assertEqual(wrong, [])
         self.assertTrue(any(b.get('sinopsis_breve') for b in with_own))
 
+    def test_a_catalogue_publisher_links_to_its_page(self):
+        catalogue = [b for b in self.books if b.get('editorial_catalogo_slug') and not b.get('editorial_slug')][:20]
+        bad = {b['id']: self.graph(b)[0]['Book']['publisher'].get('url') for b in catalogue}
+        self.assertTrue(bad)
+        self.assertEqual({i: u for i, u in bad.items() if '/recomendaciones/editoriales/' not in str(u)}, {})
+
     def test_llms_index_carries_the_validated_audience_text(self):
         authors, publishers = [], []
         text = builder.render_llms_index(self.data, self.books, authors, publishers)
