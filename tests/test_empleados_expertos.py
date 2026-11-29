@@ -172,7 +172,18 @@ class ModeloTests(unittest.TestCase):
                 mock.patch.object(emp, 'DATOS', Path(d)):
             creadas = emp.publicar(props, 'seo', 'm', dry=True)
         self.assertEqual(creadas, ['seo: nueva'])
-        self.assertFalse([a for a in llamadas if a[:2] == ('issue', 'create')])
+        self.assertFalse([a for a in llamadas if 'POST' in a])
+
+    def test_publicar_no_pasa_texto_del_modelo_por_argumentos(self):
+        prop = {'titulo': '--repo otro/repo', 'evidencia': 'e', 'impacto': 'i', 'arreglo': 'a', 'comprobar': 'c'}
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(emp, 'DATOS', Path(d).resolve()), \
+                mock.patch.object(emp, '_gh', side_effect=lambda *a: '[]') as gh:
+            emp.publicar([prop], 'seo', 'm')
+            orden = gh.call_args.args
+            datos = json.loads(Path(orden[-1]).read_text(encoding='utf-8'))
+        self.assertIn('POST', orden)
+        self.assertFalse([a for a in orden if 'otro/repo' in a])
+        self.assertEqual((datos['title'], datos['labels']), ('seo: --repo otro/repo', ['experto', 'rol:seo']))
 
 
 if __name__ == '__main__':

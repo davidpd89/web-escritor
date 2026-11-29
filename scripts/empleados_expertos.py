@@ -355,9 +355,11 @@ def publicar(props, rol, modelo, dry=False):
         if titulo in abiertas:
             continue
         if not dry:
-            f = ruta_segura(DATOS / f'issue-{len(creadas)}.md')
-            f.write_text(cuerpo_issue(p, rol, modelo), encoding='utf-8')
-            _gh('issue', 'create', '--label', 'experto', '--label', f'rol:{rol}', '--title', titulo, '--body-file', str(f))
+            # Por fichero: ningún texto del modelo llega a la línea de órdenes (Sonar S8705).
+            f = ruta_segura(DATOS / f'issue-{len(creadas)}.json')
+            f.write_text(json.dumps({'title': titulo, 'body': cuerpo_issue(p, rol, modelo),
+                                     'labels': ['experto', f'rol:{rol}']}), encoding='utf-8')
+            _gh('api', '-X', 'POST', 'repos/{owner}/{repo}/issues', '--input', str(f))
         creadas.append(titulo)
     return creadas
 

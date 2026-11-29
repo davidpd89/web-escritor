@@ -62,8 +62,8 @@ class ExpertosGptTests(unittest.TestCase):
         def gh(*args):
             if args[:2] == ('issue', 'list'):
                 return '[]'
-            if args[:2] == ('issue', 'create'):
-                raise RuntimeError('gh issue create: 502')
+            if 'POST' in args:
+                raise RuntimeError('gh api -X: 502')
             return self.gh(*args)
         with mock.patch.object(eg.emp, '_gh', gh), mock.patch.object(eg, 'consultar', return_value=VALIDA):
             self.assertEqual(eg.main([]), 1)
