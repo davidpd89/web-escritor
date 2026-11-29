@@ -641,133 +641,6 @@
     "basada en la historia real del capitan moonlite y su companero inseparable en la australia colonia"
   ],
   "cola": [
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902707031",
-      "ruta": [
-        "Religión",
-        "Hinduismo"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902708031",
-      "ruta": [
-        "Religión",
-        "Historia de la religión"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902709031",
-      "ruta": [
-        "Religión",
-        "Islam"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902710031",
-      "ruta": [
-        "Religión",
-        "Jainismo"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902711031",
-      "ruta": [
-        "Religión",
-        "Judaísmo"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902683031",
-      "ruta": [
-        "Religión",
-        "Literatura y ficción"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902712031",
-      "ruta": [
-        "Religión",
-        "Populares y tribales"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902713031",
-      "ruta": [
-        "Religión",
-        "Sijismo"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902714031",
-      "ruta": [
-        "Religión",
-        "Sintoísmo"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 2,
-      "nodo": "902715031",
-      "ruta": [
-        "Religión",
-        "Teología y filosofía de la religión"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 1,
-      "nodo": "902686031",
-      "ruta": [
-        "Romántica"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 1,
-      "nodo": "902716031",
-      "ruta": [
-        "Salud, familia y desarrollo personal"
-      ],
-      "sello": "Austral"
-    },
-    {
-      "consulta": "Austral",
-      "nivel": 1,
-      "nodo": "902721031",
-      "ruta": [
-        "Sociedad y ciencias sociales"
-      ],
-      "sello": "Austral"
-    },
     "Autores editores",
     "Desde afuera ediciones",
     "Averso Poesía",
@@ -1116,12 +989,7 @@
   ],
   "dia": "2026-11-08",
   "errores": [],
-  "grupos": {
-    "austral": {
-      "libros_es": 270,
-      "pendientes": 13
-    }
-  },
+  "grupos": {},
   "hijos": {
     "12942013031": [
       [
@@ -2146,6 +2014,40 @@
         "Thrillers psicológicos"
       ]
     ],
+    "26438930031": [
+      [
+        "26438946031",
+        "Budista"
+      ],
+      [
+        "26438943031",
+        "Confuciano"
+      ],
+      [
+        "26438944031",
+        "Cristiano"
+      ],
+      [
+        "26438942031",
+        "Hindú"
+      ],
+      [
+        "26438945031",
+        "Islámico"
+      ],
+      [
+        "26438947031",
+        "Judío"
+      ],
+      [
+        "26438940031",
+        "Sintoísta"
+      ],
+      [
+        "26438941031",
+        "Taoísta"
+      ]
+    ],
     "27198630031": [
       [
         "27198634031",
@@ -3074,6 +2976,7 @@
     "86208393031": [],
     "89265420031": [],
     "89265422031": [],
+    "89265423031": [],
     "89265425031": [],
     "89265427031": [],
     "89265428031": [],
@@ -5134,6 +5037,14 @@
         "Estudios sobre grupos sociales"
       ]
     ],
+    "902708031": [],
+    "902709031": [
+      [
+        "26438945031",
+        "Estudios sobre grupos sociales"
+      ]
+    ],
+    "902715031": [],
     "902716031": [
       [
         "902717031",
@@ -5152,8 +5063,10 @@
         "Mente, cuerpo y espiritualidad"
       ]
     ],
+    "902717031": [],
     "902718031": [],
     "902719031": [],
+    "902720031": [],
     "902721031": [
       [
         "902722031",
@@ -5195,9 +5108,12 @@
         "902728031",
         "Sociología"
       ]
-    ]
+    ],
+    "902723031": [],
+    "902725031": [],
+    "902727031": []
   },
-  "libros_es": 21405,
+  "libros_es": 21427,
   "origen": {
     "Agencia Grafica S.L. Poligono do Tambre. Via Nobel, Nave 14. 15890 Santiago de Compostela (Spain)": "Agencia Gráfica S.L. Polígono do Tambre. Vía Nóbel, Nave 14. 15890 Santiago de Compostela (Spain)",
     "Editorial Akelarre Ediciones": "Akelarre Ediciones",
@@ -5218,13 +5134,13 @@
     "Editorial Tundra Producciones": "Tundra Producciones",
     "Grupo Planeta Mexico": "Grupo Planeta México"
   },
-  "particiones": 2859,
-  "peticiones": 5022,
-  "reintentos": 8676,
-  "reintentos_dia": "2026-11-28",
-  "segundos": 335,
+  "particiones": 2906,
+  "peticiones": 5097,
+  "reintentos": 5577,
+  "reintentos_dia": "2026-11-29",
+  "segundos": 85,
   "sellos_leidos": 303,
-  "sellos_llenos": 406,
+  "sellos_llenos": 429,
   "sellos_nuevos": 170,
   "sellos_saltados": 9,
   "variantes_probadas": [
