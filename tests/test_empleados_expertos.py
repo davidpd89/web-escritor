@@ -117,13 +117,13 @@ class ContratoWorkflowTests(unittest.TestCase):
         self.assertEqual(disparadores, ['schedule', 'workflow_dispatch'])
 
     def test_permisos_minimos_y_experto_gratuito(self):
-        # Sin tokens de Claude: el experto es Workers AI y sus credenciales solo existen en su paso.
+        # Sin tokens de Claude ni credenciales de modelo: el workflow mide y GPT web responde desde el PC.
         self.assertIn('permissions:\n  contents: read\n  issues: write\n', WORKFLOW)
         self.assertNotIn('pull-requests: write', WORKFLOW)
         self.assertNotIn('claude-code-action', WORKFLOW)
         self.assertNotIn('CLAUDE_CODE_OAUTH_TOKEN', WORKFLOW)
         self.assertNotIn('ANTHROPIC', WORKFLOW)
-        self.assertIn('empleados_expertos.py experto --rol "$ROL"', WORKFLOW)
+        self.assertIn('empleados_expertos.py preparar --rol "$ROL"', WORKFLOW)
 
     def test_sin_expresiones_en_run(self):
         # Las salidas de pasos entran por env, no interpoladas en el script (inyección).
@@ -146,14 +146,19 @@ class ModeloTests(unittest.TestCase):
 
     def test_sin_menciones_en_el_cuerpo(self):
         p = {'titulo': 'x', 'evidencia': 'avisa a @david', 'impacto': 'i', 'arreglo': '@org/equipo', 'comprobar': 'c'}
-        cuerpo = emp.cuerpo_issue(p, 'seo', '@cf/openai/gpt-oss-120b')
+        cuerpo = emp.cuerpo_issue(p, 'seo', 'GPT web')
         self.assertNotRegex(cuerpo, r'@[A-Za-z]')
         self.assertIn('**Evidencia**', cuerpo)
 
-    def test_respuesta_no_valida_pasa_al_siguiente_y_acaba_en_rojo(self):
-        with mock.patch.object(emp.modelo_gratis, '_pedir', side_effect=ValueError('OK')),                 mock.patch.object(emp, 'datos_rol', return_value='datos'),                 tempfile.TemporaryDirectory() as d, mock.patch.object(emp, 'DATOS', Path(d)):
-            with self.assertRaises(SystemExit):
-                emp.experto('seo', dry=True)
+    def test_preparar_deja_la_pregunta_y_exige_datos(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(emp, 'DATOS', Path(d).resolve()):
+            with mock.patch.object(emp, 'datos_rol', return_value='dato medido'):
+                emp.preparar('seo')
+            texto = (Path(d) / 'pregunta.txt').read_text(encoding='utf-8')
+            self.assertIn('dato medido', texto)
+            self.assertIn('"issues"', texto)
+            with mock.patch.object(emp, 'datos_rol', return_value=''), self.assertRaises(SystemExit):
+                emp.preparar('seo')
 
     def test_publicar_salta_titulos_ya_abiertos(self):
         props = [{'titulo': 'ya existe', 'evidencia': 'e', 'impacto': 'i', 'arreglo': 'a', 'comprobar': 'c'},

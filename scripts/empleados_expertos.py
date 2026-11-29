@@ -26,7 +26,6 @@ from html.parser import HTMLParser
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import gh_listas  # noqa: E402
-import modelo_gratis  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -258,17 +257,19 @@ def seguridad(base):
     return '\n'.join(out)
 
 
-# --- Experto LLM gratuito: Workers AI (scripts/modelo_gratis.py). GitHub Models se retiró el 30/07/2026 ---
+# --- Experto LLM: GPT web desde el PC (scripts/expertos_gpt.py). GitHub Models se retiró el 30/07/2026 ---
 # Claude por la cuenta queda para emergencias (autorreparación de la carga y las publicaciones), no para rondas diarias.
-MAX_DATOS = 14000        # el nivel gratuito admite unos 8000 tokens de entrada por petición
+MAX_DATOS = 14000        # pregunta corta: datos resumidos, no volcados
 MAX_ISSUES = 3
 REPO_TEMAS = ('seo', 'web-performance', 'accessibility', 'structured-data', 'github-actions-security',
               'link-checker', 'static-site', 'llms-txt')
 
 
 def _gh(*args):
-    r = subprocess.run(['gh', *args], capture_output=True, text=True, check=False, timeout=120)
-    return r.stdout if r.returncode == 0 else ''
+    r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', check=False, timeout=120)
+    if r.returncode:   # callado, un fallo al crear la issue pasaba por publicada y uno al buscar, por «sin datos»
+        raise RuntimeError(f'gh {" ".join(args[:2])}: {r.stderr[:300]}')
+    return r.stdout
 
 
 def datos_rol(rol, hoy=None):
@@ -309,9 +310,18 @@ def prompt_experto(rol, datos):
             {'role': 'user', 'content': f'# Equipo actual (resumen)\n{equipo}\n\n# Datos de hoy\n{datos[:MAX_DATOS]}'}]
 
 
+def objeto_json(texto):
+    """El objeto JSON de la respuesta, aunque venga entre vallas o con una frase delante."""
+    ini, fin = texto.find('{'), texto.rfind('}')
+    datos = json.loads(texto[ini:fin + 1]) if ini >= 0 and fin > ini else None
+    if not isinstance(datos, dict):
+        raise ValueError('la respuesta no contiene un objeto JSON')
+    return datos
+
+
 def propuestas(texto):
     """Lista de issues válidas del JSON del modelo; lo que no tenga las cuatro partes se descarta."""
-    datos = modelo_gratis.objeto_json(texto)
+    datos = objeto_json(texto)
     if not isinstance(datos.get('issues'), list):   # `{"issues": []}` es «sin hallazgos»; otra cosa no es una respuesta
         raise ValueError('la respuesta no trae la lista `issues`')
     salida = []
@@ -332,7 +342,7 @@ def cuerpo_issue(p, rol, modelo):
     return _sin_menciones(
         f"**Evidencia**\n\n{p['evidencia'][:3000]}\n\n**Impacto**\n\n{p['impacto'][:1500]}\n\n"
         f"**Arreglo propuesto**\n\n{p['arreglo'][:3000]}\n\n**Cómo comprobarlo**\n\n{p['comprobar'][:1500]}\n\n"
-        f"_Experto automático `{rol}` ({modelo}, Workers AI gratuito). Equipo: `.ci/empleados-expertos.md`._")
+        f"_Experto automático `{rol}` ({modelo}). Equipo: `.ci/empleados-expertos.md`._")
 
 
 def publicar(props, rol, modelo, dry=False):
@@ -352,22 +362,17 @@ def publicar(props, rol, modelo, dry=False):
     return creadas
 
 
-def experto(rol, dry=False):
-    datos = '\n\n'.join(f.read_text(encoding='utf-8', errors='replace')
-                        for f in sorted(DATOS.glob('*.md')) if not f.name.startswith('issue-'))
-    datos += '\n\n' + datos_rol(rol)
+def preparar(rol):
+    """Escribe la pregunta del rol con los datos medidos hoy; la responde `expertos_gpt.py` en el PC."""
+    partes = [f.read_text(encoding='utf-8', errors='replace')
+              for f in sorted(DATOS.glob('*.md')) if not f.name.startswith('issue-')]
+    datos = '\n\n'.join([*partes, datos_rol(rol)])
     if not datos.strip():
-        print('sin datos: no se consulta al modelo')
-        return []
-    try:
-        modelo, (texto, props) = modelo_gratis.preguntar(prompt_experto(rol, datos), lambda t: (t, propuestas(t)))
-    except modelo_gratis.ModeloNoDisponible as e:
-        raise SystemExit(str(e)) from e
+        raise SystemExit('sin datos que consultar: las herramientas no han medido nada')
     DATOS.mkdir(parents=True, exist_ok=True)
-    ruta_segura(DATOS / 'respuesta-modelo.json').write_text(texto, encoding='utf-8')
-    creadas = publicar(props, rol, modelo, dry)
-    print(f'{modelo}: {len(creadas)} issues', *creadas, sep='\n- ')
-    return creadas
+    texto = '\n\n'.join(m['content'] for m in prompt_experto(rol, datos))
+    ruta_segura(DATOS / 'pregunta.txt').write_text(texto, encoding='utf-8')
+    print(f'pregunta de {rol}: {len(texto)} caracteres')
 
 
 def main(argv=None):
@@ -390,9 +395,8 @@ def main(argv=None):
     s = sub.add_parser('seguridad')
     s.add_argument('--base', required=True)
     s.add_argument('--salida', required=True)
-    x = sub.add_parser('experto')
+    x = sub.add_parser('preparar')
     x.add_argument('--rol', required=True)
-    x.add_argument('--dry', action='store_true')
     a = p.parse_args(argv)
 
     if a.orden == 'elegir':
@@ -418,9 +422,9 @@ def main(argv=None):
         ruta_segura(a.salida).write_text(geo(url_segura(a.base), muestra), encoding='utf-8')
     elif a.orden == 'seguridad':
         ruta_segura(a.salida).write_text(seguridad(url_segura(a.base)), encoding='utf-8')
-    elif a.orden == 'experto':
+    elif a.orden == 'preparar':
         DATOS.mkdir(parents=True, exist_ok=True)
-        experto(elegir(a.rol), a.dry)
+        preparar(elegir(a.rol))
     return 0
 
 

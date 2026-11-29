@@ -2,7 +2,7 @@ name: Equipo de expertos
 
 # Un experto distinto cada día, a las 05:17 en Madrid (madrugada, sin ocupar runners de día) (lunes investigador, martes SEO, miércoles GEO, jueves UX, viernes rendimiento,
 # sábado arquitecto, domingo tester) y un turno extra de seguridad los domingos a las 05:47. Las herramientas
-# deterministas miden y el experto LLM (Workers AI, cupo gratuito diario; sin tokens de Claude) devuelve
+# deterministas miden y el experto LLM (GPT web, desde el PC con scripts/expertos_gpt.py; sin tokens de Claude) devuelve
 # JSON; el script abre como mucho 3 issues `experto` sin duplicar títulos. No toca el repositorio ni abre PR.
 # Equipo, herramientas y estado: .ci/empleados-expertos.md. Lógica: scripts/empleados_expertos.py.
 on:
@@ -94,15 +94,13 @@ jobs:
           mkdir -p .empleados
           python scripts/empleados_expertos.py seguridad --base "$WEB" --salida .empleados/seguridad.md
 
-      - name: Experto (Workers AI)
+      - name: Pregunta del experto
         env:
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           GH_TOKEN: ${{ github.token }}
           ROL: ${{ steps.rol.outputs.rol }}
         run: |
           mkdir -p .empleados
-          python scripts/empleados_expertos.py experto --rol "$ROL"
+          python scripts/empleados_expertos.py preparar --rol "$ROL"
 
       - if: always()
         uses: actions/upload-artifact@v6
