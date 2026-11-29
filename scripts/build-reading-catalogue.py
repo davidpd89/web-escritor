@@ -597,6 +597,21 @@ def book_meta_description(data, b):
         _SHARED_META.update(key=key, shared={text for text, ids in seen.items() if len(ids) > 1})
     text = meta_synopsis(b)
     return b['titulo'] + ': ' + text if text[:157] in _SHARED_META['shared'] else text
+
+
+def meta_clip(text):
+    """Lo que cabe en la meta: el mismo corte en la etiqueta y en el JSON-LD de la página."""
+    return text if len(text) <= 160 else text[:157].rsplit(' ', 1)[0].rstrip('.,;:') + '…'
+
+
+def page_meta_description(data, b):
+    """Con sinopsis de la editorial, la meta es la sinopsis: es lo que se busca (issue #1660). La meta de datos de
+    edición queda para las fichas cuyo único texto propio de contenido es la orientación."""
+    if b.get('sinopsis_breve'):
+        return book_meta_description(data, b)
+    return own_meta_description(b) or book_meta_description(data, b)
+
+
 TEXTS_DIR = 'data/reading-texts'
 OWN_TEXTS = {}
 # Títulos visibles de cada módulo de orientación (scripts/reading-texts.py decide cuáles admite cada familia).
@@ -1573,10 +1588,21 @@ def render_hub(data, books, template, page_number=1):
     return inject_shell_auto(page)
 
 
+def author_schema_type(name, a=None):
+    """Mismo criterio en la ficha del libro y en la del autor: organizaciones y colectivos no son personas."""
+    return 'Organization' if name in COLLECTIVE_AUTHORS or (a or {}).get('entidad') == 'organizacion' else 'Person'
+
+
+def schema_author(name, authors):
+    a = next((a for a in authors if a['nombre'] == name), None)
+    return {'@type': author_schema_type(name, a), 'name': name,
+            **({'@id': SITE + author_url(a) + '#person', 'url': SITE + author_url(a)} if a else {})}
+
+
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
     title=book_title(b,same_author_books(data,b))
-    description=own_meta_description(b) or book_meta_description(data,b)
+    description=meta_clip(page_meta_description(data,b))
     own_before=own_text_section(b,data)
     cats=categories(data,b)
     upcoming=b in cached(data,'upcoming',lambda:upcoming_books(published_books(data)))
@@ -1604,7 +1630,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     main+=details+extra+'</div></article>'+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':b['titulo'],'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/editoriales/'+b['editorial_slug']+'/'} if b.get('editorial_slug') else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(b['titulo'],url(b))])]}]}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':b['titulo'],'description':schema_synopsis(b),'author':[schema_author(name,authors) for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/editoriales/'+b['editorial_slug']+'/'} if b.get('editorial_slug') else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and is_released(b,cached(data,'anchor',lambda:data_anchor(published_books(data)))) else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(b['titulo'],url(b))])]}]}
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
@@ -1706,7 +1732,7 @@ def render_detail_page(template,main,canonical,title,description,schema,b=None):
     page=template.replace('{{catalogue}}','')
     page=re.sub(r'<main\b[\s\S]*?</main>',lambda _:main,page,count=1)
     page=re.sub(r'<title>.*?</title>',lambda _:'<title>'+esc(title)+'</title>',page,count=1)
-    description=description if len(description)<=160 else description[:157].rsplit(' ',1)[0].rstrip('.,;:')+'…'
+    description=meta_clip(description)
     values={'description':description,'og:title':title,'og:description':description,'og:url':canonical,'twitter:title':title,'twitter:description':description}
     if b:
         values.update({'og:image':SITE+b['portada_local'],'og:image:alt':'Portada de '+b['titulo'],'og:image:width':b['portada_ancho'],'og:image:height':b['portada_alto'],'twitter:image':SITE+b['portada_local'],'twitter:image:alt':'Portada de '+b['titulo']})
@@ -1742,12 +1768,21 @@ def _on_date(label):
 def author_faq(a, selected, genres, anchor):
     """Preguntas con respuesta en los propios datos: lo que se busca de un autor y lo que un buscador o una IA puede citar."""
     name, out = a['nombre'], []
-    released = [b for b in selected if (b.get('fecha_publicacion') or '') <= anchor]
-    upcoming = sorted((b for b in selected if (b.get('fecha_publicacion') or '') > anchor), key=lambda b: b['fecha_publicacion'])
+    released = [b for b in selected if is_released(b, anchor)]
+    upcoming = sorted((b for b in selected if (b.get('fecha_publicacion') or '') > anchor), key=lambda b: (b['fecha_publicacion'], b['titulo']))
     if upcoming:
         b = upcoming[0]
+        same_day = [x for x in upcoming if x['fecha_publicacion'] == b['fecha_publicacion']]
+        works = [main for main, _ in group_editions(same_day)]
         question = f'¿Hay nuevas ediciones de {name}?' if a.get('fallecimiento') else f'¿Qué libros de {name} se publican próximamente?'
-        out.append((question, f'La próxima edición en España es «{b["titulo"]}», con salida prevista ' + _on_date(life_date_label(b['fecha_publicacion'])) + (f' en {b["editorial"].rstrip(".")}' if b.get('editorial') else '') + '.'))
+        if len(works) > 1:
+            names = ['«' + x['titulo'] + '»' for x in works[:3]]
+            names += [f'{len(works) - 3} más'] if len(works) > 3 else []
+            lead = 'Las próximas ediciones en España son ' + ', '.join(names[:-1]) + ' y ' + names[-1]
+        else:
+            lead = f'La próxima edición en España es «{works[0]["titulo"]}»'
+        publisher = b['editorial'] if len({x.get('editorial') for x in works}) == 1 and b.get('editorial') else ''
+        out.append((question, lead + ', con salida prevista ' + _on_date(life_date_label(b['fecha_publicacion'])) + (f' en {publisher.rstrip(".")}' if publisher else '') + '.'))
     if released:
         b = released[0]
         when = publication_date_label(b)
@@ -1895,7 +1930,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     genres=author_genres(data,selected)
     publishers={b.get('editorial_slug') or b.get('editorial'):b for b in selected if b.get('editorial')}
     count=len(selected)
-    person_like=a['nombre'] not in COLLECTIVE_AUTHORS and a.get('entidad') != 'organizacion'
+    person_like=author_schema_type(a['nombre'],a) == 'Person'
     summary=a['nombre']+': '+str(count)+(' libro disponible' if count==1 else ' libros disponibles')+' en este catálogo.'
     has_bio=bool(a.get('biografia_breve')) or a.get('tipo') != 'bibliografico'
     genre_names=[g['nombre'].lower() for g in genres[:2]]
@@ -2520,7 +2555,7 @@ def render_authors_index(authors, books, template, data=None, page_number=1, pub
                    else f'Página {page_number} del índice de autores de los libros recomendados. Vuelve al índice para filtrar y buscar entre todos.')
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': title.split(' | ')[0], 'description': description, 'dateModified': collection_modified({}, books), 'inLanguage': 'es', 'isPartOf': {'@id': SITE + '/#website'}, 'mainEntity': {'@id': canonical + '#autores'}},
-        {'@type': 'ItemList', '@id': canonical + '#autores', 'name': 'Autores', 'numberOfItems': len(visible), 'itemListElement': [{'@type': 'ListItem', 'position': offset + i + 1, 'item': {'@type': 'Person', '@id': SITE + author_url(r['a']) + '#person', 'name': r['a']['nombre'], 'url': SITE + author_url(r['a'])}} for i, r in enumerate(visible)]},
+        {'@type': 'ItemList', '@id': canonical + '#autores', 'name': 'Autores', 'numberOfItems': len(visible), 'itemListElement': [{'@type': 'ListItem', 'position': offset + i + 1, 'item': {'@type': author_schema_type(r['a']['nombre'], r['a']), '@id': SITE + author_url(r['a']) + '#person', 'name': r['a']['nombre'], 'url': SITE + author_url(r['a'])}} for i, r in enumerate(visible)]},
         _breadcrumb_schema(crumbs)]}
     return render_detail_page(template, main, canonical, title, description, schema, None)
 

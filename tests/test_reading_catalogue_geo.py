@@ -37,6 +37,14 @@ class CatalogueGEO(unittest.TestCase):
             self.assertLessEqual(len(nodes['Book']['description']), 501)
             self.assertEqual(builder.html.unescape(meta), nodes['WebPage']['description'], b['id'])
 
+    def test_the_meta_is_the_synopsis_when_there_is_one(self):
+        # Issue #1660: la meta de datos de edición tapaba la sinopsis (CTR 0,7 %).
+        with_own = [b for b in self.books if builder.OWN_TEXTS.get(b['id'])]
+        wrong = [b['id'] for b in with_own if builder.page_meta_description(self.data, b) != (
+            builder.book_meta_description(self.data, b) if b.get('sinopsis_breve') else builder.own_meta_description(b))]
+        self.assertEqual(wrong, [])
+        self.assertTrue(any(b.get('sinopsis_breve') for b in with_own))
+
     def test_llms_index_carries_the_validated_audience_text(self):
         authors, publishers = [], []
         text = builder.render_llms_index(self.data, self.books, authors, publishers)

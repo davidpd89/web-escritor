@@ -60,6 +60,40 @@ class SimilarAuthorsTest(unittest.TestCase):
         self.assertNotIn('Straub', names)  # solo comparten la edad, que no cuenta
 
 
+class AuthorFaqTest(unittest.TestCase):
+    def faq(self, *books):
+        books = [{'editorial': 'Sello', **b} for b in books]
+        return dict(builder.author_faq({'nombre': 'Autora'}, builder._newest_first(books), [], '2026-11-29'))
+
+    def test_every_title_of_the_next_date_is_named_once(self):
+        faq = self.faq({'id': '1', 'titulo': 'Beta', 'fecha_publicacion': '2026-12-01'},
+                       {'id': '2', 'titulo': 'Alfa', 'fecha_publicacion': '2026-12-01', 'editorial': 'Otro'},
+                       {'id': '3', 'titulo': 'Alfa (Bolsillo)', 'fecha_publicacion': '2026-12-01'},
+                       {'id': '4', 'titulo': 'Gamma', 'fecha_publicacion': '2027-01-01'})
+        answer = faq['¿Qué libros de Autora se publican próximamente?']
+        self.assertEqual(answer, 'Las próximas ediciones en España son «Alfa» y «Beta», con salida prevista el 1 de diciembre de 2026.')
+
+    def test_one_title_and_many_titles(self):
+        one = self.faq({'id': '1', 'titulo': 'Beta', 'fecha_publicacion': '2026-12-01'})
+        self.assertIn('La próxima edición en España es «Beta», con salida prevista el 1 de diciembre de 2026 en Sello.', one.values())
+        many = self.faq(*({'id': t, 'titulo': t, 'fecha_publicacion': '2026-12-01'} for t in ('Alfa', 'Beta', 'Delta', 'Gamma', 'Zeta')))
+        self.assertTrue(any('«Alfa», «Beta», «Delta» y 2 más' in a for a in many.values()), many)
+
+    def test_unknown_or_future_partial_dates_are_never_the_latest_book(self):
+        for b in ({}, {'fecha_publicacion_parcial': '2027-01'}, {'anio_publicacion': 2027}):
+            with self.subTest(b=b):
+                self.assertNotIn('¿Cuál es el último libro de Autora publicado en España?', self.faq({'id': '1', 'titulo': 'Beta', **b}))
+        self.assertIn('¿Cuál es el último libro de Autora publicado en España?', self.faq({'id': '1', 'titulo': 'Beta', 'anio_publicacion': 2025}))
+
+
+class AuthorSchemaTypeTest(unittest.TestCase):
+    def test_organizations_and_collectives_are_not_people(self):
+        org = {'nombre': 'RAE', 'slug': 'rae', 'entidad': 'organizacion'}
+        self.assertEqual(builder.schema_author('RAE', [org])['@type'], 'Organization')
+        self.assertEqual(builder.schema_author('Varios autores', [])['@type'], 'Organization')
+        self.assertEqual(builder.schema_author('Autora', [org]), {'@type': 'Person', 'name': 'Autora'})
+
+
 class PublicationBoundsTest(unittest.TestCase):
     def test_month_or_year_only_books_keep_bounds_like_book_cards(self):
         # Codex, PR #1546: «Eva está dormida» (2026-04) dejaba a su autora sin fechas en la tarjeta.
