@@ -38,6 +38,7 @@ class MontajeLimite(unittest.TestCase):
              patch.object(refresh.subprocess, 'check_output', return_value=''), \
              patch.object(refresh, 'command'), patch.object(refresh, 'drop_orphan_pages'), \
              patch.object(refresh, 'drop_checkpoint') as drop, \
+             patch.object(refresh.cover_store, 'flush'), patch.object(refresh, 'push'), \
              patch.object(refresh.publisher, 'close_proposal') as close, \
              patch.object(refresh, 'data_contract_failures', return_value=[{'test': 't'}]), \
              patch.object(refresh.materializar, 'construir', construir), \
@@ -70,6 +71,25 @@ class MontajeLimite(unittest.TestCase):
 
     def test_con_tiempo_sigue_dando_vueltas(self):
         vueltas, error = self.montar(24 * 3600, 60, checkpoint=CP)
+        self.assertEqual(vueltas, 3)
+        self.assertIsInstance(error, FinDePrueba)
+
+    def test_mira_el_tiempo_tambien_tras_construir_las_paginas(self):
+        error = refresh.MontajeAplazado(CP, 2400, 2700)
+        with patch.object(refresh, 'exigir_tiempo', side_effect=[None, error]):
+            vueltas, _ = self.montar(50 * 60, 60, checkpoint=CP)
+        self.assertEqual(vueltas, 0)
+
+    def test_guarda_los_apartados_en_el_mismo_punto(self):
+        with patch.object(refresh, 'save_checkpoint') as guardar:
+            self.montar(150 * 60, 80 * 60, checkpoint=CP)
+        self.assertEqual([c.kwargs for c in guardar.call_args_list], [{'branch': CP}])
+
+    def test_no_reescribe_una_pr_ni_para_si_falla_el_guardado(self):
+        with patch.object(refresh, 'save_checkpoint', side_effect=RuntimeError('red')) as guardar:
+            self.montar(150 * 60, 80 * 60, source='automation/reading-catalogue-x', replaced=1)
+            guardar.assert_not_called()
+            vueltas, error = self.montar(24 * 3600, 60, checkpoint=CP)
         self.assertEqual(vueltas, 3)
         self.assertIsInstance(error, FinDePrueba)
 

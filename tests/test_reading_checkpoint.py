@@ -48,6 +48,18 @@ class CheckpointTests(unittest.TestCase):
         refresh.drop_checkpoint(branch, root=repo.work)
         self.assertEqual(refresh.checkpoints(root=repo.work), [])
 
+    def test_rewriting_keeps_one_branch_with_the_latest_data(self):
+        """CodeRabbit #1663: los libros apartados en una vuelta se guardan en el mismo punto, no en otro."""
+        repo = self.repo
+        repo.write({CATALOGUE: books('a', 'b', 'c', 'd', 'e', 'f', 'nuevo1', 'nuevo2')})
+        branch = refresh.save_checkpoint('2026-11-06', root=repo.work)
+        repo.write({CATALOGUE: books('a', 'b', 'c', 'd', 'e', 'f', 'nuevo1')})
+        self.assertEqual(refresh.save_checkpoint('2026-11-06', root=repo.work, branch=branch), branch)
+        self.assertEqual(refresh.checkpoints(root=repo.work), [branch])
+        repo.git('reset', '-q', '--hard')
+        repo.git('clean', '-qfd')
+        self.assertEqual(refresh.carry(branch, root=repo.work), ['nuevo1'])
+
     def test_nothing_consulted_leaves_no_branch(self):
         self.assertIsNone(self.repo.git('status', '--porcelain') or refresh.save_checkpoint('2026-11-06', root=self.repo.work))
         self.assertEqual(refresh.checkpoints(root=self.repo.work), [])
