@@ -408,6 +408,11 @@ def esperar_escritores(ceder_a, deadline, poll=60):
 QA_CODE_PREFIXES = ('qa/', 'tests/', 'scripts/', '.github/', 'package.json', 'package-lock.json')
 QA_REFRESHES = 2
 MIN_REFRESH_BUDGET = 1800  # segundos; con menos no cabe otra vuelta completa de CI
+# Cada cuánto se mira si main cambió entradas de lo generado mientras corre la CI. 29/11, carga 46194398024: #1609
+# entró en main a las 23:53 y el publicador no lo vio hasta las 02:13, al acabar la CI completa de #1647 sobre una
+# base ya vieja; la regeneración empezó sin tiempo y GitHub canceló el job. La CI de una cabeza que ya no se puede
+# fusionar no sirve: se suelta en cuanto se ve (una comparación barata), no al final.
+VIGILAR_MAIN = 600
 
 
 GENERATED_BRANCH = re.compile(r'automation/[a-zA-Z0-9][a-zA-Z0-9._-]*')
@@ -624,9 +629,27 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
     # (completed, failure) unos segundos; contarlo como el resultado del reintento paraba la carga sin haberlo
     # esperado (caso 15 de la revisión GPT, 25/11). Sin campo `attempt` (gh antiguo) se mira como antes.
     relanzado = {}
+    vigilar_en = time.monotonic() + VIGILAR_MAIN
     while pending:
         if time.monotonic() >= deadline:
             raise PrAbierta(f'CI timed out; PR left open: {sorted(pending)}')
+        if time.monotonic() >= vigilar_en:
+            vigilar_en = time.monotonic() + VIGILAR_MAIN
+            try:
+                entradas = main_cambio_entradas(repo, sha)
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as error:
+                entradas = []  # sin comparación no se decide nada aquí: la comprobación final sigue antes de fusionar
+                print(f'No se pudo comparar con main durante la CI ({error}); se sigue esperando', flush=True)
+            if entradas:
+                for other in pending:  # la cabeza vieja ya no se fusiona: libera la cola
+                    for item in runs_on_sha(other, *source[other]):
+                        if item['status'] != 'completed':
+                            try:
+                                cancelar_si_sigue(item['databaseId'])
+                            except subprocess.CalledProcessError as error:  # liberar la cola no frena la regeneración
+                                print(f'No se pudo cancelar {item["databaseId"]} ({error})', flush=True)
+                raise StaleMerge(f'main cambió entradas de lo generado ({", ".join(entradas[:5])}) durante la CI '
+                                 f'de #{pr["number"]}; se regenera desde main sin esperar al final de la CI')
         for workflow in sorted(pending):
             current = [item for item in runs_on_sha(workflow, *source[workflow])
                        if workflow not in pinned or item['databaseId'] == pinned[workflow]]
