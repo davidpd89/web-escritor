@@ -6,6 +6,7 @@ import json
 import os
 import re
 import subprocess
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,6 +33,37 @@ def allowed_path(path):
         r'pagefind/[A-Za-z0-9_./-]+)', path)) and '..' not in path.split('/')
 
 
+def is_worktree_root(tree):
+    """True si git, ejecutado en tree, actúa sobre tree y no sobre un repositorio que lo contenga.
+
+    El 20/11 .local/reading-texts/main se quedó sin su .git: el directorio existía, así que el reset y el clean
+    cayeron sobre el repositorio padre y los textos no se publicaron hasta el 29/11.
+    """
+    tree = Path(tree)
+    if not (tree / '.git').exists():
+        return False
+    # Un .git que apunta a un registro ya podado también hace fallar a git: el árbol se recrea.
+    result = subprocess.run(['git', 'rev-parse', '--show-toplevel'], cwd=tree, capture_output=True, text=True,
+                            encoding='utf-8')
+    return result.returncode == 0 and Path(result.stdout.strip()).resolve() == tree.resolve()
+
+
+def set_aside_lost_tree(tree):
+    """Deja libre la ruta de un árbol perdido sin borrar contenido: quita el enlace a node_modules y aparta el resto."""
+    tree = Path(tree)
+    if not tree.exists():
+        return
+    link = tree / 'node_modules'
+    if link.is_symlink():
+        link.unlink()
+    elif os.path.lexists(link) and link.resolve() != tree.resolve() / 'node_modules':
+        os.rmdir(link)  # unión de Windows: se quita el enlace, nunca su destino
+    if any(tree.iterdir()):
+        tree.rename(tree.with_name(f'{tree.name}.perdido-{time.time_ns()}'))
+    else:
+        tree.rmdir()
+
+
 def clean_main_tree(root, tree):
     """Árbol de origin/main limpio para publicar desde este equipo, con las dependencias de Node del checkout principal.
 
@@ -41,8 +73,10 @@ def clean_main_tree(root, tree):
     def git(*args, cwd=root):
         subprocess.run(['git', *args], cwd=cwd, check=True)
     git('fetch', '-q', 'origin', 'main')
-    if not tree.exists():
-        git('worktree', 'add', '--detach', str(tree), 'origin/main')
+    if not is_worktree_root(tree):
+        set_aside_lost_tree(tree)
+        # -f: un worktree borrado a mano sigue registrado y git se niega a recrearlo en la misma ruta.
+        git('worktree', 'add', '-f', '--detach', str(tree), 'origin/main')
     git('reset', '-q', '--hard', 'origin/main', cwd=tree)
     git('clean', '-qfd', cwd=tree)
     link_node_modules(tree)
