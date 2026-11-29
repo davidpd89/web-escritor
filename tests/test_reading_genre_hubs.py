@@ -100,6 +100,10 @@ class GenreHubsTest(unittest.TestCase):
         self.assertFalse(builder.is_released({'anio_publicacion': 2027}, '2026-11-28'))
         self.assertTrue(builder.is_released({'fecha_publicacion_parcial': '2026-10'}, '2026-11-28'))
         self.assertTrue(builder.is_released({'fecha_publicacion': '2026-11-28'}, '2026-11-28'))
+        # Mes y año en curso: aún pueden salir mañana.
+        self.assertFalse(builder.is_released({'fecha_publicacion_parcial': '2026-11'}, '2026-11-28'))
+        self.assertTrue(builder.is_released({'fecha_publicacion_parcial': '2026-11'}, '2026-11-30'))
+        self.assertFalse(builder.is_released({'anio_publicacion': 2026}, '2026-11-28'))
         self.assertFalse(builder.is_released({}, '2026-11-28'))
 
     def test_hub_date_follows_release_and_end_of_novelty(self):

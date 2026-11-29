@@ -711,8 +711,10 @@ def own_text_section(b, data=None):
     blocks = ''.join(own_block_html(x, live) for x in t['bloques']) if t else ''
     if not blocks:
         return ''
+    # Sin sinopsis de la editorial, lo que sigue es la descripción del catálogo y no se le atribuye a ella.
+    heading = 'Sinopsis de la editorial' if b.get('sinopsis_breve') or b.get('sinopsis_completa') else 'Descripción'
     return ('<section class="catalogue-own-text"><h2>Antes de elegir este libro</h2>' + blocks
-            + '</section><h2 class="catalogue-synopsis-heading">Sinopsis de la editorial</h2>')
+            + '</section><h2 class="catalogue-synopsis-heading">' + heading + '</h2>')
 
 
 def age_phrase(age):
@@ -1796,7 +1798,7 @@ def author_faq(a, selected, genres, anchor):
         names = [g['nombre'].lower() for g in genres[:3]]
         out.append((f'¿Qué tipo de libros escribe {name}?', 'En este catálogo, sobre todo ' + (', '.join(names[:-1]) + ' y ' + names[-1] if len(names) > 1 else names[0]) + '.'))
     titles = ', '.join('«' + b['titulo'] + '»' for b in selected[:3])
-    out.append((f'¿Dónde comprar los libros de {name}?', 'En Amazon.es: cada libro de esta página enlaza a su ficha de compra' + (f' ({titles}' + (' y más)' if len(selected) > 3 else ')') if titles else '') + ', y el botón «Sus libros en Amazon» abre la página del autor con todas sus ediciones.'))
+    out.append((f'¿Dónde comprar los libros de {name}?', 'En Amazon.es: cada libro de esta página enlaza a su ficha de compra' + (f' ({titles}' + (' y más)' if len(selected) > 3 else ')') if titles else '') + ', y el botón «Sus libros en Amazon» abre sus resultados en esa tienda.'))
     return out
 
 
@@ -1843,23 +1845,28 @@ def group_editions(selected):
     return sorted(out, key=lambda pair: first[id(pair[0])])
 
 
-def similar_authors(a, data, books, all_authors, limit=6):
-    """Autores con los mismos géneros, pesando más los géneros poco frecuentes (un género que escriben
-    todos no acerca a nadie) y normalizando por la amplitud de cada autor (coseno)."""
+def author_genre_index(data, books):
+    """(géneros de cada autor, peso de cada género: log(autores / autores que lo escriben))."""
     by_author = {}
     for b in books:
         ids = {c['id'] for c in public(categories(data, b)) if c['tipo'] == 'genero'}
         for name in b['autores']:
             by_author.setdefault(name, set()).update(ids)
-    mine = by_author.get(a['nombre'], set())
-    if not mine:
-        return []
-    total = len(by_author)
     df = {}
     for ids in by_author.values():
         for g in ids:
             df[g] = df.get(g, 0) + 1
-    weight = {g: math.log(total / df[g]) for g in df}
+    return by_author, {g: math.log(len(by_author) / df[g]) for g in df}
+
+
+def similar_authors(a, data, books, all_authors, limit=6):
+    """Autores con los mismos géneros, pesando más los géneros poco frecuentes (un género que escriben
+    todos no acerca a nadie) y normalizando por la amplitud de cada autor (coseno)."""
+    # Un índice por ejecución: reconstruirlo en cada página de autor recorría el catálogo entero miles de veces.
+    by_author, weight = cached(data, 'author_genres', lambda: author_genre_index(data, books))
+    mine = by_author.get(a['nombre'], set())
+    if not mine:
+        return []
     # Sumas en orden fijo y puntuación redondeada: iterar un set de cadenas cambia con PYTHONHASHSEED y los
     # empates decididos por el último bit hacían que cada build reordenara «Si te gusta» (salida no determinista).
     norm_mine = math.sqrt(sum(weight[g] ** 2 for g in sorted(mine))) or 1
@@ -2131,9 +2138,9 @@ def release_lower_bound(b):
 
 
 def is_released(b, anchor):
-    """Publicado con seguridad: su primer día posible ya pasó. Un mes o año futuro no cuenta como novedad."""
-    lower = release_lower_bound(b)
-    return bool(lower) and lower <= anchor
+    """Publicado con seguridad: ya pasó su último día posible. El mes o el año en curso sin día no se sabe aún."""
+    bounds = publication_bounds(b)
+    return bool(bounds) and bounds[1] <= anchor
 
 
 def genre_modified(selected, anchor):
@@ -2190,15 +2197,15 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
 
     summary = (c['nombre'] + ': ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo'
                + (' (' + str(len(released)) + ' ya publicados y ' + str(len(upcoming)) + (' próximo lanzamiento' if len(upcoming) == 1 else ' próximos lanzamientos') + ')' if upcoming else '')
-               + ', con fecha de salida, editorial y edición de cada uno.')
+               + ', con la fecha de salida, la editorial y la edición que constan de cada uno.')
     facts = []
     if upcoming:
         facts.append('El próximo lanzamiento es «' + upcoming[0]['titulo'] + '», de ' + ', '.join(upcoming[0]['autores']) + ', previsto para el ' + publication_date_label(upcoming[0]) + '.')
     if released:
-        facts.append('La última novedad publicada es «' + released[0]['titulo'] + '», de ' + ', '.join(released[0]['autores']) + ' (' + publication_date_label(released[0]) + (', ' + released[0]['editorial'] if released[0].get('editorial') else '') + ').')
+        facts.append('La edición publicada más reciente del catálogo es «' + released[0]['titulo'] + '», de ' + ', '.join(released[0]['autores']) + ' (' + publication_date_label(released[0]) + (', ' + released[0]['editorial'] if released[0].get('editorial') else '') + ').')
     faq = [('¿Qué libros de ' + label + ' salen próximamente?',
             ('Los próximos, por fecha: ' + '; '.join('«' + b['titulo'] + '», de ' + ', '.join(b['autores']) + ' (' + publication_date_label(b) + ')' for b in upcoming[:3]) + '.') if upcoming
-            else 'Ahora mismo no hay próximos lanzamientos de ' + label + ' en el catálogo.')]
+            else 'En el catálogo no consta ningún próximo lanzamiento de ' + label + ' con día confirmado.')]
     if released:
         faq.append(('¿Cuáles son las últimas novedades de ' + label + '?',
                     'Las más recientes: ' + '; '.join('«' + b['titulo'] + '», de ' + ', '.join(b['autores']) + ' (' + publication_date_label(b) + ')' for b in released[:3]) + '.'))

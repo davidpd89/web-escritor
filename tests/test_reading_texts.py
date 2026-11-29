@@ -416,6 +416,10 @@ class ReadingTextsTest(unittest.TestCase):
     def test_book_page_renders_modules_before_editorial_synopsis(self):
         builder.OWN_TEXTS.clear()
         builder.OWN_TEXTS[self.book['id']] = {'id': self.book['id'], 'bloques': self.check()[0]}
+        bare = {k: v for k, v in self.book.items() if k not in ('sinopsis_breve', 'sinopsis_completa')}
+        bare_meta = builder.page_meta_description(self.data, bare)
+        self.assertIn('>Descripción</h2>', builder.own_text_section(bare, self.data))
+        self.assertNotIn('Sinopsis de la editorial', builder.own_text_section(bare, self.data))
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         affine = next(b for b in self.data['libros'] if b['id'] == self.payload['afines_ids'][self.affine])
         try:
@@ -427,7 +431,10 @@ class ReadingTextsTest(unittest.TestCase):
             builder.OWN_TEXTS.clear()
         self.assertLess(page.index('Antes de elegir este libro'), page.index('Sinopsis de la editorial'))
         self.assertIn('<h3>Qué tipo de lectura propone</h3>', page)
-        self.assertIn('Antes de elegirlo: qué tipo de lectura propone y para quién es.', page)
+        # Con sinopsis manda la sinopsis (#1660); la orientación es la meta de las fichas que no la tienen.
+        self.assertTrue(self.book.get('sinopsis_breve'))
+        self.assertNotIn('Antes de elegirlo: qué tipo', page.split('</head>')[0])
+        self.assertIn('Antes de elegirlo: qué tipo de lectura propone y para quién es.', bare_meta)
         self.assertIn('href="' + builder.url(affine) + '"', page.split('Sinopsis de la editorial')[0])
         self.assertNotIn('Con qué otros libros compararlo', without)
         self.assertIn('<h3>Para quién es</h3>', without)
