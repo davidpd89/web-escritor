@@ -12,7 +12,9 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+sys.path.insert(0, str(ROOT / 'tests'))
 import reading_intake_pipeline as pipeline  # noqa: E402
+from contrato_libros import Incumplen, incumplen  # noqa: E402
 
 spec = importlib.util.spec_from_file_location('refresh_sinopsis', ROOT / 'scripts/refresh-reading-catalogue.py')
 refresh = importlib.util.module_from_spec(spec)
@@ -24,6 +26,12 @@ ISBNS = ('9788400000001', '9788400000002')
 def libro(isbn, **extra):
     return {'id': f'isbn-{isbn}', 'isbn13': isbn, 'titulo': f'Libro {isbn}', 'estado': 'publicado',
             'fecha_publicacion': '2026-11-20', **extra}
+
+
+def sin_fuente(libros):
+    return {b['id']: f"fuente {b.get('sinopsis_fuente_url')!r}" for b in libros
+            if b.get('sinopsis_tipo') == 'extracto_editorial'
+            and not str(b.get('sinopsis_fuente_url') or '').startswith('https://')}
 
 
 def catalogo():
@@ -111,13 +119,19 @@ class Fase(unittest.TestCase):
         self.assertFalse(cambio or estado or llamada)
 
 
+class Canal(unittest.TestCase):
+    def test_el_contrato_declara_el_libro_que_incumple(self):
+        malo = libro(ISBNS[0], sinopsis_tipo='extracto_editorial', sinopsis_fuente_url='http://x')
+        with self.assertRaises(Incumplen) as fallo:
+            incumplen('r', sin_fuente([malo, libro(ISBNS[1])]))
+        self.assertEqual(list(fallo.exception.libros), [malo['id']])
+
+
 @unittest.skipUnless((ROOT / 'data/reading-catalogue.json').exists(), 'sin data/ (checkout parcial)')
 class Datos(unittest.TestCase):
     def test_toda_sinopsis_de_respaldo_lleva_fuente_https(self):
         libros = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros']
-        malos = [b['id'] for b in libros if b.get('sinopsis_tipo') == 'extracto_editorial'
-                 and not str(b.get('sinopsis_fuente_url', '')).startswith('https://')]
-        self.assertEqual(malos, [], f'sinopsis sin fuente https: {", ".join(malos[:20])}')
+        incumplen('sinopsis de respaldo con fuente https', sin_fuente(libros))
 
 
 if __name__ == '__main__':
