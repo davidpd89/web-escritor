@@ -69,6 +69,15 @@ class ExpertosGptTests(unittest.TestCase):
             self.assertEqual(eg.main([]), 1)
         self.assertFalse(eg.ESTADO.exists())
 
+    def test_publicacion_a_medias_reusa_la_respuesta(self):
+        argv = ['--run', '7']
+        with mock.patch.object(eg, 'gh', self.gh), \
+                mock.patch.object(eg, 'consultar', side_effect=[VALIDA, AssertionError('no se pregunta otra vez')]), \
+                mock.patch.object(eg.emp, 'publicar', side_effect=[RuntimeError('502'), ['seo: t']]) as p:
+            self.assertEqual([eg.main(argv), eg.main(argv)], [1, 0])
+        self.assertEqual(p.call_args_list[0].args[0], p.call_args_list[1].args[0])
+        self.assertEqual([f.name for f in eg.ESTADO.parent.iterdir()], ['hechos.json'])
+
     def test_dry_no_marca(self):
         self.pasar(VALIDA, '--dry', '--run', '7')
         self.assertFalse(eg.ESTADO.exists())

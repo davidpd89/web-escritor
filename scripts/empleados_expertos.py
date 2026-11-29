@@ -241,6 +241,8 @@ def seguridad(base):
     try:
         h = cabeceras(base)
         out += [f'- {c}: {h[c][:160] if c in h else "FALTA"}' for c in CABECERAS]
+        # Sin esto el modelo propone reglas de Cloudflare para una portada que sirve GitHub Pages (29/11).
+        out.append(f"- servida por: {h.get('server', '?')}, {'con' if 'cf-ray' in h else 'SIN'} proxy de Cloudflare delante")
     except Exception as e:  # noqa: BLE001 - informe, no fallo
         out.append(f'- ERROR {type(e).__name__}')
     out += ['', '## Bots de IA en robots.txt (un bloqueo quita visibilidad en buscadores de IA)']
@@ -368,6 +370,9 @@ def preparar(rol):
     """Escribe la pregunta del rol con los datos medidos hoy; la responde `expertos_gpt.py` en el PC."""
     partes = [f.read_text(encoding='utf-8', errors='replace')
               for f in sorted(DATOS.glob('*.md')) if not f.name.startswith('issue-')]
+    muestra = DATOS / 'muestra.txt'
+    if rol == 'ux' and muestra.exists():
+        partes.insert(0, '# Páginas de la muestra\n' + muestra.read_text(encoding='utf-8'))
     datos = '\n\n'.join([*partes, datos_rol(rol)])
     if not datos.strip():
         raise SystemExit('sin datos que consultar: las herramientas no han medido nada')

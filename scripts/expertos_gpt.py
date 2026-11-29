@@ -54,6 +54,13 @@ def rol_del_artefacto(run):
     return None
 
 
+def escribir(ruta, datos):
+    ruta.parent.mkdir(parents=True, exist_ok=True)
+    tmp = ruta.with_suffix('.tmp')
+    tmp.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding='utf-8')
+    os.replace(tmp, ruta)
+
+
 def responder(run, puerto, dry=False):
     """Publica las issues de un run. Devuelve un texto con el resultado; lanza si hay que reintentarlo."""
     rol = rol_del_artefacto(run)
@@ -64,7 +71,14 @@ def responder(run, puerto, dry=False):
         f = Path(d) / 'pregunta.txt'
         if not f.exists():
             return 'sin pregunta'   # runs anteriores a este flujo
-        props = emp.propuestas(consultar(f.read_text(encoding='utf-8'), puerto))
+        # Guardadas antes de publicar: preguntar otra vez tras un fallo a medias daría otros títulos y duplicaría issues.
+        guardadas = ESTADO.parent / f'propuestas-{int(run)}.json'
+        if guardadas.exists():
+            props = json.loads(guardadas.read_text(encoding='utf-8'))
+        else:
+            props = emp.propuestas(consultar(f.read_text(encoding='utf-8'), puerto))
+            if not dry:
+                escribir(guardadas, props)
     emp.DATOS.mkdir(parents=True, exist_ok=True)
     creadas = emp.publicar(props, rol, 'GPT web', dry)
     return f'{rol}: {len(creadas)} issues' + ''.join(f'\n- {t}' for t in creadas)
@@ -91,10 +105,8 @@ def main(argv=None):
         print(f'{run}: {resultado}', flush=True)
         if not a.dry:
             hechos[str(run)] = resultado.splitlines()[0]
-            ESTADO.parent.mkdir(parents=True, exist_ok=True)
-            tmp = ESTADO.with_suffix('.tmp')
-            tmp.write_text(json.dumps(hechos, ensure_ascii=False, indent=1), encoding='utf-8')
-            os.replace(tmp, ESTADO)
+            escribir(ESTADO, hechos)
+            (ESTADO.parent / f'propuestas-{run}.json').unlink(missing_ok=True)
     return 1 if fallos else 0
 
 

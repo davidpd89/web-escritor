@@ -150,6 +150,17 @@ class ModeloTests(unittest.TestCase):
         self.assertNotRegex(cuerpo, r'@[A-Za-z]')
         self.assertIn('**Evidencia**', cuerpo)
 
+    def test_todo_rol_tiene_datos_que_preguntar(self):
+        for rol in emp.ROLES:
+            with self.subTest(rol=rol):
+                propios = rol in ('arquitecto', 'tester', 'investigador')   # los calcula datos_rol()
+                medido = re.search(rf"if: [^\n]*rol == '{rol}'[^\n]*\n(?:[^\n]*\n)?[^\n]*(?:run|continue-on-error):", WORKFLOW)
+                self.assertTrue(propios or medido)
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(emp, 'DATOS', Path(d).resolve()):
+            (Path(d) / 'muestra.txt').write_text('https://ejemplo.test/a/', encoding='utf-8')
+            emp.preparar('ux')
+            self.assertIn('ejemplo.test/a/', (Path(d) / 'pregunta.txt').read_text(encoding='utf-8'))
+
     def test_preparar_deja_la_pregunta_y_exige_datos(self):
         with tempfile.TemporaryDirectory() as d, mock.patch.object(emp, 'DATOS', Path(d).resolve()):
             with mock.patch.object(emp, 'datos_rol', return_value='dato medido'):

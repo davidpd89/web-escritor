@@ -65,7 +65,7 @@ jobs:
           python scripts/empleados_expertos.py muestra --sitemap "$WEB/sitemap.xml" --n 40 --salida .empleados/muestra.txt
 
       - name: SiteOne Crawler (MIT)
-        if: steps.rol.outputs.rol == 'seo' || steps.rol.outputs.rol == 'rendimiento'
+        if: steps.rol.outputs.rol == 'seo' || steps.rol.outputs.rol == 'rendimiento' || steps.rol.outputs.rol == 'ux'
         continue-on-error: true
         env:
           ROL: ${{ steps.rol.outputs.rol }}
@@ -81,7 +81,7 @@ jobs:
             --result-storage=file || true
 
       - name: Resumen SiteOne
-        if: steps.rol.outputs.rol == 'seo' || steps.rol.outputs.rol == 'rendimiento'
+        if: steps.rol.outputs.rol == 'seo' || steps.rol.outputs.rol == 'rendimiento' || steps.rol.outputs.rol == 'ux'
         run: python scripts/empleados_expertos.py resumir-siteone --json .empleados/siteone.json --salida .empleados/siteone.md
 
       - name: Comprobaciones GEO
