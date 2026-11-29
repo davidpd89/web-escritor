@@ -368,10 +368,33 @@ def chain_report(accepted, consumed=None, **extra):
     # Una carga reanudada tampoco consultó: `resume_pending` → `run` solo vuelve tras fusionar (si no, lanza), así que
     # su PR ya no está abierta y la siguiente carga consulta (25/11, caso 8 de la revisión GPT: antes la cadena
     # paraba ahí y la noche se quedaba sin consulta).
-    pending = int(bool(extra.get('recuperado_de') or extra.get('trasladada_de') or extra.get('reanudada')))
+    # Un traslado aplazado por tiempo (sin_tiempo_para_trasladar) tampoco consultó: la siguiente carga lo hace.
+    pending = int(bool(extra.get('recuperado_de') or extra.get('trasladada_de') or extra.get('reanudada')
+                       or extra.get('traslado_aplazado')))
     write_if_changed(ROOT / '.ci/reading-intake/publisher-report.json',
                      {**extra, 'stats': {'accepted': accepted, 'checkpoints_restantes': len(set(checkpoints()) - {consumed}),
                                          'consulta_pendiente': pending}})
+
+
+# Lo que tarda trasladar unos datos y regenerar páginas e índices hasta abrir la PR (29/11, carga 46194398024: ~26 min
+# con las comprobaciones), con margen. Con menos tiempo hasta PUBLICAR_HASTA, empezar solo acaba en una cancelación de
+# GitHub a mitad de la regeneración: se aplaza y la siguiente carga lo traslada al empezar, con el job entero.
+MIN_TRASLADO = int(os.environ.get('READING_MIN_TRASLADO', 45 * 60))
+
+
+def sin_tiempo_para_trasladar(origen):
+    """True (y deja la cadena encargada) si no cabe un traslado antes del límite del job; la PR o el punto de
+    guardado siguen intactos para la siguiente carga, que los encuentra al empezar."""
+    limite = publisher.publication.limite_del_job()
+    if limite is None:
+        return False
+    restante = limite - time.monotonic()
+    if restante >= MIN_TRASLADO:
+        return False
+    print(f'::warning::{origen}: quedan {int(restante // 60)} min del job y trasladar necesita {MIN_TRASLADO // 60}; '
+          'se aplaza a la siguiente carga (los datos siguen guardados)', flush=True)
+    chain_report(0, traslado_aplazado=origen)
+    return True
 
 
 def refresh(*, publish=False):
@@ -394,6 +417,8 @@ def refresh(*, publish=False):
                 chain_report(0, reanudada=current)
             return
         if action == 'carry':
+            if sin_tiempo_para_trasladar(current):
+                return
             replaced = json.loads(publisher.publication.gh('pr', 'view', current, '--json', 'number'))['number']
             skipped = []
             try:
@@ -413,6 +438,8 @@ def refresh(*, publish=False):
     if publish:
         # Una ejecución anterior consultó y no llegó a abrir PR: se publica eso, sin consultar de nuevo.
         for saved in checkpoints():
+            if sin_tiempo_para_trasladar(saved):
+                return
             skipped = []
             try:
                 carried = carry(saved, skipped=skipped)
