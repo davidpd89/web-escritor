@@ -48,6 +48,12 @@ class Validacion(unittest.TestCase):
         self.assertEqual(list(out), ['b01'])
         self.assertEqual(out['b01'], {'gen': ['fantasia', 'romance'], 'pub': 'a', 'dudoso': False})
 
+    def test_un_id_que_no_es_texto_no_tumba_la_noche(self):
+        r = json.dumps({'libros': [{'id': [], 'pub': 'a', 'gen': ['terror']}, {'id': {'x': 1}}, 7,
+                                   {'id': 'b01', 'pub': 'a', 'gen': ['fantasia']}]})
+        self.assertEqual(list(va.validar('r2', r, ['b01'], GEN)), ['b01'])
+        self.assertEqual(va.validar('r2', '{"libros": {"id": "b01"}}', ['b01'], GEN), {})
+
     def test_normaliza_narrativa_y_generos_adultos_en_infantil(self):
         self.assertEqual(va.normalizar({'pub': 'a', 'gen': ['narrativa', 'terror']}, GEN), (('terror',), 'a'))
         self.assertEqual(va.normalizar({'pub': 'i', 'gen': ['romance']}, GEN), (('infantil',), 'i'))

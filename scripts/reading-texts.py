@@ -885,6 +885,19 @@ def publish_now(args, now, last, pending, retry_at, clock):
     return publish_due(args, now, last) and bool(args.publish_at or pending >= args.publish_every)
 
 
+def unpublished_verdicts():
+    """Veredictos aceptados que main aún no tiene: se publican a su hora aunque no haya textos nuevos."""
+    accepted = {i: e['aceptado'] for i, e in (read_json(VEREDICTOS, {}) or {}).items()
+                if isinstance(e, dict) and e.get('aceptado')}
+    if not accepted:
+        return 0
+    try:
+        main = json.loads(git('show', 'origin/main:data/reading-classification-verdicts.json', capture=True))
+    except (subprocess.CalledProcessError, ValueError):
+        main = {}
+    return sum((main.get(i) or {}).get('h') != a.get('h') for i, a in accepted.items())
+
+
 def after_publish(code, owed, clock):
     """(textos que vuelven a quedar pendientes, momento del reintento o 0) según cómo acabó la publicación."""
     if code == PUBLISH_DEFERRED:
@@ -925,8 +938,12 @@ def loop(args):
             if retry_at:
                 print(f'Publicación aplazada: reintento en {PUBLISH_RETRY // 60} min', flush=True)
             publishing = None
-        if publishing is None and publish_now(args, now, last, since_publish, retry_at, time.time()):
-            owed = since_publish
+        # Los veredictos los deja otra tarea: a la hora de publicar cuentan como pendientes igual que los textos.
+        ready = since_publish
+        if publishing is None and not ready and (retry_at or (args.publish_at and publish_due(args, now, last))):
+            ready = unpublished_verdicts()
+        if publishing is None and publish_now(args, now, last, ready, retry_at, time.time()):
+            owed = ready
             publishing, last, since_publish, retry_at = start_publish(), now.strftime('%Y-%m-%d %H'), 0, 0
             print('Publicación lanzada en segundo plano', flush=True)
         books = pending(data, state=state)[:args.batch]

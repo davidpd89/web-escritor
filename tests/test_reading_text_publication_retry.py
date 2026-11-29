@@ -48,6 +48,23 @@ class TextPublicationRetryTests(unittest.TestCase):
   self.assertIsInstance(result,RuntimeError)
   self.assertEqual(pub.run.call_count,1)
 
+class VerdictsOnlyTriggerTests(unittest.TestCase):
+ STATE={'a':{'aceptado':{'h':'1'}},'b':{'aceptado':{'h':'2'}},'c':{'intentos':1}}
+ def test_counts_only_verdicts_main_does_not_have(self):
+  for main,n in (({},2),({'a':{'h':'1'}},1),({'a':{'h':'1'},'b':{'h':'2'}},0),({'a':{'h':'vieja'},'b':{'h':'2'}},1)):
+   with self.subTest(main=main),patch.object(texts,'read_json',lambda *a:self.STATE),patch.object(texts,'git',lambda *a,**k:json.dumps(main)):
+    self.assertEqual(texts.unpublished_verdicts(),n)
+ def run_loop(self,unpublished,code=0):
+  args=types.SimpleNamespace(hours=1,max_books=9,batch=5,publish_at=list(range(24)),publish_every=0,refresh_data=False)
+  clock=iter([0.0]+[float(i) for i in range(60)]+[9e9]*99)
+  started=Mock(return_value=types.SimpleNamespace(poll=lambda:code,returncode=code,wait=lambda:code))
+  with patch.object(texts,'read_json',lambda *a:{}),patch.object(texts.catalogue,'index_categories',lambda d:None),    patch.object(texts,'pending',lambda *a,**k:[]),patch.object(texts,'unpublished_verdicts',lambda:unpublished),    patch.object(texts,'start_publish',started),patch.object(texts.time,'time',lambda:next(clock)),patch.object(texts.time,'sleep',lambda s:None):
+   texts.loop(args)
+  return started
+ def test_loop_publishes_verdicts_without_new_texts(self):
+  self.assertEqual(self.run_loop(3).call_count,1)
+  self.assertEqual(self.run_loop(0).call_count,0)
+
 class PublisherPreflightTests(unittest.TestCase):
  def test_conflicted_generated_branch_does_not_start_obsolete_ci(self):
   state=json.dumps({'number':9,'headRefOid':'abc','mergeStateStatus':'DIRTY','mergeable':'CONFLICTING'})

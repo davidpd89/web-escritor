@@ -24,7 +24,6 @@ import argparse
 import hashlib
 import json
 import os
-import random
 import re
 import subprocess
 import sys
@@ -227,11 +226,13 @@ def normalizar(o: dict, gen: dict):
 
 def validar(fase: str, respuesta: str, tids: list[str], gen: dict) -> dict:
     """{tid: resultado} de los válidos; los que faltan, sobran, se repiten o no validan se quedan fuera."""
-    arr = extraer(respuesta) or []
-    vistos = Counter(o.get('id') for o in arr if isinstance(o, dict))
+    arr = extraer(respuesta)
+    # Un id que no sea texto ([] o {}) no es hashable: se descarta él, no toda la noche.
+    arr = [o for o in arr if isinstance(o, dict) and isinstance(o.get('id'), str)] if isinstance(arr, list) else []
+    vistos = Counter(o['id'] for o in arr)
     out = {}
     for o in arr:
-        if not isinstance(o, dict) or o.get('id') not in tids or vistos[o['id']] > 1:
+        if o['id'] not in tids or vistos[o['id']] > 1:
             continue
         n = normalizar(o, gen)
         if not n:
