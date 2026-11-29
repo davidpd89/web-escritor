@@ -118,7 +118,7 @@ class ContratoWorkflowTests(unittest.TestCase):
 
     def test_permisos_minimos_y_experto_gratuito(self):
         # Sin tokens de Claude: el experto es Workers AI y sus credenciales solo existen en su paso.
-        self.assertIn('permissions:\n  contents: read\n  issues: write\n  models: read\n', WORKFLOW)
+        self.assertIn('permissions:\n  contents: read\n  issues: write\n', WORKFLOW)
         self.assertNotIn('pull-requests: write', WORKFLOW)
         self.assertNotIn('claude-code-action', WORKFLOW)
         self.assertNotIn('CLAUDE_CODE_OAUTH_TOKEN', WORKFLOW)
@@ -138,10 +138,7 @@ class ModeloTests(unittest.TestCase):
         props = emp.propuestas(texto)
         self.assertEqual(len(props), 3)
         self.assertNotIn('sin resto', [p['titulo'] for p in props])
-        self.assertEqual(emp.propuestas('Aquí va:
-```json
-{"issues": []}
-```'), [])
+        self.assertEqual(emp.propuestas('Aquí va:\n```json\n{"issues": []}\n```'), [])
         for mala in ('no es json', '{}', '{"error": "x"}', '{"issues": null}'):
             with self.assertRaises(ValueError):
                 emp.propuestas(mala)

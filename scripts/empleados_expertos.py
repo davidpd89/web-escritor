@@ -366,8 +366,7 @@ def experto(rol, dry=False):
     DATOS.mkdir(parents=True, exist_ok=True)
     ruta_segura(DATOS / 'respuesta-modelo.json').write_text(texto, encoding='utf-8')
     creadas = publicar(props, rol, modelo, dry)
-    print(f'{modelo}: {len(creadas)} issues', *creadas, sep='
-- ')
+    print(f'{modelo}: {len(creadas)} issues', *creadas, sep='\n- ')
     return creadas
 
 
