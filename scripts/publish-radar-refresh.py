@@ -641,13 +641,16 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                 entradas = []  # sin comparación no se decide nada aquí: la comprobación final sigue antes de fusionar
                 print(f'No se pudo comparar con main durante la CI ({error}); se sigue esperando', flush=True)
             if entradas:
-                for other in pending:  # la cabeza vieja ya no se fusiona: libera la cola
-                    for item in runs_on_sha(other, *source[other]):
-                        if item['status'] != 'completed':
-                            try:
-                                cancelar_si_sigue(item['databaseId'])
-                            except subprocess.CalledProcessError as error:  # liberar la cola no frena la regeneración
-                                print(f'No se pudo cancelar {item["databaseId"]} ({error})', flush=True)
+                for other in pending:  # la cabeza vieja ya no se fusiona: libera la cola, sin frenar la regeneración
+                    try:
+                        for item in runs_on_sha(other, *source[other]):
+                            if item['status'] != 'completed':
+                                try:
+                                    cancelar_si_sigue(item['databaseId'])
+                                except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
+                                    print(f'No se pudo cancelar {item["databaseId"]} ({error})', flush=True)
+                    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as error:
+                        print(f'No se pudo listar {other} para cancelarla ({error})', flush=True)
                 raise StaleMerge(f'main cambió entradas de lo generado ({", ".join(entradas[:5])}) durante la CI '
                                  f'de #{pr["number"]}; se regenera desde main sin esperar al final de la CI')
         for workflow in sorted(pending):

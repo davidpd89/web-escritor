@@ -101,6 +101,34 @@ class CiSoltaEnCuantoMainCambia(unittest.TestCase):
         self.assertLess(reloj['t'], publication.VIGILAR_MAIN + 120)  # no esperó los 90 min de la CI
         self.assertIn(('run', 'cancel', '5'), llamadas)
 
+    def test_fallo_al_cancelar_no_tapa_la_regeneracion(self):
+        """CodeRabbit #1648: un listado o una cancelación que fallan no cambian StaleMerge por un error de la API."""
+        reloj = {'t': 0.0, 'listados': 0}
+
+        def gh(*args):
+            if args[:2] == ('repo', 'view'):
+                return 'owner/repo'
+            if args[:3] == ('api', '--paginate', '--slurp'):
+                return json.dumps([[{'filename': 'data/x.json'}]])
+            if args[:2] == ('pr', 'view'):
+                return json.dumps({'number': 7, 'headRefOid': 'old', 'baseRefName': 'main', 'baseRefOid': 'b',
+                                   'state': 'OPEN'})
+            if args[0] == 'api' and '/compare/' in args[1]:
+                return json.dumps({'ahead_by': 1, 'files': [{'filename': 'data/reading-catalogue.json'}]})
+            if args[:2] == ('run', 'list'):
+                reloj['listados'] += 1
+                if reloj['t'] >= publication.VIGILAR_MAIN and args[3] == 'b.yml':
+                    raise publication.subprocess.TimeoutExpired('gh', 60)
+                return json.dumps([{'databaseId': 5, 'headSha': 'old', 'status': 'in_progress', 'conclusion': None}])
+            if args[:2] == ('run', 'cancel'):
+                raise publication.subprocess.TimeoutExpired('gh', 60)
+            raise AssertionError(args)
+
+        with patch.object(publication, 'gh', gh),              patch.object(publication.time, 'sleep', lambda s: reloj.__setitem__('t', reloj['t'] + s)),              patch.object(publication.time, 'monotonic', lambda: reloj['t']),              patch.dict(publication.os.environ, {'PUBLICAR_HASTA': ''}),              patch.object(publication, 'report_job', lambda *a, **k: None):
+            with self.assertRaises(publication.StaleMerge):
+                publication.publish_generated('automation/x', lambda p: True, ('a.yml', 'b.yml'), pr_wait=0,
+                                              timeout=5400)
+
     def test_main_sin_entradas_sigue_esperando(self):
         reloj = {'t': 0.0}
 
