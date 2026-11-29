@@ -117,7 +117,7 @@ class ContratoWorkflowTests(unittest.TestCase):
         self.assertEqual(disparadores, ['schedule', 'workflow_dispatch'])
 
     def test_permisos_minimos_y_experto_gratuito(self):
-        # Sin tokens de Claude: el experto es GitHub Models con el GITHUB_TOKEN del run.
+        # Sin tokens de Claude: el experto es Workers AI y sus credenciales solo existen en su paso.
         self.assertIn('permissions:\n  contents: read\n  issues: write\n  models: read\n', WORKFLOW)
         self.assertNotIn('pull-requests: write', WORKFLOW)
         self.assertNotIn('claude-code-action', WORKFLOW)
@@ -138,17 +138,23 @@ class ModeloTests(unittest.TestCase):
         props = emp.propuestas(texto)
         self.assertEqual(len(props), 3)
         self.assertNotIn('sin resto', [p['titulo'] for p in props])
-        self.assertEqual(emp.propuestas('no es json'), [])
+        self.assertEqual(emp.propuestas('Aquí va:
+```json
+{"issues": []}
+```'), [])
+        for mala in ('no es json', '{}', '{"error": "x"}', '{"issues": null}'):
+            with self.assertRaises(ValueError):
+                emp.propuestas(mala)
         self.assertEqual(emp.propuestas('{"issues": []}'), [])
 
     def test_sin_menciones_en_el_cuerpo(self):
         p = {'titulo': 'x', 'evidencia': 'avisa a @david', 'impacto': 'i', 'arreglo': '@org/equipo', 'comprobar': 'c'}
-        cuerpo = emp.cuerpo_issue(p, 'seo', 'openai/gpt-4.1')
+        cuerpo = emp.cuerpo_issue(p, 'seo', '@cf/openai/gpt-oss-120b')
         self.assertNotRegex(cuerpo, r'@[A-Za-z]')
         self.assertIn('**Evidencia**', cuerpo)
 
     def test_respuesta_no_valida_pasa_al_siguiente_y_acaba_en_rojo(self):
-        with mock.patch.object(emp, '_pedir_modelo', side_effect=ValueError('OK')),                 mock.patch.object(emp, 'datos_rol', return_value='datos'),                 tempfile.TemporaryDirectory() as d, mock.patch.object(emp, 'DATOS', Path(d)):
+        with mock.patch.object(emp.modelo_gratis, '_pedir', side_effect=ValueError('OK')),                 mock.patch.object(emp, 'datos_rol', return_value='datos'),                 tempfile.TemporaryDirectory() as d, mock.patch.object(emp, 'DATOS', Path(d)):
             with self.assertRaises(SystemExit):
                 emp.experto('seo', dry=True)
 

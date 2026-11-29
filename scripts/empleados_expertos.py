@@ -26,6 +26,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import gh_listas  # noqa: E402
+import modelo_gratis  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -257,10 +258,8 @@ def seguridad(base):
     return '\n'.join(out)
 
 
-# --- Experto LLM gratuito: GitHub Models con el GITHUB_TOKEN del run (permiso `models: read`, sin coste) ---
+# --- Experto LLM gratuito: Workers AI (scripts/modelo_gratis.py). GitHub Models se retiró el 30/07/2026 ---
 # Claude por la cuenta queda para emergencias (autorreparación de la carga y las publicaciones), no para rondas diarias.
-MODELOS_URL = 'https://models.github.ai/inference/chat/completions'
-MODELOS = ('openai/gpt-4.1', 'openai/gpt-4.1-mini')   # el segundo si el primero agota su cuota diaria
 MAX_DATOS = 14000        # el nivel gratuito admite unos 8000 tokens de entrada por petición
 MAX_ISSUES = 3
 REPO_TEMAS = ('seo', 'web-performance', 'accessibility', 'structured-data', 'github-actions-security',
@@ -310,27 +309,13 @@ def prompt_experto(rol, datos):
             {'role': 'user', 'content': f'# Equipo actual (resumen)\n{equipo}\n\n# Datos de hoy\n{datos[:MAX_DATOS]}'}]
 
 
-def _pedir_modelo(mensajes, modelo, token):
-    cuerpo = json.dumps({'model': modelo, 'messages': mensajes, 'temperature': 0.2, 'max_tokens': 3000,
-                         'response_format': {'type': 'json_object'}}).encode()
-    req = urllib.request.Request(MODELOS_URL, data=cuerpo, method='POST', headers={
-        'Authorization': f'Bearer {token}', 'Content-Type': 'application/json', 'Accept': 'application/json'})
-    with urllib.request.urlopen(req, timeout=120) as r:  # noqa: S310 - URL fija de GitHub Models
-        crudo = r.read()
-    try:
-        return json.loads(crudo)['choices'][0]['message']['content']
-    except ValueError as e:  # 21/11: ambos modelos devolvían un cuerpo que no era JSON; sin verlo no se podía diagnosticar
-        raise ValueError(f'cuerpo no JSON ({e}): {crudo[:200]!r}') from e
-
-
 def propuestas(texto):
     """Lista de issues válidas del JSON del modelo; lo que no tenga las cuatro partes se descarta."""
-    try:
-        datos = json.loads(texto)
-    except ValueError:
-        return []
+    datos = modelo_gratis.objeto_json(texto)
+    if not isinstance(datos.get('issues'), list):   # `{"issues": []}` es «sin hallazgos»; otra cosa no es una respuesta
+        raise ValueError('la respuesta no trae la lista `issues`')
     salida = []
-    for p in (datos.get('issues') if isinstance(datos, dict) else None) or []:
+    for p in datos['issues']:
         if not isinstance(p, dict):
             continue
         campos = [str(p.get(k) or '').strip() for k in ('titulo', 'evidencia', 'impacto', 'arreglo', 'comprobar')]
@@ -347,7 +332,7 @@ def cuerpo_issue(p, rol, modelo):
     return _sin_menciones(
         f"**Evidencia**\n\n{p['evidencia'][:3000]}\n\n**Impacto**\n\n{p['impacto'][:1500]}\n\n"
         f"**Arreglo propuesto**\n\n{p['arreglo'][:3000]}\n\n**Cómo comprobarlo**\n\n{p['comprobar'][:1500]}\n\n"
-        f"_Experto automático `{rol}` ({modelo}, GitHub Models gratuito). Equipo: `.ci/empleados-expertos.md`._")
+        f"_Experto automático `{rol}` ({modelo}, Workers AI gratuito). Equipo: `.ci/empleados-expertos.md`._")
 
 
 def publicar(props, rol, modelo, dry=False):
@@ -374,21 +359,16 @@ def experto(rol, dry=False):
     if not datos.strip():
         print('sin datos: no se consulta al modelo')
         return []
-    token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN', '')
-    for modelo in MODELOS:
-        try:
-            texto = _pedir_modelo(prompt_experto(rol, datos), modelo, token)
-        except urllib.error.HTTPError as e:
-            print(f'{modelo}: HTTP {e.code}')   # 429 = cuota diaria agotada: siguiente modelo
-            continue
-        except (urllib.error.URLError, TimeoutError, ValueError, KeyError, IndexError, TypeError) as e:
-            print(f'{modelo}: respuesta no válida ({type(e).__name__}: {str(e)[:300]})')   # sin JSON de chat: siguiente modelo
-            continue
-        ruta_segura(DATOS / 'respuesta-modelo.json').write_text(texto, encoding='utf-8')
-        creadas = publicar(propuestas(texto), rol, modelo, dry)
-        print(f'{modelo}: {len(creadas)} issues', *creadas, sep='\n- ')
-        return creadas
-    raise SystemExit('ningún modelo respondió')
+    try:
+        modelo, (texto, props) = modelo_gratis.preguntar(prompt_experto(rol, datos), lambda t: (t, propuestas(t)))
+    except modelo_gratis.ModeloNoDisponible as e:
+        raise SystemExit(str(e)) from e
+    DATOS.mkdir(parents=True, exist_ok=True)
+    ruta_segura(DATOS / 'respuesta-modelo.json').write_text(texto, encoding='utf-8')
+    creadas = publicar(props, rol, modelo, dry)
+    print(f'{modelo}: {len(creadas)} issues', *creadas, sep='
+- ')
+    return creadas
 
 
 def main(argv=None):
