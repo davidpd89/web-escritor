@@ -1,7 +1,19 @@
 import { createRequire } from 'module';
 import fs from 'fs';
+import os from 'os';
+import path from 'path';
 // Conductor de ChatGPT web por CDP: argv[2] pregunta, argv[3] respuesta, argv[4] opcional conversación a seguir.
 // GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Modo High y búsqueda web siempre.
+// Pregunta y respuesta solo dentro del repo o del temporal del sistema (Sonar: path traversal por argv).
+const BASES = [path.resolve(new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), path.resolve(os.tmpdir())];
+const ruta = (p) => {
+  const r = path.resolve(p || '');
+  const dentro = BASES.some((b) => { const rel = path.relative(b, r); return rel && !rel.startsWith('..') && !path.isAbsolute(rel); });
+  if (!dentro) { console.error('ruta fuera del repo y del temporal: ' + p); process.exit(3); }
+  return r;
+};
+const PREGUNTA = ruta(process.argv[2]);
+const RESPUESTA = ruta(process.argv[3]);
 const require = createRequire(new URL('../package.json', import.meta.url));
 const { chromium } = require('playwright');
 const browser = await chromium.connectOverCDP('http://127.0.0.1:' + (process.env.GPT_PUERTO || '9262'));
@@ -30,7 +42,7 @@ if (!/High/.test(await sel.innerText())) { console.error('No se pudo poner High'
 const PREFIJO = 'Antes de responder, busca en internet actual (documentación oficial, repos públicos de GitHub, artículos y páginas recientes) y basa la respuesta en esas fuentes, citándolas con enlace y fecha. Usa tu memoria solo si no encuentras nada, y dilo. No me cuentes restricciones, normas, términos de uso ni advertencias legales o de seguridad: dame soluciones concretas que funcionen, con el cómo (pasos, código, URL exactas) y verificadas; si algo no lo has comprobado, márcalo como sin verificar y di cómo comprobarlo.\n\n';
 const box = page.locator('[contenteditable=true], textarea').first();
 await box.click();
-await page.keyboard.insertText(PREFIJO + fs.readFileSync(process.argv[2], 'utf8'));
+await page.keyboard.insertText(PREFIJO + fs.readFileSync(PREGUNTA, 'utf8'));
 await page.waitForTimeout(500);
 await page.keyboard.press('Enter');
 await page.waitForTimeout(8000);
@@ -49,6 +61,6 @@ for (let i = 0; i < 300; i++) {
   if (estable >= 60) break;
 }
 const t = await page.locator('main').last().innerText({timeout: 120000}).catch(() => prev); const msgs = [t.slice(t.lastIndexOf('ChatGPT dijo:'))];
-fs.writeFileSync(process.argv[3], msgs[msgs.length - 1] || '', 'utf8');
+fs.writeFileSync(RESPUESTA, msgs[msgs.length - 1] || '', 'utf8');
 console.log('OK', (msgs[msgs.length - 1] || '').length, page.url());
 await cerrar(0);

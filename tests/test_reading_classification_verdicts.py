@@ -79,8 +79,8 @@ class Decision(unittest.TestCase):
         self.assertEqual(va.decidir(self.R, e), ('acepta', ['terror'], 'a', 'r2'))
 
     def test_r2_dudoso_o_distinto_pide_r3(self):
-        self.assertEqual(va.decidir(self.R, {'r2': {'gen': ['terror'], 'pub': 'a', 'dudoso': True}}), ('r3',))
-        self.assertEqual(va.decidir(self.R, {'r2': {'gen': ['fantasia'], 'pub': 'a', 'dudoso': False}}), ('r3',))
+        self.assertEqual(va.decidir(self.R, {'r2': {'gen': ['terror'], 'pub': 'a', 'dudoso': True}}), ('r3', None, None, None))
+        self.assertEqual(va.decidir(self.R, {'r2': {'gen': ['fantasia'], 'pub': 'a', 'dudoso': False}}), ('r3', None, None, None))
 
     def test_r3_coincide_con_r2_en_principal_y_publico(self):
         e = {'r2': {'gen': ['fantasia', 'romance', 'terror'], 'pub': 'j', 'dudoso': False},
@@ -93,11 +93,11 @@ class Decision(unittest.TestCase):
 
     def test_desacuerdo_va_a_r4_y_baja_se_queda_con_reglas(self):
         e = {'r2': {'gen': ['fantasia'], 'pub': 'a', 'dudoso': False}, 'r3': {'gen': ['romance'], 'pub': 'a', 'dudoso': False}}
-        self.assertEqual(va.decidir(self.R, e), ('r4',))
+        self.assertEqual(va.decidir(self.R, e), ('r4', None, None, None))
         e['r4'] = {'gen': ['romance'], 'pub': 'a', 'conf': 'media'}
         self.assertEqual(va.decidir(self.R, e), ('acepta', ['romance'], 'a', 'r4'))
         e['r4']['conf'] = 'baja'
-        self.assertEqual(va.decidir(self.R, e), ('reglas',))
+        self.assertEqual(va.decidir(self.R, e), ('reglas', None, None, None))
 
     def test_opciones_r4_barajan_segun_semilla(self):
         e = {'r2': {'gen': ['fantasia'], 'pub': 'a'}, 'r3': {'gen': ['romance'], 'pub': 'a'}}

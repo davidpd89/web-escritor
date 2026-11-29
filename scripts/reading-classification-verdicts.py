@@ -255,25 +255,25 @@ def sin_infantil(g) -> frozenset:
 
 
 def decidir(reglas, e: dict):
-    """Siguiente paso de un libro: ('acepta', gen, pub, método) | ('r3',) | ('r4',) | ('reglas',)."""
+    """Siguiente paso de un libro: (paso, gen, pub, método); gen/pub/método son None si paso no es 'acepta'."""
     rg, rp = reglas
     r2, r3, r4 = e.get('r2'), e.get('r3'), e.get('r4')
     if not r2:
-        return ('r2',)
+        return ('r2', None, None, None)
     if not r2['dudoso'] and sin_infantil(r2['gen']) == rg and r2['pub'] == rp:
         return ('acepta', r2['gen'], rp, 'r2')
     if not r3:
-        return ('r3',)
+        return ('r3', None, None, None)
     if not r3['dudoso'] and sin_infantil(r3['gen']) == rg and r3['pub'] == rp:
         return ('acepta', r3['gen'], rp, 'r3=reglas')
     if not (r2['dudoso'] or r3['dudoso']) and r2['pub'] == r3['pub'] and r2['gen'][0] == r3['gen'][0]:
         comunes = [g for g in r2['gen'][1:] if g in r3['gen'][1:]]
         return ('acepta', [r2['gen'][0], *comunes], r2['pub'], 'r2r3')
     if not r4:
-        return ('r4',)
+        return ('r4', None, None, None)
     if r4['conf'] in ('alta', 'media'):
         return ('acepta', r4['gen'], r4['pub'], 'r4')
-    return ('reglas',)
+    return ('reglas', None, None, None)
 
 
 def opciones_r4(tid_semilla: str, e: dict):
