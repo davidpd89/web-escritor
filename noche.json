@@ -4,14 +4,14 @@
   {
    "run": 46213001952,
    "intento": 1,
-   "sha": "98c04b355d59ae3529b8029b5e53d690ecdf1029",
+   "sha": "c8fdb96a50fb93dbd460f1441be17bf5203514c7",
    "motivo": "respaldo",
    "inicio": "2026-11-29T02:41:25Z",
-   "fin": null,
-   "resultado": "en_curso",
-   "clase": null,
-   "firma": null,
-   "codigo": "4099c4ad612f511132f98fadff70ba96f24d5db3"
+   "fin": "2026-11-29T04:55:21Z",
+   "resultado": "fallido",
+   "clase": "determinista",
+   "firma": "tests/test_zone_pagefind_artifact_budget.py",
+   "codigo": "756d84e2dc233f469873a818c263b4d57b7fe617"
   }
  ]
 }
