@@ -1,23 +1,23 @@
 {
- "generado": "2026-11-29T00:24:36+00:00",
- "publicados": 14401,
+ "generado": "2026-11-29T19:04:26+00:00",
+ "publicados": 15399,
  "secciones": {
   "portadas_tipograficas": {
-   "total": 1634,
-   "proximos": 372,
+   "total": 1638,
+   "proximos": 369,
    "por_mes": {
+    "2107-10": 1,
     "2027-11": 1,
     "2027-08": 2,
     "2027-06": 1,
-    "2027-05": 5,
+    "2027-05": 6,
     "2027-04": 10,
-    "2027-03": 42,
-    "2027-02": 82,
-    "2027-01": 70,
-    "2026-12": 136,
+    "2027-03": 39,
+    "2027-02": 81,
+    "2027-01": 69,
+    "2026-12": 137,
     "2026-11": 535,
-    "2026-10": 643,
-    "2026-09": 48
+    "2026-10": 640
    },
    "muestra": [
     {
@@ -223,11 +223,11 @@
    ]
   },
   "formatos_sin_precio": {
-   "total": 530,
-   "libros": 397,
+   "total": 529,
+   "libros": 396,
    "por_formato": {
     "ebook": 217,
-    "tapa-blanda": 127,
+    "tapa-blanda": 126,
     "tapa-dura": 94,
     "audiolibro": 92
    },
@@ -460,7 +460,7 @@
    ]
   },
   "sin_formatos_de_compra": {
-   "total": 915,
+   "total": 993,
    "muestra": [
     {
      "id": "isbn-9791388042324",
@@ -640,9 +640,10 @@
    ]
   },
   "sin_texto": {
-   "total": 11201,
-   "proximos": 1006,
+   "total": 12199,
+   "proximos": 1026,
    "por_mes": {
+    "2107-10": 1,
     "2028-09": 1,
     "2028-05": 1,
     "2028-03": 1,
@@ -652,9 +653,8 @@
     "2027-09": 1,
     "2027-08": 1,
     "2027-07": 5,
-    "2027-06": 1,
-    "2027-05": 7,
-    "2027-04": 15
+    "2027-06": 2,
+    "2027-05": 8
    },
    "muestra": [
     {
@@ -840,16 +840,16 @@
   }
  },
  "cambio": {
-  "portadas_tipograficas": 44,
-  "formatos_sin_precio": 0,
-  "sin_formatos_de_compra": 136,
+  "portadas_tipograficas": 4,
+  "formatos_sin_precio": -1,
+  "sin_formatos_de_compra": 78,
   "sin_texto": 998,
   "portada_sin_fichero": 0
  },
  "amazon": {
   "consultados": 20,
-  "amazon_la_tiene": 2,
-  "amazon_no_la_tiene": 18,
+  "amazon_la_tiene": 1,
+  "amazon_no_la_tiene": 19,
   "errores": {},
   "oportunidades": [
    {
@@ -859,14 +859,6 @@
     "editorial": "Elsevier",
     "fecha_publicacion": "2026-11-29",
     "portada_amazon": "https://m.media-amazon.com/images/I/11pozKULYuL.jpg"
-   },
-   {
-    "id": "isbn-9791399291933",
-    "titulo": "Detrás del nombre",
-    "isbn13": "9791399291933",
-    "editorial": "Editorial Maluma",
-    "fecha_publicacion": "2026-11-30",
-    "portada_amazon": "https://m.media-amazon.com/images/I/31guvKe10IL.jpg"
    }
   ],
   "sin_portada_en_amazon": [
@@ -995,6 +987,13 @@
     "isbn13": "9791388366154",
     "editorial": "Editorial",
     "fecha_publicacion": "2026-11-28"
+   },
+   {
+    "id": "isbn-9791399332216",
+    "titulo": "Jubilado del amor",
+    "isbn13": "9791399332216",
+    "editorial": "Ediciones Tal Cual",
+    "fecha_publicacion": "2026-11-30"
    }
   ]
  }
