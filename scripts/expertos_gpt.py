@@ -37,10 +37,22 @@ def consultar(pregunta, puerto):
     return r.stdout
 
 
+def recientes(*filtro):
+    return gh_listas.ultimas(gh, 'run', 'list', '--workflow', 'empleados-expertos.yml', *filtro,
+                             '--status', 'success', '--json', 'databaseId', n=30)
+
+
+def el_run(pedido):
+    """El run pedido, si es uno reciente y correcto del workflow: otro no trae una pregunta nuestra."""
+    for r in recientes():
+        if r['databaseId'] == pedido:
+            return [r['databaseId']]
+    raise SystemExit('ese run no está entre los 30 últimos correctos de empleados-expertos.yml')
+
+
 def pendientes(hechos):
     """Runs de main con pregunta aún sin responder, del más antiguo al más nuevo."""
-    runs = gh_listas.ultimas(gh, 'run', 'list', '--workflow', 'empleados-expertos.yml', '--branch', 'main',
-                             '--status', 'success', '--json', 'databaseId', n=30)
+    runs = recientes('--branch', 'main')
     return [r['databaseId'] for r in reversed(runs) if str(r['databaseId']) not in hechos]
 
 
@@ -95,7 +107,7 @@ def main(argv=None):
         return 0
     hechos = json.loads(ESTADO.read_text(encoding='utf-8')) if ESTADO.exists() else {}
     fallos = 0
-    for run in [a.run] if a.run else pendientes(hechos):
+    for run in el_run(a.run) if a.run else pendientes(hechos):
         try:
             resultado = responder(run, a.puerto, a.dry)
         except (RuntimeError, ValueError, OSError, subprocess.SubprocessError) as e:

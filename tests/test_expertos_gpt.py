@@ -27,8 +27,9 @@ class ExpertosGptTests(unittest.TestCase):
 
     def gh(self, *args):
         if args[:2] == ('run', 'list'):
-            self.assertIn('main', args)
-            return '[{"databaseId": 2}, {"databaseId": 1}]'
+            if 'main' in args:
+                return '[{"databaseId": 2}, {"databaseId": 1}]'
+            return '[{"databaseId": 7}, {"databaseId": 2}]'   # 7: de otra rama, solo con --run
         if args[0] == 'api':
             return '{"artifacts": [{"id": 1, "name": "empleados-seo", "expired": false}]}'
         if args[:2] == ('run', 'download'):
@@ -77,6 +78,15 @@ class ExpertosGptTests(unittest.TestCase):
             self.assertEqual([eg.main(argv), eg.main(argv)], [1, 0])
         self.assertEqual(p.call_args_list[0].args[0], p.call_args_list[1].args[0])
         self.assertEqual([f.name for f in eg.ESTADO.parent.iterdir()], ['hechos.json'])
+
+    def test_sin_run_pedido_solo_main(self):
+        _, c, _ = self.pasar(VALIDA)
+        self.assertEqual(c.call_count, 2)
+        self.assertNotIn('7', eg.ESTADO.read_text(encoding='utf-8'))
+
+    def test_run_ajeno_al_workflow_no_se_lee(self):
+        with self.assertRaises(SystemExit):
+            self.pasar(VALIDA, '--run', '99')
 
     def test_dry_no_marca(self):
         self.pasar(VALIDA, '--dry', '--run', '7')
