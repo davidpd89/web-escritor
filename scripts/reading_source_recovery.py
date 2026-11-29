@@ -32,6 +32,14 @@ def recover(root, source, base, latest, skipped=None):
     known = {b['id'] for b in current['libros']} | {b['id'] for b in original['libros']}
     known |= {h['libro']['id'] for h in held.get('libros', [])}
     additions = [b for b in previous['libros'] if b['id'] not in known]
+    # Altas que el origen apartó y que no existen en ninguna otra parte (el punto de guardado se reescribe con ellas
+    # ya en cuarentena): viajan apartadas, con todo lo que necesitan para volver. Lo que main decidió no se toca: un
+    # libro publicado, apartado o retirado allí, o un apartado de la base que ya no está, no vuelve (CodeRabbit #1663).
+    held_file = 'data/reading-quarantine.json'
+    settled = known | {b['id'] for b in previous['libros']}
+    settled |= {h['libro']['id'] for h in document(root, base, held_file, {'libros': []}).get('libros', [])}
+    moved_held = [h for h in document(root, source, held_file, {'libros': []}).get('libros', [])
+                  if isinstance(h['libro'].get('id'), str) and h['libro']['id'] not in settled]
     # El importador exige procedencia publicada para cada alta ISBN. Un libro sin ella se aparta (y lo conserva
     # quien llama, en `reading-atascado-*`); nunca tumba el resto del lote (CodeRabbit #1397).
     state_path = 'data/reading-intake-state.json'
@@ -57,15 +65,19 @@ def recover(root, source, base, latest, skipped=None):
             return False
         name = cover.rsplit('/', 1)[-1]
         return name in unproven or name.replace('.webp', '-320.webp') in unproven
-    orphans = [b['id'] for b in additions if b['id'].startswith('isbn-') and not provenance(b)]
-    stranded = [b['id'] for b in previous['libros'] if b['id'] not in orphans and cover_unproven(b)]
+    orphans = [b['id'] for b in additions + [h['libro'] for h in moved_held]
+               if b['id'].startswith('isbn-') and not provenance(b)]
+    stranded = [b['id'] for b in previous['libros'] + [h['libro'] for h in moved_held]
+                if b['id'] not in orphans and cover_unproven(b)]
     if orphans or stranded:
         if skipped is None:
             raise ValueError('La recuperación no tiene procedencia publicada: ' + ', '.join(orphans + stranded))
         skipped.extend(orphans + stranded)
         known |= set(orphans) | set(stranded)
         additions = [b for b in additions if b['id'] not in known]
-    ids = {b['id'] for b in additions}
+        moved_held = [h for h in moved_held if h['libro']['id'] not in known]
+    held_books = [h['libro'] for h in moved_held]
+    ids = {b['id'] for b in additions + held_books}
     changed = {}
     # Libros que ya existían: antes solo se trasladaban altas, y un punto de guardado con solo cambios de
     # libros existentes devolvía None y se borraba sin publicarlos (#1312, CodeRabbit).
@@ -85,24 +97,30 @@ def recover(root, source, base, latest, skipped=None):
                 current['libros'][i] = book
                 updated.append(book['id'])
     current['libros'].extend(additions)
-    carried = additions + [b for b in previous['libros'] if b['id'] in set(updated)]
+    carried = additions + held_books + [b for b in previous['libros'] if b['id'] in set(updated)]
 
     def row(r):
         return json.dumps(r, sort_keys=True)
     seen = {row(r) for r in original.get('libro_categorias', []) + current.get('libro_categorias', [])}
     relations = [r for r in previous.get('libro_categorias', []) if r['libro_id'] in untouched and row(r) not in seen]
-    if relations:
+    required = {r['categoria_id'] for r in relations} | {c for h in moved_held for c in h.get('categorias', [])}
+    new_categories = False
+    if required:
         existing = {c['id'] for c in current.get('categorias', [])}
-        required = {r['categoria_id'] for r in relations}
+        new_categories = not required <= existing
         current.setdefault('categorias', []).extend(c for c in previous.get('categorias', []) if c['id'] in required and c['id'] not in existing)
-        if not required <= {c['id'] for c in current['categorias']}:
+        if not {r['categoria_id'] for r in relations} <= {c['id'] for c in current['categorias']}:
             raise ValueError('La recuperación carece de categorías fuente')
+    if relations:
         current.setdefault('libro_categorias', []).extend(relations)
-    if additions or updated or relations:
+    if additions or updated or relations or new_categories:
         changed[path] = current
+    if moved_held:
+        held['libros'] = held.get('libros', []) + moved_held
+        changed[held_file] = held
     # Se traslada el registro de procedencia original de cada alta ISBN (ya comprobado arriba).
     state = document(root, latest, state_path, {'schema_version': 1, 'items': {}})
-    for book in additions:
+    for book in additions + held_books:
         if book['id'].startswith('isbn-'):
             key = 'isbn13:' + book.get('isbn13', '')
             state.setdefault('items', {})[key] = old_state['items'][key]
@@ -120,7 +138,7 @@ def recover(root, source, base, latest, skipped=None):
             if item not in state.get('pending', []) and item not in base_state.get('pending', []):
                 state.setdefault('pending', []).append(item)
                 pending_added = True
-    if pending_added or any(b['id'].startswith('isbn-') for b in additions):
+    if pending_added or any(b['id'].startswith('isbn-') for b in additions + held_books):
         changed[state_path] = state
     for file, key, field, needed in (
         ('data/reading-authors.json', 'autores', 'nombre', {a for b in carried for a in b.get('autores', [])}),
@@ -162,7 +180,7 @@ def recover(root, source, base, latest, skipped=None):
             store_now['almacenes'], store_now['almacen'] = extra_now, where_now
         changed[store_file] = store_now
     # Portadas/audio de las altas y de los libros que main no tocó, con una lectura conjunta de blobs.
-    moved = [b for b in previous['libros'] if b['id'] in untouched]
+    moved = [b for b in previous['libros'] if b['id'] in untouched] + held_books
 
     def owned(books):
         prefixes = tuple('assets/reading-covers/' + b['id'] for b in books)
@@ -174,7 +192,7 @@ def recover(root, source, base, latest, skipped=None):
                 if isinstance(value, str) and value.startswith('/assets/reading-audio/'):
                     explicit.add(value.lstrip('/'))
         return lambda name: name.startswith(prefixes) or name in explicit
-    of_addition, of_untouched = owned(additions), owned(moved)
+    of_addition, of_untouched = owned(additions + held_books), owned(moved)
     entries = []
     def tree(ref):
         rows = git(root, 'ls-tree', '-r', '-z', ref, '--', 'assets/reading-covers', 'assets/reading-audio').split(b'\0')
@@ -220,4 +238,4 @@ def recover(root, source, base, latest, skipped=None):
     for target, sha in entries:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(blobs[sha])
-    return sorted(ids) if changed or entries else None
+    return sorted(b['id'] for b in additions) if changed or entries else None  # los apartados no son altas

@@ -20,7 +20,7 @@ class FinDePrueba(Exception):
 
 
 class MontajeLimite(unittest.TestCase):
-    def montar(self, restante, dura_vuelta, **origen):
+    def montar(self, restante, dura_vuelta, guardar=None, **origen):
         """assemble con un libro nuevo señalado en cada vuelta; el reloj avanza `dura_vuelta` segundos por vuelta."""
         reloj, vueltas = [0.0], []
 
@@ -38,7 +38,7 @@ class MontajeLimite(unittest.TestCase):
              patch.object(refresh.subprocess, 'check_output', return_value=''), \
              patch.object(refresh, 'command'), patch.object(refresh, 'drop_orphan_pages'), \
              patch.object(refresh, 'drop_checkpoint') as drop, \
-             patch.object(refresh.cover_store, 'flush'), patch.object(refresh, 'push'), \
+             patch.object(refresh, 'save_checkpoint', guardar or MagicMock()), \
              patch.object(refresh.publisher, 'close_proposal') as close, \
              patch.object(refresh, 'data_contract_failures', return_value=[{'test': 't'}]), \
              patch.object(refresh.materializar, 'construir', construir), \
@@ -81,15 +81,16 @@ class MontajeLimite(unittest.TestCase):
         self.assertEqual(vueltas, 0)
 
     def test_guarda_los_apartados_en_el_mismo_punto(self):
-        with patch.object(refresh, 'save_checkpoint') as guardar:
-            self.montar(150 * 60, 80 * 60, checkpoint=CP)
+        guardar = MagicMock()
+        self.montar(150 * 60, 80 * 60, guardar, checkpoint=CP)
         self.assertEqual([c.kwargs for c in guardar.call_args_list], [{'branch': CP}])
 
     def test_no_reescribe_una_pr_ni_para_si_falla_el_guardado(self):
-        with patch.object(refresh, 'save_checkpoint', side_effect=RuntimeError('red')) as guardar:
-            self.montar(150 * 60, 80 * 60, source='automation/reading-catalogue-x', replaced=1)
-            guardar.assert_not_called()
-            vueltas, error = self.montar(24 * 3600, 60, checkpoint=CP)
+        guardar = MagicMock(side_effect=RuntimeError('red'))
+        self.montar(150 * 60, 80 * 60, guardar, source='automation/reading-catalogue-x', replaced=1)
+        guardar.assert_not_called()
+        vueltas, error = self.montar(24 * 3600, 60, guardar, checkpoint=CP)
+        self.assertEqual(guardar.call_count, 3)
         self.assertEqual(vueltas, 3)
         self.assertIsInstance(error, FinDePrueba)
 
