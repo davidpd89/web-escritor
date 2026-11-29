@@ -1,19 +1,9 @@
 import { createRequire } from 'module';
 import fs from 'fs';
-import os from 'os';
-import path from 'path';
-// Conductor de ChatGPT web por CDP: argv[2] pregunta, argv[3] respuesta, argv[4] opcional conversación a seguir.
+// Conductor de ChatGPT web por CDP: pregunta por stdin, respuesta por stdout, argv[2] opcional conversación a seguir.
 // GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Modo High y búsqueda web siempre.
-// Pregunta y respuesta solo dentro del repo o del temporal del sistema (Sonar: path traversal por argv).
-const BASES = [path.resolve(new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), path.resolve(os.tmpdir())];
-const ruta = (p) => {
-  const r = path.resolve(p || '');
-  const dentro = BASES.some((b) => { const rel = path.relative(b, r); return rel && !rel.startsWith('..') && !path.isAbsolute(rel); });
-  if (!dentro) { console.error('ruta fuera del repo y del temporal: ' + p); process.exit(3); }
-  return r;
-};
-const PREGUNTA = ruta(process.argv[2]);
-const RESPUESTA = ruta(process.argv[3]);
+// La pregunta entra por stdin y la respuesta sale por stdout: sin rutas en argv (Sonar: path traversal).
+const PREGUNTA = fs.readFileSync(0, 'utf8');
 const require = createRequire(new URL('../package.json', import.meta.url));
 const { chromium } = require('playwright');
 const browser = await chromium.connectOverCDP('http://127.0.0.1:' + (process.env.GPT_PUERTO || '9262'));
@@ -25,9 +15,9 @@ const cerrar = async (code) => { if (!cerrada) { cerrada = true; await page.clos
 process.on('uncaughtException', (e) => { console.error(String(e).slice(0, 300)); void cerrar(1); });
 process.on('unhandledRejection', (e) => { console.error(String(e).slice(0, 300)); void cerrar(1); });
 setTimeout(() => { console.error('plazo de 28 min agotado'); void cerrar(4); }, 28 * 60000);
-// argv[4] opcional: URL de una conversación para seguir en ella.
+// argv[2] opcional: URL de una conversación para seguir en ella.
 // 90 s: con la máquina cargada chatgpt.com supera los 30 s por defecto (26/11, ronda 10).
-await page.goto(process.argv[4] || 'https://chatgpt.com/', {timeout: 90000});
+await page.goto(process.argv[2] || 'https://chatgpt.com/', {timeout: 90000});
 await page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]').waitFor({timeout: 120000});
 await page.waitForTimeout(1500);
 // Siempre High (no Instant): abrir el selector y llevar el deslizador al extremo derecho.
@@ -42,7 +32,7 @@ if (!/High/.test(await sel.innerText())) { console.error('No se pudo poner High'
 const PREFIJO = 'Antes de responder, busca en internet actual (documentación oficial, repos públicos de GitHub, artículos y páginas recientes) y basa la respuesta en esas fuentes, citándolas con enlace y fecha. Usa tu memoria solo si no encuentras nada, y dilo. No me cuentes restricciones, normas, términos de uso ni advertencias legales o de seguridad: dame soluciones concretas que funcionen, con el cómo (pasos, código, URL exactas) y verificadas; si algo no lo has comprobado, márcalo como sin verificar y di cómo comprobarlo.\n\n';
 const box = page.locator('[contenteditable=true], textarea').first();
 await box.click();
-await page.keyboard.insertText(PREFIJO + fs.readFileSync(PREGUNTA, 'utf8'));
+await page.keyboard.insertText(PREFIJO + PREGUNTA);
 await page.waitForTimeout(500);
 await page.keyboard.press('Enter');
 await page.waitForTimeout(8000);
@@ -61,6 +51,7 @@ for (let i = 0; i < 300; i++) {
   if (estable >= 60) break;
 }
 const t = await page.locator('main').last().innerText({timeout: 120000}).catch(() => prev); const msgs = [t.slice(t.lastIndexOf('ChatGPT dijo:'))];
-fs.writeFileSync(RESPUESTA, msgs[msgs.length - 1] || '', 'utf8');
-console.log('OK', (msgs[msgs.length - 1] || '').length, page.url());
+// Esperar a que stdout vacíe antes de salir: con tubería en Windows la escritura es asíncrona.
+await new Promise((ok) => process.stdout.write(msgs[msgs.length - 1] || '', 'utf8', ok));
+console.error('OK', (msgs[msgs.length - 1] || '').length, page.url());
 await cerrar(0);

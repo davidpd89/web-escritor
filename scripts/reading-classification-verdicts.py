@@ -28,7 +28,6 @@ import random
 import re
 import subprocess
 import sys
-import tempfile
 import time
 import urllib.request
 from collections import Counter
@@ -306,18 +305,16 @@ def edge_vivo(puerto: int) -> bool:
 
 def preguntar(texto_prompt: str, puerto: int) -> str:
     """Una consulta en pestaña nueva (conversación nueva) con scripts/gpt-consulta.mjs; '' si falla."""
-    with tempfile.TemporaryDirectory() as d:
-        q, a = Path(d) / 'q.txt', Path(d) / 'a.txt'
-        q.write_text(texto_prompt, encoding='utf-8')
-        try:
-            r = subprocess.run(['node', str(ROOT / 'scripts/gpt-consulta.mjs'), str(q), str(a)], cwd=ROOT,
-                               env={**os.environ, 'GPT_PUERTO': str(puerto)}, capture_output=True, text=True,
-                               encoding='utf-8', errors='replace', timeout=1900)
-        except subprocess.TimeoutExpired:
-            return ''
-        if r.returncode:
-            print('  conductor:', (r.stderr or r.stdout).strip()[-300:], flush=True)
-        return a.read_text(encoding='utf-8') if a.exists() else ''
+    try:
+        r = subprocess.run(['node', str(ROOT / 'scripts/gpt-consulta.mjs')], cwd=ROOT, input=texto_prompt,
+                           env={**os.environ, 'GPT_PUERTO': str(puerto)}, capture_output=True, text=True,
+                           encoding='utf-8', errors='replace', timeout=1900)
+    except subprocess.TimeoutExpired:
+        return ''
+    if r.returncode:
+        print('  conductor:', r.stderr.strip()[-300:], flush=True)
+        return ''
+    return r.stdout
 
 
 # ---------------------------------------------------------------- bucle
