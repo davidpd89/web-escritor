@@ -4,8 +4,8 @@ import os
 import subprocess
 import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
-from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('publish_reading_refresh', ROOT / 'scripts/publish-reading-refresh.py')
@@ -18,10 +18,10 @@ class CleanMainTree(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
         self.addCleanup(tmp.cleanup)
         # Los GIT_* de un hook apuntarían estas órdenes a otro repositorio.
-        env = mock.patch.dict(os.environ, {k: v for k, v in os.environ.items() if not k.startswith('GIT_')}, clear=True)
+        env = unittest.mock.patch.dict(os.environ, {k: v for k, v in os.environ.items() if not k.startswith('GIT_')}, clear=True)
         env.start()
         self.addCleanup(env.stop)
-        links = mock.patch.object(pub, 'link_node_modules')
+        links = unittest.mock.patch.object(pub, 'link_node_modules')
         links.start()
         self.addCleanup(links.stop)
         base = Path(tmp.name).resolve()
