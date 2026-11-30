@@ -281,6 +281,24 @@ class CulpritRule(unittest.TestCase):
                                                         'transforma la vida de todos sus protagonistas.'}]
         self.assertEqual(culprits('frances', books), ['isbn-7'])
 
+    def test_an_author_surname_is_not_a_missing_accent(self):
+        """Cargas del 29 y 30/11: «Canónigo Aleman» apartaba el libro y costaba otra vuelta de montaje."""
+        for text in ('Canónigo Aleman', 'Imitación De La Virgen... — Canónigo Aleman', 'Título · Canónigo Aleman',
+                     'Ana Ruiz y Mateo Aleman', 'Ilsa Frances, Ana Ruiz'):
+            self.assertEqual(tildes.flagged_words(text, text), [], text)
+        for text in ('Edición en frances', 'Aprende en Frances', 'Gramática del aleman', 'Aleman', 'Nueva Edicion',
+                     'Curso de Aleman', 'Novela — traducida del Ingles'):
+            self.assertTrue(tildes.flagged_words(text, text), text)
+
+    def test_titles_are_still_repaired(self):
+        from reading_quarantine import restore_accents_as_published
+        self.assertEqual(restore_accents_as_published('Diccionario Español Aleman'), 'Diccionario Español Alemán')
+
+    def test_the_book_that_stalled_two_loads_is_not_flagged(self):
+        book = {'id': 'isbn-9781021184856', 'slug': 'kempis', 'titulo': 'Kempis Mariano', 'autores': ['Canónigo Aleman']}
+        page = '<li><a href="/recomendaciones/libros/kempis/">Kempis Mariano — Canónigo Aleman</a></li>'
+        self.assertEqual(html_culprits('mapa-del-sitio/index.html', page, [book]), [])
+
     def test_a_draft_does_not_take_the_blame(self):
         books = [{'id': 'isbn-5', 'estado': 'publicado', 'subtitulo': 'Edición en frances'},
                  {'id': 'isbn-6', 'estado': 'borrador', 'subtitulo': 'Edición en frances'}]
