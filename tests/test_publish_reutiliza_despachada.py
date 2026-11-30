@@ -79,6 +79,17 @@ class ReutilizaDespachada(unittest.TestCase):
                 self.assertEqual(self.publicar(previas), ([99], True))
 
 
+class ModosDeDespacho(unittest.TestCase):
+    def test_solo_se_reutilizan_los_flujos_sin_inputs(self):
+        self.assertTrue(publication.admite_inputs('visual-regression-qa.yml'))
+        self.assertTrue(publication.admite_inputs('broken-links.yml'))
+        self.assertFalse(publication.admite_inputs('reading-intake-qa.yml'))
+
+    def test_una_captura_verde_no_vale_por_la_comparacion(self):
+        with patch.object(publication, 'admite_inputs', return_value=True):
+            self.assertEqual(ReutilizaDespachada().publicar([ejecucion(5)]), ([99], True))
+
+
 class PlazoDeLaCi(unittest.TestCase):
     def test_es_lo_que_queda_de_job(self):
         with patch.object(publication, 'limite_del_job', return_value=10000.0), \

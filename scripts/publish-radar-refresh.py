@@ -572,6 +572,13 @@ def cancelar_si_sigue(run_id):
             raise
 
 
+def admite_inputs(workflow):
+    """El flujo se puede despachar en otro modo (`workflow_dispatch: inputs:`)."""
+    ruta = Path(__file__).resolve().parents[1] / '.github/workflows' / workflow
+    return ruta.is_file() and re.search(r'^ *workflow_dispatch:[^\n]*\n(?: *(?:#[^\n]*)?\r?\n)* +inputs:',
+                                        ruta.read_text(encoding='utf-8'), re.M) is not None
+
+
 def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_before=False, pr_wait=120,
                       ceder_a=(), qa_refreshes=QA_REFRESHES):
     # La rama acaba como argumento de `gh`: solo ramas generadas, sin espacios ni opciones.
@@ -611,7 +618,11 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
         time.sleep(30)
     # Un despacho anterior de este mismo commit (la carga que soltó la PR por tiempo) vale igual que una ejecución
     # pull_request: repetirlo volvía a la cola y agotaba otro plazo (30/11, #1666). Si alguno falló, se despacha de nuevo.
+    # Un flujo con `inputs` no se reutiliza: el listado no dice con cuáles corrió (Codex #1668: una captura de bases de
+    # visual-regression acaba verde sin comparar nada).
     def despachada(workflow):
+        if admite_inputs(workflow):
+            return None
         runs = [item for item in runs_on_sha(workflow, 'workflow_dispatch') if runnable(item)]
         if any(item['status'] == 'completed' and item['conclusion'] != 'success' for item in runs):
             return None
