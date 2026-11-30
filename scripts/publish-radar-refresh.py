@@ -609,7 +609,15 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
         if len(source) == len(workflows) or attempt == pr_wait // 30:
             break
         time.sleep(30)
-    # Dispatched workflows validate only runs started by this invocation, never old green runs.
+    # Un despacho anterior de este mismo commit (la carga que soltó la PR por tiempo) vale igual que una ejecución
+    # pull_request: repetirlo volvía a la cola y agotaba otro plazo (30/11, #1666). Si alguno falló, se despacha de nuevo.
+    def despachada(workflow):
+        runs = [item for item in runs_on_sha(workflow, 'workflow_dispatch') if runnable(item)]
+        if any(item['status'] == 'completed' and item['conclusion'] != 'success' for item in runs):
+            return None
+        verdes = [item for item in runs if item['status'] == 'completed']
+        return (verdes or runs or [{}])[0].get('databaseId')
+
     for workflow in workflows:
         if workflow in source:
             # Una ejecución pull_request ya publica su comprobación en la PR: un estado a mano la duplicaría (r4 F6).
@@ -617,8 +625,12 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
             continue
         if workflow in REQUIRED_JOBS:
             report_job(repo, sha, REQUIRED_JOBS[workflow], 'pending', f'https://github.com/{repo}/pull/{pr["number"]}')
-        # Se fija la ejecución despachada por su id: nunca una anterior verde ni una de otro despacho.
-        source[workflow], pinned[workflow] = ('workflow_dispatch', frozenset()), despachar(repo, workflow, branch)
+        previa = despachada(workflow)
+        if previa is not None:
+            print(f'REUSE workflow_dispatch run {previa} of {workflow} @ {sha}', flush=True)
+        # Se fija por su id: el sondeo nunca salta a otra ejecución del mismo commit.
+        source[workflow] = ('workflow_dispatch', frozenset())
+        pinned[workflow] = despachar(repo, workflow, branch) if previa is None else previa
 
     deadline = recortar_al_job(time.monotonic() + timeout)
     if deadline <= time.monotonic():

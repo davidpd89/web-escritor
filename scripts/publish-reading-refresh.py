@@ -6,6 +6,7 @@ import json
 import os
 import re
 import subprocess
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -210,7 +211,15 @@ def failed_checks(repo, sha):
                    if s['state'] in ('failure', 'error') and s['context'] in own})
 
 
-def run(branch, timeout=5400):
+def plazo_ci():
+    """Lo que queda de job: tras la CI la carga no hace nada más, y soltar antes solo repite la espera en otra
+    carga (30/11, #1666: 90 min agotados en cola con 2 h de job por delante). Sin límite de job, 90 min."""
+    limite = publication.limite_del_job()
+    return 5400 if limite is None else limite - time.monotonic()
+
+
+def run(branch, timeout=None):
+    timeout = plazo_ci() if timeout is None else timeout
     if not re.fullmatch(r'automation/reading-catalogue-[a-zA-Z0-9-]+', branch):
         raise ValueError('Only generated reading-catalogue branches are accepted')
     pr = json.loads(publication.gh('pr', 'view', branch, '--json', 'number,headRefOid,mergeStateStatus,mergeable'))
