@@ -67,10 +67,14 @@ def timeout_urls(report: str) -> list[str]:
     # third_party_faults() above lets external 403s and certificate errors through.
     # Newer lychee prefixes them with "Network error: " (hplovecraft.com reset on 2026-11-23).
     transport = re.compile(r'\|\s*(?:Network error:\s*)?(?:Connection (?:refused|reset|closed|failed)\b|Error \(cached\)\s*$)', re.I)
+    # The other server's own internal fault during TLS (tiktok.com, 2026-11-30; curl got 200 later): external hosts
+    # only, and the recheck still demands a real 2xx. Any other alert is not retried.
+    tls_internal = re.compile(r'\|\s*Network error: received fatal alert: InternalError\s*$')
     failures = [(status, url) for status, url, _ in lines]
     if not lines or any(
         not url.startswith(('https://', 'http://'))
-        or (status not in retryable and not (status == 'ERROR' and transport.search(detail)) and url not in third_party)
+        or (status not in retryable and not (status == 'ERROR' and transport.search(detail))
+            and not (status == 'ERROR' and tls_internal.search(detail) and not own_url(url)) and url not in third_party)
         for status, url, detail in lines
     ):
         raise ValueError('Only timeout, transient 5xx or transport failures can be rechecked')

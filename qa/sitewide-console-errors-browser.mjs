@@ -59,24 +59,28 @@ const MIME = new Map([
   ['.woff2', 'font/woff2'], ['.woff', 'font/woff'], ['.ico', 'image/x-icon'],
   ['.ics', 'text/calendar'], ['.webmanifest', 'application/manifest+json'],
 ]);
+// Lee sin comprobar antes (comprobar y luego leer es una carrera). Solo «no está» es null; otro error no se calla.
+const readIfFile = (file) => {
+  try {
+    return fs.readFileSync(file);
+  } catch (error) {
+    if (['ENOENT', 'EISDIR', 'ENOTDIR'].includes(error.code)) return null;
+    throw error;
+  }
+};
 const server = createServer((req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   let clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
   if (clean === '' || clean.endsWith('/')) clean += 'index.html';
   const file = path.join(DIST, clean);
-  if (!file.startsWith(DIST) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
-    const notFound = path.join(DIST, '404.html');
-    if (fs.existsSync(notFound)) {
-      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
-      res.end(fs.readFileSync(notFound));
-    } else {
-      res.writeHead(404);
-      res.end();
-    }
+  const body = file.startsWith(DIST) ? readIfFile(file) : null;
+  if (body === null) {
+    res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+    res.end(readIfFile(path.join(DIST, '404.html')) ?? '');
     return;
   }
   res.writeHead(200, { 'Content-Type': MIME.get(path.extname(file).toLowerCase()) || 'application/octet-stream' });
-  res.end(fs.readFileSync(file));
+  res.end(body);
 });
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const ORIGIN = `http://127.0.0.1:${server.address().port}`;
