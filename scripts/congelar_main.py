@@ -45,6 +45,9 @@ ETIQUETA_AUTO = 'congelada-con-auto-merge'
 # el segador mira dos veces, con esta pausa, antes de devolver las PR.
 CONFIRMAR_S = 90
 CARGA = 'reading-catalogue-sync.yml'
+# El run-name de un dry_run. No escribe en main, y esperarlo lo alarga: el 30/11 las PR que lo esperaban ocupaban los
+# runners que el ensayo necesitaba (46432990464, 21 min en cola).
+ENSAYO = 'Ensayo sin publicar'
 ERRORES = 3  # consultas fallidas seguidas antes de abrir: un 502 suelto de gh no abre main en plena carga
 
 
@@ -54,13 +57,13 @@ def _gh(*args):
 
 def gh_runs(flujo):
     # Una ventana a propósito: las 20 ejecuciones más recientes del flujo; una en curso siempre está entre ellas.
-    return gh_listas.ultimas(_gh, 'run', 'list', '-w', flujo, '--json', 'databaseId,status,createdAt,event', n=20)
+    return gh_listas.ultimas(_gh, 'run', 'list', '-w', flujo, '--json', 'databaseId,status,createdAt,event,displayTitle', n=20)
 
 
 def activas(consulta=gh_runs, flujos=FLUJOS):
     """[(flujo, id, estado, desde)] de las ejecuciones sin terminar. Propaga el error si no se puede mirar."""
     return [(f, r['databaseId'], r['status'], r['createdAt']) for f in flujos for r in consulta(f)
-            if r.get('status') in ACTIVOS]
+            if r.get('status') in ACTIVOS and not (f == CARGA and r.get('displayTitle') == ENSAYO)]
 
 
 def exenta(head_ref, etiquetas):
