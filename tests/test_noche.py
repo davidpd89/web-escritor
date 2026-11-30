@@ -287,8 +287,8 @@ class GuardiaTest(unittest.TestCase):
         # Un fallo antes de la carga (carga=skipped) cuenta como el job: fallida, con tope de reintentos.
         self.assertIn('then RESULTADO="$JOB"; fi', wf)
         self.assertIn("if: inputs.dry_run || steps.libro.outputs.cargar == 'true'", wf)
-        self.assertIn('-f motivo=cadena', wf)
-        self.assertIn('-f motivo=reintento', wf)
+        self.assertIn('despachar_carga.sh cadena', wf)
+        self.assertIn('despachar_carga.sh reintento', wf)
         # El cierre va antes que el reintento: el reintento cuenta la fallida que acaba de pasar.
         self.assertLess(wf.index('name: Close the night turn'), wf.index('name: Retry a failed night batch'))
         self.assertLess(wf.index('name: Close the night turn'), wf.index('name: Chain the next night batch'))

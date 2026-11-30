@@ -250,6 +250,45 @@ class CongelarPrAbiertasTest(unittest.TestCase):
         self.assertNotIn('GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}', paso)
         self.assertIn(c.ETIQUETA_CARGA, espera, 'su etiqueta no relanza la espera')
 
+    def test_el_final_de_toda_carga_llega_al_segador(self):
+        """30/11: las cargas despachadas con GITHUB_TOKEN no emiten workflow_run; 14 PR siguieron en borrador."""
+        import yaml
+        for flujo in (ROOT / '.github/workflows').glob('*.yml'):
+            texto = flujo.read_text(encoding='utf-8')
+            self.assertNotIn('gh workflow run reading-catalogue-sync.yml', texto, flujo.name)
+            for job in (yaml.safe_load(texto).get('jobs') or {}).values():
+                for paso in job.get('steps') or []:
+                    if 'despachar_carga.sh' in paso.get('run', ''):
+                        self.assertIn('REPARADOR_APP_PRIVATE_KEY', paso['env'], flujo.name)
+        segador = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8'))
+        self.assertIn('schedule', segador.get('on') or segador.get(True))
+        self.assertIn("github.event_name != 'workflow_run'", segador['jobs']['descongelar']['if'])
+        self.assertIn("github.event_name == 'workflow_run'", segador['jobs']['recoger']['if'])
+
+    def test_el_despacho_usa_la_app_y_si_falla_el_token_del_flujo(self):
+        import os
+        import shutil
+        import subprocess
+        import tempfile
+        bash = shutil.which('bash')
+        if not bash or (os.name == 'nt' and 'system32' in bash.lower()):
+            self.skipTest('sin bash')
+        for app, falla_app, esperado in (('1', False, ['app']), ('1', True, ['app', 'flujo']), ('', False, ['flujo'])):
+            with self.subTest(app=app, falla_app=falla_app), tempfile.TemporaryDirectory() as tmp:
+                tmp = Path(tmp)
+                shutil.copyfile(ROOT / 'scripts/despachar_carga.sh', tmp / 'despachar_carga.sh')
+                guion = '; '.join((
+                    'node() { printf app; }',
+                    'gh() { echo "$GH_TOKEN $*" >> llamadas; [ "$GH_TOKEN" != app ] || [ -z "$FALLA_APP" ]; }',
+                    'export -f node gh', 'bash ./despachar_carga.sh cadena'))
+                r = subprocess.run([bash, '-c', guion], cwd=tmp, capture_output=True, text=True, timeout=60,
+                                   env={**os.environ, 'GH_TOKEN': 'flujo', 'REPARADOR_APP_ID': app,
+                                        'FALLA_APP': '1' if falla_app else '', 'GITHUB_REPOSITORY': 'a/b'})
+                self.assertEqual(r.returncode, 0, r.stderr)
+                llamadas = (tmp / 'llamadas').read_text().splitlines()
+                self.assertEqual([ll.split()[0] for ll in llamadas], esperado)
+                self.assertTrue(all('motivo=cadena' in ll for ll in llamadas))
+
 
 if __name__ == '__main__':
     unittest.main()
