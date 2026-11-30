@@ -1,6 +1,8 @@
 import sys
+import re
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import ci_reflow_rotation as rot  # noqa: E402
@@ -36,6 +38,32 @@ class PickSlot(unittest.TestCase):
     def test_runs_without_artifact_are_ignored(self):
         self.assertEqual(rot.pick_slot(runs(None, None, 2), 7), 0)
         self.assertEqual(rot.pick_slot([], 7), 0)
+
+
+class Franjas(unittest.TestCase):
+    def test_the_routes_per_run_do_not_grow_with_the_catalogue(self):
+        for fichas in (0, 5000, 17333, 19146, 60000, 400000):
+            k = rot.franjas(7, fichas)
+            self.assertLessEqual(fichas / k, rot.MAX_FICHAS_POR_RUN)
+            self.assertIn(k // 7, {2 ** n for n in range(10)})
+        self.assertEqual(rot.franjas(7, 5000), 7)
+        self.assertEqual(rot.franjas(7, 19146), 14)
+
+    def test_counts_only_directories_and_refuses_a_cut_list(self):
+        tree = {'truncated': False, 'tree': [{'type': 'tree'}, {'type': 'tree'}, {'type': 'blob'}]}
+        with mock.patch.object(rot, 'api', return_value=tree):
+            self.assertEqual(rot.contar_fichas('o/r', 't', 'sha'), 6)
+        with mock.patch.object(rot, 'api', return_value={**tree, 'truncated': True}), self.assertRaises(ValueError):
+            rot.contar_fichas('o/r', 't', 'sha')
+
+    def test_the_shards_use_the_k_of_the_rotation_job_and_the_same_kinds(self):
+        root = Path(__file__).resolve().parents[1]
+        wf = (root / '.github/workflows/sitewide-reflow-qa.yml').read_text(encoding='utf-8')
+        self.assertIn('REFLOW_DETAIL_ROTATION: ${{ needs.rotation.outputs.k }}', wf)
+        self.assertIn('k: ${{ steps.pick.outputs.k }}', wf)
+        js = (root / 'qa/reflow-detail-rotation.mjs').read_text(encoding='utf-8')
+        kinds = js.split('recomendaciones'+chr(92)+'/(', 1)[1].split(')', 1)[0]
+        self.assertEqual(tuple(kinds.split('|')), rot.TIPOS)
 
 
 if __name__ == '__main__':

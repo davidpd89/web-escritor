@@ -41,6 +41,7 @@ jobs:
       contents: read
     outputs:
       slot: ${{ steps.pick.outputs.slot }}
+      k: ${{ steps.pick.outputs.k }}
     steps:
       - name: Checkout script
         uses: actions/checkout@v7
@@ -176,7 +177,8 @@ jobs:
           TEXT_RESILIENCE_MODE: report
           FOCUS_OBSCURED_MODE: enforce
           QA_ONLY_ROUTES: ${{ steps.lane.outputs.lane == 'content' && steps.lane.outputs.routes || steps.sel.outputs.routes }}
-          REFLOW_DETAIL_ROTATION: '7'
+          # K según el tamaño del catálogo: la calcula el job rotation junto con la franja.
+          REFLOW_DETAIL_ROTATION: ${{ needs.rotation.outputs.k }}
           # Igual en las 8 shards de un run; la elige el job rotation (en main, la menos reciente).
           REFLOW_ROTATION_DAY: ${{ needs.rotation.outputs.slot }}
           SHARD_TOTAL: '8'

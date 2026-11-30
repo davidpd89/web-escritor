@@ -11,7 +11,11 @@ K runs completados.
 Un PR usa `run_number % K` (su cobertura no cuenta para main). Si la API falla, el mismo cálculo: este paso
 nunca bloquea el reflow.
 
-Entorno: GITHUB_REPOSITORY, GITHUB_TOKEN, EVENT_NAME, RUN_NUMBER, RUN_ID, REFLOW_DETAIL_ROTATION (K).
+K sale del catálogo: se parte de REFLOW_DETAIL_ROTATION y se dobla hasta que cada franja tiene como mucho
+MAX_FICHAS_POR_RUN. Con K fijo la duración crecía con el catálogo: 50 min por shard el 29/11 y 70 (el tope) el 30/11
+con las páginas de autor de #1636. Al doblar, cada franja nueva es la mitad de una anterior (hash % 2K).
+
+Entorno: GITHUB_SHA, GITHUB_REPOSITORY, GITHUB_TOKEN, EVENT_NAME, RUN_NUMBER, RUN_ID, REFLOW_DETAIL_ROTATION (K).
 """
 from __future__ import annotations
 
@@ -29,6 +33,25 @@ ARTIFACT = re.compile(r'^reflow-rotation-slot-(\d+)$')
 WORKFLOW = 'sitewide-reflow-qa.yml'
 MAIN_EVENTS = {'push', 'schedule', 'workflow_dispatch'}
 LOOKBACK = 30
+TIPOS = ('libros', 'autores', 'editoriales')  # los de DETAIL_ROUTE en qa/reflow-detail-rotation.mjs
+MAX_FICHAS_POR_RUN = 1500
+
+
+def franjas(base: int, fichas: int) -> int:
+    k = base
+    while fichas / k > MAX_FICHAS_POR_RUN:
+        k *= 2
+    return k
+
+
+def contar_fichas(repo: str, token: str, sha: str) -> int:
+    total = 0
+    for tipo in TIPOS:
+        data = api(f'/repos/{repo}/git/trees/{sha}:recomendaciones%2F{tipo}', token)
+        if data.get('truncated'):
+            raise ValueError(f'lista de {tipo} cortada')
+        total += sum(e['type'] == 'tree' for e in data['tree'])
+    return total
 
 
 def pick_slot(history: list[dict], k: int) -> int:
@@ -60,10 +83,10 @@ def api(path: str, token: str) -> dict:
         return json.load(resp)
 
 
-def main_history(repo: str, token: str, run_id: str) -> list[dict]:
+def main_history(repo: str, token: str, run_id: str, k: int = 7) -> list[dict]:
     # Ventana a propósito: las LOOKBACK ejecuciones más recientes de main.
     runs = gh_listas.rest_ultimas(lambda p: api(p, token), f'/repos/{repo}/actions/workflows/{WORKFLOW}/runs?branch=main',
-                                  'workflow_runs', LOOKBACK)
+                                  'workflow_runs', min(100, max(LOOKBACK, 2 * k)))
     history = []
     for run in runs:
         if str(run['id']) == run_id or run.get('event') not in MAIN_EVENTS or run.get('head_branch') != 'main':
@@ -83,11 +106,18 @@ def main_history(repo: str, token: str, run_id: str) -> list[dict]:
 
 def main() -> int:
     k = int(os.environ.get('REFLOW_DETAIL_ROTATION') or 7)
+    try:
+        fichas = contar_fichas(os.environ['GITHUB_REPOSITORY'], os.environ['GITHUB_TOKEN'], os.environ['GITHUB_SHA'])
+        k = franjas(k, fichas)
+        print(f'k={k} | {fichas} fichas, {fichas // k} por franja')
+    except Exception as exc:  # noqa: BLE001 - la rotación nunca bloquea el reflow
+        k *= 2
+        print(f'k={k} | sin recuento de fichas ({type(exc).__name__})')
     number = int(os.environ.get('RUN_NUMBER') or 0)
     slot, report, reason = number % k, None, 'pull_request: run_number % K (no cuenta para main)'
     if os.environ.get('EVENT_NAME') in MAIN_EVENTS:
         try:
-            history = main_history(os.environ['GITHUB_REPOSITORY'], os.environ['GITHUB_TOKEN'], os.environ.get('RUN_ID', ''))
+            history = main_history(os.environ['GITHUB_REPOSITORY'], os.environ['GITHUB_TOKEN'], os.environ.get('RUN_ID', ''), k)
             slot = pick_slot(history, k)
             report = coverage(history, k, slot)
             reason = 'la franja que lleva más tiempo sin auditarse en main'
@@ -98,7 +128,7 @@ def main() -> int:
         print(json.dumps(report, ensure_ascii=False))
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
-            fh.write(f'slot={slot}\n')
+            fh.write(f'slot={slot}\nk={k}\n')
     with open('reflow-rotation.json', 'w', encoding='utf-8') as fh:
         json.dump(report or {'k': k, 'franja': slot, 'motivo': reason}, fh, ensure_ascii=False, indent=1)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
