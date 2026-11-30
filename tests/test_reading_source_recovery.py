@@ -20,7 +20,7 @@ class RecoveryTests(unittest.TestCase):
    self.assertEqual((repo.work/'assets/reading-covers/nuevo1.webp').read_bytes(),bytes(range(256))*4)
    self.assertIn('9788400000000',(repo.work/'data/reading-intake-state.json').read_text())
    self.assertEqual((repo.work/'pagefind/index.txt').read_text(),'v1\n')
- def held_batch(self,repo,branch,base_held=(),main=None,state=True):
+ def held_batch(self,repo,branch,base_held=(),main=None,state=True,extra_held=()):
   """Punto de guardado con un alta apartada (portada, autor, categoría y procedencia) y main en conflicto."""
   quarantine='data/reading-quarantine.json'
   if base_held:
@@ -32,7 +32,7 @@ class RecoveryTests(unittest.TestCase):
   book={'id':'isbn-9780241838044','isbn13':'9780241838044','titulo':'Visual','autores':['Autor Nuevo'],'portada_local':'/assets/reading-covers/isbn-9780241838044.webp'}
   held={'libro':book,'categorias':['cat-nueva'],'motivo':'contrato','desde':'2026-11-29','ultimo_intento':'2026-11-29','huella':'h'}
   item={'estado_ingesta':'publicado','libro_id':book['id']}
-  files={CATALOGUE:json.dumps(data),quarantine:json.dumps({'schema_version':1,'libros':[held]}),
+  files={CATALOGUE:json.dumps(data),quarantine:json.dumps({'schema_version':1,'libros':[held,*extra_held]}),
          'data/reading-authors.json':json.dumps({'schema_version':1,'autores':[{'slug':'autor-nuevo','nombre':'Autor Nuevo'}]})}
   if state:
    files['data/reading-intake-state.json']=json.dumps({'schema_version':1,'items':{'isbn13:9780241838044':item}})
@@ -79,6 +79,25 @@ class RecoveryTests(unittest.TestCase):
    self.assertEqual(refresh.carry(branch,root=repo.work,skipped=skipped),['otro'])
    self.assertEqual(skipped,[held['libro']['id']])
    self.assertEqual(self.recovered_held(repo),[])
+ def test_a_malformed_held_book_never_stops_the_recovery(self):
+  # CodeRabbit #1663: la cuarentena guarda el libro tal cual llegó; `autores: null` tumbaba todo el lote.
+  def entry(**changes):
+   return {'libro':{'id':'malo','autores':['A'],**changes},'categorias':[],'motivo':'contrato','desde':'2026-11-29'}
+  cases=[(entry(autores=None),'malo'),(entry(autores='Autor'),'malo'),(entry(autores=[['A']]),'malo'),
+         (entry(isbn13=978),'malo'),(entry(editorial_catalogo_slug=['x']),'malo'),
+         ({**entry(),'categorias':None},'malo'),({**entry(),'categorias':[{}]},'malo'),
+         ({k:v for k,v in entry().items() if k!='desde'},'malo'),
+         (entry(id=''),'apartado-sin-id'),(entry(id=None),'apartado-sin-id'),
+         ({'libro':None},'apartado-sin-id'),(None,'apartado-sin-id')]
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-datos-2026-11-29-malformed'
+   held,_=self.held_batch(repo,branch,extra_held=[bad for bad,_ in cases])
+   with self.assertRaises(ValueError):
+    refresh.carry(branch,root=repo.work)
+   skipped=[]
+   self.assertEqual(refresh.carry(branch,root=repo.work,skipped=skipped),['otro'])
+   self.assertEqual(skipped,[expected for _,expected in cases])
+   self.assertEqual(self.recovered_held(repo),[held])
  def test_squashed_published_checkpoint_has_no_new_source_changes(self):
   with tempfile.TemporaryDirectory() as tmp:
    repo=Repo(tmp);branch='automation/reading-catalogue-2026-11-12-squashed'

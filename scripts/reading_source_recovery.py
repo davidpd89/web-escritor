@@ -19,8 +19,20 @@ def document(root, ref, path, default):
     return json.loads(result.stdout) if result.returncode == 0 else default
 
 
+def held_is_sound(entry):
+    """La cuarentena guarda el libro tal cual llegó: un apartado sin la forma que usan la recuperación y la
+    reincorporación no viaja, y no tumba el resto del lote (CodeRabbit #1663)."""
+    def texts(value):
+        return isinstance(value, list) and all(isinstance(x, str) for x in value)
+    book = entry.get('libro') if isinstance(entry, dict) else None
+    return (isinstance(book, dict) and isinstance(book.get('id'), str) and bool(book['id'])
+            and isinstance(book.get('isbn13', ''), str) and texts(book.get('autores', []))
+            and isinstance(book.get('editorial_catalogo_slug'), (str, type(None))) and texts(entry.get('categorias'))
+            and isinstance(entry.get('motivo'), str) and isinstance(entry.get('desde'), str))
+
+
 def recover(root, source, base, latest, skipped=None):
-    """`skipped` recoge los ids de altas sin procedencia publicada: se apartan y el resto se recupera."""
+    """`skipped` recoge los ids de altas sin procedencia publicada o defectuosas: se apartan y el resto se recupera."""
     root = Path(root)
     path = 'data/reading-catalogue.json'
     current = document(root, latest, path, None)
@@ -38,8 +50,17 @@ def recover(root, source, base, latest, skipped=None):
     held_file = 'data/reading-quarantine.json'
     settled = known | {b['id'] for b in previous['libros']}
     settled |= {h['libro']['id'] for h in document(root, base, held_file, {'libros': []}).get('libros', [])}
-    moved_held = [h for h in document(root, source, held_file, {'libros': []}).get('libros', [])
-                  if isinstance(h['libro'].get('id'), str) and h['libro']['id'] not in settled]
+    moved_held, unsound = [], []
+    for entry in document(root, source, held_file, {'libros': []}).get('libros', []):
+        book = entry.get('libro') if isinstance(entry, dict) else None
+        book_id = book.get('id') if isinstance(book, dict) else None
+        if not isinstance(book_id, str) or not book_id:
+            unsound.append('apartado-sin-id')
+        elif book_id not in settled:
+            if held_is_sound(entry):
+                moved_held.append(entry)
+            else:
+                unsound.append(book_id)
     # El importador exige procedencia publicada para cada alta ISBN. Un libro sin ella se aparta (y lo conserva
     # quien llama, en `reading-atascado-*`); nunca tumba el resto del lote (CodeRabbit #1397).
     state_path = 'data/reading-intake-state.json'
@@ -69,10 +90,10 @@ def recover(root, source, base, latest, skipped=None):
                if b['id'].startswith('isbn-') and not provenance(b)]
     stranded = [b['id'] for b in previous['libros'] + [h['libro'] for h in moved_held]
                 if b['id'] not in orphans and cover_unproven(b)]
-    if orphans or stranded:
+    if orphans or stranded or unsound:
         if skipped is None:
-            raise ValueError('La recuperación no tiene procedencia publicada: ' + ', '.join(orphans + stranded))
-        skipped.extend(orphans + stranded)
+            raise ValueError('La recuperación no tiene procedencia publicada: ' + ', '.join(orphans + stranded + unsound))
+        skipped.extend(orphans + stranded + unsound)
         known |= set(orphans) | set(stranded)
         additions = [b for b in additions if b['id'] not in known]
         moved_held = [h for h in moved_held if h['libro']['id'] not in known]

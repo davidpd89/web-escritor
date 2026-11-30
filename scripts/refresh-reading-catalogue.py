@@ -339,9 +339,9 @@ def report_skipped(source, skipped, root=ROOT):
     if not skipped:
         return None
     keep = keep_copy(source, root) if source.startswith(CHECKPOINT_PREFIX) else source
-    print(f'::warning::{len(skipped)} altas sin procedencia apartadas de {source}: {", ".join(skipped[:20])}', flush=True)
+    print(f'::warning::{len(skipped)} altas sin procedencia o con datos defectuosos apartadas de {source}: {", ".join(skipped[:20])}', flush=True)
     if keep:
-        open_stuck_issue(keep, f'Altas sin procedencia publicada, apartadas al trasladar `{source}`: '
+        open_stuck_issue(keep, f'Altas sin procedencia publicada o con datos defectuosos, apartadas al trasladar `{source}`: '
                          f'{", ".join(skipped[:100])}.\n\nEl resto del lote se publicó. Sus datos siguen en `{keep}`.')
     return keep
 
