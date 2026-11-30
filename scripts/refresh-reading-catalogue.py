@@ -171,11 +171,13 @@ def bot_identity(root=ROOT):
     git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com', root=root)
 
 
-def save_checkpoint(day, root=ROOT):
+def save_checkpoint(day, root=ROOT, branch=None):
     """Sube a una rama propia los datos fuente recién consultados, antes de construir páginas y de las pruebas.
 
     Si algo falla después (una prueba, un generador, el límite de tiempo del job), la siguiente ejecución los
     publica con `carry` sin repetir la ingesta. Usa un índice temporal: ni HEAD ni el índice real cambian.
+
+    `branch`: punto de guardado propio que se reescribe con lo que hay ahora en el árbol, en vez de crear otro.
     """
     # El punto de guardado registra portadas del almacén externo: sus bytes se suben antes, o una ejecución
     # posterior podría publicar el catálogo con portadas que no existen (Codex #1495). Sin almacén: no-op.
@@ -193,10 +195,23 @@ def save_checkpoint(day, root=ROOT):
         return None
     bot_identity(root)
     commit = git('commit-tree', tree, '-p', 'HEAD', '-m', 'Datos consultados de la carga ' + day, root=root).decode().strip()
-    branch = publisher.publication.fresh_branch(CHECKPOINT_PREFIX + day + '-', cwd=root)
-    push(f'{commit}:refs/heads/{branch}', root=root)
+    forzar = '+' if branch else ''
+    branch = branch or publisher.publication.fresh_branch(CHECKPOINT_PREFIX + day + '-', cwd=root)
+    push(f'{forzar}{commit}:refs/heads/{branch}', root=root)
     print('Datos guardados en ' + branch, flush=True)
     return branch
+
+
+def guardar_apartados(checkpoint):
+    """Reescribe el punto de guardado con los libros ya apartados: si el montaje se aplaza o GitHub cancela el job, la
+    siguiente carga no repite las vueltas que los encontraron (CodeRabbit #1663). Solo puntos de guardado, nunca la
+    rama de una PR. Mejor esfuerzo: si falla, el punto anterior sigue valiendo."""
+    if not (checkpoint or '').startswith(CHECKPOINT_PREFIX):
+        return
+    try:
+        save_checkpoint(datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat(), branch=checkpoint)
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        print(f'::warning::Los apartados no se guardaron en {checkpoint}: {type(exc).__name__}: {exc}', flush=True)
 
 
 def checkpoints(root=ROOT):
@@ -324,9 +339,9 @@ def report_skipped(source, skipped, root=ROOT):
     if not skipped:
         return None
     keep = keep_copy(source, root) if source.startswith(CHECKPOINT_PREFIX) else source
-    print(f'::warning::{len(skipped)} altas sin procedencia apartadas de {source}: {", ".join(skipped[:20])}', flush=True)
+    print(f'::warning::{len(skipped)} altas sin procedencia o con datos defectuosos apartadas de {source}: {", ".join(skipped[:20])}', flush=True)
     if keep:
-        open_stuck_issue(keep, f'Altas sin procedencia publicada, apartadas al trasladar `{source}`: '
+        open_stuck_issue(keep, f'Altas sin procedencia publicada o con datos defectuosos, apartadas al trasladar `{source}`: '
                          f'{", ".join(skipped[:100])}.\n\nEl resto del lote se publicó. Sus datos siguen en `{keep}`.')
     return keep
 
@@ -395,6 +410,28 @@ def sin_tiempo_para_trasladar(origen):
           'se aplaza a la siguiente carga (los datos siguen guardados)', flush=True)
     chain_report(0, traslado_aplazado=origen)
     return True
+
+
+class MontajeAplazado(publisher.publication.PrAbierta):
+    """El montaje no cabe en lo que queda de job. No hay PR nueva: los datos siguen en `origen` (punto de guardado o
+    PR anterior) y la siguiente carga los traslada con el job entero."""
+
+    def __init__(self, origen, restante, necesita):
+        super().__init__(f'{origen}: quedan {int(restante // 60)} min del job y montar necesita {int(necesita // 60)}')
+        self.origen = origen
+
+
+def exigir_tiempo(origen, vuelta=0.0):
+    """Suelta antes de empezar una vuelta de montaje que no cabe (29/11: solo lo miraban los traslados, así que un
+    montaje largo tras una consulta nueva, o una vuelta más de contratos, podía acabar cancelado por GitHub).
+
+    `vuelta`: lo que tardó la anterior, en segundos. Sin `origen` no hay datos a salvo: se sigue hasta el final."""
+    limite = publisher.publication.limite_del_job()
+    if limite is None or not origen:
+        return
+    restante, necesita = limite - time.monotonic(), max(MIN_TRASLADO, vuelta)
+    if restante < necesita:
+        raise MontajeAplazado(origen, restante, necesita)
 
 
 def refresh(*, publish=False):
@@ -517,8 +554,11 @@ def refresh(*, publish=False):
         aplazada, result = exc, None
     # R3-12 GPT (26/11): si fallan las dos, ninguna frase puede decir que la otra sí se publicó.
     both = failure is not None and market_failure is not None
-    degrade('altas de Amazon', failure, 'tampoco se renovaron precios' if both else 'precios y portadas sí se publicaron')
-    degrade('precios y portadas', market_failure, 'tampoco hubo altas' if both else 'las altas sí se publicaron')
+    # Aplazada, nada está publicado todavía: los datos esperan en su rama o en la PR (CodeRabbit #1663).
+    degrade('altas de Amazon', failure, 'tampoco se renovaron precios' if both else 'precios y portadas '
+            + ('siguen guardados, pendientes de publicar' if aplazada else 'sí se publicaron'))
+    degrade('precios y portadas', market_failure, 'tampoco hubo altas' if both else 'las altas '
+            + ('siguen guardadas, pendientes de publicar' if aplazada else 'sí se publicaron'))
     if both:
         raise failure  # nada se publicó: en rojo para que entre el reintento (puede ser la red o el proveedor)
     if aplazada:
@@ -822,6 +862,8 @@ def drop_orphan_pages(quarantined):
 def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido."""
     changed_ratings = changed
+    guardado = checkpoint or source
+    exigir_tiempo(guardado)
     # Un libro que incumple el contrato sale del lote (o vuelve a su versión publicada) en vez de pararlo.
     held_path = ROOT / reading_quarantine.QUARANTINE
     held_before = {h['libro']['id'] for h in read_json(held_path)['libros']} if held_path.exists() else set()
@@ -855,12 +897,16 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # contrato, como la fecha del barrido de precios) sin arreglar el motivo; revertirlo lo deja idéntico a su
     # versión publicada, y esa segunda ronda es la que la cuarentena por fin puede apartar de verdad (isolate()
     # la retira). Solo para si, además de repetirse, la cuarentena no mueve nada (como hacía antes de verificar).
+    vuelta = 0.0
     while True:
+        exigir_tiempo(guardado, vuelta)  # también en la primera: construir las páginas y los feeds ya gastó tiempo
+        inicio = time.monotonic()
         # Misma cadena que rebase-regenerando y merge-main (scripts/materializar_generados.py).
         materializar.construir(ROOT, antes_de_indexar=registrar)
         materializar.comprobar(ROOT, assets=False)
         # Solo los contratos de datos: el código ya lo probó la batería completa del Required merge gate en main.
         failures = data_contract_failures()
+        vuelta = time.monotonic() - inicio
         if not failures:
             break
         named, unattributed = reading_quarantine.split_flagged(failures, read_json(ROOT / reading_quarantine.CATALOGUE))
@@ -884,6 +930,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
                                + '; '.join(f['test'] for f in failures)[:600])
         released = held_before - {h['libro']['id'] for h in quarantined}
         drop_orphan_pages(quarantined)
+        guardar_apartados(checkpoint)
     quarantine_alert(report, quarantined)
     command('git', 'diff', '--check')
     paths = git_estado.rutas(ROOT)
@@ -925,6 +972,9 @@ def main(publish):
         # The stale bot PR is closed and regenerated by the next invocation.
         print(exc, flush=True)
         sys.exit(publisher.publication.STALE_EXIT_CODE)
+    except MontajeAplazado as exc:
+        print(f'::warning::{exc}; se aplaza a la siguiente carga (los datos siguen guardados)', flush=True)
+        chain_report(0, traslado_aplazado=exc.origen)
     except publisher.publication.PrAbierta as exc:
         # La PR de datos sigue abierta con su CI en marcha: la reanuda la siguiente carga. Se conserva el punto de
         # guardado, así la cadena nocturna sigue (checkpoints_restantes) y la reanudación fusiona sin volver a consultar.
