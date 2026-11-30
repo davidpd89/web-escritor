@@ -234,6 +234,35 @@ class CongelarPrAbiertasTest(unittest.TestCase):
         self.assertEqual(pausas, [c.CONFIRMAR_S])
         self.assertEqual(gh.estado()[1], (True, True))
 
+    def test_si_arranca_una_carga_al_descongelar_vuelven_a_borrador(self):
+        """CodeRabbit #1671: la carga que arranca se salta las que aún ve en borrador."""
+        def roto(_flujo):
+            raise subprocess.CalledProcessError(1, 'gh')
+        for final in (ocupada, roto):
+            with self.subTest(final=final.__name__):
+                gh = GhFalso([{**pr, 'autoMergeRequest': {'m': 1} if pr['number'] == 1 else None} for pr in self.PRS])
+                c.congelar(gh, imprimir=lambda *_: None)
+                vistas, llamadas = [libre, libre, final], []
+
+                def consulta(flujo):
+                    llamadas.append(flujo)
+                    return vistas[len(llamadas) - 1](flujo)
+                self.assertEqual(c.descongelar(gh, consulta, imprimir=lambda *_: None, dormir=lambda _: None), [])
+                self.assertEqual(len(llamadas), 3)
+                self.assertEqual(gh.estado()[1], (True, True))
+                self.assertEqual(gh.estado()[2], (True, False), 'el borrador del autor no se toca')
+                c.descongelar(gh, libre, imprimir=lambda *_: None, pausa_s=0)
+                self.assertTrue(gh.prs[1]['autoMergeRequest'], 'no pierde el auto-merge')
+
+    def test_lo_que_congela_una_carga_tras_la_lista_no_se_suelta(self):
+        gh = GhFalso(self.PRS)
+
+        def consulta(flujo):
+            c.congelar(gh, imprimir=lambda *_: None)
+            return []
+        self.assertEqual(c.descongelar(gh, consulta, imprimir=lambda *_: None, pausa_s=0), [])
+        self.assertEqual(gh.estado()[1], (True, True))
+
     def test_workflows_cableados(self):
         sync = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
         segador = (ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8')
