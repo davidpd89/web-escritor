@@ -254,6 +254,49 @@ class CongelarPrAbiertasTest(unittest.TestCase):
                 c.descongelar(gh, libre, imprimir=lambda *_: None, pausa_s=0)
                 self.assertTrue(gh.prs[1]['autoMergeRequest'], 'no pierde el auto-merge')
 
+    def test_una_carga_breve_durante_la_pausa_no_deja_un_borrador_sin_etiqueta(self):
+        """CodeRabbit #1671: la lista decía «lista»; una carga la pasó a borrador y acabó antes de la comprobación."""
+        gh = GhFalso([{'number': 1, 'headRefName': 'fix/algo', 'isDraft': False, 'labels': [c.ETIQUETA_CARGA]}])
+        pausas = []
+
+        def dormir(_s):
+            pausas.append(1)
+            if len(pausas) == 2:
+                gh('pr', 'ready', '1', '--undo')
+        self.assertEqual(c.descongelar(gh, libre, imprimir=lambda *_: None, dormir=dormir), [])
+        self.assertEqual(gh.estado()[1], (True, True))
+        self.assertEqual(c.descongelar(gh, libre, imprimir=lambda *_: None, pausa_s=0), [1])
+
+    def test_si_falla_volver_a_borrador_sigue_marcada_y_sin_auto_merge(self):
+        gh = GhFalso([{'number': 1, 'headRefName': 'fix/algo', 'isDraft': False, 'autoMergeRequest': {'m': 1}}])
+        c.congelar(gh, imprimir=lambda *_: None)
+        vistas, salida = iter([libre, libre, ocupada]), []
+
+        def sin_etiquetar(*args):
+            if '--add-label' in args:
+                raise subprocess.CalledProcessError(1, 'gh')
+            return gh(*args)
+        self.assertEqual(c.descongelar(sin_etiquetar, lambda f: next(vistas)(f), imprimir=salida.append,
+                                       dormir=lambda _: None), [])
+        self.assertEqual(gh.estado()[1], (False, True))
+        self.assertIsNone(gh.prs[1]['autoMergeRequest'], 'lista, pero no puede entrar sola')
+        self.assertTrue(any('::error::PR #1' in linea for linea in salida))
+
+    def test_carga_que_arranca_al_quitar_etiquetas_vuelve_a_borrador_con_reintentos(self):
+        gh = GhFalso([{'number': 1, 'headRefName': 'fix/algo', 'isDraft': False, 'autoMergeRequest': {'m': 1}}])
+        c.congelar(gh, imprimir=lambda *_: None)
+        vistas, fallos = iter([libre, libre, libre, ocupada]), iter([1, 1])
+
+        def a_ratos(*args):
+            if '--add-label' in args and next(fallos, None):
+                raise subprocess.CalledProcessError(1, 'gh')
+            return gh(*args)
+        self.assertEqual(c.descongelar(a_ratos, lambda f: next(vistas)(f), imprimir=lambda *_: None,
+                                       dormir=lambda _: None), [])
+        self.assertEqual(gh.estado()[1], (True, True))
+        c.descongelar(gh, libre, imprimir=lambda *_: None, pausa_s=0)
+        self.assertTrue(gh.prs[1]['autoMergeRequest'])
+
     def test_lo_que_congela_una_carga_tras_la_lista_no_se_suelta(self):
         gh = GhFalso(self.PRS)
 
