@@ -1,28 +1,30 @@
 {
   "id": "isbn-9791388222245",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los miedos de Emma (Emma 4) (Montena) se relaciona con el desarrollo personal y la amistad, dos asuntos que pueden orientar su elección. El título lo identifica como el n.º 4 de Emma, por lo que se diferencia de una lectura independiente centrada exclusivamente en consejos prácticos.",
+      "texto": "Los miedos de Emma (Emma 4) (Montena) se dirige a lectores del ámbito infantil y juvenil interesados en historias relacionadas con los miedos y las emociones. Por su planteamiento temático, se aparta de las lecturas centradas en conocimientos históricos o científicos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los miedos de Emma (Emma 4) (Montena) está disponible en tapa blanda y Kindle. La edición impresa de Montena tiene 296 páginas y permite conservar el volumen en papel; Kindle ofrece la alternativa de leerlo en un dispositivo compatible sin transportar el ejemplar físico.",
+      "texto": "La edición de Montena tiene 296 páginas en tapa blanda, formato físico que permite conservar el libro y consultarlo sin dispositivos. Kindle ofrece el mismo título en formato digital, con la comodidad de llevar la lectura en un lector electrónico o en el móvil.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amigos de verdad, de Iris Pérez-Bonaventura, comparte con Los miedos de Emma (Emma 4) (Montena) el interés por la amistad. El primero aborda su importancia en la formación personal de niños y adolescentes; el libro de Susana Rubio añade los miedos al planteamiento y su título lo identifica como el n.º 4 de Emma.",
+      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, comparte el ámbito de lectura infantil, pero trata acontecimientos históricos en lugar de los miedos de un personaje. 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, se orienta hacia el humor y las historias breves, frente al enfoque emocional de Los miedos de Emma (Emma 4) (Montena).",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +32,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387994532"
+        "isbn-9788427218062",
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "248c8f0ffe16a243",
+  "fuente_hash": "96a76d3c989a0ac8",
   "origen": "chatgpt-web"
 }

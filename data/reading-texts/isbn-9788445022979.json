@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Baldur's Gate 3: Astarion: 1 (D&D Reinos Olvidados) encaja con lectores de fantasía y aventuras interesados en el universo mencionado en su título. La obra de T. Kingfisher se sitúa en esos géneros, no en la narrativa realista; el título la identifica como el n.º 1, sin establecer por sí mismo una secuencia de lectura obligatoria.",
+      "texto": "Baldur's Gate 3: Astarion: 1 (D&D Reinos Olvidados) se dirige a lectores de fantasía interesados en aventuras ambientadas en universos fantásticos. Sus 336 páginas ofrecen una extensión intermedia; por su género, encaja menos con quienes buscan narrativa realista o ensayos.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Baldur's Gate 3: Astarion: 1 (D&D Reinos Olvidados) está disponible en tapa dura, con 336 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca física y resulta apropiada para regalar un ejemplar de fantasía de T. Kingfisher.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Baldur's Gate 3: Astarion: 1 (D&D Reinos Olvidados) se presenta en tapa dura y reúne 336 páginas. Este formato proporciona una encuadernación rígida para conservar el volumen en una colección física y permite leer la obra completa de T. Kingfisher en papel.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Baldur's Gate 3: Astarion: 1 (D&D Reinos Olvidados) y Alas de escarcha y oro: El canto del cisne comparten el terreno de la fantasía. La obra de T. Kingfisher se identifica con el universo indicado en su título, mientras que la de Marta Morillo presenta a Eira, un personaje que oculta sus dones y debilidades.",
+      "texto": "Corazón de acero (OZ EDITORIAL) y Baldur's Gate 3: Astarion: 1 (D&D Reinos Olvidados) comparten la autoría de T. Kingfisher. La diferencia identificable está en que el segundo título sitúa su propuesta en D&D Reinos Olvidados, mientras que el primero pertenece a otra obra de la misma autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387949938"
+        "isbn-9788418431340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41c697f8c4412784",
+  "fuente_hash": "7b016008e9bff730",
   "origen": "chatgpt-web"
 }

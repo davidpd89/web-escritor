@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi mamá es... - Una unicornia solitaria está pensado para niños a partir de 4 años que disfrutan de criaturas fantásticas y búsquedas familiares. La aventura de una pequeña dragona que busca a su madre se aleja de los relatos realistas y de las lecturas juveniles de mayor extensión.",
+      "texto": "Mi mamá es... - Una unicornia solitaria está dirigido a niños a partir de 4 años que disfrutan de cuentos con criaturas fantásticas y búsquedas familiares. Steve Smallman presenta a una pequeña dragona que intenta encontrar a su madre acompañada por un cuidador poco dispuesto. La historia se orienta hacia la aventura infantil y no hacia una fantasía de conflictos complejos.",
       "evidencias": [
         "titulo",
+        "autores",
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada para Mi mamá es... - Una unicornia solitaria comienza a los 4 años. La edición de Beascoa tiene 32 páginas y tapa dura, características que permiten compartir la lectura y manejar el libro físico durante varias sesiones.",
+      "texto": "Mi mamá es... - Una unicornia solitaria tiene 32 páginas y está recomendado a partir de 4 años. Su edición de Beascoa se presenta en tapa dura, con una extensión propia de un cuento infantil breve. La historia gira alrededor de una búsqueda en un bosque encantado, con encuentros sucesivos con distintas criaturas.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "edad_recomendada",
         "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi mamá es... - Una unicornia solitaria se ofrece en tapa dura y Kindle. La edición física reúne sus 32 páginas en un volumen rígido, apropiado para manejarlo durante la lectura compartida; Kindle permite llevar el cuento en un dispositivo sin transportar el libro.",
+      "texto": "La edición de tapa dura de Mi mamá es... - Una unicornia solitaria contiene 32 páginas y ofrece un soporte físico para la lectura compartida con niños pequeños. Kindle permite acceder al cuento desde un dispositivo compatible y evita transportar el ejemplar impreso. La brevedad del texto facilita completar la historia en una sesión de lectura.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ovejita va al espacio comparte con Mi mamá es... - Una unicornia solitaria la autoría de Steve Smallman y el protagonismo de criaturas animales. La primera propone una aventura espacial en un libro de cartón con mecanismos, mientras la segunda presenta la búsqueda de una madre en un bosque encantado. Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic), también de Steve Smallman, permite comparar otra historia de criaturas fantásticas, esta vez presentada como cómic.",
+      "texto": "Mi mamá es... - Una unicornia solitaria y El mono que vino a cenar (La ovejita que vino a cenar) (Cuentos infantiles) son obras de Steve Smallman con animales como protagonistas. La primera incorpora una dragona, un enano y criaturas de un bosque fantástico en una búsqueda familiar; la segunda pertenece a una colección de cuentos infantiles articulada alrededor de animales y visitas. Comparten autor, pero sus situaciones narrativas son distintas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -43,13 +45,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448875435",
-        "isbn-9788448875381"
+        "isbn-9788448874056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "891cc528440e3032",
+  "fuente_hash": "4f17e7625a2a3d38",
   "origen": "chatgpt-web"
 }

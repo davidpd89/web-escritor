@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teresa, de Rosa Chacel, se dirige a lectores interesados en los clásicos y la narrativa contemporánea. Su clasificación editorial la sitúa en el terreno de la literatura narrativa, por lo que no responde a quien busca un ensayo, un manual práctico o un cómic.",
+      "texto": "Teresa (Narrativa) se dirige a lectores adultos interesados en los clásicos literarios y en la narrativa de Rosa Chacel. Su clasificación editorial como narrativa contemporánea la diferencia de las novelas que se presentan expresamente como reconstrucciones de acontecimientos históricos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 352 páginas en un volumen físico publicado por Lumen. Es el formato disponible para quien prefiere leer en papel, conservar el ejemplar o incorporarlo a una colección de narrativa y clásicos.",
+      "texto": "Teresa (Narrativa), de Rosa Chacel, se publica en tapa blanda y tiene 352 páginas. La edición de Lumen está en castellano y ofrece la obra completa en un volumen físico de cubierta flexible, adecuado para una lectura continuada o para consultar pasajes concretos.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teresa (Narrativa) puede compararse con Barrio de Maravillas (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas), también de Rosa Chacel. La coincidencia principal es la autoría, mientras que la diferencia editorial está en que Teresa (Narrativa) aparece en la colección Narrativa y Barrio de Maravillas (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas) se identifica como una edición conmemorativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466397650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06eb79f10a20ad21",
+  "fuente_hash": "3b8bc74108c7d6e5",
   "origen": "chatgpt-web"
 }

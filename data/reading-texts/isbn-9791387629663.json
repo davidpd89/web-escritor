@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soplo (No ficción) se dirige a lectores interesados en el desarrollo personal y la psicología desde un enfoque de no ficción. Por su clasificación, no se presenta como una novela ni como un estudio centrado exclusivamente en historia o política.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Soplo (No ficción) es de tapa blanda y tiene 304 páginas en castellano. Su extensión permite repartir la lectura en varias sesiones y conservar el volumen para consultar apartados posteriormente.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Alma de vencedor: Los 10 principios innegociables para hacerte más fuerte cuando la vida más aprieta, de Fausto Alfaro Cádiz, comparte con Soplo (No ficción) el ámbito del desarrollo personal. El primero anuncia principios para afrontar situaciones difíciles, mientras el libro de Fernando Botella se presenta bajo un título más abierto y también se clasifica dentro de la psicología.",
+      "texto": "Soplo (No ficción), de Fernando Botella, se orienta a lectores adultos interesados en desarrollo personal y psicología. Sus 304 páginas corresponden a una obra de no ficción, por lo que no responde a la búsqueda de una novela ni de una historia con personajes ficticios.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Soplo (No ficción) se publica en tapa blanda, con 304 páginas en castellano. Esta edición de Roca Editorial permite leer en papel y volver a consultar pasajes concretos; su extensión es menor que la de un volumen de consulta especialmente largo.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Soplo (No ficción) comparte autor con Liderazgo de emergencia: Herramientas para gestionar lo imprevisible (Liderazgo con valores), firmado por Fernando Botella y David Cuesta. El segundo identifica expresamente el liderazgo ante situaciones imprevisibles como su asunto, mientras que Soplo (No ficción) se presenta dentro del desarrollo personal y la psicología.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409938193"
+        "isbn-9791388155475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5436c79fafe0744",
+  "fuente_hash": "9b885a186e08ebc4",
   "origen": "chatgpt-web"
 }

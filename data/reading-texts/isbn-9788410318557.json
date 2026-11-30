@@ -4,50 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Ya es Navidad! (Pop-up de cuento) está dirigido a niños de 0 a 3 años que comienzan a explorar libros mediante imágenes, rimas y figuras desplegables. Su propuesta navideña favorece la lectura compartida con adultos, pero se aleja de los cuentos extensos destinados a lectores que ya siguen historias de manera autónoma.",
+      "texto": "Está dirigido a niños de 0 a 3 años que comienzan a explorar libros mediante imágenes, rimas y elementos que sobresalen de las páginas. Su temática navideña y sus mecanismos tridimensionales requieren una lectura manipulativa, por lo que encaja menos con quienes buscan cuentos extensos para leer de manera autónoma.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "categorias",
+        "titulo",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro se utiliza pasando las páginas para desplegar figuras tridimensionales relacionadas con la Navidad. Cada página incorpora un pop-up que los pequeños pueden observar y explorar con ayuda de un adulto, mientras el texto rimado permite repetir palabras y acompañar la lectura con imágenes a todo color.",
+      "texto": "Se lee el texto rimado mientras se despliegan las figuras pop-up que aparecen en cada página. Las ilustraciones y los elementos tridimensionales permiten señalar, tocar y reconocer escenas navideñas, como la decoración del árbol y la llegada de los regalos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "¡Ya es Navidad! (Pop-up de cuento) está recomendado para niños de 0 a 3 años y contiene 8 páginas. Penguin Kids lo publica en castellano y tapa dura, con ilustraciones a color, textos rimados y elementos desplegables que convierten cada página en una escena tridimensional.",
+      "texto": "¡Ya es Navidad! (Pop-up de cuento) está catalogado para niños de 0 a 3 años y contiene 8 páginas en castellano. Penguin Kids lo presenta en tapa dura, con ilustraciones a todo color y figuras desplegables que convierten cada página en una escena tridimensional.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
         "numero_paginas",
-        "editorial",
         "idioma",
+        "editorial",
         "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de ¡Ya es Navidad! (Pop-up de cuento), un álbum de 8 páginas de gran tamaño. Su encuadernación rígida sirve de soporte a las figuras desplegables, que forman parte de la experiencia de lectura y manipulación; por su presentación física y temática navideña, también puede entregarse como regalo.",
+      "texto": "La tapa dura es el formato disponible y permite utilizar los mecanismos pop-up de sus 8 páginas durante la lectura compartida. Las figuras tridimensionales y las ilustraciones a color forman parte de la experiencia física del libro, que también puede utilizarse como regalo navideño.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrápame si puedes (Libro interactivo) comparte con este álbum la autoría colectiva y el carácter participativo de la lectura. El cuento navideño se distingue por combinar figuras desplegables, ilustraciones a color y textos rimados en una propuesta sensorial para niños de 0 a 3 años.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ],
+      "enlaces": [
+        "isbn-9791388220500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c0894a74392a87b",
+  "fuente_hash": "7b545ff7e6bb1a97",
   "origen": "chatgpt-web"
 }

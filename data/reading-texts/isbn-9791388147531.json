@@ -4,53 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El escalón 33 (edición limitada) (Campaña | Ahora por menos) se dirige a lectores de novela histórica que prefieren la ficción situada en un marco relacionado con el pasado. Sus 496 páginas corresponden a una lectura de extensión considerable. Encaja menos con quienes buscan ensayo histórico documental o una narración breve.",
+      "texto": "El escalón 33 (edición limitada) (Campaña | Ahora por menos) se dirige a lectores adultos interesados en la novela histórica con elementos de misterio. La combinación de ambas orientaciones permite diferenciarlo de un thriller exclusivamente contemporáneo. Sus 496 páginas corresponden a una lectura de extensión considerable.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El escalón 33 (edición limitada) (Campaña | Ahora por menos) aparece como libro de bolsillo publicado por Penguin Bolsillo. Esta edición en castellano contiene 496 páginas y tiene fecha editorial del 2027-02-04. La denominación edición limitada forma parte del título y el formato de bolsillo identifica su presentación física.",
+      "texto": "Penguin Bolsillo presenta la novela histórica de Luis Zueco en una edición limitada de bolsillo. El volumen consta de 496 páginas, está escrito en castellano y presenta una encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de El escalón 33 (edición limitada) (Campaña | Ahora por menos) corresponde a un libro de bolsillo de 496 páginas, pensado para manejarse y transportarse en papel. Kindle permite llevarlo en un dispositivo compatible sin cargar con el volumen físico. El audiolibro facilita seguir la narración mediante escucha, por ejemplo durante desplazamientos.",
+      "texto": "El escalón 33 (edición limitada) (Campaña | Ahora por menos) puede leerse en tapa blanda, Kindle o audiolibro. La tapa blanda permite conservar físicamente sus 496 páginas; Kindle facilita llevar la lectura en un dispositivo y el audiolibro permite escucharla durante desplazamientos o actividades cotidianas. La elección depende de si se prefiere leer en papel, en pantalla o mediante audio.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astur (Saga de la Reconquista) (Éxitos), de Isabel San Sebastián, comparte con El escalón 33 (edición limitada) (Campaña | Ahora por menos) su pertenencia a la novela histórica. La diferencia visible está en la identificación de Astur con una saga sobre la Reconquista, mientras que el libro de Luis Zueco se presenta como una edición limitada de bolsillo. Ave César (Narrativas Históricas), de Rex Warner, ofrece otra comparación dentro de la narrativa histórica, con una referencia romana explícita en su título.",
+      "texto": "La ciudad (edición limitada · Black Friday) (Trilogía Medieval 2) (Campaña | Black Friday) y Tierra sin rey (Best Seller | Ficción) comparten autoría con El escalón 33 (edición limitada) (Campaña | Ahora por menos): las tres obras son de Luis Zueco. La ciudad se identifica en su título con una trilogía medieval, mientras que El escalón 33 figura como novela histórica con elementos de misterio. Tierra sin rey permite comparar otra obra del mismo autor sin presuponer una continuidad argumental.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "categorias",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401039539",
-        "isbn-9788435064125"
+        "isbn-9791388147616",
+        "isbn-9791387871345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d1c3ca6e2b87372",
+  "fuente_hash": "6fd0bd255fe5ac31",
   "origen": "chatgpt-web"
 }

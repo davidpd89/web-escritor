@@ -1,29 +1,30 @@
 {
   "id": "isbn-9788448875381",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic) se orienta a lectores que buscan fantasía con animales, amistad y narración en formato cómic. Por su planteamiento gráfico y sus 72 páginas, encaja menos con quienes prefieren novelas extensas de fantasía escritas únicamente en prosa.",
+      "texto": "Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic), de Steve Smallman, está dirigido al público infantil interesado en los animales mágicos y la fantasía en formato cómic. Su presentación como primer cómic lo diferencia de las novelas juveniles extensas y de los libros de narrativa adulta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic) está disponible en tapa dura, con 72 páginas. Esta encuadernación permite conservar el cómic como volumen físico y facilita su consulta repetida, especialmente cuando se quiere regalar una historia de fantasía protagonizada por animales.",
+      "texto": "Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic) se ofrece en tapa dura, con 72 páginas en castellano. La encuadernación rígida facilita conservar el ejemplar tras varias lecturas y resulta adecuada para un libro infantil que puede pasar de unas manos a otras.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mono que vino a cenar (La ovejita que vino a cenar) (Cuentos infantiles) comparte autor, Steve Smallman, y la presencia de animales, pero pertenece a una propuesta de cuentos infantiles en lugar de un cómic fantástico. Mi mamá es... - Una unicornia solitaria también es de Steve Smallman y presenta un bosque encantado con dos amigos, mientras que Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic) se identifica expresamente como cómic.",
+      "texto": "El mono que vino a cenar (La ovejita que vino a cenar) (Cuentos infantiles) comparte con Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic) la autoría de Steve Smallman y el protagonismo de los animales. La diferencia está en la propuesta de lectura: el primero se presenta como cuento infantil y el segundo introduce a los niños en la fantasía mediante el cómic.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,13 +32,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448874056",
-        "isbn-9788448874575"
+        "isbn-9788448874056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5e96a8f44be1a72",
+  "fuente_hash": "923808a96f138764",
   "origen": "chatgpt-web"
 }

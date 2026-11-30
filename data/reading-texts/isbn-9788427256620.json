@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Querido nieto (Siempre en mi corazón) está pensado para niños a partir de 4 años y para familias que quieran compartir una lectura sobre el vínculo entre abuelos y nietos. Su texto rimado y sus ilustraciones de animales lo orientan hacia la lectura acompañada, no hacia quienes buscan una narración extensa o una aventura de acción.",
+      "texto": "Querido nieto (Siempre en mi corazón) está dirigido a niños desde los 4 años y a familias que buscan lecturas sobre el cariño entre abuelos y nietos. Su texto rimado y sus ilustraciones de animales lo alejan de los cuentos centrados en aventuras o conflictos de acción.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,29 +14,28 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La recomendación de edad empieza a los 4 años y el libro cuenta con 40 páginas en tapa dura. Gregory E. Lang presenta una historia familiar mediante versos e ilustraciones de animales, una combinación que permite compartir el texto en voz alta y detenerse en las imágenes.",
+      "texto": "La edad recomendada comienza a los 4 años y el libro tiene 40 páginas. Esta edición de Molino está publicada en castellano y encuadernada en tapa dura, con texto rimado e ilustraciones de animales que acompañan la lectura.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
+        "editorial",
+        "idioma",
         "edicion",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Querido nieto (Siempre en mi corazón) puede leerse en tapa dura o Kindle. La edición física de Molino reúne 40 páginas y resulta adecuada para conservar o regalar dentro de la familia; Kindle permite acceder al texto desde un dispositivo compatible, aunque la experiencia visual depende de su pantalla.",
+      "texto": "La tapa dura reúne las 40 páginas en un volumen físico que puede compartirse durante la lectura familiar o entregarse como regalo. Kindle permite acceder al mismo título desde un dispositivo compatible, sin necesidad de llevar el ejemplar impreso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Querido nieto (Siempre en mi corazón) comparte autor y colección con Querida hija, papá está contigo (Siempre en mi corazón): Un libro sobre un vínculo infinito y único (Serres). Gregory E. Lang aborda en el primero la relación entre abuelos y nietos, mientras que el segundo se centra en el vínculo entre padre e hija. Frente a Animales, que reúne seis cuentos protagonizados por animales, aquí las ilustraciones acompañan una historia de afecto familiar.",
+      "texto": "Querida hija, papá está contigo (Siempre en mi corazón): Un libro sobre un vínculo infinito y único (Serres) comparte autor, Gregory E. Lang, y el interés por los vínculos familiares, pero aborda la relación entre padre e hija en lugar de la de abuelos y nietos. Animales, de Susaeta Ediciones, también incorpora animales y cuentos ilustrados, aunque se presenta como una colección de seis relatos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -51,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34b7c6d5ecd8b6c1",
+  "fuente_hash": "33d36c07e8ae4513",
   "origen": "chatgpt-web"
 }

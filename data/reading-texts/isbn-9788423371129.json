@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788423371129",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sombra del ciprés es alargada (Áncora & Delfín) se dirige a lectores de clásicos y narrativa del siglo XX con interés por la historia. Por su clasificación literaria, se aleja de las lecturas centradas en la fantasía o los manuales prácticos.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Destino presenta sus 400 páginas en tapa dura, una opción para conservar el volumen en una biblioteca. La tapa blanda facilita llevarlo en el bolso, Kindle permite leerlo en dispositivos electrónicos y el audiolibro ofrece la posibilidad de escucharlo.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La sombra del ciprés es alargada (Áncora & Delfín) comparte con Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) su vinculación con la narrativa clásica, aunque sus autores son Miguel Delibes y Lev Tolstoi, respectivamente. David Copperfield (edición especial en tapa dura) (Ediciones Conmemorativas), de Charles Dickens, ofrece otra referencia de literatura clásica en una edición de tapa dura.",
+      "texto": "La sombra del ciprés es alargada (Áncora & Delfín) se dirige a lectores adultos de narrativa literaria y clásicos en castellano. La obra de Miguel Delibes tiene 400 páginas y se sitúa en la narrativa contemporánea, por lo que no responde a la búsqueda de una lectura breve ni de un manual histórico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura de La sombra del ciprés es alargada (Áncora & Delfín) ofrece una edición física de 400 páginas de Ediciones Destino, mientras que la tapa blanda facilita transportar el volumen con una cubierta flexible. Kindle permite leerlo en formato digital y el audiolibro ofrece la alternativa de escucharlo durante desplazamientos o actividades cotidianas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las ratas (Contemporánea) comparte con La sombra del ciprés es alargada (Áncora & Delfín) la autoría de Miguel Delibes. Son obras distintas del mismo escritor que permiten ampliar la lectura de su producción narrativa mediante ediciones pertenecientes a diferentes colecciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058397",
-        "isbn-9788491058250"
+        "isbn-9788423357222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efe1c99ca3eefe3c",
+  "fuente_hash": "aba1b878a0886229",
   "origen": "chatgpt-web"
 }

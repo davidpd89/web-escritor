@@ -1,46 +1,42 @@
 {
   "id": "isbn-9788427258761",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La recopilación de Fiódor M. Dostoievski se dirige a lectores de clásicos literarios que buscan tres obras del mismo autor en un solo volumen. Sus 480 páginas y su contenido narrativo la diferencian de una lectura breve de título único o de un manual práctico de desarrollo personal.",
+      "texto": "Se dirige a lectores adultos interesados en la narrativa clásica que buscan reunir varias obras de un mismo autor. Sus 480 páginas contienen Noches blancas, Memorias del subsuelo y El jugador, por lo que encaja menos con quienes prefieren adquirir y leer cada obra por separado.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta recopilación de Fiódor M. Dostoievski se publica en tapa dura, con 480 páginas en castellano. La encuadernación rígida permite conservar juntas las tres obras y facilita su colocación en una biblioteca, aunque resulta menos flexible que una tapa blanda para transportarla o sujetarla durante la lectura.",
+      "texto": "La edición coleccionista de Molino se presenta en tapa dura y contiene 480 páginas. Reúne Noches blancas, Memorias del subsuelo y El jugador en un solo volumen físico, una opción para conservar juntas estas tres obras o regalar una edición de colección.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esta recopilación de Fiódor M. Dostoievski comparte una de sus obras con Memorias del subsuelo (edición de lujo ilustrada) (Pensamiento), del mismo autor. La edición de Molino reúne tres textos en 480 páginas y tapa dura, mientras que la otra se centra en Memorias del subsuelo y se identifica como edición ilustrada. La diferencia principal está en el número de obras reunidas y en la presentación.",
+      "texto": "Comparte autor con Cuentos de Fiódor Dostoievski (Austral Cuentos), pero aquí se reúnen tres obras identificadas por sus títulos, frente a una recopilación de cuentos. También puede compararse con Estuche Dostoievski (contiene: Los hermanos Karamazov | Crimen y castigo) (Ediciones Conmemorativas), que ofrece otras dos obras de Fiódor M. Dostoievski en formato estuche.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430628742"
+        "isbn-9788408320449",
+        "isbn-9788491058502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abbc9c0c0e1fb94f",
+  "fuente_hash": "f14d4e57e2bd8fbe",
   "origen": "chatgpt-web"
 }

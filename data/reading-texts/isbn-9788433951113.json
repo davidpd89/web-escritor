@@ -1,41 +1,39 @@
 {
   "id": "isbn-9788433951113",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mago de Viena se dirige a lectores interesados en la escritura, la memoria literaria y las reflexiones de un autor sobre su oficio. Su construcción fragmentaria y la mezcla de experiencias, viajes y comentarios sobre libros lo distancian de una novela con argumento lineal.",
+      "texto": "El mago de Viena se dirige a lectores interesados en los procesos de escritura, las lecturas de los autores y la memoria literaria. Su composición fragmentaria, con episodios autobiográficos y reflexiones sobre obras ajenas, se aleja tanto de la novela convencional como de una biografía ordenada cronológicamente.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de El mago de Viena está publicada por Editorial Anagrama en tapa blanda, en castellano, y tiene 216 páginas. Incorpora un prólogo de Daniel Saldaña París y conserva una organización fragmentaria que combina recuerdos, viajes y reflexiones literarias.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El mago de Viena combina recuerdos, reflexiones literarias y episodios de viajes mediante fragmentos que alternan lo real y lo imaginado. Sergio Pitol utiliza esas piezas para examinar su relación con la escritura, sus lecturas y la transformación de la experiencia personal en literatura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro examina cómo se relacionan la lectura, la imitación y la creación literaria en la experiencia de Sergio Pitol. Alterna comentarios sobre escritores y géneros con episodios de viajes y recuerdos personales, mediante fragmentos que mezclan hechos, imaginación y reflexión.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de El mago de Viena está publicada por Editorial Anagrama en castellano, con 216 páginas y encuadernación en tapa blanda. Incorpora un prólogo de Daniel Saldaña París y tiene fecha de publicación del 2026-10-21.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 216 páginas de El mago de Viena en un volumen físico que permite volver a los distintos fragmentos y al prólogo. Kindle facilita la lectura digital y la consulta de pasajes sin necesidad de transportar el ejemplar impreso.",
+      "texto": "La tapa blanda reúne las 216 páginas de El mago de Viena en un volumen físico que permite consultar y releer sus fragmentos. Kindle ofrece una alternativa digital para llevar esas reflexiones literarias en un lector electrónico o en el móvil, sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -45,21 +43,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mago de Viena puede compararse con Domar a la divina garza y Vals de Mefisto porque las tres obras pertenecen a Sergio Pitol. El primero combina memoria, viajes y reflexión sobre la escritura; Domar a la divina garza se presenta mediante referencias a la comedia y la tragedia, mientras que Vals de Mefisto incorpora un prólogo de Enrique Vila-Matas.",
+      "texto": "El arte de la fuga: seguido del Discurso de aceptación del Premio Cervantes (Compactos) comparte autoría con El mago de Viena y se presenta como otra obra de Sergio Pitol vinculada a su trayectoria literaria. Diarios: 1968-1980 (Narrativas hispánicas) propone desde su título una organización diarística, frente a la composición de recuerdos, viajes y reflexiones de El mago de Viena.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433950987",
-        "isbn-9788433951229"
+        "isbn-9788433950864",
+        "isbn-9788433950925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b7399ee19339f6c",
+  "fuente_hash": "8dad9a810ad95da9",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El portero se dirige a lectores de narrativa contemporánea interesados en el exilio cubano y la vida cotidiana en Nueva York. La mirada de un trabajador sobre los habitantes de un rascacielos estructura la novela, por lo que no encaja con quienes buscan un manual práctico sobre emigración.",
+      "texto": "El portero encaja con lectores de narrativa literaria sobre el exilio, la identidad y las dificultades de integración cultural. Reinaldo Arenas sitúa el conflicto en la experiencia de un cubano residente en Nueva York; no responde a las convenciones de una novela de acción centrada en acontecimientos externos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El portero es una novela literaria que observa la sociedad estadounidense desde la perspectiva de un trabajador cubano exiliado. El edificio neoyorquino donde ejerce su oficio funciona como espacio de observación de distintas formas de vida, mientras su dificultad para adaptarse sostiene el conflicto personal.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,27 +22,32 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Reinaldo Arenas construye una novela literaria alrededor de un espacio compartido: un rascacielos cuyos habitantes quedan bajo la observación de su portero. La perspectiva de este trabajador permite abordar la convivencia urbana desde una posición particular dentro del edificio.",
+      "modulo": "que_formato_elegir",
+      "texto": "El portero se ofrece en tapa blanda y Kindle. La edición impresa de Tusquets Editores tiene 232 páginas y encuadernación rústica con solapas; la versión Kindle permite llevar la novela en un lector electrónico o dispositivo compatible y ajustar la presentación del texto durante la lectura.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El portero está disponible en tapa blanda y Kindle. La edición física de Tusquets Editores reúne 232 páginas en rústica con solapas, mientras que Kindle permite llevar la novela en un dispositivo de lectura o en el móvil sin transportar el volumen.",
+      "modulo": "lecturas_afines",
+      "texto": "El portero y Celestino antes del alba (Andanzas) son obras del mismo escritor, Reinaldo Arenas. El portero ofrece una lectura centrada en el exilio cubano y el contraste cultural que experimenta su protagonista en Nueva York, desde la perspectiva de su oficio.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411078535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa570db7352cddf1",
+  "fuente_hash": "8869cdf8532d537d",
   "origen": "chatgpt-web"
 }

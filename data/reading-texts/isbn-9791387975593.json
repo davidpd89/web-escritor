@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volverás a Región (Hispánica) se orienta a lectores de narrativa contemporánea que también buscan obras consideradas clásicas. Es una elección distinta de los libros de ensayo o divulgación: sus 336 páginas pertenecen al ámbito de la ficción literaria y están publicadas en castellano.",
+      "texto": "Volverás a Región (Hispánica), de Juan Benet, se orienta a lectores adultos de clásicos y narrativa contemporánea. Con 336 páginas, ofrece una extensión intermedia dentro de la narrativa en papel; no responde a la búsqueda de literatura infantil ni de un libro especialmente corto.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Volverás a Región (Hispánica), publicada por Alfaguara, contiene 336 páginas y permite conservar el volumen en papel. Kindle ofrece una alternativa digital para leer la misma obra desde un dispositivo compatible, sin transportar el ejemplar físico.",
-      "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Volverás a Región (Hispánica) puede elegirse en tapa blanda o Kindle. La edición física de Alfaguara tiene 336 páginas y permite conservar el volumen en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Camino de Región (Hispánica) es la comparación más directa con Volverás a Región (Hispánica): ambos títulos pertenecen a Juan Benet y comparten la referencia a Región. Para distinguirlos, el lector puede partir de sus títulos, Camino de Región (Hispánica) y Volverás a Región (Hispánica), sin presuponer una secuencia argumental entre ambos.",
+      "texto": "Camino de Región (Hispánica) es la referencia más cercana a Volverás a Región (Hispánica), ya que ambos pertenecen a Juan Benet. Comparten la vinculación con los clásicos y la narrativa contemporánea, pero son títulos distintos. La comparación permite seguir leyendo al mismo autor sin cambiar de ámbito literario.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17b4e7b7d79856c4",
+  "fuente_hash": "a5c9f6d35eb5a339",
   "origen": "chatgpt-web"
 }

@@ -1,31 +1,35 @@
 {
   "id": "isbn-9798901230749",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone pertenece a la fantasía y las aventuras, por lo que se dirige a lectores interesados en mundos imaginarios y relatos de acción. Su propuesta se distancia de la narrativa realista y de los libros centrados en hechos históricos documentados.",
+      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone encaja con lectores infantiles y juveniles que buscan fantasía y aventuras. Sus 288 páginas en castellano requieren una lectura más prolongada que la de un cuento breve; resulta menos afín a quien prefiere relatos cotidianos sin elementos fantásticos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone tiene 288 páginas y está disponible en tapa blanda y Kindle. El ejemplar impreso permite conservar la obra en papel, mientras que Kindle facilita leerla en dispositivos compatibles y ajustar la visualización del texto.",
+      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone se ofrece en tapa blanda y Kindle. La primera permite leer sus 288 páginas en papel y conservar el volumen en una estantería; Kindle facilita llevar la misma lectura en un dispositivo sin transportar el libro físico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y universo literario con Harry Potter Y El Misterio del Príncipe (Edición Con Ilustraciones de Xavier Bonet) / Harry Potter and the Half-Blood Prince, de J K Rowling. Ambos pertenecen a la fantasía asociada a Harry Potter, pero el segundo identifica expresamente una edición ilustrada por Xavier Bonet, característica que no figura en el título del primero.",
+      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone comparte autoría y universo literario con Harry Potter Y El Misterio del Príncipe (Edición Con Ilustraciones de Xavier Bonet) / Harry Potter and the Half-Blood Prince. Ambos títulos son de J K Rowling, pero el segundo identifica expresamente una edición con ilustraciones de Xavier Bonet. La edición de Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone reúne 288 páginas y se ofrece en tapa blanda y Kindle.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "623ac501fa52a7e6",
+  "fuente_hash": "424042dba3a9d8db",
   "origen": "chatgpt-web"
 }

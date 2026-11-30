@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores de cómic y novela gráfica interesados en continuar la lectura de «El guerrero del antifaz». El título lo identifica como el Vol. 11 y mantiene como referencia la obra de Manuel Gago y Norberto Fernández; no es una novela en prosa ni un libro de ensayo.",
+      "texto": "El guerrero del antifaz Vol. 11 se orienta a lectores de cómic interesados en las aventuras y en las entregas numeradas de una colección. El título lo identifica como el n.º 11, por lo que quien busque una obra sin numeración encontrará aquí un planteamiento editorial distinto.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 208 páginas publicada por Plan B Publicaciones, S.l. Su encuadernación permite conservar el volumen junto a los demás ejemplares de la colección y facilita su consulta y relectura en papel. Es el formato disponible de esta edición.",
+      "texto": "El guerrero del antifaz Vol. 11 está disponible en tapa dura, con 208 páginas en castellano. Esta encuadernación permite conservar el volumen en una colección física y consultarlo repetidamente; también resulta adecuada para regalar un ejemplar de la serie.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El guerrero del antifaz Vol. 11 puede compararse con El guerrero del antifaz: Edición 80º aniversario vol. 04, ya que ambos títulos pertenecen a la obra de Manuel Gago. La diferencia visible está en la identificación editorial: uno se presenta como volumen 11 y el otro como edición conmemorativa del 80º aniversario, volumen 04.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388441073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d71f7ff209e782aa",
+  "fuente_hash": "1e52337fc367175d",
   "origen": "chatgpt-web"
 }

@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter Y El Misterio del Príncipe (Edición Con Ilustraciones de Xavier Bonet) / Harry Potter and the Half-Blood Prince se dirige a lectores de fantasía que buscan aventuras, misterios y vínculos de amistad. No responde a quien prefiera una novela realista o una lectura breve, ya que esta edición tiene 576 páginas.",
+      "texto": "Harry Potter Y El Misterio del Príncipe (Edición Con Ilustraciones de Xavier Bonet) / Harry Potter and the Half-Blood Prince se dirige a lectores juveniles de fantasía y aventuras. Por su género y sus 576 páginas, responde menos a quienes buscan narrativa realista o una lectura corta.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por las ilustraciones de Xavier Bonet anunciadas en su título. Salamandra la publica en tapa blanda, con 576 páginas en castellano y fecha editorial del 26 de enero de 2027, datos que permiten reconocer esta presentación concreta.",
+      "texto": "Esta edición de Salamandra incorpora ilustraciones de Xavier Bonet, según indica el título. Se publica en castellano, en tapa blanda, con 576 páginas y fecha editorial del 26 de enero de 2027, rasgos que permiten distinguirla de otras presentaciones de la obra.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "numero_paginas",
         "idioma",
+        "numero_paginas",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 576 páginas de esta edición con ilustraciones de Xavier Bonet en un ejemplar físico, adecuado para consultar sus imágenes durante la lectura. Kindle permite optar por el formato digital y llevar la obra en un dispositivo electrónico, sin transportar el volumen impreso.",
+      "texto": "La tapa blanda de Salamandra reúne las 576 páginas de esta edición ilustrada en un volumen físico. Kindle ofrece una alternativa digital para llevar la lectura en dispositivos compatibles, sin ocupar el espacio de un ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "edicion",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone comparte autoría y universo narrativo con esta edición de Harry Potter Y El Misterio del Príncipe. Ambas obras son de J K Rowling, pero la segunda presentación se identifica expresamente por las ilustraciones de Xavier Bonet, una diferencia relevante al escoger ejemplar.",
+      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone comparte la autoría de J K Rowling y la pertenencia al universo de Harry Potter. Harry Potter Y El Misterio del Príncipe (Edición Con Ilustraciones de Xavier Bonet) / Harry Potter and the Half-Blood Prince se diferencia por su título y por identificar expresamente una edición ilustrada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -48,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "622af0d7f2a6b8dc",
+  "fuente_hash": "6adfcf62069385b4",
   "origen": "chatgpt-web"
 }

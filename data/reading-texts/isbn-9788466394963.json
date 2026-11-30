@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El médico (Trilogía de la familia Cole 1) (Best Seller) está dirigido a lectores de novela histórica que también buscan aventuras y conflictos familiares. Con 704 páginas, exige más tiempo que una lectura breve; el título lo identifica como el n.º 1 de la trilogía.",
+      "texto": "Encaja con lectores adultos de novela histórica que buscan una narración extensa con elementos de aventuras. El médico (Trilogía de la familia Cole 1) (Best Seller), de Noah Gordon, tiene 704 páginas y el título lo identifica como el n.º 1; su extensión lo aleja de las lecturas breves.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 704 páginas de El médico (Trilogía de la familia Cole 1) (Best Seller) en una edición física de bolsillo, aunque el volumen será considerable. Kindle evita transportar ese grosor y permite continuar la lectura desde el móvil o un lector electrónico.",
+      "texto": "La tapa blanda reúne las 704 páginas en una edición de bolsillo de Debolsillo, para quienes prefieren leer en papel. Kindle ofrece una alternativa digital para llevar la obra en un dispositivo compatible, especialmente práctica cuando se quiere evitar transportar un libro de esta extensión.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El médico (Trilogía de la familia Cole 1) (Best Seller) comparte autor y serie con Chamán (Trilogía de la familia Cole 2) (Best Seller) y La doctora Cole (Trilogía de la familia Cole 3) (Best Seller). Sus títulos los identifican como las entregas 1, 2 y 3, respectivamente, de modo que se diferencian por su posición dentro de la trilogía.",
+      "texto": "Chamán (Trilogía de la familia Cole 2) (Best Seller) y La doctora Cole (Trilogía de la familia Cole 3) (Best Seller) comparten autor y saga con El médico (Trilogía de la familia Cole 1) (Best Seller). La diferencia principal es su posición identificada en los títulos: El médico aparece como n.º 1, frente a los números 2 y 3 de las otras obras.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5adca13fa600d28c",
+  "fuente_hash": "d095a3fb03d1ccf1",
   "origen": "chatgpt-web"
 }

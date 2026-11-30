@@ -4,51 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La señora Dalloway (edición especial limitada con cantos tintados) está dirigida a lectores adultos interesados en los clásicos y en la exploración de la conciencia de los personajes. La narración se concentra en una jornada y en la vida interior de sus protagonistas; no responde a la búsqueda de una aventura construida alrededor de numerosos acontecimientos externos.",
+      "texto": "Se dirige a lectores adultos interesados en la narrativa psicológica, la conciencia individual y la condición de la mujer. Su atención a los pensamientos de los personajes y a los acontecimientos de una sola jornada encaja menos con quienes buscan una trama de acción constante.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La señora Dalloway (edición especial limitada con cantos tintados) es un clásico de Virginia Woolf que narra una jornada de 1923 desde la experiencia interior de sus personajes. La vida social de Clarissa y las consecuencias psicológicas de la guerra conviven en una estructura que atiende a los pensamientos y a la percepción del tiempo. También aborda la condición de la mujer.",
+      "texto": "Es una novela centrada en la vida interior de sus personajes durante una jornada de 1923. Clarissa prepara una celebración mientras la narración explora recuerdos, percepciones y tensiones personales; el tratamiento de la conciencia tiene más peso que la sucesión de acontecimientos externos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de La señora Dalloway (edición especial limitada con cantos tintados) se distingue por su presentación especial limitada y sus cantos tintados. Penguin Clásicos la publica en castellano, en tapa dura y con 264 páginas, con fecha editorial del 22 de octubre de 2026. Su ISBN es 9788491057031, útil para identificar esta edición concreta frente a otras.",
+      "texto": "Penguin Clásicos publica esta edición especial limitada en castellano, con tapa dura y cantos tintados. Sus 264 páginas reúnen la novela de Virginia Woolf en una presentación física diferenciada por el acabado de los bordes y la encuadernación rígida.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La señora Dalloway (edición especial limitada con cantos tintados) se ofrece en tapa dura, con 264 páginas. Es una edición física orientada a quien quiere conservar el clásico de Virginia Woolf con sus cantos tintados o entregarlo como regalo. El acabado especial forma parte de esta presentación del libro.",
+      "texto": "La tapa dura ofrece las 264 páginas de esta novela en un volumen rígido con cantos tintados. El acabado especial la orienta al regalo o a conservar una edición física, mientras que su extensión permite abordar la lectura en varias sesiones sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La señora Dalloway (VINTAGE), de Virginia Woolf, permite comparar otra edición de la misma novela, frente a esta presentación limitada con cantos tintados. Al faro: Nueva traducción al español: 82 (Clásicos en español), también de Virginia Woolf, ofrece una obra distinta de la autora, identificada además por su nueva traducción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781836472568",
+        "isbn-9791387788810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5166bdfcc56a553",
+  "fuente_hash": "5e781de943b791d5",
   "origen": "chatgpt-web"
 }

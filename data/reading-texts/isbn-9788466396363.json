@@ -4,43 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asesinato en la Casa Rosa (edición limitada) (Los crímenes de Loeiro 1) (Campaña | Ahora por menos) se dirige a lectores interesados en relatos de crímenes y en obras identificadas como parte de una serie. Sus 440 páginas en formato de bolsillo encajan menos con quien busca una lectura corta o una novela ajena a las investigaciones criminales.",
+      "texto": "Asesinato en la Casa Rosa (edición limitada) (Los crímenes de Loeiro 1) (Campaña | Ahora por menos) se dirige a lectores de misterio y thriller interesados en historias criminales. Sus 440 páginas requieren una lectura más prolongada que un relato corto; no está planteado como un libro de actividades o de humor infantil.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, presentada por Penguin Bolsillo como libro de bolsillo. Sus 440 páginas ofrecen una lectura extensa en un volumen flexible, más sencillo de transportar que una encuadernación rígida y adecuado para quien acostumbra a leer durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de Penguin Bolsillo se ofrece en castellano, como libro de bolsillo con encuadernación de tapa blanda. Tiene 440 páginas y su ISBN es 9788466396363. La identificación Los crímenes de Loeiro 1 figura en el título y permite reconocer esta entrega de Arantza Portabales dentro de la serie.",
+      "texto": "La edición limitada de Penguin Bolsillo presenta Asesinato en la Casa Rosa (edición limitada) (Los crímenes de Loeiro 1) (Campaña | Ahora por menos) en formato de bolsillo. Contiene 440 páginas en castellano y está fechada editorialmente el 2027-02-04. El título identifica la obra como el n.º 1 de Los crímenes de Loeiro.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formato_edicion",
         "idioma",
-        "isbn13"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de bolsillo es la presentación disponible de Asesinato en la Casa Rosa (edición limitada) (Los crímenes de Loeiro 1) (Campaña | Ahora por menos). Reúne sus 440 páginas en un ejemplar flexible, más fácil de transportar que una encuadernación rígida y adecuado para leer durante desplazamientos.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en la Casa Rosa (edición limitada) (Los crímenes de Loeiro 1) (Campaña | Ahora por menos) comparte el género de suspense con 25 días hasta Navidad, de Per Jacobsen. La obra de Arantza Portabales sitúa el asesinato en el centro de su planteamiento y pertenece a una serie criminal, mientras que la de Per Jacobsen vincula el thriller con el periodo de adviento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: repite otro bloque",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "2585e0070e319ba4",
+  "fuente_hash": "f8f6caf7be2c49f5",
   "origen": "chatgpt-web"
 }

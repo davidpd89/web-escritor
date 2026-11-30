@@ -4,42 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Notas de prensa / Press Releases: 5 (OBRA PERIODÍSTICA) se dirige a lectores interesados en la escritura periodística de Gabriel García Márquez y en textos vinculados al ensayo y los relatos. Su naturaleza periodística lo distingue de las novelas de ficción extensa y de las obras centradas en una única trama narrativa.",
+      "texto": "Notas de prensa / Press Releases: 5 (OBRA PERIODÍSTICA) se dirige a lectores adultos interesados en el periodismo escrito y la obra de Gabriel García Márquez. Sus 712 páginas y su pertenencia a una colección periodística lo distinguen de una novela de ficción con argumento continuado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Notas de prensa / Press Releases: 5 (OBRA PERIODÍSTICA) se presenta en tapa blanda, con una extensión de 712 páginas. Es una edición impresa para quienes prefieren consultar y leer textos periodísticos sobre papel. Por su volumen, conviene tener en cuenta el espacio que ocupa al transportarla.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La edición en castellano reúne 712 páginas en un volumen de tapa blanda. El título identifica esta recopilación de notas de prensa como el número 5 de la colección periodística de Gabriel García Márquez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es de tapa blanda y reúne 712 páginas de la obra periodística de Gabriel García Márquez. El soporte impreso permite consultar y retomar los textos por separado, aunque su extensión supone un volumen considerable para llevar durante los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Notas de prensa / Press Releases: 5 (OBRA PERIODÍSTICA) puede compararse con Por la libre / On the Loose: 4 (OBRA PERIODÍSTICA) y Entre cachacos: 1954-1955 / Among the Cachacos: 1954-1955: 2 (OBRA PERIODÍSTICA). Los tres títulos pertenecen a la obra periodística de Gabriel García Márquez. Se distinguen por su identificación dentro de la colección, y Entre cachacos delimita además un periodo concreto en su título.",
+      "texto": "Por la libre / On the Loose: 4 (OBRA PERIODÍSTICA) comparte autor y colección con Notas de prensa / Press Releases: 5 (OBRA PERIODÍSTICA). Sus títulos los identifican como los volúmenes 4 y 5, respectivamente. Textos costeños: 1948-1952 / Coastal Texts: 1948-1952: 1 (OBRA PERIODÍSTICA) pertenece a la misma colección, pero identifica un periodo concreto y lleva el número 1.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789588894164",
-        "isbn-9789588894270"
+        "isbn-9789588894270",
+        "isbn-9789588894287"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "96f364c7375ab784",
+  "fuente_hash": "84f6ece7104667ef",
   "origen": "chatgpt-web"
 }

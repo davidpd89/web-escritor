@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obsesión mortal, de Nora Roberts, está dirigido a lectores que buscan misterio y thriller, especialmente a quienes prefieren este tipo de ficción frente a otros géneros. Sus 528 páginas ofrecen una lectura de extensión considerable; no encaja con quien busque principalmente romance, fantasía o contenidos de desarrollo personal.",
+      "texto": "Obsesión mortal (SUMA), de Nora Roberts, se dirige a lectores adultos que buscan ficción de misterio con elementos de romance. Sus 528 páginas la sitúan entre las novelas extensas; encaja menos con quien busca una historia breve o centrada exclusivamente en una relación amorosa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 528 páginas de Obsesión mortal, de Nora Roberts, en una edición física de Suma de Letras. Es el formato disponible para quien prefiere leer en papel, transportar el libro y conservarlo en su biblioteca después de terminarlo.",
+      "texto": "Obsesión mortal (SUMA) tiene una edición en tapa blanda de 528 páginas, publicada por Suma de Letras. Permite leer la novela completa en papel y conservarla en la estantería, aunque el número de páginas hace que resulte menos ligera de transportar que un libro corto.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obsesión mortal (SUMA) comparte autora con El espejo (La maldición de las siete novias 2) (Best Seller | Ficción), también de Nora Roberts. La primera se identifica editorialmente como misterio, mientras que el título de la segunda señala una maldición y su pertenencia a una serie; Obsesión mortal (SUMA) cuenta con 528 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788466389907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d2686c745c6a56c",
+  "fuente_hash": "17e08a4658de8585",
   "origen": "chatgpt-web"
 }

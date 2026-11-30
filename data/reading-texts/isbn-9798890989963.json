@@ -1,54 +1,52 @@
 {
   "id": "isbn-9798890989963",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Peregrino (Edición de Lujo, Cantos Pintados) / The Pilgrimage (Deluxe Edition, Sprayed Edges) encaja con lectores interesados en viajes y relatos de carácter autobiográfico. Su presentación de lujo con cantos pintados también responde al interés por las ediciones de colección, pero resulta menos adecuada para quien prioriza un ejemplar flexible y ligero.",
+      "texto": "El Peregrino (Edición de Lujo, Cantos Pintados) / The Pilgrimage (Deluxe Edition, Sprayed Edges) se dirige a lectores adultos interesados en obras relacionadas con los viajes y la espiritualidad. Por su clasificación temática, se aparta de las guías de viaje centradas en información práctica sobre destinos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "formatos_disponibles"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de El Peregrino (Edición de Lujo, Cantos Pintados) / The Pilgrimage (Deluxe Edition, Sprayed Edges) es su presentación de lujo con cantos pintados. Vintage Espanol la publica en castellano, con tapa dura y 288 páginas, y fecha editorial del 23 de febrero de 2027.",
+      "texto": "Vintage Espanol publica El Peregrino (Edición de Lujo, Cantos Pintados) / The Pilgrimage (Deluxe Edition, Sprayed Edges) en una edición de lujo con cantos pintados. El volumen está encuadernado en tapa dura, contiene 288 páginas en castellano y tiene prevista su publicación el 23 de febrero de 2027.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
+        "edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es la tapa dura, con 288 páginas y cantos pintados como elemento distintivo. Esta presentación favorece su conservación en una biblioteca personal y su uso como regalo, mientras que quien prefiera doblar las cubiertas durante la lectura encontrará una encuadernación más rígida.",
+      "texto": "La tapa dura permite conservar este volumen como ejemplar físico de consulta y lectura continuada. Es una opción para quien prefiere pasar las páginas en papel, colocar el libro en una estantería o entregarlo como regalo, frente a la lectura en pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche El Alquimista (Edición especial con cantos tintados) (Biblioteca Paulo Coelho) comparte autoría con El Peregrino (Edición de Lujo, Cantos Pintados) / The Pilgrimage (Deluxe Edition, Sprayed Edges) y el interés por los acabados especiales. La diferencia está en la presentación: uno se identifica como estuche y el otro como edición de lujo en tapa dura centrada en una obra vinculada a los viajes.",
+      "texto": "El Alquimista. Edición especial con cantos decorados (Colección Especial) comparte autoría con El Peregrino (Edición de Lujo, Cantos Pintados) / The Pilgrimage (Deluxe Edition, Sprayed Edges), además de una presentación editorial con cantos decorados. Maktub (Biblioteca Paulo Coelho) también pertenece a la bibliografía de Paulo Coelho, pero se identifica con una colección distinta y no con esta edición de lujo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408328063"
+        "isbn-9788408310488",
+        "isbn-9788408289814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3117d2fe29e2ebd4",
+  "fuente_hash": "01a4a7f216d35493",
   "origen": "chatgpt-web"
 }

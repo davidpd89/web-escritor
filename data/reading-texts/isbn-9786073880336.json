@@ -1,41 +1,44 @@
 {
   "id": "isbn-9786073880336",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Construye un negocio atómico / Build an Atomic Business se dirige a lectores interesados en los negocios, la economía y el desarrollo personal. Su orientación empresarial lo aleja de quienes buscan principalmente ficción o un libro dedicado a la psicología de las relaciones personales.",
+      "texto": "Construye un negocio atómico / Build an Atomic Business está dirigido a lectores adultos interesados en la creación de negocios y la economía desde una perspectiva de desarrollo personal. Sus 296 páginas se orientan a ese ámbito, no a quien busca una obra de ficción o un manual sobre una disciplina técnica concreta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Construye un negocio atómico / Build an Atomic Business es de tapa blanda y tiene 296 páginas en castellano. El formato permite consultar apartados y volver a ellos en papel, mientras que la cubierta flexible resulta práctica para trasladarlo entre casa y el trabajo.",
+      "texto": "Construye un negocio atómico / Build an Atomic Business se publica en tapa blanda y tiene 296 páginas. El formato permite consultar apartados en papel y volver a ellos durante la lectura, algo pertinente en un libro relacionado con los negocios y la autoayuda.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Construye un negocio atómico / Build an Atomic Business coincide en su orientación empresarial con Domina el arte de los negocios, de Brian Tracy, centrado en habilidades para los negocios y el liderazgo. También guarda relación temática con Cómo generar ingresos con las opciones: Así transformé la bola de nieve en avalancha (EMPRESA), de Renato Antinori, aunque este último delimita su asunto a una vía concreta de generación de ingresos.",
+      "texto": "Construye un negocio atómico / Build an Atomic Business comparte autor con Tácticas de cracks: Domina tu salud, dinero y amor como lo hacen los expertos (Crecimiento personal). Ambos títulos de Oso Trava se relacionan con el desarrollo personal, pero el primero centra su propuesta en construir un negocio y el segundo abarca salud, dinero y amor. La diferencia principal está en la amplitud de los asuntos tratados.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411724357",
-        "isbn-9788466390514"
+        "isbn-9788425374500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "544a0273f4d1f78c",
+  "fuente_hash": "e65b4484cd0fa511",
   "origen": "chatgpt-web"
 }

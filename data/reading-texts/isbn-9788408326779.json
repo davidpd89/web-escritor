@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de novela histórica interesados en conspiraciones políticas, conflictos militares y luchas por el poder. Sus 1240 páginas y la presencia de combates, traiciones y envenenamientos lo alejan de quienes prefieren narraciones breves o historias sin violencia.",
+      "texto": "Encaja con lectores adultos de novela histórica interesados en las conspiraciones políticas, las disputas militares y las luchas por el poder imperial. Sus 1240 páginas requieren tiempo de lectura y se alejan de lo que busca quien prefiere novelas breves o conflictos exclusivamente sentimentales.",
       "evidencias": [
         "categorias",
         "numero_paginas",
@@ -13,20 +13,20 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela histórica ambientada en el año 96 d. C., donde el fracaso de una conspiración desencadena enfrentamientos y decisiones improvisadas. La guardia pretoriana, el Coliseo y las intrigas políticas forman parte de esta primera entrega de la Trilogía de Trajano.",
+      "texto": "Santiago Posteguillo plantea una novela histórica donde el fracaso de una conspiración altera el equilibrio del poder imperial. La acción transcurre en septiembre del año 96 y combina intrigas políticas con enfrentamientos militares. Los envenenamientos y las traiciones forman parte del conflicto.",
       "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Booket se presenta en tapa dura sin sobrecubierta, con cantos decorados y 1240 páginas en castellano. Su carácter limitado y el tratamiento decorativo de los bordes distinguen esta presentación de una encuadernación convencional.",
+      "texto": "Booket publica esta versión en tapa dura con cantos decorados y una extensión de 1240 páginas. Se trata de una edición limitada de la primera entrega de la Trilogía de Trajano, presentada en castellano. Su encuadernación en cartoné la diferencia de las presentaciones en rústica.",
       "evidencias": [
-        "titulo",
         "editorial",
         "edicion",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
         "idioma",
         "sinopsis_editorial"
@@ -34,17 +34,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 1240 páginas en un volumen físico con encuadernación en cartoné y cantos decorados. Por su extensión, supone manejar un libro voluminoso; el acabado de esta edición también responde a usos como conservar el ejemplar en una biblioteca personal o entregarlo como regalo.",
+      "texto": "Los asesinos del emperador. Edición especial con cantos decorados está disponible en tapa dura, una presentación pensada para mantener sus 1240 páginas reunidas en un volumen físico. Por su extensión, resulta más apropiada para leer con apoyo sobre una mesa que para sostenerla durante desplazamientos largos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica) comparte autor y ambientación romana con Los asesinos del emperador. Edición especial con cantos decorados, pero pertenece a otra trilogía. Estuche Trilogía de Trajano. Edición especial con cantos decorados: Incluye Los asesinos del emperador + Circo máximo + La legión perdida (Novela histórica) reúne esta obra y las otras entregas de la misma trilogía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466681902",
+        "isbn-9788408327547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57a47f4199b89775",
+  "fuente_hash": "13a9d230568bc004",
   "origen": "chatgpt-web"
 }

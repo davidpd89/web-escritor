@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788466394161",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de romance y narrativa contemporánea interesados en las relaciones de pareja atravesadas por circunstancias difíciles. Un burka por amor (edición limitada): La emotiva historia de una española atrapada en Afganistán (Campaña | Ahora por menos) se aleja del romance centrado exclusivamente en el cortejo: su propio título sitúa el conflicto amoroso en una situación de encierro.",
+      "texto": "Un burka por amor (edición limitada): La emotiva historia de una española atrapada en Afganistán (Campaña | Ahora por menos) se orienta a lectores adultos interesados en relatos personales relacionados con el amor y la vida en Afganistán. No corresponde a una guía de viajes ni a un estudio general de historia política.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición limitada de Reyes Monforte pertenece a la campaña «Ahora por menos» de Penguin Bolsillo y tiene fecha de publicación 2027-02-04. Sus 384 páginas en castellano se presentan en tapa blanda y formato de bolsillo. La combinación de una encuadernación flexible y un tamaño de bolsillo facilita su transporte durante desplazamientos y su lectura fuera de casa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra se centra en la experiencia de una mujer española atrapada en Afganistán y en el papel del amor dentro de esa historia. Su clasificación como biografías y memorias sitúa el interés en una trayectoria personal, más que en una exposición académica sobre el país.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición limitada pertenece al sello Penguin Bolsillo y se presenta como libro de bolsillo en castellano. Su identificación editorial es el ISBN 9788466394161, con publicación prevista para el 2027-02-04; estos datos permiten distinguirla de otras presentaciones de la obra de Reyes Monforte.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, en edición de bolsillo de Penguin Bolsillo. Sus 384 páginas permiten llevar la lectura en un volumen físico compacto, aunque su extensión exige más tiempo que una novela breve. Es una elección orientada a quien prefiere leer en papel y transportar el libro.",
+      "texto": "La opción disponible es la tapa blanda en edición de bolsillo de Penguin Bolsillo. Sus 384 páginas se presentan en un volumen pensado para transportarse con mayor facilidad que una edición de gran formato y para conservarse como libro físico.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
@@ -35,20 +45,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La infiel comparte con esta obra la autoría de Reyes Monforte y el interés por experiencias personales difíciles. Mientras La infiel presenta a una profesora marcada por una pérdida familiar y un embarazo temprano, Un burka por amor (edición limitada): La emotiva historia de una española atrapada en Afganistán (Campaña | Ahora por menos) sitúa su conflicto en Afganistán y dentro del romance.",
+      "texto": "Un burka por amor: La Emotive Historia De Una Espanola Atrapada En Afganistan (Best Seller | Ficción) comparte autoría y asunto con esta edición limitada, pero aparece bajo otra denominación editorial. La infiel también es de Reyes Monforte, aunque su planteamiento se centra en Sara, una profesora de idiomas de Madrid marcada por circunstancias familiares.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466391566"
+        "isbn-9788466391566",
+        "isbn-9788466363150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de584be557b1121f",
+  "fuente_hash": "af65a8957358727b",
   "origen": "chatgpt-web"
 }

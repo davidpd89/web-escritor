@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Frankenstein, de Mary Shelley, encaja con lectores de terror interesados en la ambición humana, la soledad y las consecuencias de desafiar los límites de lo posible. Su conflicto moral y su tratamiento de la creación humana lo alejan de quienes prefieren relatos cotidianos sin elementos inquietantes.",
+      "texto": "Frankenstein encaja con lectores adultos interesados en el terror clásico y en las consecuencias morales de superar los límites humanos. Su conflicto entre creador y criatura, atravesado por la ambición y el aislamiento, se aleja del terror centrado exclusivamente en persecuciones o sobresaltos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Frankenstein combina el terror con una reflexión narrativa sobre la responsabilidad de quien crea una vida. La relación entre Victor Frankenstein y su criatura articula cuestiones de ambición, aislamiento y consecuencias personales, con un conflicto que va más allá de la amenaza física.",
+      "texto": "Frankenstein combina elementos de terror y ciencia ficción para examinar las consecuencias de una creación que desafía los límites de lo humano. La relación entre Victor Frankenstein y su criatura articula una reflexión sobre la responsabilidad, la soledad y las decisiones impulsadas por la ambición.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -23,33 +22,37 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Frankenstein está disponible en tapa dura y Kindle, con una edición física de RBA Libros de 256 páginas. La tapa dura permite conservar el volumen en una biblioteca o entregarlo como regalo, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "Frankenstein puede adquirirse en tapa dura o Kindle. La edición de RBA Libros reúne 256 páginas en castellano y ofrece una encuadernación rígida para conservar el libro o regalarlo; Kindle permite leer la novela en formato digital desde dispositivos compatibles.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cosamala comparte con Frankenstein el territorio de lo gótico y lo inquietante, pero parte de un crimen real relacionado con la guerra civil y las brujas, frente al conflicto entre un creador y su criatura. Colecciones de cuentos, de Leopoldo Lugones, ofrece una alternativa en forma de relatos, distinta de la novela de Mary Shelley.",
+      "texto": "Frankenstein y Frankenstein o el moderno Prometeo corresponden a la obra de Mary Shelley, aunque aparecen como ediciones con títulos distintos. Frankenstein (Novela gráfica): 1 (Obras maestras en novela gráfica) ofrece una presentación gráfica de la historia, frente a la edición en tapa dura de RBA Libros, que se presenta como novela.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "edicion",
         "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399067347",
-        "isbn-9788432251436"
+        "isbn-9788410043985",
+        "isbn-9788491058069",
+        "isbn-9788491056355",
+        "isbn-9788445019795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "311d9070fd3af16a",
+  "fuente_hash": "63785771dcb3a4d2",
   "origen": "chatgpt-web"
 }

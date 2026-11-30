@@ -1,43 +1,47 @@
 {
   "id": "isbn-9788491058687",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la religión, la espiritualidad y los textos de San Agustin. Por su temática y sus 128 páginas, responde a una búsqueda distinta de la narrativa de aventuras o de los manuales de desarrollo personal.",
+      "texto": "Confesiones de un pecador: Ediciones icónicas (Penguin Clásicos | Vintage), de San Agustin, se dirige a lectores adultos interesados en los clásicos religiosos y la reflexión espiritual. Sus 128 páginas ofrecen una extensión breve dentro de este ámbito; no corresponde a una guía práctica de bienestar ni a una novela de ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa blanda reúne las 128 páginas en un libro de bolsillo de Penguin Clásicos. Su tamaño editorial facilita llevarlo en el bolso o la mochila y permite consultar pasajes sin depender de un dispositivo electrónico.",
+      "texto": "Esta edición de Confesiones de un pecador: Ediciones icónicas (Penguin Clásicos | Vintage) se publica en tapa blanda de bolsillo. Sus 128 páginas forman un volumen físico breve, adecuado para transportar y consultar sin el tamaño de una edición extensa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al andar: Vivencias del Camino de Santiago comparte el ámbito espiritual, pero plantea las vivencias de un camino concreto frente al enfoque religioso de Confesiones de un pecador: Ediciones icónicas (Penguin Clásicos | Vintage). Apuntes Sobre el Dharma: Fundamentos y práctica de un camino de liberación aborda también la espiritualidad, aunque desde los fundamentos y la práctica del Dharma.",
+      "texto": "Confesiones, de San Agustin, comparte autor y referencia a las confesiones, aunque se presenta con otro título editorial. Las confesiones: Edición Lux (Clásicos cristianos LUX), de Agustín, santo, obispo de Hipona, pertenece igualmente al ámbito de los clásicos religiosos, pero se identifica como una edición Lux, frente a la presentación de bolsillo de Penguin Clásicos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388099496",
-        "isbn-9791399210088"
+        "isbn-9791399300925",
+        "isbn-9788428575928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0eb30aa59dfa4a27",
+  "fuente_hash": "a1fffaaaf8d2e7ee",
   "origen": "chatgpt-web"
 }

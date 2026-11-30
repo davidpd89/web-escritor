@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Weapons, de Jun Miura, está clasificado como cómic y novela gráfica y se dirige a lectores que buscan publicaciones de ese ámbito. Con 466 páginas, corresponde a una lectura extensa frente a los álbumes breves; no pertenece a las clasificaciones editoriales de romance ni de ensayo histórico.",
+      "texto": "Weapons se dirige a lectores de cómic y novela gráfica interesados en obras vinculadas con la ciencia ficción. Sus 466 páginas lo sitúan entre los volúmenes extensos, por lo que se diferencia de un cómic breve y de una novela escrita únicamente en prosa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Weapons se publica en tapa blanda, con 466 páginas en castellano y edición de Moztros Producciones SL. Este formato permite conservar el volumen físico y consultar sus páginas directamente en papel; la elección se centra en el ejemplar impreso, que reúne toda la extensión indicada para esta edición.",
+      "texto": "Weapons está disponible en tapa blanda, con 466 páginas en castellano. Esta edición de Moztros Producciones SL reúne la obra en un volumen físico que puede consultarse y conservarse en papel.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Weapons comparte con Akira color 01 (Nuevo pvp): 1 el ámbito del cómic vinculado a la ciencia ficción. Jun Miura firma Weapons y Katsuhiro Otomo figura como autor del otro título, que se identifica como el n.º 1 de su edición en color; Weapons consta de 466 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788467968248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "baf84d78f1631abe",
+  "fuente_hash": "6732a5588613ec39",
   "origen": "chatgpt-web"
 }

@@ -1,47 +1,55 @@
 {
   "id": "isbn-9791387901998",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stitch. Mi libro para llevar (Disney. Lilo & Stitch), de Disney, está dirigido a quienes buscan un libro breve de aventuras relacionado con Stitch. Sus 10 páginas y su edición en cartón lo sitúan entre las publicaciones de poca extensión; no responde a la búsqueda de una novela larga sobre el personaje.",
+      "texto": "Stitch. Mi libro para llevar (Disney. Lilo & Stitch) está orientado al público infantil que reconoce al personaje de Disney y utiliza libros de cartón de poca extensión. Sus 10 páginas lo alejan de las aventuras largas destinadas a lectores que buscan capítulos y una trama desarrollada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Este libro de cartón permite explorar las 10 páginas de Stitch. Mi libro para llevar (Disney. Lilo & Stitch) mediante sesiones breves de lectura compartida. Su formato físico facilita pasar las páginas y reconocer al personaje, sin requerir una lectura continuada de gran extensión.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Stitch en tapa dura utiliza cartón y contiene 10 páginas. Su extensión permite llevar el volumen para lecturas breves, mientras que el soporte físico facilita pasar las páginas sin utilizar dispositivos electrónicos. Libros Disney publica esta edición en castellano.",
+      "texto": "La edición disponible es de tapa dura, presentada como libro de cartón por Libros Disney. Sus 10 páginas permiten manejarlo durante lecturas cortas y llevarlo como un volumen físico de extensión reducida, sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Stitch comparte protagonista y autoría con Agente Stitch 5. Los roedores de Roswell, de Disney, donde el personaje y sus amigos afrontan un misterio intergaláctico. La diferencia está en el formato: el libro para llevar contiene 10 páginas en cartón, mientras que la otra obra plantea una misión relacionada con la protección de la Tierra.",
+      "texto": "5 cuentos de Stitch para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney) comparte el personaje y la autoría de Disney. A diferencia de esa recopilación orientada a la hora de dormir, Stitch. Mi libro para llevar (Disney. Lilo & Stitch) se presenta como un libro de cartón de 10 páginas para llevar.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901943"
+        "isbn-9788419487810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aeed203b23adf635",
+  "fuente_hash": "83dd6f346871fb30",
   "origen": "chatgpt-web"
 }

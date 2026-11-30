@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rose in chains (Trilogía Evermore, 1): Edición limitada a precio especial (Colección Especial) se dirige a lectores de fantasía que buscan una novela extensa. Sus 608 páginas requieren más tiempo de lectura que una obra breve, por lo que encaja menos con quien prefiere historias cortas.",
+      "texto": "Rose in chains (Trilogía Evermore, 1): Edición limitada a precio especial (Colección Especial) se dirige a lectores de fantasía con componente romántico. Por su combinación de romantasy y romance, se aleja de quienes buscan fantasía sin relaciones sentimentales como parte de la propuesta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Rose in chains (Trilogía Evermore, 1): Edición limitada a precio especial (Colección Especial) se distingue por su presentación como edición limitada dentro de la Colección Especial. Publicada por Booket, corresponde al ISBN 9788408331551 y tiene como fecha de publicación editorial 2027-01-08.",
+      "texto": "Booket publica esta edición limitada a precio especial dentro de su Colección Especial. El volumen tiene 608 páginas en castellano y se presenta en formato de bolsillo. El título lo identifica como el n.º 1 de la Trilogía Evermore.",
       "evidencias": [
         "titulo",
         "editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible para Rose in chains (Trilogía Evermore, 1): Edición limitada a precio especial (Colección Especial) es la tapa blanda. Sus 608 páginas se presentan en un volumen físico de bolsillo, que permite leer sin dispositivo electrónico y conservar el ejemplar en una estantería.",
+      "texto": "La tapa blanda permite consultar el texto impreso sin depender de una pantalla o de un dispositivo de lectura. Para sesiones largas, puede apoyarse sobre una mesa o mantenerse abierta entre las manos; el marcapáginas permite retomar la lectura en el punto elegido.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adversaria del villano (Faeris Editorial), de Hannah Nicole Maehrer, comparte con Rose in chains (Trilogía Evermore, 1): Edición limitada a precio especial (Colección Especial) el ámbito de la fantasía. Alas de escarcha y oro: El canto del cisne, de Marta Morillo, introduce una protagonista que oculta sus dones, mientras que la obra de Julie Soto se presenta expresamente como romantasy y romance.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108327",
+        "isbn-9791387949938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26fccb99222865a0",
+  "fuente_hash": "685f28f92a16f8af",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una segunda vez: Autor de Martes con mi viejo profesor (Mitch Albom), de Mitch Albom, encaja con lectores de narrativa contemporánea que prefieren novelas en formato de extensión media. Sus 304 páginas permiten abordar una lectura más larga que la de un relato breve.",
+      "texto": "Una segunda vez: Autor de Martes con mi viejo profesor (Mitch Albom) se orienta a lectores de narrativa contemporánea interesados en la obra de Mitch Albom. Sus 304 páginas ofrecen una extensión intermedia; por su clasificación editorial, no es la elección más directa para quien busca fantasía o romantasy.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una segunda vez: Autor de Martes con mi viejo profesor (Mitch Albom), de Mitch Albom, está disponible en tapa blanda y Kindle. La edición física reúne sus 304 páginas en papel; Kindle permite llevar el libro en un dispositivo electrónico y leerlo en pantalla.",
+      "texto": "Una segunda vez: Autor de Martes con mi viejo profesor (Mitch Albom) está disponible en tapa blanda y Kindle. La edición impresa de Maeva Ediciones contiene 304 páginas en castellano y permite conservar el ejemplar físico; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño mentiroso: Autor de Martes con mi viejo profesor (EMBOLSILLO) comparte autor con Una segunda vez: Autor de Martes con mi viejo profesor (Mitch Albom), por lo que permite comparar dos obras de Mitch Albom. A siete años de ti (Chi) (Titania fresh), de Ashley Poston, ofrece otra referencia del catálogo vinculada a las lecturas románticas y fantásticas, mientras que Una segunda vez figura editorialmente como narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388173110",
+        "isbn-9789566402756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "269ff681ad136779",
+  "fuente_hash": "2db414001fdce5ca",
   "origen": "chatgpt-web"
 }

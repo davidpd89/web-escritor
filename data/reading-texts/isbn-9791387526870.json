@@ -4,44 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños de 3 a 5 años que exploran los animales mediante sonidos y personajes de Disney. Su propuesta interactiva se diferencia de una narración infantil convencional: el centro de la actividad es presionar el libro y reconocer los 50 sonidos que contiene.",
+      "texto": "Disney. Libro con sonidos. Animales está dirigido a niños de 3 a 5 años que empiezan a reconocer animales y relacionarlos con sus sonidos. Su propuesta combina imágenes, personajes de Disney y botones sonoros; no está planteado como una narración extensa para lectores autónomos.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega presionando el libro para activar sonidos de animales y escucharlos junto a personajes de Disney. Sus 50 sonidos incluyen los de la gallina, el perro, el león, el pingüino, el castor y la ballena, lo que permite relacionar cada animal con su sonido característico.",
+      "texto": "El juego consiste en pulsar los controles del libro para escuchar 50 sonidos de animales. Los niños pueden identificar cada especie, reconocer su sonido y repetir la escucha mientras recorren las páginas. Aparecen animales como la gallina, el pingüino y la ballena, acompañados por personajes de Disney.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada es de 3 a 5 años y el libro tiene 28 páginas en tapa dura. Combina la exploración de animales con una actividad sonora que requiere interactuar físicamente con el ejemplar, en lugar de limitarse a pasar páginas.",
+      "texto": "Está destinado a niños de 3 a 5 años y consta de 28 páginas encuadernadas en tapa dura. Su contenido sonoro permite explorar la fauna mediante la escucha, sin necesidad de que el niño sepa leer de manera autónoma.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
         "edicion",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura contiene las 28 páginas y la función interactiva para escuchar 50 sonidos de animales. Es un formato de uso físico: la actividad se desarrolla presionando el propio libro, con los personajes de Disney acompañando el reconocimiento de los distintos animales.",
+      "texto": "La tapa dura es el formato disponible de Disney. Libro con sonidos. Animales y permite manipular sus 28 páginas durante el juego. Al tratarse de un libro con sonidos activados mediante pulsaciones, el soporte físico forma parte de la actividad y permite escuchar las respuestas mientras se observan los animales.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Princesas. Unicorn Wish 1 comparte la autoría de Disney, pero reúne cuentos centrados en la magia y la amistad. El libro de animales propone una actividad diferente, basada en reconocer la fauna mediante 50 sonidos en lugar de seguir una narración.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387901967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04fef0481d38aa75",
+  "fuente_hash": "7997e2a7b7df07df",
   "origen": "chatgpt-web"
 }

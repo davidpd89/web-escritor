@@ -4,29 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Revista novela gráfica 3 se dirige a lectores de cómic y novela gráfica que prefieren obras de autoría colectiva. Sus 256 páginas en castellano permiten acercarse a una publicación de Varios autores; por su planteamiento editorial, no responde a quien busca una novela escrita por una sola persona.",
+      "texto": "Revista novela gráfica 3 se dirige a lectores interesados en publicaciones de cómic firmadas por varios autores. El título la identifica como el n.º 3, por lo que su presentación se aleja de una novela gráfica individual sin numeración.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Revista novela gráfica 3 se presenta en tapa blanda, con 256 páginas en castellano. Es una edición física que puede guardarse junto a otros cómics y novelas gráficas, prestarse o regalarse sin depender de un dispositivo de lectura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Revista novela gráfica 3 tiene una edición en tapa blanda de 256 páginas, publicada por Plan B Publicaciones, S.l. Es una opción física para quienes prefieren consultar las páginas impresas, guardar el ejemplar o incorporarlo a una colección de publicaciones gráficas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 11/29 y Eerie nº 21/27 comparten con Revista novela gráfica 3 la autoría de Varios autores y su vinculación con el cómic. Los dos primeros se presentan mediante referencias al terror y al Apocalipsis, mientras que Revista novela gráfica 3 se identifica por su formato de revista de novela gráfica, sin delimitar una temática concreta.",
+      "texto": "Revista novela gráfica 3 puede compararse con Creepy nº 11/29, otra publicación de cómic atribuida a Varios autores. La primera se identifica como revista de novela gráfica, mientras que Creepy nº 11/29 se presenta como una recopilación vinculada al terror; ambas utilizan numeración editorial, aunque con denominaciones diferentes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,13 +31,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406130",
-        "isbn-9788411406529"
+        "isbn-9788411406130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "760bd3af9eb34841",
+  "fuente_hash": "2b06bf06de737717",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Errores criminales se dirige a lectores que disfrutan del suspense y de los enigmas que pueden intentar resolver mientras avanzan por una novela. La presencia de criptografía, mensajes escondidos y recursos tecnológicos introduce una participación activa en la investigación. Encaja menos con quienes prefieren una historia sin acertijos ni atención a los detalles del texto.",
+      "texto": "Errores criminales encaja con lectores de suspense que disfrutan descifrando pistas mientras avanza una investigación. Sus acertijos de criptografía y tecnología exigen atención a los detalles; resulta menos afín a quienes prefieren una novela policial convencional sin participación activa del lector.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de suspense que incorpora acertijos dentro de su propia estructura y permite al lector buscar soluciones paralelamente a la protagonista. Ariadna, especialista en criptografía, investiga una muerte mientras interpreta mensajes escondidos en soportes cotidianos. El relato combina investigación criminal, códigos y tecnología, con pistas que también aparecen en elementos del libro.",
+      "texto": "Errores criminales combina una investigación por asesinato con una sucesión de enigmas que también puede resolver quien lee. La protagonista, Ariadna, trabaja con códigos y debe interpretar mensajes escondidos en elementos cotidianos mientras alguien manipula su entorno mediante tecnología. La lectura admite seguir únicamente el suspense o detenerse a resolver las pruebas.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -21,18 +21,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Duomo Ediciones tiene 192 páginas y permite revisar físicamente los detalles del texto durante la resolución de los acertijos. Kindle facilita llevar la novela en formato digital y consultar sus páginas desde un dispositivo. Dado que la historia incorpora pistas escritas y mensajes ocultos, la forma de volver sobre ellos puede influir en la elección.",
+      "texto": "Errores criminales está disponible en tapa blanda y Kindle, dos opciones para abordar sus 192 páginas de suspense y acertijos. El papel facilita volver a capítulos anteriores y examinar pistas impresas; Kindle permite llevar la novela en un lector electrónico o dispositivo compatible y consultar pasajes sin cargar con el volumen.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, comparte con Errores criminales el género de suspense. Mientras el primero adopta una propuesta de thriller de adviento, la novela de Marcelo E. Mazzanti incorpora acertijos criptográficos que permiten al lector participar en la investigación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4df4cb36aa299ba5",
+  "fuente_hash": "131ed3ccab361a82",
   "origen": "chatgpt-web"
 }

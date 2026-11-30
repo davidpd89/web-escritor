@@ -4,9 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "As the Gods Will: La secuela 10 (Shônen) se dirige al público juvenil interesado en el manga de terror y los juegos de supervivencia. Su conflicto enfrenta a estudiantes con pruebas mortales y decisiones que comprometen su humanidad, por lo que encaja menos con lectores que busquen historias escolares sin violencia ni peligro físico.",
+      "texto": "As the Gods Will: La secuela 10 (Shônen) encaja con lectores juveniles interesados en el terror, la supervivencia y las pruebas de riesgo extremo. Su conflicto enfrenta a estudiantes con juegos que amenazan sus vidas, por lo que se aleja de las historias escolares cotidianas y de las lecturas sin violencia.",
       "evidencias": [
         "titulo",
+        "edad_recomendada",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La obra está clasificada como juvenil y contiene situaciones de peligro mortal entre estudiantes. Los participantes deben afrontar pruebas de supervivencia que ponen en conflicto su seguridad y sus principios, un contenido que puede resultar inquietante para lectores sensibles a la violencia.",
+      "evidencias": [
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,39 +23,38 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "As the Gods Will: La secuela 10 (Shônen) es un manga juvenil de terror construido alrededor de pruebas de supervivencia. Yasuto Akashi falta a clase y acaba involucrado en una serie de juegos que ofrecen otra oportunidad a los ausentes, mientras sus compañeros afrontan desafíos mortales. La tensión surge de las reglas de las pruebas y de sus consecuencias.",
+      "texto": "El manga combina terror y suspense a través de juegos que ponen en peligro la vida de los estudiantes. El conflicto gira en torno a la supervivencia y las decisiones que deben tomar los participantes cuando sus principios chocan con la necesidad de seguir vivos.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "As the Gods Will: La secuela 10 (Shônen) se ofrece en tapa blanda con sobrecubierta. La edición de Distrito Manga reúne 568 páginas en un volumen físico, de modo que la lectura y la consulta de sus páginas se realizan en papel. Es una presentación que permite conservar la sobrecubierta junto al tomo.",
+      "texto": "La edición disponible es en tapa blanda con sobrecubierta y reúne 568 páginas. Este formato permite conservar el volumen completo en papel y protege la cubierta mediante una envoltura exterior que puede retirarse durante la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La orientación de lectura es juvenil, pero el contenido gira en torno a situaciones de riesgo mortal para estudiantes. Los juegos obligan a tomar decisiones de supervivencia que pueden comprometer la conducta hacia los demás. El peligro constante y los conflictos morales pueden inquietar a lectores sensibles a las amenazas contra jóvenes.",
+      "modulo": "lecturas_afines",
+      "texto": "Blue Lock nº 33 (Manga Shonen) comparte con As the Gods Will: La secuela 10 (Shônen) la autoría de Muneyuki Kaneshiro y el formato manga. Este último desarrolla una historia de terror escolar en la que los estudiantes deben superar juegos mortales y afrontar conflictos morales.",
       "evidencias": [
-        "edad_recomendada",
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388101991"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_sensibilidad: afirmaciones sin respaldo: premi",
-    "faltan módulos: edad_y_sensibilidad"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "cb32f6749ad8cda2",
+  "fuente_hash": "cd85725e6e4fea3f",
   "origen": "chatgpt-web"
 }

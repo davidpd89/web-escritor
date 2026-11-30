@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Moscú X (Best Seller | Ficción), de David McCloskey, se dirige a lectores de misterio y thriller interesados en conflictos relacionados con el poder y la política. Sus 560 páginas corresponden a una obra de narrativa contemporánea, no a un ensayo histórico ni a un manual de análisis político.",
+      "texto": "Moscú X (Best Seller | Ficción) se dirige a lectores adultos de misterio y thriller con interés por los conflictos relacionados con el poder y la política. Su clasificación temática lo distingue de las novelas centradas exclusivamente en relaciones personales o situaciones cotidianas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de Moscú X (Best Seller | Ficción) contiene 560 páginas en tapa blanda, una opción física que puede guardarse en una estantería o transportarse. Kindle evita llevar ese volumen en papel y el audiolibro permite escuchar la obra en lugar de leerla en una pantalla o página impresa.",
+      "texto": "La tapa blanda de Penguin Bolsillo contiene 560 páginas y permite conservar la novela en una edición física de bolsillo. Kindle reúne la lectura en formato digital, mientras que el audiolibro permite seguir la obra mediante escucha, sin manejar el volumen impreso.",
       "evidencias": [
-        "titulo",
         "edicion",
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Moscú X (Best Seller | Ficción) comparte autoría con El persa (Novela (Best Seller)) y Estación Damasco (Best Seller | Ficción), ambos de David McCloskey. Frente a esos dos títulos, Moscú X (Best Seller | Ficción) figura expresamente entre el misterio, el thriller y la narrativa contemporánea, con el poder y la política como ámbitos temáticos. La comparación permite distinguirlo por esos temas y por su extensión de 560 páginas.",
+      "texto": "Estación Damasco (Best Seller | Ficción) y El persa (Novela (Best Seller)) comparten autor con Moscú X (Best Seller | Ficción): David McCloskey. Para distinguir este último título dentro de su obra, la clasificación editorial señala expresamente el misterio y los conflictos de poder y política.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89248ecef07f271b",
+  "fuente_hash": "4ccc6176ea9786be",
   "origen": "chatgpt-web"
 }

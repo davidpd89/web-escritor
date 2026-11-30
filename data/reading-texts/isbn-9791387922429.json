@@ -1,19 +1,10 @@
 {
   "id": "isbn-9791387922429",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas de islas remotas (ed. actualizada) se dirige a lectores interesados en territorios aislados, cartografía y relatos basados en sucesos reales. Sus 55 islas reúnen episodios de exploración, naturaleza y presencia humana; encaja menos con quien busca una novela de argumento continuo y personajes recurrentes.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La lectura combina geografía y narración mediante historias situadas en 55 islas alejadas de los grandes núcleos habitados. Judith Schalansky aborda encuentros entre personas y entornos insulares, desde expediciones solitarias hasta fenómenos naturales y proyectos humanos que terminan de forma inesperada.",
+      "texto": "Atlas de islas remotas (ed. actualizada) se dirige a lectores interesados en geografía, territorios aislados y relatos de viajes reales. Judith Schalansky combina lugares remotos con historias de exploradores, animales y acontecimientos insólitos. Su planteamiento se aleja de una guía turística centrada en hoteles, rutas prácticas o recomendaciones para organizar vacaciones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,30 +14,51 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La actualización de Atlas de islas remotas incorpora cinco territorios al recorrido original y añade un prefacio. Entre las novedades figuran Agalega, Nukulaelae, Sentinel del Norte, Isla de Gough y las Islas Midway. Nórdica Libros publicó esta versión de Judith Schalansky el 30 de marzo de 2026, con 160 páginas en castellano y encuadernación en tapa blanda.",
+      "texto": "La actualización de Atlas de islas remotas (ed. actualizada) añade cinco territorios insulares y renueva el contenido introductorio mediante otro prefacio. El repertorio alcanza las 55 islas, entre ellas Isla de Gough y Nukulaelae, en un volumen de 160 páginas publicado por Nórdica Libros en tapa dura.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Atlas de islas remotas (ed. actualizada) examina 55 territorios insulares mediante una combinación de geografía y episodios históricos o naturales. Judith Schalansky aborda la exploración, el aislamiento, las expectativas de los viajeros y los acontecimientos que suceden en espacios reducidos. El enfoque utiliza el atlas como punto de partida para contar historias reales, más que para planificar desplazamientos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atlas de islas remotas (ed. actualizada) está disponible en tapa dura, tapa blanda y Kindle. Para consultar sus 160 páginas en papel, la tapa dura ofrece una encuadernación rígida y la blanda facilita llevar el volumen; Kindle permite leerlo en un dispositivo compatible sin transportar el ejemplar físico.",
+      "texto": "La tapa dura de Atlas de islas remotas (ed. actualizada) reúne 160 páginas y permite conservar el atlas como volumen físico de consulta. Kindle facilita transportar su contenido en formato digital durante viajes o desplazamientos. El papel favorece la consulta directa del ejemplar, mientras que la versión electrónica evita añadir otro libro al equipaje.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo desde arriba (Lonely Planet Junior) comparte con la obra de Judith Schalansky el interés por la exploración geográfica. Mientras aquel presenta una orientación infantil, el atlas de islas remotas aborda el aislamiento territorial mediante episodios reales protagonizados por exploradores y habitantes de lugares apartados.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408311454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12c93119c9f6cb9f",
+  "fuente_hash": "95c0589f066fbfff",
   "origen": "chatgpt-web"
 }

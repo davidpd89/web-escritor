@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fumando juntos detras del super 09, de JINUSHI, encaja con lectores que buscan cómic y novela gráfica. Quienes prefieran narrativa en prosa o ensayo encontrarán aquí una propuesta de otro formato; el título lo identifica como el n.º 09.",
+      "texto": "Fumando juntos detras del super 09 se dirige a lectores de manga que buscan una combinación de romance y humor. Por sus temas y su presentación como entrega numerada, encaja menos con quienes prefieren relatos independientes o cómics infantiles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Fumando juntos detras del super 09 reúne 276 páginas en formato Bunko. Es la opción disponible para quien quiera conservar el volumen en papel dentro de su colección de cómics.",
+      "texto": "Fumando juntos detras del super 09 cuenta con una edición de tapa blanda en formato bunko, publicada por Panini Comics. Sus 276 páginas en castellano permiten leer esta entrega en un volumen físico compacto, adecuado para llevar y guardar junto a otros tomos.",
       "evidencias": [
         "titulo",
         "edicion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fumando juntos detras del super 09 se aproxima a Akira fracasa en el amor Núm. 02: 2 por su relación con el romance y su presentación en entregas numeradas. También puede compararse con A Business Proposal nº 10 (Manhwa), aunque este último se identifica como manhwa, mientras que la obra de JINUSHI se publica en edición bunko.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918552",
+        "isbn-9791370520106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21db823074f17cf3",
+  "fuente_hash": "5db6ab6ca6240eed",
   "origen": "chatgpt-web"
 }

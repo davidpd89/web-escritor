@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y el misterio del príncipe (Harry Potter edición con ilustraciones de Xavier Bonet 6) está orientado a lectores desde los 9 años que disfrutan de la fantasía escolar y los misterios mágicos. La amenaza de lord Voldemort, una batalla próxima y un secreto oscuro pueden incomodar a quienes prefieren aventuras infantiles con menos tensión.",
+      "texto": "Encaja con lectores de fantasía que siguen las aventuras de Harry Potter y buscan una historia centrada en amenazas y secretos mágicos. Aunque la editorial señala a partir de 9 años, el miedo provocado por lord Voldemort y la preparación de una batalla pueden resultar intensos para quienes prefieren aventuras escolares menos oscuras.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,40 +14,41 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Salamandra se distingue por su formato de mayor tamaño, sus cubiertas y guardas ilustradas y el trabajo gráfico de Xavier Bonet. Incorpora ilustraciones al comienzo de los capítulos y composiciones a doble página de determinadas escenas. Se presenta en tapa dura, con 576 páginas, y el título la identifica como el n.º 6 de la colección ilustrada.",
+      "texto": "Salamandra publica esta edición de tapa dura con ilustraciones de Xavier Bonet, tanto al comienzo de los capítulos como en escenas a doble página. Incorpora cubiertas y guardas ilustradas y un tamaño mayor que el habitual, con 576 páginas en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La lectura está indicada a partir de 9 años y combina fantasía, misterio y conflictos relacionados con el mundo mágico. Esta edición en tapa dura tiene 576 páginas e incorpora ilustraciones interiores, incluidas escenas a doble página. Su extensión requiere una lectura prolongada, mientras que los elementos gráficos ofrecen referencias visuales de personajes y escenarios.",
+      "texto": "La editorial establece una edad de lectura a partir de 9 años para esta entrega de fantasía. El volumen tiene 576 páginas en castellano y se presenta en tapa dura, con ilustraciones interiores que acompañan distintos momentos de la narración.",
       "evidencias": [
         "edad_recomendada",
-        "categorias",
         "numero_paginas",
-        "edicion",
+        "idioma",
+        "formato_edicion",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 576 páginas corresponde a la edición ilustrada por Xavier Bonet, con guardas decoradas e imágenes interiores; es la opción para quien busca esos elementos físicos. La tapa blanda facilita manejar el libro en papel, Kindle permite llevarlo en el móvil y el audiolibro ofrece la posibilidad de escucharlo. Las características gráficas descritas corresponden a esta edición en tapa dura.",
+      "texto": "La tapa dura reúne las 576 páginas con las ilustraciones de Xavier Bonet y resulta adecuada para conservar esta edición ilustrada. La tapa blanda ofrece una alternativa física, Kindle permite llevar la lectura en un dispositivo y el audiolibro sirve para escuchar la historia sin depender del ejemplar impreso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, comparte universo y autoría, pero se presenta como un libro de la biblioteca de Hogwarts en lugar de una novela centrada en Harry. Harry Potter Envío especial - Correo por Lechuza (estuche con la SAGA COMPLETA) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]) reúne la saga completa, mientras esta edición se concentra en un volumen con ilustraciones de Xavier Bonet.",
+      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 4) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo comparte autoría y universo con esta entrega, pero se presenta con otra cubierta y un marcapáginas. Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas reúne las primeras historias, mientras que el título de esta edición ilustrada la identifica con el número 6.",
       "evidencias": [
         "titulo",
         "autores",
@@ -55,13 +56,13 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395687",
-        "isbn-9788466393614"
+        "isbn-9788418796746",
+        "isbn-9788466393669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c42af02eb6f28564",
+  "fuente_hash": "c7c7a570b25f4f3c",
   "origen": "chatgpt-web"
 }
