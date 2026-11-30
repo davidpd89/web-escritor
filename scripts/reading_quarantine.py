@@ -18,6 +18,7 @@ arregla el script que la produce) con su test de regresión, y la siguiente carg
     python scripts/reading_quarantine.py           aplica la cuarentena al árbol de trabajo
     python scripts/reading_quarantine.py --report  agrupa por causa lo apartado y lo pendiente de la ingesta
 """
+import hashlib
 import importlib.util
 import json
 import math
@@ -25,7 +26,7 @@ import re
 import shutil
 import subprocess
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from git_estado import en_commit
@@ -42,6 +43,7 @@ MAX_NEW_SHARE = 0.5        # más de la mitad de las altas apartada = regla rota
 MAX_PUBLISHED_SHARE = 0.01 # más del 1 % de lo publicado revertido = regresión global
 ALERT_NEW_SHARE = 0.05     # más del 5 % de las altas apartadas (y al menos 2): se publica, pero con alerta
 ALERT_MIN_BOOKS = 2
+REINTENTO_DIAS = 7         # un apartado por contrato se reprueba a la semana aunque nada suyo haya cambiado
 _spec = importlib.util.spec_from_file_location('reading_catalogue_build', ROOT / 'scripts/build-reading-catalogue.py')
 build = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(build)
@@ -116,6 +118,30 @@ def restore_cover(root, book):
             path.write_bytes(old)
 
 
+def codigo(root):
+    """Huella del código que juzga los libros (scripts y tests de HEAD); '' si no se puede saber."""
+    try:
+        return subprocess.run([GIT, 'rev-parse', 'HEAD:scripts', 'HEAD:tests'], cwd=root, capture_output=True,
+                              check=True, text=True).stdout
+    except (subprocess.CalledProcessError, OSError):
+        return ''
+
+
+def huella(book, categorias, version):
+    texto = json.dumps([book, sorted(categorias), version], ensure_ascii=False, sort_keys=True)
+    return hashlib.sha256(texto.encode('utf-8')).hexdigest()
+
+
+def sigue_apartado(h, version, today):
+    """Un alta que apartó un contrato, con el mismo dato, el mismo código y hace poco, volvería a fallar tras construir
+    y pasar todos los contratos (una vuelta de ~80 min el 29/11): se queda apartada sin volver a probarla."""
+    try:
+        reciente = date.fromisoformat(today) - date.fromisoformat(h['ultimo_intento']) < timedelta(days=REINTENTO_DIAS)
+    except (KeyError, TypeError, ValueError):
+        return False
+    return bool(version and reciente and h.get('huella') == huella(h['libro'], h['categorias'], version))
+
+
 def isolate(data, root, previous=None, held=(), today=None, flagged=None):
     """Valida `data` apartando libros hasta que pasa. Devuelve (data, apartados) o lanza ValidationError.
 
@@ -127,8 +153,14 @@ def isolate(data, root, previous=None, held=(), today=None, flagged=None):
     data = json.loads(json.dumps(data))
     present = {b['id'] for b in data['libros']}
     # Lo apartado antes vuelve a probarse, salvo que la carga haya traído ya una versión nueva de ese libro.
+    version = codigo(root) if held or flagged else ''
+    quietos = []
     for h in held:
         if h['libro']['id'] not in present:
+            # Los señalados en esta misma carga sí entran: cuentan para los topes del lote.
+            if h['libro']['id'] not in (flagged or {}) and sigue_apartado(h, version, today):
+                quietos.append(h)
+                continue
             data['libros'].append(h['libro'])
             data['libro_categorias'] += [{'libro_id': h['libro']['id'], 'categoria_id': c} for c in h['categorias']]
     new_cap, published_cap = limit(data, previous)
@@ -148,7 +180,7 @@ def isolate(data, root, previous=None, held=(), today=None, flagged=None):
                 if book_id not in reverted and any(b['id'] == book_id for b in data['libros']):
                     raise build.ValidationError(f'{book_id}: {why}', libro=book_id, regla=why)
             build.validate(data, root)
-            return data, out
+            return data, out + quietos
         except build.ValidationError as exc:
             book_id = owner(exc, data)
             rel, pos = getattr(exc, 'relacion', None), getattr(exc, 'posicion', None)
@@ -211,6 +243,8 @@ def isolate(data, root, previous=None, held=(), today=None, flagged=None):
                         'motivo': str(exc), 'causa': cause(getattr(exc, 'regla', None) or exc), 'isbn': book.get('isbn13', ''),
                         'fuente': book.get('fuente_publicacion_url') or book.get('fuente_bibliografica_url', ''),
                         'desde': prior.get('desde', today), 'intentos': int(prior.get('intentos', 0)) + 1, 'ultimo_intento': today})
+            if version and not published and book_id in (flagged or {}):
+                out[-1]['huella'] = huella(book, out[-1]['categorias'], version)
             mine = [r for r in data['libro_categorias'] if r['libro_id'] == book_id]
             if stuck:
                 # Ya es su versión publicada: no hay a qué revertir, así que sale de publicación hasta que se corrija el dato.
