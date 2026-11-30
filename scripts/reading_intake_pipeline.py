@@ -552,7 +552,12 @@ def by_date(queue, refresh_urls, documents, today=None):
     return sorted(queue.items(), key=clave)
 
 
-def sinopsis_de_respaldo(catalogue, state, config, day, stats):
+def con_parada(consulta, parar):
+    """La consulta, o None (fuente agotada: `rellenar` para sin marcar el libro) en cuanto `parar()` sea cierto."""
+    return lambda isbn: None if parar() else consulta(isbn)
+
+
+def sinopsis_de_respaldo(catalogue, state, config, day, stats, parar=lambda: False):
     """Sinopsis para las fichas que la ficha editorial no cubre (altas de Amazon); anota en `stats` cuántas y la
     cobertura."""
     # Las altas de Amazon llegan sin sinopsis: primero la ficha de todostuslibros por ISBN (1 s por petición,
@@ -560,17 +565,24 @@ def sinopsis_de_respaldo(catalogue, state, config, day, stats):
     # para lo que quede (sin resultado, otra vez a los 2 días). Lo que Google no da en dos intentos queda en
     # `sinopsis_pendientes` del informe; la auditoría local lee además la ficha de Amazon (reading-amazon-audit).
     red = os.getenv('READING_SYNOPSIS_NETWORK', '1') == '1' and not os.getenv('PYTEST_CURRENT_TEST')
+    vacias = {b['isbn13']: b for b in catalogue['libros'] if sinopsis_google_books.sin_sinopsis(b)}
     if red:
         stats['synopses_ttl'] = sinopsis_google_books.rellenar(
-            catalogue, consulta_ttl(), state.setdefault('sinopsis_ttl', {}), day,
+            catalogue, con_parada(consulta_ttl(), parar), state.setdefault('sinopsis_ttl', {}), day,
             int(config.get('max_ttl_synopsis', 1000)), extraer=ttl_sinopsis, reintento_dias=7)
     # Respaldo para las fichas que siguen sin sinopsis: Google Books por ISBN exacto y en español (P1-11).
     # Sin clave (tests, ensayos locales) no sale a la red.
     google_key = os.getenv('GOOGLE_BOOKS_API_KEY', '').strip()
     stats['synopses_google'] = sinopsis_google_books.rellenar(
-        catalogue, sinopsis_google_books.consulta_google(google_key), state.setdefault('sinopsis_google', {}),
+        catalogue, con_parada(sinopsis_google_books.consulta_google(google_key), parar), state.setdefault('sinopsis_google', {}),
         day, int(config.get('max_google_synopsis', 120)),
         fallos=state.setdefault('sinopsis_fallos_google', {})) if google_key and red else 0
+    # También se anota el acierto: si un contrato devuelve el libro a su versión sin sinopsis, no se vuelve a pedir
+    # y a apartar cada noche (arrastraría sus precios); se reintenta a la semana.
+    for isbn, book in vacias.items():
+        if not sinopsis_google_books.sin_sinopsis(book):
+            for registro in ('sinopsis_ttl', 'sinopsis_google'):
+                state.setdefault(registro, {})[isbn] = (day + timedelta(days=7)).isoformat()
     # La lista, en el estado (para la búsqueda manual o con GPT); en el informe, cuántos son.
     # Plazo: con 20 días sin sinopsis entra en la lista aunque las fuentes sigan probando; ninguna llega a 30.
     state['sinopsis_pendientes'] = sinopsis_google_books.pendientes(
@@ -849,7 +861,8 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
     stats['updated'] = len(updated_books)
     stats['requests'], stats['cache_hits'] = http.requests, http.hits
     write_if_changed(cache / 'state.json', state)
-    if apply and (new_books or updated_books or stats['author_profiles_updated'] or stats['synopses_completed']):
+    if apply and (new_books or updated_books or stats['author_profiles_updated'] or stats['synopses_completed']
+                  or stats.get('synopses_ttl') or stats.get('synopses_google')):
         write_if_changed(root / 'data/reading-publishers.json', catalogue_publishers)
         for relative, content in assets.items():
             target = root / relative.lstrip('/')

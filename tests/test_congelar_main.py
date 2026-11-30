@@ -237,7 +237,6 @@ class CongelarPrAbiertasTest(unittest.TestCase):
     def test_workflows_cableados(self):
         sync = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
         segador = (ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8')
-        espera = (ROOT / '.github/workflows/congelar-main.yml').read_text(encoding='utf-8')
         self.assertIn('scripts/congelar_main.py congelar', sync)
         self.assertLess(sync.index('noche.py abrir'), sync.index('congelar_main.py congelar'))
         tras = segador.split('descongelar:', 1)[1]
@@ -248,7 +247,14 @@ class CongelarPrAbiertasTest(unittest.TestCase):
         self.assertIn('app_token.mjs', paso, 'el auto-merge reactivado con GITHUB_TOKEN fusiona sin desplegar (R3-01)')
         self.assertIn('scripts/app_token.mjs', tras.split('steps:', 1)[1].split('- name:', 1)[0])
         self.assertNotIn('GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}', paso)
-        self.assertIn(c.ETIQUETA_CARGA, espera, 'su etiqueta no relanza la espera')
+
+    def test_una_sola_espera_por_pr(self):
+        # 30/11: cada espera ocupa un runner; con dos por PR, siete frenaban la CI de la propia carga.
+        esperan = [f.name for f in sorted((ROOT / '.github/workflows').glob('*.yml'))
+                   for linea in f.read_text(encoding='utf-8').splitlines()
+                   if not linea.lstrip().startswith('#')
+                   and linea.rstrip().endswith('scripts/congelar_main.py') and 'run:' in linea]
+        self.assertEqual(esperan, ['required-merge-gate.yml'])
 
 
 if __name__ == '__main__':
