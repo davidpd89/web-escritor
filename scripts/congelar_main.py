@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Congela main mientras una carga de libros o un refresco del radar están en marcha (check de PR «Main congelado»).
+"""Congela main mientras una carga de libros o un refresco del radar están en marcha (check de PR «Espera a la carga»).
 
 Cada avance de main durante la PR de datos repite su CI (~75 min) y la ingesta sale con código 75 (StaleMerge); el
 24/11 una fusión durante el refresco del radar lo dejó sin regenerar y dos cargas salieron rojas. Hasta ahora era una
