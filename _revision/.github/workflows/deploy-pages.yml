@@ -1,0 +1,311 @@
+name: Deploy Pages
+
+on:
+  push:
+    branches:
+      - main
+  # Cambio de día (D1, R4-4): a las 00:05 de Madrid se vuelve a publicar con la fecha nueva aunque no haya
+  # commits (novedades, próximos, ofertas). GitHub usa UTC: 22:05 en verano y 23:05 en invierno; el job «dia»
+  # descarta la que cae a las 23 de Madrid (aún el día anterior). Un retraso de GitHub no la pierde.
+  schedule:
+    - cron: '5 22 * * *'
+    - cron: '5 23 * * *'
+  workflow_dispatch:
+    inputs:
+      before_sha:
+        description: 'Previous main commit for a validated automatic merge (IndexNow)'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  # De los dos horarios, solo publica el que corresponde a las 00:05 de Madrid (22:05 UTC en verano, 23:05 en
+  # invierno), decidido por el cron que disparó y el horario vigente, no por la hora de llegada: un retraso de
+  # GitHub no lo pierde y en verano no se publica dos veces. Push y manuales, siempre.
+  dia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      hoy: ${{ steps.dia.outputs.hoy }}
+      seguir: ${{ steps.dia.outputs.seguir }}
+    steps:
+      - name: Día del despliegue (Madrid)
+        id: dia
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "hoy=$(TZ=Europe/Madrid date +%F)" >> "$GITHUB_OUTPUT"
+          seguir=true
+          if [ "$EVENT_NAME" = schedule ]; then
+            # +0200 verano: vale el de las 22 UTC; +0100 invierno: el de las 23 UTC.
+            if [ "$(TZ=Europe/Madrid date +%z)" = +0200 ]; then propio='5 22 * * *'; else propio='5 23 * * *'; fi
+            [ "$CRON" = "$propio" ] || seguir=false
+          fi
+          echo "seguir=$seguir" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: dia
+    if: needs.dia.outputs.seguir == 'true'
+    # La concurrencia va en el build, no en el workflow: un disparo descartado no cancela un despliegue por push.
+    concurrency:
+      group: pages-build
+      cancel-in-progress: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 45  # rehacer la cadena con el día (~4-8 min), construir, subir a Pages y a Workers
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      # Lo que depende del día (portal, páginas, próximos, ofertas, descuentos caducados) se rehace con la fecha
+      # de Madrid de hoy, no con la de los datos del último commit: así el día cambia aunque una noche no haya
+      # carga. Toda la cadena (shell, sitemap, Pagefind) para que nada quede del día anterior.
+      # La misma acción la usa postdeploy-deep-audit para comparar producción con lo que de verdad se publicó.
+      - name: Construir como el despliegue (día de Madrid)
+        uses: ./.github/actions/construir-como-despliegue
+        with:
+          hoy: ${{ needs.dia.outputs.hoy }}
+
+      - name: Build public artifact (allowlist-first)
+        run: python scripts/build-public-dist.py --out .preview-dist
+
+      # R5-6: la instantánea social vive en la rama social-estado; se superpone la más reciente válida.
+      - name: Overlay social snapshot from social-estado
+        run: python scripts/social_estado.py --out .preview-dist
+
+      - name: Verify built artifact satisfies the public-artifact contract
+        run: python scripts/build-public-dist.py --check-contents --out .preview-dist
+
+      # R5-1: Pages admite 1 GB. Por encima de 900 MB no se sube; la medida la usa la carga para su cupo de altas.
+      - name: Site budget (fails over 900 MB)
+        run: python scripts/presupuesto_sitio.py medir --dist .preview-dist --out "$RUNNER_TEMP/presupuesto-sitio.json"
+
+      # Siempre: el despliegue que falla por pasar de 900 MB es la medida que la carga necesita para frenar.
+      - name: Upload site budget
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: presupuesto-sitio
+          path: ${{ runner.temp }}/presupuesto-sitio.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Derive changed public URLs for IndexNow
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before || inputs.before_sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/indexnow-urls.json"
+          if [ -z "${BEFORE_SHA:-}" ] || [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            python scripts/indexnow.py empty --output "$out"
+            exit 0
+          fi
+          before_root="$RUNNER_TEMP/indexnow-before-src"
+          before_dist="$RUNNER_TEMP/indexnow-before-dist"
+          # IndexNow no puede impedir el despliegue (caso 23 de la revisión GPT, 25/11): si no se puede reconstruir
+          # la web anterior (BEFORE_SHA que no es ancestro, build antiguo roto, disco), se publica igual con la lista
+          # de cambios vacía y un aviso. El subshell conserva `set -e` (en un `if !` bash lo ignoraría).
+          set +e
+          (
+          set -euo pipefail
+          [[ "$BEFORE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$BEFORE_SHA" HEAD
+          git worktree add --detach "$before_root" "$BEFORE_SHA"
+          # Tras el corte, el árbol «antes» no trae lo generado: se materializa igual que el actual (antes del
+          # corte, --asegurar no hace nada; un commit anterior a --asegurar trae lo generado versionado).
+          if grep -q -- '--asegurar' "$before_root/scripts/materializar_generados.py" 2>/dev/null; then
+            (cd "$before_root" && GITHUB_OUTPUT=/dev/null python scripts/materializar_generados.py --asegurar)
+          fi
+          python "$before_root/scripts/build-public-dist.py" --out "$before_dist"
+          python scripts/indexnow.py derive \
+            --before-dist "$before_dist" \
+            --before-registry "$before_root/data/content-registry.json" \
+            --after-dist .preview-dist \
+            --after-registry data/content-registry.json \
+            --output "$out"
+          )
+          rc=$?
+          set -e
+          git worktree remove --force "$before_root" 2>/dev/null || true
+          if [ "$rc" -ne 0 ]; then
+            echo "::warning title=IndexNow sin derivar::No se pudo comparar con $BEFORE_SHA (rc $rc): se despliega sin avisar a IndexNow."
+            python scripts/indexnow.py empty --output "$out"
+          fi
+
+      - name: Upload IndexNow change set
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow-change-set
+          path: ${{ runner.temp }}/indexnow-urls.json
+          if-no-files-found: error
+          retention-days: 7
+
+      # /version.json {sha, hoy}: qué commit y qué día de Madrid están publicados (R5-13, vigilancia del día).
+      - name: Stamp exact release identity
+        env:
+          CATALOGO_HOY: ${{ needs.dia.outputs.hoy }}
+        run: |
+          python scripts/stamp-release-identity.py --out .preview-dist --sha "$GITHUB_SHA" --hoy "$CATALOGO_HOY"
+          python scripts/stamp-release-identity.py --check --out .preview-dist --sha "$GITHUB_SHA" --hoy "$CATALOGO_HOY"
+
+      - name: Stop Pages from Jekyll-processing the artifact
+        run: touch .preview-dist/.nojekyll
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload artifact
+        # Hoy tarda 11-16 s; el límite de empaquetado de Pages es 10 min. Si se acerca, falla aquí y no a medias.
+        timeout-minutes: 8
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: .preview-dist
+
+      # Salida al tope de 1 GB de Pages (27/11): el mismo artefacto se reparte en Workers Static Assets según
+      # config/workers-reparto.json (núcleo con dominio propio + fragmentos por ruta de prefijo). Se reparte y
+      # valida siempre (avisa al acercarse al tope de ficheros por Worker); solo se despliega con el token.
+      # Mientras el plan diga bloqueante=false (host piloto, noindex), un fallo avisa y no frena Pages.
+      - name: Split artifact for Cloudflare Workers
+        run: python scripts/reparto_workers.py repartir --dist .preview-dist --out "$RUNNER_TEMP/workers"
+
+      - name: Deploy split artifact to Cloudflare Workers
+        timeout-minutes: 20
+        # Espejo en staging: ni un timeout del paso tumba Pages. Quitar en el corte del apex (docs/CLOUDFLARE-WORKERS-REPARTO.md).
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/reparto_workers.py desplegar --repartido "$RUNNER_TEMP/workers"
+
+      - name: Smoke test Workers mirror (non-blocking while staging)
+        continue-on-error: true
+        env:
+          CF_TOKEN_SET: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+          CANONICAL_ORIGIN: https://davidportodiaz.com
+          SMOKE_LABEL: WORKERS
+          EXPECTED_RELEASE_SHA: ${{ github.sha }}
+        run: |
+          # Host y bloqueo salen del plan: el corte del apex solo cambia config/workers-reparto.json.
+          read -r HOST BLOQUEANTE < <(python -c "import json;p=json.load(open('config/workers-reparto.json',encoding='utf-8'));print(p['host'],str(p.get('bloqueante',False)).lower())")
+          if [ "$CF_TOKEN_SET" != "true" ]; then
+            echo "Sin credenciales de Cloudflare: no hay espejo que comprobar."
+            [ "$BLOQUEANTE" = "true" ] && exit 1 || exit 0
+          fi
+          SITE_BASE_URL="https://$HOST" node tests/test-staging-smoke.mjs
+
+  deploy:
+    needs: build
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false  # un despliegue a medias no se corta; el siguiente espera
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+      # La verificación va en este job: el grupo pages-deploy solo cubre `deploy` y, en un job aparte, otro
+      # despliegue podía publicar un SHA más nuevo antes de verificar este (#1391).
+      - name: Checkout deployed SHA
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Smoke test exact public production release
+        env:
+          SITE_BASE_URL: https://davidportodiaz.com
+          CANONICAL_ORIGIN: https://davidportodiaz.com
+          SMOKE_LABEL: PRODUCTION
+          EXPECTED_RELEASE_SHA: ${{ github.sha }}
+        shell: bash
+        run: |
+          # GitHub Pages/CDN propagation can take a few seconds after the
+          # deployment action returns. Retry the complete deterministic smoke
+          # a bounded number of times. The per-SHA marker path means an older
+          # but otherwise healthy release cannot satisfy this check.
+          for attempt in 1 2 3; do
+            echo "Production verification attempt ${attempt}/3 for ${EXPECTED_RELEASE_SHA}"
+            if node tests/test-staging-smoke.mjs; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep 15
+            fi
+          done
+          echo "Production verification failed after 3 attempts."
+          exit 1
+
+  notify-indexnow:
+    name: Notify IndexNow after verified deploy
+    needs:
+      - build
+      - deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout deployed SHA
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Download IndexNow change set
+        uses: actions/download-artifact@v8
+        with:
+          name: indexnow-change-set
+          path: .indexnow
+
+      - name: Verify public IndexNow ownership key
+        shell: bash
+        run: |
+          set -euo pipefail
+          key_file="59347d39b5684876a7ccc84382f31758.txt"
+          expected="$(tr -d '\r\n' < "$key_file")"
+          actual="$(curl --fail --silent --show-error --max-time 20 "https://davidportodiaz.com/$key_file" | tr -d '\r\n')"
+          if [ "$actual" != "$expected" ]; then
+            echo "IndexNow ownership key mismatch in production."
+            exit 1
+          fi
+          echo "IndexNow ownership key is live and matches the deployed contract."
+
+      - name: Submit changed URLs to IndexNow
+        run: |
+          python scripts/indexnow.py submit \
+            --url-file .indexnow/indexnow-urls.json \
+            --key-file 59347d39b5684876a7ccc84382f31758.txt
