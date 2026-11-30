@@ -203,7 +203,8 @@ jobs:
           fi
           [ "$estado" = aviso ] && echo "::warning::El almacén de portadas $STORE_REPO pasa de 800 MB: abrir el siguiente con scripts/almacen_portadas.py nuevo <N>."
           install -d -m 700 ~/.ssh
-          printf '%s\n' "$COVERS_KEY" > ~/.ssh/covers_store
+          # 30/11: guardada desde Windows la clave llega con CRLF y OpenSSH la rechaza («error in libcrypto»).
+          printf '%s\n' "$COVERS_KEY" | tr -d '\r' > ~/.ssh/covers_store
           chmod 600 ~/.ssh/covers_store
           ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
           export GIT_SSH_COMMAND='ssh -i ~/.ssh/covers_store -o IdentitiesOnly=yes'
