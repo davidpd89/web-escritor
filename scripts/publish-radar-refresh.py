@@ -575,8 +575,10 @@ def cancelar_si_sigue(run_id):
 def admite_inputs(workflow):
     """El flujo se puede despachar en otro modo (`workflow_dispatch: inputs:`)."""
     ruta = Path(__file__).resolve().parents[1] / '.github/workflows' / workflow
-    return ruta.is_file() and re.search(r'^ *workflow_dispatch:[^\n]*\n(?: *(?:#[^\n]*)?\r?\n)* +inputs:',
-                                        ruta.read_text(encoding='utf-8'), re.M) is not None
+    lineas = ruta.read_text(encoding='utf-8').splitlines() if ruta.is_file() else []
+    lineas = [limpia for limpia in map(str.strip, lineas) if limpia and not limpia.startswith('#')]
+    return any(linea.startswith('workflow_dispatch:') and siguiente.startswith('inputs:')
+               for linea, siguiente in zip(lineas, lineas[1:]))
 
 
 def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_before=False, pr_wait=120,
