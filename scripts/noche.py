@@ -9,7 +9,7 @@ noches largas las listas se truncaban. Ahora todas leen `noche.json` de la rama 
   {"dia": "2026-11-16",                      # día civil de Madrid
    "intentos": [{"run": 123, "intento": 1, "sha": "<commit del código>", "motivo": "cron|respaldo|cadena|...",
                  "inicio": "<UTC ISO>", "fin": "<UTC ISO>|null",
-                 "resultado": "en_curso|publicado|degradado|fallido|cancelado|pendiente",
+                 "resultado": "en_curso|publicado|aplazado|degradado|fallido|cancelado|pendiente",
                  "clase": null, "firma": null}]}
 
 Solo lo escribe el job `intake` (y la cadena/el reintento, que anotan un `pendiente` justo antes de despachar).
@@ -36,6 +36,11 @@ huella del código (scripts, tests, qa, workflows, dependencias) y:
 - un reloj, respaldo o despacho con la misma huella no carga y deja el job en rojo, para que la autorreparación lo vea
   y lo repare (una ejecución verde que «no carga» la callaba). Con un arreglo en main la huella cambia y se carga.
 Una carga manual carga siempre.
+
+Verde no es publicado (30/11): la carga 46380649780 agotó su tiempo y salió en verde con la PR de datos #1672 abierta
+«para la siguiente carga»; el libro la apuntó `publicado`, el reloj que esperaba turno no cargó y nadie la retomaba.
+Ahora `cerrar` lee el informe del publicador y la apunta `aplazado`: ni fallida (no cuenta para MAX_FALLIDOS) ni
+publicada, así que el siguiente reloj carga y la reanuda.
 """
 from __future__ import annotations
 
@@ -46,6 +51,7 @@ import os
 import subprocess
 import sys
 from datetime import datetime, timezone
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 MADRID = ZoneInfo('Europe/Madrid')
@@ -79,7 +85,7 @@ def de_hoy(libro: dict | None, now: datetime) -> dict:
 def resumen(libro: dict | None, now: datetime) -> dict:
     noche = de_hoy(libro, now)
     estados = [(i, i.get('resultado')) for i in noche['intentos']]
-    cerrados = [(i, e) for i, e in estados if e in ('publicado', 'degradado', 'fallido', 'cancelado')]
+    cerrados = [(i, e) for i, e in estados if e in ('publicado', 'aplazado', 'degradado', 'fallido', 'cancelado')]
     cerrados.sort(key=lambda par: (par[0].get('fin') or par[0]['inicio'], par[0].get('run') or 0))
     return {
         'pendientes': [i for i, e in estados if e == 'pendiente'],
@@ -300,6 +306,19 @@ def _fallo_anotado():
         return None, None
 
 
+INFORME = Path(__file__).resolve().parents[1] / '.ci/reading-intake/publisher-report.json'
+
+
+def _aplazada(informe=None):
+    """True si la carga salió bien pero dejó su PR de datos abierta o sin trasladar (refresh-reading-catalogue.chain_report).
+    Sin informe legible, False: vale el resultado del paso."""
+    try:
+        datos = json.loads((informe or INFORME).read_text(encoding='utf-8'))
+        return bool(datos.get('pr_abierta') or datos.get('traslado_aplazado'))
+    except (OSError, ValueError, AttributeError):
+        return False
+
+
 def _resumen_job(texto):
     print(texto, file=sys.stderr)
     destino = os.environ.get('GITHUB_STEP_SUMMARY')
@@ -363,12 +382,13 @@ def _cerrar(now, run, intento, args) -> int:
     # escribe, el intento queda en_curso y el siguiente turno lo cierra como corte.
     try:
         clase, firma = _fallo_anotado() if args.resultado == 'failure' else (None, None)
+        resultado = 'aplazado' if args.resultado == 'success' and _aplazada() else args.resultado
         sha, codigo = _head(), _codigo()
 
         def cierra(lib):
-            return cerrar(lib, now, run, intento, args.resultado, clase=clase, firma=firma, sha=sha, codigo=codigo)
+            return cerrar(lib, now, run, intento, resultado, clase=clase, firma=firma, sha=sha, codigo=codigo)
         noche = cierra(leer())
-        escribir(noche, f'Noche {noche["dia"]}: {run} {args.resultado}', cierra)
+        escribir(noche, f'Noche {noche["dia"]}: {run} {resultado}', cierra)
     except Exception as exc:  # noqa: BLE001
         _resumen_job(f'Libro de la noche sin cerrar ({type(exc).__name__}): lo cerrará el siguiente turno.')
     return 0
