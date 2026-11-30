@@ -31,6 +31,8 @@ assert re.search(r"cron:\s*'0 0 \* \* 1'", atlas), "el sync del Atlas va a la 01
 # y el monitor vigila producción cada 6 h.
 DAYTIME_OK = {"radar-clock-refresh.yml", "reading-catalogue-sync.yml", "reading-telegram-publish.yml", "production-smoke-monitor.yml",
              "npm-supply-chain-watch.yml",
+             # reaper: las cargas acaban también de día y las PR congeladas esperarían a la madrugada.
+             "reading-catalogue-reaper.yml",
              # deploy-pages: el despliegue diario cambia de fecha a medianoche de Madrid (22-23 UTC).
              "deploy-pages.yml"}
 daytime = []
