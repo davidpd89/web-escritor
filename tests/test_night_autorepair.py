@@ -476,6 +476,21 @@ class AgenteSinEscritura(unittest.TestCase):
         self.assertTrue(locales)
         self.assertLessEqual(locales | {'night-autorepair'}, copiados)
 
+    def test_el_traspaso_al_lanzador_fresco_va_dentro_del_if(self):
+        """Codex P1 (#1680): en cmd, `if cond set X& lanzador` corta el if en el `&` y el lanzador fresco, que ya tiene
+        AUTOREPAIR_FRESCO, se volveria a llamar a si mismo sin fin y la vigilancia horaria no llegaria a Python.
+        Comprobacion estatica: se ejecuta en cualquier sistema, no solo en Windows."""
+        lanzador = (Path(__file__).resolve().parents[1] / 'scripts/night-autorepair.cmd').read_text(encoding='utf-8')
+        lineas = [linea.strip() for linea in lanzador.splitlines()]
+        sueltas = [linea for linea in lineas if 'lanzador-main.cmd' in linea and '>' not in linea and not linea.startswith('rem')]
+        self.assertEqual(len(sueltas), 1, sueltas)
+        i = lineas.index(sueltas[0])
+        self.assertEqual(lineas[i - 2], 'if not defined AUTOREPAIR_FRESCO (', lineas[i - 3:i + 2])
+        self.assertEqual(lineas[i + 1], ')')
+        for linea in lineas:
+            if linea.startswith('if ') and '& ' in linea:
+                self.fail(f'un `if` de una linea con & deja lo que sigue fuera de la condicion: {linea}')
+
     @unittest.skipUnless(os.name == 'nt', 'el lanzador es un .cmd')
     def test_una_copia_instalada_vieja_ejecuta_el_lanzador_de_main(self):
         """18/11-30/11: la copia instalada no copiaba turno_issues ni gh_listas y la vigilancia murio cada hora."""

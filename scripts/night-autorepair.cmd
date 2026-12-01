@@ -9,7 +9,12 @@ rem La copia instalada se quedo vieja y la vigilancia murio el 18/11 (ModuleNotF
 rem este mismo lanzador de origin/main y manda el. Sin call: no vuelve aqui
 rem y el codigo de salida llega a la tarea. Sin goto, que falla con finales de linea LF.
 if not defined AUTOREPAIR_FRESCO git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/night-autorepair.cmd > "%DIR%\lanzador-main.cmd" || exit /b 1
-if not defined AUTOREPAIR_FRESCO set "AUTOREPAIR_FRESCO=1"& "%DIR%\lanzador-main.cmd" %*
+rem El traspaso va entre parentesis: en un "if ... & orden" el & corta el if y la orden se ejecutaria siempre,
+rem tambien con AUTOREPAIR_FRESCO ya definida (el lanzador fresco se llamaria a si mismo sin fin).
+if not defined AUTOREPAIR_FRESCO (
+  set "AUTOREPAIR_FRESCO=1"
+  "%DIR%\lanzador-main.cmd" %*
+)
 rem Se copian el script y todos los modulos locales que importa (tests/test_night_autorepair.py lo exige).
 for %%M in (night-autorepair estado_local ci_checks turno_issues gh_listas) do (
   git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/%%M.py > "%DIR%\%%M.py" || exit /b 1
