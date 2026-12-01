@@ -100,6 +100,20 @@ class MainVerdeTest(unittest.TestCase):
         self.assertEqual(mv.estado([run(3, conclusion='cancelled'), run(2)])[0], 'verde')
         self.assertEqual(mv.estado([])[0], 'desconocido')
 
+    def test_la_ultima_cancelada_avisa_de_que_main_no_esta_comprobado(self):
+        rc, salida, _, _ = self.comprobar([[run(3, conclusion='cancelled'), run(2)]])
+        self.assertEqual(rc, 0)
+        self.assertIn('sin comprobar', salida)
+        self.assertNotIn('sin comprobar', self.comprobar([[run(3), run(2, conclusion='cancelled')]])[1])
+
+    def test_cada_orden_de_contratos_tiene_su_job_y_un_limite_holgado(self):
+        import yaml
+        job = yaml.safe_load((ROOT / '.github/workflows/main-contratos.yml').read_text(encoding='utf-8'))['jobs']['contratos']
+        self.assertGreaterEqual(job['timeout-minutes'], 180)
+        self.assertFalse(job['strategy']['fail-fast'])
+        self.assertEqual(len(job['strategy']['matrix']['orden']), 3)
+        self.assertEqual(sum('run-' in p.get('run', '') or 'matrix.orden' in p.get('run', '') for p in job['steps']), 1)
+
     def test_falla_abierto(self):
         def rota():
             raise RuntimeError('gh caído')

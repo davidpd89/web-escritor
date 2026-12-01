@@ -89,11 +89,16 @@ def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=
     limite = reloj() + ESPERA_MIN * 60
     while True:
         try:
-            situacion, run = estado(consulta())
+            runs = consulta()
+            situacion, run = estado(runs)
         except Exception as exc:  # noqa: BLE001 - gh caído o sin el flujo: como antes
             imprimir(f'::warning::Sin estado de {FLUJO} ({exc}): la carga sigue.')
             return None
         if situacion != 'en_curso':
+            ultima = max(runs, key=lambda r: r.get('createdAt') or '', default={})
+            if ultima.get('conclusion') == 'cancelled':  # nada la sustituyó: límite del job agotado o parada a mano
+                imprimir(f'::warning::{FLUJO} {ultima.get("databaseId")} acabó cancelada sin otra posterior: '
+                         f'{str(ultima.get("headSha", ""))[:10]} está sin comprobar.')
             return situacion, run
         if reloj() >= limite:
             imprimir(f'::warning::{FLUJO} sigue en curso tras {ESPERA_MIN} min (run {run.get("databaseId")}): la carga sigue.')

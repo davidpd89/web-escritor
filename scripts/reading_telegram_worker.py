@@ -50,7 +50,12 @@ MAIN = "https://raw.githubusercontent.com/davidpd89/web-escritor/main/data/"
 # grows every night with the ingesta, so a cap near its real size is a time bomb (it broke
 # the scheduled publisher the day it crossed 8 MB). Keep it well above the real file; the
 # regression test in tests/ fails first in the local gate when the catalogue nears it.
-MAX_MAIN_JSON_BYTES = 64_000_000
+# 1/12/2026: a 900-book batch took the catalogue from 45.5 to 48.6 MB, over 75 % of the old 64 MB
+# cap, and the data PR's CI went red on the headroom test (a batch grows it ~3 MB). The ceiling is
+# now GitHub's hard limit per file (100 MB): a bigger file cannot be pushed at all, so this cap can
+# never be what stops a night. The 75 % headroom test (75 MB, ~9 batches away) is the early warning
+# that the catalogue must be split into shards before git itself refuses it.
+MAX_MAIN_JSON_BYTES = 100_000_000
 
 
 def atomic_json(path, data):

@@ -30,7 +30,7 @@ import noche  # noqa: E402
 import presupuesto_sitio as ps  # noqa: E402
 
 FIJO = settings(derandomize=True, deadline=None, suppress_health_check=[HealthCheck.too_slow])
-CERRADOS = ('publicado', 'degradado', 'fallido', 'cancelado')
+CERRADOS = ('publicado', 'aplazado', 'degradado', 'fallido', 'cancelado')
 MOTIVOS = ('cron', 'respaldo', 'manual', 'cadena', 'reintento')
 
 
@@ -75,7 +75,7 @@ class LibroDeLaNoche(RuleBasedStateMachine):
         self.guardar(libro)
 
     @precondition(lambda self: self.viva is not None)
-    @rule(resultado=st.sampled_from(('success', 'failure', 'cancelled', 'skipped')),
+    @rule(resultado=st.sampled_from(('success', 'aplazado', 'failure', 'cancelled', 'skipped')),
           determinista=st.booleans(), codigo=st.sampled_from(('A', 'B', None)))
     def cerrar(self, resultado, determinista, codigo):
         run, intento = self.viva
@@ -89,7 +89,7 @@ class LibroDeLaNoche(RuleBasedStateMachine):
         if resultado == 'skipped':
             assert entrada is None, 'una carga omitida no deja apunte'
         else:
-            assert entrada is not None and entrada['resultado'] == noche.RESULTADOS[resultado]
+            assert entrada is not None and entrada['resultado'] == noche.RESULTADOS.get(resultado, resultado)
             self.cerradas[(self.libro['dia'], run, intento)] = entrada['resultado']
             if resultado == 'failure':
                 ok, _ = noche.toca_reintento(self.libro, self.now, run, intento)
