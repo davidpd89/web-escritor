@@ -1,41 +1,48 @@
 {
   "id": "isbn-9788494133183",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viviendas de Vizcaya 1949-1991: Historia de una promotora de vivienda creada por la Diputación de Bizkaia está dirigido a lectores interesados en la historia de la vivienda y el diseño. Su enfoque se sitúa en el ámbito del arte y el diseño, por lo que no responde a quien busca una novela o un relato de ficción.",
+      "texto": "Viviendas de Vizcaya 1949-1991: Historia de una promotora de vivienda creada por la Diputación de Bizkaia se dirige a lectores adultos interesados en la historia de la vivienda y la arquitectura. Su objeto de estudio es una promotora concreta, por lo que se aparta de los manuales generales de construcción o de las novelas históricas.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra estudia la trayectoria de una promotora de vivienda creada por la Diputación de Bizkaia durante el periodo 1949-1991. El título delimita tanto la institución como el marco temporal, mientras que su clasificación en historia y arte y diseño relaciona el asunto con la evolución de la vivienda.",
+      "evidencias": [
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 188 páginas en un volumen físico manejable para consultar y conservar. Es el único formato disponible para esta edición de Viviendas de Vizcaya 1949-1991: Historia de una promotora de vivienda creada por la Diputación de Bizkaia.",
+      "texto": "Viviendas de Vizcaya 1949-1991: Historia de una promotora de vivienda creada por la Diputación de Bizkaia está editado en tapa blanda y tiene 188 páginas. La encuadernación flexible facilita llevarlo a una biblioteca o mesa de trabajo y consultar en papel su recorrido histórico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viviendas de Vizcaya 1949-1991: Historia de una promotora de vivienda creada por la Diputación de Bizkaia puede compararse con Arde Talía: Una pieza teatral sobre el infierno de la creación artística por su relación con la historia y la actividad cultural. Gorka Pérez de la Peña estudia una promotora de vivienda vinculada a la Diputación de Bizkaia, mientras que Alba Quintas Garciandia, Ana Saiz, Talita Isla, Carmen Romero Lorenzo e Inés Galiano firman una pieza teatral centrada en la creación artística.",
+      "texto": "Viviendas de Vizcaya 1949-1991: Historia de una promotora de vivienda creada por la Diputación de Bizkaia se relaciona con ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA) por su temática arquitectónica. El primero aborda la historia de una promotora de vivienda; el segundo, de Marísa García Vergara, David Mesa Cedillo y Antonio Pizza, se centra en las redes internacionales de una revista de arquitectura.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399289510"
+        "isbn-9791387634728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "616a7ce1fe5698a1",
+  "fuente_hash": "4fbb3e2eb97b2081",
   "origen": "chatgpt-web"
 }

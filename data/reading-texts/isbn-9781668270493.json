@@ -1,41 +1,45 @@
 {
   "id": "isbn-9781668270493",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Losing Hope (Spanish edition): Buscando la redención encaja con lectores de narrativa contemporánea interesados en obras de Colleen Hoover. Su clasificación también incluye el ensayo, por lo que no se presenta exclusivamente como una obra de ficción narrativa.",
+      "texto": "Losing Hope (Spanish edition): Buscando la redención se orienta a lectores de romance que buscan una obra de Colleen Hoover en castellano. Su clasificación romántica permite distinguirla de las lecturas centradas en ensayo o divulgación. La edición reúne 320 páginas, por lo que corresponde a una novela de extensión intermedia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Losing Hope (Spanish edition): Buscando la redención reúne 320 páginas en un volumen físico que puede guardarse o prestarse. Kindle permite leer la misma obra en un dispositivo compatible, sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda de Losing Hope (Spanish edition): Buscando la redención ofrece 320 páginas impresas en castellano, adecuadas para conservar el ejemplar en una biblioteca personal. Kindle permite llevar la novela en formato digital y leerla desde un dispositivo compatible. La diferencia práctica está en preferir las páginas físicas o la portabilidad de un archivo electrónico.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Losing Hope: Buscando la redención (Titania fresh) comparte autora y título principal con Losing Hope (Spanish edition): Buscando la redención, aunque las denominaciones editoriales son distintas. Finding cinderella (Titania fresh) también es de Colleen Hoover, pero corresponde a otra obra, no a una edición identificada con el mismo título.",
+      "texto": "Losing Hope: Buscando la redención (Titania fresh) es la comparación más directa por compartir el título principal y la autoría de Colleen Hoover con Losing Hope (Spanish edition): Buscando la redención. La diferencia identificable está en la denominación editorial de ambas versiones. También puede compararse con 9 de noviembre (Bestseller), otra obra de la misma autora, aunque con un título diferente.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788410391826",
+        "isbn-9788408328100",
         "isbn-9788410391796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9b0c92d5933447a",
+  "fuente_hash": "89f97058fdd11671",
   "origen": "chatgpt-web"
 }

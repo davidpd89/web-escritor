@@ -4,46 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro se orienta a lectores a partir de 7 años interesados en combates ninja y conflictos fantásticos. La amenaza de modificar destinos, junto con una minifigura y piezas para montar, lo distancia de los cuentos realistas o puramente narrativos.",
+      "texto": "Encaja con lectores a partir de 7 años interesados en las aventuras ninja, los poderes elementales y el universo LEGO® NINJAGO. La persecución de un villano y el peligro para el Reino de las Nubes pueden resultar menos adecuados para quienes prefieren historias cotidianas sin enfrentamientos.",
       "evidencias": [
         "edad_recomendada",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de DK se publica en tapa dura, con 128 páginas en castellano. Reúne la narración de Jed King, ilustraciones en blanco y negro de Leo Trinidad, una minifigura de Euphrasia y piezas para construir a Dex.",
+      "texto": "Esta edición de DK se presenta en tapa dura e incorpora una minifigura de Euphrasia y piezas para construir a Dex. Sus 128 páginas incluyen una aventura escrita por Jed King, acompañada de ilustraciones en blanco y negro de Leo Trinidad.",
       "evidencias": [
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada es a partir de 7 años, con una extensión de 128 páginas. El volumen en tapa dura combina una historia ninja con imágenes en blanco y negro y elementos físicos para montar.",
+      "texto": "La edad recomendada comienza a partir de los 7 años, con una historia de fantasía y aventuras ambientada en LEGO® NINJAGO. El volumen tiene 128 páginas, está escrito en español y se publica en tapa dura. Además de la lectura, incorpora elementos físicos para montar un personaje.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "edicion",
+        "idioma",
+        "formato_edicion",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible en esta edición de 128 páginas. Permite alternar la lectura de la misión con la construcción de Dex a partir de las piezas incluidas y el uso de la minifigura de Euphrasia.",
+      "texto": "La tapa dura reúne las 128 páginas de la historia y los componentes LEGO® incluidos en esta edición. Es una opción física que permite alternar la lectura con la construcción de Dex y conservar el volumen junto a la minifigura de Euphrasia.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LEGO® Ninjago - El dragón Riyu, de Matt Piper, comparte el universo LEGO® Ninjago y plantea un problema relacionado con un dragón perseguido por cazadores. En cambio, LEGO® Ninjago - La pluma del destino: El ataque del guardián de los pergaminos, de Jed King, centra su conflicto en una pluma capaz de alterar destinos y en el enfrentamiento de los Maestros Elementales con un villano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9780241837993"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c231f231889f1c6f",
+  "fuente_hash": "12ee226fd9d6a633",
   "origen": "chatgpt-web"
 }

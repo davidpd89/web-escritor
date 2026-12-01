@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788408295518",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anna Kadabra. Estuche Aventuras legendarias 1 y 2 está dirigido a lectores que buscan aventuras con humor y componentes de terror. Encaja menos con quienes prefieren historias cotidianas sin elementos inquietantes o buscan un único volumen independiente.",
+      "texto": "Anna Kadabra. Estuche Aventuras legendarias 1 y 2 está dirigido a lectores infantiles que buscan fantasía y aventuras reunidas en una colección. Su planteamiento encaja menos con quienes prefieren relatos realistas o un único libro de lectura breve, ya que el estuche agrupa entregas y suma 384 páginas.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Anna Kadabra. Estuche Aventuras legendarias 1 y 2 se utiliza como un conjunto de lecturas, con las entregas identificadas en el título. Puede leerse por partes y conservarse reunido en su estuche; sus 384 páginas corresponden al conjunto, no a un juego de mesa con turnos o puntuaciones.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es tapa dura, con una extensión total de 384 páginas. Anna Kadabra. Estuche Aventuras legendarias 1 y 2 se presenta como estuche, una opción física para conservar juntas las aventuras que el título identifica como 1 y 2.",
+      "texto": "La tapa dura es la opción disponible para Anna Kadabra. Estuche Aventuras legendarias 1 y 2, presentado por Destino Infantil & Juvenil como libro de cartón. El conjunto reúne 384 páginas y su presentación en estuche permite mantener agrupadas las aventuras, tanto para guardarlas como para regalarlas.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anna Kadabra. El Gran Libro de Anna Kadabra. El despertar de las brujas: 1 comparte universo y autoría con este estuche de Pedro Mañas y David Sierra Listón. Ambos combinan aventuras, humor y terror, pero el estuche reúne las aventuras identificadas como 1 y 2, mientras que el libro afín se presenta como un volumen individual.",
+      "texto": "Marcus Pocus 9. Ruedas embrujadas comparte con este estuche la autoría de Pedro Mañas y David Sierra Listón y la temática fantástica. La diferencia está en que pertenece a otra serie, mientras que el estuche reúne las primeras aventuras legendarias de Anna Kadabra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,12 +42,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408328933"
+        "isbn-9788408324645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40093b1d1ef8bfd2",
+  "fuente_hash": "7b43370aec82e634",
   "origen": "chatgpt-web"
 }

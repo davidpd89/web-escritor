@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos de Arsène Lupin: 16 (Clásicos) encaja con lectores interesados en la narrativa clásica y en reunir relatos de un mismo autor. Sus 896 páginas forman un volumen extenso, por lo que no responde a quien busca una lectura breve o una selección reducida de cuentos.",
+      "texto": "Cuentos completos de Arsène Lupin: 16 (Clásicos) encaja con lectores de relatos clásicos que buscan historias relacionadas con el misterio y las aventuras. La recopilación de Maurice Leblanc reúne una lectura extensa de 896 páginas; se aleja de quien prefiere una única novela breve con una trama continua.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece los 896 páginas de Cuentos completos de Arsène Lupin: 16 (Clásicos) en una única edición física de Punto de Vista Editores. Es un volumen extenso que permite conservar reunido el conjunto de cuentos en papel, aunque su longitud hace que sea menos manejable que un libro breve. Es el formato disponible para esta edición.",
+      "texto": "La tapa blanda es el formato de Cuentos completos de Arsène Lupin: 16 (Clásicos), publicado en castellano por Punto de Vista Editores. Sus 896 páginas permiten reunir una colección extensa de relatos en un solo volumen físico, aunque su tamaño exige más espacio que el de un libro corto para transportarlo.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos completos de Arsène Lupin: 16 (Clásicos) puede compararse con LAS CONFIDENCIAS DE ARSÈNE LUPIN: Enigmas, audacia y metamorfosis del ladrón caballeroso, también de Maurice Leblanc. Ambos giran alrededor del mismo personaje, pero el primero se presenta como recopilación completa de cuentos y el segundo destaca las confidencias y los enigmas. El título del primero lo identifica como el n.º 16.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781807131333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd3c658b1a559768",
+  "fuente_hash": "989500d4e8bede90",
   "origen": "chatgpt-web"
 }

@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El vuelo de los gansos encaja con lectores adultos interesados en los thrillers sobre poder económico, conspiraciones y conflictos políticos contemporáneos. La amenaza contra una empresa de energías renovables estructura el enfrentamiento; resulta menos afín a quienes prefieren misterios sin intereses empresariales ni violencia organizada.",
+      "texto": "Se dirige a lectores adultos interesados en los thrillers sobre poder económico, conspiraciones y conflictos empresariales. El enfrentamiento entre una compañía de energías renovables y grupos vinculados a los combustibles fósiles determina la trama. No es una novela centrada en una investigación policial convencional ni un manual sobre transición energética.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,26 +13,41 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina intriga empresarial, thriller político y conflicto mediático. Una innovación energética enfrenta a su impulsor con grupos vinculados a los combustibles fósiles, que recurren a la desinformación y a un mercenario para impedir que el proyecto prospere.",
+      "texto": "El vuelo de los gansos plantea un thriller de conspiración empresarial y política alrededor de una innovación energética. Paul Kloster dirige Solar Alternative y se convierte en objetivo de una alianza de intereses económicos que pretende impedir el avance de su proyecto. La amenaza incluye campañas de desinformación y la contratación de un mercenario, con un conflicto que afecta tanto a la empresa como a la supervivencia de su director.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El vuelo de los gansos puede leerse en tapa blanda o Kindle. La edición de Grijalbo reúne 400 páginas con solapas, apropiadas para quien prefiere consultar y conservar un ejemplar físico; Kindle ofrece la misma obra en formato digital para leer durante los desplazamientos.",
+      "texto": "La tapa blanda con solapas contiene 400 páginas y permite leer la novela en una edición física de Grijalbo. Kindle ofrece el mismo título como alternativa de lectura digital, sin necesidad de transportar el volumen impreso. La elección depende de si se prefiere conservar el libro en papel o leerlo en un dispositivo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El año de la langosta (Crimen y misterio), de Terry Hayes, comparte con El vuelo de los gansos su pertenencia al ámbito del thriller y el misterio. La novela de Ángel Boixadós concreta ese conflicto en una empresa de energías renovables enfrentada a intereses económicos y políticos. El persa (Novela (Best Seller)), de David McCloskey, es otra referencia de narrativa de intriga, mientras que El vuelo de los gansos desarrolla una conspiración alrededor del sector energético.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408303367",
+        "isbn-9791387928612"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9ab643b34bd109c",
+  "fuente_hash": "d0c885506d1ba22e",
   "origen": "chatgpt-web"
 }

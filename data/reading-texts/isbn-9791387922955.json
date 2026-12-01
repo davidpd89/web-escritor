@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Malina se dirige a lectores de narrativa psicológica interesados en la identidad femenina, las relaciones de poder y las consecuencias de la violencia patriarcal. Su atención a la conciencia de una escritora y a sus conflictos afectivos la distancia de las novelas centradas principalmente en acontecimientos externos.",
+      "texto": "Malina, de Ingeborg Bachmann, se dirige a lectores adultos interesados en la ficción psicológica y las relaciones de poder. Su tratamiento de la identidad femenina, las estructuras patriarcales y las heridas del pasado encaja menos con quienes buscan una historia ligera o un romance convencional.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ingeborg Bachmann construye un retrato psicológico situado en la Viena de posguerra, con una escritora dividida entre dos relaciones masculinas. La tensión entre su presente y las heridas de su pasado permite abordar la fragilidad de la identidad y el peso de las estructuras sociales sobre la experiencia individual.",
+      "texto": "Malina propone una novela psicológica situada en la Viena de posguerra, centrada en una escritora cuya identidad se ve afectada por sus vínculos personales. La convivencia con un funcionario y la relación con un amante permiten explorar la dependencia emocional, el poder masculino y la violencia estructural.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Malina cuenta con edición en tapa blanda y versión Kindle, mientras que el volumen de Nórdica Libros tiene 336 páginas en castellano. La tapa blanda permite volver sobre los pasajes de su exploración psicológica en papel; Kindle ofrece esa misma lectura en formato digital para dispositivos compatibles.",
+      "texto": "Malina puede leerse en tapa blanda o en Kindle. La edición física de Nórdica Libros tiene 336 páginas y permite conservar el volumen en papel; Kindle facilita llevar la novela en un dispositivo de lectura o en el móvil sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Malina y 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) permiten establecer una comparación alrededor de las experiencias femeninas, aunque Malina desarrolla expresamente un conflicto psicológico atravesado por el poder patriarcal. Frente a ese retrato individual, el título de la obra de Andrea Menéndez Faya plantea el aprendizaje de varias mujeres.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f81e15579a57f15",
+  "fuente_hash": "43e637ab358d35cd",
   "origen": "chatgpt-web"
 }

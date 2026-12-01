@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela negra que siguen los misterios de Camilla Läckberg y los títulos de Crímenes de Fjällbacka. El título lo identifica como el n.º 12, por lo que quien busque una historia ajena a esa colección puede preferir otra lectura.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar con flexibilidad las 560 páginas de esta entrega de Crímenes de Fjällbacka. Su cubierta facilita sujetar el ejemplar durante sesiones largas, mientras que la extensión invita a distribuir la lectura en varios días.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La sombra de la sirena (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) comparte autora y colección con El Llanto de Los Muertos (Novela Negra) / The Weeper (Noir): 12 (Crímenes de Fjällbacka). Aguas muertas: Las novelas que han inspirado la famosa serie Shetland, emitida en Filmin (Principal Noir), de Ann Cleeves, ofrece otra referencia de narrativa criminal, aunque vinculada a Shetland y a una autora distinta.",
+      "texto": "Dirigido a lectores adultos de novela negra, misterio y ficción criminal que buscan una obra extensa de Camilla Läckberg. El título lo identifica como el n.º 12 de Crímenes de Fjällbacka, por lo que quien prefiera comenzar una serie desde su primera entrega puede optar por otro volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Para una novela de 560 páginas, la tapa blanda ofrece una cubierta flexible y la tapa dura aporta mayor protección a la encuadernación. Kindle permite llevar el volumen completo en un dispositivo electrónico sin cargar con el ejemplar físico. El audiolibro facilita continuar la lectura mediante la escucha durante desplazamientos o tareas cotidianas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen en directo (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) comparte autora y serie con esta novela negra, aunque corresponde a otro título. El llanto de los muertos (Los crímenes de Fjällbacka): 12 (Planeta Internacional) permite comparar otra edición de la misma obra, identificada también como el n.º 12. La diferencia relevante para el comprador está en la edición y la presentación editorial, no en la autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "edicion",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408329015",
-        "isbn-9788410424524"
+        "isbn-9788408323624",
+        "isbn-9788408325536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "078e52b0666f33dc",
+  "fuente_hash": "f958c5e5dd918609",
   "origen": "chatgpt-web"
 }

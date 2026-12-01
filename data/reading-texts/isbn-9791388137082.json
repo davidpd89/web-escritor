@@ -1,28 +1,30 @@
 {
   "id": "isbn-9791388137082",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Requiem for Gaza (Reservoir Gráfica) se dirige a quienes buscan lecturas de historia, ensayo y biografías o memorias relacionadas con Gaza. Por su orientación documental, encaja menos con lectores que prefieren novelas de ficción romántica o fantástica.",
+      "texto": "Requiem for Gaza (Reservoir Gráfica) se dirige a lectores adultos interesados en obras gráficas sobre política, historia y conflictos contemporáneos. Por su temática y enfoque documental, se aleja de las historietas de ficción y de las lecturas infantiles.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Requiem for Gaza (Reservoir Gráfica) está disponible en tapa dura, con 192 páginas en castellano. Esta encuadernación permite conservar el volumen como libro físico de consulta y protege sus páginas frente al uso habitual.",
+      "texto": "La edición de Requiem for Gaza (Reservoir Gráfica) se publica en tapa dura, con 192 páginas en castellano. Es una opción física para conservar en la biblioteca o regalar a lectores interesados en la obra gráfica de Joe Sacco y Chris Hedges.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Requiem for Gaza (Reservoir Gráfica) puede compararse con El mejor hotel de Kabul: Una historia en primera persona de Afganistán y sus gentes (Salamandra Miradas) por su vinculación con territorios marcados por acontecimientos históricos. El primero reúne la autoría de Joe Sacco y Chris Hedges y se sitúa en el ámbito del ensayo y la historia; el segundo presenta una historia en primera persona de Afganistán firmada por Lyse Doucet.",
+      "texto": "Palestina (Novela gráfica) comparte con Requiem for Gaza (Reservoir Gráfica) la autoría de Joe Sacco y el interés por Palestina, aunque se trata de títulos distintos. La guerra de los vecinos: La geopolítica dentro de un edificio también aborda cuestiones políticas mediante una obra gráfica, pero sitúa la geopolítica en el contexto de un edificio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +32,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387928360"
+        "isbn-9788411618458",
+        "isbn-9788419393906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1388812e08429916",
+  "fuente_hash": "0ecaa93ca2c9fb75",
   "origen": "chatgpt-web"
 }

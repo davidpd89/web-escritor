@@ -1,20 +1,19 @@
 {
   "id": "isbn-9791388306174",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Glifo, de Ali Smith, se dirige a lectores interesados en la relación entre imaginación, memoria histórica y responsabilidad colectiva. Su combinación de sucesos fantasmales y reflexión social se distancia de una lectura centrada exclusivamente en explicar hechos o desarrollar una aventura convencional.",
+      "texto": "Glifo se dirige a lectores adultos interesados en las relaciones familiares, la memoria y el papel de la imaginación ante los conflictos sociales. La historia de dos hermanas separadas por el tiempo incorpora elementos fantasmales, pero no plantea una novela de terror convencional.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Glifo examina la capacidad de las historias para influir en la manera de comprender el pasado y afrontar los conflictos del presente. Ali Smith utiliza una experiencia familiar atravesada por lo fantasmal para plantear cuestiones de solidaridad, resistencia, cuidado mutuo y convivencia en una sociedad dividida.",
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela contemporánea que combina una relación entre hermanas con sucesos de interpretación incierta. Ali Smith utiliza el regreso de un episodio ocurrido treinta años atrás para abordar la memoria, la distancia familiar y la capacidad de las historias para influir en nuestra manera de entender el presente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -24,25 +23,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Glifo está disponible en tapa blanda y Kindle, dos opciones para leer sus 240 páginas en castellano. La edición física de Nórdica Libros permite conservar el volumen y consultarlo en papel; Kindle facilita llevar el texto en el móvil o en un lector compatible.",
+      "texto": "La tapa blanda de Glifo reúne 240 páginas en una edición física de Nórdica Libros, adecuada para leer en papel y conservar en la biblioteca. Kindle permite llevar la misma obra en un lector electrónico o consultarla desde el móvil sin transportar el volumen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una Woolf propia y Glifo comparten la autoría de Ali Smith, por lo que permiten acercarse a dos títulos de la misma escritora. Glifo aborda la imaginación, la memoria y la solidaridad mediante una historia con elementos fantasmales; Una Woolf propia queda identificada en el catálogo por su vínculo con la autora.",
+      "texto": "Glifo y Una Woolf propia comparten la autoría de Ali Smith, aunque presentan propuestas distintas. Glifo desarrolla una ficción sobre dos hermanas, los fantasmas y la memoria colectiva, mientras que Una Woolf propia aparece vinculada a la figura literaria de la autora y a Sant Jordi. La elección depende de si se busca una historia de ficción o una lectura relacionada con la actividad literaria de Ali Smith.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387922825"
@@ -51,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4d52d1c1e82ee4c",
+  "fuente_hash": "5cfc6a86892947d5",
   "origen": "chatgpt-web"
 }

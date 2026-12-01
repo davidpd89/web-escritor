@@ -1,43 +1,54 @@
 {
   "id": "isbn-9788466396424",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Padre Pío español: La vida desconocida de Fray Sebastián de Jesús (Best Seller | Ficción), de José María Zavala, encaja con lectores interesados en la novela histórica y la narrativa contemporánea. Sus 272 páginas ofrecen una extensión intermedia; no responde tanto a quien busca fantasía o novelas de gran recorrido.",
+      "texto": "El Padre Pío español: La vida desconocida de Fray Sebastián de Jesús (Best Seller | Ficción) se orienta a lectores adultos interesados en vidas de figuras religiosas y en la espiritualidad. No responde a la búsqueda de una guía práctica de oración ni de un estudio general de historia política.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra de José María Zavala centra su atención en la vida de Fray Sebastián de Jesús, presentada desde su dimensión religiosa y biográfica. El título establece una comparación con el Padre Pío y sitúa el interés en una trayectoria personal vinculada a la espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para El Padre Pío español: La vida desconocida de Fray Sebastián de Jesús (Best Seller | Ficción), de José María Zavala. Sus 272 páginas se reúnen en un libro de bolsillo, un formato físico que permite conservar el volumen y consultarlo sin depender de una pantalla.",
+      "texto": "El Padre Pío español: La vida desconocida de Fray Sebastián de Jesús (Best Seller | Ficción) se publica en tapa blanda, dentro de la colección de bolsillo de Penguin Bolsillo. Sus 272 páginas en castellano ofrecen una edición física de tamaño manejable para transportarla y leerla fuera de casa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La madre, de José María Zavala, comparte autor con El Padre Pío español: La vida desconocida de Fray Sebastián de Jesús (Best Seller | Ficción). Ambas obras permiten comparar títulos del mismo escritor, aunque La madre se presenta en el catálogo mediante referencias a la fe, la maternidad y el perdón, mientras que El Padre Pío español lleva al lector hacia la figura de Fray Sebastián de Jesús.",
+      "texto": "Los Doce: Un retrato desconocido de los Apóstoles (Ética y Religión) comparte con El Padre Pío español: La vida desconocida de Fray Sebastián de Jesús (Best Seller | Ficción) la autoría de José María Zavala y el interés por figuras religiosas, aunque aborda a los Apóstoles en lugar de una vida individual. Últimas noticias de Jesús: Del osario de Caifás a la Sábana Santa (Historia) desplaza el foco hacia objetos y referencias históricas vinculados a Jesús.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466685368"
+        "isbn-9788467082586",
+        "isbn-9788467080629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e51db3bdf89a4b3b",
+  "fuente_hash": "9987e9503f19bcfc",
   "origen": "chatgpt-web"
 }

@@ -1,53 +1,55 @@
 {
   "id": "isbn-9791388279652",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nadie se viste como quiere se dirige a lectores interesados en la relación entre moda, normas sociales y poder. Leticia García examina quién establece las tendencias y cómo influyen en las decisiones individuales; su enfoque social se aleja de los manuales de estilismo y de las guías para combinar prendas.",
+      "texto": "Nadie se viste como quiere se dirige a lectores interesados en las relaciones entre moda, sociedad y poder. Su enfoque sobre quién establece las tendencias y quién asume sus consecuencias se aleja de los manuales prácticos de vestuario o de consejos para combinar prendas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es una lectura de ciencias humanas y sociales que utiliza la moda para analizar las relaciones de poder y las diferencias entre grupos. El planteamiento de Leticia García cuestiona hasta qué punto la elección de ropa es individual cuando existen reglas sociales sobre quién puede vestir determinadas prendas y quién establece las tendencias.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Nadie se viste como quiere está disponible en tapa blanda, con encuadernación rústica y solapas. Sus 256 páginas permiten consultar distintos pasajes sobre moda y sociedad en un volumen físico que puede transportarse y guardarse en una estantería sin la rigidez de una cubierta de cartón.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Nadie se viste como quiere y Ciencias del comportamiento (Edición especial) comparten el interés por las conductas humanas, aunque Leticia García estudia las normas sociales de la moda y Juan Manuel García Pincho (@cienciasdelcomportamiento) presenta un método de aplicación cotidiana. Las leyes fundamentales de la estupidez humana también examina comportamientos humanos, pero desde un ensayo mordaz de Carlo M. Cipolla, en lugar de centrarse en la ropa y las tendencias.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Nadie se viste como quiere examina la moda como una expresión de las estructuras sociales. Leticia García plantea preguntas sobre quién determina las normas de vestir, quién puede seguirlas y cómo la ropa interviene en la identidad que cada persona proyecta.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Nadie se viste como quiere está disponible en tapa blanda, con 256 páginas y encuadernación rústica con solapas. Esta edición física permite marcar pasajes y volver a los argumentos sobre las tendencias y las normas sociales durante la lectura.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nadie se viste como quiere y Bandidos comparten el interés por interpretar fenómenos desde su dimensión social, aunque Leticia García estudia las reglas de la moda y Eric Hobsbawm aborda el papel histórico de los bandidos. Las leyes fundamentales de la estupidez humana también pertenece al ensayo, pero centra su reflexión en el comportamiento humano en lugar de las tendencias de vestir.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388279263",
+        "isbn-9788491999454",
         "isbn-9788491995913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dea79c4b3b5eb9e",
+  "fuente_hash": "83e8cbf224288b18",
   "origen": "chatgpt-web"
 }

@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida nueva de Pedrito de Andía se dirige a lectores de narrativa contemporánea interesados en historias de crecimiento personal, primeras emociones y relaciones familiares. Su planteamiento se aleja de la fantasía y la acción para centrarse en las experiencias de un muchacho durante un verano decisivo.",
+      "texto": "La vida nueva de Pedrito de Andía se dirige a lectores interesados en las novelas de formación, las primeras emociones y los cambios de perspectiva durante la juventud. Su ambientación en una familia vasca acomodada y su atención a las relaciones personales la alejan de las narraciones centradas en aventuras o acción constante.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La vida nueva de Pedrito de Andía propone una narración centrada en un periodo de transformación personal durante el verano. La experiencia del protagonista se desarrolla entre relaciones familiares, amistades, secretos y primeras emociones, dentro de un entorno familiar acomodado.",
+      "texto": "Rafael Sánchez Mazas construye una novela de aprendizaje situada en el entorno de una familia vasca acomodada. El protagonista atraviesa un verano marcado por amistades, secretos y experiencias afectivas que alteran su percepción de aquello que consideraba estable, con una mirada centrada en el paso hacia la madurez.",
       "evidencias": [
-        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta sus 360 páginas en una edición de cartoné, con una estructura física más rígida que la de un libro de tapa blanda. Es el formato disponible para esta edición y permite conservar el volumen como ejemplar de biblioteca personal.",
+      "texto": "La vida nueva de Pedrito de Andía cuenta con una edición en tapa dura de 360 páginas, publicada por Editorial Espasa. Su encuadernación en cartoné permite conservar el ejemplar en una biblioteca personal y utilizarlo para lecturas sucesivas de esta novela de la literatura española del siglo XX.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "edicion",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida nueva de Pedrito de Andía puede ponerse en relación con 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) a través del aprendizaje y el crecimiento personal. Rafael Sánchez Mazas presenta ese proceso mediante las experiencias de un muchacho durante un verano, mientras que el título de Andrea Menéndez Faya pone el acento en mujeres que aprenden por sí mismas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "330ccdf6c503a265",
+  "fuente_hash": "73f324c8e23eaeb1",
   "origen": "chatgpt-web"
 }

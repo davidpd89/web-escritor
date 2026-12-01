@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alchemised (edición coleccionista limitada) se dirige a lectores adultos de fantasía oscura y romantasy interesados en conflictos de poder, memoria y supervivencia tras una guerra. Su historia incluye cautiverio, asesinatos, nigromancia y violencia, elementos que pueden alejar a quienes buscan fantasía ligera o relaciones románticas sin amenazas graves.",
+      "texto": "Está orientado a lectores adultos de fantasía oscura y romantasy que busquen conflictos de posguerra, nigromancia, cautiverio y recuerdos perdidos. Las ejecuciones, la represión y el control ejercido sobre la protagonista lo distinguen de una fantasía de aventuras ligera; sus 1056 páginas exigen además una lectura extensa.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina fantasía, romance y una trama de recuperación de recuerdos bajo un régimen vencedor. Helena Marino, antigua alquimista vinculada a la Resistencia, debe enfrentarse a la pérdida de memoria mientras permanece bajo el control de un inquisidor que pretende acceder a su pasado. La tensión procede tanto del cautiverio como de las consecuencias de descubrir lo ocurrido durante la guerra.",
+      "texto": "La novela plantea una fantasía de posguerra marcada por la derrota de una resistencia, la nigromancia y la recuperación de la memoria. Helena Marino, antigua alquimista y sanadora, permanece prisionera mientras sus enemigos intentan averiguar qué oculta su pasado; la relación con su carcelero forma parte del conflicto.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -22,23 +22,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alchemised (edición coleccionista limitada) se presenta en tapa dura, con 1056 páginas en castellano. Es una edición física de extensión considerable, orientada a la lectura prolongada en casa y a quienes desean conservar el volumen en su biblioteca; su denominación de coleccionista también la distingue como opción de regalo.",
+      "texto": "Alchemised (edición coleccionista limitada) se presenta en tapa dura, con 1056 páginas reunidas en un único volumen físico. Esta edición de Montena está orientada a la conservación en biblioteca y permite consultar pasajes anteriores de una trama extensa sobre memoria, guerra y secretos.",
       "evidencias": [
         "titulo",
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alchemised (edición coleccionista limitada) comparte con La maldad más dulce (La Música del Engaño 1) una ambientación fantástica marcada por la violencia y las amenazas sobrenaturales. En la novela de SenLinYu, la guerra ha terminado y el conflicto se centra en una prisionera que ha perdido parte de sus recuerdos; en la de Raven Kennedy, la aparición de los Azotes amenaza con destruir el mundo.",
+      "texto": "La maldad más dulce (La Música del Engaño 1), de Raven Kennedy, comparte con Alchemised (edición coleccionista limitada) una fantasía marcada por amenazas que afectan al mundo de sus personajes. La primera presenta seres monstruosos surgidos del caos, mientras que la obra de SenLinYu sitúa el conflicto después de una guerra, con una prisionera que intenta recuperar sus recuerdos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791387629977"
@@ -47,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24a40387359fe67c",
+  "fuente_hash": "b914602f69b93a11",
   "origen": "chatgpt-web"
 }

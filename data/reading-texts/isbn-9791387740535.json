@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Macanudo. La senda del pingüino (Reservoir Gráfica), de Liniers, se dirige a lectores que buscan cómic y novela gráfica. Quien prefiera novelas narrativas en prosa, en lugar de obras clasificadas dentro del lenguaje del cómic, encontrará aquí una propuesta de otro tipo.",
+      "texto": "Macanudo. La senda del pingüino (Reservoir Gráfica) se dirige a lectores de cómic interesados en el humor gráfico. La obra de Liniers reúne 192 páginas en una edición de Reservoir Books; por su clasificación, se diferencia de una novela convencional escrita únicamente en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 192 páginas en un volumen físico publicado por Reservoir Books. Este formato permite conservar el cómic en papel y guardarlo en una biblioteca; también resulta una opción para regalar un ejemplar encuadernado en tapa rígida.",
+      "texto": "Macanudo. La senda del pingüino (Reservoir Gráfica) se publica en tapa dura, con 192 páginas. Esta edición de Reservoir Books ofrece una cubierta rígida para conservar el volumen y consultar sus páginas ilustradas, una característica relevante en una obra de cómic y humor gráfico.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "categorias",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Macanudo. La senda del pingüino (Reservoir Gráfica) puede compararse con 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), de Francisco Ibáñez, por su relación con el cómic humorístico. La diferencia principal está en la autoría y en la obra: Liniers firma Macanudo. La senda del pingüino (Reservoir Gráfica), mientras que Francisco Ibáñez figura como autor del otro volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c916fe0e7f87044c",
+  "fuente_hash": "b5f3e2c143ecef15",
   "origen": "chatgpt-web"
 }

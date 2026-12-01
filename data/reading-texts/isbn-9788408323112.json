@@ -1,46 +1,53 @@
 {
   "id": "isbn-9788408323112",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido) está pensado para acercar a los lectores a la temática animal mediante un libro de formato breve. Sus 10 páginas lo diferencian de los cuentos ilustrados más extensos y de las obras de consulta sobre animales.",
+      "texto": "¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido) está dirigido a niños pequeños que comienzan a relacionar animales con sus sonidos. Sus 10 páginas de cartón y su propuesta sonora corresponden a una primera experiencia con libros, no a lectores que buscan cuentos extensos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "numero_paginas",
+        "edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El libro propone explorar los sonidos de los animales mediante una lectura compartida con un adulto. El niño puede observar cada página, reconocer el animal y relacionarlo con el sonido correspondiente; las 10 páginas de cartón permiten repetir esta actividad en sesiones breves.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura presenta 10 páginas en formato de libro de cartón, una combinación propia de los libros infantiles para manipular físicamente. Es la opción disponible para quien busca un ejemplar en papel, en lugar de una lectura digital.",
+      "texto": "¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido) se presenta en tapa dura, concretamente como libro de cartón de 10 páginas. Este soporte rígido facilita que los niños pequeños pasen las páginas y manipulen el volumen durante la exploración de los sonidos.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales, de Susaeta Ediciones, también gira alrededor del mundo animal, pero lo hace mediante seis cuentos ilustrados. ¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido), de Caroline Dall'Ava, se centra en los sonidos y presenta una edición de 10 páginas en formato de cartón.",
+      "texto": "100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) comparte su orientación hacia el aprendizaje durante la infancia, pero aborda figuras femeninas y su repercusión histórica. El libro de Caroline Dall'Ava propone una experiencia de iniciación lectora centrada en los sonidos de los animales, mediante un volumen de cartón de 10 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "afines_catalogo",
         "edicion",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791370341589"
+        "isbn-9788427215023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16bd4bc6e5555249",
+  "fuente_hash": "fef0257c961f2786",
   "origen": "chatgpt-web"
 }

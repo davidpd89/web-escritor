@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ESTO ES UNA GUÍA DE USO: Aproximaciones críticas para el uso del lenguaje inclusivo (Serie General Universitaria) se dirige a quienes buscan reflexionar sobre el lenguaje inclusivo desde una perspectiva crítica. Su carácter de ensayo universitario lo diferencia de un manual de gramática general o de una obra narrativa.",
+      "texto": "Dirigido a lectores adultos interesados en el lenguaje inclusivo y su análisis crítico. Su planteamiento se centra en cuestiones lingüísticas, por lo que no responde a la búsqueda de una novela ni de una lectura de ficción.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,26 +12,38 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El ensayo aborda el uso del lenguaje inclusivo mediante aproximaciones críticas, según delimita su título. Laura Arroyo Martínez y Antonio A. Caballero Gálvez sitúan la cuestión en un marco universitario, orientado al análisis del lenguaje y de sus formas de utilización.",
+      "texto": "La obra examina el uso del lenguaje inclusivo desde una perspectiva crítica. El título combina la idea de guía de uso con distintas aproximaciones al tema, dentro de una publicación de carácter universitario.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ESTO ES UNA GUÍA DE USO: Aproximaciones críticas para el uso del lenguaje inclusivo (Serie General Universitaria) se publica en tapa dura, con 260 páginas. La encuadernación rígida facilita conservar el volumen para consultas posteriores y mantenerlo en una biblioteca de estudio.",
+      "texto": "La edición en tapa dura reúne 260 páginas en castellano, publicadas por Bellaterra Edicions. Es un formato físico apropiado para conservar el volumen y volver a consultar sus apartados durante el estudio del lenguaje inclusivo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Co-crear desde los márgenes: Saberes, cuidados y resistencias urbanas: 207 (Akademeia) comparte el interés por cuestiones sociales, pero aborda saberes y resistencias urbanas en lugar del lenguaje inclusivo. Crítica literaria, periferia intelectual y disonancias.: Estudios de literatura puertorriqueña se centra en el estudio literario, frente al enfoque lingüístico de esta obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387991500",
+        "isbn-9791399238310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0e17f2391afef00",
+  "fuente_hash": "e007a2cb4d79fd04",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Escrituras Perdidas de Nag Hammadi ― Edición Library of Alexandria: Evangelios gnósticos de Tomás y Felipe, el Libro Secreto de Juan y los escritos perdidos de la Iglesia primitiva está dirigido a lectores interesados en los textos religiosos antiguos y la espiritualidad. Su orientación hacia los escritos gnósticos lo diferencia de los libros de ficción juvenil y de las guías de prácticas espirituales.",
+      "texto": "Las Escrituras Perdidas de Nag Hammadi ― Edición Library of Alexandria: Evangelios gnósticos de Tomás y Felipe, el Libro Secreto de Juan y los escritos perdidos de la Iglesia primitiva se dirige a quienes buscan textos religiosos antiguos relacionados con el gnosticismo y el cristianismo primitivo. Sus 222 páginas lo alejan de una guía breve de rituales o de una novela de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 222 páginas y reúne los textos en un volumen físico de cubierta flexible. Es el formato disponible para esta obra de Library Of Alexandria, una alternativa para quien prefiere consultar y conservar el contenido en papel.",
-      "evidencias": [
-        "titulo",
-        "editorial",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Escrituras Perdidas de Nag Hammadi ― Edición Library of Alexandria: Evangelios gnósticos de Tomás y Felipe, el Libro Secreto de Juan y los escritos perdidos de la Iglesia primitiva comparte con Guía completa de Mudras: El secreto para sentirse bien en 3 minutos está en tus manos (No ficción), de David Muñoz Moreno, Lourdes Muñoz Anaya, el interés por la espiritualidad. Se diferencia por centrarse en escritos religiosos antiguos, frente a los mudras de la guía. Artefactos mágicos: El catálogo secreto (MAGIA Y OCULTISMO), de Emanuela Brumana, Marco Guadalupi, amplía la comparación hacia la magia y el ocultismo.",
+      "texto": "Las Escrituras Perdidas de Nag Hammadi ― Edición Library of Alexandria: Evangelios gnósticos de Tomás y Felipe, el Libro Secreto de Juan y los escritos perdidos de la Iglesia primitiva comparte el ámbito religioso con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez. El primero reúne escritos antiguos atribuidos a autores antiguos, Varios; el segundo se centra, según su título, en la adopción desde una perspectiva teológica y pastoral.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,13 +22,26 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411724210",
-        "isbn-9791388139604"
+        "isbn-9791387625535"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Library Of Alexandria se presenta en tapa blanda, con encuadernación flexible y texto en castellano. Este formato permite consultar los distintos escritos en papel, marcar pasajes y volver a ellos durante el estudio.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "idioma",
+        "titulo"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
-  "fuente_hash": "8b20dd14f25a56ba",
+  "fuente_hash": "97c10ec3e64a2402",
   "origen": "chatgpt-web"
 }

@@ -4,20 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Mijaíl Bulgákov se dirige a lectores de clásicos y narrativa contemporánea. Quien busque una lectura breve encontrará una extensión de 512 páginas, más propia de una novela para leer en varias sesiones.",
+      "texto": "El maestro y Margarita se dirige a lectores adultos interesados en clásicos que combinan fantasía y humor. Su clasificación también lo sitúa dentro de la narrativa contemporánea, por lo que responde menos a quienes buscan exclusivamente aventuras fantásticas juveniles.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición conmemorativa de El maestro y Margarita (nueva traducción) (Edición conmemorativa) (Contemporánea | Narrativa) incorpora una nueva traducción y se publica en tapa dura. Penguin Bolsillo la presenta en castellano, con 512 páginas y fecha de publicación del 26 de noviembre de 2026.",
+      "texto": "Esta edición conmemorativa de El maestro y Margarita incorpora una nueva traducción y se presenta en tapa dura. Penguin Bolsillo la publica en castellano, con 512 páginas y fecha de publicación del 26 de noviembre de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
+        "editorial",
         "idioma",
         "numero_paginas",
         "fecha_publicacion"
@@ -25,15 +25,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar este volumen como ejemplar de biblioteca personal y consultarlo repetidamente sin depender de un dispositivo electrónico. Sus 512 páginas también hacen conveniente reservarle un espacio fijo de lectura, en lugar de llevarlo a diario en un bolsillo.",
+      "texto": "La tapa dura es el formato disponible de esta edición conmemorativa de 512 páginas. Su encuadernación rígida resulta apropiada para conservar el volumen en una biblioteca personal o entregarlo como regalo, mientras que su extensión requiere una lectura de cierta duración.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los huevos fatales (Contemporánea | Narrativa) comparte autoría con El maestro y Margarita y permite continuar leyendo a Mijaíl Bulgákov. A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, ofrece otra referencia que combina fantasía y humor, aunque pertenece a una propuesta de autoría distinta y vinculada a la enseñanza mágica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466378185",
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "308cd8a28db918c6",
+  "fuente_hash": "7571b8f6f42cafb2",
   "origen": "chatgpt-web"
 }

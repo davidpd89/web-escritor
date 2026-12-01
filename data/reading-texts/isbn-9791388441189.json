@@ -1,34 +1,46 @@
 {
   "id": "isbn-9791388441189",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Astrosniks se orienta a lectores que buscan cómic o novela gráfica en castellano y quieren conocer obras de Carlos Fresno, Luis Fresno y Jaume Ribera. Sus 208 páginas corresponden a una edición física de tapa dura. Por su clasificación editorial, se aparta de las novelas presentadas exclusivamente como narrativa en prosa.",
+      "texto": "Astrosniks está orientado al público infantil y juvenil interesado en los cómics de humor y ciencia ficción. Sus 208 páginas ofrecen una lectura gráfica de Carlos Fresno, Luis Fresno y Jaume Ribera, distinta de una novela convencional en prosa o de un libro de divulgación científica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Astrosniks está editado en tapa dura por Fuera Borda y reúne 208 páginas en castellano. Su cubierta rígida permite colocarlo en una estantería junto a otros cómics y conservarlo como ejemplar físico. Para regalarlo, conviene tener en cuenta que se trata de una obra de cómic y novela gráfica, no de una novela en prosa.",
+      "texto": "La edición en tapa dura de Fuera Borda reúne 208 páginas y permite mantener el cómic en una colección física. El volumen impreso facilita compartir la lectura y volver a consultar sus páginas, sin utilizar dispositivos electrónicos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benito boniato: Héroe del cómic comparte con Astrosniks la vinculación a Carlos y Luis Fresno y su orientación hacia el cómic, aunque se presenta bajo otro título y personaje. Doraemon nº 07/15: 7 (Manga Kodomo) ofrece otra referencia de lectura gráfica infantil, pero corresponde a un manga de Fujiko F. Fujio y a una serie diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388074158",
+        "isbn-9791387689681",
+        "isbn-9791388102103",
+        "isbn-9791388102080"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87a4a59f7ef29201",
+  "fuente_hash": "d44307201c0ed8dd",
   "origen": "chatgpt-web"
 }

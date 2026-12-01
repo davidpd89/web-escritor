@@ -1,43 +1,30 @@
 {
   "id": "isbn-9788418431432",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensad en Flebas (OZ EDITORIAL), de Iain M. Banks, se dirige a lectores interesados en la ciencia ficción y la fantasía. Su clasificación también incluye el ensayo, por lo que se aleja de las búsquedas centradas exclusivamente en narrativa realista.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 528 páginas de Pensad en Flebas (OZ EDITORIAL) en una edición física de Oz Editorial. Kindle ofrece el mismo título en formato digital para llevarlo en un lector electrónico o consultarlo desde el móvil.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Pensad en Flebas (OZ EDITORIAL), de Iain M. Banks, puede compararse con Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados), de Andy Weir, por su relación con la ciencia ficción. La diferencia verificable está en la edición: el primero se ofrece en tapa blanda y Kindle, mientras que el segundo se identifica por sus cantos tintados.",
+      "texto": "Pensad en Flebas (OZ EDITORIAL), de Iain M. Banks, se dirige a lectores que buscan ciencia ficción en formato de novela extensa. Sus 528 páginas suponen una lectura de cierta duración, por lo que encaja menos con quien prefiere libros breves o narraciones ajenas a este género.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 528 páginas de Pensad en Flebas (OZ EDITORIAL) en un volumen físico que puede conservarse en una estantería. Kindle permite llevar la misma obra en un dispositivo de lectura o en el móvil, sin transportar el libro impreso.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388147470"
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd31ad182b61885d",
+  "fuente_hash": "e2be8fe19e098e41",
   "origen": "chatgpt-web"
 }

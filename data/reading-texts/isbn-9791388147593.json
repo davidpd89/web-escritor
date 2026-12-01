@@ -4,55 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) se orienta a lectores de misterio, thriller y novela histórica. Sus 552 páginas y su presentación como libro de bolsillo lo alejan de quienes prefieren relatos breves o lecturas ajenas a esos géneros.",
+      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) está dirigido a lectores adultos de misterio y thriller. La editorial también lo vincula con la novela histórica, de modo que se sitúa fuera de la narrativa exclusivamente romántica o fantástica. Sus 552 páginas ofrecen una extensión propia de una novela larga.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) pertenece a Penguin Bolsillo y se identifica como edición limitada. Está prevista para febrero de 2027, con 552 páginas en castellano, encuadernación de bolsillo e ISBN 9791388147593.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) se ofrece en tapa blanda, concretamente en edición de bolsillo. Sus 552 páginas concentran una novela extensa en un formato pensado para llevar en papel, aunque conviene tener presente el grosor del volumen.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) se puede comparar con Delito: Edición limitada a precio especial (Colección Especial), también de Carme Chaparro. Comparten autoría y presentación como ediciones limitadas; el primero se identifica además con el misterio, el thriller y la novela histórica, y se publica en formato de bolsillo.",
+      "texto": "Esta edición limitada de la novela de misterio de Carme Chaparro pertenece a la colección de bolsillo de Penguin Bolsillo. El volumen reúne 552 páginas en castellano y presenta una cubierta de tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "edicion",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite leer No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) en papel, con una cubierta flexible. Sus 552 páginas hacen que resulte útil disponer de un marcapáginas para retomar la lectura entre sesiones. Como libro de bolsillo, puede transportarse sin la rigidez de una encuadernación de tapa dura.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Delito: Edición limitada a precio especial (Colección Especial) y Venganza (Crimen y misterio) son otras obras de Carme Chaparro vinculadas al ámbito del crimen y el misterio. No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) comparte autora y orientación hacia el misterio, pero su descripción editorial también incorpora la novela histórica. Delito destaca en su título la presentación como edición especial y Venganza se identifica con una colección de crimen y misterio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467085235"
+        "isbn-9788467085235",
+        "isbn-9788467083484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de84863d64f744ad",
+  "fuente_hash": "9dbd6c2045d6bf99",
   "origen": "chatgpt-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788408329312",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores desde los 5 años que practican con letras mayúsculas y buscan aventuras infantiles con humor y componentes de terror. La posibilidad de elegir la propia historia lo distingue de una narración de recorrido fijo; tampoco está orientado a quienes buscan lectura adulta.",
+      "texto": "Se dirige a niños desde los 5 años que están aprendiendo a leer con letras mayúsculas y quieren participar en las decisiones de una historia. La propuesta de detectives incorpora el misterio a esa práctica lectora; no está planteada para quienes buscan específicamente letra ligada.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,28 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 56 páginas y permite practicar la lectura en mayúsculas directamente sobre papel. Kindle traslada el libro al soporte digital y facilita llevarlo en un dispositivo compatible, mientras que la edición impresa permite pasar las páginas físicamente.",
+      "texto": "La tapa blanda permite consultar sus 56 páginas impresas y seguir las palabras en mayúsculas directamente sobre papel. Kindle ofrece esas lecturas en un dispositivo digital. La elección depende de si se prefiere practicar con un ejemplar físico o leer en pantalla.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y aprendizaje lector con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas. La diferencia está en que este libro de Los Detectives Zoopencos utiliza letra mayúscula, se dirige a niños a partir de 5 años y permite elegir la propia historia, mientras que el otro pertenece a la serie Abril Abremundos.",
+      "texto": "Comparte autora con Abril Abremundos 2 - El laberinto de las ilusiones (Montena), también firmado por Mar Benegas. La propuesta de los detectives se distingue por utilizar letra mayúscula para facilitar el aprendizaje lector desde los 5 años y permitir que cada niño elija cómo continúa la historia.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387972936"
+        "isbn-9788410298163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15fab4e7bcfec49e",
+  "fuente_hash": "d97eb938f224d961",
   "origen": "chatgpt-web"
 }

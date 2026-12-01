@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788423441105",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Falaz se dirige a lectores interesados en reconocer errores de razonamiento y entender cómo se utilizan los argumentos en los debates públicos. Su enfoque sobre tertulias, redes sociales y política encaja menos con quien busca una obra de desarrollo personal centrada exclusivamente en hábitos individuales o bienestar emocional.",
+      "texto": "Falaz se dirige a lectores adultos interesados en reconocer errores argumentativos y comprender cómo funcionan los debates públicos. Su atención a la lógica, las tertulias y las discusiones políticas lo diferencia de una introducción histórica a la filosofía o de un manual de comunicación empresarial.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,8 +12,16 @@
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Jaime Rubio Hancock estudia las falacias y los razonamientos defectuosos presentes en la conversación pública. El enfoque conecta la lógica argumentativa con ejemplos procedentes de debates políticos, medios de comunicación y redes sociales, prestando atención al uso de las emociones para obtener adhesión.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 224 páginas de Falaz en rústica con solapas, una opción para consultar en papel sus explicaciones sobre argumentos y razonamientos. Kindle permite llevar el contenido en el móvil o lector electrónico y retomarlo sin cargar con el ejemplar físico.",
+      "texto": "Falaz cuenta con 224 páginas y una edición en tapa blanda con solapas, que permite señalar ejemplos de argumentación y recuperar pasajes concretos. La versión Kindle facilita consultar el texto desde el móvil o un lector electrónico cuando surgen discusiones sobre razonamientos y falacias.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -24,20 +32,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Falaz y A la sombra del Estado coinciden en su interés por los mecanismos que influyen en el discurso público, aunque el segundo aborda el espionaje, la desinformación y el poder clandestino. Crónica de un desafío al Estado también trata cuestiones políticas, pero reconstruye los acontecimientos del Procés desde una perspectiva testimonial, mientras Falaz examina los razonamientos empleados en las discusiones.",
+      "texto": "El estado del Estado, de Enrique López López, comparte con Falaz el interés por el debate público y la política, pero examina la situación española en lugar de centrarse en los errores de razonamiento. Tomarse la religión en serio, de Charles Murray, plantea una reflexión sobre la idea de Dios, mientras que Jaime Rubio Hancock estudia la construcción de argumentos en las discusiones cotidianas.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434441057",
-        "isbn-9788423441303"
+        "isbn-9788423441037",
+        "isbn-9788423441013"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ed3c42c2d354bf9",
+  "fuente_hash": "a7bdd2346fe28ca7",
   "origen": "chatgpt-web"
 }

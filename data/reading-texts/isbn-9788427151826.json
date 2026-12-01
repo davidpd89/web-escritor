@@ -1,38 +1,44 @@
 {
   "id": "isbn-9788427151826",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las alas invisibles . se dirige a lectores interesados en la psicología y el desarrollo personal a través de relatos sobre experiencias humanas. Sus temas incluyen ansiedad, duelo, relaciones de pareja, culpa y cambios vitales; no es una novela de ficción convencional ni un manual centrado en una única dificultad.",
+      "texto": "Las alas invisibles . se dirige a lectores adultos interesados en relatos sobre el malestar emocional, las relaciones y los cambios personales. Trata experiencias como el duelo, la ansiedad y el distanciamiento de pareja; encaja menos con quien busca un manual de técnicas psicológicas o una narración de aventuras.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Itziar de Barrenengoa construye relatos de ficción inspirados en su experiencia clínica como psicóloga. Las historias presentan conflictos personales relacionados con la culpa, la pérdida, los vínculos afectivos y la identidad, acompañados de una reflexión terapéutica. El enfoque combina personajes narrativos con observaciones sobre el comportamiento humano.",
+      "evidencias": [
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 296 páginas de Las alas invisibles . en un volumen físico. Es el formato disponible para quienes prefieren leer en papel, conservar el ejemplar o incorporarlo a su biblioteca de psicología y desarrollo personal.",
+      "texto": "Las alas invisibles . se publica en tapa blanda, con 296 páginas en castellano. Su estructura de relatos permite distribuir la lectura en sesiones independientes, sin necesidad de abordar toda la obra de una vez. La edición corresponde a Ediciones Mensajero.",
       "evidencias": [
         "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abraza a la niña que fuiste: Sana las heridas del pasado y reconecta con tu interior, de Marta Segrelles, comparte con Las alas invisibles . el interés por las heridas emocionales y el desarrollo personal. Abraza a tu niño interior: Nunca es tarde para sanar tu infancia, de Victoria Cadarso, también aborda la relación entre pasado y bienestar emocional, mientras que la obra de Itziar de Barrenengoa amplía la mirada a experiencias como el duelo, la ansiedad y las relaciones de pareja.",
+      "texto": "Las alas invisibles . comparte con Abraza a la niña que fuiste: Sana las heridas del pasado y reconecta con tu interior (Best Seller | No Ficción) el interés por las heridas emocionales y su elaboración. También se aproxima a Abraza a tu niño interior: Nunca es tarde para sanar tu infancia por su atención al pasado personal, aunque Itziar de Barrenengoa utiliza relatos inspirados en casos clínicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466396417",
@@ -42,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58d5fbdf0552efc5",
+  "fuente_hash": "e3c5be2693edd33c",
   "origen": "chatgpt-web"
 }

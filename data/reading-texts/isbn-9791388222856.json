@@ -1,52 +1,62 @@
 {
   "id": "isbn-9791388222856",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance deportivo que buscan una relación marcada por la crianza, el trabajo y una despedida anunciada. Aunque Montena lo clasifica como juvenil, sus conflictos sentimentales y familiares se alejan de las historias infantiles de aprendizaje.",
+      "texto": "Perdiendo el control (edición especial) (Windy City 3) encaja con lectores adultos de romance contemporáneo ambientado en el deporte profesional. La relación entre un padre soltero y una chef que cuida a su hijo ocupa el centro de la historia; no es una novela deportiva dedicada principalmente a narrar competiciones.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto romántico enfrenta una relación que crece durante el verano con los planes profesionales y personales de sus protagonistas. Kai Rhodes necesita conciliar el béisbol con la crianza, mientras Miller Montgomery intenta avanzar en su carrera de repostería sin establecerse definitivamente en Chicago.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Perdiendo el control (edición especial) (Windy City 3) se publica en tapa dura bajo el sello Montena. Reúne 480 páginas en castellano, con fecha editorial del 28 de enero de 2027; el título la identifica como la entrega n.º 3 de Windy City.",
+      "texto": "Montena publica Perdiendo el control (edición especial) (Windy City 3) en tapa dura y castellano, con 480 páginas. Su fecha editorial es el 28 de enero de 2027; el título identifica esta entrega como Windy City 3 y la presenta expresamente como edición especial.",
       "evidencias": [
         "titulo",
+        "editorial",
         "edicion",
-        "numero_paginas",
         "idioma",
+        "numero_paginas",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición especial de 480 páginas. Su encuadernación rígida resulta práctica para conservar el volumen en una colección física o entregarlo como regalo, aunque ocupa más espacio que una edición digital.",
+      "texto": "La tapa dura es el formato disponible para esta edición especial de Perdiendo el control (edición especial) (Windy City 3). Reúne las 480 páginas en una encuadernación rígida, apropiada para conservar el volumen en una colección física y protegerlo durante sucesivas lecturas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Perdiendo el control (edición especial) (Windy City 3) comparte autora y romance deportivo con Rozando el cielo (edición especial) (Windy City 1). Mientras el primero aborda la paternidad y el béisbol, el segundo sitúa la atracción entre un jugador de hockey y una auxiliar de vuelo. Ambos títulos identifican entregas distintas de Windy City.",
+      "texto": "Jugando fuerte (edición especial) (Windy City 2) (Lo más visto) y Rozando el cielo (edición especial) (Windy City 1) comparten autora y serie con esta novela. Los títulos distinguen sus posiciones mediante los números 2, 1 y 3, respectivamente; Perdiendo el control (edición especial) (Windy City 3) desarrolla una relación vinculada al béisbol y la crianza.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388417764",
         "isbn-9791388417757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67a16b9394ecf0e7",
+  "fuente_hash": "9c408ae2f7f496c3",
   "origen": "chatgpt-web"
 }

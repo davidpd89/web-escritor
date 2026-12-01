@@ -1,20 +1,26 @@
 {
   "id": "isbn-9791388277719",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Dónde está Matilda?: Un libro de busca y encuentra (Alfaguara Clásicos), de Roald Dahl, está dirigido a quienes prefieren buscar elementos en las páginas antes que seguir una narración extensa. Su propuesta de busca y encuentra, vinculada a los clásicos y las aventuras, no responde a quien quiera una novela larga de lectura continuada.",
+      "texto": "¿Dónde está Matilda?: Un libro de busca y encuentra (Alfaguara Clásicos) está dirigido a lectores infantiles que disfrutan buscando personajes y elementos en las páginas. Su propuesta de observación y búsqueda se diferencia de las novelas con una narración continuada y de los libros de actividades destinados a adultos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "¿Dónde está Matilda?: Un libro de busca y encuentra (Alfaguara Clásicos) propone localizar a Matilda mediante una actividad de búsqueda visual. Sus 48 páginas permiten utilizarlo como juego de observación, tanto de manera individual como compartiendo la búsqueda con otra persona.",
+      "evidencias": [
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Dónde está Matilda?: Un libro de busca y encuentra (Alfaguara Clásicos) se presenta en tapa dura, con 48 páginas en castellano. La encuadernación rígida facilita conservar el volumen para repetir las búsquedas y utilizarlo como regalo físico, mientras que su extensión permite manejarlo en sesiones breves.",
+      "texto": "¿Dónde está Matilda?: Un libro de busca y encuentra (Alfaguara Clásicos) se presenta en tapa dura, con 48 páginas en castellano. La encuadernación rígida facilita manejar el volumen durante las búsquedas y conservarlo para repetir la actividad en distintas ocasiones.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -24,19 +30,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Dónde está Matilda?: Un libro de busca y encuentra (Alfaguara Clásicos) comparte personaje y autor con El Superingenioso Libro Para Colorear de Matilda / Matilda's Outrageous Coloring Adventure, de Roald Dahl. La diferencia está en la actividad anunciada por cada título: buscar y encontrar elementos en el primero y colorear en el segundo.",
+      "texto": "La terrible señorita Trunchbull y otros relatos de maldades y villanos (Alfaguara Clásicos), de Roald Dahl, comparte autor y colección con ¿Dónde está Matilda?: Un libro de busca y encuentra (Alfaguara Clásicos), pero reúne relatos en lugar de proponer una búsqueda visual. Las riquísimas recetas repulsivas de Roald Dahl: ¡38 recetas deliciosas para hacer juntos! (Alfaguara Clásicos), del mismo autor, plantea actividades de cocina en vez de localizar personajes.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073877299"
+        "isbn-9791388277771",
+        "isbn-9788419688217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8ce2dc1a42d6f90",
+  "fuente_hash": "414adbad8ff8fca2",
   "origen": "chatgpt-web"
 }

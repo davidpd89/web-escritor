@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estado de distancia: Finalista del Premio Lumen de novela (Narrativa), de Belén López Peiró, está dirigido a lectores de narrativa contemporánea. Sus 192 páginas lo sitúan en una extensión breve frente a novelas más largas; no es un ensayo ni una obra de cómic.",
+      "texto": "Estado de distancia: Finalista del Premio Lumen de novela (Narrativa) se dirige a lectores de narrativa contemporánea. Su identificación editorial como novela la diferencia de los ensayos y los manuales, por lo que encaja menos con quienes buscan una lectura práctica o de consulta.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Estado de distancia: Finalista del Premio Lumen de novela (Narrativa) es en tapa blanda y tiene 192 páginas. Su extensión permite disponer de la novela completa en un único volumen físico de Lumen.",
+      "texto": "Estado de distancia: Finalista del Premio Lumen de novela (Narrativa) se presenta en tapa blanda, con 192 páginas. La edición de Lumen en castellano ofrece una extensión relativamente contenida para una novela y un volumen flexible para la lectura en papel.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1001 Maneras de matarte, de Lourdes Tello, y Estado de distancia: Finalista del Premio Lumen de novela (Narrativa), de Belén López Peiró, permiten comparar obras de distintas autoras. El segundo título se identifica expresamente como novela contemporánea, mientras que el primero plantea desde su título una referencia a la muerte. La comparación permite distinguir sus planteamientos editoriales sin atribuirles una trama compartida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad56145c77d86ed5",
+  "fuente_hash": "386e97f4972dae84",
   "origen": "chatgpt-web"
 }

@@ -4,66 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciencia del horneado (La ciencia de la cocina) está dirigido a adultos que quieren comprender los procesos de la panadería y la repostería mientras preparan recetas. Abarca desde técnicas iniciales hasta problemas más avanzados, pero no está planteado como un recetario de cocina general ajeno al horno.",
+      "texto": "Está pensado para adultos que preparan pan o repostería y quieren comprender cómo afectan los ingredientes y la temperatura al resultado. Su combinación de recetas y explicaciones técnicas se aparta de los recetarios centrados exclusivamente en instrucciones de preparación.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La ciencia del horneado (La ciencia de la cocina) se ofrece en tapa dura, con 224 páginas destinadas a combinar consulta técnica y elaboración de recetas. El volumen físico permite mantener abiertas las instrucciones junto a los ingredientes y volver a las ilustraciones durante el trabajo en la cocina.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La ciencia del horneado (La ciencia de la cocina) y 20 minutos ¡y listo! son libros de cocina, pero Matt Adlard se concentra en explicar la técnica del horneado y Jamie Oliver plantea preparaciones para quienes disponen de poco tiempo. Al micro y listo, de Dani García, también se orienta a facilitar la cocina doméstica, aunque su propuesta gira alrededor del microondas y no de la panadería o la repostería.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9788425374074",
-        "isbn-9788467084757"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "La edición de DK se presenta en castellano, en tapa dura y con 224 páginas. Reúne explicaciones científicas sobre el horneado, ilustraciones detalladas y más de 50 recetas paso a paso, combinando contenido de consulta técnica con preparaciones prácticas.",
+      "texto": "La edición de DK se publicó en octubre de 2026, en castellano y tapa dura. Sus 224 páginas reúnen más de 50 recetas, ilustraciones detalladas y explicaciones científicas sobre los ingredientes y las técnicas de horneado.",
       "evidencias": [
         "editorial",
-        "edicion",
+        "fecha_publicacion",
+        "idioma",
         "formato_edicion",
         "numero_paginas",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Incluye más de 50 recetas paso a paso de panes, masas fermentadas, galletas, tartas y otros postres. Las explicaciones abordan la función de los ingredientes, las temperaturas y los procesos del horno, con ilustraciones y soluciones para fallos habituales; también trata elaboraciones sin gluten y veganas.",
+      "texto": "El libro combina más de 50 recetas explicadas por etapas con fundamentos científicos sobre ingredientes, temperaturas y técnicas de horno. Incluye panes, masas fermentadas, galletas, tartas y postres, además de ilustraciones y orientaciones para corregir errores habituales. También trata preparaciones veganas y sin gluten.",
       "evidencias": [
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne 224 páginas con recetas ilustradas y explicaciones técnicas para consultar mientras se cocina. Este formato permite mantener juntas las instrucciones, las imágenes y las referencias sobre temperaturas o ingredientes, además de conservar el volumen como libro de consulta.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esto es ciencia y cocina / This Is Science and Cooking comparte con La ciencia del horneado (La ciencia de la cocina) el interés por relacionar ciencia y preparación de alimentos. El libro de Matt Adlard delimita ese enfoque a la panadería y la repostería, con más de 50 recetas y explicaciones sobre ingredientes, temperatura y técnicas de horno.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073865975"
+      ]
     }
   ],
-  "descartados": [
-    "esta_edicion: cifras sin respaldo: 1",
-    "contenido_y_uso: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: contenido_y_uso, esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "0e712ecf68c10afc",
+  "fuente_hash": "acdf07f306fc160c",
   "origen": "chatgpt-web"
 }

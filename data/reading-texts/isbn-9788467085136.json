@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial) se dirige a lectores de misterio y thriller que también buscan narrativa contemporánea. Sus 288 páginas ofrecen una extensión menor que la de una novela de gran volumen; no responde a la búsqueda de ensayo o divulgación.",
+      "texto": "Se dirige a lectores adultos que buscan una novela de misterio de Agatha Christie relacionada con un asesinato. Por su género y planteamiento, encaja menos con quienes prefieren relatos románticos o novelas centradas en conflictos cotidianos sin investigación criminal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket ofrece Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial) en una presentación de bolsillo con 288 páginas. La encuadernación es de tapa blanda, el idioma es castellano y su fecha de publicación figura como 2027-01-08; el título distingue esta versión mediante la indicación de edición limitada.",
+      "texto": "Booket publica Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial) en una edición de bolsillo en castellano. Tiene 288 páginas y el título identifica expresamente esta presentación como una edición limitada dentro de la Colección Especial.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo es la presentación disponible para esta obra de 288 páginas. Su extensión y su cubierta flexible permiten llevarla para leer durante desplazamientos, sin el peso añadido de una encuadernación rígida.",
+      "texto": "La edición disponible es de tapa blanda, en formato de libro de bolsillo y con 288 páginas. Esta presentación permite llevar la novela en un bolso o mochila y leerla en papel sin manejar un volumen de gran tamaño.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
@@ -35,22 +33,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparte con Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial) la autoría de Agatha Christie y el ámbito detectivesco. El primero destaca por sus cantos tintados y un sobre sellado con la resolución del enigma; el segundo se presenta como edición limitada de bolsillo. El enigmático míster Quin, también de Agatha Christie, se diferencia por reunir doce relatos.",
+      "texto": "Asesinato en el campo de golf (Biblioteca Agatha Christie) comparte autoría con Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial) y también sitúa un asesinato en el centro del título. El primero pertenece a Biblioteca Agatha Christie, mientras que el segundo se presenta como edición limitada de la Colección Especial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "edicion",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467083934",
-        "isbn-9788408331520"
+        "isbn-9788467083507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "977ee28ff8773760",
+  "fuente_hash": "b2fbc89b6077c911",
   "origen": "chatgpt-web"
 }

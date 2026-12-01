@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes) se dirige a quienes buscan lecturas relacionadas con el misterio y el ocio, dentro de una clasificación que también incluye novela histórica. Su planteamiento editorial se aleja de los manuales de viajes centrados exclusivamente en destinos.",
+      "texto": "El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes) se orienta a lectores interesados en el misterio como entretenimiento. Su clasificación en tiempo libre lo distingue de las obras que se presentan exclusivamente como novelas históricas, aunque la editorial también lo vincula con ese género.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes) está disponible en tapa blanda, con 224 páginas en castellano. Esta edición de Grijalbo permite leerlo en papel y transportarlo sin el volumen habitual de un libro de mayor extensión.",
+      "texto": "El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes) tiene una edición en tapa blanda de 224 páginas, publicada por Grijalbo. Es un volumen físico de cubierta flexible que permite retomar la lectura y consultar páginas anteriores sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable (Ocio, entretenimiento y viajes) comparte autoría con El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes). El primero anuncia una búsqueda de pistas y ciudades en su título; el segundo presenta un asesinato como eje de su propuesta.",
+      "texto": "El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes) se relaciona con ¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable (Ocio, entretenimiento y viajes), también de Joseángel Murcia. Los dos títulos combinan misterio y entretenimiento, pero el segundo identifica una dinámica de rastreo de pistas y descarte de ciudades, mientras que el primero presenta un asesinato como asunto central.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c83fe2a091ac23e5",
+  "fuente_hash": "c347b630b299045d",
   "origen": "chatgpt-web"
 }

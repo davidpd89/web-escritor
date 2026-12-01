@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788408329282",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "GoDeik1. GoDeik y la gema maldita. Edición exclusiva: 1 (Jóvenes influencers) se dirige a lectores interesados en aventuras que combinan misterio y humor. Resulta menos afín a quienes buscan narraciones costumbristas sin enigmas o prefieren historias alejadas de la aventura.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "GoDeik1. GoDeik y la gema maldita. Edición exclusiva: 1 (Jóvenes influencers) está disponible en tapa dura y tiene 192 páginas. Esta presentación permite leerlo, prestarlo o conservarlo como ejemplar físico y mantiene la identificación de edición exclusiva que figura en el título.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "GoDeiK 2. GoDeiK y los amigos enemigos (Jóvenes influencers) comparte autoría con este libro de GoDeiK y mantiene el marco de aventuras y misterio. Los títulos distinguen los números 1 y 2, mientras que Estuche GoDeiK 1 + GoDeiK 2 (Jóvenes influencers) los presenta juntos en lugar de ofrecer únicamente este volumen.",
+      "texto": "Está dirigido al público infantil que busca aventuras con elementos de fantasía, humor y misterio. GoDeik1. GoDeik y la gema maldita. Edición exclusiva: 1 (Jóvenes influencers), de GoDeiK, tiene 192 páginas y se aleja de las lecturas centradas en situaciones realistas o en temas adultos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa dura, con 192 páginas en castellano y publicada por Destino Infantil & Juvenil. Este formato permite conservar el volumen en una estantería y utilizarlo para lecturas repetidas o como regalo físico, sin depender de un dispositivo electrónico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche GoDeiK 1 + GoDeiK 2 (Jóvenes influencers) comparte autoría y colección con esta edición exclusiva. La diferencia radica en que el estuche reúne las entregas, mientras que este volumen se dedica a la aventura de la gema maldita.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408328476",
-        "isbn-9788408328087"
+        "isbn-9788408328476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3667b0f06be2de1",
+  "fuente_hash": "438fd0cc5adc6911",
   "origen": "chatgpt-web"
 }

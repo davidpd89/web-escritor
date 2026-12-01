@@ -4,10 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprender a leer en la Escuela de Monstruos 24 - Dos artistas muy solistas, de Sally Rippin, está pensado para niños a partir de 4 años que empiezan a leer y disfrutan de historias con monstruos, canciones y situaciones entre compañeros. Su letra mayúscula, las rimas y las ilustraciones responden a la lectura inicial, por lo que encaja menos con lectores que buscan narraciones extensas y textos más complejos.",
+      "texto": "Aprender a leer en la Escuela de Monstruos 24 - Dos artistas muy solistas está pensado para niños desde los 4 años que empiezan a reconocer palabras y leer frases breves. La letra mayúscula, las rimas y los dibujos a color acompañan ese aprendizaje; no está orientado a quienes buscan narraciones largas con mayor complejidad verbal.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
         "sinopsis_editorial",
         "numero_paginas"
@@ -15,18 +14,19 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada comienza a los 4 años y el libro tiene 48 páginas en tapa blanda. Combina letra mayúscula, frases rimadas e ilustraciones a todo color para acompañar los primeros pasos en la lectura. El título identifica Aprender a leer en la Escuela de Monstruos 24 - Dos artistas muy solistas como el n.º 24 de la colección.",
+      "texto": "Es una lectura infantil recomendada a partir de 4 años, publicada en castellano por Montena. Sus 48 páginas en tapa blanda combinan texto en mayúsculas, frases rimadas e ilustraciones a todo color, con una historia sobre dos monstruos que intentan coordinar sus voces al cantar.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aprender a leer en la Escuela de Monstruos 24 - Dos artistas muy solistas se publica en tapa blanda y Kindle. La edición impresa permite recorrer sus 48 páginas y observar las ilustraciones a todo color en papel, mientras que Kindle ofrece una alternativa digital para dispositivos compatibles. La tapa blanda resulta útil para practicar la lectura con un ejemplar físico.",
+      "texto": "La tapa blanda ofrece 48 páginas para practicar la lectura con letra mayúscula y observar las ilustraciones a color en papel. Kindle permite acceder a Aprender a leer en la Escuela de Monstruos 24 - Dos artistas muy solistas en formato digital; para trabajar las palabras y los dibujos conviene utilizar una pantalla donde puedan verse con claridad.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -36,20 +36,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprender a leer en la Escuela de Monstruos 24 - Dos artistas muy solistas y Aprender a leer en la Escuela de Monstruos 25 - Magnífico y terrorífico pertenecen a la misma colección de Sally Rippin. El primero plantea un desacuerdo musical entre Nacho y Lucho, mientras que el segundo presenta una Casa del Terror ideada por Tato. Para quien sigue las historias de estos monstruos, cambia la situación que deben afrontar los personajes.",
+      "texto": "Aprender a leer en la Escuela de Monstruos 25 - Magnífico y terrorífico comparte colección y autora con Aprender a leer en la Escuela de Monstruos 24 - Dos artistas muy solistas, pero presenta una Casa del Terror en lugar de un desacuerdo musical. Aprender a leer en la Escuela de Monstruos 26 - Nevada disparatada: En letra MAYÚSCULA (libros para niños a partir de 5 años) mantiene la propuesta de lectura en mayúsculas y señala una edad de partida distinta.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9791387809829"
+        "isbn-9791387809829",
+        "isbn-9791387809843"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff6925a5b21821c1",
+  "fuente_hash": "3492ff78b5988cb2",
   "origen": "chatgpt-web"
 }

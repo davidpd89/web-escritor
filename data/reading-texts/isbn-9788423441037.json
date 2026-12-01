@@ -1,54 +1,55 @@
 {
   "id": "isbn-9788423441037",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tomarse la religión en serio se dirige a quienes buscan una reflexión sobre la fe, la ciencia y el pensamiento racional en el debate contemporáneo. Su planteamiento argumentativo se aparta de las narraciones religiosas de ficción y de los libros centrados en prácticas devocionales.",
+      "texto": "Tomarse la religión en serio se dirige a lectores adultos interesados en examinar la fe desde el razonamiento y la reflexión filosófica. Charles Murray aborda la idea de Dios en relación con la ciencia y el pensamiento racional, por lo que su enfoque se aleja de una lectura centrada exclusivamente en la práctica religiosa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Charles Murray examina la cuestión de Dios mediante un enfoque que relaciona razonamiento lógico, pruebas y reflexión personal. Tomarse la religión en serio sitúa ese examen en un contexto de tensiones entre religión, ciencia y racionalidad, con una extensión de 176 páginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Tomarse la religión en serio examina la relación entre religión, razón y conocimiento científico. Charles Murray plantea una exploración intelectual de la fe que incorpora lógica, reflexión y atención a las pruebas. El punto de partida es la posición de las creencias religiosas ante el avance del pensamiento racional.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tomarse la religión en serio está disponible en tapa blanda y Kindle. La edición física de Deusto presenta 176 páginas en rústica con solapas, que permiten consultar el texto en papel; Kindle ofrece la alternativa digital para leerlo desde el móvil o un lector electrónico.",
+      "texto": "Tomarse la religión en serio se ofrece en tapa blanda y Kindle. La edición impresa tiene 176 páginas y encuadernación rústica con solapas, adecuada para consultar pasajes y conservar anotaciones en papel. Kindle permite leer el ensayo en formato digital y transportarlo sin llevar el ejemplar físico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprendiendo de las drogas y Tomarse la religión en serio comparten el examen de asuntos que generan controversia, aunque Antonio Escohotado aborda las drogas sin prejuicios y Charles Murray reflexiona sobre la fe mediante la lógica. El estado del Estado no figura entre sus lecturas afines; A la sombra del Estado sí, pero trata el espionaje y el poder clandestino, no las creencias religiosas.",
+      "texto": "Falaz, de Jaime Rubio Hancock, comparte con Tomarse la religión en serio el interés por el razonamiento, aunque se centra en el diálogo y el discurso público. Vida de San Francisco de Asís, de Álvaro Pombo, se aproxima desde la temática religiosa, pero reconstruye una vida mediante voces de la primera comunidad franciscana. Charles Murray, en cambio, examina la fe desde la lógica y la reflexión.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788434441057",
-        "isbn-9788467084221"
+        "isbn-9788423441105",
+        "isbn-9788434440951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c92606b6c90c3cb1",
+  "fuente_hash": "cc308a19300db94d",
   "origen": "chatgpt-web"
 }

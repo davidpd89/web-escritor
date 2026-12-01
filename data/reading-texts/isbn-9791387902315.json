@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9791387902315",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Ice Age. Libroaventuras está dirigido al público infantil y a quienes buscan libros de Disney en formato de cartón. Sus 12 páginas lo distinguen de las lecturas extensas, por lo que no responde a quien quiera una novela juvenil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ice Age. Libroaventuras está disponible en tapa dura, con una edición de cartón de 12 páginas. Este formato permite manipular sus páginas rígidas y resulta práctico para compartir la lectura con niños pequeños.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clásicos Disney. Cuento de Navidad: Una historia de Mickey y sus amigos comparte con Ice Age. Libroaventuras la autoría de Disney y el público infantil. El primero gira en torno a una historia navideña protagonizada por Mickey y sus amigos, mientras que el segundo pertenece al universo de Ice Age y presenta una edición de cartón de 12 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "edicion",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419487827"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7d2fb5f1873b1438",
+  "origen": "chatgpt-web"
+}

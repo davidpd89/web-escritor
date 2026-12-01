@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak) se dirige a lectores interesados en publicaciones de historia. Por su clasificación y sus 140 páginas, se aleja de quienes buscan una novela de aventuras o una obra de ficción extensa.",
+      "texto": "Se dirige a lectores adultos interesados en publicaciones de historia y obras de extensión breve. Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak), de Ione Zuloaga, tiene 140 páginas y figura en el ámbito histórico; no responde a la búsqueda de una novela extensa de fantasía o romance.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak) se presenta en tapa blanda, con 140 páginas en castellano. Es una opción física de extensión contenida que permite consultar el texto en papel y guardarlo sin el volumen de una edición más larga.",
+      "texto": "La edición de Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak) se presenta en tapa blanda, con 140 páginas en castellano. Es una opción física de extensión contenida, adecuada para transportar y consultar en papel, publicada por Sociedad de Ciencias Aranzadi.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "AGUSTÍN PENÓN Y FEDERICO GARCÍA LORCA comparte con Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak) su vinculación con la historia. La obra de Juan Carlos García de Polavieja aborda una investigación sobre Federico García Lorca, mientras que la de Ione Zuloaga se presenta como una publicación histórica de 140 páginas.",
+      "texto": "Puede compararse con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 por su vinculación con la historia. La diferencia está en el enfoque anunciado: el segundo título se centra en mitos históricos de México, mientras que Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak) se presenta como una obra de Ione Zuloaga de 140 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788418567933"
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8f2b87fab8db4eb",
+  "fuente_hash": "5cd102d067b21de3",
   "origen": "chatgpt-web"
 }

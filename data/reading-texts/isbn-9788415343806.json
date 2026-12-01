@@ -1,42 +1,51 @@
 {
   "id": "isbn-9788415343806",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete se dirige a quienes buscan combinar una historia de Marvel con elementos físicos para jugar. Su propuesta de lectura y juego se aleja de los cómics extensos y de quienes prefieren únicamente texto narrativo.",
+      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete está dirigido a niños que quieren combinar una historia de superhéroes con el juego mediante figuras. Su formato de cartón y sus 12 páginas permiten alternar la lectura con la manipulación de los elementos incluidos. No responde a la búsqueda de una novela extensa ni de un cómic tradicional.",
       "evidencias": [
         "titulo",
-        "autores",
+        "edicion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete se ofrece en una edición de cartón, identificada entre los formatos disponibles como tapa dura. Sus 12 páginas se acompañan de figuritas y un tapete, por lo que el conjunto permite alternar la lectura del cuento con el juego físico.",
+      "modulo": "como_se_utiliza",
+      "texto": "El libro combina la lectura de un cuento de Los Vengadores con figuritas y un tapete para jugar. Primero puede leerse la historia y después utilizar las figuras sobre el tapete para representar situaciones con los personajes. Sus 12 páginas de cartón permiten integrar el libro en una actividad que alterna lectura y juego físico.",
       "evidencias": [
         "titulo",
         "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete se presenta en tapa dura, con páginas de cartón. Sus 12 páginas forman parte de un conjunto que incluye figuritas y un tapete, por lo que la experiencia combina un objeto de lectura con accesorios de juego. Es una edición física pensada para manejar sus componentes, también al compartir la actividad.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete comparte la autoría de Marvel con Spidey y su superequipo. Mi libro para llevar. La diferencia está en la propuesta: el primero reúne un cuento, figuritas y un tapete para combinar lectura y juego, mientras que el segundo se presenta como un libro para llevar.",
+      "texto": "Los Vengadores. La hora del Doctor Doom: Cuento (Marvel. Los Vengadores) comparte el universo de superhéroes y la autoría de Marvel. La diferencia está en la experiencia de lectura: este libro incorpora figuritas y un tapete para prolongar el entretenimiento mediante el juego físico.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410362604"
+        "isbn-9788410362666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "706241dac921d2f0",
+  "fuente_hash": "9eb2b096df293f22",
   "origen": "chatgpt-web"
 }

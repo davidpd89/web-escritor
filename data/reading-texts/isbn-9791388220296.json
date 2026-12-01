@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388220296",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Karateka encaja con quienes buscan testimonios deportivos sobre perseverancia y trayectorias personales alejadas de los recorridos habituales hacia la élite. Sandra Sánchez cuenta su experiencia como campeona olímpica de karate; no es una obra centrada en enseñar técnicas de combate ni una ficción deportiva.",
+      "texto": "Karateka se dirige a lectores adultos interesados en las trayectorias deportivas reales y en los obstáculos del deporte de élite. El testimonio de Sandra Sánchez trata la perseverancia y la superación desde su experiencia personal, por lo que se aleja de los manuales de entrenamiento y de las historias deportivas de ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,28 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Karateka puede leerse en tapa blanda o Kindle. La edición física de Lunwerg Editores tiene 184 páginas y se presenta en rústica con solapas, una opción para conservar o regalar el testimonio de Sandra Sánchez; Kindle permite leerlo en el móvil sin transportar el ejemplar impreso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Karateka examina el esfuerzo necesario para desarrollar una carrera en el deporte de élite cuando la trayectoria personal se aparta de los caminos habituales. Sandra Sánchez relata su experiencia como campeona olímpica de karate en primera persona. La superación, la perseverancia y su relación con el deporte articulan el testimonio.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Karateka puede leerse en tapa blanda o en Kindle. La edición física de Lunwerg Editores reúne sus 184 páginas en rústica con solapas, una opción para conservar el testimonio en papel. Kindle permite llevar la misma lectura en un dispositivo electrónico o en el móvil sin cargar con el libro.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Karateka y Trabaja como un monje budista abordan experiencias vinculadas al esfuerzo y al sentido de la actividad personal, aunque Sandra Sánchez relata una trayectoria deportiva y Shoukei Matsumoto reflexiona sobre el trabajo. También puede compararse con Cómo me gustaría contarte, de Ángel Gómez Merino: ambas parten de experiencias personales, pero Karateka sitúa el deporte en el centro.",
+      "texto": "Trabaja como un monje budista y Karateka se acercan a la experiencia personal desde ámbitos distintos. Shoukei Matsumoto reflexiona sobre el sentido del trabajo, mientras Sandra Sánchez relata su trayectoria en el karate de competición. El primero propone una exploración del trabajo y el segundo adopta la forma de un testimonio deportivo en primera persona.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,13 +42,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410427594",
-        "isbn-9788403526723"
+        "isbn-9788410427594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "682929e6ee7893ff",
+  "fuente_hash": "7f65c824a65a49a3",
   "origen": "chatgpt-web"
 }

@@ -1,54 +1,57 @@
 {
   "id": "isbn-9788408328414",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa contemporánea interesados en historias relacionadas con la familia y el contexto histórico del siglo XX. Su orientación hacia los vínculos familiares y la historia lo aleja de las lecturas centradas exclusivamente en fantasía o aventuras.",
+      "texto": "Cuando el viento hable: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos interesados en novelas que combinan historia, misterio y asuntos familiares. Sus 368 páginas y su clasificación narrativa la distinguen de los manuales de crianza y de las lecturas infantiles.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Cuando el viento hable: Edición limitada a precio especial (Colección Especial) se presenta como una tirada limitada de Booket en tapa dura. Publicada el 11 de noviembre de 2026, reúne 368 páginas en castellano y se identifica con el ISBN 9788408328414. La mención a precio especial forma parte de la denominación de esta edición.",
+      "texto": "Booket publica esta versión de Cuando el viento hable: Edición limitada a precio especial (Colección Especial) en tapa dura y castellano. La edición, fechada el 11 de noviembre de 2026, tiene 368 páginas y forma parte de una colección identificada por su carácter limitado y su precio especial.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura de Booket, con 368 páginas en castellano. Su encuadernación rígida resulta práctica para conservar el ejemplar, colocarlo en una biblioteca o entregarlo como regalo. Es una edición física para quien prefiere leer en papel.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Dime, niña bonita (Narrativa), de Laura Galve, comparte con Cuando el viento hable: Edición limitada a precio especial (Colección Especial) su orientación narrativa, aunque este último se sitúa también en el ámbito de la familia y la historia del siglo XX. Celestino antes del alba (Andanzas), de Reinaldo Arenas, es otra referencia narrativa del catálogo, con una autoría diferente y sin la identificación editorial de edición limitada que acompaña al libro de Ángela Banzas.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura es el formato disponible para esta edición de 368 páginas, publicada por Booket. Su encuadernación rígida permite mantener el ejemplar en una biblioteca personal y facilita su presentación como regalo, sin depender de un dispositivo de lectura.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el viento hable: Finalista Premio Planeta 2025 (Autores Españoles e Iberoamericanos) comparte obra y autora, Ángela Banzas, pero se identifica como una edición distinta de la Colección Especial. Estuche Premio Planeta 2025: Vera, una historia de amor + Cuando el viento hable (Autores Españoles e Iberoamericanos) incorpora también la obra de Juan del Val, mientras que esta edición de Booket contiene un único libro de 368 páginas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788411078535",
-        "isbn-9791387605964"
+        "isbn-9788408311638",
+        "isbn-9788408311560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c031db5561c665c",
+  "fuente_hash": "e804e0c7c18234e3",
   "origen": "chatgpt-web"
 }

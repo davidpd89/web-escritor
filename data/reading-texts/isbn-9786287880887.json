@@ -4,30 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes leen biografías y memorias y buscan una obra de Héctor Abad Faciolince. Por su clasificación, encaja menos con quien prefiere una novela de ficción o un ensayo histórico general; sus 320 páginas permiten valorar también la extensión antes de elegirlo.",
+      "texto": "Está orientado a lectores adultos interesados en las memorias y los relatos de vida. El olvido que seremos (Edición conmemorativa 20 aniversario con cantos pintados) / Oblivion: A Memoir (Commemorative Edition with Sprayed Edges) pertenece a la escritura autobiográfica de Héctor Abad Faciolince. No responde a la búsqueda de una novela de ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición conmemorativa del 20 aniversario se distingue por los cantos pintados y la encuadernación en tapa dura. Alfaguara la publica en castellano el 23 de marzo de 2027, con 320 páginas y el ISBN 9786287880887, datos que permiten identificar esta presentación concreta.",
+      "texto": "Es una edición conmemorativa con cantos pintados, identificada así en su título. Alfaguara la presenta en castellano, con encuadernación de tapa dura y 320 páginas. La fecha editorial indicada es el 23 de marzo de 2027, lo que permite distinguir esta publicación de otras ediciones.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
         "idioma",
-        "isbn13"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El olvido que seremos se sitúa en el ámbito de las biografías y memorias, con un enfoque ligado al relato de experiencias personales. Es una obra de Héctor Abad Faciolince y se presenta como lectura memorialística, no como manual práctico ni como estudio académico de historia.",
+      "texto": "La obra se sitúa en el terreno de las memorias personales y la reconstrucción de una vida real. Su enfoque corresponde al relato autobiográfico, con Héctor Abad Faciolince como autor, y no al desarrollo de una trama novelesca inventada. El título introduce además el olvido como referencia temática.",
       "evidencias": [
         "titulo",
         "autores",
@@ -36,17 +34,18 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción de compra recogida para esta edición es la tapa dura, con 320 páginas y cantos pintados. Es una presentación física orientada a conservar el volumen en una biblioteca o entregarlo como regalo; la encuadernación rígida también resulta útil para consultar y releer el ejemplar.",
+      "texto": "Esta publicación se ofrece en tapa dura de Alfaguara. Sus 320 páginas constituyen un volumen físico de extensión delimitada, con cantos pintados como rasgo de presentación. La encuadernación rígida favorece su conservación y permite elegirlo por sus características materiales.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, por su relación con las vivencias personales. El olvido que seremos pertenece a las biografías y memorias, mientras que el otro título sitúa esas vivencias en el Camino de Santiago. Ambos se diferencian de una lectura centrada en la ficción.",
+      "texto": "Ahora y en la hora (Hispánica) comparte autoría con El olvido que seremos (Edición conmemorativa 20 aniversario con cantos pintados) / Oblivion: A Memoir (Commemorative Edition with Sprayed Edges): ambos están firmados por Héctor Abad Faciolince. La diferencia identificable es que el segundo se presenta expresamente como unas memorias en edición conmemorativa, mientras que el primero figura con la identificación editorial Hispánica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -54,12 +53,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388099496"
+        "isbn-9788410496316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d498bc1debd123b9",
+  "fuente_hash": "481ceb95300b0a66",
   "origen": "chatgpt-web"
 }

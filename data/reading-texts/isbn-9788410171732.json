@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aby encaja con lectores de narrativa contemporánea interesados en la historia del arte, el coleccionismo y la relación entre creación intelectual y enfermedad mental. Su tratamiento de la esquizofrenia, la paranoia y el internamiento psiquiátrico puede resultar incómodo para quien busque una lectura ligera.",
+      "texto": "Aby, de Marie de Quatrebarbes, se orienta a lectores adultos interesados en la historia del arte, el coleccionismo y la representación literaria de los trastornos mentales. Su construcción mediante fragmentos y asociaciones de imágenes exige atención a la forma narrativa. No sigue el modelo de una biografía cronológica convencional.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Marie de Quatrebarbes construye en Aby una novela de base biográfica mediante fragmentos y asociaciones entre imágenes, ideas y acontecimientos históricos. La experiencia de Aby Warburg permite abordar el conflicto entre el pensamiento, los trastornos mentales y las transformaciones culturales de su época, con una estructura alejada del relato cronológico convencional.",
+      "texto": "Aby es una novela inspirada en la trayectoria intelectual y personal de Aby Warburg, historiador del arte y coleccionista de libros. Marie de Quatrebarbes utiliza una estructura de montaje que relaciona imágenes, recuerdos y documentos psiquiátricos. La narración explora su enfermedad mental y el papel de los libros durante una época marcada por la guerra y los cambios científicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aby está disponible en tapa blanda y Kindle, dos opciones para leer sus 160 páginas. La edición física de Editorial Periférica permite consultar y releer pasajes sobre papel, mientras que Kindle facilita llevar el texto en el móvil o en un lector electrónico.",
+      "texto": "Aby puede leerse en tapa blanda o Kindle. Sus 160 páginas en la edición de Editorial Periférica permiten recorrer en papel una narración construida mediante fragmentos y asociaciones de ideas. La versión Kindle facilita la lectura digital y el acceso al texto desde distintos dispositivos.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aby puede ponerse junto a 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) por el interés que ambos títulos permiten plantear sobre las trayectorias personales. La novela de Marie de Quatrebarbes se concentra en Aby Warburg y utiliza documentos clínicos y recursos de montaje. El título de Andrea Menéndez Faya plantea, en cambio, un enfoque plural sobre experiencias de mujeres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23d364e45dc07790",
+  "fuente_hash": "bbc3587813bec67e",
   "origen": "chatgpt-web"
 }

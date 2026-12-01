@@ -4,51 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los hermafroditas se dirige a lectores de ensayo interesados en la historia de la sexualidad, la clasificación del sexo y las relaciones entre derecho y medicina. Su enfoque histórico y filosófico no corresponde a quien busca una narración de ficción ni una introducción exclusivamente biológica al cuerpo humano.",
+      "texto": "Los hermafroditas se dirige a lectores adultos interesados en la filosofía de la sexualidad y la historia de las clasificaciones del sexo. Su análisis de manuscritos, procesos judiciales y criterios médicos se aleja de una narración biográfica convencional o de una introducción práctica a la sexualidad.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Los hermafroditas, publicada por Editorial Anagrama, contiene 168 páginas en castellano y se presenta en tapa blanda. Incluye un texto de Michel Foucault precedido por un prefacio de Arianna Sforzini y seguido de un epílogo de Éric Fassin, que aportan contexto a su investigación. Su fecha editorial es el 14 de octubre de 2026 y su ISBN es 9788433951069.",
+      "texto": "La edición de Los hermafroditas reúne en 168 páginas un manuscrito inédito de Michel Foucault y dos aportaciones que ayudan a interpretar su contenido. Arianna Sforzini firma el prefacio y Éric Fassin se ocupa del epílogo. Editorial Anagrama publica el conjunto en castellano y tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
+        "edicion",
         "idioma",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Los hermafroditas examina cómo las instituciones jurídicas y médicas han definido el sexo de las personas a lo largo de la historia. Michel Foucault parte del diario de Herculine Barbin y de procesos judiciales de los siglos XVI al XVIII para estudiar el tránsito desde la elección jurídica del sexo hacia su determinación médica. También distingue entre anatomía sexual y sexualidad como conceptos históricos y teóricos.",
+      "texto": "La cuestión central es cómo han cambiado las formas de determinar y reconocer el sexo de una persona. Michel Foucault examina procesos judiciales de los siglos XVI al XVIII y el diario de Herculine Barbin para estudiar el tránsito desde una atribución jurídica del sexo hacia su determinación mediante criterios médicos.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y consultar en papel las 168 páginas de Los hermafroditas, incluido el prefacio y el epílogo. La versión Kindle ofrece una alternativa digital para llevar el ensayo en un dispositivo compatible y consultar sus pasajes sin transportar el volumen físico.",
+      "texto": "La tapa blanda reúne las 168 páginas de Los hermafroditas en un volumen físico que permite consultar el manuscrito y los textos complementarios. Kindle ofrece una alternativa digital para leerlo en un dispositivo compatible y llevar el ensayo sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enfermedad mental y psicología (Contemporánea) comparte con Los hermafroditas la autoría de Michel Foucault y el interés por cuestiones relacionadas con las clasificaciones humanas. El primero se centra, desde su título, en la enfermedad mental y la psicología; Los hermafroditas estudia las relaciones históricas entre sexualidad, derecho y medicina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408322498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef18ecc8ef9f6647",
+  "fuente_hash": "af43623c3db7eecd",
   "origen": "chatgpt-web"
 }

@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788423441440",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La generación ansiosa: Por qué las redes sociales están causando una epidemia de enfermedades mentales entre nuestros jóvenes (Ciencias Humanas y Sociales) se dirige a lectores interesados en la psicología juvenil y los efectos de las redes sociales sobre la salud mental. Su planteamiento de ensayo se aleja de la ficción y de los manuales centrados en problemas individuales de pareja.",
+      "texto": "La generación ansiosa se dirige a lectores interesados en la relación entre redes sociales y salud mental juvenil. Por su enfoque de ensayo psicológico, encaja menos con quien busca una novela adolescente o un manual de actividades para niños.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Jonathan Haidt aborda la posible relación entre el uso de redes sociales y los problemas de salud mental entre los jóvenes. El título plantea una explicación de alcance generacional, mientras que su clasificación en ensayo y psicología sitúa el tratamiento en el análisis de conductas y fenómenos sociales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,7 +21,7 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de Booket reúne 384 páginas en tapa blanda para leer y consultar el ensayo en papel. Kindle facilita acceder al texto desde un lector electrónico o un móvil, y el audiolibro permite escuchar su contenido sin llevar el volumen físico.",
+      "texto": "La edición de bolsillo de Booket reúne 384 páginas en tapa blanda, una opción física para llevar y consultar. Kindle permite leer el texto desde dispositivos compatibles, mientras que el audiolibro ofrece la alternativa de escucharlo durante desplazamientos o actividades cotidianas.",
       "evidencias": [
         "edicion",
         "editorial",
@@ -23,20 +31,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La generación ansiosa: Por qué las redes sociales están causando una epidemia de enfermedades mentales entre nuestros jóvenes (Ciencias Humanas y Sociales) y Abraza a tu niño interior: Nunca es tarde para sanar tu infancia comparten el interés por la salud psicológica. Jonathan Haidt examina las redes sociales y la salud mental juvenil; Victoria Cadarso centra su libro en las experiencias de la infancia y su recuperación emocional.",
+      "texto": "La mente de los justos: Por qué la política y la religión dividen a la gente sensata (Ciencias Humanas y Sociales) comparte autor, Jonathan Haidt, pero aborda las divisiones políticas y religiosas en lugar de la salud mental juvenil. Adictos a Las Pantallas: Cómo La Cultura de la (Des)Conexión, Las Pantallas Ylas Redes Sociales Afectan a Nuestros Hijos (Y a Nosotros) / Addicted to ... Affect Our Children and Ourselves coincide en el interés por las pantallas y amplía el foco a hijos y adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410944206"
+        "isbn-9788423440924",
+        "isbn-9786076392973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e3e03a2e8af3fe6",
+  "fuente_hash": "145a5a68e3139f9b",
   "origen": "chatgpt-web"
 }

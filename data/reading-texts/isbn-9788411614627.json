@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Naruto Jump Remix nº 17/24 (Manga Shonen) está dirigido a lectores de manga shonen y de cómic japonés. Sus 552 páginas corresponden a una edición recopilatoria en tapa blanda; no es una novela de narrativa convencional.",
+      "texto": "Se dirige al público juvenil que lee manga shonen y sigue historias de fantasía y aventuras en formato cómic. Naruto Jump Remix nº 17/24 (Manga Shonen), de Masashi Kishimoto, pertenece a una colección numerada, por lo que su planteamiento se aleja de una novela independiente en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 552 páginas en un solo volumen. Es una opción física para conservar en la colección y leer sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda de Planeta Cómic contiene 552 páginas en castellano. Es un volumen físico de extensión considerable dentro del manga, pensado para leer sus páginas impresas y conservarlo junto a otros títulos de la colección.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Naruto Jump Remix nº 16/24 (Manga Shonen), de Masashi Kishimoto, comparte autoría, colección y público juvenil con Naruto Jump Remix nº 17/24 (Manga Shonen). La diferencia identificable está en la numeración: el título del primero lo identifica como el n.º 16 y el del segundo como el n.º 17, dentro de una colección de 24 entregas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411614610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "799b3ab4370253f0",
+  "fuente_hash": "b71c248b93ac3bf6",
   "origen": "chatgpt-web"
 }

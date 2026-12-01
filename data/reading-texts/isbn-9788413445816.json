@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relevante: Haz que te elijan (Alienta) se dirige a lectores interesados en el desarrollo personal y en cuestiones relacionadas con la economía y la empresa. Quien busque principalmente narrativa de ficción, romance o entretenimiento literario encontrará una propuesta de carácter práctico.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 176 páginas de Relevante: Haz que te elijan (Alienta) en una edición física de Alienta Editorial. Es el formato disponible en esta ficha y permite consultar el contenido en papel, conservarlo o llevarlo para leerlo fuera de casa.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Domina el arte de los negocios, de Brian Tracy, comparte con Relevante: Haz que te elijan (Alienta) el interés por el ámbito empresarial. La diferencia está en el enfoque: Domina el arte de los negocios se presenta como una guía sobre habilidades empresariales y liderazgo, mientras Ana Jiménez firma una obra vinculada también al desarrollo personal.",
+      "texto": "Relevante: Haz que te elijan (Alienta), de Ana Jiménez, se dirige a lectores adultos interesados en el desarrollo personal y su relación con el ámbito económico. Su orientación editorial hacia la autoayuda y la economía lo distingue de los libros dedicados exclusivamente a explicar teoría económica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Relevante: Haz que te elijan (Alienta) está disponible en tapa blanda, con 176 páginas en castellano. Esta edición de Alienta Editorial permite leer y consultar el contenido en papel, con una extensión inferior a la de muchos manuales de consulta de varios centenares de páginas.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relevante: Haz que te elijan (Alienta) puede compararse con El factor tú: Claves para comunicar con autenticidad y conseguir lo que te propongas (No ficción), de Rafa Rodrigo, por su orientación hacia objetivos personales. La diferencia visible está en el enfoque anunciado: Ana Jiménez plantea la elección por parte de otros, mientras que el título de Rafa Rodrigo destaca la comunicación personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466390514"
+        "isbn-9791388139239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0b2a4d3c40ce208",
+  "fuente_hash": "b26d80e2fa839d57",
   "origen": "chatgpt-web"
 }

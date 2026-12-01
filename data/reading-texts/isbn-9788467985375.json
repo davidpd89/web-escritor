@@ -1,41 +1,55 @@
 {
   "id": "isbn-9788467985375",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minecraft 09 encaja con lectores que siguen el manga de Minecraft y disfrutan de las aventuras de Niko y sus compañeros. Su formato de cómic y novela gráfica lo sitúa en la narrativa visual; no está planteado como una guía de juego ni como un manual de Minecraft.",
+      "texto": "Minecraft 09 se dirige a lectores infantiles interesados en las aventuras gráficas ambientadas en el universo del videojuego Minecraft. Su historia de exploración, amistad y búsqueda familiar se aleja de los manuales de construcción o de instrucciones para jugar.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La lectura combina aventura fantástica y vínculos entre compañeros dentro del universo de Minecraft. Kazuyoshi Seto desarrolla el recorrido de Niko y su grupo hasta el enfrentamiento con el Dragón de Ender, en una historia presentada en formato manga.",
+      "modulo": "como_se_utiliza",
+      "texto": "Minecraft 09 se lee como un manga de aventuras, siguiendo a Niko y sus compañeros durante su recorrido por el mundo de Minecraft. La historia permite reconocer criaturas y escenarios del videojuego mientras desarrolla una búsqueda relacionada con el padre del protagonista.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne sus 192 páginas en un volumen físico, manejable para leer en papel y conservar junto a otros números de la colección. Es el formato disponible de Minecraft 09, publicado por Norma Editorial.",
+      "texto": "La edición en tapa blanda de Minecraft 09 contiene 192 páginas en castellano y está publicada por Norma Editorial. Su presentación física permite seguir las viñetas del manga y guardar el ejemplar junto a otros volúmenes de la serie.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Minecraft 07: 7 y Minecraft 10 comparten con Minecraft 09 el universo de Minecraft y la autoría de Kazuyoshi Seto. Frente a esos títulos, Minecraft 09 se identifica por el enfrentamiento con el Dragón de Ender y por la búsqueda del padre de Niko; el título lo identifica como el n.º 09.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985399",
+        "isbn-9788467971040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cec92791cc154393",
+  "fuente_hash": "d767fbf29dfa4b99",
   "origen": "chatgpt-web"
 }
