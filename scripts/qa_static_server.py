@@ -15,10 +15,13 @@ from __future__ import annotations
 import argparse
 import functools
 import mimetypes
+import os
 import re
 import sys
 import tempfile
 import threading
+import time
+import urllib.error
 import urllib.request
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -29,15 +32,47 @@ import reading_cover_store as cover_store  # noqa: E402
 
 CACHE = Path(tempfile.gettempdir()) / 'qa-covers-store-cache'
 _lock = threading.Lock()
+_locks: dict[str, threading.Lock] = {}
 mimetypes.add_type('image/webp', '.webp')
 # Solo nombres planos de imagen: nada de rutas, «..» ni otros tipos (el servidor nunca sirve HTML del almacén).
 STORE_NAME = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpg|jpeg|png|avif)')
 mimetypes.add_type('image/avif', '.avif')
 
 
-def _get(url: str) -> bytes:
-    with urllib.request.urlopen(url, timeout=30) as response:  # noqa: S310 (URL https del manifiesto)
-        return response.read()
+# GitHub Pages responde 429/5xx cuando la QA pide cientos de portadas a la vez: eso no es una portada que falte.
+REINTENTABLES = {429, 500, 502, 503, 504}
+# Tope opcional de intentos por portada (QA_COVERS_MAX_INTENTOS); 0 = sin tope, manda el servicio.
+MAX_INTENTOS = int(os.environ.get('QA_COVERS_MAX_INTENTOS', '0') or 0)
+
+
+def _espera(error: Exception, intento: int) -> float:
+    """Retry-After del servicio si lo da; si no, espera exponencial (1, 2, 4… hasta 60 s)."""
+    headers = getattr(error, 'headers', None)
+    valor = headers.get('Retry-After') if headers else None
+    if valor:
+        try:
+            return max(0.0, float(valor))
+        except ValueError:
+            pass
+    return float(min(60, 2 ** intento))
+
+
+def _get(url: str, *, opener=urllib.request.urlopen, sleep=time.sleep) -> bytes:
+    intento = 0
+    while True:
+        try:
+            with opener(url, timeout=30) as response:  # noqa: S310 (URL https del manifiesto)
+                return response.read()
+        except urllib.error.HTTPError as error:
+            if error.code not in REINTENTABLES:
+                raise
+            fallo = error
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            fallo = error
+        intento += 1
+        if MAX_INTENTOS and intento >= MAX_INTENTOS:
+            raise fallo
+        sleep(_espera(fallo, intento - 1))
 
 
 def store_file(path: str, served: Path, root: Path = cover_store.ROOT, *, get=_get) -> Path | None:
@@ -52,11 +87,15 @@ def store_file(path: str, served: Path, root: Path = cover_store.ROOT, *, get=_g
     if (served / 'assets/reading-covers' / name).is_file():
         return None
     cached = CACHE / name
-    if not cached.is_file():
-        content = cover_store.read_bytes(path, root, get=get)
-        with _lock:
+    with _lock:
+        name_lock = _locks.setdefault(name, threading.Lock())
+    with name_lock:  # varios hilos con la misma portada: una sola descarga
+        if not cached.is_file():
+            content = cover_store.read_bytes(path, root, get=get)
             CACHE.mkdir(parents=True, exist_ok=True)
-            cached.write_bytes(content)
+            tmp = cached.with_name(cached.name + f'.{threading.get_ident()}.part')
+            tmp.write_bytes(content)
+            tmp.replace(cached)
     return cached
 
 

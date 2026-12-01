@@ -126,7 +126,15 @@ net = ('| Errors | 2 |\n'
        '* [ERROR] <https://www2.philosophy.su.se/wikforss/> (at 183:1597) | Network error: received fatal alert: HandshakeFailure\n')
 assert module.timeout_urls(net) == ['https://hplovecraft.com/', 'https://www2.philosophy.su.se/wikforss/']
 assert module.third_party_faults(net) == {'https://www2.philosophy.su.se/wikforss/': 'certificado TLS del sitio caducado o inválido'}
-for invalid in ['| Errors | 1 |\n* [ERROR] <https://example.org/> | Network error: dns error: failed to lookup address',
+# A server's own TLS InternalError (tiktok.com, 2026-11-30) is rechecked, never excused: only a real 2xx clears it.
+tls = ('| Errors | 2 |\n'
+       '* [ERROR] <https://www.tiktok.com/@x> (at 1:1) | Network error: received fatal alert: InternalError\n'
+       '* [ERROR] <https://www.tiktok.com/@x> (at 1:1) | Error (cached)\n')
+assert module.timeout_urls(tls) == ['https://www.tiktok.com/@x']
+assert module.third_party_faults(tls) == {}
+for invalid in ['| Errors | 1 |\n* [ERROR] <https://davidportodiaz.com/> | Network error: received fatal alert: InternalError',
+                '| Errors | 1 |\n* [ERROR] <https://example.org/> | Network error: received fatal alert: UnrecognisedName',
+                '| Errors | 1 |\n* [ERROR] <https://example.org/> | Network error: dns error: failed to lookup address',
                 '| Errors | 1 |\n* [ERROR] <https://davidportodiaz.com/> | Network error: received fatal alert: HandshakeFailure']:
     try:
         module.timeout_urls(invalid)

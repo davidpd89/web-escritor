@@ -42,8 +42,13 @@ function toRoute(relHtmlPath) {
   return '/' + relHtmlPath;
 }
 
-const routes = collectHtmlFiles(DIST).map(toRoute).sort();
-assert(routes.length > 50, `expected the full public site (>50 pages), found ${routes.length} -- build likely broken`);
+const allRoutes = collectHtmlFiles(DIST).map(toRoute).sort();
+assert(allRoutes.length > 50, `expected the full public site (>50 pages), found ${allRoutes.length} -- build likely broken`);
+// SITEWIDE_SHARD=i/n reparte las páginas entre n jobs (con ~14.000 páginas un solo job pasaba de los 40 min).
+const [SHARD_INDEX, SHARD_COUNT] = (process.env.SITEWIDE_SHARD || '0/1').split('/').map(Number);
+assert(Number.isInteger(SHARD_INDEX) && Number.isInteger(SHARD_COUNT) && SHARD_COUNT >= 1 && SHARD_INDEX >= 0 && SHARD_INDEX < SHARD_COUNT,
+  `SITEWIDE_SHARD inválido: ${process.env.SITEWIDE_SHARD}`);
+const routes = allRoutes.filter((_, i) => i % SHARD_COUNT === SHARD_INDEX);
 
 const MIME = new Map([
   ['.html', 'text/html; charset=utf-8'], ['.css', 'text/css; charset=utf-8'],
@@ -54,24 +59,28 @@ const MIME = new Map([
   ['.woff2', 'font/woff2'], ['.woff', 'font/woff'], ['.ico', 'image/x-icon'],
   ['.ics', 'text/calendar'], ['.webmanifest', 'application/manifest+json'],
 ]);
+// Lee sin comprobar antes (comprobar y luego leer es una carrera). Solo «no está» es null; otro error no se calla.
+const readIfFile = (file) => {
+  try {
+    return fs.readFileSync(file);
+  } catch (error) {
+    if (['ENOENT', 'EISDIR', 'ENOTDIR'].includes(error.code)) return null;
+    throw error;
+  }
+};
 const server = createServer((req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   let clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
   if (clean === '' || clean.endsWith('/')) clean += 'index.html';
   const file = path.join(DIST, clean);
-  if (!file.startsWith(DIST) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
-    const notFound = path.join(DIST, '404.html');
-    if (fs.existsSync(notFound)) {
-      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
-      res.end(fs.readFileSync(notFound));
-    } else {
-      res.writeHead(404);
-      res.end();
-    }
+  const body = file.startsWith(DIST) ? readIfFile(file) : null;
+  if (body === null) {
+    res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+    res.end(readIfFile(path.join(DIST, '404.html')) ?? '');
     return;
   }
   res.writeHead(200, { 'Content-Type': MIME.get(path.extname(file).toLowerCase()) || 'application/octet-stream' });
-  res.end(fs.readFileSync(file));
+  res.end(body);
 });
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const ORIGIN = `http://127.0.0.1:${server.address().port}`;
@@ -155,4 +164,4 @@ if (findings.length) {
   }
   process.exit(1);
 }
-console.log(`Sitewide console-error audit: PASS (${routes.length} published pages, zero console/network errors).`);
+console.log(`Sitewide console-error audit: PASS (${routes.length} published pages${SHARD_COUNT > 1 ? ` in shard ${SHARD_INDEX}/${SHARD_COUNT} of ${allRoutes.length}` : ''}, zero console/network errors).`);

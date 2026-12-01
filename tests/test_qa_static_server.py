@@ -77,6 +77,43 @@ class StoreBytes(unittest.TestCase):
             httpd.shutdown()
 
 
+class Reintentos(unittest.TestCase):
+    """Un 429/503 de Pages no es una portada que falte: se reintenta respetando Retry-After."""
+
+    def opener(self, respuestas):
+        import email.message
+        import io
+        import urllib.error
+
+        def abrir(url, timeout):
+            r = respuestas.pop(0)
+            if isinstance(r, int):
+                h = email.message.Message()
+                if r == 429:
+                    h['Retry-After'] = '7'
+                raise urllib.error.HTTPError(url, r, 'x', h, io.BytesIO())
+            return io.BytesIO(r)
+        return abrir
+
+    def test_429_y_503_se_reintentan_con_retry_after_o_exponencial(self):
+        esperas = []
+        datos = server._get('https://x/a.webp', opener=self.opener([429, 503, 503, b'IMG']), sleep=esperas.append)
+        self.assertEqual((datos, esperas), (b'IMG', [7.0, 2.0, 4.0]))
+
+    def test_404_no_se_reintenta(self):
+        import urllib.error
+        esperas = []
+        with self.assertRaises(urllib.error.HTTPError):
+            server._get('https://x/a.webp', opener=self.opener([404, b'IMG']), sleep=esperas.append)
+        self.assertEqual(esperas, [])
+
+    def test_tope_opcional_por_entorno(self):
+        import urllib.error
+        from unittest.mock import patch
+        with patch.object(server, 'MAX_INTENTOS', 2), self.assertRaises(urllib.error.HTTPError):
+            server._get('https://x/a.webp', opener=self.opener([503, 503, b'IMG']), sleep=lambda s: None)
+
+
 class Workflows(unittest.TestCase):
     def test_ningun_workflow_usa_http_server_plano(self):
         plain = re.compile(r'python3? -m http\.server')
