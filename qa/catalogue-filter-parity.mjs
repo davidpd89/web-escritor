@@ -12,6 +12,11 @@ import { FACETS, filtrar } from './catalogue-filter-reference.mjs';
 
 const origin = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
 const TOTAL = Number(process.env.QA_PARITY_QUERIES || 2000);
+// Cada consulta filtra el catálogo entero dentro de la página: con 2000 consultas fijas el paso crecía con el catálogo
+// hasta agotar el tope del job (10 min con 16 390 libros, 01/12). Las consultas deterministas (órdenes, selects, cada
+// valor de faceta) corren siempre; las aleatorias, al menos MIN y luego hasta TOTAL o hasta agotar el presupuesto.
+const MIN_RANDOM = Number(process.env.QA_PARITY_MIN_RANDOM || 300);
+const BUDGET_MS = Number(process.env.QA_PARITY_BUDGET_S || 240) * 1000;
 const SEED = Number(process.env.QA_PARITY_SEED || 20261118);
 const PAGE_SIZE = 24;
 
@@ -112,16 +117,19 @@ try {
   for (const o of ordenes) consultas.push([['orden', o]]);
   for (const k of Object.keys(controls.selects)) if (k !== 'orden') for (const x of opciones(k)) consultas.push([[k, x]]);
   for (const kv of valoresFaceta) consultas.push([kv], [kv, ...extra()]);
-  while (consultas.length < TOTAL) {
+  const fijas = consultas.length;
+  while (consultas.length < Math.max(TOTAL, fijas + MIN_RANDOM)) {
     const n = 2 + (chance(0.4) ? 1 : 0), xs = [];
     for (let i = 0; i < n; i++) xs.push(pickOne(valoresFaceta));
     if (chance(0.25)) xs.push(['q', textos()]);
     consultas.push([...new Map(xs.map(kv => [kv.join('='), kv])).values(), ...extra()]);
   }
 
-  let paginas = 0;
+  let paginas = 0, hechas = 0;
   const t0 = Date.now();
   for (const [i, entradas] of consultas.entries()) {
+    if (i >= fijas + MIN_RANDOM && Date.now() - t0 > BUDGET_MS) break;
+    hechas++;
     const params = new URLSearchParams(entradas);
     // Primero sin página para conocer el total; luego página intermedia o última si hay más de una.
     let real = await aplicar(params.toString());
@@ -146,9 +154,9 @@ try {
   assert.deepEqual(errors, [], 'errores de JavaScript en la página');
   if (fallos.length) {
     console.error(fallos.join('\n'));
-    throw new Error(`${fallos.length} consultas sin paridad (de ${consultas.length})`);
+    throw new Error(`${fallos.length} consultas sin paridad (de ${hechas})`);
   }
-  console.log(`OK paridad del motor de filtros: ${consultas.length} consultas (${paginas} con página > 1) sobre ${libros.length} libros, semilla ${SEED}, ${Math.round((Date.now() - t0) / 1000)} s`);
+  console.log(`OK paridad del motor de filtros: ${hechas} consultas (${fijas} fijas, ${hechas - fijas} aleatorias de ${consultas.length - fijas}) (${paginas} con página > 1) sobre ${libros.length} libros, semilla ${SEED}, ${Math.round((Date.now() - t0) / 1000)} s`);
 } finally {
   await browser.close();
 }
