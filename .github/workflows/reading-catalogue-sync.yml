@@ -277,13 +277,16 @@ jobs:
         if: success() && !inputs.dry_run && steps.libro.outputs.cargar == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
         shell: bash
         run: |
           set -euo pipefail
           # Also while saved data branches remain (Fable F8): several checkpoints used to need several nights.
           read -r accepted saved query <<< "$(python -c "import json,pathlib;p=pathlib.Path('.ci/reading-intake/publisher-report.json');s=json.loads(p.read_text(encoding='utf-8')).get('stats',{}) if p.exists() else {};print(int(s.get('accepted',0)),int(s.get('checkpoints_restantes',0)),int(s.get('consulta_pendiente',0)))")"
           if python scripts/noche.py cadena --aceptados "$accepted" --guardadas "$saved" --consulta-pendiente "$query"; then
-            gh workflow run reading-catalogue-sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f motivo=cadena
+            bash scripts/despachar_carga.sh cadena
             echo "Next night batch dispatched (accepted $accepted, saved $saved, query pending $query)." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Retry a failed night batch
@@ -295,11 +298,14 @@ jobs:
         if: failure() && !inputs.dry_run && steps.libro.outputs.cargar == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
         shell: bash
         run: |
           set -euo pipefail
           if python scripts/noche.py reintento; then
-            gh workflow run reading-catalogue-sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f motivo=reintento
+            bash scripts/despachar_carga.sh reintento
             echo "Failed batch: one retry dispatched (recovers the saved data branch)." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Read-only live provider pilot
