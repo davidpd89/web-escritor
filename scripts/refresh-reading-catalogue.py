@@ -915,6 +915,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # Un libro que incumple el contrato sale del lote (o vuelve a su versión publicada) en vez de pararlo.
     held_path = ROOT / reading_quarantine.QUARANTINE
     held_before = {h['libro']['id'] for h in read_json(held_path)['libros']} if held_path.exists() else set()
+    cover_store.reconcile_local(ROOT)
     quarantined = reading_quarantine.apply(ROOT)
     # Una regla corregida libera libros apartados: eso también se publica, aunque no haya novedades.
     released = held_before - {h['libro']['id'] for h in quarantined}
@@ -1013,6 +1014,11 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     drop_checkpoint(checkpoint)
 
 
+def firma_validacion(exc):
+    """Firma estructurada de un fallo de validación para el libro de la noche: regla y libro, nunca el texto."""
+    return f'validación: {getattr(exc, "regla", None) or "regla sin nombre"} · {getattr(exc, "libro", None) or "sin libro"}'
+
+
 def main(publish):
     try:
         refresh(publish=publish)
@@ -1028,6 +1034,12 @@ def main(publish):
         # guardado, así la cadena nocturna sigue (checkpoints_restantes) y la reanudación fusiona sin volver a consultar.
         print(f'::warning::{exc}; la siguiente carga reanuda la PR', flush=True)
         chain_report(0, pr_abierta=str(exc))
+    except reading_quarantine.build.ValidationError as exc:
+        # Una regla del catálogo que llega hasta aquí no se arregla repitiendo la carga: con el mismo código y el mismo
+        # punto de guardado da lo mismo (1/12: tres cargas seguidas en 7 min con `portada corrupta`, noche agotada con
+        # MAX_FALLIDOS y 900 libros sin publicar). La firma sale de los atributos del error, no de su texto.
+        publisher.publication.anotar_fallo([firma_validacion(exc)])
+        raise
 
 
 if __name__ == '__main__':
