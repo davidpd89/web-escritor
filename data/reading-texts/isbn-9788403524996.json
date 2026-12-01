@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788403524996",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fuego y raíz: Cancionero (Primera persona), de Gata Cattana, se dirige a quienes buscan textos vinculados a la poesía, el ensayo y la expresión artística. Su identificación como cancionero lo diferencia de una novela convencional; encaja menos con lectores que esperan una trama narrativa continua.",
+      "texto": "Fuego y raíz: Cancionero (Primera persona), de Gata Cattana, se dirige a lectores interesados en la poesía y en textos vinculados a la canción. Su condición de cancionero lo distingue de una novela narrativa y de los manuales de composición musical.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,17 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fuego y raíz: Cancionero (Primera persona) está disponible en tapa dura, con 208 páginas en castellano. La encuadernación rígida resulta práctica para conservar el volumen y regalar una edición física, además de facilitar su consulta repetida como cancionero.",
+      "texto": "Fuego y raíz: Cancionero (Primera persona) está disponible en tapa dura y Kindle. La edición física de Aguilar reúne 208 páginas en cubierta rígida, mientras que Kindle permite consultar el cancionero desde un dispositivo electrónico y prescindir del volumen impreso durante los desplazamientos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fuego y raíz: Cancionero (Primera persona) comparte el ámbito poético con Poeta en Nueva York (edición especial con cantos tintados) (Literatura ilustrada). La obra de Gata Cattana se identifica como cancionero y también pertenece al ensayo y al arte, mientras que la de Federico García Lorca y Ricardo Cavolo destaca por su presentación ilustrada. Son aproximaciones distintas a la relación entre palabra y expresión artística.",
+      "texto": "Fuego y raíz: Cancionero (Primera persona) puede compararse con La escala de Mohs (Best Seller | Ficción), también vinculada a Gata Cattana, y Cancionero popular: Obra musical (Biblioteca Lorca), de Federico García Lorca. El primero comparte autoría con La escala de Mohs, mientras que Cancionero popular y Fuego y raíz coinciden en su relación explícita con las canciones y la creación escrita.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +31,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388220272"
+        "isbn-9791387871826",
+        "isbn-9791387766283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "622cda5061000ede",
+  "fuente_hash": "8748b166a82e38f8",
   "origen": "chatgpt-web"
 }

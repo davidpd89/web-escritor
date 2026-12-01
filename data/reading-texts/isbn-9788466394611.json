@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788466394611",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El año del Mono se dirige a lectores adultos interesados en la narrativa contemporánea de carácter autobiográfico y reflexivo. Patti Smith entrelaza desplazamientos, recuerdos y escenas imaginadas, una propuesta menos próxima a quien prefiera una trama de ficción convencional con acontecimientos estrictamente cronológicos.",
+      "texto": "El año del Mono se dirige a lectores adultos interesados en las memorias personales de Patti Smith, sus viajes y sus reflexiones sobre el paso del tiempo. La mezcla de recuerdos, encuentros y episodios imaginados se aleja de una biografía estrictamente cronológica centrada en datos profesionales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,40 +14,53 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El año del Mono combina recuerdos personales, desplazamientos y episodios imaginados en una narración vinculada a Patti Smith. El relato comienza durante la Nochevieja de 2015 y recorre lugares como Santa Cruz, Arizona y Manhattan, entre encuentros, amistades y reflexiones sobre el paso del tiempo.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Penguin Bolsillo se publica en formato de bolsillo, en español, con 224 páginas. El volumen incorpora un epílogo que Patti Smith escribió a partir de los acontecimientos de 2020, prolongando el recorrido autobiográfico que comienza en la Nochevieja de 2015.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La edición de El año del Mono publicada por Penguin Bolsillo el 2026-10-15 contiene 224 páginas y se presenta en formato de bolsillo. El texto incorpora un epílogo relacionado con los acontecimientos de 2020, que amplía el recorrido temporal de la narración.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El año del Mono aborda el envejecimiento, la amistad y la memoria desde las experiencias personales de Patti Smith. La enfermedad de Sandy Pearlman da lugar a reflexiones sobre los vínculos afectivos y el paso del tiempo. La autora combina desplazamientos geográficos con recuerdos, conversaciones imaginadas y escritura poética.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El año del Mono está disponible en tapa blanda y Kindle, con una extensión de 224 páginas en la edición impresa. El formato de bolsillo facilita transportarlo durante los desplazamientos; Kindle permite continuar la lectura en un dispositivo electrónico sin llevar el ejemplar físico.",
+      "texto": "La edición de bolsillo permite llevar sus 224 páginas en un volumen físico de tapa blanda, adecuado para leer durante desplazamientos. Kindle ofrece el mismo título en formato digital, sin necesidad de transportar el libro impreso. Ambas opciones corresponden a una obra autobiográfica de extensión relativamente breve.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Éramos unos niños (Narrativa) y Pan de ángeles (Narrativa), de Patti Smith, comparten autoría con El año del Mono. Este último se distingue por situar su recorrido autobiográfico a partir de la Nochevieja de 2015 y combinar desplazamientos, recuerdos y escenas imaginadas, además de incorporar un epílogo relacionado con 2020.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426432957",
+        "isbn-9788426433107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31d3c8b06dc39cbb",
+  "fuente_hash": "e9ed669f5a64e750",
   "origen": "chatgpt-web"
 }

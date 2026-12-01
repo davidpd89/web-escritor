@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La caza sutil (caja baja) está dirigida a lectores interesados en el ensayo y en la obra de Julio Ramón Ribeyro. Quien busque una novela de ficción, una historia romántica o una guía práctica encontrará aquí un libro de naturaleza ensayística.",
+      "texto": "La caza sutil (caja baja), de Julio Ramón Ribeyro, se dirige a lectores adultos interesados en el ensayo. Sus 440 páginas corresponden a una edición de La Caja Books, por lo que se diferencia de una lectura breve y de las obras clasificadas editorialmente como narrativa de ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 440 páginas de La caza sutil (caja baja) en una edición física publicada por La Caja Books. Su extensión permite disponer de un volumen de ensayo en papel para leerlo y conservarlo; es el formato disponible en esta ficha.",
+      "texto": "La caza sutil (caja baja) se publica en tapa blanda y reúne 440 páginas en castellano. La edición de La Caja Books permite consultar y releer el texto en papel, con una extensión que conviene tener presente si se busca un volumen ligero para transportar.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La caza sutil (caja baja) y 100 aforismos de liderazgo y management humanista ofrecen lecturas de no ficción con planteamientos diferentes. Julio Ramón Ribeyro firma un volumen de ensayo, mientras que Xavier Marcet aborda el liderazgo y la gestión empresarial mediante aforismos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388406195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e72f5eaa82a9ae95",
+  "fuente_hash": "9a967004268456b7",
   "origen": "chatgpt-web"
 }

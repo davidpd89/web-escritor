@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clara Nox 4. La última tormenta se dirige a lectores de 9 a 12 años interesados en la fantasía, las aventuras y los misterios. El conflicto enfrenta a su protagonista con una amenaza que afecta a dos mundos, por lo que encaja menos con quienes buscan historias cotidianas sin peligros ni elementos fantásticos.",
+      "texto": "Clara Nox 4. La última tormenta está dirigido a lectores de 9 a 12 años interesados en la fantasía, los misterios familiares y las aventuras con amenazas sobrenaturales. El conflicto incluye una despedida, una protagonista que debe actuar sola y un ciclón peligroso; puede resultar intenso para quienes prefieran historias cotidianas sin situaciones de riesgo.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,31 +14,42 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Clara Nox 4. La última tormenta está recomendado de 9 a 12 años y tiene 224 páginas. La edición de Destino Infantil & Juvenil está publicada en castellano, en tapa dura con sobrecubierta. El título lo identifica como el n.º 4, aunque esa numeración no determina por sí sola si puede leerse de manera independiente.",
+      "texto": "La edad recomendada para Clara Nox 4. La última tormenta es de 9 a 12 años, y el título lo identifica como el n.º 4. Tiene 224 páginas en castellano y se publica en tapa dura con sobrecubierta, dentro de una propuesta que combina fantasía, misterio y aventuras.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
         "numero_paginas",
+        "idioma",
         "edicion",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Clara Nox 4. La última tormenta está disponible en tapa dura con sobrecubierta, una presentación física que permite conservar sus 224 páginas en un volumen encuadernado. Es la opción para quien quiere tenerlo en papel, colocarlo en una estantería o entregarlo como regalo; la sobrecubierta añade una pieza exterior que conviene cuidar durante el transporte.",
+      "texto": "Clara Nox 4. La última tormenta está disponible en tapa dura con sobrecubierta, con 224 páginas. La cubierta rígida protege el libro durante su uso y la sobrecubierta puede retirarse mientras se lee, una opción práctica para manejar el volumen en casa o transportarlo en la mochila.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clara Nox 4. La última tormenta comparte con Misterio del bosque helado: Una aventura helada donde solo el amor podrá salvar el bosque mágico la presencia de amenazas vinculadas a fenómenos naturales y elementos fantásticos. Isabel Álvarez sitúa el peligro en un ciclón que afecta a Nueva York y en un conflicto familiar; Laura Naiara Aldana Ramaker presenta una aventura centrada en salvar un bosque mágico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409926657"
+      ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "e9e54f3b2722ea51",
+  "fuente_hash": "236f4bfed5df909b",
   "origen": "chatgpt-web"
 }

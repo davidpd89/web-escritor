@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de manga que buscan aventuras y fantasía en formato de cómic, especialmente dentro de la colección Saiyuki. Al identificarse en el título como la edición definitiva 4, resulta menos adecuado para quien busque una historia independiente sin referencias a entregas anteriores.",
+      "texto": "Saiyuki: la edición definitiva 4 (Shônen) está dirigido a lectores juveniles de manga que buscan aventuras con elementos de fantasía. Su identificación como volumen 4 lo diferencia de una historia presentada como lectura independiente y puede resultar menos adecuado para quien quiera empezar una serie desde su comienzo.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,44 +12,43 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Saiyuki: la edición definitiva 4 (Shônen) se presenta en tapa dura, con 552 páginas en castellano y el sello Distrito Manga. El título lo identifica como el n.º 4 de la edición definitiva, y esta entrega tiene fecha de publicación del 18 de febrero de 2027.",
+      "texto": "Distrito Manga presenta Saiyuki: la edición definitiva 4 (Shônen) en tapa dura y castellano, con 552 páginas. Su título la identifica como una entrega de la edición definitiva, mientras que la fecha editorial prevista es el 18 de febrero de 2027. El ISBN 9788410305809 permite distinguir este volumen de otras entregas.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible de Saiyuki: la edición definitiva 4 (Shônen), con 552 páginas. Su encuadernación rígida favorece la conservación de un volumen extenso de manga y su colocación junto a otras entregas de la colección, aunque añade volumen al transportarlo.",
+      "texto": "La tapa dura es la presentación disponible para esta entrega de Saiyuki y permite mantener sus páginas reunidas en un volumen físico. Por su extensión de 552 páginas, conviene considerar el espacio que ocupará al transportarlo o guardarlo; la encuadernación rígida resulta más apropiada para conservarlo en una colección.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Saiyuki: la edición definitiva 3 (Shônen) es la comparación más directa: comparte autor, colección y el recorrido de sus personajes hacia el Oeste, mientras que el título de esta entrega la identifica como el n.º 4. Astro Royale 1 (Shônen): Universo Manga también pertenece al ámbito del manga shônen, pero está firmado por Ken Wakui en lugar de Kazuya Minekura.",
+      "texto": "Saiyuki: la edición definitiva 3 (Shônen), de Kazuya Minekura, es la comparación más directa por compartir serie, autoría y personajes. Esa entrega sigue la travesía de Sanzo, Goku, Gojyo y Hakkai hacia el Oeste, mientras que Saiyuki: la edición definitiva 4 (Shônen) se identifica como el volumen posterior. Albus cambia el mundo, vol. 4, de Akihisa Maki, comparte la numeración de entrega, pero pertenece a otra obra.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410305793",
-        "isbn-9791387962845"
+        "isbn-9791388495083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42e99453098889b1",
+  "fuente_hash": "47ac3433f2b70ba4",
   "origen": "chatgpt-web"
 }

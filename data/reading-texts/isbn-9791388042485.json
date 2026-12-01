@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mentira de la orquídea encaja con lectores que buscan suspense criminal, secretos familiares e investigaciones donde las primeras conclusiones pueden resultar engañosas. Donato Carrisi plantea una tragedia doméstica con un superviviente señalado por los indicios. No está orientada a quien prefiera conflictos cotidianos sin violencia ni incertidumbre sobre los hechos.",
+      "texto": "La mentira de la orquídea, de Donato Carrisi, se dirige a lectores adultos de thriller interesados en crímenes familiares, supervivientes y reconstrucciones de hechos. La desaparición violenta de una familia y la sospecha sobre su único superviviente la alejan de las lecturas que evitan la violencia y la tensión psicológica.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La mentira de la orquídea propone un thriller construido alrededor de una tragedia familiar y la interpretación de sus pruebas. Una vivienda aislada concentra el misterio, mientras la aparente claridad de los indicios conduce a una explicación que el relato pone en cuestión. La tensión procede de la distancia entre lo que parece demostrado y aquello que todavía puede alterar la reconstrucción de los hechos.",
+      "texto": "La mentira de la orquídea propone una lectura de suspense centrada en una tragedia familiar ocurrida en una casa de campo. Las sospechas recaen sobre el único superviviente y los indicios parecen apuntar hacia una explicación concreta. La tensión narrativa surge al cuestionar esa aparente certeza.",
       "evidencias": [
         "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mentira de la orquídea se ofrece en tapa blanda y Kindle. La edición de Duomo Ediciones cuenta con 396 páginas; el formato impreso permite conservar el thriller como volumen físico y regresar a detalles de la investigación. Kindle facilita continuar la lectura desde el móvil o un dispositivo compatible sin llevar el libro en papel.",
+      "texto": "La mentira de la orquídea está disponible en tapa blanda y Kindle. La edición impresa reúne 396 páginas en un volumen físico; Kindle permite llevar esa misma obra en un lector electrónico o en el móvil. La elección depende de si se prefiere pasar páginas en papel o leer desde una pantalla.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mentira de la orquídea y 25 días hasta Navidad pertenecen al ámbito del thriller. La novela de Donato Carrisi plantea un crimen familiar y una investigación basada en indicios, mientras que la obra de Per Jacobsen se presenta como un thriller de adviento. Se diferencian por el conflicto descrito y el marco temático de cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97e80bb080adf1e7",
+  "fuente_hash": "0512a704a51a9336",
   "origen": "chatgpt-web"
 }

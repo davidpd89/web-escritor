@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo lo que aprendí en terapia encaja con lectores interesados en la salud mental, el crecimiento personal y las reflexiones ilustradas. Pablo R. Coca utiliza escenas cotidianas y recursos visuales, por lo que se aparta de los tratados exclusivamente teóricos y de las novelas de ficción.",
+      "texto": "Todo lo que aprendí en terapia se dirige a lectores adultos interesados en la salud mental y el autoconocimiento mediante reflexiones ilustradas. Pablo R. Coca utiliza escenas cotidianas y metáforas visuales para abordar cuestiones relacionadas con el crecimiento personal. Su formato se diferencia de un manual académico de psicología centrado en explicaciones técnicas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todo lo que aprendí en terapia se presenta en tapa dura de cartoné, con 168 páginas publicadas por Lunwerg Editores. El soporte físico permite consultar sus reflexiones ilustradas y observar las metáforas visuales en papel; la encuadernación rígida también resulta apropiada para conservarlo o regalarlo.",
+      "texto": "Todo lo que aprendí en terapia se presenta en tapa dura, con 168 páginas y encuadernación en cartoné. Esta edición de Lunwerg Editores reúne reflexiones ilustradas, por lo que la lectura en papel permite consultar conjuntamente los textos y sus elementos visuales. El formato físico también facilita volver a determinadas páginas durante lecturas posteriores.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo lo que aprendí en terapia y Abraza a tu niño interior: Nunca es tarde para sanar tu infancia comparten el interés por el bienestar psicológico y el trabajo personal. Pablo R. Coca presenta reflexiones ilustradas sobre salud mental, mientras que Victoria Cadarso centra su obra en la infancia y la reparación emocional. Abrazar la tormenta: Mi viaje a través de la ansiedad y las herramientas que me ayudaron a recuperar mi vida se diferencia por su enfoque autobiográfico sobre la ansiedad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410944206",
+        "isbn-9788410908789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26aa01e8d2d498a0",
+  "fuente_hash": "b0ec2273b4c66eb0",
   "origen": "chatgpt-web"
 }

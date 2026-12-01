@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788408330561",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El dinero explicado a Blanca está pensado para lectores que quieren acercarse a la educación financiera a través de situaciones de la vida adulta. Su recorrido incluye la primera nómina y la compra de una vivienda, por lo que se diferencia de los libros dedicados a crear empresas o desarrollar habilidades de liderazgo.",
+      "texto": "El dinero explicado a Blanca se dirige a lectores adultos que empiezan a gestionar sus ingresos y sus decisiones económicas. Aborda situaciones como cobrar el primer sueldo y plantearse la compra de una vivienda; no está centrado en la fiscalidad empresarial ni en la gestión de organizaciones.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 240 páginas de El dinero explicado a Blanca en una edición de rústica con solapas de Zenith. Es la opción física para quien prefiere leer sobre educación financiera en papel y conservar el libro como material de consulta.",
+      "modulo": "encaje_documentado",
+      "texto": "Es una guía de educación financiera construida alrededor de las experiencias de Blanca al incorporarse a la vida laboral. Montse Cespedosa utiliza ese recorrido para tratar decisiones económicas personales, desde la administración de los primeros ingresos hasta la planificación de una compra inmobiliaria.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El dinero explicado a Blanca está disponible en tapa blanda, en una edición rústica con solapas de Zenith. Sus 240 páginas permiten consultar por separado las cuestiones financieras tratadas y volver a ellas cuando surjan decisiones relacionadas con el trabajo o la vivienda.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "edicion",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo generar ingresos con las opciones: Así transformé la bola de nieve en avalancha (EMPRESA), de Renato Antinori, permite ampliar la lectura hacia las finanzas desde otra perspectiva. El dinero explicado a Blanca, de Montse Cespedosa, recorre situaciones cotidianas como la primera nómina y la compra de vivienda, mientras que el título de Antinori se centra en generar ingresos mediante opciones.",
+      "texto": "El dinero explicado a Blanca comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital el interés por cuestiones económicas y laborales. La diferencia reside en el enfoque: Montse Cespedosa aborda las finanzas personales desde el primer sueldo, mientras que María José Rivas se ocupa de la gestión del talento y la transformación digital.",
       "evidencias": [
         "titulo",
         "autores",
@@ -33,12 +43,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411724357"
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3f2d63b3021b633",
+  "fuente_hash": "92309c6e5f7d8664",
   "origen": "chatgpt-web"
 }

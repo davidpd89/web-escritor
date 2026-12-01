@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cross Game 8 (Shônen) se dirige a lectores de manga que buscan continuar una colección de cómic japonés. El título lo identifica como el n.º 8, por lo que resulta menos adecuado para quienes prefieren empezar por una primera entrega o leer una historia independiente.",
+      "texto": "Cross Game 8 (Shônen) se dirige a lectores juveniles interesados en el manga con elementos románticos. Por su combinación de romance y cómic, encaja menos con quienes buscan una novela romántica escrita en prosa o una lectura infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cross Game 8 (Shônen) está disponible en tapa blanda, con 296 páginas en castellano. Este formato permite conservar el volumen junto a las demás entregas de la colección y leer sus páginas impresas sin utilizar una pantalla.",
+      "texto": "Cross Game 8 (Shônen) está disponible en tapa blanda, con 296 páginas en castellano. Esta edición de Distrito Manga permite mantener el volumen en papel junto a otros títulos de la colección y consultarlo sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cross Game 7 (Shônen) es la comparación más directa para Cross Game 8 (Shônen): ambos pertenecen a la misma colección y están firmados por Mitsuru Adachi. El título identifica al primero como el n.º 7, cuya descripción presenta un enfrentamiento deportivo entre Seishû y Ryûô, mientras que el segundo se identifica como el n.º 8.",
+      "texto": "Cross Game 7 (Shônen) es la comparación más directa: comparte autor, Mitsuru Adachi, y presenta un encuentro deportivo entre el Seishû y el Ryûô. Cross Game 8 (Shônen) se identifica en el título como el n.º 8, frente al n.º 7 del volumen anterior. A Business Proposal nº 08: 8 (Manhwa) ofrece otra referencia romántica en formato de cómic, pero con distinta autoría y la denominación manhwa.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410305755"
+        "isbn-9788410305755",
+        "isbn-9791387781552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ee814369a4749a1",
+  "fuente_hash": "8c1d40b8c606b5dc",
   "origen": "chatgpt-web"
 }

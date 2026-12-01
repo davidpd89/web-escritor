@@ -1,41 +1,52 @@
 {
   "id": "isbn-9788497179584",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida en los establecimientos termales de la provincia de Alicante: El balneario de Salinetas de Novelda (Monografías) se dirige a quienes buscan una monografía sobre establecimientos termales y un balneario concreto. Por su delimitación territorial y temática, se distancia de los recetarios de cocina y de las obras de bienestar centradas en hábitos personales.",
+      "texto": "Se dirige a lectores interesados en la historia local de Alicante y en la vida vinculada a los establecimientos termales. Su carácter de monografía sobre el balneario de Salinetas de Novelda la aleja de una guía turística general o de un manual práctico de tratamientos termales.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 444 páginas de La vida en los establecimientos termales de la provincia de Alicante: El balneario de Salinetas de Novelda (Monografías). Publicada en castellano por Publicaciones de la Universidad de Alicante, ofrece un volumen físico extenso para lectura y consulta sobre su materia específica.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "categorias",
         "editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rosanna Arango Escursà estudia la vida en los establecimientos termales de la provincia de Alicante, con atención específica al balneario de Salinetas de Novelda. El enfoque monográfico delimita un lugar concreto dentro de un asunto histórico relacionado con los espacios termales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda contiene las 444 páginas de esta monografía publicada por Publicaciones de la Universidad de Alicante. El volumen permite una lectura continuada o la consulta en papel de los apartados dedicados a la historia de los establecimientos termales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Opiniones cruzadas para la optimización presente y futura del Campus Universitario de Tafira: 1 y La vida en los establecimientos termales de la provincia de Alicante: El balneario de Salinetas de Novelda (Monografías) comparten la atención a espacios concretos. La obra de Vicente Ángel Mirallave Izquierdo y Flora Pescador Monagas trata un campus universitario, mientras que Rosanna Arango Escursà estudia establecimientos termales de la provincia de Alicante.",
+      "texto": "El cine según Saturnino Ulargui: De distribuidor a productor en un periodo político convulso (1926-1947) comparte el interés por estudiar históricamente una actividad concreta, aunque se ocupa del cine y no de los establecimientos termales. Diccionario de historia medieval ibérica: 385 (Universitaria) también pertenece al ámbito histórico, pero adopta una organización de diccionario frente al estudio monográfico del balneario de Salinetas de Novelda.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788490425855"
+        "isbn-9788446050858",
+        "isbn-9788499602097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1039bf764eaca765",
+  "fuente_hash": "714050ed8b21310d",
   "origen": "chatgpt-web"
 }

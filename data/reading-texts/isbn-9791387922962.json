@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La hija del gran invierno se orienta a lectores interesados en la exploración polar, la historia de Groenlandia y las comunidades inuit. Incluye situaciones de hambre y una amenaza contra la vida de una niña, por lo que puede resultar incómoda para quienes buscan aventuras sin episodios de supervivencia extrema.",
+      "texto": "La hija del gran invierno se dirige a lectores adultos interesados en la exploración polar, la historia de Groenlandia y las comunidades inuit. Su relato incluye hambre extrema, una amenaza contra la vida de una niña y las consecuencias del contacto colonial, por lo que puede resultar duro para lectores sensibles a estos temas.",
       "evidencias": [
         "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Isabelle Autissier sitúa el relato en Groenlandia y vincula la trayectoria de Arnarulunguaq con las transformaciones de la vida inuit y las expediciones polares. La partida de 1921 junto a Knud Rasmussen introduce una dimensión histórica y etnológica, además del conflicto entre las aspiraciones individuales y las condiciones de supervivencia.",
+      "texto": "La hija del gran invierno combina novela histórica y aventuras mediante la exploración polar y la experiencia de una joven inuit. La expedición de Arnarulunguaq en 1921 permite abordar las costumbres de los pueblos del norte y las transformaciones que los asentamientos comerciales provocan en Groenlandia.",
       "evidencias": [
-        "autores",
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La hija del gran invierno puede leerse en tapa blanda o Kindle; la edición física de Nórdica Libros reúne 184 páginas en castellano. El ejemplar impreso permite conservar la novela en la biblioteca, mientras que Kindle facilita llevarla en un dispositivo durante desplazamientos sin añadir otro volumen al equipaje.",
+      "texto": "La edición en tapa blanda de La hija del gran invierno reúne 184 páginas y permite leer la obra en papel sin recurrir a un volumen rígido. La versión Kindle ofrece una alternativa digital para llevar la novela en un lector electrónico o consultarla desde el móvil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hija del gran invierno comparte con Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica) el marco de la novela histórica. La obra de Isabelle Autissier se centra en una expedición ártica y en la experiencia de una joven inuit, mientras que el título de Santiago Posteguillo se presenta como parte de una trilogía histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466681902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72d0fbd97c95e9fc",
+  "fuente_hash": "4ab36f46fc8c718a",
   "origen": "chatgpt-web"
 }

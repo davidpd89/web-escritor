@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tapadera (La tapadera 1) está dirigida a lectores adultos que buscan un thriller de conspiraciones, secretos empresariales e investigaciones policiales. Su conflicto gira alrededor de un bufete de abogados y sus actividades ilegales, por lo que se aleja de una novela jurídica centrada únicamente en los tribunales.",
+      "texto": "La tapadera (La tapadera 1) se dirige a lectores adultos que buscan suspense relacionado con bufetes de abogados, delitos económicos y conspiraciones. El peligro que rodea al protagonista y las investigaciones policiales marcan el conflicto, por lo que encaja menos con quienes prefieren una novela jurídica centrada únicamente en los tribunales.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,27 +14,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La tapadera (La tapadera 1) plantea un thriller en el que una oportunidad profesional se convierte en una amenaza para quien la acepta. Mitch McDeere entra en un despacho de abogados relacionado con operaciones ilegales, vigilancia clandestina e investigaciones del FBI; el peligro aumenta cuando comprende las consecuencias de intentar marcharse.",
+      "texto": "La tapadera (La tapadera 1) es un thriller de John Grisham ambientado en el ámbito de los grandes despachos de abogados. Mitch McDeere acepta una oferta laboral extraordinaria y termina enfrentándose a una organización vinculada con operaciones ilegales y vigilancia clandestina. El suspense surge de la dificultad de abandonar un entorno profesional que esconde amenazas mortales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapadera (La tapadera 1) se ofrece en tapa dura, tapa blanda, Kindle y audiolibro. La edición de Plaza & Janés es una tapa blanda con solapas de 536 páginas; Kindle permite leerla en formato digital, mientras que el audiolibro ofrece la posibilidad de seguir la historia mediante la escucha.",
+      "texto": "La tapadera (La tapadera 1) tiene 536 páginas y está disponible en tapa dura, tapa blanda, Kindle y audiolibro. La tapa dura sirve para conservar el volumen y la tapa blanda con solapas ofrece una alternativa física más flexible. Kindle evita transportar las páginas impresas, mientras que el audiolibro permite seguir la historia mediante escucha.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tapadera (La tapadera 1) y La trama francesa comparten autor, John Grisham, pero presentan situaciones iniciales distintas. La primera desarrolla una conspiración ligada a un despacho de abogados y una investigación del FBI; la segunda parte del matrimonio de Paul y Chelsea Tanner y de sus expectativas de futuro.",
+      "texto": "El jurado / The Runaway Jury comparte con La tapadera (La tapadera 1) la autoría de John Grisham y su vinculación con el ámbito jurídico. La trama francesa, también de John Grisham, plantea en su presentación una pareja recién casada, mientras que La tapadera sitúa el conflicto en un bufete relacionado con actividades ilegales. La diferencia documentada está en el punto de partida de ambas historias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -42,12 +42,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9786287897373",
         "isbn-9788401039850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f526bea6aed1d22",
+  "fuente_hash": "e74c3996f296cad3",
   "origen": "chatgpt-web"
 }

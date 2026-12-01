@@ -1,33 +1,54 @@
 {
   "id": "isbn-9791387901981",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vaiana. Mi libro para llevar (Disney. Vaiana), de Disney, se orienta a lectores interesados en aventuras vinculadas al personaje de Vaiana. El volumen contiene 10 páginas y está editado en cartón, por lo que se diferencia de las narraciones extensas y no está planteado como una novela larga.",
+      "texto": "Vaiana. Mi libro para llevar (Disney. Vaiana) se dirige a niños que disfrutan de los personajes de Disney y de los libros de cartón para explorar en sesiones breves. Por sus 10 páginas, no está planteado como una novela juvenil ni como una aventura extensa dividida en capítulos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Vaiana. Mi libro para llevar (Disney. Vaiana) puede utilizarse para compartir una lectura corta y recorrer sus páginas de cartón con ayuda de un adulto. La extensión de 10 páginas permite volver al libro en distintos momentos sin necesitar sesiones largas.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Vaiana se presenta en tapa dura, concretamente como libro de cartón de 10 páginas. Este soporte permite manejar el volumen en papel y transportarlo para lecturas breves, sin necesidad de un dispositivo electrónico. Libros Disney lo publica en castellano.",
+      "texto": "La tapa dura, presentada por Libros Disney como libro de cartón, es el formato disponible de esta edición. Con 10 páginas, está concebido como un objeto físico de lectura breve que puede transportarse y consultarse sin pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney) comparte con Vaiana. Mi libro para llevar (Disney. Vaiana) la autoría de Disney y el público infantil. El primero reúne cuentos destinados a la hora de dormir, mientras que el segundo ofrece un libro de cartón de 10 páginas centrado en Vaiana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419487803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "112d1eacf88ae551",
+  "fuente_hash": "c9c7c97e3682ffc7",
   "origen": "chatgpt-web"
 }

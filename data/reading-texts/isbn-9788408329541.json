@@ -1,30 +1,33 @@
 {
   "id": "isbn-9788408329541",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a niños a partir de 5 años que están aprendiendo a leer con letra ligada y disfrutan de las aventuras con humor y elementos de terror. Su propuesta de elegir la propia historia se aleja de los libros de lectura lineal y de los textos pensados para lectores adultos.",
+      "texto": "Está dirigido a niños a partir de 5 años que practican la lectura con letra ligada y disfrutan eligiendo cómo continúa una historia. Sus 72 páginas combinan el aprendizaje lector con una propuesta de detectives; no responde a quien busca ejercicios de lectura en mayúsculas.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar físicamente las 72 páginas y seguir la letra ligada sobre papel durante el aprendizaje lector. La versión Kindle ofrece el mismo título en formato digital para leerlo en un dispositivo compatible, sin necesidad de transportar el ejemplar impreso.",
+      "texto": "La tapa blanda reúne las 72 páginas en un ejemplar físico que permite seguir la letra ligada sobre papel. Kindle ofrece la lectura en formato digital, sin necesidad de llevar el libro impreso. Ambos formatos corresponden a una historia en la que el lector puede elegir su recorrido.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y aprendizaje lector con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas. La diferencia está en que este libro utiliza letra ligada, propone elegir la propia historia y se dirige a niños a partir de 5 años, mientras que el otro pertenece a la serie Abril Abremundos.",
+      "texto": "Comparte con Abril Abremundos 1 - El bosque susurrador (Montena) la autoría de Mar Benegas y el ámbito de la fantasía infantil. La diferencia está en la finalidad lectora: el libro de los detectives utiliza letra ligada para practicar la lectura desde los 5 años e incorpora la elección del desarrollo de la historia.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cac6f4a8329d927d",
+  "fuente_hash": "80b99b2d6f847839",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pipoka y la Fábrica del Desastre se dirige a lectores a partir de 9 años interesados en la fantasía, las aventuras y las criaturas legendarias. Su conflicto gira alrededor de la protección de un bosque, la imaginación y el valor de las palabras; encaja menos con quienes buscan historias realistas sin elementos mágicos.",
+      "texto": "Pipoka y la Fábrica del Desastre está dirigido a lectores desde los 9 años que disfrutan de aventuras mágicas relacionadas con la naturaleza y los cuentos. La amenaza de destruir un bosque introduce un conflicto ambiental que puede interesar menos a quienes prefieren historias cotidianas sin elementos fantásticos.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,30 +14,29 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Pipoka y la Fábrica del Desastre está recomendado a partir de 9 años y tiene 288 páginas. La edición de Alfaguara es en castellano y tapa dura, con una historia de fantasía y aventuras que combina viajes por la Península, seres legendarios y defensa de la naturaleza.",
+      "texto": "La edad recomendada para Pipoka y la Fábrica del Desastre comienza a los 9 años. La edición de Alfaguara contiene 288 páginas en castellano y se presenta en tapa dura, con una extensión propia de una lectura infantil de varios días.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
-        "numero_paginas",
         "editorial",
-        "edicion",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 288 páginas de Pipoka y la Fábrica del Desastre en un volumen físico, apropiado también para regalar. Kindle ofrece la lectura digital sin transportar el libro impreso, mientras que el audiolibro permite seguir la aventura mediante la escucha.",
-      "evidencias": [
-        "titulo",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne las 288 páginas de Pipoka y la Fábrica del Desastre en un volumen físico que puede conservarse y regalarse. Kindle permite leer la aventura en formato digital, mientras que el audiolibro ofrece una opción de escucha para seguir el recorrido de los personajes.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Pipoka y la Fábrica del Desastre comparte con Onin 1 - Onin y la isla del tesoro la aventura y los elementos mágicos. La obra de Jose Such se centra en proteger la naturaleza y en el poder de las palabras, mientras que la de Ibon Martín presenta una aventura de amigos con misterios y la búsqueda de un tesoro.",
+      "texto": "Pipoka y la Fábrica del Desastre comparte con LEGO® Ninjago - El dragón Riyu, de Matt Piper, la presencia de criaturas fantásticas y una aventura con dificultades que superar. La obra de Jose Such se centra en salvar un bosque mediante la magia y las palabras, mientras que la de Matt Piper presenta a un dragón perseguido que todavía debe aprender a volar.",
       "evidencias": [
         "titulo",
         "autores",
@@ -45,12 +44,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387994549"
+        "isbn-9780241837993",
+        "isbn-9780241837979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "989e410006ec5cde",
+  "fuente_hash": "274ca4cfd72f7445",
   "origen": "chatgpt-web"
 }

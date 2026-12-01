@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna (Hispánica), de Marina Yuszczuk, se dirige a lectores que buscan narrativa contemporánea. Sus 288 páginas forman una novela encuadrada en ese ámbito literario, no un ensayo ni una obra clasificada dentro del romance o el misterio.",
+      "texto": "La luna (Hispánica) se dirige a lectores adultos que buscan narrativa contemporánea en castellano. Su clasificación literaria la diferencia de las obras concebidas como manuales prácticos, libros de consulta o textos de divulgación temática.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 288 páginas de La luna (Hispánica), de Marina Yuszczuk, en una edición física publicada por Alfaguara. Es el formato indicado para quien prefiere tener el libro en papel y conservarlo en su biblioteca.",
+      "texto": "La luna (Hispánica) se publica en tapa blanda, con 288 páginas y texto en castellano. Esta edición de Alfaguara permite leer la obra en papel y conservarla en una biblioteca sin el volumen de una encuadernación rígida.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia natural y La luna (Hispánica) comparten autora, Marina Yuszczuk, por lo que permiten explorar dos títulos de una misma trayectoria literaria. La luna (Hispánica) figura como narrativa contemporánea y cuenta con una edición de 288 páginas en Alfaguara; la comparación se establece por la autoría, no por una equivalencia temática.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399109757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d2e96425c8fb424",
+  "fuente_hash": "b1d3ff4f10edf8fd",
   "origen": "chatgpt-web"
 }

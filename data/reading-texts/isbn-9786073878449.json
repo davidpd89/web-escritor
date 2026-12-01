@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cóbraselo caro / Make Him Pay Dearly, de Élmer Mendoza, encaja con lectores de narrativa contemporánea que prefieren libros de extensión breve. Sus 96 páginas lo sitúan en un formato de lectura más corto que el de una novela extensa; no está catalogado como ensayo ni como literatura infantil.",
+      "texto": "Cóbraselo caro / Make Him Pay Dearly se dirige a lectores adultos que buscan narrativa contemporánea de extensión breve. La obra de Élmer Mendoza tiene 96 páginas, por lo que se diferencia de las novelas largas y no responde a la búsqueda de un ensayo o una lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Cóbraselo caro / Make Him Pay Dearly, de Élmer Mendoza. Sus 96 páginas se reúnen en una edición física de extensión reducida, apropiada para quien prefiere leer en papel y conservar el volumen en su biblioteca.",
+      "texto": "Cóbraselo caro / Make Him Pay Dearly puede leerse en tapa blanda o Kindle, y también está disponible como audiolibro. Sus 96 páginas hacen que la edición física sea manejable, mientras que Kindle permite llevar la lectura en el móvil y el audiolibro ofrece la alternativa de escucharla.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un asesino solitario / A Lone Assassin y La sirena y el jubilado (Hispánica) comparten autor, Élmer Mendoza, con Cóbraselo caro / Make Him Pay Dearly. La diferencia comprobable para elegir entre ellos es que Cóbraselo caro / Make Him Pay Dearly tiene 96 páginas y dispone de tapa blanda, Kindle y audiolibro, además de estar clasificado como narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073865791",
+        "isbn-9791387975777"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af9634754f5ea01a",
+  "fuente_hash": "defc1563b7279dd0",
   "origen": "chatgpt-web"
 }

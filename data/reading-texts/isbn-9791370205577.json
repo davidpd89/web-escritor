@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Itálica (Arte y patrimonio) se dirige a lectores interesados en el patrimonio, el arte y los viajes. Rosa García Perea trata ese ámbito en una publicación de 112 páginas, distinta de las novelas centradas en personajes ficticios o de los manuales de desarrollo personal.",
+      "texto": "Itálica (Arte y patrimonio), de Rosa García Perea, se dirige a quienes leen sobre viajes, arte y patrimonio cultural. Su orientación temática encaja menos con lectores que buscan una novela de ficción o una historia centrada en personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Itálica (Arte y patrimonio) está disponible en tapa blanda, con 112 páginas en la edición de Almuzara. Su extensión permite transportarlo en papel durante desplazamientos y conservarlo como referencia física sobre arte y patrimonio, sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Itálica (Arte y patrimonio) se publica en tapa blanda y tiene 112 páginas en castellano. La edición de Almuzara ofrece un volumen de extensión contenida, manejable para llevar durante una visita o consultar en papel.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Itálica (Arte y patrimonio) comparte con 33 islas: Un periplo mediterráneo el interés por los lugares y su dimensión cultural. Rosa García Perea aborda el arte y el patrimonio en una obra de 112 páginas, mientras que Lucio Bellomo centra su libro en un recorrido por islas del Mediterráneo, de Marettimo a Venecia.",
+      "texto": "Itálica (Arte y patrimonio) puede compararse con Italica (Versión en inglés) (Arte y patrimonio), también de Rosa García Perea. Ambos títulos comparten autora y referencia patrimonial, pero el primero está editado en castellano y el segundo se identifica expresamente como versión en inglés. La elección depende principalmente del idioma de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "idioma",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387873127"
+        "isbn-9791370205591"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ab9c03ca3544ae0",
+  "fuente_hash": "4bfab7cc05fc2e28",
   "origen": "chatgpt-web"
 }

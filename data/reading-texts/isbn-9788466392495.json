@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nadie lo vio venir (Best Seller | Ficción) se orienta a lectores que buscan misterio y thriller. Con 360 páginas, tiene una extensión más contenida que las novelas de gran volumen. Encaja menos con quienes prefieren fantasía o historias centradas principalmente en el romance.",
+      "texto": "Para lectores adultos que buscan una novela de misterio de extensión intermedia, en lugar de fantasía o romance. Nadie lo vio venir (Best Seller | Ficción), de Shari Lapena, tiene 360 páginas y se publica dentro del género de misterio, por lo que encaja menos con quienes prefieren historias sin intriga.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nadie lo vio venir (Best Seller | Ficción) puede leerse en tapa blanda o Kindle y también escucharse como audiolibro. La edición física de Penguin Bolsillo contiene 360 páginas y utiliza formato de bolsillo. Kindle permite leer sin transportar el ejemplar, mientras que el audiolibro ofrece una alternativa para quienes prefieren escuchar la narración.",
+      "texto": "La edición de bolsillo de Penguin Bolsillo contiene 360 páginas en tapa blanda, un formato manejable para leer y transportar. Kindle ofrece la alternativa digital para dispositivos compatibles, mientras que el audiolibro permite escuchar la novela durante actividades que no requieren atención visual.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Se saldrán con la suya? (SUMA) y Nadie lo vio venir (Best Seller | Ficción) comparten autora, Shari Lapena. Nadie lo vio venir pertenece al misterio y thriller y tiene 360 páginas. La diferencia editorial es que la primera obra lleva SUMA en el título, mientras que la segunda está publicada por Penguin Bolsillo.",
+      "texto": "¿Se saldrán con la suya? (SUMA) comparte autora con Nadie lo vio venir (Best Seller | Ficción), pues ambas obras son de Shari Lapena, aunque se presentan como títulos distintos. 25 días hasta Navidad, de Per Jacobsen, también se relaciona con el thriller, pero incorpora una estructura de adviento que lo diferencia de esta novela de misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388163197"
+        "isbn-9791388163197",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32d614f7ffe3c88f",
+  "fuente_hash": "053faf69f6557723",
   "origen": "chatgpt-web"
 }

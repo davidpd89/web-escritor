@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788408320524",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido) está orientado a quienes buscan una primera aproximación a la música mediante un libro infantil sonoro. La combinación de melodías y 14 páginas responde a una experiencia breve de exploración musical, no a una lectura narrativa extensa.",
+      "texto": "Dirigido a lectores infantiles que empiezan a explorar la música mediante libros con sonido. Sus 14 páginas de cartón y sus 7 melodías responden a un uso distinto del de un cuento centrado en una historia escrita.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "edicion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como libro musical para explorar las 7 melodías anunciadas en el título. El soporte de cartón permite pasar sus 14 páginas durante la actividad y combinar la observación del libro con la escucha.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido) se ofrece en tapa dura, concretamente como libro de cartón de Timun Mas Infantil. Sus 14 páginas y las 7 melodías anunciadas en el título reúnen lectura y sonido en un objeto físico pensado para manipularse durante la actividad musical.",
+      "texto": "La tapa dura es el formato disponible de Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido). Esta edición de cartón reúne 14 páginas y está concebida como un libro físico con sonido, para manejarlo durante la escucha de las melodías.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido) puede compararse con Mis melodías clásicas de Navidad. Con 7 melodías (Libros con sonido), también de Séverine Cordier. Ambos títulos anuncian 7 melodías, pero el primero se centra en los animales y el segundo en la música clásica navideña.",
+      "texto": "Mi primer Beethoven. Con 7 melodías (Libros con sonido) comparte autoría con el libro dedicado al carnaval de los animales y ofrece el mismo número de melodías, aunque centradas en Beethoven. Ambas obras de Séverine Cordier acercan la música al público infantil mediante libros con sonido.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,12 +41,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408320517"
+        "isbn-9788408317654"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffe1a1840387333a",
+  "fuente_hash": "ea0bcfb4d2887735",
   "origen": "chatgpt-web"
 }

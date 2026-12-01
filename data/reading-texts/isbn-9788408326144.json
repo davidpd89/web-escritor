@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Campus Drivers 2. Novio perfecto se dirige a lectores de romance juvenil interesados en relaciones universitarias y personajes que deben afrontar las consecuencias de su comportamiento sentimental. Su conflicto gira alrededor de Donovan y su manera de relacionarse con los demás, por lo que se distancia de las novelas centradas en misterios o aventuras.",
+      "texto": "Campus Drivers 2. Novio perfecto se dirige a lectores de romance juvenil ambientado en la universidad, con conflictos sentimentales y personajes que deben afrontar sus decisiones. Su argumento gira alrededor de Donovan y sus relaciones amorosas, por lo que se aleja de las novelas centradas en aventuras o misterios.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela romántica juvenil ambientada en el entorno universitario, con un protagonista que empieza a cuestionar su historial amoroso. El conflicto nace del contraste entre la reputación de Donovan y su creciente conciencia del daño causado. El título la identifica como la entrega n.º 2 de Campus Drivers.",
+      "texto": "Campus Drivers 2. Novio perfecto plantea un romance universitario cuyo conflicto nace de la conducta sentimental de Donovan. El personaje empieza a reconocer el daño causado por sus relaciones anteriores y decide modificar su manera de actuar. El título lo identifica como el n.º 2 de Campus Drivers.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,17 +22,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física de Crossbooks es una rústica con solapas de 416 páginas, destinada a quienes prefieren leer en papel o conservar los volúmenes de la serie. La versión Kindle permite llevar la novela en un dispositivo sin transportar el ejemplar físico. Ambas opciones mantienen la elección entre lectura tradicional y digital.",
+      "texto": "La tapa blanda presenta las 416 páginas de Campus Drivers 2. Novio perfecto en una edición rústica con solapas de Crossbooks. Kindle ofrece la misma obra en formato digital para leerla desde un dispositivo electrónico o el móvil, sin llevar el volumen en papel.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "edicion",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El romance universitario de Donovan comparte el interés por las relaciones sentimentales con 31 días para enamorarte: Cada día, una carta (Destino Juvenil). La diferencia reside en el planteamiento: uno aborda las consecuencias del comportamiento amoroso del protagonista y el otro presenta una propuesta de lectura organizada mediante cartas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3081f7ec658c9d65",
+  "fuente_hash": "4a687be28a28947e",
   "origen": "chatgpt-web"
 }

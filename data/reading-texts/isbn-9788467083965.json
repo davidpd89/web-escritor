@@ -1,23 +1,30 @@
 {
   "id": "isbn-9788467083965",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario de la lengua española. Vigesimocuarta edición está dirigido a quienes necesitan consultar vocabulario y cuestiones relacionadas con la lengua española. Por su carácter lexicográfico y sus 3672 páginas, responde a un uso de referencia más que a una lectura narrativa continuada.",
+      "texto": "Está dirigido a quienes consultan el significado y el uso de las palabras del español, tanto en el estudio como en el trabajo. Su carácter de diccionario académico lo distingue de los libros concebidos para una lectura narrativa continuada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El Diccionario de la lengua española. Vigesimocuarta edición aborda el léxico del español desde la perspectiva de la Real Academia Española. Continúa una tradición lexicográfica iniciada en 1780 y reúne su contenido en dos volúmenes destinados a la consulta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura con sobrecubierta y estuche, distribuida en dos volúmenes que suman 3672 páginas. Esta presentación permite mantener juntos ambos tomos y consultarlos físicamente, aunque su extensión la hace menos práctica para transportar a diario que para conservar en un lugar fijo.",
+      "texto": "La edición disponible es en tapa dura, con sobrecubierta y estuche, distribuida en dos volúmenes. Sus 3672 páginas hacen de ella una obra de consulta física que puede mantenerse en una biblioteca o sobre una mesa de trabajo.",
       "evidencias": [
-        "titulo",
         "edicion",
         "numero_paginas",
         "formatos_disponibles",
@@ -26,21 +33,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diccionario de conceptos y términos para entender y moverse en política: 16 (Biblos) comparte su función de consulta, pero delimita el contenido al vocabulario político, mientras que Diccionario de la lengua española. Vigesimocuarta edición aborda el idioma de forma general. Récords para entender el planeta también ofrece información de referencia, centrada esta vez en curiosidades geográficas.",
+      "texto": "Frente a Don Quijote de la Mancha: Edición de la RAE, adaptada por Arturo Pérez-Reverte (CLASICOS), esta obra de la Real Academia Española se utiliza para consultar vocabulario, no para seguir una narración literaria. Ambas están vinculadas a la misma institución académica, pero cumplen funciones distintas para el lector.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388175671",
-        "isbn-9788411005494"
+        "isbn-9788468025384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28f2f89e58deaebe",
+  "fuente_hash": "501ec3617351e909",
   "origen": "chatgpt-web"
 }

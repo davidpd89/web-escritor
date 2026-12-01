@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de romance, novela histórica y narrativa contemporánea interesados en la serie de Emma M. Lion. El título lo identifica como el n.º 6, por lo que se orienta especialmente a quienes siguen esa numeración y menos a quienes buscan una novela presentada como independiente.",
+      "texto": "Está dirigido a lectores adultos de narrativa romántica con ambientación histórica y a quienes siguen los libros de Beth Brower. Los diarios de Emma M. Lion 6 (SUMA) combina las etiquetas de romance y novela histórica; por su orientación narrativa, no responde a la búsqueda de un ensayo histórico ni de una lectura infantil.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Suma de Letras reúne 296 páginas en tapa blanda y está publicada en castellano. El volumen físico permite conservarlo junto a otros títulos numerados de Los diarios de Emma M. Lion y leerlo sin dispositivos electrónicos.",
+      "texto": "La edición de Los diarios de Emma M. Lion 6 (SUMA) se presenta en tapa blanda, con 296 páginas en castellano. Publicada por Suma de Letras, permite mantener una colección física de los libros de Beth Brower en este formato, con una encuadernación flexible para la lectura habitual.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de Emma M. Lion 5 y Los diarios de Emma M. Lion 7 (SUMA) comparten autora, Beth Brower, y pertenecen a la misma serie de romance y novela histórica. El volumen 6 ocupa por numeración el lugar intermedio entre ambos y cuenta con 296 páginas en esta edición de Suma de Letras.",
+      "texto": "Los diarios de Emma M. Lion 5 comparte autoría con este libro de Beth Brower y sitúa su contenido en noviembre de 1883. El volumen de 296 páginas se identifica en su título como el n.º 6 y combina romance y narrativa histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
+        "categorias",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388163852",
         "isbn-9791388163258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c314e5daadf9986",
+  "fuente_hash": "bfc42331299c3f62",
   "origen": "chatgpt-web"
 }

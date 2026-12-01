@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788448876043",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lyniel. El juego final - Edición de España (Primeras lecturas) está orientado a quienes comienzan a leer historias de aventuras y disfrutan del humor, la amistad y los vínculos familiares. Sus 96 páginas permiten abordar una lectura relativamente breve; encaja menos con quienes buscan narraciones extensas o conflictos propios de la ficción adulta.",
+      "texto": "Lyniel. El juego final - Edición de España (Primeras lecturas) está orientado al público infantil que empieza a leer historias de aventuras. Sus 96 páginas y su identificación como Primeras lecturas lo sitúan en un formato de extensión contenida. No responde a la búsqueda de una novela extensa para lectores adultos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,18 +12,28 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lyniel. El juego final - Edición de España (Primeras lecturas) está disponible en tapa dura, con 96 páginas en castellano. La encuadernación rígida resulta práctica para conservar el ejemplar tras varias lecturas y ofrecerlo como regalo, mientras que su extensión facilita organizar la lectura en sesiones cortas.",
+      "modulo": "como_se_utiliza",
+      "texto": "Lyniel. El juego final - Edición de España (Primeras lecturas) se utiliza como libro de lectura infantil de aventuras, aunque su título haga referencia a un juego. Sus 96 páginas permiten organizar la lectura en varias sesiones y avanzar por el volumen de forma consecutiva. La encuadernación en tapa dura facilita su manipulación durante esas sesiones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece una encuadernación rígida para manejar el libro durante las primeras experiencias de lectura. Con 96 páginas, puede leerse en sesiones breves y guardarse como volumen físico en una biblioteca infantil. También permite compartir la lectura sin utilizar dispositivos electrónicos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lyniel. El juego final - Edición de España (Primeras lecturas) puede compararse con El diario de una princesa desastrosa (Diarios) por su orientación hacia lectores infantiles y sus elementos de humor. Las Ratitas 18. Aventura K-pop (Jóvenes influencers) ofrece otra propuesta de aventuras, aunque su título sitúa la acción en torno al K-pop, frente al juego que identifica la obra de Lyna Vallejos y Daniel Morro.",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte con Lyniel. El juego final - Edición de España (Primeras lecturas) su orientación hacia lectores infantiles y las aventuras. La diferencia identificable está en la autoría y en la presentación: Lyniel aparece firmada por Lyna Vallejos y Daniel Morro y se identifica expresamente como Primeras lecturas. El título de Abril Abremundos incorpora una numeración de serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,13 +41,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408331148",
-        "isbn-9788408328612"
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42d4c1a97d424926",
+  "fuente_hash": "890c881df3be4d21",
   "origen": "chatgpt-web"
 }

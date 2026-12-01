@@ -1,56 +1,53 @@
 {
   "id": "isbn-9788491058397",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos literarios interesados en una obra extensa de Lev Tolstoi. Sus 1024 páginas y su clasificación como narrativa e historia la sitúan lejos de los ensayos breves o los manuales prácticos; requiere tiempo para completar la lectura.",
+      "texto": "Se dirige a lectores adultos interesados en los clásicos literarios y en las novelas extensas. Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) reúne 1024 páginas, por lo que exige una dedicación prolongada frente a lecturas breves. No responde a la búsqueda de una novela contemporánea de extensión reducida.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) pertenece a la colección de ediciones conmemorativas de Penguin Clásicos. Esta presentación en tapa dura contiene 1024 páginas en castellano, se publica el 19 de noviembre de 2026 y tiene el ISBN 9788491058397.",
+      "texto": "Penguin Clásicos presenta esta versión de Anna Karénina dentro de sus Ediciones Conmemorativas. Su rasgo editorial distintivo es la encuadernación especial en tapa dura, publicada en castellano. El ISBN 9788491058397 identifica esta presentación concreta para diferenciarla de otras ediciones de la obra.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "numero_paginas",
         "idioma",
-        "fecha_publicacion",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 1024 páginas de Anna Karénina en un volumen físico de gran extensión. Esta encuadernación responde a una edición conmemorativa destinada a conservarse en una biblioteca o regalarse; por su tamaño, resulta menos manejable para llevarla diariamente.",
+      "texto": "La tapa dura reúne las 1024 páginas de esta edición especial en un volumen físico de larga extensión. Resulta apropiada para conservar la obra en una biblioteca, consultarla repetidamente o entregarla como regalo. El peso y el tamaño asociados a una novela tan extensa hacen menos cómodo transportarla a diario que leerla en un lugar fijo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "David Copperfield (edición especial en tapa dura) (Ediciones Conmemorativas), de Charles Dickens, comparte con Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) su condición de clásico y su presentación conmemorativa. La diferencia principal es la autoría: Lev Tolstoi firma Anna Karénina, mientras que Charles Dickens es el autor de David Copperfield.",
+      "texto": "1+1 Clásicos POP comparte con Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) la referencia expresa a los clásicos, aunque el primero se presenta como una propuesta de varios autores. La obra de Lev Tolstoi corresponde a una novela individual publicada en una edición conmemorativa. La comparación permite distinguir una obra narrativa concreta de una publicación identificada por su carácter colectivo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788491058250"
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb994a195ff76097",
+  "fuente_hash": "fd309d31dd950651",
   "origen": "chatgpt-web"
 }

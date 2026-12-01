@@ -1,20 +1,19 @@
 {
   "id": "isbn-9788409927210",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia de una elfa (LUNÁTICO) se orienta a quienes buscan una obra breve vinculada a la narrativa contemporánea y el ensayo. Nhoa Galán firma un volumen de 64 páginas, distinto por su extensión y clasificación de una novela larga de fantasía.",
+      "texto": "Historia de una elfa (LUNÁTICO) puede interesar a quienes buscan una lectura breve de narrativa contemporánea con una referencia a las elfas en el título. Sus 64 páginas la separan de las novelas extensas; tampoco se presenta como una guía práctica sobre criaturas fantásticas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historia de una elfa (LUNÁTICO) está disponible en tapa blanda y Kindle. Sus 64 páginas permiten una lectura en papel de extensión reducida, mientras que la versión Kindle ofrece la posibilidad de llevar el texto en el móvil o en un lector electrónico.",
+      "texto": "Historia de una elfa (LUNÁTICO) se ofrece en tapa blanda y Kindle, con 64 páginas en su edición impresa. La tapa blanda permite conservar un ejemplar físico de poca extensión, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -23,13 +22,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia de una elfa (LUNÁTICO) comparte autoría con Historia de un lambfe (Lunático) y LUNÁTICO: Primera Parte, ambas de Nhoa Galán. Los títulos identifican asuntos distintos, una elfa y un lambfe en los dos primeros casos, mientras que LUNÁTICO: Primera Parte se presenta como una primera parte. Historia de una elfa (LUNÁTICO) tiene 64 páginas y se clasifica entre la narrativa contemporánea y el ensayo.",
+      "texto": "Historia de una elfa (LUNÁTICO) comparte autora, Nhoa Galán, con Historia de un lambfe (Lunático) y LUNÁTICO: Primera Parte. Los títulos presentan referencias distintas: una elfa, un lambfe y una primera parte identificada expresamente como tal. Historia de una elfa (LUNÁTICO) tiene 64 páginas y se clasifica como narrativa contemporánea, mientras que las otras obras permiten seguir leyendo títulos de la misma autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788409934409",
@@ -39,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "211e5849b4cd92ab",
+  "fuente_hash": "09ae338926693362",
   "origen": "chatgpt-web"
 }

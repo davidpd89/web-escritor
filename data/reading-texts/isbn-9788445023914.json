@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Neuromante (Edición especial) encaja con lectores de ciencia ficción interesados en el ciberespacio, el robo de información y las consecuencias de una traición. Su conflicto gira alrededor de un personaje que pierde la capacidad de ejercer su oficio; no responde a quien busque una historia centrada en conflictos cotidianos sin tecnología.",
+      "texto": "Neuromante (Edición especial) se dirige a lectores de ciencia ficción interesados en el ciberespacio, el robo de información y las consecuencias de la tecnología sobre las personas. Su conflicto parte de una traición y un castigo físico, por lo que encaja menos con quienes buscan aventuras tecnológicas sin violencia ni daños corporales.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Neuromante (Edición especial) es una novela de ciencia ficción centrada en el ciberespacio, el robo de información y las consecuencias de una traición. Case pierde su capacidad para acceder a los sistemas electrónicos después de sufrir daños en el sistema nervioso como castigo. El conflicto parte de esa pérdida y de su expulsión del entorno donde desarrollaba su actividad.",
+      "texto": "La propuesta de Neuromante (Edición especial) pertenece a la ciencia ficción ciberpunk y combina delincuencia informática con un conflicto de supervivencia personal. Case pierde su capacidad para acceder al ciberespacio después de traicionar a sus empleadores, de modo que la tecnología determina tanto su oficio como su castigo.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,11 +22,12 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Neuromante (Edición especial) se presenta en cartoné, sin sobrecubierta, bajo el sello Minotauro. Tiene 392 páginas en castellano y su fecha editorial es el 27 de enero de 2027. El ISBN 9788445023914 permite identificar esta presentación concreta frente a otras ediciones de la obra.",
+      "texto": "Minotauro presenta Neuromante (Edición especial) en tapa dura de cartoné, sin sobrecubierta, con 392 páginas en castellano. La fecha editorial de publicación es el 27 de enero de 2027 y el ISBN 9788445023914 identifica esta presentación concreta de la novela de William Gibson.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
         "fecha_publicacion",
@@ -35,31 +36,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción recogida para Neuromante (Edición especial) es la tapa dura, con 392 páginas. Su encuadernación en cartoné permite conservar el volumen en una estantería y consultarlo repetidamente; también constituye una presentación física para regalar. Es una elección orientada al libro impreso, no a la lectura en pantalla ni a la escucha.",
+      "texto": "Neuromante (Edición especial) figura en tapa dura, una opción física para conservar y releer sus 392 páginas. El cartoné sin sobrecubierta ofrece una encuadernación rígida para esta edición de Minotauro, especialmente pertinente cuando se busca el volumen como objeto de biblioteca.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Neuromante (Edición especial), de William Gibson, puede compararse con Al despertar, rompe el cascarón (Runas), de Becky Chambers, por su presencia entre las lecturas relacionadas del catálogo. La obra de William Gibson pertenece a la ciencia ficción y aborda el robo de información en el ciberespacio. La diferencia identificable entre ambos títulos es la autoría, mientras que Neuromante (Edición especial) plantea un conflicto tecnológico ligado a una traición y sus consecuencias físicas.",
+      "texto": "Neuromante (Ciencia Ficción) comparte obra y autor, William Gibson, con Neuromante (Edición especial), aunque se presenta bajo otra denominación editorial. Frente a 1984 (edición especial limitada con cantos tintados), de George Orwell, centrada en la vigilancia de los ciudadanos, Neuromante aborda el robo de datos y el acceso al ciberespacio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370093488"
+        "isbn-9788445021279",
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5da40b4ded3d4138",
+  "fuente_hash": "d4040871ccaae7a0",
   "origen": "chatgpt-web"
 }

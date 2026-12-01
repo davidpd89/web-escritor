@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y terror que buscan ficción relacionada con ambos géneros. La casa de las gardenias (Edición cantos pintados) / The House of Gardenias (Sprayed Edges Edition), de Isabel Cañas, no responde a quien prefiera un ensayo o una lectura de desarrollo personal; su clasificación apunta a una experiencia narrativa de carácter fantástico y terrorífico.",
+      "texto": "Está orientado a lectores juveniles interesados en relatos que combinan terror y fantasía. Su clasificación temática lo aleja de las historias centradas exclusivamente en conflictos cotidianos o en relaciones románticas sin elementos sobrenaturales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta versión se distingue por sus cantos pintados, una característica incorporada expresamente a su denominación editorial. Vintage Espanol la publica en castellano, en tapa blanda y con 304 páginas; el ISBN 9798890988843 identifica esta edición concreta.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "idioma",
-        "edicion",
-        "numero_paginas",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 304 páginas. Permite leerla en papel y conservar el acabado de cantos pintados anunciado en el título, un detalle físico que también puede influir al elegirla como regalo o para una colección.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "categorias",
         "titulo"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de La casa de las gardenias (Edición cantos pintados) / The House of Gardenias (Sprayed Edges Edition) destaca por sus cantos pintados. Vintage Espanol la publica en castellano, con encuadernación de tapa blanda y 304 páginas, una combinación que permite distinguirla por su acabado exterior.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "idioma",
+        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de 304 páginas incorpora el acabado de cantos pintados anunciado en el título. Es una edición física orientada tanto a la lectura como a quienes prestan atención al aspecto exterior de sus libros, con el texto publicado en castellano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Asistente del villano (edición especial limitada) (Faeris Editorial) comparte con La casa de las gardenias (Edición cantos pintados) / The House of Gardenias (Sprayed Edges Edition) su relación con la fantasía y el interés por una presentación editorial diferenciada. La obra de Isabel Cañas incorpora además el terror a su clasificación, mientras que el título de Hannah Nicole Maehrer destaca su condición de edición especial limitada.",
+      "texto": "Belle Morte 1 - Belle Morte (edición en español): Fantasía, romance y vampiros (Wattpad) comparte con La casa de las gardenias (Edición cantos pintados) / The House of Gardenias (Sprayed Edges Edition) su relación con la fantasía. La primera anuncia expresamente romance y vampiros, mientras que la obra de Isabel Cañas se clasifica también como terror y destaca por sus cantos pintados.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -42,12 +41,12 @@
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388108112"
+        "isbn-9788419085603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bb1b1da80959636",
+  "fuente_hash": "e1c713dd94762fbc",
   "origen": "chatgpt-web"
 }

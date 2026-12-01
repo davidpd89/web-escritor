@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 14 años interesados en la fantasía juvenil, las hadas y el romance fantástico. La historia parte de una magia perdida y una frontera prohibida, de modo que se aleja de la narrativa realista y de las aventuras sin componentes mágicos.",
+      "texto": "Disney. Alas de ensueño encaja con lectores juveniles que buscan fantasía de hadas, magia y elementos románticos. Su argumento se desarrolla alrededor de una frontera prohibida y una fuerza capaz de alterar la realidad; resulta menos afín a quienes prefieren historias sentimentales ambientadas en entornos cotidianos.",
       "evidencias": [
-        "edad_recomendada",
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Disney. Alas de ensueño está recomendado a partir de 14 años. Su argumento incluye una frontera prohibida, una magia capaz de alterar la realidad y el peligro asociado a ese descubrimiento; conviene tener en cuenta estos conflictos para lectores sensibles a las amenazas fantásticas.",
+      "texto": "Disney. Alas de ensueño está recomendado a partir de 14 años. La historia presenta una frontera cuyo cruce está prohibido y una magia que puede poner en peligro la realidad, con un conflicto fantástico de consecuencias potencialmente graves.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -22,7 +22,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina fantasía juvenil y romantasy en una historia sobre hadas, territorios separados y poderes antiguos. Periwinkle se aproxima a una zona restringida que divide dos regiones estacionales y encuentra indicios de una fuerza olvidada capaz de poner en peligro el equilibrio de su realidad.",
+      "texto": "La novela combina romance y fantasía juvenil en un reino habitado por hadas. Periwinkle posee poderes relacionados con la escarcha y encuentra rastros de una antigua fuerza mágica al acercarse a un territorio de acceso restringido. El peligro surge de la capacidad de esa magia para alterar la realidad.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -30,8 +30,9 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 408 páginas y lleva solapas, una opción para quienes prefieren leer en papel y conservar el volumen. Kindle ofrece la lectura digital para dispositivos compatibles, con la ventaja de transportar el libro sin ocupar espacio físico en la mochila.",
+      "texto": "Disney. Alas de ensueño puede leerse en tapa blanda o Kindle. Sus 408 páginas se publican en una edición física de rústica con solapas, apropiada para quien conserva sus novelas en papel; la versión Kindle facilita la lectura digital y evita cargar con el libro.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "edicion",
         "formatos_disponibles"
@@ -39,22 +40,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La historia de Periwinkle comparte el universo de las hadas con Disney. Alas de estrella, aunque aquella aborda una magia olvidada y esta última plantea un conflicto entre las obligaciones y los sentimientos. Pesadilla antes de Navidad. La sombra sobre la reina de Halloween también pertenece a la fantasía juvenil de Disney, pero presenta a Sally frente a un enemigo persistente en lugar de explorar los límites mágicos del territorio de las hadas.",
+      "texto": "Disney. Alas de estrella comparte universo fantástico con Disney. Alas de ensueño, aunque plantea un conflicto diferente. Allison Saft explora la disyuntiva entre las obligaciones de una futura reina y sus sentimientos, mientras Anna Bright centra su historia en el hallazgo de una magia olvidada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387526320",
-        "isbn-9791387901868"
+        "isbn-9791387526320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83fdd611990a90c6",
+  "fuente_hash": "d79c50c3086f03c2",
   "origen": "chatgpt-web"
 }

@@ -4,50 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elmer. Libro juguete - Elmer. El libro puzle (Pequeñas manitas) está dirigido al público infantil que disfruta manipulando libros y resolviendo puzles. Su formato de cartón y sus 16 páginas lo diferencian de las narraciones juveniles extensas destinadas principalmente a la lectura continuada.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Elmer. Libro juguete - Elmer. El libro puzle (Pequeñas manitas) propone una actividad de puzle integrada en un libro infantil. Su presentación en cartón permite combinar la exploración de las páginas con la manipulación propia de un libro juguete, en lugar de limitarse a leer texto seguido.",
+      "texto": "Es un libro infantil para quienes prefieren manipular piezas y jugar mientras pasan las páginas. Sus 16 páginas de cartón y su presentación como libro puzle lo distinguen de los cuentos pensados únicamente para seguir una narración.",
       "evidencias": [
         "titulo",
         "edicion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Elmer. Libro juguete - Elmer. El libro puzle (Pequeñas manitas) está disponible en tapa dura, presentado como libro de cartón. Sus 16 páginas y su planteamiento de puzle favorecen el uso físico y la manipulación directa, especialmente cuando se comparte la actividad con un niño.",
+      "modulo": "como_se_utiliza",
+      "texto": "Elmer. Libro juguete - Elmer. El libro puzle (Pequeñas manitas) propone combinar la lectura con el juego de puzles. El formato de cartón permite manejar las páginas durante la actividad, que puede repetirse en distintas sesiones.",
       "evidencias": [
         "titulo",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es en tapa dura, con páginas de cartón y una extensión de 16 páginas. Este soporte permite alternar el manejo del libro con la actividad de puzle sin depender de una pantalla.",
+      "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Elmer. Libro juguete - Elmer. El libro puzle (Pequeñas manitas) puede compararse con Aprende a contar animales por su orientación infantil y su componente de actividad. El primero plantea un puzle en formato de cartón; el segundo utiliza un maletín y animales para trabajar el conteo.",
+      "texto": "Atrápame si puedes (Libro interactivo) también plantea una experiencia de lectura participativa, aunque Elmer. Libro juguete - Elmer. El libro puzle (Pequeñas manitas) se identifica específicamente como puzle. Ambos se alejan del formato de cuento convencional, pero el segundo tiene 16 páginas de cartón.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "edicion",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791370341589",
-        "isbn-9791370341176"
+        "isbn-9791388220500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f55b6ee6a4d7b18d",
+  "fuente_hash": "135d0029d13d2045",
   "origen": "chatgpt-web"
 }

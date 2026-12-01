@@ -1,21 +1,20 @@
 {
   "id": "isbn-9788466394703",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Neurociencia del cuerpo (Best Seller | Ficción), de Nazareth Castellanos, se dirige a lectores interesados en las relaciones entre el cuerpo, la psicología y el bienestar. Su orientación hacia el desarrollo personal y la filosofía lo distancia de los manuales dedicados exclusivamente a la alimentación o al ejercicio físico.",
+      "texto": "Neurociencia del cuerpo (Best Seller | Ficción) se dirige a lectores adultos interesados en la relación entre el cuerpo, la psicología y la neurociencia. Por su orientación hacia la psicología y la divulgación, se aparta de la ficción narrativa y de los manuales clínicos especializados.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Neurociencia del cuerpo (Best Seller | Ficción) se presenta en edición de bolsillo de Penguin Bolsillo, con 256 páginas para leer y consultar en papel. El audiolibro permite escuchar el contenido sin llevar el ejemplar físico, por ejemplo durante desplazamientos o paseos.",
+      "texto": "La edición de bolsillo de Penguin Bolsillo ofrece 256 páginas en tapa blanda, apropiadas para llevar el libro y consultarlo en papel. El audiolibro permite acceder al contenido mediante escucha, sin necesidad de mantener una lectura visual.",
       "evidencias": [
-        "titulo",
         "edicion",
         "editorial",
         "numero_paginas",
@@ -24,20 +23,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El puente donde habitan las mariposas: Biosofía de la respiración (Best Seller | No Ficción), también de Nazareth Castellanos, comparte el interés por la psicología y el bienestar, pero delimita su tema a la respiración. Neurociencia del cuerpo (Best Seller | Ficción) presenta un enfoque más general sobre el cuerpo desde su propio título.",
+      "texto": "El puente donde habitan las mariposas: Biosofía de la respiración (Best Seller | No Ficción), también de Nazareth Castellanos, comparte su interés por el cuerpo, aunque delimita el tema a la respiración. Neurociencia del cuerpo (Best Seller | Ficción) presenta un enfoque más general desde su propio título. Un regalo de los dioses: Neurociencia de la lectura: 96 (Biblioteca de Ensayo / Serie menor) desplaza la atención hacia la lectura y añade a Antonio Basanta en la autoría.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466393317"
+        "isbn-9788466393317",
+        "isbn-9791387688219",
+        "isbn-9791388289088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55d786446808907e",
+  "fuente_hash": "58a7d9b675f9986d",
   "origen": "chatgpt-web"
 }

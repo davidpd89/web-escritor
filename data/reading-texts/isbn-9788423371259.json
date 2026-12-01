@@ -1,55 +1,53 @@
 {
   "id": "isbn-9788423371259",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo tierra seca: Edición limitada a precio especial (Colección Especial) se dirige a lectores de misterio y thriller con interés por la historia y el siglo XX. Su orientación hacia la intriga lo diferencia de una lectura centrada exclusivamente en la divulgación histórica.",
+      "texto": "Bajo tierra seca: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos de novelas de misterio con componentes históricos. Con 512 páginas, plantea una lectura de extensión considerable y no responde a la búsqueda de relatos cortos o novelas centradas exclusivamente en el romance.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Booket presenta Bajo tierra seca: Edición limitada a precio especial (Colección Especial), de César Pérez Gellida, en una versión de bolsillo con cubierta flexible. Sus 512 páginas corresponden a la publicación fechada el 2027-01-08, identificada mediante el ISBN 9788423371259.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y se presenta como libro de bolsillo, con 512 páginas. Este formato facilita llevar la novela en una bolsa y leerla por sesiones, aunque mantiene la extensión propia de una lectura larga.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Booket pertenece a la Colección Especial y se presenta como libro de bolsillo en castellano. Sus 512 páginas están encuadernadas en tapa blanda, mientras que el propio título la distingue como una edición limitada a precio especial.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda es el formato disponible para esta edición de 512 páginas, publicada como libro de bolsillo. Permite leer la novela en papel y transportarla sin una cubierta rígida, aunque su extensión supone un volumen considerable para llevar a diario.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Nada bueno germina: Edición limitada a precio especial (Colección Especial) comparte con Bajo tierra seca: Edición limitada a precio especial (Colección Especial) la autoría de César Pérez Gellida y el tipo de edición anunciada. Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo, plantea otra opción vinculada a la ficción criminal, con distinta autoría y colección editorial.",
+      "texto": "Nada bueno germina: Edición limitada a precio especial (Colección Especial) mantiene la continuidad de autoría y colección editorial con esta obra de César Pérez Gellida. Aquitania: Edición limitada a precio especial (Colección Especial) pertenece a la misma colección, pero permite acercarse a la narrativa de otra autora, Eva García Sáenz de Urturi.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788423371266",
-        "isbn-9791387928285"
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40e288adfab36383",
+  "fuente_hash": "1dec5ae00b6e0ba6",
   "origen": "chatgpt-web"
 }

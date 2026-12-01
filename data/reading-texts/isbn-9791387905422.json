@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lenguaje de los hilos, de Mara Costa, está dirigido a lectores que buscan narrativa contemporánea y novelas de ficción alejadas de los géneros romántico o detectivesco. Sus 592 páginas permiten una lectura extensa dentro de la narrativa actual; no encaja con quien prefiera exclusivamente historias de misterio, thriller o fantasía.",
+      "texto": "El lenguaje de los hilos (Novela), de Mara Costa, se dirige a lectores adultos interesados en narrativa contemporánea. Sus 592 páginas plantean una lectura extensa, menos ajustada a quien busca una novela breve o un libro de otro género.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 592 páginas de El lenguaje de los hilos, de Mara Costa, en una edición física de Roca Editorial. Es el formato disponible para quien prefiere leer en papel y conservar un volumen de narrativa contemporánea en su biblioteca.",
+      "texto": "El lenguaje de los hilos (Novela) está disponible en tapa blanda, con 592 páginas en castellano. Es una edición física de Roca Editorial que permite consultar y retomar el texto en papel, aunque su extensión supone un volumen considerable para transportar.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lenguaje de los hilos (Novela) puede compararse con 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, dentro de una búsqueda de narrativa. La diferencia comprobable está en la autoría: Mara Costa firma el primero y Andrea Menéndez Faya el segundo; el primero tiene 592 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f565cf9ee7d672a8",
+  "fuente_hash": "acf49cb78b64146b",
   "origen": "chatgpt-web"
 }

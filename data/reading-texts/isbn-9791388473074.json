@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dolor de mercado (Hispánica) encaja con lectores que buscan narrativa contemporánea y obras de Bob Pop. Sus 168 páginas corresponden a una novela de extensión contenida; no es la elección para quien quiera consultar un ensayo o prefiera una lectura centrada en otros géneros.",
+      "texto": "Dolor de mercado (Hispánica) se dirige a lectores adultos que buscan narrativa contemporánea de Bob Pop. Su clasificación lo sitúa fuera de géneros como la fantasía o el thriller, por lo que responde a una búsqueda literaria diferente.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 168 páginas en un volumen físico publicado por Alfaguara. Es una opción para quien prefiere leer en papel, llevar el libro consigo o conservarlo en su biblioteca; su extensión resulta manejable para una lectura sin un volumen demasiado voluminoso.",
+      "texto": "Dolor de mercado (Hispánica) se publica en tapa blanda y tiene 168 páginas. Esta edición de Alfaguara permite leerlo en papel y resulta manejable por su extensión frente a libros de mayor volumen.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mansos (Hispánica) es la comparación más directa para Dolor de mercado (Hispánica), ya que ambos títulos pertenecen a la obra de Bob Pop. La diferencia identificable está en que son libros distintos del mismo autor, por lo que la afinidad se establece por autoría y no por una equivalencia demostrada de argumentos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420454764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2dca0b213968c61",
+  "fuente_hash": "f19f9b6fee712fa8",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,31 @@
 {
   "id": "isbn-9788432251627",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "poemas de amor (Los Tres Mundos) se dirige a lectores interesados en poesía sobre el amor y las relaciones de pareja. Por su género y temática, se aparta de quienes buscan una novela de trama continuada o un ensayo centrado en el análisis de un asunto.",
+      "texto": "poemas de amor (Los Tres Mundos) se dirige a lectores interesados en la poesía de temática amorosa de rupi kaur. Es un libro de 144 páginas centrado en el formato poético, no una novela romántica con una narración continua. Su propuesta se diferencia de la narrativa en prosa por el género elegido.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "poemas de amor (Los Tres Mundos) está disponible en tapa dura, con 144 páginas en castellano publicadas por Seix Barral. El formato físico permite conservar el volumen en una biblioteca personal, consultarlo por páginas y entregarlo como regalo sin depender de un dispositivo electrónico.",
+      "texto": "La edición disponible es de tapa dura y contiene 144 páginas en castellano. Este formato permite conservar el poemario como volumen físico y consultarlo por separado de otros libros de poesía. La publicación corresponde a Seix Barral.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Antologia amorosa la voz a ti debida y razon de amor, de Pedro Salinas, por la presencia del amor y la poesía en ambos títulos. poemas de amor (Los Tres Mundos) es una obra de rupi kaur, mientras que la otra reúne una antología amorosa atribuida a Pedro Salinas.",
+      "texto": "20 poemas para ser leídos en el tranvía; comparte con poemas de amor (Los Tres Mundos) la escritura poética, aunque sus títulos plantean enfoques distintos: uno alude a la lectura durante un trayecto y el otro al amor. También cambia la autoría, de Girondo Oliverio 1891-1967 a rupi kaur. Ambos se presentan como obras de poesía, no como novelas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +33,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466396288"
+        "isbn-9781021176967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "660f90c7da29bdf5",
+  "fuente_hash": "9485d4c3738cbecd",
   "origen": "chatgpt-web"
 }

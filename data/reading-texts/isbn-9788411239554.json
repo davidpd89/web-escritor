@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gran Bilbao se dirige a lectores interesados en el arte y el diseño, especialmente en obras cuyo título remite a un lugar concreto. Sus 220 páginas ofrecen una extensión intermedia, menos ajustada a quienes buscan un manual técnico de otra disciplina o una novela identificada como tal.",
+      "texto": "Gran Bilbao, de Martin Mendo, se dirige a lectores interesados en publicaciones de arte y diseño. Con 220 páginas y una edición en tapa dura, se sitúa en el ámbito de los libros de esta materia, no en el de los manuales financieros ni en el de la narrativa de ficción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gran Bilbao se publica en tapa dura, con 220 páginas en castellano. La encuadernación rígida facilita conservar el volumen en una biblioteca y utilizarlo como libro de consulta o regalo relacionado con el arte y el diseño.",
+      "texto": "Gran Bilbao se presenta en tapa dura, con 220 páginas en castellano y edición de Bod - Books On Demand. La cubierta rígida facilita su conservación en una biblioteca de arte y diseño y permite consultarlo repetidamente sin la flexibilidad propia de una encuadernación blanda.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gran Bilbao puede compararse con 720 retrats por su vinculación con el ámbito artístico. Martin Mendo presenta una obra cuyo título remite a Bilbao, mientras que el libro de Xavier Mollà i Revert identifica expresamente los retratos como asunto y destaca su cantidad.",
+      "texto": "Gran Bilbao puede ponerse junto a 720 retrats por su relación con las publicaciones de arte y creación visual. El primero está firmado por Martin Mendo y se presenta como una obra de arte y diseño de 220 páginas; el segundo, de Xavier Mollà i Revert, se identifica por su título con el retrato. La comparación permite distinguir una obra de temática artística general de otra cuyo título apunta a una modalidad concreta de representación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77f3c022d81850c8",
+  "fuente_hash": "a7e8bbddc8efc5a1",
   "origen": "chatgpt-web"
 }

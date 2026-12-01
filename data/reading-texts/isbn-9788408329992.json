@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sorpresa en la nieve: 108 (Geronimo Stilton) se dirige a lectores interesados en historias de humor y amistad. Sus 128 páginas corresponden a un volumen breve, mientras que su temática se diferencia de los libros centrados en economía, ensayo o desarrollo personal.",
+      "texto": "Sorpresa en la nieve: 108 (Geronimo Stilton) se dirige a lectores infantiles que buscan aventuras con componentes de misterio. La ambientación nevada que anuncia el título y su pertenencia a los libros de Geronimo Stilton la distinguen de las lecturas realistas para adultos. Tiene 128 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,18 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sorpresa en la nieve: 108 (Geronimo Stilton) está disponible en tapa blanda y Kindle. La edición de Destino Infantil & Juvenil tiene 128 páginas en papel, que pueden llevarse en una mochila; Kindle permite leer el título desde el móvil o un lector electrónico.",
+      "texto": "Sorpresa en la nieve: 108 (Geronimo Stilton) se ofrece en tapa blanda y Kindle, con 128 páginas en la edición impresa. La tapa blanda permite prestar o intercambiar el ejemplar físico, mientras que Kindle facilita llevar la lectura en un dispositivo electrónico. La edición de Destino Infantil & Juvenil está publicada en castellano.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sorpresa en la nieve: 108 (Geronimo Stilton) comparte autor con ¡Es Navidad, Stilton!, otra historia de Geronimo Stilton. El primero remite a una sorpresa relacionada con la nieve, mientras que el segundo presenta una celebración navideña familiar; ambos títulos sitúan sus historias en contextos diferentes.",
+      "texto": "Sorpresa en la nieve: 108 (Geronimo Stilton) puede compararse con La magia del hielo en el Reino de la Fantasía (Geronimo Stilton), también de Geronimo Stilton. Ambos títulos remiten al frío y comparten autoría, pero el segundo sitúa expresamente su historia en el Reino de la Fantasía. Sorpresa en la nieve se presenta dentro de las aventuras infantiles con misterio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -33,12 +33,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408163107"
+        "isbn-9788408321231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f4245d4967b5c10",
+  "fuente_hash": "bfab8cc0434769e8",
   "origen": "chatgpt-web"
 }

@@ -4,55 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poeta en Nueva York se dirige a lectores de poesía que también muestran interés por las ediciones ilustradas y el diseño editorial. Esta versión asociada a Federico García Lorca y Ricardo Cavolo tiene 256 páginas y no responde a quien busca una novela convencional de argumento lineal.",
+      "texto": "Se dirige a lectores de poesía interesados en la obra de Federico García Lorca y en ediciones literarias con una dimensión visual. Por su condición de poemario ilustrado, se distancia de las novelas de argumento continuo y de los libros concebidos principalmente como manuales de arte.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Poeta en Nueva York es su presentación ilustrada con cantos tintados y encuadernación en tapa dura. Lunwerg Editores publica el volumen de 256 páginas en castellano el 11 de noviembre de 2026, con Federico García Lorca y Ricardo Cavolo como autores acreditados.",
+      "texto": "Esta versión de Poeta en Nueva York se distingue por sus cantos tintados y su pertenencia a la colección Literatura ilustrada. Lunwerg Editores la publica en tapa dura, con 256 páginas en castellano y la participación de Federico García Lorca y Ricardo Cavolo.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Poeta en Nueva York ofrece una presentación rígida con cantos tintados, vinculada a su carácter de edición ilustrada. Sus 256 páginas permiten conservar la obra como volumen de biblioteca o regalar una versión en papel que incorpora el diseño editorial a la experiencia de lectura.",
+      "texto": "La tapa dura es el formato disponible para esta edición de 256 páginas. Su presentación con cantos tintados y carácter ilustrado da importancia al objeto físico, tanto para conservarlo en una biblioteca como para regalarlo a lectores de poesía.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "edicion"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sonetos del amor oscuro y Diván del Tamarit comparte con Poeta en Nueva York la autoría de Federico García Lorca y el género poético, aunque reúne otros títulos de su obra. Bodas de sangre. Edición ilustrada también permite comparar presentaciones visuales del mismo autor, pero pertenece a una obra distinta y no a este volumen de poesía.",
+      "texto": "Romancero gitano (edición especial con cantos tintados) (Literatura ilustrada) comparte la autoría de Federico García Lorca y Ricardo Cavolo, además del tratamiento editorial ilustrado. La diferencia para el lector está en la obra poética elegida: aquí se presenta Poeta en Nueva York, mientras que el otro volumen recoge Romancero gitano.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408328148",
-        "isbn-9788466396943"
+        "isbn-9791388220265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66cd223e7939e61b",
+  "fuente_hash": "de9132671c25d7bb",
   "origen": "chatgpt-web"
 }

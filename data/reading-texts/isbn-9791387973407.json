@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791387973407",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprender a sobrevivir: Lecciones de Japón y del mundo para comprender y prevenir los desastres del siglo XXI (GROU), de Carmen Grau, se dirige a lectores interesados en el desarrollo personal y en comprender la prevención de desastres. Su planteamiento no corresponde a quien busca una novela de ficción o una historia de aventuras.",
+      "texto": "Dirigido a lectores adultos interesados en comprender los desastres y su prevención, con Japón como uno de los referentes del libro. Su enfoque divulgativo lo distingue de una novela de catástrofes o de un manual técnico especializado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 240 páginas en un volumen físico publicado por Montena. Es el formato disponible para quien prefiere consultar y leer el libro en papel, conservarlo en su biblioteca o compartirlo como regalo.",
+      "texto": "La edición de Montena se presenta en tapa blanda y reúne 240 páginas en castellano. Es una opción física para leer y consultar las lecciones sobre prevención de desastres, sin recurrir a un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, este libro se centra en comprender y prevenir desastres. Ambos parten de problemas del mundo real, pero el de Carmen Grau toma Japón como referencia, mientras que el de Tim Harford recurre a los números para explicar lo que sucede.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466368216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f651ff2b4634bffa",
+  "fuente_hash": "3198a714f861e687",
   "origen": "chatgpt-web"
 }

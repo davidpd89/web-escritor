@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guerra estival (Umbriel narrativa), de Naomi Novik, está dirigida a lectores que buscan fantasía. Sus 128 páginas la sitúan entre las lecturas de extensión reducida, frente a quienes prefieren novelas de fantasía más largas.",
+      "texto": "Guerra estival (Umbriel narrativa), de Naomi Novik, se dirige a lectores de fantasía que buscan una obra de extensión breve. Sus 128 páginas la distinguen de las novelas largas del género; por su clasificación, queda fuera de las búsquedas centradas en narrativa realista.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra las 128 páginas de Guerra estival (Umbriel narrativa) en un ejemplar físico publicado por Umbriel. Su extensión permite llevar la edición en papel con mayor facilidad que un volumen de varios cientos de páginas.",
+      "texto": "La tapa blanda reúne las 128 páginas de Guerra estival (Umbriel narrativa) en una edición física de Umbriel. Kindle permite leer esa misma obra en un dispositivo electrónico o en el móvil, sin transportar el ejemplar impreso.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guerra estival (Umbriel narrativa) comparte el ámbito fantástico con 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn), pero el libro de Naomi Novik cuenta con 128 páginas en tapa blanda frente al formato de cómic de la obra de Sophie Escabasse.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468382968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f3b0f301b60d3c1",
+  "fuente_hash": "00a1d4e394fd9070",
   "origen": "chatgpt-web"
 }

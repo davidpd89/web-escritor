@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wild Side: Lado salvaje: Rose Hill 3 (Contraluz), de Elsie Silver, se dirige a lectores de romance que buscan una novela de extensión considerable. Sus 440 páginas y su clasificación editorial la distinguen de las lecturas breves y de los libros centrados en géneros ajenos al romance.",
+      "texto": "Wild Side: Lado salvaje: Rose Hill 3 (Contraluz), de Elsie Silver, se dirige al público adulto que lee narrativa romántica. Sus 440 páginas corresponden a una obra de extensión considerable; por su género, queda fuera de las búsquedas centradas en terror, ensayo o ficción detectivesca.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Wild Side: Lado salvaje: Rose Hill 3 (Contraluz) está disponible en tapa blanda y Kindle. La edición física reúne sus 440 páginas en un volumen que puede conservarse o regalarse; Kindle permite llevar la misma obra en un lector electrónico o dispositivo compatible sin transportar el ejemplar impreso.",
+      "texto": "Wild Side: Lado salvaje: Rose Hill 3 (Contraluz) está disponible en tapa blanda y Kindle. La primera ofrece sus 440 páginas en un volumen físico de Contraluz; Kindle permite llevar esa misma extensión en un lector electrónico o en la aplicación del móvil.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a ganar (Phoebe) y Wild Side: Lado salvaje: Rose Hill 3 (Contraluz) comparten autora, Elsie Silver. Se distinguen por sus títulos y sellos editoriales, mientras que Reckless: Sin miedo: La saga Chestnut Springs: Libro 4 (Novela romántica) identifica expresamente otra saga y su cuarto libro; el título de Wild Side señala Rose Hill 3.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387787837",
+        "isbn-9791387739461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8aa534c0e9a0663",
+  "fuente_hash": "83e6375ea898f6f9",
   "origen": "chatgpt-web"
 }

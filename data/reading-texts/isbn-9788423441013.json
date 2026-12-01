@@ -1,55 +1,53 @@
 {
   "id": "isbn-9788423441013",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El estado del Estado encaja con lectores interesados en la democracia española, las instituciones y los debates políticos contemporáneos. Enrique López López examina la convivencia, la libertad y la cohesión social desde la reflexión política; no se orienta a quienes buscan una novela de ficción o una narración centrada en personajes.",
+      "texto": "El estado del Estado se dirige a lectores adultos interesados en la democracia española, sus instituciones y los debates sobre convivencia política. Su enfoque reflexivo sobre los problemas y logros del país lo diferencia de una crónica centrada en un único acontecimiento o de una narración de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El estado del Estado propone una lectura de análisis político sobre la situación de España y el funcionamiento de su democracia. Enrique López López examina los avances alcanzados, los desafíos actuales y las condiciones necesarias para mantener la convivencia, con especial atención a la polarización y la incertidumbre.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Enrique López López examina la situación de España desde cuestiones como la polarización, la incertidumbre política y la preservación de la convivencia democrática. El ensayo considera los avances del país junto a sus dificultades y plantea las condiciones necesarias para mantener la libertad y la cohesión social.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estado del Estado se presenta en tapa blanda con solapas, con 400 páginas para leer y consultar en papel. La edición Kindle permite llevar el análisis político de Enrique López López en un dispositivo digital y acceder al texto desde el móvil sin cargar con el volumen impreso.",
+      "texto": "La tapa blanda contiene las 400 páginas de El estado del Estado en una edición rústica con solapas publicada por Deusto, útil para consultar y releer sus reflexiones sobre España. Kindle facilita la lectura del ensayo en el móvil o en un dispositivo electrónico, sin necesidad de transportar el libro impreso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El estado del Estado y España. 50 años después examinan la realidad política y social española desde perspectivas distintas. Enrique López López reflexiona sobre los retos presentes de la democracia, mientras que William Chislett recorre las transformaciones del país desde la España de Franco hasta la democracia actual.",
+      "texto": "España. 50 años después comparte el interés por la evolución de España y su democracia, pero organiza su perspectiva alrededor de cinco décadas de transformaciones. El estado del Estado se centra en los retos actuales de convivencia y cohesión, mientras que Crónica de un desafío al Estado aborda un conflicto político concreto en Cataluña desde una narración en primera persona.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788423441303",
         "isbn-9788467085068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e419bbde326ab32",
+  "fuente_hash": "4392a510dcc05e84",
   "origen": "chatgpt-web"
 }

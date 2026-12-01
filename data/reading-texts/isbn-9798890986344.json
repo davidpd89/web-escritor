@@ -1,30 +1,32 @@
 {
   "id": "isbn-9798890986344",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En Construcción. Una Historia Real: Work in Progress se orienta a lectores interesados en las biografías, las memorias y los asuntos familiares. Con 288 páginas, se sitúa en la no ficción personal y no responde a la búsqueda de una novela de aventuras o un manual técnico especializado.",
+      "texto": "En Construcción. Una Historia Real: Work in Progress se dirige a quienes buscan relatos reales de carácter biográfico y vinculados al ámbito familiar. Sus 288 páginas corresponden a una obra de Devon Rodriguez, no a una novela de fantasía ni a un manual de actividades familiares.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Construcción. Una Historia Real: Work in Progress cuenta con una edición en tapa blanda de 288 páginas, publicada en castellano por Vintage Espanol. El formato permite llevar el volumen a distintos lugares y conservar una copia física para consultar o releer sus pasajes.",
+      "texto": "En Construcción. Una Historia Real: Work in Progress se publica en tapa blanda, con 288 páginas en castellano. Esta edición de Vintage Espanol permite leer el relato en papel y conservarlo como volumen físico; su extensión facilita organizar la lectura en varias sesiones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El grano de arroz: Una historia de amor y espera: 9 (Marea gráfica), de Catherine Plessis-Bélair y Daniel Plaisance, permite comparar el interés por las experiencias personales y los vínculos afectivos con En Construcción. Una Historia Real: Work in Progress, de Devon Rodriguez. El primero anuncia una historia de amor y espera; el segundo se presenta como una historia real vinculada a las memorias y la familia.",
+      "texto": "El tiempo que pasa, de Manuel Medina, comparte con En Construcción. Una Historia Real: Work in Progress el interés por las experiencias personales y la memoria. El primero recupera recuerdos infantiles situados en la España de la posguerra, mientras que el segundo se presenta como una historia real de Devon Rodriguez vinculada a las biografías y memorias. Son aproximaciones de distinta autoría al relato de experiencias vitales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +34,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387938192"
+        "isbn-9788401040580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3919595ca7351d0d",
+  "fuente_hash": "8edf9545364e6931",
   "origen": "chatgpt-web"
 }
