@@ -331,7 +331,7 @@ def put(root: Path, path: str, content: bytes) -> Path:
     y la compilación no lo compara con la huella vieja. Nada se bloquea y la web muestra los bytes nuevos (26/11:
     autoarreglo en vez de error; Codex/CodeRabbit #1593)."""
     target = root / path.lstrip('/')
-    directory, name = store_dir(), _name(path)
+    directory, name = store_dir(), _name(path) or ''  # '' = ruta que no es del almacén (siempre texto, nunca None)
     value = digest(content)
     known = load(root)['sha256'].get(name) if name else None
     if name and known and known != value:
