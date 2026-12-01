@@ -1,44 +1,43 @@
 {
   "id": "isbn-9786073878760",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde el agua no muerde / Where the Water Doesn't Bite, de Rodrigo Unda, reúne intereses relacionados con el desarrollo personal, la familia y los elementos fantásticos. Encaja menos con quien busca exclusivamente una narración histórica o una guía técnica especializada, ya que sus temas abarcan también fantasía y ciencia ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Donde el agua no muerde / Where the Water Doesn't Bite puede leerse en tapa blanda o Kindle y también escucharse como audiolibro. La edición física reúne 136 páginas en castellano; Kindle facilita llevar el texto en el móvil y el audiolibro permite seguirlo durante actividades que no requieren atención visual.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Donde el agua no muerde / Where the Water Doesn't Bite se relaciona con Cuando vi a la muerte prestar su sombrero / When I Saw Death Lend Its Hat, también de Rodrigo Unda. Ambos comparten autor y título bilingüe; el primero se clasifica en desarrollo personal, familia, fantasía y ciencia ficción, mientras que el segundo presenta la muerte como motivo explícito en su título.",
+      "texto": "Donde el agua no muerde / Where the Water Doesn't Bite se dirige a lectores juveniles interesados en obras de autoayuda de Rodrigo Unda. Su clasificación editorial como autoayuda lo diferencia de una novela juvenil centrada en una trama de aventuras o fantasía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Donde el agua no muerde / Where the Water Doesn't Bite ofrece tapa blanda, Kindle y audiolibro. La edición impresa reúne 136 páginas para lectura física; Kindle permite llevar el texto en un dispositivo compatible y el audiolibro ofrece una alternativa de escucha.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando vi a la muerte prestar su sombrero (Ediciones B) y Donde el agua no muerde / Where the Water Doesn't Bite comparten autor, Rodrigo Unda. Son títulos diferentes de su bibliografía; el segundo figura como obra juvenil y la editorial lo clasifica como autoayuda, mientras que el primero se identifica aquí por su título y edición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073879613",
         "isbn-9788466685481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1af36d82669b83c",
+  "fuente_hash": "65fff3a6765eff77",
   "origen": "chatgpt-web"
 }

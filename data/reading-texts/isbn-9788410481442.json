@@ -1,28 +1,30 @@
 {
   "id": "isbn-9788410481442",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y novela histórica interesados en relatos vinculados al siglo XX y a temas de superación y duelo. Sus 288 páginas se alejan de los ensayos históricos y de las novelas que no incorporan relaciones sentimentales entre sus ejes temáticos.",
+      "texto": "La carta perdida (Clean Romance) se dirige a lectores que buscan romance dentro de la novela histórica. La obra de Mimi Matthews tiene 288 páginas y pertenece a una línea identificada como Clean Romance; quienes prefieran narrativa contemporánea sin componente romántico encontrarán una orientación distinta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La carta perdida (Clean Romance) puede leerse en tapa blanda o en Kindle, con una edición impresa de 288 páginas. El papel permite conservar el ejemplar en la biblioteca, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen físico.",
+      "texto": "La carta perdida (Clean Romance) puede leerse en tapa blanda o Kindle. La edición física de Libros de Seda reúne 288 páginas y permite conservar o regalar el ejemplar; Kindle ofrece la posibilidad de llevar la novela completa en un lector electrónico o en el móvil sin transportar el libro en papel.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo arruinar a un vizconde (Academia Miriñaque 1) (CLEAN ROMANCE) comparte con La carta perdida (Clean Romance) la autoría de Mimi Matthews y la identificación editorial Clean Romance. La carta perdida se vincula además con la novela histórica, el siglo XX y el duelo, mientras que el título de la otra obra identifica su pertenencia a Academia Miriñaque y la señala como número 1.",
+      "texto": "La carta perdida (Clean Romance) comparte autora y orientación romántica con Cita en Bath: Historias de Somerset 4 (Clean Romance), también de Mimi Matthews. La diferencia visible está en su identificación editorial: el segundo título pertenece a Historias de Somerset y se presenta con el número 4, mientras que La carta perdida se identifica por su título independiente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +32,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410481329"
+        "isbn-9788410481503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4df6d0cfbbde6dd",
+  "fuente_hash": "cdb345e7607f1da9",
   "origen": "chatgpt-web"
 }

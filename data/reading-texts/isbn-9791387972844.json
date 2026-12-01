@@ -1,41 +1,43 @@
 {
   "id": "isbn-9791387972844",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un sueño por cumplir (Montena) se dirige a lectores interesados en el desarrollo personal, las relaciones y la amistad, con el arte y el diseño también entre sus ámbitos temáticos. No es una propuesta centrada exclusivamente en contenidos técnicos o empresariales.",
+      "texto": "Un sueño por cumplir (Montena) se orienta al público infantil interesado en el desarrollo personal y los temas vinculados con las aspiraciones propias. Su clasificación editorial combina arte y diseño con autoayuda, por lo que encaja menos con quienes buscan una novela de misterio o aventuras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura y reúne 160 páginas. Este formato permite conservarlo en papel y utilizarlo como libro de consulta o lectura pausada; también resulta adecuado para quien prefiera una encuadernación rígida frente a una cubierta flexible.",
+      "texto": "Un sueño por cumplir (Montena) está disponible en tapa dura, con 160 páginas en castellano. La cubierta rígida favorece su conservación y permite regalar un ejemplar físico que puede consultarse de nuevo con el paso del tiempo.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eres perfecta tal y como eres: Un cuento para potenciar la autoestima, la felicidad y la positividad de las niñas (Montena), de Soledad Gutiérrez Puerto, comparte el interés por el desarrollo personal. La diferencia está en el enfoque: ese título pone el acento en la autoestima de las niñas, mientras que Un sueño por cumplir (Montena), de Violeta Madel, también abarca el amor, la amistad y el arte.",
+      "texto": "A Mateo le gusta el Bolero de Ravel (MUSICA MAESTRO) y Un sueño por cumplir (Montena) comparten su orientación hacia lectores infantiles y su relación con asuntos creativos. El primero identifica una obra musical concreta, mientras que el libro de Violeta Madel se vincula editorialmente con el arte, el diseño y la autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387724368"
+        "isbn-9791388310805"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bd65edf9a914ee1",
+  "fuente_hash": "121f2ba3fc5ce971",
   "origen": "chatgpt-web"
 }

@@ -1,43 +1,41 @@
 {
   "id": "isbn-9798890988713",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gracias a Mr. Jacobs / Because of Our Student Teacher se orienta a lectores interesados en las relaciones familiares y la amistad. La obra de Rob Buyea se relaciona con esos ámbitos y resulta menos afín a quienes buscan aventuras fantásticas o divulgación técnica.",
+      "texto": "Gracias a Mr. Jacobs / Because of Our Student Teacher se dirige a lectores infantiles y juveniles interesados en libros relacionados con la familia. Sus 352 páginas requieren una lectura más prolongada que la de un álbum ilustrado, por lo que encaja menos con quienes buscan cuentos breves.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gracias a Mr. Jacobs / Because of Our Student Teacher se publica en tapa blanda, con 352 páginas en castellano. La edición de Vintage Espanol permite una lectura en papel que puede distribuirse en varias sesiones y resulta transportable para quienes leen fuera de casa.",
+      "texto": "La edición en tapa blanda contiene 352 páginas en castellano. Este formato permite llevar el volumen en una mochila y consultar sus páginas sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gracias a Mr. Jacobs / Because of Our Student Teacher y Casi familia / Almost Family permiten establecer una comparación alrededor de los vínculos familiares. El primero, de Rob Buyea, también se relaciona con la amistad, mientras que el segundo, de Ana Romero, sitúa la idea de familia en el propio título.",
+      "texto": "Casi familia / Almost Family, de Ana Romero, comparte con el libro de Rob Buyea su vinculación temática con la familia. Cinco cuentos, de Posy Simmonds, ofrece una alternativa infantil estructurada en cinco relatos con protagonistas diferentes.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073875011"
+        "isbn-9786073875011",
+        "isbn-9788419981035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5a52fad046f1f7b",
+  "fuente_hash": "ebbab69fd2d0c7a3",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Babilonia (Best Seller | Ficción), de Yasmina Reza, se dirige a lectores que buscan narrativa contemporánea en una novela de extensión contenida. Sus 216 páginas permiten una lectura más breve que la de novelas extensas; encaja menos con quien busca específicamente fantasía o ficción histórica.",
+      "texto": "Babilonia (Best Seller | Ficción) se dirige a lectores adultos de narrativa contemporánea interesados en la ficción de Yasmina Reza. Sus 216 páginas ofrecen una extensión relativamente breve; no responde a la búsqueda de una novela histórica ni de una lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,18 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 216 páginas de Babilonia (Best Seller | Ficción), de Yasmina Reza, en un libro de bolsillo. Es la opción física para quien prefiere leer en papel, conservar el ejemplar o transportarlo sin depender de un dispositivo electrónico.",
+      "texto": "Babilonia (Best Seller | Ficción) está disponible en tapa blanda, con 216 páginas en la edición de Penguin Bolsillo. Su encuadernación flexible y tamaño de bolsillo permiten transportarlo en un bolso o mochila, sin el volumen de una edición de tapa dura.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hammerklavier y Ninguna parte (Best Seller | Ficción), de Yasmina Reza, es el título más cercano para comparar con Babilonia (Best Seller | Ficción). Ambos comparten autora y pertenecen a la narrativa contemporánea del catálogo. La comparación permite acercarse a dos títulos distintos de Yasmina Reza sin atribuirles una temática o un tono que sus títulos no permiten establecer.",
+      "texto": "Casos reales (Literaturas) comparte con Babilonia (Best Seller | Ficción) la autoría de Yasmina Reza, aunque sus títulos plantean enfoques distintos: uno remite a casos reales y el otro se presenta como ficción. Teatro inédito (Literaturas) permite comparar otra vertiente de la autora, centrada en textos teatrales en lugar de narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -33,12 +33,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466382298"
+        "isbn-9788410496545",
+        "isbn-9788410496569"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a70a5dfb1d109d09",
+  "fuente_hash": "f1cc10574ce6662b",
   "origen": "chatgpt-web"
 }

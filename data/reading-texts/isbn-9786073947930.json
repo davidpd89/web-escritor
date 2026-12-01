@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de romance que buscan una novela de Ana Huang vinculada a la colección Pecados. El título la identifica como el n.º 1, de modo que encaja menos con quien prefiera una historia de misterio o una obra centrada en la fantasía.",
+      "texto": "Esta novela de Ana Huang se dirige al público adulto que busca ficción romántica y títulos vinculados a la serie Pecados. El título la identifica como el n.º 1, una referencia útil para quien quiere comenzar por esa entrega. Sus 496 páginas la alejan de las lecturas románticas breves y no responde a quien busca una novela centrada en otro género.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda reúne las 496 páginas de Rey de la IRA / King of Wrath: 1 (Pecados) en un volumen de cubierta flexible. Esta encuadernación permite manejar la novela durante sesiones prolongadas y guardarla sin ocupar el espacio adicional de una cubierta rígida.",
+      "texto": "La tapa blanda permite abordar las 496 páginas de esta novela romántica en un ejemplar de cubierta flexible. Su extensión invita a distribuir la lectura en varias sesiones, mientras que la encuadernación facilita guardarlo en una mochila o bolsa para continuar fuera de casa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rey de la codicia (Serie Pecados, 3): Edición limitada a precio especial (Colección Especial) comparte autora, género romántico y colección con Rey de la IRA / King of Wrath: 1 (Pecados), aunque sus títulos los identifican con números distintos. The Defender (Dioses del juego, 2) (Novela) también es de Ana Huang, pero pertenece a otra colección, por lo que permite comparar dos líneas narrativas de la misma autora.",
+      "texto": "Rey de la codicia (Serie Pecados, 3): Edición limitada a precio especial (Colección Especial) comparte autora y serie con esta novela, pero su título lo identifica como el n.º 3, frente al n.º 1 de Rey de la IRA / King of Wrath: 1 (Pecados). Dioses del juego 3. The Keeper también es de Ana Huang, aunque pertenece a una propuesta de romance deportivo. La primera comparación sirve para seguir Pecados y la segunda para explorar otra línea romántica de la autora.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,13 +32,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408328599",
-        "isbn-9788408331575"
+        "isbn-9788408330783",
+        "isbn-9788408328599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7eb36417b32944ce",
+  "fuente_hash": "fd422dea40e5fe73",
   "origen": "chatgpt-web"
 }

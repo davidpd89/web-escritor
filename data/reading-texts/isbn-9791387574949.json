@@ -1,54 +1,53 @@
 {
   "id": "isbn-9791387574949",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clue. El misterio bajo el agua se dirige a lectores jóvenes interesados en las investigaciones detectivescas y el suspense. La historia combina identidades sospechosas, una explosión marina y un hallazgo inquietante; quien busque una narración sin enigmas ni elementos criminales encontrará aquí un planteamiento diferente.",
+      "texto": "Clue. El misterio bajo el agua se dirige a lectores jóvenes interesados en investigaciones, secretos y pistas relacionadas con un posible crimen. Su trama incluye una explosión marina y un hallazgo inquietante, por lo que puede resultar menos adecuada para quienes prefieren historias sin amenazas ni suspense.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es un thriller juvenil de investigación que relaciona sucesos ocurridos durante un rodaje con un descubrimiento en el mar. Jørn Lier Horst organiza el misterio alrededor de Cecilia, Leo, Une y Egon, con sospechas sobre los huéspedes de una pensión y una posible conexión entre acontecimientos aparentemente separados.",
-      "evidencias": [
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Clue. El misterio bajo el agua, publicada por Duomo Ediciones, se presenta en tapa dura y contiene 176 páginas en castellano. Incorpora ilustraciones de David G. Forés, un elemento material que acompaña la investigación detectivesca y distingue la presentación del texto de una edición exclusivamente tipográfica.",
+      "texto": "Esta edición de Duomo Ediciones se presenta en castellano, en tapa dura y con 176 páginas. Incorpora ilustraciones de David G. Forés y fue publicada el 19 de octubre de 2026, características que permiten identificar esta presentación concreta del libro.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Clue. El misterio bajo el agua está disponible en tapa dura y Kindle. La edición física reúne 176 páginas e ilustraciones de David G. Forés en un volumen rígido, apropiado para conservar o regalar; Kindle permite llevar la lectura en formato digital desde un dispositivo compatible.",
+      "texto": "La tapa dura reúne las 176 páginas de Clue. El misterio bajo el agua en un volumen físico con ilustraciones, apropiado para conservarlo o regalarlo. Kindle permite llevar la lectura en un dispositivo compatible sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clue. El misterio de la salamandra comparte autor y público juvenil con este misterio de investigación criminal. En esta ocasión, las incógnitas giran alrededor de un rodaje cinematográfico y un descubrimiento en el mar.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388042409"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "e90394357511bdc5",
+  "fuente_hash": "6617807806fd3620",
   "origen": "chatgpt-web"
 }

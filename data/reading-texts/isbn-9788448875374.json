@@ -1,42 +1,51 @@
 {
   "id": "isbn-9788448875374",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piratix. Libro juguete - Súper busca y encuentra (Pequeños curiosos), de Magicbox, se dirige a quienes buscan un libro de fantasía con actividades de búsqueda visual. Por su planteamiento de libro juguete y sus 48 páginas, se aparta de las novelas extensas centradas en una narración continua.",
+      "texto": "Piratix. Libro juguete - Súper busca y encuentra (Pequeños curiosos) se dirige al público infantil que disfruta localizando elementos en las páginas y realizando actividades de observación. Su planteamiento de búsqueda visual se diferencia de los cuentos centrados en seguir una historia mediante la lectura continuada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El juego consiste en buscar y encontrar elementos dentro de las páginas de Piratix. Libro juguete - Súper busca y encuentra (Pequeños curiosos). Puede utilizarse individualmente o con un adulto que proponga localizar objetos y personajes. Las 48 páginas permiten repartir la actividad entre distintas sesiones de observación.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Piratix. Libro juguete - Súper busca y encuentra (Pequeños curiosos) se presenta en tapa dura, con 48 páginas en castellano. Esta encuadernación permite manejar el volumen durante las actividades de búsqueda y conservarlo para volver a utilizarlas.",
+      "texto": "La tapa dura ofrece un soporte físico para recorrer las 48 páginas de búsquedas visuales. Este formato permite señalar directamente los elementos encontrados y volver a las páginas anteriores durante el juego. También facilita conservar el libro para repetir las actividades en otras ocasiones.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Piratix comparte con Superthings el formato de libro juguete dedicado a buscar elementos y la autoría de Magicbox. La diferencia está en sus protagonistas: el primero pertenece al universo Piratix, mientras que el segundo propone localizar héroes y villanos en escenarios urbanos. Frente a estas actividades visuales, las primeras lecturas de Piratix presentan una aventura relacionada con una moneda de poder y un barco legendario.",
+      "texto": "Superthings. Libro juguete - Súper busca y encuentra comparte con este libro la autoría de Magicbox y las actividades de búsqueda visual, aunque traslada el juego a una ciudad poblada por héroes y villanos. Ambos títulos presentan una mecánica de observación similar, pero pertenecen a universos de fantasía diferentes.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788448873790",
         "isbn-9788448874698"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ebe5ef1b78b1468",
+  "fuente_hash": "d8c5c1e0ed3c08a0",
   "origen": "chatgpt-web"
 }

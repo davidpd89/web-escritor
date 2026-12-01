@@ -1,20 +1,29 @@
 {
   "id": "isbn-9791388417757",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan romance deportivo con rivalidad verbal, atracción y tensiones laborales. La historia transcurre alrededor de un equipo de hockey y su personal de vuelo, por lo que se distancia de la aventura infantil pese a su clasificación editorial juvenil.",
+      "texto": "Rozando el cielo (edición especial) (Windy City 1) se dirige a lectores adultos de romance deportivo con protagonistas enfrentados por su carácter y sus circunstancias laborales. La atracción entre un jugador de hockey y una auxiliar de vuelo estructura el relato, por lo que no responde a una búsqueda centrada en resultados deportivos.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La novela desarrolla una relación de rivalidad y atracción en torno a los desplazamientos de un equipo profesional de hockey. Evan Zanders cultiva una imagen pública provocadora, mientras la nueva auxiliar de vuelo rechaza su comportamiento y se enfrenta a sus propias reservas respecto a salir con deportistas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Rozando el cielo (edición especial) (Windy City 1) aparece en una edición de tapa dura publicada por Montena. Tiene 544 páginas en castellano y fecha de publicación del 28 de enero de 2027; el título la identifica como la entrega n.º 1 de Windy City.",
+      "texto": "Esta edición especial de Montena tiene 544 páginas en castellano y encuadernación de tapa dura. La fecha editorial es el 28 de enero de 2027 y el título la identifica como Windy City 1, diferenciándola por su numeración de otras entregas de la serie.",
       "evidencias": [
         "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
         "idioma",
@@ -23,21 +32,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción disponible para las 544 páginas de esta edición especial. Permite mantener un ejemplar físico resistente para la relectura o el regalo, con el inconveniente práctico de su mayor volumen al transportarlo.",
+      "texto": "Rozando el cielo (edición especial) (Windy City 1) se ofrece en tapa dura, con sus 544 páginas reunidas en un único volumen. La encuadernación rígida favorece su conservación en una estantería y permite mantener una colección física de las ediciones especiales de la serie.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rozando el cielo (edición especial) (Windy City 1) y Perdiendo el control (edición especial) (Windy City 3) pertenecen a la misma serie y están firmados por Liz Tomforde. El primero desarrolla una relación vinculada al hockey y los vuelos del equipo; el segundo desplaza el conflicto al béisbol, la paternidad y una estancia temporal en Chicago.",
+      "texto": "Perdiendo el control (edición especial) (Windy City 3) comparte autora, serie y componente deportivo con esta novela, pero desarrolla su romance alrededor de un jugador de béisbol y un padre soltero. Rozando el cielo (edición especial) (Windy City 1) sitúa la relación en el hockey profesional y en los vuelos del equipo; el título la identifica como la entrega 1.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388222856"
@@ -46,6 +57,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c2318a7a1fb3307",
+  "fuente_hash": "435e39e831109089",
   "origen": "chatgpt-web"
 }

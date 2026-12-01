@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La llorería (Mapa de las lenguas) (Hispánica) se dirige a lectores adultos que buscan narrativa contemporánea de Martín Sivak. Sus 288 páginas ofrecen una novela en formato de libro físico, pero no está planteada como ensayo ni como obra de consulta.",
+      "texto": "La llorería (Mapa de las lenguas) (Hispánica) se dirige a lectores adultos interesados en narrativa contemporánea en castellano. Sus 288 páginas permiten distinguirla de obras más extensas; por su clasificación, no está orientada a quienes buscan específicamente fantasía o novela histórica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 288 páginas en un volumen físico publicado por Alfaguara. Es el formato disponible para quien prefiere leer en papel y guardar el libro en su biblioteca, con una extensión intermedia dentro de la narrativa contemporánea.",
+      "texto": "La tapa blanda reúne las 288 páginas de La llorería (Mapa de las lenguas) (Hispánica) en una edición física de Alfaguara. Kindle permite llevar la lectura en un dispositivo electrónico, mientras que el audiolibro ofrece la alternativa de escucharla sin depender del ejemplar impreso.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La llorería (Mapa de las lenguas) (Hispánica) puede compararse con 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) desde el interés por la narrativa en castellano. La diferencia identificable está en la autoría: Martín Sivak firma la primera obra y Andrea Menéndez Faya la segunda; el título de esta última apunta al aprendizaje personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "idioma",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f85cfeca4a986f58",
+  "fuente_hash": "e7e0e2ecd2d78c61",
   "origen": "chatgpt-web"
 }

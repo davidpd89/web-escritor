@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carl el Mazmorrero (Character Limited Edition) (Nova) encaja con lectores de ciencia ficción que buscan una novela de 464 páginas. Su clasificación también incluye narrativa contemporánea; quienes prefieran lecturas breves o libros prácticos encontrarán aquí una extensión y un género diferentes.",
+      "texto": "Carl el Mazmorrero (Character Limited Edition) (Nova) se dirige a lectores de fantasía y aventuras interesados en historias relacionadas con mazmorras. Su planteamiento se aparta de la narrativa realista y de quienes buscan una obra histórica o un relato cotidiano.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carl el Mazmorrero (Character Limited Edition) (Nova) se presenta en tapa blanda, con 464 páginas en castellano. Esta encuadernación permite manejar el volumen durante la lectura y guardarlo en una estantería; su extensión requiere más espacio que una novela corta.",
+      "texto": "Esta edición de Nova se presenta en tapa blanda y reúne 464 páginas en castellano. La denominación Character Limited Edition distingue esta presentación del libro, mientras que el formato físico permite conservarlo junto a otros volúmenes de la serie.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La desgracia inevitable (Carl el Mazmorrero 7) y El ojo de la novia frenopática (Carl el Mazmorrero 6) comparten autor, Matt Dinniman, y la referencia a Carl el Mazmorrero (Character Limited Edition) (Nova). Los otros títulos se identifican expresamente con los números 7 y 6, mientras que esta edición se distingue por la indicación Character Limited Edition.",
+      "texto": "La mascarada del carnicero (Carl el Mazmorrero 5) (Nova) y El ojo de la novia frenopática (Carl el Mazmorrero 6) comparten autor y protagonista con Carl el Mazmorrero (Character Limited Edition) (Nova). Los dos títulos afines se identifican con números de la serie, mientras que esta edición destaca por la denominación Character Limited Edition.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410466784",
-        "isbn-9788410466470"
+        "isbn-9788410466470",
+        "isbn-9788410466388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23bc52f837ae6587",
+  "fuente_hash": "9a9386ddef520dd1",
   "origen": "chatgpt-web"
 }

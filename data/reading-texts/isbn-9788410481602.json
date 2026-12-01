@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cecilia (Clásicos), de Frances Burney, está dirigida a lectores interesados en la literatura clásica. Sus 865 páginas corresponden a una obra de gran extensión, por lo que no encaja tanto con quien busca una lectura breve o prefiere centrarse en narrativa contemporánea.",
+      "texto": "Cecilia (Clásicos), de Frances Burney, se dirige a lectores adultos que buscan una obra literaria clásica de largo recorrido. Con 865 páginas, exige mayor dedicación que una novela breve y encaja menos con quienes prefieren lecturas que puedan terminarse en pocas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cecilia (Clásicos) se encuentra disponible en tapa blanda. La edición de Libros de Seda contiene 865 páginas en un volumen físico de gran extensión, adecuado para quien prefiere leer en papel y conservar una obra clásica en su biblioteca.",
+      "texto": "Cecilia (Clásicos) se publica en tapa blanda, con 865 páginas en castellano. Por su extensión, resulta una edición más apropiada para leer en casa que para llevar en un bolsillo; conviene considerar su volumen al transportarla. Libros de Seda es la editorial responsable de esta presentación.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cecilia (Clásicos) puede compararse con 1+1 Clásicos POP por su identificación editorial con los clásicos. La primera es una obra de Frances Burney publicada en 865 páginas, mientras que el título afín figura atribuido a Varios autores. La diferencia comprobable está en la autoría individual frente a la colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0deb58338d7628d6",
+  "fuente_hash": "f53a4dc67f25ebbc",
   "origen": "chatgpt-web"
 }

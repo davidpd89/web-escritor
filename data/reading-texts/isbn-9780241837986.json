@@ -4,8 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores a partir de 7 años interesados en las mascotas, la amistad y las aventuras de rescate. El conflicto principal consiste en recuperar unos conejitos escapados tras los daños causados por una tormenta, en lugar de resolver un misterio criminal o afrontar combates.",
+      "texto": "LEGO® Friends - LEGO Friends Rescatadoras de mascotas: ¡Fuga de conejitos! está dirigido a lectores a partir de 7 años que disfrutan de las aventuras de amistad y rescate de animales. Ruby Russo presenta un problema que los personajes deben resolver en equipo; no se trata de un manual para construir modelos LEGO®.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -13,10 +15,12 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de DK incorpora una minifigura LEGO® de Nova y dibujos de Marta Kissi. Se presenta en tapa dura, con 128 páginas en castellano, y combina el relato ilustrado con una pieza física relacionada con uno de sus personajes.",
+      "texto": "Esta edición de DK se presenta en tapa dura, en castellano, con 128 páginas. LEGO® Friends - LEGO Friends Rescatadoras de mascotas: ¡Fuga de conejitos! incluye una minifigura LEGO® de Nova e ilustraciones de Marta Kissi, además de la historia escrita por Ruby Russo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "idioma",
         "sinopsis_editorial"
@@ -24,27 +28,40 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La clasificación editorial establece una edad de lectura a partir de 7 años. El volumen tiene 128 páginas, está escrito en castellano y utiliza encuadernación de tapa dura; además, contiene ilustraciones y una minifigura LEGO® vinculada a la historia.",
+      "texto": "La edad recomendada comienza a los 7 años y la extensión es de 128 páginas. La edición de tapa dura combina una aventura infantil sobre el cuidado de animales con ilustraciones y una minifigura LEGO® de Nova, que acompaña al libro como elemento físico.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa dura, una edición física de 128 páginas que incorpora una minifigura LEGO® de Nova. Esta presentación permite conservar juntos el libro ilustrado y el personaje incluido, una característica relevante para quien quiera combinar lectura y juego con objetos de la colección.",
+      "texto": "LEGO® Friends - LEGO Friends Rescatadoras de mascotas: ¡Fuga de conejitos! se ofrece en tapa dura. Sus 128 páginas permiten seguir la aventura en papel, y la edición incorpora una minifigura LEGO® de Nova, un elemento que también puede utilizarse para jugar fuera de la lectura.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LEGO® City - Sin límites. ¡Carrera de rosquillas! 1, de Tom Smiley, comparte con este libro el universo LEGO® y una aventura centrada en resolver un problema, aunque su historia gira alrededor de una tienda de rosquillas. LEGO® Ninjago - El dragón Riyu, de Matt Piper, también presenta una misión de rescate, pero sustituye los conejitos por un dragón perseguido.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241838006",
+        "isbn-9780241837993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1343e252f61693ec",
+  "fuente_hash": "9ce40a7a47e3a8b7",
   "origen": "chatgpt-web"
 }

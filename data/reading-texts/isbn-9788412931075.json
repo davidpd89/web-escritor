@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología final: 282 (LITORAL), de Varios autores, se dirige a quienes buscan poesía y relatos reunidos en una misma publicación. Sus 352 páginas permiten una lectura por partes; quien prefiera seguir una única novela encontrará una propuesta editorial diferente.",
+      "texto": "Antología final: 282 (LITORAL) se orienta a lectores de poesía interesados en publicaciones colectivas y en la relación entre literatura y arte. La autoría corresponde a Varios autores y el volumen tiene 352 páginas, por lo que se distancia de quien busca una novela de argumento continuo o una obra firmada por una sola persona.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antología final: 282 (LITORAL) está editada en tapa blanda y reúne 352 páginas en castellano. El formato físico permite alternar entre poesía y relatos, marcar páginas y retomar la lectura en distintos momentos. La edición corresponde a Revista Litoral.",
+      "texto": "Antología final: 282 (LITORAL) se publica en tapa blanda y reúne 352 páginas en castellano. La encuadernación flexible permite manejar este volumen de Revista Litoral como una publicación de lectura y consulta, sin la rigidez de una cubierta dura.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología final: 282 (LITORAL) puede compararse con Mecanópolis: Cuentos filosóficos para todas las edades, también firmado por Varios autores. Ambos reúnen aportaciones bajo una autoría colectiva, pero el segundo anuncia cuentos filosóficos para distintas edades, mientras que Antología final: 282 (LITORAL) combina poesía y relatos. La diferencia principal está en el alcance de los géneros y en el enfoque declarado de cada publicación.",
+      "texto": "Versos de buenas noches (Novísimos) es la comparación más directa con Antología final: 282 (LITORAL), pues ambas obras reúnen textos vinculados a la poesía y están firmadas por Varios autores. Adolescentes. Antología de obras breves teatrales comparte la estructura colectiva, pero se centra en textos dramáticos en lugar de la orientación poética de la publicación de Revista Litoral.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399188592"
+        "isbn-9788408196150",
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12020f31af2a4378",
+  "fuente_hash": "01ed1ea760dee930",
   "origen": "chatgpt-web"
 }

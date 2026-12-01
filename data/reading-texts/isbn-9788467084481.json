@@ -1,40 +1,52 @@
 {
   "id": "isbn-9788467084481",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de la guerra interesa a lectores que buscan reflexiones sobre estrategia, conflicto y poder. Se presenta como un tratado clásico mediante aforismos, no como una novela con personajes y una trama narrativa.",
+      "texto": "El arte de la guerra se dirige a lectores adultos interesados en la estrategia, el ejercicio del poder y las decisiones ante un conflicto. Su exposición mediante principios y aforismos se aleja de una narración de batallas o de una historia militar desarrollada cronológicamente.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sun Tzu examina cómo afrontar los conflictos mediante la planificación estratégica y el uso del poder. El tratado concede importancia a conseguir objetivos sin recurrir necesariamente al enfrentamiento directo y presenta sus planteamientos mediante aforismos aplicables al ámbito militar y al liderazgo.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura y la tapa blanda ofrecen dos opciones físicas para sus 160 páginas; Kindle permite acceder al texto en formato digital y el audiolibro ofrece la alternativa de escucha. El arte de la guerra está disponible en los cuatro formatos, por lo que la elección depende de si se prefiere leer en papel, en pantalla o escuchar.",
+      "texto": "La edición de Editorial Espasa reúne 160 páginas en tapa dura de cartoné, apropiada para conservar el volumen y consultar sus aforismos. La tapa blanda ofrece una alternativa física, Kindle permite llevar el tratado en un dispositivo y el audiolibro facilita escucharlo sin manejar el ejemplar impreso.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de la guerra: El influyente tratado sobre estrategia militar (Filosofía), de Sun Tzu, coincide con El arte de la guerra en autoría y obra de referencia. El título de esta ficha presenta la obra sin subtítulo, mientras que el otro añade una referencia explícita a la estrategia militar y la filosofía.",
+      "texto": "El arte de la guerra (nueva traducción) (Penguin Clásicos) presenta el mismo tratado de Sun Tzu y destaca una nueva traducción. El arte de la guerra: El influyente tratado sobre estrategia militar (Filosofía) pone el acento en la dimensión militar del texto, cuyo contenido también aborda cuestiones de poder y liderazgo.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419467911"
+        "isbn-9788419467911",
+        "isbn-9788491056652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "162c35df36efa9a9",
+  "fuente_hash": "cefcd854d467ca33",
   "origen": "chatgpt-web"
 }

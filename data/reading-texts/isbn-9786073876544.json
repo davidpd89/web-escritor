@@ -4,35 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan un recetario de cocina relacionado con la independencia cotidiana, tal como indica el título de Abue Angie. Su orientación culinaria lo diferencia de los ensayos sobre nutrición, los libros de historia gastronómica y las obras de ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 120 páginas del recetario en papel, una opción para tenerlo a mano mientras se cocina. Su extensión permite localizar y volver a consultar contenidos en un volumen físico sin utilizar el móvil.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Recetario para mis nietecitos independientes / Cookbook for My Independent Grandkids y Arroz (Comerse el mundo), de Tove Nilsson, comparten el interés por la cocina. El libro de Abue Angie se presenta como un recetario para nietos independientes, mientras que Arroz (Comerse el mundo) centra su propuesta en un alimento concreto. Angelita: Huerta, vinos, cocina y cócteles (GASTRONOMIA), de David Villalón y Mario Villalón, amplía el ámbito hacia las bebidas y la huerta.",
+      "texto": "Recetario para mis nietecitos independientes / Cookbook for My Independent Grandkids está dirigido a lectores interesados en cocinar por su cuenta y en los recetarios de ámbito familiar. Sus 120 páginas y su orientación culinaria lo diferencian de los libros de historia gastronómica o de los ensayos sobre alimentación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387934293",
-        "isbn-9788419483898"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Recetario para mis nietecitos independientes / Cookbook for My Independent Grandkids se ofrece en tapa blanda y reúne 120 páginas en castellano. El formato en papel permite tener las recetas a mano durante la preparación y volver a consultarlas sin utilizar el móvil.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     }
   ],

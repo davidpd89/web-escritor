@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Héroe Fugitivo nº 17 se dirige a lectores de cómic interesados en enfrentamientos militares, estrategias de evasión y conflictos entre personajes. Su argumento continúa una situación de combate con Tokiyuki y Akiie, por lo que no plantea una historia independiente para quien busque una trama desligada de acontecimientos anteriores.",
+      "texto": "Héroe Fugitivo nº 17 se dirige a lectores juveniles de manga de aventuras con batallas, estrategias militares y ambientación histórica. No encaja con quien busque una novela romántica o una exposición documental de acontecimientos históricos, pues su propuesta se articula mediante enfrentamientos narrativos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,27 +13,43 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Héroe Fugitivo nº 17, de Yusei Matsui, desarrolla un enfrentamiento en el que las maniobras de huida dejan de resultar eficaces ante un adversario superior. La reaparición de Akiie altera la situación del ejército en pleno combate, de modo que el conflicto gira alrededor de la resistencia y los cambios tácticos.",
+      "texto": "Yusei Matsui desarrolla un episodio de combate en el que las maniobras de evasión de Tokiyuki dejan de funcionar ante Yoritou Toki. El ejército de Akiie atraviesa una situación crítica hasta que el regreso de este personaje altera el desarrollo de la batalla, combinando acción militar y cambios de fortuna.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Héroe Fugitivo nº 17 está disponible en tapa blanda, en una edición de Planeta Cómic de 200 páginas. Su presentación física es rústica sin solapas y con sobrecubierta, una opción para leer y conservar las páginas del cómic en papel.",
+      "texto": "Héroe Fugitivo nº 17 está disponible en tapa blanda, con una edición rústica sin solapas y sobrecubierta de Planeta Cómic. El tomo contiene 200 páginas en castellano y puede incorporarse físicamente a una colección de la serie.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "edicion",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Leyenda del Samurái: el libro del viento, de Jiro Taniguchi, comparte con Héroe Fugitivo nº 17 el interés por relatos situados en el Japón histórico, aunque su referencia concreta es el período Edo y este volumen se centra en una batalla de Tokiyuki. Las aguilas de Roma 03, de Enrico Marini, también se relaciona con la narrativa gráfica de ambientación histórica, pero traslada el escenario a Roma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411611527",
+        "isbn-9788467984941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2ae3717950d9411",
+  "fuente_hash": "962bfaae2ba45fe9",
   "origen": "chatgpt-web"
 }

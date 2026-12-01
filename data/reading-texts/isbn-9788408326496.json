@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flores malditas 2. Flor del infierno se dirige a lectores desde los 16 años interesados en la fantasía juvenil con demonios, magia de sangre y enfrentamientos por el poder. Encaja menos con quienes buscan historias realistas o prefieren evitar escenarios infernales y personajes sometidos a amenazas sobrenaturales.",
+      "texto": "Flores malditas 2. Flor del infierno se dirige a lectores desde los 16 años que buscan fantasía romántica con demonios, magia de sangre y conflictos de poder. Su ambientación infernal y su amenaza sobrenatural la alejan de las historias románticas realistas.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,35 +14,50 @@
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada para Flores malditas 2. Flor del infierno es a partir de 16 años. Su contenido incluye magia de sangre, un infierno dividido en círculos y un príncipe demoníaco que impone una misión a la protagonista. Estos elementos pueden resultar inquietantes para lectores sensibles a las amenazas sobrenaturales.",
+      "texto": "La recomendación editorial comienza a partir de 16 años. La historia incluye un entorno infernal, magia de sangre, cautiverio y la intervención de un príncipe demoníaco, elementos que conviene considerar ante lectores sensibles a las amenazas sobrenaturales.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de fantasía juvenil construida alrededor de una protagonista atrapada en un territorio infernal y sometida a las órdenes de un príncipe demoníaco. El conflicto combina poderes mágicos, una misión de búsqueda y la amenaza de una rebelión. El título identifica Flores malditas 2. Flor del infierno como el n.º 2.",
+      "texto": "La novela combina fantasía romántica con poderes ligados a la sangre y conflictos entre fuerzas demoníacas. Ethel Ashbourne debe buscar al rebelde Orfeo por orden de Altairon, mientras permanece atrapada en un entorno infernal.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Flores malditas 2. Flor del infierno reúne sus 464 páginas en una edición con sobrecubierta de Crossbooks, apropiada para conservar en una estantería o regalar. Kindle permite llevar la misma lectura en un dispositivo electrónico sin cargar con el volumen físico.",
+      "texto": "La tapa dura con sobrecubierta de Crossbooks contiene 464 páginas y ofrece una presentación física para conservar el volumen de la serie. Kindle permite leer Flores malditas 2. Flor del infierno en formato digital, especialmente cuando se prefiere llevar una novela extensa en el móvil o lector electrónico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "edicion",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial) comparte con Flores malditas 2. Flor del infierno la autoría de Nerea Llanes, aunque pertenece a otra serie. Un deseo por Navidad: 24 días para enamorarte (Lit - New Adult) también incluye a Nerea Llanes entre sus autores, pero propone una lectura romántica organizada alrededor de la Navidad, en lugar de una trama de magia demoníaca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325635",
+        "isbn-9791370310226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4584e6fcf672cf7d",
+  "fuente_hash": "da7d7ff0de09e6db",
   "origen": "chatgpt-web"
 }

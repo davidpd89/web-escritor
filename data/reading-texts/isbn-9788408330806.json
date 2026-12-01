@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición especial. Dioses del juego 3. The Keeper se dirige a lectores de romance contemporáneo ambientado en el deporte, con conflictos sentimentales y familiares. La historia de un portero que cría a su hija y evita nuevas relaciones se aleja de las novelas centradas exclusivamente en la competición deportiva.",
+      "texto": "Edición especial. Dioses del juego 3. The Keeper se orienta a lectores de romance deportivo con protagonistas adultos y responsabilidades familiares. La relación sentimental se plantea alrededor de un portero profesional y padre soltero; encaja menos con quienes prefieren historias deportivas sin una trama amorosa central.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,42 +13,52 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Edición especial. Dioses del juego 3. The Keeper es una novela de romance deportivo de Ana Huang, situada en el ámbito del fútbol profesional. El conflicto enfrenta las prioridades familiares y profesionales de Noah Wilson con la posibilidad de una relación sentimental, mientras se aproxima el Mundial.",
+      "texto": "Edición especial. Dioses del juego 3. The Keeper combina romance contemporáneo y deporte profesional, con el Mundial como circunstancia que condiciona la vida del protagonista. Noah Wilson intenta mantener su carrera y la crianza de su hija al margen de nuevas relaciones, lo que establece el conflicto sentimental.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial. Dioses del juego 3. The Keeper se distingue por su presentación en tapa dura con sobrecubierta, publicada por Crossbooks. Contiene 512 páginas en castellano y está fechada para el 27 de enero de 2027; el título identifica la obra como el n.º 3 de Dioses del juego.",
+      "texto": "Crossbooks publica Edición especial. Dioses del juego 3. The Keeper en tapa dura con sobrecubierta y 512 páginas en castellano. Su ISBN es 9788408330806 y la fecha editorial de publicación es el 27 de enero de 2027; esta presentación se diferencia por su encuadernación y su denominación de edición especial.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
+        "isbn13",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Edición especial. Dioses del juego 3. The Keeper se ofrece en tapa dura con sobrecubierta, una presentación rígida que protege sus 512 páginas y puede conservarse como ejemplar de colección. Es una opción física para quienes prefieren leer una novela extensa en papel o regalar una edición con cubierta exterior.",
+      "texto": "Edición especial. Dioses del juego 3. The Keeper se ofrece en tapa dura con sobrecubierta, una presentación orientada a conservar el libro o entregarlo como regalo. Sus 512 páginas forman un volumen extenso, por lo que el formato físico resulta más apropiado para leer con apoyo que para llevarlo en un bolsillo.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The Defender (Dioses del juego, 2) (Novela) comparte con esta obra la autoría de Ana Huang y su pertenencia a la misma serie de romance deportivo. El título identifica una entrega anterior, mientras que esta tercera entrega centra el conflicto sentimental en un portero profesional que compagina su carrera con la paternidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408331575"
+      ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "7f1ae57e0e0f4bd0",
+  "fuente_hash": "cc3cd65ca7ec2397",
   "origen": "chatgpt-web"
 }

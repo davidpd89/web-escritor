@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El círculo de los días (Best Seller | Ficción) se dirige a lectores de novela histórica que también buscan aventuras. Sus 768 páginas plantean una lectura extensa, menos ajustada a quien prefiere narrativa contemporánea breve.",
+      "texto": "Se dirige a lectores adultos que buscan ficción histórica de larga extensión, con elementos de aventura. El círculo de los días (Best Seller | Ficción), de Ken Follett, pertenece al género de novela histórica y cuenta con 768 páginas. No encaja con quien prefiere una narración breve o una obra de historia presentada como ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 768 páginas de El círculo de los días (Best Seller | Ficción) en una edición de bolsillo de Penguin Bolsillo. Kindle permite llevar esa misma lectura en un dispositivo electrónico sin transportar el volumen físico.",
+      "texto": "El círculo de los días (Best Seller | Ficción) puede leerse en tapa blanda o Kindle. La edición de Penguin Bolsillo reúne 768 páginas en un volumen físico de bolsillo, mientras que Kindle permite llevar una novela de esa extensión en el móvil o en un lector electrónico. La elección depende de si se prefiere conservar el ejemplar impreso o prescindir de su peso durante la lectura.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "edicion",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El círculo de los días (Best Seller | Ficción) comparte la orientación histórica con Bajo las cenizas de Pompeya (ESPASA NARRATIVA), de María Reig. La diferencia de autoría permite distinguir ambas lecturas: Ken Follett firma la primera y María Reig la segunda.",
+      "texto": "Los pilares de la Tierra (Saga Los pilares de la Tierra 1) (Best Seller) y Un mundo sin fin (Saga Los pilares de la Tierra 2) comparten autoría con El círculo de los días (Best Seller | Ficción): las tres obras son de Ken Follett. Los títulos afines se identifican expresamente como entregas de una misma saga, mientras que El círculo de los días se presenta como una novela histórica sin esa identificación. Para quien busca otra obra del mismo autor, la diferencia comprobable está en la pertenencia a la saga y en la edición de bolsillo de 768 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "edicion",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788467084870"
+        "isbn-9788466341783",
+        "isbn-9788401336560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a61a45a188e60ca6",
+  "fuente_hash": "19a074f44d9528a9",
   "origen": "chatgpt-web"
 }

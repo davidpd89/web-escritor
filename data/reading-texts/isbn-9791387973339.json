@@ -4,25 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "CRUSH 1 - Un secreto llamado tú (Montena), de África Vázquez, está dirigido a lectores interesados en historias juveniles donde la amistad y los secretos ocupan un lugar central. Su temática se aleja de la fantasía épica y de las novelas centradas en conflictos históricos, con un planteamiento vinculado a las relaciones personales.",
+      "texto": "CRUSH 1 - Un secreto llamado tú (Montena) se orienta a lectores de narrativa infantil y juvenil interesados en historias alrededor de secretos personales. El título sugiere un componente afectivo, por lo que encaja menos con quienes buscan aventuras de acción o fantasía épica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 176 páginas y es la única modalidad disponible. Su extensión permite disponer de un volumen físico manejable para leer en papel; quienes busquen una edición digital o un audiolibro tendrán que optar por otro título.",
+      "texto": "CRUSH 1 - Un secreto llamado tú (Montena) tiene una edición en tapa blanda de 176 páginas, publicada por Montena en castellano. Su extensión permite llevar el volumen en una mochila y leerlo en varias sesiones sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "CRUSH 1 - Un secreto llamado tú (Montena), de África Vázquez, comparte autoría con La balada de la hechicera: Trilogía El clan sin nombre 1 (Fantasía), también de África Vázquez. La diferencia está en el planteamiento: CRUSH sitúa la atención en la amistad y los secretos, mientras que el otro título se identifica por su ambientación fantástica. También puede compararse con Secreto de bruja 5 - El diario de los sueños (Jóvenes lectores), de Patricia García-Rojo, por la presencia de un secreto en ambos títulos.",
+      "texto": "La balada de la hechicera: Trilogía El clan sin nombre 1 (Fantasía) y CRUSH 1 - Un secreto llamado tú (Montena) comparten autora, África Vázquez. La primera se identifica expresamente con la fantasía y una trilogía, mientras que CRUSH 1 - Un secreto llamado tú (Montena) se presenta como una lectura infantil y juvenil cuyo título apunta a un secreto personal.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,13 +31,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388365003",
-        "isbn-9791388277894"
+        "isbn-9791388365003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08fa0e9b9e8967aa",
+  "fuente_hash": "e953eb9034202df6",
   "origen": "chatgpt-web"
 }

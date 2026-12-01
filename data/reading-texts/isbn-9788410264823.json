@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Krazy Kat. Páginas dominicales 1918-1919 (NOVELA GRAFICA) se dirige a lectores de cómic interesados en el humor y las páginas dominicales históricas. La obra de George Herriman se presenta como una recopilación gráfica, por lo que no responde a la búsqueda de una novela convencional escrita únicamente en prosa.",
+      "texto": "Krazy Kat. Páginas dominicales 1918-1919 (NOVELA GRAFICA) se dirige a lectores interesados en el humor gráfico y en las historietas de George Herriman. La referencia a 1918-1919 identifica el periodo de las páginas reunidas, por lo que encaja menos con quien busca una novela humorística escrita en prosa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,18 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Krazy Kat. Páginas dominicales 1918-1919 (NOVELA GRAFICA) está disponible en tapa dura, con 132 páginas. Esta encuadernación permite conservar reunidas las páginas dominicales de George Herriman y consultar sus historietas directamente en papel, tanto en lecturas completas como al volver a una página concreta.",
+      "texto": "La tapa dura de Ediciones la Cúpula, S.l. reúne 132 páginas en una edición física de las historietas de George Herriman. Este formato permite consultar las páginas dominicales impresas y conservar el volumen como parte de una colección de cómic.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Krazy Kat. Páginas dominicales 1918-1919 (NOVELA GRAFICA) puede compararse con 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica) por su vinculación con el cómic humorístico. La diferencia está en las obras y sus autores: George Herriman reúne páginas dominicales de los años indicados en el título, mientras Francisco Ibáñez firma el otro volumen.",
+      "texto": "7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica) comparte con Krazy Kat. Páginas dominicales 1918-1919 (NOVELA GRAFICA) el humor en formato cómic, aunque corresponde a Francisco Ibáñez y a otra obra. A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) también pertenece a la narrativa gráfica, pero se identifica con una colección de temática mágica, frente a la recopilación de páginas dominicales de George Herriman.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +32,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402431790"
+        "isbn-9788402431790",
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "773b83a2c4ad3f82",
+  "fuente_hash": "f282376bdbc15b01",
   "origen": "chatgpt-web"
 }

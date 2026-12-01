@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las noches todas / All the Nights se dirige a lectores que buscan narrativa contemporánea en formato de novela. Sus 224 páginas corresponden a una edición de extensión intermedia; puede interesar a quien quiere incorporar narrativa de Tomás González a sus lecturas, pero no a quien busca específicamente ensayo o cómic.",
+      "texto": "Las noches todas / All the Nights, de Tomás González, pertenece a la narrativa contemporánea y se orienta a lectores adultos de ficción literaria. Su edición de 224 páginas plantea una extensión más contenida que la de una novela larga, por lo que encaja menos con quienes buscan lecturas especialmente extensas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Las noches todas / All the Nights contiene 224 páginas. Es el formato impreso para quien prefiere leer en papel y conservar un ejemplar físico de la obra de Tomás González.",
+      "texto": "Las noches todas / All the Nights cuenta con una edición en tapa blanda de 224 páginas, publicada por Alfaguara. Su extensión permite llevar el volumen en papel sin el grosor de una obra de muchas páginas, y la encuadernación flexible facilita sujetarlo durante la lectura.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, ofrece otra referencia de narrativa para comparar con Las noches todas / All the Nights. El primer título anuncia un enfoque sobre el aprendizaje personal, mientras que la obra de Tomás González se presenta como narrativa contemporánea de 224 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66ae5b7f926af443",
+  "fuente_hash": "b5646d30e20b4513",
   "origen": "chatgpt-web"
 }

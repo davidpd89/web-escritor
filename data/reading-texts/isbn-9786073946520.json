@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores que buscan una novela de Haruki Murakami relacionada con la fantasía, el romance y las aventuras. Su combinación de géneros se aleja de una lectura centrada exclusivamente en el realismo cotidiano o en una investigación criminal.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 568 páginas de esta novela de Haruki Murakami mediante una cubierta rígida. Es una opción física para quienes prefieren conservar el libro en su biblioteca o regalar una edición resistente, especialmente por su considerable extensión.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Ciudad de dioses y monstruos (DARK ROMANCE), de Kayla Edwards, comparte con la novela de Haruki Murakami la combinación de elementos fantásticos y románticos, aunque su título destaca expresamente el romance oscuro. Blanco de niebla y locura (TBR), de Lisette Marshall, pertenece también al ámbito de la fantasía y el romance, mientras que La Ciudad Y Sus Muros Inciertos (Novela). Edición Tapa Dura / The City and Its Uncertain Walls (a Novel) incorpora además las aventuras y la ciencia ficción.",
+      "texto": "Esta novela de Haruki Murakami se dirige a lectores adultos interesados en narrativa contemporánea con elementos de fantasía, aventuras y romance. Sus 568 páginas plantean una lectura extensa, menos ajustada a quien busca una obra breve o un relato centrado exclusivamente en uno de esos géneros.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura proporciona una cubierta rígida que protege las 568 páginas de esta novela. Su extensión y encuadernación favorecen la conservación en una biblioteca personal y su presentación como regalo, aunque conviene considerar el tamaño del volumen si se pretende transportar a diario.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciudad y sus muros inciertos (MAXI) comparte obra y autoría con esta edición en tapa dura, por lo que la elección entre ambas se centra en la presentación editorial. Tony Takitani: Ilustraciones de Ignasi Font (Andanzas) también pertenece a Haruki Murakami, pero es otro título y señala expresamente un componente ilustrado. La comparación permite distinguir entre adquirir la misma novela en otra edición y explorar una obra diferente del autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410116221",
-        "isbn-9788415955559"
+        "isbn-9788411078337",
+        "isbn-9788490667613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9cd93696e048de2",
+  "fuente_hash": "35d0738d2e87fcf5",
   "origen": "chatgpt-web"
 }

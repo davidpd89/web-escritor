@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El persa (Novela (Best Seller)), de David McCloskey, se dirige a lectores que buscan narrativa contemporánea con elementos de misterio, thriller y poder político. Sus 448 páginas corresponden a una novela extensa; su clasificación temática no apunta a quienes buscan principalmente fantasía o relatos infantiles.",
+      "texto": "El persa (Novela (Best Seller)) está dirigido a lectores adultos de misterio y thriller con interés por las historias relacionadas con el poder y la política. Sus 448 páginas y su clasificación temática lo diferencian de las novelas centradas exclusivamente en relaciones románticas o conflictos cotidianos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de El persa (Novela (Best Seller)), de David McCloskey, es en tapa blanda y tiene 448 páginas. El formato físico permite leer el volumen en papel y conservarlo en la biblioteca; su extensión también lo convierte en una lectura de varias sesiones.",
+      "texto": "El persa (Novela (Best Seller)) está disponible en tapa blanda, con 448 páginas en castellano. La edición de Salamandra reúne la novela en un volumen físico que puede transportarse y conservarse, aunque su extensión supone una lectura más larga que la de una novela breve.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Moscú X (Best Seller | Ficción), de David McCloskey, es una lectura afín por compartir autor con El persa (Novela (Best Seller)). También puede ponerse en relación con Estación Damasco (Best Seller | Ficción), del mismo escritor; los tres títulos permiten comparar distintas novelas de David McCloskey, mientras que El persa se identifica específicamente con el misterio, el thriller y el poder político.",
+      "texto": "El persa (Novela (Best Seller)) comparte autor con Moscú X (Best Seller | Ficción) y Estación Damasco (Best Seller | Ficción), ambas de David McCloskey. Las tres se presentan como obras de ficción, pero El persa (Novela (Best Seller)) aparece asociado expresamente al misterio y a las cuestiones de poder y política. Esa orientación temática permite distinguirlo dentro de las lecturas del mismo escritor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "598d8ed6bf4cec68",
+  "fuente_hash": "a79e80f067407edd",
   "origen": "chatgpt-web"
 }

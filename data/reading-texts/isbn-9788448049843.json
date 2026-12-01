@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dustin Hoffman: look at me se dirige a lectores interesados en las biografías de actores y en conocer su trayectoria profesional desde una perspectiva personal. Su enfoque en una figura concreta del cine lo aleja de los manuales de interpretación y de las historias generales de la industria cinematográfica.",
+      "texto": "Dustin Hoffman: look at me está dirigido a lectores adultos interesados en las trayectorias personales y profesionales de figuras del cine. Su enfoque biográfico permite conocer el trabajo de Dustin Hoffman y sus colaboraciones, pero no corresponde a un manual de interpretación ni a una historia general de la industria cinematográfica.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,26 +13,28 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Dustin Hoffman: look at me examina la carrera interpretativa de Dustin Hoffman y sus relaciones profesionales a lo largo de seis décadas. El relato combina la dimensión personal del actor con su experiencia trabajando junto a figuras como Meryl Streep, Gene Hackman y Robert Redford.",
+      "texto": "La obra examina la vida profesional de Dustin Hoffman mediante una biografía oficial de carácter personal. Aborda su actividad como actor y las relaciones de trabajo establecidas a lo largo de varias décadas, con referencias a colaboraciones con Mike Nichols, Gene Hackman y Meryl Streep. El recorrido se articula alrededor de una trayectoria individual dentro del cine.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Dustin Hoffman: look at me se publica en tapa blanda, con encuadernación rústica y solapas. Sus 532 páginas forman un volumen biográfico extenso, pensado para una lectura continuada en papel o para consultar distintos momentos de la trayectoria del actor.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Dustin Hoffman: look at me cuenta con una edición en tapa blanda publicada por Libros Cúpula. Sus 532 páginas están encuadernadas en rústica con solapas, una presentación flexible para un volumen biográfico extenso. El formato impreso permite avanzar por el relato y volver a consultar episodios de la trayectoria del actor.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Dustin Hoffman: look at me puede compararse con David Summers: en persona porque ambos se ocupan de figuras del espectáculo y de su dimensión personal. La diferencia está en el ámbito profesional: Dustin Hoffman desarrolla su trayectoria como actor de cine, mientras que David Summers es presentado como artista y fenómeno público.",
+      "texto": "Dustin Hoffman: look at me puede compararse con David Summers: en persona por su atención a la vida de una figura del espectáculo. El primero aborda la trayectoria cinematográfica de Dustin Hoffman y sus colaboraciones profesionales; el segundo se presenta como un retrato del artista y la persona de David Summers. Ambos se centran en protagonistas concretos, aunque pertenecen a ámbitos artísticos distintos.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
@@ -45,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8588a6440e05cf2a",
+  "fuente_hash": "ef21db7726299f92",
   "origen": "chatgpt-web"
 }

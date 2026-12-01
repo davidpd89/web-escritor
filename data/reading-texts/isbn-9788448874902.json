@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a niños desde los 4 años interesados en cómics de superhéroes con humor y enfrentamientos entre personajes extravagantes. Augusta Ricachón y Malicia la Maligna intentan capturar al protagonista, por lo que resulta menos afín a lectores que prefieren aventuras cotidianas sin villanos ni persecuciones.",
+      "texto": "Se dirige a niños desde los 4 años interesados en cómics de superhéroes, humor y enfrentamientos con villanos. El conflicto gira alrededor de una captura y de los intentos del protagonista por escapar, por lo que encaja menos con quienes buscan cuentos cotidianos sin acción ni antagonistas.",
       "evidencias": [
         "edad_recomendada",
         "categorias",
@@ -13,53 +13,54 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Beascoa publica esta nueva edición en tapa blanda y castellano, con 64 páginas y una historia centrada en la persecución de SUPERSUPERPATATA. El volumen incorpora cantos romos y limita cada página a seis viñetas como máximo. La presentación actualizada mantiene la aventura original dentro de la colección.",
+      "texto": "Beascoa presenta una nueva edición de la historia de Artur Laperla, con 64 páginas en castellano y encuadernación de tapa blanda. Conserva el relato autoconclusivo e incorpora cantos romos y un límite de seis viñetas por página para ordenar la lectura visual.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "edicion",
-        "idioma",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "titulo"
+        "idioma",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Es un cómic infantil recomendado a partir de 4 años, con 64 páginas en castellano. La edición física utiliza tapa blanda y cantos romos, mientras que las páginas contienen un máximo de seis viñetas. Su estructura visual permite alternar la lectura de textos breves con el seguimiento de las ilustraciones.",
+      "texto": "Esta entrega está indicada a partir de 4 años y consta de 64 páginas. Su formato de cómic infantil en tapa blanda combina viñetas con texto, con un máximo de seis por página y esquinas redondeadas para facilitar la manipulación del volumen.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "idioma",
         "edicion",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 64 páginas se pueden recorrer físicamente, señalando las viñetas durante una lectura acompañada. Kindle ofrece una alternativa digital para llevar el cómic en un dispositivo compatible y consultar las ilustraciones en pantalla. El papel facilita pasar las hojas; el formato electrónico evita transportar el ejemplar.",
+      "texto": "En tapa blanda, las 64 páginas permiten seguir la secuencia de dibujos sobre papel y compartir la lectura con un adulto. La versión Kindle facilita llevar el cómic en formato digital, con una visualización de las viñetas condicionada por las dimensiones de la pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Superpatata 8 - Los peligrosos caprichos de Augusta Ricachón (parte 1) (NUEVA EDICIÓN) presenta el conflicto anterior, centrado en el deseo de Augusta Ricachón de conseguir un pterosaurio. Este libro traslada su obsesión al propio superhéroe. Superpatata 11 - El secuestro de Papá Noel comparte el universo de Artur Laperla, pero anuncia otro conflicto desde el título.",
+      "texto": "Superpatata 8 - Los peligrosos caprichos de Augusta Ricachón (parte 1) (NUEVA EDICIÓN) comparte autor y antagonista, pero presenta el capricho de conseguir un pterosaurio. Superpatata 9 - Los peligrosos caprichos de Augusta Ricachón (parte 2) (NUEVA EDICIÓN) desplaza ese interés hacia la captura del héroe, con la intervención de Malicia la Maligna.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448874940",
         "isbn-9788448874889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bfb462ec01402dc",
+  "fuente_hash": "bdc851ed147fc1c0",
   "origen": "chatgpt-web"
 }

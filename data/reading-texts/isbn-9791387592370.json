@@ -1,22 +1,23 @@
 {
   "id": "isbn-9791387592370",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de clásicos juveniles que prefieren relatos de aventuras frente a la narrativa exclusivamente adulta. Su pertenencia a la literatura juvenil y clásica encaja menos con quienes buscan una novela de actualidad centrada en problemas contemporáneos.",
+      "texto": "Más allá del viento del norte se dirige a lectores de fantasía clásica, aventuras y literatura infantil y juvenil. Su propuesta se aleja de la narrativa realista contemporánea y se sitúa en una tradición literaria anterior a las sagas juveniles actuales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Ático de los Libros combina tapa dura y cantos pintados, dos características señaladas expresamente en el título. Contiene 400 páginas en castellano y está fechada para el 30 de noviembre de 2026.",
+      "texto": "Ático de los Libros publica una edición limitada en tapa dura con cantos pintados de Más allá del viento del norte. Reúne 400 páginas en castellano y tiene fecha de publicación del 30 de noviembre de 2026. El acabado de los cantos es su principal rasgo distintivo frente a una encuadernación convencional.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
         "idioma",
         "fecha_publicacion"
@@ -24,28 +25,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible de esta obra de 400 páginas. Los cantos pintados distinguen el ejemplar físico y hacen que esta edición tenga un componente material específico para regalar o conservar.",
+      "texto": "La edición disponible es de tapa dura, con 400 páginas y cantos pintados. Esta presentación favorece su conservación en una biblioteca personal y permite regalar un ejemplar con un acabado decorativo. Por su extensión y encuadernación, resulta más apropiada para leer en casa que para llevar a diario en un bolso pequeño.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El caballero de la capa negra puede servir de comparación para quien busca otra lectura de aventuras. Más allá del viento del norte se distingue por su adscripción a los clásicos juveniles y por esta edición limitada con cantos pintados, mientras que el título de Carlos J. Sánchez plantea otra referencia narrativa desde su propio protagonista.",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte con Más allá del viento del norte su orientación hacia la fantasía para lectores jóvenes. La diferencia está en la autoría y el planteamiento editorial: George MacDonald figura asociado a la fantasía clásica, mientras que el libro de Mar Benegas pertenece a una serie identificada en su título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399254419"
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5d92957b6827fae",
+  "fuente_hash": "7c83272ad6afffd5",
   "origen": "chatgpt-web"
 }

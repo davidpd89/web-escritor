@@ -4,47 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estimula tu nervio vago: Edición limitada a precio especial (Colección Especial) se dirige a lectores interesados en la salud y el bienestar, especialmente en el nervio vago. Su enfoque temático lo diferencia de una novela o de una obra de ficción; quien busque una historia con personajes y argumento encontrará otro tipo de lectura.",
+      "texto": "Estimula tu nervio vago: Edición limitada a precio especial (Colección Especial) se dirige a adultos interesados en el bienestar y en cuestiones de salud relacionadas con el nervio vago. Por su temática práctica, no responde a la búsqueda de una novela ni de un libro de ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta presentación pertenece a la Colección Especial y se identifica como edición limitada a precio especial. Booket la publica como libro de bolsillo, con fecha editorial del 2027-01-08 e ISBN 9788413445885. Estos identificadores permiten reconocer el ejemplar concreto al buscarlo en librerías.",
+      "texto": "La Colección Especial de Booket incorpora esta obra de salud en una edición limitada de bolsillo. El volumen está publicado en castellano, tiene 400 páginas y presenta una encuadernación en tapa blanda con ISBN 9788413445885.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y pertenece al formato de bolsillo de Booket. Sus 400 páginas permiten consultar el contenido en un único ejemplar físico, transportarlo y volver a pasajes concretos durante la lectura. Es una alternativa en papel para quien prefiera prescindir de pantallas.",
+      "texto": "La tapa blanda de bolsillo reúne las 400 páginas de Estimula tu nervio vago: Edición limitada a precio especial (Colección Especial) en un ejemplar físico. Permite consultar pasajes concretos, colocar marcadores y volver a ellos durante la lectura de este libro de salud.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "5 semanas para desinflamarte (edición limitada), de Blanca García-Orea Haro, comparte el ámbito de la salud y el bienestar con Estimula tu nervio vago: Edición limitada a precio especial (Colección Especial). La diferencia es el asunto central anunciado: el primero aborda la desinflamación, mientras el segundo se concentra en la estimulación del nervio vago.",
+      "texto": "100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito, de Liz Moody, comparte el interés por la salud, pero abarca también las relaciones y el éxito personal. Estimula tu nervio vago: Edición limitada a precio especial (Colección Especial), de Antonio Valenzuela, concentra su tema en el nervio vago.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466394390"
+        "isbn-9798890981776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a9fe59c646b43d6",
+  "fuente_hash": "380d76ef64ee81b0",
   "origen": "chatgpt-web"
 }

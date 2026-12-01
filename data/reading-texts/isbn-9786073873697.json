@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wishbone (Spanish Edition), de Laia Jufresa, está dirigido a lectores interesados en la narrativa contemporánea. Sus 424 páginas lo sitúan entre las novelas de mayor extensión de esta selección, por lo que se distingue de las lecturas narrativas más breves.",
+      "texto": "Wishbone (Spanish Edition) se dirige a lectores adultos de narrativa contemporánea que buscan una obra de extensión considerable. Sus 424 páginas la separan de las novelas breves, mientras que su clasificación literaria la distingue de los manuales y los libros de consulta.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 424 páginas publicada por Penguin Random House Grupo Editorial. Es el formato disponible para leer Wishbone (Spanish Edition) en papel y conservar un ejemplar de mayor extensión en la biblioteca personal.",
+      "texto": "La tapa blanda reúne las 424 páginas de Wishbone (Spanish Edition) en castellano, para quienes prefieren la lectura en papel. Kindle permite leerla en dispositivos electrónicos o en el móvil, mientras que el audiolibro ofrece la posibilidad de escucharla durante desplazamientos o actividades cotidianas.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, es una lectura afín cuyo título señala el aprendizaje personal, frente al título Wishbone (Spanish Edition), que no adelanta ese mismo enfoque. Otra referencia es 1001 Maneras de matarte, de Lourdes Tello, cuyo título remite a la muerte. Las tres obras se diferencian por sus autorías y por los asuntos que expresan sus respectivos títulos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118",
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef4adb6062edd158",
+  "fuente_hash": "9e84828a911e9b4d",
   "origen": "chatgpt-web"
 }

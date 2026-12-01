@@ -4,17 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Indonesia 7 está dirigida a quienes preparan una estancia en Indonesia y quieren organizar visitas culturales, recorridos por islas y actividades en la naturaleza. Sus 688 páginas responden a una consulta de planificación turística, no a quien busca una novela ambientada en el país.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Indonesia 7 es una guía de viajes centrada en la diversidad geográfica y cultural del archipiélago. Reúne propuestas relacionadas con Bali, los templos y volcanes de Java y la navegación por las islas de Komodo, de modo que su contenido sirve para preparar distintas etapas de una estancia.",
+      "texto": "Indonesia 7 se dirige a viajeros que quieren organizar sus propios itinerarios por el archipiélago y combinar visitas culturales con actividades en la naturaleza. Incluye templos y volcanes de Java, experiencias culturales en Bali y navegación entre las islas de Komodo, frente a quienes buscan una lectura de ficción ambientada en estos destinos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,8 +12,17 @@
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Es una guía de viajes centrada en la planificación de recorridos y experiencias por Indonesia. Sus 688 páginas reúnen contenido sobre la diversidad del archipiélago, desde las visitas culturales hasta los paisajes volcánicos y los desplazamientos entre islas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Indonesia 7 está disponible en tapa blanda, con encuadernación rústica sin solapas. Sus 688 páginas permiten consultar distintas zonas y experiencias durante la preparación del itinerario; el volumen físico también puede utilizarse como referencia durante los desplazamientos.",
+      "texto": "Indonesia 7 se presenta en tapa blanda, con encuadernación rústica sin solapas y 688 páginas. Es un volumen físico que permite consultar diferentes destinos durante la preparación del viaje y llevar la guía durante el recorrido, aunque su extensión supone más peso en el equipaje.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -34,20 +33,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Indonesia 7 comparte con Japón 2027-2028 el enfoque de guía turística y la atención a las experiencias culturales; Ray Bartlett participa en ambas obras. Mientras la primera recorre un archipiélago con templos, volcanes e islas, la segunda presenta un país donde conviven tradiciones, cultura popular y modernidad.",
+      "texto": "Brasil 8 (Guías de País Lonely Planet) comparte con Indonesia 7 el enfoque de guía de país y la autoría de Anthony Ham, aunque aborda otro destino. Explora Japón 2027-2028 (Guías Explora Lonely Planet) también pertenece a las guías de viajes y cuenta con Ray Bartlett entre sus autores; cambia tanto el país tratado como la colección editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788408324065",
+        "isbn-9788408324324",
         "isbn-9788408323181"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16ded78ccd946e50",
+  "fuente_hash": "7f6dfc8cbf755b68",
   "origen": "chatgpt-web"
 }

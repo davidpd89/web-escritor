@@ -1,43 +1,46 @@
 {
   "id": "isbn-9788466393898",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nunca digas nunca (Best Seller | Ficción) se dirige a quienes leen narrativa contemporánea centrada en la familia y las relaciones familiares. Por su enfoque narrativo, no responde a la búsqueda de una guía práctica de crianza, aunque comparta ese ámbito temático.",
+      "texto": "Nunca digas nunca (Best Seller | Ficción) se orienta a lectores adultos interesados en la narrativa contemporánea y los asuntos familiares. Sus 256 páginas ofrecen una extensión moderada dentro de la ficción de Danielle Steel; no es una elección centrada en el misterio o la aventura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 256 páginas de Nunca digas nunca (Best Seller | Ficción) en una edición de bolsillo, pensada para transportar y guardar con facilidad. Kindle permite leer la obra en un dispositivo electrónico sin llevar el ejemplar físico.",
+      "texto": "La tapa blanda contiene las 256 páginas de Nunca digas nunca (Best Seller | Ficción) en una edición de bolsillo de Penguin Bolsillo. Kindle ofrece el mismo título en formato digital para leerlo en el móvil o un lector electrónico, sin necesidad de transportar el ejemplar físico.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "edicion",
+        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Whittier (Best Seller | Ficción) comparte con Nunca digas nunca (Best Seller | Ficción) la autoría de Danielle Steel. Un baile en Versalles, también de Danielle Steel, sitúa su historia en una gala del verano de 1959, mientras que Nunca digas nunca (Best Seller | Ficción) se presenta como narrativa contemporánea vinculada a la familia.",
+      "texto": "Los Whittier (Best Seller | Ficción) y Nunca digas nunca (Best Seller | Ficción) comparten la autoría de Danielle Steel, por lo que permiten seguir leyendo a la misma escritora. La segunda cuenta con 256 páginas y edición de bolsillo, mientras que Los Whittier (Best Seller | Ficción) constituye otro título independiente de su catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788466389716",
-        "isbn-9788401037894"
+        "isbn-9788466389716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4601fa3cf5b3e26b",
+  "fuente_hash": "40877489bf425087",
   "origen": "chatgpt-web"
 }

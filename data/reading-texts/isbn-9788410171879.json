@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida en el campo encaja con lectores de relatos sobre desigualdad social, comunidades rurales y conflictos humanos tratados desde el realismo. Sus historias de pobreza, muerte y pasiones difíciles pueden resultar menos adecuadas para quienes prefieren argumentos ligeros o desenlaces reconfortantes.",
+      "texto": "La vida en el campo se dirige a lectores adultos interesados en los cuentos realistas y en las condiciones de vida de las comunidades rurales. Sus historias de pobreza, muerte y conflictos sociales se apartan de las narraciones infantiles y de las lecturas centradas en aventuras ligeras.",
       "evidencias": [
         "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La vida en el campo reúne cuentos de Giovanni Verga sobre las condiciones de vida de las clases populares sicilianas. El autor retrata trabajos precarios, relaciones personales y conflictos ligados a la pobreza mediante una escritura realista que incorpora expresiones del habla cotidiana y elementos poéticos.",
+      "texto": "Giovanni Verga reúne cuentos realistas protagonizados por campesinos, pescadores, mineros y trabajadores afectados por la pobreza. Las historias exploran las pasiones humanas, las dificultades materiales y los conflictos relacionados con el honor y la dignidad, incorporando expresiones del habla popular.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida en el campo cuenta con 152 páginas y puede leerse en tapa blanda o Kindle. La edición física reúne sus cuentos en un volumen relativamente breve; Kindle permite alternar entre relatos y retomar la lectura desde un dispositivo móvil.",
+      "texto": "La edición en tapa blanda de La vida en el campo contiene 152 páginas, una extensión que permite alternar sus cuentos con otras lecturas. Kindle ofrece una opción digital para leer los relatos desde un dispositivo electrónico sin transportar el ejemplar físico.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "edicion",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños y La vida en el campo comparten la estructura de colección de relatos, aunque la primera se orienta hacia el amor y la Navidad. Giovanni Verga, en cambio, retrata las dificultades materiales y las pasiones de la sociedad rural siciliana desde una perspectiva realista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a172d0d5273d746c",
+  "fuente_hash": "22422ec1f8b36002",
   "origen": "chatgpt-web"
 }

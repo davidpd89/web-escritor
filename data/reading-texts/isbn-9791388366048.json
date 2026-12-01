@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memento Administrativo 2027 está dirigido a lectores que trabajan o estudian materias de derecho administrativo. Sus 2064 páginas corresponden a una obra jurídica extensa, alejada de la lectura narrativa y de los libros de divulgación general.",
+      "texto": "Memento Administrativo 2027 está dirigido a lectores que necesitan consultar contenidos de derecho administrativo. La obra de Lefebvre, con 2064 páginas, responde a un perfil de lectura jurídica y de consulta extensa, no a quien busca una introducción breve o una narración de entretenimiento.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Memento Administrativo 2027 se publica en tapa blanda, con una extensión de 2064 páginas. Por su volumen, resulta más manejable como libro de consulta sobre una mesa que como lectura para transportar diariamente. La edición física permite revisar páginas sin utilizar una pantalla.",
+      "texto": "Memento Administrativo 2027 se ofrece en tapa blanda, con 2064 páginas en castellano. Su considerable extensión lo convierte en un volumen físico de consulta que requiere espacio para manejarlo y conservarlo, especialmente frente a libros jurídicos de menor tamaño.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memento Administrativo 2027 comparte el ámbito jurídico con Blockchain: un desafío legal (Monografía), de Ana Isabel Quiroz Ruiz. La diferencia está en el alcance anunciado: Lefebvre aborda el derecho administrativo, mientras que la monografía de Ana Isabel Quiroz Ruiz se centra en los desafíos legales de blockchain. Son enfoques distintos dentro del estudio del derecho.",
+      "texto": "Memento Administrativo 2027 puede compararse con Memento Cierre Fiscal-Contable. Ejercicio 2026, también de Lefebvre. Ambos pertenecen al ámbito de la consulta profesional, pero el primero se identifica con el derecho administrativo y el segundo con el cierre fiscal y contable de un ejercicio concreto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +33,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370610265"
+        "isbn-9791388366055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b01d8256a4c25423",
+  "fuente_hash": "6c43a2f1a1cf5468",
   "origen": "chatgpt-web"
 }

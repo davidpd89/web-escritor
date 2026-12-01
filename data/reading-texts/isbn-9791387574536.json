@@ -4,16 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Necronomicón se dirige a lectores de H. P. Lovecraft interesados en el terror cósmico, los rituales oscuros y los conocimientos prohibidos de su universo literario. Su temática sobrenatural y sus imágenes inquietantes se alejan de las narraciones realistas y de quienes buscan una lectura sin elementos de horror.",
+      "texto": "Necronomicón encaja con lectores interesados en el terror cósmico, los conocimientos prohibidos y los rituales sobrenaturales. Sus referencias a monstruos y fuerzas oscuras lo alejan de las historias de fantasía destinadas a quienes prefieren contenidos menos inquietantes.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Necronomicón propone una lectura de terror fantástico alrededor de un libro prohibido de origen ficticio. Su contenido relaciona los misterios del pasado remoto de la humanidad con el horror cósmico y los rituales sobrenaturales.",
+      "evidencias": [
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Necronomicón está publicada en castellano por Duomo Ediciones, en tapa dura y con 648 páginas. Cuenta con la edición a cargo de Giuseppe Lippi y las ilustraciones de Greta Grendel, dos características que permiten distinguir este volumen por su trabajo editorial y su componente gráfico.",
+      "texto": "Duomo Ediciones publica Necronomicón en castellano, con encuadernación en tapa dura y 648 páginas. Giuseppe Lippi se ocupa de la preparación editorial del volumen, que incorpora ilustraciones realizadas por Greta Grendel.",
       "evidencias": [
         "titulo",
         "editorial",
@@ -25,22 +34,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Necronomicón puede elegirse en tapa dura o Kindle. El volumen físico de Duomo Ediciones reúne 648 páginas e ilustraciones de Greta Grendel, por lo que permite conservar una edición ilustrada en papel; Kindle facilita transportar y consultar una obra de esta extensión desde un dispositivo electrónico.",
+      "texto": "La tapa dura de Necronomicón reúne sus 648 páginas en un volumen físico con ilustraciones de Greta Grendel, adecuado para consultar y conservar en una biblioteca. Kindle permite leer la obra digitalmente y evita transportar un libro de esa extensión. La elección depende de si se prioriza el ejemplar ilustrado en papel o la portabilidad de la lectura electrónica.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
+        "edicion",
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Necronomicón comparte autor con Los mitos de Cthulhu (Panorama) y En las montañas de la locura (Biblioteca Austral de Terror). Su elemento diferenciador es el protagonismo de un libro prohibido imaginario, alrededor del cual se articulan los misterios sobrenaturales de la obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387752415",
+        "isbn-9788432251337"
+      ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: más de cuatro frases",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "6b2db141ab039dfb",
+  "fuente_hash": "18c194a013a47ed9",
   "origen": "chatgpt-web"
 }

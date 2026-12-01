@@ -3,6 +3,16 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Oye, Catrina (Titania fresh) está disponible en tapa blanda y Kindle, con una edición física de 336 páginas publicada por Titania. La tapa blanda permite conservarlo o regalarlo como volumen impreso, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro de papel.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "para_quien",
       "texto": "Oye, Catrina (Titania fresh) se dirige a lectores que buscan fantasía con romance y elementos propios de la romantasy. Sus 336 páginas reúnen una propuesta de ficción fantástica y romántica, por lo que no corresponde a quien busca una novela histórica o una narración centrada en la realidad contemporánea.",
       "evidencias": [
@@ -11,33 +21,12 @@
         "numero_paginas",
         "categorias"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Oye, Catrina (Titania fresh) está disponible en tapa blanda y Kindle. La edición en papel tiene 336 páginas y permite conservar el libro en formato físico; Kindle ofrece una alternativa de lectura digital para llevarlo en un dispositivo compatible.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Oye, Catrina (Titania fresh) comparte el terreno fantástico con Alas de escarcha y oro: El canto del cisne, de Marta Morillo, aunque este último presenta a una protagonista que oculta sus dones y debilidades. También puede compararse con Barbie dreamscape, de Alex Aster, que plantea una excepción dentro de futuros ya escritos; las tres propuestas se mueven en la fantasía, pero parten de planteamientos diferentes.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387949938",
-        "isbn-9791388277481"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: habla de las fuentes en vez de informar: la fuente",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "fuente_hash": "861f80f5be7afdb5",
   "origen": "chatgpt-web"

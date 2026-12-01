@@ -1,19 +1,20 @@
 {
   "id": "isbn-9788408326731",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando todos se van se dirige a quienes leen sobre exploraciones reales, lugares abandonados y episodios inquietantes vinculados a espacios históricos. Su combinación de viajes, actualidad y terror encaja menos con quien busca una novela de ficción sobrenatural.",
+      "texto": "Cuando todos se van se dirige a lectores interesados en exploraciones reales de lugares abandonados y espacios marcados por acontecimientos históricos. El recorrido de Kibara por instalaciones militares, zonas de exclusión y edificios deshabitados se aleja de las guías de turismo convencional y de los itinerarios de ocio habituales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Cuando todos se van presenta la exploración de espacios abandonados desde la experiencia de Kibara. El recorrido incluye instalaciones militares, territorios afectados por la radiactividad y edificios deshabitados, con el componente inquietante de acceder a lugares marcados por su pasado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cuando todos se van aborda la exploración de lugares abandonados desde la experiencia personal de Kibara. El recorrido incluye búnkeres vinculados a su infancia, la zona de exclusión de Fukushima y antiguas instalaciones de la OTAN. La atención se concentra en espacios deshabitados, sus huellas materiales y las experiencias reales de exploración.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,31 +24,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuando todos se van está disponible en tapa blanda y Kindle. La edición física, en rústica con solapas, reúne 264 páginas y permite consultar los distintos lugares del recorrido en papel; Kindle facilita llevar la lectura en el móvil sin transportar el volumen.",
+      "texto": "Cuando todos se van está disponible en tapa blanda y Kindle. Sus 264 páginas se presentan en una edición impresa de rústica con solapas, que permite consultar el relato y conservarlo en papel. La versión Kindle facilita llevar la lectura durante desplazamientos sin cargar con el ejemplar físico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando todos se van comparte con Turismo de terror, de Andy Robinson, el interés por los aspectos inquietantes de los viajes y los lugares reales. Kibara se centra en la exploración de espacios abandonados, mientras Andy Robinson aborda las consecuencias oscuras del turismo mediante crónicas de viaje por América.",
+      "texto": "Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, comparte con Cuando todos se van la atención a experiencias vinculadas a lugares recorridos. Hasta donde me lleve el viento: La vuelta al mundo en un velero de ocho metros, de Eduardo Rejduch de la Mancha, también se relaciona con los desplazamientos y la exploración. Kibara se diferencia por centrarse en instalaciones abandonadas y zonas de acceso restringido.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425372759"
+        "isbn-9791388099496",
+        "isbn-9791387873189"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "569462e01d45dbe6",
+  "fuente_hash": "1400c338f990dbf6",
   "origen": "chatgpt-web"
 }

@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) se dirige a lectores de fantasía y aventuras dispuestos a abordar una novela larga. Cuenta con 760 páginas y el título la identifica como el n.º 2 de El Bosque Voraz; por género y extensión, se aleja de la narrativa realista breve.",
+      "texto": "Oscura se orienta a lectores de fantasía y aventuras que buscan continuar una serie de Keri Lake. Sus 760 páginas suponen una lectura extensa y encajan menos con quienes prefieren historias breves o novelas independientes.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) pertenece al formato de bolsillo de Penguin Bolsillo. Está publicada en castellano, con tapa blanda, 760 páginas e ISBN 9788466395434; el título incluye la indicación «edición limitada».",
+      "texto": "La edición limitada de Oscura pertenece a Penguin Bolsillo y reúne 760 páginas en castellano en formato de bolsillo. El título la identifica como el n.º 2 de El Bosque Voraz y su ISBN es 9788466395434.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
-        "idioma",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
+        "idioma",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) se presenta en tapa blanda y formato de bolsillo. Sus 760 páginas forman un volumen físico extenso, pensado para la lectura en papel; antes de elegirlo para desplazamientos frecuentes, conviene valorar la cantidad de páginas que reúne esta edición.",
+      "texto": "La tapa blanda reúne las 760 páginas de Oscura en un único volumen físico de Penguin Bolsillo. Es una opción para quienes desean conservar esta entrega de El Bosque Voraz junto a los demás libros de la serie, aunque su extensión añade volumen al transporte.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
         "edicion",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) y Vasmora (Edición limitada en español) (El Bosque Voraz 3) (Éxitos) comparten con Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) la autoría de Keri Lake y la referencia a El Bosque Voraz. Sus títulos señalan los números 1, 3 y 2 respectivamente, lo que permite diferenciarlos sin atribuirles argumentos concretos.",
+      "texto": "Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) comparte autora y serie con Oscura, pero su título la identifica como la entrega anterior. Vasmora (Edición limitada en español) (El Bosque Voraz 3) (Éxitos) también es de Keri Lake y figura como la entrega posterior, frente al n.º 2 indicado en el título de Oscura.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466393553",
@@ -50,6 +52,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d40a2438408e9d67",
+  "fuente_hash": "6197f59577f6ef0f",
   "origen": "chatgpt-web"
 }

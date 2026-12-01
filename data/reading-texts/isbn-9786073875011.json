@@ -1,40 +1,43 @@
 {
   "id": "isbn-9786073875011",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casi familia / Almost Family se relaciona con la fantasía, la amistad y los vínculos familiares. Se dirige a quienes buscan esos temas en una misma lectura, mientras que se aleja de las obras centradas exclusivamente en el realismo histórico o la divulgación científica.",
+      "texto": "Casi familia / Almost Family se dirige a lectores infantiles y juveniles interesados en la fantasía y los temas familiares. Sus 264 páginas en castellano ofrecen una lectura más extensa que un álbum ilustrado breve; encaja menos con quienes buscan ficción realista adulta sin componentes fantásticos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Casi familia / Almost Family se publica en tapa blanda y Kindle, con una extensión de 264 páginas. La edición impresa permite leer y conservar el libro en papel; Kindle facilita acceder al texto desde un dispositivo compatible y llevarlo sin ocupar espacio físico.",
+      "texto": "Casi familia / Almost Family está disponible en tapa blanda y Kindle, dos formas de acceder a sus 264 páginas. La tapa blanda permite conservar y prestar el ejemplar físico, mientras que Kindle facilita la lectura en pantalla y evita transportar el volumen de papel.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casi familia / Almost Family comparte la temática familiar con Tíos y Tías (AMOR DE FAMILIA), de Margarita Del Mazo. La obra de Ana Romero incorpora además fantasía y amistad a su clasificación temática, mientras que el título de Margarita Del Mazo pone el foco en los vínculos con tíos y tías.",
+      "texto": "Casi familia / Almost Family puede compararse con Pipoka y la Fábrica del Desastre por su relación con la fantasía dirigida a lectores jóvenes. La obra de Jose Such presenta un cuentacuentos y una marioneta mágica en un recorrido por lugares y criaturas legendarias, mientras que Casi familia / Almost Family combina fantasía y temática familiar. Ana Romero firma esta última, que tiene 264 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410438491"
+        "isbn-9791388277085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5b223ed034e4c94",
+  "fuente_hash": "3ca771344febce48",
   "origen": "chatgpt-web"
 }

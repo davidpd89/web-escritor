@@ -1,53 +1,55 @@
 {
   "id": "isbn-9791387975302",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en una obra de Agustín Fernández Mallo presentada como edición definitiva. Su orientación literaria se aleja de los manuales históricos y de quienes buscan una exposición académica de acontecimientos del siglo XX.",
+      "texto": "Nocilla dream. Edición definitiva (Hispánica) se dirige a lectores adultos interesados en la narrativa contemporánea de Agustín Fernández Mallo. Su clasificación literaria la sitúa fuera de los manuales prácticos y de las lecturas infantiles, por lo que encaja con quien busca una obra narrativa y no un ensayo temático.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Nocilla dream. Edición definitiva (Hispánica) identifica expresamente esta publicación como edición definitiva de la obra de Agustín Fernández Mallo. Alfaguara la publica en castellano, en tapa blanda, con 216 páginas y fecha de publicación del 2026-11-05.",
+      "texto": "Nocilla dream. Edición definitiva (Hispánica) se identifica en su propio título como la edición definitiva de la obra de Agustín Fernández Mallo. Publicada por Alfaguara, pertenece a la colección Hispánica y reúne 216 páginas en castellano con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "idioma",
-        "edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 216 páginas de Nocilla dream. Edición definitiva (Hispánica) en un volumen físico que puede guardarse y prestarse. Kindle permite llevar la misma obra en un lector electrónico o en el móvil, sin necesidad de transportar el ejemplar impreso.",
+      "texto": "Nocilla dream. Edición definitiva (Hispánica) puede leerse en tapa blanda o en Kindle. La edición impresa reúne 216 páginas y permite conservar un ejemplar físico de Alfaguara; Kindle facilita llevar el texto en un dispositivo compatible sin transportar el volumen. La elección depende de si se prefiere la lectura en papel o en pantalla.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corazón de oro: Edición limitada a precio especial (Colección Especial) comparte con Nocilla dream. Edición definitiva (Hispánica) el interés por presentar una obra narrativa en una edición identificada de forma particular. La diferencia editorial está en el planteamiento: una se anuncia como edición limitada a precio especial y la otra como edición definitiva.",
+      "texto": "El ángel de la Inteligencia Artificial (Ensayo) y Nocilla dream. Edición definitiva (Hispánica) comparten autor: Agustín Fernández Mallo. La diferencia principal está en el tipo de lectura: el primero se identifica como ensayo y el segundo pertenece a la narrativa contemporánea. La comparación permite elegir entre una obra ensayística y una literaria del mismo escritor.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408328353"
+        "isbn-9791387605919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d8b55f9f25db82d",
+  "fuente_hash": "57e49db4c063a3f0",
   "origen": "chatgpt-web"
 }

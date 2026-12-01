@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las reliquias del Zodiaco: Astralea libro 1 (Faeris Editorial), de Mei Segura, está dirigida a lectores que buscan fantasía y relatos desarrollados dentro de ese género. Sus 456 páginas ofrecen una novela de extensión considerable; no es una elección orientada a quien busca romance o narrativa realista.",
+      "texto": "Las reliquias del Zodiaco: Astralea libro 1 (Faeris Editorial) se dirige a lectores juveniles interesados en la fantasía con elementos románticos. La combinación de fantasía y romantasy lo aleja de quienes buscan una novela realista o una historia centrada exclusivamente en el romance.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 456 páginas en un ejemplar físico publicado por Faeris. Kindle permite acceder a la misma lectura en formato digital, una alternativa para llevar el libro en un dispositivo y no depender del volumen impreso.",
+      "texto": "La tapa blanda permite leer las 456 páginas de Las reliquias del Zodiaco: Astralea libro 1 (Faeris Editorial) en una edición física de Faeris. Kindle ofrece una alternativa digital para llevar la novela en un lector electrónico o consultarla desde el móvil sin transportar el volumen impreso.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La luz de la eternidad: Etérlume libro 2 (Faeris Editorial) comparte autora, Mei Segura, con Las reliquias del Zodiaco: Astralea libro 1 (Faeris Editorial), aunque pertenece a otra serie según sus títulos. Adversaria del villano (Faeris Editorial), de Hannah Nicole Maehrer, ofrece otra referencia de la misma línea editorial, pero con distinta autoría.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419988850",
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bcce1d1daa997b3",
+  "fuente_hash": "d122d634e8663d8f",
   "origen": "chatgpt-web"
 }

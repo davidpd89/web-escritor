@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ahora te toca ser feliz: Disfruta del presente y haz que llegue todo lo bueno (Vivir Mejor), de Curro Cañete, se dirige a lectores que buscan contenidos de desarrollo personal. Su clasificación lo diferencia de las novelas de ficción y de los libros destinados al público infantil.",
+      "texto": "Está dirigido a lectores interesados en el desarrollo personal, especialmente en aprender a disfrutar del presente y orientar su vida hacia objetivos positivos. Ahora te toca ser feliz: Disfruta del presente y haz que llegue todo lo bueno (Vivir Mejor), de Curro Cañete, no responde a la búsqueda de una novela, sino a la de un libro de autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de Ahora te toca ser feliz: Disfruta del presente y haz que llegue todo lo bueno (Vivir Mejor) contiene 384 páginas en tapa blanda. Publicada por Booket, permite llevar el libro en un formato físico compacto y leerlo sin depender de dispositivos electrónicos.",
+      "texto": "La tapa blanda de Booket reúne las 384 páginas en una edición de bolsillo, adecuada para llevar y consultar durante la lectura. Kindle permite acceder al texto desde dispositivos compatibles sin transportar el volumen físico, mientras que el audiolibro ofrece la alternativa de escucharlo.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder de confiar en ti: Aprende a tener fe en ti y conseguirás lo que quieras (Vivir Mejor) comparte autor, Curro Cañete, y el enfoque de desarrollo personal. Mientras ese título sitúa la confianza en uno mismo en el centro, Ahora te toca ser feliz: Disfruta del presente y haz que llegue todo lo bueno (Vivir Mejor) pone el acento en disfrutar del presente. Ambos se orientan a lectores de autoayuda, aunque parten de objetivos distintos.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325628"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "682388794eb3eed8",
+  "fuente_hash": "e97a29dc0786b7cd",
   "origen": "chatgpt-web"
 }

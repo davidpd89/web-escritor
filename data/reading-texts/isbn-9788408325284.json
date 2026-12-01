@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los capullos regalan flores está orientado a lectores de cómic que buscan humor y una mirada crítica sobre el paso del tiempo y la percepción de uno mismo. Moderna de Pueblo plantea una revisión personal desde la distancia de diez años, en lugar de una historia de aventuras o fantasía.",
+      "texto": "Está orientado a lectores adultos que buscan humor gráfico con observaciones críticas sobre la propia identidad y el paso del tiempo. No responde al planteamiento de una aventura infantil ni al de una novela convencional centrada en una trama extensa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los capullos regalan flores es un cómic de Moderna de Pueblo construido alrededor de una mirada retrospectiva. La autora examina cómo se percibe a sí misma diez años después y utiliza el humor para introducir una perspectiva crítica. Su punto de partida es la evolución de la propia identidad con el paso del tiempo.",
+      "texto": "Los capullos regalan flores combina el cómic con el humor y una perspectiva crítica sobre la evolución personal. Moderna de Pueblo examina su propia imagen tras diez años, de modo que el interés se sitúa en la mirada retrospectiva y en la distancia entre distintas etapas vitales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -24,19 +23,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los capullos regalan flores está disponible en tapa dura. La edición de Zenith reúne 272 páginas en encuadernación cartoné sin sobrecubierta, una presentación rígida para leer y conservar el cómic en papel. También puede entregarse como regalo en ese mismo formato físico.",
+      "texto": "La tapa dura presenta una edición en cartoné de 272 páginas, apropiada para conservar el volumen en una colección de cómics. También existe en tapa blanda, una alternativa física para quien prefiere una encuadernación flexible frente a las cubiertas rígidas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica) comparte con Los capullos regalan flores su vinculación al humor y al cómic. La diferencia está en el enfoque: Moderna de Pueblo parte de una revisión crítica de sí misma, mientras que el otro título pertenece a una colección identificada con el humor gráfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788402431790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e158f17852519a6",
+  "fuente_hash": "425765c7cde3e0ed",
   "origen": "chatgpt-web"
 }

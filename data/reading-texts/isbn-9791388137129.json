@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La primera muerte de Lola Han (Roja y negra), de María Pérez Heredia, está dirigida a lectores que buscan misterio y thriller. Sus 384 páginas corresponden a una novela de ese ámbito, por lo que no se presenta como una lectura de ensayo, romance o narrativa contemporánea.",
+      "texto": "La primera muerte de Lola Han (Roja y negra) se dirige a lectores adultos que buscan ficción de misterio de María Pérez Heredia. Sus 384 páginas corresponden a una novela de cierta extensión; no encaja con quien prefiera una colección de acertijos independientes para público infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 384 páginas de La primera muerte de Lola Han (Roja y negra), de María Pérez Heredia, en una edición física de Reservoir Books. Es la opción para quien prefiere leer en papel y conservar el ejemplar completo en su biblioteca.",
+      "texto": "La primera muerte de Lola Han (Roja y negra) tiene una edición en tapa blanda de 384 páginas. Reservoir Books la publica en castellano, en un volumen físico que puede transportarse y leerse sin depender de un dispositivo electrónico.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La primera muerte de Lola Han (Roja y negra) comparte género con 25 días hasta Navidad, de Per Jacobsen. Ambas pertenecen a la ficción de suspense, aunque la obra de Per Jacobsen está planteada como un thriller de adviento y la de María Pérez Heredia se publica dentro de la colección Roja y negra.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "311ea30a83ebc571",
+  "fuente_hash": "a969254c46aa9f72",
   "origen": "chatgpt-web"
 }

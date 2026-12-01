@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788432322174",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la trayectoria política de Podemos y en los límites de su capacidad de actuación. Su enfoque de historia colectiva y ciencias sociales encaja menos con quienes buscan una novela de ficción o un manual de participación política.",
+      "texto": "Se dirige a lectores adultos interesados en la trayectoria de Podemos y en los movimientos políticos colectivos. Su planteamiento sobre los logros y límites de una organización política encaja menos con quien busca ficción o una introducción general a la historia.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la trayectoria colectiva de Podemos desde dos preguntas: qué permitió alcanzar determinados objetivos y qué impidió conseguir otros. El enfoque combina historia política y análisis del poder, con atención a los resultados y las limitaciones que anuncia el propio título.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,30 +20,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen físico de 376 páginas para seguir el recorrido político de Podemos. Esta presentación permite repartir la lectura en varias sesiones y volver a consultar los apartados relacionados con su trayectoria y sus límites de actuación.",
+      "texto": "La edición disponible es en tapa blanda y contiene 376 páginas en castellano. Este formato permite consultar y marcar pasajes durante la lectura de un análisis político extenso, sin el peso habitual de una encuadernación rígida.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con A la sombra del Estado, de Luis de la Corte Ibáñez, porque ambos se ocupan del poder político, aunque este último aborda el espionaje, la desinformación y las operaciones encubiertas. Frente a Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), de Miguel Anxo Bastos Boubeta, Guillermo Fernandez-Vázquez centra su libro en la historia colectiva de Podemos, no en las raíces de una corriente de pensamiento.",
+      "texto": "Caciquismo, cuestión social y regeneracionismo: Escritos políticos y sociales, 1903-1926: 11 (Cuadernos Insulanos) también aborda cuestiones políticas, pero reúne escritos de un periodo histórico concreto. Podemos: Una historia colectiva: Por qué se pudo tanto y por qué no se pudo todo: 0 (Ciencias sociales) centra su análisis en la trayectoria y los límites de Podemos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788434441057",
-        "isbn-9791388182457"
+        "isbn-9791399234633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f668f05a2362a3c8",
+  "fuente_hash": "dbc8c15bcce8d112",
   "origen": "chatgpt-web"
 }

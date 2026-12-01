@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los diarios de Emma M. Lion 5, de Beth Brower, se dirige a lectores adultos de romance interesados en el duelo, los vínculos personales y las relaciones que cambian durante una crisis. Su conflicto emocional, ambientado en un barrio lleno de rituales y rumores, se distancia de las historias centradas exclusivamente en el cortejo; el título lo identifica como el n.º 5.",
+      "texto": "Los diarios de Emma M. Lion 5 se dirige a lectores adultos de romance ambientado en el pasado, con atención al duelo y las relaciones personales. La presencia de un pretendiente no deseado y el apoyo de una comunidad lo alejan de quienes buscan una historia centrada exclusivamente en la relación amorosa.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La novela sitúa a Emma M. Lion en noviembre de 1883, durante una etapa marcada por una pérdida reciente. El relato combina la ambientación histórica de St. Crispian's con vínculos personales, un pretendiente inoportuno y una alianza que ayuda a la protagonista a afrontar su situación.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Los diarios de Emma M. Lion 5 está disponible en tapa blanda y Kindle. La edición de Suma de Letras contiene 320 páginas y lleva solapas, mientras que la versión Kindle permite seguir la historia en un dispositivo compatible sin necesidad de llevar el ejemplar impreso.",
+      "texto": "Los diarios de Emma M. Lion 5 está disponible en tapa blanda y Kindle, con 320 páginas en la edición descrita. La tapa blanda con solapas permite conservar el volumen junto a otros libros de la serie; Kindle facilita continuar la lectura desde un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los diarios de Emma M. Lion 2: Una señorita muy poco victoriana (SUMA) comparte autora y protagonista con el presente volumen. Ambos títulos presentan una numeración diferente dentro de la misma serie, mientras que la entrega actual centra su conflicto en el duelo y el apoyo de la comunidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387845964"
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: más de cuatro frases",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "35f5efa59fc1cb93",
+  "fuente_hash": "ccb028e4e4d81b38",
   "origen": "chatgpt-web"
 }

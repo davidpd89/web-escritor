@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio y thriller en una obra de Carme Chaparro. Por su orientación hacia la intriga, resulta menos afín a quienes prefieren historias centradas en el romance o la fantasía.",
+      "texto": "Delito: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos que buscan ficción de misterio y obras de Carme Chaparro. Por su clasificación dentro del thriller, resulta menos afín a quienes prefieren novelas románticas o relatos sin un componente central de intriga.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Delito: Edición limitada a precio especial (Colección Especial) se publica en formato de bolsillo bajo el sello Booket. Esta presentación en castellano tiene 512 páginas, fecha editorial de 2027-01-08 y pertenece a una colección identificada expresamente como edición limitada.",
+      "texto": "Delito: Edición limitada a precio especial (Colección Especial) se presenta como un libro de bolsillo publicado por Booket. El ejemplar reúne 512 páginas en castellano y pertenece a una edición limitada, tal como indica su título.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 512 páginas en un libro de bolsillo que permite seguir la intriga en papel. El audiolibro cambia la lectura visual por la escucha, una opción para continuar la obra durante desplazamientos o actividades compatibles con el audio.",
+      "texto": "La tapa blanda permite leer las 512 páginas de Delito: Edición limitada a precio especial (Colección Especial) en un ejemplar de bolsillo, pensado para llevar durante los desplazamientos. El audiolibro ofrece la alternativa de escuchar la obra mientras se realizan otras actividades, sin necesidad de mantener abierto el libro.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) es la comparación más directa por compartir la autoría de Carme Chaparro. Ambos títulos se presentan como ediciones limitadas, aunque Delito: Edición limitada a precio especial (Colección Especial) identifica expresamente su pertenencia a la Colección Especial y su orientación al misterio y al thriller.",
+      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) comparte con Delito: Edición limitada a precio especial (Colección Especial) la autoría de Carme Chaparro y una presentación editorial limitada. En cambio, Pecadoras capitales (Random Cómics) incluye a Carme Chaparro entre varios autores y pertenece a una propuesta de cómic colectivo, frente a la novela de misterio firmada por ella sola.",
       "evidencias": [
         "titulo",
         "autores",
@@ -42,12 +42,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388147593"
+        "isbn-9791388147593",
+        "isbn-9788417247645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "562b9f1bb060ff1e",
+  "fuente_hash": "a1ffb3ebdc69181d",
   "origen": "chatgpt-web"
 }

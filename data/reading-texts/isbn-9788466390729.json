@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La asistenta encaja con lectores de thriller psicológico interesados en las relaciones de poder, los secretos domésticos y la desconfianza entre personajes. Su historia de manipulación y encierro se aleja de una novela familiar cotidiana sin amenazas ni tensión psicológica.",
+      "texto": "La asistenta está dirigida a lectores adultos de thriller psicológico interesados en secretos familiares, relaciones de poder y amenazas dentro del hogar. La situación de encierro y la manipulación entre personajes la alejan de los misterios de investigación convencionales y de las historias domésticas sin suspense.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La asistenta plantea un thriller psicológico en el que una empleada doméstica trabaja para una familia acomodada mientras oculta aspectos de su identidad. La convivencia con los Winchester introduce mentiras, humillaciones y una habitación cuya puerta se cierra desde fuera, de modo que el peligro surge dentro de la propia casa.",
+      "texto": "La asistenta desarrolla un thriller psicológico alrededor de una empleada doméstica que trabaja para una familia acomodada. El conflicto combina desigualdad de poder, comportamientos inquietantes y secretos de identidad, con una amenaza física relacionada con la habitación de la protagonista. El suspense depende tanto de las relaciones familiares como de lo que oculta la propia empleada.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,31 +22,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Penguin Bolsillo reúne 344 páginas en castellano para leer en papel y transportar el ejemplar. Kindle permite continuar la lectura desde el móvil o un lector electrónico, mientras que el audiolibro ofrece una alternativa para seguir la historia mediante escucha.",
+      "texto": "La tapa blanda de Penguin Bolsillo reúne las 344 páginas de La asistenta para leerlas en papel. Kindle permite seguir la novela en formato digital desde dispositivos compatibles, mientras que el audiolibro ofrece la alternativa de escucharla durante desplazamientos o actividades cotidianas.",
       "evidencias": [
+        "titulo",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La asistenta y La compañera pertenecen a la narrativa de Freida McFadden y comparten el interés por los secretos y sus consecuencias. La primera sitúa la tensión en una casa donde trabaja una empleada doméstica; La compañera plantea la persistencia de acontecimientos del pasado. La inquilina también pertenece a la obra de Freida McFadden, pero parte de un personaje llamado Blake Porter y su situación de éxito.",
+      "texto": "La compañera comparte con La asistenta la autoría de Freida McFadden y el suspense psicológico, aunque su conflicto gira alrededor de las consecuencias del pasado. El divorcio, de la misma escritora, parte de una relación sentimental aparentemente perfecta, mientras que La asistenta sitúa la tensión en la convivencia entre una familia y su empleada doméstica.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388163555",
-        "isbn-9791387512446"
+        "isbn-9791388163531",
+        "isbn-9791388163555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3c9d69a1a3de3fe",
+  "fuente_hash": "09d3ac74348c5c4f",
   "origen": "chatgpt-web"
 }

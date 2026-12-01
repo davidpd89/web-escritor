@@ -1,42 +1,31 @@
 {
   "id": "isbn-9788466394642",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gaudí: el misterio (Best Seller | Ficción) encaja con lectores de ficción interesados en el misterio y los temas biográficos. Su clasificación combina intriga y biografías, por lo que se aleja de las lecturas centradas exclusivamente en la fantasía o el ensayo histórico.",
+      "texto": "Gaudí: el misterio (Best Seller | Ficción) está dirigido a lectores interesados en el misterio y el thriller. La obra de Paloma Pía Gasset se identifica con ese género y plantea desde el título una incógnita, por lo que se distancia de las lecturas centradas en la fantasía o el humor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gaudí: el misterio (Best Seller | Ficción) se presenta en tapa blanda, en una edición de bolsillo de 280 páginas publicada por Penguin Bolsillo. Su encuadernación flexible facilita llevarlo en el bolso o la mochila, mientras que la extensión permite organizar la lectura en varias sesiones.",
+      "texto": "Gaudí: el misterio (Best Seller | Ficción) se publica en tapa blanda, dentro de la colección de bolsillo de Penguin Bolsillo. Sus 280 páginas en castellano permiten una lectura en papel sin recurrir a un volumen de gran formato. La edición resulta manejable para transportarla y conservarla en una estantería.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Gaudí: el misterio (Best Seller | Ficción) comparte con Tor el interés por el misterio, aunque sus puntos de partida son distintos. La obra de Paloma Pía Gasset incorpora una dimensión biográfica, mientras que Tor, de Carles Porta, parte de un conflicto entre vecinos por una montaña del Pirineo y de tres muertes.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388137006"
+        "idioma",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b38cb1a0197eb43c",
+  "fuente_hash": "77c51d1f953ac622",
   "origen": "chatgpt-web"
 }
