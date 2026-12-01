@@ -8,9 +8,9 @@ import os
 import sys
 import tempfile
 import unittest
+import unittest.mock
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -31,10 +31,10 @@ class FalloDeValidacionTest(unittest.TestCase):
         self.fallo = Path(self.tmp.name) / 'carga-fallo.json'
 
     def lanzar(self, error):
-        with mock.patch.dict(os.environ, {'RUNNER_TEMP': self.tmp.name}), \
-             mock.patch.object(refresh, 'refresh', side_effect=error):
-            with self.assertRaises(type(error)):
-                refresh.main(True)
+        with unittest.mock.patch.dict(os.environ, {'RUNNER_TEMP': self.tmp.name}), \
+             unittest.mock.patch.object(refresh, 'refresh', side_effect=error), \
+             self.assertRaises(type(error)):
+            refresh.main(True)
 
     def test_un_fallo_de_validacion_deja_su_firma_estructurada(self):
         error = refresh.reading_quarantine.build.ValidationError(

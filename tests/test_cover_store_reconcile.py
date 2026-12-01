@@ -31,7 +31,8 @@ class ReconcileTest(unittest.TestCase):
             encoding='utf-8')
         os.environ.pop(store.STORE_DIR_ENV, None)  # almacén apagado, como el 1/12
 
-    def logico(self, nombre):
+    @staticmethod
+    def logico(nombre):
         return store.LOGICAL_PREFIX + nombre
 
     def fichero(self, nombre):

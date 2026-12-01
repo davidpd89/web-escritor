@@ -334,7 +334,7 @@ def put(root: Path, path: str, content: bytes) -> Path:
     directory, name = store_dir(), _name(path)
     value = digest(content)
     known = load(root)['sha256'].get(name) if name else None
-    if known and known != value:
+    if name and known and known != value:
         # Con o sin copia local del almacén (1/12: el almacén no abrió, la carga escribió en el repo otra portada para
         # un nombre ya registrado y la validación paró las 900 altas por un solo libro, isbn-9788410423084).
         print(f'Aviso almacén: {name} ya está en el almacén con otros bytes; la portada nueva se publica desde el repo')
