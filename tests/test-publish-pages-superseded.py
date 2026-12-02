@@ -60,7 +60,7 @@ def scenario(later_conclusion, later_contains=True, exact_conclusion='cancelled'
             return json.dumps([*otro, exact,
                                {'databaseId': 12, 'headSha': 'newer-sha', 'status': 'completed', 'conclusion': later_conclusion},
                                {'databaseId': 11, 'headSha': 'other-sha', 'status': 'completed', 'conclusion': 'success'}])
-        if args[0] == 'api' and args[1].endswith('/jobs'):
+        if args[0] == 'api' and args[1].split('?')[0].endswith('/jobs'):
             return 'success'  # r25-01: el deploy posterior publicó de verdad
         if args[0] == 'api' and '/compare/merged-sha...' in args[1]:
             return 'ahead' if (later_contains and 'newer-sha' in args[1]) else 'diverged'

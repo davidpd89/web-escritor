@@ -774,7 +774,9 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                     report_job(repo, sha, context, 'failure', url)
                 raise RuntimeError(f'{workflow} failed ({result["databaseId"]}); PR left open')
             if context:
-                jobs = json.loads(gh('api', f'repos/{repo}/actions/runs/{result["databaseId"]}/jobs'))['jobs']
+                # Una matriz (reflow 8 shards, más reintentos) pasa de la página de 30: el job buscado quedaba fuera.
+                jobs = gh_listas.rest_todas(lambda ruta: json.loads(gh('api', ruta)),
+                                            f'repos/{repo}/actions/runs/{result["databaseId"]}/jobs', 'jobs')
                 matching = [job for job in jobs if job['name'] == context]
                 # GitHub can report the run as completed while its job record still reads in_progress
                 # (lighthouse 42011162941: every step green, job closed minutes later). Keep polling

@@ -70,5 +70,16 @@ class GuardadoAntesDePrecios(unittest.TestCase):
         self.assertLess(orden.index('market_refresh'), len(orden) - 1 - orden[::-1].index('save_checkpoint'))
 
 
+class JobsPaginados(unittest.TestCase):
+    """Una matriz (reflow, 8 shards más reintentos) pasa de la página de 30 jobs: el job requerido quedaba fuera."""
+
+    def test_toda_lista_de_jobs_pasa_por_gh_listas(self):
+        import re
+        fuente = (ROOT / 'scripts/publish-radar-refresh.py').read_text(encoding='utf-8')
+        sueltas = re.findall(r"json\.loads\(gh\('api', f'repos/\{repo\}/actions/runs/[^']*/jobs'\)\)", fuente)
+        self.assertEqual(sueltas, [])
+        self.assertGreaterEqual(fuente.count("/jobs', 'jobs')"), 2)
+
+
 if __name__ == '__main__':
     unittest.main()
