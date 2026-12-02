@@ -13,5 +13,10 @@ runs:
     - uses: actions/cache@v6
       with:
         path: ~/.cache/qa-portadas
-        key: qa-portadas-v1-${{ hashFiles('data/reading-covers-store.json') }}
-        restore-keys: qa-portadas-v1-
+        # Una caché de Actions es inmutable: con una clave común, el primer job que la guardara dejaría su subconjunto
+        # y los demás volverían a pedir a Pages el resto en cada run (revisión de Codex en #1713). Cada workflow y job
+        # guarda la suya; al cambiar el manifiesto parte de su propia copia anterior, que ya tiene casi todo lo que pide.
+        key: qa-portadas-v2-${{ github.workflow }}-${{ github.job }}-${{ hashFiles('data/reading-covers-store.json') }}
+        restore-keys: |
+          qa-portadas-v2-${{ github.workflow }}-${{ github.job }}-
+          qa-portadas-v2-

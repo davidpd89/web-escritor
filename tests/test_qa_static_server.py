@@ -158,6 +158,15 @@ class Workflows(unittest.TestCase):
         self.assertEqual(falta, [], 'añadir `- uses: ./.github/actions/portadas-qa` antes de arrancar el servidor: sin '
                                     'caché, cada job vuelve a pedir miles de portadas a Pages y recibe 429')
 
+    def test_la_cache_de_portadas_tiene_clave_por_job(self):
+        # Las cachés de Actions son inmutables: con una clave común solo persistiría el subconjunto del primer job.
+        import yaml
+        accion = yaml.safe_load((ROOT / '.github/actions/portadas-qa/action.yml').read_text(encoding='utf-8'))
+        cache = next(p['with'] for p in accion['runs']['steps'] if 'actions/cache' in str(p.get('uses', '')))
+        self.assertIn('github.workflow', cache['key'])
+        self.assertIn('github.job', cache['key'])
+        self.assertTrue(cache['restore-keys'].strip().splitlines()[0].startswith(cache['key'].rsplit('${{ hashFiles', 1)[0]))
+
     def test_ningun_workflow_usa_http_server_plano(self):
         plain = re.compile(r'python3? -m http\.server')
         bad = [p.name for p in (ROOT / '.github/workflows').glob('*.yml') if plain.search(p.read_text(encoding='utf-8'))]
