@@ -574,7 +574,7 @@ def chat(question, port, wait_min, follow_up):
     import browser_common as bc
     from playwright.sync_api import sync_playwright
     p = sync_playwright().start()
-    pg = None
+    pg = owned = None
     try:
         target, turn = cc.browser_target()
         message, n = question, 0
@@ -585,6 +585,9 @@ def chat(question, port, wait_min, follow_up):
                     if not browser.contexts:
                         raise RuntimeError('CDP sin contexto ChatGPT')
                     pg = browser.contexts[0].new_page()
+                    # 02/12: la pestaña se anota como propia (id CDP + PID). Sin eso, `close_if_idle` de OTRO proceso en el mismo Edge la veía
+                    # ajena y cerraba el navegador a media respuesta (autores con TargetClosedError en bucle mientras corrían las editoriales).
+                    owned = bc.register_owned(pg, target)
                     pg.goto(cc.PROJECT_URL, wait_until='domcontentloaded', timeout=40000)
                     pg.wait_for_timeout(6000)
                     if 'auth' in pg.url or 'login' in pg.url or cc._login_button_visible(pg):
@@ -606,6 +609,7 @@ def chat(question, port, wait_min, follow_up):
             if pg is not None:
                 pg.close()
         finally:
+            bc.forget_owned(owned)
             p.stop()
         cc._close_dedicated_if_idle()
 
@@ -730,6 +734,26 @@ def consult_batch(payloads, state, args):
         print(f'Lote {ids[0]}…: {type(exc).__name__}; espera {wait // 60:.0f} min', flush=True)
         time.sleep(wait)
         return None
+
+
+STUCK_AFTER = 2  # fallos seguidos del mismo lote antes de apartarlo hasta el final de la sesión
+
+
+def next_batch(books, parked, size):
+    """Siguiente lote sin los libros apartados; si no queda otro, se reintentan los apartados.
+    02/12: un lote que agotaba el plazo de ChatGPT se repitió de 00:05 a 04:20 y no salió ningún otro libro."""
+    fresh = [b for b in books if b['id'] not in parked]
+    return (fresh or books)[:size]
+
+
+def note_failure(ids, streak, parked):
+    """Cuenta fallos seguidos del mismo lote; al llegar a STUCK_AFTER aparta sus libros. Devuelve la nueva racha."""
+    key = tuple(ids)
+    n = streak.get(key, 0) + 1
+    if n >= STUCK_AFTER:
+        parked.update(key)
+        print(f'Lote {ids[0]}…: {n} fallos seguidos; se aparta y sigue el siguiente', flush=True)
+    return {key: n}
 
 
 def git(*args, cwd=ROOT, capture=False):
@@ -932,6 +956,7 @@ def loop(args):
     deadline = time.time() + args.hours * 3600
     done = since_publish = owed = 0
     publishing, last, retry_at = None, '', 0
+    streak, parked = {}, set()
     while time.time() < deadline and done < args.max_books:
         now = datetime.now(ZoneInfo('Europe/Madrid'))
         if publishing is not None and publishing.poll() is not None:
@@ -949,12 +974,14 @@ def loop(args):
             owed = ready
             publishing, last, since_publish, retry_at = start_publish(), now.strftime('%Y-%m-%d %H'), 0, 0
             print('Publicación lanzada en segundo plano', flush=True)
-        books = pending(data, state=state)[:args.batch]
+        books = next_batch(pending(data, state=state), parked, args.batch)
         if books:
             payloads = [payload(data, b) for b in books]
             rows = consult_batch(payloads, state, args)
             if rows is None:
+                streak = note_failure([b['id'] for b in books], streak, parked)
                 continue
+            streak = {}
             saved, rejected = save_results(payloads, rows, state)
             write_json(STATE, state)
             done += len(books)
