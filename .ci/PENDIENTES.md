@@ -11,7 +11,7 @@ Prioridad (02/12 12:52): libros recomendados y autores al 100 %; editoriales al 
 - [~] Trocear `data/reading-catalogue.json` (48,6 MB): #1702, pendiente de update-branch después de #1710.
 - [~] Límite de 20.000 archivos de Cloudflare sin pagar: r01 → Workers Static Assets como hosting principal (#1709) y luego la PR de corte.
 - [x] 10 rondas GPT con 3 soluciones y repos cada una: r01-r10 en `docs/arquitectura-catalogo/gpt-2026-12-02-*`.
-- [~] Más rondas cuestionando cada proceso (máx. 2 a la vez en el 9261): r11 textos (hecha) · r12 carga y publicación · r13 SEO y monetización (en curso) · pendientes: empleados y bots, autores, velocidad de la web (CWV).
+- [~] Más rondas cuestionando cada proceso (máx. 2 a la vez en el 9261): r11 textos (hecha) · r12 carga y publicación · r13 SEO y monetización · r14 empleados · r15 autores y CWV (hechas, en la síntesis) · r16 testeo de un mes y vigilancia · r17 monetización y afiliados (en curso).
 - [ ] Testeo intenso hasta tener un mes de carga estable sin intervención: inyección de fallos (r05, #1713) y contrato de estabilidad diario.
 - [~] Fallos nocturnos que no se repitan: #1722 (pestaña registrada y lote atascado apartado); DOM de ChatGPT arreglado en RRSS 28e5fb1e.
 - [~] SEO y contenidos: #1712 (description única), #1716 (sitemap). Hubs, enlazado y umbral de indexación según r13.
@@ -33,6 +33,7 @@ Prioridad (02/12 12:52): libros recomendados y autores al 100 %; editoriales al 
 - [~] content-indexes en 3 grupos paralelos (#1718); bajaría de unos 30 a unos 12 min.
 - [~] #1711: el test de lotes dependía de tool-tests.yml y daba 0 lotes; ahora usa un workflow sintético (93d8d6c4dec). 02/12 12:20: había 116 runs en cola por «Tool engine tests» (unittest de toda la batería en serie, sin timeout, 3 h por PR). Cancelé 9 de esos runs, que no son obligatorios ni los espera la puerta. Al fusionar #1711 desaparece.
 - [~] Fragmentos dinámicos de la QA con un job `plan` (#1717).
+- [~] `repair_classification` cuadrática (reconstruía `libro_categorias` por cada libro reparado): 20,8 s → 3,9 s con `RelEdits`, resultado idéntico (también perturbado: 43,8 → 4,4 s, 3.198 reparaciones). Misma rama que el test de navegación. Mismo patrón pendiente de valorar en `catalogo_amazon.py:1698`, `reading_quarantine.py:200/263/267` y `reading_intake_pipeline.py:817`.
 - [~] offline-tests de reading-intake-qa: el trozo 0 tarda 24 min y es **un solo módulo** (`test_reading_catalogue_navigation_ux`). Un test (`test_price_sort_and_filter_are_per_format`) tardaba 18,5 min porque buscaba cada libro con una regex sobre el HTML de todas las páginas (cuadrático). Ahora indexa las tarjetas en una pasada (rama `perf/test-navegacion-lineal`). Es el único test con este patrón.
 - [x] ¿Quitar reading-intake-qa de la PR de textos? **No.** La lanza el publicador (`publish-reading-refresh.py`, workflow_dispatch) y 58 de sus módulos validan el `data/reading-catalogue.json` real, que la PR de textos rederiva. La ruta crítica real son content-indexes (#1718) y recommendations (#1713).
 - [ ] Analizar con datos por qué un cambio tarda 3 h: run a run, colas frente a ejecución y reintentos.
@@ -56,6 +57,9 @@ Prioridad (02/12 12:52): libros recomendados y autores al 100 %; editoriales al 
 - [~] Workers como primario (#1709). Después, una PR de corte con `config/workers-reparto.json`.
 
 ## Revisiones
+
+- [~] #1713: CodeRabbit (02/12 15:30) vio que las partes de pa11y y reflow compartían clave de caché; arreglado con `parte` y test que lo exige en todo job con matriz, más Retry-After con fecha y plazo por intento (0726cca4cae). Backlog: guardar la caché también si la QA falla o tras acierto exacto con portadas nuevas.
+- [ ] CI por tipo de cambio (r14): datos / código / docs, con el check obligatorio siempre presente; `concurrency` con cancelación en PR.
 
 - [x] CodeRabbit no revisa solo (el repo tiene menos de 10 estrellas): se comenta `@coderabbitai review` en cada PR. Pedido en #1709-#1718 el 02/12.
 - [x] P2 de Codex: en #1709 (tope frente a sitio lleno, test del corte) y en #1716 (URLs repetidas en el sitemap) arreglados; en #1713 ya estaba arreglado.
