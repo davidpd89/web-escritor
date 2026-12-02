@@ -1,60 +1,97 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { rotateDetailRoutes, routeBucket } from './reflow-detail-rotation.mjs';
+import { selectFamilyRoutes, familyOf, routeBucket } from './reflow-detail-rotation.mjs';
 
 const books = Array.from({ length: 70 }, (_, i) => `/recomendaciones/libros/l${String(i).padStart(3, '0')}/`);
 const authors = Array.from({ length: 21 }, (_, i) => `/recomendaciones/autores/a${String(i).padStart(3, '0')}/`);
-const fixed = ['/', '/recomendaciones/', '/recomendaciones/libros/', '/recomendaciones/pagina/2/', '/blog/x/'];
-const all = [...fixed, ...books, ...authors];
+const pages = Array.from({ length: 9 }, (_, i) => `/recomendaciones/pagina/${i + 2}/`);
+const houses = Array.from({ length: 6 }, (_, i) => `/editoriales/e${i}/`);
+const fixed = ['/', '/recomendaciones/', '/recomendaciones/libros/', '/editoriales/', '/blog/x/'];
+const family = [...books, ...authors, ...pages, ...houses];
+const all = [...fixed, ...family];
 const size = (r) => (r.endsWith('l069/') ? 9e6 : r.length);
 
-test('sin rotacion (K<=1) devuelve todas las rutas', () => {
-  assert.equal(rotateDetailRoutes(all, { k: 1, day: 3 }).routes.length, all.length);
-  assert.equal(rotateDetailRoutes(all, { k: NaN, day: 3 }).routes.length, all.length);
+test('cada familia que crece con el catalogo se reconoce; las portadas de seccion no', () => {
+  assert.equal(familyOf('/recomendaciones/libros/x/'), 'libros');
+  assert.equal(familyOf('/recomendaciones/autores/x/'), 'autores');
+  assert.equal(familyOf('/recomendaciones/editoriales/x/'), 'editoriales');
+  assert.equal(familyOf('/recomendaciones/pagina/7/'), 'paginas');
+  assert.equal(familyOf('/editoriales/x/'), 'editoriales-portada');
+  for (const r of fixed) assert.equal(familyOf(r), null, r);
 });
 
-test('las paginas que no son ficha se recorren siempre', () => {
-  for (let day = 0; day < 7; day++) {
-    const { routes } = rotateDetailRoutes(all, { k: 7, day, heaviest: 0 });
-    for (const r of fixed) assert.ok(routes.includes(r), `${r} dia ${day}`);
+test('sin presupuesto (0 o invalido) devuelve todas las rutas', () => {
+  for (const budget of [0, NaN, -3, 1e9]) {
+    assert.equal(selectFamilyRoutes(all, { budget, heaviest: 0 }).routes.length, all.length);
   }
 });
 
-test('en K runs consecutivos se cubren todas las fichas, una vez cada una', () => {
+test('la duracion no crece con el catalogo: siempre el mismo numero de fichas', () => {
+  const grown = [...all, ...Array.from({ length: 5000 }, (_, i) => `/recomendaciones/libros/n-${i}/`)];
+  for (const list of [all, grown]) {
+    const { routes } = selectFamilyRoutes(list, { budget: 20, cursor: 123456, heaviest: 0 });
+    assert.equal(routes.length, fixed.length + 20);
+  }
+});
+
+test('las paginas que no son de familia se recorren siempre', () => {
+  let cursor = 0;
+  for (let run = 0; run < 10; run++) {
+    const sel = selectFamilyRoutes(all, { budget: 15, cursor, heaviest: 0 });
+    for (const r of fixed) assert.ok(sel.routes.includes(r), `${r} run ${run}`);
+    cursor = sel.next;
+  }
+});
+
+test('encadenando el cursor, un ciclo cubre todas las fichas una vez cada una', () => {
   const seen = new Map();
-  for (let day = 100; day < 107; day++) {
-    const { routes } = rotateDetailRoutes(all, { k: 7, day, heaviest: 0 });
-    routes.filter((r) => !fixed.includes(r)).forEach((r) => seen.set(r, (seen.get(r) || 0) + 1));
+  let cursor = 987654321;
+  const { cycleRuns } = selectFamilyRoutes(all, { budget: 15, cursor, heaviest: 0 });
+  assert.equal(cycleRuns, Math.ceil(family.length / 15));
+  for (let run = 0; run < cycleRuns; run++) {
+    const sel = selectFamilyRoutes(all, { budget: 15, cursor, heaviest: 0 });
+    sel.routes.filter((r) => !fixed.includes(r)).forEach((r) => seen.set(r, (seen.get(r) || 0) + 1));
+    cursor = sel.next;
   }
-  assert.equal(seen.size, books.length + authors.length);
-  assert.ok([...seen.values()].every((n) => n === 1));
+  assert.equal(seen.size, family.length);
+  // Solo la ultima ventana, al dar la vuelta, puede repetir alguna.
+  const repeated = [...seen.values()].filter((n) => n > 1).length;
+  assert.ok(repeated < 15, String(repeated));
 });
 
-test('las altas no cambian la franja de las fichas existentes', () => {
-  const grown = [...all, ...Array.from({ length: 300 }, (_, i) => `/recomendaciones/libros/a-nuevo-${i}/`)];
-  for (let day = 0; day < 7; day++) {
-    const before = rotateDetailRoutes(all, { k: 7, day, heaviest: 0 }).routes;
-    const after = new Set(rotateDetailRoutes(grown, { k: 7, day, heaviest: 0 }).routes);
-    for (const r of before) assert.ok(after.has(r), `${r} dia ${day}`);
-  }
+test('un run que falla no avanza: repetir el cursor repite la ventana', () => {
+  const a = selectFamilyRoutes(all, { budget: 15, cursor: 42, heaviest: 0 });
+  const b = selectFamilyRoutes(all, { budget: 15, cursor: 42, heaviest: 0 });
+  assert.deepEqual(a.routes, b.routes);
+  assert.equal(a.next, b.next);
 });
 
-test('reparto aproximado a 1/K', () => {
-  const many = Array.from({ length: 7000 }, (_, i) => `/recomendaciones/libros/libro-${i}-97884${i}/`);
-  const counts = Array(7).fill(0);
-  many.forEach((r) => counts[routeBucket(r, 7)]++);
-  for (const c of counts) assert.ok(c > 850 && c < 1150, String(counts));
+test('las altas no mueven las fichas que ya tocaban en la ventana', () => {
+  const sel = selectFamilyRoutes(all, { budget: 15, cursor: 0, heaviest: 0 });
+  const grown = [...all, `/recomendaciones/libros/zz-nuevo/`];
+  const after = new Set(selectFamilyRoutes(grown, { budget: 16, cursor: 0, heaviest: 0 }).routes);
+  for (const r of sel.routes) assert.ok(after.has(r), r);
 });
 
-test('las fichas mas pesadas entran todos los dias', () => {
-  for (let day = 0; day < 7; day++) {
-    const { routes } = rotateDetailRoutes(all, { k: 7, day, heaviest: 1, sizeOf: size });
-    assert.ok(routes.includes('/recomendaciones/libros/l069/'));
+test('las fichas mas pesadas entran en todos los runs', () => {
+  let cursor = 0;
+  for (let run = 0; run < 8; run++) {
+    const sel = selectFamilyRoutes(all, { budget: 10, cursor, heaviest: 1, sizeOf: size });
+    assert.ok(sel.routes.includes('/recomendaciones/libros/l069/'));
+    cursor = sel.next;
   }
 });
 
 test('el resultado no depende del orden de entrada', () => {
-  const a = rotateDetailRoutes(all, { k: 7, day: 5, heaviest: 2, sizeOf: size }).routes;
-  const b = rotateDetailRoutes([...all].reverse(), { k: 7, day: 5, heaviest: 2, sizeOf: size }).routes;
-  assert.deepEqual(a, b);
+  const a = selectFamilyRoutes(all, { budget: 12, cursor: 5, heaviest: 2, sizeOf: size });
+  const b = selectFamilyRoutes([...all].reverse(), { budget: 12, cursor: 5, heaviest: 2, sizeOf: size });
+  assert.deepEqual(a.routes, b.routes);
+  assert.equal(a.next, b.next);
+});
+
+test('routeBucket sigue repartiendo de forma aproximadamente uniforme', () => {
+  const many = Array.from({ length: 7000 }, (_, i) => `/recomendaciones/libros/libro-${i}-97884${i}/`);
+  const counts = Array(7).fill(0);
+  many.forEach((r) => counts[routeBucket(r, 7)]++);
+  for (const c of counts) assert.ok(c > 850 && c < 1150, String(counts));
 });
