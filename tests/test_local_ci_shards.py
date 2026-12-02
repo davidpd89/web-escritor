@@ -13,7 +13,20 @@ spec.loader.exec_module(local_ci)
 class Lotes(unittest.TestCase):
     @unittest.skipUnless(_iu.find_spec('yaml'), 'sin PyYAML no se leen los workflows')
     def test_la_suite_completa_se_reparte_en_lotes(self):
-        commands = [c for c, _, _ in local_ci.collect(set(), True)]
+        # Workflow sintético: el reparto no puede depender de qué workflow real lanza hoy la suite completa
+        # (tool-tests.yml se quitó en #1711 y este test pasó a dar 0 lotes sin que el reparto hubiera cambiado).
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            flows = Path(tmp) / '.github' / 'workflows'
+            flows.mkdir(parents=True)
+            (flows / 'suite.yml').write_text(
+                'on:\n  pull_request: {}\njobs:\n  t:\n    steps:\n      - run: ' + local_ci.SUITE.replace("'", "''").join(("'", "'")) + '\n',
+                encoding='utf-8')
+            root, local_ci.ROOT = local_ci.ROOT, Path(tmp)
+            try:
+                commands = [c for c, _, _ in local_ci.collect(set(), True)]
+            finally:
+                local_ci.ROOT = root
         self.assertNotIn(local_ci.SUITE, commands)
         lotes = [c for c in commands if '--unittest-shard' in c]
         self.assertEqual(len(lotes), local_ci.SHARDS)
