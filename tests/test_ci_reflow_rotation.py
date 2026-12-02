@@ -5,37 +5,38 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import ci_reflow_rotation as rot  # noqa: E402
 
-
-def runs(*slots, state='done'):
-    return [{'number': 100 - i, 'state': state, 'slot': s} for i, s in enumerate(slots)]
+ROOT = Path(__file__).resolve().parents[1]
 
 
-class PickSlot(unittest.TestCase):
-    def test_history_of_07_11_fills_the_two_slots_run_number_left_out(self):
-        # Runs de main 4113…4092 con run_number % 7: 4, 1, 6, 5, 2, 6, 4 → faltaban 0 y 3.
-        history = runs(4, 1, 6, 5, 2, 6, 4)
-        self.assertEqual(rot.pick_slot(history, 7), 0)
-        self.assertEqual(rot.coverage(history, 7, 0)['faltan'], [0, 3])
-        self.assertEqual(rot.pick_slot(runs(0) + history, 7), 3)
+class PickCursor(unittest.TestCase):
+    def test_continues_where_the_last_green_main_run_left_it(self):
+        history = [{'number': 9, 'state': 'done', 'cursor': 1234}, {'number': 8, 'state': 'done', 'cursor': 99}]
+        self.assertEqual(rot.pick_cursor(history), 1234)
 
-    def test_k_runs_in_a_row_cover_every_slot_once(self):
-        history = []
-        for _ in range(7):
-            history.insert(0, {'number': len(history), 'state': 'done', 'slot': rot.pick_slot(history, 7)})
-        self.assertEqual(sorted(r['slot'] for r in history), list(range(7)))
-        self.assertEqual(rot.coverage(history, 7, 0)['faltan'], [])
+    def test_runs_without_cursor_are_skipped(self):
+        # Un run de main que el selector dejó sin reflow (no hay cursor) no rompe la cadena.
+        history = [{'number': 9, 'state': 'done', 'cursor': None}, {'number': 8, 'state': 'done', 'cursor': 77}]
+        self.assertEqual(rot.pick_cursor(history), 77)
 
-    def test_when_all_are_covered_the_oldest_goes_next(self):
-        self.assertEqual(rot.pick_slot(runs(3, 0, 1, 2, 4, 5, 6, 3), 7), 6)
+    def test_no_history_gives_none(self):
+        self.assertIsNone(rot.pick_cursor([]))
+        self.assertIsNone(rot.pick_cursor([{'number': 1, 'state': 'done', 'cursor': None}]))
 
-    def test_a_running_run_reserves_its_slot(self):
-        history = runs(0, state='running') + runs(1, 2, 3, 4, 5, 6)
-        self.assertEqual(rot.pick_slot(history, 7), 6)  # la 0 está en curso: la más antigua de las demás
-        self.assertEqual(rot.coverage(history, 7, 6)['faltan'], [0])  # en curso no cuenta como cubierta
+    def test_spread_stays_in_the_hash_space_and_separates_consecutive_runs(self):
+        a, b = rot.spread(1000), rot.spread(1001)
+        self.assertTrue(0 <= a < rot.SPACE and 0 <= b < rot.SPACE)
+        self.assertGreater(abs(a - b), rot.SPACE // 100)
 
-    def test_runs_without_artifact_are_ignored(self):
-        self.assertEqual(rot.pick_slot(runs(None, None, 2), 7), 0)
-        self.assertEqual(rot.pick_slot([], 7), 0)
+
+class Workflow(unittest.TestCase):
+    def test_the_workflow_wires_budget_cursor_and_artifact(self):
+        wf = (ROOT / '.github' / 'workflows' / 'sitewide-reflow-qa.yml').read_text(encoding='utf-8')
+        self.assertIn("REFLOW_DETAIL_BUDGET: '", wf)
+        self.assertIn('REFLOW_CURSOR: ${{ needs.rotation.outputs.cursor }}', wf)
+        self.assertIn('name: reflow-cursor-${{ steps.reflow.outputs.next_cursor }}', wf)
+        self.assertRegex(rot.ARTIFACT.pattern, r'reflow-cursor')
+        # La fracción fija 1/K hacía crecer la duración con el catálogo: no debe volver.
+        self.assertNotIn('REFLOW_DETAIL_ROTATION', wf)
 
 
 if __name__ == '__main__':
