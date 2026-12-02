@@ -64,6 +64,7 @@ CONTENT_GLOBS = (
     'data/reading-quarantine.json',
     'data/reading-texts/*.json',
     'data/reading-author-texts/*.json',
+    'data/reading-publisher-texts/*.json',
     'data/content-registry.json',
     'recomendaciones/index.html',
     'recomendaciones/autores/index.html',

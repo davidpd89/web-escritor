@@ -1,0 +1,103 @@
+"""Textos propios de editorial (scripts/reading-publisher-texts.py): validador, carga en el constructor y ficha del sello."""
+import importlib.util
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+spec = importlib.util.spec_from_file_location("reading_publisher_texts_test", ROOT / "scripts/reading-publisher-texts.py")
+rpt = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(rpt)
+builder = rpt.catalogue
+
+PUB = {'slug': 'sello-norte', 'nombre': 'Sello Norte', 'grupo': 'Grupo Faro',
+       'fuentes': [{'titulo': 'Web del sello', 'url': 'https://www.sellonorte.es/'}]}
+INTRO = ('Sello Norte es un sello editorial español del Grupo Faro fundado en Bilbao en 1978. Publica narrativa '
+         'contemporánea en castellano, novela negra y ensayo divulgativo, y desde 2005 mantiene una colección de '
+         'bolsillo con reediciones de su fondo y de autores vascos traducidos.')
+HISTORY = ('Sello Norte nació en Bilbao en 1978 como una pequeña editorial independiente dedicada a la poesía y al ensayo local. ' * 4
+           + '\n\n' + 'En 1999 pasó a formar parte del Grupo Faro, que amplió su catálogo a la novela negra y a la narrativa traducida. ' * 4)
+
+
+def answer(**over):
+    t = {'slug': 'sello-norte', 'identificado': True, 'intro': INTRO, 'fundacion': 1978, 'historia': HISTORY,
+         'colecciones': [{'nombre': 'Norte Negro', 'descripcion': 'Novela negra española y traducida.'}, {'nombre': 'Vacía'}],
+         'faq': [{'pregunta': '¿A qué grupo pertenece Sello Norte?', 'respuesta': 'Pertenece al Grupo Faro desde 1999.'},
+                 {'pregunta': '¿Quién fundó Sello Norte?', 'respuesta': 'Lo fundaron en Bilbao dos libreros en 1978.'},
+                 {'pregunta': '¿Dónde comprar sus libros?', 'respuesta': 'En cualquier librería del país.'}],
+         'fuentes': [{'titulo': 'Web del sello', 'url': 'https://www.sellonorte.es/'}, {'titulo': 'Wikipedia', 'url': 'https://es.wikipedia.org/wiki/Sello_Norte'},
+                     {'titulo': 'Insegura', 'url': 'http://ejemplo.es'}]}
+    t.update(over)
+    return t
+
+
+class ValidateTest(unittest.TestCase):
+    def test_valid_answer_is_cleaned(self):
+        text, errors = rpt.validate(PUB, answer(), year=2026)
+        self.assertEqual(errors, [])
+        self.assertEqual(text['fundacion'], 1978)
+        self.assertEqual([c['nombre'] for c in text['colecciones']], ['Norte Negro'])
+        self.assertEqual(len(text['faq']), 2)  # fuera la de comprar
+        self.assertEqual([f['url'] for f in text['fuentes']], ['https://www.sellonorte.es/', 'https://es.wikipedia.org/wiki/Sello_Norte'])
+        self.assertIn('\n\n', text['historia'])  # los párrafos se conservan
+
+    def test_impossible_year_is_dropped_and_intro_must_name_the_publisher(self):
+        text, errors = rpt.validate(PUB, answer(fundacion=3020, intro=INTRO.replace('Sello Norte es un sello', 'Es una casa')), year=2026)
+        self.assertNotIn('fundacion', text)
+        self.assertIn('intro: debe nombrar el sello', errors)
+
+    def test_unidentified_publisher_is_kept_without_content(self):
+        text, errors = rpt.validate(PUB, {'slug': 'sello-norte', 'identificado': False})
+        self.assertEqual((text, errors), ({'slug': 'sello-norte', 'identificado': False}, []))
+        self.assertIsNone(rpt.publishable(PUB, text))
+
+    def test_wrong_slug_is_rejected(self):
+        self.assertIsNone(rpt.validate(PUB, answer(slug='otro'))[0])
+
+
+class BuilderTest(unittest.TestCase):
+    def text(self):
+        text, _ = rpt.validate(PUB, answer(), year=2026)
+        return {**text, 'fecha_revision': '2026-12-02'}
+
+    def test_broken_or_incomplete_files_are_ignored(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / builder.PUBLISHER_TEXTS_DIR
+            folder.mkdir(parents=True)
+            (folder / 'sello-norte.json').write_text(json.dumps(self.text(), ensure_ascii=False), encoding='utf-8')
+            (folder / 'otro.json').write_text(json.dumps({**self.text(), 'slug': 'otro', 'fuentes': [{'url': 'http://x.es'}]}), encoding='utf-8')
+            (folder / 'mal-nombre.json').write_text(json.dumps(self.text()), encoding='utf-8')
+            (folder / 'roto.json').write_text('{', encoding='utf-8')
+            self.assertEqual(list(builder.load_publisher_texts(Path(tmp))), ['sello-norte'])
+
+    def test_publisher_page_shows_history_collections_faq_and_schema(self):
+        template = (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
+        data = {'categorias': [], 'libros': [], 'libro_categorias': []}
+        builder.index_categories(data)
+        with mock.patch.dict(builder.PUBLISHER_TEXTS, {'sello-norte': self.text()}, clear=True), \
+                mock.patch.object(builder.third_party_links, 'alive', return_value=True):
+            page = builder.render_publisher(PUB, data, [], template)
+        for piece in ('Historia de Sello Norte', 'Colecciones de Sello Norte', 'Norte Negro', 'Preguntas frecuentes sobre Sello Norte',
+                      '¿A qué grupo pertenece Sello Norte?', 'https://es.wikipedia.org/wiki/Sello_Norte', 'revisadas el 2 de diciembre de 2026'):
+            self.assertIn(piece, page)
+        self.assertEqual(page.count('https://www.sellonorte.es/"'), 1)  # la fuente repetida no se duplica
+        self.assertEqual(page.count('<p>Sello Norte nació'), 1)
+        self.assertIn('"foundingDate": "1978"', page)
+        self.assertIn('"dateModified": "2026-12-02"', page)
+
+    def test_publisher_without_text_is_unchanged(self):
+        template = (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
+        data = {'categorias': [], 'libros': [], 'libro_categorias': []}
+        builder.index_categories(data)
+        with mock.patch.dict(builder.PUBLISHER_TEXTS, {}, clear=True):
+            page = builder.render_publisher(PUB, data, [], template)
+        self.assertNotIn('Historia de Sello Norte', page)
+        self.assertNotIn('foundingDate', page)
+
+
+if __name__ == '__main__':
+    unittest.main()
