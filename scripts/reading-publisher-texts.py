@@ -1,0 +1,303 @@
+#!/usr/bin/env python3
+"""Fichas de editorial (sello del catálogo) con texto propio para SEO: ChatGPT web en High y con búsqueda en internet.
+
+Gemelo de scripts/reading-author-texts.py, del que reutiliza el validador de estilo, la extracción del JSON, el
+selector High y la conversación con correcciones. Cada respuesta válida se guarda en
+`.local/reading-publisher-texts/out/<slug>.json`; `scripts/reading-texts.py publish` la revalida con los datos de
+main, la copia a `data/reading-publisher-texts/` y el constructor la pinta en /recomendaciones/editoriales/<slug>/:
+quién es el sello, historia, colecciones, preguntas frecuentes y fuentes.
+
+Uso:
+  python scripts/reading-publisher-texts.py pending
+  python scripts/reading-publisher-texts.py prompt --slug aguilar
+  python scripts/reading-publisher-texts.py run --port 9261 [--max 20] [--hours 12] [--publish-every 0]
+  python scripts/reading-publisher-texts.py validate .local/reading-publisher-texts/out/*.json
+"""
+import argparse
+import hashlib
+import importlib.util
+import json
+import re
+import sys
+import time
+from collections import Counter
+from datetime import datetime, timedelta
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / '.local/reading-publisher-texts/out'
+STATE = ROOT / '.local/reading-publisher-texts/state.json'
+PROMPT = ROOT / 'scripts/templates/reading-publisher-texts-prompt.md'
+PUBLISHED = 'data/reading-publisher-texts'
+VERSION = 1
+MAX_ATTEMPTS = 3
+REPAIR_TURNS = 2
+REFRESH_DAYS = 365  # la historia de un sello cambia poco; los libros salen del catálogo
+MAX_BOOKS_IN_PROMPT = 30
+
+
+def load_module(name, rel):
+    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+au = load_module('reading_author_texts_for_publishers', 'scripts/reading-author-texts.py')
+rt, catalogue = au.rt, au.catalogue
+read_json, write_json, fold, clean_text = au.read_json, au.write_json, au.fold, au.clean_text
+
+
+# ---------------------------------------------------------------- qué sellos y con qué datos
+
+def context(root=ROOT):
+    data = read_json(root / 'data/reading-catalogue.json')
+    catalogue.index_categories(data)
+    books = [b for b in data['libros'] if b['estado'] == 'publicado']
+    publishers = read_json(root / 'data/reading-publishers.json')['editoriales']
+    return data, books, publishers
+
+
+def publisher_books(p, books):
+    return catalogue._newest_first([b for b in books if b.get('editorial_catalogo_slug') == p['slug']])
+
+
+def payload(p, data, books):
+    """Lo que sabe la web del sello: grupo, sus libros en el catálogo, autores y géneros más frecuentes."""
+    mine = publisher_books(p, books)
+    seen, rows = set(), []
+    for b in mine:
+        k = catalogue.edition_key(b['titulo'])
+        if k in seen:
+            continue
+        seen.add(k)
+        rows.append({k2: v for k2, v in (('titulo', re.sub(r'\s*\([^)]*\)', '', b['titulo']).strip() or b['titulo']),
+                                          ('autores', ', '.join(b['autores'][:2])),
+                                          ('edicion', (b.get('fecha_publicacion') or '')[:4] or None)) if v})
+    authors = Counter(a for b in mine for a in b['autores'] if a not in catalogue.COLLECTIVE_AUTHORS)
+    genres = Counter(c['nombre'] for b in mine for c in catalogue.categories(data, b) if c['tipo'] == 'genero')
+    return {'slug': p['slug'], 'nombre': p['nombre'], 'grupo': p['grupo'],
+            'libros_en_la_web': rows[:MAX_BOOKS_IN_PROMPT],
+            'autores_frecuentes': [a for a, _ in authors.most_common(12)],
+            'generos_frecuentes': [g for g, _ in genres.most_common(6)]}
+
+
+def source_hash(p):
+    """Solo la identidad del sello: los libros nuevos no obligan a reescribir."""
+    stable = {k: p.get(k) for k in ('slug', 'nombre', 'grupo')}
+    stable['version'] = VERSION
+    return hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
+
+
+def pending(data, books, publishers, state=None, out=OUT, today=None):
+    """Sellos sin texto vigente, primero los que más libros tienen en la web."""
+    state = state or {}
+    today = today or datetime.now(ZoneInfo('Europe/Madrid')).date()
+    rows = []
+    for p in publishers:
+        n = len(publisher_books(p, books))
+        if not n:
+            continue
+        h = source_hash(payload(p, data, books))
+        saved = read_json(out / (p['slug'] + '.json'))
+        if saved and saved.get('fuente_hash') == h:
+            revised = saved.get('fecha_revision', '')[:10]
+            if revised and (today - datetime.fromisoformat(revised).date()) < timedelta(days=REFRESH_DAYS):
+                continue
+        entry = state.get(p['slug'], {})
+        if entry.get('hash') == h and entry.get('intentos', 0) >= MAX_ATTEMPTS:
+            continue
+        rows.append((-n, p['slug'], p))
+    return [r[-1] for r in sorted(rows, key=lambda r: r[:2])]
+
+
+def build_prompt(p):
+    return PROMPT.read_text(encoding='utf-8').replace('{{EDITORIAL}}', json.dumps(p, ensure_ascii=False, indent=1))
+
+
+# ---------------------------------------------------------------- validación
+
+def validate(p, t, year=None):
+    """(texto limpio, errores), con las mismas reglas de estilo que las fichas de autor."""
+    if not isinstance(t, dict):
+        return None, ['la respuesta no es un objeto JSON']
+    if t.get('slug') != p['slug']:
+        return None, [f'slug distinto: debe ser {p["slug"]}']
+    if t.get('identificado') is False:
+        return {'slug': p['slug'], 'identificado': False}, []
+    year = year or datetime.now(ZoneInfo('Europe/Madrid')).year
+    errors, out = [], {'slug': p['slug'], 'identificado': True}
+    for field, lo, hi in (('intro', 40, 110), ('historia', 100, 320)):
+        text = clean_text(t.get(field))
+        errors += au._text_errors(field, text, lo, hi)
+        out[field] = text
+    name = fold(p['nombre'])
+    if name and not any(w in fold(out['intro']).split() for w in name.split() if len(w) > 2) and name not in fold(out['intro']):
+        errors.append('intro: debe nombrar el sello')
+    try:
+        founded = int(t.get('fundacion'))
+    except (TypeError, ValueError):
+        founded = None
+    if founded and 1450 <= founded <= year:
+        out['fundacion'] = founded
+    out['colecciones'] = [{'nombre': clean_text(x['nombre']), 'descripcion': clean_text(x['descripcion'])}
+                          for x in t.get('colecciones') or [] if isinstance(x, dict) and clean_text(x.get('nombre'))
+                          and clean_text(x.get('descripcion')) and not au._text_errors('', clean_text(x['descripcion']), 4, 60)][:6]
+    faq = []
+    for x in t.get('faq') or []:
+        if not isinstance(x, dict):
+            continue
+        q, r = clean_text(x.get('pregunta')), clean_text(x.get('respuesta'))
+        if q.endswith('?') and r and not au.SHOP_QUESTION.search(q) and not au._text_errors('', r, 4, 90):
+            faq.append({'pregunta': q if q.startswith('¿') else '¿' + q, 'respuesta': r})
+    out['faq'] = faq[:5]
+    if len(out['faq']) < 2:
+        errors.append('faq: de 3 a 5 preguntas concretas sobre este sello, respuesta de 1 a 3 frases sin valoraciones')
+    sources, urls = [], set()
+    for x in t.get('fuentes') or []:
+        u = clean_text(x.get('url')) if isinstance(x, dict) else ''
+        if re.fullmatch(r'https://[^\s<>"]+', u) and not au.BAD_SOURCE.search(u) and u not in urls:
+            urls.add(u)
+            sources.append({'titulo': clean_text(x.get('titulo')) or re.sub(r'^https://(www\.)?', '', u).split('/')[0], 'url': u})
+    out['fuentes'] = sources[:6]
+    if len(out['fuentes']) < 2:
+        errors.append('fuentes: al menos dos páginas consultadas con URL https completa')
+    return out, errors
+
+
+def publishable(p, record):
+    if not record or not record.get('identificado'):
+        return None
+    text, errors = validate(p, record)
+    return None if errors else text
+
+
+# ---------------------------------------------------------------- consulta
+
+def converse(p, port, wait_min, send=None):
+    send = send or rt.chat
+    rt.instant_power = au.high_power  # rt.chat llama a instant_power al abrir la pestaña: aquí va en High
+    result = {'text': None, 'errors': ['sin respuesta']}
+
+    def follow_up(answer, n):
+        t = au.extract(answer)
+        if t is None:
+            result['errors'] = ['respuesta sin JSON']
+            return None if n > REPAIR_TURNS else 'Devuelve otra vez la respuesta completa en un único bloque ```json con el objeto pedido.'
+        text, errors = validate(p, t)
+        if text is not None and (not errors or result['text'] is None or len(errors) <= len(result['errors'])):
+            result.update(text=text, errors=errors)
+        if not errors or n > REPAIR_TURNS:
+            return None
+        print(f'  turno {n + 1}: corrección ({len(errors)})', flush=True)
+        return ('Algunos campos no pasan el control. Corrígelos con las mismas reglas y vuelve a enviar el objeto COMPLETO '
+                'en un único bloque ```json:\n' + '\n'.join('- ' + e for e in errors))
+
+    send(build_prompt(p), port, wait_min, follow_up)
+    return result['text'], result['errors']
+
+
+def save(p, text, errors, state, out=OUT):
+    entry = state.get(p['slug'], {})
+    h = source_hash(p)
+    base = entry if entry.get('hash') == h else {'hash': h, 'intentos': 0}
+    if text is not None and not errors:
+        write_json(out / (p['slug'] + '.json'), {**text, 'fuente_hash': h, 'version': VERSION, 'origen': 'chatgpt-web-high',
+                                                  'fecha_revision': datetime.now(ZoneInfo('Europe/Madrid')).strftime('%Y-%m-%d')})
+        state[p['slug']] = {'hash': h, 'intentos': 0}
+        return True
+    state[p['slug']] = {**base, 'intentos': base.get('intentos', 0) + 1, 'errores': errors[:8]}
+    return False
+
+
+def loop(args):
+    state = read_json(STATE, {})
+    deadline, done = time.time() + args.hours * 3600, 0
+    while time.time() < deadline and done < args.max:
+        data, books, publishers = context()
+        todo = [p for p in pending(data, books, publishers, state) if not args.slug or p['slug'] in args.slug][:1]
+        if not todo:
+            print('Sin pendientes', flush=True)
+            break
+        p = payload(todo[0], data, books)
+        print(f'{p["slug"]} ({len(p["libros_en_la_web"])} obras en la web)', flush=True)
+        try:
+            text, errors = converse(p, args.port, args.wait_min)
+        except Exception as exc:  # noqa: BLE001 - un fallo del navegador no gasta intentos del sello
+            if type(exc).__name__ == 'ChatGPTLoginRequired':
+                print(f'  {exc}', flush=True)
+                return 2
+            wait = rt.idle_seconds(exc)
+            print(f'  {type(exc).__name__}: {exc}; espera {wait // 60:.0f} min', flush=True)
+            time.sleep(wait)
+            continue
+        ok = save(p, text, errors, state)
+        write_json(STATE, state)
+        done += 1
+        print('  guardado' + (' (no identificado: no se publica)' if ok and not text.get('identificado') else '') if ok else '  rechazado: ' + '; '.join(errors), flush=True)
+    return 0
+
+
+# ---------------------------------------------------------------- publicación (la llama reading-texts.py publish)
+
+def copy_valid(tree, out=OUT):
+    """Copia a `tree/data/reading-publisher-texts` los textos que pasan el validador con los datos de `tree`."""
+    if not out.exists():
+        return 0
+    data, books, publishers = context(tree)
+    by_slug = {p['slug']: p for p in publishers if publisher_books(p, books)}
+    target = tree / PUBLISHED
+    copied = 0
+    for path in sorted(out.glob('*.json')):
+        p = by_slug.get(path.stem)
+        record = read_json(path)
+        text = publishable(payload(p, data, books), record) if p else None
+        if text:
+            target.mkdir(parents=True, exist_ok=True)
+            write_json(target / path.name, {**text, 'fecha_revision': record['fecha_revision'], 'origen': record.get('origen')})
+            copied += 1
+    return copied
+
+
+def main(argv=None):
+    sys.stdout.reconfigure(encoding='utf-8')
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = parser.add_subparsers(dest='cmd', required=True)
+    sub.add_parser('pending')
+    pr = sub.add_parser('prompt')
+    pr.add_argument('--slug', required=True)
+    va = sub.add_parser('validate')
+    va.add_argument('files', nargs='+', type=Path)
+    ru = sub.add_parser('run')
+    ru.add_argument('--port', type=int, default=9240)
+    ru.add_argument('--max', type=int, default=10 ** 6)
+    ru.add_argument('--hours', type=float, default=24)
+    ru.add_argument('--wait-min', type=int, default=25)
+    ru.add_argument('--slug', nargs='*', help='solo estos sellos')
+    args = parser.parse_args(argv)
+    if args.cmd == 'run':
+        return loop(args)
+    data, books, publishers = context()
+    by_slug = {p['slug']: p for p in publishers}
+    if args.cmd == 'pending':
+        rows = pending(data, books, publishers, read_json(STATE, {}))
+        print(f'{len(rows)} pendientes')
+        for p in rows[:20]:
+            print(p['slug'], len(publisher_books(p, books)))
+    elif args.cmd == 'prompt':
+        print(build_prompt(payload(by_slug[args.slug], data, books)))
+    elif args.cmd == 'validate':
+        bad = 0
+        for path in args.files:
+            record = read_json(path)
+            p = by_slug.get(record.get('slug'))
+            _, errors = validate(payload(p, data, books), record) if p else (None, ['sello desconocido'])
+            bad += bool(errors)
+            print(path.stem, 'OK' if not errors else '; '.join(errors))
+        return 1 if bad else 0
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
