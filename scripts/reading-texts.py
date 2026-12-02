@@ -566,6 +566,9 @@ def chat(question, port, wait_min, follow_up):
     """Un chat nuevo con varios turnos: tras cada respuesta, `follow_up(respuesta, turno)` da el siguiente mensaje
     o None. El turno del navegador se toma solo para escribir; la espera de cada respuesta va sin él."""
     os.environ['RRSS_CHATGPT_CDP_PORT'] = str(port)
+    # 01/12: el Edge de libros (9240) compartia perfil con el 9224 de RRSS; dos Edge con el mismo --user-data-dir no conviven y cada
+    # arranque cerraba el del otro (respuestas de RRSS con TargetClosedError todo el dia). Perfil propio: chatgpt_edge copia las cookies del 9223.
+    os.environ.setdefault('RRSS_CHATGPT_EDGE_PROFILE', 'C:\\Temp\\rrss-davidporto-chatgpt-libros')
     cc = rrss()
     import action_ledger as al
     import browser_common as bc
