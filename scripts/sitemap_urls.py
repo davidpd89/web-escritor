@@ -55,22 +55,33 @@ def _entries(text: str) -> tuple[str, list[tuple[str, str | None]]]:
     return tag, out
 
 
+def _sin_repetidas(entries, urls: dict, origen: str) -> None:
+    """Añade a `urls` sin colapsar repetidas: una URL dos veces en el sitemap publicado es un fallo que los chequeos de
+    unicidad deben ver (revisión de Codex en #1716), no algo que el dict esconda."""
+    for loc, lastmod in entries:
+        if loc in urls:
+            raise ValueError(f'URL repetida en el sitemap ({origen}): {loc}')
+        urls[loc] = lastmod
+
+
 def parse(text: str, load_child: Callable[[str], str] | None = None) -> dict[str, str | None]:
     """URLs (con su lastmod) de un sitemap. Si es un índice, `load_child(loc)` devuelve el texto de cada hijo.
     Sin `load_child`, un índice es un error: devolver solo los hijos haría creer que el sitio tiene 10 URLs."""
     tag, entries = _entries(text)
     if tag == 'urlset':
-        return dict(entries)
+        urls: dict[str, str | None] = {}
+        _sin_repetidas(entries, urls, 'urlset')
+        return urls
     if tag != 'sitemapindex':
         raise ValueError(f'sitemap con raíz <{tag}>: se esperaba <urlset> o <sitemapindex>')
     if load_child is None:
         raise ValueError('sitemap índice sin cargador de hijos')
-    urls: dict[str, str | None] = {}
+    urls = {}
     for loc, _ in entries:
         child_tag, child = _entries(load_child(loc))
         if child_tag != 'urlset':
             raise ValueError(f'{loc}: un hijo del índice debe ser <urlset>, no <{child_tag}>')
-        urls.update(child)
+        _sin_repetidas(child, urls, loc)
     return urls
 
 

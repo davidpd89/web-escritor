@@ -60,6 +60,15 @@ class LectorUnicoTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             sitemap_urls.parse(indice)  # un índice sin cargador no puede pasar por «10 URLs»
 
+    def test_una_url_repetida_es_un_error_no_se_colapsa(self):
+        u = '<url><loc>https://davidportodiaz.com/a/</loc></url>'
+        with self.assertRaises(ValueError):
+            sitemap_urls.parse(f'<urlset>{u}{u}</urlset>')
+        indice = ('<sitemapindex><sitemap><loc>https://davidportodiaz.com/sitemap-paginas.xml</loc></sitemap>'
+                  '<sitemap><loc>https://davidportodiaz.com/sitemap-libros-a.xml</loc></sitemap></sitemapindex>')
+        with self.assertRaises(ValueError):
+            sitemap_urls.parse(indice, lambda loc: f'<urlset>{u}</urlset>')  # la misma URL en dos hijos
+
     def test_el_lector_no_sale_de_la_raiz(self):
         for loc in ('https://davidportodiaz.com/../secreto.xml', 'https://davidportodiaz.com/otra/sitemap-a.xml',
                     'https://davidportodiaz.com/sitemap.xml'):
