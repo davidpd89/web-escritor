@@ -193,21 +193,27 @@ def _gh_relanzar(*args):
 
 def relanzar_esperas(gh=_gh, relanzar=_gh_relanzar, imprimir=print):
     """Relanza (solo lo fallido) la última puerta de cada PR abierta cuyo job de espera cayó: con la congelación
-    rápida, eso es una puerta que se probó en plena carga. Se llama con main libre; falla abierto."""
+    rápida, eso es una puerta que se probó en plena carga. Se llama con main libre; falla abierto.
+
+    La última puerta se busca por el commit de cada PR (no en una ventana global de runs: con muchas PR, la de una
+    PR quieta salía de la ventana y no se relanzaba nunca). Las exentas también se relanzan: una PR a la que se pone
+    `sin-congelar` después de caer no tiene otro evento que repita su puerta (Codex, #1732)."""
     try:
         prs = _abiertas(gh)
-        runs = gh_listas.ultimas(gh, 'run', 'list', '-w', PUERTA, '--event', 'pull_request',
-                                 '--json', 'databaseId,headSha,status,conclusion,attempt', n=100)
     except (subprocess.SubprocessError, OSError, ValueError, gh_listas.Truncada) as exc:
         imprimir(f'::warning::No se pudieron mirar las puertas por relanzar ({type(exc).__name__}).')
         return []
-    ultima = {}
-    for run in runs:  # de más reciente a más antigua: vale la primera de cada commit
-        ultima.setdefault(run.get('headSha'), run)
     hechas = []
     for pr in prs:
-        run = ultima.get(pr.get('headRefOid'))
-        if (exenta(pr.get('headRefName', ''), ','.join(_nombres(pr))) or not run or run.get('status') != 'completed'
+        try:
+            runs = json.loads(gh('run', 'list', '-w', PUERTA, '--event', 'pull_request', '--commit',
+                                 str(pr.get('headRefOid') or ''), '-L', '1',
+                                 '--json', 'databaseId,headSha,status,conclusion,attempt') or '[]')
+        except (subprocess.SubprocessError, OSError, ValueError) as exc:
+            imprimir(f'::warning::PR #{pr["number"]}: no se pudo mirar su puerta ({type(exc).__name__}).')
+            continue
+        run = runs[0] if runs else None
+        if (not pr.get('headRefOid') or not run or run.get('status') != 'completed'
                 or run.get('conclusion') != 'failure' or int(run.get('attempt') or 1) >= MAX_INTENTOS):
             continue
         ident = str(int(run['databaseId']))

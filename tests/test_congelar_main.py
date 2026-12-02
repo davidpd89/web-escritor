@@ -387,7 +387,8 @@ class RelanzarEsperas(unittest.TestCase):
             if args[:2] == ('pr', 'list'):
                 return json.dumps(prs)
             if args[:2] == ('run', 'list'):
-                return json.dumps(runs)
+                sha = args[args.index('--commit') + 1]
+                return json.dumps([r for r in runs if r['headSha'] == sha][:1])  # gh: más reciente primero
             if args[0] == 'api' and args[1].endswith('/jobs'):
                 return espera[args[1].split('/')[-2]]
             raise AssertionError(args)
@@ -418,12 +419,21 @@ class RelanzarEsperas(unittest.TestCase):
         hechas, _ = self.relanzar([self.pr(1, 'a')], [self.ejecucion(11, 'a', 'success'), self.ejecucion(10, 'a')], {'10': 'failure'})
         self.assertEqual(hechas, [])
 
-    def test_exentas_y_tope_de_intentos(self):
-        prs = [self.pr(1, 'a', rama='automation/reading-catalogue-x'), self.pr(2, 'b', labels=('sin-congelar',)),
-               self.pr(3, 'c')]
-        runs = [self.ejecucion(10, 'a'), self.ejecucion(20, 'b'), self.ejecucion(30, 'c', attempt=c.MAX_INTENTOS)]
-        hechas, _ = self.relanzar(prs, runs, {'10': 'failure', '20': 'failure', '30': 'failure'})
-        self.assertEqual(hechas, [])
+    def test_exenta_tras_caer_tambien_se_relanza_y_tope_de_intentos(self):
+        # Poner `sin-congelar` después de caer no lanza otra puerta (el workflow no escucha `labeled`).
+        prs = [self.pr(2, 'b', labels=('sin-congelar',)), self.pr(3, 'c')]
+        runs = [self.ejecucion(20, 'b'), self.ejecucion(30, 'c', attempt=c.MAX_INTENTOS)]
+        hechas, _ = self.relanzar(prs, runs, {'20': 'failure', '30': 'failure'})
+        self.assertEqual(hechas, [2])
+
+    def test_busca_por_commit_de_cada_pr_sin_ventana_global(self):
+        prs = [self.pr(1, 'a')]
+        runs = [self.ejecucion(900 + i, f'otra{i}', 'success') for i in range(150)] + [self.ejecucion(10, 'a')]
+        gh, llamadas = self.gh(prs, runs, {'10': 'failure'})
+        hechas = c.relanzar_esperas(gh, lambda *a: None, lambda *_: None)
+        self.assertEqual(hechas, [1])
+        lista = next(a for a in llamadas if a[:2] == ('run', 'list'))
+        self.assertEqual(lista[lista.index('--commit') + 1], 'a')
 
     def test_si_gh_falla_no_rompe(self):
         def roto(*args):
@@ -431,6 +441,22 @@ class RelanzarEsperas(unittest.TestCase):
         salida = []
         self.assertEqual(c.relanzar_esperas(roto, roto, salida.append), [])
         self.assertIn('No se pudieron mirar', salida[0])
+
+    def test_si_falla_la_consulta_de_una_pr_sigue_con_las_demas(self):
+        import json
+        prs = [self.pr(1, 'a'), self.pr(2, 'b')]
+
+        def gh(*args):
+            if args[:2] == ('pr', 'list'):
+                return json.dumps(prs)
+            if args[:2] == ('run', 'list'):
+                if args[args.index('--commit') + 1] == 'a':
+                    raise subprocess.CalledProcessError(1, 'gh')
+                return json.dumps([self.ejecucion(20, 'b')])
+            return 'failure'
+        salida = []
+        self.assertEqual(c.relanzar_esperas(gh, lambda *a: None, salida.append), [2])
+        self.assertTrue(any('PR #1' in s for s in salida))
 
     def test_descongelar_relanza_solo_con_main_libre(self):
         gh, _ = self.gh([], [self.ejecucion(10, 'a')], {'10': 'failure'})
