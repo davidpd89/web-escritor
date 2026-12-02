@@ -110,3 +110,22 @@ Antes de cada una: `carga_en_curso.py`, leer los revisores y comprobar que queda
 - [ ] Decisión de David: el título de la tarjeta lleva a Amazon (contrato «punto 15»); llevarlo a la ficha propia ayudaría al SEO pero resta clics.
 - [ ] Backlog r25: 08 (borrados de rutas enteras fuera del checkpoint), 09 (`_git` sin `check` en materializar_generados).
 - [ ] Backlog: grupo de concurrencia `reading-catalogue-unfreeze` para `descongelar` del segador (cron horario + workflow_run pueden solaparse); intervalo de sondeo del publicador.
+
+## 02/12 noche: r26 (corte Workers) y r27 (SEO/GEO)
+
+- [~] **#1709** (Workers primario): absorbe #1729 (cerrada). r26 T04/T05/T07 aplicados en e4c3ea7bb14. Falta: CI verde, fusionar y la PR del corte. **Avisar a David del DNS antes del corte.** Después, #1733 (tope 850 MB).
+- [ ] Backlog r26: T02 (no soltar el registro DNS hasta pasar el smoke; rollback automático si falla), T14 (smoke con una muestra por prefijo), T11/T12 (tildes y mayúsculas en rutas), T15 (fragmentos viejos de Pagefind), T13 (aviso de capacidad de rutas por debajo de 1000), T01 (conciliar con el DNS real).
+- [~] **#1735** (r27): auditor IA con hubs del catálogo y `--site-root --strict-pages` en CI.
+- [ ] Propuestas r27 (contenido y SEO, sin hacer):
+  - 30 guías «libros parecidos a X»;
+  - páginas estáticas de editorial por género (ahora los filtros usan #);
+  - estadísticas propias del sector;
+  - benchmark con 150 consultas neutras;
+  - entidad obra/edición;
+  - bibliografías de autor;
+  - `related_books` con mismo público y tipo;
+  - `@id` en `Book.author`;
+  - comprobación semanal de las fuentes editoriales;
+  - medir el tráfico que llega desde las IA: CTR de búsqueda generativa en Search Console (desde el 01/12) y AI Performance en Bing.
+- [ ] Groq: David inicia sesión en console.groq.com (Edge 9261) para crear la clave. Gemini ya tiene clave gratuita; ningún workflow la usa todavía.
+

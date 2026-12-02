@@ -83,3 +83,17 @@ pull_request: 44 runs y 5.878 min. Parte de ese tiempo es el job «Espera a la c
 hacer nada** hasta 330 min mientras dura una carga: con 15 PR abiertas son 15 de los 20 huecos parados. Siguiente
 paso: medir por job (`--jobs`) y, si se confirma, cambiar la espera por un check que falle rápido y se relance
 cuando acabe la carga, en vez de bloquear un runner.
+
+## Rondas 22-25 (02/12 noche): fallos latentes, workflows, SEO para IAs
+
+| Ronda | Qué propuso (verificado) | Qué se hizo |
+|---|---|---|
+| r22 | Fallos que aún no han salido en la carga: E2BIG al pasar listas largas por argumentos, ficheros de más de 80 MB que GitHub rechaza, JSONL cortado a mitad de línea, estado de runs leído sin paginar | #1727 |
+| r23 | Matrices dinámicas en vez de jobs fijos; intake fuera de las PR; vía rápida de contenido en recommendations | #1728 |
+| r24 | `sameAs` del autor solo con autoridades (Wikidata, VIAF, BNE); las editoriales pasan a `citation` | #1731 |
+| r25 | Pages sin deploy no cuenta como publicado; `gh api` con plazo; cabeza de la PR releída tras update-branch; checkpoint antes de `follow_main` | #1730 |
+| r26 | Corte a Workers: hoy NO-GO. Verificados y arreglados: no borrar rutas de otros Workers del mismo host (T04), artefacto obligatorio (T05), plazos para reponer el DNS (T07). Descartados T03, T09 y T10 | #1709 (absorbe #1729) |
+| r27 | SEO/GEO: el auditor IA no cubría las familias del catálogo y en CI solo miraba robots.txt. Lo demás pasa a la lista de pendientes | #1735 |
+
+Además, de la línea base de consumo: la puerta con carga en marcha falla rápido y el segador la relanza al acabar
+(#1732), en vez de tener un runner parado hasta 330 min.
