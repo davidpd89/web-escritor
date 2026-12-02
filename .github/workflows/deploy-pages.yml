@@ -22,6 +22,14 @@ permissions:
   pages: write
   id-token: write
 
+# Un run en marcha y como mucho uno esperando por clase de disparo. Sin esto cada push a main encolaba un run entero
+# (el job «dia» no tiene grupo): el 02/12, con Actions saturado, había 5 despliegues de main en cola desde las 13:37.
+# Push/manual y cambio de día van en grupos distintos: un disparo de medianoche que «dia» descarta no sustituye a un
+# despliegue por push pendiente. El pendiente más nuevo sustituye al anterior (publica el main más reciente).
+concurrency:
+  group: deploy-pages-${{ github.event_name == 'schedule' && 'dia' || 'publicar' }}
+  cancel-in-progress: false
+
 jobs:
   # De los dos horarios, solo publica el que corresponde a las 00:05 de Madrid (22:05 UTC en verano, 23:05 en
   # invierno), decidido por el cron que disparó y el horario vigente, no por la hora de llegada: un retraso de
