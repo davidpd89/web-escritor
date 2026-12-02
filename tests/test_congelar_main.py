@@ -234,10 +234,81 @@ class CongelarPrAbiertasTest(unittest.TestCase):
         self.assertEqual(pausas, [c.CONFIRMAR_S])
         self.assertEqual(gh.estado()[1], (True, True))
 
+    def test_si_arranca_una_carga_al_descongelar_vuelven_a_borrador(self):
+        """CodeRabbit #1671: la carga que arranca se salta las que aún ve en borrador."""
+        def roto(_flujo):
+            raise subprocess.CalledProcessError(1, 'gh')
+        for final in (ocupada, roto):
+            with self.subTest(final=final.__name__):
+                gh = GhFalso([{**pr, 'autoMergeRequest': {'m': 1} if pr['number'] == 1 else None} for pr in self.PRS])
+                c.congelar(gh, imprimir=lambda *_: None)
+                vistas, llamadas = [libre, libre, final], []
+
+                def consulta(flujo):
+                    llamadas.append(flujo)
+                    return vistas[len(llamadas) - 1](flujo)
+                self.assertEqual(c.descongelar(gh, consulta, imprimir=lambda *_: None, dormir=lambda _: None), [])
+                self.assertEqual(len(llamadas), 3)
+                self.assertEqual(gh.estado()[1], (True, True))
+                self.assertEqual(gh.estado()[2], (True, False), 'el borrador del autor no se toca')
+                c.descongelar(gh, libre, imprimir=lambda *_: None, pausa_s=0)
+                self.assertTrue(gh.prs[1]['autoMergeRequest'], 'no pierde el auto-merge')
+
+    def test_una_carga_breve_durante_la_pausa_no_deja_un_borrador_sin_etiqueta(self):
+        """CodeRabbit #1671: la lista decía «lista»; una carga la pasó a borrador y acabó antes de la comprobación."""
+        gh = GhFalso([{'number': 1, 'headRefName': 'fix/algo', 'isDraft': False, 'labels': [c.ETIQUETA_CARGA]}])
+        pausas = []
+
+        def dormir(_s):
+            pausas.append(1)
+            if len(pausas) == 2:
+                gh('pr', 'ready', '1', '--undo')
+        self.assertEqual(c.descongelar(gh, libre, imprimir=lambda *_: None, dormir=dormir), [])
+        self.assertEqual(gh.estado()[1], (True, True))
+        self.assertEqual(c.descongelar(gh, libre, imprimir=lambda *_: None, pausa_s=0), [1])
+
+    def test_si_falla_volver_a_borrador_sigue_marcada_y_sin_auto_merge(self):
+        gh = GhFalso([{'number': 1, 'headRefName': 'fix/algo', 'isDraft': False, 'autoMergeRequest': {'m': 1}}])
+        c.congelar(gh, imprimir=lambda *_: None)
+        vistas, salida = iter([libre, libre, ocupada]), []
+
+        def sin_etiquetar(*args):
+            if '--add-label' in args:
+                raise subprocess.CalledProcessError(1, 'gh')
+            return gh(*args)
+        self.assertEqual(c.descongelar(sin_etiquetar, lambda f: next(vistas)(f), imprimir=salida.append,
+                                       dormir=lambda _: None), [])
+        self.assertEqual(gh.estado()[1], (False, True))
+        self.assertIsNone(gh.prs[1]['autoMergeRequest'], 'lista, pero no puede entrar sola')
+        self.assertTrue(any('::error::PR #1' in linea for linea in salida))
+
+    def test_carga_que_arranca_al_quitar_etiquetas_vuelve_a_borrador_con_reintentos(self):
+        gh = GhFalso([{'number': 1, 'headRefName': 'fix/algo', 'isDraft': False, 'autoMergeRequest': {'m': 1}}])
+        c.congelar(gh, imprimir=lambda *_: None)
+        vistas, fallos = iter([libre, libre, libre, ocupada]), iter([1, 1])
+
+        def a_ratos(*args):
+            if '--add-label' in args and next(fallos, None):
+                raise subprocess.CalledProcessError(1, 'gh')
+            return gh(*args)
+        self.assertEqual(c.descongelar(a_ratos, lambda f: next(vistas)(f), imprimir=lambda *_: None,
+                                       dormir=lambda _: None), [])
+        self.assertEqual(gh.estado()[1], (True, True))
+        c.descongelar(gh, libre, imprimir=lambda *_: None, pausa_s=0)
+        self.assertTrue(gh.prs[1]['autoMergeRequest'])
+
+    def test_lo_que_congela_una_carga_tras_la_lista_no_se_suelta(self):
+        gh = GhFalso(self.PRS)
+
+        def consulta(flujo):
+            c.congelar(gh, imprimir=lambda *_: None)
+            return []
+        self.assertEqual(c.descongelar(gh, consulta, imprimir=lambda *_: None, pausa_s=0), [])
+        self.assertEqual(gh.estado()[1], (True, True))
+
     def test_workflows_cableados(self):
         sync = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
         segador = (ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8')
-        espera = (ROOT / '.github/workflows/congelar-main.yml').read_text(encoding='utf-8')
         self.assertIn('scripts/congelar_main.py congelar', sync)
         self.assertLess(sync.index('noche.py abrir'), sync.index('congelar_main.py congelar'))
         tras = segador.split('descongelar:', 1)[1]
@@ -248,7 +319,53 @@ class CongelarPrAbiertasTest(unittest.TestCase):
         self.assertIn('app_token.mjs', paso, 'el auto-merge reactivado con GITHUB_TOKEN fusiona sin desplegar (R3-01)')
         self.assertIn('scripts/app_token.mjs', tras.split('steps:', 1)[1].split('- name:', 1)[0])
         self.assertNotIn('GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}', paso)
-        self.assertIn(c.ETIQUETA_CARGA, espera, 'su etiqueta no relanza la espera')
+
+    def test_una_sola_espera_por_pr(self):
+        # 30/11: cada espera ocupa un runner; con dos por PR, siete frenaban la CI de la propia carga.
+        esperan = [f.name for f in sorted((ROOT / '.github/workflows').glob('*.yml'))
+                   for linea in f.read_text(encoding='utf-8').splitlines()
+                   if not linea.lstrip().startswith('#')
+                   and linea.rstrip().endswith('scripts/congelar_main.py') and 'run:' in linea]
+        self.assertEqual(esperan, ['required-merge-gate.yml'])
+
+    def test_el_final_de_toda_carga_llega_al_segador(self):
+        """30/11: las cargas despachadas con GITHUB_TOKEN no emiten workflow_run; 14 PR siguieron en borrador."""
+        import yaml
+        for flujo in (ROOT / '.github/workflows').glob('*.yml'):
+            texto = flujo.read_text(encoding='utf-8')
+            self.assertNotIn('gh workflow run reading-catalogue-sync.yml', texto, flujo.name)
+            for job in (yaml.safe_load(texto).get('jobs') or {}).values():
+                for paso in job.get('steps') or []:
+                    if 'despachar_carga.sh' in paso.get('run', ''):
+                        self.assertIn('REPARADOR_APP_PRIVATE_KEY', paso['env'], flujo.name)
+        segador = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8'))
+        self.assertIn('schedule', segador.get('on') or segador.get(True))
+        self.assertIn("github.event_name != 'workflow_run'", segador['jobs']['descongelar']['if'])
+        self.assertIn("github.event_name == 'workflow_run'", segador['jobs']['recoger']['if'])
+
+    def test_el_despacho_usa_la_app_y_si_falla_el_token_del_flujo(self):
+        import os
+        import shutil
+        import subprocess
+        import tempfile
+        bash = shutil.which('bash')
+        if not bash or (os.name == 'nt' and 'system32' in bash.lower()):
+            self.skipTest('sin bash')
+        for app, falla_app, esperado in (('1', False, ['app']), ('1', True, ['app', 'flujo']), ('', False, ['flujo'])):
+            with self.subTest(app=app, falla_app=falla_app), tempfile.TemporaryDirectory() as tmp:
+                tmp = Path(tmp)
+                shutil.copyfile(ROOT / 'scripts/despachar_carga.sh', tmp / 'despachar_carga.sh')
+                guion = '; '.join((
+                    'node() { printf app; }',
+                    'gh() { echo "$GH_TOKEN $*" >> llamadas; [ "$GH_TOKEN" != app ] || [ -z "$FALLA_APP" ]; }',
+                    'export -f node gh', 'bash ./despachar_carga.sh cadena'))
+                r = subprocess.run([bash, '-c', guion], cwd=tmp, capture_output=True, text=True, timeout=60,
+                                   env={**os.environ, 'GH_TOKEN': 'flujo', 'REPARADOR_APP_ID': app,
+                                        'FALLA_APP': '1' if falla_app else '', 'GITHUB_REPOSITORY': 'a/b'})
+                self.assertEqual(r.returncode, 0, r.stderr)
+                llamadas = (tmp / 'llamadas').read_text().splitlines()
+                self.assertEqual([ll.split()[0] for ll in llamadas], esperado)
+                self.assertTrue(all('motivo=cadena' in ll for ll in llamadas))
 
 
 if __name__ == '__main__':

@@ -55,7 +55,8 @@ def local_values():
     head = git('rev-parse', 'HEAD')
     base = git('merge-base', 'origin/main', 'HEAD')
     title = git('log', '-1', '--format=%s')
-    return {'head.sha': head, 'base.sha': base, 'pull_request.title': title, 'pull_request.body': ''}
+    return {'head.sha': head, 'base.sha': base, 'pull_request.title': title, 'pull_request.body': '',
+            'needs.espera.result': 'success'}
 
 
 def run_step(step, values, logs, bash):

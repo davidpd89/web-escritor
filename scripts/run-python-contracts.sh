@@ -17,7 +17,7 @@ case "$modo" in
   guion)
     for f in tests/test-*.py; do
       [ -e "$f" ] || continue
-      { python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; } &
+      { t=$SECONDS; python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
       while [ "$(jobs -rp | wc -l)" -ge 4 ]; do wait -n; done
     done
     wait
@@ -29,7 +29,7 @@ case "$modo" in
   subrayado)
     for f in tests/test_*.py; do
       [ -e "$f" ] || continue
-      { rc=0; python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?; [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ] || echo "$f" >> "$logs/failed"; } &
+      { t=$SECONDS; rc=0; python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?; [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ] || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
       while [ "$(jobs -rp | wc -l)" -ge 4 ]; do wait -n; done
     done
     wait
@@ -39,6 +39,9 @@ case "$modo" in
     ;;
   *) echo "modo desconocido: $modo" >&2; exit 2 ;;
 esac
+
+# Las más lentas: crecen con el catálogo y sin esto no se ve cuál se lleva la puerta.
+if [ -s "$logs/tiempos" ]; then echo 'Contratos más lentos:'; sort -rn "$logs/tiempos" | sed -n '1,15p'; fi
 
 # Solo es FALLA (fallo determinista: la carga para sin reintentar la puerta) lo que falla dos veces seguidas sobre
 # la misma revisión; lo que pasa a la segunda sale como INESTABLE y no tumba el paso (scripts/confirmar_fallos.py).

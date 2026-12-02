@@ -2,7 +2,7 @@ name: Equipo de expertos
 
 # Un experto distinto cada día, a las 05:17 en Madrid (madrugada, sin ocupar runners de día) (lunes investigador, martes SEO, miércoles GEO, jueves UX, viernes rendimiento,
 # sábado arquitecto, domingo tester) y un turno extra de seguridad los domingos a las 05:47. Las herramientas
-# deterministas miden y el experto LLM (GitHub Models, gratuito con el GITHUB_TOKEN; sin tokens de Claude) devuelve
+# deterministas miden y el experto LLM (GPT web, desde el PC con scripts/expertos_gpt.py; sin tokens de Claude) devuelve
 # JSON; el script abre como mucho 3 issues `experto` sin duplicar títulos. No toca el repositorio ni abre PR.
 # Equipo, herramientas y estado: .ci/empleados-expertos.md. Lógica: scripts/empleados_expertos.py.
 on:
@@ -21,7 +21,6 @@ on:
 permissions:
   contents: read
   issues: write
-  models: read
 
 concurrency:
   group: empleados-expertos
@@ -36,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -66,7 +65,7 @@ jobs:
           python scripts/empleados_expertos.py muestra --sitemap "$WEB/sitemap.xml" --n 40 --salida .empleados/muestra.txt
 
       - name: SiteOne Crawler (MIT)
-        if: steps.rol.outputs.rol == 'seo' || steps.rol.outputs.rol == 'rendimiento'
+        if: steps.rol.outputs.rol == 'seo' || steps.rol.outputs.rol == 'rendimiento' || steps.rol.outputs.rol == 'ux'
         continue-on-error: true
         env:
           ROL: ${{ steps.rol.outputs.rol }}
@@ -82,7 +81,7 @@ jobs:
             --result-storage=file || true
 
       - name: Resumen SiteOne
-        if: steps.rol.outputs.rol == 'seo' || steps.rol.outputs.rol == 'rendimiento'
+        if: steps.rol.outputs.rol == 'seo' || steps.rol.outputs.rol == 'rendimiento' || steps.rol.outputs.rol == 'ux'
         run: python scripts/empleados_expertos.py resumir-siteone --json .empleados/siteone.json --salida .empleados/siteone.md
 
       - name: Comprobaciones GEO
@@ -95,17 +94,16 @@ jobs:
           mkdir -p .empleados
           python scripts/empleados_expertos.py seguridad --base "$WEB" --salida .empleados/seguridad.md
 
-      - name: Experto (GitHub Models)
+      - name: Pregunta del experto
         env:
           GH_TOKEN: ${{ github.token }}
-          GITHUB_TOKEN: ${{ github.token }}
           ROL: ${{ steps.rol.outputs.rol }}
         run: |
           mkdir -p .empleados
-          python scripts/empleados_expertos.py experto --rol "$ROL"
+          python scripts/empleados_expertos.py preparar --rol "$ROL"
 
       - if: always()
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: empleados-${{ steps.rol.outputs.rol }}
           path: .empleados/

@@ -331,16 +331,18 @@ def put(root: Path, path: str, content: bytes) -> Path:
     y la compilación no lo compara con la huella vieja. Nada se bloquea y la web muestra los bytes nuevos (26/11:
     autoarreglo en vez de error; Codex/CodeRabbit #1593)."""
     target = root / path.lstrip('/')
-    directory, name = store_dir(), _name(path)
+    directory, name = store_dir(), _name(path) or ''  # '' = ruta que no es del almacén (siempre texto, nunca None)
+    value = digest(content)
+    known = load(root)['sha256'].get(name) if name else None
+    if name and known and known != value:
+        # Con o sin copia local del almacén (1/12: el almacén no abrió, la carga escribió en el repo otra portada para
+        # un nombre ya registrado y la validación paró las 900 altas por un solo libro, isbn-9788410423084).
+        print(f'Aviso almacén: {name} ya está en el almacén con otros bytes; la portada nueva se publica desde el repo')
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(content)
+        _unregister(root, {name})
+        return target
     if directory and name and goes_to_store(root, path):
-        value = digest(content)
-        known = load(root)['sha256'].get(name)
-        if known and known != value:
-            print(f'Aviso almacén: {name} ya está en el almacén con otros bytes; la portada nueva se publica desde el repo')
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(content)
-            _unregister(root, {name})
-            return target
         directory.mkdir(parents=True, exist_ok=True)
         (directory / name).write_bytes(content)
         register(root, name, value)
@@ -460,6 +462,20 @@ def _verified(git, ref: str, root: Path) -> set[str]:
         contents[blob] = batch[end + 1:end + 1 + size]
         offset = end + 1 + size + 1
     return {n for n, b in blobs.items() if b in contents and digest(contents[b]) == expected[n]}
+
+
+def reconcile_local(root: Path = ROOT) -> list[str]:
+    """Portadas con fichero propio en el repo y otra huella en el manifiesto: gana el fichero del repo y el nombre sale
+    del manifiesto, igual que decide `put`. Así un punto de guardado hecho con el almacén apagado (o por una versión
+    anterior de `put`) no para la carga entera por una portada que ya se sustituyó. Los bytes del repo siguen pasando
+    después por las comprobaciones de imagen, medidas y duplicados. Devuelve los nombres. Sin repo-copia, no hace nada."""
+    folder = root / LOGICAL_PREFIX.strip('/')
+    expected = _leer(root)[0]['sha256']
+    stale = sorted(n for n, value in expected.items() if (folder / n).is_file() and digest((folder / n).read_bytes()) != value)
+    if stale:
+        _unregister(root, set(stale))
+        print(f'Aviso almacén: {len(stale)} portadas con otros bytes en el repo se publican desde el repo: {", ".join(stale[:5])}')
+    return stale
 
 
 def _unregister(root: Path, gone: set[str]) -> None:

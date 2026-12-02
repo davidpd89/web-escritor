@@ -48,7 +48,8 @@ concurrency:
 jobs:
   recommendations:
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    # 35 min se quedó corto con 16 390 libros (run 46703972821 cancelado subiendo artefactos, 01/12).
+    timeout-minutes: 55
     steps:
       - name: Checkout
         uses: actions/checkout@v7

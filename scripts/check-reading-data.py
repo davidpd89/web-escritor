@@ -208,12 +208,25 @@ def solo_scripts(names):
     return all(script(n) for n in names)
 
 
+def load(names):
+    """(suite, [{test, texto}] de los que no cargan). Uno por uno: 28/11 la carga 46117573426 murió sin escribir
+    sus fallos porque un contrato importaba un script que hacía sys.exit(1) al importarse; ni ese contrato apartó
+    sus libros ni los demás pudieron apartar los suyos. Un contrato que no carga es un fallo más, no el final."""
+    suite, broken = unittest.TestSuite(), []
+    for name in names:
+        try:
+            suite.addTests(unittest.defaultTestLoader.loadTestsFromName(name))
+        except (Exception, SystemExit) as exc:  # SystemExit no es Exception; Ctrl+C sí debe parar
+            broken.append({'test': name, 'texto': f'no carga: {type(exc).__name__}: {exc}'[:1500]})
+    return suite, broken
+
+
 def run_group(out, names):
     """Modo hijo: corre `names` en este proceso y deja {corridos, fallos} en `out`."""
-    suite = unittest.defaultTestLoader.loadTestsFromNames(names)
+    suite, broken = load(names)
     result = unittest.TextTestRunner(verbosity=1, resultclass=Resultado).run(suite)
-    found = fallos(result)
-    if not result.testsRun and not solo_scripts(names):  # una selección que no corre nada no es «pasa» (la bisección
+    found = broken + fallos(result)
+    if not result.testsRun and not broken and not solo_scripts(names):  # una selección que no corre nada no es «pasa» (la bisección
         found = [{'test': names[0], 'texto': f'ningún test corrido para {", ".join(names)[:300]}'}]  # la tomaría por arreglo)
     Path(out).write_text(json.dumps({'corridos': result.testsRun, 'fallos': found}, ensure_ascii=False),
                          encoding='utf-8')

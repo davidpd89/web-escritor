@@ -19,7 +19,8 @@ spec.loader.exec_module(refresh)
 
 
 class IntakeFailure(unittest.TestCase):
-    def run_refresh(self, intake, market_error=None, issue_error=None, price_status=None, assemble_error=None):
+    def run_refresh(self, intake, market_error=None, issue_error=None, price_status=None, assemble_error=None,
+                    sinopsis_error=None):
         config = {'autopublish': True, 'amazon_catalogo': {'enabled': True}}
         calls = MagicMock()
         with patch.object(refresh, 'read_json', return_value=config), \
@@ -31,6 +32,7 @@ class IntakeFailure(unittest.TestCase):
              patch.object(refresh, 'discard_intake_writes', calls.discard), \
              patch.object(refresh, 'write_if_changed'), \
              patch.object(refresh, 'market_refresh', calls.market), \
+             patch.object(refresh, 'sinopsis_refresh', calls.sinopsis), \
              patch.object(refresh, 'follow_main'), \
              patch.object(refresh, 'save_checkpoint', return_value='cp'), \
              patch.object(refresh, 'health_report'), \
@@ -38,6 +40,8 @@ class IntakeFailure(unittest.TestCase):
              patch.object(refresh, 'open_issue', calls.issue), \
              patch.object(refresh, 'assemble', calls.assemble):
             calls.market.return_value = True
+            calls.sinopsis.return_value = False
+            calls.sinopsis.side_effect = sinopsis_error
             calls.market.side_effect = market_error
             calls.issue.side_effect = issue_error
             calls.assemble.side_effect = assemble_error
@@ -52,6 +56,21 @@ class IntakeFailure(unittest.TestCase):
             except (Exception, SystemExit) as exc:  # noqa: BLE001
                 error = exc
         return calls, error
+
+    def test_sinopsis_runs_in_the_amazon_load_and_its_failure_stays_alone(self):
+        def ok(config, publish):
+            return {'new_books': ['isbn-9788400000001'], 'updated_books': [], 'stats': {'accepted': 1}}
+        with patch.object(refresh.git_estado, 'foto'):
+            calls, error = self.run_refresh(ok)
+            self.assertIsNone(error)
+            calls.sinopsis.assert_called_once()
+            self.assertTrue(calls.sinopsis.call_args.kwargs['publish'])
+            for fallo in (TimeoutError('ttl'), SystemExit(1)):
+                with self.subTest(fallo=fallo), patch.object(refresh.git_estado, 'restaurar') as restaurar:
+                    calls, error = self.run_refresh(ok, sinopsis_error=fallo)
+                    self.assertIsNone(error)
+                    calls.assemble.assert_called_once()
+                    restaurar.assert_called_once()
 
     def test_failed_intake_still_refreshes_prices_and_covers_then_degrades_green(self):
         """R2-07 (GPT, 26/11): el rojo final cortaba la cadena y lanzaba un reintento de lo ya publicado."""
@@ -176,6 +195,7 @@ class IntakeFailure(unittest.TestCase):
                  patch.object(refresh, 'amazon_intake', side_effect=intake), \
                  patch.object(refresh, 'write_if_changed'), \
                  patch.object(refresh, 'market_refresh', side_effect=market_boom), \
+                 patch.object(refresh, 'sinopsis_refresh', return_value=False), \
                  patch.object(refresh, 'follow_main'), \
                  patch.object(refresh, 'save_checkpoint', calls.save), \
                  patch.object(refresh, 'health_report'), \

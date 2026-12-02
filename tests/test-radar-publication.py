@@ -78,7 +78,7 @@ def scenario(failure=None, skipped_job=False, conflict=False, pr_runs=(), blocke
                         'failure' if name == failure else 'success'},
                 ])
             if name not in dispatched:
-                return json.dumps([{'databaseId':1}])
+                return json.dumps([])
             if rerun_lento is not None and name == failure:
                 fallido = {'databaseId':2,'headSha':'expected-sha','status':'completed','conclusion':'failure','attempt':1}
                 if not rerun['hecho'] or rerun['lento']:

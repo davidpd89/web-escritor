@@ -408,6 +408,11 @@ def esperar_escritores(ceder_a, deadline, poll=60):
 QA_CODE_PREFIXES = ('qa/', 'tests/', 'scripts/', '.github/', 'package.json', 'package-lock.json')
 QA_REFRESHES = 2
 MIN_REFRESH_BUDGET = 1800  # segundos; con menos no cabe otra vuelta completa de CI
+# Cada cuánto se mira si main cambió entradas de lo generado mientras corre la CI. 29/11, carga 46194398024: #1609
+# entró en main a las 23:53 y el publicador no lo vio hasta las 02:13, al acabar la CI completa de #1647 sobre una
+# base ya vieja; la regeneración empezó sin tiempo y GitHub canceló el job. La CI de una cabeza que ya no se puede
+# fusionar no sirve: se suelta en cuanto se ve (una comparación barata), no al final.
+VIGILAR_MAIN = 600
 
 
 GENERATED_BRANCH = re.compile(r'automation/[a-zA-Z0-9][a-zA-Z0-9._-]*')
@@ -567,6 +572,15 @@ def cancelar_si_sigue(run_id):
             raise
 
 
+def admite_inputs(workflow):
+    """El flujo se puede despachar en otro modo (`workflow_dispatch: inputs:`)."""
+    ruta = Path(__file__).resolve().parents[1] / '.github/workflows' / workflow
+    lineas = ruta.read_text(encoding='utf-8').splitlines() if ruta.is_file() else []
+    lineas = [limpia for limpia in map(str.strip, lineas) if limpia and not limpia.startswith('#')]
+    return any(linea.startswith('workflow_dispatch:') and siguiente.startswith('inputs:')
+               for linea, siguiente in zip(lineas, lineas[1:]))
+
+
 def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_before=False, pr_wait=120,
                       ceder_a=(), qa_refreshes=QA_REFRESHES):
     # La rama acaba como argumento de `gh`: solo ramas generadas, sin espacios ni opciones.
@@ -604,7 +618,19 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
         if len(source) == len(workflows) or attempt == pr_wait // 30:
             break
         time.sleep(30)
-    # Dispatched workflows validate only runs started by this invocation, never old green runs.
+    # Un despacho anterior de este mismo commit (la carga que soltó la PR por tiempo) vale igual que una ejecución
+    # pull_request: repetirlo volvía a la cola y agotaba otro plazo (30/11, #1666). Si alguno falló, se despacha de nuevo.
+    # Un flujo con `inputs` no se reutiliza: el listado no dice con cuáles corrió (Codex #1668: una captura de bases de
+    # visual-regression acaba verde sin comparar nada).
+    def despachada(workflow):
+        if admite_inputs(workflow):
+            return None
+        runs = [item for item in runs_on_sha(workflow, 'workflow_dispatch') if runnable(item)]
+        if any(item['status'] == 'completed' and item['conclusion'] != 'success' for item in runs):
+            return None
+        verdes = [item for item in runs if item['status'] == 'completed']
+        return (verdes or runs or [{}])[0].get('databaseId')
+
     for workflow in workflows:
         if workflow in source:
             # Una ejecución pull_request ya publica su comprobación en la PR: un estado a mano la duplicaría (r4 F6).
@@ -612,8 +638,12 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
             continue
         if workflow in REQUIRED_JOBS:
             report_job(repo, sha, REQUIRED_JOBS[workflow], 'pending', f'https://github.com/{repo}/pull/{pr["number"]}')
-        # Se fija la ejecución despachada por su id: nunca una anterior verde ni una de otro despacho.
-        source[workflow], pinned[workflow] = ('workflow_dispatch', frozenset()), despachar(repo, workflow, branch)
+        previa = despachada(workflow)
+        if previa is not None:
+            print(f'REUSE workflow_dispatch run {previa} of {workflow} @ {sha}', flush=True)
+        # Se fija por su id: el sondeo nunca salta a otra ejecución del mismo commit.
+        source[workflow] = ('workflow_dispatch', frozenset())
+        pinned[workflow] = despachar(repo, workflow, branch) if previa is None else previa
 
     deadline = recortar_al_job(time.monotonic() + timeout)
     if deadline <= time.monotonic():
@@ -624,9 +654,30 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
     # (completed, failure) unos segundos; contarlo como el resultado del reintento paraba la carga sin haberlo
     # esperado (caso 15 de la revisión GPT, 25/11). Sin campo `attempt` (gh antiguo) se mira como antes.
     relanzado = {}
+    vigilar_en = time.monotonic() + VIGILAR_MAIN
     while pending:
         if time.monotonic() >= deadline:
             raise PrAbierta(f'CI timed out; PR left open: {sorted(pending)}')
+        if time.monotonic() >= vigilar_en:
+            vigilar_en = time.monotonic() + VIGILAR_MAIN
+            try:
+                entradas = main_cambio_entradas(repo, sha)
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as error:
+                entradas = []  # sin comparación no se decide nada aquí: la comprobación final sigue antes de fusionar
+                print(f'No se pudo comparar con main durante la CI ({error}); se sigue esperando', flush=True)
+            if entradas:
+                for other in pending:  # la cabeza vieja ya no se fusiona: libera la cola, sin frenar la regeneración
+                    try:
+                        for item in runs_on_sha(other, *source[other]):
+                            if item['status'] != 'completed':
+                                try:
+                                    cancelar_si_sigue(item['databaseId'])
+                                except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
+                                    print(f'No se pudo cancelar {item["databaseId"]} ({error})', flush=True)
+                    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as error:
+                        print(f'No se pudo listar {other} para cancelarla ({error})', flush=True)
+                raise StaleMerge(f'main cambió entradas de lo generado ({", ".join(entradas[:5])}) durante la CI '
+                                 f'de #{pr["number"]}; se regenera desde main sin esperar al final de la CI')
         for workflow in sorted(pending):
             current = [item for item in runs_on_sha(workflow, *source[workflow])
                        if workflow not in pinned or item['databaseId'] == pinned[workflow]]
@@ -693,7 +744,7 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                     anotar_fallo(firmas)
                 if workflow not in retried and firmas:
                     retried.add(workflow)  # el reintento daría el mismo fallo: se para ya, sin gastar otra puerta
-                    print(f'SIN RETRY {workflow} ({result["databaseId"]}): fallo de un test concreto (FALLA: tests/...)', flush=True)
+                    print(f'SIN RETRY {workflow} ({result["databaseId"]}): fallo de un test concreto: {", ".join(firmas)}', flush=True)
                 if workflow not in retried:
                     retried.add(workflow)
                     relanzado[workflow] = result.get('attempt')

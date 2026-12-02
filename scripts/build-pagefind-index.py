@@ -113,6 +113,10 @@ def load_registry_by_source(root: Path) -> dict[str, dict]:
 def is_noindex(text: str) -> bool:
     if "<meta" not in text.lower():
         return False
+    # Sin la palabra (tampoco escrita con entidades) ninguna directiva puede serlo. Analizar enteras las ~17.000 páginas
+    # costaba 136 s medidos en cada prueba que pide el corpus (16 s así).
+    if "noindex" not in html.unescape(text).casefold():
+        return False
     parser = RobotsMetaParser()
     parser.feed(text)
     return parser.noindex

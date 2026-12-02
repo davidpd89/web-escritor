@@ -7,13 +7,13 @@ Cada miembro sigue el mismo esquema:
 - **Experto LLM**: lee lo que han medido, propone y abre issues `experto`.
 - **Revisores de PR**: comentan las PR; sus avisos bloquean la fusión, que es manual.
 
-Todo es gratuito. El LLM de los expertos es **GitHub Models** (`openai/gpt-4.1`, con `gpt-4.1-mini` de respaldo), que se paga con el `GITHUB_TOKEN` del run (`models: read`): unas 50 peticiones diarias gratis y aquí se usa 1. Claude queda solo para emergencias (atascos y bloqueos en `night-autorepair.py`), nunca como revisor en bucle (decisión de David del 15/11).
+Todo es gratuito. El LLM de los expertos es **GPT web**: el workflow mide y sube la pregunta en su artefacto, y `scripts/expertos_gpt.py` (tarea de Windows `web-escritor-expertos`) la responde en el PC con la sesión de ChatGPT y abre las issues. GitHub Models se retiró el 30/07/2026 (contestaba 200 «OK» sin JSON) y el token de Cloudflare no tiene permiso de Workers AI (401, probado el 29/11). Claude queda solo para emergencias (atascos y bloqueos en `night-autorepair.py`), nunca como revisor en bucle (decisión de David del 15/11).
 
 ## Plantilla (nombres)
 
 | Puesto | Nombre | Quién es en realidad | Cuándo |
 |---|---|---|---|
-| Arquitecta | **Alba** | experto `arquitecto` (GitHub Models) + Fable en las sesiones de dirección | sábados + sesiones |
+| Arquitecta | **Alba** | experto `arquitecto` (GPT web) + Fable en las sesiones de dirección | sábados + sesiones |
 | Investigador | **Iker** | experto `investigador`: busca en GitHub repos activos y los compara con esta lista | lunes |
 | SEO / Google | **Sara** | SiteOne Crawler + experto `seo` | martes |
 | Posicionamiento en IA (GEO) | **Gael** | `empleados_expertos.py geo` (robots, llms.txt, JSON-LD) + experto `geo` | miércoles |
@@ -45,8 +45,8 @@ Para lanzar un rol a mano: `gh workflow run empleados-expertos.yml -f rol=seo`.
 
 Límites:
 - el modelo no ejecuta nada: devuelve JSON y el script crea las issues (como mucho 3, sin repetir títulos abiertos, sin menciones @);
-- `contents: read`, `issues: write` y `models: read`;
-- si GitHub Models no responde, el run sale en rojo y no se gasta nada más.
+- `contents: read` e `issues: write`, sin credenciales de ningún modelo;
+- si GPT no responde con el JSON, el run queda pendiente y la tarea lo reintenta en la pasada siguiente (el artefacto dura 14 días).
 
 Lo que ya existía: `revision-existente.yml` abre cada día una PR con código antiguo para que la revisen los bots.
 

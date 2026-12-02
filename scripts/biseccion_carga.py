@@ -101,7 +101,12 @@ NO_CARGA = ('ModuleNotFoundError', 'ImportError', 'SyntaxError', 'IndentationErr
 def no_cargo(failures):
     """Registros de módulos que no llegaron a importarse por código (no por una aserción al importar, que en un
     módulo en script sí es el contrato): esa sonda no evaluó nada."""
-    return [f['test'] for f in failures if '_FailedTest' in f['test'] and any(e in str(f.get('texto', '')) for e in NO_CARGA)]
+    def roto(f):
+        texto = str(f.get('texto', ''))
+        # check-reading-data.load(): un sys.exit() al importar llega como «no carga: SystemExit», sin _FailedTest
+        return (('_FailedTest' in f['test'] and any(e in texto for e in NO_CARGA))
+                or texto.startswith('no carga: SystemExit'))
+    return [f['test'] for f in failures if roto(f)]
 
 
 def ids_solo(failures):

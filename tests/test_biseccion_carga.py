@@ -147,6 +147,9 @@ class FixturesYCargaTest(unittest.TestCase):
         script = {'test': 'unittest.loader._FailedTest.test_s', 'texto': 'AssertionError: isbn-1 mal'}
         self.assertEqual(bis.no_cargo([roto, script, {'test': 'm.C.test_a', 'texto': 'ImportError en el texto'}]),
                          ['unittest.loader._FailedTest.test_x'])
+        salida = {'test': 'test_sale', 'texto': 'no carga: SystemExit: 1'}
+        self.assertEqual(bis.no_cargo([salida, {'test': 'test_y', 'texto': 'no carga: AssertionError: isbn-2'}]),
+                         ['test_sale'])
 
 
 class AssembleTest(unittest.TestCase):

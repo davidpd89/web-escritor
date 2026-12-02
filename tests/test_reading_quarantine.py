@@ -55,6 +55,36 @@ class QuarantineTest(unittest.TestCase):
         self.assertIn(book, clean['libros'])
         self.assertEqual(q.isolate(DATA, ROOT, DATA), (DATA, []))
 
+    def test_contract_held_book_is_not_rebuilt_until_something_changes(self):
+        """29/11: un alta que apartó un contrato costaría otra vuelta de ~80 min en cada carga siguiente."""
+        data, book, cats = without(2)
+        why = {book['id']: 'contrato de datos x'}
+        with unittest.mock.patch.object(q, 'codigo', return_value='v1'), unittest.mock.patch.object(q.build, 'validate'):
+            clean, held = q.isolate(DATA, ROOT, data, today='2026-11-03', flagged=why)
+            self.assertEqual([h['libro']['id'] for h in held], [book['id']])
+            self.assertEqual(q.isolate(clean, ROOT, data, held, today='2026-11-04'), (clean, held))
+            # A la semana se vuelve a probar.
+            self.assertEqual(q.isolate(clean, ROOT, data, held, today='2026-11-10')[1], [])
+            # Señalado en esta misma carga: entra y cuenta para los topes.
+            again = q.isolate(clean, ROOT, data, held, today='2026-11-04', flagged=why)[1]
+            self.assertEqual(again[0]['intentos'], 2)
+            # Una reparación cambió el dato.
+            fixed = copy.deepcopy(held)
+            fixed[0]['libro']['descripcion_breve'] += ' Edición revisada.'
+            self.assertEqual(q.isolate(clean, ROOT, data, fixed, today='2026-11-04')[1], [])
+            # La carga trajo el libro de nuevo: manda lo recién consultado.
+            self.assertEqual(q.isolate(DATA, ROOT, data, held, today='2026-11-04')[1], [])
+        for version in ('v2', ''):  # cambió el código que juzga, o no se sabe cuál es
+            with unittest.mock.patch.object(q, 'codigo', return_value=version), unittest.mock.patch.object(q.build, 'validate'):
+                self.assertEqual(q.isolate(clean, ROOT, data, held, today='2026-11-04')[1], [], version)
+
+    def test_held_by_the_schema_is_always_retried(self):
+        data, _, _ = without(2)
+        bad = copy.deepcopy(DATA)
+        bad['libros'][2]['autores'] = []
+        with unittest.mock.patch.object(q, 'codigo', return_value='v1'):
+            self.assertNotIn('huella', q.isolate(bad, ROOT, data, today='2026-11-03')[1][0])
+
     def test_still_bad_held_book_keeps_its_date(self):
         data, book, cats = without(2)
         book['autores'] = []

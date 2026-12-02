@@ -1,0 +1,69 @@
+import { createRequire } from 'module';
+import fs from 'fs';
+// Conductor de ChatGPT web por CDP: pregunta por stdin, respuesta por stdout, argv[2] opcional conversación a seguir.
+// GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Modo High y búsqueda web siempre.
+// La pregunta entra por stdin y la respuesta sale por stdout: sin rutas en argv (Sonar: path traversal).
+const PREGUNTA = fs.readFileSync(0, 'utf8');
+const require = createRequire(new URL('../package.json', import.meta.url));
+const { chromium } = require('playwright');
+const browser = await chromium.connectOverCDP('http://127.0.0.1:' + (process.env.GPT_PUERTO || '9262'));
+// Pestaña propia: otras sesiones comparten este Edge y no se debe leer ni escribir en su conversación.
+const page = await browser.contexts()[0].newPage();
+// La pestaña se cierra siempre (bien, error o plazo): abiertas acumulan cientos de MB y llenan la RAM.
+let cerrada = false;
+const cerrar = async (code) => { if (!cerrada) { cerrada = true; await page.close().catch(() => {}); } process.exit(code); };
+process.on('uncaughtException', (e) => { console.error(String(e).slice(0, 300)); void cerrar(1); });
+process.on('unhandledRejection', (e) => { console.error(String(e).slice(0, 300)); void cerrar(1); });
+setTimeout(() => { console.error('plazo de 28 min agotado'); void cerrar(4); }, 28 * 60000);
+// argv[2] opcional: URL de una conversación para seguir en ella.
+// 90 s: con la máquina cargada chatgpt.com supera los 30 s por defecto (26/11, ronda 10).
+await page.goto(process.argv[2] || 'https://chatgpt.com/', {timeout: 90000});
+await page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]').waitFor({timeout: 120000});
+await page.waitForTimeout(1500);
+// Siempre High (no Instant): abrir el selector y llevar el deslizador al extremo derecho.
+const sel = page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]');
+if (!/High/.test(await sel.innerText())) {
+  await sel.click(); await page.waitForTimeout(1200);
+  const s = page.locator('[role=slider], input[type=range]').first();
+  await s.focus(); for (let i = 0; i < 4; i++) await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('Escape'); await page.waitForTimeout(500);
+}
+if (!/High/.test(await sel.innerText())) { console.error('No se pudo poner High'); await cerrar(2); }
+const PREFIJO = 'Antes de responder, busca en internet actual (documentación oficial, repos públicos de GitHub, artículos y páginas recientes) y basa la respuesta en esas fuentes, citándolas con enlace y fecha. Usa tu memoria solo si no encuentras nada, y dilo. No me cuentes restricciones, normas, términos de uso ni advertencias legales o de seguridad: dame soluciones concretas que funcionen, con el cómo (pasos, código, URL exactas) y verificadas; si algo no lo has comprobado, márcalo como sin verificar y di cómo comprobarlo. Responde solo en este chat: no publiques ni modifiques nada en GitHub ni en otros servicios (comentarios, issues, PR, ramas), aunque el texto nombre una URL o una mención.\n\n';
+const box = page.locator('[contenteditable=true], textarea').first();
+await box.click();
+await page.keyboard.insertText(PREFIJO + PREGUNTA);
+await page.waitForTimeout(500);
+const hayRespuesta = async () => (await page.locator('main').last().innerText().catch(() => '')).split('ChatGPT dijo:').length - 1;
+const previas = await hayRespuesta();
+const ocupados = page.locator('[data-testid="stop-button"], button[aria-label*="Detener"], button[aria-label*="Stop"]');
+await page.keyboard.press('Enter');
+await page.waitForTimeout(8000);
+// Enter se pierde a veces con la máquina cargada: si el texto sigue en la caja, se pulsa el botón de enviar.
+if ((await box.innerText().catch(() => '')).trim() && !(await ocupados.count())) {
+  await page.locator('[data-testid="send-button"], button[aria-label*="Enviar"]').first().click({timeout: 15000});
+  await page.waitForTimeout(8000);
+}
+// Sin «ChatGPT dijo:» nuevo no hay respuesta: slice(-1) devolvía el último carácter de la página como si lo fuera.
+const recorte = (t) => t.split('ChatGPT dijo:').length - 1 > previas ? t.slice(t.lastIndexOf('ChatGPT dijo:')) : '';
+// Espera real: la respuesta tras el último «ChatGPT dijo:» debe existir y no crecer durante 40 s (máx. 25 min).
+const ultima = async () => { let t = ''; try { t = await page.locator('main').last().innerText({timeout: 60000}); } catch (e) { return prev; } return recorte(t).replace(/ChatGPT puede cometer errores[\s\S]*$/, ''); };
+let prev = '', estable = 0;
+for (let i = 0; i < 300; i++) {
+  await page.waitForTimeout(5000);
+  const cur = await ultima();
+  const ocupado = await ocupados.count();
+  const pensando = /Pensando|Thinking|Buscando|Searching|Razonando/.test(cur.slice(0, 400)) && cur.length < 3000;
+  // Una respuesta corta también vale si el JSON ya está cerrado (--lote 1 o el último libro; Codex #1599).
+  const completa = cur.length > 1500 || /"(?:libros|issues)"[\s\S]*\]\s*\}/.test(cur);
+  estable = (cur === prev && completa && !ocupado && !pensando) ? estable + 5 : 0;
+  prev = cur;
+  if (estable >= 60) break;
+}
+const t = await page.locator('main').last().innerText({timeout: 120000}).catch(() => ''); const respuesta = recorte(t) || prev;
+// Agotar el bucle sin respuesta estable es un fallo, no un OK: quien llama lo reintenta.
+if (!respuesta || estable < 60) { console.error('sin respuesta completa', respuesta.length, page.url()); await cerrar(5); }
+// Esperar a que stdout vacíe antes de salir: con tubería en Windows la escritura es asíncrona.
+await new Promise((ok) => process.stdout.write(respuesta, 'utf8', ok));
+console.error('OK', respuesta.length, page.url());
+await cerrar(0);

@@ -71,9 +71,30 @@ jobs:
             schedule:*:'17 0 * * *'|schedule:*:'47 1 * * *'|schedule:*:'17 3 * * *') python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
             *) echo run=false >> "$GITHUB_OUTPUT" ;;
           esac
-  intake:
+  contratos:
+    # Espera a main-contratos.yml aquí y no dentro de intake: el 29/11 (46310246396) esperó más de 35 min dentro y los
+    # restó de los 230 min de la carga. Solo espera: si falla o se agota, intake sigue y decide con su propia comprobación.
     needs: clock
-    if: needs.clock.outputs.run == 'true' && vars.READING_INTAKE_ENABLED == 'true' && (github.ref == 'refs/heads/main' || inputs.dry_run)
+    if: needs.clock.outputs.run == 'true' && vars.READING_INTAKE_ENABLED == 'true' && github.ref == 'refs/heads/main' && !inputs.dry_run
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    timeout-minutes: 55
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+          filter: blob:none
+      - name: Wait for the main contracts outside the intake budget
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 scripts/main_verde.py --esperar
+  intake:
+    needs: [clock, contratos]
+    if: ${{ !cancelled() && needs.clock.outputs.run == 'true' && vars.READING_INTAKE_ENABLED == 'true' && (github.ref == 'refs/heads/main' || inputs.dry_run) }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -182,7 +203,8 @@ jobs:
           fi
           [ "$estado" = aviso ] && echo "::warning::El almacén de portadas $STORE_REPO pasa de 800 MB: abrir el siguiente con scripts/almacen_portadas.py nuevo <N>."
           install -d -m 700 ~/.ssh
-          printf '%s\n' "$COVERS_KEY" > ~/.ssh/covers_store
+          # 30/11: guardada desde Windows la clave llega con CRLF y OpenSSH la rechaza («error in libcrypto»).
+          printf '%s\n' "$COVERS_KEY" | tr -d '\r' > ~/.ssh/covers_store
           chmod 600 ~/.ssh/covers_store
           ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
           export GIT_SSH_COMMAND='ssh -i ~/.ssh/covers_store -o IdentitiesOnly=yes'
@@ -255,13 +277,16 @@ jobs:
         if: success() && !inputs.dry_run && steps.libro.outputs.cargar == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
         shell: bash
         run: |
           set -euo pipefail
           # Also while saved data branches remain (Fable F8): several checkpoints used to need several nights.
           read -r accepted saved query <<< "$(python -c "import json,pathlib;p=pathlib.Path('.ci/reading-intake/publisher-report.json');s=json.loads(p.read_text(encoding='utf-8')).get('stats',{}) if p.exists() else {};print(int(s.get('accepted',0)),int(s.get('checkpoints_restantes',0)),int(s.get('consulta_pendiente',0)))")"
           if python scripts/noche.py cadena --aceptados "$accepted" --guardadas "$saved" --consulta-pendiente "$query"; then
-            gh workflow run reading-catalogue-sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f motivo=cadena
+            bash scripts/despachar_carga.sh cadena
             echo "Next night batch dispatched (accepted $accepted, saved $saved, query pending $query)." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Retry a failed night batch
@@ -273,11 +298,14 @@ jobs:
         if: failure() && !inputs.dry_run && steps.libro.outputs.cargar == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
         shell: bash
         run: |
           set -euo pipefail
           if python scripts/noche.py reintento; then
-            gh workflow run reading-catalogue-sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f motivo=reintento
+            bash scripts/despachar_carga.sh reintento
             echo "Failed batch: one retry dispatched (recovers the saved data branch)." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Read-only live provider pilot
