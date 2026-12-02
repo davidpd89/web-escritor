@@ -736,6 +736,26 @@ def consult_batch(payloads, state, args):
         return None
 
 
+STUCK_AFTER = 2  # fallos seguidos del mismo lote antes de apartarlo hasta el final de la sesión
+
+
+def next_batch(books, parked, size):
+    """Siguiente lote sin los libros apartados; si no queda otro, se reintentan los apartados.
+    02/12: un lote que agotaba el plazo de ChatGPT se repitió de 00:05 a 04:20 y no salió ningún otro libro."""
+    fresh = [b for b in books if b['id'] not in parked]
+    return (fresh or books)[:size]
+
+
+def note_failure(ids, streak, parked):
+    """Cuenta fallos seguidos del mismo lote; al llegar a STUCK_AFTER aparta sus libros. Devuelve la nueva racha."""
+    key = tuple(ids)
+    n = streak.get(key, 0) + 1
+    if n >= STUCK_AFTER:
+        parked.update(key)
+        print(f'Lote {ids[0]}…: {n} fallos seguidos; se aparta y sigue el siguiente', flush=True)
+    return {key: n}
+
+
 def git(*args, cwd=ROOT, capture=False):
     if capture:
         return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8')
@@ -936,6 +956,7 @@ def loop(args):
     deadline = time.time() + args.hours * 3600
     done = since_publish = owed = 0
     publishing, last, retry_at = None, '', 0
+    streak, parked = {}, set()
     while time.time() < deadline and done < args.max_books:
         now = datetime.now(ZoneInfo('Europe/Madrid'))
         if publishing is not None and publishing.poll() is not None:
@@ -953,12 +974,14 @@ def loop(args):
             owed = ready
             publishing, last, since_publish, retry_at = start_publish(), now.strftime('%Y-%m-%d %H'), 0, 0
             print('Publicación lanzada en segundo plano', flush=True)
-        books = pending(data, state=state)[:args.batch]
+        books = next_batch(pending(data, state=state), parked, args.batch)
         if books:
             payloads = [payload(data, b) for b in books]
             rows = consult_batch(payloads, state, args)
             if rows is None:
+                streak = note_failure([b['id'] for b in books], streak, parked)
                 continue
+            streak = {}
             saved, rejected = save_results(payloads, rows, state)
             write_json(STATE, state)
             done += len(books)

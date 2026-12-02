@@ -62,5 +62,28 @@ class ChatTabOwnershipTest(unittest.TestCase):
         self.assertEqual(log, [('register', 9261), ('forget', 'T1'), 'close_if_idle', 'login'])
 
 
+class StuckBatchTest(unittest.TestCase):
+    """02/12: el mismo lote agotó el plazo de 00:05 a 04:20 y ningún otro libro salió."""
+
+    def test_a_batch_failing_twice_in_a_row_is_parked_and_the_next_one_goes(self):
+        books = [{'id': f'b{i}'} for i in range(7)]
+        streak, parked = {}, set()
+        first = texts.next_batch(books, parked, 5)
+        for _ in range(texts.STUCK_AFTER):
+            self.assertEqual(texts.next_batch(books, parked, 5), first)
+            streak = texts.note_failure([b['id'] for b in first], streak, parked)
+        self.assertEqual([b['id'] for b in texts.next_batch(books, parked, 5)], ['b5', 'b6'])
+
+    def test_failures_of_different_batches_do_not_add_up(self):
+        streak, parked = {}, set()
+        streak = texts.note_failure(['a'], streak, parked)
+        streak = texts.note_failure(['b'], streak, parked)
+        self.assertEqual(parked, set())
+
+    def test_when_every_book_is_parked_they_are_retried(self):
+        books = [{'id': 'a'}, {'id': 'b'}]
+        self.assertEqual(texts.next_batch(books, {'a', 'b'}, 5), books)
+
+
 if __name__ == '__main__':
     unittest.main()
