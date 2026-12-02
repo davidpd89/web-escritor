@@ -99,6 +99,10 @@ on:
   workflow_run:
     workflows: ['Deploy Pages']
     types: [completed]
+    # 02/12/2026 (CodeQL actions/cache-poisoning): Deploy Pages admite workflow_dispatch sobre cualquier rama, y
+    # este workflow guarda cachés con privilegios de main ejecutando el commit auditado. Solo los despliegues de
+    # main disparan la auditoría: el commit que se ejecuta es siempre de main.
+    branches: [main]
   schedule:
     - cron: '41 3 * * *'
   workflow_dispatch:

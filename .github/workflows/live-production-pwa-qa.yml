@@ -4,6 +4,7 @@ on:
   workflow_run:
     workflows: ['Deploy Pages']
     types: [completed]
+    branches: [main]  # solo ejecuciones de main (tests/test-workflow-run-solo-main.py)
   schedule:
     - cron: '11 3 * * *'
   workflow_dispatch:

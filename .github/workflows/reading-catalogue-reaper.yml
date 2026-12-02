@@ -8,6 +8,7 @@ on:
   workflow_run:
     workflows: ['Reading catalogue intake']
     types: [completed]
+    branches: [main]  # solo ejecuciones de main (tests/test-workflow-run-solo-main.py)
   schedule:
     # Repaso: un evento perdido dejaba las PR en borrador hasta el final de la carga siguiente (30/11). Solo descongela,
     # y solo si no queda carga activa; si no hay nada congelado no toca nada.
