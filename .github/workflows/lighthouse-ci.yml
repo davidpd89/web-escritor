@@ -48,7 +48,16 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  # Decide antes de arrancar el runner si hay algo que medir (scripts/ci_plan.py). Un job obligatorio saltado con
+  # `if:` de job cuenta como superado en el ruleset; plan caído = se mide.
+  plan:
+    uses: ./.github/workflows/ci-plan.yml
+    with:
+      suite: lighthouse
+
   lighthouse:
+    needs: plan
+    if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
 

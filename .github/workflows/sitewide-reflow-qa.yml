@@ -31,9 +31,17 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  # Decide antes de arrancar los 8 runners si hay algo que medir y con cuántos shards (scripts/ci_plan.py).
+  plan:
+    uses: ./.github/workflows/ci-plan.yml
+    with:
+      suite: reflow
+
   # Franja de fichas de este run: en main, la que lleva más tiempo sin auditarse (deja el artefacto
   # reflow-rotation-slot-<n> para los runs siguientes); en un PR, run_number % K. Nunca falla.
   rotation:
+    needs: plan
+    if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
@@ -57,7 +65,7 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           RUN_NUMBER: ${{ github.run_number }}
           RUN_ID: ${{ github.run_id }}
-          REFLOW_DETAIL_ROTATION: '7'
+          REFLOW_DETAIL_ROTATION: ${{ needs.plan.outputs.detail_k || '7' }}
         run: python3 scripts/ci_reflow_rotation.py
 
       - name: Record slot for the next runs
@@ -69,15 +77,17 @@ jobs:
           retention-days: 30
 
   reflow-shard:
-    name: reflow shard ${{ matrix.shard }}/8
-    needs: rotation
+    name: reflow shard ${{ matrix.shard }}/${{ needs.plan.outputs.total || 8 }}
+    needs: [plan, rotation]
+    # Saltado a nivel de job (sin runner) si el plan dice que no aplica; plan caído = auditoría completa.
+    if: ${{ !cancelled() && needs.plan.outputs.run != 'false' && needs.rotation.result == 'success' }}
     runs-on: ubuntu-24.04
     # Auditoria completa: 38-45 min por shard el 06/11; 45 cancelaba shards sanos. El paso ya admitia 70.
     timeout-minutes: 75
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        shard: ${{ fromJSON(needs.plan.outputs.shards || '[0, 1, 2, 3, 4, 5, 6, 7]') }}
 
     steps:
       - name: Checkout
@@ -176,10 +186,10 @@ jobs:
           TEXT_RESILIENCE_MODE: report
           FOCUS_OBSCURED_MODE: enforce
           QA_ONLY_ROUTES: ${{ steps.lane.outputs.lane == 'content' && steps.lane.outputs.routes || steps.sel.outputs.routes }}
-          REFLOW_DETAIL_ROTATION: '7'
+          REFLOW_DETAIL_ROTATION: ${{ needs.plan.outputs.detail_k || '7' }}
           # Igual en las 8 shards de un run; la elige el job rotation (en main, la menos reciente).
           REFLOW_ROTATION_DAY: ${{ needs.rotation.outputs.slot }}
-          SHARD_TOTAL: '8'
+          SHARD_TOTAL: ${{ needs.plan.outputs.total || '8' }}
           SHARD_INDEX: ${{ matrix.shard }}
         timeout-minutes: 70
         run: node qa/sitewide-reflow-browser.mjs
@@ -275,9 +285,9 @@ jobs:
           retention-days: 14
 
   # Contexto requerido por el ruleset de main: siempre existe y solo es verde
-  # si TODOS los fragmentos terminaron en verde (omitidos por el selector = verde).
+  # si TODOS los fragmentos terminaron en verde; omitidos solo si el plan dijo que no aplica.
   reflow-sitewide:
-    needs: reflow-shard
+    needs: [plan, reflow-shard]
     # Aggregate failed shards, but do not retain the concurrency slot after
     # the entire obsolete workflow has been cancelled by a newer candidate.
     if: ${{ always() && !cancelled() }}
@@ -287,6 +297,8 @@ jobs:
       - name: Aggregate shard results
         env:
           RESULT: ${{ needs.reflow-shard.result }}
+          PLAN: ${{ needs.plan.result }}
+          PLAN_RUN: ${{ needs.plan.outputs.run }}
         run: |
-          echo "reflow-shard: $RESULT"
-          [ "$RESULT" = "success" ]
+          echo "plan: $PLAN (run=$PLAN_RUN) | reflow-shard: $RESULT"
+          [ "$RESULT" = "success" ] || { [ "$RESULT" = "skipped" ] && [ "$PLAN" = "success" ] && [ "$PLAN_RUN" = "false" ]; }
