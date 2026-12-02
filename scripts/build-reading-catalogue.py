@@ -662,6 +662,14 @@ def load_author_texts(root):
 PUBLISHER_TEXTS_DIR = 'data/reading-publisher-texts'
 PUBLISHER_TEXTS = {}
 PUBLISHER_TEXT_KEYS = ('intro', 'historia', 'faq', 'fuentes')
+# Campos que pinta cada entrada anidada: una entrada incompleta («faq»: [{}]) rompía la construcción con KeyError.
+PUBLISHER_NESTED_KEYS = {'colecciones': ('nombre', 'descripcion'), 'faq': ('pregunta', 'respuesta'), 'fuentes': ('titulo', 'url')}
+
+
+def _entradas_completas(t):
+    return all(isinstance(t.get(k, []), list)
+               and all(isinstance(x, dict) and all(isinstance(x.get(c), str) and x[c].strip() for c in campos) for x in t.get(k, []))
+               for k, campos in PUBLISHER_NESTED_KEYS.items())
 
 
 def load_publisher_texts(root):
@@ -674,8 +682,8 @@ def load_publisher_texts(root):
         except ValueError:
             t = None
         ok = isinstance(t, dict) and t.get('slug') == path.stem and t.get('identificado') is True and all(t.get(k) for k in PUBLISHER_TEXT_KEYS) \
-            and all(isinstance(t.get(k, []), list) for k in ('colecciones', 'faq', 'fuentes')) \
-            and all(isinstance(x, dict) and re.fullmatch(r'https://[^\s<>"]+', str(x.get('url', ''))) for x in t['fuentes'])
+            and isinstance(t.get('intro'), str) and isinstance(t.get('historia'), str) and _entradas_completas(t) \
+            and all(re.fullmatch(r'https://[^\s<>"]+', x['url']) for x in t['fuentes'])
         if not ok:
             print(f'::warning::{path.name}: texto de editorial ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue

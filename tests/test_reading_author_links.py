@@ -35,6 +35,15 @@ class AuthorLinksTest(unittest.TestCase):
         self.assertFalse(links.alive('https://caducada.example/', self.root))
         self.assertFalse(links.alive('https://bloquea.example/x', self.root))
 
+    def test_publisher_text_sources_are_checked_too(self):
+        # Sin esto las fuentes propias de un sello nunca entraban en la caché y salían siempre como texto (#1721).
+        (self.root / 'data/reading-publisher-texts').mkdir(parents=True)
+        (self.root / 'data/reading-publisher-texts/sello.json').write_text(json.dumps({'fuentes': [
+            {'titulo': 'Sello', 'url': 'https://sello.example/'}]}), encoding='utf-8')
+        self.assertIn('https://sello.example/', links.urls(self.root))
+        links.check(self.root, today=date(2026, 11, 23), fetch=lambda u: 200)
+        self.assertTrue(links.alive('https://sello.example/', self.root))
+
     def test_recent_results_are_reused_and_old_ones_rechecked(self):
         links.check(self.root, today=date(2026, 11, 23), fetch=self.fetch)
         calls = []

@@ -909,13 +909,15 @@ def _publish_once(out, publisher):
     # Fichas de autor (scripts/reading-author-texts.py): se revalidan con los datos de main antes de copiarlas.
     if any(authors_out.glob('*.json')):
         load_module('reading_author_texts', 'scripts/reading-author-texts.py').copy_valid(tree, authors_out)
-        # Webs y fuentes nuevas de esas fichas: se comprueban antes de construir (sin comprobar no se enlazan).
-        run_check = subprocess.run([sys.executable, 'scripts/reading_author_links.py', 'check'], cwd=tree, check=False)
-        if run_check.returncode:
-            print('Aviso: sin comprobar enlaces de autor; las fuentes nuevas salen como texto', flush=True)
     # Fichas de sello (scripts/reading-publisher-texts.py): mismo criterio, revalidadas con los datos de main.
     if any(publishers_out.glob('*.json')):
         load_module('reading_publisher_texts', 'scripts/reading-publisher-texts.py').copy_valid(tree, publishers_out)
+    # Webs y fuentes nuevas de autores Y sellos: se comprueban tras copiar ambas y antes de construir (sin comprobar
+    # no se enlazan; antes las de sello se copiaban después de la comprobación y salían siempre como texto).
+    if any(authors_out.glob('*.json')) or any(publishers_out.glob('*.json')):
+        run_check = subprocess.run([sys.executable, 'scripts/reading_author_links.py', 'check'], cwd=tree, check=False)
+        if run_check.returncode:
+            print('Aviso: sin comprobar enlaces de autor y sello; las fuentes nuevas salen como texto', flush=True)
     run = lambda *cmd: subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
     # Veredictos de clasificación aceptados (bucle de clasificación, mismo .local): se fusionan y el catálogo se
     # rederiva con el código de main, o los contratos de veredictos tumbarían la PR. Corre en el árbol de main.
