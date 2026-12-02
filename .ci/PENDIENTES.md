@@ -15,7 +15,10 @@ Leyenda: `[ ]` pendiente · `[~]` en curso o esperando a la CI · `[x]` hecho y 
 ## Contenido y catálogo
 
 - [~] Vetados: «El camino correcto de la vida» y Ediciones Gerbe (`data/reading-vetados.json`, #1719). Tests locales de vetados y cuarentena en verde; `test_reading_quarantine.py` lanza la batería entera y se deja a la CI. Tras fusionar, la carga los pasa a borrador. Hay que comprobar que las fichas desaparecen.
-- [ ] Textos únicos de libros, autores y editoriales nuevos (GPT y APIs). Hoy no se generan para las altas.
+- [~] Textos únicos de libros, autores y editoriales nuevos (GPT y APIs).
+  - Editoriales: #1721, con `scripts/reading-publisher-texts.py` (144 sellos pendientes) y pintado en la ficha. Tests en verde. Faltan la prueba real con GPT (1 sello) y el bucle.
+  - Autores: 798 pendientes. La prueba de 1 autor está en marcha; después, el bucle `run --port 9261 --hours 12`.
+  - Altas nuevas: los bucles toman primero los pendientes; falta enlazarlos a la carga nocturna.
 - [ ] Tras #1712 y #1713: relanzar los textos de #1706.
 
 ## Hosting
@@ -30,7 +33,7 @@ Leyenda: `[ ]` pendiente · `[~]` en curso o esperando a la CI · `[x]` hecho y 
 
 ## Fusiones en serie
 
-Orden: #1711, #1710 (después update-branch de #1702), #1712, #1713, #1709, #1714, #1715, #1716, #1717, #1718 la PR de vetados (#1719) y la de metas (#1720).
+Orden: #1711, #1710 (después update-branch de #1702), #1712, #1713, #1709, #1714, #1715, #1716, #1717, #1718 la PR de vetados (#1719), la de metas (#1720) y la de textos de editorial (#1721).
 Antes de cada una: `carga_en_curso.py`, leer los revisores y comprobar que queda MERGED.
 
 ## Visibilidad e ingresos
