@@ -66,6 +66,28 @@ class CatalogueGEO(unittest.TestCase):
         long = {i: m for i, m in metas.items() if len(m) > 160 or not m.endswith('.')}
         self.assertLessEqual(len(long), 2, long)
 
+    def test_own_meta_is_unique_across_editions_of_the_same_book(self):
+        # 02/12/2026: la PR de textos quedó roja con 10 grupos de ediciones (especial, volúmenes, reimpresión) cuya
+        # meta propia era idéntica. Choque sintético: mismo título (volúmenes/reimpresiones con otro ISBN), autor y datos.
+        base = {'autores': ['Autora Prueba'], 'formato_edicion': 'tapa-blanda', 'numero_paginas': 240, 'estado': 'publicado'}
+        a = dict(base, id='prueba-a', isbn13='9780000000001', titulo='Libro de prueba: actas del congreso')
+        b = dict(base, id='prueba-b', isbn13='9780000000002', titulo='Libro de prueba: actas del congreso')
+        c = dict(base, id='prueba-c', isbn13='9780000000003', titulo='Otro libro distinto')
+        bloques = {'bloques': [{'modulo': 'para_quien', 'texto': 'x'}]}
+        saved = dict(builder.OWN_TEXTS)
+        try:
+            builder.OWN_TEXTS.update({x['id']: dict(bloques, id=x['id']) for x in (a, b, c)})
+            data = {'libros': [a, b, c]}
+            self.assertEqual(builder.own_meta_description(a), builder.own_meta_description(b))
+            metas = [builder.own_meta_description(x, data) for x in (a, b, c)]
+            self.assertEqual(len(set(metas)), 3, metas)
+            self.assertIn('ISBN 9780000000001', metas[0])
+            self.assertNotIn('ISBN', metas[2])  # sin choque, la meta no cambia
+            self.assertTrue(all(len(m) <= 160 and m.endswith('.') for m in metas), metas)
+        finally:
+            builder.OWN_TEXTS.clear()
+            builder.OWN_TEXTS.update(saved)
+
 
 if __name__ == "__main__":
     unittest.main()
