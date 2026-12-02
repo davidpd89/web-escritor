@@ -8,7 +8,8 @@ import path from 'node:path';
 
 export const CHILD_NAME = /^sitemap-[a-z0-9]+(?:-[a-z0-9]+)*\.xml$/;
 
-const decode = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'");
+// &amp; al final: decodificarlo primero convertiría «&amp;lt;» en «<» (doble decodificación).
+const decode = (s) => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
 
 export function isSitemapFile(rel) {
   return rel === 'sitemap.xml' || CHILD_NAME.test(rel);

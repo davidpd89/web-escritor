@@ -102,7 +102,7 @@ check('sitemap.xml', fs.existsSync(sitemapPath), 'sitemap.xml missing in dist');
 if (fs.existsSync(sitemapPath)) {
   // sitemap.xml es un índice de hijos sitemap-<grupo>.xml: el lector único los sigue dentro del dist.
   const locs = readSitemapLocs(DIST);
-  check('sitemap.xml', locs.includes('https://davidportodiaz.com/'), 'sitemap.xml invalid structure (sin portada)');
+  check('sitemap.xml', locs.some((loc) => loc === 'https://davidportodiaz.com/'), 'sitemap.xml invalid structure (sin portada)');
   for (const child of sitemapChildren(DIST)) check(child, fs.existsSync(path.join(DIST, child)), `${child} missing in dist`);
 }
 
