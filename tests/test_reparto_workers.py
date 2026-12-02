@@ -154,7 +154,7 @@ class SincronizarRutas(unittest.TestCase):
                 return [{'id': 'Z'}]
             return actuales if metodo == 'GET' else {}
 
-        resumen = {'zona': 'example.com', 'host': 'h.example.com',
+        resumen = {'zona': 'example.com', 'host': 'h.example.com', 'nucleo': 'nucleo', 'prefijo_worker': 'frag',
                    'rutas': {'h.example.com/x/a*': 'frag-01', 'h.example.com/x/b*': 'frag-01'}}
         rw.sincronizar_rutas(resumen, 't', api=api)
         cambios = [(m, r, c) for m, r, c in llamadas if m != 'GET']
@@ -173,12 +173,31 @@ class SincronizarRutas(unittest.TestCase):
                     return [{'id': 'Z'}]
                 return [{'id': '2', 'pattern': 'h.example.com/x/z*', 'script': 'frag-01'}] if metodo == 'GET' else {}
             return api
-        resumen = {'zona': 'example.com', 'host': 'h.example.com', 'rutas': {'h.example.com/x/b*': 'frag-01'}}
+        resumen = {'zona': 'example.com', 'host': 'h.example.com', 'nucleo': 'nucleo', 'prefijo_worker': 'frag',
+                   'rutas': {'h.example.com/x/b*': 'frag-01'}}
         crear, borrar = [], []
         rw.sincronizar_rutas(resumen, 't', api=api_con(crear), fase='crear')
         rw.sincronizar_rutas(resumen, 't', api=api_con(borrar), fase='borrar')
         self.assertEqual([m for m in crear if m != 'GET'], ['POST'])
         self.assertEqual([m for m in borrar if m != 'GET'], ['DELETE'])
+
+
+    def test_routes_of_other_workers_on_the_same_host_are_kept(self):
+        # r26 T04: el host del corte es el apex; otro Worker (medición de clics) puede tener rutas en él.
+        llamadas = []
+        actuales = [{'id': '7', 'pattern': 'h.example.com/clic*', 'script': 'medir-clics'},
+                    {'id': '8', 'pattern': 'h.example.com/viejo*', 'script': 'frag-99'}]
+
+        def api(metodo, ruta, token, cuerpo=None):
+            llamadas.append((metodo, ruta))
+            if ruta.startswith('/zones?'):
+                return [{'id': 'Z'}]
+            return actuales if metodo == 'GET' else {}
+        resumen = {'zona': 'example.com', 'host': 'h.example.com', 'nucleo': 'nucleo', 'prefijo_worker': 'frag',
+                   'rutas': {}}
+        rw.sincronizar_rutas(resumen, 't', api=api)
+        borradas = [r for m, r in llamadas if m == 'DELETE']
+        self.assertEqual(borradas, ['/zones/Z/workers/routes/8'])
 
 
 class LiberarHost(unittest.TestCase):

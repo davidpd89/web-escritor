@@ -183,7 +183,8 @@ jobs:
         uses: actions/configure-pages@v6
 
       - name: Upload artifact
-        continue-on-error: ${{ steps.plan.outputs.primario == 'true' }}
+        # Sin continue-on-error ni con Workers primario: el job `deploy` reparte este mismo artefacto; si faltara,
+        # Workers no tendría qué publicar (r26 T05). La subida no usa la API de Pages, solo el almacén de artefactos.
         # Hoy tarda 11-16 s; el límite de empaquetado de Pages es 10 min. Si se acerca, falla aquí y no a medias.
         timeout-minutes: 8
         uses: actions/upload-pages-artifact@v5
@@ -233,7 +234,9 @@ jobs:
       group: pages-deploy
       cancel-in-progress: false  # un despliegue a medias no se corta; el siguiente espera
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # Holgura sobre el paso de Workers (30 min): si se agota, aún hay tiempo para reponer el DNS del apex y para el
+    # humo; con el mismo plazo en paso y job, el job moría antes de la vuelta atrás (r26 T07).
+    timeout-minutes: 50
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -275,7 +278,7 @@ jobs:
       - name: Deploy split artifact to Cloudflare Workers (production)
         id: workers
         if: needs.build.outputs.primario == 'true'
-        timeout-minutes: 20
+        timeout-minutes: 30
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

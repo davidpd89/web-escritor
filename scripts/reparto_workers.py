@@ -279,6 +279,8 @@ def sincronizar_rutas(resumen, token, api=_api, fase='todo'):
     for r in actuales:
         if not r['pattern'].startswith(resumen['host'] + '/'):
             continue  # rutas de otros hosts (staging de otros proyectos): no se tocan
+        if r['pattern'] not in deseadas and not _del_reparto(resumen, r.get('script')):
+            continue  # ruta de otro Worker en el mismo host (p. ej. medición de clics, r17): no es del reparto (r26)
         if r['pattern'] in deseadas:
             script = deseadas.pop(r['pattern'])
             if r.get('script') != script and fase != 'borrar':
@@ -295,6 +297,12 @@ def sincronizar_rutas(resumen, token, api=_api, fase='todo'):
             api('DELETE', f'/zones/{zona}/workers/routes/{r["id"]}', token)
             hecho.append(f'borrar {r["pattern"]}')
     return hecho
+
+
+def _del_reparto(resumen, script):
+    """Worker gestionado por el reparto: el núcleo o un fragmento (por prefijo de nombre)."""
+    script = script or ''
+    return script == resumen.get('nucleo') or script.startswith(resumen['prefijo_worker'] + '-')
 
 
 REGISTRO_DNS = 'dns-liberado.json'
