@@ -72,6 +72,7 @@ jobs:
           ! grep -RIn 'ASSISTANT_QA_SECRET_582931' asistente assets/assistant* data/assistant-source-registry.json cloudflare-worker-assistant.js
 
   browser-qa:
+    needs: contract-and-security   # r23: sin contrato verde no se gasta navegador
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:

@@ -21,7 +21,9 @@ for name in ALWAYS:
         errors.append(f'{name}: pull_request filtra por rutas y el check obligatorio quedaría en Expected')
 for name in GATED:
     text = (ROOT / '.github/workflows' / name).read_text(encoding='utf-8')
-    if 'id: changes' not in text or "steps.changes.outputs.relevant == 'true'" not in text:
+    # La decisión puede tomarse en el mismo job o en un job `plan` previo que fija la matriz (r23, 02/12).
+    salta = ("steps.changes.outputs.relevant == 'true'" in text or "needs.plan.outputs.relevant == 'true'" in text)
+    if 'id: changes' not in text or not salta:
         errors.append(f'{name}: falta el paso que salta la medición en PR sin cambios relevantes')
     if 'fetch-depth: 0' not in text:
         errors.append(f'{name}: el diff con la base necesita fetch-depth: 0')

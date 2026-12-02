@@ -277,8 +277,9 @@ def run(branch, timeout=None):
                        '-f', f'expected_head_sha={pr["headRefOid"]}')
         esperar_cabeza_nueva(branch, pr['headRefOid'])
     # Las fichas no tocan recursos profesionales ni convocatorias: esos navegadores solo alargaban la cola.
+    # reading-intake-qa ya no se despacha (r23, 02/12): sus tests los corre la puerta obligatoria en el mismo commit.
     workflows = tuple(dict.fromkeys((*(w for w in publication.WORKFLOWS if w not in UNRELATED_WORKFLOWS),
-                                    'reading-intake-qa.yml', 'recommendations-browser-qa.yml', 'reading-pinterest-rss-qa.yml')))
+                                    'recommendations-browser-qa.yml', 'reading-pinterest-rss-qa.yml')))
     try:
         publication.publish_generated(branch, allowed_path, workflows, timeout=timeout, deploy_before=True)
     except publication.StaleMerge:

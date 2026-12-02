@@ -22,6 +22,7 @@ TRATA_VACIO = {
     "lighthouse-ci.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
     "pa11y-baseline.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
     "sitewide-reflow-qa.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
+    "recommendations-browser-qa.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
     "visual-regression-qa.yml": "el diff solo corre tras comprobar event_name == pull_request",
     "required-merge-gate.yml": "check-no-skip-ci-markers.py solo mira la PR; en dispatch no hay commits de PR",
     "samuel-ecosystem-browser-qa.yml": "sin base omite la comparación literal (solo en PR con fragmento/)",

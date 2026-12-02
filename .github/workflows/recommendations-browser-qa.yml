@@ -59,6 +59,27 @@ jobs:
           sparse-checkout: |
             /*
             !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Content lane (lote de datos => sin matrices exhaustivas)
+        id: lane
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+          HEAD_REF: ${{ github.head_ref || github.ref_name }}
+        # r23 (02/12): un lote solo de contenido generado no cambia el código de filtros ni la plantilla; las cinco
+        # matrices exhaustivas (dispositivos, fuzz, filtros, interacciones, paseo aleatorio) eran la mayor parte de
+        # los ~50 min. Las relanza completas la auditoría nocturna (weekly-full-audit.yml) sobre main.
+        run: |
+          base="$RUNNER_TEMP/lane-base"; mkdir -p "$base"
+          if git archive "${BASE_SHA:-origin/main}" scripts | tar -x -C "$base" && [ -f "$base/scripts/ci_content_lane.py" ]; then
+            LANE_ROOT="$PWD" python3 "$base/scripts/ci_content_lane.py"
+          else
+            echo "lane=full | la base no tiene scripts/ci_content_lane.py"
+            printf 'lane=full\nroutes=\n' >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
@@ -109,11 +130,14 @@ jobs:
       - name: Validate reading catalogue and fixture interactions
         env:
           RECOMMENDATIONS_ARTIFACT_DIR: artifacts/recommendations/catalogue
+          LANE: ${{ steps.lane.outputs.lane }}
         # Todos los pasos corren aunque falle uno: la carga recibe la lista completa de fallos de una vez y no
         # uno por relanzamiento (15/11).
         run: |
           fallos=()
           paso() { echo "::group::$1"; if ! bash -c "$1"; then fallos+=("$1"); echo "::error::Paso fallido: $1"; fi; echo '::endgroup::'; }
+          # Exhaustivos: solo en la vía completa (código, plantilla o auditoría nocturna).
+          exhaustivo() { if [ "$LANE" = "content" ]; then echo "vía de contenido: omito $1"; else paso "$1"; fi; }
           paso 'python scripts/build-reading-catalogue.py --check'
           paso 'python tests/test-reading-static-pagination.py'
           paso 'python tests/test_reading_catalogue_isbn_search_smoke.py'
@@ -128,14 +152,14 @@ jobs:
           paso 'node qa/reading-type-selector-browser.mjs'
           paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-mobile-discovery.mjs'
           paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-pagination-shareable-url.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-device-matrix.mjs'
+          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-device-matrix.mjs'
           paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-facet-count-parity.mjs'
           paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-facet-count-dependent.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-sequence-fuzz.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-filter-matrix.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-filter-interaction-matrix.mjs'
+          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-sequence-fuzz.mjs'
+          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-filter-matrix.mjs'
+          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-filter-interaction-matrix.mjs'
           paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-filter-parity.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-random-walk.mjs'
+          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-random-walk.mjs'
           paso 'node qa/reading-upcoming-browser.mjs'
           if ((${#fallos[@]})); then printf 'PASO FALLIDO: %s\n' "${fallos[@]}"; exit 1; fi
       - name: Use lockfile-pinned Lighthouse CI
