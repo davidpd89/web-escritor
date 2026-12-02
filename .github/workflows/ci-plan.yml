@@ -29,8 +29,8 @@ on:
         value: ${{ jobs.plan.outputs.total }}
       lane:
         value: ${{ jobs.plan.outputs.lane }}
-      detail_k:
-        value: ${{ jobs.plan.outputs.detail_k }}
+      detail_budget:
+        value: ${{ jobs.plan.outputs.detail_budget }}
 
 permissions:
   contents: read
@@ -44,7 +44,7 @@ jobs:
       shards: ${{ steps.plan.outputs.shards }}
       total: ${{ steps.plan.outputs.total }}
       lane: ${{ steps.plan.outputs.lane }}
-      detail_k: ${{ steps.plan.outputs.detail_k }}
+      detail_budget: ${{ steps.plan.outputs.detail_budget }}
     steps:
       - name: Checkout (solo scripts, sin blobs)
         uses: actions/checkout@v7

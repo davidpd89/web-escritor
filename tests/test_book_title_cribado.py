@@ -15,14 +15,19 @@ build = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(build)
 DATA = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
 PUBLICADOS = [b for b in DATA['libros'] if b.get('estado') == 'publicado']
+# book_title solo compara con fichas de la misma firma: pasarle el grupo da lo mismo que el catálogo entero y evita
+# un recorrido de 16 000 libros por llamada (el test pasaba de 30 min y tool-tests de 2 h, 01/12).
+POR_FIRMA = {}
+for _b in PUBLICADOS:
+    POR_FIRMA.setdefault(tuple(_b['autores']), []).append(_b)
 
 LARGO = 'Manual completo y definitivo ' + 'de la historia universal del pensamiento y de las ideas ' * 4
 FIRMAS = ['Grupo Andaluz de Trabajo en Endometriosis de la SAGO', 'Ana', 'Mª del Carmen Fernández-Gómez de la Torre y Álvarez',
           'J. R. R. Tolkien']
 
 
-def comprobar(case, b, libros):
-    t = build.book_title(b, libros)
+def comprobar(case, b, libros=None):
+    t = build.book_title(b, POR_FIRMA.get(tuple(b['autores']), []) if libros is None else libros)
     case.assertLessEqual(len(t), 75, f'{b["id"]}: {len(t)} caracteres: {t}')
     case.assertTrue(build.author_in_title(b, t), f'{b["id"]}: sin autor en «{t}»')
 
@@ -31,7 +36,7 @@ class CribadoTitulos(unittest.TestCase):
     def test_libros_reales(self):
         for b in PUBLICADOS:
             with self.subTest(b['id']):
-                comprobar(self, b, PUBLICADOS)
+                comprobar(self, b)
 
     def test_variantes_hostiles_de_libros_reales(self):
         muestra = PUBLICADOS[::25]
@@ -41,7 +46,7 @@ class CribadoTitulos(unittest.TestCase):
                     for extra in ([], ['Otro Autor Largo Apellido', 'Tercero']):
                         v = {**b, 'titulo': titulo, 'autores': [firma, *extra]}
                         with self.subTest(b['id'], titulo=titulo[:20], firma=firma[:12], n=len(extra)):
-                            comprobar(self, v, PUBLICADOS)
+                            comprobar(self, v)
 
     def test_gemelos_con_titulo_casi_identico(self):
         b = PUBLICADOS[0]

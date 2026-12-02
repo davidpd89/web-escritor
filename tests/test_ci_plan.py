@@ -21,7 +21,7 @@ class Plan(unittest.TestCase):
     def test_fuera_de_una_pr_todo_completo(self):
         for event in ('push', 'schedule', 'workflow_dispatch', ''):
             r = ci_plan.plan('reflow', event, '', '', 'main')
-            self.assertEqual((r['run'], r['shards'], r['detail_k']), (True, list(range(8)), 7), event)
+            self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, list(range(8)), 1000), event)
         self.assertEqual(ci_plan.plan('pa11y', 'push', '', '', 'main')['shards'], [0, 1, 2, 3])
 
     def test_docs_y_scripts_no_arrancan_ninguna_suite(self):
@@ -44,7 +44,7 @@ class Plan(unittest.TestCase):
     def test_paginas_sueltas_un_shard_y_codigo_cuatro(self):
         self.assertEqual(plan('reflow', ['sobre-mi/index.html'])['shards'], [0])
         r = plan('reflow', ['assets/css/site.css'])
-        self.assertEqual((r['run'], r['shards'], r['detail_k']), (True, [0, 1, 2, 3], 60))
+        self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, [0, 1, 2, 3], 250))
         self.assertTrue(plan('reflow', ['scripts/build-reading-list.py'])['run'])
 
     def test_pagina_borrada_no_acota(self):
@@ -125,7 +125,7 @@ class Workflows(unittest.TestCase):
         self.assertEqual((checkout['filter'], checkout['sparse-checkout'], checkout['fetch-depth']), ('blob:none', 'scripts', 0))
         self.assertIn('git archive "${BASE_SHA:-origin/main}" scripts', pasos[1]['run'])
         salidas = set(plan_wf[True]['workflow_call']['outputs'])  # yaml lee la clave `on` como True
-        self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_k'})
+        self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget'})
 
 
 if __name__ == '__main__':

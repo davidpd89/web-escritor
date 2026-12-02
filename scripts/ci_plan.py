@@ -18,7 +18,7 @@ Igual que la vía de contenido, en Actions se ejecuta la copia de la rama BASE (
 las reglas que deciden cómo se la audita. Falla hacia lo seguro: un evento que no es pull_request, un diff que no se
 puede calcular o un plan que no llega a escribir salidas (el `if:` de job compara con 'false') = suite completa.
 
-  SUITE=reflow python scripts/ci_plan.py    # escribe run=, shards=, total=, lane=, detail_k= en $GITHUB_OUTPUT
+  SUITE=reflow python scripts/ci_plan.py    # escribe run=, shards=, total=, lane=, detail_budget= en $GITHUB_OUTPUT
 
 Entorno: SUITE, EVENT_NAME, BASE_SHA, HEAD_SHA, HEAD_REF, LANE_ROOT (checkout de la PR; por defecto este repo).
 """
@@ -60,13 +60,14 @@ RELEVANT = {
 # la PR que modifica el plan no se queda sin medir nada).
 PLAN_FILES = ('scripts/ci_plan.py', '.github/workflows/ci-plan.yml')
 
-# Shards de la auditoría completa. En una PR el reflow recorre una franja de fichas más estrecha (DETAIL_K_PR): las
-# 17.000 fichas de libro salen de la misma plantilla y medir 2.500 por PR costaba 8 shards de ~65 min (8,6 h de runner
-# por PR). Las páginas sueltas, los índices y las 5 fichas más pesadas de cada tipo se auditan siempre; main y la
-# auditoría nocturna (03:17) siguen con la rotación completa de 7 franjas.
+# Shards de la auditoría completa. Cada run de reflow recorre un presupuesto fijo de fichas desde un cursor (#1715). En
+# una PR el presupuesto es menor (DETAIL_BUDGET_PR, ~1/60 del catálogo de 17.000 como la antigua franja K=60) y se
+# reparte en 4 shards: las fichas salen de la misma plantilla y medir muchas por PR costaba horas de runner. Las
+# páginas sueltas, los índices y las 5 fichas más pesadas de cada tipo se auditan siempre; main y la auditoría
+# nocturna (03:17) siguen con el presupuesto completo.
 FULL_SHARDS = {'reflow': 8, 'pa11y': 4}
 PR_SHARDS = {'reflow': 4, 'pa11y': 4}
-DETAIL_K_MAIN, DETAIL_K_PR = 7, 60
+DETAIL_BUDGET_MAIN, DETAIL_BUDGET_PR = 1000, 250
 
 
 def git(*args: str) -> str:
@@ -89,9 +90,9 @@ def tracked(head: str):
 
 def plan(suite: str, event: str, base: str, head: str, ref: str, *,
          files: list[str] | None = None, lane: str | None = None, exists=None) -> dict:
-    """Devuelve {'run': bool, 'shards': [...], 'lane': str, 'detail_k': int, 'reason': str}."""
+    """Devuelve {'run': bool, 'shards': [...], 'lane': str, 'detail_budget': int, 'reason': str}."""
     full = FULL_SHARDS.get(suite, 1)
-    out = {'run': True, 'shards': list(range(full)), 'lane': 'full', 'detail_k': DETAIL_K_MAIN, 'reason': ''}
+    out = {'run': True, 'shards': list(range(full)), 'lane': 'full', 'detail_budget': DETAIL_BUDGET_MAIN, 'reason': ''}
     if event != 'pull_request' or not base:
         out['reason'] = f'evento {event or "desconocido"}: suite completa'
         return out
@@ -103,7 +104,7 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
     if lane is None:
         lane = content_lane.decide(event, base, head, ref)[0]
     out['lane'] = lane
-    out['detail_k'] = DETAIL_K_PR
+    out['detail_budget'] = DETAIL_BUDGET_PR
     out['shards'] = list(range(PR_SHARDS.get(suite, 1)))
     if any(f in PLAN_FILES for f in files):
         out['reason'] = 'la PR cambia el propio plan: suite completa'
@@ -144,7 +145,7 @@ def main() -> int:
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
             fh.write(f"run={run}\nshards={json.dumps(result['shards'])}\ntotal={len(result['shards'])}\n"
-                     f"lane={result['lane']}\ndetail_k={result['detail_k']}\n")
+                     f"lane={result['lane']}\ndetail_budget={result['detail_budget']}\n")
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as fh:
             fh.write(f"### Plan de CI ({suite}): {'se ejecuta' if result['run'] else 'no aplica'}, "

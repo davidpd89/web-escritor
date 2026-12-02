@@ -255,7 +255,22 @@ def real_cover_url(url, get=requests.get, min_bytes=MIN_COVER_BYTES):
         and kind.startswith("image/")
         and "gif" not in kind
         and len(response.content) >= min_bytes
+        and decodes_as_image(response.content)
     )
+
+
+def decodes_as_image(content: bytes) -> bool:
+    """Un 200 con Content-Type de imagen puede traer una página de error: solo vale si Pillow la abre."""
+    from io import BytesIO
+
+    from PIL import Image
+
+    try:
+        with Image.open(BytesIO(content)) as image:
+            image.verify()
+    except Exception:  # cualquier fallo de decodificación = portada no válida
+        return False
+    return True
 
 
 OWN_COVER_MIN_BYTES = 1000  # nuestras portadas (almacén o web) son webp pequeños pero nunca un marcador
