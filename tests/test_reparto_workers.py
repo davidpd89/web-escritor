@@ -230,5 +230,49 @@ class PlanVersionado(unittest.TestCase):
         self.assertLessEqual(plan['maximo_ficheros'], 20000)  # tope de ficheros por versión en Workers Free
 
 
+
+class OrdenDespliegue(unittest.TestCase):
+    """Un replan mueve ficheros del núcleo a fragmentos (y al revés): ninguna URL puede quedar sin Worker que la
+    sirva entre pasos."""
+
+    def test_rutas_nuevas_antes_del_nucleo_y_borrados_despues(self):
+        import tempfile
+        from unittest import mock
+        pasos = []
+        with tempfile.TemporaryDirectory() as d:
+            resumen = {'host': 'piloto.example.com', 'zona': 'example.com', 'nucleo': 'web-nucleo',
+                       'prefijo_worker': 'web', 'workers': {'web-nucleo': 3, 'web-abc12345': 4},
+                       'rutas': {'piloto.example.com/a/*': 'web-abc12345'}, 'muestras': {}}
+            (Path(d) / 'reparto.json').write_text(json.dumps(resumen), encoding='utf-8')
+
+            def run(cmd, **_):
+                pasos.append(('deploy', Path(cmd[-1]).parent.name))
+
+            def rutas(_resumen, _token, api=None, borrar=True):
+                pasos.append(('rutas', borrar))
+                return []
+            with mock.patch.object(rw.subprocess, 'run', run), mock.patch.object(rw, 'sincronizar_rutas', rutas), \
+                    mock.patch.object(rw, 'borrar_huerfanos', lambda *a: []), \
+                    mock.patch.dict(rw.os.environ, {'CLOUDFLARE_ACCOUNT_ID': 'x'}):
+                rw.desplegar(d, 't')
+        self.assertEqual(pasos, [('deploy', 'web-abc12345'), ('rutas', False), ('deploy', 'web-nucleo'),
+                                 ('rutas', True)])
+
+    def test_sin_borrar_no_toca_las_sobrantes(self):
+        llamadas = []
+
+        def api(metodo, ruta, token, cuerpo=None):
+            llamadas.append(metodo)
+            if ruta.startswith('/zones?'):
+                return [{'id': 'z'}]
+            if metodo == 'GET':
+                return [{'id': 'r1', 'pattern': 'h.example.com/viejo/*', 'script': 'web-old'}]
+            return {}
+        resumen = {'host': 'h.example.com', 'zona': 'example.com', 'rutas': {'h.example.com/nuevo/*': 'web-new'}}
+        rw.sincronizar_rutas(resumen, 't', api=api, borrar=False)
+        self.assertNotIn('DELETE', llamadas)
+        self.assertIn('POST', llamadas)
+
+
 if __name__ == '__main__':
     unittest.main()

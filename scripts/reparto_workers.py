@@ -263,9 +263,10 @@ def _api(metodo, ruta, token, cuerpo=None):
         return json.load(r)['result']
 
 
-def sincronizar_rutas(resumen, token, api=_api):
+def sincronizar_rutas(resumen, token, api=_api, borrar=True):
     """Deja en la zona exactamente las rutas del plan para su host. Cambiar de Worker es un PUT (sin hueco) y las
-    rutas sobrantes se borran al final: si `x/a*` pasa a `x/ab*` y `x/ac*`, las nuevas ya existen al borrar la vieja."""
+    rutas sobrantes se borran al final: si `x/a*` pasa a `x/ab*` y `x/ac*`, las nuevas ya existen al borrar la vieja.
+    Con `borrar=False` solo crea y mueve (fase previa al despliegue del núcleo)."""
     zona = api('GET', f'/zones?name={resumen["zona"]}', token)[0]['id']
     actuales = api('GET', f'/zones/{zona}/workers/routes', token)
     deseadas = dict(resumen['rutas'])
@@ -283,7 +284,7 @@ def sincronizar_rutas(resumen, token, api=_api):
     for patron, script in deseadas.items():
         api('POST', f'/zones/{zona}/workers/routes', token, {'pattern': patron, 'script': script})
         hecho.append(f'crear {patron} -> {script}')
-    for r in sobrantes:
+    for r in sobrantes if borrar else ():
         api('DELETE', f'/zones/{zona}/workers/routes/{r["id"]}', token)
         hecho.append(f'borrar {r["pattern"]}')
     return hecho
@@ -321,13 +322,21 @@ def validar_resumen(resumen):
 def desplegar(repartido, token):
     repartido = Path(repartido)
     resumen = validar_resumen(json.loads((repartido / 'reparto.json').read_text(encoding='utf-8')))
-    # Fragmentos antes que el núcleo y rutas al final: una ruta nunca apunta a un Worker sin sus ficheros.
-    orden = [w for w in resumen['workers'] if w != resumen['nucleo']] + [resumen['nucleo']]
-    for w in orden:
+    # Orden sin hueco en los dos sentidos de un replan (Codex en #1729):
+    #  1. fragmentos (con sus ficheros) y 2. sus rutas nuevas o movidas: lo que sale del núcleo ya se sirve fuera;
+    #  3. el núcleo reducido (y ampliado con lo que vuelve de fragmentos retirados, aún con su ruta vieja);
+    #  4. al final se borran las rutas sobrantes, cuando el núcleo ya tiene esos ficheros.
+    def subir(w):
         print(f'::group::wrangler deploy {w} ({resumen["workers"][w]} ficheros)')
         subprocess.run(['npx', '--yes', WRANGLER, 'deploy', '--config', str(repartido / w / 'wrangler.jsonc')],
                        check=True, shell=os.name == 'nt')
         print('::endgroup::')
+    for w in resumen['workers']:
+        if w != resumen['nucleo']:
+            subir(w)
+    for linea in sincronizar_rutas(resumen, token, borrar=False):
+        print(linea)
+    subir(resumen['nucleo'])
     for linea in sincronizar_rutas(resumen, token):
         print(linea)
     for nombre in borrar_huerfanos(resumen, token, os.environ['CLOUDFLARE_ACCOUNT_ID']):
