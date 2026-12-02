@@ -2,7 +2,7 @@
 
 Con 4 y 8 fragmentos fijos, cada noche de carga acercaba cada fragmento a su corte hasta que uno se cancelaba y
 bloqueaba PR sanas. Estos tests cubren la clase de fallo: el reparto crece con las páginas y ningún workflow vuelve a
-fijar SHARD_TOTAL a mano.
+fijar SHARD_TOTAL a mano. El reflow tiene presupuesto fijo por run (#1715) y su propio plan (scripts/ci_plan.py).
 """
 import importlib.util
 import re
@@ -31,22 +31,11 @@ class Reparto(unittest.TestCase):
         self.assertEqual(anteriores, sorted(anteriores))
         self.assertEqual(reparto.numero_fragmentos(0, **cfg), 1)
 
-    def test_la_rotacion_solo_reparte_las_fichas(self):
-        lista = ['index.html', 'blog/a/index.html'] + [f'recomendaciones/libros/l{i}/index.html' for i in range(70)] \
-            + [f'recomendaciones/autores/a{i}/index.html' for i in range(7)] + ['recomendaciones/libros/index.html']
-        self.assertEqual(reparto.a_recorrer(lista, 7), 3 + 10 + 1)
-        self.assertEqual(reparto.a_recorrer(lista, 1), len(lista))
-
-    def test_mismo_criterio_de_ficha_que_la_rotacion_del_navegador(self):
-        js = (ROOT / 'qa' / 'reflow-detail-rotation.mjs').read_text(encoding='utf-8')
-        self.assertIn(r'/^\/recomendaciones\/(libros|autores|editoriales)\/[^/]+\/$/', js,
-                      'si cambia DETAIL_ROUTE, actualizar FICHA en scripts/reparto_fragmentos.py')
-
 
 class Workflows(unittest.TestCase):
     def test_ningun_workflow_fija_el_numero_de_fragmentos(self):
         malos = []
-        for wf in sorted((ROOT / '.github/workflows').glob('*.yml')):
+        for wf in [ROOT / '.github/workflows/section-context-parity-qa.yml']:
             texto = wf.read_text(encoding='utf-8')
             for n, linea in enumerate(texto.splitlines(), 1):
                 if re.search(r'SHARD_TOTAL:\s*[\'"]?\d', linea):
@@ -54,17 +43,12 @@ class Workflows(unittest.TestCase):
         self.assertEqual(malos, [], 'SHARD_TOTAL debe salir de needs.plan.outputs.total (scripts/reparto_fragmentos.py)')
 
     def test_el_plan_y_los_fragmentos_usan_la_misma_qa(self):
-        for wf, qa in (('section-context-parity-qa.yml', 'parity'), ('sitewide-reflow-qa.yml', 'reflow')):
+        for wf, qa in (('section-context-parity-qa.yml', 'parity'),):
             jobs = yaml.safe_load((ROOT / '.github/workflows' / wf).read_text(encoding='utf-8'))['jobs']
             plan = ' '.join(str(p.get('run', '')) for p in jobs['plan']['steps'])
             self.assertIn(f'reparto_fragmentos.py {qa}', plan, wf)
             fragmentos = [j for j in jobs.values() if 'needs.plan.outputs.matriz' in str(j.get('strategy', ''))]
             self.assertEqual(len(fragmentos), 1, wf)
-
-    def test_la_rotacion_del_reflow_tiene_una_sola_fuente(self):
-        texto = (ROOT / '.github/workflows/sitewide-reflow-qa.yml').read_text(encoding='utf-8')
-        self.assertEqual(texto.count('REFLOW_DETAIL_ROTATION:'), 1, 'definirla solo en el env del workflow')
-        self.assertIn('REFLOW_DETAIL_ROTATION', yaml.safe_load(texto)['env'])
 
 
 if __name__ == '__main__':

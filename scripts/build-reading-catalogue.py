@@ -697,11 +697,44 @@ def age_phrase(age):
     return '' if not age else age[0].lower() + age[1:] if age.startswith(('A partir', 'De ', 'Desde ')) else 'para ' + age.lower()
 
 
-def own_meta_description(b):
-    """Meta con datos de la edición y lo que aporta la ficha; nunca la escribe el redactor."""
-    t = OWN_TEXTS.get(b['id'])
-    if not t:
+def own_meta_description(b, data=None):
+    """Meta con datos de la edición y lo que aporta la ficha; nunca la escribe el redactor.
+
+    Única en el catálogo (02/12/2026, PR de textos roja por 10 grupos de ediciones con la misma meta): con `data`, si
+    el texto coincide con el de otra ficha publicada (ediciones especiales, volúmenes, reimpresiones con otro ISBN que
+    el acortado deja iguales), se rehace con el ISBN, que nunca se recorta. Mismo criterio que book_title."""
+    if b['id'] not in OWN_TEXTS:
         return None
+    text = _own_meta(b)
+    if data is None:
+        return text
+    return _own_meta(b, 'ISBN ' + (b.get('isbn13') or b['id'])) if text in _shared_own_metas(data) else text
+
+
+_OWN_META_SHARED: dict = {}
+
+
+def _shared_own_metas(data):
+    """Metas propias que comparten dos o más fichas publicadas: una pasada por catálogo, también sin índice activo
+    (tests, comprobaciones sueltas), donde cached() recalcularía en cada ficha y el coste crecería con el cuadrado."""
+    if catalogue_cache(data) is not None:
+        return cached(data, 'own_meta_shared', lambda: _compute_shared_own_metas(data))
+    key = tuple(x['id'] for x in data['libros'] if x['estado'] == 'publicado' and x['id'] in OWN_TEXTS)
+    if _OWN_META_SHARED.get('key') != key:
+        _OWN_META_SHARED.update(key=key, shared=_compute_shared_own_metas(data))
+    return _OWN_META_SHARED['shared']
+
+
+def _compute_shared_own_metas(data):
+    seen = {}
+    for x in published_books(data):
+        if x['id'] in OWN_TEXTS:
+            seen.setdefault(_own_meta(x), set()).add(x['id'])
+    return {t for t, ids in seen.items() if len(ids) > 1}
+
+
+def _own_meta(b, ident=''):
+    t = OWN_TEXTS[b['id']]
     fmt, pages, age = (b.get('formato_edicion', '').replace('-', ' '), f"{b['numero_paginas']} páginas" if b.get('numero_paginas') else '',
                        age_phrase(b.get('edad_recomendada', '')))
     # Cabe en 160 sin cortar frases: primero cae el segundo tema y después la nota de edición o la serie del título;
@@ -715,9 +748,10 @@ def own_meta_description(b):
     plain = titles + [n.split(' / ')[0].strip() for n in titles if ' / ' in n]
     # Etapas: autoría completa, «y otros», título sin traducción y, solo al final, título recortado por palabras.
     stages = [(who, titles) for who in authors] + [(who, plain) for who in authors]
-    stages += [(who, [clip_words(plain[-1], 160 - len(f", de {who}. Antes de elegirlo: para quién es."))]) for who in authors[-1:]]
+    stages += [(who, [clip_words(plain[-1], 160 - len(f", de {who}. Antes de elegirlo: para quién es.") - (len(ident) + 2 if ident else 0))]) for who in authors[-1:]]
     for who, names in stages:
-        for parts in ((fmt, pages, age), (fmt, age), (age,), ()):
+        # El identificador de edición (solo si hay choque con otra ficha) no cae nunca.
+        for parts in ((ident, fmt, pages, age), (ident, fmt, age), (ident, age), (ident,)):
             facts = ', '.join(f for f in parts if f)
             for name in names:
                 for n in (2, 1):
@@ -1565,7 +1599,7 @@ def render_hub(data, books, template, page_number=1):
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
     title=book_title(b,same_author_books(data,b))
-    description=own_meta_description(b) or book_meta_description(data,b)
+    description=own_meta_description(b,data) or book_meta_description(data,b)
     own_before=own_text_section(b,data)
     cats=categories(data,b)
     upcoming=b in cached(data,'upcoming',lambda:upcoming_books(published_books(data)))

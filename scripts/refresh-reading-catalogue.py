@@ -412,6 +412,17 @@ def sin_tiempo_para_trasladar(origen):
     return True
 
 
+class ReglaRota(ValueError, RuntimeError):
+    """Una invariante propia del montaje no se cumple (contratos que no nombran libro o no se resuelven apartando,
+    cambios fuera de lo permitido). Con el mismo código y el mismo punto de guardado da lo mismo: 2/12, tres cargas
+    de ~1,5 h repitieron «Cambios fuera de los artefactos permitidos: []» con firma vacía hasta agotar la noche.
+    `main` la anota como fallo determinista para que el libro de la noche no la reintente con el mismo código."""
+
+    def __init__(self, firma, detalle):
+        super().__init__(detalle)
+        self.firma = firma
+
+
 class MontajeAplazado(publisher.publication.PrAbierta):
     """El montaje no cabe en lo que queda de job. No hay PR nueva: los datos siguen en `origen` (punto de guardado o
     PR anterior) y la siguiente carga los traslada con el job entero."""
@@ -960,7 +971,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
             break
         named, unattributed = reading_quarantine.split_flagged(failures, read_json(ROOT / reading_quarantine.CATALOGUE))
         if not named:
-            raise RuntimeError('check-reading-data falló en contratos que no nombran ningún libro: '
+            raise ReglaRota('regla: contratos sin libro', 'check-reading-data falló en contratos que no nombran ningún libro: '
                                + '; '.join(f['test'] for f in unattributed)[:600])
         if unattributed:
             # Se apartan primero los nombrados y se repite: el fallo sin libro suele ser consecuencia de ellos.
@@ -975,7 +986,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
         # igual en la vuelta anterior, nada cambió y la siguiente vuelta sería idéntica hasta el timeout del job
         # (R3-08 GPT, 25/11). Solo es avance que cambie la entrada de algún repetido (revertido → retirado, 16/11).
         if repeated and entradas(quarantined, named) == antes:
-            raise RuntimeError('check-reading-data falló en contratos que no se resuelven apartando libros: '
+            raise ReglaRota('regla: contratos sin resolver', 'check-reading-data falló en contratos que no se resuelven apartando libros: '
                                + '; '.join(f['test'] for f in failures)[:600])
         released = held_before - {h['libro']['id'] for h in quarantined}
         drop_orphan_pages(quarantined)
@@ -983,8 +994,20 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     quarantine_alert(report, quarantined)
     command('git', 'diff', '--check')
     paths = git_estado.rutas(ROOT)
-    if not paths or any(not publisher.allowed_path(p) for p in paths):
-        raise ValueError('Cambios fuera de los artefactos permitidos: ' + str([p for p in paths if not publisher.allowed_path(p)]))
+    if not paths:
+        # 2/12 (run 46766376883): un punto de guardado recuperado con 0 libros nuevos (todo ya en main o apartado)
+        # llegaba aquí sin diferencias y caía con «Cambios fuera de los artefactos permitidos: []»; la noche quedaba
+        # en rojo y el punto de guardado se recuperaba otra vez cada noche. Sin diferencias no hay nada que publicar.
+        print('Sin cambios frente a main tras reconstruir: no se abre PR' + (f'; se descarta {checkpoint}' if checkpoint else ''),
+              flush=True)
+        if replaced:
+            publisher.close_proposal(replaced, 'Reconstruida sobre el main actual no cambia nada: sus datos ya están en main. '
+                                     f'Se conserva la rama `{source}`.')
+        drop_checkpoint(checkpoint)
+        return
+    outside = [p for p in paths if not publisher.allowed_path(p)]
+    if outside:
+        raise ReglaRota('regla: rutas no permitidas', 'Cambios fuera de los artefactos permitidos: ' + str(outside))
     git_estado.preparar(ROOT, paths)
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     branch = publisher.publication.fresh_branch('automation/reading-catalogue-' + day + '-', cwd=ROOT)
@@ -1039,6 +1062,9 @@ def main(publish):
         # punto de guardado da lo mismo (1/12: tres cargas seguidas en 7 min con `portada corrupta`, noche agotada con
         # MAX_FALLIDOS y 900 libros sin publicar). La firma sale de los atributos del error, no de su texto.
         publisher.publication.anotar_fallo([firma_validacion(exc)])
+        raise
+    except ReglaRota as exc:
+        publisher.publication.anotar_fallo([exc.firma])
         raise
 
 
