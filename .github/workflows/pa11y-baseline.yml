@@ -111,6 +111,9 @@ jobs:
         uses: ./.github/actions/materializar
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+        if: steps.scope.outputs.run == 'true'
+        with:
+          parte: ${{ matrix.shard }}
 
       - name: Start local static server
         if: steps.scope.outputs.run == 'true'

@@ -117,6 +117,27 @@ class Reintentos(unittest.TestCase):
             server._get('u', abrir=abrir, dormir=dormir, reloj=lambda: t[0], plazo=20)
         self.assertLessEqual(t[0], 20)
 
+    def test_retry_after_en_forma_de_fecha_http(self):
+        import datetime
+        import email.utils
+        import urllib.error
+        dentro = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(seconds=60)
+        error = urllib.error.HTTPError('u', 429, 'x', {'Retry-After': email.utils.format_datetime(dentro, usegmt=True)}, None)
+        self.assertTrue(50 <= server._espera(error, 0) <= 60)
+        error = urllib.error.HTTPError('u', 429, 'x', {'Retry-After': 'mañana'}, None)
+        self.assertEqual(server._espera(error, 0), 1.0)
+
+    def test_cada_intento_bloquea_como_mucho_lo_que_queda_de_plazo(self):
+        import io
+        plazos = []
+
+        def abrir(url, timeout):
+            plazos.append(timeout)
+            return io.BytesIO(b'IMG')
+        server._get('u', abrir=abrir, dormir=lambda s: None, reloj=lambda: 0, plazo=5)
+        server._get('u', abrir=abrir, dormir=lambda s: None, reloj=lambda: 0, plazo=0)
+        self.assertEqual(plazos, [5, 30])
+
     def test_una_sola_descarga_por_portada_con_peticiones_simultaneas(self):
         import threading
         tmp = tempfile.TemporaryDirectory()
@@ -166,6 +187,23 @@ class Workflows(unittest.TestCase):
         self.assertIn('github.workflow', cache['key'])
         self.assertIn('github.job', cache['key'])
         self.assertTrue(cache['restore-keys'].strip().splitlines()[0].startswith(cache['key'].rsplit('${{ hashFiles', 1)[0]))
+
+    def test_cada_parte_de_una_matriz_guarda_su_propia_cache(self):
+        # Las partes de una matriz comparten workflow y job: sin `parte` en la clave, la primera en guardar fijaba su
+        # subconjunto de portadas y las demás volvían a pedir el resto a Pages en cada run (CodeRabbit, #1713).
+        import yaml
+        accion = yaml.safe_load((ROOT / '.github/actions/portadas-qa/action.yml').read_text(encoding='utf-8'))
+        cache = next(p['with'] for p in accion['runs']['steps'] if 'actions/cache' in str(p.get('uses', '')))
+        self.assertIn('inputs.parte', cache['key'])
+        falta = []
+        for wf in sorted((ROOT / '.github/workflows').glob('*.yml')):
+            for nombre, job in (yaml.safe_load(wf.read_text(encoding='utf-8')).get('jobs') or {}).items():
+                if not (job.get('strategy') or {}).get('matrix'):
+                    continue
+                for paso in job.get('steps') or []:
+                    if 'actions/portadas-qa' in str(paso.get('uses', '')) and 'matrix.' not in str((paso.get('with') or {}).get('parte', '')):
+                        falta.append(f'{wf.name}:{nombre}')
+        self.assertEqual(falta, [], 'pasar `with: parte: ${{ matrix.<eje> }}` a portadas-qa en los jobs con matriz')
 
     def test_ningun_workflow_usa_http_server_plano(self):
         plain = re.compile(r'python3? -m http\.server')

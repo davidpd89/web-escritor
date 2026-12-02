@@ -13,6 +13,8 @@ Uso (mismos argumentos que http.server): qa_static_server.py [PUERTO] [--bind H]
 from __future__ import annotations
 
 import argparse
+import datetime
+import email.utils
 import functools
 import mimetypes
 import os
@@ -51,6 +53,12 @@ def _espera(error: Exception, intento: int) -> float:
     retry_after = getattr(error, 'headers', None) and error.headers.get('Retry-After')
     if retry_after and retry_after.strip().isdigit():
         return float(retry_after)
+    if retry_after:  # también admite la forma de fecha HTTP (RFC 9110)
+        try:
+            fecha = email.utils.parsedate_to_datetime(retry_after)
+            return max(0.0, (fecha - datetime.datetime.now(datetime.timezone.utc)).total_seconds())
+        except (TypeError, ValueError):
+            pass
     return float(min(2 ** intento, 60))
 
 
@@ -59,7 +67,11 @@ def _get(url: str, *, abrir=urllib.request.urlopen, dormir=time.sleep, reloj=tim
     inicio, intento = reloj(), 0
     while True:
         try:
-            with abrir(url, timeout=30) as response:  # noqa: S310 (URL https del manifiesto)
+            # El plazo es total: cada intento solo puede bloquear lo que queda de él (sin plazo, 30 s por intento).
+            restante = plazo - (reloj() - inicio) if plazo else 30
+            if restante <= 0:
+                raise TimeoutError(f'plazo de {plazo} s agotado para {url}')
+            with abrir(url, timeout=min(30, restante)) as response:  # noqa: S310 (URL https del manifiesto)
                 return response.read()
         except urllib.error.HTTPError as error:
             if error.code not in REINTENTABLES:

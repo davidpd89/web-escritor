@@ -5,6 +5,13 @@ description: >
   fallaba con 404 y portadas sin decodificar. Las portadas son de solo añadir y con nombre versionado: una caché
   antigua nunca sirve bytes equivocados, solo le faltan las nuevas, que el servidor baja (con Retry-After) y esta
   acción guarda al terminar. Obligatoria en todo workflow que arranque el servidor (tests/test_qa_static_server.py).
+inputs:
+  parte:
+    description: >
+      Parte de la matriz (p. ej. matrix.shard). Obligatoria en jobs con matriz: cada parte pide portadas distintas y,
+      con una clave común, la primera en guardar fijaba su subconjunto para todas (revisión de CodeRabbit en #1713).
+    required: false
+    default: unica
 runs:
   using: composite
   steps:
@@ -15,8 +22,9 @@ runs:
         path: ~/.cache/qa-portadas
         # Una caché de Actions es inmutable: con una clave común, el primer job que la guardara dejaría su subconjunto
         # y los demás volverían a pedir a Pages el resto en cada run (revisión de Codex en #1713). Cada workflow y job
-        # guarda la suya; al cambiar el manifiesto parte de su propia copia anterior, que ya tiene casi todo lo que pide.
-        key: qa-portadas-v2-${{ github.workflow }}-${{ github.job }}-${{ hashFiles('data/reading-covers-store.json') }}
+        # guarda la suya (y cada parte de una matriz, la suya); al cambiar el manifiesto parte de su propia copia anterior, que ya tiene casi todo lo que pide.
+        key: qa-portadas-v2-${{ github.workflow }}-${{ github.job }}-${{ inputs.parte }}-${{ hashFiles('data/reading-covers-store.json') }}
         restore-keys: |
+          qa-portadas-v2-${{ github.workflow }}-${{ github.job }}-${{ inputs.parte }}-
           qa-portadas-v2-${{ github.workflow }}-${{ github.job }}-
           qa-portadas-v2-
