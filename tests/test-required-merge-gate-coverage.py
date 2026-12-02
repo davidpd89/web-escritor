@@ -33,7 +33,23 @@ assert not missing, (
 
 print("PASS required merge gate universal coverage")
 
-tools_workflow = (ROOT / ".github/workflows/tool-tests.yml").read_text(encoding="utf-8")
-assert "python -m unittest discover -s tests -p 'test_*.py'" in tools_workflow, (
-    "Tool engine tests must include underscore-named Python contracts"
+# 02/12/2026: tool-tests.yml repetía en serie toda la batería que la puerta ya corre en paralelo (2-3 h por PR,
+# un runner ocupado y sin confirmar fallos inestables; con checkout superficial además trataba la deriva de npm audit
+# como fallo de la PR). La batería completa vive solo en la puerta (PR) y en main-contratos.yml (main): ningún otro
+# workflow de pull_request la vuelve a lanzar entera.
+BATERIA = ("unittest discover -s tests -p 'test_*.py'", "for f in tests/test-*.py", "for f in tests/*.mjs",
+           "run-python-contracts.sh", "run-node-contracts.sh")
+PERMITIDOS = {"required-merge-gate.yml", "main-contratos.yml"}
+duplicados = []
+for wf in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
+    if wf.name in PERMITIDOS:
+        continue
+    # Sin comentarios: citar la puerta en un comentario no es lanzar la batería.
+    texto = "\n".join(l for l in wf.read_text(encoding="utf-8").splitlines() if not l.lstrip().startswith("#"))
+    if "pull_request" in texto and any(trozo in texto for trozo in BATERIA):
+        duplicados.append(wf.name)
+assert not duplicados, (
+    "Estos workflows de PR repiten la batería de contratos que ya corre la puerta (cola de Actions saturada): "
+    + ", ".join(duplicados)
 )
+print("PASS ningún workflow de PR duplica la batería de la puerta")

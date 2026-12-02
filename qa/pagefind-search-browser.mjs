@@ -6,7 +6,7 @@
 // eligibility function in isolation (see tests/test-build-pagefind-index.py
 // for that unit-level coverage).
 //
-// Lives under qa/ (not tests/) because it needs `playwright`: tool-tests.yml
+// Lives under qa/ (not tests/) because it needs `playwright`: the merge gate
 // runs every tests/*.mjs with plain Node and no npm install, so a Playwright
 // import there fails with ERR_MODULE_NOT_FOUND. qa/*.mjs browser suites are
 // only run by workflows that already do `npm ci` first (here:

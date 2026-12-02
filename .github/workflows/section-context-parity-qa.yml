@@ -9,7 +9,7 @@ name: Section context parity QA
 # copy so they can't silently drift. This needs Playwright (a real page,
 # real script execution), which is why it lives in qa/ with its own
 # npm ci + browser setup rather than in tests/ (those are dependency-free
-# by design -- see .github/workflows/tool-tests.yml).
+# by design -- see scripts/run-node-contracts.sh, run by the merge gate).
 
 on:
   pull_request:
