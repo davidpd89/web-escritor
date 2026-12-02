@@ -33,6 +33,8 @@ class Plan(unittest.TestCase):
         for suite in ('reflow', 'pa11y', 'lighthouse', 'visual'):
             self.assertTrue(plan(suite, ['scripts/ci_plan.py'])['run'], suite)
             self.assertTrue(plan(suite, ['.github/workflows/ci-plan.yml'])['run'], suite)
+            self.assertTrue(plan(suite, ['scripts/ci_plan.py'])['force'], suite)
+            self.assertFalse(plan(suite, ['index.html'])['force'], suite)
 
     def test_via_de_contenido_un_shard_y_sin_lighthouse(self):
         files = ['recomendaciones/libros/a/index.html', 'data/reading-texts/a.json']
@@ -99,6 +101,20 @@ class Workflows(unittest.TestCase):
                 self.assertIn("needs.plan.outputs.run != 'false'", job['if'], f'{wf}:{nombre}')
                 self.assertIn('!cancelled()', job['if'], f'{wf}:{nombre}')
 
+    def test_force_del_plan_llega_a_los_selectores(self):
+        # Codex #1724: si la PR solo cambia el plan, los pasos changes/sel no conocen esos ficheros y saltarían la
+        # auditoría aunque el plan pida la suite completa.
+        self.assertIn('value: ${{ jobs.plan.outputs.force }}',
+                      (ROOT / '.github/workflows/ci-plan.yml').read_text(encoding='utf-8'))
+        for wf, nombres in self.PESADOS.items():
+            jobs = self.jobs(wf)
+            for nombre in nombres:
+                pasos = [s for s in jobs[nombre]['steps'] if s.get('id') in ('changes', 'sel')]
+                self.assertTrue(pasos, f'{wf}:{nombre}')
+                for paso in pasos:
+                    texto = paso['run'] + str(paso.get('env', {}))
+                    self.assertIn('needs.plan.outputs.force', texto, f'{wf}:{nombre}:{paso["id"]}')
+
     def test_la_matriz_tiene_valor_por_defecto_si_el_plan_no_responde(self):
         for wf, nombre in (('sitewide-reflow-qa', 'reflow-shard'), ('pa11y-baseline', 'pa11y-shard')):
             shard = self.jobs(wf)[nombre]['strategy']['matrix']['shard']
@@ -125,7 +141,7 @@ class Workflows(unittest.TestCase):
         self.assertEqual((checkout['filter'], checkout['sparse-checkout'], checkout['fetch-depth']), ('blob:none', 'scripts', 0))
         self.assertIn('git archive "${BASE_SHA:-origin/main}" scripts', pasos[1]['run'])
         salidas = set(plan_wf[True]['workflow_call']['outputs'])  # yaml lee la clave `on` como True
-        self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget'})
+        self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget', 'force'})
 
 
 if __name__ == '__main__':

@@ -92,7 +92,8 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
          files: list[str] | None = None, lane: str | None = None, exists=None) -> dict:
     """Devuelve {'run': bool, 'shards': [...], 'lane': str, 'detail_budget': int, 'reason': str}."""
     full = FULL_SHARDS.get(suite, 1)
-    out = {'run': True, 'shards': list(range(full)), 'lane': 'full', 'detail_budget': DETAIL_BUDGET_MAIN, 'reason': ''}
+    out = {'run': True, 'shards': list(range(full)), 'lane': 'full', 'detail_budget': DETAIL_BUDGET_MAIN, 'reason': '',
+           'force': False}
     if event != 'pull_request' or not base:
         out['reason'] = f'evento {event or "desconocido"}: suite completa'
         return out
@@ -107,8 +108,9 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
     out['detail_budget'] = DETAIL_BUDGET_PR
     out['shards'] = list(range(PR_SHARDS.get(suite, 1)))
     if any(f in PLAN_FILES for f in files):
-        out['reason'] = 'la PR cambia el propio plan: suite completa'
-        return out
+        # force: los selectores de cada workflow (changes/sel) no conocen los ficheros del plan y saltarían la
+        # auditoría; con force=true la corren igual (Codex, #1724).
+        return {**out, 'force': True, 'reason': 'la PR cambia el propio plan: suite completa'}
 
     if suite == 'reflow':
         run, reason = reflow_selector.classify(files)
@@ -145,7 +147,8 @@ def main() -> int:
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
             fh.write(f"run={run}\nshards={json.dumps(result['shards'])}\ntotal={len(result['shards'])}\n"
-                     f"lane={result['lane']}\ndetail_budget={result['detail_budget']}\n")
+                     f"lane={result['lane']}\ndetail_budget={result['detail_budget']}\n"
+                     f"force={'true' if result.get('force') else 'false'}\n")
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as fh:
             fh.write(f"### Plan de CI ({suite}): {'se ejecuta' if result['run'] else 'no aplica'}, "

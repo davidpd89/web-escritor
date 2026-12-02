@@ -31,6 +31,8 @@ on:
         value: ${{ jobs.plan.outputs.lane }}
       detail_budget:
         value: ${{ jobs.plan.outputs.detail_budget }}
+      force:
+        value: ${{ jobs.plan.outputs.force }}
 
 permissions:
   contents: read
@@ -45,6 +47,7 @@ jobs:
       total: ${{ steps.plan.outputs.total }}
       lane: ${{ steps.plan.outputs.lane }}
       detail_budget: ${{ steps.plan.outputs.detail_budget }}
+      force: ${{ steps.plan.outputs.force }}
     steps:
       - name: Checkout (solo scripts, sin blobs)
         uses: actions/checkout@v7

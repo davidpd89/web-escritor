@@ -97,7 +97,13 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.sha }}
-        run: python3 scripts/ci-select-reflow.py
+          PLAN_FORCE: ${{ needs.plan.outputs.force }}
+        run: |
+          if [ "$PLAN_FORCE" = "true" ]; then  # la PR cambia el plan: auditar igual
+            printf 'run=true\nreason=la PR cambia el plan de CI\n' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 scripts/ci-select-reflow.py
 
       - name: Content lane (solo contenido generado => muestra de páginas)
         id: lane
