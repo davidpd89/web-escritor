@@ -574,7 +574,7 @@ def chat(question, port, wait_min, follow_up):
     import browser_common as bc
     from playwright.sync_api import sync_playwright
     p = sync_playwright().start()
-    pg = None
+    pg = owned = None
     try:
         target, turn = cc.browser_target()
         message, n = question, 0
@@ -585,6 +585,9 @@ def chat(question, port, wait_min, follow_up):
                     if not browser.contexts:
                         raise RuntimeError('CDP sin contexto ChatGPT')
                     pg = browser.contexts[0].new_page()
+                    # 02/12: la pestaña se anota como propia (id CDP + PID). Sin eso, `close_if_idle` de OTRO proceso en el mismo Edge la veía
+                    # ajena y cerraba el navegador a media respuesta (autores con TargetClosedError en bucle mientras corrían las editoriales).
+                    owned = bc.register_owned(pg, target)
                     pg.goto(cc.PROJECT_URL, wait_until='domcontentloaded', timeout=40000)
                     pg.wait_for_timeout(6000)
                     if 'auth' in pg.url or 'login' in pg.url or cc._login_button_visible(pg):
@@ -606,6 +609,7 @@ def chat(question, port, wait_min, follow_up):
             if pg is not None:
                 pg.close()
         finally:
+            bc.forget_owned(owned)
             p.stop()
         cc._close_dedicated_if_idle()
 
