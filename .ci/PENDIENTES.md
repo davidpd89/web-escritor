@@ -5,6 +5,8 @@ Leyenda: `[ ]` pendiente · `[~]` en curso o esperando a la CI · `[x]` hecho y 
 
 ## P0: tiempos de CI y salir del bucle de 3 h
 
+- [x] 02/12 13:30: los python-tests «fallidos» de #1709-#1718 son runs de tool-tests **cancelados** (no hay ningún test rojo). Los quita #1711. Cola: 94 en espera y 12 en curso.
+
 - [~] content-indexes en 3 grupos paralelos (#1718); bajaría de unos 30 a unos 12 min.
 - [~] #1711: el test de lotes dependía de tool-tests.yml y daba 0 lotes; ahora usa un workflow sintético (93d8d6c4dec). 02/12 12:20: había 116 runs en cola por «Tool engine tests» (unittest de toda la batería en serie, sin timeout, 3 h por PR). Cancelé 9 de esos runs, que no son obligatorios ni los espera la puerta. Al fusionar #1711 desaparece.
 - [~] Fragmentos dinámicos de la QA con un job `plan` (#1717).
@@ -16,13 +18,17 @@ Leyenda: `[ ]` pendiente · `[~]` en curso o esperando a la CI · `[x]` hecho y 
 
 - [~] Vetados: «El camino correcto de la vida» y Ediciones Gerbe (`data/reading-vetados.json`, #1719). Tests locales de vetados y cuarentena en verde; `test_reading_quarantine.py` lanza la batería entera y se deja a la CI. Tras fusionar, la carga los pasa a borrador. Hay que comprobar que las fichas desaparecen.
 - [~] Textos únicos de libros, autores y editoriales nuevos (GPT y APIs).
-  - Editoriales: #1721, con `scripts/reading-publisher-texts.py` (144 sellos pendientes) y pintado en la ficha. Tests en verde. Faltan la prueba real con GPT (1 sello) y el bucle.
-  - Autores: 798 pendientes. La prueba de 1 autor está en marcha; después, el bucle `run --port 9261 --hours 12`.
+  - [x] Detector de respuestas de ChatGPT roto el 02/12 (el DOM pasó a `[data-dil-response]`): esperaba 1.500 s con la respuesta en pantalla. Arreglado en RRSS 28e5fb1e (`tools/chatgpt_consult.py`): selector nuevo, lectura del backend si ningún selector la ve, y el backend ya no devuelve la respuesta anterior. La tarea nocturna `web-escritor-textos` (libros) murió por esto a las 04:20 con RuntimeError; esta noche ya carga el arreglo: comprobar `bucle.log` el 03/12.
+  - [~] #1722: (1) `chat()` registra su pestaña con `register_owned` y la olvida al acabar: el `close_if_idle` de otro proceso en el mismo Edge cerraba el navegador a media respuesta (autores con TargetClosedError en bucle, 02/12). (2) Un lote que falla 2 veces seguidas se aparta hasta el final de la sesión (el 02/12 se repitió el mismo lote de 00:05 a 04:20). Tests 5/5 en verde (2 rojos sin el arreglo).
+  - Editoriales: **aparcado por decisión de David (02/12)** hasta que libros y autores funcionen al 100 % y automatizados; luego se adapta su visualización como la de los otros. #1721 queda abierta (no rompe nada) y se fusiona al final. `bucle_fichas.py` solo corre autores.
+  - Autores: 798 pendientes. Bucle en marcha (`bucle_fichas.py`, 9261, perfil `.edge-gpt-9261` vía `RRSS_CHATGPT_EDGE_PROFILE`, para que al reabrirse no use el perfil de libros). Guardados el 02/12: jane-austen, george-orwell, j-k-rowling, stephen-king.
+  - Libros: no relanzado a mano el 02/12 porque hay una publicación del usuario en curso; la tarea de las 00:05 ya carga el arreglo del detector. Comprobar `bucle.log` el 03/12.
   - Altas nuevas: los bucles toman primero los pendientes; falta enlazarlos a la carga nocturna.
 - [ ] Tras #1712 y #1713: relanzar los textos de #1706.
 
 ## Hosting
 
+- [~] #1716 sitemap índice: el smoke de staging sigue `/sitemap.xml` y comprueba cada hijo (PASS staging y producción; detecta un hijo 404 en local). Hallazgos de CodeQL/Sonar corregidos (doble decodificación, comparación exacta de URL, asserts de nulos, NOSONAR del espacio de nombres XML).
 - [~] Workers como primario (#1709). Después, una PR de corte con `config/workers-reparto.json`.
 
 ## Revisiones
@@ -33,7 +39,7 @@ Leyenda: `[ ]` pendiente · `[~]` en curso o esperando a la CI · `[x]` hecho y 
 
 ## Fusiones en serie
 
-Orden: #1711, #1710 (después update-branch de #1702), #1712, #1713, #1709, #1714, #1715, #1716, #1717, #1718 la PR de vetados (#1719), la de metas (#1720) y la de textos de editorial (#1721).
+Orden: #1711, #1710 (después update-branch de #1702), #1712, #1713, #1722, #1709, #1714, #1715, #1716, #1717, #1718, la PR de vetados (#1719), la de metas (#1720) y, al final, la de textos de editorial (#1721).
 Antes de cada una: `carga_en_curso.py`, leer los revisores y comprobar que queda MERGED.
 
 ## Visibilidad e ingresos
