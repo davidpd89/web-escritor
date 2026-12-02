@@ -580,19 +580,27 @@ def refresh(*, publish=False):
     return result
 
 
-def sin_altas_por_espacio(day):
+def sin_altas_por_espacio(day, motivo='espacio'):
     """0 altas por el freno de espacio no es un fallo de código (no despierta al reparador), pero tampoco puede
     pasar en silencio: del 27/11 al 02/12 la carga corrió noches enteras sin dar altas y nadie lo vio.
-    Anotación roja en el run, línea en el resumen e issue `aviso-carga` (una, con un comentario por noche)."""
-    text = (f'Carga sin altas el {day}: el sitio pasa del freno de {presupuesto.FRENO_MB} MB de GitHub Pages '
-            '(clase presupuesto). Siguen precios y fechas. Salida: corte del apex a Workers '
-            '(docs/CLOUDFLARE-WORKERS-REPARTO.md), que quita el freno con un cambio de config/workers-reparto.json y el DNS.')
+    Anotación roja en el run, línea en el resumen e issue `aviso-carga` (una, con un comentario por noche).
+    `motivo='sin-medida'`: no hay medida del último despliegue (no se sabe si cabe); el aviso lo dice así."""
+    if motivo == 'sin-medida':
+        text = (f'Carga sin altas el {day}: no hay medida del último despliegue (artefacto presupuesto-sitio) y sin '
+                'ella no se dan altas (clase presupuesto). Siguen precios y fechas. Salida: que deploy-pages.yml '
+                'vuelva a terminar y suba la medida.')
+        titulo = 'Carga sin altas: falta la medida del sitio'
+    else:
+        text = (f'Carga sin altas el {day}: el sitio pasa del freno de {presupuesto.FRENO_MB} MB de GitHub Pages '
+                '(clase presupuesto). Siguen precios y fechas. Salida: corte del apex a Workers '
+                '(docs/CLOUDFLARE-WORKERS-REPARTO.md), que quita el freno con un cambio de config/workers-reparto.json y el DNS.')
+        titulo = 'Carga sin altas: sitio lleno (freno de espacio de Pages)'
     print(f'::error::{text}', flush=True)
     summary = os.environ.get('GITHUB_STEP_SUMMARY')
     if summary:
         with open(summary, 'a', encoding='utf-8') as fh:
             fh.write(text + '\n')
-    open_issue('Carga sin altas: sitio lleno (freno de espacio de Pages)', text, label='aviso-carga')
+    open_issue(titulo, text, label='aviso-carga')
 
 
 def degrade(phase, exc, kept):
@@ -664,7 +672,7 @@ def amazon_intake(config, publish):
                 # Tope diario propio ya alcanzado: no es sitio lleno ni pide migrar.
                 print(f'::notice::Sin altas el {day}: tope diario READING_TOPE_ALTAS_DIA alcanzado.', flush=True)
             else:
-                sin_altas_por_espacio(day)
+                sin_altas_por_espacio(day, motivo)
             return {'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': 'amazon_catalogo',
                                                                    'degradada': 'tope' if motivo == 'tope' else 'presupuesto'}}
     # La prueba solo comprueba credenciales y fuentes con unas pocas peticiones: ni transforma ni gasta cuota.

@@ -14,6 +14,9 @@ Tras el corte del apex (docs/CLOUDFLARE-WORKERS-REPARTO.md) el dominio lo sirven
 tamaño total: el límite es de ficheros por Worker y lo reparte `reparto_workers.py`. Entonces ni el despliegue falla
 por pasar de 900 MB ni la carga frena por espacio (02/12: con 881 MB la carga llevaba noches con cupo 0 sin fallar).
 El corte lo marca el propio plan (`host` igual a `zona` y `bloqueante`), así basta un cambio de configuración.
+Para el presupuesto, además, el apex no puede seguir en Pages: si el primer despliegue tras el cambio falla y
+repone el DNS, el plan dice «primario» pero Pages sirve el dominio, y la carga tiene que seguir frenando
+(`primario_efectivo`).
 
     python scripts/presupuesto_sitio.py medir --dist .preview-dist --out presupuesto-sitio.json
 """
@@ -23,6 +26,8 @@ import os
 import subprocess
 import sys
 import tempfile
+import urllib.error
+import urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import gh_listas  # noqa: E402
@@ -45,6 +50,32 @@ def workers_primario(plan_path=PLAN_WORKERS):
         return False
     return (isinstance(plan, dict) and bool(plan.get('host')) and plan.get('host') == plan.get('zona')
             and plan.get('bloqueante') is True)
+
+
+def sirve_pages(host, abrir=urllib.request.urlopen):
+    """True si GitHub Pages contesta por `host` (cabecera x-github-request-id o server GitHub.com). Sin respuesta =
+    True: ante la duda, el freno de espacio sigue (fallar cerrado)."""
+    try:
+        with abrir(urllib.request.Request(f'https://{host}/version.json', method='HEAD',
+                                          headers={'User-Agent': 'presupuesto-sitio'}), timeout=20) as r:
+            cab = {k.lower(): v for k, v in r.headers.items()}
+    except urllib.error.HTTPError as e:
+        cab = {k.lower(): v for k, v in (e.headers or {}).items()}
+    except (urllib.error.URLError, OSError, ValueError):
+        return True
+    return 'x-github-request-id' in cab or cab.get('server', '').lower().startswith('github')
+
+
+def primario_efectivo(plan_path=PLAN_WORKERS, abrir=urllib.request.urlopen):
+    """Workers primario según el plan y además el apex ya no lo sirve Pages. Es lo que decide el freno de la carga."""
+    if not workers_primario(plan_path):
+        return False
+    host = json.loads(Path(plan_path).read_text(encoding='utf-8'))['host']
+    if sirve_pages(host, abrir):
+        print(f'::warning::El plan dice Workers primario pero {host} lo sigue sirviendo Pages (corte sin completar): '
+              'se aplica el freno de espacio.', flush=True)
+        return False
+    return True
 
 
 def publicados(catalogo):
@@ -158,7 +189,7 @@ def _ledger(work):
 
 
 def cupo_de_hoy(work, day, libros_ahora, primario=None):
-    if workers_primario() if primario is None else primario:
+    if primario_efectivo() if primario is None else primario:
         tope, hechas = tope_dia(), _ledger(work).get(day, 0)
         cupo = SIN_FRENO if tope is None else max(0, tope - hechas)
         print(f'Presupuesto del sitio: Workers primario, sin freno de espacio ({"sin tope" if tope is None else f"tope {tope}, hechas hoy {hechas}"})',
@@ -184,7 +215,7 @@ def motivo_sin_cupo(work, day, libros_ahora, primario=None):
     tope, hechas = tope_dia(), _ledger(work).get(day, 0)
     if tope is not None and hechas >= tope:
         return 'tope'
-    if workers_primario() if primario is None else primario:
+    if primario_efectivo() if primario is None else primario:
         return 'tope'
     return 'espacio' if ultima_medida() else 'sin-medida'
 

@@ -266,5 +266,60 @@ class WorkersPrimario(unittest.TestCase):
                 self.assertEqual(ps.main(args), 0)
 
 
+
+class _Resp:
+    def __init__(self, headers):
+        self.headers = headers
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+
+class PrimarioEfectivo(unittest.TestCase):
+    """Un corte fallido repone el DNS a Pages pero deja el plan en «primario»: la carga tiene que seguir frenando."""
+
+    def _plan(self, tmp):
+        path = Path(tmp) / 'plan.json'
+        path.write_text(json.dumps({'host': 'davidportodiaz.com', 'zona': 'davidportodiaz.com', 'bloqueante': True}),
+                        encoding='utf-8')
+        return path
+
+    def test_pages_headers_or_no_answer_keep_the_brake(self):
+        self.assertTrue(ps.sirve_pages('x.com', lambda *a, **k: _Resp({'X-GitHub-Request-Id': '1'})))
+        self.assertTrue(ps.sirve_pages('x.com', lambda *a, **k: _Resp({'Server': 'GitHub.com'})))
+        self.assertFalse(ps.sirve_pages('x.com', lambda *a, **k: _Resp({'Server': 'cloudflare'})))
+
+        def caido(*a, **k):
+            raise ps.urllib.error.URLError('sin red')
+        self.assertTrue(ps.sirve_pages('x.com', caido))
+
+    def test_primary_plan_counts_only_once_pages_no_longer_serves_the_apex(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            plan = self._plan(tmp)
+            self.assertFalse(ps.primario_efectivo(plan, lambda *a, **k: _Resp({'Server': 'GitHub.com'})))
+            self.assertTrue(ps.primario_efectivo(plan, lambda *a, **k: _Resp({'Server': 'cloudflare'})))
+
+    def test_pilot_plan_never_asks_the_network(self):
+        def no(*a, **k):
+            raise AssertionError('no debe consultar el apex')
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'plan.json'
+            path.write_text(json.dumps({'host': 'piloto.x.com', 'zona': 'x.com', 'bloqueante': False}), encoding='utf-8')
+            self.assertFalse(ps.primario_efectivo(path, no))
+
+    def test_missing_measurement_has_its_own_warning(self):
+        with patch.object(refresh, 'open_issue') as issue, patch.dict(refresh.os.environ, {}, clear=False):
+            refresh.os.environ.pop('GITHUB_STEP_SUMMARY', None)
+            refresh.sin_altas_por_espacio('2026-12-02', 'sin-medida')
+            titulo, texto = issue.call_args[0][:2]
+            self.assertIn('falta la medida', titulo)
+            self.assertNotIn('pasa del freno', texto)
+            refresh.sin_altas_por_espacio('2026-12-02', 'espacio')
+            self.assertIn('sitio lleno', issue.call_args[0][0])
+
+
 if __name__ == '__main__':
     unittest.main()

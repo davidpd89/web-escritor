@@ -178,6 +178,8 @@ jobs:
         run: touch .preview-dist/.nojekyll
 
       - name: Configure Pages
+        # Con Workers primario Pages es respaldo: un fallo de su API no puede impedir la publicación en Workers.
+        continue-on-error: ${{ steps.plan.outputs.primario == 'true' }}
         uses: actions/configure-pages@v6
 
       - name: Upload artifact
@@ -192,20 +194,25 @@ jobs:
       # config/workers-reparto.json (núcleo con dominio propio + fragmentos por ruta de prefijo). Se reparte y
       # valida siempre (avisa al acercarse al tope de ficheros por Worker); solo se despliega con el token.
       # Mientras el plan diga bloqueante=false (host piloto, noindex), un fallo avisa y no frena Pages.
+      # Con Workers primario el despliegue va en el job `deploy` (grupo pages-deploy, no cancelable), junto a la
+      # comprobación del SHA exacto: aquí un build más nuevo podría publicar su SHA en el apex en mitad de la
+      # comprobación de otro run. Aquí solo se reparte para validar.
       - name: Split artifact for Cloudflare Workers
         run: python scripts/reparto_workers.py repartir --dist .preview-dist --out "$RUNNER_TEMP/workers"
 
-      - name: Deploy split artifact to Cloudflare Workers
+      - name: Deploy split artifact to Cloudflare Workers mirror
+        if: steps.plan.outputs.primario != 'true'
         timeout-minutes: 20
-        # Espejo en staging: ni un timeout del paso tumba Pages. Con Workers primario (corte del apex) sí bloquea.
-        continue-on-error: ${{ steps.plan.outputs.primario != 'true' }}
+        # Espejo en staging: ni un timeout del paso tumba Pages.
+        continue-on-error: true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: python scripts/reparto_workers.py desplegar --repartido "$RUNNER_TEMP/workers"
 
       - name: Smoke test Workers mirror (non-blocking while staging)
-        continue-on-error: ${{ steps.plan.outputs.primario != 'true' }}
+        if: steps.plan.outputs.primario != 'true'
+        continue-on-error: true
         env:
           CF_TOKEN_SET: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
           CANONICAL_ORIGIN: https://davidportodiaz.com
@@ -231,14 +238,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        # Con Workers primario Pages es respaldo: si pasa de 1 GB falla aquí sin frenar el humo del dominio.
-        continue-on-error: ${{ needs.build.outputs.primario == 'true' }}
-        uses: actions/deploy-pages@v5
-
-      # La verificación va en este job: el grupo pages-deploy solo cubre `deploy` y, en un job aparte, otro
-      # despliegue podía publicar un SHA más nuevo antes de verificar este (#1391).
+      # La publicación y la verificación van en este job: el grupo pages-deploy solo cubre `deploy` y, en un job
+      # aparte, otro despliegue podía publicar un SHA más nuevo antes de verificar este (#1391). Vale igual para
+      # Workers cuando es el hosting primario.
       - name: Checkout deployed SHA
         uses: actions/checkout@v7
         with:
@@ -252,6 +254,47 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: '22'
+
+      # Workers primario: se publica el mismo artefacto que Pages (github-pages) repartido por Workers.
+      - name: Download built artifact for Workers
+        if: needs.build.outputs.primario == 'true'
+        uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/pages-artifact
+
+      - name: Split artifact for Cloudflare Workers
+        if: needs.build.outputs.primario == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/dist"
+          tar -xf "$RUNNER_TEMP/pages-artifact/artifact.tar" -C "$RUNNER_TEMP/dist"
+          python3 scripts/reparto_workers.py repartir --dist "$RUNNER_TEMP/dist" --out "$RUNNER_TEMP/workers"
+
+      - name: Deploy split artifact to Cloudflare Workers (production)
+        id: workers
+        if: needs.build.outputs.primario == 'true'
+        timeout-minutes: 20
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 scripts/reparto_workers.py desplegar --repartido "$RUNNER_TEMP/workers"
+
+      # Si el paso anterior muere o lo cancelan con el DNS del apex liberado y el núcleo sin publicar, el registro
+      # en disco (dns-liberado.json) devuelve el apex a su origen anterior. Sin registro no hace nada.
+      - name: Restore apex DNS after an interrupted Workers deploy
+        if: needs.build.outputs.primario == 'true' && (failure() || cancelled())
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 scripts/reparto_workers.py reponer --repartido "$RUNNER_TEMP/workers"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        # Con Workers primario Pages es respaldo: si pasa de 1 GB falla aquí sin frenar el humo del dominio.
+        continue-on-error: ${{ needs.build.outputs.primario == 'true' }}
+        uses: actions/deploy-pages@v5
 
       - name: Smoke test exact public production release
         env:

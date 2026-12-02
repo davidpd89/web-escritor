@@ -265,9 +265,13 @@ def _api(metodo, ruta, token, cuerpo=None):
         return json.load(r)['result']
 
 
-def sincronizar_rutas(resumen, token, api=_api):
+def sincronizar_rutas(resumen, token, api=_api, fase='todo'):
     """Deja en la zona exactamente las rutas del plan para su host. Cambiar de Worker es un PUT (sin hueco) y las
-    rutas sobrantes se borran al final: si `x/a*` pasa a `x/ab*` y `x/ac*`, las nuevas ya existen al borrar la vieja."""
+    rutas sobrantes se borran al final: si `x/a*` pasa a `x/ab*` y `x/ac*`, las nuevas ya existen al borrar la vieja.
+
+    `fase='crear'` solo crea y mueve (va antes del núcleo: los fragmentos ya tienen sus ficheros, así una URL que
+    sale del núcleo nunca queda en su 404); `fase='borrar'` solo quita las sobrantes (va después del núcleo: una URL
+    que vuelve al núcleo no pierde su ruta antes de que el núcleo la tenga)."""
     zona = api('GET', f'/zones?name={resumen["zona"]}', token)[0]['id']
     actuales = api('GET', f'/zones/{zona}/workers/routes', token)
     deseadas = dict(resumen['rutas'])
@@ -277,44 +281,98 @@ def sincronizar_rutas(resumen, token, api=_api):
             continue  # rutas de otros hosts (staging de otros proyectos): no se tocan
         if r['pattern'] in deseadas:
             script = deseadas.pop(r['pattern'])
-            if r.get('script') != script:
+            if r.get('script') != script and fase != 'borrar':
                 api('PUT', f'/zones/{zona}/workers/routes/{r["id"]}', token, {'pattern': r['pattern'], 'script': script})
                 hecho.append(f'mover {r["pattern"]} -> {script}')
         else:
             sobrantes.append(r)
-    for patron, script in deseadas.items():
-        api('POST', f'/zones/{zona}/workers/routes', token, {'pattern': patron, 'script': script})
-        hecho.append(f'crear {patron} -> {script}')
-    for r in sobrantes:
-        api('DELETE', f'/zones/{zona}/workers/routes/{r["id"]}', token)
-        hecho.append(f'borrar {r["pattern"]}')
+    if fase != 'borrar':
+        for patron, script in deseadas.items():
+            api('POST', f'/zones/{zona}/workers/routes', token, {'pattern': patron, 'script': script})
+            hecho.append(f'crear {patron} -> {script}')
+    if fase != 'crear':
+        for r in sobrantes:
+            api('DELETE', f'/zones/{zona}/workers/routes/{r["id"]}', token)
+            hecho.append(f'borrar {r["pattern"]}')
     return hecho
 
 
-def liberar_host(resumen, token, api=_api):
+REGISTRO_DNS = 'dns-liberado.json'
+
+
+def _guardar(registro, entradas):
+    """Escritura atómica: un corte del proceso no deja el registro de vuelta atrás a medias."""
+    registro = Path(registro)
+    tmp = registro.with_suffix('.tmp')
+    tmp.write_text(json.dumps(entradas, indent=2, ensure_ascii=False), encoding='utf-8')
+    os.replace(tmp, registro)
+
+
+def liberar_host(resumen, token, registro, api=_api):
     """Borra los registros DNS del host que no son de un Worker (p. ej. los A del apex hacia GitHub Pages).
 
     El dominio personalizado del núcleo no se crea si el host ya tiene registros externos: sin esto, el corte del
     apex exigía borrarlos a mano y dejaba el sitio caído hasta el despliegue. Se llama justo antes del núcleo (los
-    fragmentos ya están subidos) y devuelve lo borrado para reponerlo si el despliegue falla."""
+    fragmentos y sus rutas ya están) y, antes de borrar nada, deja en `registro` (disco) lo que va a borrar: si el
+    proceso muere o lo cancelan, `reponer` (paso `if: failure() || cancelled()` del workflow) lo devuelve. Un fallo
+    a mitad repone lo ya borrado antes de propagar el error."""
     zona = api('GET', f'/zones?name={resumen["zona"]}', token)[0]['id']
-    borrados = []
+    externos = []
     for tipo in ('A', 'AAAA', 'CNAME'):
         for r in api('GET', f'/zones/{zona}/dns_records?type={tipo}&name={resumen["host"]}', token):
             if r.get('name') != resumen['host'] or (r.get('meta') or {}).get('origin_worker_id'):
                 continue  # el registro que gestiona el propio Worker se queda
-            api('DELETE', f'/zones/{zona}/dns_records/{r["id"]}', token)
-            borrados.append({k: r[k] for k in ('type', 'name', 'content', 'proxied', 'ttl') if k in r})
-    return borrados
+            externos.append(r)
+    if not externos:
+        return []
+    entradas = [{'id': r['id'], 'borrado': False,
+                 'registro': {k: r[k] for k in ('type', 'name', 'content', 'proxied', 'ttl') if k in r}}
+                for r in externos]
+    _guardar(registro, entradas)  # primero el registro duradero, luego el borrado
+    try:
+        for e in entradas:
+            api('DELETE', f'/zones/{zona}/dns_records/{e["id"]}', token)
+            e['borrado'] = True
+            _guardar(registro, entradas)
+    except BaseException:
+        _reponer_seguro(resumen, token, registro, api)
+        raise
+    return [e['registro'] for e in entradas]
 
 
-def reponer_host(resumen, token, borrados, api=_api):
-    """Vuelta atrás de `liberar_host`: el sitio sigue en su origen anterior si el núcleo no llega a desplegarse."""
-    if not borrados:
-        return
-    zona = api('GET', f'/zones?name={resumen["zona"]}', token)[0]['id']
-    for r in borrados:
-        api('POST', f'/zones/{zona}/dns_records', token, r)
+def reponer_host(resumen, token, registro, api=_api):
+    """Vuelta atrás de `liberar_host` desde el registro en disco: el sitio sigue en su origen anterior si el núcleo
+    no llega a desplegarse. Cada registro se intenta por separado; los que fallan se quedan en el registro para el
+    siguiente intento y se devuelven como error. Sin fallos, el registro se borra."""
+    registro = Path(registro)
+    if not registro.exists():
+        return []
+    entradas = json.loads(registro.read_text(encoding='utf-8'))
+    pendientes = [e for e in entradas if e.get('borrado')]
+    errores, quedan = [], []
+    if pendientes:
+        zona = api('GET', f'/zones?name={resumen["zona"]}', token)[0]['id']
+        for e in pendientes:
+            try:
+                api('POST', f'/zones/{zona}/dns_records', token, e['registro'])
+            except Exception as exc:  # noqa: BLE001 — se intenta el resto y se informa de todos
+                errores.append(f'{e["registro"].get("type")} {e["registro"].get("name")}: {exc}')
+                quedan.append(e)
+    if quedan:
+        _guardar(registro, quedan)
+    else:
+        registro.unlink()
+    return errores
+
+
+def _reponer_seguro(resumen, token, registro, api=_api):
+    """Reposición dentro de un `except`: informa de sus fallos sin tapar el error original."""
+    try:
+        errores = reponer_host(resumen, token, registro, api)
+    except Exception as exc:  # noqa: BLE001
+        errores = [str(exc)]
+    for x in errores:
+        print(f'::error::No se pudo reponer el DNS del host ({x}); queda en {registro} para `reponer`', flush=True)
 
 
 def borrar_huerfanos(resumen, token, cuenta, api=_api):
@@ -346,30 +404,38 @@ def validar_resumen(resumen):
     return resumen
 
 
-def desplegar(repartido, token):
+def desplegar(repartido, token, api=_api, wrangler=None):
     repartido = Path(repartido)
     resumen = validar_resumen(json.loads((repartido / 'reparto.json').read_text(encoding='utf-8')))
-    # Fragmentos antes que el núcleo y rutas al final: una ruta nunca apunta a un Worker sin sus ficheros.
-    orden = [w for w in resumen['workers'] if w != resumen['nucleo']] + [resumen['nucleo']]
-    for w in orden:
-        liberados = []
-        if w == resumen['nucleo']:
-            liberados = liberar_host(resumen, token)
-            for r in liberados:
-                print(f'liberar host: borrar {r["type"]} {r["name"]} -> {r["content"]}')
-        print(f'::group::wrangler deploy {w} ({resumen["workers"][w]} ficheros)')
-        try:
-            subprocess.run(['npx', '--yes', WRANGLER, 'deploy', '--config', str(repartido / w / 'wrangler.jsonc')],
-                           check=True, shell=os.name == 'nt')
-        except subprocess.CalledProcessError:
-            reponer_host(resumen, token, liberados)  # el host vuelve a su origen anterior
-            raise
-        print('::endgroup::')
-    for linea in sincronizar_rutas(resumen, token):
+    registro = repartido / REGISTRO_DNS
+    wrangler = wrangler or _wrangler
+    # Orden sin hueco: fragmentos, rutas nuevas o movidas (apuntan a Workers que ya tienen sus ficheros), núcleo y,
+    # al final, las rutas sobrantes. Si algo falla antes del núcleo, el núcleo anterior sigue entero.
+    for w in [w for w in resumen['workers'] if w != resumen['nucleo']]:
+        wrangler(repartido, w, resumen)
+    for linea in sincronizar_rutas(resumen, token, api=api, fase='crear'):
         print(linea)
-    for nombre in borrar_huerfanos(resumen, token, os.environ['CLOUDFLARE_ACCOUNT_ID']):
+    for r in liberar_host(resumen, token, registro, api=api):
+        print(f'liberar host: borrar {r["type"]} {r["name"]} -> {r["content"]}')
+    try:
+        wrangler(repartido, resumen['nucleo'], resumen)
+    except BaseException:
+        _reponer_seguro(resumen, token, registro, api)  # el host vuelve a su origen anterior (también si se interrumpe)
+        raise
+    if registro.exists():
+        registro.unlink()  # el núcleo ya sirve el host: no hay nada que reponer
+    for linea in sincronizar_rutas(resumen, token, api=api, fase='borrar'):
+        print(linea)
+    for nombre in borrar_huerfanos(resumen, token, os.environ['CLOUDFLARE_ACCOUNT_ID'], api=api):
         print(f'borrar Worker huérfano {nombre}')
     return resumen
+
+
+def _wrangler(repartido, w, resumen):
+    print(f'::group::wrangler deploy {w} ({resumen["workers"][w]} ficheros)')
+    subprocess.run(['npx', '--yes', WRANGLER, 'deploy', '--config', str(Path(repartido) / w / 'wrangler.jsonc')],
+                   check=True, shell=os.name == 'nt')
+    print('::endgroup::')
 
 
 def humo(resumen, abrir=urllib.request.urlopen):
@@ -395,7 +461,9 @@ def main(argv=None):
     p = sub.add_parser('planificar'); p.add_argument('--dist', required=True); p.add_argument('--escribir', action='store_true')
     r = sub.add_parser('repartir'); r.add_argument('--dist', required=True); r.add_argument('--out', required=True)
     d = sub.add_parser('desplegar'); d.add_argument('--repartido', required=True)
-    for s in (p, r, d):
+    rp = sub.add_parser('reponer', help='devuelve el DNS liberado si el despliegue murió o lo cancelaron')
+    rp.add_argument('--repartido', required=True)
+    for s in (p, r, d, rp):
         s.add_argument('--plan', default=str(PLAN))
     a = ap.parse_args(argv)
     plan = leer_plan(a.plan)
@@ -422,6 +490,17 @@ def main(argv=None):
     if not token or not os.environ.get('CLOUDFLARE_ACCOUNT_ID'):
         print('Sin CLOUDFLARE_API_TOKEN/CLOUDFLARE_ACCOUNT_ID: no se despliega a Workers.')
         return 1 if plan.get('bloqueante') else 0  # tras el corte, sin credenciales no hay producción
+    if a.orden == 'reponer':
+        repartido = Path(a.repartido)
+        if not (repartido / REGISTRO_DNS).exists():
+            print('Nada que reponer.')
+            return 0
+        resumen = validar_resumen(json.loads((repartido / 'reparto.json').read_text(encoding='utf-8')))
+        errores = reponer_host(resumen, token, repartido / REGISTRO_DNS)
+        for x in errores:
+            print(f'::error::No se pudo reponer el DNS: {x}')
+        print('DNS del host repuesto.' if not errores else f'Quedan {len(errores)} registro(s) en {REGISTRO_DNS}.')
+        return 1 if errores else 0
     try:
         resumen = desplegar(a.repartido, token)
         fallos = humo(resumen)
