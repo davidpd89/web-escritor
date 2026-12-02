@@ -169,6 +169,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
+          # El job `contratos` ya esperó (r29): aquí una sola consulta, sin restar otros 45 min a la carga.
+          MAIN_VERDE_YA_ESPERADO: ${{ needs.contratos.result == 'success' || needs.contratos.result == 'failure' }}
         run: python scripts/main_verde.py
       - name: Restore public editorial response cache
         if: inputs.dry_run || steps.libro.outputs.cargar == 'true'

@@ -81,5 +81,31 @@ class JobsPaginados(unittest.TestCase):
         self.assertGreaterEqual(fuente.count("/jobs', 'jobs')"), 2)
 
 
+class ReconciliacionPorCron(unittest.TestCase):
+    """r29 P0: con el evento workflow_run perdido, el cron del vigía recoge la carga muerta."""
+
+    def test_abiertas_solo_en_curso_con_run(self):
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import noche
+        libro = {'dia': '2026-12-03', 'intentos': [
+            {'run': 1, 'intento': 1, 'resultado': 'publicado'},
+            {'run': 2, 'intento': 2, 'resultado': 'en_curso'},
+            {'run': None, 'intento': None, 'resultado': 'pendiente'},
+            {'run': 3, 'intento': None, 'resultado': 'en_curso'}]}
+        self.assertEqual(noche.abiertas(libro), [(2, 2), (3, 1)])
+        self.assertEqual(noche.abiertas(None), [])
+
+    def test_el_cron_coteja_y_recoge(self):
+        wf = (ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8')
+        bloque = wf[wf.index('  reconciliar:'):wf.index('  descongelar:')]
+        self.assertIn("github.event_name != 'workflow_run'", bloque)
+        self.assertIn('python scripts/noche.py abiertas', bloque)
+        self.assertIn('/attempts/$intento', bloque)
+        self.assertIn('[ "$estado" != completed ]', bloque)
+        self.assertIn('noche.py huerfana --run-muerto "$run" --intento-muerto "$intento"', bloque)
+        self.assertIn('despachar_carga.sh reintento', bloque)
+        self.assertIn('group: reading-catalogue-reaper', bloque)
+
+
 if __name__ == '__main__':
     unittest.main()

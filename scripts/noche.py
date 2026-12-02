@@ -27,6 +27,7 @@ reintento que llegan sin su pendiente ya los cargó otro: no cargan.
   python scripts/noche.py cerrar --resultado success|failure|cancelled
   python scripts/noche.py cadena --aceptados N [--guardadas M] [--consulta-pendiente 0|1]   # código 0 si toca encadenar (y anota el pendiente)
   python scripts/noche.py reintento               # código 0 si toca reintentar (y anota el pendiente)
+  python scripts/noche.py abiertas                # «run intento» de los apuntes en curso (vigía por cron)
 
 Mismo código, mismo fallo (25/11): la puerta de la PR de datos cayó en un test concreto (`FALLA: tests/...`) y los dos
 relojes siguientes relanzaron con el mismo commit: el mismo fallo, 75 min cada vez, y la noche murió con MAX_FALLIDOS.
@@ -241,6 +242,13 @@ def huerfana(libro, now, run, intento):
     return libro, False
 
 
+def abiertas(libro) -> list[tuple[int, int]]:
+    """(run, intento) de los apuntes que siguen en curso. El vigía los coteja por cron con Actions: si la ejecución ya
+    terminó, el evento workflow_run se perdió (incidencia de GitHub) y nadie la ha recogido (r29, 02/12)."""
+    return [(e['run'], e.get('intento') or 1) for e in (libro or {}).get('intentos', [])
+            if e.get('resultado') == 'en_curso' and e.get('run')]
+
+
 def pendiente(libro, now, motivo):
     noche = de_hoy(libro, now)
     noche['intentos'].append({'run': None, 'intento': None, 'sha': None, 'motivo': motivo, 'inicio': iso(now),
@@ -448,7 +456,17 @@ def _huerfana(now, _run, _intento, args) -> int:
     return 0 if toca else 1
 
 
-ACCIONES = {'juez': _juez, 'abrir': _abrir, 'cerrar': _cerrar, 'cadena': _despacho, 'reintento': _despacho, 'huerfana': _huerfana}
+def _abiertas(_now, _run, _intento, _args) -> int:
+    """Una línea «run intento» por apunte en curso; sin libro legible, ninguna (no se recoge a ciegas)."""
+    try:
+        for run, intento in abiertas(leer()):
+            print(run, intento)
+    except Exception as exc:  # noqa: BLE001
+        print(f'::warning::libro de la noche no disponible ({type(exc).__name__})', file=sys.stderr)
+    return 0
+
+
+ACCIONES = {'abiertas': _abiertas, 'juez': _juez, 'abrir': _abrir, 'cerrar': _cerrar, 'cadena': _despacho, 'reintento': _despacho, 'huerfana': _huerfana}
 
 
 def main(argv=None) -> int:
