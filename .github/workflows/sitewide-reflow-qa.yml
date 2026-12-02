@@ -31,8 +31,8 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # Franja de fichas de este run: en main, la que lleva más tiempo sin auditarse (deja el artefacto
-  # reflow-rotation-slot-<n> para los runs siguientes); en un PR, run_number % K. Nunca falla.
+  # Cursor de fichas de este run: en main, donde lo dejó el último run en verde (el shard 0 deja el artefacto
+  # reflow-cursor-<siguiente>); en un PR, uno derivado de run_number. Nunca falla.
   rotation:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -40,7 +40,7 @@ jobs:
       actions: read
       contents: read
     outputs:
-      slot: ${{ steps.pick.outputs.slot }}
+      cursor: ${{ steps.pick.outputs.cursor }}
     steps:
       - name: Checkout script
         uses: actions/checkout@v7
@@ -50,23 +50,14 @@ jobs:
             scripts/gh_listas.py
           sparse-checkout-cone-mode: false
 
-      - name: Pick slot and report coverage of the last completed runs
+      - name: Pick the detail cursor for this run
         id: pick
         env:
           GITHUB_TOKEN: ${{ github.token }}
           EVENT_NAME: ${{ github.event_name }}
           RUN_NUMBER: ${{ github.run_number }}
           RUN_ID: ${{ github.run_id }}
-          REFLOW_DETAIL_ROTATION: '7'
         run: python3 scripts/ci_reflow_rotation.py
-
-      - name: Record slot for the next runs
-        if: github.event_name != 'pull_request'
-        uses: actions/upload-artifact@v7
-        with:
-          name: reflow-rotation-slot-${{ steps.pick.outputs.slot }}
-          path: reflow-rotation.json
-          retention-days: 30
 
   reflow-shard:
     name: reflow shard ${{ matrix.shard }}/8
@@ -168,6 +159,7 @@ jobs:
           exit 1
 
       - name: Run sitewide reflow gate + target-size gate + F.2 collector + F.4 focus-not-obscured gate
+        id: reflow
         if: steps.sel.outputs.run == 'true'
         env:
           QA_ORIGIN: http://127.0.0.1:4173
@@ -176,9 +168,11 @@ jobs:
           TEXT_RESILIENCE_MODE: report
           FOCUS_OBSCURED_MODE: enforce
           QA_ONLY_ROUTES: ${{ steps.lane.outputs.lane == 'content' && steps.lane.outputs.routes || steps.sel.outputs.routes }}
-          REFLOW_DETAIL_ROTATION: '7'
-          # Igual en las 8 shards de un run; la elige el job rotation (en main, la menos reciente).
-          REFLOW_ROTATION_DAY: ${{ needs.rotation.outputs.slot }}
+          # Presupuesto fijo de fichas por run (todas las familias que crecen con el catálogo): la duración no
+          # depende del tamaño del catálogo; lo que crece es el ciclo de cobertura. 02/12: K=7 fijo daba 60-70 min
+          # por shard con 17.291 libros. Igual en las 8 shards; el cursor lo elige el job rotation.
+          REFLOW_DETAIL_BUDGET: '1000'
+          REFLOW_CURSOR: ${{ needs.rotation.outputs.cursor }}
           SHARD_TOTAL: '8'
           SHARD_INDEX: ${{ matrix.shard }}
         timeout-minutes: 70
@@ -258,6 +252,19 @@ jobs:
       - name: New base tools QA (O.1)
         if: always() && matrix.shard == 0 && steps.sel.outputs.run == 'true'
         run: node qa/o1-new-tools-browser.mjs
+
+      - name: Record the cursor for the next runs
+        if: matrix.shard == 0 && github.event_name != 'pull_request' && steps.reflow.outputs.next_cursor != ''
+        shell: bash
+        run: echo '{"siguiente":${{ steps.reflow.outputs.next_cursor }},"ciclo_runs":${{ steps.reflow.outputs.cycle_runs }}}' > reflow-cursor.json
+
+      - name: Upload the cursor artifact
+        if: matrix.shard == 0 && github.event_name != 'pull_request' && steps.reflow.outputs.next_cursor != ''
+        uses: actions/upload-artifact@v7
+        with:
+          name: reflow-cursor-${{ steps.reflow.outputs.next_cursor }}
+          path: reflow-cursor.json
+          retention-days: 30
 
       - name: Save server log
         if: always() && steps.sel.outputs.run == 'true'
