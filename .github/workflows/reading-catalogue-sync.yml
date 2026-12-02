@@ -37,6 +37,12 @@ on:
 permissions:
   contents: read
 
+# r31 (02/12): un git colgado (red lenta de GitHub) no se come el límite del job; falla rápido y lo recoge el reintento.
+env:
+  GIT_TERMINAL_PROMPT: '0'
+  GIT_HTTP_LOW_SPEED_LIMIT: '1000'
+  GIT_HTTP_LOW_SPEED_TIME: '120'
+
 jobs:
   clock:
     runs-on: ubuntu-latest

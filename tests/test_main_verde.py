@@ -110,6 +110,14 @@ class MainVerdeTest(unittest.TestCase):
         paso = wf.split('name: Main must pass its contracts', 1)[1].split('- name:', 1)[0]
         self.assertIn("MAIN_VERDE_YA_ESPERADO: ${{ needs.contratos.result == 'success'", paso)
 
+    def test_git_colgado_falla_rapido_en_toda_la_carga(self):
+        # r31 (02/12): sin esto, un push/fetch atascado se come el límite del job y la carga queda como corte.
+        import yaml
+        env = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8'))['env']
+        self.assertEqual(env['GIT_TERMINAL_PROMPT'], '0')
+        self.assertGreater(int(env['GIT_HTTP_LOW_SPEED_LIMIT']), 0)
+        self.assertLessEqual(int(env['GIT_HTTP_LOW_SPEED_TIME']), 300)
+
     def test_las_canceladas_no_cuentan(self):
         self.assertEqual(mv.estado([run(3, conclusion='cancelled'), run(2, conclusion='failure'), run(1)])[0], 'rojo')
         self.assertEqual(mv.estado([run(3, conclusion='cancelled'), run(2)])[0], 'verde')

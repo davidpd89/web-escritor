@@ -59,6 +59,10 @@ MADRID = ZoneInfo('Europe/Madrid')
 FICHERO = 'noche.json'
 HORA_FIN = 6                 # la noche de carga acaba a las 06:00 de Madrid (después Actions es del código)
 MAX_FALLIDOS = 3             # cargas fallidas por noche: con 3, ni relojes ni reintentos vuelven a cargar
+# Un `corte` (runner muerto sin cerrar: caída o cola de GitHub) no es un fallo del código: no gasta los 3 de arriba
+# sino un cupo propio, para que una caída de GitHub de madrugada no agote la noche (r31, 02/12; patrón de Airflow:
+# reintentos de infraestructura aparte). El cupo y HORA_FIN acotan un corte que se repitiera siempre.
+MAX_CORTES = 6
 DESPACHADOS = ('cadena', 'reintento')  # cargan si su pendiente sigue en el libro; manual carga siempre
 DETERMINISTA = 'determinista'  # clase de un fallo que se repite igual con el mismo código (un test concreto)
 # Lo que decide si una carga falla es todo lo que la carga lee de main: código, pero también datos, esquemas y
@@ -92,7 +96,18 @@ def resumen(libro: dict | None, now: datetime) -> dict:
         'pendientes': [i for i, e in estados if e == 'pendiente'],
         'ultimo': cerrados[-1] if cerrados else None,
         'fallidos': sum(e == 'fallido' for _, e in estados),
+        'cortes': sum(e == 'fallido' and i.get('clase') == 'corte' for i, e in estados),
     }
+
+
+def agotada(r: dict) -> str | None:
+    """Por qué la noche ya no carga más (None si aún puede): 3 fallos del código o el cupo de cortes."""
+    propios = r['fallidos'] - r['cortes']
+    if propios >= MAX_FALLIDOS:
+        return f'{propios} cargas fallidas esta noche'
+    if r['cortes'] >= MAX_CORTES:
+        return f"{r['cortes']} cargas cortadas (runner muerto) esta noche"
+    return None
 
 
 def repetiria(ultimo: tuple | None, codigo: str | None) -> str | None:
@@ -111,8 +126,9 @@ def decidir(libro: dict | None, now: datetime, codigo: str | None = None) -> tup
     resuelve el job intake con el turno cogido (`abrir`). Con `codigo` (la huella del código que correría) tampoco
     carga si la última cayó en un fallo determinista con ese mismo código."""
     r = resumen(libro, now)
-    if r['fallidos'] >= MAX_FALLIDOS:
-        return False, f"{r['fallidos']} cargas fallidas esta noche: no se insiste hasta mañana"
+    tope = agotada(r)
+    if tope:
+        return False, f'{tope}: no se insiste hasta mañana'
     if r['pendientes']:
         # Un despacho (cadena o reintento) anotado cuyo `gh workflow run` falló o se perdió: nadie más lo cargaría.
         # El job intake lo hereda en `abrir` («despacho desalojado») o, si el despacho llegó, no carga dos veces.
@@ -146,10 +162,10 @@ def toca_reintento(libro: dict | None, now: datetime, run: int | None = None, in
                            'el mismo fallo; lo repara la autorreparación y lo carga el siguiente reloj')
     if r['pendientes']:
         return False, 'ya hay otra carga despachada'
-    fallidos = r['fallidos']
-    if fallidos >= MAX_FALLIDOS:
-        return False, f'{fallidos} cargas fallidas esta noche'
-    return True, f'{fallidos} cargas fallidas esta noche: se reintenta'
+    tope = agotada(r)
+    if tope:
+        return False, tope
+    return True, f"{r['fallidos'] - r['cortes']} cargas fallidas y {r['cortes']} cortadas esta noche: se reintenta"
 
 
 def toca_cadena(libro: dict | None, now: datetime, aceptados: int, guardadas: int = 0,
@@ -206,8 +222,12 @@ def cerrar(libro, now, run, intento, resultado, clase=None, firma=None, sha=None
     (abierta a las 23:50, cerrada a las 00:10): el resultado nunca se pierde. El libro de la noche siguiente
     empieza de cero al primer apunte, como siempre."""
     abierta = libro and any(i.get('run') == run and i.get('intento') == intento for i in libro.get('intentos', []))
-    noche = libro if abierta else de_hoy(libro, now)
     final = RESULTADOS.get(resultado, resultado)
+    if final is None and not abierta and isinstance(libro, dict):
+        # Omitida y sin apunte (o ya quitado por un cierre anterior): nada que anotar. Sin esto, repetir el cierre
+        # de una carga que cruzó la medianoche devolvía un libro nuevo vacío en vez del mismo (propiedad, 02/12).
+        return libro
+    noche = libro if abierta else de_hoy(libro, now)
     for entrada in noche['intentos']:
         if entrada.get('run') == run and entrada.get('intento') == intento and entrada.get('resultado') == 'en_curso':
             if final is None:

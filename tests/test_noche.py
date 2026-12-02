@@ -325,6 +325,40 @@ class CargaMuertaTest(unittest.TestCase):
         self.assertEqual(libro['intentos'][0]['clase'], 'corte')
         self.assertTrue(noche.toca_reintento(libro, self.AHORA, 77, 1)[0])
 
+    def noche_de(self, cortes, fallos):
+        libro, t, run = None, self.AHORA - timedelta(hours=2), 100
+        for clase in ['corte'] * cortes + ['fallo'] * fallos:
+            run += 1
+            libro = ida_y_vuelta(noche.abrir(libro, t, run, 1, 'sha', 'manual')[2])
+            t += timedelta(minutes=5)
+            libro = (noche.huerfana(libro, t, run, 1)[0] if clase == 'corte'
+                     else noche.cerrar(libro, t, run, 1, 'failure'))
+        return ida_y_vuelta(libro)
+
+    def test_una_caida_de_github_no_agota_la_noche(self):
+        """r31 (02/12): tres runners muertos (caída o cola de GitHub) gastaban los 3 intentos del código."""
+        libro = self.noche_de(cortes=3, fallos=0)
+        self.assertEqual(noche.resumen(libro, self.AHORA)['cortes'], 3)
+        self.assertTrue(noche.decidir(libro, self.AHORA)[0])
+        self.assertTrue(noche.toca_reintento(libro, self.AHORA)[0])
+        self.assertTrue(noche.decidir(self.noche_de(cortes=3, fallos=2), self.AHORA)[0])
+
+    def test_los_cortes_tienen_su_tope_y_los_fallos_el_suyo(self):
+        self.assertFalse(noche.decidir(self.noche_de(cortes=noche.MAX_CORTES, fallos=0), self.AHORA)[0])
+        self.assertFalse(noche.toca_reintento(self.noche_de(cortes=noche.MAX_CORTES, fallos=0), self.AHORA)[0])
+        self.assertFalse(noche.decidir(self.noche_de(cortes=2, fallos=noche.MAX_FALLIDOS), self.AHORA)[0])
+
+    def test_repetir_el_cierre_omitido_tras_medianoche_no_vacia_el_libro(self):
+        """Hallado por la prueba de propiedades (02/12): el segundo cierre `skipped` devolvía un libro nuevo vacío."""
+        t = datetime(2026, 11, 25, 22, 50, tzinfo=UTC)
+        _, _, libro = noche.abrir(None, t, 1, 1, 's', 'cron')
+        libro = noche.cerrar(libro, t, 1, 1, 'failure')
+        libro = ida_y_vuelta(noche.abrir(libro, t + timedelta(minutes=5), 2, 1, 's', 'cron')[2])
+        una = noche.cerrar(libro, t + timedelta(minutes=10), 2, 1, 'skipped')
+        otra = noche.cerrar(ida_y_vuelta(una), t + timedelta(minutes=15), 2, 1, 'skipped')
+        self.assertEqual(otra, una)
+        self.assertEqual(len(otra['intentos']), 1)
+
     def test_un_fallo_normal_ya_cerrado_no_se_recoge(self):
         libro = noche.cerrar(self.libro_en_curso(), self.AHORA, 77, 1, 'failure')
         self.assertFalse(noche.huerfana(libro, self.AHORA, 77, 1)[1])
@@ -338,9 +372,15 @@ class CargaMuertaTest(unittest.TestCase):
     def test_el_tope_de_fallidas_corta_el_bucle(self):
         libro = self.libro_en_curso()
         libro['intentos'] += [{'run': n, 'intento': 1, 'resultado': 'fallido', 'inicio': noche.iso(self.AHORA), 'fin': noche.iso(self.AHORA)}
-                              for n in (1, 2)]
+                              for n in (1, 2, 3)]
         libro, _ = noche.huerfana(libro, self.AHORA, 77, 1)
         self.assertFalse(noche.toca_reintento(libro, self.AHORA, 77, 1)[0])
+        # r31: dos fallos del código y un corte no agotan la noche; el corte tiene su propio cupo.
+        libro = self.libro_en_curso()
+        libro['intentos'] += [{'run': n, 'intento': 1, 'resultado': 'fallido', 'inicio': noche.iso(self.AHORA), 'fin': noche.iso(self.AHORA)}
+                              for n in (1, 2)]
+        libro, _ = noche.huerfana(libro, self.AHORA, 77, 1)
+        self.assertTrue(noche.toca_reintento(libro, self.AHORA, 77, 1)[0])
 
     def test_de_dia_no_reintenta(self):
         tarde = datetime(2026, 11, 21, 10, 0, tzinfo=UTC)
