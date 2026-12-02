@@ -561,9 +561,11 @@ def refresh(*, publish=False):
             synopsis_failure = exc
             print(f'::error::Sinopsis fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
             git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
-    follow_main()
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
+    # Primero a salvo y luego a main: si follow_main no puede ni restaurar la ingesta sobre su base, lo consultado
+    # ya está en la rama de datos y la siguiente ejecución lo recupera con carry (r25-03).
     saved = save_checkpoint(day)
+    follow_main()
     health_report(config)
     if amazon and not failure:
         # Solo ahora: los libros ya están a salvo en la rama de datos (o no había nada), así que la cola de

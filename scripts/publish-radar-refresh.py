@@ -286,11 +286,19 @@ def despachar(repo, workflow, ref, **inputs):
         raise RuntimeError(f'El despacho de {workflow} no devolvió el id de su ejecución: {respuesta[:200]!r}') from None
 
 
+GH_API_PLAZO = 30
+
+
 def consultar_ejecucion(repo, run_id):
     """(código HTTP, ejecución o None) leyendo la línea de estado de `gh api -i`, no el texto de error de gh
     (Codex #1508: decidir por el mensaje dependía de su formato)."""
-    salida = subprocess.run(['gh', 'api', '-i', f'repos/{repo}/actions/runs/{int(run_id)}'], capture_output=True,
-                            text=True, encoding='utf-8', errors='replace').stdout
+    try:
+        salida = subprocess.run(['gh', 'api', '-i', f'repos/{repo}/actions/runs/{int(run_id)}'], capture_output=True,
+                                text=True, encoding='utf-8', errors='replace', timeout=GH_API_PLAZO).stdout
+    except subprocess.TimeoutExpired:
+        # Una conexión colgada no debe agotar el job: se trata como «sin respuesta» y se reintenta (r25-04).
+        print(f'gh api {run_id}: sin respuesta en {GH_API_PLAZO} s; se reintenta', file=sys.stderr, flush=True)
+        return 0, None
     cabecera, _, cuerpo = salida.replace('\r\n', '\n').partition('\n\n')
     partes = cabecera.split(None, 2)
     if len(partes) < 2 or not partes[0].startswith('HTTP/') or not partes[1].isdigit():
@@ -325,14 +333,25 @@ def ejecucion(repo, run_id, hasta=None, espera=180):
         time.sleep(min(10, restante))
 
 
+def deploy_publico(repo, run_id):
+    """Si el job `deploy` de esa ejecución de Pages terminó en success. Un cron fuera de su día (job `dia` con
+    seguir=false) acaba en success con build y deploy saltados: no publicó nada (r25-01)."""
+    conclusiones = gh('api', f'repos/{repo}/actions/runs/{int(run_id)}/jobs', '--jq',
+                      '.jobs[] | select(.name == "deploy") | .conclusion').split()
+    return 'success' in conclusiones
+
+
 def superseding_pages(repo, merged_sha, after_id):
-    """Primer deploy de Pages posterior a `after_id` cuyo commit contiene `merged_sha` (cualquier evento)."""
+    """Primer deploy de Pages posterior a `after_id` cuyo commit contiene `merged_sha` (cualquier evento) y que
+    de verdad publica: uno terminado en success sin job deploy no cuenta."""
     # Ventana a propósito: un deploy posterior más reciente que contenga el merge vale igual.
     runs = gh_listas.ultimas(gh, 'run', 'list', '--workflow', 'deploy-pages.yml', '--branch', 'main',
                              '--json', 'databaseId,headSha,status,conclusion', n=50)
     for item in sorted((r for r in runs if r['databaseId'] > after_id), key=lambda r: r['databaseId']):
         if item['headSha'] == merged_sha or comparar(repo, merged_sha, item['headSha'], jq='.status') in ('ahead', 'identical'):
             if item['status'] == 'completed' and item['conclusion'] == 'cancelled':
+                continue
+            if item['status'] == 'completed' and item['conclusion'] == 'success' and not deploy_publico(repo, item['databaseId']):
                 continue
             return item
     return None

@@ -251,6 +251,18 @@ def plazo_ci():
     return 5400 if limite is None else limite - time.monotonic()
 
 
+def esperar_cabeza_nueva(branch, vieja, espera=120, pausa=5):
+    """update-branch responde 202 y mueve la cabeza después: hasta que la PR no muestra otro commit, la CI y los
+    estados irían al viejo y la fusión fallaría o validaría lo que no es (r25-05)."""
+    limite = time.monotonic() + espera
+    while True:
+        cabeza = json.loads(publication.gh('pr', 'view', branch, '--json', 'headRefOid'))['headRefOid']
+        if cabeza != vieja:
+            return cabeza
+        if time.monotonic() >= limite:
+            raise RuntimeError(f'update-branch no movió {branch} de {vieja[:12]} en {espera} s')
+        time.sleep(pausa)
+
 def run(branch, timeout=None):
     timeout = plazo_ci() if timeout is None else timeout
     if not re.fullmatch(r'automation/reading-catalogue-[a-zA-Z0-9-]+', branch):
@@ -262,6 +274,7 @@ def run(branch, timeout=None):
         repo = publication.gh('repo', 'view', '--json', 'nameWithOwner', '--jq', '.nameWithOwner')
         publication.gh('api', '--method', 'PUT', f'repos/{repo}/pulls/{pr["number"]}/update-branch',
                        '-f', f'expected_head_sha={pr["headRefOid"]}')
+        esperar_cabeza_nueva(branch, pr['headRefOid'])
     # Las fichas no tocan recursos profesionales ni convocatorias: esos navegadores solo alargaban la cola.
     workflows = tuple(dict.fromkeys((*(w for w in publication.WORKFLOWS if w not in UNRELATED_WORKFLOWS),
                                     'reading-intake-qa.yml', 'recommendations-browser-qa.yml', 'reading-pinterest-rss-qa.yml')))
