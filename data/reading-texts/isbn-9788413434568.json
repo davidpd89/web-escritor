@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un bicho extraño (Formato grande) (Acartonados) está dirigido al público infantil y a quienes buscan libros de cartón para compartir con niños. Sus 14 páginas lo sitúan entre las lecturas breves, no entre los relatos extensos destinados a lectores juveniles.",
+      "texto": "Un bicho extraño (Formato grande) (Acartonados) se dirige al público infantil y a quienes buscan libros de cartón de extensión reducida. Sus 14 páginas permiten una lectura breve y el formato grande favorece compartir el ejemplar. Se aleja de las novelas extensas y de los libros con numerosos ejercicios o actividades.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -14,16 +14,16 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Un bicho extraño (Formato grande) (Acartonados) puede utilizarse en sesiones breves de lectura compartida, pasando sus 14 páginas de cartón con el niño. El formato grande permite colocar el libro abierto ante varios participantes y volver a recorrer sus páginas durante la actividad.",
+      "texto": "Un bicho extraño (Formato grande) (Acartonados) puede utilizarse para sesiones breves de lectura compartida, pasando sus páginas de cartón y observando cada apertura. El formato grande facilita colocar el libro delante de varios lectores, mientras que sus 14 páginas permiten recorrerlo de principio a fin en una misma sesión.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un bicho extraño (Formato grande) (Acartonados) se presenta en tapa dura, mediante una edición de cartón publicada por Kalandraka. Sus 14 páginas forman un volumen físico de lectura breve, pensado para manipularlo y pasar las páginas directamente, sin depender de una pantalla.",
+      "texto": "Un bicho extraño (Formato grande) (Acartonados) se ofrece en tapa dura, concretamente como libro de cartón de Kalandraka. Sus 14 páginas y su formato grande lo diferencian de los libros infantiles de bolsillo y de las ediciones extensas. La encuadernación rígida facilita manipularlo y mantenerlo abierto durante la lectura acompañada.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -31,10 +31,24 @@
         "editorial",
         "numero_paginas"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años y Un bicho extraño (Formato grande) (Acartonados) se dirigen al ámbito infantil. El primero plantea preguntas y respuestas sobre el mundo; el segundo es un libro de cartón de 14 páginas, concebido para una lectura breve y manipulable.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "edicion",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788353755235"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f78d89076ddffda",
+  "fuente_hash": "8b403efc5172eb4d",
   "origen": "chatgpt-web"
 }

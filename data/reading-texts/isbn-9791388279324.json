@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Merry Murdle encaja con quienes disfrutan resolviendo crímenes mediante pistas y deducciones, especialmente si buscan una actividad ambientada en las fiestas navideñas. Su combinación de asesinatos e investigación policial se aleja de los pasatiempos creativos sin componente criminal.",
+      "texto": "Se dirige a lectores adultos interesados en los enigmas criminales y las investigaciones deductivas con ambientación navideña. Su combinación de asesinatos y entretenimiento lógico lo diferencia de los libros centrados exclusivamente en celebraciones familiares o actividades festivas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Merry Murdle plantea una investigación criminal dentro de una propuesta de ocio y entretenimiento. El Detective Lógico debe esclarecer varios asesinatos que alteran sus planes festivos, con la deducción como herramienta central. El conflicto combina una celebración navideña con delitos que requieren reconstruir lo sucedido.",
+      "texto": "Merry Murdle plantea una investigación criminal que interrumpe los planes navideños del Detective Lógico. Los asesinatos y una desaparición introducen problemas que requieren deducción, mientras que la ambientación festiva establece un contraste con los delitos. La propuesta combina el misterio con una actividad de entretenimiento basada en resolver casos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Merry Murdle está disponible en tapa blanda, en una edición rústica sin solapas de Temas de Hoy. Sus 256 páginas permiten consultar y retomar los enigmas en papel, con espacio físico para avanzar y retroceder durante la investigación. Es una opción para quienes prefieren tener el libro a mano mientras resuelven los casos.",
+      "texto": "La tapa blanda contiene 256 páginas en una edición rústica sin solapas. El soporte impreso permite avanzar por los enigmas y volver a páginas anteriores durante la resolución de los casos, sin necesidad de utilizar una pantalla.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Merry Murdle comparte autor y temática criminal con Murdle. Laberinto letal. ¡Monta el puzle y resuelve el caso! (FICCIÓN), que incorpora el montaje de un puzle, frente a la investigación deductiva ambientada en las fiestas navideñas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791259579003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "516929db7076e294",
+  "fuente_hash": "520d693c7eb406fa",
   "origen": "chatgpt-web"
 }

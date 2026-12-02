@@ -1,45 +1,44 @@
 {
   "id": "isbn-9788439747550",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de ciencia ficción y fantasía interesados en la obra de Philip K. Dick. Por su clasificación literaria, se distancia de quienes buscan exclusivamente ensayos sobre hechos reales, aunque también aparece vinculado a ese ámbito temático.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Sueñan los androides con ovejas eléctricas? (Random House) dispone de una edición en tapa dura de 360 páginas, publicada en castellano por Random House. La cubierta rígida resulta apropiada para conservar el ejemplar y mantenerlo en una biblioteca de ciencia ficción.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados), de Andy Weir, comparte con ¿Sueñan los androides con ovejas eléctricas? (Random House) su pertenencia a la ciencia ficción, pero destaca una presentación con cantos tintados. Al despertar, rompe el cascarón (Runas), de Becky Chambers, aporta otra referencia del mismo ámbito literario, con distinta autoría.",
+      "texto": "Está dirigido a lectores adultos que buscan ficción relacionada con androides y tecnología, dentro de la ciencia ficción. ¿Sueñan los androides con ovejas eléctricas? (Random House), de Philip K. Dick, tiene 360 páginas; no corresponde a quien busca una obra de historia o un manual técnico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne las 360 páginas de ¿Sueñan los androides con ovejas eléctricas? (Random House) en una edición física de Random House, apropiada para conservar en la biblioteca. Kindle permite leer la misma obra en un dispositivo compatible sin transportar el volumen impreso.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (edición especial limitada con cantos tintados) comparte con ¿Sueñan los androides con ovejas eléctricas? (Random House) su relación con la ficción especulativa. La primera presenta una sociedad sometida a vigilancia y control del pensamiento, mientras que la obra de Philip K. Dick sitúa a los androides en el centro de su planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370093488",
-        "isbn-9791388147470"
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df9de9b3ad44a7ac",
+  "fuente_hash": "98605cbc8847bc33",
   "origen": "chatgpt-web"
 }

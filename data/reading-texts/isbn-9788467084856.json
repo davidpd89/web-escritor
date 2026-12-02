@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes leen relatos y buscan una narrativa donde el tiempo no sigue necesariamente un orden lineal. La escritura de Elena Garro recurre a la imaginación y a estructuras temporales poco convencionales, por lo que se aleja de las historias de desarrollo estrictamente cronológico.",
+      "texto": "La semana de colores y Andamos huyendo Lola se dirige a lectores adultos interesados en el relato literario hispanoamericano y las narraciones que alteran la percepción habitual del tiempo. La escritura de Elena Garro incorpora imaginación y estructuras temporales no lineales; quienes prefieran una narración estrictamente cronológica encontrarán una propuesta diferente.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La semana de colores y Andamos huyendo Lola reúne dos obras de Elena Garro dentro del relato literario. Su propuesta combina imaginación y una concepción no lineal del tiempo, con una forma de narrar que altera la sucesión cronológica habitual. El volumen tiene 480 páginas.",
+      "texto": "El volumen reúne dos obras de Elena Garro vinculadas a su trayectoria como autora de relatos. Su narrativa trabaja con la imaginación y una concepción del tiempo que no sigue necesariamente el orden cronológico, rasgos que condicionan la forma de interpretar los acontecimientos y las relaciones entre sus personajes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La semana de colores y Andamos huyendo Lola se presenta en tapa dura de tipo cartoné, con 480 páginas en castellano. La edición de Editorial Espasa reúne ambas obras en un volumen físico, lo que permite alternar su lectura y conservarlas juntas sin utilizar dispositivos electrónicos.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La semana de colores y Andamos huyendo Lola puede compararse con Los recuerdos del porvenir (Edición ilustrada) / Memories of the Future (Illustrated Edition) porque ambas obras pertenecen a Elena Garro. La primera reúne dos títulos asociados al relato y a una concepción no lineal del tiempo; la segunda se distingue por presentarse como una edición ilustrada de otra obra de la autora.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La semana de colores y Andamos huyendo Lola se presenta en tapa dura de tipo cartoné, sin sobrecubierta. Sus 480 páginas quedan reunidas en un volumen encuadernado para conservarlo en la biblioteca o regalarlo. La edición en castellano corre a cargo de Editorial Espasa.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073875165"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a164ba51e4221e12",
+  "fuente_hash": "9c6fa2fdd4a32ad6",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Haz que duela menos (Contraluz), de Gia B., pertenece al romance y se dirige a lectores interesados en historias centradas en relaciones sentimentales. Sus 546 páginas corresponden a una lectura extensa dentro del género, alejada de los ensayos divulgativos y de los relatos breves.",
+      "texto": "Haz que duela menos (Contraluz), de Gia B., se dirige a lectores de romance que buscan una novela extensa en castellano. Sus 546 páginas plantean una lectura de mayor duración que la de un relato breve; no responde a quien busca una obra corta o de otro género.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Haz que duela menos (Contraluz) está disponible en tapa blanda y Kindle. La edición de Contraluz tiene 546 páginas, por lo que el formato digital permite transportar la lectura completa sin el peso del volumen físico; la tapa blanda ofrece una copia en papel para conservar o regalar.",
+      "texto": "Haz que duela menos (Contraluz) está disponible en tapa blanda y Kindle. La edición física reúne 546 páginas y permite conservar el volumen en papel; Kindle ofrece la misma obra en un dispositivo de lectura o en el móvil, sin transportar el libro impreso.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Haz que duela menos (Contraluz) comparte la temática romántica con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, cuya propuesta reúne historias ambientadas en Navidad. También se relaciona con 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, cuyo título plantea una estructura basada en cartas diarias, frente a las 546 páginas del volumen de Contraluz.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ec1fb16f1183572",
+  "fuente_hash": "b988c90805310a71",
   "origen": "chatgpt-web"
 }

@@ -4,43 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Quién mató a Miller? (edición limitada): 100 retos de misterio para poner a prueba tu lógica e intuición (Campaña | Ahora por menos) se dirige a quienes disfrutan resolviendo enigmas y ejercitando el razonamiento. Su propuesta se sitúa entre el misterio y los pasatiempos, con 100 retos distribuidos en 296 páginas. Encaja menos con lectores que buscan una novela convencional centrada en una narración continua.",
+      "texto": "¿Quién mató a Miller? (edición limitada): 100 retos de misterio para poner a prueba tu lógica e intuición (Campaña | Ahora por menos) se dirige a quienes prefieren resolver enigmas antes que seguir una narración convencional. Su propuesta se centra en ejercicios de lógica e intuición relacionados con el misterio. No responde a la búsqueda de una novela de ficción continua.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de ¿Quién mató a Miller? (edición limitada): 100 retos de misterio para poner a prueba tu lógica e intuición (Campaña | Ahora por menos) pertenece a Penguin Bolsillo. Se publica en castellano, en tapa blanda y tamaño de bolsillo, con 296 páginas dedicadas a desafíos de misterio. El ISBN 9788466396530 identifica esta presentación, cuya fecha editorial es 2027-02-04.",
+      "texto": "La edición limitada de Penguin Bolsillo distribuye los 100 retos de misterio en un volumen de 296 páginas. Presenta una encuadernación en tapa blanda y pertenece a la línea de libros de bolsillo en castellano.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción recogida para este título es la tapa blanda, con 296 páginas. El formato de bolsillo permite llevar los retos en papel y volver a los ejercicios durante distintas sesiones, sin depender de una pantalla. Es una elección física para quien quiera trabajar directamente con el libro.",
+      "texto": "La tapa blanda permite consultar y resolver los retos directamente en un libro físico, sin necesidad de una pantalla. Sus 296 páginas pueden utilizarse en distintas sesiones, retomando los ejercicios cuando se disponga de tiempo. El formato de bolsillo facilita llevar el volumen para resolver misterios durante los desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "edicion",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) comparte con el libro de Myriam Sayalero la resolución de enigmas. El primero plantea casos breves dirigidos al público juvenil, mientras que el segundo reúne 100 retos que combinan razonamiento lógico e intuición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419982919"
+      ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "81aa561b69f04583",
+  "fuente_hash": "b777fda80e3d7c8a",
   "origen": "chatgpt-web"
 }

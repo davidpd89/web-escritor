@@ -1,43 +1,52 @@
 {
   "id": "isbn-9788448872632",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de muñecas de Gabby. Libro de cartón - Con mucho amor, Gabby (Pequeñas manitas) se dirige a lectores que buscan una lectura breve sobre el amor vinculada a La casa de muñecas de Gabby. Sus 20 páginas en cartón responden a un uso distinto del de un ensayo extenso sobre las relaciones de pareja.",
+      "texto": "Es una lectura infantil para quienes reconocen a Gabby y disfrutan de los libros protagonizados por sus personajes. La casa de muñecas de Gabby. Libro de cartón - Con mucho amor, Gabby (Pequeñas manitas) tiene 20 páginas y una presentación de cartón, distinta de las novelas infantiles extensas.",
       "evidencias": [
         "titulo",
+        "categorias",
         "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como un libro infantil de páginas de cartón que pueden pasarse durante una lectura compartida. Sus 20 páginas permiten recorrerlo en sesiones breves y volver a las páginas anteriores, con un formato físico pensado para manipularse directamente.",
+      "evidencias": [
         "edicion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa de muñecas de Gabby. Libro de cartón - Con mucho amor, Gabby (Pequeñas manitas) está disponible en tapa dura, con páginas de cartón. Sus 20 páginas permiten una lectura breve en formato físico, que puede guardarse y volver a abrirse sin depender de una pantalla.",
+      "texto": "La edición de Beascoa se presenta en tapa dura, concretamente como libro de cartón de 20 páginas. Su encuadernación permite sostenerlo y pasar las páginas durante la lectura compartida, una diferencia práctica respecto a los libros infantiles de papel flexible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de muñecas de Gabby. Libro de cartón - Fiesta sorpresa de cumpleaños (Pequeñas manitas) comparte con este libro el universo de La casa de muñecas de Gabby y la autoría de Universal Studios. La diferencia está en el asunto anunciado por cada título: uno gira alrededor de un cumpleaños sorpresa y el otro del amor.",
+      "texto": "La casa de muñecas de Gabby. Libro de cartón - Fiesta sorpresa de cumpleaños (Pequeñas manitas) es la comparación más directa: comparte universo, autoría de Universal Studios y presentación de cartón. La diferencia está en el asunto anunciado por cada título, el amor en uno y una celebración de cumpleaños en el otro.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788448872625",
-        "isbn-9788425373602"
+        "isbn-9788448872625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ad4ea871fb29595",
+  "fuente_hash": "7f828904a558aac1",
   "origen": "chatgpt-web"
 }

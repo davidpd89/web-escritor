@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387554545",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Lagos del 83: Crónica informal de la mejor Vuelta a España de la historia: 06 (Silveria) se dirige a lectores interesados en el ciclismo y las crónicas deportivas. Su enfoque en una competición concreta encaja menos con quienes buscan instrucciones para practicar deporte o una historia general de distintas disciplinas.",
+      "texto": "Dirigido a lectores interesados en la historia del ciclismo y en las crónicas deportivas de competiciones pasadas. Los Lagos del 83: Crónica informal de la mejor Vuelta a España de la historia: 06 (Silveria) aborda una edición concreta de la Vuelta a España; no responde a la búsqueda de un manual para practicar ciclismo.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,30 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Los Lagos del 83: Crónica informal de la mejor Vuelta a España de la historia: 06 (Silveria) es de tapa blanda y tiene 256 páginas. Este formato permite transportar la crónica en una mochila y leerla por sesiones, sin depender de un dispositivo electrónico.",
+      "texto": "La edición disponible es en tapa blanda, publicada por Hoja de Lata y con 256 páginas. Este formato permite consultar la crónica en papel, volver a sus pasajes y conservar el volumen junto a otros libros de historia deportiva.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Lagos del 83: Crónica informal de la mejor Vuelta a España de la historia: 06 (Silveria) y Angelita: Huerta, vinos, cocina y cócteles (GASTRONOMIA) tratan intereses vinculados al tiempo libre, pero el primero se centra en una competición ciclista y el segundo en gastronomía. Frente a 100% Roblox. Pinta Píxeles: Libro para colorear (Libros basados en juegos), la diferencia es entre leer una crónica deportiva y realizar una actividad de coloreado.",
+      "texto": "Se puede comparar con 95 Temporadas del Real Betis Balompié en la Liga por su atención a la historia de una competición deportiva. La diferencia está en el alcance: Rafael Quirós Madariaga centra su libro en una edición de la Vuelta a España, mientras que Carlos Bellver Barrios aborda una trayectoria de temporadas futbolísticas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408328384",
-        "isbn-9791387934293"
+        "isbn-9791388049668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2e269136ffeabbb",
+  "fuente_hash": "a652aa4b5f7d463b",
   "origen": "chatgpt-web"
 }

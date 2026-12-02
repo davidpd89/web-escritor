@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788411005494",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Récords para entender el planeta se dirige a quienes sienten curiosidad por la geografía, los lugares extremos y las particularidades de distintos territorios. Su enfoque divulgativo y sus 240 páginas encajan menos con quien busca una novela de viajes protagonizada por personajes ficticios.",
+      "texto": "Récords para entender el planeta encaja con lectores interesados en geografía, curiosidades territoriales y datos sobre lugares extremos. Sus 240 páginas reúnen récords de ciudades, países y accidentes geográficos; no responde a quien busca una guía práctica para organizar viajes o preparar itinerarios.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,33 +13,40 @@
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda la diversidad geográfica del planeta mediante récords y casos singulares. Un Mundo Inmenso utiliza ejemplos como el aislamiento de ciudades, la distribución de husos horarios, la radiación solar del desierto de Atacama y los nombres geográficos excepcionalmente breves para explicar características del territorio.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 240 páginas de Récords para entender el planeta en una edición física de Ediciones Península, apropiada para consultar en casa o regalar. Kindle permite llevar el contenido en un lector electrónico o en el móvil, sin transportar el volumen impreso.",
+      "texto": "Récords para entender el planeta está disponible en tapa dura y Kindle. La edición física, de 240 páginas y encuadernación en cartoné, permite conservarlo y consultarlo en papel; Kindle facilita llevar la lectura en el móvil o en un lector electrónico sin transportar el volumen.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "33 islas: Un periplo mediterráneo comparte con Récords para entender el planeta el interés por la geografía, pero se centra en islas del Mediterráneo frente a los récords de distintos lugares del mundo. Diccionario de conceptos y términos para entender y moverse en política: 16 (Biblos) también tiene una finalidad divulgativa, aunque aborda el vocabulario político en lugar de las singularidades geográficas.",
+      "texto": "Viajes y descubrimientos comparte con Récords para entender el planeta el interés por conocer distintos lugares, pero aborda también los cambios de hábitos y formas de vida asociados al viaje. El libro de Un Mundo Inmenso se concentra en récords geográficos, mientras que el de Gianni Palitta y Giorgio Bergamino plantea una perspectiva más vinculada a la experiencia de viajar.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388175671",
-        "isbn-9791387873127"
+        "isbn-9788410849211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f456d2acfb31a06",
+  "fuente_hash": "2de923b5b6e99e35",
   "origen": "chatgpt-web"
 }

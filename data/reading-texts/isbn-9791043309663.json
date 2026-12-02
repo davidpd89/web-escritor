@@ -4,25 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sintonía del corazón a medianoche, 9 se orienta a lectores de narrativa juvenil y cómic que buscan una obra de ambientación contemporánea. Su clasificación se distancia de la fantasía épica y de la narrativa dirigida específicamente al público adulto.",
+      "texto": "Sintonía del corazón a medianoche, 9 se dirige a lectores juveniles interesados en el romance contado mediante cómic. Por su clasificación y su extensión de 192 páginas, se aleja de quienes buscan una novela romántica escrita exclusivamente en prosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sintonía del corazón a medianoche, 9 tiene una edición en tapa dura de 192 páginas, publicada por Pika Ediciones. La encuadernación rígida ofrece mayor protección al volumen durante su conservación y facilita mantenerlo junto a otros libros de una colección.",
+      "texto": "La edición disponible de Sintonía del corazón a medianoche, 9 es en tapa dura, con 192 páginas en castellano. Este formato permite conservar el volumen como parte de una colección física y consultar sus páginas sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sintonía del corazón a medianoche, 9 comparte el ámbito del cómic con Blue Lock nº 33 (Manga Shonen), de Yusuke Nomura y Muneyuki Kaneshiro. La obra de Masakuni Igarashi se clasifica también como narrativa juvenil contemporánea, mientras que Blue Lock nº 33 (Manga Shonen) se identifica expresamente como manga shonen.",
+      "texto": "Sintonía del corazón a medianoche, 8 comparte autoría y serie con Sintonía del corazón a medianoche, 9, cuyo título lo identifica como el n.º 9. A Business Proposal nº 09: 9 (Manhwa) también pertenece al ámbito del cómic romántico, pero cuenta con la autoría de Haehwa, Perilla y Narak, frente a Masakuni Igarashi.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +31,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388101991"
+        "isbn-9791043309656",
+        "isbn-9791387918040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d77855bf14468d6",
+  "fuente_hash": "c94aea1b75e8fb68",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terrores ancestrales: Cuentos espeluznantes de la noche de los tiempos (Impedimenta) se dirige a lectores de relatos de miedo y narrativa de varios autores. La presencia de cuentos espeluznantes lo aleja de quienes prefieren historias sin elementos inquietantes o novelas de una sola autoría.",
+      "texto": "Terrores ancestrales: Cuentos espeluznantes de la noche de los tiempos (Impedimenta) se dirige a lectores adultos de relatos de terror que buscan historias de distintos autores en un mismo volumen. Su estructura de cuentos se diferencia de una novela con una trama única y continuada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +13,39 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Terrores ancestrales: Cuentos espeluznantes de la noche de los tiempos (Impedimenta) propone una colección de relatos de terror vinculados a motivos ancestrales. El volumen reúne textos de distintos autores, entre ellos Robert Aickman, Joan Aiken, Algernon Blackwood y Ramsey Campbell. Sus 384 páginas en castellano permiten abordar la lectura como una sucesión de cuentos en lugar de una única narración extensa.",
+      "texto": "La obra propone una lectura de terror en formato de antología, con cuentos firmados por autores como Robert Aickman, Joan Aiken, Algernon Blackwood y M. R. James. La pluralidad de firmas permite alternar relatos independientes dentro de una misma temática centrada en los terrores ancestrales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Terrores ancestrales: Cuentos espeluznantes de la noche de los tiempos (Impedimenta) está disponible en Tapa dura y Kindle. La edición de Impedimenta reúne 384 páginas en un volumen físico que puede conservarse y consultarse por cuentos; Kindle permite alternar los relatos desde un dispositivo electrónico sin transportar el libro.",
+      "texto": "La tapa dura contiene 384 páginas y reúne los cuentos en un volumen físico destinado a conservarse y releerse. La versión Kindle permite llevar la antología en un lector electrónico o en el móvil, y acceder a los distintos relatos sin transportar el libro impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmilla (edición especial conmemorativa) (Penguin Clásicos | Góticos), de Joseph Sheridan Le Fanu, comparte con Terrores ancestrales: Cuentos espeluznantes de la noche de los tiempos (Impedimenta) el ámbito del terror y la presencia de Joseph Sheridan Le Fanu. La diferencia principal está en la composición: Carmilla se presenta como una obra individual, mientras Terrores ancestrales reúne cuentos de numerosos autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491058274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "851917aaeafd0a03",
+  "fuente_hash": "7bc844ab139d9efb",
   "origen": "chatgpt-web"
 }

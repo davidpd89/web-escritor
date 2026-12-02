@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta edición de Federico García Lorca se dirige a lectores de clásicos que quieran reunir Bodas de sangre, Yerma y La casa de Bernarda Alba en un volumen. Por su selección de obras y su presentación coleccionista, responde menos a quien busca una novela contemporánea o un único título independiente.",
+      "texto": "Está dirigido a lectores de teatro clásico que buscan reunir Bodas de sangre, Yerma y La casa de Bernarda Alba en un mismo volumen. Su contenido responde al interés por la obra dramática de Federico García Lorca, no a la búsqueda de una novela convencional.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las tres obras de Federico García Lorca en 256 páginas y ofrece una presentación física de coleccionista. Kindle permite llevar ese contenido en un lector electrónico o en el móvil, sin ocupar espacio en la estantería. La elección depende de si se prefiere conservar el volumen impreso o leerlo en pantalla.",
+      "texto": "La tapa dura reúne las tres obras en una edición coleccionista de 256 páginas publicada por Molino, adecuada para conservarlas juntas en la biblioteca. Kindle permite consultar y leer el mismo título desde un dispositivo electrónico sin transportar el volumen físico.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
+        "edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bodas de sangre. Edición ilustrada (Austral Ilustrados) comparte con esta recopilación la obra Bodas de sangre y la autoría de Federico García Lorca. La diferencia está en el contenido: Trilogía rural reúne también Yerma y La casa de Bernarda Alba. Frente a Romancero gitano (VINTAGE), esta edición se centra en tres obras teatrales y no en un poemario.",
+      "texto": "Bodas de sangre. Edición ilustrada (Austral Ilustrados) comparte autor y obra con esta recopilación, pero se presenta como una edición ilustrada de un título concreto. Bodas de sangre y Mariana Pineda: 85 (NUEVA FONTANA) también reúne teatro de Federico García Lorca, aunque combina obras distintas de las incluidas en esta trilogía.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788408328148",
-        "isbn-9791388435157"
+        "isbn-9791370093549",
+        "isbn-9788416827848",
+        "isbn-9791399165524",
+        "isbn-9788466337878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0134baf6127511cb",
+  "fuente_hash": "93a2dbcb7274a5db",
   "origen": "chatgpt-web"
 }

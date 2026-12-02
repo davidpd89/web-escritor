@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788433947017",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La dulce existencia encaja con lectores que buscan narrativa contemporánea y prefieren novelas de extensión breve. Sus 112 páginas permiten una lectura concentrada; no responde a quien esté buscando una novela extensa o un libro de viajes.",
+      "texto": "La dulce existencia se dirige a lectores adultos interesados en la narrativa contemporánea de Milena Busquets. Sus 112 páginas permiten abordar una obra breve; encaja menos con quien busca una biografía extensa o un libro de consulta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece La dulce existencia en una edición física de 112 páginas, adecuada para quien prefiere conservar el libro en papel. Kindle permite llevar la misma lectura en formato digital, sin ocupar espacio en la estantería y con acceso desde un dispositivo compatible.",
+      "texto": "La tapa blanda reúne las 112 páginas de La dulce existencia en un volumen físico de Editorial Anagrama. Kindle permite leerlo en un dispositivo electrónico o móvil, mientras que el audiolibro ofrece la alternativa de escucharlo sin seguir el texto impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mujeres elegantes (Narrativa) y Las palabras justas (Compactos) comparten con La dulce existencia la autoría de Milena Busquets. La diferencia identificable está en la edición y el título de cada obra; La dulce existencia se presenta en tapa blanda con 112 páginas, mientras que las otras dos permiten continuar leyendo a la misma autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788426434326",
+        "isbn-9788433949776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa130557f73b5e13",
+  "fuente_hash": "d0fe6f7c3df4b964",
   "origen": "chatgpt-web"
 }

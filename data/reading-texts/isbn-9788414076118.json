@@ -1,30 +1,31 @@
 {
   "id": "isbn-9788414076118",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Federico. Mi corazón, tu casa (Álbumes ilustrados) se dirige a lectores interesados en los álbumes ilustrados, el arte y la narrativa juvenil. Por su clasificación editorial, encaja menos con quienes buscan una novela adulta extensa o un manual técnico de diseño.",
+      "texto": "Federico. Mi corazón, tu casa (Álbumes ilustrados) se dirige a lectores interesados en los álbumes ilustrados y las publicaciones vinculadas al arte. Sus 88 páginas lo diferencian de una biografía extensa y de los manuales especializados de formación artística.",
       "evidencias": [
         "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Federico. Mi corazón, tu casa (Álbumes ilustrados) está disponible en tapa dura, con 88 páginas en castellano. Es una edición física de extensión breve que permite consultar sus páginas y conservar el volumen en una estantería; también puede elegirse para regalar un álbum ilustrado.",
+      "texto": "Federico. Mi corazón, tu casa (Álbumes ilustrados) se presenta en tapa dura, con 88 páginas en castellano. La encuadernación rígida facilita su conservación y resulta adecuada para un volumen ilustrado que se consulta o relee en papel.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Federico. Mi corazón, tu casa (Álbumes ilustrados) comparte el ámbito artístico con Esencia oculta: La belleza de la impermanencia, aunque el primero se presenta como álbum ilustrado juvenil y el segundo aborda la belleza y la impermanencia desde su título. Frente a Forcano.: A pie de calle. (Libros de autor), de Eugeni Forcano, la diferencia está en la orientación juvenil del libro de Antonio Lorente.",
+      "texto": "Federico. Mi corazón, tu casa (Álbumes ilustrados) puede compararse con Artemisia Gentileschi. Una vida en imágenes (ARTE) por su vinculación con las publicaciones artísticas. Antonio Lorente firma el primero y Nick Trend el segundo; el título de este último señala expresamente una aproximación biográfica mediante imágenes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,13 +33,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388285769",
-        "isbn-9791387960353"
+        "isbn-9791387934279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e60f2c2bfca2e621",
+  "fuente_hash": "1ea455b4a0a29863",
   "origen": "chatgpt-web"
 }

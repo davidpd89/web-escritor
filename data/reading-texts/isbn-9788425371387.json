@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prométeme que serás libre (Novela histórica) se dirige a lectores de aventuras ambientadas en contextos históricos que buscan una novela extensa. Sus 784 páginas pueden resultar menos adecuadas para quienes prefieren relatos breves o historias centradas en escenarios contemporáneos.",
+      "texto": "Prométeme que serás libre (Novela histórica) se dirige a lectores adultos que buscan ficción histórica con elementos de aventura. Sus 784 páginas plantean una lectura extensa, distinta de una novela breve o de un ensayo histórico centrado en la exposición de hechos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Prométeme que serás libre (Novela histórica) ofrece tapa dura y Kindle para sus 784 páginas. La tapa dura permite conservar un volumen físico de Jorge Molist, mientras que Kindle evita transportar un libro de esa extensión y permite leerlo en un dispositivo compatible.",
+      "texto": "En tapa dura, las 784 páginas de Prométeme que serás libre (Novela histórica) forman un volumen pensado para conservar en papel o regalar. La versión Kindle permite llevar esa misma extensión en un lector electrónico o en el móvil, sin cargar con el libro físico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Prométeme que serás libre (Novela histórica) puede compararse con Bajo las cenizas de Pompeya (ESPASA NARRATIVA) por su vinculación con la narrativa de ambientación histórica. La primera combina novela histórica y aventuras bajo la autoría de Jorge Molist; la segunda, escrita por María Reig, sitúa Pompeya en el centro de su título.",
+      "texto": "Prométeme que serás libre (edición limitada) (Campaña | Ahora por menos) permite comparar otra edición de la misma obra de Jorge Molist, frente a esta presentación en tapa dura de Grijalbo. El latido del mar (Autores Españoles e Iberoamericanos) comparte autoría con Prométeme que serás libre (Novela histórica), pero corresponde a un título diferente.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "edicion",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466381529",
-        "isbn-9788467084870"
+        "isbn-9788408269243",
+        "isbn-9788466381529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db3fede7c49f696b",
+  "fuente_hash": "90a438bd9f35fe07",
   "origen": "chatgpt-web"
 }

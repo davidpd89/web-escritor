@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abre el misterio 1 - El robo de las croquetas está dirigido a lectores desde los 9 años que disfrutan investigando, resolviendo enigmas y tomando decisiones durante una aventura. Encaja menos con quienes prefieren avanzar por una historia en orden fijo, sin detenerse a buscar pistas ni elegir el siguiente capítulo.",
+      "texto": "Encaja con lectores desde los 9 años interesados en investigar robos, buscar sospechosos y resolver acertijos. La participación del lector determina qué capítulo se abre después, por lo que se aleja de las historias que se leen de principio a fin sin tomar decisiones.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Abre el misterio 1 - El robo de las croquetas está recomendado a partir de 9 años y tiene 200 páginas. Molino lo publica en castellano y tapa blanda; su estructura incorpora capítulos sellados y enigmas que determinan cómo continúa la investigación.",
+      "texto": "Abre el misterio 1 - El robo de las croquetas está dirigido a partir de 9 años y tiene 200 páginas. La edición de Molino está publicada en castellano y en tapa blanda. Su estructura incorpora capítulos sellados y enigmas que condicionan el recorrido por la historia.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
         "numero_paginas",
         "editorial",
-        "idioma",
         "edicion",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Abre el misterio 1 - El robo de las croquetas se ofrece en tapa blanda y Kindle. El ejemplar físico permite manipular los capítulos sellados de la investigación, mientras que Kindle ofrece una alternativa digital para leer sus 200 páginas en un dispositivo compatible.",
+      "texto": "La tapa blanda reúne las 200 páginas de la investigación en un ejemplar físico, con capítulos sellados que forman parte de la experiencia. Kindle permite llevar la lectura en un dispositivo electrónico, aunque la manipulación de los capítulos sellados pertenece a la propuesta del libro impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
@@ -37,21 +34,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abre el misterio 1 - El robo de las croquetas y Onin 1 - Onin y la isla del tesoro comparten los misterios y las aventuras infantiles. La diferencia está en la participación: Carlos G. Gurpegui propone resolver enigmas para decidir qué capítulo abrir, mientras que la obra de Ibon Martín presenta las peripecias de un grupo de amigos con elementos mágicos.",
+      "texto": "Abre el misterio 2 - ¡Esto huele a trampa!: Con páginas selladas (Ficción Kids) comparte con este libro la autoría de Carlos G. Gurpegui y el recurso de las páginas selladas. Onin 1 - Onin y la isla del tesoro, de Ibon Martín, también presenta misterios y aventuras con personajes infantiles. La diferencia es que Abre el misterio 1 - El robo de las croquetas hace depender el avance de las respuestas del lector a los enigmas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788427257283",
         "isbn-9791387994549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0e95bc1791465c3",
+  "fuente_hash": "f361b99201bed239",
   "origen": "chatgpt-web"
 }

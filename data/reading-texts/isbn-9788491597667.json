@@ -1,50 +1,50 @@
 {
   "id": "isbn-9788491597667",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los estudios literarios, la escritura carcelaria y las experiencias de prisión recogidas en las letras españolas. Su orientación ensayística y académica lo diferencia de una novela de ficción ambientada en una cárcel o de una lectura infantil sobre el encarcelamiento.",
+      "texto": "Orientado a lectores adultos interesados en los estudios literarios y en la escritura vinculada al encarcelamiento. Su temática y sus 540 páginas corresponden a una lectura de investigación literaria, no a una novela de ficción carcelaria ni a una guía práctica de escritura.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Analiza la escritura producida en contextos carcelarios dentro de la tradición literaria española. El enfoque se sitúa en los estudios literarios y permite abordar la relación entre el encarcelamiento, los testimonios personales y su expresión escrita.",
+      "modulo": "encaje_documentado",
+      "texto": "«Que yago en esta prisión». Escritura carcelaria en las letras españolas: 20 (Estudios literarios. 'El niño de la noche') propone una aproximación ensayística a los textos relacionados con la prisión dentro de la literatura española. Su pertenencia a una colección de estudios literarios y su autoría colectiva lo sitúan en el ámbito académico antes que en la narrativa de entretenimiento.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de UJA Editorial ofrece 540 páginas en tapa blanda y en castellano. Por su extensión y orientación hacia los estudios literarios, el papel facilita la consulta de apartados, las anotaciones y la recuperación de pasajes durante una investigación.",
+      "texto": "La tapa blanda contiene 540 páginas en castellano y está editada por UJA Editorial. Por su extensión, es un volumen pensado para sesiones de lectura prolongadas y consultas por temas, con una cubierta flexible que facilita su transporte.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques, de Vincent Dugomier, comparte con el libro de Elisa Borsari y sus colaboradores el interés por las experiencias históricas y su memoria. Mientras el primero se centra en niños vinculados a la Resistencia, el segundo aborda la escritura carcelaria en las letras españolas desde los estudios literarios.",
+      "texto": "Gustavo Adolfo Bécquer y su Obra: Bibliografia (1853-2025): 184 (Literatura) comparte el ámbito de los estudios literarios y la participación de Jesús Rubio Jiménez. Se diferencia por su enfoque bibliográfico sobre un autor, mientras que «Que yago en esta prisión». Escritura carcelaria en las letras españolas: 20 (Estudios literarios. 'El niño de la noche') aborda una temática literaria transversal.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388439148"
+        "isbn-9788447234813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ae40e373144ba9b",
+  "fuente_hash": "023e8a440708638a",
   "origen": "chatgpt-web"
 }

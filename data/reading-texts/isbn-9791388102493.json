@@ -4,7 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "My Hero Academia: Ultra Artworks se dirige a quienes buscan ilustraciones originales de la serie y comentarios de Kohei Horikoshi. Su contenido se centra en el trabajo gráfico recopilado durante diez años, por lo que no responde a quien prefiera una narración desarrollada en viñetas.",
+      "texto": "My Hero Academia: Ultra Artworks se dirige a lectores de My Hero Academia interesados en sus ilustraciones originales y en el trabajo gráfico de Kohei Horikoshi. Su contenido está centrado en el arte de la serie, por lo que no responde a quien busque una nueva entrega narrativa del manga o una historia independiente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "My Hero Academia: Ultra Artworks propone una aproximación al trabajo gráfico de Kohei Horikoshi en lugar de continuar la historia del manga. Recopila dibujos en color realizados a lo largo de una década para publicaciones, actos promocionales y otras actividades vinculadas a la serie. Los comentarios del propio autor complementan el material visual.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +23,33 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "My Hero Academia: Ultra Artworks es una recopilación gráfica de Kohei Horikoshi dedicada al universo visual de My Hero Academia. Sus 256 páginas contienen dibujos a color creados a lo largo de una década para revistas, tomos, acontecimientos y materiales publicitarios, junto con anotaciones del creador sobre su trabajo.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de My Hero Academia: Ultra Artworks se presenta en tapa dura de cartoné y contiene 256 páginas. Al tratarse de una recopilación de ilustraciones en color, el formato físico permite observar sus composiciones directamente sobre papel y consultar los comentarios del autor junto al material gráfico.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "My Hero Academia: Ultra Artworks está disponible en tapa dura de cartoné, publicada por Planeta Cómic. Sus 256 páginas reúnen ilustraciones a color y comentarios del autor en un volumen físico que permite consultar las imágenes y volver a ellas sin depender de una pantalla.",
+      "modulo": "lecturas_afines",
+      "texto": "My Hero Academia nº 37 (Manga Shonen) comparte con My Hero Academia: Ultra Artworks el universo y la autoría de Kohei Horikoshi, pero pertenece a la serie de manga, mientras que este volumen recopila ilustraciones. My Hero Academia: Ultra Age Final Guide (Manga Shonen) también es una publicación complementaria de la misma obra; su carácter de guía contrasta con el enfoque gráfico de Ultra Artworks.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411401876",
+        "isbn-9791388100284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29c645e796d3add3",
+  "fuente_hash": "71cc0c0d87ecbea4",
   "origen": "chatgpt-web"
 }

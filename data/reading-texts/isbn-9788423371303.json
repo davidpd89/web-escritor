@@ -1,30 +1,30 @@
 {
   "id": "isbn-9788423371303",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infamia (Crimen y misterio), de Ledicia Costas, se orienta a quienes leen misterio con componentes históricos y referencias al siglo XX. Su combinación temática se aparta de las lecturas centradas únicamente en la fantasía o en aventuras infantiles.",
+      "texto": "Infamia (Crimen y misterio), de Ledicia Costas, se dirige a quienes buscan narrativa de misterio y crimen. Su clasificación editorial la diferencia de las obras infantiles de fantasía de la misma autora, por lo que no responde a la búsqueda de aventuras fantásticas para niños.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Infamia (Crimen y misterio) se presenta en tapa blanda, en una edición de bolsillo de 288 páginas publicada por Booket. Su tamaño editorial y extensión permiten transportarlo en papel y guardarlo sin el espacio que suele exigir una edición de mayor formato.",
+      "texto": "Infamia (Crimen y misterio) tiene 288 páginas y se publica en tapa blanda dentro de la edición de bolsillo de Booket. Este formato permite llevar la novela en un bolso o mochila y mantener una copia física para consultar o releer.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Infamia (Crimen y misterio) y Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo, se relacionan por su orientación hacia el crimen. La obra de Ledicia Costas incorpora además historia y siglo XX, mientras que la de Juan Carlos Galindo se presenta desde su título como una lectura sobre criminales. También comparte autoría con Brujas y dragones 2: La bruja mala del oeste, aunque esta última se orienta hacia las brujas y los dragones.",
+      "texto": "Infamia (Crimen y misterio) y Brujas y dragones 2: La bruja mala del oeste comparten la autoría de Ledicia Costas, aunque la segunda obra también está firmada por Luis Miguel Pérez. Infamia pertenece al misterio y el crimen, mientras que Brujas y dragones 2: La bruja mala del oeste se presenta desde su título como una historia de brujas y dragones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,13 +32,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387501877",
-        "isbn-9791387928285"
+        "isbn-9791387501877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5588b36223bc51a",
+  "fuente_hash": "fa04ab8bd24314f5",
   "origen": "chatgpt-web"
 }

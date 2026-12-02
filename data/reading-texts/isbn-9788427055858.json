@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hoy no es mi día (Matchstories) está dirigido a lectores de romance que prefieren una novela de extensión intermedia. Sus 336 páginas ofrecen una lectura más larga que un relato breve; encaja menos con quien busca principalmente ensayo, divulgación o fantasía.",
+      "texto": "Hoy no es mi día (Matchstories) se dirige a lectores de narrativa romántica que buscan una obra de este género en castellano. Por su clasificación editorial, se diferencia de las novelas centradas principalmente en el misterio, el terror o la fantasía.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Hoy no es mi día (Matchstories) se publica en tapa blanda, con 336 páginas en castellano. Este formato permite leer la novela en papel, transportarla y conservarla después de terminarla, sin depender de una aplicación de lectura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "idioma"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Hoy no es mi día (Matchstories) se publica en tapa blanda y cuenta con 336 páginas. Esta edición de Ediciones Martínez Roca permite leer la novela romántica en papel y conservarla en la biblioteca, sin depender de una pantalla.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Hoy no es mi día (Matchstories) comparte el género romántico con A medio salto (Romántica), de Valera Gomalva. La primera es una novela de Lucía Carballido publicada por Ediciones Martínez Roca, mientras que la segunda se presenta expresamente como romántica desde su título.",
+      "texto": "25 citas y un café (ACTUAL) y Hoy no es mi día (Matchstories) comparten el género romántico, aunque el primer título alude expresamente a las citas y el segundo a una jornada desfavorable. Por su parte, 31 días para enamorarte: Cada día, una carta (Destino Juvenil) introduce las cartas en su planteamiento y se presenta dentro de una colección juvenil, mientras que la obra de Lucía Carballido se publica en Ediciones Martínez Roca.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388365089"
+        "isbn-9791399120578",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "003d46f2d7c34c32",
+  "fuente_hash": "c2d5c2b790c13b6d",
   "origen": "chatgpt-web"
 }

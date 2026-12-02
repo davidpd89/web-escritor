@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El derecho a quedarse quieto encaja con lectores de narrativa contemporánea interesados en la intimidad, la presión social y los límites de la exposición pública. Marina Perezagua construye el conflicto alrededor de un hombre que rechaza abandonar una zona contaminada, de modo que el interés principal no reside en una aventura de supervivencia convencional.",
+      "texto": "El derecho a quedarse quieto se dirige a lectores adultos interesados en novelas sobre intimidad, exposición pública y límites de la curiosidad colectiva. La presencia de un desastre nuclear y una zona contaminada introduce un escenario inquietante, pero el conflicto se centra en la autonomía personal; encaja menos con quienes buscan una historia de supervivencia basada principalmente en la acción.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El derecho a quedarse quieto es una novela contemporánea que utiliza una situación de aislamiento extremo para examinar el derecho a la privacidad. Marina Perezagua enfrenta la decisión de permanecer al margen con el interés periodístico y la difusión masiva de imágenes. La tensión surge de la distancia entre lo que desea una persona y lo que otros pretenden conocer de ella.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +22,32 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El derecho a quedarse quieto propone una novela contemporánea sobre la tensión entre la libertad individual y la curiosidad colectiva. Una periodista investiga a un hombre que permanece en una ciudad evacuada por un accidente nuclear, mientras la difusión de su historia transforma una decisión privada en un asunto de atención pública.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "El derecho a quedarse quieto está disponible en tapa dura y Kindle. La edición de Galaxia Gutenberg tiene 168 páginas, una extensión que permite leer el conflicto en un volumen físico compacto; Kindle ofrece la alternativa digital para seguir la historia en un dispositivo compatible sin llevar el ejemplar impreso.",
+      "texto": "El derecho a quedarse quieto se publica en tapa dura y Kindle, con 168 páginas. La edición física de Galaxia Gutenberg permite conservar una novela breve en un volumen de cubierta rígida; Kindle facilita leerla en formato digital y llevarla en un dispositivo compatible.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "sinopsis_editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El derecho a quedarse quieto puede compararse con 1001 Maneras de matarte por la presencia de una amenaza en sus respectivos planteamientos. La novela de Marina Perezagua sitúa el peligro en un entorno contaminado y en la exposición pública de una decisión privada, mientras que el título de Lourdes Tello remite de forma explícita a distintas formas de causar la muerte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab849cedcd0a4449",
+  "fuente_hash": "b69a00bd30cd990f",
   "origen": "chatgpt-web"
 }

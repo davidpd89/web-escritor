@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil), de Hugo Covelo, se dirige a lectores que buscan fantasía juvenil. Sus 592 páginas configuran una lectura extensa; no encaja con quien prefiera ensayos, obras de no ficción o novelas de misterio y thriller.",
+      "texto": "El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil) está dirigido a lectores juveniles de fantasía que buscan una obra extensa. Sus 592 páginas permiten distinguirlo de lecturas breves, y el título lo identifica como el n.º 1 de Canción de almas perdidas. No corresponde a quienes prefieren narrativa realista o libros de pocas páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 592 páginas de El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil), en una edición física de Molino. Es el formato disponible para quien prefiere leer en papel y conservar el volumen de fantasía juvenil en su biblioteca.",
+      "texto": "El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil) se publica en tapa blanda, con 592 páginas en castellano. La edición de Molino reúne esta entrega en un único volumen físico, con una extensión considerable para una lectura continuada. La cubierta flexible permite guardarlo en una estantería junto a otras obras de fantasía juvenil.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil) y A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) comparten referencias a elementos fantásticos en sus títulos. La obra de Hugo Covelo se presenta como ficción juvenil de 592 páginas y su título la identifica como el n.º 1 de Canción de almas perdidas. La de Sergio Sánchez Morán remite a la enseñanza mágica y a otra numeración, por lo que su punto de partida temático es diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f83ad293c3a8657",
+  "fuente_hash": "a7aafb1d44a39332",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cena secreta (Roja y negra), de Raphael Montes, se dirige a lectores que buscan narrativa contemporánea. Sus 352 páginas forman una novela en edición de tapa blanda; no es un ensayo ni un libro de cómic o novela gráfica.",
+      "texto": "La cena secreta (Roja y negra), de Raphael Montes, se dirige a lectores adultos que buscan ficción de misterio con elementos de terror. Sus 352 páginas permiten abordar una novela de extensión media; quien prefiera historias alejadas del suspense puede buscar otro género.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 352 páginas de La cena secreta (Roja y negra) en una edición física de Reservoir Books. Kindle permite llevar la misma obra en un lector electrónico o consultarla desde el móvil, sin cargar con el volumen impreso.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cena secreta (Roja y negra) puede compararse con 25 días hasta Navidad por su vinculación con el thriller. La diferencia visible está en el planteamiento editorial: el libro de Per Jacobsen se presenta como un thriller de adviento, mientras que el de Raphael Montes también está clasificado como terror y tiene 352 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la edición disponible de La cena secreta (Roja y negra), con 352 páginas. Es un volumen físico de Reservoir Books para quien prefiera leer en papel y guardar el libro en su biblioteca.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1af9e0f900354e88",
+  "fuente_hash": "b341d02c3d8f2d16",
   "origen": "chatgpt-web"
 }

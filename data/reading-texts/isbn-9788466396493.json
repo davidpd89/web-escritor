@@ -4,54 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan historias familiares con elementos de misterio. La historia de Star, de Lucinda Riley, pertenece al universo de Las Siete Hermanas; se aleja de las expectativas de quien busca exclusivamente acción o investigación criminal, porque su clasificación también destaca la familia.",
+      "texto": "La hermana sombra se dirige a lectores adultos interesados en el romance y la novela histórica dentro de una serie de historias familiares. El título identifica esta entrega como la n.º 3 de Las Siete Hermanas y la dedica a Star; encaja menos con quien busca una novela independiente o una lectura breve.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Penguin Bolsillo se publica en castellano y en formato de bolsillo, con encuadernación de tapa blanda. Sus 592 páginas corresponden a la presentación identificada por el ISBN 9788466396493. El título incluye Las Siete Hermanas 3 y La historia de Star, referencias que permiten distinguir esta obra dentro de la serie de Lucinda Riley.",
+      "texto": "Esta edición limitada de La hermana sombra pertenece a Penguin Bolsillo y se presenta en castellano, con encuadernación de tapa blanda. Reúne 592 páginas y tiene como fecha editorial el 2027-02-04. La identificación de campaña «Ahora por menos» forma parte del título comercial de esta versión.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
-        "numero_paginas",
-        "formato_edicion",
         "idioma",
-        "isbn13"
+        "numero_paginas",
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 592 páginas se ofrecen aquí en tapa blanda, dentro de la colección de bolsillo de Penguin Bolsillo. Esta presentación reúne una lectura extensa en un volumen físico que puede transportarse sin recurrir a un dispositivo electrónico. También permite conservar la obra en papel junto a otros títulos de la misma serie.",
+      "texto": "La opción de compra recogida para La hermana sombra es la tapa blanda, en presentación de bolsillo. Sus 592 páginas permiten leerla en un volumen físico que puede transportarse sin la rigidez de una cubierta dura. Es una elección orientada a quien prefiere pasar páginas y conservar la colección en papel.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
         "edicion",
-        "editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las siete hermanas (edición limitada) (Las Siete Hermanas 1): La historia de Maia (Campaña | Ahora por menos), de Lucinda Riley, comparte autoría, serie y enfoque familiar con este libro. La diferencia está en la protagonista identificada por cada título: Maia en aquel y Star en La hermana sombra (edición limitada) (Las Siete Hermanas 3): La historia de Star (Campaña | Ahora por menos).",
+      "texto": "Las siete hermanas (edición limitada) (Las Siete Hermanas 1): La historia de Maia (Campaña | Ahora por menos) comparte autora, Lucinda Riley, y colección con La hermana sombra, pero el título identifica la historia de Maia como la primera y la de Star como la tercera. La hermana luna (edición limitada · Verano) (Las Siete Hermanas 5): La historia de Tiggy (Campaña | Ahora por menos) mantiene esa autoría y desplaza el foco a Tiggy, en la entrega identificada como quinta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466396486"
+        "isbn-9788466396486",
+        "isbn-9788466388818",
+        "isbn-9788466381178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ad1c4f1154030b6",
+  "fuente_hash": "61a99f0c239dc0ec",
   "origen": "chatgpt-web"
 }

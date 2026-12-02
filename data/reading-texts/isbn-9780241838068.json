@@ -4,55 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars Enciclopedia de naves, cazas estelares y otros vehículos está dirigida a lectores a partir de 7 años interesados en los vehículos del universo Star Wars. Su contenido se centra en modelos, dimensiones y características técnicas, por lo que encaja menos con quienes buscan una novela de aventuras protagonizada por personajes.",
+      "texto": "Star Wars Enciclopedia de naves, cazas estelares y otros vehículos se dirige a lectores desde los 7 años interesados en las máquinas del universo Star Wars. Su contenido se centra en vehículos, modelos y características técnicas, por lo que no responde a quien busca una historia protagonizada por personajes.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Star Wars Enciclopedia de naves, cazas estelares y otros vehículos está recomendada a partir de 7 años y tiene 256 páginas. Publicada por DK en castellano y tapa dura, reúne información sobre más de 230 vehículos y los organiza según su ámbito de desplazamiento: tierra, mar, aire y espacio.",
+      "texto": "La edad recomendada comienza a partir de 7 años y el libro tiene 256 páginas en castellano. Publicado por DK en tapa dura, reúne más de 230 vehículos y los distribuye según su medio de desplazamiento: tierra, mar, aire o espacio.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "numero_paginas",
+        "idioma",
         "editorial",
         "edicion",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Star Wars Enciclopedia de naves, cazas estelares y otros vehículos se presenta en tapa dura, con 256 páginas dedicadas a consultar modelos y características técnicas. El volumen físico permite recorrer sus apartados por tipos de vehículos y volver a las fichas de las naves cuando se quiera comprobar un dato.",
+      "texto": "La edición disponible es en tapa dura, con 256 páginas dedicadas a consultar vehículos del universo Star Wars. Este formato permite mantener el volumen en una estantería y volver a las fichas de modelos, dimensiones y fabricantes durante sucesivas consultas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antigua Roma (Civilizaciones antiguas para niños) y Star Wars Enciclopedia de naves, cazas estelares y otros vehículos son obras de DK orientadas a conocer un tema concreto. Antigua Roma (Civilizaciones antiguas para niños) aborda la vida en un imperio histórico, mientras que Star Wars Enciclopedia de naves, cazas estelares y otros vehículos describe máquinas de un universo ficticio, con datos sobre sus modelos y dimensiones.",
+      "texto": "El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual) comparte con esta obra de DK el interés por los vehículos, aunque se ocupa de aeronaves en lugar de máquinas de Star Wars. Mitos y leyendas (Mundo 3D): Héroes, dioses y monstruos como nunca antes los habías visto (Enciclopedia visual juvenil) también es de DK, pero cambia la tecnología galáctica por héroes, dioses y monstruos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780241839362"
+        "isbn-9780241839355",
+        "isbn-9780241837696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de74dfda1ad36568",
+  "fuente_hash": "a90ed258c6938d1c",
   "origen": "chatgpt-web"
 }

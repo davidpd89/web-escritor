@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars: Caballeros Jedi nº 02 se dirige a lectores de cómic interesados en las investigaciones y los peligros que afronta la Orden Jedi. Su trama gira alrededor de una muerte violenta y nuevas amenazas, por lo que se aleja de las historias centradas en aventuras sin misterio.",
+      "texto": "Star Wars: Caballeros Jedi nº 02 se dirige a lectores de cómic de ciencia ficción interesados en investigaciones y conflictos dentro de la Orden Jedi. Su trama parte de una muerte sospechosa y una amenaza contra otros jedi, por lo que se aleja de las historias centradas exclusivamente en la exploración espacial.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,29 +13,41 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El eje de esta entrega es un crimen que pone en peligro a los integrantes de la Orden Jedi. Fondar Etzis aparece muerto y tres caballeros reciben el encargo de recuperar su cuerpo, mientras surge la posibilidad de que haya más víctimas. Marc Guggenheim presenta este conflicto en formato de cómic, con 136 páginas que recopilan cinco entregas de la serie.",
+      "texto": "El volumen combina el cómic de ciencia ficción con una trama de investigación criminal. La muerte del maestro jedi Fondar Etzis introduce un misterio cuya resolución puede determinar la supervivencia de otros miembros de la Orden Jedi. La edición recopila las entregas comprendidas entre los números 6 y 10 de Star Wars: Jedi Knights.",
       "evidencias": [
-        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Star Wars: Caballeros Jedi nº 02 es de tapa dura en cartoné, con 136 páginas en castellano. Su encuadernación rígida permite conservar juntos los números recopilados y resulta adecuada para guardar el volumen en una colección física de cómics.",
+      "texto": "Star Wars: Caballeros Jedi nº 02 está disponible en tapa dura, con encuadernación en cartoné y 136 páginas. Esta edición física reúne las entregas 6 a 10 de la serie y permite conservarlas juntas en un volumen para consultar o releer.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blade runner 2019 integral: 1 comparte con Star Wars: Caballeros Jedi nº 02 su vinculación con la ciencia ficción en formato cómic, aunque pertenece a otra obra y tiene distinta autoría. Anna en la cueva: Anna Dédalus detective: 4 ofrece otra referencia para lectores interesados en investigaciones, frente al conflicto entre jedi que plantea el volumen de Marc Guggenheim.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419605528",
+        "isbn-9788467986167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86c351ecd41ff405",
+  "fuente_hash": "583db408e39f8624",
   "origen": "chatgpt-web"
 }

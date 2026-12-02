@@ -1,28 +1,31 @@
 {
   "id": "isbn-9791388139451",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo lo que somos: Lo que el mundo animal revela sobre nuestra propia naturaleza (No ficción) se orienta a lectores interesados en la naturaleza, el comportamiento animal y las preguntas sobre la condición humana. Su enfoque de ensayo y desarrollo personal lo diferencia de los relatos protagonizados por animales o de los manuales exclusivamente prácticos.",
+      "texto": "Todo lo que somos: Lo que el mundo animal revela sobre nuestra propia naturaleza se dirige a lectores adultos interesados en comprender al ser humano mediante comparaciones con el mundo animal. Laura Camón aborda un tema situado entre la divulgación científica y la reflexión sobre nuestra naturaleza. Quien busque un manual especializado en una especie concreta encontrará un enfoque más amplio.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todo lo que somos: Lo que el mundo animal revela sobre nuestra propia naturaleza (No ficción) está disponible en tapa blanda, con 288 páginas en castellano. El formato impreso permite detenerse en las reflexiones, volver a pasajes anteriores y conservar el libro como lectura de consulta.",
+      "texto": "Todo lo que somos: Lo que el mundo animal revela sobre nuestra propia naturaleza se edita en tapa blanda y tiene 288 páginas. Esta presentación permite consultar y releer físicamente los pasajes dedicados a las relaciones entre el mundo animal y la naturaleza humana. Roca Editorial publica el volumen en castellano.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vida de los animales: 21 (esenciales) y ¿Por qué miramos a los animales? comparten con Todo lo que somos el interés por la relación entre los animales y la reflexión humana. La obra de Laura Camón plantea esa relación desde lo que el mundo animal revela sobre nuestra naturaleza; el ensayo de John Berger aborda el lugar que hemos concedido a los animales.",
+      "texto": "Todo lo que somos: Lo que el mundo animal revela sobre nuestra propia naturaleza puede compararse con 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción). Ambas obras plantean formas de interpretar la realidad mediante conocimientos de divulgación. Laura Camón toma el mundo animal como referencia para examinar la naturaleza humana, mientras que el libro de Tim Harford se centra en el uso de los números para explicar lo que sucede.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,13 +33,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399281019",
-        "isbn-9788425236716"
+        "isbn-9788466368216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc97c33028cd34e8",
+  "fuente_hash": "21ebf6444bb8b9ed",
   "origen": "chatgpt-web"
 }

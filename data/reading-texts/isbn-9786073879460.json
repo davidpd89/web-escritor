@@ -1,33 +1,31 @@
 {
   "id": "isbn-9786073879460",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Santita del agua clara / Saint of the Clear Water, de Laura Baeza, se dirige a lectores de narrativa contemporánea interesados en asuntos familiares y de crianza. Su enfoque se aleja de los manuales prácticos sobre educación infantil y se sitúa en el terreno literario, con una edición de 240 páginas.",
+      "texto": "Santita del agua clara / Saint of the Clear Water se dirige a lectores adultos interesados en narrativa contemporánea de temática familiar. Su clasificación la sitúa fuera de los libros prácticos de crianza, por lo que no responde a la búsqueda de un manual sobre educación familiar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Santita del agua clara / Saint of the Clear Water reúne 240 páginas en un volumen físico que puede prestarse o regalarse. La edición Kindle permite leer el mismo título en un dispositivo electrónico o en el móvil, sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda reúne las 240 páginas de Santita del agua clara / Saint of the Clear Water en una edición física de Penguin Random House Grupo Editorial. Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Época de cerezos / Cherry Blossom Season comparte con Santita del agua clara / Saint of the Clear Water la autoría de Laura Baeza. Al faro: Nueva traducción al español: 82 (Clásicos en español), de Virginia Woolf, ofrece otra referencia literaria para comparar autorías. Santita del agua clara / Saint of the Clear Water se sitúa en la narrativa contemporánea vinculada a asuntos familiares.",
+      "texto": "Época de cerezos / Cherry Blossom Season comparte con Santita del agua clara / Saint of the Clear Water la autoría de Laura Baeza. Al faro: Nueva traducción al español: 82 (Clásicos en español), de Virginia Woolf, ofrece otra referencia literaria, aunque de distinta autoría. La primera comparación permite seguir a la misma escritora; la segunda sirve para explorar una obra de otra autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d87cebd92921683",
+  "fuente_hash": "03624f157102b950",
   "origen": "chatgpt-web"
 }

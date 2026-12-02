@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos los hombres del rey (Best Seller | Ficción), de Laura Gallego, pertenece a la fantasía y se dirige a lectores interesados en ese género narrativo. Quien busque un libro práctico de psicología o desarrollo personal encontrará aquí una obra de ficción de 544 páginas.",
+      "texto": "Todos los hombres del rey (Best Seller | Ficción), de Laura Gallego, pertenece a la fantasía juvenil y se dirige a lectores de ese género. Sus 544 páginas lo sitúan entre las novelas extensas; no responde a la búsqueda de relatos breves, ficción realista o libros de consulta.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todos los hombres del rey (Best Seller | Ficción) tiene una edición de bolsillo en tapa blanda de 544 páginas publicada por Penguin Bolsillo. Kindle permite leerlo en formato digital sin transportar el volumen impreso, mientras que el audiolibro ofrece una alternativa de escucha para una obra de esta extensión.",
+      "texto": "La edición en tapa blanda de Penguin Bolsillo contiene 544 páginas y permite conservar la novela en formato físico. Kindle evita transportar ese volumen durante la lectura digital, mientras que el audiolibro ofrece una forma de seguir la historia mediante la escucha.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todos los hombres del rey (Best Seller | Ficción) puede compararse con Estuche Guardianes de la Ciudadela (contiene: El bestiario de Axlin | El secreto de Xein | La misión de Rox) (Best Seller | Ficción), también de Laura Gallego. La diferencia editorial es que el primero se presenta como un libro de 544 páginas y el segundo como un estuche que reúne tres títulos identificados por sus nombres.",
+      "texto": "Las Hijas de Tara (Biblioteca Laura Gallego) y Todos los hombres del rey (Best Seller | Ficción) comparten autora: Laura Gallego. El segundo está identificado como fantasía juvenil y cuenta con 544 páginas, mientras que el primero pertenece a la Biblioteca Laura Gallego; la comparación permite distinguirlos por su identificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387871758"
+        "isbn-9788445005088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0feb44b59573c36d",
+  "fuente_hash": "7754f412e7d1cadf",
   "origen": "chatgpt-web"
 }

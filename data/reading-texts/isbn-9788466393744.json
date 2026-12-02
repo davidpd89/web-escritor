@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sangre caliente (El Rancho Wells 2) (Best Seller | Ficción) está dirigido a lectores que buscan novelas románticas. El título lo identifica como el n.º 2 de El Rancho Wells, una referencia relevante para quienes prefieren comenzar una serie por su primera entrega; no responde a la búsqueda de narrativa ajena al romance.",
+      "texto": "Sangre caliente (El Rancho Wells 2) (Best Seller | Ficción), de Bailey Hannah, está dirigido a lectores adultos que buscan ficción romántica vinculada a una serie. El título lo identifica como el n.º 2 de El Rancho Wells, por lo que puede interesar a quienes siguen sus entregas; no responde a la búsqueda de una historia de misterio o de un ensayo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sangre caliente (El Rancho Wells 2) (Best Seller | Ficción) se ofrece en tapa blanda y Kindle. La edición de bolsillo de Penguin Bolsillo tiene 392 páginas, mientras que Kindle permite leer la novela en formato digital y llevarla en el móvil mediante una aplicación compatible.",
+      "texto": "Sangre caliente (El Rancho Wells 2) (Best Seller | Ficción) está disponible en tapa blanda y Kindle. La edición de bolsillo de Penguin Bolsillo contiene 392 páginas para leer en papel y guardar junto a otras entregas de El Rancho Wells; Kindle permite continuar la lectura desde un dispositivo electrónico sin transportar el volumen.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sangre caliente (El Rancho Wells 2) (Best Seller | Ficción) comparte su orientación romántica con A mil por hora, de Hannah Grace. La novela de Hannah Grace presenta una relación entre un piloto de F1 y una mujer marcada por su pasado, mientras que la de Bailey Hannah se distingue por su pertenencia a El Rancho Wells, identificada en el título como segunda entrega.",
+      "texto": "Marcado a fuego (El Rancho Wells 1) (Best Seller | Ficción) comparte con Sangre caliente (El Rancho Wells 2) (Best Seller | Ficción) la autoría de Bailey Hannah y la serie El Rancho Wells, aunque sus títulos los identifican como los números 1 y 2. Soltar las riendas (El Rancho Wells 4) (Ficción), también de Bailey Hannah, pertenece a la misma serie, pero su título lo sitúa en el n.º 4, frente al n.º 2 de Sangre caliente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +34,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466683449"
+        "isbn-9788466393737",
+        "isbn-9788425376153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4db453b855204dac",
+  "fuente_hash": "d66b515f3c91a504",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mala baba (Caballo de Troya) encaja con lectores que buscan narrativa contemporánea y prefieren la ficción a los ensayos. Sus 232 páginas permiten identificar la extensión de esta edición antes de elegirla.",
+      "texto": "Mala baba (Caballo de Troya), de Anxo Rojo, se dirige a lectores adultos interesados en narrativa contemporánea. Sus 232 páginas sitúan la obra en una extensión moderada; por su clasificación editorial, queda fuera de las búsquedas centradas en fantasía, novela histórica o manuales prácticos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 232 páginas de Mala baba (Caballo de Troya) en un volumen físico de Caballo de Troya. Es una edición para quien prefiere leer en papel, guardar el ejemplar en su biblioteca o llevarlo consigo durante la lectura.",
+      "texto": "Mala baba (Caballo de Troya) se presenta en tapa blanda, con 232 páginas en castellano. Esta edición de Caballo de Troya permite leer el volumen completo en papel y transportarlo sin la rigidez de una encuadernación de tapa dura. Es la presentación física recogida para esta obra.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mala baba (Caballo de Troya) puede compararse con 1001 Maneras de matarte por su presencia entre las lecturas de narrativa del catálogo. La diferencia comprobable está en la autoría: Anxo Rojo firma la primera obra y Lourdes Tello la segunda. También se distingue por su edición de 232 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3b265bf89a98ffc",
+  "fuente_hash": "8055b02c180daa16",
   "origen": "chatgpt-web"
 }

@@ -1,47 +1,52 @@
 {
   "id": "isbn-9788403526723",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo me gustaría contarte se dirige a lectores adultos interesados en las memorias personales, los viajes y la elaboración del duelo. Combina experiencias de aventura con el recuerdo de una hermana fallecida; no es una novela de ficción ni un libro centrado exclusivamente en itinerarios turísticos.",
+      "texto": "Cómo me gustaría contarte está orientado a lectores adultos interesados en testimonios personales sobre el duelo, los vínculos familiares y la reconstrucción de una vida tras una pérdida. Su contenido gira alrededor de una experiencia real de sufrimiento y cambio, no de una trama de ficción romántica.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ángel Gómez Merino relata cómo la muerte de su hermana Paloma transformó sus prioridades personales y profesionales. El libro combina el recuerdo familiar con experiencias de viaje y el proyecto de cumplir 510 sueños, utilizando una narración dirigida a la persona fallecida para explorar la continuidad del vínculo afectivo.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas reúne sus 272 páginas en una edición física, adecuada para conservar o regalar. Kindle ofrece la alternativa digital para leer el libro desde un dispositivo compatible, sin necesidad de transportar el ejemplar en papel.",
+      "texto": "Cómo me gustaría contarte puede leerse en tapa blanda con solapas o en Kindle. La edición impresa de Aguilar tiene 272 páginas y permite conservar el testimonio en papel; el formato digital facilita continuar la lectura desde un dispositivo compatible durante los desplazamientos.",
       "evidencias": [
         "titulo",
-        "autores",
         "edicion",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El tiempo que pasa, de Manuel Medina, comparte el componente de memoria personal, aunque dirige la mirada hacia la España de la posguerra y los recuerdos de infancia. Recuerdos. Breve historia de un amor, de Juan Ramírez de Lucas, también recupera una historia del pasado, pero se centra en su testimonio sobre Federico García Lorca; Cómo me gustaría contarte se articula alrededor del duelo y las experiencias vividas por Ángel Gómez Merino.",
+      "texto": "El tiempo que pasa, de Manuel Medina, y Cómo me gustaría contarte comparten el recurso de recuperar experiencias personales desde el presente. El primero se centra en los recuerdos infantiles de la posguerra española, mientras que Ángel Gómez Merino relata un duelo familiar y las decisiones que tomó después de perder a su hermana.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401040580",
-        "isbn-9788432251467"
+        "isbn-9788401040580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dcbc9bdfc8c4215",
+  "fuente_hash": "b4567fd0678cd099",
   "origen": "chatgpt-web"
 }

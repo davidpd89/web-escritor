@@ -1,32 +1,38 @@
 {
   "id": "isbn-9788427054844",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Mikecrack se dirige a lectores interesados en la fantasía y en historias publicadas dentro de una serie identificada por el número 5 en su título. Sus 176 páginas en castellano ofrecen una lectura de extensión moderada, distinta de los ensayos y las novelas de narrativa realista.",
+      "texto": "Se dirige a lectores infantiles que disfrutan de las aventuras fantásticas y las historias vinculadas al cómic. Su propuesta se aleja de las narraciones realistas y de los libros infantiles de carácter didáctico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 176 páginas de esta obra de Mikecrack en una edición física publicada por Ediciones Martínez Roca. Su cubierta rígida permite conservar el ejemplar para posteriores lecturas y presentarlo como regalo, mientras que su extensión facilita organizar la lectura en varias sesiones.",
+      "texto": "La edición en tapa dura reúne 176 páginas en un volumen físico que puede conservarse, prestarse o regalarse. Kindle permite acceder a la obra desde un dispositivo compatible sin transportar el ejemplar impreso.",
       "evidencias": [
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal Jack 2 la montaña mágica comparte el componente fantástico y pertenece a una serie de aventuras diferente. Mientras que su título anuncia un elemento mágico asociado a una montaña, el libro de Mikecrack anticipa un conflicto relacionado con la traición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387744410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e0712c92d019708",
+  "fuente_hash": "a15e412636f97c02",
   "origen": "chatgpt-web"
 }

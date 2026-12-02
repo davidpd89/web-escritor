@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Planeta Manga: Aten encaja con lectores de manga shonen interesados en la mitología egipcia, los enfrentamientos contra gobernantes tiránicos y los relatos de acción. Su conflicto gira alrededor de héroes y faraones, de modo que se distancia de los cómics cotidianos o centrados en relaciones realistas.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Planeta Manga: Aten es un manga shonen de Drawill que combina mitología egipcia y enfrentamientos por el poder. La historia contrapone una antigua liberación del imperio a una nueva etapa de opresión bajo otro faraón. La serie de Planeta Manga se reúne en un solo tomo, con páginas adicionales y a color.",
+      "texto": "Planeta Manga: Aten está dirigido a lectores juveniles de manga de acción y fantasía con elementos de mitología egipcia. Drawill plantea una historia de héroes enfrentados al poder de los faraones. No sigue el enfoque de una novela histórica documental, aunque utiliza el antiguo Egipto como escenario.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,20 +13,41 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Planeta Manga: Aten puede leerse en tapa blanda o en Kindle. La edición física de Planeta Cómic reúne 216 páginas en rústica sin solapas, con sobrecubierta, y permite conservar el tomo completo en papel; Kindle facilita llevar la lectura en un dispositivo compatible. El contenido incluye páginas extras y a color.",
+      "modulo": "encaje_documentado",
+      "texto": "Planeta Manga: Aten combina las aventuras del manga shonen con elementos de mitología egipcia. El conflicto enfrenta a los héroes con la tiranía de los faraones y relaciona acontecimientos separados por siglos. La edición recopila la serie completa en un tomo con páginas adicionales y contenido a color.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de Planeta Manga: Aten reúne 216 páginas en una edición rústica que permite consultar directamente sus ilustraciones y páginas a color. Kindle ofrece una alternativa digital para leer el manga en pantalla. El papel permite recorrer las viñetas en su formato físico, mientras que la edición electrónica evita transportar el volumen.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "edicion",
-        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Albus cambia el mundo, vol. 4 y Planeta Manga: Aten presentan una diferencia en su organización editorial. Mientras el título de Akihisa Maki identifica un volumen numerado, Drawill reúne toda su serie en un único tomo de aventuras con mitología egipcia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388495083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fad7c9af07c31a8e",
+  "fuente_hash": "bfcae65911c23310",
   "origen": "chatgpt-web"
 }

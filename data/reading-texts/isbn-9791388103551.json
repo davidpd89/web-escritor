@@ -1,32 +1,41 @@
 {
   "id": "isbn-9791388103551",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Super Mario nº 35 (Manga Kodomo), de Yukio Sawada, está dirigido a lectores interesados en el manga kodomo y el cómic. Su orientación se diferencia de la narrativa en prosa y de los mangas dirigidos a otros públicos.",
+      "texto": "Super Mario nº 35 (Manga Kodomo) se dirige al público infantil que busca aventuras y humor en formato manga. Su combinación de cómic y entretenimiento humorístico se aleja de las novelas en prosa y de las historias centradas en el realismo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la elección para quien quiere leer Super Mario nº 35 (Manga Kodomo) en papel, pasar sus páginas y conservarlo junto a otros tomos de la colección. Sus 184 páginas ofrecen un volumen físico manejable, publicado por Planeta Cómic, sin necesidad de recurrir a una pantalla. Es el formato disponible para esta edición en castellano.",
+      "texto": "La edición de Super Mario nº 35 (Manga Kodomo) está disponible en tapa blanda y reúne 184 páginas. Es una opción física para leer y guardar junto a otros volúmenes de la colección, con una encuadernación flexible que facilita su transporte.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Super Mario nº 34 (Manga Kodomo) y Super Mario nº 33 (Manga Kodomo) comparten con este volumen el personaje del título y la autoría de Yukio Sawada. La diferencia está en la numeración de cada entrega: Super Mario nº 35 (Manga Kodomo) se identifica como un volumen posterior dentro de la misma colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388102370",
+        "isbn-9791388100178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f91d9c169d2b61d",
+  "fuente_hash": "cce80f86f9b1fda4",
   "origen": "chatgpt-web"
 }

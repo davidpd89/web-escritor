@@ -1,22 +1,28 @@
 {
   "id": "isbn-9791388069284",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Odisea que Homero nunca escribió está orientado especialmente a estudiantes de Secundaria, incluidos quienes cursan Cultura Clásica. Socorro Natal Rego traslada personajes y conflictos del poema homérico a situaciones contemporáneas, por lo que no es una reproducción literal de la obra antigua ni una adaptación que conserve intactos sus acontecimientos.",
+      "texto": "Orientada a lectores de Secundaria interesados en la mitología griega, las aventuras y la reinterpretación de los clásicos. Su relación con la Cultura Clásica resulta especialmente pertinente para estudiantes de esa materia; no es una reproducción literal del poema de Homero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Odisea que Homero nunca escribió se presenta en tapa blanda, con 142 páginas en castellano. Este formato permite utilizar el ejemplar físico para la lectura escolar, consultar pasajes y trabajar sobre la reinterpretación de los personajes clásicos sin depender de un dispositivo electrónico.",
+      "modulo": "encaje_documentado",
+      "texto": "La Odisea que Homero nunca escribió traslada personajes y conflictos homéricos a un contexto contemporáneo, con una desaparición, intereses empresariales y dioses que intervienen en los asuntos humanos. Conserva la narración no lineal de la obra clásica, pero modifica identidades, funciones y acontecimientos para construir otra historia.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Editorial Everest se publica en tapa blanda, con 142 páginas en castellano. Su extensión permite trabajar la adaptación en sesiones de lectura escolares y volver a los episodios para compararlos con la tradición homérica.",
+      "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
@@ -26,6 +32,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fad7c5d3a3ce709d",
+  "fuente_hash": "248b613d591a3483",
   "origen": "chatgpt-web"
 }

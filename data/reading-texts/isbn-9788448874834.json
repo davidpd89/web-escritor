@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piratix. Primeras lecturas 2 - El banquete del Kraken está orientado a niños desde los 4 años que disfrutan de piratas, criaturas fantásticas y aventuras con acción. Su conflicto incluye una amenaza monstruosa y destrucción, por lo que puede resultar menos adecuado para lectores sensibles a las escenas de peligro o que prefieren relatos cotidianos.",
+      "texto": "Encaja con lectores a partir de 4 años que disfrutan de las aventuras piratas, los monstruos marinos y las misiones en equipo. La amenaza del Kraken Ship, sus tentáculos y la destrucción de la isla pueden inquietar a quienes prefieren historias sin peligros ni enfrentamientos.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,34 +13,45 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Está recomendado a partir de 4 años y consta de 80 páginas en castellano, publicadas en tapa dura. Piratix. Primeras lecturas 2 - El banquete del Kraken combina aventuras piratas, fantasía y trabajo en equipo dentro de una propuesta de primeras lecturas. El título lo identifica como el n.º 2, aunque la historia presenta un conflicto propio relacionado con una criatura marina.",
+      "texto": "Piratix. Primeras lecturas 2 - El banquete del Kraken está dirigido a niños a partir de 4 años. Esta edición de Beascoa tiene 80 páginas, está escrita en castellano y se presenta en tapa dura, con una aventura de piratas que combina fantasía y humor.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "edicion",
+        "formato_edicion",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación resistente para las 80 páginas de Piratix. Primeras lecturas 2 - El banquete del Kraken, especialmente útil cuando el libro pasa por varias manos. Kindle permite llevar la aventura en formato digital y leerla en un dispositivo compatible. Ambas opciones contienen una historia de piratas y fantasía dirigida a primeras edades lectoras.",
+      "texto": "La tapa dura permite manejar y conservar las 80 páginas de Piratix. Primeras lecturas 2 - El banquete del Kraken durante las lecturas compartidas. Kindle ofrece la misma obra en formato digital para leerla en dispositivos compatibles, sin necesidad de transportar el ejemplar físico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edad_recomendada",
+        "formatos_disponibles",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Piratix. Libro juguete - Súper busca y encuentra (Pequeños curiosos) comparte con este título el universo Piratix y la autoría de Magicbox, pero plantea una actividad de búsqueda en lugar de una aventura narrativa. Superthings - El libro de la película, también de Magicbox, incorpora héroes y villanos relacionados con una energía misteriosa, mientras que aquí el conflicto enfrenta a una tripulación pirata con una criatura marina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788448875374",
+        "isbn-9788448874698"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "3f5c6fc78f6c3267",
+  "fuente_hash": "89db13f0d6c77893",
   "origen": "chatgpt-web"
 }

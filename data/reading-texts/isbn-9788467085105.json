@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie), de Lucy Foley, encaja con lectores de misterio y narrativa contemporánea. Por su orientación hacia el crimen, se distancia de las lecturas que buscan exclusivamente historias cotidianas sin investigación ni intriga.",
+      "texto": "Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie) está dirigido a lectores de misterio interesados en investigaciones criminales. El título anuncia un nuevo caso de Miss Marple y sitúa el crimen en un hotel. Sus 416 páginas corresponden a una obra narrativa, no a una colección de acertijos independientes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie) ofrece tapa blanda y Kindle para sus 416 páginas. La primera permite leerlo y conservarlo en papel; Kindle facilita llevar la novela en un lector electrónico o en el móvil sin cargar con el volumen físico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece las 416 páginas en un volumen físico de Editorial Espasa. Kindle permite llevar la misma obra en un lector electrónico o en el móvil, sin transportar el ejemplar impreso. La elección distingue entre lectura en papel y lectura digital de una novela de misterio.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie) puede compararse con Asesinato antes de Navidad, de Katherine Black, por su relación con el crimen y el misterio. Lucy Foley sitúa su propuesta en un hotel y la vincula a Miss Marple, mientras que Katherine Black presenta a May Morrigan ante una Navidad que esperaba tranquila.",
+      "texto": "1001 Maneras de matarte comparte con Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie) la presencia del crimen en el título. La diferencia comprobable está en la autoría: Lourdes Tello firma la primera obra y Lucy Foley la segunda. El libro de Lucy Foley identifica además a Miss Marple y un hotel como elementos de su propuesta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370310264"
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bc5bd5121ae850c",
+  "fuente_hash": "83a1be9a2f154d66",
   "origen": "chatgpt-web"
 }

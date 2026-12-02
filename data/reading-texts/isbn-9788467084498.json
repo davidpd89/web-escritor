@@ -1,32 +1,52 @@
 {
   "id": "isbn-9788467084498",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tao Te Ching, de Lao-Tse, se orienta a quienes buscan reflexionar sobre la sencillez, el equilibrio personal y la relación entre la conducta humana y la naturaleza. Su carácter filosófico y su vinculación con el taoísmo lo alejan de las lecturas de desarrollo personal basadas en instrucciones prácticas o soluciones inmediatas.",
+      "texto": "Tao Te Ching se dirige a lectores adultos interesados en la filosofía oriental, el taoísmo y la reflexión sobre la conducta humana. Su escritura poética y enigmática requiere una lectura interpretativa, distinta de la exposición directa de un manual práctico o de una narración con personajes.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tao Te Ching se ofrece en tapa dura y Kindle, dos opciones para una obra de 152 páginas que admite consultas y lecturas pausadas. La edición en cartoné de Editorial Espasa permite conservar el texto en papel y volver a sus pasajes; Kindle facilita acceder a sus reflexiones filosóficas desde un dispositivo compatible sin llevar el libro físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Lao-Tse aborda la relación entre el poder, el liderazgo y la manera de vivir desde la tradición taoísta. La sencillez, la moderación y el equilibrio con la naturaleza articulan una reflexión filosófica expresada mediante un lenguaje poético, que plantea cuestiones para interpretar más que instrucciones cerradas.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Editorial Espasa presenta 152 páginas en tapa dura de cartoné, un formato físico para conservar y consultar sus pasajes. La tapa blanda permite una lectura en papel con una encuadernación flexible, mientras que Kindle facilita llevar el texto en un lector electrónico o en el móvil.",
+      "evidencias": [
         "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aforismos para reflexionar y meditar: 109 (Fragmentos), de Raimon Panikkar, comparte con Tao Te Ching el interés por la reflexión espiritual en textos breves, aunque corresponde a otra autoría. Aforismos: 9 (A la mínima), de Gibran Kahlil Gibran, ofrece otra aproximación aforística, mientras que Lao-Tse sitúa su obra en el pensamiento taoísta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387548278",
+        "isbn-9791388381522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "456b3406978a4bf5",
+  "fuente_hash": "dcb918a9581b5360",
   "origen": "chatgpt-web"
 }

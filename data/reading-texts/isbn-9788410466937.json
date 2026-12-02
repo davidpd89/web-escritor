@@ -4,39 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las puertas de Anubis (edición ilustrada) (Nova), de Tim Powers, está dirigida a lectores de fantasía que también buscan una edición ilustrada. Sus 560 páginas plantean una lectura extensa, menos ajustada a quien prefiere libros breves o géneros alejados de lo fantástico.",
+      "texto": "Las puertas de Anubis (edición ilustrada) (Nova) se dirige a lectores de fantasía interesados en novelas extensas y ediciones ilustradas. Con 560 páginas en tapa dura, responde menos a quienes buscan lecturas infantiles breves o libros centrados exclusivamente en el humor.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las puertas de Anubis (edición ilustrada) (Nova) se distingue por su presentación ilustrada y su encuadernación en tapa dura. La edición de Nova reúne 560 páginas en castellano, lleva el ISBN 9788410466937 y tiene como fecha de publicación el 2027-02-04.",
+      "texto": "Las puertas de Anubis (edición ilustrada) (Nova) se distingue por su presentación ilustrada, indicada expresamente en el título. Nova publica esta versión en castellano, encuadernada en tapa dura y con 560 páginas. La combinación de ilustraciones y cubierta rígida permite identificar esta edición frente a presentaciones convencionales del texto.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las puertas de Anubis (edición ilustrada) (Nova) se ofrece en tapa dura, una encuadernación apropiada para conservar una edición ilustrada de 560 páginas. Su formato físico favorece la consulta de las ilustraciones y la conservación en estantería, aunque resulta menos ligero para transportar que una edición de bolsillo.",
+      "texto": "La tapa dura es el formato disponible de Las puertas de Anubis (edición ilustrada) (Nova), de Tim Powers. Sus 560 páginas forman un volumen de cubierta rígida, adecuado para mantenerlo en una colección física y consultar las ilustraciones sobre papel durante la lectura.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las puertas de Anubis (edición ilustrada) (Nova) admite una comparación editorial con *** the legend OF zelda perfect edition Box (Sin derecho a devolu, de Akira Himekawa, porque ambos títulos destacan su presentación física. Tim Powers ofrece una novela de fantasía con ilustraciones, mientras que la obra de Akira Himekawa se presenta en caja.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467980028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4ce382cfd88fea4",
+  "fuente_hash": "c3799bb5728dd35a",
   "origen": "chatgpt-web"
 }

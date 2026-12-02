@@ -1,31 +1,32 @@
 {
   "id": "isbn-9788408331544",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El duelo: Cuando el dolor se hace carne (Ciencias Humanas y Sociales) se dirige a lectores interesados en comprender el duelo desde la psicología y el desarrollo personal. Sus temas lo sitúan en la reflexión sobre la pérdida y la superación personal, no en la narrativa de ficción ni en los manuales de empresa.",
+      "texto": "El duelo: Cuando el dolor se hace carne (Ciencias Humanas y Sociales) se dirige a lectores adultos interesados en comprender el duelo desde la psicología. Sus 400 páginas y su orientación hacia las ciencias humanas lo alejan de una lectura breve de entretenimiento o de una novela sobre la pérdida.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para El duelo: Cuando el dolor se hace carne (Ciencias Humanas y Sociales), de Gabriel Rolón. Sus 400 páginas se reúnen en una edición de bolsillo de Booket, en castellano, para quien prefiera leer en papel.",
+      "texto": "El duelo: Cuando el dolor se hace carne (Ciencias Humanas y Sociales) se publica en tapa blanda, dentro de la colección de bolsillo de Booket. Sus 400 páginas permiten disponer de un volumen físico para consultar y releer los apartados relacionados con el duelo.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "«Duelo», de Michael Cholbi, comparte el tema central de la pérdida, pero aborda la cuestión desde un ensayo filosófico sobre las emociones. El duelo: Cuando el dolor se hace carne (Ciencias Humanas y Sociales), de Gabriel Rolón, se sitúa en cambio en el ámbito de la psicología y el desarrollo personal. «La cara B del amor: Más allá de las dificultades (Contextos)», del mismo autor, permite ampliar la lectura hacia las relaciones sentimentales.",
+      "texto": "El duelo: Cuando el dolor se hace carne (Ciencias Humanas y Sociales) comparte autor con La cara B del amor: Más allá de las dificultades (Contextos), de Gabriel Rolón, aunque el primero se centra en el duelo y el segundo en las dificultades del amor. Abrazar la tormenta: Mi viaje a través de la ansiedad y las herramientas que me ayudaron a recuperar mi vida aborda, en cambio, una experiencia personal de ansiedad y recuperación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,12 +35,12 @@
       ],
       "enlaces": [
         "isbn-9788449346224",
-        "isbn-9788449344626"
+        "isbn-9788410908789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "661aed39226958cb",
+  "fuente_hash": "ae051688403ee6e1",
   "origen": "chatgpt-web"
 }

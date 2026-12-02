@@ -4,31 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos) encaja con lectores que buscan una novela centrada en el romance. El título la vincula a Maple Hills y la identifica como el n.º 1. Por género y extensión, sus 464 páginas se alejan de la lectura breve y de las historias centradas principalmente en la intriga histórica.",
+      "texto": "Dirigido a lectores adultos que buscan una novela romántica de Hannah Grace dentro de la serie Maple Hills. Su clasificación como romance lo aleja de las lecturas centradas en el misterio o la fantasía.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La presentación de Penguin Bolsillo corresponde a una edición limitada en castellano y formato de bolsillo. Se identifica mediante el ISBN 9788413145761 y la fecha editorial 2027-02-04. El título incorpora Maple Hills 1, una referencia útil para distinguir esta entrega de las demás obras de Hannah Grace.",
+      "texto": "Esta edición limitada de Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos) pertenece al sello Penguin Bolsillo. Reúne 464 páginas en castellano y se presenta en tapa blanda, dentro de su línea de libros de bolsillo.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para esta edición de Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos), el formato disponible es tapa blanda. Sus 464 páginas se presentan en un libro de bolsillo, pensado para la lectura física y más manejable por tamaño que una edición de gran formato. También permite conservar en papel esta entrega identificada como Maple Hills 1.",
+      "texto": "La tapa blanda es el formato disponible para esta edición de 464 páginas. Su presentación de bolsillo permite llevar la novela en el bolso o la mochila y leerla por sesiones, sin recurrir a un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "edicion"
@@ -36,20 +34,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Saltan chispas · edición limitada (Maple Hills 2) (Campaña | Ahora por menos) y En las nubes · edición limitada (Maple Hills 3) (Campaña | Ahora por menos) comparten autora, Hannah Grace, y la referencia Maple Hills. Sus títulos señalan entregas distintas: Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos) se identifica como el n.º 1, mientras las otras llevan los números posteriores.",
+      "texto": "Saltan chispas · edición limitada (Maple Hills 2) (Campaña | Ahora por menos) comparte autoría, género romántico y serie con este libro, aunque el título identifica una entrega distinta. A mil por hora también es de Hannah Grace, pero sitúa su relación romántica en el entorno de la F1.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388147555",
+        "isbn-9788466683449",
         "isbn-9788466394185"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a24cc1c785f8f35",
+  "fuente_hash": "0bc90ea84c3cc592",
   "origen": "chatgpt-web"
 }

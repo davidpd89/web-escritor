@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eerie nº 21/27 está orientado a lectores de cómic de terror que buscan relatos de suspense, personajes recurrentes y recopilaciones de publicaciones anteriores. Encaja menos con quienes evitan las imágenes grotescas o prefieren una historia independiente, ya que el título lo identifica como el n.º 21 de una colección.",
+      "texto": "Eerie nº 21/27 se dirige a lectores adultos de cómic de terror y suspense interesados en recopilaciones de historietas. Sus relatos grotescos y su ambientación apocalíptica lo alejan de quienes buscan aventuras gráficas infantiles o una narración extensa con una única trama.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,34 +13,34 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Este volumen de Eerie reúne los números 100 a 103 de la publicación original, con historias de terror y suspense. Entre sus personajes figuran Torre, Darklon y Hunter, dentro de una recopilación que combina relatos de distintos autores y continuidad con entregas anteriores.",
+      "texto": "Este volumen de los Archivos de Eerie reúne historietas de suspense y terror con personajes como Torre, Darklon y Hunter. Recopila los números 100 a 103 de la publicación original, incluido el número conmemorativo 100. El título identifica el tomo como nº 21/27 dentro de la colección.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eerie nº 21/27 se publica en tapa dura de cartón, sin sobrecubierta, con 264 páginas. Esta presentación permite conservar juntos los números recopilados y ofrece una cubierta rígida para la consulta y relectura, especialmente útil en una colección de volúmenes físicos.",
+      "texto": "Eerie nº 21/27 está disponible en tapa dura, con 264 páginas en castellano. La encuadernación en cartoné de Planeta Cómic proporciona una cubierta rígida para conservar y consultar las historietas recopiladas. Es una presentación física orientada también a mantener la colección de los Archivos de Eerie.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "idioma",
         "edicion",
+        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 11/29 y Creepy nº 25/29 comparten con Eerie nº 21/27 el formato de recopilación de cómics de terror y la autoría colectiva. Mientras Eerie nº 21/27 incluye historias de suspense con Torre, Darklon y Hunter, los títulos de Creepy presentan otras entregas de su propia colección, asociadas al terror y a situaciones inquietantes.",
+      "texto": "Creepy nº 11/29 y Eerie nº 21/27 comparten el formato de recopilación de historietas de terror, aunque pertenecen a colecciones distintas. Creepy nº 25/29 también reúne relatos asociados al miedo y la desesperación, mientras que este tomo de Eerie incorpora los números 100 a 103 y personajes recurrentes como Torre y Darklon.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788411406130",
@@ -50,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64bc418cb10b49e2",
+  "fuente_hash": "833c33ce67ff89b2",
   "origen": "chatgpt-web"
 }

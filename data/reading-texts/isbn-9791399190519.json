@@ -1,41 +1,39 @@
 {
   "id": "isbn-9791399190519",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la narrativa contemporánea, las biografías familiares y la historia internacional. Su extensión de 528 páginas permite desarrollar un relato que abarca dos siglos; quienes busquen una novela de ficción centrada exclusivamente en una trama imaginaria encontrarán aquí otro planteamiento.",
+      "texto": "El mundo en mi maleta se dirige a lectores adultos interesados en las biografías familiares, la diplomacia y la historia internacional. Sus 528 páginas recorren experiencias personales vinculadas a acontecimientos políticos y sociales. No responde a la búsqueda de una novela de ficción ni de una historia centrada exclusivamente en conflictos militares.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El mundo en mi maleta, de Pilar D E Arístegui, combina memoria familiar, biografía y acontecimientos históricos desde una perspectiva vinculada a la diplomacia. El relato aborda decisiones personales durante periodos de conflicto y cambios políticos, con una narración que recorre distintas generaciones.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Pilar D E Arístegui reconstruye la trayectoria familiar a través de la actividad diplomática de sus padres y de los cambios históricos que presenciaron. El relato aborda las relaciones entre culturas, las responsabilidades del servicio público y las decisiones individuales ante situaciones de persecución. Combina memoria familiar y contexto histórico, con episodios situados en Turquía y la Bélgica ocupada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 528 páginas de El mundo en mi maleta en un volumen físico, adecuado para conservar y consultar una obra extensa. Es el formato disponible de la edición de Pilar D E Arístegui, una opción para quien prefiere leer en papel y mantener el libro en su biblioteca.",
+      "texto": "El mundo en mi maleta está disponible en tapa dura, con 528 páginas en castellano. Esta encuadernación permite conservar en un volumen físico una narración extensa de historia familiar y diplomática. Por su extensión, resulta apropiada para una lectura distribuida en varias sesiones y para mantener el ejemplar en una biblioteca personal.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34fadf39fe60d511",
+  "fuente_hash": "176457befc02fb40",
   "origen": "chatgpt-web"
 }

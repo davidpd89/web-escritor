@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eyeshield 21 nº 12/13 (Manga Shonen) se dirige a lectores que buscan manga shonen y cómic japonés. Sus 424 páginas forman una edición recopilatoria en tapa blanda, por lo que encaja con quienes prefieren leer manga en papel frente a la narrativa en prosa.",
+      "texto": "Eyeshield 21 nº 12/13 (Manga Shonen) está dirigido a lectores juveniles que siguen colecciones de manga. El título lo identifica como el n.º 12 de 13, de modo que no es la entrada más directa para quien quiere comenzar una serie por su primera entrega.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 424 páginas en un único volumen físico. Permite incorporar el libro a una colección de manga y leerlo en papel; es el único formato disponible para esta edición.",
+      "texto": "Eyeshield 21 nº 12/13 (Manga Shonen) ofrece 424 páginas tanto en tapa blanda como en Kindle. La edición impresa permite completar una colección física de manga, mientras que Kindle facilita llevar esta entrega en formato digital sin cargar con el volumen.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eyeshield 21 nº 12/13 (Manga Shonen) y #drcl midnight children, vol.7 comparten el formato manga, aunque son obras de autores distintos: Riichiro Inagaki y Yusuke Murata frente a Sakamoto Shin'ichi. Por su parte, 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) adapta una obra literaria, mientras que Eyeshield 21 se identifica como una entrega numerada de manga shonen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495007",
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66e8ceb7e8e3ae2d",
+  "fuente_hash": "04dbc82461c1773a",
   "origen": "chatgpt-web"
 }

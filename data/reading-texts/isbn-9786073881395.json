@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Más gritos, menos susurros / More Shouting, Less Whispering está dirigido a quienes leen ensayo y prefieren obras de cierta extensión. Denise Dresser firma un volumen de 576 páginas, más cercano a una lectura prolongada de no ficción que a una novela breve o una guía práctica.",
+      "texto": "Es una lectura de no ficción dirigida a adultos que buscan obras de ensayo firmadas por Denise Dresser. Sus 576 páginas plantean una lectura extensa, distinta de la ficción narrativa o de los manuales de consulta breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Más gritos, menos susurros / More Shouting, Less Whispering se presenta en tapa blanda, con 576 páginas en castellano. Por su extensión, es un volumen para leer en varias sesiones; la encuadernación flexible permite manejarlo sin recurrir a una cubierta rígida.",
+      "texto": "La edición en tapa blanda de Penguin Random House Grupo Editorial reúne 576 páginas en castellano. Es una opción física para leer y consultar el ensayo, con una extensión que conviene tener en cuenta si se transporta habitualmente.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado) comparte con Más gritos, menos susurros / More Shouting, Less Whispering su ubicación en la no ficción. El primero anuncia un interés por figuras inconformistas, mientras que el libro de Denise Dresser se presenta editorialmente como ensayo. Son obras de distinta autoría y con títulos que apuntan a enfoques diferentes.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8357f5ee30bf98e3",
+  "fuente_hash": "e1fb2dc19d2d610c",
   "origen": "chatgpt-web"
 }

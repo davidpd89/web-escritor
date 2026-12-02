@@ -1,0 +1,33 @@
+{
+  "id": "isbn-9791399205053",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La sobarriba demasiado cerca de león está disponible en tapa blanda, con 418 páginas en castellano. Esta edición de Ediciones el Forastero S.l. permite leer el volumen en papel y conservarlo para futuras consultas.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "para_quien",
+      "texto": "La sobarriba demasiado cerca de león se dirige a lectores interesados en la historia y el ensayo. Sus 418 páginas plantean una lectura extensa de no ficción, menos adecuada para quien busque una novela de aventuras o una lectura breve.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    }
+  ],
+  "descartados": [
+    "para_quien: habla de las fuentes en vez de informar: la fuente",
+    "faltan módulos: para_quien"
+  ],
+  "version": 3,
+  "fuente_hash": "a55dbaa2b94b90ca",
+  "origen": "chatgpt-web"
+}

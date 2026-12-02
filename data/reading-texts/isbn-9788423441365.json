@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El póquer del mentiroso (Deusto), de Michael Lewis, se dirige a lectores interesados en economía y empresa. Su clasificación temática lo sitúa fuera de la narrativa fantástica y de los libros de actividades recreativas, por lo que responde a una búsqueda de lectura económica.",
+      "texto": "El póquer del mentiroso (Deusto), de Michael Lewis, se orienta a lectores interesados en economía y empresa, especialmente en libros relacionados con el mundo financiero. Sus 336 páginas lo sitúan lejos de una consulta rápida, y su temática no corresponde a quienes buscan ficción romántica o fantástica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El póquer del mentiroso (Deusto) cuenta con una edición en tapa blanda de 336 páginas. El formato físico permite marcar pasajes y consultar apartados durante una lectura prolongada sobre economía y empresa.",
+      "texto": "El póquer del mentiroso (Deusto) se publica en tapa blanda, con 336 páginas en castellano. Esta edición de Deusto permite leer el texto en papel, subrayar pasajes y volver a ellos sin necesidad de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El póquer del mentiroso (Deusto) y Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) se relacionan por su atención a cuestiones económicas. Michael Lewis firma el primero, mientras que Miguel Anxo Bastos Boubeta aborda en el segundo las raíces del pensamiento anarcocapitalista. Este último anuncia expresamente una introducción económica y política.",
+      "texto": "El póquer del mentiroso (Deusto) y Buffett: La construcción de un capitalista (IMPULSA) se relacionan por su temática económica y su atención al mundo del capital. El libro de Michael Lewis se presenta bajo un título asociado al póquer y la mentira, mientras que el de Roger Lowenstein identifica a Buffett y la construcción de su trayectoria como capitalista.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +33,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388182457"
+        "isbn-9788411005630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edf270670fb7eafb",
+  "fuente_hash": "15ede4d0833a7f28",
   "origen": "chatgpt-web"
 }

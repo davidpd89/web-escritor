@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791387904319",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ruido: Cómo resistir el dominio digital y recuperar tu vida, de Esther Paniagua, se dirige a lectores interesados en el impacto de la tecnología digital y en recuperar espacio frente a su influencia cotidiana. Sus 448 páginas corresponden a un ensayo, por lo que no encaja con quien busca una historia de ficción o una narración de aventuras.",
+      "texto": "Ruido: Cómo resistir el dominio digital y recuperar tu vida (Ciencia y Tecnología) se dirige a adultos interesados en la influencia de la tecnología digital sobre la vida cotidiana. Esther Paniagua aborda una cuestión vinculada al desarrollo personal y al debate social, por lo que no corresponde a una novela ni a un manual técnico de informática.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 448 páginas, adecuada para quien prefiere leer un ensayo en papel y conservarlo para futuras consultas. Es el formato disponible de Ruido: Cómo resistir el dominio digital y recuperar tu vida, de Esther Paniagua, y permite leerlo sin depender de un dispositivo electrónico.",
+      "texto": "Ruido: Cómo resistir el dominio digital y recuperar tu vida (Ciencia y Tecnología) se presenta en tapa blanda, con 448 páginas en castellano. Esta edición de Debate permite leer el ensayo en papel y volver a los apartados de interés sin depender de una pantalla, una característica relacionada con el propio tema del libro.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ruido: Cómo resistir el dominio digital y recuperar tu vida (Ciencia y Tecnología) comparte con Antes de perder el juicio el interés por problemas que afectan a la sociedad actual. Esther Paniagua centra su obra en el dominio digital, mientras que Mauricio García Villegas aborda la propaganda, las consignas sectarias y las cámaras de eco. Ambos plantean cuestiones relacionadas con la influencia del entorno informativo sobre las personas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388387302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7445bdebc44fb8c1",
+  "fuente_hash": "7aff5b00b4d47261",
   "origen": "chatgpt-web"
 }

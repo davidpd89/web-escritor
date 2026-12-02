@@ -4,51 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) se orienta a lectores de misterio y thriller con interés también por la religión y la espiritualidad. Sus 608 páginas la alejan de quienes prefieren lecturas breves o buscan exclusivamente narrativa romántica.",
+      "texto": "Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos de misterio y thriller interesados en la narrativa de Dolores Redondo. Sus 608 páginas corresponden a una lectura extensa y se alejan de las obras breves o de los libros de consulta religiosa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La presentación de Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) corresponde a un libro de bolsillo de Booket, con cubierta flexible. Sus 608 páginas están en castellano y la fecha editorial es 2027-01-08; la denominación del título identifica esta versión como limitada a precio especial.",
+      "texto": "Booket publica esta novela de Dolores Redondo en una edición limitada de bolsillo con 608 páginas. Su presentación en tapa blanda y su pertenencia a Colección Especial son los rasgos que identifican esta versión en castellano.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
         "editorial",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda en formato de bolsillo, con 608 páginas. Esta encuadernación facilita llevar el libro en una bolsa frente a una cubierta rígida, aunque la extensión sigue siendo considerable para leerlo fuera de casa.",
+      "texto": "Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) se ofrece en tapa blanda, concretamente como libro de bolsillo de Booket. Sus 608 páginas concentran una novela extensa en un formato físico pensado para llevar y guardar con menos espacio que una edición de mayor tamaño.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "edicion",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todas las noches, todas las ciudades comparte autoría con esta obra de Dolores Redondo y plantea una pregunta de identidad en su presentación. Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) se distingue por combinar el misterio con referencias a religión y espiritualidad, mientras que la comparación con la otra obra parte de su autoría y de esa pregunta inicial.",
+      "texto": "Esperando al diluvio (Crimen y misterio) comparte con Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) la autoría de Dolores Redondo y su vinculación con el misterio. La segunda se presenta aquí en una edición limitada de bolsillo de 608 páginas, mientras que el título de la primera destaca expresamente el crimen y el misterio. Los privilegios del ángel (Novela) es otra obra de la misma autora, identificada de forma más general como novela.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "edicion",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423370504"
+        "isbn-9788423369492",
+        "isbn-9788423369515"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94028468d406963b",
+  "fuente_hash": "5647cf889e84d0e8",
   "origen": "chatgpt-web"
 }

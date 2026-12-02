@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tesoro del convento caído (Novela) encaja con lectores interesados en los clásicos y la narrativa contemporánea. Peridis firma una novela de 416 páginas, con una extensión considerable para quien busca una lectura larga; no está orientada a quienes prefieren libros breves.",
+      "texto": "El tesoro del convento caído (Novela), de Peridis, se orienta a lectores adultos que buscan narrativa contemporánea. Con 416 páginas y una clasificación editorial que también incluye los clásicos, se aleja de las lecturas infantiles y de los libros de consulta.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El tesoro del convento caído (Novela) está disponible en tapa blanda, en una edición de bolsillo de 416 páginas. Este formato reúne una novela de extensión considerable en un volumen físico pensado para quien prefiere leer en papel y disponer de una edición manejable.",
+      "texto": "La edición de El tesoro del convento caído (Novela) es de tapa blanda y pertenece a la colección de bolsillo de Booket. Sus 416 páginas quedan reunidas en un formato flexible, más fácil de transportar que un volumen de grandes dimensiones y apropiado para leer fuera de casa.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tesoro del convento caído (Novela) puede compararse con 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, por su vinculación con la narrativa. La diferencia visible está en el enfoque anunciado por los títulos: el primero alude a un convento y un tesoro, mientras que el segundo pone el acento en mujeres que aprenden por su cuenta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f5b70462ba4dc28",
+  "fuente_hash": "771a250bb95e7c63",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cerezo de mi enemigo: 39 (Barlovento) está dirigido a lectores adultos interesados en narrativa contemporánea. Sus 256 páginas delimitan una lectura de extensión moderada, mientras que su clasificación literaria lo sitúa fuera de los libros de actividades, los ensayos y la literatura infantil.",
+      "texto": "Corresponde a lectores adultos que buscan narrativa contemporánea en castellano y prefieren una novela de extensión media. Sus 256 páginas y su clasificación literaria la distinguen de los manuales, los ensayos y las obras orientadas específicamente al público infantil.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de El cerezo de mi enemigo: 39 (Barlovento). Sus 256 páginas se reúnen en una edición física publicada por Altamarea Ediciones, una opción para quien prefiere leer en papel y conservar el ejemplar. No hay que elegir entre varias modalidades de lectura.",
+      "texto": "La edición de Altamarea Ediciones se presenta en tapa blanda y contiene 256 páginas en castellano. Su extensión permite organizar la lectura en varias sesiones y el formato físico facilita consultar pasajes o conservar el ejemplar en una biblioteca personal.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) plantea desde su título una cuestión relacionada con el aprendizaje personal. El cerezo de mi enemigo: 39 (Barlovento) se presenta como narrativa contemporánea de Wang Ting-kuo, con una autoría y un planteamiento editorial diferentes.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e24bd840dcaace50",
+  "fuente_hash": "d313a6fca72dd118",
   "origen": "chatgpt-web"
 }

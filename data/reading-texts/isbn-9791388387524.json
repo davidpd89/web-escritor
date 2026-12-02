@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388387524",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atención y esfuerzo se dirige a lectores adultos interesados en la psicología, la concentración y los mecanismos del pensamiento. Su enfoque científico, basado en experimentos y teorías cognitivas, se aleja de los manuales de desarrollo personal centrados en consejos rápidos.",
+      "texto": "Atención y esfuerzo se dirige a adultos interesados en la psicología de la atención, la concentración y los límites del procesamiento mental. Su enfoque experimental y cognitivo encaja con una lectura de estudio más que con un libro de consejos rápidos para mejorar la productividad.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -13,32 +13,41 @@
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra de psicología centrada en cómo se distribuyen los recursos mentales durante las tareas que requieren concentración. Daniel Kahneman examina la relación entre atención, esfuerzo, motivación y fatiga mediante planteamientos de psicología experimental, fisiología y teoría cognitiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Atención y esfuerzo, publicada por Debate el 12 de noviembre de 2026, incorpora una introducción del neurocientífico Daniel Levitin. Reúne 384 páginas en castellano y se presenta en tapa blanda con solapas, con un texto publicado originalmente en 1973.",
+      "texto": "La edición de Debate recupera Atención y esfuerzo, publicado originalmente en 1973, e incorpora una introducción del neurocientífico Daniel Levitin. Se presenta en castellano, en tapa blanda con solapas, y tiene 384 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "edicion",
         "idioma",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas permite consultar y señalar pasajes de las 384 páginas de Atención y esfuerzo durante el estudio. Kindle facilita llevar el ensayo en el móvil y retomar la lectura sin transportar el volumen físico; ambos formatos sirven para abordar sus explicaciones sobre la atención y el esfuerzo mental.",
+      "texto": "La tapa blanda con solapas reúne las 384 páginas en un volumen físico adecuado para consultar y señalar pasajes sobre atención y esfuerzo cognitivo. Kindle permite acceder al mismo título en formato digital y leerlo en distintos dispositivos sin llevar el ejemplar impreso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atención y esfuerzo y El tercer cerebro está en los pies tratan aspectos del funcionamiento humano, pero el primero examina los procesos mentales y el segundo se centra en las señales de los pies. Frente a La luz en la oscuridad, dedicada a la investigación astronómica y los agujeros negros, el libro de Daniel Kahneman aborda la concentración desde la psicología experimental.",
+      "texto": "Pensar rápido, pensar despacio (edición limitada) (Campaña | Ahora por menos) comparte autor con Atención y esfuerzo, pero este último concentra su estudio en la atención y sus costes cognitivos. Ruido: Un fallo en el juicio humano (Contemporánea | Ensayo) incorpora a otros autores y desplaza el foco hacia los fallos del juicio humano.",
       "evidencias": [
         "titulo",
         "autores",
@@ -46,13 +55,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425373893",
-        "isbn-9791388387715"
+        "isbn-9788466363785",
+        "isbn-9788466362184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33a1db53f92d091e",
+  "fuente_hash": "eb86181e5ab30146",
   "origen": "chatgpt-web"
 }

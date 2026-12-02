@@ -4,10 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La buena muerte, de Pedro Feijoo, se dirige a lectores adultos de misterio y thriller interesados en investigaciones criminales con conflictos familiares. Dos muertes aparentemente accidentales abren una trama marcada por secretos locales y heridas personales. Su presencia de violencia y dolor puede alejar a quienes buscan una lectura ligera o ajena al crimen.",
+      "texto": "La buena muerte se dirige a lectores adultos de novela negra que buscan investigaciones criminales vinculadas a conflictos familiares y secretos locales. La violencia, las muertes y el peso del pasado la alejan de una lectura centrada en enigmas ligeros.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -15,28 +14,39 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La buena muerte combina investigación policial, secretos del pasado y leyendas locales en la Ribeira Sacra. El inspector Mateo Romano debe esclarecer dos fallecimientos mientras su regreso lo enfrenta a una relación difícil con su padre y a un antiguo amor. La sospecha de que los accidentes ocultan otra causa conecta el misterio criminal con los conflictos personales del investigador.",
+      "texto": "La buena muerte plantea una investigación policial sobre dos fallecimientos inicialmente considerados accidentales en la Ribeira Sacra. El inspector Mateo Romano debe examinar las circunstancias de esas muertes mientras afronta relaciones familiares deterioradas, un antiguo amor y relatos locales que siguen condicionando el presente.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La buena muerte puede leerse en tapa blanda o Kindle. La edición de Ediciones B reúne 512 páginas en un volumen con solapas, adecuado para quienes prefieren seguir una investigación extensa sobre papel. Kindle permite transportar la novela completa en el móvil o un lector electrónico sin llevar el peso del libro físico.",
+      "texto": "La edición en tapa blanda con solapas de La buena muerte reúne 512 páginas y permite conservar el volumen físico para consultas o relecturas. Kindle ofrece el mismo título en formato digital, apropiado para llevar la lectura en el móvil o en un lector electrónico sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un fuego azul (La Trama) comparte con La buena muerte la autoría de Pedro Feijoo, por lo que permite continuar explorando su producción literaria. La particularidad de La buena muerte reside en la presencia de antiguas leyendas locales y su relación con una investigación policial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466684156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b83301527609581c",
+  "fuente_hash": "e49910c8c86d4eed",
   "origen": "chatgpt-web"
 }

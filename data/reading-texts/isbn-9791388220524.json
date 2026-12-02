@@ -1,41 +1,40 @@
 {
   "id": "isbn-9791388220524",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Being Biotiful: El libro de referencia sobre el método batch cooking (Gastronomía) se dirige a lectores interesados en la cocina y en el método batch cooking. Su enfoque gastronómico y práctico lo diferencia de una novela o de un libro dedicado exclusivamente al entretenimiento.",
+      "texto": "Está dirigido a quienes buscan organizar la preparación de comidas mediante el método batch cooking. Por su enfoque culinario y práctico, encaja menos con lectores interesados en ensayos sobre alimentación que con quienes quieren aplicar una técnica de cocina.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Being Biotiful: El libro de referencia sobre el método batch cooking (Gastronomía) cuenta con una edición en tapa blanda de 272 páginas. El soporte impreso permite consultar el contenido mientras se organiza el trabajo en la cocina y volver a distintas secciones sin utilizar dispositivos electrónicos.",
+      "texto": "La edición en tapa blanda reúne 272 páginas en castellano, publicadas por Lunwerg Editores. Es un formato físico que permite consultar el contenido durante la planificación y preparación de comidas, sin depender de una pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Being Biotiful: El libro de referencia sobre el método batch cooking (Gastronomía), de Chloé Sucrée, puede compararse con Angelita: Huerta, vinos, cocina y cócteles (GASTRONOMIA), de David Villalón y Mario Villalón, por su temática gastronómica. El primero se centra en el método batch cooking, mientras que el segundo reúne huerta, vinos, cocina y cócteles.",
+      "texto": "Frente a 101 recetas de pasta (SABORES), centrado en un tipo de plato, Being Biotiful: El libro de referencia sobre el método batch cooking (Gastronomía) aborda un método de organización culinaria. Ambos pertenecen al ámbito de la cocina, pero el segundo pone el foco en cómo distribuir la preparación de comidas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387934293"
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdd90ba7f6fe3b7a",
+  "fuente_hash": "d635006297c78745",
   "origen": "chatgpt-web"
 }

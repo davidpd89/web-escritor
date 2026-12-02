@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01 se dirige a lectores de cómic interesados en conocer los antecedentes de Gunslinger Spawn y su lugar dentro del Universo Spawn. Su atención a un personaje concreto encaja menos con quien busca una historia ajena a ese universo de ficción. El título lo identifica como el n.º 01.",
+      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01 se dirige a lectores de cómic interesados en conocer el pasado de personajes de universos fantásticos. Su centro es Gunslinger Spawn y su trayectoria dentro del Universo Spawn, no una aventura independiente desligada de ese personaje.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,9 +13,8 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01 desarrolla la historia de Gunslinger Spawn dentro del Universo Spawn. El relato se centra en revelar los antecedentes de esta figura, con guion de Jimmy Palmiotti e ilustraciones de Patric Reynolds y Dudu Pansica. Su planteamiento corresponde a una narración gráfica centrada en el pasado de un personaje.",
+      "texto": "La obra desarrolla la historia de Gunslinger Spawn dentro del Universo Spawn mediante una narración gráfica de fantasía y aventuras. Jimmy Palmiotti firma el relato, ilustrado por Patric Reynolds y Dudu Pansica, con atención al pasado de una figura ya integrada en ese universo.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -23,33 +22,44 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Spawn: Siniestros Relatos de Gunslinger nº 01 está publicada por Planeta Cómic en castellano y utiliza encuadernación cartoné sin sobrecubierta. Reúne 304 páginas en tapa dura y tiene como fecha editorial el 20 de enero de 2027. Su ISBN es 9791388102660, identificador que permite distinguirla de otras presentaciones comerciales.",
+      "texto": "Planeta Cómic publica Spawn: Siniestros Relatos de Gunslinger nº 01 en castellano, con 304 páginas y encuadernación cartoné sin sobrecubierta. El título identifica el volumen como nº 01 y esta presentación reúne la narración gráfica en un libro de tapa dura.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion",
-        "isbn13"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01 se comercializa en tapa dura, con cubiertas rígidas y sin sobrecubierta. Sus 304 páginas permiten leer la historia de Gunslinger Spawn en un volumen físico que protege las páginas durante el almacenamiento y facilita conservar la edición junto a otros cómics.",
+      "texto": "La edición disponible de Spawn: Siniestros Relatos de Gunslinger nº 01 es de tapa dura, con 304 páginas ilustradas. El cartoné proporciona una encuadernación rígida para consultar de nuevo las secuencias gráficas y conservar el volumen en una colección física.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "categorias",
+        "edicion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids) comparte con Spawn: Siniestros Relatos de Gunslinger nº 01 la combinación de fantasía y narración gráfica, pero pertenece a una línea identificada como Ficción Kids. Angel Sanctuary núm. 03 de 10: 3 es otra lectura gráfica seriada, aunque corresponde a una obra de Kaori Yuki y a un volumen distinto de su colección.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427223516",
+        "isbn-9791387885953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a3accadb61ed2b4",
+  "fuente_hash": "d130f1b764a8ac9c",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Ed. Especial / Maria, de Jorge Isaacs, encaja con lectores interesados en la narrativa contemporánea y en la lectura de obras de ficción. Quienes busquen ensayo o libros centrados en el desarrollo personal encontrarán aquí una propuesta de otro género.",
+      "texto": "María Ed. Especial / Maria se dirige a lectores de narrativa romántica que buscan una obra de Jorge Isaacs en una edición de Penguin Clásicos. Su propuesta literaria se aparta de los ensayos y de las lecturas de carácter práctico, con una extensión de 368 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta María Ed. Especial / Maria en una edición física de 368 páginas. Es la alternativa para quien prefiere el libro en papel, busca una encuadernación rígida o quiere conservar esta edición especial en su biblioteca.",
+      "texto": "María Ed. Especial / Maria cuenta con tapa dura, tapa blanda y audiolibro. La edición de Penguin Clásicos presenta 368 páginas en tapa dura, una opción para conservar en la biblioteca o regalar; la tapa blanda facilita el transporte y el audiolibro permite escuchar la obra durante otras actividades.",
       "evidencias": [
         "titulo",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "María Ed. Especial / Maria y 9 de noviembre (Bestseller) comparten su orientación hacia la narrativa romántica, aunque corresponden a obras de Jorge Isaacs y Colleen Hoover, respectivamente. Frente a 24 historias para enamorarte en navidad: Relatos navideños, la obra de Jorge Isaacs se presenta como una novela individual y no como una recopilación de relatos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ca5df7581fc7245",
+  "fuente_hash": "22159a64e3f90fef",
   "origen": "chatgpt-web"
 }

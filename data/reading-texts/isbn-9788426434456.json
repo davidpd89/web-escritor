@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un largo invierno se dirige a lectores adultos de narrativa contemporánea interesados en los conflictos familiares, el aislamiento rural y las decisiones personales. No responde a la búsqueda de una aventura de acción: el peso de la historia recae en la desaparición de una madre, el resentimiento entre padre e hijo y las posibilidades de abandonar el valle.",
+      "texto": "Un largo invierno se dirige a lectores adultos interesados en los conflictos familiares, el aislamiento rural y las relaciones que cambian tras una pérdida. Su atención al resentimiento entre padre e hijo y a las posibilidades de abandonar el hogar lo aleja de las novelas centradas en la acción continua.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,17 +14,16 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un largo invierno reúne dos novelas breves de Colm Tóibín que forman una historia continuada. La primera aborda una desaparición familiar en el Pirineo catalán; El puente recupera a Miquel meses después, cuando una nueva conexión con el exterior altera las perspectivas del valle. El conflicto combina vínculos familiares, aislamiento y deseos de cambio.",
+      "texto": "Un largo invierno reúne dos novelas breves de Colm Tóibín que forman una historia continuada. La primera aborda una desaparición familiar en el Pirineo catalán; la segunda, titulada El puente, retoma las consecuencias meses después y plantea nuevas posibilidades de comunicación con el exterior.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas de Un largo invierno reúne sus 200 páginas en un volumen físico que contiene las dos novelas. Kindle permite llevar esa misma lectura en un dispositivo electrónico y ajustar la visualización del texto. La elección depende de si se prefiere conservar el ejemplar impreso o leer en pantalla.",
+      "texto": "La tapa blanda con solapas de Un largo invierno reúne sus 200 páginas en un volumen físico que contiene las dos novelas. La edición Kindle permite llevar ambas narraciones en un lector electrónico o consultarlas desde el móvil sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
         "edicion",
@@ -32,10 +31,23 @@
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un largo invierno puede compararse con El Mago. La historia de Thomas Mann (Contemporánea | Narrativa), también de Colm Tóibín. Ambos comparten autoría, pero el primero desarrolla una ficción sobre una familia del Pirineo catalán, mientras que el segundo presenta desde su título una historia vinculada a Thomas Mann.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466395090"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19ca56a1ecbbc4d1",
+  "fuente_hash": "c4dc3a95eba38acd",
   "origen": "chatgpt-web"
 }

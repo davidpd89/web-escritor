@@ -4,47 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan una obra de Charlotte Brontë que combine romance y narrativa clásica. Por su clasificación literaria y sus 600 páginas, se aleja de las lecturas breves y de quienes prefieren historias centradas en la acción.",
+      "texto": "Esta edición de Jane Eyre se dirige a lectores de clásicos literarios con interés por el romance. Sus 600 páginas requieren una lectura extensa y encajan menos con quienes buscan una novela breve o una historia de aventuras.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por su sobrecubierta troquelada y su inclusión en La biblioteca de los libros prohibidos. Molino la presenta dentro de Ficción crossover, con el ISBN 9788427259782 como identificador de esta publicación concreta. El diseño de la cubierta es su principal rasgo diferenciador frente a otras presentaciones de la obra.",
+      "texto": "La edición de Molino se distingue por su sobrecubierta troquelada y su pertenencia a La biblioteca de los libros prohibidos. Publicada en castellano y en tapa blanda, reúne 600 páginas y está identificada con el ISBN 9788427259782.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, con 600 páginas en castellano. Es una presentación física que permite consultar y releer pasajes sin depender de una pantalla, aunque su extensión supone un volumen considerable para llevar a diario.",
+      "texto": "La tapa blanda es el formato disponible para esta edición de 600 páginas. Permite conservar el volumen físico con su sobrecubierta troquelada y resulta más flexible que una encuadernación rígida para una lectura prolongada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el componente romántico con A mil por hora, de Hannah Grace, y Amor en pole position (Dirty Air 3), de Lauren Asher. La diferencia está en el enfoque: Jane Eyre pertenece a la narrativa clásica, mientras que las otras dos propuestas sitúan sus relaciones amorosas en el mundo de la Fórmula 1.",
+      "texto": "Jane Eyre (Colección Alfaguara Clásicos) comparte obra y autoría con esta edición de Charlotte Brontë, pero pertenece a otra colección. Estuche Hermanas Brontë (Contiene: Cumbres borrascosas y Jane Eyre) (Campaña edición con cantos tintados) reúne además Cumbres borrascosas, de Emily Brontë, mientras que la edición de Molino presenta Jane Eyre como volumen individual.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788466683449",
-        "isbn-9788427055674"
+        "isbn-9788491058403",
+        "isbn-9788419688132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c89c715de4217ab",
+  "fuente_hash": "1615f17c4933ddba",
   "origen": "chatgpt-web"
 }
