@@ -646,6 +646,43 @@ def load_author_texts(root):
     return texts
 
 
+PUBLISHER_TEXTS_DIR = 'data/reading-publisher-texts'
+PUBLISHER_TEXTS = {}
+PUBLISHER_TEXT_KEYS = ('intro', 'historia', 'faq', 'fuentes')
+
+
+def load_publisher_texts(root):
+    """Fichas de sello validadas por scripts/reading-publisher-texts.py, una por slug. Un fichero roto se ignora con
+    aviso y la ficha sigue con los datos del catálogo."""
+    texts = {}
+    for path in sorted((root / PUBLISHER_TEXTS_DIR).glob('*.json')):
+        try:
+            t = json.loads(path.read_text(encoding='utf-8'))
+        except ValueError:
+            t = None
+        ok = isinstance(t, dict) and t.get('slug') == path.stem and t.get('identificado') is True and all(t.get(k) for k in PUBLISHER_TEXT_KEYS) \
+            and all(isinstance(t.get(k, []), list) for k in ('colecciones', 'faq', 'fuentes')) \
+            and all(isinstance(x, dict) and re.fullmatch(r'https://[^\s<>"]+', str(x.get('url', ''))) for x in t['fuentes'])
+        if not ok:
+            print(f'::warning::{path.name}: texto de editorial ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
+            continue
+        texts[t['slug']] = t
+    return texts
+
+
+def publisher_text_sections(p, t):
+    """Historia y colecciones (antes de los libros) y preguntas frecuentes (después) del texto propio de un sello."""
+    name = esc(p['nombre'])
+    before = ('<section aria-labelledby="publisher-history"><h2 id="publisher-history">Historia de ' + name + '</h2>'
+              + ''.join('<p>' + esc(x.strip()) + '</p>' for x in t['historia'].split('\n\n') if x.strip()) + '</section>')
+    if t.get('colecciones'):
+        before += ('<section aria-labelledby="publisher-collections"><h2 id="publisher-collections">Colecciones de ' + name + '</h2><ul class="catalogue-author-start">'
+                   + ''.join('<li><strong>' + esc(x['nombre']) + '</strong><p>' + esc(x['descripcion']) + '</p></li>' for x in t['colecciones']) + '</ul></section>')
+    after = ('<section aria-labelledby="publisher-faq" class="catalogue-faq"><h2 id="publisher-faq">Preguntas frecuentes sobre ' + name + '</h2>'
+             + ''.join('<details class="catalogue-details"><summary>' + esc(x['pregunta']) + '</summary><p>' + esc(x['respuesta']) + '</p></details>' for x in t['faq']) + '</section>')
+    return before, after
+
+
 def own_block_html(x, live):
     """Un módulo; las comparaciones enlazan cada título a su ficha y desaparecen si un afín ya no está publicado.
 
@@ -2036,6 +2073,9 @@ def render_publisher(p, data, books, template, author_names=(), authors=()):
     # página en cada ejecución (2026-11-06, --check fallaba en un sello distinto cada vez).
     authors = sorted({name for b in selected for name in b['autores']}, key=lambda n: (n.casefold(), n))
     summary = p['nombre'] + ' (' + p['grupo'] + '): ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo, según las fichas oficiales de la editorial.'
+    own = PUBLISHER_TEXTS.get(p['slug'])
+    own_before, own_after = publisher_text_sections(p, own) if own else ('', '')
+    own_sources = [f for f in (own or {}).get('fuentes', []) if f['url'] not in {s['url'] for s in p['fuentes']}]
     context = '<section aria-labelledby="publisher-context"><h2 id="publisher-context">Este sello en el catálogo</h2><p>Pertenece a ' + esc(p['grupo']) + ' y reúne ' + str(count) + (' libro' if count == 1 else ' libros') + ' de este catálogo.</p>'
     if topics:
         context += '<p>Géneros y temas de sus libros:</p>' + tags(list(topics.values()))
@@ -2044,14 +2084,20 @@ def render_publisher(p, data, books, template, author_names=(), authors=()):
         context += '<p>Autores: ' + ', '.join('<a href="' + author_url(profiles[n]) + '">' + esc(n) + '</a>' if n in profiles else esc(n) for n in authors) + '.</p>'
     context += '<p class="catalogue-source">Este sello no figura en nuestro <a href="/editoriales/">directorio de editoriales que aceptan manuscritos</a>.</p></section>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="/recomendaciones/editoriales/">Editoriales del catálogo</a></li><li aria-current="page">' + esc(p['nombre']) + '</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + esc(p['nombre']) + '</h1><p>' + esc(summary) + '</p></header>' + context
-            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">' + _book_items(selected) + '</ul></section>'
-            '<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li><a href="' + esc(s['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(s['titulo']) + NEW_TAB + '</a></li>' for s in p['fuentes']) + '</ul></details>'
+            '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + esc(p['nombre']) + '</h1>' + ('<p>' + esc(own['intro']) + '</p>' if own else '') + '<p>' + esc(summary) + '</p></header>' + own_before + context
+            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">' + _book_items(selected) + '</ul></section>' + own_after
+            + '<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li><a href="' + esc(s['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(s['titulo']) + NEW_TAB + '</a></li>' for s in p['fuentes'])
+            + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
+            + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>'
             '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     # Un sello que comparte nombre con un autor (p. ej. «DK») se distingue para no mezclar entidades.
     org_name = p['nombre'] + ' (editorial)' if p['nombre'] in author_names else p['nombre']
     org = {'@type': 'Organization', '@id': canonical + '#org', 'name': org_name, 'url': canonical, 'parentOrganization': {'@type': 'Organization', 'name': p['grupo']}}
-    schema = {'@context': 'https://schema.org', '@graph': [org, {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': p['nombre'] + ' · Libros del catálogo', 'dateModified': collection_modified(p, selected), 'mainEntity': {'@id': canonical + '#org'}, 'hasPart': [{'@id': SITE + url(b) + '#book'} for b in selected]},
+    if own:
+        org['description'] = own['intro']
+        if own.get('fundacion'):
+            org['foundingDate'] = str(own['fundacion'])
+    schema = {'@context': 'https://schema.org', '@graph': [org, {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': p['nombre'] + ' · Libros del catálogo', 'dateModified': max(collection_modified(p, selected), (own or {}).get('fecha_revision', '')), 'mainEntity': {'@id': canonical + '#org'}, 'hasPart': [{'@id': SITE + url(b) + '#book'} for b in selected]},
                                                   _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Editoriales del catálogo', '/recomendaciones/editoriales/'), (p['nombre'], publisher_url(p))])]}
     return render_detail_page(template, main, canonical, p['nombre'] + ' · Libros del catálogo | David Porto Díaz', summary, schema, selected[0] if selected else None)
 
@@ -2430,6 +2476,8 @@ def render_outputs(root, data):
     OWN_TEXTS.update(load_own_texts(root))
     AUTHOR_TEXTS.clear()
     AUTHOR_TEXTS.update(load_author_texts(root))
+    PUBLISHER_TEXTS.clear()
+    PUBLISHER_TEXTS.update(load_publisher_texts(root))
     index_categories(data)
     authors = author_records(root)
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')

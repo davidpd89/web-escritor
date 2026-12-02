@@ -37,6 +37,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-texts/out'
 STATE = ROOT / '.local/reading-texts/state.json'
 AUTHOR_OUT = ROOT / '.local/reading-author-texts/out'  # fichas de autor: scripts/reading-author-texts.py
+PUBLISHER_OUT = ROOT / '.local/reading-publisher-texts/out'  # fichas de sello: scripts/reading-publisher-texts.py
 CLASIFICACION = ROOT / '.local/reading-texts/clasificacion.json'  # segunda opinión de ChatGPT sobre género y público
 VEREDICTOS = ROOT / '.local/clasificacion-veredictos/estado.json'  # scripts/reading-classification-verdicts.py
 PROMPT = ROOT / 'scripts/templates/reading-texts-prompt.md'
@@ -798,9 +799,10 @@ def _publish_once(out, publisher):
     """Copia los textos a un árbol limpio de origin/main y publica con el flujo protegido del barrido."""
     texts = sorted(out.glob('*.json'))
     authors_out = AUTHOR_OUT if out == OUT else out.parent / 'author-texts-none'
+    publishers_out = PUBLISHER_OUT if out == OUT else out.parent / 'publisher-texts-none'
     verdicts_state = VEREDICTOS if out == OUT else out.parent / 'veredictos-none.json'
     pending_verdicts = any(isinstance(e, dict) and e.get('aceptado') for e in (read_json(verdicts_state, {}) or {}).values())
-    if not texts and not any(authors_out.glob('*.json')) and not pending_verdicts:
+    if not texts and not any(authors_out.glob('*.json')) and not any(publishers_out.glob('*.json')) and not pending_verdicts:
         print('Sin textos ni veredictos que publicar')
         return False
     batch = catalogue_in_ci(gh_listas.lista(
@@ -834,6 +836,9 @@ def _publish_once(out, publisher):
         run_check = subprocess.run([sys.executable, 'scripts/reading_author_links.py', 'check'], cwd=tree, check=False)
         if run_check.returncode:
             print('Aviso: sin comprobar enlaces de autor; las fuentes nuevas salen como texto', flush=True)
+    # Fichas de sello (scripts/reading-publisher-texts.py): mismo criterio, revalidadas con los datos de main.
+    if any(publishers_out.glob('*.json')):
+        load_module('reading_publisher_texts', 'scripts/reading-publisher-texts.py').copy_valid(tree, publishers_out)
     run = lambda *cmd: subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
     # Veredictos de clasificación aceptados (bucle de clasificación, mismo .local): se fusionan y el catálogo se
     # rederiva con el código de main, o los contratos de veredictos tumbarían la PR. Corre en el árbol de main.
@@ -858,9 +863,11 @@ def _publish_once(out, publisher):
     branch = 'automation/reading-catalogue-textos-' + now.strftime('%Y-%m-%d-%H%M%S')
     count = len([p for p in paths if p.startswith('data/reading-texts/')])
     authors_count = len([p for p in paths if p.startswith('data/reading-author-texts/')])
-    title = f'Orientación propia en {count} fichas de lectura' + (f' y {authors_count} de autor' if authors_count else '')
+    publishers_count = len([p for p in paths if p.startswith('data/reading-publisher-texts/')])
+    title = f'Orientación propia en {count} fichas de lectura' + (f', {authors_count} de autor' if authors_count else '') \
+        + (f' y {publishers_count} de editorial' if publishers_count else '')
     if verdicts_count:
-        title = (title + f' y {verdicts_count} veredictos de clasificación') if count or authors_count else \
+        title = (title + f' y {verdicts_count} veredictos de clasificación') if count or authors_count or publishers_count else \
             f'Veredictos de clasificación de {verdicts_count} libros'
     git('switch', '-q', '-c', branch, cwd=tree)
     git_add(paths, cwd=tree)
