@@ -1,41 +1,17 @@
 {
- "dia": "2026-12-02",
+ "dia": "2026-12-03",
  "intentos": [
   {
-   "run": 46766376883,
+   "run": 46994280370,
    "intento": 1,
-   "sha": "031010e86c9dab52a8bcccf1f4dd3f26e299b6f6",
-   "motivo": "cadena",
-   "inicio": "2026-12-01T23:06:17Z",
-   "fin": "2026-12-02T00:47:56Z",
-   "resultado": "fallido",
+   "sha": "60bd82ab186afd76251e41aa5bc4eae47283cef0",
+   "motivo": "cron",
+   "inicio": "2026-12-02T23:43:28Z",
+   "fin": null,
+   "resultado": "en_curso",
    "clase": null,
    "firma": null,
-   "codigo": "97c5ab394d672eede0eda2660197a6cd8510b6d8"
-  },
-  {
-   "run": 46778108545,
-   "intento": 1,
-   "sha": "031010e86c9dab52a8bcccf1f4dd3f26e299b6f6",
-   "motivo": "reintento",
-   "inicio": "2026-12-02T00:52:25Z",
-   "fin": "2026-12-02T02:27:26Z",
-   "resultado": "fallido",
-   "clase": null,
-   "firma": null,
-   "codigo": "97c5ab394d672eede0eda2660197a6cd8510b6d8"
-  },
-  {
-   "run": 46781950325,
-   "intento": 1,
-   "sha": "031010e86c9dab52a8bcccf1f4dd3f26e299b6f6",
-   "motivo": "reintento",
-   "inicio": "2026-12-02T03:09:54Z",
-   "fin": "2026-12-02T04:41:47Z",
-   "resultado": "fallido",
-   "clase": null,
-   "firma": null,
-   "codigo": "97c5ab394d672eede0eda2660197a6cd8510b6d8"
+   "codigo": "0f21342548121821730f83e53e5f26d6f0a4216b"
   }
  ]
 }
