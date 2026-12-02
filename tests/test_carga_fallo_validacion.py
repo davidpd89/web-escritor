@@ -51,6 +51,14 @@ class FalloDeValidacionTest(unittest.TestCase):
         sin_libro = refresh.firma_validacion(refresh.reading_quarantine.build.ValidationError('Error global: más de 20'))
         self.assertIn('sin libro', sin_libro)
 
+    def test_una_regla_rota_deja_su_firma_estable(self):
+        """2/12: «Cambios fuera de los artefactos permitidos: []» se repitió tres noches de ~1,5 h sin firma."""
+        self.lanzar(refresh.ReglaRota('regla: rutas no permitidas', 'Cambios fuera de los artefactos permitidos: [x]'))
+        escrito = json.loads(self.fallo.read_text(encoding='utf-8'))
+        self.assertEqual(escrito['clase'], noche.DETERMINISTA)
+        self.assertEqual(escrito['firma'], 'regla: rutas no permitidas')
+        self.assertTrue(issubclass(refresh.ReglaRota, ValueError) and issubclass(refresh.ReglaRota, RuntimeError))
+
     def test_otros_errores_no_se_firman(self):
         self.lanzar(OSError('red caída'))
         self.assertFalse(self.fallo.exists())
