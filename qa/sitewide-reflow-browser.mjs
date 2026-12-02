@@ -5,7 +5,7 @@ import { chromium } from 'playwright';
 import { listarPublicado } from './arbol-publicado.mjs';
 import { auditTargetSizes } from './target-size-audit.mjs';
 import { auditFocusNotObscured } from './focus-not-obscured-audit.mjs';
-import { rotateDetailRoutes } from './reflow-detail-rotation.mjs';
+import { selectFamilyRoutes } from './reflow-detail-rotation.mjs';
 import { readSitemapLocs } from './sitemap-urls.mjs';
 
 const ORIGIN = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
@@ -412,17 +412,20 @@ if (ONLY.length) {
   if (scoped.length) allRoutes = scoped;
   else console.log('[scope] ninguna ruta pedida existe: se recorren todas');
 }
-// Auditoria completa: fichas en rotacion (REFLOW_DETAIL_ROTATION=K franjas; REFLOW_ROTATION_DAY fija la franja) para que la duracion no
-// crezca con el catalogo. Con QA_ONLY_ROUTES se recorre exactamente lo pedido.
-const ROTATION_K = Number(process.env.REFLOW_DETAIL_ROTATION || 0);
-if (!ONLY.length && ROTATION_K > 1) {
-  const day = Number(process.env.REFLOW_ROTATION_DAY || Math.floor(Date.now() / 86_400_000));
+// Auditoria completa: presupuesto fijo de fichas por run (REFLOW_DETAIL_BUDGET; 0 = todas) desde el cursor
+// REFLOW_CURSOR, para que la duracion no crezca con el catalogo (ver qa/reflow-detail-rotation.mjs). El cursor del run
+// siguiente sale en GITHUB_OUTPUT (next_cursor). Con QA_ONLY_ROUTES se recorre exactamente lo pedido.
+const DETAIL_BUDGET = Number(process.env.REFLOW_DETAIL_BUDGET || 0);
+if (!ONLY.length && DETAIL_BUDGET > 0) {
+  const cursor = Number(process.env.REFLOW_CURSOR || 0);
   const sizeOf = (route) => {
     try { return fs.statSync(path.join(ROOT, route, 'index.html')).size; } catch { return 0; }
   };
-  const rotated = rotateDetailRoutes(allRoutes, { k: ROTATION_K, day, heaviest: 5, sizeOf });
-  allRoutes = rotated.routes;
-  console.log(`[rotacion] K=${ROTATION_K} dia=${day}: ${JSON.stringify(rotated.kinds)}; ${rotated.skipped} fichas quedan para otros dias`);
+  const sel = selectFamilyRoutes(allRoutes, { budget: DETAIL_BUDGET, cursor, heaviest: 5, sizeOf });
+  allRoutes = sel.routes;
+  console.log(`[rotacion] presupuesto=${DETAIL_BUDGET} cursor=${cursor} -> ${sel.next}: ${JSON.stringify(sel.kinds)}; ` +
+    `${sel.skipped} fichas quedan para otros runs (ciclo completo: ${sel.cycleRuns} runs)`);
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `next_cursor=${sel.next}\ncycle_runs=${sel.cycleRuns}\n`);
 }
 const routes = allRoutes.filter((_, i) => i % SHARD_TOTAL === SHARD_INDEX);
 console.log(`[shard] ${SHARD_INDEX + 1}/${SHARD_TOTAL}: ${routes.length} rutas`);
