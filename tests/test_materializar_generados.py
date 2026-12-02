@@ -106,6 +106,39 @@ jobs:
         clave = re.search(r"hashFiles\((.*?)\) \}\}", texto).group(1)
         self.assertEqual(tuple(re.findall(r"'([^']+)'", clave)), mat.FUENTES)
 
+    def test_fuentes_son_el_cierre_de_imports_de_los_builders(self):
+        import ast
+        import fnmatch
+        import re
+        locales = {p.name: p for p in (ROOT / 'scripts').glob('*.py')}
+        dinamicas = {'spec_from_file_location', 'run_path', 'import_module', 'SourceFileLoader'}
+
+        def deps(path):
+            out = set()
+            for n in ast.walk(ast.parse(path.read_text(encoding='utf-8'))):
+                if isinstance(n, ast.Import):
+                    out |= {a.name.split('.')[0] + '.py' for a in n.names}
+                elif isinstance(n, ast.ImportFrom) and n.module and not n.level:
+                    out.add(n.module.split('.')[0] + '.py')
+                elif isinstance(n, ast.Call) and getattr(n.func, 'attr', getattr(n.func, 'id', '')) in dinamicas:
+                    for c in ast.walk(n):  # cargas por ruta: 'build-x.py', 'modulo', ROOT / 'scripts' / 'x.py'
+                        if isinstance(c, ast.Constant) and isinstance(c.value, str):
+                            out |= set(re.findall(r'([A-Za-z0-9_\-]+\.py)', c.value)) | {c.value + '.py'}
+            return {d for d in out if d in locales}
+
+        cierre, pendientes = set(), [b[0] for b in mat.BUILDERS] + ['materializar_generados.py']
+        while pendientes:
+            m = pendientes.pop()
+            if m not in cierre:
+                cierre.add(m)
+                pendientes += deps(locales[m]) - cierre
+        cubre = lambda nombre: any(fnmatch.fnmatch('scripts/' + nombre, f) for f in mat.FUENTES)
+        self.assertEqual(sorted(m for m in cierre if not cubre(m)), [], 'un builder importa algo fuera de FUENTES')
+        # build-*.py va entero a propósito (todo builder es entrada); el resto debe ser cierre exacto.
+        sobran = sorted(n for n in locales if cubre(n) and n not in cierre and not n.startswith('build-'))
+        self.assertEqual(sobran, [], 'FUENTES cubre scripts que ningún builder carga (falsos StaleMerge)')
+        self.assertFalse(cubre('reading-texts.py'))  # radar run 46933948762: StaleMerge falso tras 75 min
+
 
 class AsegurarAntesDeLaSuite(unittest.TestCase):
     """Paso 3: la suite lee lo generado del árbol; tras el corte se materializa una vez, no test a test."""
