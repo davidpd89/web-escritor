@@ -77,7 +77,87 @@ class StoreBytes(unittest.TestCase):
             httpd.shutdown()
 
 
+class Reintentos(unittest.TestCase):
+    """02/12/2026: Pages devolvía 429 a miles de portadas y el servidor lo convertía en 404 (QA roja sin fallo real)."""
+
+    def abrir(self, respuestas):
+        import io
+        import urllib.error
+        llamadas = []
+
+        def abrir(url, timeout):
+            llamadas.append(url)
+            r = respuestas.pop(0)
+            if isinstance(r, int):
+                raise urllib.error.HTTPError(url, r, 'x', {'Retry-After': '7'} if r == 429 else {}, io.BytesIO())
+            return io.BytesIO(r)
+        return abrir, llamadas
+
+    def test_429_espera_lo_que_pide_el_servicio_y_reintenta(self):
+        abrir, llamadas = self.abrir([429, 503, b'IMG'])
+        esperas = []
+        self.assertEqual(server._get('u', abrir=abrir, dormir=esperas.append, reloj=lambda: 0, plazo=300), b'IMG')
+        self.assertEqual((esperas, len(llamadas)), ([7.0, 2.0], 3))
+
+    def test_404_real_no_se_reintenta(self):
+        import urllib.error
+        abrir, llamadas = self.abrir([404])
+        with self.assertRaises(urllib.error.HTTPError):
+            server._get('u', abrir=abrir, dormir=lambda s: None, reloj=lambda: 0, plazo=300)
+        self.assertEqual(len(llamadas), 1)
+
+    def test_el_plazo_corta_un_almacen_caido(self):
+        import urllib.error
+        abrir, _ = self.abrir([429] * 50)
+        t = [0.0]
+
+        def dormir(s):
+            t[0] += s
+        with self.assertRaises(urllib.error.HTTPError):
+            server._get('u', abrir=abrir, dormir=dormir, reloj=lambda: t[0], plazo=20)
+        self.assertLessEqual(t[0], 20)
+
+    def test_una_sola_descarga_por_portada_con_peticiones_simultaneas(self):
+        import threading
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        (root / 'data').mkdir()
+        (root / 'data/reading-covers-store.json').write_text(json.dumps({
+            'base_url': 'https://example.github.io/portadas', 'archivos': ['isbn-1.webp'],
+            'sha256': {'isbn-1.webp': 'a' * 64}}), encoding='utf-8')
+        (root / 'dist').mkdir()
+        server.CACHE = root / 'cache'
+        urls, listo = [], threading.Event()
+
+        def get(url):
+            urls.append(url)
+            listo.wait(2)
+            return b'IMG'
+        hilos = [threading.Thread(target=server.store_bytes, args=('/assets/reading-covers/isbn-1.webp', root / 'dist', root), kwargs={'get': get}) for _ in range(5)]
+        for h in hilos:
+            h.start()
+        listo.set()
+        for h in hilos:
+            h.join()
+        self.assertEqual(len(urls), 1)
+        self.assertEqual([x.name for x in server.CACHE.iterdir()], ['isbn-1.webp'])
+
+
 class Workflows(unittest.TestCase):
+    def test_todo_job_que_arranca_el_servidor_conserva_la_cache_de_portadas(self):
+        import yaml
+        falta = []
+        for wf in sorted((ROOT / '.github/workflows').glob('*.yml')):
+            for nombre, job in (yaml.safe_load(wf.read_text(encoding='utf-8')).get('jobs') or {}).items():
+                con_cache = False
+                for paso in job.get('steps') or []:
+                    con_cache = con_cache or 'actions/portadas-qa' in str(paso.get('uses', ''))
+                    if 'qa_static_server' in str(paso.get('run', '')) and not con_cache:
+                        falta.append(f'{wf.name}:{nombre}')
+        self.assertEqual(falta, [], 'añadir `- uses: ./.github/actions/portadas-qa` antes de arrancar el servidor: sin '
+                                    'caché, cada job vuelve a pedir miles de portadas a Pages y recibe 429')
+
     def test_ningun_workflow_usa_http_server_plano(self):
         plain = re.compile(r'python3? -m http\.server')
         bad = [p.name for p in (ROOT / '.github/workflows').glob('*.yml') if plain.search(p.read_text(encoding='utf-8'))]

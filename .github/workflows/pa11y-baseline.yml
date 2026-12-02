@@ -110,6 +110,8 @@ jobs:
         if: steps.scope.outputs.run == 'true'
         uses: ./.github/actions/materializar
 
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
       - name: Start local static server
         if: steps.scope.outputs.run == 'true'
         run: |
