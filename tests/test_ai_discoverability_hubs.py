@@ -1,11 +1,13 @@
 """El auditor de descubribilidad IA cubre las familias del catálogo y mira las páginas, no solo robots.txt (r27)."""
 import importlib.util
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('ai_disc', ROOT / 'scripts/check-ai-discoverability.py')
 ai = importlib.util.module_from_spec(spec)
+sys.modules['ai_disc'] = ai  # @dataclass busca su módulo
 spec.loader.exec_module(ai)
 
 HUBS = ['/recomendaciones/', '/recomendaciones/autores/', '/recomendaciones/editoriales/', '/editoriales/',
