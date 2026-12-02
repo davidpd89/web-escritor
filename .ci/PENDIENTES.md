@@ -27,7 +27,10 @@ Prioridad (02/12 12:52): libros recomendados y autores al 100 %; editoriales al 
 ## P0: tiempos de CI y salir del bucle de 3 h
 
 - [~] **Plan por job (#1724, 02/12)**: un job `plan` ligero (solo `scripts/`) decide antes de arrancar runners si reflow, pa11y, lighthouse y visual corren y con cuántos shards. PR de docs/scripts: 0 runners pesados (antes 14). Contenido: reflow 1, pa11y 1, sin lighthouse. Código: reflow 4 shards con franja K=60 (antes 8 × ~65 min ≈ 8,6 h de runner por PR). main y la nocturna siguen completas. Plan caído = suite completa. 14 tests nuevos + 5 suites de CI existentes en verde. Falta: CI de la PR y comprobar en la siguiente PR de docs que salta.
-- [ ] P0 de r18/r20 aún sin hacer: build único compartido entre jobs (artifact); consolidar las PR nocturnas de datos; registrar el consumo actual de Actions como línea base (minutos por workflow y semana); sacar el HTML generado de git (r04/r18).
+- [ ] P0 de r18/r20 aún sin hacer: build único compartido entre jobs (artifact); consolidar las PR nocturnas de datos; sacar el HTML generado de git (r04/r18).
+- [~] Línea base de consumo (P0 r20): `scripts/consumo_actions.py` (rama `ci/consumo-actions`). 7 días: 946 runs, 63.153 min de reloj, 40 % cancelados. Falta PR y el desglose por job.
+- [ ] «Espera a la carga» (required-merge-gate.yml) ocupa un runner hasta 330 min por PR mientras hay carga: con 15 PR, 15 de 20 huecos parados. Cambiarla por fallo rápido + relanzar al acabar la carga (confirmar antes con `consumo_actions.py --jobs`).
+- [ ] 02/12: dos caídas de Actions (mañana y desde las 17:42 UTC, «Incident with Webhooks and Actions», major outage); la cola de 40-127 runs de la tarde fue la caída, no el tope de 20. Run fantasma 43671627810 sin cerrar: anotado, no se toca.
 - [ ] P0 de r21 (hosting): consolidar el piloto de Workers (particiones de ~9.000, 404 reales, equivalencia HTML con Pages); publicación incremental con manifiesto antes de 25.000 páginas; menos invocaciones al router (estáticos, Pagefind y CSS directos). Recomendación final: Static Assets repartidos + router mínimo, 0 €/mes hasta ~100.000 URL.
 - [ ] Backlog: DeepSource Python falla en todas las PR (no obligatorio); `retired_pages` con complejidad 22.
 

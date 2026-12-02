@@ -62,3 +62,24 @@ commit (`scripts/reparto_fragmentos.py`, el mismo patrón que `reading-intake-qa
 - Bing Webmaster Tools: alta y AI Performance.
 - Healthchecks.io: cuenta gratuita para el latido de la carga.
 - Groq y Google AI Studio: una clave gratuita de cada uno para que los textos no dependan solo de la web de ChatGPT (r11).
+
+## Rondas 18-21 (02/12 tarde): build, recomendados/autores, Actions, hosting
+
+Respuestas completas en `gpt-2026-12-02-r18-build.md`, `-r19-recomendados-autores.md`, `-r20-actions.md` y
+`-r21-hosting.md`. Coinciden en el diagnóstico: el cuello no es el código, es **cuántas veces se construye y se
+prueba lo mismo**.
+
+| Ronda | P0 que propone | Estado |
+|---|---|---|
+| r18 | QA por impacto (25-50 min/PR); no repetir CI por avances de main; build único compartido (artifact); sacar los 850 MB de HTML de git | QA por impacto: #1724 (plan por job) y #1717. Resto pendiente |
+| r19 | GA4 con eventos; identidad de obra/ISBN; orden de lectura y sagas; plantilla nueva de autor | Pendiente (prioridad: recomendados y autores) |
+| r20 | Línea base de consumo; planificador + check agregador (34 → 4-5 jobs en PR de datos); quitar update-branch en cascada; consolidar las PR nocturnas | Línea base: `scripts/consumo_actions.py` (rama `ci/consumo-actions`). Planificador: #1724 |
+| r21 | Consolidar piloto Workers (particiones ~9.000, 404 reales, equivalencia con Pages); publicación incremental antes de 25.000 páginas; menos invocaciones al router | #1709 (primario con vuelta atrás duradera) |
+
+### Línea base medida (7 días hasta el 02/12 19:00 UTC)
+
+946 runs, 63.153 min de reloj, **378 cancelados (40 %)**, 23 fallidos. El primero es «Required merge gate» en
+pull_request: 44 runs y 5.878 min. Parte de ese tiempo es el job «Espera a la carga», que **ocupa un runner sin
+hacer nada** hasta 330 min mientras dura una carga: con 15 PR abiertas son 15 de los 20 huecos parados. Siguiente
+paso: medir por job (`--jobs`) y, si se confirma, cambiar la espera por un check que falle rápido y se relance
+cuando acabe la carga, en vez de bloquear un runner.
