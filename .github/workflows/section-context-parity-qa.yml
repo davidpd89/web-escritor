@@ -22,6 +22,7 @@ on:
       - 'universo/noveris/index.html'
       - 'clubes-de-lectura/samuel-entre-mundos/index.html'
       - 'qa/section-context-parity.mjs'
+      - 'scripts/reparto_fragmentos.py'
       - '.github/workflows/section-context-parity-qa.yml'
   workflow_dispatch:
 
@@ -34,15 +35,32 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  parity:
-    name: parity ${{ matrix.shard }}/4
+  # Fragmentos según las páginas del commit (scripts/reparto_fragmentos.py): con un número fijo, el catálogo, que crece
+  # cada noche, acababa llevando cada fragmento al corte (02/12: parity cancelado a los 15 min con 4.662 páginas).
+  plan:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    # Una sola pasada por las ~6000 fichas agotaba los 15 min (17/11); cada fragmento hace una cuarta parte.
+    timeout-minutes: 5
+    outputs:
+      matriz: ${{ steps.reparto.outputs.matriz }}
+      total: ${{ steps.reparto.outputs.total }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout: scripts/reparto_fragmentos.py
+          sparse-checkout-cone-mode: false
+      - id: reparto
+        run: python3 scripts/reparto_fragmentos.py parity >> "$GITHUB_OUTPUT"
+
+  parity:
+    name: parity ${{ matrix.shard }}/${{ needs.plan.outputs.total }}
+    needs: plan
+    runs-on: ubuntu-24.04
+    # Corte contra cuelgues, no presupuesto: cada fragmento apunta a ~6 min (scripts/reparto_fragmentos.py).
+    timeout-minutes: 20
     strategy:
       fail-fast: false
-      matrix:
-        shard: [0, 1, 2, 3]
+      matrix: ${{ fromJSON(needs.plan.outputs.matriz) }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -70,6 +88,6 @@ jobs:
         run: bash scripts/ci/playwright-install-deps.sh deps chromium
       - name: Run section-context parity check
         env:
-          SHARD_TOTAL: '4'
+          SHARD_TOTAL: ${{ needs.plan.outputs.total }}
           SHARD_INDEX: ${{ matrix.shard }}
         run: node qa/section-context-parity.mjs
