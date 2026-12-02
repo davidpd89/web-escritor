@@ -84,6 +84,7 @@ def push(*refspec, root=ROOT, timeout=PUSH_TIMEOUT, attempts=PUSH_ATTEMPTS):
 
 RED = ('fetch', 'ls-remote')   # órdenes que hablan con GitHub; el push tiene su propio bucle (push())
 RED_INTENTOS = 4
+RED_PLAZO = 300   # un fetch del catálogo tarda segundos; 5 min es una conexión colgada (r29, 02/12)
 
 
 def git(*args, root=ROOT, data=None):
@@ -91,14 +92,19 @@ def git(*args, root=ROOT, data=None):
 
     follow_main() hace un fetch justo antes de save_checkpoint, tras ~80 min de ingesta: un 502 suelto ahí tiraba
     todo lo consultado sin guardarlo (S01 de la revisión GPT, 25/11). Las órdenes locales no se repiten."""
-    intentos = RED_INTENTOS if args and args[0] in RED else 1
+    red = bool(args) and args[0] in RED
+    intentos = RED_INTENTOS if red else 1
+    # En red, sin plazo un fetch colgado dejaba el job parado hasta el límite de 6 h, con todo lo consultado sin
+    # guardar (r29). LOW_SPEED corta la conexión que no avanza; el plazo cubre lo demás. Ambos se repiten.
+    extra = {'timeout': RED_PLAZO, 'env': {**os.environ, 'GIT_TERMINAL_PROMPT': '0', 'GIT_HTTP_LOW_SPEED_LIMIT': '1000',
+                                            'GIT_HTTP_LOW_SPEED_TIME': '60'}} if red else {}
     for intento in range(1, intentos + 1):
         try:
-            return subprocess.run(['git', *args], cwd=root, check=True, capture_output=True, input=data).stdout
-        except subprocess.CalledProcessError as exc:
+            return subprocess.run(['git', *args], cwd=root, check=True, capture_output=True, input=data, **extra).stdout
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
             if intento == intentos:
                 raise
-            causa = (exc.stderr or b'').decode(errors='replace').strip()[-200:]
+            causa = (exc.stderr or b'').decode(errors='replace').strip()[-200:] or f'sin terminar tras {RED_PLAZO}s'
             print(f'::warning::git {args[0]} falló (intento {intento}/{intentos}): {causa}', flush=True)
             time.sleep(10 * intento)
 
@@ -220,8 +226,14 @@ def checkpoints(root=ROOT):
 
 
 def drop_checkpoint(branch, root=ROOT):
-    if branch:
-        subprocess.run(['git', 'push', '--quiet', 'origin', '--delete', branch], cwd=root, check=False)
+    """Borra un punto de guardado. Mejor esfuerzo y con plazo (r29): antes era un push sin límite; uno colgado
+    paraba el job entero, y un borrado fallido solo deja una rama que la siguiente carga descarta."""
+    if not branch:
+        return
+    try:
+        push(':refs/heads/' + branch, root=root, timeout=RED_PLAZO, attempts=2)
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        print(f'::warning::No se borró el punto de guardado {branch}: {exc}', flush=True)
 
 
 def radar_isbns(config):
@@ -533,6 +545,16 @@ def refresh(*, publish=False):
         if amazon:
             sinopsis_refresh(config, publish=False)
         return
+    day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
+    # Las altas, a salvo antes de precios y sinopsis (r29): esas fases tardan y, si el runner muere o el job agota su
+    # tiempo en medio, antes se perdía la noche entera. Mejor esfuerzo: el guardado final, tras ellas, es el que cuenta.
+    temprano = None
+    if report.get('new_books') or report.get('updated_books'):
+        try:
+            temprano = save_checkpoint(day)
+        except (Exception, SystemExit) as exc:  # noqa: BLE001
+            print(f'::warning::Guardado previo a precios fallido ({type(exc).__name__}: {exc}); se guarda al final',
+                  flush=True)
     # Un fallo de precios o portadas (API caída, respuesta rara de un libro) no puede llevarse las altas: antes
     # tumbaba la carga antes de save_checkpoint y la noche se perdía. Se deshace solo lo escrito por el mercado.
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
@@ -561,10 +583,12 @@ def refresh(*, publish=False):
             synopsis_failure = exc
             print(f'::error::Sinopsis fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
             git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
-    day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     # Primero a salvo y luego a main: si follow_main no puede ni restaurar la ingesta sobre su base, lo consultado
-    # ya está en la rama de datos y la siguiente ejecución lo recupera con carry (r25-03).
-    saved = save_checkpoint(day)
+    # ya está en la rama de datos y la siguiente ejecución lo recupera con carry (r25-03). Reescribe el guardado
+    # previo, si lo hubo, en vez de dejar dos ramas con la misma noche.
+    saved = save_checkpoint(day, branch=temprano)
+    if saved is None and temprano:
+        drop_checkpoint(temprano)  # nada que guardar ya: que carry no recupere una foto vieja
     follow_main()
     health_report(config)
     if amazon and not failure:
