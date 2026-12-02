@@ -3,7 +3,30 @@
 Lista única que sobrevive a los compact. Se lee al retomar y cada tarea se marca al cerrarla, con su PR o su prueba.
 Leyenda: `[ ]` pendiente · `[~]` en curso o esperando a la CI · `[x]` hecho y comprobado.
 
+## Peticiones de David (01-02/12): estado de cada una
+
+Prioridad (02/12 12:52): libros recomendados y autores al 100 %; editoriales al final.
+
+- [~] Fusionar #1678, #1671, #1679 y #1680 (update-branch de una en una). Revisar las cargas 46673549644 y la de las 00:17 UTC, la PR de datos #1694 y el almacén portadas-2.
+- [~] Trocear `data/reading-catalogue.json` (48,6 MB): #1702, pendiente de update-branch después de #1710.
+- [~] Límite de 20.000 archivos de Cloudflare sin pagar: r01 → Workers Static Assets como hosting principal (#1709) y luego la PR de corte.
+- [x] 10 rondas GPT con 3 soluciones y repos cada una: r01-r10 en `docs/arquitectura-catalogo/gpt-2026-12-02-*`.
+- [~] Más rondas cuestionando cada proceso (máx. 2 a la vez en el 9261): r11 textos (hecha) · r12 carga y publicación · r13 SEO y monetización (en curso) · pendientes: empleados y bots, autores, velocidad de la web (CWV).
+- [ ] Testeo intenso hasta tener un mes de carga estable sin intervención: inyección de fallos (r05, #1713) y contrato de estabilidad diario.
+- [~] Fallos nocturnos que no se repitan: #1722 (pestaña registrada y lote atascado apartado); DOM de ChatGPT arreglado en RRSS 28e5fb1e.
+- [~] SEO y contenidos: #1712 (description única), #1716 (sitemap). Hubs, enlazado y umbral de indexación según r13.
+- [ ] Search Console y Bing en el puerto con sesión iniciada: API de sitemaps e inspección, alta en Bing y AI Performance.
+- [~] Empleados (bots y revisores): Codex sí tiene cupo (pedir `@codex review`); CodeRabbit en cola serie (vigilante). Ronda GPT nueva sobre bots gratuitos que añadir.
+- [ ] Ramas y worktrees locales: subir, mejorar o borrar los ya fusionados (al cerrar la sesión).
+- [~] Vetar «El camino correcto de la vida» y Ediciones Gerbe sin tumbar cargas: #1719.
+- [ ] Monetización: rondas GPT (r13 punto e) y aplicar lo que salga.
+- [~] Textos únicos para libros y autores nuevos (GPT y APIs): bucle nocturno vivo. r11 propone una cola SQLite con clave idempotente, APIs gratuitas (Groq, Gemini; GitHub Models retirado el 30/07/2026, Mistral sin API gratuita), los hechos mecánicos en Python y no en la IA, verificador separado y CI solo de contenido. Ver `gpt-2026-12-02-r11-textos.md`.
+- [ ] Usar repos públicos probados en vez de desarrollos propios (regla de todas las rondas).
+- [ ] Editoriales: aparcado por decisión de David hasta que libros y autores estén al 100 %.
+
 ## P0: tiempos de CI y salir del bucle de 3 h
+
+- [ ] PR de textos (21 h): 34 jobs y unos 200 min de cómputo (#1706: content-indexes 28, recommendations 26, offline-tests(0) 24, puerta 21). Una PR que solo trae `data/reading-texts*` no debería pasar los tests de código; hace falta una ruta de contenido dentro de la puerta (r11 §8A), con los tests elegidos según los ficheros que leen.
 
 - [x] 02/12 13:30: los python-tests «fallidos» de #1709-#1718 son runs de tool-tests **cancelados** (no hay ningún test rojo). Los quita #1711. Cola: 94 en espera y 12 en curso.
 

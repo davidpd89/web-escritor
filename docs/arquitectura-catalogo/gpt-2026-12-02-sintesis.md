@@ -17,6 +17,8 @@ Lo que sigue es lo que se adopta. Cada problema lleva su solución estructural y
 | r09 | Valor único por ficha sin scaled content | Recomendador semántico propio (parecidos y alternativas), datos propios (fechas, premios, Wikidata) | Pendiente; requiere embeddings locales gratis (sin API de pago) |
 | r10 | Observabilidad | Healthchecks.io (carga que no arranca); informe JSON + ntfy; reintento selectivo (tenacity); clasificador de errores; cuarentena por registro; verificación de producción | Ya existen la cuarentena por libro (`assemble`) y la verificación de producción (postdeploy). Pendiente: Healthchecks.io (login de David) e informe diario por ntfy |
 
+| r11 | Proceso de textos (libros y autores) | Cola SQLite con clave ISBN + hash de datos + versión del prompt; los hechos mecánicos (páginas, formato, fechas) los escribe Python, no la IA; un verificador separado que no reescribe; un proveedor que falla no para la producción (Groq/Gemini como alternativa; GitHub Models retirado el 30/07/2026 y Mistral sin API gratuita); CI solo de contenido | #1722 cubre el lote atascado (aparcado tras 2 fallos). Pendiente: cola persistente, claves de Groq/Gemini (David) y ruta de contenido en la puerta |
+
 ## Decisiones de fondo
 
 - **El peso es HTML, no imágenes.** Las portadas y fotos de autor ya viven en los repos de portadas
@@ -53,3 +55,4 @@ commit (`scripts/reparto_fragmentos.py`, el mismo patrón que `reading-intake-qa
 - Search Console: API de sitemaps e inspección (cuenta de servicio o OAuth).
 - Bing Webmaster Tools: alta y AI Performance.
 - Healthchecks.io: cuenta gratuita para el latido de la carga.
+- Groq y Google AI Studio: una clave gratuita de cada uno para que los textos no dependan solo de la web de ChatGPT (r11).
