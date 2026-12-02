@@ -64,6 +64,34 @@ class Vetados(unittest.TestCase):
         for isbn in datos['isbn13']:
             self.assertRegex(isbn, r'^97[89]\d{10}$')
 
+    def test_campo_no_texto_no_tumba_la_carga(self):
+        # Codex #1719: editorial numérica daba TypeError antes de isolate() y paraba el lote entero.
+        self.assertIsNone(q.vetado(libro(editorial=123, titulo=None, isbn13=None), self.vetos))
+        self.assertEqual(q.repair_retire_vetados([libro(editorial=['x'])], ROOT, 'x'), 0)
+
+    def test_version_restaurada_por_la_cuarentena_tambien_se_veta(self):
+        # Codex #1719: isolate() devuelve la versión publicada anterior, que no pasa por las reparaciones.
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / q.CATALOGUE).parent.mkdir(parents=True, exist_ok=True)
+            (root / q.VETADOS).parent.mkdir(parents=True, exist_ok=True)
+            (root / q.VETADOS).write_text(json.dumps({'isbn13': [], 'titulos': [], 'editoriales': ['Ediciones Gerbe']}),
+                                          encoding='utf-8')
+            (root / q.CATALOGUE).write_text(json.dumps({'libros': [libro(slug='MAL SLUG', editorial='Ediciones Gerbe')],
+                                                        'libro_categorias': []}), encoding='utf-8')
+            restaurado = libro(slug='bueno', editorial='Ediciones Gerbe')
+            capturado = {}
+            with (mock.patch.object(q, 'committed', return_value={'libros': [restaurado]}),
+                  mock.patch.object(q, 'REPAIRS', ()),
+                  mock.patch('reading_taxonomy.repair_classification', lambda *a, **k: None),
+                  mock.patch.object(q, 'isolate', lambda data, *a, **k: ({'libros': [dict(restaurado)], 'libro_categorias': []}, [])),
+                  mock.patch.object(q, 'rate_alert', lambda *a: None),
+                  mock.patch.object(q, 'drop_retired_pages', lambda clean, root: capturado.update(clean=clean))):
+                q.apply(root, today='2026-12-02')
+            self.assertEqual(capturado['clean']['libros'][0]['estado'], 'borrador')
+            self.assertEqual(json.loads((root / q.CATALOGUE).read_text(encoding='utf-8'))['libros'][0]['estado'], 'borrador')
+
 
 if __name__ == '__main__':
     unittest.main()

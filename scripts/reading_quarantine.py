@@ -455,7 +455,9 @@ VETADOS = 'data/reading-vetados.json'
 
 def _clave(texto):
     import unicodedata
-    plano = unicodedata.normalize('NFKD', texto or '').encode('ascii', 'ignore').decode().lower()
+    # Un campo que no es texto (editorial: 123) no veta: lo rechaza build.validate() y la cuarentena aparta ese libro;
+    # un TypeError aquí, que corre antes de isolate(), tumbaría el lote entero (Codex, #1719).
+    plano = unicodedata.normalize('NFKD', texto if isinstance(texto, str) else '').encode('ascii', 'ignore').decode().lower()
     return ' '.join(re.findall(r'[a-z0-9]+', plano))
 
 
@@ -566,6 +568,9 @@ def apply(root=ROOT, today=None, flagged=None):
     # Ids que entran a la cuarentena (catálogo + apartados de noches anteriores), antes de que isolate saque altas.
     entering = {'libros': [{'id': i} for i in {b['id'] for b in data['libros']} | {h['libro']['id'] for h in held}]}
     clean, out = isolate(data, root, published, held, today=today, flagged=flagged)
+    # isolate() puede devolver la versión publicada anterior de un libro vetado (vuelve sin pasar por las
+    # reparaciones): el veto se aplica también a lo restaurado para que no siga en la web (Codex, #1719).
+    repair_retire_vetados(clean['libros'], root, today)
     LAST['alert'] = rate_alert(out, entering, published)
     if clean != original:  # mismo formato que el último escritor del catálogo (precios), sin reordenar claves
         write_changed(path, clean)
