@@ -92,6 +92,10 @@ Antes de cada una: `carga_en_curso.py`, leer los revisores y comprobar que queda
 
 ## Cola antigua
 
-- [ ] #1698, #1679, #1680 y #1636. No tocar #1563.
+- [x] 02/12: #1698, #1680 y #1645 fusionadas. #1638 cerrada (#1637 ya traía la misma guarda como `test_scripts_sin_salida_al_importar.py`). No tocar #1563.
+- [~] #1634 (pasada de código + bisección): main fusionado 02/12; el hijo de la puerta usa `load()` de main y `no_cargo` reconoce «no carga: SystemExit». 83 tests propios en verde. Falta CI, revisores y ensayo `dry_run`.
+- [x] #1392 (tres estados, Fable R4-5): main ya lo cubre con otro diseño (degradado/aplazado, `anotar_fallo` con firma estructurada de `ReglaRota` y `ValidationError`, sin reintento de deterministas). Se rescata `test_workflow_claves_duplicadas.py` en #1714 (actionlint solo informa). Pendiente de valorar: un fallo de código (TypeError, AttributeError) fuera de reglas y tests se sigue reintentando a ciegas hasta MAX_FALLIDOS; R5-12 lo clasificaba por etapa sin leer el texto.
+- [ ] #1679 y #1636.
+- [ ] Backlog: la caché de portadas se pierde si la QA falla (#1713); el gate se repite por eventos `edited`; Tool engine tests rojo en #1698 sin relación; DeprecationWarning por `'\/'` en un script analizado por `test_scripts_sin_salida_al_importar`.
 - [ ] r17 monetización, P0: Worker + D1 de clics de afiliado (ISBN, tienda, posición) sin tocar la carga; título y portada del catálogo a la ficha interna; 15 listas por manifiesto (sagas, parecidos, novedades del mes, regalo).
 - [ ] r17, login de David: alta en Awin (Casa del Libro, Fnac, Abacus) y audiolibros (Audible, Storytel, Nextory).
