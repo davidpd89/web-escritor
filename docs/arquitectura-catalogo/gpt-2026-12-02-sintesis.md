@@ -29,17 +29,24 @@ Lo que sigue es lo que se adopta. Cada problema lleva su solución estructural y
   justificación.
 - **Ninguna PR repite la batería de la puerta** (#1711 + guardia en `test-required-merge-gate-coverage.py`).
 
-## Sitemap: límite de 50.000 URLs (problema conocido, solución planificada)
+## Sitemap: límite de 50.000 URLs (resuelto en #1716)
 
-`sitemap.xml` es un único urlset con 18.656 URLs (3 MB). El protocolo admite 50.000 URLs o 50 MB por fichero, y el
-catálogo crece cada noche. Hay 75 scripts y tests que leen `sitemap.xml` directamente, así que la solución va en dos PR:
+`sitemap.xml` era un único urlset con 18.656 URLs y el protocolo admite 50.000 URLs o 50 MB por fichero. Con #1716
+pasa a ser un **índice** con 30 hijos por grupo (`sitemap-paginas.xml`, `sitemap-autores.xml`,
+`sitemap-editoriales.xml`, `sitemap-libros-a.xml` … `-z`, `-num` y `-otros`). Un grupo que pase de 40.000 URLs o
+40 MB se trocea solo en `-2`, `-3`…, sin ningún tope que frene la carga.
 
-1. **Lector único** (sin cambio de salida): `scripts/sitemap_urls.py` y `qa/sitemap-urls.mjs` leen el sitemap siguiendo
-   el `sitemapindex` si existe. Los 75 consumidores pasan a usarlos, y un contrato AST/regex prohíbe parsear
-   `sitemap.xml` fuera de ellos.
-2. **División**: `build-sitemap.py` escribe `sitemap.xml` como índice, con `sitemap-paginas.xml` y
-   `sitemap-libros-AAAA-MM.xml` (por mes de alta, como recomienda r07). Cada hijo queda muy por debajo del límite y
-   el lastmod de cada uno sale del máximo de sus URLs.
+- Hay un lector único por lenguaje: `scripts/sitemap_urls.py` y `qa/sitemap-urls.mjs`. Los consumidores que leían
+  `sitemap.xml` a mano pasan a usarlos.
+- Un contrato (`tests/test_sitemap_lector_unico.py`) falla si alguien vuelve a parsear `sitemap.xml` por su cuenta.
+  Al trocearlo, seis tests aprobaban en falso leyendo solo los 30 hijos.
+
+## QA que no escala con el catálogo (resuelto en #1717)
+
+Parity (4 fragmentos) y reflow (8) tenían el número de fragmentos fijo, y cada carga acercaba cada fragmento a su
+corte: parity se canceló a los 15 min en #1711. Ahora un job `plan` calcula los fragmentos a partir de las páginas del
+commit (`scripts/reparto_fragmentos.py`, el mismo patrón que `reading-intake-qa`). Un contrato impide volver a fijar
+`SHARD_TOTAL` a mano.
 
 ## Lo que necesita a David (una vez, abriendo Edge)
 
