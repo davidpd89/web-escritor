@@ -65,7 +65,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
-      actions: read
+      actions: write   # relanzar las puertas que cayeron por la congelación (congelar_main.relanzar_esperas)
       contents: read
       issues: write
       pull-requests: write
@@ -86,6 +86,7 @@ jobs:
         # main-contratos); además GITHUB_TOKEN no tiene contents: write para fusionar una PR que ya cumple.
         env:
           GITHUB_TOKEN_RESERVA: ${{ secrets.GITHUB_TOKEN }}
+          TOKEN_RELANZAR: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
           REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
           REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
