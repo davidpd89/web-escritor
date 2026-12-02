@@ -33,7 +33,8 @@ Prioridad (02/12 12:52): libros recomendados y autores al 100 %; editoriales al 
 - [~] content-indexes en 3 grupos paralelos (#1718); bajaría de unos 30 a unos 12 min.
 - [~] #1711: el test de lotes dependía de tool-tests.yml y daba 0 lotes; ahora usa un workflow sintético (93d8d6c4dec). 02/12 12:20: había 116 runs en cola por «Tool engine tests» (unittest de toda la batería en serie, sin timeout, 3 h por PR). Cancelé 9 de esos runs, que no son obligatorios ni los espera la puerta. Al fusionar #1711 desaparece.
 - [~] Fragmentos dinámicos de la QA con un job `plan` (#1717).
-- [ ] offline-tests de reading-intake-qa: el trozo 0 tarda 23 min. Hacer que `tests/tiempos-reading-intake-qa.json` se actualice solo con los tiempos medidos.
+- [~] offline-tests de reading-intake-qa: el trozo 0 tarda 24 min y es **un solo módulo** (`test_reading_catalogue_navigation_ux`). Un test (`test_price_sort_and_filter_are_per_format`) tardaba 18,5 min porque buscaba cada libro con una regex sobre el HTML de todas las páginas (cuadrático). Ahora indexa las tarjetas en una pasada (rama `perf/test-navegacion-lineal`). Es el único test con este patrón.
+- [x] ¿Quitar reading-intake-qa de la PR de textos? **No.** La lanza el publicador (`publish-reading-refresh.py`, workflow_dispatch) y 58 de sus módulos validan el `data/reading-catalogue.json` real, que la PR de textos rederiva. La ruta crítica real son content-indexes (#1718) y recommendations (#1713).
 - [ ] Analizar con datos por qué un cambio tarda 3 h: run a run, colas frente a ejecución y reintentos.
 - [ ] Sacar el HTML de git (P0 de GPT). Manifiesto de afectados, caché de lychee y ntfy.
 
@@ -73,7 +74,12 @@ Antes de cada una: `carga_en_curso.py`, leer los revisores y comprobar que queda
 - [ ] Contenido único (ronda GPT 02/12 hecha). Plan: P0 auditoría de indexación por API (URL Inspection, ~2.000 consultas/día → ~9 días para todo); P0 toda alta nueva (libro, autor, editorial) sale con módulo propio validado + enlaces internos antes de entrar al sitemap prioritario; P0 enlazado bidireccional libro↔autor↔editorial↔género y sin huérfanas; P1 enriquecer las 3.246 no indexadas con BNE/Wikidata/Google Books/Open Library; experimento 4×200 (control / contenido / enlaces / ambos) medido a 7-14-28-56 días.
 - [ ] API de Search Console (URL Inspection) para medir la indexación por tipo de ficha sin navegador. Revisar AI Performance de Bing.
 - [ ] Monetización (ronda GPT 02/12 hecha). P0 David: alta en Awin y solicitud Casa del Libro (5 %, cookie 30 d) y Fnac; Kobo también. P0 yo: módulo de enlaces comerciales por ISBN junto al de Amazon (cuando haya IDs de afiliado). P1 kit editorial + directorio PRO vendidos en Payhip (sin cuota) — pendiente de la decisión de David sobre pagos. P1 newsletter Brevo segmentada lectores/escritores + Adtraction. P2 AdSense con un bloque manual.
-- [ ] Rondas GPT de SEO, velocidad de los flujos y automatización.
+- [x] Rondas GPT r12 (carga) y r13 (SEO y monetización), guardadas en `docs/arquitectura-catalogo/` el 02/12. En r13 la premisa estaba mal: el sitemap tiene 18.656 URL y no 243.000, así que no hay filtros que quitar.
+- [~] r14 (empleados y bots gratuitos) y r15 (páginas de autor y Core Web Vitals) lanzadas a las 15 h del 02/12. Las respuestas se escriben en `scratchpad/r14-empleados-resp.md` y `r15-autores-cwv-resp.md`.
+- [ ] Puerta de indexación por puntos (r13 A2): una ficha entra en el sitemap prioritario solo si tiene identidad verificada, perfil de lector, enfoque diferencial y comparación con otras obras. Se aplica a las 17.291 fichas.
+- [ ] Órdenes de lectura y sagas, y «libros parecidos» con comparativa (r13 B1/B2 y r09).
+- [ ] Medir los clics de afiliado: evento por enlace con tag, contado en un Worker.
+- [ ] Más rondas: testeo intenso de un mes, cola SQLite de textos, ruta de contenido en la puerta.
 
 ## Cola antigua
 
