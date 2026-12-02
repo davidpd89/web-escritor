@@ -11,7 +11,7 @@ Prioridad (02/12 12:52): libros recomendados y autores al 100 %; editoriales al 
 - [~] Trocear `data/reading-catalogue.json` (48,6 MB): #1702, pendiente de update-branch después de #1710.
 - [~] Límite de 20.000 archivos de Cloudflare sin pagar: r01 → Workers Static Assets como hosting principal (#1709) y luego la PR de corte.
 - [x] 10 rondas GPT con 3 soluciones y repos cada una: r01-r10 en `docs/arquitectura-catalogo/gpt-2026-12-02-*`.
-- [~] Más rondas cuestionando cada proceso (máx. 2 a la vez en el 9261): r11 textos (hecha) · r12 carga y publicación · r13 SEO y monetización · r14 empleados · r15 autores y CWV (hechas, en la síntesis) · r16 testeo de un mes y vigilancia · r17 monetización y afiliados (en curso).
+- [~] Más rondas cuestionando cada proceso (máx. 2 a la vez en el 9261): r11 textos (hecha) · r12 carga y publicación · r13 SEO y monetización · r14 empleados · r15 autores y CWV (hechas, en la síntesis) · r17 monetización (hecha) · r16 testeo de un mes y vigilancia, r18 build y r19 recomendados y autores (en curso).
 - [ ] Testeo intenso hasta tener un mes de carga estable sin intervención: inyección de fallos (r05, #1713) y contrato de estabilidad diario.
 - [~] Fallos nocturnos que no se repitan: #1722 (pestaña registrada y lote atascado apartado); DOM de ChatGPT arreglado en RRSS 28e5fb1e.
 - [~] SEO y contenidos: #1712 (description única), #1716 (sitemap). Hubs, enlazado y umbral de indexación según r13.
@@ -88,3 +88,5 @@ Antes de cada una: `carga_en_curso.py`, leer los revisores y comprobar que queda
 ## Cola antigua
 
 - [ ] #1698, #1679, #1680 y #1636. No tocar #1563.
+- [ ] r17 monetización, P0: Worker + D1 de clics de afiliado (ISBN, tienda, posición) sin tocar la carga; título y portada del catálogo a la ficha interna; 15 listas por manifiesto (sagas, parecidos, novedades del mes, regalo).
+- [ ] r17, login de David: alta en Awin (Casa del Libro, Fnac, Abacus) y audiolibros (Audible, Storytel, Nextory).
