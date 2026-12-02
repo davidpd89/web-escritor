@@ -69,3 +69,10 @@ with mock.patch.object(mod.time, 'sleep', lambda s: None):
                 raise AssertionError(f'{path.name}:{n} lee registros de jobs sin --allow-escape-sequences')
 
 print('ok: fallo_determinista lee registros con ANSI (gh actual y antiguo)')
+
+# 4. El aviso de «sin reintento» nombra los tests que fallaron (antes llevaba el literal `tests/...` y el registro local
+# no decía qué test tumbaba la puerta: la publicación de textos cayó tres veces sin poder diagnosticarse).
+fuente = (ROOT / 'scripts' / 'publish-radar-refresh.py').read_text(encoding='utf-8')
+linea = next(l for l in fuente.splitlines() if 'SIN RETRY' in l)
+assert 'FALLA: tests/...' not in linea and 'firmas' in linea, linea
+print('ok: el aviso de fallo determinista nombra los tests')

@@ -744,7 +744,7 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                     anotar_fallo(firmas)
                 if workflow not in retried and firmas:
                     retried.add(workflow)  # el reintento daría el mismo fallo: se para ya, sin gastar otra puerta
-                    print(f'SIN RETRY {workflow} ({result["databaseId"]}): fallo de un test concreto (FALLA: tests/...)', flush=True)
+                    print(f'SIN RETRY {workflow} ({result["databaseId"]}): fallo de un test concreto: {", ".join(firmas)}', flush=True)
                 if workflow not in retried:
                     retried.add(workflow)
                     relanzado[workflow] = result.get('attempt')
