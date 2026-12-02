@@ -291,6 +291,32 @@ def sincronizar_rutas(resumen, token, api=_api):
     return hecho
 
 
+def liberar_host(resumen, token, api=_api):
+    """Borra los registros DNS del host que no son de un Worker (p. ej. los A del apex hacia GitHub Pages).
+
+    El dominio personalizado del núcleo no se crea si el host ya tiene registros externos: sin esto, el corte del
+    apex exigía borrarlos a mano y dejaba el sitio caído hasta el despliegue. Se llama justo antes del núcleo (los
+    fragmentos ya están subidos) y devuelve lo borrado para reponerlo si el despliegue falla."""
+    zona = api('GET', f'/zones?name={resumen["zona"]}', token)[0]['id']
+    borrados = []
+    for tipo in ('A', 'AAAA', 'CNAME'):
+        for r in api('GET', f'/zones/{zona}/dns_records?type={tipo}&name={resumen["host"]}', token):
+            if r.get('name') != resumen['host'] or (r.get('meta') or {}).get('origin_worker_id'):
+                continue  # el registro que gestiona el propio Worker se queda
+            api('DELETE', f'/zones/{zona}/dns_records/{r["id"]}', token)
+            borrados.append({k: r[k] for k in ('type', 'name', 'content', 'proxied', 'ttl') if k in r})
+    return borrados
+
+
+def reponer_host(resumen, token, borrados, api=_api):
+    """Vuelta atrás de `liberar_host`: el sitio sigue en su origen anterior si el núcleo no llega a desplegarse."""
+    if not borrados:
+        return
+    zona = api('GET', f'/zones?name={resumen["zona"]}', token)[0]['id']
+    for r in borrados:
+        api('POST', f'/zones/{zona}/dns_records', token, r)
+
+
 def borrar_huerfanos(resumen, token, cuenta, api=_api):
     """Fragmentos de planes anteriores (mismo prefijo de nombre, fuera del plan y ya sin rutas)."""
     vivos = set(resumen['workers'])
@@ -326,9 +352,18 @@ def desplegar(repartido, token):
     # Fragmentos antes que el núcleo y rutas al final: una ruta nunca apunta a un Worker sin sus ficheros.
     orden = [w for w in resumen['workers'] if w != resumen['nucleo']] + [resumen['nucleo']]
     for w in orden:
+        liberados = []
+        if w == resumen['nucleo']:
+            liberados = liberar_host(resumen, token)
+            for r in liberados:
+                print(f'liberar host: borrar {r["type"]} {r["name"]} -> {r["content"]}')
         print(f'::group::wrangler deploy {w} ({resumen["workers"][w]} ficheros)')
-        subprocess.run(['npx', '--yes', WRANGLER, 'deploy', '--config', str(repartido / w / 'wrangler.jsonc')],
-                       check=True, shell=os.name == 'nt')
+        try:
+            subprocess.run(['npx', '--yes', WRANGLER, 'deploy', '--config', str(repartido / w / 'wrangler.jsonc')],
+                           check=True, shell=os.name == 'nt')
+        except subprocess.CalledProcessError:
+            reponer_host(resumen, token, liberados)  # el host vuelve a su origen anterior
+            raise
         print('::endgroup::')
     for linea in sincronizar_rutas(resumen, token):
         print(linea)

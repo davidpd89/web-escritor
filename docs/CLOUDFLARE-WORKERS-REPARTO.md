@@ -50,17 +50,19 @@ Para rotarlo, crea uno nuevo con los mismos permisos (dash → My Profile → AP
 El humo de Workers toma el host y el bloqueo del plan, y con `bloqueante: true` la falta de credenciales hace
 fallar el despliegue y el humo. Así, el corte se hace cambiando el plan.
 
-1. En `config/workers-reparto.json` pon `host: "davidportodiaz.com"`, `noindex: false` y `bloqueante: true`.
-   Fusiona y espera a que el despliegue deje el núcleo y las rutas creados.
-2. En DNS, borra los registros A/AAAA del apex que apuntan a GitHub. El dominio personalizado del Worker
-   núcleo crea su propio registro.
-3. Cambia `www`: quita el CNAME a `davidpd89.github.io`, crea un registro proxied (por ejemplo,
-   `AAAA 100::`) y añade una Redirect Rule `www` → apex 301 que conserve la ruta y la query.
-4. Nada más que tocar: con `host` igual a `zona` y `bloqueante: true`, `deploy-pages.yml` (paso «Hosting
+1. `www` (se puede hacer antes del corte; hecho el 02/12): sin CNAME a `davidpd89.github.io`, un registro proxied
+   `AAAA 100::` y una Redirect Rule «www → apex» 301 que conserva la ruta y la query.
+2. En `config/workers-reparto.json` pon `host: "davidportodiaz.com"`, `noindex: false` y `bloqueante: true`.
+   Fusiona. El despliegue sube primero los fragmentos; justo antes del núcleo, `liberar_host` borra los registros
+   A/AAAA/CNAME del host que no son de un Worker (los A del apex hacia GitHub), y el dominio personalizado del núcleo
+   crea el suyo. Hueco de segundos, sin tocar DNS a mano. Si el núcleo no llega a desplegarse, `reponer_host`
+   vuelve a crear los registros borrados y el sitio sigue en Pages (02/12; antes era un paso manual que dejaba el
+   sitio caído hasta el despliegue).
+3. Nada más que tocar: con `host` igual a `zona` y `bloqueante: true`, `deploy-pages.yml` (paso «Hosting
    primario») hace que Workers bloquee y Pages pase a respaldo sin freno, y `presupuesto_sitio.py` deja de fallar
    por 900 MB y quita el freno de espacio de la carga (02/12). Si un Worker pasa de `maximo_ficheros`, `repartir`
    replanifica ese despliegue y avisa para versionar el plan.
-5. Comprueba el humo con `SITE_BASE_URL=https://davidportodiaz.com`, mira las cabeceras sin `noindex` y
+4. Comprueba el humo con `SITE_BASE_URL=https://davidportodiaz.com`, mira las cabeceras sin `noindex` y
    revisa Search Console.
 
 ## Vuelta atrás

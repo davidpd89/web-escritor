@@ -165,6 +165,32 @@ class SincronizarRutas(unittest.TestCase):
         self.assertGreater(metodos.index('DELETE'), metodos.index('POST'))  # sin hueco: crear antes de borrar
 
 
+class LiberarHost(unittest.TestCase):
+    def test_deletes_external_records_of_its_host_and_restores_them(self):
+        llamadas = []
+        registros = {'A': [{'id': 'a1', 'type': 'A', 'name': 'example.com', 'content': '185.199.108.153',
+                            'proxied': False, 'ttl': 1}],
+                     'AAAA': [{'id': 'w1', 'type': 'AAAA', 'name': 'example.com', 'content': '100::',
+                               'meta': {'origin_worker_id': 'x'}}],
+                     'CNAME': [{'id': 'c1', 'type': 'CNAME', 'name': 'www.example.com', 'content': 'gh.io'}]}
+
+        def api(metodo, ruta, token, cuerpo=None):
+            llamadas.append((metodo, ruta, cuerpo))
+            if ruta.startswith('/zones?'):
+                return [{'id': 'Z'}]
+            if metodo == 'GET':
+                return registros[ruta.split('type=')[1].split('&')[0]]
+            return {}
+
+        resumen = {'zona': 'example.com', 'host': 'example.com'}
+        borrados = rw.liberar_host(resumen, 't', api=api)
+        cambios = [(m, r) for m, r, _ in llamadas if m != 'GET']
+        self.assertEqual(cambios, [('DELETE', '/zones/Z/dns_records/a1')])  # ni el del Worker ni otro host
+        rw.reponer_host(resumen, 't', borrados, api=api)
+        self.assertEqual(llamadas[-1], ('POST', '/zones/Z/dns_records', {'type': 'A', 'name': 'example.com',
+                                        'content': '185.199.108.153', 'proxied': False, 'ttl': 1}))
+
+
 class Huerfanos(unittest.TestCase):
     def test_deletes_only_old_fragments_without_routes(self):
         borrados = []
