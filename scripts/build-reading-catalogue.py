@@ -911,6 +911,16 @@ def author_records(root=ROOT):
     return AUTHOR_CACHE[key]
 
 
+# Hosts cuya página identifica a la persona (sameAs). Una ficha de editorial o una reseña habla de ella pero no
+# es su identidad: va como `citation` de la página (r24: sameAs con planetadelibros/penguinlibros confundía entidades).
+AUTHORITY_HOSTS = ('wikipedia.org', 'wikidata.org', 'viaf.org', 'isni.org', 'bne.es', 'goodreads.com', 'openlibrary.org')
+
+
+def is_authority_url(link):
+    host = (urlparse(link).hostname or '').lower()
+    return any(host == h or host.endswith('.' + h) for h in AUTHORITY_HOSTS)
+
+
 # Fichas de autoridad del autor (sameAs), en el orden en que se enseñan.
 AUTHOR_ID_LABELS = {'web': 'Web oficial', 'wikipedia': 'Wikipedia', 'bne': 'Biblioteca Nacional de España', 'viaf': 'VIAF', 'isni': 'ISNI', 'goodreads': 'Goodreads'}
 
@@ -1977,14 +1987,16 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
         person['image']=SITE+a['foto']['url']
     if genres and person_like:
         person['knowsAbout']=[g['nombre'] for g in genres[:5]]
-    same=[a['biografia_fuente_url']] if a.get('biografia_fuente_url') else ([source['url'] for source in a['fuentes']] if a.get('tipo') != 'bibliografico' else [])
+    sources=[a['biografia_fuente_url']] if a.get('biografia_fuente_url') else ([source['url'] for source in a['fuentes']] if a.get('tipo') != 'bibliografico' else [])
+    same=[u for u in sources if is_authority_url(u)]
+    cited=list(dict.fromkeys(u for u in sources if not is_authority_url(u)))
     if a.get('wikidata'):
         same.append('https://www.wikidata.org/wiki/'+a['wikidata'])
     same+=[a['identificadores'][k] for k in AUTHOR_ID_LABELS if k in a.get('identificadores',{}) and (k!='web' or third_party_links.alive(a['identificadores'][k]))]
     if same:
         person['sameAs']=list(dict.fromkeys(same))
     modified=max(collection_modified(a,selected),(own or {}).get('fecha_revision',''))
-    graph=[person,{'@type':'CollectionPage','@id':canonical,'url':canonical,'name':a['nombre']+' · Información y libros','dateModified':modified,'mainEntity':{'@id':canonical+'#person'},'hasPart':[{'@id':SITE+url(b)+'#book'} for b in selected]},_breadcrumb_schema(trail)]
+    graph=[person,{'@type':'CollectionPage','@id':canonical,'url':canonical,'name':a['nombre']+' · Información y libros','dateModified':modified,'mainEntity':{'@id':canonical+'#person'},'hasPart':[{'@id':SITE+url(b)+'#book'} for b in selected],**({'citation':cited} if cited else {})},_breadcrumb_schema(trail)]
     if own:
         graph.append({'@type':'ItemList','@id':canonical+'#obras','name':'Libros de '+a['nombre']+' en orden de publicación','itemListOrder':'https://schema.org/ItemListOrderAscending',
                       'itemListElement':[{'@type':'ListItem','position':i,'item':{'@type':'Book','name':w['titulo'],**({'datePublished':str(w['anio'])} if str(w['anio'])<=(anchor or data_anchor(books))[:4] else {}),'author':{'@id':canonical+'#person'}}} for i,w in enumerate(own['obras'],1)]})
