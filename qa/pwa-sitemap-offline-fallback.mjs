@@ -40,14 +40,14 @@ async function requestSitemap(url) {
 for (const url of [origin + '/sitemap.xml', origin + '/sitemap-libros-a.xml', origin + '/sitemap-libros-a-2.xml']) {
   online = true;
   const first = await requestSitemap(url);
-  assert.ok(first, url + ': sin respuesta inicial');
+  if (!first) throw new Error(url + ': sin respuesta inicial');
   assert.equal(first.status, 200, url + ': HTTP inicial incorrecto');
   assert.equal(await first.text(), '<urlset>PUBLICADO</urlset>');
   assert.ok(stored.has(url), url + ': no se almacenó la respuesta válida');
 
   online = false;
   const offline = await requestSitemap(url);
-  assert.ok(offline, url + ': sin respuesta sin conexión');
+  if (!offline) throw new Error(url + ': sin respuesta sin conexión');
   assert.equal(offline.status, 200, url + ': HTTP sin conexión incorrecto');
   assert.equal(await offline.text(), '<urlset>PUBLICADO</urlset>', url + ': se perdió la copia publicada');
 }
