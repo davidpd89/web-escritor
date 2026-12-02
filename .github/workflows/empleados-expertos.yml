@@ -35,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           filter: blob:none
           sparse-checkout-cone-mode: false
@@ -103,7 +103,7 @@ jobs:
           python scripts/empleados_expertos.py preparar --rol "$ROL"
 
       - if: always()
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: empleados-${{ steps.rol.outputs.rol }}
           path: .empleados/
