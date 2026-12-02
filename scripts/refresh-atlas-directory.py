@@ -29,7 +29,7 @@ def allowed_path(path):
     if '..' in path.split('/'):
         return False
     return path in {'data/atlas/directory.json', 'atlas-literario/index.html', 'sitemap.xml'} or bool(
-        re.fullmatch(r'pagefind/[A-Za-z0-9_./-]+', path) or re.fullmatch(r'atlas-literario/[a-z0-9-]+/index\.html', path))
+        re.fullmatch(r'pagefind/[A-Za-z0-9_./-]+', path) or re.fullmatch(r'sitemap-[a-z0-9]+(?:-[a-z0-9]+)*\.xml', path) or re.fullmatch(r'atlas-literario/[a-z0-9-]+/index\.html', path))
 
 
 def command(*args):

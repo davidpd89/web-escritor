@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { assertProductionRelease } from './production-release-marker.mjs';
+import { childName, parseSitemap } from './sitemap-urls.mjs';
 
 const O=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const S=(process.env.EXPECTED_RELEASE_SHA||'').trim();
@@ -60,6 +61,8 @@ for(const [alias,preferred] of ALIASES){
   if(og) assert.equal(og,expected,alias+': og:url '+og+' != '+expected);
 }
 
-const sitemap=(await get(O+'/sitemap.xml?qa_alias=1')).body;
-assert.doesNotMatch(sitemap,/\/index\.html<\/loc>/i,'sitemap must not expose index.html aliases');
+// sitemap.xml es un indice: se revisan las URLs de todos sus hijos.
+const sitemapLocs=await parseSitemap((await get(O+'/sitemap.xml?qa_alias=1')).body,async loc=>(await get(O+'/'+childName(loc)+'?qa_alias=1')).body);
+assert.ok(sitemapLocs.length>0,'sitemap without URLs');
+for(const loc of sitemapLocs) assert.doesNotMatch(loc,/\/index\.html$/i,'sitemap must not expose index.html aliases: '+loc);
 console.log('PASS production URL aliases: '+ALIASES.length+' index.html aliases converge semantically on canonical URLs');

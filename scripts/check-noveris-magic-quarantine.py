@@ -13,7 +13,11 @@ from __future__ import annotations
 
 import argparse
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
 
 ROOT = Path(__file__).resolve().parent.parent
 QUARANTINED_PATH = "cuaderno/sistema-de-magia-noveris/index.html"
@@ -82,8 +86,7 @@ def main() -> int:
         if f'href="{href}"' not in html:
             errors.append(f"{QUARANTINED_PATH}: falta salida segura hacia {href}")
 
-    sitemap_path = root / "sitemap.xml"
-    if sitemap_path.exists() and "sistema-de-magia-noveris" in sitemap_path.read_text(encoding="utf-8", errors="replace"):
+    if (root / "sitemap.xml").exists() and any("sistema-de-magia-noveris" in loc for loc in sitemap_urls.locs(root)):
         errors.append("sitemap.xml: la URL de Noveris en cuarentena aparece en el sitemap")
 
     for err in errors:

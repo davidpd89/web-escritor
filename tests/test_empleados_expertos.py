@@ -53,10 +53,14 @@ class MuestraTests(unittest.TestCase):
         self.assertEqual(len(m), len(set(m)))
         self.assertLessEqual(len(m), 20)
 
-    def test_sitemap_lee_loc(self):
-        xml = '<urlset><url><loc> https://x.es/a/ </loc></url><url><loc>https://x.es/b/</loc></url></urlset>'
-        self.assertEqual(emp.urls_sitemap(xml), ['https://x.es/a/', 'https://x.es/b/'])
-        self.assertEqual(emp.urls_sitemap('<loc>https://x.es/?a=1&amp;b=2</loc>'), ['https://x.es/?a=1&b=2'])
+    def test_sitemap_sigue_el_indice(self):
+        # La muestra lee el sitemap con el lector único: un índice se expande a sus hijos y se decodifica &amp;.
+        paginas = {
+            'https://x.es/sitemap.xml': '<sitemapindex><sitemap><loc>https://x.es/sitemap-paginas.xml</loc></sitemap></sitemapindex>',
+            'https://x.es/sitemap-paginas.xml': '<urlset><url><loc> https://x.es/a/ </loc></url><url><loc>https://x.es/?a=1&amp;b=2</loc></url></urlset>',
+        }
+        urls = list(emp.sitemap_urls.fetch('https://x.es/sitemap.xml', paginas.__getitem__))
+        self.assertEqual(urls, ['https://x.es/a/', 'https://x.es/?a=1&b=2'])
 
     def test_robots_hereda_el_comodin(self):
         bloqueo = dict(emp.robots_bots('User-agent: *\nDisallow: /\n', 'https://x.es'))

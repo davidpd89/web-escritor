@@ -62,8 +62,10 @@ def main():
         print(f'{len(conflicts)} conflictos en generados: versión de main, se regeneran.', flush=True)
     materializar.construir(ROOT)
     materializar.comprobar(ROOT, assets=False)
+    # Los hijos del índice sitemap.xml pueden ser nuevos (un grupo que se trocea): `add -u` no los vería.
     git_estado.preparar(ROOT, ['pagefind', 'recomendaciones', 'editoriales', 'editoriales-sitemap.xml', 'mapa-del-sitio',
-                               'assets/page-order.generated.js'])
+                               'assets/page-order.generated.js',
+                               *(p.name for p in ROOT.glob('sitemap-*.xml'))])
     git('add', '-u')
     staged = git('diff', '--cached', '--quiet', check=False).returncode
     if git('rev-parse', '-q', '--verify', 'MERGE_HEAD', check=False).returncode == 0:

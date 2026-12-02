@@ -4,9 +4,11 @@ from __future__ import annotations
 
 import json
 import re
-import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 
 ROOT = Path(__file__).resolve().parents[2]
 CANONICAL = "https://davidportodiaz.com/editoriales/"
@@ -14,14 +16,10 @@ NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 
 
 def sitemap_lastmod(path: Path) -> str:
-    root = ET.fromstring(path.read_text(encoding="utf-8"))
-    matches = [
-        item
-        for item in root.findall("sm:url", NS)
-        if item.findtext("sm:loc", namespaces=NS) == CANONICAL
-    ]
-    assert len(matches) == 1, f"{path.name}: se esperaba una URL única para el índice"
-    value = matches[0].findtext("sm:lastmod", namespaces=NS)
+    # Lector único: sitemap.xml es un índice de hijos; editoriales-sitemap.xml, un urlset.
+    urls = sitemap_urls.read(path.parent, path.name)
+    assert CANONICAL in urls, f"{path.name}: se esperaba una URL única para el índice"
+    value = urls[CANONICAL]
     assert value, f"{path.name}: falta lastmod del índice"
     return value
 

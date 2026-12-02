@@ -7,10 +7,12 @@ by template or section.
 """
 from __future__ import annotations
 
+import sys
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
-import xml.etree.ElementTree as ET
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
 
 ROOT = Path(__file__).resolve().parents[1]
 EXTRA_PUBLIC_HTML = ("404.html", "offline.html", "privacidad.html", "aviso-legal.html")
@@ -126,9 +128,7 @@ class AuditParser(HTMLParser):
 
 
 def main() -> int:
-    root = ET.parse(ROOT / "sitemap.xml").getroot()
-    ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    urls = [n.text.strip() for n in root.findall(".//sm:loc", ns) if n.text and n.text.strip()]
+    urls = sitemap_urls.locs(ROOT)
     files: list[Path] = []
     seen: set[Path] = set()
     errors: list[str] = []

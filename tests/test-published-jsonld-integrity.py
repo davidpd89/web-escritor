@@ -1,12 +1,13 @@
 import json
 import unittest
-import xml.etree.ElementTree as ET
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
 from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
-NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
 
 class Scripts(HTMLParser):
     def __init__(self):
@@ -35,8 +36,7 @@ def nodes(value):
 
 class TestJsonLd(unittest.TestCase):
     def test_jsonld_on_published_pages(self):
-        tree = ET.parse(ROOT / 'sitemap.xml')
-        urls = [e.text for e in tree.findall('.//s:loc', NS)]
+        urls = sitemap_urls.locs(ROOT)
         checked = 0
         for url in urls:
             path = urlsplit(url).path

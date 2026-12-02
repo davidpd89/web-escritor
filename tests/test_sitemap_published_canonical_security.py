@@ -1,13 +1,13 @@
-import xml.etree.ElementTree as ET
+import sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 path = ROOT / 'sitemap.xml'
 assert path.is_file(), 'sitemap.xml: falta el artefacto publicado'
-root = ET.parse(path).getroot()
-namespace = {'sm': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
-locations = [element.text for element in root.findall('.//sm:url/sm:loc', namespace)]
+locations = sitemap_urls.locs(ROOT)
 assert locations, 'sitemap.xml: no contiene URLs indexables'
 
 for location in locations:

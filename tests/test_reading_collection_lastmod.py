@@ -3,6 +3,9 @@ import json
 import re
 import unittest
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -15,8 +18,8 @@ def collection_date(path):
 
 class CollectionLastmodTest(unittest.TestCase):
     def test_every_catalogue_url_in_the_sitemap_has_lastmod(self):
-        sitemap = (ROOT / 'sitemap.xml').read_text(encoding='utf-8')
-        urls = re.findall(r'<url><loc>(https://davidportodiaz\.com/recomendaciones/(?:libros|autores|editoriales)/[^<]*)</loc>(<lastmod>)?', sitemap)
+        urls = [(loc, lastmod) for loc, lastmod in sitemap_urls.read(ROOT).items()
+                if re.match(r'https://davidportodiaz\.com/recomendaciones/(?:libros|autores|editoriales)/', loc)]
         self.assertGreater(len(urls), 300)
         self.assertEqual([u for u, lastmod in urls if not lastmod], [])
 

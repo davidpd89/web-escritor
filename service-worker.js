@@ -167,7 +167,8 @@ self.addEventListener("fetch", (event) => {
 
   // The sitemap must reflect the current server representation online.
   // An older cached copy is only an offline fallback.
-  if (url.pathname === "/sitemap.xml") {
+  // sitemap.xml is an index of sitemap-<group>.xml children: same policy for all.
+  if (/^\/sitemap(?:-[a-z0-9]+(?:-[a-z0-9]+)*)?\.xml$/.test(url.pathname)) {
     event.respondWith(networkFirstStatic(request));
     return;
   }

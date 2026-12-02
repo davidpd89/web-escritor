@@ -12,6 +12,9 @@ import re
 import shutil
 from html.parser import HTMLParser
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -456,8 +459,7 @@ def main() -> int:
     for agent in ("OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "Applebot-Extended", "ClaudeBot", "Claude-SearchBot", "Claude-User", "Google-Extended"):
         check(re.search(rf"(?im)^User-agent:\s*{re.escape(agent)}\s*$", robots) is not None, f"robots.txt: documented policy agent missing: {agent}")
 
-    sitemap = load_text("sitemap.xml")
-    check("<loc>https://davidportodiaz.com/ai/</loc>" in sitemap, "sitemap.xml: /ai/ missing")
+    check("https://davidportodiaz.com/ai/" in sitemap_urls.locs(ROOT), "sitemap.xml: /ai/ missing")
 
     after = build_after_matrix(facts, author_press, man_press, sam_press)
     check(all(not row["drift"] for row in after["rows"]), "after drift matrix contains a critical contradiction")

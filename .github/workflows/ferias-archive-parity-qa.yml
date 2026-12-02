@@ -6,6 +6,7 @@ on:
       - 'ferias.html'
       - 'assets/v1-ferias.css'
       - 'sitemap.xml'
+      - 'sitemap-*.xml'
       - 'tests/test-ferias-parity.py'
       - 'qa/ferias-archive-browser.mjs'
       - '.github/workflows/ferias-archive-parity-qa.yml'

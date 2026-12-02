@@ -12,6 +12,7 @@ on:
       - 'data/ux-feature-retention.json'
       - 'data/surprise-content.json'
       - 'sitemap.xml'
+      - 'sitemap-*.xml'
       - 'robots.txt'
       - 'llms.txt'
       - 'llms-full.txt'
@@ -95,11 +96,11 @@ jobs:
         shell: bash
         run: |
           python scripts/build-sitemap.py --check
-          cp sitemap.xml /tmp/sitemap.before.xml
+          # sitemap.xml es un índice de hijos sitemap-<grupo>.xml: regenerar dos veces no debe tocar ninguno
+          # (ni crear un hijo sin seguimiento).
           python scripts/build-sitemap.py
-          cmp -s sitemap.xml /tmp/sitemap.before.xml
           python scripts/build-sitemap.py
-          cmp -s sitemap.xml /tmp/sitemap.before.xml
+          test -z "$(git status --porcelain -- 'sitemap.xml' 'sitemap-*.xml')"
 
       - name: Surprise pool generated parity
         run: python scripts/build-surprise-content.py data/surprise-content.json assets/surprise-content.generated.js --root . --check

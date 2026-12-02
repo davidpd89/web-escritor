@@ -1,12 +1,13 @@
 import unittest
-import xml.etree.ElementTree as ET
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
 from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://davidportodiaz.com'
-NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
 
 class Metadata(HTMLParser):
     def __init__(self):
@@ -26,8 +27,7 @@ def normalize(url):
 
 class TestSitemapCanonical(unittest.TestCase):
     def test_published_canonicals(self):
-        tree = ET.parse(ROOT / 'sitemap.xml')
-        urls = [x.text for x in tree.findall('.//s:loc', NS)]
+        urls = sitemap_urls.locs(ROOT)
         self.assertTrue(urls, 'sitemap.xml: no contiene URLs')
         for url in urls:
             with self.subTest(url=url):

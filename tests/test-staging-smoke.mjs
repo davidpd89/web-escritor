@@ -63,7 +63,8 @@ const INTERNAL_ROUTES = [
 
 const MACHINE_ROUTES = [
   ['/robots.txt', 'Sitemap:'],
-  ['/sitemap.xml', '<urlset'],
+  ['/sitemap.xml', '<sitemapindex'],  // índice de hijos sitemap-<grupo>.xml
+  ['/sitemap-paginas.xml', '<urlset'],
   ['/llms.txt', 'David Porto'],
   ['/editoriales-sitemap.xml', '<urlset'],
   ['/convocatorias-escritores/opportunities.json', '"items"'],

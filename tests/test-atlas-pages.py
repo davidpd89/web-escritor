@@ -7,6 +7,9 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "atlas" / "editorial.json"
@@ -45,8 +48,7 @@ class AtlasPagesTest(unittest.TestCase):
         nav = json.loads((ROOT / "data" / "navigation.json").read_text(encoding="utf-8"))
         self.assertIn("atlas-hub", nav["footer"]["Leer y recursos"])
         self.assertIn("atlas-hub", [i["targetId"] for i in nav["menu"]["recommendations-hub"]])
-        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn("https://davidportodiaz.com/atlas-literario/", sitemap)
+        self.assertIn("https://davidportodiaz.com/atlas-literario/", sitemap_urls.locs(ROOT))
         self.assertIn('"atlas-literario/"', (ROOT / "scripts" / "build-public-dist.py").read_text(encoding="utf-8"))
 
     def test_hub_lists_every_approved_place_and_hides_unverified_claims(self) -> None:

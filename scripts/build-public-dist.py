@@ -26,6 +26,7 @@ from __future__ import annotations
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+import sitemap_urls  # noqa: E402  (índice sitemap.xml + hijos sitemap-<grupo>.xml)
 import argparse
 import fnmatch
 import json
@@ -314,7 +315,8 @@ def is_publishable(rel_path: str, root: Path = ROOT) -> bool:
         return False
     if any(rel_path.startswith(prefix) for prefix in gated_prefixes_from_registry(root)):
         return False
-    return rel_path in PUBLIC_ROOT_FILES or any(
+    # Hijos del índice sitemap.xml (sitemap-<grupo>.xml): su número cambia con el catálogo, no se listan a mano.
+    return rel_path in PUBLIC_ROOT_FILES or sitemap_urls.is_sitemap_file(rel_path) or any(
         rel_path.startswith(prefix) for prefix in PUBLIC_DIR_PREFIXES
     )
 
@@ -326,6 +328,7 @@ def classify_public_artifact(rel_path: str) -> str:
         return "verification"
     if (
         rel_path.startswith("press-kit/")
+        or sitemap_urls.is_sitemap_file(rel_path)
         or rel_path in {"robots.txt", "sitemap.xml", "editoriales-sitemap.xml", "humans.txt", "llms.txt", "llms-full.txt", "recomendaciones/llms.txt"}
     ):
         return "machine-readable"
@@ -408,6 +411,11 @@ def check_contents(
         for required in REQUIRED_PUBLIC_FILES:
             if required not in rel_files:
                 failures.append(f"required public runtime artifact missing: {required}")
+        # Cada hijo que nombra el índice sitemap.xml debe publicarse: un hijo ausente es un 404 para Google.
+        for path in sitemap_urls.all_files(root):
+            rel = path.relative_to(root).as_posix()
+            if rel not in rel_files:
+                failures.append(f"sitemap child named by sitemap.xml missing from dist: {rel}")
 
     # Every public registry source must survive the build; every gated source
     # must stay out. This prevents an allowlist change from silently dropping a
@@ -452,6 +460,7 @@ ASSETSIGNORE_HEADER = """# GENERADO por scripts/build-public-dist.py --emit-asse
 def assetsignore_lines(root: Path = ROOT) -> list[str]:
     lines = ["/*", ""]
     lines += [f"!/{name}" for name in sorted(PUBLIC_ROOT_FILES)]
+    lines.append("!/sitemap-*.xml")
     lines.append("")
     lines += [f"!/{prefix.rstrip('/')}/" for prefix in PUBLIC_DIR_PREFIXES]
     lines += [

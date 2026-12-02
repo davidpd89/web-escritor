@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
 import fs from 'node:fs';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
+import { childName, parseSitemap } from './sitemap-urls.mjs';
 
 const ORIGIN=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const SHA=(process.env.EXPECTED_RELEASE_SHA||'').trim().toLowerCase();
@@ -15,7 +16,6 @@ const noindex=h=>/name=["']robots["'][^>]*content=["'][^"']*noindex/i.test(h);
 const metaRefresh=h=>/<meta\b[^>]*http-equiv=["']refresh["']/i.test(h);
 const htmlLang=h=>h.match(/<html\b[^>]*\blang=["']([^"']+)/i)?.[1]||'';
 const canonicalUrl=u=>{const v=String(u||'').trim();return v===ORIGIN?ORIGIN+'/':v};
-const locs=x=>[...x.matchAll(/<loc>(.*?)<\/loc>/gis)].map(m=>canonicalUrl(m[1]));
 
 async function get(route){
   return fetchWithBackoff(auditUrl(route,ORIGIN),{redirect:'follow',headers:{'cache-control':'no-cache','user-agent':'david-porto-global-production-integrity/1.0'}});
@@ -91,8 +91,13 @@ for(const [route,file] of [
 
 const prodSitemap=await get('/sitemap.xml');
 assert.equal(prodSitemap.status,200,'sitemap production status');
-const localLocs=locs(read('sitemap.xml'));
-const prodLocs=locs(prodSitemap.body);
+// sitemap.xml es un indice de hijos sitemap-<grupo>.xml: se comparan las URLs de todos los hijos.
+const localLocs=(await parseSitemap(read('sitemap.xml'),loc=>read(childName(loc)))).map(canonicalUrl);
+const prodLocs=(await parseSitemap(prodSitemap.body,async loc=>{
+  const r=await get('/'+childName(loc));
+  assert.equal(r.status,200,'sitemap child production status '+loc);
+  return r.body;
+})).map(canonicalUrl);
 assert.deepEqual(prodLocs,localLocs,'production sitemap differs from repository sitemap');
 assert.equal(new Set(prodLocs).size,prodLocs.length,'duplicate production sitemap URLs');
 

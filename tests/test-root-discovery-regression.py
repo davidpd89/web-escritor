@@ -1,5 +1,7 @@
 from pathlib import Path
-import xml.etree.ElementTree as ET
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 
 ROOT = Path(__file__).resolve().parents[1]
 text = (ROOT / 'robots.txt').read_text(encoding='utf-8')
@@ -32,7 +34,6 @@ assert len(general) == 1, f'robots.txt: grupos generales encontrados: {len(gener
 rules = general[0]
 assert ('allow', '/') in rules, f'robots.txt: falta Allow: / en grupo general: {rules!r}'
 assert not any(k == 'disallow' and v == '/' for k, v in rules), 'robots.txt: bloqueo general de la raíz'
-xml = ET.parse(ROOT / 'sitemap.xml').getroot()
-locs = [e.text for e in xml.iter() if e.tag.rsplit('}', 1)[-1] == 'loc']
+locs = sitemap_urls.locs(ROOT)
 assert 'https://davidportodiaz.com/' in locs, 'sitemap.xml: falta la portada canónica'
 print('OK: descubrimiento de raíz')

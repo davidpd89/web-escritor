@@ -16,8 +16,10 @@ import subprocess
 from concurrent.futures import ThreadPoolExecutor
 import sys
 import textwrap
-import xml.etree.ElementTree as ET
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://davidportodiaz.com"
@@ -124,15 +126,7 @@ def load_sitemap_urls() -> set[str]:
     sitemap = ROOT / "sitemap.xml"
     if not sitemap.exists():
         return set()
-    tree = ET.parse(sitemap)
-    root = tree.getroot()
-    ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    urls = set()
-    for node in root.findall("sm:url/sm:loc", ns):
-        value = (node.text or "").strip()
-        if value:
-            urls.add(value)
-    return urls
+    return set(sitemap_urls.locs(ROOT))
 
 
 def route_to_repo_path(route: str) -> Path:

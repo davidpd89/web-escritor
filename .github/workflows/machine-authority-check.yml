@@ -11,6 +11,7 @@ on:
       - 'robots.txt'
       - 'editorial-facts.json'
       - 'sitemap.xml'
+      - 'sitemap-*.xml'
       - 'data/ai-discoverability-benchmark.json'
       - 'tests/test-ai-discoverability-benchmark.py'
       - 'tests/test-machine-authority.py'

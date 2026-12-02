@@ -2,6 +2,10 @@ from html.parser import HTMLParser
 import json
 import re
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'scripts'))
+import sitemap_urls  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 TARGET = "/cuaderno/sistema-de-magia-noveris/"
@@ -81,7 +85,7 @@ assert (
     '<link rel="canonical" href="https://davidportodiaz.com' + TARGET + '"'
 ) in retired, "MW-0008: la página retirada debe conservar su canonical"
 
-xml = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-assert TARGET not in xml, "MW-0008: el artículo retirado no debe figurar en sitemap.xml"
+locs = sitemap_urls.paths(ROOT)  # lector único: sigue el índice sitemap.xml -> hijos
+assert TARGET not in locs, "MW-0008: el artículo retirado no debe figurar en sitemap.xml"
 
 print("PASS MW-0008: mapa HTML sin artículos excluidos; enlaces, noindex y canonical conservados")

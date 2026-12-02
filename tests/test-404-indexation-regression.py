@@ -1,6 +1,8 @@
 from html.parser import HTMLParser
 from pathlib import Path
-import xml.etree.ElementTree as ET
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -31,7 +33,6 @@ assert p.has_html and p.has_main, '404.html: falta estructura HTML/main'
 assert any('noindex' in [x.strip().lower() for x in value.split(',')] for value in p.robots), f'404.html: falta noindex: {p.robots!r}'
 assert ''.join(p.titles).strip(), '404.html: falta title'
 assert len(p.descriptions) == 1 and p.descriptions[0], f'404.html: description inválida: {p.descriptions!r}'
-root = ET.parse(ROOT / 'sitemap.xml').getroot()
-locs = [e.text or '' for e in root.iter() if e.tag.rsplit('}', 1)[-1] == 'loc']
+locs = sitemap_urls.locs(ROOT)
 assert not any(x.rstrip('/').endswith('/404') or x.rstrip('/').endswith('/404.html') for x in locs), 'sitemap.xml: contiene la página 404'
 print('OK: 404 excluida del índice')

@@ -7,6 +7,9 @@ import json
 import re
 import sys
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -62,8 +65,7 @@ def main() -> int:
         text = (ROOT / rel).read_text(encoding="utf-8")
         failures += [f"{rel}: falta {n}" for n in needles if n not in text]
 
-    sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-    if "https://davidportodiaz.com/comunidad/" not in sitemap:
+    if "https://davidportodiaz.com/comunidad/" not in sitemap_urls.locs(ROOT):
         failures.append("sitemap.xml no incluye /comunidad/")
 
     for failure in failures:
