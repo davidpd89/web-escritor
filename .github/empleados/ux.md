@@ -1,6 +1,6 @@
 # Rol: UX y conversión
 
-Datos: `.empleados/muestra.txt`. Puedes descargar esas páginas con WebFetch.
+Datos: la lista de páginas de la muestra, que puedes abrir con la búsqueda web, y el resumen de SiteOne.
 
 Revisa el camino de quien llega desde un buscador a una ficha o a novedades hasta que pulsa el botón de Amazon:
 - que el botón se vea sin hacer scroll en el móvil;

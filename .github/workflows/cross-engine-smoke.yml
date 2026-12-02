@@ -26,6 +26,7 @@ on:
       - '!data/reading-author-links.json'
       - '!data/reading-amazon-audit.json'
       - '!data/reading-classification-gpt.json'
+      - '!data/reading-classification-verdicts.json'
       - '!data/reading-pinterest-state.json'
       - '!data/reading-quarantine.json'
       - '!data/reading-texts/*.json'
@@ -82,21 +83,10 @@ jobs:
       - name: Install CI/QA dependencies (Node)
         run: npm ci
 
-      - name: Cache Playwright browsers
-        id: playwright-cache
-        uses: actions/cache@v6
+      - name: Navegadores (Chromium, Firefox, WebKit) con caché de apt
+        uses: ./.github/actions/navegadores
         with:
-          path: ~/.cache/ms-playwright
-          # The runner image is part of the key: WebKit links against its system ICU.
-          key: playwright-cross-engine-${{ env.ImageOS }}-${{ hashFiles('package-lock.json') }}
-
-      - name: Install Playwright browsers (Chromium + Firefox + WebKit, with OS deps)
-        if: steps.playwright-cache.outputs.cache-hit != 'true'
-        run: bash scripts/ci/playwright-install-deps.sh full chromium firefox webkit
-
-      - name: Install Playwright OS deps only (browsers cached)
-        if: steps.playwright-cache.outputs.cache-hit == 'true'
-        run: bash scripts/ci/playwright-install-deps.sh deps chromium firefox webkit
+          browsers: chromium firefox webkit
 
       - name: Run cross-engine smoke (Chromium + Firefox + WebKit)
         run: node qa/cross-engine-smoke.mjs
@@ -109,7 +99,7 @@ jobs:
         env:
           QA_ORIGIN: http://127.0.0.1:4173
         run: |
-          python -m http.server 4173 --bind 127.0.0.1 > /tmp/books-cross-engine-server.log 2>&1 &
+          python scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/books-cross-engine-server.log 2>&1 &
           server_pid=$!
           trap 'kill $server_pid || true' EXIT
           for i in {1..30}; do
@@ -124,7 +114,7 @@ jobs:
         env:
           QA_ORIGIN: http://127.0.0.1:4173
         run: |
-          python -m http.server 4173 --bind 127.0.0.1 > /tmp/manecillas-cross-engine-server.log 2>&1 &
+          python scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/manecillas-cross-engine-server.log 2>&1 &
           server_pid=$!
           trap 'kill $server_pid || true' EXIT
           for i in {1..30}; do
@@ -139,7 +129,7 @@ jobs:
         env:
           QA_ORIGIN: http://127.0.0.1:4173
         run: |
-          python -m http.server 4173 --bind 127.0.0.1 > /tmp/samuel-cross-engine-server.log 2>&1 &
+          python scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/samuel-cross-engine-server.log 2>&1 &
           server_pid=$!
           trap 'kill $server_pid || true' EXIT
           for i in {1..30}; do

@@ -3,6 +3,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
+import { readPublished } from './lib/cover-store-view.mjs';
 
 const ROOT=process.cwd();
 const ORIGIN=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
@@ -31,7 +32,7 @@ function add(raw,source){
   const x=refs.get(pathname);x.queries.add(u.search);x.sources.add(source);
 }
 for(const file of [...new Set(htmlFiles)]){
-  const html=fs.readFileSync(file,'utf8');
+  const html=readPublished(file);
   for(const m of html.matchAll(/\b(?:src|href|poster)=["']([^"']+)["']/gi))add(m[1],file);
   for(const m of html.matchAll(/\bsrcset=["']([^"']+)["']/gi)){
     for(const candidate of m[1].split(',')){
@@ -41,7 +42,7 @@ for(const file of [...new Set(htmlFiles)]){
 }
 for(const file of ['manifest.json']){
   if(!fs.existsSync(file))continue;
-  const data=JSON.parse(fs.readFileSync(file,'utf8'));
+  const data=JSON.parse(readPublished(file));
   for(const icon of data.icons||[])add(icon.src,file);
 }
 
@@ -60,7 +61,7 @@ const failures=[],observations=[];
 await pool([...refs.values()],8,async item=>{
   try{
     const local=item.pathname.replace(/^\//,'');
-    const bytes=fs.readFileSync(local);
+    const bytes=readPublished(local,{encoding:null});
     const query=[...item.queries].find(Boolean)||'';
     const r=await fetchRetry(auditUrl(`${item.pathname}${query}`,ORIGIN));
     assert.equal(r.status,200,`${item.pathname}: HTTP ${r.status}`);

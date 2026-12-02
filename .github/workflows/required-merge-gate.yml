@@ -18,21 +18,18 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  required-merge-gate:
-    name: Required merge gate
+  # La espera va en un job propio: dentro de la puerta, 301 min de carga más ~60 de pruebas pasaban de los 360 min que
+  # dura como mucho un job en un runner de GitHub (#1620, run 46205615492) y la PR salía roja sin ningún fallo.
+  espera:
+    name: Espera a la carga
     runs-on: ubuntu-latest
-    # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
-    timeout-minutes: 400
+    timeout-minutes: 330
     steps:
       - name: Checkout
         uses: actions/checkout@v7
         with:
           filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !/assets/no usadas/
-          fetch-depth: 0
+          sparse-checkout: scripts
 
       # Congelación de main: una PR ajena a la carga espera aquí (sin gastar CI) mientras haya una carga de libros o un
       # refresco del radar en marcha. Falla abierta y con tope; exentas: automation/, revision/ y la etiqueta sin-congelar.
@@ -44,6 +41,31 @@ jobs:
           HEAD_REF: ${{ github.event.pull_request.head.ref }}
           ETIQUETAS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
         run: python3 scripts/congelar_main.py
+
+  required-merge-gate:
+    name: Required merge gate
+    needs: espera
+    if: always()
+    runs-on: ubuntu-latest
+    # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      # `always()` evita que el job quede saltado (GitHub da por aprobado un obligatorio saltado) si la espera falla
+      # o se cancela; este paso lo deja en rojo en segundos, sin gastar la batería.
+      - name: Exigir que la espera acabara bien
+        env:
+          ESPERA: ${{ needs.espera.result }}
+        run: test "$ESPERA" = success
 
       # A [skip ci] marker in any PR commit ends up in the squash commit and
       # silently prevents Deploy Pages on push to main.
@@ -75,37 +97,14 @@ jobs:
       - name: Run universal Python contracts
         shell: bash
         # 4 a la vez (los vCPU del runner): en serie pasaban de 6 min y el job rozaba su límite.
-        run: |
-          logs="$RUNNER_TEMP/contracts"; mkdir -p "$logs"
-          for f in tests/test-*.py; do
-            [ -e "$f" ] || continue
-            { python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; } &
-            while [ "$(jobs -rp | wc -l)" -ge 4 ]; do wait -n; done
-          done
-          wait
-          for f in tests/test-*.py; do
-            echo "::group::$f"; cat "$logs/${f##*/}.log"; echo "::endgroup::"
-          done
-          if [ -s "$logs/failed" ]; then sed 's/^/FALLA: /' "$logs/failed"; exit 1; fi
+        # El mismo script corre en main tras cada fusión (main-contratos.yml).
+        run: bash scripts/run-python-contracts.sh guion
 
       - name: Run underscore-named Python contracts
         shell: bash
         # Un proceso por fichero, 4 a la vez como el paso anterior: en serie los 259 eran el cuello de la puerta.
         # discover -p <fichero> conserva el sys.path y la carga de siempre; el resumen lista los que fallan.
-        run: |
-          logs="$RUNNER_TEMP/underscore"; mkdir -p "$logs"
-          # rc 5 = "NO TESTS RAN" (Python >= 3.12): contratos de script que se ejecutan al importar.
-          for f in tests/test_*.py; do
-            [ -e "$f" ] || continue
-            { rc=0; python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?; [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ] || echo "$f" >> "$logs/failed"; } &
-            while [ "$(jobs -rp | wc -l)" -ge 4 ]; do wait -n; done
-          done
-          wait
-          if [ -s "$logs/failed" ]; then
-            while read -r f; do echo "::group::$f"; cat "$logs/${f##*/}.log"; echo "::endgroup::"; done < "$logs/failed"
-            sed 's/^/FALLA: /' "$logs/failed"; exit 1
-          fi
-          echo "$(ls "$logs"/*.log | wc -l) ficheros de contratos OK"
+        run: bash scripts/run-python-contracts.sh subrayado
 
       - name: Verify third-party integration governance
         run: python scripts/check-third-party-integrations.py --check
@@ -115,19 +114,8 @@ jobs:
 
       - name: Run universal Node engine contracts
         shell: bash
-        run: |
-          set -e
-          fail=0
-          for f in tests/*.mjs; do
-            [ -e "$f" ] || continue
-            echo "::group::$f"
-            if ! node "$f"; then
-              echo "FALLA: $f"
-              fail=1
-            fi
-            echo "::endgroup::"
-          done
-          exit $fail
+        # El mismo script corre en main tras cada fusión (main-contratos.yml).
+        run: bash scripts/run-node-contracts.sh
 
       - name: Validate release smoke syntax
         run: node --check tests/test-staging-smoke.mjs

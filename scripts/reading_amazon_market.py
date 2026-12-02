@@ -1,4 +1,5 @@
 """Bounded Creators API prices; no browser session or invented ASINs."""
+import copy
 import gzip
 import html
 import http.client
@@ -343,6 +344,16 @@ class AccessDenied(RuntimeError):
     Conserva el texto de RuntimeError para quien lo registra; las decisiones se toman por el tipo."""
 
 
+class Unavailable(RuntimeError):
+    """Creators no responde (429/5xx o red) ni tras los reintentos. No dice nada del libro pedido."""
+
+
+# Cortacircuitos (caso 10 de la revisión GPT, 25/11): con Creators caído cada petición agotaba sus reintentos
+# (~20-100 s) y un presupuesto de 1500 peticiones pasaba de los 240 min del job: la carga moría por timeout y el
+# reintento repetía lo mismo. Tras CORTE caídas seguidas se deja de llamar; cada SONDEO llamadas se prueba una.
+CORTE, SONDEO = 5, 25
+
+
 # Reintentos tomados de sergioteula/python-amazon-paapi (MIT, amazon_creatorsapi/core/retry.py):
 # 429 y 5xx con espera exponencial o la que pida Retry-After; un 401 renueva el token una vez.
 RETRY_STATUS = frozenset({429, 500, 502, 503, 504})
@@ -355,8 +366,31 @@ class CreatorsPrices:
         self.token=None
         self.expires=0.0
         self.last=0
+        self.caidas=0  # Unavailable seguidos; un éxito o un error del propio pedido lo pone a 0
+        self.saltadas=0
+        self.auth_malas=0  # 200 de autenticación sin token seguidos: cuentan como caídas aunque el POST «salga bien»
+
+    @property
+    def caido(self):
+        return self.caidas>=CORTE
 
     def post(self,url,payload,headers=None,retries=3):
+        if self.caido:
+            self.saltadas+=1
+            if self.saltadas%SONDEO:
+                raise Unavailable(f'Amazon Creators unavailable (cortado tras {self.caidas} caídas seguidas)')
+        try:
+            result=self._post(url,payload,headers,retries)
+        except Unavailable:
+            self.caidas+=1
+            raise
+        except RuntimeError:
+            self.caidas=0
+            raise
+        self.caidas=0
+        return result
+
+    def _post(self,url,payload,headers=None,retries=3):
         attempt,refreshed=0,False
         while True:
             time.sleep(max(0,1.1-(time.monotonic()-self.last)))
@@ -365,7 +399,8 @@ class CreatorsPrices:
                             headers={'Content-Type':'application/json',**(headers or {})})
             try:
                 with urlopen(request,timeout=20) as response:
-                    result=json.load(response)
+                    raw=response.read()
+                result=json.loads(raw)
             except HTTPError as exc:
                 try:
                     error=json.loads(exc.read(20000))
@@ -388,17 +423,21 @@ class CreatorsPrices:
                     attempt+=1
                     time.sleep(wait)
                     continue
-                if exc.code==403 and ('eligib' in str(error.get('message','')).lower() or any(e.get('code')=='AssociateNotEligible' for e in error.get('errors',[]) if isinstance(e,dict))):
+                if exc.code==403 and ('eligib' in str(error.get('message','')).lower() or any(e.get('code')=='AssociateNotEligible' for e in amazon_list(error.get('errors')) if isinstance(e,dict))):
                     raise AccessDenied('pending_amazon_eligibility') from exc
                 if exc.code==404:
                     raise NotFound('Amazon Creators HTTP 404') from exc
-                raise (AccessDenied if exc.code==401 else RuntimeError)(f'Amazon Creators HTTP {exc.code}') from exc
-            except (URLError,TimeoutError,ConnectionError) as exc:
+                kind=AccessDenied if exc.code==401 else Unavailable if exc.code in RETRY_STATUS else RuntimeError
+                raise kind(f'Amazon Creators HTTP {exc.code}') from exc
+            # Un 200 con HTML de un intermediario, cuerpo vacío o cortado (JSON roto, IncompleteRead) es tan pasajero
+            # como un corte de red: se reintenta y cuenta para el cortacircuitos (R3-03 de GPT, 25/11). Antes salía
+            # como ValueError, que los llamantes (except RuntimeError) no esperan, y tumbaba la fase entera.
+            except (URLError,TimeoutError,ConnectionError,http.client.HTTPException,ValueError) as exc:
                 if attempt<retries:
                     attempt+=1
                     time.sleep(min(30.0,2.0*2**attempt))
                     continue
-                raise RuntimeError('Amazon Creators unavailable') from exc
+                raise Unavailable('Amazon Creators unavailable') from exc
             if not isinstance(result,dict):
                 raise RuntimeError('Invalid Amazon Creators response')
             return result
@@ -409,7 +448,14 @@ class CreatorsPrices:
             data=self.post(TOKEN_URL,{
                 'grant_type':'client_credentials','client_id':self.client_id,
                 'client_secret':self.secret,'scope':'creatorsapi::default'})
-            self.token=data['access_token']
+            token=data.get('access_token')
+            if not isinstance(token,str) or not token.strip():
+                # 200 sin token usable (R3-04): un fallo del proveedor con tipo, no un KeyError/TypeError suelto.
+                self.auth_malas+=1
+                self.caidas=self.auth_malas
+                raise Unavailable('Amazon Creators: respuesta de autenticación sin token válido')
+            self.auth_malas=0
+            self.token=token
             try:
                 life=float(data.get('expires_in') or 3600)
             except (TypeError,ValueError):
@@ -676,8 +722,18 @@ def replace_cover(book,root,image,small,dimensions,source,day,basis=AMAZON_COVER
         # El almacén es de solo añadir: la sustituta va con nombre nuevo y la vieja sigue intacta, así que revertir
         # el JSON (mercado fallido, cuarentena) basta para volver a la imagen anterior (Codex #1495).
         logical=cover_store.fresh_name(logical,image)
-    cover_store.put(root,logical,image)
-    cover_store.put(root,logical.replace('.webp','-320.webp'),small)
+    # Una portada local se sobrescribe en su sitio: si la miniatura falla a medias, se devuelven los bytes viejos para
+    # que el fichero siga casando con la ficha que el llamante conserva (Codex #1595).
+    targets=[(logical,image),(logical.replace('.webp','-320.webp'),small)]
+    before={rel:(root/rel.lstrip('/')).read_bytes() for rel,_ in targets
+            if not cover_store.goes_to_store(root,rel) and (root/rel.lstrip('/')).is_file()}
+    try:
+        for rel,content in targets:
+            cover_store.put(root,rel,content)
+    except BaseException:
+        for rel,content in before.items():
+            (root/rel.lstrip('/')).write_bytes(content)
+        raise
     book['portada_local']=logical
     book.update(portada_fuente_url=source,portada_ancho=dimensions[0],portada_alto=dimensions[1],portada_fecha_revision=day,
                 portada_sustituida=True,autorizacion_o_base_uso=basis,portadas_amazon_buscadas=day)
@@ -1027,6 +1083,26 @@ def item_non_reading(book,payload):
     return None
 
 
+def item_audience(book,payload):
+    """«infantil» si alguna edición impresa del libro está sobre todo en ramas infantiles de Amazon, «otro» si las
+    impresas que trae la respuesta están en ramas de adultos (prueba en contra) y None si no hay prueba.
+
+    Origen (2026-11-25): «Narnia: El sobrino del mago» salió como terror; Amazon lo tiene en siete ramas infantiles y
+    tres de adultos. El barrido diario ya trae los nodos: la señal llega a lo publicado sin gastar cuota y
+    reading_taxonomy.repair_children_brands le pone el público infantil."""
+    from reading_taxonomy import node_audience
+    printed={a for a,f in price_asins(book).items() if not f or f in PRINT_FORMATS}
+    payload=amazon_dict(payload)
+    container=next((value for field in ('searchResult','itemsResult','itemResults')
+                    if isinstance((value:=payload.get(field)),dict)),{})
+    seen=set()
+    for item in amazon_list(container.get('items')):
+        item=amazon_dict(item)
+        if item.get('asin') in printed:
+            seen.add(node_audience(item))
+    return 'infantil' if 'infantil' in seen else 'otro' if 'otro' in seen else None
+
+
 def item_sales_rank(book,payload):
     """Mejor puesto en Libros de Amazon.es de la edición impresa de este libro, o None. Kindle y Audible
     tienen su propia lista y su número no se compara con el de papel."""
@@ -1122,12 +1198,33 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
             return {}
         return payload
 
+    kids=set()
+    broken=set()
+    # Un dato raro en la respuesta de un libro (tipo cambiado, campo que falta) aparta ese libro, no el barrido: solo
+    # una llamada que falla (ask) es el proveedor caído. Sin fecha de revisión, el libro vuelve mañana (R2-02 GPT, 26/11).
+    DATA_ERRORS=(AttributeError,IndexError,KeyError,TypeError,ValueError,InvalidOperation)
     def keep(found,book,payload):
+        if book['id'] in broken:
+            return
+        try:
+            read_answer(found,book,payload)
+        except DATA_ERRORS as exc:
+            broken.add(book['id'])
+            stats['failures'].append({'book_id':book['id'],'error':f'datos: {type(exc).__name__}: {exc}'[:140]})
+
+    def read_answer(found,book,payload):
         answers.setdefault(book['id'],[]).append(payload)
         if book['id'] not in covers and (url:=item_cover_url(book,payload)):
             covers[book['id']]=url
         if why:=item_non_reading(book,payload):
             book['no_lectura']=why
+        # Una respuesta de adultos borra la marca de barridos anteriores, pero no la que otra respuesta de este puso.
+        audience=item_audience(book,payload)
+        if audience=='infantil':
+            book['publico_amazon']='infantil'
+            kids.add(book['id'])
+        elif audience=='otro' and book['id'] not in kids:
+            book.pop('publico_amazon',None)
         rank=item_sales_rank(book,payload)
         if rank and (book['id'] not in ranks or rank<ranks[book['id']]):
             ranks[book['id']]=rank
@@ -1154,7 +1251,8 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
                 if hasattr(provider,'discover') and needs_discovery(current,now):
                     # Kindle and audiobook editions have their own ASIN and no ISBN.
                     keep(found[current['id']],current,ask(provider.discover,current))
-                    current['formatos_amazon_buscados']=day
+                    if current['id'] not in broken:  # una respuesta rara no cuenta como búsqueda hecha (CodeRabbit #1595)
+                        current['formatos_amazon_buscados']=day
             priced=True
             pending=[(b,asin) for b in group for asin,fmt in price_asins(b,batched).items()
                      if fmt not in found[b['id']] and (fmt or not found[b['id']])]
@@ -1181,14 +1279,40 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
             break
         stats['attempted']+=len(group)
         for book in group:
-            stats['formats_added']+=store_prices(book,found[book['id']].values(),day)
-            book['precios_amazon_revision']=day
+            if book['id'] in broken:
+                continue
+            # Cada libro se guarda entero o no se guarda: un fallo a medias no deja precios sin fecha ni tumba el grupo.
+            candidate=copy.deepcopy(book)
+            try:
+                added=store_prices(candidate,found[book['id']].values(),day)
+                candidate['precios_amazon_revision']=day
+            except DATA_ERRORS as exc:
+                stats['failures'].append({'book_id':book['id'],'error':f'guardar: {type(exc).__name__}: {exc}'[:140]})
+                continue
+            book.clear()
+            book.update(candidate)
+            stats['formats_added']+=added
             stats['updated']+=1
             stats['prices']+=len(found[book['id']])
-            if cover and covers.get(book['id']) and (generated_cover(book) or cover_stale(book,covers[book['id']])):
-                stats['portadas_api']+=bool(cover(book,covers[book['id']]))
+            # La portada va aparte (R3-05 GPT, 26/11): si falla, los precios ya guardados se quedan. Se cambia sobre
+            # una copia para que un fallo a medias no deje la ficha con la portada a medio cambiar.
+            if cover and covers.get(book['id']):
+                staged=copy.deepcopy(book)
+                try:
+                    if generated_cover(staged) or cover_stale(staged,covers[book['id']]):
+                        if cover(staged,covers[book['id']]):
+                            book.clear()
+                            book.update(staged)
+                            stats['portadas_api']+=1
+                except (*DATA_ERRORS,OSError) as exc:
+                    stats['failures'].append({'book_id':book['id'],'error':f'portada: {type(exc).__name__}: {exc}'[:140]})
             if not book.get('formatos_compra'):
-                stats['sin_oferta'].append({'book_id':book['id'],'motivo':miss_reason(book,answers.get(book['id'],[]))})
+                # Diagnóstico tras guardar (R3-11 GPT, 26/11): si falla, se anota sin deshacer nada.
+                try:
+                    why=miss_reason(book,answers.get(book['id'],[]))
+                except DATA_ERRORS as exc:
+                    why=f'sin diagnóstico: {type(exc).__name__}'
+                stats['sin_oferta'].append({'book_id':book['id'],'motivo':why})
     # Solo cuentan los grupos guardados: el cortado a medias vuelve mañana entero.
     saved={b['id'] for b in books if b.get('precios_amazon_revision')==day}
     ranks={i:r for i,r in ranks.items() if i in saved}

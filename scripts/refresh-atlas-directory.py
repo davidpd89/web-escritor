@@ -78,7 +78,10 @@ def refresh(*, publish=False):
     command('git', 'diff', '--check')
     paths = git_estado.rutas(ROOT)
     outside = [p for p in paths if not allowed_path(p)]
-    if not paths or outside:
+    if not paths:
+        print('Sin cambios frente a main tras regenerar el Atlas: no se abre PR', flush=True)
+        return
+    if outside:
         raise ValueError('Cambios fuera de los artefactos permitidos: ' + str(outside))
     git_estado.preparar(ROOT, paths)
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()

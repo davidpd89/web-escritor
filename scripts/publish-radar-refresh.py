@@ -24,6 +24,34 @@ import gh_listas  # noqa: E402
 STALE_EXIT_CODE = 75  # EX_TEMPFAIL: main avanzó durante la CI; regenerar desde main
 
 
+RED_INTENTOS = 4
+
+
+def remote_heads(pattern, cwd=None, intentos=RED_INTENTOS):
+    """`git ls-remote --heads origin <pattern>` repetido con espera ante un error de red (502, corte).
+
+    save_checkpoint() pide aquí el nombre del punto de guardado tras ~80 min de ingesta: un 502 suelto tiraba
+    todo lo consultado sin guardarlo (S01, ronda 5 de la revisión GPT, 25/11)."""
+    for intento in range(1, intentos + 1):
+        try:
+            return subprocess.check_output(['git', 'ls-remote', '--heads', 'origin', pattern], cwd=cwd, text=True,
+                                           stderr=subprocess.PIPE)
+        except subprocess.CalledProcessError as exc:
+            if intento == intentos:
+                raise
+            print(f'::warning::git ls-remote falló (intento {intento}/{intentos}): {(exc.stderr or "")[-200:]}',
+                  flush=True)
+            time.sleep(10 * intento)
+
+
+def run_url():
+    """Enlace a la ejecución actual para issues y avisos (no para nombrar ramas: eso es fresh_branch)."""
+    run_id = os.environ.get('GITHUB_RUN_ID')
+    if not run_id:
+        return ''
+    return f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{os.environ.get('GITHUB_REPOSITORY', '')}/actions/runs/{run_id}"
+
+
 def fresh_branch(prefix, cwd=None):
     """Nombre de rama que no existe ni en local ni en origin.
 
@@ -36,7 +64,7 @@ def fresh_branch(prefix, cwd=None):
     out = lambda *a: subprocess.check_output(['git', *a], cwd=cwd, text=True)
     taken = set(out('for-each-ref', '--format=%(refname:short)', 'refs/heads/').split())
     taken |= {line.split('refs/heads/', 1)[1] for line in
-              out('ls-remote', '--heads', 'origin', prefix + '*').splitlines() if 'refs/heads/' in line}
+              remote_heads(prefix + '*', cwd).splitlines() if 'refs/heads/' in line}
     name, n = base, 2
     while name in taken:
         name, n = f'{base}-r{n}', n + 1
@@ -70,11 +98,20 @@ class StaleMerge(RuntimeError):
     """The PR could not merge because main moved while its CI was running."""
 
 
+class PrAbierta(TimeoutError):
+    """La CI de la PR no acabó a tiempo (Actions saturado, otra carga delante). La PR queda abierta y la siguiente
+    carga la reanuda (`resume_pending`): no es un fallo de datos y no pone la carga en rojo (26/11, carga
+    45797789304: Actions lleno de PR, broken-links/pa11y/reflow sin terminar y la carga roja con los datos sanos)."""
+
+
 # Fallos de GitHub que no dicen nada del comando: repetirlo es seguro y casi siempre funciona.
 # Run 41818107338: un «GraphQL: Something went wrong» en `gh pr create` tiró una carga ya trasladada y empujada.
 TRANSIENT_GH = ('Something went wrong', 'HTTP 500', 'HTTP 502', 'HTTP 503', 'HTTP 504', 'Bad Gateway',
                 'Service Unavailable', 'Gateway Timeout', 'timed out', 'connection reset', 'TLS handshake timeout')
 GH_ATTEMPTS = 4
+# Cuota de GitHub (25/11, caso 17 de la revisión GPT): un 429 o «secondary rate limit» se pasa esperando, no en 5 s.
+RATE_LIMIT_GH = ('rate limit', 'HTTP 429', 'abuse detection')
+GH_TIMEOUT_S = 600  # un gh colgado (red) no se come el job de 240 min: se trata como un fallo transitorio
 # Lecturas y `pr create` (que antes de repetir busca la PR) se repiten tal cual. Las escrituras solo con una
 # comprobación previa (_comprobacion_escritura): repetir a ciegas un `workflow run` o un `pr merge` que sí llegó a
 # GitHub duplicaría ejecuciones o fallaría tras haber funcionado.
@@ -173,7 +210,7 @@ def _comprobacion_escritura(args):
 
             try:
                 foto = punta(datos_pr()['base'])
-            except (subprocess.CalledProcessError, ValueError, KeyError):
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError, KeyError):
                 foto = None  # sin foto solo vale la punta de después
 
             def aplicado(foto):
@@ -187,7 +224,7 @@ def _comprobacion_escritura(args):
                     return False
                 if otros[0] in (foto, punta(datos['base'])):
                     return True
-                return bool(foto) and gh('api', f'repos/{pr[1]}/compare/{foto}...{otros[0]}', '--jq', '.status') in ('ahead', 'identical')
+                return bool(foto) and comparar(pr[1], foto, otros[0], jq='.status') in ('ahead', 'identical')
             return foto, aplicado
     return None
 
@@ -204,19 +241,23 @@ def gh(*args: str):
     for attempt in range(1, GH_ATTEMPTS + 1):
         try:
             result = subprocess.run(['gh', *args], check=True, capture_output=True, text=True, encoding='utf-8', errors='replace',
-                                    env=env)
+                                    env=env, timeout=GH_TIMEOUT_S)
             return result.stdout.strip()
-        except subprocess.CalledProcessError as exc:
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
             # capture_output hides gh's own explanation; surface it in the job log.
-            stderr = (exc.stderr or '').strip()
+            if isinstance(exc, subprocess.TimeoutExpired):
+                stderr = f'gh timed out after {GH_TIMEOUT_S} s'
+            else:
+                stderr = (exc.stderr or '').strip()
             print(f'gh {" ".join(args[:3])} failed: {stderr}', file=sys.stderr, flush=True)
             repetible = _retryable(args) or comprobacion is not None
-            if not repetible or not any(m.lower() in stderr.lower() for m in TRANSIENT_GH):
+            cuota = any(m.lower() in stderr.lower() for m in RATE_LIMIT_GH)
+            if not repetible or not (cuota or any(m.lower() in stderr.lower() for m in TRANSIENT_GH)):
                 raise
             # Tras el último intento solo se espera si hay un efecto que comprobar; una lectura se rinde ya.
             if attempt == GH_ATTEMPTS and efecto is None and tuple(args[:2]) != ('pr', 'create'):
                 raise
-            time.sleep(5 * attempt)
+            time.sleep((60 if cuota else 5) * attempt)
             # El efecto se comprueba también tras el último intento: un merge que llegó con 502 no es un fallo.
             created = _existing_pr(args)
             if created:
@@ -290,8 +331,7 @@ def superseding_pages(repo, merged_sha, after_id):
     runs = gh_listas.ultimas(gh, 'run', 'list', '--workflow', 'deploy-pages.yml', '--branch', 'main',
                              '--json', 'databaseId,headSha,status,conclusion', n=50)
     for item in sorted((r for r in runs if r['databaseId'] > after_id), key=lambda r: r['databaseId']):
-        if item['headSha'] == merged_sha or gh('api', f'repos/{repo}/compare/{merged_sha}...{item["headSha"]}',
-                                               '--jq', '.status') in ('ahead', 'identical'):
+        if item['headSha'] == merged_sha or comparar(repo, merged_sha, item['headSha'], jq='.status') in ('ahead', 'identical'):
             if item['status'] == 'completed' and item['conclusion'] == 'cancelled':
                 continue
             return item
@@ -317,12 +357,12 @@ def main_cambio_entradas(repo, sha, hasta='main'):
     fusiona sin conflicto artefactos construidos con datos viejos (#1312, CodeRabbit). Solo cuentan las entradas
     de los builders: una instantánea de redes que entra a diario no obliga a regenerar.
     """
-    data = json.loads(gh('api', f'repos/{repo}/compare/{sha}...{hasta}'))
+    data = comparar(repo, sha, hasta)
     if not data.get('ahead_by'):
         return []
     # Un renombrado cuenta por los dos nombres: retirar una página generada (index.html -> .bak) también la cambia.
     files = [name for item in data.get('files', []) for name in (item['filename'], item.get('previous_filename')) if name]
-    if len(data.get('files', [])) >= 300:  # la API trunca la lista: no se puede descartar nada
+    if len(data.get('files', [])) >= 300 and not data.get('completo'):  # la API trunca la lista: no se puede descartar nada
         return files[:5] + ['…']
     return [f for f in files if entrada_de_builders(f)]
 
@@ -358,7 +398,7 @@ def esperar_escritores(ceder_a, deadline, poll=60):
         if not activos:
             return
         if time.monotonic() >= deadline:
-            raise TimeoutError(f'La carga sigue en curso ({", ".join(activos)}); PR abierta, la fusiona el siguiente cron')
+            raise PrAbierta(f'La carga sigue en curso ({", ".join(activos)}); PR abierta, la fusiona el siguiente cron')
         print(f'ESPERA: carga en curso ({", ".join(activos)}); no se fusiona hasta que termine', flush=True)
         time.sleep(poll)
 
@@ -368,6 +408,11 @@ def esperar_escritores(ceder_a, deadline, poll=60):
 QA_CODE_PREFIXES = ('qa/', 'tests/', 'scripts/', '.github/', 'package.json', 'package-lock.json')
 QA_REFRESHES = 2
 MIN_REFRESH_BUDGET = 1800  # segundos; con menos no cabe otra vuelta completa de CI
+# Cada cuánto se mira si main cambió entradas de lo generado mientras corre la CI. 29/11, carga 46194398024: #1609
+# entró en main a las 23:53 y el publicador no lo vio hasta las 02:13, al acabar la CI completa de #1647 sobre una
+# base ya vieja; la regeneración empezó sin tiempo y GitHub canceló el job. La CI de una cabeza que ya no se puede
+# fusionar no sirve: se suelta en cuanto se ve (una comparación barata), no al final.
+VIGILAR_MAIN = 600
 
 
 GENERATED_BRANCH = re.compile(r'automation/[a-zA-Z0-9][a-zA-Z0-9._-]*')
@@ -375,11 +420,11 @@ GENERATED_BRANCH = re.compile(r'automation/[a-zA-Z0-9][a-zA-Z0-9._-]*')
 
 def main_cambio_qa(repo, sha):
     """Ficheros de código de CI que main tiene y la cabeza de la PR no (vacío si no hay)."""
-    data = json.loads(gh('api', f'repos/{repo}/compare/{sha}...main'))
+    data = comparar(repo, sha, 'main')
     if not data.get('ahead_by'):
         return []
     files = data.get('files', [])
-    if len(files) >= 300:  # la API trunca la lista: el arreglo de QA puede estar fuera; se cuenta como cambio
+    if len(files) >= 300 and not data.get('completo'):  # la API trunca la lista: el arreglo de QA puede estar fuera; se cuenta como cambio
         return [item['filename'] for item in files[:5]] + ['…']
     return [item['filename'] for item in files if item['filename'].startswith(QA_CODE_PREFIXES)]
 
@@ -399,22 +444,123 @@ def registro_job(repo, job_id):
         return gh('api', ruta)
 
 
+def firmas_deterministas(repo, run_id):
+    """Los `tests/...` que la ejecución fallida marca con `FALLA:`, ordenados y sin repetir; [] si no hay o no se pueden
+    leer los registros (entonces se reintenta como siempre). Un registro ilegible no borra las firmas de los demás."""
+    firmas = set()
+    try:
+        jobs = gh_listas.rest_todas(lambda ruta: json.loads(gh('api', ruta)), f'repos/{repo}/actions/runs/{run_id}/jobs', 'jobs')
+    except Exception:  # noqa: BLE001 - sin lista de jobs, el reintento de siempre
+        return []
+    for job in jobs:
+        if job.get('conclusion') != 'failure':
+            continue
+        try:
+            lineas = DETERMINISTA.findall(registro_job(repo, job['id']))
+        except Exception:  # noqa: BLE001 - este registro no se lee; se conservan las firmas ya leídas
+            continue
+        for linea in lineas:
+            firmas.add(linea[linea.index('tests/'):])
+    return sorted(firmas)
+
+
+def anotar_fallo(firmas, entorno=None):
+    """Deja la firma del fallo determinista en $RUNNER_TEMP/carga-fallo.json para el libro de la noche
+    (scripts/noche.py: con el mismo código ni el reintento ni los relojes repiten la carga). Sin RUNNER_TEMP (local)
+    no hace nada; un fallo al escribir no cambia el resultado de la carga."""
+    entorno = os.environ if entorno is None else entorno
+    if not entorno.get('RUNNER_TEMP') or not firmas:
+        return
+    try:
+        Path(entorno['RUNNER_TEMP'], 'carga-fallo.json').write_text(
+            json.dumps({'clase': 'determinista', 'firma': ', '.join(firmas)}, ensure_ascii=False), encoding='utf-8')
+    except OSError:
+        pass
+
+
 def fallo_determinista(repo, run_id):
     """True si la ejecución fallida trae un `FALLA: tests/...` (un test concreto que falló sobre los datos de la
     PR): repetir el mismo commit da el mismo fallo y cuesta otra puerta entera (~22 min). Un job cancelado, un corte de
     red o un runner caído no escriben esa línea, y esos sí se reintentan. Si no se pueden leer los registros, se
     reintenta como siempre."""
+    return bool(firmas_deterministas(repo, run_id))
+
+
+# La API de ficheros de una PR devuelve como mucho 3000 (documentado) sin avisar, y una carga del catálogo cambia
+# ~11 000 (10 954 en #1567-#1578): la guarda de rutas permitidas solo veía la primera cuarta parte (caso 22 de la
+# ronda 2 GPT, 25/11). Con el tope alcanzado, la lista sale de git, que no corta.
+TOPE_FICHEROS_PR = 3000
+
+
+def _git_salida(*args, cwd=None):
+    return subprocess.run(['git', *args], cwd=cwd, check=True, capture_output=True, text=True, encoding='utf-8',
+                          errors='replace', timeout=600).stdout
+
+
+def _ficheros_git(git, base, head):
+    """Ficheros cambiados de `base` a `head` con el formato de la API ({'filename', 'previous_filename'?})."""
+    campos = git('diff', '--name-status', '-z', '--no-color', '-M', base, head).split('\0')
+    completos, i = [], 0
+    while i < len(campos) and campos[i]:
+        if campos[i][:1] in 'RC':
+            completos.append({'filename': campos[i + 2], 'previous_filename': campos[i + 1]})
+            i += 3
+        else:
+            completos.append({'filename': campos[i + 1]})
+            i += 2
+    return completos
+
+
+def comparar(repo, base, head, *, jq=None, gh_=None, git=_git_salida):
+    """`gh api repos/{repo}/compare/{base}...{head}` (con `--jq` opcional) que no cae si la API no puede comparar.
+
+    Clase de fallo (27/11, carga 46054825375): con 10 419 libros la API responde HTTP 422 «this diff is taking too
+    long to generate» y resume_pending tumbaba la carga entera. Si la API falla, status/ahead_by/behind_by/files
+    salen de git (lo mismo que calcula la API, sin tope de 300 ficheros: `completo` lo indica). Si git tampoco
+    puede, falla: un estado inventado no sirve para decidir qué se fusiona.
+    jq solo admite '.status' (el único filtro que usan los llamadores)."""
+    if jq not in (None, '.status'):
+        raise ValueError(f'comparar: filtro no soportado {jq!r}')
     try:
-        jobs = gh_listas.rest_todas(lambda ruta: json.loads(gh('api', ruta)), f'repos/{repo}/actions/runs/{run_id}/jobs', 'jobs')
-        for job in jobs:
-            if job.get('conclusion') != 'failure':
-                continue
-            log = registro_job(repo, job['id'])
-            if DETERMINISTA.search(log):
-                return True
-    except Exception:  # noqa: BLE001 - sin registros legibles, el reintento de siempre
-        return False
-    return False
+        salida = (gh_ or gh)('api', f'repos/{repo}/compare/{base}...{head}', *(('--jq', jq) if jq else ()))
+        return salida if jq else json.loads(salida)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as error:
+        print(f'compare {base}...{head} sin API ({error}); se calcula con git.', flush=True)
+    git('fetch', '--quiet', '--no-tags', 'origin', *dict.fromkeys(('main', base, head)))
+    local = lambda ref: 'origin/main' if ref == 'main' else ref
+    b, h = local(base), local(head)
+    detras, delante = (int(n) for n in git('rev-list', '--left-right', '--count', f'{b}...{h}').split())
+    status = ('identical' if not (delante or detras) else 'ahead' if not detras else
+              'behind' if not delante else 'diverged')
+    if jq:
+        return status
+    return {'status': status, 'ahead_by': delante, 'behind_by': detras, 'completo': True,
+            'files': _ficheros_git(git, git('merge-base', b, h).strip(), h)}
+
+
+def ficheros_pr(repo, pr, *, gh_=None, git=_git_salida, tope=TOPE_FICHEROS_PR):
+    """Ficheros de la PR como los da la API ({'filename', 'previous_filename'?}), completos aunque pasen del tope.
+
+    Por encima del tope compara en local la cabeza de la PR con su base común con main (lo mismo que enseña la PR).
+    Si la API no puede dar la lista (27/11, carga 46028944813: HTTP 422 «this diff is taking too long to generate»
+    con 10 419 libros, o un 5xx) también sale de git: la API es un atajo, no la fuente.
+    Si git no puede, falla: una lista incompleta no sirve para decidir que todo está permitido."""
+    try:
+        pages = json.loads((gh_ or gh)('api', '--paginate', '--slurp', f'repos/{repo}/pulls/{pr["number"]}/files?per_page=100'))
+        items = [item for page in pages for item in page]
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as error:
+        print(f'Ficheros de la PR #{pr["number"]} sin API ({error}); se listan con git.', flush=True)
+        items = []
+    else:
+        if len(items) < tope:
+            return items
+    head = pr['headRefOid']
+    git('fetch', '--quiet', '--no-tags', 'origin', 'main', head)
+    base = git('merge-base', 'origin/main', head).strip()
+    completos = _ficheros_git(git, base, head)
+    if len(completos) < len(items):
+        raise ValueError(f'git ve {len(completos)} ficheros y la API {len(items)}: la lista de la PR no cuadra')
+    return completos
 
 
 def cancelar_si_sigue(run_id):
@@ -424,6 +570,15 @@ def cancelar_si_sigue(run_id):
     except subprocess.CalledProcessError:
         if json.loads(gh('run', 'view', str(run_id), '--json', 'status'))['status'] != 'completed':
             raise
+
+
+def admite_inputs(workflow):
+    """El flujo se puede despachar en otro modo (`workflow_dispatch: inputs:`)."""
+    ruta = Path(__file__).resolve().parents[1] / '.github/workflows' / workflow
+    lineas = ruta.read_text(encoding='utf-8').splitlines() if ruta.is_file() else []
+    lineas = [limpia for limpia in map(str.strip, lineas) if limpia and not limpia.startswith('#')]
+    return any(linea.startswith('workflow_dispatch:') and siguiente.startswith('inputs:')
+               for linea, siguiente in zip(lineas, lineas[1:]))
 
 
 def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_before=False, pr_wait=120,
@@ -437,13 +592,12 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
     if pr['baseRefName'] != 'main' or pr['state'] != 'OPEN':
         raise ValueError('Expected an open PR targeting main')
     sha = pr['headRefOid']
-    pages = json.loads(gh('api', '--paginate', '--slurp', f'repos/{repo}/pulls/{pr["number"]}/files?per_page=100'))
-    paths = [item for page in pages for item in page]
+    paths = ficheros_pr(repo, pr)
     if not paths or any(not allowed_path(item['filename']) or (item.get('previous_filename') and not allowed_path(item['previous_filename'])) for item in paths):
         raise ValueError('PR contains a path outside the generated-artifact policy')
     def runs_on_sha(workflow, event, exclude=frozenset()):
         runs = gh_listas.lista(gh, 'run', 'list', '--workflow', workflow, '--branch', branch, '--commit', sha,
-                               '--event', event, '--json', 'databaseId,headSha,status,conclusion', tope=100)
+                               '--event', event, '--json', 'databaseId,headSha,status,conclusion,attempt', tope=100)
         return [item for item in runs if item['databaseId'] not in exclude and item['headSha'] == sha]
 
     # A PR opened with a user token already starts its pull_request CI on this exact commit; dispatching the same
@@ -464,7 +618,19 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
         if len(source) == len(workflows) or attempt == pr_wait // 30:
             break
         time.sleep(30)
-    # Dispatched workflows validate only runs started by this invocation, never old green runs.
+    # Un despacho anterior de este mismo commit (la carga que soltó la PR por tiempo) vale igual que una ejecución
+    # pull_request: repetirlo volvía a la cola y agotaba otro plazo (30/11, #1666). Si alguno falló, se despacha de nuevo.
+    # Un flujo con `inputs` no se reutiliza: el listado no dice con cuáles corrió (Codex #1668: una captura de bases de
+    # visual-regression acaba verde sin comparar nada).
+    def despachada(workflow):
+        if admite_inputs(workflow):
+            return None
+        runs = [item for item in runs_on_sha(workflow, 'workflow_dispatch') if runnable(item)]
+        if any(item['status'] == 'completed' and item['conclusion'] != 'success' for item in runs):
+            return None
+        verdes = [item for item in runs if item['status'] == 'completed']
+        return (verdes or runs or [{}])[0].get('databaseId')
+
     for workflow in workflows:
         if workflow in source:
             # Una ejecución pull_request ya publica su comprobación en la PR: un estado a mano la duplicaría (r4 F6).
@@ -472,17 +638,46 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
             continue
         if workflow in REQUIRED_JOBS:
             report_job(repo, sha, REQUIRED_JOBS[workflow], 'pending', f'https://github.com/{repo}/pull/{pr["number"]}')
-        # Se fija la ejecución despachada por su id: nunca una anterior verde ni una de otro despacho.
-        source[workflow], pinned[workflow] = ('workflow_dispatch', frozenset()), despachar(repo, workflow, branch)
+        previa = despachada(workflow)
+        if previa is not None:
+            print(f'REUSE workflow_dispatch run {previa} of {workflow} @ {sha}', flush=True)
+        # Se fija por su id: el sondeo nunca salta a otra ejecución del mismo commit.
+        source[workflow] = ('workflow_dispatch', frozenset())
+        pinned[workflow] = despachar(repo, workflow, branch) if previa is None else previa
 
     deadline = recortar_al_job(time.monotonic() + timeout)
     if deadline <= time.monotonic():
-        raise TimeoutError('No queda tiempo del job para la CI; PR abierta, la fusiona el siguiente cron')
+        raise PrAbierta('No queda tiempo del job para la CI; PR abierta, la fusiona el siguiente cron')
     pending = set(workflows)
     retried = set()
+    # Intento de la ejecución al relanzarla: tras `run rerun` el listado puede devolver aún el intento viejo
+    # (completed, failure) unos segundos; contarlo como el resultado del reintento paraba la carga sin haberlo
+    # esperado (caso 15 de la revisión GPT, 25/11). Sin campo `attempt` (gh antiguo) se mira como antes.
+    relanzado = {}
+    vigilar_en = time.monotonic() + VIGILAR_MAIN
     while pending:
         if time.monotonic() >= deadline:
-            raise TimeoutError(f'CI timed out; PR left open: {sorted(pending)}')
+            raise PrAbierta(f'CI timed out; PR left open: {sorted(pending)}')
+        if time.monotonic() >= vigilar_en:
+            vigilar_en = time.monotonic() + VIGILAR_MAIN
+            try:
+                entradas = main_cambio_entradas(repo, sha)
+            except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as error:
+                entradas = []  # sin comparación no se decide nada aquí: la comprobación final sigue antes de fusionar
+                print(f'No se pudo comparar con main durante la CI ({error}); se sigue esperando', flush=True)
+            if entradas:
+                for other in pending:  # la cabeza vieja ya no se fusiona: libera la cola, sin frenar la regeneración
+                    try:
+                        for item in runs_on_sha(other, *source[other]):
+                            if item['status'] != 'completed':
+                                try:
+                                    cancelar_si_sigue(item['databaseId'])
+                                except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
+                                    print(f'No se pudo cancelar {item["databaseId"]} ({error})', flush=True)
+                    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as error:
+                        print(f'No se pudo listar {other} para cancelarla ({error})', flush=True)
+                raise StaleMerge(f'main cambió entradas de lo generado ({", ".join(entradas[:5])}) durante la CI '
+                                 f'de #{pr["number"]}; se regenera desde main sin esperar al final de la CI')
         for workflow in sorted(pending):
             current = [item for item in runs_on_sha(workflow, *source[workflow])
                        if workflow not in pinned or item['databaseId'] == pinned[workflow]]
@@ -491,6 +686,9 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
             result = current[0]
             if result['status'] != 'completed':
                 continue
+            if relanzado.get(workflow) is not None and result.get('attempt') is not None \
+                    and result['attempt'] <= relanzado[workflow]:
+                continue  # el reintento aún no figura: es el intento que ya falló
             url = f'https://github.com/{repo}/actions/runs/{result["databaseId"]}'
             context = REQUIRED_JOBS.get(workflow)
             # Solo las ejecuciones despachadas necesitan su estado a mano; las pull_request ya figuran en la PR.
@@ -541,11 +739,15 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                     return publish_generated(branch, allowed_path, workflows, timeout=int(remaining),
                                              deploy_before=deploy_before, pr_wait=pr_wait, ceder_a=ceder_a,
                                              qa_refreshes=qa_refreshes - 1)
-                if workflow not in retried and fallo_determinista(repo, result['databaseId']):
+                firmas = firmas_deterministas(repo, result['databaseId'])
+                if firmas:  # también tras un reintento: la carga cae por esto y el libro de la noche lo anota
+                    anotar_fallo(firmas)
+                if workflow not in retried and firmas:
                     retried.add(workflow)  # el reintento daría el mismo fallo: se para ya, sin gastar otra puerta
-                    print(f'SIN RETRY {workflow} ({result["databaseId"]}): fallo de un test concreto (FALLA: tests/...)', flush=True)
+                    print(f'SIN RETRY {workflow} ({result["databaseId"]}): fallo de un test concreto: {", ".join(firmas)}', flush=True)
                 if workflow not in retried:
                     retried.add(workflow)
+                    relanzado[workflow] = result.get('attempt')
                     gh('run', 'rerun', str(result['databaseId']), '--failed')
                     print(f'RETRY {workflow} ({result["databaseId"]})', flush=True)
                     continue
@@ -598,13 +800,15 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
     if deploy_before:
         deadline = recortar_al_job(time.monotonic() + 1800)
         followed = None  # deploy posterior que contiene merged_sha, tras cancelarse el nuestro por concurrencia
+        redespachado = False
+        current = None
         while time.monotonic() < deadline:
             if followed is None:
                 # Nuestro deploy, por su id. `ref main` despacha desde la punta: si main avanzó tras la fusión su
                 # commit es posterior y debe contener el merge (#1312); si no lo contiene, no valida nada.
                 current = ejecucion(repo, propio, hasta=deadline)
-                if current['headSha'] != merged_sha and gh(
-                        'api', f'repos/{repo}/compare/{merged_sha}...{current["headSha"]}', '--jq', '.status') not in ('ahead', 'identical'):
+                if current['headSha'] != merged_sha and comparar(
+                        repo, merged_sha, current['headSha'], jq='.status') not in ('ahead', 'identical'):
                     raise RuntimeError(f'Pages {propio} @ {current["headSha"]} no contiene el merge {merged_sha}')
             else:
                 current = superseding_pages(repo, merged_sha, followed)
@@ -619,10 +823,25 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                     time.sleep(30)
                     continue
                 if current['conclusion'] != 'success':
+                    # Los datos ya están en main: un deploy fallido se reintenta una vez (fallo pasajero de Pages)
+                    # antes de dar la carga por fallida.
+                    if not redespachado:
+                        redespachado = True
+                        print(f'::warning::Pages {current["databaseId"]} falló para {merged_sha}; se despacha otra vez', flush=True)
+                        propio, followed, current = despachar(repo, 'deploy-pages.yml', 'main', before_sha=pr['baseRefOid']), None, None
+                        continue
                     raise RuntimeError(f'Pages failed for {merged_sha}: {current["databaseId"]}')
                 print(f'PASS Pages and production smoke @ {merged_sha}: {current["databaseId"]} @ {current["headSha"]}', flush=True)
                 return
+            if time.monotonic() + 30 >= deadline:
+                break  # decide con esta observación, no con una vieja tras la última pausa (CodeRabbit #1597)
             time.sleep(30)
+        if current and current['status'] != 'completed':
+            # 26/11 (carga 45776893030): Pages tardó 32 min y la espera, recortada al job, tumbó una carga ya fusionada.
+            # El deploy sigue en marcha con el merge dentro; la auditoría post-deploy verifica producción.
+            print(f'::warning::Pages {current["databaseId"]} sigue en curso con {merged_sha} al agotar la espera; '
+                  'la verificación queda para la auditoría post-deploy', flush=True)
+            return
         raise TimeoutError(f'Pages did not complete for exact merged commit {merged_sha}')
 
 

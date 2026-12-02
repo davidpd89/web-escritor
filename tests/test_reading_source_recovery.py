@@ -20,6 +20,84 @@ class RecoveryTests(unittest.TestCase):
    self.assertEqual((repo.work/'assets/reading-covers/nuevo1.webp').read_bytes(),bytes(range(256))*4)
    self.assertIn('9788400000000',(repo.work/'data/reading-intake-state.json').read_text())
    self.assertEqual((repo.work/'pagefind/index.txt').read_text(),'v1\n')
+ def held_batch(self,repo,branch,base_held=(),main=None,state=True,extra_held=()):
+  """Punto de guardado con un alta apartada (portada, autor, categoría y procedencia) y main en conflicto."""
+  quarantine='data/reading-quarantine.json'
+  if base_held:
+   repo.main_moves({quarantine:json.dumps({'schema_version':1,'libros':list(base_held)})})
+   repo.git('fetch','-q','origin')
+  repo.git('switch','-q','-c',branch,'origin/main')
+  data=json.loads(books('a','b','c','d','e','f'));data['libros'].append({'id':'otro'})
+  data['categorias']=data.get('categorias',[])+[{'id':'cat-nueva'}]
+  book={'id':'isbn-9780241838044','isbn13':'9780241838044','titulo':'Visual','autores':['Autor Nuevo'],'portada_local':'/assets/reading-covers/isbn-9780241838044.webp'}
+  held={'libro':book,'categorias':['cat-nueva'],'motivo':'contrato','desde':'2026-11-29','ultimo_intento':'2026-11-29','huella':'h'}
+  item={'estado_ingesta':'publicado','libro_id':book['id']}
+  files={CATALOGUE:json.dumps(data),quarantine:json.dumps({'schema_version':1,'libros':[held,*extra_held]}),
+         'data/reading-authors.json':json.dumps({'schema_version':1,'autores':[{'slug':'autor-nuevo','nombre':'Autor Nuevo'}]})}
+  if state:
+   files['data/reading-intake-state.json']=json.dumps({'schema_version':1,'items':{'isbn13:9780241838044':item}})
+  repo.write(files)
+  (repo.work/'assets/reading-covers').mkdir(parents=True,exist_ok=True)
+  (repo.work/'assets/reading-covers/isbn-9780241838044.webp').write_bytes(b'portada')
+  repo.commit('source');repo.git('push','-q','origin',branch);repo.git('switch','-q','--detach','origin/main')
+  repo.main_moves({CATALOGUE:books('a','b','c','d','e','f','main-book'),**(main or {})})
+  return held,item
+ def recovered_held(self,repo):
+  path=repo.work/'data/reading-quarantine.json'
+  return json.loads(path.read_text(encoding='utf-8'))['libros'] if path.exists() else []
+ def test_a_book_held_only_in_the_checkpoint_survives_a_conflicting_main(self):
+  # CodeRabbit #1663: el punto reescrito lleva el alta en cuarentena, ya fuera del catálogo.
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-datos-2026-11-29-held'
+   held,item=self.held_batch(repo,branch)
+   self.assertEqual(refresh.carry(branch,root=repo.work),['otro'])
+   self.assertEqual(self.recovered_held(repo),[held])
+   data=json.loads((repo.work/CATALOGUE).read_text(encoding='utf-8'))
+   self.assertNotIn(held['libro']['id'],{b['id'] for b in data['libros']})
+   self.assertIn('cat-nueva',{c['id'] for c in data['categorias']})
+   self.assertEqual(json.loads((repo.work/'data/reading-intake-state.json').read_text())['items']['isbn13:9780241838044'],item)
+   self.assertIn('autor-nuevo',(repo.work/'data/reading-authors.json').read_text())
+   self.assertEqual((repo.work/'assets/reading-covers/isbn-9780241838044.webp').read_bytes(),b'portada')
+ def test_main_decisions_about_a_held_book_win(self):
+  quarantine='data/reading-quarantine.json'
+  book={'id':'isbn-9780241838044','isbn13':'9780241838044'}
+  mine={'libro':{**book,'titulo':'De main'},'categorias':[],'motivo':'main'}
+  empty=json.dumps({'schema_version':1,'libros':[]})
+  cases=(('held',(),{quarantine:json.dumps({'schema_version':1,'libros':[mine]})},[mine]),
+         ('released',({'libro':book,'categorias':[]},),{quarantine:empty},[]))
+  for name,base_held,main,expected in cases:
+   with self.subTest(name),tempfile.TemporaryDirectory() as tmp:
+    repo=Repo(tmp);branch='automation/reading-datos-2026-11-29-'+name
+    self.held_batch(repo,branch,base_held,main)
+    self.assertEqual(refresh.carry(branch,root=repo.work),['otro'])
+    self.assertEqual(self.recovered_held(repo),expected)
+ def test_a_held_book_without_provenance_is_reported_as_skipped(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-datos-2026-11-29-orphan'
+   held,_=self.held_batch(repo,branch,state=False)
+   skipped=[]
+   self.assertEqual(refresh.carry(branch,root=repo.work,skipped=skipped),['otro'])
+   self.assertEqual(skipped,[held['libro']['id']])
+   self.assertEqual(self.recovered_held(repo),[])
+ def test_a_malformed_held_book_never_stops_the_recovery(self):
+  # CodeRabbit #1663: la cuarentena guarda el libro tal cual llegó; `autores: null` tumbaba todo el lote.
+  def entry(**changes):
+   return {'libro':{'id':'malo','autores':['A'],**changes},'categorias':[],'motivo':'contrato','desde':'2026-11-29'}
+  cases=[(entry(autores=None),'malo'),(entry(autores='Autor'),'malo'),(entry(autores=[['A']]),'malo'),
+         (entry(isbn13=978),'malo'),(entry(editorial_catalogo_slug=['x']),'malo'),
+         ({**entry(),'categorias':None},'malo'),({**entry(),'categorias':[{}]},'malo'),
+         ({k:v for k,v in entry().items() if k!='desde'},'malo'),
+         (entry(id=''),'apartado-sin-id'),(entry(id=None),'apartado-sin-id'),
+         ({'libro':None},'apartado-sin-id'),(None,'apartado-sin-id')]
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-datos-2026-11-29-malformed'
+   held,_=self.held_batch(repo,branch,extra_held=[bad for bad,_ in cases])
+   with self.assertRaises(ValueError):
+    refresh.carry(branch,root=repo.work)
+   skipped=[]
+   self.assertEqual(refresh.carry(branch,root=repo.work,skipped=skipped),['otro'])
+   self.assertEqual(skipped,[expected for _,expected in cases])
+   self.assertEqual(self.recovered_held(repo),[held])
  def test_squashed_published_checkpoint_has_no_new_source_changes(self):
   with tempfile.TemporaryDirectory() as tmp:
    repo=Repo(tmp);branch='automation/reading-catalogue-2026-11-12-squashed'
@@ -78,6 +156,26 @@ class RecoveryTests(unittest.TestCase):
    manifest=json.loads((repo.work/store).read_text(encoding='utf-8'))
    self.assertEqual(manifest['archivos'],['compartida.webp','isbn-9780241838044.webp','main.webp'])
    self.assertEqual(manifest['sha256'],{'compartida.webp':'3'*64,'isbn-9780241838044.webp':'1'*64,'main.webp':'4'*64})
+ def test_a_recovered_cover_keeps_the_store_it_lives_in(self):
+  # Varios almacenes (25/11): la portada de una alta vive en el segundo; sin su número se serviría desde el primero (404).
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-catalogue-2026-11-25-store2'
+   store='data/reading-covers-store.json';base='https://example.github.io/portadas';second=base+'-2'
+   repo.git('switch','-q','-c',branch,'origin/main')
+   data=json.loads(books('a','b','c','d','e','f'));data['libros'].append({'id':'isbn-9780241838044','isbn13':'9780241838044','portada_local':'/assets/reading-covers/isbn-9780241838044.webp'})
+   item={'estado_ingesta':'publicado','libro_id':'isbn-9780241838044'}
+   repo.write({CATALOGUE:json.dumps(data),'data/reading-intake-state.json':json.dumps({'schema_version':1,'items':{'isbn13:9780241838044':item}}),
+               store:json.dumps({'base_url':base,'archivos':['isbn-9780241838044.webp','vieja.webp'],'sha256':{'isbn-9780241838044.webp':'1'*64,'vieja.webp':'2'*64},
+                                 'almacenes':[second],'almacen':{'isbn-9780241838044.webp':1}})})
+   repo.commit('source');repo.git('push','-q','origin',branch);repo.git('switch','-q','--detach','origin/main')
+   # main ya abrió otro almacén antes (CodeRabbit #1586): el número se recalcula en la lista de main, no se copia.
+   third=base+'-3'
+   repo.main_moves({CATALOGUE:books('a','b','c','d','e','f','main-book'),store:json.dumps({'base_url':base,'archivos':['vieja.webp','main3.webp'],'sha256':{'vieja.webp':'2'*64,'main3.webp':'5'*64},
+                                                                                      'almacenes':[third],'almacen':{'main3.webp':1}})})
+   self.assertEqual(refresh.carry(branch,root=repo.work),['isbn-9780241838044'])
+   manifest=json.loads((repo.work/store).read_text(encoding='utf-8'))
+   self.assertEqual(manifest['almacenes'],[third,second])
+   self.assertEqual(manifest['almacen'],{'main3.webp':1,'isbn-9780241838044.webp':2})
  def test_a_legacy_manifest_without_digests_sets_its_books_aside_instead_of_failing(self):
   # #1500: el punto de guardado de una carga cuyo runner murió registró nombres sin huella y sin bytes subidos.
   with tempfile.TemporaryDirectory() as tmp:
@@ -227,7 +325,7 @@ class QuarantineRoundsTests(unittest.TestCase):
    patches=[(refresh,'ROOT',Path(tmp)),(refresh,'command',lambda *a:None),(refresh,'push',lambda *a,**k:None),(refresh,'bot_identity',lambda:None),
     (refresh,'read_json',lambda p:{'rss_enabled':False}),(refresh,'quarantine_summary',lambda *a:''),
     (refresh,'data_contract_failures',failures),(refresh,'drop_orphan_pages',lambda q:None),
-    (refresh.reading_quarantine,'flagged_books',lambda f,c:{b:'motivo' for b in f[0]['libros']}),
+    (refresh.reading_quarantine,'split_flagged',lambda f,c:({b:'motivo' for b in f[0]['libros']},[])),
     (refresh.reading_quarantine,'apply',apply),
     (refresh.materializar,'construir',lambda *a,**k:None),(refresh.materializar,'comprobar',lambda *a,**k:None),
     (refresh.subprocess,'check_output',lambda *a,**k:' M data/reading-catalogue.json\n'),
@@ -261,5 +359,15 @@ class QuarantineRoundsTests(unittest.TestCase):
   # aquí; que `apply` no devuelva una lista vacía no basta para creer que el repetido avanza.
   with self.assertRaisesRegex(RuntimeError,'no se resuelven apartando libros'):
    self.run_rounds([['a'],['a']],apply=lambda *a,**k:[{'libro':{'id':'otro-libro-en-cuarentena'},'motivo':'x'}])
+
+ def test_a_repeated_book_already_held_the_same_way_is_not_progress(self):
+  # R3-08 GPT (25/11): el repetido ya estaba apartado igual en la vuelta anterior; que siga en la lista de la
+  # cuarentena no es avance y, sin parar, la vuelta se repetiría idéntica hasta el timeout del job.
+  # apply() suma un intento en cada llamada: el contador no cuenta como cambio.
+  vueltas=[]
+  def apply(*a,**k):
+   vueltas.append(None);return [{'libro':{'id':'a'},'motivo':'x','intentos':len(vueltas),'ultimo_intento':'2026-11-25'}]
+  with self.assertRaisesRegex(RuntimeError,'no se resuelven apartando libros'):
+   self.run_rounds([['a'],['a'],['a']],apply=apply)
 
 if __name__=='__main__':unittest.main()

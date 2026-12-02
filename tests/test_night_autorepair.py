@@ -1,5 +1,6 @@
 import datetime as dt
 import os
+import re
 import importlib.util
 import subprocess
 import tempfile
@@ -228,6 +229,15 @@ class PublicacionesLocales(unittest.TestCase):
             self.assertEqual(na.estado_local.leer('publicacion-textos', self.carpeta)['status'], 'in_progress')
         r = na.estado_local.leer('publicacion-textos', self.carpeta)
         self.assertEqual((r['status'], r['conclusion']), ('completed', 'success'))
+
+    def test_vigilado_aplazada_queda_neutral_y_no_borra_el_estado_previo(self):
+        """Revisión de #1612: una publicación aplazada no publicó nada; no puede constar como éxito."""
+        with na.estado_local.vigilado('publicacion-textos', self.log, ['py', 'x.py', 'publish'], self.carpeta, self.carpeta) as r:
+            r['conclusion'] = 'neutral'
+        r = na.estado_local.leer('publicacion-textos', self.carpeta)
+        self.assertEqual((r['status'], r['conclusion']), ('completed', 'neutral'))
+        ahora = dt.datetime.fromisoformat(r['createdAt'])
+        self.assertEqual(na.decidir(r, {'intentos': 1}, ahora, 1), 'nada')  # ni 'olvidar' ni 'reparar'
 
     def test_vigilado_deja_fallo_con_registro_y_traza(self):
         with self.assertRaises(SystemExit):
@@ -465,6 +475,51 @@ class AgenteSinEscritura(unittest.TestCase):
         copiados = set(re.search(r'for %%M in \(([^)]*)\)', lanzador).group(1).split())
         self.assertTrue(locales)
         self.assertLessEqual(locales | {'night-autorepair'}, copiados)
+
+    def test_el_traspaso_al_lanzador_fresco_va_dentro_del_if(self):
+        """Codex P1 (#1680): en cmd, `if cond set X& lanzador` corta el if en el `&` y el lanzador fresco, que ya tiene
+        AUTOREPAIR_FRESCO, se volveria a llamar a si mismo sin fin y la vigilancia horaria no llegaria a Python.
+        Comprobacion estatica: se ejecuta en cualquier sistema, no solo en Windows."""
+        lanzador = (Path(__file__).resolve().parents[1] / 'scripts/night-autorepair.cmd').read_text(encoding='utf-8')
+        lineas = [linea.strip() for linea in lanzador.splitlines()]
+        sueltas = [linea for linea in lineas if 'lanzador-main.cmd' in linea and '>' not in linea and not linea.startswith('rem')]
+        self.assertEqual(len(sueltas), 1, sueltas)
+        i = lineas.index(sueltas[0])
+        self.assertEqual(lineas[i - 2], 'if not defined AUTOREPAIR_FRESCO (', lineas[i - 3:i + 2])
+        self.assertEqual(lineas[i + 1], ')')
+        for linea in lineas:
+            if linea.startswith('if ') and '& ' in linea:
+                self.fail(f'un `if` de una linea con & deja lo que sigue fuera de la condicion: {linea}')
+
+    @unittest.skipUnless(os.name == 'nt', 'el lanzador es un .cmd')
+    def test_una_copia_instalada_vieja_ejecuta_el_lanzador_de_main(self):
+        """18/11-30/11: la copia instalada no copiaba turno_issues ni gh_listas y la vigilancia murio cada hora."""
+        base = Path(self.enterContext(tempfile.TemporaryDirectory(ignore_cleanup_errors=True)))
+        git = lambda *a, cwd: subprocess.run(['git', *a], cwd=cwd, check=True, capture_output=True)
+        origen, repo = base / 'origen', base / 'repo'
+        (origen / 'scripts').mkdir(parents=True)
+        fuente = (Path(__file__).resolve().parents[1] / 'scripts/night-autorepair.cmd').read_bytes()
+        (base / 'instalado.cmd').write_bytes(fuente)
+        for salto in (b'\n', b'\r\n'):  # git show da LF o CRLF segun el checkout que lo publico
+            nuevo = fuente.replace(b'\r\n', b'\n').replace(b'gh_listas)', b'gh_listas modulo_nuevo)')
+            self.assertIn(b'modulo_nuevo', nuevo)
+            (origen / 'scripts/night-autorepair.cmd').write_bytes(nuevo.replace(b'\n', salto))
+            lista = re.search(rb'for %%M in \(([^)]*)\)', nuevo).group(1).decode().split()
+            for m in lista:
+                (origen / f'scripts/{m}.py').write_text('', encoding='utf-8')
+            (origen / 'scripts/night-autorepair.py').write_text(
+                'import sys, modulo_nuevo\nsys.exit(7 if sys.argv[1:] == ["uno", "dos"] else 8)\n', encoding='utf-8')
+            if not (origen / '.git').exists():
+                git('init', '-q', '-b', 'main', '.', cwd=origen)
+                git('config', 'core.autocrlf', 'false', cwd=origen)
+            git('add', '.', cwd=origen)
+            git('-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'x', cwd=origen)
+            if not repo.exists():
+                git('clone', '-q', str(origen), str(repo), cwd=base)
+            env = {k: v for k, v in os.environ.items() if k != 'AUTOREPAIR_FRESCO'}
+            r = subprocess.run(['cmd', '/c', str(base / 'instalado.cmd'), 'uno', 'dos'], capture_output=True,
+                               env={**env, 'AUTOREPAIR_REPO': str(repo), 'LOCALAPPDATA': str(base)})
+            self.assertEqual(r.returncode, 7, (salto, r.stdout, r.stderr))
 
     def test_gh_queda_sin_sesion(self):
         env = na.sin_escritura(Path(tempfile.mkdtemp()) / 'gh')
@@ -948,6 +1003,8 @@ class EstadoAislado(unittest.TestCase):
     def test_todo_test_que_carga_el_estado_local_lo_aisla(self):
         for f in Path(__file__).parent.glob('test*.py'):
             texto = f.read_text(encoding='utf-8')
-            if 'night-autorepair' in texto or 'estado_local' in texto:
+            # El uso real (cargar el script o el módulo), no la palabra: un nombre de test como
+            # test_restaurar_borra_el_estado_local_… (catalogo_estado) no toca el estado del autorepair.
+            if 'night-autorepair' in texto or re.search(r'\bimport estado_local\b|\bestado_local\.', texto):
                 with self.subTest(f.name):
                     self.assertIn("os.environ['AUTOREPAIR_ESTADO_DIR']", texto)

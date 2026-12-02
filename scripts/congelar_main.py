@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Congela main mientras una carga de libros o un refresco del radar están en marcha (check de PR «Main congelado»).
+"""Congela main mientras una carga de libros o un refresco del radar están en marcha (check de PR «Espera a la carga»).
 
 Cada avance de main durante la PR de datos repite su CI (~75 min) y la ingesta sale con código 75 (StaleMerge); el
 24/11 una fusión durante el refresco del radar lo dejó sin regenerar y dos cargas salieron rojas. Hasta ahora era una
@@ -12,6 +12,15 @@ mirar (abre en vez de cerrar: un fallo de gh no debe parar el repositorio). Pasa
 observada tarda ~4 h) también abre, avisando.
 
     python scripts/congelar_main.py            # lee HEAD_REF y ETIQUETAS del entorno (las pone el workflow)
+    python scripts/congelar_main.py congelar   # al empezar una carga: las PR abiertas ajenas pasan a borrador
+    python scripts/congelar_main.py descongelar  # al acabar una carga (segador): vuelven, si no queda otra
+
+El check solo corre al abrir o actualizar la PR: una PR que ya estaba verde antes de la carga se podía fusionar en
+mitad de ella (caso 6 de la revisión GPT, 25/11; el 23/11 se fusionaron dos con una carga en marcha). Al empezar,
+la carga pasa a borrador las PR abiertas que no son de la carga, con la etiqueta ETIQUETA_CARGA (un borrador no
+se fusiona, ni a mano ni con auto-merge, y no gasta runners esperando); al acabar la última carga de la cola
+vuelven a «lista para revisar» solo las que llevan esa etiqueta (los borradores del autor siguen siéndolo). Pasar a
+borrador y volver no dispara la CI (los flujos no escuchan converted_to_draft ni ready_for_review).
 """
 import json
 import os
@@ -28,6 +37,19 @@ EXENTAS = ('automation/', 'revision/')  # la carga y su refresco publican por aq
 ETIQUETA = 'sin-congelar'
 TOPE_MIN = 300
 CADA_S = 120
+ETIQUETA_CARGA = 'congelada-por-carga'
+# Pasar a borrador desactiva el auto-merge y volver a «lista» no lo reactiva: sin anotarlo, una reparación que iba a
+# entrar sola se quedaba abierta tras la noche (caso 1 de la ronda 2 GPT, 25/11).
+ETIQUETA_AUTO = 'congelada-con-auto-merge'
+# El listado de Actions puede tardar en mostrar la carga que la anterior acaba de despachar (caso 2 de la ronda 2):
+# el segador mira dos veces, con esta pausa, antes de devolver las PR.
+CONFIRMAR_S = 90
+REINTENTO_S = 5  # entre intentos de devolver a borrador una PR soltada justo antes de una carga
+CARGA = 'reading-catalogue-sync.yml'
+# El run-name de un dry_run. No escribe en main, y esperarlo lo alarga: el 30/11 las PR que lo esperaban ocupaban los
+# runners que el ensayo necesitaba (46432990464, 21 min en cola).
+ENSAYO = 'Ensayo sin publicar'
+ERRORES = 3  # consultas fallidas seguidas antes de abrir: un 502 suelto de gh no abre main en plena carga
 
 
 def _gh(*args):
@@ -36,13 +58,13 @@ def _gh(*args):
 
 def gh_runs(flujo):
     # Una ventana a propósito: las 20 ejecuciones más recientes del flujo; una en curso siempre está entre ellas.
-    return gh_listas.ultimas(_gh, 'run', 'list', '-w', flujo, '--json', 'databaseId,status,createdAt,event', n=20)
+    return gh_listas.ultimas(_gh, 'run', 'list', '-w', flujo, '--json', 'databaseId,status,createdAt,event,displayTitle', n=20)
 
 
 def activas(consulta=gh_runs, flujos=FLUJOS):
     """[(flujo, id, estado, desde)] de las ejecuciones sin terminar. Propaga el error si no se puede mirar."""
     return [(f, r['databaseId'], r['status'], r['createdAt']) for f in flujos for r in consulta(f)
-            if r.get('status') in ACTIVOS]
+            if r.get('status') in ACTIVOS and not (f == CARGA and r.get('displayTitle') == ENSAYO)]
 
 
 def exenta(head_ref, etiquetas):
@@ -57,12 +79,19 @@ def esperar(head_ref='', etiquetas='', consulta=gh_runs, dormir=time.sleep, ahor
         return 0
     inicio = ahora()
     avisadas = None
+    errores = 0
     while True:
         try:
             ocupadas = activas(consulta)
+            errores = 0
         except (subprocess.SubprocessError, OSError, ValueError) as exc:
-            imprimir(f'::warning::No se pudo mirar si hay carga ({type(exc).__name__}); no se congela.')
-            return 0
+            errores += 1
+            if errores >= ERRORES or ahora() - inicio >= tope_s:
+                imprimir(f'::warning::No se pudo mirar si hay carga ({type(exc).__name__}, {errores} veces); no se congela.')
+                return 0
+            imprimir(f'No se pudo mirar si hay carga ({type(exc).__name__}); reintento en {cada_s} s.')
+            dormir(cada_s)
+            continue
         if not ocupadas:
             imprimir('Main libre: no hay carga ni refresco del radar en marcha.')
             return 0
@@ -77,7 +106,141 @@ def esperar(head_ref='', etiquetas='', consulta=gh_runs, dormir=time.sleep, ahor
         dormir(cada_s)
 
 
-def main():
+def _abiertas(gh=_gh):
+    return gh_listas.lista(gh, 'pr', 'list', '--base', 'main', '--state', 'open',
+                           '--json', 'number,headRefName,isDraft,labels,autoMergeRequest')
+
+
+def _nombres(pr):
+    return [e.get('name', '') for e in pr.get('labels') or []]
+
+
+def congelar(gh=_gh, imprimir=print):
+    """Pasa a borrador las PR abiertas ajenas a la carga. Falla abierto: un error deja la PR como estaba."""
+    hechas = []
+    try:
+        prs = _abiertas(gh)
+    except (subprocess.SubprocessError, OSError, ValueError, gh_listas.Truncada) as exc:
+        imprimir(f'::warning::No se pudieron listar las PR para congelarlas ({type(exc).__name__}).')
+        return hechas
+    # `gh pr edit --add-label` falla si la etiqueta no existe: sin esto no se congelaba ninguna PR (25/11).
+    for nombre in (ETIQUETA_CARGA, ETIQUETA_AUTO):
+        try:
+            gh('label', 'create', nombre, '--force', '--color', 'BFD4F2', '--description', 'scripts/congelar_main.py')
+        except (subprocess.SubprocessError, OSError) as exc:
+            imprimir(f'::warning::No se pudo asegurar la etiqueta {nombre} ({type(exc).__name__}).')
+    for pr in prs:
+        if pr.get('isDraft') or exenta(pr.get('headRefName', ''), ','.join(_nombres(pr))):
+            continue
+        if _congelar_una(gh, pr, pr.get('autoMergeRequest'), imprimir):
+            hechas.append(pr['number'])
+    imprimir(f'Congeladas durante la carga: {hechas or "ninguna"}.')
+    return hechas
+
+
+def _congelar_una(gh, pr, con_auto, imprimir, intentos=1, dormir=time.sleep):
+    numero = str(pr['number'])
+    for intento in range(1, intentos + 1):
+        try:  # la etiqueta primero: si falla el borrador, descongelar la vuelve a dejar como estaba
+            gh('pr', 'edit', numero, '--add-label', ETIQUETA_CARGA + (',' + ETIQUETA_AUTO if con_auto else ''))
+            gh('pr', 'ready', numero, '--undo')
+            return True
+        except (subprocess.SubprocessError, OSError) as exc:
+            if intento < intentos:
+                dormir(REINTENTO_S)
+            else:
+                nivel = 'error' if intentos > 1 else 'warning'
+                imprimir(f'::{nivel}::PR #{numero} sin congelar ({type(exc).__name__}).')
+    return False
+
+
+def _arranco(consulta, dormir, pausa_s):
+    """¿Hay carga tras descongelar? Esa carga se saltó las PR que aún vio en borrador (CodeRabbit #1671). Si no se
+    puede saber, se da por arrancada: el repaso por reloj las vuelve a soltar."""
+    try:
+        if pausa_s:
+            dormir(pausa_s)
+        return bool(activas(consulta, (CARGA,)))
+    except (subprocess.SubprocessError, OSError, ValueError, gh_listas.Truncada):
+        return True
+
+
+def _recongelar(gh, prs, imprimir, dormir):
+    imprimir('Arrancó una carga mientras se descongelaba: vuelven a borrador.')
+    # También las que fallaron a medias: pueden haber quedado listas.
+    for pr in prs:
+        if not exenta(pr.get('headRefName', ''), ','.join(_nombres(pr))):
+            auto = ETIQUETA_AUTO in _nombres(pr) or pr.get('autoMergeRequest')
+            _congelar_una(gh, pr, auto, imprimir, ERRORES, dormir)
+
+
+def descongelar(gh=_gh, consulta=gh_runs, imprimir=print, dormir=time.sleep, pausa_s=CONFIRMAR_S):
+    """Devuelve a «lista para revisar» las PR que congeló la carga, si no queda ninguna carga activa ni en cola.
+
+    Con auto-merge anotado al congelar, lo vuelve a activar. Las etiquetas solo se quitan si todo salió bien: una PR a
+    medias la retoma el final de la siguiente carga."""
+    try:
+        # La lista va antes de mirar si hay carga: lo que congele una carga que arranque después no está en ella.
+        prs = [pr for pr in _abiertas(gh) if ETIQUETA_CARGA in _nombres(pr)]
+        quedan = activas(consulta, (CARGA,))
+        if not quedan and prs and pausa_s:
+            dormir(pausa_s)
+            quedan = activas(consulta, (CARGA,))
+    except (subprocess.SubprocessError, OSError, ValueError, gh_listas.Truncada) as exc:
+        imprimir(f'::warning::No se pudo descongelar ({type(exc).__name__}); lo hará el final de la próxima carga.')
+        return []
+    if quedan:
+        imprimir(f'Queda carga activa ({[q[1] for q in quedan]}): siguen congeladas {[p["number"] for p in prs]}.')
+        return []
+    for pr in prs:
+        if pr.get('isDraft'):
+            try:
+                gh('pr', 'ready', str(pr['number']))
+            except (subprocess.SubprocessError, OSError) as exc:
+                imprimir(f'::warning::PR #{pr["number"]} sigue congelada ({type(exc).__name__}).')
+    # El auto-merge y las etiquetas esperan a esta comprobación: si arrancó una carga, la PR sigue marcada aunque
+    # falle volver a borrador, y no ha podido entrar sola (CodeRabbit #1671).
+    if prs and _arranco(consulta, dormir, pausa_s):
+        _recongelar(gh, prs, imprimir, dormir)
+        return []
+    hechas = []
+    sueltas = {pr['number'] for pr in prs}
+    try:
+        # Estado de ahora: una carga que empezó y acabó durante la pausa pudo volver a dejarlas en borrador.
+        prs = [pr for pr in _abiertas(gh) if pr['number'] in sueltas and ETIQUETA_CARGA in _nombres(pr)] if prs else []
+    except (subprocess.SubprocessError, OSError, ValueError, gh_listas.Truncada) as exc:
+        imprimir(f'::warning::No se pudo releer lo soltado ({type(exc).__name__}); lo retoma la siguiente pasada.')
+        return []
+    tocadas = []
+    for pr in prs:
+        if pr.get('isDraft'):
+            imprimir(f'PR #{pr["number"]} sigue en borrador: conserva la etiqueta para la siguiente pasada.')
+            continue
+        numero = str(pr['number'])
+        tocadas.append(pr)
+        try:
+            if ETIQUETA_AUTO in _nombres(pr) and not pr.get('autoMergeRequest'):
+                gh('pr', 'merge', numero, '--auto', '--squash')
+            gh('pr', 'edit', numero, '--remove-label',
+               ETIQUETA_CARGA + (',' + ETIQUETA_AUTO if ETIQUETA_AUTO in _nombres(pr) else ''))
+            hechas.append(pr['number'])
+        except (subprocess.SubprocessError, OSError) as exc:
+            imprimir(f'::warning::PR #{numero} sigue congelada ({type(exc).__name__}).')
+    if tocadas and _arranco(consulta, dormir, 0):
+        _recongelar(gh, tocadas, imprimir, dormir)
+        return []
+    imprimir(f'Descongeladas: {hechas or "ninguna"}.')
+    return hechas
+
+
+def main(argv=None):
+    accion = (argv if argv is not None else sys.argv[1:])[:1]
+    if accion == ['congelar']:
+        congelar()
+        return 0
+    if accion == ['descongelar']:
+        descongelar()
+        return 0
     return esperar(os.environ.get('HEAD_REF', ''), os.environ.get('ETIQUETAS', ''))
 
 

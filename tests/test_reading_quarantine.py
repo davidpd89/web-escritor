@@ -55,6 +55,36 @@ class QuarantineTest(unittest.TestCase):
         self.assertIn(book, clean['libros'])
         self.assertEqual(q.isolate(DATA, ROOT, DATA), (DATA, []))
 
+    def test_contract_held_book_is_not_rebuilt_until_something_changes(self):
+        """29/11: un alta que apartó un contrato costaría otra vuelta de ~80 min en cada carga siguiente."""
+        data, book, cats = without(2)
+        why = {book['id']: 'contrato de datos x'}
+        with unittest.mock.patch.object(q, 'codigo', return_value='v1'), unittest.mock.patch.object(q.build, 'validate'):
+            clean, held = q.isolate(DATA, ROOT, data, today='2026-11-03', flagged=why)
+            self.assertEqual([h['libro']['id'] for h in held], [book['id']])
+            self.assertEqual(q.isolate(clean, ROOT, data, held, today='2026-11-04'), (clean, held))
+            # A la semana se vuelve a probar.
+            self.assertEqual(q.isolate(clean, ROOT, data, held, today='2026-11-10')[1], [])
+            # Señalado en esta misma carga: entra y cuenta para los topes.
+            again = q.isolate(clean, ROOT, data, held, today='2026-11-04', flagged=why)[1]
+            self.assertEqual(again[0]['intentos'], 2)
+            # Una reparación cambió el dato.
+            fixed = copy.deepcopy(held)
+            fixed[0]['libro']['descripcion_breve'] += ' Edición revisada.'
+            self.assertEqual(q.isolate(clean, ROOT, data, fixed, today='2026-11-04')[1], [])
+            # La carga trajo el libro de nuevo: manda lo recién consultado.
+            self.assertEqual(q.isolate(DATA, ROOT, data, held, today='2026-11-04')[1], [])
+        for version in ('v2', ''):  # cambió el código que juzga, o no se sabe cuál es
+            with unittest.mock.patch.object(q, 'codigo', return_value=version), unittest.mock.patch.object(q.build, 'validate'):
+                self.assertEqual(q.isolate(clean, ROOT, data, held, today='2026-11-04')[1], [], version)
+
+    def test_held_by_the_schema_is_always_retried(self):
+        data, _, _ = without(2)
+        bad = copy.deepcopy(DATA)
+        bad['libros'][2]['autores'] = []
+        with unittest.mock.patch.object(q, 'codigo', return_value='v1'):
+            self.assertNotIn('huella', q.isolate(bad, ROOT, data, today='2026-11-03')[1][0])
+
     def test_still_bad_held_book_keeps_its_date(self):
         data, book, cats = without(2)
         book['autores'] = []
@@ -183,6 +213,23 @@ class QuarantineTest(unittest.TestCase):
         self.assertEqual(list(named), [book_id])
         self.assertIn('test_no_meta', named[book_id])
         self.assertIsNone(q.flagged_books(failures + [{'test': 't.x', 'texto': 'ImportError: no module'}], DATA))
+
+    def test_unattributed_failure_does_not_discard_the_named_books(self):
+        """R2-03 GPT (26/11): un contrato sin libro no anula lo que otros contratos sí atribuyen."""
+        book_id = DATA['libros'][0]['id']
+        failures = [{'test': 't.a', 'texto': f"AssertionError: ('{book_id}', 'x')"},
+                    {'test': 't.b', 'texto': 'AssertionError: 3 != 2'},
+                    {'test': 't.c', 'libros': {'no-existe': 'y'}, 'texto': ''}]
+        named, unattributed = q.split_flagged(failures, DATA)
+        self.assertEqual(list(named), [book_id])
+        self.assertEqual([f['test'] for f in unattributed], ['t.b', 't.c'])
+        self.assertIsNone(q.flagged_books(failures, DATA))
+
+    def test_stale_id_in_a_declared_list_keeps_the_valid_books(self):
+        """R3-08 GPT (26/11): un id que ya no existe en `libros` anulaba los vigentes que el contrato también declaraba."""
+        book_id = DATA['libros'][0]['id']
+        named, unattributed = q.split_flagged([{'test': 't.a', 'libros': {book_id: 'x', 'ya-no-existe': 'y'}, 'texto': ''}], DATA)
+        self.assertEqual((list(named), unattributed), ([book_id], []))
 
     def test_flagged_books_also_by_isbn(self):
         """El 16/11 el contrato de títulos anónimos citaba «Título · ISBN13» sin id y la carga paró entera."""

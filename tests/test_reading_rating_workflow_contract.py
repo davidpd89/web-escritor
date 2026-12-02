@@ -46,7 +46,7 @@ class RatingWorkflowContract(unittest.TestCase):
         self.assertEqual(yaml.count("- cron:"), 3)
         # GitHub drops crons: a night batch that published books dispatches the next one.
         self.assertIn("name: Chain the next night batch", yaml)
-        self.assertIn("gh workflow run reading-catalogue-sync.yml", yaml)
+        self.assertIn("bash scripts/despachar_carga.sh", yaml)
         # La noche (00-06 Madrid) y las altas las decide el libro de la noche (scripts/noche.py, R4-1); también
         # encadena mientras queden ramas de datos guardadas (F8): chain_report escribe ambas bajo "stats".
         # Un lote recuperado o trasladado no consultó las fuentes: también encadena la consulta (21/11).

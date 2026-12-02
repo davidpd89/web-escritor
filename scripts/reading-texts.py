@@ -29,13 +29,16 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import git_estado
+import materializar_generados as materializar
 import gh_listas
+import reading_taxonomy
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-texts/out'
 STATE = ROOT / '.local/reading-texts/state.json'
 AUTHOR_OUT = ROOT / '.local/reading-author-texts/out'  # fichas de autor: scripts/reading-author-texts.py
 CLASIFICACION = ROOT / '.local/reading-texts/clasificacion.json'  # segunda opinión de ChatGPT sobre género y público
+VEREDICTOS = ROOT / '.local/clasificacion-veredictos/estado.json'  # scripts/reading-classification-verdicts.py
 PROMPT = ROOT / 'scripts/templates/reading-texts-prompt.md'
 RRSS_TOOLS = Path(os.environ.get('RRSS_TOOLS', r'C:\GIT\RRSS_DavidPorto\tools'))
 VERSION = 3
@@ -261,9 +264,7 @@ def affine_books(data, b, cat_ids):
     return [(index[i][0], sorted(names[c] for c in shared) or ['autor']) for _, _, _, i, shared in best]
 
 
-GENEROS = ('Misterio y thriller', 'Fantasía', 'Romance', 'Ciencia ficción', 'Terror', 'Novela histórica', 'Aventuras', 'Poesía',
-           'Humor', 'Ensayo', 'Cómic y novela gráfica', 'Biografías y memorias', 'Cocina', 'Desarrollo personal',
-           'Narrativa contemporánea', 'Infantil', 'Otro')
+GENEROS = tuple(name for _id, name in reading_taxonomy.asked_genres()) + ('Otro',)  # los activos del catálogo
 PUBLICOS = ('infantil', 'juvenil', 'adultos')
 
 
@@ -391,7 +392,9 @@ def validate_block(p, x):
     numbers = set(re.findall(r'\d+', text)) - set(re.findall(r'\d+', cited + ' ' + own))
     if numbers:
         errors.append('cifras sin respaldo: ' + ', '.join(sorted(numbers)))
-    claims = {m.group(0).lower() for m in CLAIMS.finditer(text)} - {m.group(0).lower() for m in CLAIMS.finditer(source)}
+    spans = title_spans(p, text)
+    claims = {m.group(0).lower() for m in CLAIMS.finditer(text) if not any(a <= m.start() and m.end() <= b for a, b in spans)}
+    claims -= {m.group(0).lower() for m in CLAIMS.finditer(source)}
     if claims:
         errors.append('afirmaciones sin respaldo: ' + ', '.join(sorted(claims)))
     if opinion := OPINION.search(text):
@@ -415,6 +418,16 @@ def title_forms(title):
     """El título completo y su forma corta: sin paréntesis de edición o colección ni subtítulo tras «:» o « - »."""
     short = re.split(r'\s+[-–—]\s+|:\s', re.sub(r'\s*\([^)]*\)', '', title))[0].strip(' .,;')
     return {f for f in (title.strip(), short) if len(f) >= 8 or f == title.strip()}
+
+
+def title_spans(p, text):
+    """Tramos del texto que nombran un título (el propio o un afín): «(Best Seller | Ficción)» es el nombre de una
+    colección, no una afirmación. Solo queda exenta la palabra que cae entera dentro de la mención; si la forma corta
+    de un título («Televisión») coincide con otra frase del texto («serie de televisión»), esa sigue necesitando
+    respaldo porque la mención no cubre «serie de»."""
+    titles = [p['evidencias'].get('titulo', ''), *(p.get('afines_ids') or {})]
+    forms = {f for t in titles if t for f in title_forms(t) if f}
+    return [(m.start(), m.end()) for f in forms for m in re.finditer(re.escape(f), text, flags=re.IGNORECASE)]
 
 
 def linked(p, text):
@@ -553,6 +566,9 @@ def chat(question, port, wait_min, follow_up):
     """Un chat nuevo con varios turnos: tras cada respuesta, `follow_up(respuesta, turno)` da el siguiente mensaje
     o None. El turno del navegador se toma solo para escribir; la espera de cada respuesta va sin él."""
     os.environ['RRSS_CHATGPT_CDP_PORT'] = str(port)
+    # 01/12: el Edge de libros (9240) compartia perfil con el 9224 de RRSS; dos Edge con el mismo --user-data-dir no conviven y cada
+    # arranque cerraba el del otro (respuestas de RRSS con TargetClosedError todo el dia). Perfil propio: chatgpt_edge copia las cookies del 9223.
+    os.environ.setdefault('RRSS_CHATGPT_EDGE_PROFILE', 'C:\\Temp\\rrss-davidporto-chatgpt-libros')
     cc = rrss()
     import action_ledger as al
     import browser_common as bc
@@ -758,14 +774,16 @@ def _publish_once(out, publisher):
     """Copia los textos a un árbol limpio de origin/main y publica con el flujo protegido del barrido."""
     texts = sorted(out.glob('*.json'))
     authors_out = AUTHOR_OUT if out == OUT else out.parent / 'author-texts-none'
-    if not texts and not any(authors_out.glob('*.json')):
-        print('Sin textos que publicar')
+    verdicts_state = VEREDICTOS if out == OUT else out.parent / 'veredictos-none.json'
+    pending_verdicts = any(isinstance(e, dict) and e.get('aceptado') for e in (read_json(verdicts_state, {}) or {}).values())
+    if not texts and not any(authors_out.glob('*.json')) and not pending_verdicts:
+        print('Sin textos ni veredictos que publicar')
         return False
     batch = catalogue_in_ci(gh_listas.lista(
         publisher.publication.gh, 'pr', 'list', '--state', 'open', '--base', 'main', '--json', 'headRefName,createdAt'))
     if batch:
         print(f'Carga del catálogo en CI ({batch}): los textos esperan a la siguiente publicación', flush=True)
-        return False
+        return DEFERRED
     tree = publisher.clean_main_tree(ROOT, ROOT / '.local/reading-texts/main')
     data = read_json(tree / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
@@ -793,10 +811,17 @@ def _publish_once(out, publisher):
         if run_check.returncode:
             print('Aviso: sin comprobar enlaces de autor; las fuentes nuevas salen como texto', flush=True)
     run = lambda *cmd: subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
-    for script in ('build-reading-catalogue.py', 'build-site-shell.py', 'build-sitemap.py', 'build-pagefind-index.py'):
-        run('scripts/' + script)
-    for script in ('build-reading-catalogue.py', 'build-site-shell.py', 'build-sitemap.py', 'build-pagefind-index.py'):
-        run('scripts/' + script, '--check')
+    # Veredictos de clasificación aceptados (bucle de clasificación, mismo .local): se fusionan y el catálogo se
+    # rederiva con el código de main, o los contratos de veredictos tumbarían la PR. Corre en el árbol de main.
+    verdicts_file = tree / 'data/reading-classification-verdicts.json'
+    verdicts_before = read_json(verdicts_file, {}) or {}
+    if pending_verdicts and (tree / 'scripts/reading-classification-verdicts.py').exists():
+        run('scripts/reading-classification-verdicts.py', 'publicar', '--estado', str(verdicts_state))
+    verdicts_after = read_json(verdicts_file, {}) or {}
+    verdicts_count = sum(1 for i, v in verdicts_after.items() if verdicts_before.get(i) != v)
+    # Cadena única de builders (la de la carga): un cambio de clasificación también mueve editoriales y orden.
+    materializar.construir(tree)
+    materializar.comprobar(tree)
     run('scripts/check-reading-data.py')  # el código lo prueba el Required merge gate; aquí, solo los datos
     paths = git_estado.rutas(tree)
     if not paths:
@@ -810,6 +835,9 @@ def _publish_once(out, publisher):
     count = len([p for p in paths if p.startswith('data/reading-texts/')])
     authors_count = len([p for p in paths if p.startswith('data/reading-author-texts/')])
     title = f'Orientación propia en {count} fichas de lectura' + (f' y {authors_count} de autor' if authors_count else '')
+    if verdicts_count:
+        title = (title + f' y {verdicts_count} veredictos de clasificación') if count or authors_count else \
+            f'Veredictos de clasificación de {verdicts_count} libros'
     git('switch', '-q', '-c', branch, cwd=tree)
     git_add(paths, cwd=tree)
     git('commit', '-q', '-m', title, cwd=tree)
@@ -817,7 +845,10 @@ def _publish_once(out, publisher):
     body = tree.parent / 'pr-body.md'
     body.write_text(f'Añade texto propio validado a {count} fichas: por qué leerlo, para quién, tono, libros afines del catálogo y preguntas frecuentes.\n\n'
                     'Cada texto pasa el validador de scripts/reading-texts.py (sin copia de la sinopsis, sin cifras, nombres ni premios sin respaldo). '
-                    'Se ejecutan las reglas de main antes de fusionar y después se despliega.\n', encoding='utf-8')
+                    'Se ejecutan las reglas de main antes de fusionar y después se despliega.\n'
+                    + (f'\nFija género y público de {verdicts_count} libros (data/reading-classification-verdicts.json) con '
+                       'scripts/reading-classification-verdicts.py: dos lecturas a ciegas de ChatGPT y desempate con fuente. '
+                       'El catálogo se rederiva con esos veredictos.\n' if verdicts_count else ''), encoding='utf-8')
     for old in gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--json', 'number,headRefName'):
         if old['headRefName'].startswith('automation/reading-catalogue-textos-'):
             publisher.publication.gh('pr', 'close', str(old['number']), '--comment', 'Sustituida por una publicación de textos más reciente.')
@@ -838,6 +869,43 @@ def publish(out=OUT):
             if attempt == 3:
                 raise
             print(f'main avanzó durante la publicación de textos: reconstruyo desde main (intento {attempt + 1}/3)', flush=True)
+
+
+# 27/11: la publicación diaria de las 21 h coincidía con cargas del catálogo en CI y se aplazaba al día siguiente
+# (26/11), o fallaba y daba los textos por publicados (20/11); la PR #1562 quedó roja desde el 24/11 sin relevo.
+# Aplazada (código 75, EX_TEMPFAIL) se reintenta a los 30 min; fallida conserva los textos para la siguiente hora.
+DEFERRED = 'aplazada'
+PUBLISH_DEFERRED = 75
+PUBLISH_RETRY = 1800
+
+
+def publish_now(args, now, last, pending, retry_at, clock):
+    """Lanzar la publicación: hay textos sin publicar y llega su hora, o vence el reintento de una aplazada."""
+    if not pending:
+        return False
+    if retry_at:
+        return clock >= retry_at
+    return publish_due(args, now, last) and bool(args.publish_at or pending >= args.publish_every)
+
+
+def unpublished_verdicts():
+    """Veredictos aceptados que main aún no tiene: se publican a su hora aunque no haya textos nuevos."""
+    accepted = {i: e['aceptado'] for i, e in (read_json(VEREDICTOS, {}) or {}).items()
+                if isinstance(e, dict) and e.get('aceptado')}
+    if not accepted:
+        return 0
+    try:
+        main = json.loads(git('show', 'origin/main:data/reading-classification-verdicts.json', capture=True))
+    except (subprocess.CalledProcessError, ValueError):
+        main = {}
+    return sum((main.get(i) or {}).get('h') != a.get('h') for i, a in accepted.items())
+
+
+def after_publish(code, owed, clock):
+    """(textos que vuelven a quedar pendientes, momento del reintento o 0) según cómo acabó la publicación."""
+    if code == PUBLISH_DEFERRED:
+        return owed, clock + PUBLISH_RETRY
+    return (owed if code else 0), 0
 
 
 def publish_due(args, now, last):
@@ -862,16 +930,24 @@ def loop(args):
     data = read_json(ROOT / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     deadline = time.time() + args.hours * 3600
-    done = since_publish = 0
-    publishing, last = None, ''
+    done = since_publish = owed = 0
+    publishing, last, retry_at = None, '', 0
     while time.time() < deadline and done < args.max_books:
         now = datetime.now(ZoneInfo('Europe/Madrid'))
         if publishing is not None and publishing.poll() is not None:
             print(f'Publicación terminada ({publishing.returncode})', flush=True)
+            back, retry_at = after_publish(publishing.returncode, owed, time.time())
+            since_publish += back
+            if retry_at:
+                print(f'Publicación aplazada: reintento en {PUBLISH_RETRY // 60} min', flush=True)
             publishing = None
-        if publishing is None and since_publish and publish_due(args, now, last) and \
-                (args.publish_at or since_publish >= args.publish_every):
-            publishing, last, since_publish = start_publish(), now.strftime('%Y-%m-%d %H'), 0
+        # Los veredictos los deja otra tarea: a la hora de publicar cuentan como pendientes igual que los textos.
+        ready = since_publish
+        if publishing is None and not ready and (retry_at or (args.publish_at and publish_due(args, now, last))):
+            ready = unpublished_verdicts()
+        if publishing is None and publish_now(args, now, last, ready, retry_at, time.time()):
+            owed = ready
+            publishing, last, since_publish, retry_at = start_publish(), now.strftime('%Y-%m-%d %H'), 0, 0
             print('Publicación lanzada en segundo plano', flush=True)
         books = pending(data, state=state)[:args.batch]
         if books:
@@ -885,6 +961,10 @@ def loop(args):
             since_publish += saved
             print(f'Lote de {len(books)}: {saved} guardados, {rejected} rechazados', flush=True)
         elif not args.refresh_data:
+            # revisión de #1612: sigue vivo el reintento de una aplazada, o hay textos (de una fallida) para la próxima hora fija
+            if publishing is not None or retry_at or (args.publish_at and since_publish):
+                time.sleep(60)
+                continue
             print('Sin pendientes', flush=True)
             break
         else:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
@@ -957,8 +1037,10 @@ def main(argv=None):
         sys.path.insert(0, str(ROOT / 'scripts'))
         import estado_local
         with estado_local.vigilado('publicacion-textos', ROOT / '.local/reading-texts/publish.log',
-                                   [sys.executable, '-u', str(Path(__file__).resolve()), 'publish'], ROOT):
-            publish()
+                                   [sys.executable, '-u', str(Path(__file__).resolve()), 'publish'], ROOT) as resultado:
+            if publish() == DEFERRED:
+                resultado['conclusion'] = 'neutral'  # aplazada: ni éxito (no publicó) ni fallo que reparar
+                return PUBLISH_DEFERRED
     return 0
 
 

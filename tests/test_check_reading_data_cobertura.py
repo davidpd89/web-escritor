@@ -30,6 +30,7 @@ CODIGO = {
     'test_reading_intake_pipeline.SourceTests.test_source_hosts_queries_and_isbn_checksums',
     'test_reading_intake_pipeline.ContractTests.test_bad_candidate_isolated_manual_book_pinned_and_repeated_run_noop',
     'test_reading_source_recovery.RecoveryTests.test_concurrent_book_additions_keep_main_and_pending_source_data',
+    'test_reading_source_recovery.RecoveryTests.test_a_book_held_only_in_the_checkpoint_survives_a_conflicting_main',
     'test_reading_source_recovery.RecoveryTests.test_existing_book_updates_survive_a_conflicting_main',
     'test_reading_source_recovery.RecoveryTests.test_existing_book_dependencies_and_asset_only_changes_survive',
     'test_reading_source_recovery.RecoveryTests.test_a_book_without_provenance_is_set_aside_and_the_rest_is_recovered',
@@ -52,10 +53,30 @@ def alias_de_libros(metodo):
     while alias != antes:
         antes = set(alias)
         for destinos, valor in asignaciones:
+            if clave_ajena(valor):  # `catalogo['categorias']` es parte del catálogo, pero no son libros
+                continue
             leido = not isinstance(valor, (ast.List, ast.Tuple, ast.ListComp)) and 'reading-catalogue.json' in ast.unparse(valor)
             if leido or raiz(valor) in alias:  # una lista de rutas que incluye el catálogo no es el catálogo
                 alias |= {d.id for d in destinos if isinstance(d, ast.Name)}
     return alias
+
+
+CLAVES_AJENAS = ('categorias', 'schema_version')  # partes del catálogo que no son libros; una clave desconocida sí cuenta
+
+
+def clave_ajena(nodo):
+    """¿Selecciona `nodo` una parte del catálogo que no son libros (`x['categorias']`, `x.get('categorias')`)?"""
+    while isinstance(nodo, (ast.Subscript, ast.Attribute, ast.Call)):
+        if isinstance(nodo, ast.Call):
+            es_get = isinstance(nodo.func, ast.Attribute) and nodo.func.attr == 'get' and nodo.args
+            clave = nodo.args[0] if es_get else None
+            nodo = nodo.func.value if es_get else None
+        else:
+            clave = nodo.slice if isinstance(nodo, ast.Subscript) else None
+            nodo = nodo.value
+        if isinstance(clave, ast.Constant) and isinstance(clave.value, str):
+            return clave.value in CLAVES_AJENAS
+    return False
 
 
 def raiz(nodo):
@@ -164,6 +185,9 @@ class CoberturaPuertaTest(unittest.TestCase):
                 self.assertEqual(len(list(asserts_sin_mensaje(metodo(fuente)))), 1, 'sin id del libro no vale')
         alias = "    cat = json.loads((ROOT / 'data/reading-catalogue.json').read_text())\n    todo = cat['x']\n    for b in todo:\n        self.assertTrue(b)\n"
         self.assertTrue(recorre_libros(metodo(alias)), 'el alias asignado desde el catálogo cuenta')
+        categorias = ("    cats = json.loads((ROOT / 'data/reading-catalogue.json').read_text())['categorias']\n"
+                      "    ids = {c['id'] for c in cats}\n    self.assertTrue(ids)\n")
+        self.assertFalse(recorre_libros(metodo(categorias)), 'recorrer las categorías del catálogo no es recorrer libros')
         ajeno = "    filas = [1, 2]\n    for b in filas:\n        self.assertTrue(b)\n"
         self.assertFalse(recorre_libros(metodo(ajeno)), 'un bucle sobre otra cosa no es un contrato por libro')
 

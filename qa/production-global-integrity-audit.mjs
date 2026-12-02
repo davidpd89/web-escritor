@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
-import {expectedPublished} from './lib/cover-store-view.mjs';
+import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
 import fs from 'node:fs';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
 
 const ORIGIN=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const SHA=(process.env.EXPECTED_RELEASE_SHA||'').trim().toLowerCase();
-const read=p=>fs.readFileSync(p,'utf8');
+const read=p=>readPublished(p);
 const norm=s=>String(s||'').replace(/\r\n?/g,'\n').trim();
 const strip=s=>norm(String(s||'').replace(/<script\b[\s\S]*?<\/script>/gi,' ').replace(/<style\b[\s\S]*?<\/style>/gi,' ').replace(/<[^>]*>/g,' ').replace(/\s+/g,' '));
 const title=h=>strip(h.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1]||'');
@@ -45,7 +45,7 @@ const pages=entries.filter(x=>x.status==='public'&&String(x.sourceFile||'').ends
 const failures=[];
 await pool(pages,12,async x=>{
   try{
-    const local=read(x.sourceFile);
+    const local=expectedPublished(read(x.sourceFile),{html:true});  // vista publicada (portadas del almacén)
     const r=await get(x.url);
     assert.equal(r.status,200,x.url+' status');
     const ct=(r.headers.get('content-type')||'').toLowerCase();

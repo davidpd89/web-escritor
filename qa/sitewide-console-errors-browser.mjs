@@ -9,6 +9,8 @@
 // gated pages (see data/content-registry.json GATED_REGISTRY_STATUS) that
 // are never supposed to be reachable, and asserting they're error-free would
 // be meaningless since real visitors can't load them.
+import { withCoverStore } from './lib/cover-store-route.mjs';
+import { elegirRutas, turnoDelDia } from './lib/route-sample.mjs';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { createServer } from 'node:http';
@@ -41,8 +43,12 @@ function toRoute(relHtmlPath) {
   return '/' + relHtmlPath;
 }
 
-const routes = collectHtmlFiles(DIST).map(toRoute).sort();
-assert(routes.length > 50, `expected the full public site (>50 pages), found ${routes.length} -- build likely broken`);
+const todas = collectHtmlFiles(DIST).map(toRoute).sort();
+assert(todas.length > 50, `expected the full public site (>50 pages), found ${todas.length} -- build likely broken`);
+// Páginas sueltas siempre y una muestra rotatoria de cada familia de plantilla: con 18.000 páginas el recorrido
+// entero pasaba de los 40 min del job (SITEWIDE_FULL=1 lo fuerza en local).
+const routes = process.env.SITEWIDE_FULL === '1' ? todas : elegirRutas(todas, turnoDelDia());
+console.log(`Sitewide console-error audit: ${routes.length} de ${todas.length} páginas publicadas (muestra rotatoria).`);
 
 const MIME = new Map([
   ['.html', 'text/html; charset=utf-8'], ['.css', 'text/css; charset=utf-8'],
@@ -76,6 +82,8 @@ await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const ORIGIN = `http://127.0.0.1:${server.address().port}`;
 
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
+
+withCoverStore(browser);
 const findings = [];
 
 // Cuatro páginas a la vez (los vCPU del runner): en serie, con el catálogo entero, pasaba de 15 min.

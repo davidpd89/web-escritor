@@ -4,6 +4,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import catalogo_amazon as ca  # noqa: E402
@@ -265,6 +266,48 @@ class Transformar(unittest.TestCase):
         self.assertEqual([f['motivo'] for f in out['fallos']], [])
         self.assertEqual(out['leidos'], 1)
 
+    def test_a_cut_line_or_an_item_without_asin_does_not_stop_the_phase(self):
+        """Casos 17 y 18 de la ronda 2: un corte a mitad de escritura y un item sin ASIN."""
+        good = [item('C1', isbn('978841111131'), title='Uno'), item('C2', isbn('978841111132'), title='Dos')]
+        lines = [json.dumps({'nodo': '1', 'ruta': [], 'item': r}) for r in good]
+        nameless = dict(good[0])
+        nameless.pop('asin')
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            (Path(tmp) / 'raw').mkdir()
+            (Path(tmp) / 'raw' / '2026-11-06.jsonl').write_text(
+                lines[0] + '\n' + json.dumps({'item': nameless}) + '\n' + lines[1] + '\n' + lines[1][:40],
+                encoding='utf-8')
+            out = ca.transformar('2026-11-06', {'libros': []})
+        self.assertEqual(out['leidos'], 2)
+        self.assertEqual(sorted(f['motivo'] for f in out['fallos']),
+                         ['línea 2 del raw sin ASIN', 'línea 4 del raw ilegible'])
+
+    def test_an_item_with_an_unexpected_shape_is_set_aside_and_retried(self):
+        """R2-01/R2-11 GPT (26/11): un tipo raro en un resultado (idioma como entero, ASIN como lista) aparta ese ASIN."""
+        good = [item('D1', isbn('978841111141'), title='Uno'), item('D2', isbn('978841111142'), title='Dos'),
+                item('D3', isbn('978841111143'), title='Tres')]
+        odd = item('D4', isbn('978841111144'), title='Cuatro')
+        listed = dict(good[0], asin=['D9'])
+        rows = good[:1] + [odd, listed] + good[1:]
+        real = ca.to_record
+
+        def to_record(entry, *args):
+            if entry['item']['asin'] == 'D4':
+                raise TypeError('idioma 7')
+            return real(entry, *args)
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            (Path(tmp) / 'raw').mkdir()
+            (Path(tmp) / 'raw' / '2026-11-06.jsonl').write_text(
+                ''.join(json.dumps({'nodo': '1', 'ruta': [], 'item': r}) + '\n' for r in rows), encoding='utf-8')
+            with patch.object(ca, 'to_record', to_record):
+                out = ca.transformar('2026-11-06', {'libros': []})
+        self.assertEqual(out['leidos'], 4)  # D1-D4; el de ASIN en lista no cuenta
+        motives = sorted(f['motivo'] for f in out['fallos'])
+        self.assertEqual(motives, ['error inesperado: TypeError: idioma 7', 'línea 3 del raw sin ASIN'])
+        self.assertTrue(motives[0].startswith(ca.RETRYABLE))
+
 
 class FakeProvider:
     """Nodo raíz lleno (10 páginas de 10) que se parte en dos hijos con pocos resultados."""
@@ -445,6 +488,21 @@ class Sellos(unittest.TestCase):
 
 
 class Priorizar(unittest.TestCase):
+    def test_una_fecha_imposible_no_tumba_el_lote(self):
+        """R4-02 GPT: 2026-11-31 tiene la forma AAAA-MM-DD y no existe; ordenar por cercanía lanzaba ValueError."""
+        for malo in ('2026-11-31', '2027-02-29', '2026-13-01'):
+            with self.subTest(fecha=malo):
+                buena = ca.to_record({'item': item(asin='B000000002', ean=isbn('978841234568'))}, '2026-11-06')
+                rota = dict(buena, asin='B000000003', fecha_publicacion_edicion=malo)
+                chosen, deferred = ca.priorizar([rota, buena], '2026-11-06', 1)
+                self.assertEqual([r['asin'] for r in chosen], ['B000000002'])
+                with self.assertRaises(ca.Rejected):
+                    ca.to_record({'item': item(date=malo)}, '2026-11-06')
+                self.assertIsNone(ca.dia_valido(malo))
+        self.assertEqual(ca.dia_valido('2028-02-29T00:00:00Z'), '2028-02-29')
+        from reading_ttl_source import ttl_publication_date
+        self.assertIsNone(ttl_publication_date('<dt>Fecha publicación</dt><dd>31-11-2026</dd>'))
+
     def test_publisher_legal_form_and_prefix_are_stripped_before_matching(self):
         clean = lambda n: ca.PREFIX.sub('', ca.LEGAL_FORM.sub('', n).strip(' ,'))
         self.assertEqual(clean('Norma Editorial, S.a.'), 'Norma Editorial')
@@ -1172,6 +1230,81 @@ class Client(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, '^Amazon Creators HTTP 500$'):
                 client.post(ca.SEARCH, {})
 
+    def test_creators_down_stops_calling_after_a_few_and_probes_now_and_then(self):
+        """Caso 10 (25/11): con Creators caído cada petición agotaba sus reintentos y el presupuesto de la noche
+        pasaba de los 240 min del job. Tras CORTE caídas seguidas no se llama; cada SONDEO se prueba una."""
+        market = self.market
+        client = market.CreatorsPrices('id', 'secret', 'tag-21')
+        calls = []
+
+        def down(request, timeout):
+            calls.append(1)
+            raise self.error(503)
+
+        with self.patch.object(market, 'urlopen', side_effect=down):
+            for _ in range(market.CORTE + 3 * market.SONDEO):
+                with self.assertRaises(market.Unavailable):
+                    client.post(ca.SEARCH, {})
+        # 4 llamadas (1 + 3 reintentos) por cada una antes del corte y por cada sondeo
+        self.assertEqual(len(calls), 4 * (market.CORTE + 3))
+        with self.patch.object(market, 'urlopen', side_effect=[self.ok({'searchResult': {}})]):
+            for _ in range(market.SONDEO - 1):
+                with self.assertRaises(market.Unavailable):
+                    client.post(ca.SEARCH, {})
+            self.assertEqual(client.post(ca.SEARCH, {}), {'searchResult': {}})  # el sondeo vuelve: se reabre
+        self.assertFalse(client.caido)
+
+    def test_every_phase_shares_one_client_so_the_breaker_survives(self):
+        """Caso 5 de la ronda 2: cada fase pedía un cliente nuevo y el corte volvía a cero en cada una."""
+        env = {'AMAZON_CREATORS_CLIENT_ID': 'id', 'AMAZON_CREATORS_CLIENT_SECRET': 'secret'}
+        with self.patch.dict(ca.os.environ, env), self.patch.object(ca, '_CLIENTES', {}):
+            first = ca.provider('tag-21')
+            first.caidas = self.market.CORTE
+            self.assertIs(ca.provider('tag-21'), first)
+            self.assertTrue(ca.provider('tag-21').caido, 'la fase siguiente sabe que Creators está caído')
+            self.assertIsNot(ca.provider('otro-21'), first)
+
+    def test_main_only_builds_clients_through_provider(self):
+        import inspect
+        fuente = inspect.getsource(ca)
+        self.assertEqual(fuente.count('CreatorsPrices('), 1, 'un cliente nuevo fuera de provider() pierde el corte')
+
+    def test_a_bad_request_is_not_an_outage(self):
+        client = self.market.CreatorsPrices('id', 'secret', 'tag-21')
+        with self.patch.object(self.market, 'urlopen', side_effect=lambda *a, **k: (_ for _ in ()).throw(self.error(400))):
+            for _ in range(self.market.CORTE + 1):
+                with self.assertRaises(RuntimeError) as caught:
+                    client.post(ca.SEARCH, {})
+                self.assertNotIsInstance(caught.exception, self.market.Unavailable)
+        self.assertFalse(client.caido)
+
+    def test_seeds_do_not_spend_errors_while_creators_is_down(self):
+        """Una caída de toda la noche no puede descartar semillas ni comerse el tiempo del job."""
+        market = self.market
+        seeds = [isbn('978841111%03d' % n) for n in range(60)]
+        calls = []
+
+        def down(request, timeout):
+            calls.append(1)
+            if b'client_credentials' in request.data:
+                return self.ok({'access_token': 'T', 'expires_in': 3600})
+            raise self.error(503)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            queue = {b: {'primera': '2026-11-01', 'intentos': 0, 'siguiente': '2026-11-06',
+                         'errores': ca.DROP_AFTER - 1} for b in seeds}
+            ca.write_json(ca.seeds_path(), {'cola': queue})
+            with self.patch.object(market, 'urlopen', side_effect=down), \
+                    (Path(tmp) / 'raw.jsonl').open('w', encoding='utf-8') as out:
+                res = ca.por_isbn(market.CreatorsPrices('id', 'secret', 'tag-21'), 'tag', '2026-11-06', out, 50)
+            state = json.loads(ca.seeds_path().read_text(encoding='utf-8'))
+        # con errores previos van sueltas (SPLIT_AFTER): 50 peticiones, solo las de antes del corte y los sondeos llaman
+        self.assertEqual(res['lotes_fallidos'], 50)
+        self.assertLessEqual(len(calls), 1 + 4 * (market.CORTE + 50 // market.SONDEO))
+        self.assertEqual(len(state['cola']), len(seeds), 'una caída no descarta ninguna semilla, tampoco antes del corte')
+        self.assertGreaterEqual(len(state['cola']), 10)
+
     def test_not_found_is_an_empty_page_for_the_walk(self):
         client = self.market.CreatorsPrices('id', 'secret', 'tag-21')
         with self.patch.object(self.market, 'urlopen', side_effect=self.error(404)):
@@ -1265,3 +1398,72 @@ class PortadaDeLaApi(unittest.TestCase):
             self.assertEqual(ca.cover_for(record, lambda url: b'raw', convert, typographic), (b't', b'ts', (600, 900), False))
             self.assertEqual(record['cover_use_basis'], ca.COVER_BASIS)
             self.assertEqual(record['portada_fuente_url'], 'https://www.amazon.es/dp/B000000001')
+
+
+class Clash(ValueError):
+    """Como build-reading-catalogue.ValidationError: el dueño va en atributos, no en el texto."""
+
+    def __init__(self, message, libro=None, otro=None):
+        super().__init__(message)
+        self.libro, self.otro = libro, otro
+
+
+class GlobalValidationIsolation(unittest.TestCase):
+    """R2-06 (GPT, 26/11): un fallo global sin isbn en el texto tumbaba el lote entero con SystemExit."""
+
+    def catalogue(self, *ids):
+        return {'categorias': [{'id': 'c'}], 'libros': [{'id': i} for i in ids],
+                'libro_categorias': [{'libro_id': i, 'categoria_id': 'c'} for i in ids]}
+
+    def run_isolation(self, catalogue, added, bad):
+        dropped = []
+
+        def validate(data):
+            present = {b['id'] for b in data['libros']}
+            for rule in bad:
+                if rule <= present:
+                    raise Clash('dos fichas chocan')  # sin ids ni isbn en el texto
+
+        def drop(book_id, reason):
+            dropped.append(book_id)
+            catalogue['libros'] = [b for b in catalogue['libros'] if b['id'] != book_id]
+            added.discard(book_id)
+        ca.isolate_global(catalogue, added, validate, drop, {'c'})
+        return dropped
+
+    def test_unattributed_clash_drops_only_the_new_book_that_causes_it(self):
+        catalogue = self.catalogue('p1', 'p2', 'n1', 'n2', 'n3', 'n4', 'n5')
+        dropped = self.run_isolation(catalogue, {'n1', 'n2', 'n3', 'n4', 'n5'}, [{'p1', 'n4'}])
+        self.assertEqual(dropped, ['n4'])
+        self.assertEqual([b['id'] for b in catalogue['libros']], ['p1', 'p2', 'n1', 'n2', 'n3', 'n5'])
+
+    def test_clash_between_two_new_books_keeps_the_first(self):
+        dropped = self.run_isolation(self.catalogue('p1', 'n1', 'n2', 'n3'), {'n1', 'n2', 'n3'}, [{'n1', 'n3'}])
+        self.assertEqual(dropped, ['n3'])
+
+    def test_named_owner_is_dropped_without_searching(self):
+        catalogue, calls = self.catalogue('p1', 'n1', 'n2'), []
+
+        def validate(data):
+            calls.append(len(data['libros']))
+            if any(b['id'] == 'n2' for b in data['libros']):
+                raise Clash('portada repetida', libro='p1', otro='n2')
+        ca.isolate_global(catalogue, {'n1', 'n2'}, validate,
+                          lambda i, r: catalogue.update(libros=[b for b in catalogue['libros'] if b['id'] != i]))
+        self.assertEqual([b['id'] for b in catalogue['libros']], ['p1', 'n1'])
+        self.assertEqual(calls, [3, 1, 2])  # entero, base sin altas (R3-04), sin el culpable
+
+    def test_failure_already_in_the_published_catalogue_is_raised_not_blamed_on_new_books(self):
+        with self.assertRaises(Clash):
+            self.run_isolation(self.catalogue('p1', 'p2', 'n1'), {'n1'}, [{'p1', 'p2'}])
+
+    def test_new_book_named_in_a_failure_already_in_the_base_is_not_dropped(self):
+        """R3-04 GPT (26/11): el error citaba al alta como gemelo de un defecto previo y se apartaba a un inocente."""
+        catalogue, dropped = self.catalogue('p1', 'n1'), []
+
+        def validate(data):
+            if any(b['id'] == 'p1' for b in data['libros']):
+                raise Clash('ficha rota', libro='p1', otro='n1')
+        with self.assertRaises(Clash):
+            ca.isolate_global(catalogue, {'n1'}, validate, lambda i, r: dropped.append(i))
+        self.assertEqual(dropped, [])

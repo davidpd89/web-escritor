@@ -75,9 +75,30 @@ jobs:
             schedule:*:'17 0 * * *'|schedule:*:'47 1 * * *'|schedule:*:'17 3 * * *') python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
             *) echo run=false >> "$GITHUB_OUTPUT" ;;
           esac
-  intake:
+  contratos:
+    # Espera a main-contratos.yml aquí y no dentro de intake: el 29/11 (46310246396) esperó más de 35 min dentro y los
+    # restó de los 230 min de la carga. Solo espera: si falla o se agota, intake sigue y decide con su propia comprobación.
     needs: clock
-    if: needs.clock.outputs.run == 'true' && vars.READING_INTAKE_ENABLED == 'true' && (github.ref == 'refs/heads/main' || inputs.dry_run)
+    if: needs.clock.outputs.run == 'true' && vars.READING_INTAKE_ENABLED == 'true' && github.ref == 'refs/heads/main' && !inputs.dry_run
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    timeout-minutes: 55
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts
+          filter: blob:none
+      - name: Wait for the main contracts outside the intake budget
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 scripts/main_verde.py --esperar
+  intake:
+    needs: [clock, contratos]
+    if: ${{ !cancelled() && needs.clock.outputs.run == 'true' && vars.READING_INTAKE_ENABLED == 'true' && (github.ref == 'refs/heads/main' || inputs.dry_run) }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -126,6 +147,14 @@ jobs:
           if [ "$RESPALDO" = 'true' ]; then MOTIVO=respaldo; fi
           if [ "$EVENT" = 'schedule' ]; then MOTIVO=cron; fi
           python scripts/noche.py abrir --motivo "$MOTIVO" >> "$GITHUB_OUTPUT"
+      - name: Freeze open pull requests
+        # Una PR verde de antes de la carga no espera en el check «Main congelado»: pasa a borrador hasta que acabe
+        # la última carga (scripts/congelar_main.py; la devuelve el segador). Falla abierto.
+        if: ${{ !inputs.dry_run && steps.libro.outputs.cargar == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: python scripts/congelar_main.py congelar || true
       - uses: actions/setup-node@v7
         if: inputs.dry_run || steps.libro.outputs.cargar == 'true'
         with:
@@ -136,6 +165,15 @@ jobs:
           python -m pip install --requirement scripts/requirements.txt
           python -m pip install --requirement scripts/requirements-reading-audio.txt
           npm ci
+      - name: Main must pass its contracts
+        # La PR de datos corre todos los contratos: con main en rojo caería en la puerta tras ~2 h de carga. Espera a
+        # main-contratos.yml si está en curso y, si está rojo y sus fallos se repiten sobre este HEAD, para aquí con la
+        # firma anotada en el libro de la noche (scripts/main_verde.py). Falla abierto.
+        if: ${{ !inputs.dry_run && steps.libro.outputs.cargar == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: python scripts/main_verde.py
       - name: Restore public editorial response cache
         if: inputs.dry_run || steps.libro.outputs.cargar == 'true'
         uses: actions/cache@v6
@@ -147,18 +185,40 @@ jobs:
         # Las portadas nuevas se suben al repositorio del almacén con una deploy key (GITHUB_TOKEN no escribe en otro repo).
         # Sin la variable no se hace nada y las portadas se siguen guardando en este repositorio.
         if: ${{ (inputs.dry_run || steps.libro.outputs.cargar == 'true') && (vars.READING_COVERS_STORE == 'true' || (inputs.dry_run && inputs.almacen_portadas)) }}
+        # R3-10 GPT (26/11): cualquier fallo al abrirlo (clave, ssh-keyscan, cupo, clon) deja el almacén apagado y la
+        # carga sigue con las portadas en el repo; las variables solo se exportan al final, si todo fue bien.
+        continue-on-error: true
+        # Varios almacenes: READING_COVERS_STORE_REPO nombra el activo (scripts/almacen_portadas.py nuevo la cambia).
+        # Uno lleno (900 MB de los 1 GB de Pages) no se abre: las portadas vuelven a este repositorio y se avisa.
         env:
           COVERS_KEY: ${{ secrets.COVERS_STORE_DEPLOY_KEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STORE_REPO: ${{ vars.READING_COVERS_STORE_REPO || 'web-escritor-portadas' }}
+          OWNER: ${{ github.repository_owner }}
         shell: bash
         run: |
           set -euo pipefail
+          kb="$(gh api "repos/$OWNER/$STORE_REPO" -q .size 2>/dev/null || true)"
+          estado="$(python3 scripts/almacen_portadas.py cupo "$kb")"
+          echo "Almacén $STORE_REPO: ${kb:-?} KB ($estado)"
+          if [ "$estado" = lleno ]; then
+            echo "::error::El almacén de portadas $STORE_REPO está lleno: python scripts/almacen_portadas.py nuevo <N>. Esta carga guarda las portadas en el repositorio."
+            exit 0
+          fi
+          [ "$estado" = aviso ] && echo "::warning::El almacén de portadas $STORE_REPO pasa de 800 MB: abrir el siguiente con scripts/almacen_portadas.py nuevo <N>."
           install -d -m 700 ~/.ssh
-          printf '%s\n' "$COVERS_KEY" > ~/.ssh/covers_store
+          # 30/11: guardada desde Windows la clave llega con CRLF y OpenSSH la rechaza («error in libcrypto»).
+          printf '%s\n' "$COVERS_KEY" | tr -d '\r' > ~/.ssh/covers_store
           chmod 600 ~/.ssh/covers_store
           ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
           export GIT_SSH_COMMAND='ssh -i ~/.ssh/covers_store -o IdentitiesOnly=yes'
-          git clone --quiet --depth 1 git@github.com:davidpd89/web-escritor-portadas.git "$RUNNER_TEMP/portadas"
+          # Sin clave o sin red el almacén no se abre y la carga sigue con las portadas en este repositorio.
+          if ! git clone --quiet --depth 1 "git@github.com:$OWNER/$STORE_REPO.git" "$RUNNER_TEMP/portadas"; then
+            echo "::warning::No se pudo clonar el almacén $STORE_REPO; esta carga guarda las portadas en el repositorio."
+            exit 0
+          fi
           echo "READING_COVERS_STORE_DIR=$RUNNER_TEMP/portadas" >> "$GITHUB_ENV"
+          echo "READING_COVERS_STORE_URL=https://$OWNER.github.io/$STORE_REPO" >> "$GITHUB_ENV"
           echo "GIT_SSH_COMMAND=ssh -i $HOME/.ssh/covers_store -o IdentitiesOnly=yes" >> "$GITHUB_ENV"
       - name: Discover, validate and publish through protected main
         id: carga
@@ -221,13 +281,16 @@ jobs:
         if: success() && !inputs.dry_run && steps.libro.outputs.cargar == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
         shell: bash
         run: |
           set -euo pipefail
           # Also while saved data branches remain (Fable F8): several checkpoints used to need several nights.
           read -r accepted saved query <<< "$(python -c "import json,pathlib;p=pathlib.Path('.ci/reading-intake/publisher-report.json');s=json.loads(p.read_text(encoding='utf-8')).get('stats',{}) if p.exists() else {};print(int(s.get('accepted',0)),int(s.get('checkpoints_restantes',0)),int(s.get('consulta_pendiente',0)))")"
           if python scripts/noche.py cadena --aceptados "$accepted" --guardadas "$saved" --consulta-pendiente "$query"; then
-            gh workflow run reading-catalogue-sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f motivo=cadena
+            bash scripts/despachar_carga.sh cadena
             echo "Next night batch dispatched (accepted $accepted, saved $saved, query pending $query)." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Retry a failed night batch
@@ -239,11 +302,14 @@ jobs:
         if: failure() && !inputs.dry_run && steps.libro.outputs.cargar == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
         shell: bash
         run: |
           set -euo pipefail
           if python scripts/noche.py reintento; then
-            gh workflow run reading-catalogue-sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f motivo=reintento
+            bash scripts/despachar_carga.sh reintento
             echo "Failed batch: one retry dispatched (recovers the saved data branch)." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Read-only live provider pilot

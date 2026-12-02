@@ -164,9 +164,25 @@ def is_technical_use(text: str, word: str, context: str = "") -> bool:
     if accented and accented.lower() in haystack:
         return True
     for m in re.finditer(r"\b" + re.escape(word) + r"\b", text, re.IGNORECASE):
-        if not technical_occurrence(text, m):
+        if not technical_occurrence(text, m) and not surname_occurrence(text, m):
             return False  # al menos un uso es texto normal
     return True
+
+
+# Formas sin tilde que también son apellido o nombre («Mateo Aleman», «Frances»).
+SURNAMES = {"aleman", "frances", "ingles", "corazon"}
+NAME_BEFORE = re.compile(r"(?:^|[—·,;&]|\sy\s)\s*(?:por\s+)?(?:[^\W\d_a-zß-öø-ÿ][\w.'’-]*\s+){1,4}$")
+
+
+def surname_occurrence(text: str, m: re.Match) -> bool:
+    """Un apellido al final de un nombre: «Título — Canónigo Aleman», «Canónigo Aleman».
+
+    Los nombres de autor se publican como vienen: señalarlos no los corrige. Origen (29 y 30/11): isbn-9781021184856
+    costó a dos cargas una vuelta de montaje de ~80 min y ambas se cancelaron por tiempo. Va aquí y no en
+    `technical_occurrence` a propósito: la reparación de títulos («Diccionario Español Aleman») sigue actuando."""
+    return (m.group().lower() in SURNAMES and m.group()[0].isupper() and not m.group().isupper()
+            and re.match(r"\s*(?:$|[,;·&—]|y\s)", text[m.end():]) is not None
+            and NAME_BEFORE.search(text[:m.start()]) is not None)
 
 
 def technical_occurrence(text: str, m: re.Match) -> bool:

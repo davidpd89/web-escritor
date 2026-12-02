@@ -9,6 +9,7 @@ import shutil
 import subprocess
 import tempfile
 import time
+import traceback
 import urllib.request
 import sys
 from datetime import datetime, timezone
@@ -23,7 +24,7 @@ import reading_quarantine
 import catalogo_estado as estado
 import presupuesto_sitio as presupuesto
 import materializar_generados as materializar
-from reading_intake_pipeline import ingest
+from reading_intake_pipeline import ingest, sinopsis_de_respaldo, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
 from reading_ratings_refresh import refresh as refresh_ratings, google_response, hardcover_response, write_changed
 
@@ -81,8 +82,25 @@ def push(*refspec, root=ROOT, timeout=PUSH_TIMEOUT, attempts=PUSH_ATTEMPTS):
     raise RuntimeError(f'git push {refspec[0][:60]} falló tras {attempts} intentos: {last}')
 
 
+RED = ('fetch', 'ls-remote')   # órdenes que hablan con GitHub; el push tiene su propio bucle (push())
+RED_INTENTOS = 4
+
+
 def git(*args, root=ROOT, data=None):
-    return subprocess.run(['git', *args], cwd=root, check=True, capture_output=True, input=data).stdout
+    """git con el resultado en bytes. fetch y ls-remote se repiten con espera ante un error (502, corte de red).
+
+    follow_main() hace un fetch justo antes de save_checkpoint, tras ~80 min de ingesta: un 502 suelto ahí tiraba
+    todo lo consultado sin guardarlo (S01 de la revisión GPT, 25/11). Las órdenes locales no se repiten."""
+    intentos = RED_INTENTOS if args and args[0] in RED else 1
+    for intento in range(1, intentos + 1):
+        try:
+            return subprocess.run(['git', *args], cwd=root, check=True, capture_output=True, input=data).stdout
+        except subprocess.CalledProcessError as exc:
+            if intento == intentos:
+                raise
+            causa = (exc.stderr or b'').decode(errors='replace').strip()[-200:]
+            print(f'::warning::git {args[0]} falló (intento {intento}/{intentos}): {causa}', flush=True)
+            time.sleep(10 * intento)
 
 
 def replay(patch, onto, root=ROOT):
@@ -153,11 +171,13 @@ def bot_identity(root=ROOT):
     git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com', root=root)
 
 
-def save_checkpoint(day, root=ROOT):
+def save_checkpoint(day, root=ROOT, branch=None):
     """Sube a una rama propia los datos fuente recién consultados, antes de construir páginas y de las pruebas.
 
     Si algo falla después (una prueba, un generador, el límite de tiempo del job), la siguiente ejecución los
     publica con `carry` sin repetir la ingesta. Usa un índice temporal: ni HEAD ni el índice real cambian.
+
+    `branch`: punto de guardado propio que se reescribe con lo que hay ahora en el árbol, en vez de crear otro.
     """
     # El punto de guardado registra portadas del almacén externo: sus bytes se suben antes, o una ejecución
     # posterior podría publicar el catálogo con portadas que no existen (Codex #1495). Sin almacén: no-op.
@@ -175,10 +195,23 @@ def save_checkpoint(day, root=ROOT):
         return None
     bot_identity(root)
     commit = git('commit-tree', tree, '-p', 'HEAD', '-m', 'Datos consultados de la carga ' + day, root=root).decode().strip()
-    branch = publisher.publication.fresh_branch(CHECKPOINT_PREFIX + day + '-', cwd=root)
-    push(f'{commit}:refs/heads/{branch}', root=root)
+    forzar = '+' if branch else ''
+    branch = branch or publisher.publication.fresh_branch(CHECKPOINT_PREFIX + day + '-', cwd=root)
+    push(f'{forzar}{commit}:refs/heads/{branch}', root=root)
     print('Datos guardados en ' + branch, flush=True)
     return branch
+
+
+def guardar_apartados(checkpoint):
+    """Reescribe el punto de guardado con los libros ya apartados: si el montaje se aplaza o GitHub cancela el job, la
+    siguiente carga no repite las vueltas que los encontraron (CodeRabbit #1663). Solo puntos de guardado, nunca la
+    rama de una PR. Mejor esfuerzo: si falla, el punto anterior sigue valiendo."""
+    if not (checkpoint or '').startswith(CHECKPOINT_PREFIX):
+        return
+    try:
+        save_checkpoint(datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat(), branch=checkpoint)
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        print(f'::warning::Los apartados no se guardaron en {checkpoint}: {type(exc).__name__}: {exc}', flush=True)
 
 
 def checkpoints(root=ROOT):
@@ -306,9 +339,9 @@ def report_skipped(source, skipped, root=ROOT):
     if not skipped:
         return None
     keep = keep_copy(source, root) if source.startswith(CHECKPOINT_PREFIX) else source
-    print(f'::warning::{len(skipped)} altas sin procedencia apartadas de {source}: {", ".join(skipped[:20])}', flush=True)
+    print(f'::warning::{len(skipped)} altas sin procedencia o con datos defectuosos apartadas de {source}: {", ".join(skipped[:20])}', flush=True)
     if keep:
-        open_stuck_issue(keep, f'Altas sin procedencia publicada, apartadas al trasladar `{source}`: '
+        open_stuck_issue(keep, f'Altas sin procedencia publicada o con datos defectuosos, apartadas al trasladar `{source}`: '
                          f'{", ".join(skipped[:100])}.\n\nEl resto del lote se publicó. Sus datos siguen en `{keep}`.')
     return keep
 
@@ -347,11 +380,69 @@ def chain_report(accepted, consumed=None, **extra):
     noche sin altas nuevas los vaciaba de uno en uno solo con el cron (F8)."""
     # Un lote recuperado o trasladado no consultó las fuentes: la noche aún debe su consulta, aunque el lote no
     # trajera altas (21/11, carga 44843220015: un punto de guardado ya publicado gastó el turno y entraron 0 libros).
-    # Una carga reanudada no: su PR sigue abierta y encadenar repetiría la misma reanudación.
-    pending = int(bool(extra.get('recuperado_de') or extra.get('trasladada_de')))
+    # Una carga reanudada tampoco consultó: `resume_pending` → `run` solo vuelve tras fusionar (si no, lanza), así que
+    # su PR ya no está abierta y la siguiente carga consulta (25/11, caso 8 de la revisión GPT: antes la cadena
+    # paraba ahí y la noche se quedaba sin consulta).
+    # Un traslado aplazado por tiempo (sin_tiempo_para_trasladar) tampoco consultó: la siguiente carga lo hace.
+    pending = int(bool(extra.get('recuperado_de') or extra.get('trasladada_de') or extra.get('reanudada')
+                       or extra.get('traslado_aplazado')))
     write_if_changed(ROOT / '.ci/reading-intake/publisher-report.json',
                      {**extra, 'stats': {'accepted': accepted, 'checkpoints_restantes': len(set(checkpoints()) - {consumed}),
                                          'consulta_pendiente': pending}})
+
+
+# Lo que tarda trasladar unos datos y regenerar páginas e índices hasta abrir la PR (29/11, carga 46194398024: ~26 min
+# con las comprobaciones), con margen. Con menos tiempo hasta PUBLICAR_HASTA, empezar solo acaba en una cancelación de
+# GitHub a mitad de la regeneración: se aplaza y la siguiente carga lo traslada al empezar, con el job entero.
+MIN_TRASLADO = int(os.environ.get('READING_MIN_TRASLADO', 45 * 60))
+
+
+def sin_tiempo_para_trasladar(origen):
+    """True (y deja la cadena encargada) si no cabe un traslado antes del límite del job; la PR o el punto de
+    guardado siguen intactos para la siguiente carga, que los encuentra al empezar."""
+    limite = publisher.publication.limite_del_job()
+    if limite is None:
+        return False
+    restante = limite - time.monotonic()
+    if restante >= MIN_TRASLADO:
+        return False
+    print(f'::warning::{origen}: quedan {int(restante // 60)} min del job y trasladar necesita {MIN_TRASLADO // 60}; '
+          'se aplaza a la siguiente carga (los datos siguen guardados)', flush=True)
+    chain_report(0, traslado_aplazado=origen)
+    return True
+
+
+class ReglaRota(ValueError, RuntimeError):
+    """Una invariante propia del montaje no se cumple (contratos que no nombran libro o no se resuelven apartando,
+    cambios fuera de lo permitido). Con el mismo código y el mismo punto de guardado da lo mismo: 2/12, tres cargas
+    de ~1,5 h repitieron «Cambios fuera de los artefactos permitidos: []» con firma vacía hasta agotar la noche.
+    `main` la anota como fallo determinista para que el libro de la noche no la reintente con el mismo código."""
+
+    def __init__(self, firma, detalle):
+        super().__init__(detalle)
+        self.firma = firma
+
+
+class MontajeAplazado(publisher.publication.PrAbierta):
+    """El montaje no cabe en lo que queda de job. No hay PR nueva: los datos siguen en `origen` (punto de guardado o
+    PR anterior) y la siguiente carga los traslada con el job entero."""
+
+    def __init__(self, origen, restante, necesita):
+        super().__init__(f'{origen}: quedan {int(restante // 60)} min del job y montar necesita {int(necesita // 60)}')
+        self.origen = origen
+
+
+def exigir_tiempo(origen, vuelta=0.0):
+    """Suelta antes de empezar una vuelta de montaje que no cabe (29/11: solo lo miraban los traslados, así que un
+    montaje largo tras una consulta nueva, o una vuelta más de contratos, podía acabar cancelado por GitHub).
+
+    `vuelta`: lo que tardó la anterior, en segundos. Sin `origen` no hay datos a salvo: se sigue hasta el final."""
+    limite = publisher.publication.limite_del_job()
+    if limite is None or not origen:
+        return
+    restante, necesita = limite - time.monotonic(), max(MIN_TRASLADO, vuelta)
+    if restante < necesita:
+        raise MontajeAplazado(origen, restante, necesita)
 
 
 def refresh(*, publish=False):
@@ -374,6 +465,8 @@ def refresh(*, publish=False):
                 chain_report(0, reanudada=current)
             return
         if action == 'carry':
+            if sin_tiempo_para_trasladar(current):
+                return
             replaced = json.loads(publisher.publication.gh('pr', 'view', current, '--json', 'number'))['number']
             skipped = []
             try:
@@ -393,6 +486,8 @@ def refresh(*, publish=False):
     if publish:
         # Una ejecución anterior consultó y no llegó a abrir PR: se publica eso, sin consultar de nuevo.
         for saved in checkpoints():
+            if sin_tiempo_para_trasladar(saved):
+                return
             skipped = []
             try:
                 carried = carry(saved, skipped=skipped)
@@ -416,11 +511,12 @@ def refresh(*, publish=False):
     failure = None
     if amazon and publish:
         # Un fallo de las altas no puede dejar la noche sin precios ni portadas (09/11: un ISBN repetido tumbó
-        # refresh() antes de market_refresh). Se deshacen sus escrituras, siguen precios y portadas y al final se
-        # sale con error para que el fallo siga a la vista (y lo recoja la autorreparación nocturna).
+        # refresh() antes de market_refresh). Se deshacen sus escrituras, siguen precios y portadas y la noche acaba
+        # degradada (issue por causa), no en rojo: un rojo cortaba la cadena y lanzaba un reintento inútil (R2-07).
+        # SystemExit también: catalogo_amazon sale así sin credenciales o con una respuesta ilegible (R2-04 GPT, 26/11).
         try:
             report = amazon_intake(config, publish)
-        except Exception as exc:  # noqa: BLE001
+        except (Exception, SystemExit) as exc:  # noqa: BLE001
             failure = exc
             print(f'::error::Altas de Amazon fallidas ({type(exc).__name__}: {exc}); se descartan y siguen precios y portadas',
                   flush=True)
@@ -434,19 +530,37 @@ def refresh(*, publish=False):
     write_if_changed(ROOT / '.ci/reading-intake/publisher-report.json', report)
     print(json.dumps(report['stats'], ensure_ascii=True), flush=True)
     if not publish:
+        if amazon:
+            sinopsis_refresh(config, publish=False)
         return
     # Un fallo de precios o portadas (API caída, respuesta rara de un libro) no puede llevarse las altas: antes
     # tumbaba la carga antes de save_checkpoint y la noche se perdía. Se deshace solo lo escrito por el mercado.
     antes = git_estado.foto(ROOT, *SOURCE_PATHS)
     market_failure = None
+    MARKET_STATUS.clear()
     try:
         changed = market_refresh(config)
-    except Exception as exc:  # noqa: BLE001
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
         market_failure = exc
         print(f'::error::Precios y portadas fallidos ({type(exc).__name__}: {exc}); se deshacen y siguen las altas',
               flush=True)
         git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
         changed = False
+    if market_failure is None and MARKET_STATUS.get('precios') in PROVIDER_DOWN:
+        # refresh_offers no lanza si el proveedor cae: devuelve el estado. Cuenta como fase fallida (los grupos ya
+        # guardados se quedan, no se deshacen), para que ningún aviso diga que se publicaron los precios (CodeRabbit #1595).
+        market_failure = RuntimeError(f"proveedor de precios: {MARKET_STATUS['precios']}")
+    # Las altas de Amazon llegan sin sinopsis y `ingest` (que las completaba) no corre en esta ruta: fase propia, con
+    # la misma regla que el mercado (si falla, se deshace solo lo suyo). Entre el 17/11 y el 29/11 no corrió ninguna noche.
+    synopsis_failure = None
+    if amazon:
+        antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+        try:
+            changed = sinopsis_refresh(config, publish=True) or changed
+        except (Exception, SystemExit) as exc:  # noqa: BLE001
+            synopsis_failure = exc
+            print(f'::error::Sinopsis fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
+            git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
     follow_main()
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     saved = save_checkpoint(day)
@@ -455,12 +569,48 @@ def refresh(*, publish=False):
         # Solo ahora: los libros ya están a salvo en la rama de datos (o no había nada), así que la cola de
         # semillas puede avanzar sin perder ninguno si después falla la PR.
         estado.guardar(f'Estado de la ingesta {day}: {len(report["new_books"])} altas')
-    result = assemble(report, changed=changed, checkpoint=saved)
-    if failure:
-        raise RuntimeError('Las altas de Amazon fallaron; precios y portadas sí se publicaron') from failure
-    if market_failure:
-        raise RuntimeError('Precios y portadas fallaron; las altas sí se publicaron') from market_failure
+    aplazada = None
+    try:
+        result = assemble(report, changed=changed, checkpoint=saved)
+    except publisher.publication.PrAbierta as exc:
+        # La PR queda para la siguiente carga, pero los avisos de fallo y el rojo con las dos fases caídas siguen
+        # (CodeRabbit #1597): el reintento nocturno depende de ellos.
+        aplazada, result = exc, None
+    # R3-12 GPT (26/11): si fallan las dos, ninguna frase puede decir que la otra sí se publicó.
+    both = failure is not None and market_failure is not None
+    # Aplazada, nada está publicado todavía: los datos esperan en su rama o en la PR (CodeRabbit #1663).
+    degrade('altas de Amazon', failure, 'tampoco se renovaron precios' if both else 'precios y portadas '
+            + ('siguen guardados, pendientes de publicar' if aplazada else 'sí se publicaron'))
+    degrade('precios y portadas', market_failure, 'tampoco hubo altas' if both else 'las altas '
+            + ('siguen guardadas, pendientes de publicar' if aplazada else 'sí se publicaron'))
+    degrade('sinopsis', synopsis_failure, 'el resto de la carga siguió')
+    if both:
+        raise failure  # nada se publicó: en rojo para que entre el reintento (puede ser la red o el proveedor)
+    if aplazada:
+        raise aplazada
     return result
+
+
+def degrade(phase, exc, kept):
+    """Una fase que falló sin llevarse la otra: issue `fallo` por causa (una, no una por noche) y aviso en el job.
+
+    La carga sale en verde para que la cadena siga y el reintento no repita lo ya publicado."""
+    if exc is None:
+        return
+    cause = f'{type(exc).__name__}: {exc}'[:300]
+    text = f'Carga degradada: fallaron las {phase} ({cause}); {kept}.'
+    print(f'::error::{text}', flush=True)
+    summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a', encoding='utf-8') as fh:
+            fh.write(text + '\n')
+    run = publisher.publication.run_url()
+    trace = ''.join(traceback.format_exception(exc))[-3000:]
+    try:
+        open_issue(f'Carga degradada: {phase} ({type(exc).__name__})',
+                   f'{text}\n\nRun: {run}\n\n```\n{trace}\n```')
+    except Exception as issue_exc:  # noqa: BLE001 - R3-09 GPT (26/11): sin issue, el aviso queda en el log y el resumen
+        print(f'::warning::No se pudo abrir la issue de carga degradada: {type(issue_exc).__name__}: {issue_exc}', flush=True)
 
 
 INTAKE_PATHS = ('data', 'assets/reading-covers')
@@ -527,8 +677,47 @@ def amazon_intake(config, publish):
                                                                'regresion': bool(code)}}
 
 
+CATALOGO_MAXIMO = 90 * 1024 * 1024   # GitHub rechaza ficheros de 100 MB; las sinopsis no pueden dejar la carga sin push
+RESERVA_PUBLICAR = 120 * 60          # construir, CI de la PR (~75 min) y Pages caben después de la fase
+SINOPSIS_ENSAYO = 5
+
+
+def sinopsis_refresh(config, *, publish):
+    """Sinopsis de las fichas que no la tienen (todostuslibros y Google Books). Devuelve si cambió algún libro o el
+    registro de intentos. En prueba consulta unas pocas y no escribe: el ensayo comprueba la fase de verdad."""
+    path, state_path = ROOT / 'data/reading-catalogue.json', ROOT / 'data/reading-intake-state.json'
+    stats = {}
+    if path.stat().st_size >= CATALOGO_MAXIMO:
+        print('::warning::El catálogo roza el límite de GitHub por fichero: sin sinopsis nuevas', flush=True)
+        return False
+    books = read_json(path)
+    state = read_json(state_path, {'schema_version': 1, 'items': {}})
+    sin = [b for b in books['libros'] if not b.get('sinopsis_breve')]
+    limite = publisher.publication.limite_del_job()
+    if not publish:
+        config = {**config, 'max_ttl_synopsis': SINOPSIS_ENSAYO, 'max_google_synopsis': SINOPSIS_ENSAYO}
+    sinopsis_de_respaldo(books, state, config, datetime.now(ZoneInfo('Europe/Madrid')).date(), stats,
+                         parar=lambda: limite is not None and limite - time.monotonic() < RESERVA_PUBLICAR)
+    # Solo las recién puestas: no se toca el texto ya publicado de ningún otro libro.
+    for book in sin:
+        for field in ('sinopsis_breve', 'sinopsis_completa'):
+            if book.get(field):
+                book[field] = tidy_prose(book[field])
+    print('Sinopsis: ' + json.dumps(stats, ensure_ascii=True), flush=True)
+    write_if_changed(ROOT / '.ci/reading-intake/sinopsis-report.json', stats)
+    if not publish:
+        return False
+    changed = write_changed(path, books)
+    return write_changed(state_path, state) or changed
+
+
+PROVIDER_DOWN = ('provider_unavailable', 'pending_amazon_eligibility')
+MARKET_STATUS = {}  # estado del barrido de precios de la última market_refresh (refresh_offers no lanza)
+
+
 def market_refresh(config):
     """Valoraciones, formatos, portadas y precios: devuelve si cambió algún dato publicado."""
+    MARKET_STATUS.clear()
     # This runs DAILY, even when publishers have no new ISBNs.
     # Single writer and ONE generated PR for publisher + rating changes.
     market_path = ROOT / 'assets/reading-market.json'
@@ -604,6 +793,7 @@ def market_refresh(config):
         market,price_stats=refresh_offers(books,market,provider,tag,
                                          now,sweep_days=int(amazon_config.get('sweep_days',7)),
                                          cover=lambda book,url:swap_cover(book,ROOT,url,fetch_amazon_image,cover_bytes,now.date().isoformat()))
+        MARKET_STATUS['precios']=price_stats.get('status')
         write_if_changed(ROOT/'.ci/reading-intake/prices-report.json',price_stats)
         print('Precios Amazon: '+json.dumps(price_stats,ensure_ascii=True),flush=True)
         changed_ratings=write_changed(ROOT/'data/reading-catalogue.json',books) or changed_ratings
@@ -700,6 +890,15 @@ def data_contract_failures():
     return failures
 
 
+def entradas(quarantined, ids):
+    """Lo que la cuarentena dice de esos libros, comparable entre vueltas del bucle de assemble().
+
+    Sin los contadores: apply() suma un intento cada vez que la llama, también dentro de la misma noche."""
+    ids, contadores = set(ids), {'intentos', 'ultimo_intento'}
+    return sorted(json.dumps({k: v for k, v in h.items() if k not in contadores}, sort_keys=True, ensure_ascii=False,
+                             default=str) for h in quarantined if h['libro']['id'] in ids)
+
+
 def drop_orphan_pages(quarantined):
     """La página de un libro nuevo apartado ya se generó y registró: el builder no borra, así que se quita aquí."""
     live = {b['slug'] for b in read_json(ROOT / reading_quarantine.CATALOGUE)['libros']}
@@ -722,9 +921,12 @@ def drop_orphan_pages(quarantined):
 def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido."""
     changed_ratings = changed
+    guardado = checkpoint or source
+    exigir_tiempo(guardado)
     # Un libro que incumple el contrato sale del lote (o vuelve a su versión publicada) en vez de pararlo.
     held_path = ROOT / reading_quarantine.QUARANTINE
     held_before = {h['libro']['id'] for h in read_json(held_path)['libros']} if held_path.exists() else set()
+    cover_store.reconcile_local(ROOT)
     quarantined = reading_quarantine.apply(ROOT)
     # Una regla corregida libera libros apartados: eso también se publica, aunque no haya novedades.
     released = held_before - {h['libro']['id'] for h in quarantined}
@@ -755,33 +957,57 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # contrato, como la fecha del barrido de precios) sin arreglar el motivo; revertirlo lo deja idéntico a su
     # versión publicada, y esa segunda ronda es la que la cuarentena por fin puede apartar de verdad (isolate()
     # la retira). Solo para si, además de repetirse, la cuarentena no mueve nada (como hacía antes de verificar).
+    vuelta = 0.0
     while True:
+        exigir_tiempo(guardado, vuelta)  # también en la primera: construir las páginas y los feeds ya gastó tiempo
+        inicio = time.monotonic()
         # Misma cadena que rebase-regenerando y merge-main (scripts/materializar_generados.py).
         materializar.construir(ROOT, antes_de_indexar=registrar)
         materializar.comprobar(ROOT, assets=False)
         # Solo los contratos de datos: el código ya lo probó la batería completa del Required merge gate en main.
         failures = data_contract_failures()
+        vuelta = time.monotonic() - inicio
         if not failures:
             break
-        named = reading_quarantine.flagged_books(failures, read_json(ROOT / reading_quarantine.CATALOGUE))
-        if named is None:
-            raise RuntimeError('check-reading-data falló en contratos que no nombran ningún libro: '
-                               + '; '.join(f['test'] for f in failures)[:600])
+        named, unattributed = reading_quarantine.split_flagged(failures, read_json(ROOT / reading_quarantine.CATALOGUE))
+        if not named:
+            raise ReglaRota('regla: contratos sin libro', 'check-reading-data falló en contratos que no nombran ningún libro: '
+                               + '; '.join(f['test'] for f in unattributed)[:600])
+        if unattributed:
+            # Se apartan primero los nombrados y se repite: el fallo sin libro suele ser consecuencia de ellos.
+            print('Contratos sin libro (se reintentan tras apartar los nombrados): '
+                  + '; '.join(f['test'] for f in unattributed)[:600], flush=True)
         repeated = set(named) <= set(flagged)
         flagged.update(named)
+        antes = entradas(quarantined, named)
         quarantined = reading_quarantine.apply(ROOT, flagged=flagged)
         # No basta con que la cuarentena mueva algo: puede estar moviendo libros de noches anteriores sin
-        # relación con los que se repiten aquí. Solo cuenta como avance si toca a los propios repetidos.
-        if repeated and not ({h['libro']['id'] for h in quarantined} & set(named)):
-            raise RuntimeError('check-reading-data falló en contratos que no se resuelven apartando libros: '
+        # relación con los que se repiten aquí. Ni basta con que los repetidos estén en ella: si ya lo estaban
+        # igual en la vuelta anterior, nada cambió y la siguiente vuelta sería idéntica hasta el timeout del job
+        # (R3-08 GPT, 25/11). Solo es avance que cambie la entrada de algún repetido (revertido → retirado, 16/11).
+        if repeated and entradas(quarantined, named) == antes:
+            raise ReglaRota('regla: contratos sin resolver', 'check-reading-data falló en contratos que no se resuelven apartando libros: '
                                + '; '.join(f['test'] for f in failures)[:600])
         released = held_before - {h['libro']['id'] for h in quarantined}
         drop_orphan_pages(quarantined)
+        guardar_apartados(checkpoint)
     quarantine_alert(report, quarantined)
     command('git', 'diff', '--check')
     paths = git_estado.rutas(ROOT)
-    if not paths or any(not publisher.allowed_path(p) for p in paths):
-        raise ValueError('Cambios fuera de los artefactos permitidos: ' + str([p for p in paths if not publisher.allowed_path(p)]))
+    if not paths:
+        # 2/12 (run 46766376883): un punto de guardado recuperado con 0 libros nuevos (todo ya en main o apartado)
+        # llegaba aquí sin diferencias y caía con «Cambios fuera de los artefactos permitidos: []»; la noche quedaba
+        # en rojo y el punto de guardado se recuperaba otra vez cada noche. Sin diferencias no hay nada que publicar.
+        print('Sin cambios frente a main tras reconstruir: no se abre PR' + (f'; se descarta {checkpoint}' if checkpoint else ''),
+              flush=True)
+        if replaced:
+            publisher.close_proposal(replaced, 'Reconstruida sobre el main actual no cambia nada: sus datos ya están en main. '
+                                     f'Se conserva la rama `{source}`.')
+        drop_checkpoint(checkpoint)
+        return
+    outside = [p for p in paths if not publisher.allowed_path(p)]
+    if outside:
+        raise ReglaRota('regla: rutas no permitidas', 'Cambios fuera de los artefactos permitidos: ' + str(outside))
     git_estado.preparar(ROOT, paths)
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     branch = publisher.publication.fresh_branch('automation/reading-catalogue-' + day + '-', cwd=ROOT)
@@ -811,6 +1037,11 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     drop_checkpoint(checkpoint)
 
 
+def firma_validacion(exc):
+    """Firma estructurada de un fallo de validación para el libro de la noche: regla y libro, nunca el texto."""
+    return f'validación: {getattr(exc, "regla", None) or "regla sin nombre"} · {getattr(exc, "libro", None) or "sin libro"}'
+
+
 def main(publish):
     try:
         refresh(publish=publish)
@@ -818,6 +1049,23 @@ def main(publish):
         # The stale bot PR is closed and regenerated by the next invocation.
         print(exc, flush=True)
         sys.exit(publisher.publication.STALE_EXIT_CODE)
+    except MontajeAplazado as exc:
+        print(f'::warning::{exc}; se aplaza a la siguiente carga (los datos siguen guardados)', flush=True)
+        chain_report(0, traslado_aplazado=exc.origen)
+    except publisher.publication.PrAbierta as exc:
+        # La PR de datos sigue abierta con su CI en marcha: la reanuda la siguiente carga. Se conserva el punto de
+        # guardado, así la cadena nocturna sigue (checkpoints_restantes) y la reanudación fusiona sin volver a consultar.
+        print(f'::warning::{exc}; la siguiente carga reanuda la PR', flush=True)
+        chain_report(0, pr_abierta=str(exc))
+    except reading_quarantine.build.ValidationError as exc:
+        # Una regla del catálogo que llega hasta aquí no se arregla repitiendo la carga: con el mismo código y el mismo
+        # punto de guardado da lo mismo (1/12: tres cargas seguidas en 7 min con `portada corrupta`, noche agotada con
+        # MAX_FALLIDOS y 900 libros sin publicar). La firma sale de los atributos del error, no de su texto.
+        publisher.publication.anotar_fallo([firma_validacion(exc)])
+        raise
+    except ReglaRota as exc:
+        publisher.publication.anotar_fallo([exc.firma])
+        raise
 
 
 if __name__ == '__main__':
