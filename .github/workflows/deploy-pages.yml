@@ -181,7 +181,12 @@ jobs:
       # valida siempre (avisa al acercarse al tope de ficheros por Worker); solo se despliega con el token.
       # Mientras el plan diga bloqueante=false (host piloto, noindex), un fallo avisa y no frena Pages.
       - name: Split artifact for Cloudflare Workers
-        run: python scripts/reparto_workers.py repartir --dist .preview-dist --out "$RUNNER_TEMP/workers"
+        run: |
+          python scripts/reparto_workers.py repartir --dist .preview-dist --out "$RUNNER_TEMP/workers"
+          # Plan replanificado en el despliegue (el catálogo creció): queda en el resumen para versionarlo.
+          if [ -f "$RUNNER_TEMP/workers/plan.json" ]; then
+            { echo '### Plan de Workers replanificado'; echo '```json'; cat "$RUNNER_TEMP/workers/plan.json"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Deploy split artifact to Cloudflare Workers
         timeout-minutes: 20

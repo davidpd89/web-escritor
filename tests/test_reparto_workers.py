@@ -122,6 +122,35 @@ class Repartir(unittest.TestCase):
             self.assertTrue((out / 'frag-01/dist/404.html').exists())
 
 
+class ReplanAutomatico(unittest.TestCase):
+    def test_outgrown_plan_is_replanned_instead_of_silently_skipping_the_mirror(self):
+        # r25 (02/12): el catálogo crece cada noche; con el plan versionado corto, repartir no escribía nada.
+        slugs = ['abeja', 'ana', 'arco', 'boca', 'bruma', 'cielo', 'coraline', 'duna', 'eco', 'faro']
+        with tempfile.TemporaryDirectory() as tmp:
+            dist, out = Path(tmp) / 'dist', Path(tmp) / 'out'
+            for rel in sitio(slugs):
+                (dist / rel).parent.mkdir(parents=True, exist_ok=True)
+                (dist / rel).write_text(rel, encoding='utf-8')
+            asignacion, errores, avisos = rw.repartir(dist, out, dict(BASE))
+            self.assertEqual(errores, [])
+            self.assertIn('replanificado', avisos[0])
+            nuevo = json.loads((out / 'plan.json').read_text(encoding='utf-8'))
+            self.assertTrue(nuevo['fragmentos'])
+            self.assertTrue((out / 'reparto.json').exists())
+            for w, rels in asignacion.items():
+                self.assertLessEqual(len(rels), BASE['umbral_ficheros'], w)
+
+    def test_plan_that_fits_is_kept_and_no_plan_file_is_written(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dist, out = Path(tmp) / 'dist', Path(tmp) / 'out'
+            for rel in sitio(['ana']):
+                (dist / rel).parent.mkdir(parents=True, exist_ok=True)
+                (dist / rel).write_text(rel, encoding='utf-8')
+            _, errores, avisos = rw.repartir(dist, out, dict(BASE))
+            self.assertEqual((errores, avisos), ([], []))
+            self.assertFalse((out / 'plan.json').exists())
+
+
 class SincronizarRutas(unittest.TestCase):
     def test_moves_creates_and_deletes_only_routes_of_its_host(self):
         llamadas = []

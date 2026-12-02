@@ -202,10 +202,26 @@ def _enlazar(origen, destino):
         shutil.copyfile(origen, destino)
 
 
+def _pasa_umbral(plan, asignacion):
+    return any(len(rels) + (1 if w != plan['nucleo'] else 0) > plan['umbral_ficheros'] for w, rels in asignacion.items())
+
+
 def repartir(dist, out, plan):
+    """Si algún Worker pasa del umbral, replanifica en memoria antes de comprobar: el catálogo crece cada noche y
+    un plan versionado que se queda corto dejaba el espejo sin actualizar en silencio (r25, 02/12). Los nombres van
+    por contenido y `desplegar` borra los huérfanos, así que el plan nuevo se despliega sin hueco; queda en
+    `<out>/plan.json` para versionarlo."""
     dist, out = Path(dist), Path(out)
-    asignacion = asignar(ficheros(dist), plan)
+    rels = ficheros(dist)
+    asignacion = asignar(rels, plan)
+    replan = None
+    if _pasa_umbral(plan, asignacion):
+        replan = planificar(rels, plan)
+        asignacion, plan = asignar(rels, replan), replan
     errores, avisos = comprobar(plan, asignacion, dist)
+    if replan is not None:
+        avisos.insert(0, f'Plan replanificado en el despliegue ({len(replan["fragmentos"])} fragmentos); '
+                         'versionar `plan.json` del artefacto en config/workers-reparto.json')
     if errores:
         return asignacion, errores, avisos
     if out.exists():
@@ -232,6 +248,8 @@ def repartir(dist, out, plan):
                'muestras': {w: next((r for r in rels if r.endswith('/index.html')), rels[0] if rels else None)
                             for w, rels in asignacion.items()}}
     (out / 'reparto.json').write_text(json.dumps(resumen, indent=2, ensure_ascii=False), encoding='utf-8')
+    if replan is not None:
+        (out / 'plan.json').write_text(json.dumps(replan, indent=2, ensure_ascii=False) + chr(10), encoding='utf-8')
     return asignacion, errores, avisos
 
 
