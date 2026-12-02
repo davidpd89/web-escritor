@@ -407,15 +407,32 @@ def seed_order(queue, isbns, day):
     return [isbn for *_, isbn in sorted(dated)] + [isbn for _, isbn in sorted(undated, reverse=True)]
 
 
+ILEGIBLE = object()   # marca de una línea JSONL que no se pudo decodificar ni leer
+
+
+def lineas_jsonl(path):
+    """(número, objeto o ILEGIBLE) de cada línea no vacía de un JSONL escrito en modo añadir.
+
+    Se lee en binario y cada línea se decodifica dentro de su propio try (r22, 02/12): un corte a mitad de un
+    carácter de varios bytes (la «ñ» son dos) dejaba UTF-8 truncado y `read_text` lanzaba antes de llegar al
+    try por línea, tumbando la fase entera por una sola línea rota."""
+    with open(path, 'rb') as fh:
+        for number, raw_line in enumerate(fh, 1):
+            if not raw_line.strip():
+                continue
+            try:
+                yield number, json.loads(raw_line.decode('utf-8'))
+            except ValueError:   # UnicodeDecodeError y JSONDecodeError son ValueError
+                yield number, ILEGIBLE
+
+
 def discarded_isbns():
     if not discarded_path().exists():
         return set()
     out = set()
-    for line in discarded_path().read_text(encoding='utf-8').splitlines():
-        try:
-            out.add(json.loads(line).get('isbn13'))
-        except (ValueError, AttributeError):
-            continue
+    for _, entry in lineas_jsonl(discarded_path()):
+        if isinstance(entry, dict):
+            out.add(entry.get('isbn13'))
     return out - {None}
 
 
@@ -1371,12 +1388,8 @@ def transformar(day, catalogue, write_pending=True):
     # Casos 17 y 18 de la ronda 2 GPT (25/11): el raw se escribe en modo añadir y un corte a mitad de línea dejaba
     # un JSON partido que tumbaba la fase entera; un item sin ASIN se juntaba con los demás bajo la clave None.
     # Lo ilegible y lo que no trae ASIN se anota como fallo y se sigue.
-    for number, line in enumerate(raw.read_text(encoding='utf-8').splitlines(), 1):
-        if not line.strip():
-            continue
-        try:
-            entry = json.loads(line)
-        except ValueError:
+    for number, entry in lineas_jsonl(raw):
+        if entry is ILEGIBLE:
             failures.append({'fase': 'transformar', 'motivo': f'línea {number} del raw ilegible'})
             continue
         asin = amazon_dict(entry.get('item') if isinstance(entry, dict) else None).get('asin')

@@ -16,6 +16,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))   # importable con importlib desde tests/
+import git_estado  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 
 # Salidas de los builders. Los datos (data/**, assets/reading-covers/**) NO están aquí: un conflicto en ellos es real.
@@ -63,7 +66,7 @@ def registrar_rutas_nuevas(root: Path = ROOT) -> list[str]:
                             cwd=root, capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
     nuevas = [p for p in nuevas if p.endswith('.html')]
     if nuevas:
-        subprocess.run(['git', 'add', '--intent-to-add', '--', *nuevas], cwd=root, check=True)
+        git_estado.registrar_intencion(root, nuevas)   # por stdin: decenas de miles de rutas no dan E2BIG
     return nuevas
 
 

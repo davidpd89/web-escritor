@@ -29,7 +29,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from git_estado import en_commit
+from git_estado import en_commit, quitar_del_indice
 from reading_intake_fetch import write_if_changed
 from reading_ratings_refresh import write_changed
 
@@ -495,7 +495,7 @@ def drop_retired_pages(data, root):
     """Quita del árbol y del índice de git las páginas de retired_pages. Devuelve las rutas quitadas."""
     pages = retired_pages(data, root)
     if pages:
-        subprocess.run(['git', 'rm', '-q', '--cached', '--ignore-unmatch', '--', *pages], cwd=root, check=False)
+        quitar_del_indice(root, pages)   # por stdin: miles de fichas retiradas no rozan el límite de argv
         for page in pages:
             (root / page).unlink(missing_ok=True)
     return pages
