@@ -1,49 +1,49 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T10:14:37Z",
+  "generated_at": "2026-12-02T16:16:23Z",
   "networks": [
     {
       "id": "bluesky",
       "profile_url": "https://bsky.app/profile/davidportoescritor.bsky.social",
-      "followers": 5544,
-      "observed_at": "2026-12-02T10:14:37Z",
-      "valid_until": "2026-12-04T10:14:37Z",
+      "followers": 5548,
+      "observed_at": "2026-12-02T16:16:23Z",
+      "valid_until": "2026-12-04T16:16:23Z",
       "source": "bluesky-public-appview",
       "status": "ok"
     },
     {
       "id": "mastodon",
       "profile_url": "https://mastodon.social/@davidportodiaz",
-      "followers": 1642,
-      "observed_at": "2026-12-02T10:14:37Z",
-      "valid_until": "2026-12-04T10:14:37Z",
+      "followers": 1646,
+      "observed_at": "2026-12-02T16:16:23Z",
+      "valid_until": "2026-12-04T16:16:23Z",
       "source": "mastodon-public-search",
       "status": "ok"
     },
     {
       "id": "threads",
       "profile_url": "https://www.threads.com/@davidportodiaz",
-      "followers": 1068,
-      "observed_at": "2026-12-02T10:14:37Z",
-      "valid_until": "2026-12-04T10:14:37Z",
-      "source": "threads-public-profile",
-      "status": "ok"
+      "followers": null,
+      "observed_at": null,
+      "valid_until": null,
+      "source": null,
+      "status": "pending"
     },
     {
       "id": "instagram",
       "profile_url": "https://www.instagram.com/davidportodiaz/",
-      "followers": 3214,
-      "observed_at": "2026-12-02T10:14:37Z",
-      "valid_until": "2026-12-04T10:14:37Z",
+      "followers": 3224,
+      "observed_at": "2026-12-02T16:16:23Z",
+      "valid_until": "2026-12-04T16:16:23Z",
       "source": "instagram-public-profile",
       "status": "ok"
     },
     {
       "id": "tiktok",
       "profile_url": "https://www.tiktok.com/@davidportoescritor",
-      "followers": 2216,
-      "observed_at": "2026-12-02T10:14:37Z",
-      "valid_until": "2026-12-04T10:14:37Z",
+      "followers": 2234,
+      "observed_at": "2026-12-02T16:16:23Z",
+      "valid_until": "2026-12-04T16:16:23Z",
       "source": "tiktok-public-profile",
       "status": "ok"
     },
@@ -51,17 +51,17 @@
       "id": "pinterest",
       "profile_url": "https://www.pinterest.com/davidportodiaz/",
       "followers": 8,
-      "observed_at": "2026-12-02T10:14:37Z",
-      "valid_until": "2026-12-04T10:14:37Z",
+      "observed_at": "2026-12-02T16:16:23Z",
+      "valid_until": "2026-12-04T16:16:23Z",
       "source": "pinterest-public-profile",
       "status": "ok"
     },
     {
       "id": "facebook",
       "profile_url": "https://www.facebook.com/profile.php?id=61590793667301",
-      "followers": 593,
-      "observed_at": "2026-12-02T10:14:37Z",
-      "valid_until": "2026-12-04T10:14:37Z",
+      "followers": 595,
+      "observed_at": "2026-12-02T16:16:23Z",
+      "valid_until": "2026-12-04T16:16:23Z",
       "source": "facebook-public-profile",
       "status": "ok"
     },
@@ -76,9 +76,9 @@
     }
   ],
   "totals": {
-    "follower_relationships": 14285,
-    "valid_until": "2026-12-04T10:14:37Z",
-    "coverage": 7,
+    "follower_relationships": 13255,
+    "valid_until": "2026-12-04T16:16:23Z",
+    "coverage": 6,
     "eligible": 8,
     "label": "Seguidores sumados en redes con datos vigentes (no personas únicas)"
   }
