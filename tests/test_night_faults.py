@@ -87,6 +87,16 @@ class RunnerMuertoTrasElCheckpoint(unittest.TestCase):
         pasos = self.noche(report={'new_books': [], 'updated_books': [], 'stats': {}})
         self.assertEqual(pasos, ['borrar'])
 
+    def test_recuperado_sin_diferencias_termina_limpio(self):
+        """2/12 (run 46766376883): un checkpoint recuperado con 0 libros (changed=True) se reconstruía sin ninguna
+        diferencia frente a main y caía con «Cambios fuera de los artefactos permitidos: []». Sin diferencias: se
+        descarta el punto de guardado sin push ni PR, y sin error."""
+        pasos = self.noche(rutas=())
+        self.assertNotIn('push', pasos)
+        self.assertNotIn('pr', pasos)
+        self.assertEqual(pasos[-1], 'borrar')
+        self.assertEqual(pasos.count('borrar'), 1)
+
     def test_cambios_fuera_de_lo_permitido_paran_sin_borrar(self):
         with self.assertRaises(ValueError):
             self.noche(rutas=('scripts/otra-cosa.py',))

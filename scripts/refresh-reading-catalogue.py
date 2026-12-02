@@ -983,8 +983,20 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     quarantine_alert(report, quarantined)
     command('git', 'diff', '--check')
     paths = git_estado.rutas(ROOT)
-    if not paths or any(not publisher.allowed_path(p) for p in paths):
-        raise ValueError('Cambios fuera de los artefactos permitidos: ' + str([p for p in paths if not publisher.allowed_path(p)]))
+    if not paths:
+        # 2/12 (run 46766376883): un punto de guardado recuperado con 0 libros nuevos (todo ya en main o apartado)
+        # llegaba aquí sin diferencias y caía con «Cambios fuera de los artefactos permitidos: []»; la noche quedaba
+        # en rojo y el punto de guardado se recuperaba otra vez cada noche. Sin diferencias no hay nada que publicar.
+        print('Sin cambios frente a main tras reconstruir: no se abre PR' + (f'; se descarta {checkpoint}' if checkpoint else ''),
+              flush=True)
+        if replaced:
+            publisher.close_proposal(replaced, 'Reconstruida sobre el main actual no cambia nada: sus datos ya están en main. '
+                                     f'Se conserva la rama `{source}`.')
+        drop_checkpoint(checkpoint)
+        return
+    outside = [p for p in paths if not publisher.allowed_path(p)]
+    if outside:
+        raise ValueError('Cambios fuera de los artefactos permitidos: ' + str(outside))
     git_estado.preparar(ROOT, paths)
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     branch = publisher.publication.fresh_branch('automation/reading-catalogue-' + day + '-', cwd=ROOT)
