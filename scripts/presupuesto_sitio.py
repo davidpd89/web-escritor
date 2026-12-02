@@ -178,6 +178,17 @@ def cupo_de_hoy(work, day, libros_ahora, primario=None):
     return cupo
 
 
+def motivo_sin_cupo(work, day, libros_ahora, primario=None):
+    """Por qué hoy no caben altas: 'tope' (READING_TOPE_ALTAS_DIA alcanzado, decisión propia, no es sitio lleno),
+    'sin-medida' o 'espacio'. Solo 'espacio' y 'sin-medida' piden el corte a Workers."""
+    tope, hechas = tope_dia(), _ledger(work).get(day, 0)
+    if tope is not None and hechas >= tope:
+        return 'tope'
+    if workers_primario() if primario is None else primario:
+        return 'tope'
+    return 'espacio' if ultima_medida() else 'sin-medida'
+
+
 def anotar(work, day, altas):
     """Suma las altas de la noche; guarda solo los últimos 14 días.
 

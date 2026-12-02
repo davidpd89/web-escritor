@@ -222,8 +222,20 @@ class WorkersPrimario(unittest.TestCase):
             self.assertFalse(ps.workers_primario(roto))
             self.assertFalse(ps.workers_primario(Path(tmp) / 'no-existe.json'))
 
-    def test_repo_plan_is_still_pilot(self):
-        self.assertFalse(ps.workers_primario())
+    def test_repo_plan_reads_without_error(self):
+        # El corte del apex cambia solo config/workers-reparto.json: el test acepta piloto y primario.
+        self.assertIsInstance(ps.workers_primario(), bool)
+
+    def test_zero_quota_cause_tells_tope_from_full_site(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(ps.os.environ, {'READING_TOPE_ALTAS_DIA': '50'}):
+            ps.anotar(tmp, '2026-12-02', 50)
+            self.assertEqual(ps.motivo_sin_cupo(tmp, '2026-12-02', 1, primario=False), 'tope')
+            self.assertEqual(ps.motivo_sin_cupo(tmp, '2026-12-02', 1, primario=True), 'tope')
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(ps.os.environ, {'READING_TOPE_ALTAS_DIA': ''}):
+            with patch.object(ps, 'ultima_medida', return_value={'mb': 999}):
+                self.assertEqual(ps.motivo_sin_cupo(tmp, '2026-12-02', 1, primario=False), 'espacio')
+            with patch.object(ps, 'ultima_medida', return_value=None):
+                self.assertEqual(ps.motivo_sin_cupo(tmp, '2026-12-02', 1, primario=False), 'sin-medida')
 
     def test_primary_has_no_space_brake_and_never_asks_for_a_measurement(self):
         with tempfile.TemporaryDirectory() as tmp,                 patch.object(ps, 'ultima_medida', side_effect=AssertionError('no debe medir')),                 patch.dict(ps.os.environ, {'READING_TOPE_ALTAS_DIA': ''}):

@@ -659,9 +659,14 @@ def amazon_intake(config, publish):
         libros_ahora = presupuesto.publicados(json.loads(catalogue_path.read_bytes()))
         altas = min(altas, presupuesto.cupo_de_hoy(estado.WORK, day, libros_ahora))
         if altas <= 0:
-            sin_altas_por_espacio(day)
+            motivo = presupuesto.motivo_sin_cupo(estado.WORK, day, libros_ahora)
+            if motivo == 'tope':
+                # Tope diario propio ya alcanzado: no es sitio lleno ni pide migrar.
+                print(f'::notice::Sin altas el {day}: tope diario READING_TOPE_ALTAS_DIA alcanzado.', flush=True)
+            else:
+                sin_altas_por_espacio(day)
             return {'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': 'amazon_catalogo',
-                                                                   'degradada': 'presupuesto'}}
+                                                                   'degradada': 'tope' if motivo == 'tope' else 'presupuesto'}}
     # La prueba solo comprueba credenciales y fuentes con unas pocas peticiones: ni transforma ni gasta cuota.
     phase, requests = ('todo', int(settings.get('peticiones', 600))) if publish else ('descargar', 20)
     import catalogo_amazon
