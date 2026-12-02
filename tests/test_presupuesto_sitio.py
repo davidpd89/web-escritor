@@ -179,7 +179,11 @@ class CargaSinPresupuesto(unittest.TestCase):
         return report, calls, ledger
 
     def test_zero_budget_skips_new_books_and_ends_degraded_not_failed(self):
-        report, calls, _ = self.run_intake(0)
+        with patch.object(refresh, 'open_issue') as issue:
+            report, calls, _ = self.run_intake(0)
+        # No en silencio (27/11-02/12 pasó noches sin altas sin que nadie lo viera), pero sin despertar al reparador.
+        issue.assert_called_once()
+        self.assertEqual(issue.call_args.kwargs.get('label'), 'aviso-carga')
         self.assertEqual(calls, [])
         self.assertEqual(report['stats']['accepted'], 0)
         self.assertEqual(report['stats']['degradada'], 'presupuesto')
@@ -194,6 +198,60 @@ class CargaSinPresupuesto(unittest.TestCase):
 
     def test_ledger_is_persisted_with_the_load_state(self):
         self.assertIn(ps.LEDGER, refresh.estado.FILES)
+
+
+class WorkersPrimario(unittest.TestCase):
+    """Tras el corte del apex los Workers sirven el dominio: el 1 GB de Pages ya no frena ni la carga ni el despliegue."""
+
+    def _plan(self, tmp, **campos):
+        plan = {'host': 'piloto.davidportodiaz.com', 'zona': 'davidportodiaz.com', 'bloqueante': False}
+        plan.update(campos)
+        path = Path(tmp) / 'plan.json'
+        path.write_text(json.dumps(plan), encoding='utf-8')
+        return path
+
+    def test_only_apex_host_and_blocking_plan_is_primary(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertFalse(ps.workers_primario(self._plan(tmp)))
+            self.assertFalse(ps.workers_primario(self._plan(tmp, host='davidportodiaz.com')))
+            self.assertFalse(ps.workers_primario(self._plan(tmp, bloqueante=True)))
+            self.assertTrue(ps.workers_primario(self._plan(tmp, host='davidportodiaz.com', bloqueante=True)))
+            self.assertFalse(ps.workers_primario(self._plan(tmp, host='davidportodiaz.com', bloqueante='true')))
+            roto = Path(tmp) / 'roto.json'
+            roto.write_text('{', encoding='utf-8')
+            self.assertFalse(ps.workers_primario(roto))
+            self.assertFalse(ps.workers_primario(Path(tmp) / 'no-existe.json'))
+
+    def test_repo_plan_is_still_pilot(self):
+        self.assertFalse(ps.workers_primario())
+
+    def test_primary_has_no_space_brake_and_never_asks_for_a_measurement(self):
+        with tempfile.TemporaryDirectory() as tmp,                 patch.object(ps, 'ultima_medida', side_effect=AssertionError('no debe medir')),                 patch.dict(ps.os.environ, {'READING_TOPE_ALTAS_DIA': ''}):
+            self.assertEqual(ps.cupo_de_hoy(tmp, '2026-12-02', 99999, primario=True), ps.SIN_FRENO)
+
+    def test_primary_still_honours_the_optional_daily_tope(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(ps.os.environ, {'READING_TOPE_ALTAS_DIA': '300'}):
+            ps.anotar(tmp, '2026-12-02', 120)
+            self.assertEqual(ps.cupo_de_hoy(tmp, '2026-12-02', 1, primario=True), 180)
+
+    def test_pages_mode_still_brakes_on_space(self):
+        medida = {'bytes': 881 * MB, 'libros': 17291, 'coste_por_libro': 53430}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(ps, 'ultima_medida', return_value=medida),                 patch.dict(ps.os.environ, {'READING_TOPE_ALTAS_DIA': ''}):
+            self.assertEqual(ps.cupo_de_hoy(tmp, '2026-12-02', 17291, primario=False), 0)
+
+    def test_medir_does_not_fail_over_900_mb_when_primary(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            dist = Path(tmp) / 'dist'
+            dist.mkdir()
+            (dist / 'index.html').write_bytes(b'x' * 2048)
+            catalogo = Path(tmp) / 'cat.json'
+            catalogo.write_text(json.dumps({'libros': [{'estado': 'publicado'}]}), encoding='utf-8')
+            args = ['medir', '--dist', str(dist), '--catalogo', str(catalogo), '--out', str(Path(tmp) / 'm.json'),
+                    '--max-mb', '0']
+            with patch.object(ps, 'workers_primario', return_value=False):
+                self.assertEqual(ps.main(args), 1)
+            with patch.object(ps, 'workers_primario', return_value=True):
+                self.assertEqual(ps.main(args), 0)
 
 
 if __name__ == '__main__':

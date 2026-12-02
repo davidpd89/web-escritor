@@ -56,10 +56,10 @@ fallar el despliegue y el humo. Así, el corte se hace cambiando el plan.
    núcleo crea su propio registro.
 3. Cambia `www`: quita el CNAME a `davidpd89.github.io`, crea un registro proxied (por ejemplo,
    `AAAA 100::`) y añade una Redirect Rule `www` → apex 301 que conserve la ruta y la query.
-4. En `deploy-pages.yml`, quita `continue-on-error` del paso «Deploy split artifact» y del humo de Workers.
-   Para que Workers no dependa de Pages, quita el corte de >900 MB del paso de presupuesto y añade
-   `continue-on-error` a los pasos que suben y despliegan Pages, que pasarán de 1 GB. Sube el freno de espacio
-   de la carga.
+4. Nada más que tocar: con `host` igual a `zona` y `bloqueante: true`, `deploy-pages.yml` (paso «Hosting
+   primario») hace que Workers bloquee y Pages pase a respaldo sin freno, y `presupuesto_sitio.py` deja de fallar
+   por 900 MB y quita el freno de espacio de la carga (02/12). Si un Worker pasa de `maximo_ficheros`, `repartir`
+   replanifica ese despliegue y avisa para versionar el plan.
 5. Comprueba el humo con `SITE_BASE_URL=https://davidportodiaz.com`, mira las cabeceras sin `noindex` y
    revisa Search Console.
 
@@ -69,6 +69,6 @@ fallar el despliegue y el humo. Así, el corte se hace cambiando el plan.
 - Tras el corte: repón los registros A del apex a GitHub Pages (185.199.108-111.153) y el CNAME de `www`,
   quita el dominio personalizado del Worker núcleo y **borra las rutas `davidportodiaz.com/*` de los
   fragmentos** (dash → Workers Routes); si el apex queda proxied, esos prefijos seguirían sirviéndose desde
-  los Workers. Devuelve el plan al piloto (`host`, `noindex: true`, `bloqueante: false`) y repón `continue-on-error` en los pasos
-  de Workers, para que un fallo del espejo no vuelva a bloquear Pages. Con el apex otra vez en Pages vuelve a aplicar el límite de
+  los Workers. Devuelve el plan al piloto (`host`, `noindex: true`, `bloqueante: false`): el workflow vuelve solo a Pages
+  primario y Workers espejo. Con el apex otra vez en Pages vuelve a aplicar el límite de
   1 GB.

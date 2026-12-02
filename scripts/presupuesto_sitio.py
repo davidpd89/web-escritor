@@ -10,6 +10,11 @@ Con las portadas en el almacén el freno que importa es el espacio medido: un to
 encontrados esperando mientras sobraban 400 MB (27/11). Queda como opción: READING_TOPE_ALTAS_DIA=N; vacío o 0 = sin
 tope.
 
+Tras el corte del apex (docs/CLOUDFLARE-WORKERS-REPARTO.md) el dominio lo sirven los Workers, que no tienen tope de
+tamaño total: el límite es de ficheros por Worker y lo reparte `reparto_workers.py`. Entonces ni el despliegue falla
+por pasar de 900 MB ni la carga frena por espacio (02/12: con 881 MB la carga llevaba noches con cupo 0 sin fallar).
+El corte lo marca el propio plan (`host` igual a `zona` y `bloqueante`), así basta un cambio de configuración.
+
     python scripts/presupuesto_sitio.py medir --dist .preview-dist --out presupuesto-sitio.json
 """
 import argparse
@@ -28,6 +33,18 @@ MAX_MB = 900        # el despliegue falla por encima
 FRENO_MB = 850      # la carga deja de dar altas por encima
 LEDGER = 'altas-por-dia.json'  # en el estado de la carga (catalogo_estado.FILES)
 ARTEFACTO = 'presupuesto-sitio'
+PLAN_WORKERS = ROOT / 'config' / 'workers-reparto.json'
+SIN_FRENO = 10 ** 9  # cupo cuando el espacio no limita (Workers primario)
+
+
+def workers_primario(plan_path=PLAN_WORKERS):
+    """True si el dominio propio lo sirven los Workers (corte del apex hecho). Un plan ilegible = Pages manda."""
+    try:
+        plan = json.loads(Path(plan_path).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return False
+    return (isinstance(plan, dict) and bool(plan.get('host')) and plan.get('host') == plan.get('zona')
+            and plan.get('bloqueante') is True)
 
 
 def publicados(catalogo):
@@ -140,7 +157,13 @@ def _ledger(work):
     return {dia: n for dia, n in datos.items() if isinstance(n, int) and not isinstance(n, bool) and n >= 0}
 
 
-def cupo_de_hoy(work, day, libros_ahora):
+def cupo_de_hoy(work, day, libros_ahora, primario=None):
+    if workers_primario() if primario is None else primario:
+        tope, hechas = tope_dia(), _ledger(work).get(day, 0)
+        cupo = SIN_FRENO if tope is None else max(0, tope - hechas)
+        print(f'Presupuesto del sitio: Workers primario, sin freno de espacio ({"sin tope" if tope is None else f"tope {tope}, hechas hoy {hechas}"})',
+              flush=True)
+        return cupo
     medida = ultima_medida()
     tope, hechas = tope_dia(), _ledger(work).get(day, 0)
     libres = por_espacio(medida, libros_ahora)
@@ -183,6 +206,9 @@ def main(argv=None):
     Path(args.out).write_text(json.dumps(medida, indent=2) + '\n', encoding='utf-8')
     print(f"Sitio: {medida['bytes'] / MB:.1f} MB, {medida['ficheros']} ficheros, {medida['libros']} libros, "
           f"{medida['coste_por_libro'] / 1024:.1f} KB por libro")
+    if workers_primario():
+        print('Workers primario: el tope de 1 GB de Pages ya no limita el sitio (solo ficheros por Worker)')
+        return 0
     errores = comprobar(medida, args.max_mb)
     for error in errores:
         print(f'::error::{error}')

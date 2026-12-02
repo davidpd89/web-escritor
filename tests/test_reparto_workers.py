@@ -121,6 +121,24 @@ class Repartir(unittest.TestCase):
             self.assertEqual(errores, [])
             self.assertTrue((out / 'frag-01/dist/404.html').exists())
 
+    def test_growing_past_the_maximum_replans_instead_of_stopping_the_deploy(self):
+        # La carga crece de noche: 12 fichas no caben en un núcleo de 8. El despliegue replanifica y avisa.
+        slugs = [f'{c}{i}' for c in 'abcdef' for i in range(2)]
+        with tempfile.TemporaryDirectory() as tmp:
+            dist, out = Path(tmp) / 'dist', Path(tmp) / 'out'
+            for rel in sitio(slugs):
+                (dist / rel).parent.mkdir(parents=True, exist_ok=True)
+                (dist / rel).write_text(rel, encoding='utf-8')
+            asignacion, errores, avisos = rw.repartir(dist, out, dict(BASE))
+            self.assertEqual(errores, [])
+            self.assertTrue(any('replanificado' in a for a in avisos), avisos)
+            self.assertTrue(all(len(r) <= BASE['maximo_ficheros'] for r in asignacion.values()), asignacion)
+            resumen = json.loads((out / 'reparto.json').read_text(encoding='utf-8'))
+            self.assertTrue(resumen['rutas'])
+            for rel in sitio(slugs):
+                w = next(w for w, rs in asignacion.items() if rel in rs)
+                self.assertTrue((out / w / 'dist' / rel).exists())
+
 
 class SincronizarRutas(unittest.TestCase):
     def test_moves_creates_and_deletes_only_routes_of_its_host(self):

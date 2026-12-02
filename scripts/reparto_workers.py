@@ -10,8 +10,8 @@ invocación, comprobado con GraphQL el 27/11) bajo el mismo host:
   (p. ej. `recomendaciones/libros/a`). Una ruta más específica gana al dominio propio (piloto 27/11).
 
 El plan (config/workers-reparto.json) está versionado: el despliegue no replanifica, así las rutas no bailan cada
-noche. Avisa al pasar de `umbral_ficheros` en un Worker y falla al pasar de `maximo_ficheros`; entonces se ejecuta
-`planificar --escribir` en un PR. Un fichero va a todo Worker que atiende alguna de sus URL (`d/index.html` también
+noche. Avisa al pasar de `umbral_ficheros` en un Worker; al pasar de `maximo_ficheros` replanifica ese despliegue en
+memoria (y avisa para versionar el plan con `planificar --escribir`), así crecer nunca para la publicación. Un fichero va a todo Worker que atiende alguna de sus URL (`d/index.html` también
 se sirve como `d/` y `d`; `x.html` como `x`), así ningún listado queda en un Worker que no recibe su URL.
 
     python scripts/reparto_workers.py planificar --dist .preview-dist [--escribir]
@@ -202,10 +202,30 @@ def _enlazar(origen, destino):
         shutil.copyfile(origen, destino)
 
 
+def _excede(plan, asignacion):
+    return any(len(rels) + (1 if w != plan['nucleo'] else 0) > plan['maximo_ficheros'] for w, rels in asignacion.items())
+
+
 def repartir(dist, out, plan):
+    """Reparte `dist` en un directorio por Worker. Si un Worker pasa de `maximo_ficheros` (la carga creció desde el
+    último plan versionado), replanifica en memoria y avisa: el despliegue no se para por crecer, y los fragmentos
+    nuevos (nombre por contenido) conviven con los viejos hasta que `borrar_huerfanos` los limpia."""
     dist, out = Path(dist), Path(out)
-    asignacion = asignar(ficheros(dist), plan)
+    rels = ficheros(dist)
+    asignacion = asignar(rels, plan)
     errores, avisos = comprobar(plan, asignacion, dist)
+    if _excede(plan, asignacion):
+        try:
+            nuevo = planificar(rels, plan)
+        except SystemExit as e:
+            errores.append(f'No se pudo replanificar: {e}')
+        else:
+            asignacion2 = asignar(rels, nuevo)
+            errores2, avisos2 = comprobar(nuevo, asignacion2, dist)
+            if not errores2:
+                plan, asignacion, errores = nuevo, asignacion2, []
+                avisos = avisos2 + [f'Plan replanificado en el despliegue ({len(nuevo["fragmentos"])} fragmentos): '
+                                    'versionarlo con `planificar --escribir` para fijar las rutas']
     if errores:
         return asignacion, errores, avisos
     if out.exists():
