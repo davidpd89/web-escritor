@@ -17,7 +17,6 @@ from pathlib import Path
 from typing import Callable
 from urllib.parse import urlsplit
 
-NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'  # NOSONAR: identificador de espacio de nombres XML, no se descarga
 DOMAIN = 'https://davidportodiaz.com'
 INDEX_NAME = 'sitemap.xml'
 # Hijos del índice: sitemap-<grupo>.xml en la raíz del sitio. Lo usan también las listas de publicación.
