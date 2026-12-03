@@ -1,5 +1,5 @@
 {
- "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: líneas de progreso de un registro; local: JSON de estado_local; workflow: Actions. max_horas = horas sin correr o sin avanzar antes de avisar.",
+ "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: nombre del patrón de progreso (PATRONES en pulso.py); pausa: nombre de PAUSAS; local: JSON de estado_local; workflow: Actions. max_horas = horas sin correr o sin avanzar antes de avisar.",
  "comprobaciones": [
   {
    "nombre": "tarea web-escritor-autorepair",
@@ -54,25 +54,25 @@
   {
    "nombre": "progreso clasificador",
    "ruta": "C:/GIT/wt-textos-bucle/.local/reading-classification-review/bucle.log",
-   "patron": "r\\d+: [1-9]\\d*/\\d+ válidos",
+   "patron": "clasificador",
    "max_horas": 30
   },
   {
    "nombre": "progreso textos",
    "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/bucle.log",
-   "patron": "[1-9]\\d* guardados",
+   "patron": "textos",
    "max_horas": 30
   },
   {
    "nombre": "progreso fichas de autor",
    "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/bucle_fichas.log",
-   "patron": "^\\s+guardado",
+   "patron": "fichas",
    "max_horas": 30
   },
   {
    "nombre": "progreso expertos",
    "ruta": "C:/GIT/wt-textos-bucle/.local/expertos-gpt/bucle.log",
-   "patron": "fin \\(0\\)",
+   "patron": "expertos",
    "max_horas": 50
   },
   {
