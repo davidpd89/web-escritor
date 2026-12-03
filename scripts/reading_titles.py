@@ -43,6 +43,28 @@ def is_shouting(title):
     return letters >= 4 and shouted >= SHOUT_SHARE * letters
 
 
+
+SERIES_NUMBER = re.compile(r'\d')
+TITLE_PART = re.compile(r'^(?:y|o|e|u|ni)\s', re.I)
+
+
+def display_title(title):
+    """Título para mostrar sin las etiquetas que Amazon añade al final entre paréntesis: colección, sello o campaña
+    («(Best Seller | Ficción)», «(Shônen)», «(Campaña | Ahora por menos)»). 03/12: David no quiere ese ruido en
+    tarjetas ni relacionados. Solo al mostrar: el dato conserva el paréntesis, que la taxonomía y los textos usan
+    como señal. Se conserva el grupo con número de serie («(Pecados placenteros 2)»), salvo que lleve « | » (campaña),
+    y el que continúa el título («(y otros relatos)»). Nunca deja el título vacío y siempre es un prefijo del original."""
+    out = title.strip()
+    while (m := TRAILING_GROUP.search(out)):
+        inner = out[m.start():].strip()[1:-1].strip()
+        rest = out[:m.start()].rstrip(' -–—:.,;')
+        if sum(c.isalpha() for c in rest) < 2 or TITLE_PART.match(inner):
+            break
+        if SERIES_NUMBER.search(inner) and '|' not in inner:
+            break
+        out = rest
+    return out
+
 class ProperWords(dict):
     """Forma escrita de cada nombre propio conocido; `names` son los que solo salen en nombres de autor."""
 
