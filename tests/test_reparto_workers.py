@@ -3,6 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -121,6 +122,24 @@ class Repartir(unittest.TestCase):
             self.assertEqual(errores, [])
             self.assertTrue((out / 'frag-01/dist/404.html').exists())
 
+    def test_growing_past_the_maximum_replans_instead_of_stopping_the_deploy(self):
+        # La carga crece de noche: 12 fichas no caben en un núcleo de 8. El despliegue replanifica y avisa.
+        slugs = [f'{c}{i}' for c in 'abcdef' for i in range(2)]
+        with tempfile.TemporaryDirectory() as tmp:
+            dist, out = Path(tmp) / 'dist', Path(tmp) / 'out'
+            for rel in sitio(slugs):
+                (dist / rel).parent.mkdir(parents=True, exist_ok=True)
+                (dist / rel).write_text(rel, encoding='utf-8')
+            asignacion, errores, avisos = rw.repartir(dist, out, dict(BASE))
+            self.assertEqual(errores, [])
+            self.assertTrue(any('replanificado' in a for a in avisos), avisos)
+            self.assertTrue(all(len(r) <= BASE['maximo_ficheros'] for r in asignacion.values()), asignacion)
+            resumen = json.loads((out / 'reparto.json').read_text(encoding='utf-8'))
+            self.assertTrue(resumen['rutas'])
+            for rel in sitio(slugs):
+                w = next(w for w, rs in asignacion.items() if rel in rs)
+                self.assertTrue((out / w / 'dist' / rel).exists())
+
 
 class SincronizarRutas(unittest.TestCase):
     def test_moves_creates_and_deletes_only_routes_of_its_host(self):
@@ -135,7 +154,7 @@ class SincronizarRutas(unittest.TestCase):
                 return [{'id': 'Z'}]
             return actuales if metodo == 'GET' else {}
 
-        resumen = {'zona': 'example.com', 'host': 'h.example.com',
+        resumen = {'zona': 'example.com', 'host': 'h.example.com', 'nucleo': 'nucleo', 'prefijo_worker': 'frag',
                    'rutas': {'h.example.com/x/a*': 'frag-01', 'h.example.com/x/b*': 'frag-01'}}
         rw.sincronizar_rutas(resumen, 't', api=api)
         cambios = [(m, r, c) for m, r, c in llamadas if m != 'GET']
@@ -145,6 +164,175 @@ class SincronizarRutas(unittest.TestCase):
         self.assertFalse([c for c in cambios if c[1].endswith('/3')])
         metodos = [m for m, _, _ in cambios]
         self.assertGreater(metodos.index('DELETE'), metodos.index('POST'))  # sin hueco: crear antes de borrar
+
+    def test_phases_split_creation_from_deletion(self):
+        def api_con(llamadas):
+            def api(metodo, ruta, token, cuerpo=None):
+                llamadas.append(metodo)
+                if ruta.startswith('/zones?'):
+                    return [{'id': 'Z'}]
+                return [{'id': '2', 'pattern': 'h.example.com/x/z*', 'script': 'frag-01'}] if metodo == 'GET' else {}
+            return api
+        resumen = {'zona': 'example.com', 'host': 'h.example.com', 'nucleo': 'nucleo', 'prefijo_worker': 'frag',
+                   'rutas': {'h.example.com/x/b*': 'frag-01'}}
+        crear, borrar = [], []
+        rw.sincronizar_rutas(resumen, 't', api=api_con(crear), fase='crear')
+        rw.sincronizar_rutas(resumen, 't', api=api_con(borrar), fase='borrar')
+        self.assertEqual([m for m in crear if m != 'GET'], ['POST'])
+        self.assertEqual([m for m in borrar if m != 'GET'], ['DELETE'])
+
+
+    def test_routes_of_other_workers_on_the_same_host_are_kept(self):
+        # r26 T04: el host del corte es el apex; otro Worker (medición de clics) puede tener rutas en él.
+        llamadas = []
+        actuales = [{'id': '7', 'pattern': 'h.example.com/clic*', 'script': 'medir-clics'},
+                    {'id': '8', 'pattern': 'h.example.com/viejo*', 'script': 'frag-99'}]
+
+        def api(metodo, ruta, token, cuerpo=None):
+            llamadas.append((metodo, ruta))
+            if ruta.startswith('/zones?'):
+                return [{'id': 'Z'}]
+            return actuales if metodo == 'GET' else {}
+        resumen = {'zona': 'example.com', 'host': 'h.example.com', 'nucleo': 'nucleo', 'prefijo_worker': 'frag',
+                   'rutas': {}}
+        rw.sincronizar_rutas(resumen, 't', api=api)
+        borradas = [r for m, r in llamadas if m == 'DELETE']
+        self.assertEqual(borradas, ['/zones/Z/workers/routes/8'])
+
+
+class LiberarHost(unittest.TestCase):
+    def test_deletes_external_records_of_its_host_and_restores_them(self):
+        llamadas = []
+        registros = {'A': [{'id': 'a1', 'type': 'A', 'name': 'example.com', 'content': '185.199.108.153',
+                            'proxied': False, 'ttl': 1}],
+                     'AAAA': [{'id': 'w1', 'type': 'AAAA', 'name': 'example.com', 'content': '100::',
+                               'meta': {'origin_worker_id': 'x'}}],
+                     'CNAME': [{'id': 'c1', 'type': 'CNAME', 'name': 'www.example.com', 'content': 'gh.io'}]}
+
+        def api(metodo, ruta, token, cuerpo=None):
+            llamadas.append((metodo, ruta, cuerpo))
+            if ruta.startswith('/zones?'):
+                return [{'id': 'Z'}]
+            if metodo == 'GET':
+                return registros[ruta.split('type=')[1].split('&')[0]]
+            return {}
+
+        resumen = {'zona': 'example.com', 'host': 'example.com'}
+        with tempfile.TemporaryDirectory() as tmp:
+            registro = Path(tmp) / rw.REGISTRO_DNS
+            rw.liberar_host(resumen, 't', registro, api=api)
+            cambios = [(m, r) for m, r, _ in llamadas if m != 'GET']
+            self.assertEqual(cambios, [('DELETE', '/zones/Z/dns_records/a1')])  # ni el del Worker ni otro host
+            self.assertTrue(registro.exists())  # la vuelta atrás sobrevive al proceso
+            self.assertEqual(rw.reponer_host(resumen, 't', registro, api=api), [])
+            self.assertEqual(llamadas[-1], ('POST', '/zones/Z/dns_records', {'type': 'A', 'name': 'example.com',
+                                            'content': '185.199.108.153', 'proxied': False, 'ttl': 1}))
+            self.assertFalse(registro.exists())
+
+    def test_record_is_written_before_the_first_delete(self):
+        visto = {}
+
+        def api(metodo, ruta, token, cuerpo=None):
+            if ruta.startswith('/zones?'):
+                return [{'id': 'Z'}]
+            if metodo == 'GET':
+                return [{'id': 'a1', 'type': 'A', 'name': 'example.com', 'content': '1.1.1.1'}] if 'type=A&' in ruta else []
+            visto['registro_al_borrar'] = registro.exists()
+            return {}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            registro = Path(tmp) / rw.REGISTRO_DNS
+            rw.liberar_host({'zona': 'example.com', 'host': 'example.com'}, 't', registro, api=api)
+            self.assertTrue(visto['registro_al_borrar'])
+
+    def test_partial_release_restores_what_it_already_deleted(self):
+        posts = []
+
+        def api(metodo, ruta, token, cuerpo=None):
+            if ruta.startswith('/zones?'):
+                return [{'id': 'Z'}]
+            if metodo == 'GET':
+                if 'type=A&' not in ruta:
+                    return []
+                return [{'id': f'a{i}', 'type': 'A', 'name': 'example.com', 'content': f'1.1.1.{i}'} for i in (1, 2)]
+            if metodo == 'DELETE' and ruta.endswith('/a2'):
+                raise OSError('red caída')
+            if metodo == 'POST':
+                posts.append(cuerpo['content'])
+            return {}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            registro = Path(tmp) / rw.REGISTRO_DNS
+            with self.assertRaises(OSError):
+                rw.liberar_host({'zona': 'example.com', 'host': 'example.com'}, 't', registro, api=api)
+            self.assertEqual(posts, ['1.1.1.1'])  # solo lo borrado; a2 sigue en su sitio
+            self.assertFalse(registro.exists())
+
+    def test_restore_tries_every_record_and_keeps_the_failed_ones(self):
+        def api(metodo, ruta, token, cuerpo=None):
+            if ruta.startswith('/zones?'):
+                return [{'id': 'Z'}]
+            if cuerpo['content'] == '1.1.1.1':
+                raise OSError('429')
+            return {}
+
+        entradas = [{'id': f'a{i}', 'borrado': True, 'registro': {'type': 'A', 'name': 'example.com',
+                                                                    'content': f'1.1.1.{i}'}} for i in (1, 2, 3)]
+        with tempfile.TemporaryDirectory() as tmp:
+            registro = Path(tmp) / rw.REGISTRO_DNS
+            registro.write_text(json.dumps(entradas), encoding='utf-8')
+            errores = rw.reponer_host({'zona': 'example.com', 'host': 'example.com'}, 't', registro, api=api)
+            self.assertEqual(len(errores), 1)
+            quedan = json.loads(registro.read_text(encoding='utf-8'))
+            self.assertEqual([e['registro']['content'] for e in quedan], ['1.1.1.1'])
+
+
+class Desplegar(unittest.TestCase):
+    """Orden sin hueco y vuelta atrás del DNS ante cualquier interrupción del núcleo."""
+
+    def _repartido(self, tmp):
+        resumen = {'host': 'example.com', 'zona': 'example.com', 'nucleo': 'core', 'prefijo_worker': 'frag',
+                   'workers': {'frag-01': 1, 'core': 1}, 'rutas': {'example.com/x/a*': 'frag-01'}, 'muestras': {}}
+        (Path(tmp) / 'reparto.json').write_text(json.dumps(resumen), encoding='utf-8')
+        return Path(tmp)
+
+    def _api(self, eventos):
+        def api(metodo, ruta, token, cuerpo=None):
+            if ruta.startswith('/zones?'):
+                return [{'id': 'Z'}]
+            if ruta.endswith('/workers/routes') and metodo == 'GET':
+                return [{'id': 'r9', 'pattern': 'example.com/viejo*', 'script': 'frag-00'}]
+            if 'dns_records?type=A&' in ruta:
+                return [{'id': 'a1', 'type': 'A', 'name': 'example.com', 'content': '1.1.1.1'}]
+            if metodo == 'GET':
+                return []
+            eventos.append(f'{metodo} {ruta.split("/")[-1] if metodo != "POST" else ruta.split("/")[-1] + ":" + str(cuerpo.get("content") or cuerpo.get("pattern"))}')
+            return {}
+        return api
+
+    def test_new_routes_before_core_and_stale_routes_after(self):
+        eventos = []
+        with tempfile.TemporaryDirectory() as tmp, \
+                unittest.mock.patch.dict(rw.os.environ, {'CLOUDFLARE_ACCOUNT_ID': 'A'}):
+            rep = self._repartido(tmp)
+            rw.desplegar(rep, 't', api=self._api(eventos), wrangler=lambda r, w, res: eventos.append(f'deploy {w}'))
+            self.assertFalse((rep / rw.REGISTRO_DNS).exists())
+        orden = [e for e in eventos if not e.startswith('DELETE frag')]
+        self.assertLess(orden.index('deploy frag-01'), orden.index('POST routes:example.com/x/a*'))
+        self.assertLess(orden.index('POST routes:example.com/x/a*'), orden.index('deploy core'))
+        self.assertLess(orden.index('deploy core'), orden.index('DELETE r9'))
+
+    def test_any_interruption_of_the_core_restores_dns(self):
+        for error in (KeyboardInterrupt(), OSError('npx no existe')):
+            eventos = []
+
+            def wrangler(r, w, res, error=error):
+                if w == 'core':
+                    raise error
+            with tempfile.TemporaryDirectory() as tmp, self.assertRaises(type(error)):
+                rw.desplegar(self._repartido(tmp), 't', api=self._api(eventos), wrangler=wrangler)
+            self.assertIn('POST dns_records:1.1.1.1', eventos)
+            self.assertNotIn('DELETE r9', eventos)  # las rutas viejas siguen: el núcleo anterior manda
 
 
 class Huerfanos(unittest.TestCase):
@@ -199,6 +387,18 @@ class PlanVersionado(unittest.TestCase):
             self.assertIn(clave, plan)
         self.assertLess(plan['umbral_ficheros'], plan['maximo_ficheros'])
         self.assertLessEqual(plan['maximo_ficheros'], 20000)  # tope de ficheros por versión en Workers Free
+
+
+class RutasCli(unittest.TestCase):
+    def test_acota_rutas_de_argv(self):
+        # Sonar S8707: rutas de la línea de órdenes solo dentro del repo o de un temporal
+        self.assertEqual(Path(rw.ruta_cli(ROOT / 'config')), (ROOT / 'config').resolve())
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(Path(rw.ruta_cli(tmp)), Path(tmp).resolve())
+        fuera = Path(ROOT.anchor) / 'no-es-del-repo'
+        with unittest.mock.patch.object(rw.tempfile, 'gettempdir', return_value=str(ROOT / 'tests')),                 unittest.mock.patch.dict(rw.os.environ, {'RUNNER_TEMP': ''}):
+            with self.assertRaises(SystemExit):
+                rw.ruta_cli(fuera)
 
 
 if __name__ == '__main__':

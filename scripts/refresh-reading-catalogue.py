@@ -617,6 +617,29 @@ def refresh(*, publish=False):
     return result
 
 
+def sin_altas_por_espacio(day, motivo='espacio'):
+    """0 altas por el freno de espacio no es un fallo de código (no despierta al reparador), pero tampoco puede
+    pasar en silencio: del 27/11 al 02/12 la carga corrió noches enteras sin dar altas y nadie lo vio.
+    Anotación roja en el run, línea en el resumen e issue `aviso-carga` (una, con un comentario por noche).
+    `motivo='sin-medida'`: no hay medida del último despliegue (no se sabe si cabe); el aviso lo dice así."""
+    if motivo == 'sin-medida':
+        text = (f'Carga sin altas el {day}: no hay medida del último despliegue (artefacto presupuesto-sitio) y sin '
+                'ella no se dan altas (clase presupuesto). Siguen precios y fechas. Salida: que deploy-pages.yml '
+                'vuelva a terminar y suba la medida.')
+        titulo = 'Carga sin altas: falta la medida del sitio'
+    else:
+        text = (f'Carga sin altas el {day}: el sitio pasa del freno de {presupuesto.FRENO_MB} MB de GitHub Pages '
+                '(clase presupuesto). Siguen precios y fechas. Salida: corte del apex a Workers '
+                '(docs/CLOUDFLARE-WORKERS-REPARTO.md), que quita el freno con un cambio de config/workers-reparto.json y el DNS.')
+        titulo = 'Carga sin altas: sitio lleno (freno de espacio de Pages)'
+    print(f'::error::{text}', flush=True)
+    summary = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary, 'a', encoding='utf-8') as fh:
+            fh.write(text + '\n')
+    open_issue(titulo, text, label='aviso-carga')
+
+
 def degrade(phase, exc, kept):
     """Una fase que falló sin llevarse la otra: issue `fallo` por causa (una, no una por noche) y aviso en el job.
 
@@ -681,10 +704,14 @@ def amazon_intake(config, publish):
         libros_ahora = presupuesto.publicados(json.loads(catalogue_path.read_bytes()))
         altas = min(altas, presupuesto.cupo_de_hoy(estado.WORK, day, libros_ahora))
         if altas <= 0:
-            print('::warning::Sin presupuesto de sitio para altas esta noche (clase presupuesto); siguen precios y fechas',
-                  flush=True)
+            motivo = presupuesto.motivo_sin_cupo(estado.WORK, day, libros_ahora)
+            if motivo == 'tope':
+                # Tope diario propio ya alcanzado: no es sitio lleno ni pide migrar.
+                print(f'::notice::Sin altas el {day}: tope diario READING_TOPE_ALTAS_DIA alcanzado.', flush=True)
+            else:
+                sin_altas_por_espacio(day, motivo)
             return {'new_books': [], 'updated_books': [], 'stats': {'accepted': 0, 'fuente': 'amazon_catalogo',
-                                                                   'degradada': 'presupuesto'}}
+                                                                   'degradada': 'tope' if motivo == 'tope' else 'presupuesto'}}
     # La prueba solo comprueba credenciales y fuentes con unas pocas peticiones: ni transforma ni gasta cuota.
     phase, requests = ('todo', int(settings.get('peticiones', 600))) if publish else ('descargar', 20)
     import catalogo_amazon
@@ -882,16 +909,17 @@ def quarantine_alert(report, quarantined):
                    + ', '.join(f'`{i}`' for i in ids[:30]) + (' …' if len(ids) > 30 else ''))
 
 
-def open_issue(title, body):
-    """Abre la issue `fallo` con ese título, o comenta en la abierta: una por causa, no una por noche.
+def open_issue(title, body, label='fallo'):
+    """Abre la issue `fallo` (o `label`) con ese título, o comenta en la abierta: una por causa, no una por noche.
 
     Un fallo al crearla no tumba la carga (ya se publicó lo válido); queda el aviso en el log."""
     def gh(*args):
         return subprocess.run([shutil.which('gh') or 'gh', *args], cwd=ROOT, capture_output=True, text=True, encoding='utf-8', check=True).stdout
     try:
-        gh('label', 'create', 'fallo', '--color', 'B60205', '--description', 'Fallo detectado por un empleado automático', '--force')
+        descripcion = 'Fallo detectado por un empleado automático' if label == 'fallo' else 'Aviso de la carga: pide una decisión'
+        gh('label', 'create', label, '--color', 'B60205' if label == 'fallo' else 'FBCA04', '--description', descripcion, '--force')
         query = title.replace('"', ' ')  # unas comillas en la causa romperían la búsqueda literal
-        found = gh_listas.lista(gh, 'issue', 'list', '--state', 'open', '--label', 'fallo',
+        found = gh_listas.lista(gh, 'issue', 'list', '--state', 'open', '--label', label,
                                 '--search', f'"{query}" in:title', '--json', 'number,title', tope=1000)
         same = [i for i in found if i['title'] == title]
         if same:
@@ -900,7 +928,7 @@ def open_issue(title, body):
             if body != seen.get('body') and all(c.get('body') != body for c in seen.get('comments', [])):
                 gh('issue', 'comment', str(same[0]['number']), '--body', body)
         else:
-            gh('issue', 'create', '--title', title, '--label', 'fallo', '--body', body)
+            gh('issue', 'create', '--title', title, '--label', label, '--body', body)
     except (subprocess.CalledProcessError, OSError, ValueError) as exc:
         print(f'::warning::No se pudo abrir la issue «{title}»: {exc}', flush=True)
 

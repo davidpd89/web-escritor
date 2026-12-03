@@ -10,14 +10,25 @@ Con las portadas en el almacén el freno que importa es el espacio medido: un to
 encontrados esperando mientras sobraban 400 MB (27/11). Queda como opción: READING_TOPE_ALTAS_DIA=N; vacío o 0 = sin
 tope.
 
+Tras el corte del apex (docs/CLOUDFLARE-WORKERS-REPARTO.md) el dominio lo sirven los Workers, que no tienen tope de
+tamaño total: el límite es de ficheros por Worker y lo reparte `reparto_workers.py`. Entonces ni el despliegue falla
+por pasar de 900 MB ni la carga frena por espacio (02/12: con 881 MB la carga llevaba noches con cupo 0 sin fallar).
+El corte lo marca el propio plan (`host` igual a `zona` y `bloqueante`), así basta un cambio de configuración.
+Para el presupuesto, además, el apex no puede seguir en Pages: si el primer despliegue tras el cambio falla y
+repone el DNS, el plan dice «primario» pero Pages sirve el dominio, y la carga tiene que seguir frenando
+(`primario_efectivo`).
+
     python scripts/presupuesto_sitio.py medir --dist .preview-dist --out presupuesto-sitio.json
 """
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
+import urllib.error
+import urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import gh_listas  # noqa: E402
@@ -28,6 +39,59 @@ MAX_MB = 900        # el despliegue falla por encima
 FRENO_MB = 850      # la carga deja de dar altas por encima
 LEDGER = 'altas-por-dia.json'  # en el estado de la carga (catalogo_estado.FILES)
 ARTEFACTO = 'presupuesto-sitio'
+PLAN_WORKERS = ROOT / 'config' / 'workers-reparto.json'
+SIN_FRENO = 10 ** 9  # cupo cuando el espacio no limita (Workers primario)
+
+
+def workers_primario(plan_path=PLAN_WORKERS):
+    """True si el dominio propio lo sirven los Workers (corte del apex hecho). Un plan ilegible = Pages manda."""
+    try:
+        plan = json.loads(Path(plan_path).read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return False
+    return (isinstance(plan, dict) and bool(plan.get('host')) and plan.get('host') == plan.get('zona')
+            and plan.get('bloqueante') is True)
+
+
+DOMINIO = 'davidportodiaz.com'
+_HOST = re.compile(r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)*davidportodiaz\.com')
+
+
+def host_propio(host):
+    """Solo se consulta el dominio propio o un subdominio suyo (Sonar S5144: el host sale de un fichero)."""
+    return isinstance(host, str) and _HOST.fullmatch(host) is not None
+
+
+_SONDAS = {DOMINIO: f'https://{DOMINIO}/version.json', f'www.{DOMINIO}': f'https://www.{DOMINIO}/version.json'}
+
+
+def sirve_pages(host, abrir=urllib.request.urlopen):
+    """True si GitHub Pages contesta por `host` (cabecera x-github-request-id o server GitHub.com). Sin respuesta =
+    True: ante la duda, el freno de espacio sigue (fallar cerrado). Un host ajeno no se consulta y también frena."""
+    url = _SONDAS.get(host) if host_propio(host) else None  # URL constante: nunca se arma con el host (S5144)
+    if url is None:
+        return True
+    try:
+        with abrir(urllib.request.Request(url, method='HEAD',
+                                          headers={'User-Agent': 'presupuesto-sitio'}), timeout=20) as r:
+            cab = {k.lower(): v for k, v in r.headers.items()}
+    except urllib.error.HTTPError as e:
+        cab = {k.lower(): v for k, v in (e.headers or {}).items()}
+    except (urllib.error.URLError, OSError, ValueError):
+        return True
+    return 'x-github-request-id' in cab or cab.get('server', '').lower().startswith('github')
+
+
+def primario_efectivo(plan_path=PLAN_WORKERS, abrir=urllib.request.urlopen):
+    """Workers primario según el plan y además el apex ya no lo sirve Pages. Es lo que decide el freno de la carga."""
+    if not workers_primario(plan_path):
+        return False
+    host = json.loads(Path(plan_path).read_text(encoding='utf-8'))['host']
+    if sirve_pages(host, abrir):
+        print(f'::warning::El plan dice Workers primario pero {host} lo sigue sirviendo Pages (corte sin completar): '
+              'se aplica el freno de espacio.', flush=True)
+        return False
+    return True
 
 
 def publicados(catalogo):
@@ -140,7 +204,13 @@ def _ledger(work):
     return {dia: n for dia, n in datos.items() if isinstance(n, int) and not isinstance(n, bool) and n >= 0}
 
 
-def cupo_de_hoy(work, day, libros_ahora):
+def cupo_de_hoy(work, day, libros_ahora, primario=None):
+    if primario_efectivo() if primario is None else primario:
+        tope, hechas = tope_dia(), _ledger(work).get(day, 0)
+        cupo = SIN_FRENO if tope is None else max(0, tope - hechas)
+        print(f'Presupuesto del sitio: Workers primario, sin freno de espacio ({"sin tope" if tope is None else f"tope {tope}, hechas hoy {hechas}"})',
+              flush=True)
+        return cupo
     medida = ultima_medida()
     tope, hechas = tope_dia(), _ledger(work).get(day, 0)
     libres = por_espacio(medida, libros_ahora)
@@ -153,6 +223,17 @@ def cupo_de_hoy(work, day, libros_ahora):
         causa = f'espacio: {libres} libros caben bajo {FRENO_MB} MB'
     print(f'Presupuesto del sitio: {cupo} altas posibles hoy ({causa})', flush=True)
     return cupo
+
+
+def motivo_sin_cupo(work, day, libros_ahora, primario=None):
+    """Por qué hoy no caben altas: 'tope' (READING_TOPE_ALTAS_DIA alcanzado, decisión propia, no es sitio lleno),
+    'sin-medida' o 'espacio'. Solo 'espacio' y 'sin-medida' piden el corte a Workers."""
+    tope, hechas = tope_dia(), _ledger(work).get(day, 0)
+    if tope is not None and hechas >= tope:
+        return 'tope'
+    if primario_efectivo() if primario is None else primario:
+        return 'tope'
+    return 'espacio' if ultima_medida() else 'sin-medida'
 
 
 def anotar(work, day, altas):
@@ -183,6 +264,9 @@ def main(argv=None):
     Path(args.out).write_text(json.dumps(medida, indent=2) + '\n', encoding='utf-8')
     print(f"Sitio: {medida['bytes'] / MB:.1f} MB, {medida['ficheros']} ficheros, {medida['libros']} libros, "
           f"{medida['coste_por_libro'] / 1024:.1f} KB por libro")
+    if workers_primario():
+        print('Workers primario: el tope de 1 GB de Pages ya no limita el sitio (solo ficheros por Worker)')
+        return 0
     errores = comprobar(medida, args.max_mb)
     for error in errores:
         print(f'::error::{error}')
