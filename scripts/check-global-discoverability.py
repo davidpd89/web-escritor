@@ -16,10 +16,11 @@ import json
 import re
 import subprocess
 import sys
-import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlparse
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitemap_urls as sitemap_lector  # noqa: E402  (lector único: sigue el índice de sitemaps)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -145,15 +146,11 @@ def normalize_local_href(value: str) -> str | None:
 
 
 def sitemap_urls() -> set[str]:
-    namespace = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    root = ET.parse(ROOT / "sitemap.xml").getroot()
     urls = set()
-    for loc in root.findall(".//sm:loc", namespace):
-        if not loc.text:
-            continue
-        parsed = urlparse(loc.text.strip())
+    for loc in sitemap_lector.locs(ROOT):
+        parsed = urlparse(loc)
         if f"{parsed.scheme}://{parsed.netloc}" != ORIGIN:
-            raise AssertionError(f"external canonical in sitemap: {loc.text.strip()}")
+            raise AssertionError(f"external canonical in sitemap: {loc}")
         urls.add(parsed.path or "/")
     return urls
 

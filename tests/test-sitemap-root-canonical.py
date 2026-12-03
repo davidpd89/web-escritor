@@ -3,15 +3,16 @@
 from __future__ import annotations
 
 import importlib.util
-import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "build-sitemap.py"
 EXPECTED = "https://davidportodiaz.com/"
 BARE = "https://davidportodiaz.com"
-NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 
 
 class CanonicalParser(HTMLParser):
@@ -50,8 +51,7 @@ def main() -> None:
             f"normalize_canonical changed homepage: {EXPECTED!r} -> {normalized!r}"
         )
 
-    xml_root = ET.parse(ROOT / "sitemap.xml").getroot()
-    locations = [element.text for element in xml_root.findall(f".//{{{NS}}}loc")]
+    locations = sitemap_urls.locs(ROOT)
     count = locations.count(EXPECTED)
     if count != 1:
         errors.append(

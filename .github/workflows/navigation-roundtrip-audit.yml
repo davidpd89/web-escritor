@@ -52,6 +52,7 @@ on:
       - '!metodologia-editorial/index.html'
       - '!mapa-del-sitio/index.html'
       - '!sitemap.xml'
+      - '!sitemap-*.xml'
       - '!pagefind/**'
   push:
     branches: [main]

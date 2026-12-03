@@ -1,7 +1,8 @@
-import importlib.util
 import json
-import xml.etree.ElementTree as ET
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -10,9 +11,7 @@ assert isinstance(manifest.get('eligible_pages'), list) or isinstance(manifest.g
 pages = set(manifest.get('eligible_pages', manifest.get('pages', [])))
 assert pages, 'Manifiesto de búsqueda vacío'
 
-namespace = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
-sitemap = ET.parse(ROOT / 'sitemap.xml')
-paths = [urlsplit(el.text).path for el in sitemap.findall('.//s:loc', namespace) if el.text]
+paths = [urlsplit(loc).path for loc in sitemap_urls.locs(ROOT)]
 assert len(paths) == len(set(paths)), 'Sitemap con destinos duplicados'
 indexed = set(paths)
 

@@ -17,6 +17,8 @@ import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlparse
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
 
 ROOT = Path(__file__).resolve().parents[1]
 # Los tests de regresión pasan sus variantes por estas variables, en un directorio temporal: escribir sobre los
@@ -225,24 +227,19 @@ def main() -> int:
 
     # Sitemap ↔ registry is exact for routes declared sitemap=true.
     try:
-        root = ET.parse(SITEMAP_PATH).getroot()
-    except (OSError, ET.ParseError) as exc:
+        sitemap_locs = sitemap_urls.locs(SITEMAP_PATH.parent, SITEMAP_PATH.name)
+    except (OSError, ValueError, ET.ParseError) as exc:
         raise SystemExit(f"FAIL: cannot parse sitemap.xml: {exc}") from exc
 
-    ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    sitemap_urls = {
-        normalize_public_url(loc.text.strip())
-        for loc in root.findall(".//sm:loc", ns)
-        if loc.text and loc.text.strip()
-    }
+    sitemap_urls_set = {normalize_public_url(loc) for loc in sitemap_locs}
     registry_sitemap_urls = {
         item["url"] for item in entries
         if item.get("status") == "public" and item.get("sitemap") is True
     }
 
-    for url in sorted(sitemap_urls - registry_sitemap_urls):
+    for url in sorted(sitemap_urls_set - registry_sitemap_urls):
         errors.append(f"sitemap route missing from registry: {url}")
-    for url in sorted(registry_sitemap_urls - sitemap_urls):
+    for url in sorted(registry_sitemap_urls - sitemap_urls_set):
         errors.append(f"registry sitemap route missing from sitemap.xml: {url}")
 
     # Every interactive tool in tools-hub must be classified under tools-hub.
@@ -318,7 +315,7 @@ def main() -> int:
             errors.append(f"{work_id}: required work must remain a secondary destination inside Obras")
         if item.get("searchIndex") is not True or item.get("sitemap") is not True:
             errors.append(f"{work_id}: required work must remain indexable and in sitemap")
-        if item["url"] not in sitemap_urls:
+        if item["url"] not in sitemap_urls_set:
             errors.append(f"{work_id}: canonical URL missing from sitemap: {item['url']}")
 
     footer_obras = nav.get("footer", {}).get("Obra", [])
@@ -366,7 +363,7 @@ def main() -> int:
 
     print(
         "PASS: navigation coverage "
-        f"({len(entries)} registry routes, {len(sitemap_urls)} sitemap routes, "
+        f"({len(entries)} registry routes, {len(sitemap_urls_set)} sitemap routes, "
         f"{len(tools.get('tools', []))} interactive tools)"
     )
     return 0

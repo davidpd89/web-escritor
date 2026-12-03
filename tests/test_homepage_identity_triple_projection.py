@@ -1,7 +1,9 @@
 import json
 import unittest
-import xml.etree.ElementTree as ET
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -47,8 +49,7 @@ class HomepageIdentity(unittest.TestCase):
         websites = [n for n in nodes if isinstance(n, dict) and 'WebSite' in ([n.get('@type')] if isinstance(n.get('@type'), str) else n.get('@type', []))]
         self.assertTrue(websites, 'index.html: falta WebSite en JSON-LD')
         self.assertTrue(any(n.get('url') == p.canonical[0] for n in websites), 'index.html: WebSite.url no coincide con canonical')
-        root = ET.parse(ROOT / 'sitemap.xml').getroot()
-        locs = [e.text for e in root.iter() if e.tag.endswith('}loc')]
+        locs = sitemap_urls.locs(ROOT)
         self.assertIn(p.canonical[0], locs, f'sitemap.xml: falta canonical de index.html: {p.canonical[0]}')
 
 if __name__ == '__main__':

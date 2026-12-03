@@ -6,6 +6,7 @@ import { listarPublicado } from './arbol-publicado.mjs';
 import { auditTargetSizes } from './target-size-audit.mjs';
 import { auditFocusNotObscured } from './focus-not-obscured-audit.mjs';
 import { selectFamilyRoutes } from './reflow-detail-rotation.mjs';
+import { readSitemapLocs } from './sitemap-urls.mjs';
 
 const ORIGIN = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 const ROOT = process.cwd();
@@ -128,10 +129,9 @@ function collectRoutes() {
 
   const sitemap = path.join(ROOT, 'sitemap.xml');
   if (fs.existsSync(sitemap)) {
-    const xml = fs.readFileSync(sitemap, 'utf8');
-    const matches = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)];
-    for (const match of matches) {
-      const route = normalizeRoute(match[1]);
+    // sitemap.xml es un indice de hijos: el lector unico los sigue.
+    for (const loc of readSitemapLocs(ROOT)) {
+      const route = normalizeRoute(loc);
       if (route) routes.add(route);
     }
   }

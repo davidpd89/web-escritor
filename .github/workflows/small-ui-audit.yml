@@ -48,6 +48,7 @@ on:
       - '!metodologia-editorial/index.html'
       - '!mapa-del-sitio/index.html'
       - '!sitemap.xml'
+      - '!sitemap-*.xml'
       - '!pagefind/**'
   schedule:
     - cron: '17 4 * * 1'

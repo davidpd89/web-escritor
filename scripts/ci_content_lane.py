@@ -84,6 +84,7 @@ CONTENT_GLOBS = (
     'metodologia-editorial/index.html',
     'mapa-del-sitio/index.html',
     'sitemap.xml',
+    'sitemap-*.xml',  # hijos del índice sitemap.xml
     'pagefind/**',
 )
 

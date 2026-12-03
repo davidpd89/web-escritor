@@ -30,6 +30,7 @@ def allowed_path(path):
         r'assets/pinterest/feeds/[a-z0-9-]+\.xml|'
         r'data/reading-texts/(?:isbn-97[89][0-9]{10}|lib-[0-9]{4})\.json|'
         r'data/reading-author-texts/[a-z0-9]+(?:-[a-z0-9]+)*\.json|'
+        r'sitemap-[a-z0-9]+(?:-[a-z0-9]+)*\.xml|'  # hijos del índice sitemap.xml (sitemap_urls.CHILD_NAME)
         r'data/reading-publisher-texts/[a-z0-9]+(?:-[a-z0-9]+)*\.json|'
         r'pagefind/[A-Za-z0-9_./-]+)', path)) and '..' not in path.split('/')
 

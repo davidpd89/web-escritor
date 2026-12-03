@@ -1,6 +1,8 @@
 import unittest
-import xml.etree.ElementTree as ET
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
 from html.parser import HTMLParser
 
@@ -20,8 +22,7 @@ class RobotsParser(HTMLParser):
 
 class TestPublishedRobots(unittest.TestCase):
     def test_sitemap_does_not_announce_noindex(self):
-        tree = ET.parse(ROOT / 'sitemap.xml')
-        urls = [e.text for e in tree.findall('.//s:loc', NS)]
+        urls = sitemap_urls.locs(ROOT)
         self.assertTrue(urls, 'sitemap.xml: sin URLs')
         for url in urls:
             with self.subTest(url=url):

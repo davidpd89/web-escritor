@@ -106,6 +106,8 @@ def public_files() -> list[Path]:
         p = ROOT / name
         if p.is_file():
             files.add(p)
+    # Hijos del índice sitemap.xml: cuántos hay depende del tamaño del catálogo.
+    files.update(p for p in ROOT.glob("sitemap-*.xml") if p.is_file())
     return sorted(files)
 
 
