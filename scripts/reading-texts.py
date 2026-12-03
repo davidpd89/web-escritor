@@ -304,13 +304,15 @@ def source_hash(p):
     return hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
 
 
-def pending(data, out=OUT, state=None):
+def pending(data, out=OUT, state=None, only=None):
     state = {} if state is None else state
     # Cada payload busca afines entre todo el catálogo: sin el índice, categories() recorre todas las relaciones
     # por libro y afín, y el coste crece con el cubo del catálogo (con 1.800 libros, horas).
     catalogue.index_categories(data)
     rows = []
     for b in published(data):
+        if only is not None and b['id'] not in only:  # solo esos libros: el resto del catálogo cuenta para los afines
+            continue
         p = payload(data, b)
         if not p['modulos_permitidos']:
             continue
