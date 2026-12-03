@@ -12,6 +12,11 @@ on:
 permissions:
   contents: read
 
+# Cada despliegue lanza una QA; si llegan varios seguidos solo importa el último (03/12).
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
 jobs:
   live-production-pwa:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
