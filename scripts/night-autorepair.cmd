@@ -21,5 +21,5 @@ for %%M in (night-autorepair estado_local ci_checks turno_issues gh_listas) do (
 )
 rem Pulso (scripts/pulso.py): avisa de procesos parados o sin avanzar. Va antes y encadenado con &&: si falta o
 rem falla, no frena la autorreparacion ni cambia su codigo de salida, que es el de la ultima orden.
-git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/pulso.py > "%DIR%\pulso.py" 2>nul && git -C "%AUTOREPAIR_REPO%" show origin/main:config/pulso.json > "%DIR%\pulso.json" 2>nul && python "%DIR%\pulso.py" --config "%DIR%\pulso.json" >> "%DIR%\pulso.log" 2>&1
+git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/pulso.py > "%DIR%\pulso.py" 2>nul && git -C "%AUTOREPAIR_REPO%" show origin/main:config/pulso.json > "%DIR%\pulso.json" 2>nul && python "%DIR%\pulso.py" >> "%DIR%\pulso.log" 2>&1
 python "%DIR%\night-autorepair.py" %* >> "%DIR%\salida.log" 2>&1

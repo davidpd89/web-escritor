@@ -14,7 +14,8 @@ Avisa por ntfy solo al cambiar de estado (bien → mal, mal → bien) y repite c
 para no acostumbrar a ignorarlo. Si existe `HEALTHCHECKS_PULSO_URL` hace ping al acabar: es el aviso externo de que el
 propio pulso (o el PC) dejó de correr. Lo lanza `night-autorepair.cmd` cada hora, aparte de la autorreparación.
 
-Uso: python scripts/pulso.py [--config config/pulso.json] [--sin-avisos]
+Uso: python scripts/pulso.py [--sin-avisos]. Lee pulso.json junto al script (copia de night-autorepair.cmd) o, si no,
+config/pulso.json del repo: la ruta no viene de argumentos, porque de ella salen rutas de registros y patrones (Sonar).
 """
 from __future__ import annotations
 
@@ -25,6 +26,8 @@ ROOT = Path(__file__).resolve().parents[1]
 ESTADO_DIR = Path(os.environ.get('AUTOREPAIR_ESTADO_DIR') or
                   Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'web-escritor-autorepair')
 RECORDATORIO_H = 24
+_JUNTO = Path(__file__).resolve().with_name('pulso.json')
+CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
 # Get-ScheduledTaskInfo: 0 bien, 267009 en marcha, 267011 aún no ha corrido, 267014 parada por el usuario.
 RESULTADOS_BIEN = {0, 267009, 267011}
 
@@ -210,10 +213,9 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None):
 
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    p.add_argument('--config', default=str(ROOT / 'config/pulso.json'))
     p.add_argument('--sin-avisos', action='store_true', help='solo muestra el estado')
     a = p.parse_args(argv)
-    config = json.loads(Path(a.config).read_text(encoding='utf-8'))
+    config = json.loads(CONFIG.read_text(encoding='utf-8'))
     ruta_estado = ESTADO_DIR / 'pulso-estado.json'
     try:
         estado = json.loads(ruta_estado.read_text(encoding='utf-8'))
