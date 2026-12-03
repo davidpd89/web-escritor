@@ -17,6 +17,11 @@ runs:
   steps:
     - shell: bash
       run: echo "QA_COVERS_CACHE=$HOME/.cache/qa-portadas" >> "$GITHUB_ENV"
+    # 03/12: esperar el Retry-After de Pages dentro de una petición de imagen agotaba los 30 s de page.goto (el evento
+    # load espera a las imágenes). El clon de cada almacén no pasa por la cuota de Pages y el servidor lee de disco;
+    # si falla, solo avisa y queda la caché de abajo con la descarga de siempre.
+    - shell: bash
+      run: python3 scripts/qa_portadas_clonar.py "$RUNNER_TEMP/qa-portadas-almacen"
     - uses: actions/cache@v6
       with:
         path: ~/.cache/qa-portadas
