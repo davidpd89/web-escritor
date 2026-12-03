@@ -77,6 +77,14 @@ jobs:
           PR_BODY: ${{ github.event.pull_request.body }}
         run: python3 scripts/check-no-skip-ci-markers.py
 
+      # Una PR que hace desaparecer en masa libros publicados (filtro roto, JSON truncado) no se fusiona sin
+      # la etiqueta `retirada-masiva`.
+      - name: Rechazar desaparición masiva de libros publicados
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_LABELS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
+        run: python3 scripts/check-catalogue-shrink.py
+
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
