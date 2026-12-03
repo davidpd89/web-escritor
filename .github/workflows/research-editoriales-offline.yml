@@ -1,6 +1,6 @@
 name: Research editoriales — offline regression
 
-# The default Tool engine tests workflow runs test-*.py, not test_gpt_*.py.
+# The merge gate (run-python-contracts.sh) runs test-*.py and test_*.py; this adds the offline editoriales suite.
 # Offline contracts only: no network pilot, secrets or publication.
 on:
   pull_request:
