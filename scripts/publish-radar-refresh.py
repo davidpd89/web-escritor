@@ -855,8 +855,18 @@ def run(branch: str, timeout: int = 5400):
                       ceder_a=CARGA)
 
 
-if __name__ == '__main__':
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--branch', required=True)
-    args = parser.parse_args()
-    run(args.branch)
+    args = parser.parse_args(argv)
+    try:
+        run(args.branch)
+    except PrAbierta as exc:
+        # CI sin acabar o carga de libros delante (Actions saturado): no es un fallo del radar. Los artefactos son
+        # deterministas y el siguiente reloj cierra esta PR (--supersede-stale) y regenera al día. 02-03/12: dos
+        # rojos seguidos con la CI de la PR en verde por esperar 80 min a una carga.
+        print(f'::warning::{exc}', flush=True)
+
+
+if __name__ == '__main__':
+    main()

@@ -190,4 +190,18 @@ def sin_fin():
         module.esperar_escritores((), deadline=0)
     assert not calls
 sin_fin()
+# PR abierta por carga en curso o CI sin acabar no es un fallo del radar: el proceso termina sin excepción (02-03/12).
+for motivo in ('La carga sigue en curso (x); PR abierta', 'CI timed out; PR left open'):
+    def pr_abierta(_branch, motivo=motivo):
+        raise module.PrAbierta(motivo)
+    with patch.object(module, 'run', pr_abierta):
+        module.main(['--branch', 'automation/radar-clock-test'])
+def fallo_real(_branch):
+    raise RuntimeError('CI roja')
+with patch.object(module, 'run', fallo_real):
+    try:
+        module.main(['--branch', 'automation/radar-clock-test'])
+        raise AssertionError('un fallo real debe seguir en rojo')
+    except RuntimeError:
+        pass
 print('PASS radar publication: all real workflows required, exact SHA, failed CI never merges/deploys')
