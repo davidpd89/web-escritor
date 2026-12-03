@@ -6,17 +6,24 @@ Leyenda: `[ ]` pendiente · `[~]` en curso o esperando a la CI · `[x]` hecho y 
 ## Peticiones de David (03/12)
 
 - [x] Organización: **no se traslada** (mismo cupo de 20 jobs, rompe Apps; los 3,5 GB se arreglan sacando el HTML generado de git).
-- [~] 10 rondas GPT sobre problemas futuros evitables (con repos y ejemplos reales): r1-r8 hechas; faltan r9-r10 y repetir r4/r6 (r6 salió idéntica a r5).
+- [x] 10 rondas GPT futuro r1-r10 hechas (scratchpad/rondas/futuro-r*.out). r9 = monetización → .ci/monetizacion-2026-12-03.md; r10 = 14 P0 (P0-13: adaptadores Groq/Workers AI/Ollama como respaldo de ChatGPT web).
 - [~] Fallos silenciosos (procesos parados sin aviso, como el clasificador 3 días con 0 aceptados): rondas `vigilancia` en curso → **pulso** por proceso (última ejecución, progreso > 0, duración) con aviso ntfy/healthchecks; cubrir tareas Windows (textos, fichas, clasificación, promo) y workflows de Actions.
 - [~] Umbrales que tumban cargas (p. ej. el 25 de #1755): ronda `umbrales` en curso → relativos al tamaño, aviso frente a bloqueo, y repasar todos los umbrales de la carga.
 - [ ] Registros para David: healthchecks.io, aistudio.google.com (Gemini), console.groq.com, Bing Webmaster Tools, cuenta de servicio de Search Console.
 - [ ] Estrellas por vías legítimas: Show HN (news.ycombinator.com/showhn.html), r/SideProject, listas awesome. Nada de intercambios.
-- [ ] Monetización: Awin (Casa del Libro, Fnac), Kobo, Brevo (newsletter), AdSense, Worker+D1 para medir clics.
+- [x] Monetización: informe .ci/monetizacion-2026-12-03.md (altas de David: Awin, Rakuten/Kobo, IberLibro; yo integro tras el alta).
 - [ ] SEO y visibilidad en IA: aplicar r13 (hubs, enlazado, llms.txt, datos estructurados).
 - [~] Fotos de autores y entradilla con quién es (Wikidata): #1753. Pie «foto: X cc: Y» fuera de la ficha (créditos en página aparte): #1752.
-- [ ] Libros mal clasificados: el clasificador vuelve a funcionar desde el 03/12 a las 12:40; comprobar `aceptados>0` en metricas.jsonl el 04/12.
+- [x] (03/12 tarde: bucle.log «r2: 30/30 válidos» repetido) Libros mal clasificados: el clasificador vuelve a funcionar desde el 03/12 a las 12:40; comprobar `aceptados>0` en metricas.jsonl el 04/12.
 - [ ] UX de fichas y páginas de autor: formato sutil (jerarquía, bloques, datos clave arriba).
 - [ ] Cuellos de botella de Actions: medir con `consumo_actions.py --jobs` (#1726) y atacar el mayor.
+- [~] GPT «Error en la secuencia de mensajes»: el cliente pulsa «Reintentar» hasta 2 veces y si no, falla rápido → #1767 (probado en vivo). Cliente GPT solo existe en worktrees, no en el checkout principal: lanzar desde `.worktrees/gptreintentar`.
+- [~] Ficha: fecha ISO → «18 de julio de 2023» y portada más pequeña en móvil → #1766.
+- [~] DeepSource reales arreglados: #1765 (case en vez de `[[ == glob ]]`), #1758 (next con valor por defecto), #1755 (ROOT congelado en valor por defecto → tests leían el repo real; era el fallo de offline-tests 4).
+- [~] Cola Actions: regenerar-pr.yml (#1768) regenera las PR rojas en content-indexes (1752, 1766, 1748), sin hacerlo a mano; 1759/1728/1761 MERGED; 1726 rehecha sobre main. Cancelados los gates zombi (15/11, 02/12). `scratchpad/obsoletos.py --aplicar` cancela runs de commits superados (6 el 03/12); pasarlo a scripts/ si sirve.
+- [x] Punto 4 (03/12): sin scraping de Amazon. La tarea local está desactivada y pulso ya no la vigila (#1757). Precio, ASIN y altas salen de la Creators API (catalogo_amazon.py, reading_amazon_market.py) más las semillas de TTL. La consulta a GPT volvió vacía y no hizo falta repetirla.
+- [x] Punto 1 (03/12): supervisor = pulso (#1757) + healthchecks.io (existente), sin desarrollo propio aparte.
+- [x] (#1757: pulso ya no la vigila) Bucle Amazon (wt-amazon-audit): árbol limpio desde el 03/12 14:30, pero sale con 1 por la guardia «run desactivado» (scraping amazon.es solo con orden de David). Si entra en pulso, que «desactivado» cuente como parada deliberada y no como caída.
 - [ ] 100 % de libros y autores automatizado: altas → texto → foto → clasificación sin intervención.
 
 ## Peticiones de David (01-02/12): estado de cada una
@@ -24,7 +31,7 @@ Leyenda: `[ ]` pendiente · `[~]` en curso o esperando a la CI · `[x]` hecho y 
 Prioridad (02/12 12:52): libros recomendados y autores al 100 %; editoriales al final.
 
 - [~] Fusionar #1678, #1671, #1679 y #1680 (update-branch de una en una). Revisar las cargas 46673549644 y la de las 00:17 UTC, la PR de datos #1694 y el almacén portadas-2.
-- [~] Trocear `data/reading-catalogue.json` (48,6 MB): #1702, pendiente de update-branch después de #1710.
+- [~] Trocear `data/reading-catalogue.json` (48,6 MB): #1702. Conflictos con main resueltos el 03/12 en 43c33472bdd: `refreshed_catalogue` usa como clave el árbol de trozos y lee con `from_git`; 51 tests en verde en local. Falta: volver a meterla en la cola cuando termine bkqai0puz.
 - [~] Límite de 20.000 archivos de Cloudflare sin pagar: r01 → Workers Static Assets como hosting principal (#1709) y luego la PR de corte.
 - [x] 10 rondas GPT con 3 soluciones y repos cada una: r01-r10 en `docs/arquitectura-catalogo/gpt-2026-12-02-*`.
 - [~] Más rondas cuestionando cada proceso (máx. 2 a la vez en el 9261): r11 textos (hecha) · r12 carga y publicación · r13 SEO y monetización · r14 empleados · r15 autores y CWV (hechas, en la síntesis) · r17 monetización (hecha) · r16 testeo de un mes y vigilancia, r18 build y r19 recomendados y autores (en curso).
@@ -200,7 +207,7 @@ Regla: empezar una, terminarla y seguir con la siguiente. Todo gratuito; decido 
 - [x] Rondas GPT de vigilancia r1-r4. Me quedo con estas reglas, que pulso ya cumple: cola desconocida ≠ vacía, progreso solo cuando hay trabajo, y healthchecks solo como vigilante del vigilante (limitación documentada: con varias ejecuciones solo vigila la última). Se descarta el supervisor propio con Workers y D1 (r4 trae un ZIP con 16 tests): va contra «adoptar, no desarrollar».
 - [ ] Amazon: bucle.py con `checkout -f` y `clean -fd`, relanzado a las 13:21; el checkout del árbol de 3,5 GB es lento. Comprobar las líneas `isbn-N: ok`.
 - [~] **#1760** tarjetas de libros en la página de autor. El botón usaba la fuente de los titulares y la flecha saltaba a otra línea; «Otras ediciones» salía a 1,7rem. Ahora cada elemento lleva su fuente y los títulos se cortan a 4 líneas.
-- [ ] Relacionados de la ficha («También te puede interesar»): los títulos muestran la colección entre paréntesis, como «(Hestia)», «(Autor)», «(Divulgación)» o «12 canastas: 1 (Autor)». Quitar el paréntesis cuando sea la colección o el sello y no forme parte del título.
+- [x] (→ #1762) Relacionados de la ficha («También te puede interesar»): los títulos muestran la colección entre paréntesis, como «(Hestia)», «(Autor)», «(Divulgación)» o «12 canastas: 1 (Autor)». Quitar el paréntesis cuando sea la colección o el sello y no forme parte del título.
 - [~] **#1761** Espera a la carga: las ejecuciones en cola ya no retienen runners. Hoy a las 13:50 el radar llevaba 1,5 h en cola mientras varias esperas ocupaban los runners que necesitaba.
 - [ ] Umbrales r1 (GPT). En lugar de tumbar el lote, conservar el último estado válido: los libros que desaparecen sin explicación se mantienen publicados y se publica el resto (pérdidas injustificadas cero, anomalías sí). Aplicarlo a la carga: si una fuente devuelve un catálogo vacío o parcial, mantener sus fichas anteriores. Revisar también estos umbrales fijos:
   - número de tests: usar ids críticos de `pytest --collect-only`;
@@ -213,5 +220,19 @@ Regla: empezar una, terminarla y seguir con la siguiente. Todo gratuito; decido 
   con reprocesado (no cementerio); identidad interna además del ISBN; promoción atómica de la release (HTML+índices+
   buscador juntos). Límite de 20.000 ficheros por Worker ya cubierto por scripts/reparto_workers.py. Propuesta de
   PostgreSQL descartada por ahora (coste/servicio externo). Detalle: scratchpad/rondas/umbrales-r2.out y r3.out.
-- [ ] #1762 títulos sin etiqueta de colección (tarjetas y relacionados). Falta decidir h1/title y el «: 71» de número
-  de colección que Amazon pone antes del paréntesis.
+- [x] #1762 títulos sin etiqueta de colección (tarjetas y relacionados). Decidido: h1/title/schema conservan el título completo.
+
+## 03/12 tarde (2)
+
+- [x] DeepSource revisado PR a PR (scratchpad/ds_revisar.py). Arreglado: #1757 urlopen de URL del entorno (solo https).
+  Inofensivos: sombreado local (#1752/#1762), shell=True solo Windows con lista (#1709), complejidad, lambdas, tests.
+  Backlog: `libros_ahora` sin usar en motivo_sin_cupo (#1709).
+- [x] Cola: los runs **cancelados** se relanzan siempre; un `failure` real una vez y luego fuera (fusionar_lista.py).
+- [~] navrapida (perf/puerta-navegacion-rapida): navegación 28 min → 289 s (facet_counts cacheado + index_categories);
+  contratos lentos primero (tests/contratos-lentos.txt). Falta comparar hash noidx = 71aee412c812, PR y cola.
+- [ ] Contratos lentos: test_reading_texts 25 min local; mirar si repite validate/sin índice.
+- [x] #1765 puerta navegación 28 min → 5 min (hash idéntico 71aee412c812) + contratos lentos primero; en cola 2.ª.
+- [x] #1757 pulso: solo https + pausa deliberada (bucle Amazon «run desactivado» no es caída).
+- [x] Cola: 41 runs en cola cancelados (PR de baja prioridad); fusionar_lista relanza solo las 4 primeras.
+- [x] #1702 merge de main limpio (DIRTY desfasado), subido.
+- [x] Supervisor propio: no hace falta; pulso (#1757) + healthchecks.io (adoptado) cubre «vigilar al vigilante».
