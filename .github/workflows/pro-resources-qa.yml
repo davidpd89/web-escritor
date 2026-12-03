@@ -139,6 +139,8 @@ jobs:
         with: {name: pro-resources-browser-qa, path: 'qa-artifacts/browser/', if-no-files-found: error, retention-days: 14}
   lighthouse:
     needs: data-and-browser   # r23: sin datos y navegador verdes no se gasta Lighthouse
+    # «lighthouse» a secas es un check obligatorio del ruleset (lighthouse-ci.yml): nombre propio (r23, 02/12)
+    name: lighthouse-pro-resources
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:

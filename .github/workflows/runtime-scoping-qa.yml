@@ -44,9 +44,6 @@ on:
       - 'sitemap.xml'
       - 'sitemap-*.xml'
       - 'pagefind/**'
-  push:
-    branches:
-      - pendiente-h-gpt-lineas-1-200
   workflow_dispatch:
 
 concurrency:

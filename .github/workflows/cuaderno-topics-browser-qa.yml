@@ -2,6 +2,8 @@ name: Cuaderno topics editorial QA
 
 on:
   push:
+    # Sin rama, cada push a una rama con PR corría dos veces (push + pull_request) (r23, 02/12)
+    branches: [main]
     paths:
       - 'cuaderno/temas/**'
       - 'assets/v1-cuaderno-topics.css'

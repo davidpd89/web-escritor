@@ -8,6 +8,11 @@ on:
     - cron: '30 15 * * *'
   workflow_dispatch:
 
+concurrency:
+  # Monitor de producción: una sola pasada a la vez; la nueva espera, no se apilan (r23, 02/12)
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
 
