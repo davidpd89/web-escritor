@@ -2542,8 +2542,8 @@ def render_outputs(root, data):
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hubs = render_hub_pages(data, books, template)
     outputs = {'recomendaciones/index.html': hubs[0]}
-    for number, html in enumerate(hubs[1:], start=2):
-        outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = html
+    for number, page in enumerate(hubs[1:], start=2):
+        outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     for b in books:
         outputs[url(b).lstrip('/') + 'index.html'] = render_book(data, b, template)
     active_authors = [a for a in authors if any(a['nombre'] in b['autores'] for b in books)]
