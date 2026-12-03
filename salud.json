@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-01T00:23:20+00:00",
- "publicados": 17290,
+ "generado": "2026-12-03T02:51:05+00:00",
+ "publicados": 17291,
  "secciones": {
   "portadas_tipograficas": {
-   "total": 1814,
-   "proximos": 373,
+   "total": 1685,
+   "proximos": 254,
    "por_mes": {
     "2107-12": 1,
     "2107-10": 1,
@@ -16,8 +16,8 @@
     "2027-06": 3,
     "2027-05": 6,
     "2027-04": 10,
-    "2027-03": 39,
-    "2027-02": 81
+    "2027-03": 36,
+    "2027-02": 72
    },
    "muestra": [
     {
@@ -83,14 +83,6 @@
      "editorial": "Nova",
      "fecha_publicacion": "2027-03-04",
      "fuente": "https://www.amazon.es/dp/8419260738"
-    },
-    {
-     "id": "isbn-9791388163111",
-     "titulo": "Los diarios de Emma M. Lion 6 (SUMA)",
-     "isbn13": "9791388163111",
-     "editorial": "Suma de Letras",
-     "fecha_publicacion": "2027-02-25",
-     "fuente": "https://www.amazon.es/dp/B0HNW38G5T"
     },
     {
      "id": "isbn-9791388277870",
@@ -219,16 +211,24 @@
      "editorial": "Montena",
      "fecha_publicacion": "2027-02-25",
      "fuente": "https://www.amazon.es/dp/B0HNWM4P5X"
+    },
+    {
+     "id": "isbn-9791388222214",
+     "titulo": "Reach out (Montena)",
+     "isbn13": "9791388222214",
+     "editorial": "Montena",
+     "fecha_publicacion": "2027-02-25",
+     "fuente": "https://www.amazon.es/dp/B0HK4GHF7B"
     }
    ]
   },
   "formatos_sin_precio": {
-   "total": 529,
-   "libros": 396,
+   "total": 527,
+   "libros": 395,
    "por_formato": {
     "ebook": 217,
-    "tapa-blanda": 126,
-    "tapa-dura": 94,
+    "tapa-blanda": 125,
+    "tapa-dura": 93,
     "audiolibro": 92
    },
    "muestra": [
@@ -460,7 +460,7 @@
    ]
   },
   "sin_formatos_de_compra": {
-   "total": 1218,
+   "total": 1121,
    "muestra": [
     {
      "id": "isbn-9791388042324",
@@ -640,8 +640,8 @@
    ]
   },
   "sin_texto": {
-   "total": 13740,
-   "proximos": 686,
+   "total": 13500,
+   "proximos": 385,
    "por_mes": {
     "2107-12": 1,
     "2107-10": 1,
@@ -663,20 +663,6 @@
      "isbn13": "9788433875884",
      "editorial": "Editorial Universidad de Granada",
      "fecha_publicacion": "2026-10-16"
-    },
-    {
-     "id": "isbn-9788411005692",
-     "titulo": "Un pais entre costuras",
-     "isbn13": "9788411005692",
-     "editorial": "Ediciones Península",
-     "fecha_publicacion": "2027-01-20"
-    },
-    {
-     "id": "isbn-9788408332008",
-     "titulo": "Ana Karenina edición limitada con cantos decorados",
-     "isbn13": "9788408332008",
-     "editorial": "Austral Editorial",
-     "fecha_publicacion": "2027-02-03"
     },
     {
      "id": "isbn-9791399068672",
@@ -831,6 +817,20 @@
      "isbn13": "9786316617576",
      "editorial": "Plata",
      "fecha_publicacion": "2026-11-01"
+    },
+    {
+     "id": "isbn-9791399110968",
+     "titulo": "Sobre el final de algunas cosas",
+     "isbn13": "9791399110968",
+     "editorial": "Talentura",
+     "fecha_publicacion": "2026-11-09"
+    },
+    {
+     "id": "isbn-9788420132853",
+     "titulo": "Revista imago critica 11",
+     "isbn13": "9788420132853",
+     "editorial": "Editorial Universidad de Granada",
+     "fecha_publicacion": "2026-11-01"
     }
    ]
   },
@@ -840,157 +840,159 @@
   }
  },
  "cambio": {
-  "portadas_tipograficas": 59,
-  "formatos_sin_precio": 0,
-  "sin_formatos_de_compra": 71,
-  "sin_texto": 550,
+  "portadas_tipograficas": -129,
+  "formatos_sin_precio": -2,
+  "sin_formatos_de_compra": -97,
+  "sin_texto": -240,
   "portada_sin_fichero": 0
  },
  "amazon": {
   "consultados": 20,
-  "amazon_la_tiene": 0,
-  "amazon_no_la_tiene": 20,
+  "amazon_la_tiene": 1,
+  "amazon_no_la_tiene": 19,
   "errores": {},
-  "oportunidades": [],
+  "oportunidades": [
+   {
+    "id": "isbn-9788412801149",
+    "titulo": "La Aritmética Vital: Pregúntate cómo quieres vivir el resto de tu vida",
+    "isbn13": "9788412801149",
+    "editorial": "Lettera Publicaciones",
+    "fecha_publicacion": "2026-12-02",
+    "portada_amazon": "https://m.media-amazon.com/images/I/41ea2ttwd8L.jpg"
+   }
+  ],
   "sin_portada_en_amazon": [
+   {
+    "id": "isbn-9788494723797",
+    "titulo": "Alfredo Kraus: El hombre que cantaba por amor: 13 (Nuestro ilustres canarios)",
+    "isbn13": "9788494723797",
+    "editorial": "Vegueta Ediciones",
+    "fecha_publicacion": "2026-12-03"
+   },
+   {
+    "id": "isbn-9788419819635",
+    "titulo": "Wind Breaker 1 (Distrito Manga)",
+    "isbn13": "9788419819635",
+    "editorial": "Distrito Manga",
+    "fecha_publicacion": "2026-12-04"
+   },
+   {
+    "id": "isbn-9791399278613",
+    "titulo": "El gen lúdico: Un recorrido personal y profesional por el diseño de juegos serios",
+    "isbn13": "9791399278613",
+    "editorial": "Sugaar Editorial",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9791399278606",
+    "titulo": "La ciencia de equilibrar juegos",
+    "isbn13": "9791399278606",
+    "editorial": "Sugaar Editorial",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9788408314592",
+    "titulo": "Cuentos del mundo para ir a dormir (Recopilatorio de cuentos)",
+    "isbn13": "9788408314592",
+    "editorial": "Yoyo",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9788412356199",
+    "titulo": "Sede de la Diputación Provincial de Huesca. 1974-1987. Ramón Artigues y Ramón Sanabria.: AA Nº 27 (Archivos de Arquitectura. España siglo XX)",
+    "isbn13": "9788412356199",
+    "editorial": "Colegio de Arquitectos de Almería",
+    "fecha_publicacion": "2026-12-04"
+   },
+   {
+    "id": "isbn-9788412545173",
+    "titulo": "Estraperlo",
+    "isbn13": "9788412545173",
+    "editorial": "Salto Al Vacío0",
+    "fecha_publicacion": "2026-12-04"
+   },
+   {
+    "id": "isbn-9791399280647",
+    "titulo": "Amor en tiempos de guerra: [nueva edición]",
+    "isbn13": "9791399280647",
+    "editorial": "Kabo&bero Ediciones",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9788418607837",
+    "titulo": "Magnificat FEBRERO 2027: n°279",
+    "isbn13": "9788418607837",
+    "editorial": "Magnificat",
+    "fecha_publicacion": "2026-12-04"
+   },
+   {
+    "id": "isbn-9788409925339",
+    "titulo": "Un infinito pequeño",
+    "isbn13": "9788409925339",
+    "editorial": "Anomalas",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9788412544985",
+    "titulo": "Santo de los Tormentos - La vida de Elliott Smith",
+    "isbn13": "9788412544985",
+    "editorial": "Ondas del Espacio",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9791399268249",
+    "titulo": "Onani master kurosawa",
+    "isbn13": "9791399268249",
+    "editorial": "Kibook Ediciones",
+    "fecha_publicacion": "2026-12-04"
+   },
+   {
+    "id": "isbn-9791388563270",
+    "titulo": "Los planos de un lugar: 1327 (Visor de Poesía)",
+    "isbn13": "9791388563270",
+    "editorial": "Visor Libros",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9791399147698",
+    "titulo": "Dioses y leyendas de Japón",
+    "isbn13": "9791399147698",
+    "editorial": "Pluma Verde",
+    "fecha_publicacion": "2026-12-04"
+   },
+   {
+    "id": "isbn-9791388563287",
+    "titulo": "Bajo la piel, la sombra: 1328 (Visor de Poesía)",
+    "isbn13": "9791388563287",
+    "editorial": "Visor Libros",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9791388286896",
+    "titulo": "Manual práctico de sistema fiscal español",
+    "isbn13": "9791388286896",
+    "editorial": "Marcial Pons(derecho)",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9791370331542",
+    "titulo": "Poeticas culturales del entrerramiento.",
+    "isbn13": "9791370331542",
+    "editorial": "Comares",
+    "fecha_publicacion": "2026-12-02"
+   },
+   {
+    "id": "isbn-9791387673499",
+    "titulo": "Euskal Herria - arkitektura eta ondarea = arquitectura y patrimonio",
+    "isbn13": "9791387673499",
+    "editorial": "Ediciones Beta III Milenio",
+    "fecha_publicacion": "2026-12-02"
+   },
    {
     "id": "isbn-9788414076118",
     "titulo": "Federico. Mi corazón, tu casa (Álbumes ilustrados)",
     "isbn13": "9788414076118",
     "editorial": "Editorial Luis Vives (edelvives)",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9788495112392",
-    "titulo": "Los patrones de asentamiento en el IIIer Milenio a.C. entre el Júcar y sel Segura",
-    "isbn13": "9788495112392",
-    "editorial": "Ayuntamiento de Villena",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9786316810151",
-    "titulo": "Marea de sangre (#Thriller)",
-    "isbn13": "9786316810151",
-    "editorial": "Stefano Books",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791399149012",
-    "titulo": "Latidos Invisibles: Ciencia, tecnología y políticas para la salud vascular de las mujeres",
-    "isbn13": "9791399149012",
-    "editorial": "Desenfoque Books",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791399225310",
-    "titulo": "Las figuras retóricas en el rap: Un ensayo experimental",
-    "isbn13": "9791399225310",
-    "editorial": "Paganus Editions",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791399319903",
-    "titulo": "El Kraus desconocido",
-    "isbn13": "9791399319903",
-    "editorial": "Isis Hathor Publishing",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9788412745276",
-    "titulo": "ImbécilArte",
-    "isbn13": "9788412745276",
-    "editorial": "Murciégalo Ediciones",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200120",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo III",
-    "isbn13": "9791388200120",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200144",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo V",
-    "isbn13": "9791388200144",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200113",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo II",
-    "isbn13": "9791388200113",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200106",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo I",
-    "isbn13": "9791388200106",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200137",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo IV",
-    "isbn13": "9791388200137",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200199",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo X",
-    "isbn13": "9791388200199",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200151",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo VI",
-    "isbn13": "9791388200151",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200205",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo XI",
-    "isbn13": "9791388200205",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200236",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo XIV",
-    "isbn13": "9791388200236",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200175",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo VIII",
-    "isbn13": "9791388200175",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200229",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo XIII",
-    "isbn13": "9791388200229",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200212",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo XII",
-    "isbn13": "9791388200212",
-    "editorial": "El Séptimo Cielo",
-    "fecha_publicacion": "2026-12-01"
-   },
-   {
-    "id": "isbn-9791388200182",
-    "titulo": "EL POP-ROCK DE LOS 60' - Capítulo IX",
-    "isbn13": "9791388200182",
-    "editorial": "El Séptimo Cielo",
     "fecha_publicacion": "2026-12-01"
    }
   ]
