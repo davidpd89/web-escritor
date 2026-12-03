@@ -722,11 +722,21 @@ def idle_seconds(exc):
         sys.path.insert(0, str(RRSS_TOOLS))
         import quiet_hours
         return max(60, quiet_hours.seconds_until_active())
+    if type(exc).__name__ == 'ChatGPTLoginRequired':
+        return LOGIN_WAIT
     return 60
 
 
+# 03/12: la sesión de ChatGPT del Edge caducó y el bucle apartó todos los lotes de la noche (2 fallos cada uno) sin
+# que el fallo fuera de ningún libro. Sin sesión, ningún lote puede salir: se espera sin apartar y se sigue solo en
+# cuanto David vuelve a iniciar sesión.
+LOGIN_WAIT = 30 * 60
+SIN_SESION = 'sin-sesion'
+
+
 def consult_batch(payloads, state, args):
-    """Respuesta del lote, o None si falló la consulta: un fallo de infraestructura no gasta intentos de los libros."""
+    """Respuesta del lote, None si falló la consulta (un fallo de infraestructura no gasta intentos de los libros) o
+    SIN_SESION si ChatGPT pide iniciar sesión: entonces el lote tampoco cuenta como atascado."""
     ids = [p['id'] for p in payloads]
     try:
         return converse(payloads, state, args.port, args.wait_min)
@@ -734,7 +744,7 @@ def consult_batch(payloads, state, args):
         wait = idle_seconds(exc)
         print(f'Lote {ids[0]}…: {type(exc).__name__}; espera {wait // 60:.0f} min', flush=True)
         time.sleep(wait)
-        return None
+        return SIN_SESION if type(exc).__name__ == 'ChatGPTLoginRequired' else None
 
 
 STUCK_AFTER = 2  # fallos seguidos del mismo lote antes de apartarlo hasta el final de la sesión
@@ -985,6 +995,8 @@ def loop(args):
         if books:
             payloads = [payload(data, b) for b in books]
             rows = consult_batch(payloads, state, args)
+            if rows is SIN_SESION:
+                continue
             if rows is None:
                 streak = note_failure([b['id'] for b in books], streak, parked)
                 continue

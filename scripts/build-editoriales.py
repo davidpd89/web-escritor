@@ -482,7 +482,16 @@ def detail_description(record: dict) -> str:
         parts.append(f"Canal: {channel.lower()}.")
     parts.append(f"Requisitos y fuente oficial, comprobado el {record['verified_at']}.")
     text = " ".join(parts)
-    return text if len(text) <= 160 else f"{record['name']}: {SNIPPET_BY_STATUS[record['status']]}. Requisitos y fuente oficial, comprobado el {record['verified_at']}."
+    text = text if len(text) <= 160 else f"{record['name']}: {SNIPPET_BY_STATUS[record['status']]}. Requisitos y fuente oficial, comprobado el {record['verified_at']}."
+    # Bing marcaba la mitad de estas fichas como «meta demasiado corta» (02/12/2026): se añaden géneros y plazo reales
+    # mientras quepan, sin cortar frases.
+    genres = [g for g in record.get("genres") or [] if g][:3]
+    extras = [("Géneros: " + (genres[0] if len(genres) == 1 else ", ".join(genres[:-1]) + " y " + genres[-1]) + ".") if genres else "",
+              (f"Plazo de respuesta: {record['response_time'].rstrip('.')}.") if record.get("response_time") else ""]
+    for extra in extras:
+        if extra and len(text) + 1 + len(extra) <= 160:
+            text += " " + extra
+    return text
 
 
 def render_detail(site: str, record: dict, today: date) -> str:
