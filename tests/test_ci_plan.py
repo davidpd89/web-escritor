@@ -1,0 +1,148 @@
+"""Plan de CI por job (scripts/ci_plan.py): las suites de navegador se deciden antes de arrancar runners."""
+import importlib.util
+import sys
+import unittest
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('ci_plan', ROOT / 'scripts/ci_plan.py')
+ci_plan = importlib.util.module_from_spec(spec)
+sys.modules['ci_plan'] = ci_plan
+spec.loader.exec_module(ci_plan)
+
+
+def plan(suite, files, lane='full', exists=lambda f: True):
+    return ci_plan.plan(suite, 'pull_request', 'base', 'head', 'rama', files=files, lane=lane, exists=exists)
+
+
+class Plan(unittest.TestCase):
+    def test_fuera_de_una_pr_todo_completo(self):
+        for event in ('push', 'schedule', 'workflow_dispatch', ''):
+            r = ci_plan.plan('reflow', event, '', '', 'main')
+            self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, list(range(8)), 1000), event)
+        self.assertEqual(ci_plan.plan('pa11y', 'push', '', '', 'main')['shards'], [0, 1, 2, 3])
+
+    def test_docs_y_scripts_no_arrancan_ninguna_suite(self):
+        for suite in ('reflow', 'pa11y', 'lighthouse', 'visual'):
+            r = plan(suite, ['docs/x.md', 'scripts/reading_algo.py', 'tests/test_x.py'])
+            self.assertFalse(r['run'], suite)
+
+    def test_el_propio_plan_ejecuta_todo(self):
+        for suite in ('reflow', 'pa11y', 'lighthouse', 'visual'):
+            self.assertTrue(plan(suite, ['scripts/ci_plan.py'])['run'], suite)
+            self.assertTrue(plan(suite, ['.github/workflows/ci-plan.yml'])['run'], suite)
+            self.assertTrue(plan(suite, ['scripts/ci_plan.py'])['force'], suite)
+            self.assertFalse(plan(suite, ['index.html'])['force'], suite)
+
+    def test_via_de_contenido_un_shard_y_sin_lighthouse(self):
+        files = ['recomendaciones/libros/a/index.html', 'data/reading-texts/a.json']
+        self.assertEqual(plan('reflow', files, lane='content')['shards'], [0])
+        self.assertEqual(plan('pa11y', files, lane='content')['shards'], [0])
+        self.assertFalse(plan('lighthouse', files, lane='content')['run'])
+        self.assertTrue(plan('visual', files, lane='content')['run'])
+
+    def test_paginas_sueltas_un_shard_y_codigo_cuatro(self):
+        self.assertEqual(plan('reflow', ['sobre-mi/index.html'])['shards'], [0])
+        r = plan('reflow', ['assets/css/site.css'])
+        self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, [0, 1, 2, 3], 250))
+        self.assertTrue(plan('reflow', ['scripts/build-reading-list.py'])['run'])
+
+    def test_pagina_borrada_no_acota(self):
+        r = plan('reflow', ['sobre-mi/index.html'], exists=lambda f: False)
+        self.assertEqual(r['shards'], [0, 1, 2, 3])
+
+    def test_relevancia_por_suite_igual_que_los_pasos_changes(self):
+        self.assertTrue(plan('lighthouse', ['manifest.json'])['run'])
+        self.assertFalse(plan('pa11y', ['manifest.json'])['run'])
+        self.assertTrue(plan('pa11y', ['.pa11yci'])['run'])
+        self.assertTrue(plan('visual', ['qa/visual-baselines/x.png'])['run'])
+        self.assertFalse(plan('lighthouse', ['qa/visual-baselines/x.png'])['run'])
+
+    def test_diff_imposible_es_suite_completa(self):
+        import subprocess
+
+        def falla(*a):
+            raise subprocess.CalledProcessError(128, 'git')
+        original = ci_plan.git
+        ci_plan.git = falla
+        try:
+            r = ci_plan.plan('reflow', 'pull_request', 'base', 'head', 'rama')
+        finally:
+            ci_plan.git = original
+        self.assertEqual((r['run'], r['shards']), (True, list(range(8))))
+
+    def test_las_expresiones_coinciden_con_los_pasos_changes(self):
+        # El paso `changes` sigue en cada workflow como segunda comprobación: si divergen, el plan arrancaría un
+        # runner que luego no mide nada (o saltaría una suite que el paso habría ejecutado).
+        for suite, wf in (('pa11y', 'pa11y-baseline'), ('lighthouse', 'lighthouse-ci'), ('visual', 'visual-regression-qa')):
+            text = (ROOT / f'.github/workflows/{wf}.yml').read_text(encoding='utf-8')
+            self.assertIn(f"grep -qE '{ci_plan.RELEVANT[suite].pattern}'", text, wf)
+
+
+class Workflows(unittest.TestCase):
+    PESADOS = {'sitewide-reflow-qa': ['reflow-shard'], 'pa11y-baseline': ['pa11y-shard'],
+               'lighthouse-ci': ['lighthouse'], 'visual-regression-qa': ['compare']}
+    AGREGADORES = {'sitewide-reflow-qa': ('reflow-sitewide', 'reflow-shard'), 'pa11y-baseline': ('pa11y-baseline', 'pa11y-shard')}
+
+    def jobs(self, wf):
+        return yaml.safe_load((ROOT / f'.github/workflows/{wf}.yml').read_text(encoding='utf-8'))['jobs']
+
+    def test_los_jobs_pesados_se_saltan_a_nivel_de_job_y_el_plan_caido_ejecuta(self):
+        for wf, nombres in self.PESADOS.items():
+            jobs = self.jobs(wf)
+            self.assertEqual(jobs['plan'].get('uses'), './.github/workflows/ci-plan.yml', wf)
+            for nombre in nombres:
+                job = jobs[nombre]
+                needs = job['needs'] if isinstance(job['needs'], list) else [job['needs']]
+                self.assertIn('plan', needs, f'{wf}:{nombre}')
+                # != 'false' (no == 'true'): si el plan falla, sus salidas quedan vacías y la suite corre completa.
+                self.assertIn("needs.plan.outputs.run != 'false'", job['if'], f'{wf}:{nombre}')
+                self.assertIn('!cancelled()', job['if'], f'{wf}:{nombre}')
+
+    def test_force_del_plan_llega_a_los_selectores(self):
+        # Codex #1724: si la PR solo cambia el plan, los pasos changes/sel no conocen esos ficheros y saltarían la
+        # auditoría aunque el plan pida la suite completa.
+        self.assertIn('value: ${{ jobs.plan.outputs.force }}',
+                      (ROOT / '.github/workflows/ci-plan.yml').read_text(encoding='utf-8'))
+        for wf, nombres in self.PESADOS.items():
+            jobs = self.jobs(wf)
+            for nombre in nombres:
+                pasos = [s for s in jobs[nombre]['steps'] if s.get('id') in ('changes', 'sel')]
+                self.assertTrue(pasos, f'{wf}:{nombre}')
+                for paso in pasos:
+                    texto = paso['run'] + str(paso.get('env', {}))
+                    self.assertIn('needs.plan.outputs.force', texto, f'{wf}:{nombre}:{paso["id"]}')
+
+    def test_la_matriz_tiene_valor_por_defecto_si_el_plan_no_responde(self):
+        for wf, nombre in (('sitewide-reflow-qa', 'reflow-shard'), ('pa11y-baseline', 'pa11y-shard')):
+            shard = self.jobs(wf)[nombre]['strategy']['matrix']['shard']
+            self.assertRegex(shard, r"fromJSON\(needs\.plan\.outputs\.shards \|\| '\[0(, \d)+\]'\)", wf)
+
+    def test_el_agregador_solo_acepta_saltado_si_el_plan_dijo_que_no(self):
+        for wf, (agregador, shard) in self.AGREGADORES.items():
+            job = self.jobs(wf)[agregador]
+            self.assertEqual(set(job['needs']), {'plan', shard}, wf)
+            run = job['steps'][-1]['run']
+            self.assertIn('[ "$RESULT" = "skipped" ] && [ "$PLAN" = "success" ] && [ "$PLAN_RUN" = "false" ]', run, wf)
+
+    def test_el_total_de_shards_sale_del_plan(self):
+        text = (ROOT / '.github/workflows/sitewide-reflow-qa.yml').read_text(encoding='utf-8')
+        self.assertIn("SHARD_TOTAL: ${{ needs.plan.outputs.total || '8' }}", text)
+        self.assertNotIn("SHARD_TOTAL: '8'", text)
+        self.assertIn('--shards ${{ needs.plan.outputs.total || 4 }}',
+                      (ROOT / '.github/workflows/pa11y-baseline.yml').read_text(encoding='utf-8'))
+
+    def test_el_plan_solo_descarga_scripts_y_usa_la_copia_de_la_base(self):
+        plan_wf = yaml.safe_load((ROOT / '.github/workflows/ci-plan.yml').read_text(encoding='utf-8'))
+        pasos = plan_wf['jobs']['plan']['steps']
+        checkout = pasos[0]['with']
+        self.assertEqual((checkout['filter'], checkout['sparse-checkout'], checkout['fetch-depth']), ('blob:none', 'scripts', 0))
+        self.assertIn('git archive "${BASE_SHA:-origin/main}" scripts', pasos[1]['run'])
+        salidas = set(plan_wf[True]['workflow_call']['outputs'])  # yaml lee la clave `on` como True
+        self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget', 'force'})
+
+
+if __name__ == '__main__':
+    unittest.main()

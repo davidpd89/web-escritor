@@ -31,9 +31,17 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  # Decide antes de arrancar los 8 runners si hay algo que medir y con cuántos shards (scripts/ci_plan.py).
+  plan:
+    uses: ./.github/workflows/ci-plan.yml
+    with:
+      suite: reflow
+
   # Cursor de fichas de este run: en main, donde lo dejó el último run en verde (el shard 0 deja el artefacto
   # reflow-cursor-<siguiente>); en un PR, uno derivado de run_number. Nunca falla.
   rotation:
+    needs: plan
+    if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
@@ -60,15 +68,17 @@ jobs:
         run: python3 scripts/ci_reflow_rotation.py
 
   reflow-shard:
-    name: reflow shard ${{ matrix.shard }}/8
-    needs: rotation
+    name: reflow shard ${{ matrix.shard }}/${{ needs.plan.outputs.total || 8 }}
+    needs: [plan, rotation]
+    # Saltado a nivel de job (sin runner) si el plan dice que no aplica; plan caído = auditoría completa.
+    if: ${{ !cancelled() && needs.plan.outputs.run != 'false' && needs.rotation.result == 'success' }}
     runs-on: ubuntu-24.04
     # Auditoria completa: 38-45 min por shard el 06/11; 45 cancelaba shards sanos. El paso ya admitia 70.
     timeout-minutes: 75
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        shard: ${{ fromJSON(needs.plan.outputs.shards || '[0, 1, 2, 3, 4, 5, 6, 7]') }}
 
     steps:
       - name: Checkout
@@ -87,7 +97,13 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.sha }}
-        run: python3 scripts/ci-select-reflow.py
+          PLAN_FORCE: ${{ needs.plan.outputs.force }}
+        run: |
+          if [ "$PLAN_FORCE" = "true" ]; then  # la PR cambia el plan: auditar igual
+            printf 'run=true\nreason=la PR cambia el plan de CI\n' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          python3 scripts/ci-select-reflow.py
 
       - name: Content lane (solo contenido generado => muestra de páginas)
         id: lane
@@ -175,10 +191,11 @@ jobs:
           QA_ONLY_ROUTES: ${{ steps.lane.outputs.lane == 'content' && steps.lane.outputs.routes || steps.sel.outputs.routes }}
           # Presupuesto fijo de fichas por run (todas las familias que crecen con el catálogo): la duración no
           # depende del tamaño del catálogo; lo que crece es el ciclo de cobertura. 02/12: K=7 fijo daba 60-70 min
-          # por shard con 17.291 libros. Igual en las 8 shards; el cursor lo elige el job rotation.
-          REFLOW_DETAIL_BUDGET: '1000'
+          # por shard con 17.291 libros. Igual en todas las shards; el cursor lo elige el job rotation. El plan
+          # (scripts/ci_plan.py) da 1000 en main y menos en una PR, que además usa menos shards.
+          REFLOW_DETAIL_BUDGET: ${{ needs.plan.outputs.detail_budget || '1000' }}
           REFLOW_CURSOR: ${{ needs.rotation.outputs.cursor }}
-          SHARD_TOTAL: '8'
+          SHARD_TOTAL: ${{ needs.plan.outputs.total || '8' }}
           SHARD_INDEX: ${{ matrix.shard }}
         timeout-minutes: 70
         run: node qa/sitewide-reflow-browser.mjs
@@ -287,9 +304,9 @@ jobs:
           retention-days: 14
 
   # Contexto requerido por el ruleset de main: siempre existe y solo es verde
-  # si TODOS los fragmentos terminaron en verde (omitidos por el selector = verde).
+  # si TODOS los fragmentos terminaron en verde; omitidos solo si el plan dijo que no aplica.
   reflow-sitewide:
-    needs: reflow-shard
+    needs: [plan, reflow-shard]
     # Aggregate failed shards, but do not retain the concurrency slot after
     # the entire obsolete workflow has been cancelled by a newer candidate.
     if: ${{ always() && !cancelled() }}
@@ -299,6 +316,8 @@ jobs:
       - name: Aggregate shard results
         env:
           RESULT: ${{ needs.reflow-shard.result }}
+          PLAN: ${{ needs.plan.result }}
+          PLAN_RUN: ${{ needs.plan.outputs.run }}
         run: |
-          echo "reflow-shard: $RESULT"
-          [ "$RESULT" = "success" ]
+          echo "plan: $PLAN (run=$PLAN_RUN) | reflow-shard: $RESULT"
+          [ "$RESULT" = "success" ] || { [ "$RESULT" = "skipped" ] && [ "$PLAN" = "success" ] && [ "$PLAN_RUN" = "false" ]; }

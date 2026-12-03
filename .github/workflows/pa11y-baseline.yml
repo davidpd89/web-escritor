@@ -26,8 +26,17 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  # Decide antes de arrancar los 4 runners si hay algo que medir y con cuántos shards (scripts/ci_plan.py).
+  plan:
+    uses: ./.github/workflows/ci-plan.yml
+    with:
+      suite: pa11y
+
   pa11y-shard:
-    name: pa11y shard ${{ matrix.shard }}/4
+    name: pa11y shard ${{ matrix.shard }}/${{ needs.plan.outputs.total || 4 }}
+    needs: plan
+    # Saltado a nivel de job (sin runner) si el plan dice que no aplica; plan caído = auditoría completa.
+    if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
     # El sitemap completo (~1140 URL) tardaba 33 min en un solo job y con 5.160 URL (14/11) cada uno de los 4 shards
     # agotaba los 30 min. La vía completa audita las páginas sueltas y una muestra rotatoria de cada plantilla.
@@ -35,7 +44,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: ${{ fromJSON(needs.plan.outputs.shards || '[0, 1, 2, 3]') }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -52,6 +61,10 @@ jobs:
       - name: Detect relevant changes
         id: changes
         run: |
+          if [ "${{ needs.plan.outputs.force }}" = "true" ]; then  # la PR cambia el plan: auditar igual
+            echo "relevant=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [ "${{ github.event_name }}" != "pull_request" ]; then
             echo "relevant=true" >> "$GITHUB_OUTPUT"
             exit 0
@@ -142,7 +155,7 @@ jobs:
           else
             # Páginas sueltas siempre y una muestra rotatoria de cada familia de plantilla (scripts/pa11y_urls.py),
             # repartidas en 4 shards a 4 páginas a la vez (los vCPU del runner).
-            python3 scripts/pa11y_urls.py --shard ${{ matrix.shard }} --shards 4 --dia ${{ github.run_number }} --out /tmp/pa11y-full.json
+            python3 scripts/pa11y_urls.py --shard ${{ matrix.shard }} --shards ${{ needs.plan.outputs.total || 4 }} --dia ${{ github.run_number }} --out /tmp/pa11y-full.json
             npx --no-install pa11y-ci --config /tmp/pa11y-full.json 2>&1 | tee pa11y-baseline.txt
           fi
           status=${PIPESTATUS[0]}
@@ -170,7 +183,7 @@ jobs:
 
   # Nombre del check obligatorio del ruleset: resume los shards.
   pa11y-baseline:
-    needs: pa11y-shard
+    needs: [plan, pa11y-shard]
     if: ${{ always() && !cancelled() }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -178,6 +191,8 @@ jobs:
       - name: Aggregate shard results
         env:
           RESULT: ${{ needs.pa11y-shard.result }}
+          PLAN: ${{ needs.plan.result }}
+          PLAN_RUN: ${{ needs.plan.outputs.run }}
         run: |
-          echo "pa11y-shard: $RESULT"
-          [ "$RESULT" = "success" ]
+          echo "plan: $PLAN (run=$PLAN_RUN) | pa11y-shard: $RESULT"
+          [ "$RESULT" = "success" ] || { [ "$RESULT" = "skipped" ] && [ "$PLAN" = "success" ] && [ "$PLAN_RUN" = "false" ]; }

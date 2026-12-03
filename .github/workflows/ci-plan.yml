@@ -1,0 +1,76 @@
+name: CI plan
+
+# Job ligero que decide, antes de arrancar los runners pesados, si una suite de navegador corre y con cuántos shards
+# (scripts/ci_plan.py). Lo llaman sitewide-reflow-qa, pa11y-baseline, lighthouse-ci y visual-regression-qa:
+#
+#   plan:
+#     uses: ./.github/workflows/ci-plan.yml
+#     with: {suite: reflow}
+#   pesado:
+#     needs: plan
+#     if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}   # plan caído = suite completa
+#
+# Solo descarga `scripts/` (sin blobs del resto): decide en segundos en vez de hacer un checkout de ~46.000 ficheros
+# por shard.
+
+on:
+  workflow_call:
+    inputs:
+      suite:
+        description: reflow | pa11y | lighthouse | visual
+        required: true
+        type: string
+    outputs:
+      run:
+        value: ${{ jobs.plan.outputs.run }}
+      shards:
+        value: ${{ jobs.plan.outputs.shards }}
+      total:
+        value: ${{ jobs.plan.outputs.total }}
+      lane:
+        value: ${{ jobs.plan.outputs.lane }}
+      detail_budget:
+        value: ${{ jobs.plan.outputs.detail_budget }}
+      force:
+        value: ${{ jobs.plan.outputs.force }}
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.plan.outputs.run }}
+      shards: ${{ steps.plan.outputs.shards }}
+      total: ${{ steps.plan.outputs.total }}
+      lane: ${{ steps.plan.outputs.lane }}
+      detail_budget: ${{ steps.plan.outputs.detail_budget }}
+      force: ${{ steps.plan.outputs.force }}
+    steps:
+      - name: Checkout (solo scripts, sin blobs)
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout: scripts
+          fetch-depth: 0
+
+      - name: Plan
+        id: plan
+        env:
+          SUITE: ${{ inputs.suite }}
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          HEAD_REF: ${{ github.head_ref || github.ref_name }}
+        # La copia de la rama base: una PR no puede cambiar las reglas que deciden cómo se la audita. Si la base aún
+        # no tiene el plan, suite completa con los shards de siempre (el job pesado usa sus valores por defecto).
+        run: |
+          base="$RUNNER_TEMP/plan-base"; mkdir -p "$base"
+          if git archive "${BASE_SHA:-origin/main}" scripts | tar -x -C "$base" && [ -f "$base/scripts/ci_plan.py" ]; then
+            LANE_ROOT="$PWD" python3 "$base/scripts/ci_plan.py"
+          else
+            echo "la base no tiene scripts/ci_plan.py: suite completa"
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi

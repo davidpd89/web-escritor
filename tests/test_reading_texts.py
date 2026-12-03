@@ -235,6 +235,17 @@ class ReadingTextsTest(unittest.TestCase):
             self.assertEqual(waits[-1], expected)
         self.assertEqual(state, {})
 
+    def test_login_required_waits_without_parking_the_batch(self):
+        """03/12: sin sesión de ChatGPT se apartaron todos los lotes de la noche; ahora se espera y no se aparta."""
+        from types import SimpleNamespace
+        from unittest import mock
+        ChatGPTLoginRequired = type('ChatGPTLoginRequired', (RuntimeError,), {})
+        state, waits = {}, []
+        args = SimpleNamespace(port=0, wait_min=1)
+        with mock.patch.object(texts, 'converse', side_effect=ChatGPTLoginRequired('sesión')),                 mock.patch.object(texts.time, 'sleep', waits.append):
+            self.assertIs(texts.consult_batch([self.payload], state, args), texts.SIN_SESION)
+        self.assertEqual((waits, state), ([texts.LOGIN_WAIT], {}))
+
     def test_web_texts_run_through_the_night_unlike_social_networks(self):
         from types import SimpleNamespace
         from unittest import mock

@@ -31,7 +31,8 @@ class PickCursor(unittest.TestCase):
 class Workflow(unittest.TestCase):
     def test_the_workflow_wires_budget_cursor_and_artifact(self):
         wf = (ROOT / '.github' / 'workflows' / 'sitewide-reflow-qa.yml').read_text(encoding='utf-8')
-        self.assertIn("REFLOW_DETAIL_BUDGET: '", wf)
+        # Presupuesto del plan por job (main 1000, PR menos); si el plan no da salida, el completo.
+        self.assertIn("REFLOW_DETAIL_BUDGET: ${{ needs.plan.outputs.detail_budget || '1000' }}", wf)
         self.assertIn('REFLOW_CURSOR: ${{ needs.rotation.outputs.cursor }}', wf)
         self.assertIn('name: reflow-cursor-${{ steps.reflow.outputs.next_cursor }}', wf)
         self.assertRegex(rot.ARTIFACT.pattern, r'reflow-cursor')
