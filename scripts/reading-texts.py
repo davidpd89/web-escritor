@@ -793,6 +793,18 @@ def git(*args, cwd=ROOT, capture=False):
     subprocess.run(['git', *args], cwd=cwd, check=True)
 
 
+def refreshed_catalogue(data, seen):
+    """(catálogo, id de su blob en origin/main): solo se vuelve a leer si main lo cambió.
+
+    03/12: el bucle releía tras cada lote los 49 MB del catálogo; con la RAM llena el proceso paginaba y pasaba
+    más de 20 min en json.loads sin pedir textos. La carga cambia el catálogo pocas veces al día."""
+    git('fetch', '-q', 'origin', 'main')
+    blob = git('rev-parse', 'origin/main:data/reading-catalogue.json', capture=True).strip()
+    if blob == seen:
+        return data, seen
+    return json.loads(git('show', blob, capture=True)), blob
+
+
 def git_add(paths, cwd=ROOT):
     """Prepara las rutas con `git_estado.preparar`: por stdin (límite de línea de Windows) y sin fallar por un borrado
     que ya está en el índice (#1318)."""
@@ -989,6 +1001,7 @@ def start_publish():
 def loop(args):
     state = read_json(STATE, {})
     data = read_json(ROOT / 'data/reading-catalogue.json')
+    seen = None  # id del catálogo de main ya leído
     catalogue.index_categories(data)
     deadline = time.time() + args.hours * 3600
     done = since_publish = owed = 0
@@ -1035,8 +1048,7 @@ def loop(args):
             time.sleep(600)
         if args.refresh_data:
             try:
-                git('fetch', '-q', 'origin', 'main')
-                data = json.loads(git('show', 'origin/main:data/reading-catalogue.json', capture=True))
+                data, seen = refreshed_catalogue(data, seen)
             except (subprocess.CalledProcessError, ValueError) as exc:  # p. ej. la publicación tiene la referencia bloqueada
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
     if publishing is not None:

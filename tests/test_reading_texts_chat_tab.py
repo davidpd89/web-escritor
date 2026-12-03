@@ -93,5 +93,29 @@ class StuckBatchTest(unittest.TestCase):
         self.assertEqual(texts.next_batch(books, {'a', 'b'}, 5), books)
 
 
+class CatalogueRefreshTest(unittest.TestCase):
+    """03/12: releer 49 MB tras cada lote, con la RAM llena, dejó el bucle 20 min en json.loads."""
+
+    def test_catalogue_is_parsed_again_only_when_main_changes_it(self):
+        calls, blob = [], {'id': 'a1'}
+
+        def git(*args, capture=False):
+            calls.append(args[0])
+            if args[0] == 'rev-parse':
+                return blob['id'] + chr(10)
+            if args[0] == 'show':
+                return '{"libros": [{"id": "%s"}]}' % args[1]
+            return None
+        with mock.patch.object(texts, 'git', side_effect=git):
+            data, seen = texts.refreshed_catalogue({'libros': []}, None)
+            self.assertEqual((data['libros'][0]['id'], seen), ('a1', 'a1'))
+            same, seen = texts.refreshed_catalogue(data, seen)
+            self.assertIs(same, data)
+            blob['id'] = 'b2'
+            data, seen = texts.refreshed_catalogue(data, seen)
+            self.assertEqual(seen, 'b2')
+        self.assertEqual(calls.count('show'), 2)
+
+
 if __name__ == '__main__':
     unittest.main()
