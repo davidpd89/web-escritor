@@ -1605,7 +1605,7 @@ def render_hub(data, books, template, page_number=1):
     show = '<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos">Todos</option></select></label>'
     upcoming = ('<div class="catalogue-shortcuts"><a class="catalogue-upcoming-link" href="#estado=proximos" data-catalogue-upcoming>Ver los próximos lanzamientos →</a>'
                 + community_cta() + '</div>')
-    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor)).replace('<form class=', '<form id="catalogue-search-form" class=',1)
+    filters = render_filters(data, group_options(groups), cached(data, ('facet_counts', version, anchor), lambda: facet_counts(data, books, anchor))).replace('<form class=', '<form id="catalogue-search-form" class=',1)
     if page_number > 1:
         filters = show = sort = upcoming = ''
     static_count = f'Mostrando {offset + 1}–{offset + len(visible_books)} de {len(books)} libros' if books else '0 libros'

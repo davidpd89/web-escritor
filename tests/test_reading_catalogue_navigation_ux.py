@@ -18,6 +18,9 @@ class CatalogueNavigationUX(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))
+        # Índice y derivados como en main(): sin él, cada una de las ~180 páginas recalculaba categorías y recuentos
+        # para todo el catálogo y este fichero tardaba 28 min, la ruta crítica de la puerta (03/12).
+        builder.index_categories(cls.data)
         cls.template = (ROOT / "scripts/templates/reading-catalogue.html.tmpl").read_text(encoding="utf-8")
         builder.OWN_TEXTS.clear()
         builder.OWN_TEXTS.update(builder.load_own_texts(ROOT))
