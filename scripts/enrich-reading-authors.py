@@ -7,15 +7,20 @@ Solo añade datos verificables y nunca pisa lo que ya hay:
   si quedan dos o ninguno, el autor se deja como estaba y se apunta como ambiguo. Mejor sin datos que con los de otro.
 - Vida: P569/P570 con precisión de día (AAAA-MM-DD) o de año (AAAA); el resto se descarta.
 - Amazon: P4862 (Amazon author ID) alimenta la página de autor de Amazon con el tag de afiliado.
-- Foto: P18 solo con licencia libre (CC0, CC BY, CC BY-SA, dominio público); se reduce a 320 px en WebP y se guarda
+- Foto: P18 o, si no tiene, la imagen principal libre de su artículo de Wikipedia (es, en, ca, gl, eu, fr, it, de,
+  pt); nunca firmas, escudos, logotipos ni dibujos vectoriales. Solo con licencia libre (CC0, CC BY, CC BY-SA, dominio público); se reduce a 320 px en WebP y se guarda
   en el almacén externo de portadas (`READING_COVERS_STORE_DIR`) con su crédito y licencia. Sin almacén no hay foto:
   las imágenes no engordan este repositorio.
 
-Uso: python scripts/enrich-reading-authors.py [--limite N] [--solo slug,slug] [--sin-fotos] [--subir]
+La carga nocturna lo llama cada noche (`run`, con plazo): los autores nuevos, los pendientes de foto y los que
+Wikidata no conocía hace `RECHECK_DAYS` días se completan solos.
+
+Uso: python scripts/enrich-reading-authors.py [--limite N] [--solo slug,slug] [--sin-fotos] [--subir] [--segundos N]
 """
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import html
 import io
 import json
@@ -49,6 +54,11 @@ WRITING = {
 # caricaturista, historiador, filósofo
 FREE = re.compile(r'^(cc0|cc[ -]by(?:[ -]sa)?(?: [0-9.]+)?|public domain|pd(?:-.*)?|dominio público)', re.I)
 PHOTO_WIDTH = 320
+# Versión de la búsqueda de foto: al añadir una fuente nueva se sube y los autores sin foto se vuelven a mirar.
+PHOTO_SEARCH = 2
+RECHECK_DAYS = 60  # un autor que Wikidata no conocía se vuelve a buscar pasado este plazo
+WIKIS = ('es', 'en', 'ca', 'gl', 'eu', 'fr', 'it', 'de', 'pt')
+NOT_PORTRAIT = re.compile(r'(firma|signature|signatur|autograph|logo|escudo|coat[ _]of[ _]arms|\.svg$|\.pdf$|\.djvu$)', re.I)
 
 
 def norm(text: str) -> str:
@@ -179,11 +189,35 @@ def strip_html(text: str) -> str:
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', text or ''))).strip()
 
 
+def lead_images(entity: dict) -> list[str]:
+    """Imagen principal con licencia libre del artículo de Wikipedia del autor, por orden de idioma."""
+    sitelinks, found = entity.get('sitelinks', {}), []
+    for lang in WIKIS:
+        title = sitelinks.get(f'{lang}wiki', {}).get('title')
+        if not title:
+            continue
+        data = get_json(f'https://{lang}.wikipedia.org/w/api.php', {'action': 'query', 'titles': title, 'prop': 'pageimages',
+                                                                     'piprop': 'name', 'pilicense': 'free'})
+        time.sleep(PAUSE)
+        pages = data.get('query', {}).get('pages', [])
+        name = pages[0].get('pageimage') if pages else None
+        if name and name not in found:
+            found.append(name)
+            break  # la primera basta: es la misma persona en otro idioma
+    return found
+
+
 def photo(entity: dict, slug: str, root: Path) -> dict | None:
-    files = [v for v in values(entity, 'P18') if isinstance(v, str)]
-    if not files:
-        return None
-    title = 'File:' + files[0]
+    """P18 y, si falta o no vale (licencia, firma, escudo), la imagen principal libre de su Wikipedia."""
+    p18 = [v for v in values(entity, 'P18') if isinstance(v, str)][:1]
+    for source in (lambda: p18, lambda: [n for n in lead_images(entity) if n not in p18]):
+        for name in source():
+            if not NOT_PORTRAIT.search(name) and (found := photo_file('File:' + name, slug, root)):
+                return found
+    return None
+
+
+def photo_file(title: str, slug: str, root: Path) -> dict | None:
     data = get_json(COMMONS, {'action': 'query', 'titles': title, 'prop': 'imageinfo',
                               'iiprop': 'url|extmetadata', 'iiurlwidth': PHOTO_WIDTH})
     time.sleep(PAUSE)
@@ -214,34 +248,47 @@ def photo(entity: dict, slug: str, root: Path) -> dict | None:
     return result
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument('--limite', type=int, default=0, help='máximo de autores a consultar en esta pasada')
-    parser.add_argument('--solo', default='', help='slugs separados por comas')
-    parser.add_argument('--sin-fotos', action='store_true')
-    parser.add_argument('--subir', action='store_true', help='sube al almacén las fotos nuevas al terminar')
-    args = parser.parse_args()
-    payload = json.loads(AUTHORS.read_text(encoding='utf-8'))
-    report = json.loads(REPORT.read_text(encoding='utf-8')) if REPORT.is_file() else {}
-    only = {s for s in args.solo.split(',') if s}
-    photos = not args.sin_fotos and cover_store.store_dir() is not None
-    if not args.sin_fotos and not photos:
-        print(f'Aviso: sin {cover_store.STORE_DIR_ENV} no se guardan fotos (solo datos).')
-    def unfinished(a):
-        entry = report.get(a['slug'])
-        if entry is None:
-            return True
-        # Casado pero sin identificadores, o sin la búsqueda de foto (pasada previa con --sin-fotos o sin almacén).
-        return bool(entry.get('qid')) and ('ids' not in entry or (photos and not a.get('foto') and not entry.get('fotos')))
-    pending = [a for a in payload['autores'] if a['nombre'] not in COLLECTIVE and (a['slug'] in only if only else unfinished(a))]
-    if args.limite:
-        pending = pending[:args.limite]
-    stats = {'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'sin casar': 0}
+def unfinished(author: dict, entry: dict | None, photos: bool, today: dt.date) -> bool:
+    """Qué autores mirar en esta pasada: nuevos, casados a medias, sin foto con una búsqueda de foto anterior, y los
+    que Wikidata no conocía hace más de RECHECK_DAYS días (entradas sin fecha cuentan como viejas)."""
+    if entry is None:
+        return True
+    if not entry.get('qid'):
+        return entry.get('fecha', '') < (today - dt.timedelta(days=RECHECK_DAYS)).isoformat()
+    return 'ids' not in entry or (photos and not author.get('foto') and entry.get('fotos') != PHOTO_SEARCH)
+
+
+def save(payload: dict, report: dict, root: Path) -> None:
+    (root / AUTHORS.relative_to(ROOT)).write_text(json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='')
+    (root / REPORT.relative_to(ROOT)).write_text(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='')
+
+
+def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = frozenset(), photos: bool | None = None,
+        stop=lambda: False, today: dt.date | None = None, log=print) -> dict:
+    """Una pasada de enriquecimiento. `stop()` se consulta antes de cada autor (plazo de la carga): lo hecho queda
+    guardado y lo que falta se retoma la noche siguiente. Devuelve las cifras de la pasada."""
+    today = today or dt.date.today()
+    payload = json.loads((root / AUTHORS.relative_to(ROOT)).read_text(encoding='utf-8'))
+    report_path = root / REPORT.relative_to(ROOT)
+    report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.is_file() else {}
+    if photos is None:
+        photos = cover_store.store_dir() is not None
+    pending = [a for a in payload['autores'] if a['nombre'] not in COLLECTIVE
+               and (a['slug'] in only if only else unfinished(a, report.get(a['slug']), photos, today))]
+    # Con plazo, primero lo que más se ve: autores nuevos, luego fotos pendientes y al final las rebúsquedas.
+    pending.sort(key=lambda a: 0 if a['slug'] not in report else 1 if report[a['slug']].get('qid') else 2)
+    if limit:
+        pending = pending[:limit]
+    stats = {'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'sin casar': 0}
     for n, author in enumerate(pending, 1):
+        if stop():
+            log(f'Autores: plazo agotado tras {n - 1}/{len(pending)}; el resto, en la próxima pasada')
+            break
+        stats['mirados'] += 1
         try:
             found = entities(search(author['nombre']))
             qid, why = choose(author['nombre'], found)
-            report[author['slug']] = {'qid': qid, 'motivo': why}
+            report[author['slug']] = {'qid': qid, 'motivo': why, 'fecha': today.isoformat()}
             if not qid:
                 stats['sin casar'] += 1
                 continue
@@ -261,22 +308,41 @@ def main() -> int:
             if (amazon := amazon_id(entity)) and not author.get('amazon_autor_id'):
                 author['amazon_autor_id'] = amazon
                 stats['amazon'] += 1
-            if photos and not author.get('foto') and (found_photo := photo(entity, author['slug'], ROOT)):
+            if photos and not author.get('foto') and (found_photo := photo(entity, author['slug'], root)):
                 author['foto'] = found_photo
                 stats['fotos'] += 1
             if photos:
-                report[author['slug']]['fotos'] = True
+                report[author['slug']]['fotos'] = PHOTO_SEARCH
         except Exception as exc:  # un autor raro no tumba la pasada; se reintenta en la siguiente
             report.pop(author['slug'], None)
-            print(f'  {author["slug"]}: error {type(exc).__name__}: {exc}')
+            log(f'  {author["slug"]}: error {type(exc).__name__}: {exc}')
         finally:  # también tras el `continue` de un autor sin casar: el punto de control nunca se salta
-            if n % 25 == 0 or n == len(pending):
-                AUTHORS.write_text(json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='')
-                REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='')
-                print(f'{n}/{len(pending)} {stats}', flush=True)
+            if n % 25 == 0:
+                save(payload, report, root)
+                log(f'{n}/{len(pending)} {stats}')
+    if stats['mirados']:
+        save(payload, report, root)
+    return stats
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument('--limite', type=int, default=0, help='máximo de autores a consultar en esta pasada')
+    parser.add_argument('--solo', default='', help='slugs separados por comas')
+    parser.add_argument('--sin-fotos', action='store_true')
+    parser.add_argument('--subir', action='store_true', help='sube al almacén las fotos nuevas al terminar')
+    parser.add_argument('--segundos', type=int, default=0, help='plazo de la pasada (0 = sin plazo)')
+    args = parser.parse_args()
+    photos = not args.sin_fotos and cover_store.store_dir() is not None
+    if not args.sin_fotos and not photos:
+        print(f'Aviso: sin {cover_store.STORE_DIR_ENV} no se guardan fotos (solo datos).')
+    end = time.monotonic() + args.segundos if args.segundos else None
+    stats = run(limit=args.limite, only={s for s in args.solo.split(',') if s}, photos=photos,
+                stop=lambda: end is not None and time.monotonic() > end)
+    print(stats, flush=True)
     if args.subir and photos:
         print('Fotos subidas al almacén:', cover_store.flush('Fotos de autores (Wikimedia Commons)', ROOT))
-    if pending:  # una web oficial nueva no se enlaza hasta comprobarla: se comprueba ya, no en la próxima publicación
+    if stats['mirados']:  # una web oficial nueva no se enlaza hasta comprobarla: se comprueba ya, no en la próxima publicación
         print('Enlaces de terceros:', third_party_links.check(ROOT))
     return 0
 

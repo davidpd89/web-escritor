@@ -1,0 +1,125 @@
+"""Fichas de autor completadas cada noche (03/12): qué autores se miran, el plazo y la foto de respaldo.
+
+Antes el enriquecimiento era un script a mano: 166 autores nunca se miraron y 129 casados con Wikidata seguían sin
+foto porque su ítem no tiene P18, aunque su artículo de Wikipedia sí tenga una imagen libre.
+"""
+import datetime as dt
+import importlib.util
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+spec = importlib.util.spec_from_file_location('enrich_authors_carga', ROOT / 'scripts/enrich-reading-authors.py')
+enrich = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(enrich)
+
+HOY = dt.date(2026, 12, 3)
+
+
+def human(qid, name, p18=None, sitelinks=None):
+    claims = {'P31': [{'mainsnak': {'snaktype': 'value', 'datavalue': {'value': {'id': 'Q5'}}}}],
+              'P106': [{'mainsnak': {'snaktype': 'value', 'datavalue': {'value': {'id': 'Q36180'}}}}]}
+    if p18:
+        claims['P18'] = [{'mainsnak': {'snaktype': 'value', 'datavalue': {'value': p18}}}]
+    return {'id': qid, 'labels': {'es': {'value': name}}, 'aliases': {}, 'claims': claims, 'sitelinks': sitelinks or {}}
+
+
+class Pendientes(unittest.TestCase):
+    def test_new_authors_photo_retries_and_old_misses_are_looked_at(self):
+        viejo = (HOY - dt.timedelta(days=enrich.RECHECK_DAYS + 1)).isoformat()
+        casos = {
+            'nuevo': ({}, None, True),
+            'casado-sin-ids': ({}, {'qid': 'Q1'}, True),
+            'casado-sin-foto-busqueda-vieja': ({}, {'qid': 'Q1', 'ids': [], 'fotos': True}, True),
+            'casado-sin-foto-busqueda-actual': ({}, {'qid': 'Q1', 'ids': [], 'fotos': enrich.PHOTO_SEARCH}, False),
+            'casado-con-foto': ({'foto': {'url': 'x'}}, {'qid': 'Q1', 'ids': []}, False),
+            'sin-casar-sin-fecha': ({}, {'qid': None, 'motivo': 'sin candidato'}, True),
+            'sin-casar-viejo': ({}, {'qid': None, 'fecha': viejo}, True),
+            'sin-casar-reciente': ({}, {'qid': None, 'fecha': HOY.isoformat()}, False),
+        }
+        for nombre, (autor, entrada, esperado) in casos.items():
+            with self.subTest(nombre):
+                self.assertEqual(enrich.unfinished(autor, entrada, True, HOY), esperado)
+        # Sin almacén de fotos no se reintenta la foto.
+        self.assertFalse(enrich.unfinished({}, {'qid': 'Q1', 'ids': []}, False, HOY))
+
+
+class Pasada(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        (self.root / 'data').mkdir()
+        autores = [{'slug': 'conocida', 'nombre': 'Ana Conocida'}, {'slug': 'nueva', 'nombre': 'Eva Nueva'},
+                   {'slug': 'varios', 'nombre': 'Varios autores'}]
+        (self.root / 'data/reading-authors.json').write_text(json.dumps({'autores': autores}), encoding='utf-8')
+        informe = {'conocida': {'qid': None, 'motivo': 'sin candidato', 'fecha': '2026-01-01'}}
+        (self.root / 'data/reading-authors-wikidata.json').write_text(json.dumps(informe), encoding='utf-8')
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def leer(self, nombre):
+        return json.loads((self.root / f'data/{nombre}').read_text(encoding='utf-8'))
+
+    def test_deadline_saves_what_was_done_and_new_authors_go_first(self):
+        mirados = []
+
+        def search(name):
+            mirados.append(name)
+            return []
+
+        with patch.object(enrich, 'search', side_effect=search), patch.object(enrich, 'entities', return_value={}):
+            stats = enrich.run(self.root, photos=False, today=HOY, stop=lambda: len(mirados) >= 1, log=lambda m: None)
+        self.assertEqual(mirados, ['Eva Nueva'])  # la nueva antes que la rebúsqueda; los colectivos nunca
+        self.assertEqual((stats['pendientes'], stats['mirados']), (2, 1))
+        informe = self.leer('reading-authors-wikidata.json')
+        self.assertEqual(informe['nueva'], {'qid': None, 'motivo': 'sin candidato', 'fecha': HOY.isoformat()})
+        self.assertEqual(informe['conocida']['fecha'], '2026-01-01')  # la que no cupo queda para otra noche
+
+    def test_nothing_pending_writes_nothing(self):
+        antes = (self.root / 'data/reading-authors.json').read_bytes()
+        with patch.object(enrich, 'search') as search:
+            stats = enrich.run(self.root, photos=False, today=HOY, stop=lambda: True, log=lambda m: None)
+        search.assert_not_called()
+        self.assertEqual(stats['mirados'], 0)
+        self.assertEqual((self.root / 'data/reading-authors.json').read_bytes(), antes)
+
+
+class FotoDeRespaldo(unittest.TestCase):
+    def test_wikipedia_lead_image_when_wikidata_has_no_p18(self):
+        entidad = human('Q9', 'Eva Nueva', sitelinks={'eswiki': {'title': 'Eva Nueva'}})
+        pedidas = []
+
+        def get_json(url, params):
+            return {'query': {'pages': [{'pageimage': 'Eva_Nueva_2019.jpg'}]}}
+
+        with patch.object(enrich, 'get_json', side_effect=get_json), patch.object(enrich.time, 'sleep'), \
+             patch.object(enrich, 'photo_file', side_effect=lambda t, s, r: pedidas.append(t) or {'url': 'u'}):
+            self.assertEqual(enrich.photo(entidad, 'nueva', ROOT), {'url': 'u'})
+        self.assertEqual(pedidas, ['File:Eva_Nueva_2019.jpg'])
+
+    def test_unusable_p18_falls_back_and_signatures_are_never_used(self):
+        entidad = human('Q9', 'Eva Nueva', p18='Firma de Eva Nueva.svg', sitelinks={'enwiki': {'title': 'Eva Nueva'}})
+        pedidas = []
+        with patch.object(enrich, 'get_json', return_value={'query': {'pages': [{'pageimage': 'Eva_signature.png'}]}}), \
+             patch.object(enrich.time, 'sleep'), \
+             patch.object(enrich, 'photo_file', side_effect=lambda t, s, r: pedidas.append(t) or {'url': 'u'}):
+            self.assertIsNone(enrich.photo(entidad, 'nueva', ROOT))
+        self.assertEqual(pedidas, [])
+
+    def test_p18_still_wins(self):
+        entidad = human('Q9', 'Eva Nueva', p18='Eva.jpg', sitelinks={'eswiki': {'title': 'Eva Nueva'}})
+        with patch.object(enrich, 'get_json') as get_json, \
+             patch.object(enrich, 'photo_file', return_value={'url': 'p18'}) as photo_file:
+            self.assertEqual(enrich.photo(entidad, 'nueva', ROOT), {'url': 'p18'})
+        get_json.assert_not_called()
+        photo_file.assert_called_once_with('File:Eva.jpg', 'nueva', ROOT)
+
+
+if __name__ == '__main__':
+    unittest.main()

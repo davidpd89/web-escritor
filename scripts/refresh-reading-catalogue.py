@@ -35,12 +35,16 @@ CHECKPOINT_PREFIX = 'automation/reading-datos-'
 spec = importlib.util.spec_from_file_location('reading_publication', ROOT / 'scripts/publish-reading-refresh.py')
 publisher = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(publisher)
+spec = importlib.util.spec_from_file_location('reading_authors_enrich', ROOT / 'scripts/enrich-reading-authors.py')
+authors_enrich = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(authors_enrich)
 
 
 # Lo que la ingesta consulta fuera (fichas, pendientes, valoraciones, precios, portadas, audio). Todo lo demás
 # (fichas HTML, pagefind, mapas, registro) se reconstruye con el código actual y nunca se arrastra.
 SOURCE_PATHS = ('data/reading-catalogue.json', 'assets/reading-market.json', 'data/reading-authors.json',
-                'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-quarantine.json', 'data/reading-covers-store.json', 'assets/reading-covers', 'assets/reading-audio')
+                'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-quarantine.json', 'data/reading-covers-store.json', 'assets/reading-covers', 'assets/reading-audio',
+                'data/reading-authors-wikidata.json')
 
 
 def command(*args):
@@ -583,6 +587,16 @@ def refresh(*, publish=False):
             synopsis_failure = exc
             print(f'::error::Sinopsis fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
             git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+    # Fotos, vida e identificadores de los autores (Wikidata y Commons). Hasta el 03/12 era un script a mano que no
+    # corría ninguna noche: 166 autores nunca se miraron y 129 casados seguían sin foto. Misma regla que las sinopsis.
+    authors_failure = None
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    try:
+        changed = autores_refresh() or changed
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        authors_failure = exc
+        print(f'::error::Autores fallidos ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
+        git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
     # Primero a salvo y luego a main: si follow_main no puede ni restaurar la ingesta sobre su base, lo consultado
     # ya está en la rama de datos y la siguiente ejecución lo recupera con carry (r25-03). Reescribe el guardado
     # previo, si lo hubo, en vez de dejar dos ramas con la misma noche.
@@ -610,6 +624,7 @@ def refresh(*, publish=False):
     degrade('precios y portadas', market_failure, 'tampoco hubo altas' if both else 'las altas '
             + ('siguen guardadas, pendientes de publicar' if aplazada else 'sí se publicaron'))
     degrade('sinopsis', synopsis_failure, 'el resto de la carga siguió')
+    degrade('fichas de autor', authors_failure, 'el resto de la carga siguió')
     if both:
         raise failure  # nada se publicó: en rojo para que entre el reintento (puede ser la red o el proveedor)
     if aplazada:
@@ -706,6 +721,18 @@ def amazon_intake(config, publish):
 CATALOGO_MAXIMO = 90 * 1024 * 1024   # GitHub rechaza ficheros de 100 MB; las sinopsis no pueden dejar la carga sin push
 RESERVA_PUBLICAR = 120 * 60          # construir, CI de la PR (~75 min) y Pages caben después de la fase
 SINOPSIS_ENSAYO = 5
+
+
+def autores_refresh():
+    """Una pasada de enriquecimiento de autores dentro del plazo del job. Devuelve si cambió la ficha de algún autor."""
+    path = ROOT / 'data/reading-authors.json'
+    before = path.read_bytes()
+    limite = publisher.publication.limite_del_job()
+    stats = authors_enrich.run(ROOT, stop=lambda: limite is not None and limite - time.monotonic() < RESERVA_PUBLICAR,
+                               log=lambda m: print(m, flush=True))
+    print('Autores: ' + json.dumps(stats, ensure_ascii=True), flush=True)
+    write_if_changed(ROOT / '.ci/reading-intake/autores-report.json', stats)
+    return path.read_bytes() != before
 
 
 def sinopsis_refresh(config, *, publish):
@@ -970,7 +997,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # Un contrato de datos que nombra libros (p. ej. una sinopsis que empieza gritando) los aparta y se reconstruye;
     # si un fallo no nombra ningún libro, o vuelve a señalar los mismos, es una regla rota y la carga para (10/11).
     # La cuarentena solo existe si alguna vez apartó un libro: git add falla con una ruta que no existe.
-    staged = ('assets/page-order.generated.js', 'assets/reading-market.json', 'data/reading-catalogue.json', 'data/reading-authors.json', 'data/reading-publishers.json', 'data/reading-intake-state.json',
+    staged = ('assets/page-order.generated.js', 'assets/reading-market.json', 'data/reading-catalogue.json', 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json',
               'data/reading-quarantine.json', 'data/content-registry.json', 'assets/reading-covers', 'assets/reading-audio', 'recomendaciones', 'editoriales', 'editoriales-sitemap.xml', 'mapa-del-sitio/index.html')
     # Register new routes before builders that deliberately consume git ls-files.
     def registrar(_root):
