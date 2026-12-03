@@ -1,5 +1,6 @@
 """Limpieza del disco: solo temporales desechables, viejos y que ningún proceso vivo usa."""
 import os
+import stat
 import sys
 import tempfile
 import time
@@ -62,6 +63,14 @@ class CandidatosTest(unittest.TestCase):
         self.carpeta('scoped_dir1_2', 5 * DIA)
         self.assertEqual(self.nombres(procesos=''), [])
 
+    def test_fichero_temporal_en_uso_se_conserva(self):
+        f = self.temp / 'trabajo-largo.tmp'
+        f.write_text('x')
+        envejecer(f, 3 * DIA)
+        self.assertEqual(self.nombres(procesos='worker.exe --input c:/temp/trabajo-largo.tmp'), [])
+        self.assertEqual(self.nombres(procesos=''), [])
+        self.assertEqual(self.nombres(), ['trabajo-largo.tmp'])
+
     def test_perfiles_con_nombre_propio_quedan(self):
         self.carpeta('edge-mini-9263', 30 * DIA)
         self.carpeta('vscode-stable-user-x64', 30 * DIA)
@@ -95,7 +104,7 @@ class RestosTest(unittest.TestCase):
         path = self.base / nombre
         (path / 'node_modules' / 'a' / 'b').mkdir(parents=True)
         (path / 'node_modules' / 'a' / 'b' / 'x.js').write_text('x')
-        os.chmod(path / 'node_modules' / 'a' / 'b' / 'x.js', 0o444)  # solo lectura, como deja npm a veces
+        os.chmod(path / 'node_modules' / 'a' / 'b' / 'x.js', stat.S_IRUSR)  # solo lectura, como deja npm a veces
         if con_git:
             (path / '.git').write_text('gitdir: otra')
         return path
@@ -127,6 +136,41 @@ class RestosTest(unittest.TestCase):
         path = self.resto('ash-w')
         wt.limpiar_restos([path], borrar=False, procesos='')
         self.assertTrue(path.exists())
+
+
+class PuntaASalvoTest(unittest.TestCase):
+    """Un commit hecho tras fusionar la PR no se pierde al borrar la rama (Codex P1 en #1772)."""
+    def setUp(self):
+        import subprocess
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = Path(self.tmp.name)
+        def g(*a):
+            return subprocess.run(['git', *a], cwd=self.repo, check=True, capture_output=True, text=True).stdout.strip()
+        self.g = g
+        g('init', '-q', '-b', 'main')
+        g('config', 'user.name', 't'); g('config', 'user.email', 't@example.invalid')
+        (self.repo / 'a').write_text('1')
+        g('add', 'a'); g('commit', '-q', '-m', 'base')
+        g('update-ref', 'refs/remotes/origin/main', 'HEAD')
+        g('switch', '-q', '-c', 'rama')
+        (self.repo / 'a').write_text('2')
+        g('commit', '-q', '-am', 'pr')
+        self.cabeza_pr = g('rev-parse', 'HEAD')
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_punta_igual_a_la_cabeza_de_la_pr(self):
+        self.assertTrue(wt.punta_a_salvo(self.repo, self.cabeza_pr))
+
+    def test_commit_posterior_a_la_pr_conserva(self):
+        (self.repo / 'a').write_text('3')
+        self.g('commit', '-q', '-am', 'tras fusionar')
+        self.assertFalse(wt.punta_a_salvo(self.repo, self.cabeza_pr))
+
+    def test_punta_ya_en_main(self):
+        self.g('switch', '-q', 'main')
+        self.assertTrue(wt.punta_a_salvo(self.repo, ''))
 
 
 class SlugTest(unittest.TestCase):

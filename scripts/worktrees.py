@@ -85,14 +85,29 @@ def slug(repo: Path) -> str:
 
 
 def estado_pr(rama: str, repo: Path = REPO) -> str:
+    estado, _cabeza = pr_de_rama(rama, repo)
+    return estado
+
+
+def pr_de_rama(rama: str, repo: Path = REPO) -> tuple[str, str]:
+    """(estado, headRefOid) de la última PR de la rama; ('DESCONOCIDO', '') si gh falla."""
     gh_repo = slug(repo)
-    r = subprocess.run(['gh', 'pr', 'list', '--head', rama, '--state', 'all', '--json', 'state', '-L', '1']
+    r = subprocess.run(['gh', 'pr', 'list', '--head', rama, '--state', 'all', '--json', 'state,headRefOid', '-L', '1']
                        + (['-R', gh_repo] if gh_repo else []),
                        cwd=repo, capture_output=True, text=True, encoding='utf-8', **SIN_VENTANA)
     if r.returncode:
-        return 'DESCONOCIDO'
+        return 'DESCONOCIDO', ''
     prs = json.loads(r.stdout or '[]')
-    return prs[0]['state'] if prs else 'SIN-PR'
+    return (prs[0]['state'], prs[0].get('headRefOid') or '') if prs else ('SIN-PR', '')
+
+
+def punta_a_salvo(path: Path, cabeza_pr: str) -> bool:
+    """La punta local es la cabeza final de la PR (o ya está en origin/main): un commit posterior a la fusión
+    no se pierde al borrar la rama (Codex P1 en #1772)."""
+    punta = git('rev-parse', 'HEAD', cwd=path, check=False).stdout.strip()
+    if punta and punta == cabeza_pr:
+        return True
+    return git('merge-base', '--is-ancestor', 'HEAD', 'origin/main', cwd=path, check=False).returncode == 0
 
 
 def lineas_de_procesos() -> str | None:
@@ -117,7 +132,7 @@ def rmtree(path: Path) -> bool:
             os.chmod(p, stat.S_IWRITE)
             func(p)
         except OSError:
-            pass
+            pass  # lo que no se pueda borrar queda en el disco: rmtree() lo detecta y se apunta como resto
     destino = str(path.resolve())
     if os.name == 'nt' and not destino.startswith('\\\\?\\'):
         destino = '\\\\?\\' + destino
@@ -162,11 +177,15 @@ def limpiar(borrar: bool, repos: list[Path] | None = None) -> int:
             if 'locked' in wt or 'prunable' in wt or not path.is_dir():
                 continue
             rama = wt.get('branch', '').removeprefix('refs/heads/')
-            estado = estado_pr(rama, repo) if rama else 'SIN-RAMA'
+            estado, cabeza = pr_de_rama(rama, repo) if rama else ('SIN-RAMA', '')
+            # --porcelain incluye los ficheros sin seguimiento: un fichero nuevo sin commit también conserva.
             sucio = bool(git('status', '--porcelain', cwd=path, check=False).stdout.strip())
             usado = en_uso(path, procesos)
-            apto = estado in ('MERGED', 'CLOSED') and not sucio and not usado
-            nota = ' (cambios sin commit)' if sucio else ' (en uso)' if usado else ''
+            cerrada = estado in ('MERGED', 'CLOSED')
+            nuevo_commit = cerrada and not punta_a_salvo(path, cabeza)
+            apto = cerrada and not sucio and not usado and not nuevo_commit
+            nota = (' (cambios sin commit)' if sucio else ' (en uso)' if usado
+                    else ' (commits tras la PR)' if nuevo_commit else '')
             print(f"{'fuera ' if apto else 'queda '} {path.name:24} {rama:42} {estado}{nota}")
             if apto and borrar:
                 r = git('worktree', 'remove', '--force', str(path), cwd=repo, check=False)
