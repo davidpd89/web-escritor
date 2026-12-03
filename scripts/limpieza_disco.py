@@ -26,6 +26,7 @@ import os
 import shutil
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path
 
@@ -123,6 +124,15 @@ def borrar(path: Path) -> bool:
         return not path.exists()
 
 
+def ruta_de_log(valor: str) -> Path | None:
+    """El log solo se escribe junto a la copia instalada o dentro del repo: nunca en una ruta arbitraria."""
+    ruta = Path(valor).resolve()
+    for raiz in (COPIA.resolve(), ROOT.resolve()):
+        if ruta.is_relative_to(raiz):
+            return ruta
+    return None
+
+
 def instalar() -> int:
     """Copia los dos scripts fuera del repo (un worktree se borra al fusionar) y programa la tarea cada 3 h."""
     COPIA.mkdir(parents=True, exist_ok=True)
@@ -151,7 +161,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--log', help='añadir la salida a este fichero (la tarea corre con pythonw, sin consola)')
     a = p.parse_args(argv)
     if a.log:
-        sys.stdout = sys.stderr = open(a.log, 'a', encoding='utf-8', buffering=1)  # noqa: SIM115 vive todo el proceso
+        log = ruta_de_log(a.log)
+        if log is None:
+            print(f'--log debe ir dentro de {COPIA} o del repo', file=sys.stderr)
+            return 1
+        sys.stdout = sys.stderr = open(log, 'a', encoding='utf-8', buffering=1)  # noqa: SIM115 vive todo el proceso
     if a.instalar:
         return instalar()
     if not a.sin_worktrees:
@@ -162,7 +176,7 @@ def main(argv: list[str] | None = None) -> int:
         cmd += [x for d in hermanos for x in ('--repo', str(d))]
         subprocess.run(cmd, cwd=ROOT, env={**os.environ, 'WEB_ESCRITOR_REPO': str(ROOT), 'PYTHONIOENCODING': 'utf-8'},
                        stdout=sys.stdout, stderr=sys.stderr, **SIN_VENTANA)
-    temp = Path(os.environ.get('TEMP') or os.environ.get('TMPDIR') or '/tmp')
+    temp = Path(tempfile.gettempdir())  # la Temp del usuario (TEMP/TMPDIR), no una ruta fija compartida
     liberado = 0
     for path in candidatos(temp, a.horas, lineas_de_procesos()):
         size = tamano(path)
