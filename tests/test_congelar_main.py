@@ -54,9 +54,20 @@ class CongelarMainTest(unittest.TestCase):
         self.assertIn('Main congelado: reading-catalogue-sync.yml', salida)
 
     def test_el_refresco_del_radar_tambien_congela(self):
-        _, t, salida = self.esperar(consulta_de({'radar-clock-refresh.yml': 'queued'}, {}))
+        _, t, salida = self.esperar(consulta_de({'radar-clock-refresh.yml': 'in_progress'}, {}))
         self.assertEqual(t, 10)
         self.assertIn('radar-clock-refresh.yml', salida)
+
+    def test_lo_que_esta_en_cola_no_retiene_el_runner(self):
+        """03/12: esperas que ocupaban runners por un radar en cola que necesitaba esos runners para arrancar."""
+        for estado in ('queued', 'waiting', 'pending', 'requested'):
+            for flujo in c.FLUJOS:
+                rc, t, salida = self.esperar(consulta_de({flujo: estado}))
+                self.assertEqual((rc, t), (0, 0), (flujo, estado))
+                self.assertIn('Main libre', salida)
+
+    def test_el_segador_si_cuenta_la_carga_en_cola(self):
+        self.assertTrue(c.activas(consulta_de({'reading-catalogue-sync.yml': 'queued'}), (c.CARGA,)))
 
     def test_la_pr_de_la_carga_y_las_de_revision_no_esperan(self):
         ocupada = consulta_de({'reading-catalogue-sync.yml': 'in_progress'})

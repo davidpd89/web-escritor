@@ -67,14 +67,22 @@ def gh_runs(flujo):
     return gh_listas.ultimas(_gh, 'run', 'list', '-w', flujo, '--json', 'databaseId,status,createdAt,event,displayTitle', n=20)
 
 
-def activas(consulta=gh_runs, flujos=FLUJOS):
+# 03/12: la espera ocupa un runner mientras mira. Contaba también las ejecuciones en cola: con Actions saturado, el
+# refresco del radar 47102839699 llevaba 1,5 h en cola y varias «Espera a la carga» ocupaban runners esperándolo, que
+# eran justo los que necesitaba para arrancar. Una ejecución en cola aún no escribe en main y, si es una carga, al
+# arrancar pasa a borrador las PR abiertas (congelar). Para la espera solo bloquea lo que ya corre; el segador sigue
+# contando las de cola (una carga en cola mantiene congeladas las PR).
+CORRIENDO = ('in_progress',)
+
+
+def activas(consulta=gh_runs, flujos=FLUJOS, estados=ACTIVOS):
     """[(flujo, id, estado, desde)] de las ejecuciones sin terminar. Propaga el error si no se puede mirar.
 
     CARGA_PROPIA es el id de la carga que llama al acabar: sigue «en curso» mientras corre su último paso y, sin
     descontarla, nunca se descongelaría a sí misma."""
     propia = os.environ.get('CARGA_PROPIA', '').strip()
     return [(f, r['databaseId'], r['status'], r['createdAt']) for f in flujos for r in consulta(f)
-            if r.get('status') in ACTIVOS and not (f == CARGA and r.get('displayTitle') == ENSAYO)
+            if r.get('status') in estados and not (f == CARGA and r.get('displayTitle') == ENSAYO)
             and not (f == CARGA and propia and str(r['databaseId']) == propia)]
 
 
@@ -93,7 +101,7 @@ def esperar(head_ref='', etiquetas='', consulta=gh_runs, dormir=time.sleep, ahor
     errores = 0
     while True:
         try:
-            ocupadas = activas(consulta)
+            ocupadas = activas(consulta, estados=CORRIENDO)
             errores = 0
         except (subprocess.SubprocessError, OSError, ValueError) as exc:
             errores += 1
