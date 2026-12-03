@@ -32,6 +32,11 @@ class Guarda(unittest.TestCase):
         head = {'libros': [dict(b, id=b['id'] + '-b') for b in base['libros']]}
         self.assertEqual(guard.verdict(base, head), [])
 
+    def test_renamed_and_drafted_counts_as_drafted(self):
+        base = cat(20000)
+        head = {'libros': [dict(b, id=b['id'] + '-b', estado='borrador') for b in base['libros']]}
+        self.assertIn('20000 libros publicados pasan a borrador', guard.verdict(base, head)[0])
+
     def test_quarantine_sized_drafting_passes_but_bulk_drafting_fails(self):
         base = cat(20000)
         head = cat(20000)

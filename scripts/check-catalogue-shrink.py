@@ -34,13 +34,18 @@ def shrink(base, head):
     """(desaparecidos, pasados a borrador, publicados en la base): listas de ids."""
     before = published(base)
     present = {b['id']: b for b in head.get('libros', [])}
-    isbns = {b.get('isbn13') for b in head.get('libros', []) if b.get('isbn13')}
+    by_isbn = {}
+    for b in head.get('libros', []):
+        if b.get('isbn13'):  # con el isbn repetido basta con que uno siga publicado
+            by_isbn[b['isbn13']] = by_isbn.get(b['isbn13']) or b.get('estado') == 'publicado'
     gone, drafted = [], []
     for book_id, book in before.items():
         now = present.get(book_id)
         if now is None:
-            if not (book.get('isbn13') and book['isbn13'] in isbns):
+            if not book.get('isbn13') or book['isbn13'] not in by_isbn:
                 gone.append(book_id)
+            elif not by_isbn[book['isbn13']]:  # renombrado y retirado a la vez (Codex #1755)
+                drafted.append(book_id)
         elif now.get('estado') != 'publicado':
             drafted.append(book_id)
     return sorted(gone), sorted(drafted), len(before)
