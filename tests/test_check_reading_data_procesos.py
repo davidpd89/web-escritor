@@ -46,6 +46,14 @@ SCRIPT_MAL = '''assert 1 + 1 == 3, "regla sintética rota"
 SALE = '''import sys
 sys.exit(1)
 '''
+FIXTURE = '''import unittest
+from contrato_libros import incumplen
+class T(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        incumplen("regla de fixture", {"isbn-9780000000002": "mal"})
+    def test_a(self): pass
+'''
 
 
 class ProcesosTest(unittest.TestCase):
@@ -58,7 +66,7 @@ class ProcesosTest(unittest.TestCase):
         shutil.copy(ROOT / 'scripts/check-reading-data.py', self.root / 'scripts/check-reading-data.py')
         shutil.copy(ROOT / 'tests/contrato_libros.py', self.root / 'tests/contrato_libros.py')
         for name, body in (('test_bien', BIEN), ('test_libros', LIBROS), ('test_colgado', COLGADO), ('test_vacio', VACIO),
-                           ('test_script', SCRIPT), ('test_script_mal', SCRIPT_MAL), ('test_sale', SALE)):
+                           ('test_script', SCRIPT), ('test_script_mal', SCRIPT_MAL), ('test_sale', SALE), ('test_fixture', FIXTURE)):
             (self.root / 'tests' / f'{name}.py').write_text(body, encoding='utf-8')
 
     def test_un_modulo_por_proceso_en_el_orden_de_la_lista(self):
@@ -86,6 +94,13 @@ class ProcesosTest(unittest.TestCase):
         # sys.exit() al importar no pasa por _FailedTest: lo marca load() por la clase de la excepción
         corridos, fallos = puerta.run_units(['test_sale'], workers=1, root=self.root)
         self.assertEqual([(f['test'], f['tipo']) for f in fallos], [('test_sale', 'no_carga')])
+
+    def test_un_fallo_de_setupclass_conserva_sus_libros(self):
+        # CodeRabbit #1634: sin tests corridos, el error de la fixture se sustituía por «ningún test corrido».
+        corridos, fallos = puerta.run_units(['test_fixture'], workers=1, root=self.root)
+        self.assertEqual(len(fallos), 1)
+        self.assertEqual(fallos[0].get('libros'), {'isbn-9780000000002': 'mal'})
+        self.assertNotIn('ningún test corrido', fallos[0].get('texto', ''))
 
     def test_una_seleccion_que_no_corre_nada_no_pasa(self):
         corridos, fallos = puerta.run_units(['test_vacio'], workers=1, root=self.root)

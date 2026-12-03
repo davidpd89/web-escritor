@@ -238,7 +238,7 @@ def run_group(out, names):
     suite, broken = load(names)
     result = unittest.TextTestRunner(verbosity=1, resultclass=Resultado).run(suite)
     found = broken + fallos(result)
-    if not result.testsRun and not broken and not solo_scripts(names):  # una selección que no corre nada no es «pasa» (la bisección
+    if not result.testsRun and not found and not solo_scripts(names):  # una selección que no corre nada no es «pasa» (la bisección
         found = [{'test': names[0], 'tipo': FALLO, 'texto': f'ningún test corrido para {", ".join(names)[:300]}'}]  # la tomaría por arreglo)
     Path(out).write_text(json.dumps({'corridos': result.testsRun, 'fallos': found}, ensure_ascii=False),
                          encoding='utf-8')
