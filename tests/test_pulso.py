@@ -49,7 +49,10 @@ class Logs(unittest.TestCase):
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
         self.log = Path(d.name) / 'bucle.log'
-        self.c = {'ruta': str(self.log), 'patron': r'^isbn-\d+: ok', 'max_horas': 30}
+        patrones = unittest.mock.patch.dict(pulso.PATRONES, {'prueba': r'^isbn-\d+: ok'})
+        patrones.start()
+        self.addCleanup(patrones.stop)
+        self.c = {'ruta': str(self.log), 'patron': 'prueba', 'max_horas': 30}
 
     def escribir(self, texto):
         self.log.write_text(texto, encoding='utf-8')
@@ -79,13 +82,22 @@ class Logs(unittest.TestCase):
 
     def test_pausa_deliberada_al_final_no_avisa_y_el_progreso_posterior_la_anula(self):
         # bucle de Amazon: la guardia «run desactivado» sale con 1 cada hora a propósito (03/12)
-        c = {**self.c, 'pausa': r'^run desactivado:.*'}
+        c = {**self.c, 'pausa': 'run-desactivado'}
         self.escribir('isbn-1: ok\nrun desactivado: lee fichas de amazon.es\n')
         bien, texto, _ = pulso.chequear_log(c, T + dt.timedelta(hours=40), {'cuenta': 1, 'desde': hace(100)})
         self.assertTrue(bien)
         self.assertIn('parada deliberada', texto)
         self.escribir('run desactivado: x\nisbn-1: ok\n')  # vuelve a correr: se vigila de nuevo
         self.assertFalse(pulso.chequear_log(c, T, {'cuenta': 1, 'desde': hace(31)})[0])
+
+
+    def test_patron_o_ruta_fuera_de_lo_permitido_avisa_sin_leer(self):
+        # Sonar S2631/S2083 (03/12): la configuración nombra patrones del código y solo rutas de C:/GIT o temporales
+        self.escribir('isbn-1: ok\n')
+        self.assertIn('patrón desconocido', pulso.chequear_log({**self.c, 'patron': '(a+)+$'}, T, {})[1])
+        self.assertIn('patrón desconocido', pulso.chequear_log({**self.c, 'pausa': 'otra'}, T, {})[1])
+        fuera = {**self.c, 'ruta': str(Path(pulso.ROOT.anchor) / 'Windows' / 'win.ini')}
+        self.assertIn('fuera de las raíces', pulso.chequear_log(fuera, T, {})[1])
 
 
 class Locales(unittest.TestCase):
@@ -166,6 +178,9 @@ class Comprobar(unittest.TestCase):
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow')), 1, c)
+            if 'patron' in c:
+                self.assertIn(c['patron'], pulso.PATRONES, c)
+                self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
             if 'ruta' in c:
                 self.assertNotIn('\\', c['ruta'], 'rutas con / (un heredoc se comió las barras invertidas)')
 

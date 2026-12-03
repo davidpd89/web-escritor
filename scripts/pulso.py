@@ -19,7 +19,7 @@ config/pulso.json del repo: la ruta no viene de argumentos, porque de ella salen
 """
 from __future__ import annotations
 
-import argparse, datetime as dt, json, os, re, subprocess, sys, urllib.request
+import argparse, datetime as dt, json, os, re, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,6 +30,32 @@ _JUNTO = Path(__file__).resolve().with_name('pulso.json')
 CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
 # Get-ScheduledTaskInfo: 0 bien, 267009 en marcha, 267011 aún no ha corrido, 267014 parada por el usuario.
 RESULTADOS_BIEN = {0, 267009, 267011}
+# Patrones de los registros. La configuración solo los nombra (`patron`, `pausa`): un regex leído de un fichero es una
+# entrada de ReDoS para Sonar (S2631, 03/12) y aquí no hace falta que lo sea.
+PATRONES = {
+    'clasificador': r'r\d+: [1-9]\d*/\d+ válidos',
+    'textos': r'[1-9]\d* guardados',
+    'fichas': r'^\s+guardado',
+    'expertos': r'fin \(0\)',
+}
+PAUSAS = {
+    # Guardia de scraping del bucle de Amazon: sale con 1 cada hora a propósito; no es una caída.
+    'run-desactivado': r'^run desactivado:.*',
+}
+# Los registros vigilados viven en los repos de C:/GIT o en temporales; nada fuera (Sonar S2083/S6549, 03/12).
+RAICES_LOG = tuple(os.path.realpath(r) for r in (Path(ROOT.anchor) / 'GIT', ROOT, tempfile.gettempdir()))
+
+
+def ruta_log(raw):
+    """La ruta real del registro si está dentro de RAICES_LOG; si no, None."""
+    real = os.path.realpath(os.path.expandvars(raw))
+    for raiz in RAICES_LOG:
+        try:
+            if os.path.commonpath([raiz, real]) == raiz:
+                return real
+        except ValueError:  # otra unidad en Windows
+            continue
+    return None
 
 
 def ahora():
@@ -75,11 +101,17 @@ def chequear_tarea(c, t, info=tarea_info):
 
 def chequear_log(c, t, previo):
     """Cuenta líneas de progreso. El estado guarda la cuenta y desde cuándo no crece; si baja, el log rotó."""
-    ruta = Path(os.path.expandvars(c['ruta']))
+    patron, pausa = PATRONES.get(c['patron']), PAUSAS.get(c['pausa']) if c.get('pausa') else None
+    if patron is None or (c.get('pausa') and pausa is None):
+        return False, f"patrón desconocido: {c['patron']!r}/{c.get('pausa')!r} (ver PATRONES y PAUSAS)", previo
+    real = ruta_log(c['ruta'])
+    if real is None:
+        return False, f"ruta fuera de las raíces permitidas: {c['ruta']}", previo
+    ruta = Path(real)
     if not ruta.exists():
         return False, f'no existe {ruta}', previo
     texto = ruta.read_text(encoding='utf-8', errors='replace')
-    progresos = list(re.finditer(c['patron'], texto, re.M))
+    progresos = list(re.finditer(patron, texto, re.M))
     cuenta = len(progresos)
     antes, desde = previo.get('cuenta'), _fecha(previo.get('desde')) or t
     if antes is None or cuenta != antes:
@@ -87,7 +119,7 @@ def chequear_log(c, t, previo):
     nuevo = {'cuenta': cuenta, 'desde': desde.isoformat()}
     # Parada deliberada (p. ej. guardia «run desactivado» del bucle de Amazon): si lo último que dice el registro es
     # la pausa, no es una caída. Vuelve a vigilarse en cuanto aparezca progreso después de la pausa.
-    pausas = list(re.finditer(c['pausa'], texto, re.M)) if c.get('pausa') else []
+    pausas = list(re.finditer(pausa, texto, re.M)) if pausa else []
     if pausas and (not progresos or pausas[-1].start() > progresos[-1].start()):
         return True, f'parada deliberada: {pausas[-1].group(0)[:80]}', nuevo
     escrito = dt.datetime.fromtimestamp(ruta.stat().st_mtime, dt.timezone.utc)
@@ -95,7 +127,7 @@ def chequear_log(c, t, previo):
     if horas(escrito, t) > max_h:
         return False, f'el registro no se escribe desde hace {horas(escrito, t):.0f} h', nuevo
     if horas(desde, t) > max_h:
-        return False, f'{horas(desde, t):.0f} h sin progreso ({cuenta} líneas «{c["patron"]}»)', nuevo
+        return False, f'{horas(desde, t):.0f} h sin progreso ({cuenta} líneas «{patron}»)', nuevo
     return True, f'{cuenta} líneas de progreso', nuevo
 
 
