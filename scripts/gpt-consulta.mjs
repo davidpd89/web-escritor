@@ -1,11 +1,38 @@
 import { createRequire } from 'module';
 import fs from 'fs';
+import path from 'path';
+import { fileURLToPath, pathToFileURL } from 'url';
 // Conductor de ChatGPT web por CDP: pregunta por stdin, respuesta por stdout, argv[2] opcional conversación a seguir.
 // GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Modo High y búsqueda web siempre.
 // La pregunta entra por stdin y la respuesta sale por stdout: sin rutas en argv (Sonar: path traversal).
 const PREGUNTA = fs.readFileSync(0, 'utf8');
-const require = createRequire(new URL('../package.json', import.meta.url));
-const { chromium } = require('playwright');
+// En un worktree sin node_modules (el árbol del bucle de textos) playwright sale del checkout principal: sin esto
+// el clasificador nocturno falló en silencio del 01/12 al 03/12 (MODULE_NOT_FOUND en cada lote).
+function cargar(mod) {
+  try {
+    return createRequire(new URL('../package.json', import.meta.url))(mod);
+  } catch (e) {
+    if (e.code !== 'MODULE_NOT_FOUND') throw e;
+    // Un worktree tiene un fichero .git «gitdir: <principal>/.git/worktrees/<nombre>»: se lee sin lanzar git (sin
+    // depender del PATH, Sonar S4036). Fuera de un worktree el fallo es el de la dependencia.
+    let comun;
+    try {
+      const enlace = fs.readFileSync(fileURLToPath(new URL('../.git', import.meta.url)), 'utf8');
+      const gitdir = /^gitdir:\s*(.+?)\s*$/m.exec(enlace)[1];
+      comun = path.dirname(path.dirname(path.resolve(fileURLToPath(new URL('..', import.meta.url)), gitdir)));
+    } catch { throw e; }
+    return createRequire(pathToFileURL(path.join(path.dirname(comun), 'package.json')))(mod);
+  }
+}
+// Sin la dependencia, repetir no arregla nada: salida 78 (EX_CONFIG) para que el llamador pare en vez de reintentar.
+let chromium;
+try {
+  ({ chromium } = cargar('playwright'));
+} catch (e) {
+  if (e.code !== 'MODULE_NOT_FOUND') throw e;
+  console.error(e.message);
+  process.exit(78);
+}
 const browser = await chromium.connectOverCDP('http://127.0.0.1:' + (process.env.GPT_PUERTO || '9262'));
 // Pestaña propia: otras sesiones comparten este Edge y no se debe leer ni escribir en su conversación.
 const page = await browser.contexts()[0].newPage();
