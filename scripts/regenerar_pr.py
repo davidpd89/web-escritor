@@ -33,7 +33,7 @@ def versiones(chequeo=CHEQUEO):
         raise SystemExit(f'falta {chequeo}')
     mod = types.ModuleType('check_asset_versions')
     mod.__file__ = str(chequeo)
-    exec(compile(chequeo.read_text(encoding='utf-8'), str(chequeo), 'exec'), mod.__dict__)  # noqa: S102
+    exec(compile(chequeo.read_text(encoding='utf-8'), str(chequeo), 'exec'), mod.__dict__)  # noqa: S102  # skipcq: PYL-W0122 -- fichero propio del repo; exec evita el .pyc viejo
     return mod
 
 
