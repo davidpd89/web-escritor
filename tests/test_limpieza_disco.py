@@ -4,11 +4,13 @@ import sys
 import tempfile
 import time
 import unittest
+import unittest.mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import limpieza_disco as ld  # noqa: E402
+import worktrees as wt  # noqa: E402
 
 DIA = 86400
 
@@ -74,6 +76,64 @@ class CandidatosTest(unittest.TestCase):
         path = self.carpeta('tmpzz', 2 * DIA)
         self.assertTrue(ld.borrar(path))
         self.assertFalse(path.exists())
+
+
+class RestosTest(unittest.TestCase):
+    """`git worktree remove` en Windows deja node_modules: el resto se borra o se reintenta, nunca uno vivo."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.base = Path(self.tmp.name)
+        self.viejo = wt.RESTOS
+        wt.RESTOS = self.base / 'restos.txt'
+
+    def tearDown(self):
+        wt.RESTOS = self.viejo
+        self.tmp.cleanup()
+
+    def resto(self, nombre, con_git=False):
+        path = self.base / nombre
+        (path / 'node_modules' / 'a' / 'b').mkdir(parents=True)
+        (path / 'node_modules' / 'a' / 'b' / 'x.js').write_text('x')
+        os.chmod(path / 'node_modules' / 'a' / 'b' / 'x.js', 0o444)  # solo lectura, como deja npm a veces
+        if con_git:
+            (path / '.git').write_text('gitdir: otra')
+        return path
+
+    def test_resto_huerfano_se_borra_aunque_sea_solo_lectura(self):
+        path = self.resto('ash-x')
+        wt.limpiar_restos([path], borrar=True, procesos='')
+        self.assertFalse(path.exists())
+        self.assertFalse(wt.RESTOS.exists())
+
+    def test_resto_en_uso_o_con_git_se_aplaza(self):
+        vivo, repo = self.resto('wt-vivo'), self.resto('wt-repo', con_git=True)
+        wt.limpiar_restos([vivo, repo], borrar=True, procesos=f'node {vivo}'.lower().replace(os.sep, '/'))
+        self.assertTrue(vivo.exists() and repo.exists())
+        self.assertEqual(len(wt.RESTOS.read_text(encoding='utf-8').split()), 2)
+
+    def test_sin_lista_de_procesos_no_se_borra_nada(self):
+        path = self.resto('ash-y')
+        wt.limpiar_restos([path], borrar=True, procesos=None)
+        self.assertTrue(path.exists())
+
+    def test_pendiente_de_la_pasada_anterior_se_reintenta(self):
+        path = self.resto('ash-z')
+        wt.RESTOS.write_text(str(path) + chr(10), encoding='utf-8')
+        wt.limpiar_restos([], borrar=True, procesos='')
+        self.assertFalse(path.exists())
+
+    def test_informe_no_borra(self):
+        path = self.resto('ash-w')
+        wt.limpiar_restos([path], borrar=False, procesos='')
+        self.assertTrue(path.exists())
+
+
+class SlugTest(unittest.TestCase):
+    def test_remotos_https_y_ssh(self):
+        for url in ('https://github.com/o/r.git', 'git@github.com:o/r.git', 'https://github.com/o/r'):
+            with unittest.mock.patch.object(wt, 'git', return_value=unittest.mock.Mock(stdout=url + chr(10))):
+                self.assertEqual(wt.slug(Path('.')), 'o/r')
 
 
 if __name__ == '__main__':
