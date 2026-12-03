@@ -178,18 +178,25 @@ class Main(unittest.TestCase):
                        encoding='utf-8')
         enviados = []
         with unittest.mock.patch.object(pulso, 'ESTADO_DIR', d), \
+                unittest.mock.patch.object(pulso, 'CONFIG', cfg), \
                 unittest.mock.patch.object(pulso, 'ultimo_exito', lambda *_: T - dt.timedelta(hours=50)), \
                 unittest.mock.patch.object(pulso, 'ntfy', lambda titulo, texto, **_: enviados.append(texto)), \
                 unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': ''}):
             # Salida 1 mientras algo esté parado (Sonar: main devolvía siempre 0).
-            self.assertEqual(pulso.main(['--config', str(cfg)]), 1)
-            self.assertEqual(pulso.main(['--config', str(cfg)]), 1)
-            self.assertEqual(pulso.main(['--config', str(cfg), '--sin-avisos']), 1)
+            self.assertEqual(pulso.main([]), 1)
+            self.assertEqual(pulso.main([]), 1)
+            self.assertEqual(pulso.main(['--sin-avisos']), 1)
         self.assertEqual(len(enviados), 1)
         self.assertIn('wf', enviados[0])
         estado = json.loads((d / 'pulso-estado.json').read_text(encoding='utf-8'))
         self.assertFalse(estado['wf']['bien'])
 
+
+    def test_la_configuracion_no_se_elige_por_argumentos(self):
+        # Sonar S2083/S2631 (03/12): de la configuración salen rutas de registros y patrones; no viene de argv.
+        with self.assertRaises(SystemExit):
+            pulso.main(['--config', 'otro.json'])
+        self.assertIn(pulso.CONFIG.parent, {Path(pulso.__file__).resolve().parent, ROOT / 'config'})
 
     def test_healthchecks_url_that_is_not_https_is_never_opened(self):
         # DeepSource (03/12): urlopen abre también file:// o ftp://; la URL viene del entorno
@@ -197,8 +204,8 @@ class Main(unittest.TestCase):
         cfg = d / 'c.json'
         cfg.write_text(json.dumps({'comprobaciones': []}), encoding='utf-8')
         abiertas = []
-        with unittest.mock.patch.object(pulso, 'ESTADO_DIR', d),                 unittest.mock.patch.object(pulso.urllib.request, 'urlopen', lambda u, **_: abiertas.append(u)),                 unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': 'file:///etc/passwd'}):
-            self.assertEqual(pulso.main(['--config', str(cfg)]), 0)
+        with unittest.mock.patch.object(pulso, 'ESTADO_DIR', d), unittest.mock.patch.object(pulso, 'CONFIG', cfg),                 unittest.mock.patch.object(pulso.urllib.request, 'urlopen', lambda u, **_: abiertas.append(u)),                 unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': 'file:///etc/passwd'}):
+            self.assertEqual(pulso.main([]), 0)
         self.assertEqual(abiertas, [])
 
 
