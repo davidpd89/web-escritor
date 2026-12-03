@@ -221,7 +221,8 @@ jobs:
             editoriales/ \
             pagefind/
           git commit -m "chore(resources): refresh radar clock ${today}"
-          git push origin "HEAD:refs/heads/$branch"
+          # Reaplica el commit sobre main si se fusionó una PR que toca workflows tras el checkout (run 47210994559).
+          python scripts/push_rama.py "$branch"
 
           gh pr create \
             --base main \
