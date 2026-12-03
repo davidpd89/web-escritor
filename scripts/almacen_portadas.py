@@ -13,8 +13,8 @@ Ninguna portada cambia de almacén: cuando el activo se llena se abre otro y las
 from __future__ import annotations
 
 import argparse
+import json
 import os
-import re
 import shutil
 import subprocess
 import sys
@@ -163,14 +163,10 @@ def auto(*, repo: str = f'{OWNER}/web-escritor', run=subprocess.run, umbral: int
     """Lo ejecuta una tarea diaria con el gh del dueño (una App no puede crear repos en una cuenta personal).
     Si el almacén activo pasa del umbral, abre el siguiente; si no, no toca nada. Devuelve qué hizo."""
     out = lambda *a: run(['gh', *a], check=True, text=True, capture_output=True).stdout.strip()
-    try:
-        active = out('variable', 'get', 'READING_COVERS_STORE_REPO', '--repo', repo) or 'web-escritor-portadas'
-    except subprocess.CalledProcessError as exc:
-        # Solo «no existe» significa el primero; cualquier otro fallo (red, 5xx, permisos) no puede abrir un almacén
-        # a partir de uno viejo: se reintenta al día siguiente sin tocar la configuración.
-        if not re.search(r'not found|404', f'{exc.stderr or ""}{exc.stdout or ""}', re.I):
-            raise
-        active = 'web-escritor-portadas'
+    # Lista estructurada, no el texto del error (Codex #1634): una lista leída sin la variable es «el primero»;
+    # una consulta fallida (red, 5xx, permisos) lanza y no toca la configuración hasta el día siguiente.
+    variables = json.loads(out('variable', 'list', '--repo', repo, '--json', 'name,value') or '[]')
+    active = next((v.get('value') for v in variables if v.get('name') == 'READING_COVERS_STORE_REPO'), '') or 'web-escritor-portadas'
     kb = out('api', f'repos/{OWNER}/{active}', '-q', '.size')
     if not kb.isdigit() or int(kb) < umbral:
         return f'{active}: {kb or "?"} KB, sin cambios'

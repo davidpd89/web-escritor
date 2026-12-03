@@ -152,29 +152,38 @@ class AlmacenPortadasTest(unittest.TestCase):
         self.assertEqual(calls[-1][:3], ['gh', 'variable', 'set'])
 
     def test_auto_no_toca_nada_por_debajo_del_umbral_y_abre_el_siguiente_por_encima(self):
-        run, calls = self._gh_falso(salidas={'variable': 'web-escritor-portadas', 'api': str(500 * 1024)})
+        run, calls = self._gh_falso(salidas={'variable': VARS('web-escritor-portadas'), 'api': str(500 * 1024)})
         self.assertIn('sin cambios', almacen.auto(run=run))
         self.assertFalse(any(c[:3] == ['gh', 'repo', 'create'] for c in calls))
-        run, calls = self._gh_falso(salidas={'variable': 'web-escritor-portadas-2', 'api': str(750 * 1024)})
+        run, calls = self._gh_falso(salidas={'variable': VARS('web-escritor-portadas-2'), 'api': str(750 * 1024)})
         self.assertIn('web-escritor-portadas-3', almacen.auto(run=run))
         self.assertTrue(any(c[:4] == ['gh', 'repo', 'create', 'davidpd89/web-escritor-portadas-3'] for c in calls))
 
-    def test_auto_solo_usa_el_primero_si_la_variable_no_existe(self):
-        def run(error):
+    def test_auto_solo_usa_el_primero_si_la_lista_se_lee_sin_la_variable(self):
+        def run(listado=None, error=None):
             def r(cmd, **kw):
-                if cmd[:3] == ['gh', 'variable', 'get']:
-                    raise subprocess.CalledProcessError(1, cmd, '', error)
+                if cmd[:3] == ['gh', 'variable', 'list']:
+                    if error:
+                        raise subprocess.CalledProcessError(1, cmd, '', error)
+                    return subprocess.CompletedProcess(cmd, 0, listado, '')
                 return subprocess.CompletedProcess(cmd, 0, str(100 * 1024) if cmd[1] == 'api' else '', '')
             return r
-        self.assertIn('web-escritor-portadas:', almacen.auto(run=run('variable READING_COVERS_STORE_REPO was not found')))
-        with self.assertRaises(subprocess.CalledProcessError):  # caída de red: no se abre nada a partir del viejo
-            almacen.auto(run=run('HTTP 502: Bad Gateway'))
+        self.assertIn('web-escritor-portadas:', almacen.auto(run=run('[{"name": "OTRA", "value": "x"}]')))
+        # Codex #1634: el texto del error ya no decide; cualquier fallo de la consulta lanza, diga «not found» o no
+        for error in ('HTTP 502: Bad Gateway', 'HTTP 404: Not Found'):
+            with self.assertRaises(subprocess.CalledProcessError):
+                almacen.auto(run=run(error=error))
 
     def test_auto_sin_tamano_no_abre_nada(self):
-        run, calls = self._gh_falso(salidas={'variable': '', 'api': ''})
+        run, calls = self._gh_falso(salidas={'variable': VARS(''), 'api': ''})
         self.assertIn('sin cambios', almacen.auto(run=run))
         self.assertEqual(almacen.numero('web-escritor-portadas'), 1)
         self.assertEqual(almacen.numero('web-escritor-portadas-7'), 7)
+
+
+def VARS(valor):
+    """Salida de `gh variable list --json name,value` con la variable del almacén."""
+    return json.dumps([{'name': 'READING_COVERS_STORE_REPO', 'value': valor}])
 
 
 class WorkflowAlmacenTest(unittest.TestCase):
