@@ -20,10 +20,10 @@ class SuperadosTest(unittest.TestCase):
                 run(4, 'sin-pr', 'zzz'), run(1, 'feat/a', 'viejo')]  # el mismo run en dos estados
         self.assertEqual([r['databaseId'] for r in mod.superados(cabezas, runs)], [1])
 
-    def test_los_que_no_han_arrancado_van_por_force_cancel(self):
-        # gh run cancel dejaba el run «queued» (03/12); force-cancel lo cierra
-        self.assertIn('force-cancel', mod.orden_cancelar({'databaseId': 1, 'status': 'queued'})[-1])
-        self.assertEqual(mod.orden_cancelar({'databaseId': 1, 'status': 'in_progress'})[:3], ['gh', 'run', 'cancel'])
+    def test_siempre_force_cancel(self):
+        # gh run cancel dejaba el run «queued» o «in_progress» (03/12); force-cancel lo cierra
+        for estado in ('queued', 'pending', 'in_progress'):
+            self.assertIn('force-cancel', mod.orden_cancelar({'databaseId': 1, 'status': estado})[-1])
 
 
 if __name__ == '__main__':

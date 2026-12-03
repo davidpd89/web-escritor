@@ -2,7 +2,7 @@
 
 `cancel-in-progress` no basta (03/12): con la cola llena, el run del commit viejo sigue «queued» y el del nuevo
 espera «pending» detrás de él en el mismo grupo; se vieron 3-6 por hora ocupando runners. Y `gh run cancel` no saca
-de la cola un run que no ha arrancado (sigue «queued»): a esos se les aplica force-cancel de la API. Lo corre la tarea local
+de la cola un run que no ha arrancado (sigue «queued»): se aplica force-cancel de la API. Lo corre la tarea local
 horaria (night-autorepair.cmd), sin gastar un runner de Actions. Nunca toca main ni ramas sin PR abierta.
 
 Uso: python scripts/cancelar_obsoletos.py [--aplicar]   (sin --aplicar solo lista)
@@ -32,8 +32,8 @@ def superados(cabezas, runs):
 
 
 def orden_cancelar(run):
-    if run.get('status') == 'in_progress':
-        return ['gh', 'run', 'cancel', '-R', REPO, str(run['databaseId'])]
+    # También en curso: un gate en espera desde hacía 2 h siguió «in_progress» tras gh run cancel (03/12). El commit
+    # ya está superado, así que no hay pasos de limpieza que merezca la pena esperar.
     return ['gh', 'api', '-X', 'POST', f"repos/{REPO}/actions/runs/{run['databaseId']}/force-cancel"]
 
 
