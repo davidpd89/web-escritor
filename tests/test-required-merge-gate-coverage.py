@@ -19,7 +19,7 @@ required_fragments = [
     # Los underscore-named corren un fichero por proceso, en paralelo; debe recorrerlos todos.
     # Recorre ordenados(): primero tests/contratos-lentos.txt y luego todo el patrón (03/12).
     "for f in $(ordenados 'tests/test_*.py')",
-    'for f in $1; do [ -e "$f" ] && echo "$f"; done',
+    'for f in $1; do [[ -e "$f" ]] && echo "$f"; done',
     'python -m unittest discover -s tests -p "${f##*/}"',
     "for f in tests/*.mjs",
     "python tests/test-release-identity.py",
