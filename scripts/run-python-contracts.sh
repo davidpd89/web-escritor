@@ -17,7 +17,9 @@ rm -rf "$logs"; mkdir -p "$logs"
 # uno de 15 min podía empezar el último y alargar la puerta; así el total se acerca a max(el más lento, suma/4).
 ordenados() {
   local lista=tests/contratos-lentos.txt
-  { [[ -f "$lista" ]] && grep -v '^#' "$lista" | while read -r f; do [[ -n "$f" && -e "$f" && "$f" == $1 ]] && echo "$f"; done
+  { [[ -f "$lista" ]] && grep -v '^#' "$lista" | while read -r f; do [[ -n "$f" && -e "$f" ]] || continue
+      # $1 es un patrón glob a propósito (tests/test_*.py): case lo compara como patrón sin el aviso de [[ == ]].
+      case "$f" in $1) echo "$f" ;; esac; done
     for f in $1; do [[ -e "$f" ]] && echo "$f"; done; } | awk '!visto[$0]++'
 }
 
