@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Limpieza programada del disco del PC de trabajo (Windows).
+
+Por qué (03/12/2026): con 90 GB liberados a mano, a los pocos días volvían a quedar ~11 GB. Lo que crecía:
+- worktrees de PR ya fusionadas (21 GB en 36 worktrees);
+- `%TEMP%\\scoped_dir*` (perfiles temporales de Edge/Chrome que el navegador no borra si se cierra a la fuerza:
+  ~0,4 GB cada uno, 66 en dos días), `tmp*` de Python y `ph-*`;
+- carpetas de sesiones de Claude en `%TEMP%\\claude`.
+
+Norma: nadie borra a mano. Esta orden corre sola (tarea de Windows, `--instalar`) cada 3 horas y:
+1. quita los worktrees de `.worktrees/` cuya PR está MERGED/CLOSED y no tienen cambios sin commit;
+2. borra en `%TEMP%` lo temporal con más de `--horas` sin tocar y que ningún proceso vivo menciona en su línea
+   de órdenes (un perfil de navegador en uso nunca se toca, sea cual sea su edad);
+3. avisa (código 2) si el disco queda por debajo de `--minimo-gb` libres.
+
+  python scripts/limpieza_disco.py                 # informe, no borra nada
+  python scripts/limpieza_disco.py --borrar        # limpia
+  python scripts/limpieza_disco.py --instalar      # crea/actualiza la tarea programada (cada 3 h)
+"""
+from __future__ import annotations
+
+import argparse
+import fnmatch
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+_REPO_TXT = Path(__file__).with_name('repo.txt')  # lo escribe --instalar junto a la copia
+# Sin ventana de consola por cada git/gh/powershell cuando la tarea programada corre con pythonw.
+SIN_VENTANA = {'creationflags': subprocess.CREATE_NO_WINDOW} if os.name == 'nt' else {}
+ROOT = Path(os.environ.get('WEB_ESCRITOR_REPO')
+            or (_REPO_TXT.read_text(encoding='utf-8').strip() if _REPO_TXT.is_file() else '')
+            or Path(__file__).resolve().parents[1])
+COPIA = Path(os.environ.get('LOCALAPPDATA', str(Path.home()))) / 'web-escritor-limpieza'
+TAREA = 'web-escritor limpieza disco'
+# Solo lo que crean herramientas de forma desechable. Nunca perfiles con nombre propio (edge-mini-9263, .qa-edge-*)
+# ni la carpeta de la sesión de Claude en curso (va por proceso vivo y por edad).
+PATRONES = ('scoped_dir*', 'tmp*', 'ph-*', 'pt[0-9]*', 'playwright*', '*.tmp', 'pytest-of-*', 'chrome_*')
+PATRONES_CLAUDE = ('*',)  # dentro de %TEMP%/claude/<proyecto>/: carpetas de sesión
+
+
+def ultima_escritura(path: Path) -> float:
+    """Momento más reciente en que se escribió algo dentro (un perfil vivo se toca aunque la carpeta no)."""
+    try:
+        newest = path.stat().st_mtime
+    except OSError:
+        return time.time()
+    if path.is_dir():
+        for base, dirs, files in os.walk(path):
+            for name in files + dirs:
+                try:
+                    newest = max(newest, os.stat(os.path.join(base, name)).st_mtime)
+                except OSError:
+                    continue
+    return newest
+
+
+def lineas_de_procesos() -> str:
+    """Líneas de órdenes de todos los procesos vivos, en minúsculas. Vacío si no se pueden leer (entonces no se
+    borra ningún perfil: ver `candidatos`)."""
+    if os.name != 'nt':
+        return ''
+    r = subprocess.run(['powershell', '-NoProfile', '-Command',
+                        'Get-CimInstance Win32_Process | ForEach-Object { $_.CommandLine }'],
+                       capture_output=True, text=True, encoding='utf-8', errors='replace', **SIN_VENTANA)
+    return r.stdout.lower() if r.returncode == 0 else ''
+
+
+def candidatos(temp: Path, horas: float, procesos: str | None, ahora: float | None = None) -> list[Path]:
+    ahora = ahora or time.time()
+    limite = ahora - horas * 3600
+    res = []
+    entradas = list(temp.iterdir()) if temp.is_dir() else []
+    claude = temp / 'claude'
+    if claude.is_dir():
+        for proyecto in claude.iterdir():
+            if proyecto.is_dir():
+                entradas += [p for p in proyecto.iterdir() if p.is_dir()]
+    for path in entradas:
+        nombre = path.name
+        de_claude = path.parent.parent == claude
+        if not de_claude and not any(fnmatch.fnmatch(nombre.lower(), pat) for pat in PATRONES):
+            continue
+        if path.is_dir() and procesos is not None:
+            if not procesos:
+                continue  # sin lista de procesos no se puede saber si un perfil está en uso
+            if nombre.lower() in procesos:
+                continue
+        if ultima_escritura(path) > limite:
+            continue
+        res.append(path)
+    return res
+
+
+def tamano(path: Path) -> int:
+    if path.is_file():
+        return path.stat().st_size
+    total = 0
+    for base, _dirs, files in os.walk(path):
+        for name in files:
+            try:
+                total += os.stat(os.path.join(base, name)).st_size
+            except OSError:
+                continue
+    return total
+
+
+def borrar(path: Path) -> bool:
+    try:
+        if path.is_dir():
+            shutil.rmtree(path)
+        else:
+            path.unlink()
+        return True
+    except OSError:  # algún fichero en uso: se borra lo que se pueda y se reintenta en la siguiente pasada
+        if path.is_dir():
+            shutil.rmtree(path, ignore_errors=True)
+        return not path.exists()
+
+
+def instalar() -> int:
+    """Copia los dos scripts fuera del repo (un worktree se borra al fusionar) y programa la tarea cada 3 h."""
+    COPIA.mkdir(parents=True, exist_ok=True)
+    for name in ('limpieza_disco.py', 'worktrees.py'):
+        shutil.copy2(Path(__file__).with_name(name), COPIA / name)
+    repo = Path(subprocess.run(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'], cwd=ROOT,
+                               capture_output=True, text=True, check=True, **SIN_VENTANA).stdout.strip()).parent
+    (COPIA / 'repo.txt').write_text(str(repo), encoding='utf-8')
+    # pythonw: sin ventana de consola cada 3 horas; la salida va a limpieza.log (--log).
+    pyw = Path(sys.executable).with_name('pythonw.exe')
+    py = pyw if pyw.is_file() else Path(sys.executable)
+    accion = f'"{py}" "{COPIA / "limpieza_disco.py"}" --borrar --log "{COPIA / "limpieza.log"}"'
+    r = subprocess.run(['schtasks', '/Create', '/F', '/TN', TAREA, '/SC', 'HOURLY', '/MO', '3', '/TR', accion],
+                       capture_output=True, text=True, encoding='utf-8', errors='replace', **SIN_VENTANA)
+    print((r.stdout or r.stderr).strip())
+    return r.returncode
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument('--borrar', action='store_true')
+    p.add_argument('--instalar', action='store_true')
+    p.add_argument('--horas', type=float, default=float(os.environ.get('LIMPIEZA_HORAS', 24)))
+    p.add_argument('--minimo-gb', type=float, default=float(os.environ.get('LIMPIEZA_MINIMO_GB', 25)))
+    p.add_argument('--sin-worktrees', action='store_true')
+    p.add_argument('--log', help='añadir la salida a este fichero (la tarea corre con pythonw, sin consola)')
+    a = p.parse_args(argv)
+    if a.log:
+        sys.stdout = sys.stderr = open(a.log, 'a', encoding='utf-8', buffering=1)  # noqa: SIM115 vive todo el proceso
+    if a.instalar:
+        return instalar()
+    if not a.sin_worktrees:
+        script = Path(__file__).with_name('worktrees.py')
+        cmd = [sys.executable, str(script), 'limpiar'] + (['--borrar'] if a.borrar else [])
+        subprocess.run(cmd, cwd=ROOT, env={**os.environ, 'WEB_ESCRITOR_REPO': str(ROOT), 'PYTHONIOENCODING': 'utf-8'},
+                       stdout=sys.stdout, stderr=sys.stderr, **SIN_VENTANA)
+    temp = Path(os.environ.get('TEMP') or os.environ.get('TMPDIR') or '/tmp')
+    liberado = 0
+    for path in candidatos(temp, a.horas, lineas_de_procesos()):
+        size = tamano(path)
+        if a.borrar and not borrar(path):
+            continue
+        liberado += size
+    libre = shutil.disk_usage(ROOT).free / 1e9
+    verbo = 'liberados' if a.borrar else 'liberables (--borrar)'
+    print(time.strftime('%Y-%m-%d %H:%M'), end=' ')
+    print(f'%TEMP%: {liberado / 1e9:.1f} GB {verbo}; libres en disco: {libre:.1f} GB')
+    if libre < a.minimo_gb:
+        print(f'AVISO: menos de {a.minimo_gb:.0f} GB libres')
+        return 2
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
