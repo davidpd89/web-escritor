@@ -85,9 +85,10 @@ def candidatos(temp: Path, horas: float, procesos: str | None, ahora: float | No
         de_claude = path.parent.parent == claude
         if not de_claude and not any(fnmatch.fnmatch(nombre.lower(), pat) for pat in PATRONES):
             continue
-        if path.is_dir() and procesos is not None:
+        # Carpetas y ficheros por igual: un .tmp viejo puede ser la entrada de un proceso vivo (Codex P2 en #1772).
+        if procesos is not None:
             if not procesos:
-                continue  # sin lista de procesos no se puede saber si un perfil está en uso
+                continue  # sin lista de procesos no se puede saber si algo está en uso
             if nombre.lower() in procesos:
                 continue
         if ultima_escritura(path) > limite:
