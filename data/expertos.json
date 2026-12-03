@@ -241,7 +241,7 @@
       "id": "gestion-pr",
       "nombre": "Gestión de PR y mejoras",
       "mision": "Ordenar las PR y los turnos de mejora para que no se pisen.",
-      "workflows": ["mejoras-web-grupo", "mejoras-web-preview", "qa-gpt-grupo"],
+      "workflows": ["mejoras-web-grupo", "mejoras-web-preview", "qa-gpt-grupo", "regenerar-pr"],
       "pendientes": [
         {"herramienta": "Turno de issues (PR #1374)", "motivo": "Reparto y reparación nocturna de issues; falta dejar su CI en verde y fusionar."}
       ],
