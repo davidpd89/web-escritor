@@ -207,3 +207,11 @@ Regla: empezar una, terminarla y seguir con la siguiente. Todo gratuito; decido 
   - tamaño: bytes por registro;
   - tiempo: percentil del historial.
   Checklist de 18 puntos en scratchpad/rondas/umbrales-r1.out.
+
+- [ ] Umbrales r2-r3 (GPT, 03/12): invariantes de conservación en vez de umbrales proporcionales (una baja necesita motivo:
+  descatalogado, fusión, renombrado); ciclo de vida por registro en vez de «conservar todo para siempre»; cuarentena
+  con reprocesado (no cementerio); identidad interna además del ISBN; promoción atómica de la release (HTML+índices+
+  buscador juntos). Límite de 20.000 ficheros por Worker ya cubierto por scripts/reparto_workers.py. Propuesta de
+  PostgreSQL descartada por ahora (coste/servicio externo). Detalle: scratchpad/rondas/umbrales-r2.out y r3.out.
+- [ ] #1762 títulos sin etiqueta de colección (tarjetas y relacionados). Falta decidir h1/title y el «: 71» de número
+  de colección que Amazon pone antes del paréntesis.
