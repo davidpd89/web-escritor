@@ -180,5 +180,14 @@ class SlugTest(unittest.TestCase):
                 self.assertEqual(wt.slug(Path('.')), 'o/r')
 
 
+class RutaDeLogTest(unittest.TestCase):
+    def test_solo_junto_a_la_copia_o_en_el_repo(self):
+        with tempfile.TemporaryDirectory() as d, unittest.mock.patch.object(ld, 'COPIA', Path(d)):
+            self.assertEqual(ld.ruta_de_log(str(Path(d) / 'limpieza.log')), (Path(d) / 'limpieza.log').resolve())
+            self.assertIsNotNone(ld.ruta_de_log(str(ld.ROOT / 'x.log')))
+            self.assertIsNone(ld.ruta_de_log(str(Path(d) / '..' / 'fuera.log')))
+            self.assertEqual(ld.main(['--log', str(Path(d).parent / 'fuera.log'), '--sin-worktrees']), 1)
+
+
 if __name__ == '__main__':
     unittest.main()
