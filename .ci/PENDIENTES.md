@@ -199,3 +199,11 @@ Regla: empezar una, terminarla y seguir con la siguiente. Todo gratuito; decido 
 - [~] **#1757** pulso: tareas de Windows, progreso en los registros, estado_local y workflows; aviso por ntfy; healthchecks vigila al vigilante. **David:** crear una cuenta en healthchecks.io y pasar la URL de ping (`HEALTHCHECKS_PULSO_URL`).
 - [x] Rondas GPT de vigilancia r1-r4. Me quedo con estas reglas, que pulso ya cumple: cola desconocida ≠ vacía, progreso solo cuando hay trabajo, y healthchecks solo como vigilante del vigilante (limitación documentada: con varias ejecuciones solo vigila la última). Se descarta el supervisor propio con Workers y D1 (r4 trae un ZIP con 16 tests): va contra «adoptar, no desarrollar».
 - [ ] Amazon: bucle.py con `checkout -f` y `clean -fd`, relanzado a las 13:21; el checkout del árbol de 3,5 GB es lento. Comprobar las líneas `isbn-N: ok`.
+- [~] **#1760** tarjetas de libros en la página de autor. El botón usaba la fuente de los titulares y la flecha saltaba a otra línea; «Otras ediciones» salía a 1,7rem. Ahora cada elemento lleva su fuente y los títulos se cortan a 4 líneas.
+- [ ] Relacionados de la ficha («También te puede interesar»): los títulos muestran la colección entre paréntesis, como «(Hestia)», «(Autor)», «(Divulgación)» o «12 canastas: 1 (Autor)». Quitar el paréntesis cuando sea la colección o el sello y no forme parte del título.
+- [~] **#1761** Espera a la carga: las ejecuciones en cola ya no retienen runners. Hoy a las 13:50 el radar llevaba 1,5 h en cola mientras varias esperas ocupaban los runners que necesitaba.
+- [ ] Umbrales r1 (GPT). En lugar de tumbar el lote, conservar el último estado válido: los libros que desaparecen sin explicación se mantienen publicados y se publica el resto (pérdidas injustificadas cero, anomalías sí). Aplicarlo a la carga: si una fuente devuelve un catálogo vacío o parcial, mantener sus fichas anteriores. Revisar también estos umbrales fijos:
+  - número de tests: usar ids críticos de `pytest --collect-only`;
+  - tamaño: bytes por registro;
+  - tiempo: percentil del historial.
+  Checklist de 18 puntos en scratchpad/rondas/umbrales-r1.out.
