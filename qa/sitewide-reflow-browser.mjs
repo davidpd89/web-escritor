@@ -436,20 +436,6 @@ const targetChecks = [];
 const textResilienceChecks = [];
 const textResilienceFailures = [];
 
-async function recordTargetAudit(page, route, vp, state) {
-  const measurement = await auditTargetSizes(page, { minimum: 24 });
-  const check = {
-    route,
-    viewport: `${vp.width}x${vp.height}`,
-    state,
-    ...measurement,
-  };
-  targetChecks.push(check);
-  for (const failure of measurement.failures) {
-    targetFailures.push({ route, viewport: `${vp.width}x${vp.height}`, state, ...failure });
-  }
-}
-
 // F.1 + legacy reflow: one context per route/viewport covers target-size
 // (default + expanded <details>) and the historical WCAG text-spacing +
 // zoom=2 reflow contract, byte-for-byte in meaning with the pre-F.1 gate.
@@ -459,9 +445,38 @@ const progress = (phase, i) => {
     console.log(`[progress] ${phase} ${i}/${routes.length} rutas, ${Math.round((Date.now() - progressStart) / 1000)}s`);
   }
 };
-let routeIndex = 0;
-for (const route of routes) {
-  progress('reflow+target', ++routeIndex);
+// Varias rutas a la vez sobre el mismo Chromium (un contexto aislado por ruta y viewport): 03/12 un shard medía
+// una ruta tras otra con la CPU del runner ociosa mientras esperaba red y layout. REFLOW_CONCURRENCY=1 = secuencial.
+// Los resultados se guardan por índice de ruta y se vuelcan en orden: el informe no depende de qué ruta acabó antes.
+const CONCURRENCY = Math.max(1, Number(process.env.REFLOW_CONCURRENCY || 3) || 1);
+async function forEachRoute(phase, fn) {
+  const results = new Array(routes.length);
+  let next = 0;
+  let done = 0;
+  const worker = async () => {
+    while (next < routes.length) {
+      const i = next++;
+      results[i] = await fn(routes[i]);
+      progress(phase, ++done);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, routes.length) }, worker));
+  return results;
+}
+console.log(`[concurrencia] ${CONCURRENCY} rutas a la vez`);
+
+async function auditReflowRoute(route) {
+  const out = { reflowChecks: [], reflowFailures: [], targetChecks: [], targetFailures: [] };
+  const recordTargetAudit = async (page, r, vp, state) => {
+    const measurement = await auditTargetSizes(page, { minimum: 24 });
+    out.targetChecks.push({ route: r, viewport: `${vp.width}x${vp.height}`, state, ...measurement });
+    for (const failure of measurement.failures) {
+      out.targetFailures.push({ route: r, viewport: `${vp.width}x${vp.height}`, state, ...failure });
+    }
+  };
+  const reflowChecks = out.reflowChecks;
+  const reflowFailures = out.reflowFailures;
+  const targetFailures = out.targetFailures;
   for (const vp of VIEWPORTS) {
     const context = await browser.newContext({
       viewport: { width: vp.width, height: vp.height },
@@ -531,6 +546,13 @@ for (const route of routes) {
       await context.close();
     }
   }
+  return out;
+}
+for (const part of await forEachRoute('reflow+target', auditReflowRoute)) {
+  reflowChecks.push(...part.reflowChecks);
+  reflowFailures.push(...part.reflowFailures);
+  targetChecks.push(...part.targetChecks);
+  targetFailures.push(...part.targetFailures);
 }
 
 // F.2: do not use zoom as a substitute for text-only 200%. Run Resize Text
@@ -538,16 +560,18 @@ for (const route of routes) {
 // artifact names the failing contract instead of conflating it with the
 // legacy zoom-based reflow check above.
 if (TEXT_RESILIENCE_MODE !== 'off') {
-  let textIndex = 0;
-  for (const route of routes) {
-    progress('text-resilience', ++textIndex);
+  const perRoute = await forEachRoute('text-resilience', async (route) => {
+    const results = [];
     for (const vp of TEXT_RESILIENCE_VIEWPORTS) {
       for (const scenario of TEXT_RESILIENCE_SCENARIOS) {
-        const result = await runScenario(browser, route, vp, scenario);
-        textResilienceChecks.push(result);
-        if (result.failure) textResilienceFailures.push(result);
+        results.push(await runScenario(browser, route, vp, scenario));
       }
     }
+    return results;
+  });
+  for (const result of perRoute.flat()) {
+    textResilienceChecks.push(result);
+    if (result.failure) textResilienceFailures.push(result);
   }
 }
 
