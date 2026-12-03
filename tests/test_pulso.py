@@ -77,6 +77,16 @@ class Logs(unittest.TestCase):
     def test_log_que_no_existe_avisa(self):
         self.assertFalse(pulso.chequear_log(self.c, T, {})[0])
 
+    def test_pausa_deliberada_al_final_no_avisa_y_el_progreso_posterior_la_anula(self):
+        # bucle de Amazon: la guardia «run desactivado» sale con 1 cada hora a propósito (03/12)
+        c = {**self.c, 'pausa': r'^run desactivado:.*'}
+        self.escribir('isbn-1: ok\nrun desactivado: lee fichas de amazon.es\n')
+        bien, texto, _ = pulso.chequear_log(c, T + dt.timedelta(hours=40), {'cuenta': 1, 'desde': hace(100)})
+        self.assertTrue(bien)
+        self.assertIn('parada deliberada', texto)
+        self.escribir('run desactivado: x\nisbn-1: ok\n')  # vuelve a correr: se vigila de nuevo
+        self.assertFalse(pulso.chequear_log(c, T, {'cuenta': 1, 'desde': hace(31)})[0])
+
 
 class Locales(unittest.TestCase):
     def setUp(self):
