@@ -117,12 +117,21 @@ class ErrorDeRedSuelto(unittest.TestCase):
                 fallos[orden] -= 1
                 raise subprocess.CalledProcessError(128, cmd, b'', b'fatal: The requested URL returned error: 502')
             return real(cmd, *a, **kw)
+
+        def dormir(s):
+            # Solo las esperas de la carga: en Linux Popen.wait(timeout) también duerme (0.001…0.05 s) con el mismo
+            # time.sleep parcheado y llenaba la lista (CI de #1634, 03/12).
+            marco = sys._getframe(1)
+            while marco and marco.f_globals.get('__name__') == 'unittest.mock':
+                marco = marco.f_back
+            if marco and marco.f_globals.get('__name__') == refresh.__name__:
+                esperas.append(s)
         from test_reading_branch_retry import Repo
         with tempfile.TemporaryDirectory() as tmp:
             repo = Repo(tmp)
             repo.main_moves({'otro.txt': 'x\n'})
             with patch.object(refresh.subprocess, 'run', side_effect=run), \
-                    patch.object(refresh.time, 'sleep', side_effect=esperas.append):
+                    patch.object(refresh.time, 'sleep', side_effect=dormir):
                 self.assertEqual(refresh.follow_main(root=repo.work), repo.git('rev-parse', 'origin/main'))
                 self.assertEqual(refresh.checkpoints(root=repo.work), [])
         self.assertEqual(fallos, {'fetch': 0, 'ls-remote': 0})
