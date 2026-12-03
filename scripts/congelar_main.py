@@ -62,9 +62,14 @@ def gh_runs(flujo):
 
 
 def activas(consulta=gh_runs, flujos=FLUJOS):
-    """[(flujo, id, estado, desde)] de las ejecuciones sin terminar. Propaga el error si no se puede mirar."""
+    """[(flujo, id, estado, desde)] de las ejecuciones sin terminar. Propaga el error si no se puede mirar.
+
+    CARGA_PROPIA es el id de la carga que llama al acabar: sigue «en curso» mientras corre su último paso y, sin
+    descontarla, nunca se descongelaría a sí misma."""
+    propia = os.environ.get('CARGA_PROPIA', '').strip()
     return [(f, r['databaseId'], r['status'], r['createdAt']) for f in flujos for r in consulta(f)
-            if r.get('status') in ACTIVOS and not (f == CARGA and r.get('displayTitle') == ENSAYO)]
+            if r.get('status') in ACTIVOS and not (f == CARGA and r.get('displayTitle') == ENSAYO)
+            and not (f == CARGA and propia and str(r['databaseId']) == propia)]
 
 
 def exenta(head_ref, etiquetas):

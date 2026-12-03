@@ -308,6 +308,31 @@ jobs:
             bash scripts/despachar_carga.sh reintento
             echo "Failed batch: one retry dispatched (recovers the saved data branch)." >> "$GITHUB_STEP_SUMMARY"
           fi
+      - name: Unfreeze pull requests if this was the last load
+        # 03/12: la App no puede despachar (403, sin permiso Actions), así que toda carga encadenada sale con
+        # GITHUB_TOKEN y su final no emite workflow_run: el segador no se enteraba y el cron :37 se pierde con la
+        # cola llena (47007900197 y 47038230870 dejaron 22 PR en borrador hasta la mañana). La propia carga
+        # descongela al acabar, sin contarse a sí misma; si despachó otra, esa está en cola y siguen congeladas.
+        if: always() && !inputs.dry_run && steps.libro.outputs.cargar == 'true'
+        timeout-minutes: 10
+        env:
+          CARGA_PROPIA: ${{ github.run_id }}
+          GITHUB_TOKEN_RESERVA: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
+        shell: bash
+        run: |
+          set -uo pipefail
+          # Con la App, como el segador: un auto-merge reactivado con GITHUB_TOKEN fusiona sin desplegar (R3-01).
+          if [ -n "${REPARADOR_APP_ID:-}" ] && token="$(node scripts/app_token.mjs)"; then
+            export GH_TOKEN="$token"
+          else
+            echo '::warning::Sin token de la App: se descongela con GITHUB_TOKEN y el auto-merge reactivado no despliega'
+            export GH_TOKEN="$GITHUB_TOKEN_RESERVA"
+          fi
+          python scripts/congelar_main.py descongelar || echo '::warning::No se pudo descongelar al acabar; lo hará el segador.'
       - name: Read-only live provider pilot
         if: inputs.dry_run && inputs.live_provider_pilot
         env:

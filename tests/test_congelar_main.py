@@ -306,6 +306,40 @@ class CongelarPrAbiertasTest(unittest.TestCase):
         self.assertEqual(c.descongelar(gh, consulta, imprimir=lambda *_: None, pausa_s=0), [])
         self.assertEqual(gh.estado()[1], (True, True))
 
+    def test_la_carga_que_acaba_se_descongela_sin_contarse(self):
+        """03/12: las cargas despachadas con GITHUB_TOKEN no avisan al segador; la propia carga descongela al final."""
+        import os
+        from unittest import mock
+        gh = GhFalso(self.PRS)
+        c.congelar(gh, imprimir=lambda *_: None)
+
+        def yo(flujo):
+            return [{'databaseId': 77, 'status': 'in_progress', 'createdAt': 'x', 'event': 'workflow_dispatch'}]
+
+        def yo_y_otra(flujo):
+            return yo(flujo) + ocupada(flujo)
+        with mock.patch.dict(os.environ, {'CARGA_PROPIA': ''}):
+            self.assertEqual(c.descongelar(gh, yo, imprimir=lambda *_: None, pausa_s=0), [], 'sin id, se cuenta')
+        with mock.patch.dict(os.environ, {'CARGA_PROPIA': '77'}):
+            self.assertEqual(c.descongelar(gh, yo_y_otra, imprimir=lambda *_: None, pausa_s=0), [],
+                             'si despachó otra carga, siguen congeladas')
+            self.assertEqual(c.activas(yo, ('radar-clock-refresh.yml',)), [(
+                'radar-clock-refresh.yml', 77, 'in_progress', 'x')], 'solo se descuenta en el flujo de la carga')
+            self.assertEqual(c.descongelar(gh, yo, imprimir=lambda *_: None, pausa_s=0), [1])
+        self.assertEqual(gh.estado()[1], (False, False))
+        import yaml
+        intake = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8'))
+        pasos = intake['jobs']['intake']['steps']
+        nombres = [p.get('name', '') for p in pasos]
+        final = pasos[nombres.index('Unfreeze pull requests if this was the last load')]
+        self.assertIn('always()', final['if'])
+        self.assertEqual(final['env']['CARGA_PROPIA'], '${{ github.run_id }}')
+        self.assertIn('app_token.mjs', final['run'])
+        self.assertIn('congelar_main.py descongelar', final['run'])
+        self.assertGreater(nombres.index(final['name']), nombres.index('Chain the next night batch'),
+                           'tras despachar la siguiente: así la ve en cola')
+        self.assertGreater(nombres.index(final['name']), nombres.index('Retry a failed night batch'))
+
     def test_workflows_cableados(self):
         sync = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
         segador = (ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8')
