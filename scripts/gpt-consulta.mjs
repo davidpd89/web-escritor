@@ -1,7 +1,6 @@
 import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
-import { execFileSync } from 'child_process';
 import { fileURLToPath, pathToFileURL } from 'url';
 // Conductor de ChatGPT web por CDP: pregunta por stdin, respuesta por stdout, argv[2] opcional conversación a seguir.
 // GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Modo High y búsqueda web siempre.
@@ -14,11 +13,14 @@ function cargar(mod) {
     return createRequire(new URL('../package.json', import.meta.url))(mod);
   } catch (e) {
     if (e.code !== 'MODULE_NOT_FOUND') throw e;
+    // Un worktree tiene un fichero .git «gitdir: <principal>/.git/worktrees/<nombre>»: se lee sin lanzar git (sin
+    // depender del PATH, Sonar S4036). Fuera de un worktree el fallo es el de la dependencia.
     let comun;
     try {
-      comun = execFileSync('git', ['rev-parse', '--path-format=absolute', '--git-common-dir'],
-        { cwd: fileURLToPath(new URL('.', import.meta.url)), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
-    } catch { throw e; }  // fuera de un repo: el fallo es el de la dependencia, no el de git
+      const enlace = fs.readFileSync(fileURLToPath(new URL('../.git', import.meta.url)), 'utf8');
+      const gitdir = /^gitdir:\s*(.+?)\s*$/m.exec(enlace)[1];
+      comun = path.dirname(path.dirname(path.resolve(fileURLToPath(new URL('..', import.meta.url)), gitdir)));
+    } catch { throw e; }
     return createRequire(pathToFileURL(path.join(path.dirname(comun), 'package.json')))(mod);
   }
 }
