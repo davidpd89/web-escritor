@@ -44,7 +44,7 @@ spec.loader.exec_module(authors_enrich)
 # (fichas HTML, pagefind, mapas, registro) se reconstruye con el código actual y nunca se arrastra.
 SOURCE_PATHS = ('data/reading-catalogue.json', 'assets/reading-market.json', 'data/reading-authors.json',
                 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-quarantine.json', 'data/reading-covers-store.json', 'assets/reading-covers', 'assets/reading-audio',
-                'data/reading-authors-wikidata.json')
+                'data/reading-authors-wikidata.json', 'data/reading-author-links.json')
 
 
 def command(*args):
@@ -723,16 +723,25 @@ RESERVA_PUBLICAR = 120 * 60          # construir, CI de la PR (~75 min) y Pages 
 SINOPSIS_ENSAYO = 5
 
 
+AUTORES_DATOS = ('data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-author-links.json')
+
+
 def autores_refresh():
-    """Una pasada de enriquecimiento de autores dentro del plazo del job. Devuelve si cambió la ficha de algún autor."""
-    path = ROOT / 'data/reading-authors.json'
-    before = path.read_bytes()
+    """Una pasada de enriquecimiento de autores dentro del plazo del job, con la comprobación de sus webs oficiales
+    (nuevas o caducadas). Devuelve si cambió cualquiera de sus datos: también el informe de Wikidata (búsquedas fallidas,
+    versión de la búsqueda de fotos) o el de enlaces, que sin publicarse se repetirían cada noche (Codex #1753)."""
+    paths = [ROOT / p for p in AUTORES_DATOS]
+    before = [p.read_bytes() if p.exists() else None for p in paths]
     limite = publisher.publication.limite_del_job()
     stats = authors_enrich.run(ROOT, stop=lambda: limite is not None and limite - time.monotonic() < RESERVA_PUBLICAR,
                                log=lambda m: print(m, flush=True))
     print('Autores: ' + json.dumps(stats, ensure_ascii=True), flush=True)
     write_if_changed(ROOT / '.ci/reading-intake/autores-report.json', stats)
-    return path.read_bytes() != before
+    try:
+        print('Enlaces de terceros: ' + json.dumps(authors_enrich.third_party_links.check(ROOT), ensure_ascii=True), flush=True)
+    except Exception as exc:  # un fallo de red en las webs no tumba la fase de autores
+        print(f'::warning::Comprobación de webs de autores fallida: {exc}', flush=True)
+    return [p.read_bytes() if p.exists() else None for p in paths] != before
 
 
 def sinopsis_refresh(config, *, publish):

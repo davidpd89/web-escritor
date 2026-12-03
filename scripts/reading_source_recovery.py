@@ -19,6 +19,24 @@ def document(root, ref, path, default):
     return json.loads(result.stdout) if result.returncode == 0 else default
 
 
+def merge3(base, ours, theirs):
+    """Fusión a tres bandas de un dict por claves: lo que el origen (`ours`) cambió respecto a la base y main
+    (`theirs`) no tocó pasa a main; si ambos lo cambiaron, gana main. Devuelve el dict fusionado o None si no cambia."""
+    if not isinstance(ours, dict) or not isinstance(theirs, dict):
+        return None
+    base = base if isinstance(base, dict) else {}
+    merged, missing = dict(theirs), object()
+    for key in set(ours) | set(base):
+        mine, was = ours.get(key, missing), base.get(key, missing)
+        if mine == was or theirs.get(key, missing) != was:
+            continue
+        if mine is missing:
+            merged.pop(key, None)
+        else:
+            merged[key] = mine
+    return merged if merged != theirs else None
+
+
 def held_is_sound(entry):
     """La cuarentena guarda el libro tal cual llegó: un apartado sin la forma que usan la recuperación y la
     reincorporación no viaja, y no tumba el resto del lote (CodeRabbit #1663)."""
@@ -172,6 +190,25 @@ def recover(root, source, base, latest, skipped=None):
         if extra:
             now[key].extend(extra)
             changed[file] = now
+    # Enriquecimiento de autores ya publicados (foto, ids, biografía) y sus informes: fusión a tres bandas por campo
+    # o por clave. Antes solo viajaban los autores nuevos y un punto de guardado solo de autores se perdía (Codex #1753).
+    authors_file = 'data/reading-authors.json'
+    now = changed.get(authors_file) or document(root, latest, authors_file, None)
+    old_doc, base_doc = document(root, source, authors_file, None), document(root, base, authors_file, {'autores': []})
+    if isinstance(now, dict) and isinstance(old_doc, dict):
+        base_by = {a['slug']: a for a in base_doc.get('autores', [])}
+        old_by = {a['slug']: a for a in old_doc.get('autores', [])}
+        touched = False
+        for i, author in enumerate(now.get('autores', [])):
+            merged = merge3(base_by.get(author['slug']), old_by.get(author['slug']), author)
+            if merged is not None:
+                now['autores'][i], touched = merged, True
+        if touched:
+            changed[authors_file] = now
+    for file in ('data/reading-authors-wikidata.json', 'data/reading-author-links.json'):
+        merged = merge3(document(root, base, file, {}), document(root, source, file, None), document(root, latest, file, {}))
+        if merged is not None:
+            changed[file] = merged
     market_file = 'assets/reading-market.json'
     market = document(root, latest, market_file, {'schema_version': 1, 'offers': [], 'ratings': []})
     old_market = document(root, source, market_file, {})

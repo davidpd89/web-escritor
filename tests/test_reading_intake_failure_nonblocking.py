@@ -253,5 +253,21 @@ class IntakeFailure(unittest.TestCase):
             self.assertTrue((root / 'nuevo-fuera.txt').exists())
 
 
+class AutoresRefresh(unittest.TestCase):
+    def test_a_wikidata_only_change_counts_and_a_link_check_failure_does_not_stop_it(self):
+        # Codex #1753: solo se miraba reading-authors.json y el informe de Wikidata se perdía con el checkpoint.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            (root / 'data/reading-authors.json').write_text('{}', encoding='utf-8')
+            def run(r, stop, log):
+                (r / 'data/reading-authors-wikidata.json').write_text('{"ana": 1}', encoding='utf-8')
+                return {}
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.authors_enrich, 'run', side_effect=run),                  patch.object(refresh.authors_enrich.third_party_links, 'check', side_effect=OSError('red')),                  patch.object(refresh.publisher.publication, 'limite_del_job', return_value=None):
+                self.assertTrue(refresh.autores_refresh())
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.authors_enrich, 'run', return_value={}),                  patch.object(refresh.authors_enrich.third_party_links, 'check', return_value={}),                  patch.object(refresh.publisher.publication, 'limite_del_job', return_value=None):
+                self.assertFalse(refresh.autores_refresh())
+
+
 if __name__ == '__main__':
     unittest.main()

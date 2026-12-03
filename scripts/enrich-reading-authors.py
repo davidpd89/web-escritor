@@ -190,9 +190,10 @@ def strip_html(text: str) -> str:
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', text or ''))).strip()
 
 
-def lead_images(entity: dict) -> list[str]:
-    """Imagen principal con licencia libre del artículo de Wikipedia del autor, por orden de idioma."""
-    sitelinks, found = entity.get('sitelinks', {}), []
+def lead_images(entity: dict):
+    """Imágenes principales con licencia libre del artículo de Wikipedia del autor, por orden de idioma. Perezoso: solo
+    consulta el siguiente idioma si la imagen anterior no sirvió (escudo, tumba, otra persona; Codex #1753)."""
+    sitelinks, seen = entity.get('sitelinks', {}), set()
     for lang in WIKIS:
         title = sitelinks.get(f'{lang}wiki', {}).get('title')
         if not title:
@@ -202,16 +203,15 @@ def lead_images(entity: dict) -> list[str]:
         time.sleep(PAUSE)
         pages = data.get('query', {}).get('pages', [])
         name = pages[0].get('pageimage') if pages else None
-        if name and name not in found:
-            found.append(name)
-            break  # la primera basta: es la misma persona en otro idioma
-    return found
+        if name and name not in seen:
+            seen.add(name)
+            yield name
 
 
 def photo(entity: dict, slug: str, root: Path) -> dict | None:
     """P18 y, si falta o no vale (licencia, firma, escudo), la imagen principal libre de su Wikipedia."""
     p18 = [v for v in values(entity, 'P18') if isinstance(v, str)][:1]
-    sources = (lambda: p18, lambda: [n for n in lead_images(entity) if n not in p18])
+    sources = (lambda: p18, lambda: (n for n in lead_images(entity) if n not in p18))
     for source in sources:
         for name in source():
             if NOT_PORTRAIT.search(name) or (source is not sources[0] and not names_author(name, entity)):

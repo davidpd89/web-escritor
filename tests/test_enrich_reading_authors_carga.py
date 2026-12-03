@@ -103,6 +103,20 @@ class FotoDeRespaldo(unittest.TestCase):
             self.assertEqual(enrich.photo(entidad, 'nueva', ROOT), {'url': 'u'})
         self.assertEqual(pedidas, ['File:Eva_Nueva_2019.jpg'])
 
+    def test_an_unusable_lead_image_tries_the_next_language_and_stops_at_the_first_good_one(self):
+        # Codex #1753: el primer idioma traía un escudo y se paraba ahí aunque otro idioma tuviera retrato.
+        entidad = human('Q9', 'Eva Nueva', sitelinks={'eswiki': {'title': 'Eva'}, 'enwiki': {'title': 'Eva'},
+                                                      'frwiki': {'title': 'Eva'}})
+        imagenes = iter(['Escudo_de_Gijón.svg', 'Eva_Nueva_2019.jpg', 'Eva_Nueva_otra.jpg'])
+        pedidas = []
+        with patch.object(enrich, 'WIKIS', ('es', 'en', 'fr')), \
+             patch.object(enrich, 'get_json', side_effect=lambda u, p: {'query': {'pages': [{'pageimage': next(imagenes)}]}}) as get_json, \
+             patch.object(enrich.time, 'sleep'), \
+             patch.object(enrich, 'photo_file', side_effect=lambda t, s, r: pedidas.append(t) or {'url': 'u'}):
+            self.assertEqual(enrich.photo(entidad, 'nueva', ROOT), {'url': 'u'})
+        self.assertEqual(pedidas, ['File:Eva_Nueva_2019.jpg'])
+        self.assertEqual(get_json.call_count, 2)  # perezoso: el francés no se consulta
+
     def test_unusable_p18_falls_back_and_signatures_are_never_used(self):
         entidad = human('Q9', 'Eva Nueva', p18='Firma de Eva Nueva.svg', sitelinks={'enwiki': {'title': 'Eva Nueva'}})
         pedidas = []
