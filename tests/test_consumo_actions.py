@@ -62,8 +62,25 @@ class RunsPorDia(unittest.TestCase):
             pedidas.append(ruta)
             return {'workflow_runs': [{'id': 7}, {'id': len(pedidas) * 100}]}
         runs = ca.runs_desde(dt.datetime(2026, 11, 30, 15, tzinfo=dt.timezone.utc), api=api, hoy=dt.date(2026, 12, 2))
-        self.assertEqual([r.split('created=')[1].split('&')[0] for r in pedidas], ['2026-11-30', '2026-12-01', '2026-12-02'])
+        self.assertEqual([r.split('created=')[1].split('&')[0] for r in pedidas], 
+                         [f'{d}T00:00:00Z..{d}T23:59:59Z' for d in ('2026-11-30', '2026-12-01', '2026-12-02')])
         self.assertEqual(sorted(r['id'] for r in runs), [7, 100, 200, 300])
+
+    def test_a_day_over_the_search_cap_is_split_in_halves(self):
+        # 02/12: más de 1.000 runs en un día; el día entero salía Truncada y no había medida.
+        pedidas = []
+
+        def api(ruta):
+            rango = ruta.split('created=')[1].split('&')[0]
+            pagina = int(ruta.split('page=')[1].split('&')[0]) if 'page=' in ruta else 1
+            pedidas.append(rango)
+            if rango.startswith('2026-12-02T00:00:00Z..2026-12-02T23'):  # el día entero: siempre página llena
+                return {'workflow_runs': [{'id': pagina * 1000 + i} for i in range(100)]}
+            return {'workflow_runs': [{'id': hash(rango) % 10_000_000}]}
+        runs = ca.runs_desde(dt.date(2026, 12, 2), api=api, hoy=dt.date(2026, 12, 2))
+        self.assertEqual(len(runs), 2)
+        self.assertIn('2026-12-02T00:00:00Z..2026-12-02T11:59:59Z', pedidas)
+        self.assertIn('2026-12-02T12:00:00Z..2026-12-02T23:59:59Z', pedidas)
 
 
 if __name__ == '__main__':
