@@ -58,6 +58,7 @@ jobs:
           # La herramienta sale de la revisión del workflow (main): una rama anterior a ella no la tiene.
           mkdir -p "$RUNNER_TEMP/herramientas"
           git show "$GITHUB_SHA:scripts/regenerar_pr.py" > "$RUNNER_TEMP/herramientas/regenerar_pr.py"
+          git show "$GITHUB_SHA:scripts/requirements.lock" > "$RUNNER_TEMP/herramientas/requirements.lock"
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -66,8 +67,9 @@ jobs:
           node-version: '22'
       - name: Dependencias de los builders y de Pagefind
         run: |
-          # Solo ruedas y sin scripts de npm (Sonar S8541/S6505): versiones exactas en requirements.txt y package-lock.
-          python -m pip install --only-binary :all: --requirement scripts/requirements.txt
+          # Solo ruedas con hash y sin scripts de npm (Sonar S8541/S6505/S8544): requirements.lock sale de
+          # requirements.txt con `uv pip compile --generate-hashes` (tests/test_requirements_lock.py los mantiene a la par).
+          python -m pip install --only-binary :all: --require-hashes --requirement "$RUNNER_TEMP/herramientas/requirements.lock"
           npm ci --ignore-scripts
       - name: Subir versión de assets cambiados
         run: |
