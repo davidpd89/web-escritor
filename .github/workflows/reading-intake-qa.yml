@@ -1,37 +1,11 @@
 name: Reading intake offline unit tests
 
+# 02/12 (r23): solo semanal y a mano. Estos módulos (tests/test_reading*.py y test-radar-publication.py) ya los corre
+# la puerta obligatoria en cada PR (scripts/run-python-contracts.sh): en cada lote de datos costaban ~74 min de runner
+# repetidos y alargaban la espera del publicador. Aquí queda el reparto por tiempo como comprobación semanal.
 on:
-  pull_request:
-    paths:
-      - 'scripts/reading_intake_*.py'
-      - 'scripts/reading_telegram*.py'
-      - 'scripts/reading_taxonomy.py'
-      - 'tests/test_reading_telegram*.py'
-      - 'tests/test_reading_taxonomy.py'
-      - 'data/communities.json'
-      - '.github/workflows/reading-telegram-publish.yml'
-      - 'scripts/reading_editorial_metadata.py'
-      - 'scripts/reading_editorial_sources.py'
-      - 'scripts/reading_planeta_source.py'
-      - 'tests/test_reading_planeta_source.py'
-      - 'tests/fixtures/planeta-ficha-cosamala.html'
-      - 'scripts/reading_publisher_links.py'
-      - 'scripts/publish-reading-refresh.py'
-      - 'scripts/publish-radar-refresh.py'
-      - 'scripts/refresh-reading-catalogue.py'
-      - 'data/reading-intake-config.json'
-      - 'tests/test_reading_intake_*.py'
-      - 'tests/test_reading_editorial_metadata.py'
-      - 'tests/test_reading_intake_multibook_contract.py'
-      - 'scripts/build-reading-catalogue.py'
-      - 'scripts/templates/reading-catalogue.html.tmpl'
-      - 'scripts/requirements.txt'
-      - 'tests/fixtures/reading-google-books-2026.json'
-      - 'data/reading-intake-sources.example.json'
-      - 'data/editoriales.json'
-      - '.github/workflows/reading-intake-qa.yml'
-      - 'scripts/reparto_tests_intake.py'
-      - 'tests/tiempos-reading-intake-qa.json'
+  schedule:
+    - cron: '37 4 * * 1'
   workflow_dispatch:
 
 permissions:

@@ -153,7 +153,7 @@ for name in EXCLUDED:
         falla(f"{name}: no está en weekly-full-audit.yml")
 if not re.search(r"cron: '\d+ \d+ \* \* \*'", weekly):
     falla("weekly-full-audit.yml: la auditoría completa debe ser diaria (de madrugada)")
-for name in ("lighthouse-ci", "pa11y-baseline", "sitewide-reflow-qa"):
+for name in ("lighthouse-ci", "pa11y-baseline", "sitewide-reflow-qa", "recommendations-browser-qa"):
     text = (ROOT / f".github/workflows/{name}.yml").read_text(encoding="utf-8")
     # Sin cron diario propio, lo relanza completo la auditoría nocturna.
     if f"{name}.yml" not in weekly and not re.search(r"cron: '\d+ \d+ \* \* \*'", text):

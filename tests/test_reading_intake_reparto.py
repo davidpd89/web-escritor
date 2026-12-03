@@ -47,5 +47,18 @@ class RepartoTest(unittest.TestCase):
         self.assertNotIn("discover -s tests -p 'test_reading*.py'", flujo)
 
 
+    def test_no_repite_en_pr_lo_que_ya_corre_la_puerta(self):
+        """r23 (02/12): la puerta corre todos los tests/test_*.py y test-*.py; esta suite en cada PR/lote era un duplicado."""
+        flujo = (RAIZ / '.github' / 'workflows' / 'reading-intake-qa.yml').read_text(encoding='utf-8')
+        disparo = flujo.split('\njobs:')[0]
+        self.assertNotRegex(disparo, r'(?m)^\s+pull_request:')
+        self.assertNotRegex(disparo, r'(?m)^\s+push:')
+        contratos = (RAIZ / 'scripts' / 'run-python-contracts.sh').read_text(encoding='utf-8')
+        self.assertIn('for f in tests/test_*.py', contratos)
+        self.assertIn('for f in tests/test-*.py', contratos)
+        publicador = (RAIZ / 'scripts' / 'publish-reading-refresh.py').read_text(encoding='utf-8')
+        self.assertNotIn("'reading-intake-qa.yml'", publicador)
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -118,6 +118,7 @@ jobs:
           retention-days: 14
 
   browser:
+    needs: contracts   # r23: sin contrato verde no se gasta navegador
     runs-on: ubuntu-24.04
     timeout-minutes: 75
     steps:

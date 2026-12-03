@@ -41,6 +41,7 @@ jobs:
         run: python scripts/build-sitemap.py --check
 
   browser-qa:
+    needs: contract   # r23: sin contrato verde no se gasta navegador
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
