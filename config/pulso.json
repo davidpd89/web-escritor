@@ -7,11 +7,6 @@
    "max_horas": 3
   },
   {
-   "nombre": "tarea web-escritor-amazon",
-   "tarea": "web-escritor-amazon",
-   "max_horas": 26
-  },
-  {
    "nombre": "tarea web-escritor-clasificacion",
    "tarea": "web-escritor-clasificacion",
    "max_horas": 26
@@ -57,13 +52,6 @@
    "max_horas": 26
   },
   {
-   "nombre": "progreso amazon",
-   "ruta": "C:/GIT/wt-amazon-audit/.local/reading-amazon-audit/bucle.log",
-   "pausa": "^run desactivado:.*",
-   "patron": "^isbn-\\d+: ok",
-   "max_horas": 30
-  },
-  {
    "nombre": "progreso clasificador",
    "ruta": "C:/GIT/wt-textos-bucle/.local/reading-classification-review/bucle.log",
    "patron": "r\\d+: [1-9]\\d*/\\d+ válidos",
@@ -90,11 +78,6 @@
   {
    "nombre": "publicación textos",
    "local": "publicacion-textos",
-   "max_horas": 30
-  },
-  {
-   "nombre": "publicación amazon",
-   "local": "publicacion-amazon",
    "max_horas": 30
   },
   {
