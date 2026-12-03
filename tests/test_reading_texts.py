@@ -399,6 +399,26 @@ class ReadingTextsTest(unittest.TestCase):
             for b in con_afines:
                 self.assertTrue(texts.affine_books(self.data, b, {c['id'] for c in builder.categories(self.data, b)}), b['id'])
 
+    def test_affines_are_reused_between_batches_only_while_the_catalogue_is_the_same(self):
+        """El bucle llama a pending() en cada lote y este renueva el índice: los afines de los 17.290 libros se
+        recalculaban cada vez (~4 min por lote). Con el mismo catálogo se reutilizan; si cambia, se recalculan."""
+        cats = {c['id'] for c in builder.categories(self.data, self.book)}
+        try:
+            first = texts.affine_books(self.data, self.book, cats)
+            texts.catalogue.index_categories(self.data)  # lo que hace pending() en el lote siguiente
+            with mock.patch.object(texts, '_affine_positions', wraps=texts._affine_positions) as computed:
+                self.assertEqual(texts.affine_books(self.data, self.book, cats), first)
+            computed.assert_not_called()
+            gone = first[0][0]['id']
+            changed = {**self.data, 'libros': [{**b, 'estado': 'retirado'} if b['id'] == gone else b for b in self.data['libros']]}
+            texts.catalogue.index_categories(changed)
+            again = texts.affine_books(changed, self.book, cats)
+            self.assertNotIn(gone, [x['id'] for x, _ in again])
+            texts.AFFINE_INDEX = None
+            self.assertEqual(again, texts.affine_books(changed, self.book, cats))
+        finally:
+            texts.catalogue.index_categories(self.data)
+
     def test_affines_share_audience_and_are_described_by_content_not_labels(self):
         """Afines del mismo público y descritos por su sinopsis: así el texto compara libros, no etiquetas del menú."""
         compared = 0
