@@ -924,7 +924,7 @@ def bisect_unattributed(unattributed):
             raise bis.SinResolver(f'bisección abandonada: la sonda no se pudo evaluar ({exc})') from exc
         finally:
             path.write_bytes(original)
-        colgados = [f['test'] for f in got if str(f.get('texto', '')).startswith('sin terminar')]
+        colgados = bis.sin_terminar(got)
         if colgados:
             raise bis.SinResolver(f'bisección abandonada: sonda sin terminar en {", ".join(colgados)[:200]}')
         if bis.no_cargo(got):

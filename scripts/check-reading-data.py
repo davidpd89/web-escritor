@@ -84,11 +84,11 @@ def run_scripts(root=ROOT, names=None, workers=4):
                 done = subprocess.run([sys.executable, str(root / 'tests' / name)], cwd=root, capture_output=True,
                                       text=True, encoding='utf-8', errors='replace', timeout=SCRIPT_LIMITE, env=env)
             except subprocess.TimeoutExpired:
-                return {'test': 'tests/' + name, 'texto': f'sin terminar en {SCRIPT_LIMITE} s'}
+                return {'test': 'tests/' + name, 'tipo': TIEMPO, 'texto': f'sin terminar en {SCRIPT_LIMITE} s'}
             if done.returncode == 0:
                 return None
             libros = json.loads(fichero.read_text(encoding='utf-8')) if fichero.is_file() else {}
-            return {'test': 'tests/' + name, 'texto': (done.stdout + done.stderr)[-1500:], **libros}
+            return {'test': 'tests/' + name, 'tipo': FALLO, 'texto': (done.stdout + done.stderr)[-1500:], **libros}
     with ThreadPoolExecutor(workers) as pool:
         return [f for f in pool.map(one, script_contracts(root) if names is None else names) if f]
 
@@ -118,9 +118,14 @@ class Resultado(unittest.TextTestResult):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.libros = {}
+        self.tipos = {}
 
     def _guardar(self, test, err):
         from contrato_libros import Incumplen
+        # unittest convierte un módulo que no importa en un _FailedTest que relanza la excepción: el tipo de fallo sale
+        # de la clase de la excepción, no del texto del traceback (Codex #1634)
+        if err is not None and isinstance(test, unittest.loader._FailedTest) and issubclass(err[0], NO_CARGA):
+            self.tipos[id(test)] = NO_CARGO
         if err is not None and isinstance(err[1], Incumplen):
             self.libros[id(test)] = {'regla': err[1].regla, 'libros': err[1].libros}
 
@@ -139,7 +144,7 @@ class Resultado(unittest.TextTestResult):
 
 def fallos(result):
     """[{test, texto}] y, si el contrato los declaró, {regla, libros: {id: motivo}}."""
-    return [{'test': test.id(), 'texto': text, **result.libros.get(id(test), {})}
+    return [{'test': test.id(), 'tipo': result.tipos.get(id(test), FALLO), 'texto': text, **result.libros.get(id(test), {})}
             for test, text in result.failures + result.errors]
 
 
@@ -150,6 +155,11 @@ def grupos(names):
         por_modulo.setdefault(name.split('.')[0], []).append(name)
     return list(por_modulo.values())
 
+
+# Tipo de cada fallo, puesto por quien lo produce: la carga decide con él, nunca leyendo el texto (Codex #1634).
+# TIEMPO: no terminó a tiempo; NO_CARGO: el módulo no llegó a importarse; FALLO: el contrato evaluó y falló.
+TIEMPO, NO_CARGO, FALLO = 'tiempo', 'no_carga', 'fallo'
+NO_CARGA = (ImportError, SyntaxError)  # ModuleNotFoundError e IndentationError son subclases
 
 GRUPO_LIMITE = 1800  # segundos por módulo; uno colgado no debe comerse las 4 h de la carga
 
@@ -179,12 +189,12 @@ def run_units(names, workers=None, root=None):
                                       errors='replace', timeout=GRUPO_LIMITE,
                                       env=env)
             except subprocess.TimeoutExpired:
-                return 0, [{'test': group[0], 'texto': f'sin terminar en {GRUPO_LIMITE} s'}], ''
+                return 0, [{'test': group[0], 'tipo': TIEMPO, 'texto': f'sin terminar en {GRUPO_LIMITE} s'}], ''
             if not out.is_file():
-                return 0, [{'test': group[0], 'texto': (done.stdout + done.stderr)[-3000:]}], ''
+                return 0, [{'test': group[0], 'tipo': FALLO, 'texto': (done.stdout + done.stderr)[-3000:]}], ''
             data = json.loads(out.read_text(encoding='utf-8'))
             if done.returncode and not data['fallos']:  # p. ej. un expectedFailure que pasa: no es «verde»
-                data['fallos'] = [{'test': group[0], 'texto': f'salida {done.returncode} sin fallos listados: '
+                data['fallos'] = [{'test': group[0], 'tipo': FALLO, 'texto': f'salida {done.returncode} sin fallos listados: '
                                                               + done.stderr[-2000:]}]
             return data['corridos'], data['fallos'], (done.stderr if data['fallos'] else '')
     corridos, todos = 0, []
@@ -217,7 +227,9 @@ def load(names):
         try:
             suite.addTests(unittest.defaultTestLoader.loadTestsFromName(name))
         except (Exception, SystemExit) as exc:  # SystemExit no es Exception; Ctrl+C sí debe parar
-            broken.append({'test': name, 'texto': f'no carga: {type(exc).__name__}: {exc}'[:1500]})
+            # una aserción al importar un módulo en script es su contrato (FALLO); un sys.exit o un import roto, no
+            broken.append({'test': name, 'tipo': NO_CARGO if isinstance(exc, (SystemExit, *NO_CARGA)) else FALLO,
+                           'texto': f'no carga: {type(exc).__name__}: {exc}'[:1500]})
     return suite, broken
 
 
@@ -227,7 +239,7 @@ def run_group(out, names):
     result = unittest.TextTestRunner(verbosity=1, resultclass=Resultado).run(suite)
     found = broken + fallos(result)
     if not result.testsRun and not broken and not solo_scripts(names):  # una selección que no corre nada no es «pasa» (la bisección
-        found = [{'test': names[0], 'texto': f'ningún test corrido para {", ".join(names)[:300]}'}]  # la tomaría por arreglo)
+        found = [{'test': names[0], 'tipo': FALLO, 'texto': f'ningún test corrido para {", ".join(names)[:300]}'}]  # la tomaría por arreglo)
     Path(out).write_text(json.dumps({'corridos': result.testsRun, 'fallos': found}, ensure_ascii=False),
                          encoding='utf-8')
     return 0 if result.wasSuccessful() and not found else 1
@@ -259,7 +271,7 @@ def main(argv=None):
     scripts = run_scripts(names=scripts_solo) if scripts_solo is None or scripts_solo else []
     for f in scripts:
         # Un script que no termina a tiempo no es un fallo determinista: sin «FALLA» la puerta sí lo reintenta.
-        marca = 'TIEMPO' if f['texto'].startswith('sin terminar') else 'FALLA'
+        marca = 'TIEMPO' if f.get('tipo') == TIEMPO else 'FALLA'
         eco(f"{marca} {f['test']}:\n{f['texto']}")
     print(f'datos del catálogo: {len(scripts_solo if scripts_solo is not None else script_contracts())} contratos en script en {time.monotonic() - start:.0f}s')
     if '--fallos' in argv:

@@ -43,6 +43,9 @@ SCRIPT = '''assert 1 + 1 == 2, "regla sintética"
 '''
 SCRIPT_MAL = '''assert 1 + 1 == 3, "regla sintética rota"
 '''
+SALE = '''import sys
+sys.exit(1)
+'''
 
 
 class ProcesosTest(unittest.TestCase):
@@ -55,7 +58,7 @@ class ProcesosTest(unittest.TestCase):
         shutil.copy(ROOT / 'scripts/check-reading-data.py', self.root / 'scripts/check-reading-data.py')
         shutil.copy(ROOT / 'tests/contrato_libros.py', self.root / 'tests/contrato_libros.py')
         for name, body in (('test_bien', BIEN), ('test_libros', LIBROS), ('test_colgado', COLGADO), ('test_vacio', VACIO),
-                           ('test_script', SCRIPT), ('test_script_mal', SCRIPT_MAL)):
+                           ('test_script', SCRIPT), ('test_script_mal', SCRIPT_MAL), ('test_sale', SALE)):
             (self.root / 'tests' / f'{name}.py').write_text(body, encoding='utf-8')
 
     def test_un_modulo_por_proceso_en_el_orden_de_la_lista(self):
@@ -77,6 +80,12 @@ class ProcesosTest(unittest.TestCase):
         self.assertEqual(len(fallos), 1)
         self.assertIn('test_no_existe', fallos[0]['test'])
         self.assertNotIn('libros', fallos[0])
+        self.assertEqual(fallos[0]['tipo'], 'no_carga')  # de la clase de la excepción, no del texto (Codex #1634)
+
+    def test_un_modulo_que_sale_al_importar_no_cargo(self):
+        # sys.exit() al importar no pasa por _FailedTest: lo marca load() por la clase de la excepción
+        corridos, fallos = puerta.run_units(['test_sale'], workers=1, root=self.root)
+        self.assertEqual([(f['test'], f['tipo']) for f in fallos], [('test_sale', 'no_carga')])
 
     def test_una_seleccion_que_no_corre_nada_no_pasa(self):
         corridos, fallos = puerta.run_units(['test_vacio'], workers=1, root=self.root)
@@ -91,6 +100,7 @@ class ProcesosTest(unittest.TestCase):
         corridos, fallos = puerta.run_units(['test_script_mal'], workers=1, root=self.root)
         self.assertEqual(len(fallos), 1)
         self.assertIn('regla sintética rota', fallos[0]['texto'])
+        self.assertEqual(fallos[0]['tipo'], 'fallo')  # una aserción al importar es el contrato, no «no cargó»
 
     def test_los_tests_no_heredan_el_almacen_vivo_ni_credenciales(self):
         vivo = {'READING_COVERS_STORE_DIR': '/x', 'READING_COVERS_STORE_URL': 'https://x', 'GH_TOKEN': 't',
@@ -105,7 +115,7 @@ class ProcesosTest(unittest.TestCase):
         with unittest.mock.patch.object(puerta, 'GRUPO_LIMITE', 3):
             corridos, fallos = puerta.run_units(['test_colgado', 'test_bien'], workers=2, root=self.root)
         self.assertEqual(corridos, 2)
-        self.assertEqual(fallos, [{'test': 'test_colgado', 'texto': 'sin terminar en 3 s'}])
+        self.assertEqual(fallos, [{'test': 'test_colgado', 'tipo': 'tiempo', 'texto': 'sin terminar en 3 s'}])
 
     def test_solo_separa_unittest_de_scripts_y_sin_solo_va_todo(self):
         self.assertEqual(puerta.elegidos(['--solo', 'a.B.test_c,tests/test-x.py', '--fallos', 'f']),

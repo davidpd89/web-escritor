@@ -124,7 +124,7 @@ class SondaSobreElCatalogoTest(unittest.TestCase):
 
     def test_una_sonda_que_no_se_puede_evaluar_abandona_sin_apartar(self):
         for puerta in (lambda *a: (_ for _ in ()).throw(RuntimeError('sin fallos.json')),
-                       lambda *a: [{'test': 'm', 'texto': 'sin terminar en 1800 s'}]):
+                       lambda *a: [{'test': 'm', 'tipo': 'tiempo', 'texto': 'cualquier texto'}]):
             with self.subTest(puerta=puerta), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 path = root / refresh.reading_quarantine.CATALOGUE
@@ -143,13 +143,13 @@ class FixturesYCargaTest(unittest.TestCase):
                          ['test_reading_texts.ReadingTextsTest', 'test_reading_texts'])
 
     def test_un_modulo_que_no_importa_por_codigo_no_cuenta_como_sonda(self):
-        roto = {'test': 'unittest.loader._FailedTest.test_x', 'texto': "ModuleNotFoundError: No module named 'y'"}
-        script = {'test': 'unittest.loader._FailedTest.test_s', 'texto': 'AssertionError: isbn-1 mal'}
-        self.assertEqual(bis.no_cargo([roto, script, {'test': 'm.C.test_a', 'texto': 'ImportError en el texto'}]),
+        # Codex #1634: decide el campo `tipo` que pone la puerta, nunca el texto (que puede citar «ImportError»).
+        roto = {'test': 'unittest.loader._FailedTest.test_x', 'tipo': 'no_carga', 'texto': 'x'}
+        script = {'test': 'unittest.loader._FailedTest.test_s', 'tipo': 'fallo', 'texto': 'ModuleNotFoundError'}
+        colgado = {'test': 'test_c', 'tipo': 'tiempo', 'texto': 'no carga: SystemExit'}
+        self.assertEqual(bis.no_cargo([roto, script, colgado, {'test': 'sin_tipo', 'texto': 'no carga: SystemExit: 1'}]),
                          ['unittest.loader._FailedTest.test_x'])
-        salida = {'test': 'test_sale', 'texto': 'no carga: SystemExit: 1'}
-        self.assertEqual(bis.no_cargo([salida, {'test': 'test_y', 'texto': 'no carga: AssertionError: isbn-2'}]),
-                         ['test_sale'])
+        self.assertEqual(bis.sin_terminar([roto, script, colgado]), ['test_c'])
 
 
 class AssembleTest(unittest.TestCase):

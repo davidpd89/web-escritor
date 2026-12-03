@@ -95,18 +95,16 @@ def culpables(cands, falla, *, hasta=None, reloj=time.monotonic):
             return found if not probar(found) else None  # pasa dos veces seguidas: no es un acierto inestable
 
 
-NO_CARGA = ('ModuleNotFoundError', 'ImportError', 'SyntaxError', 'IndentationError')
-
-
 def no_cargo(failures):
     """Registros de módulos que no llegaron a importarse por código (no por una aserción al importar, que en un
-    módulo en script sí es el contrato): esa sonda no evaluó nada."""
-    def roto(f):
-        texto = str(f.get('texto', ''))
-        # check-reading-data.load(): un sys.exit() al importar llega como «no carga: SystemExit», sin _FailedTest
-        return (('_FailedTest' in f['test'] and any(e in texto for e in NO_CARGA))
-                or texto.startswith('no carga: SystemExit'))
-    return [f['test'] for f in failures if roto(f)]
+    módulo en script sí es el contrato): esa sonda no evaluó nada. Lo dice el campo `tipo` que pone
+    check-reading-data.py, nunca el texto del traceback (Codex #1634)."""
+    return [f['test'] for f in failures if f.get('tipo') == 'no_carga']
+
+
+def sin_terminar(failures):
+    """Registros de sondas que no terminaron a tiempo (campo `tipo`)."""
+    return [f['test'] for f in failures if f.get('tipo') == 'tiempo']
 
 
 def ids_solo(failures):
