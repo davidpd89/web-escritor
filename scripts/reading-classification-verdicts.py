@@ -29,9 +29,10 @@ import subprocess
 import sys
 import time
 import urllib.request
-from collections import Counter
+from collections import Counter, deque
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
+from itertools import islice
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -304,6 +305,10 @@ def edge_vivo(puerto: int) -> bool:
     return False
 
 
+class ConductorRoto(RuntimeError):
+    """El conductor no puede arrancar (dependencia ausente): repetir lotes no lo arregla."""
+
+
 def preguntar(texto_prompt: str, puerto: int) -> str:
     """Una consulta en pestaña nueva (conversación nueva) con scripts/gpt-consulta.mjs; '' si falla."""
     try:
@@ -313,6 +318,8 @@ def preguntar(texto_prompt: str, puerto: int) -> str:
     except subprocess.TimeoutExpired:
         return ''
     if r.returncode:
+        if 'MODULE_NOT_FOUND' in r.stderr or 'Cannot find module' in r.stderr:
+            raise ConductorRoto(r.stderr.strip()[-300:])
         print('  conductor:', r.stderr.strip()[-300:], flush=True)
         return ''
     return r.stdout
@@ -332,6 +339,18 @@ def catalogo_main() -> dict:
 def veredictos_main() -> dict:
     r = subprocess.run(['git', 'show', 'origin/main:' + VERDICTS], cwd=ROOT, capture_output=True)
     return json.loads(r.stdout.decode('utf-8')) if r.returncode == 0 else read_json(ROOT / VERDICTS, {})
+
+
+def en_ventana(pool, fn, items, ventana: int):
+    """Como pool.map pero con `ventana` tareas en vuelo como mucho: al parar no queda la cola entera lanzada."""
+    pend, it = deque(), iter(items)
+    for x in islice(it, max(1, ventana)):
+        pend.append(pool.submit(fn, x))
+    while pend:
+        r = pend.popleft().result()
+        for x in islice(it, 1):
+            pend.append(pool.submit(fn, x))
+        yield r
 
 
 def run(args) -> int:
@@ -356,6 +375,7 @@ def run(args) -> int:
         if (estado.get(i) or {}).get('h') != h:
             estado[i] = {'h': h, 'intentos': 0}
     fallos_seguidos = 0
+    salida = 0  # ≠0 = parada anómala: la tarea programada la ve (antes acababa en 0 sin aceptar nada)
     cerrados = set()  # desempate fallido: el reintento es en otra ejecución (otro día, quizá otra ficha)
     for vuelta in range(3 * REINTENTOS_FASE + 3):
         trabajo: dict[str, list[str]] = {'r2': [], 'r3': [], 'r4': []}
@@ -396,8 +416,9 @@ def run(args) -> int:
                     r['elige'] = {'A': 'r2' if a_es_r2 else 'r3', 'B': 'r3' if a_es_r2 else 'r2'}.get(r['elige'], 'propia')
             return fase, mapa, res
 
-        with ThreadPoolExecutor(max_workers=args.pestanas) as pool:
-            for fase, mapa, res in pool.map(consultar, lotes):
+        pool = ThreadPoolExecutor(max_workers=args.pestanas)
+        try:
+            for fase, mapa, res in en_ventana(pool, consultar, lotes, args.pestanas):
                 for t, i in mapa.items():
                     if t in res:
                         estado[i][fase] = res[t]
@@ -406,15 +427,23 @@ def run(args) -> int:
                 fallos_seguidos = 0 if res else fallos_seguidos + 1
                 print(f'  {fase}: {len(res)}/{len(mapa)} válidos', flush=True)
                 write_json(ESTADO, estado)
-        if fallos_seguidos >= 4:
-            print('4 lotes seguidos sin respuesta válida: paro (Edge, sesión de ChatGPT o cuota)', flush=True)
+                if fallos_seguidos >= 4:  # en el acto: antes se gastaba la vuelta entera (cientos de lotes) en falso
+                    print('4 lotes seguidos sin respuesta válida: paro (Edge, sesión de ChatGPT o cuota)', flush=True)
+                    salida = 4
+                    break
+        except ConductorRoto as e:
+            print(f'conductor roto, paro: {e}', flush=True)
+            salida = 5
+        finally:
+            pool.shutdown(cancel_futures=True)
+        if salida:
             break
     for i in cola:  # los fallos de respuesta no cuentan para la ejecución siguiente
         for k in ('fallos_r2', 'fallos_r3', 'fallos_r4'):
             estado[i].pop(k, None)
     write_json(ESTADO, estado)
     metricas(cola, estado, reglas, v)
-    return 0
+    return salida
 
 
 def metricas(cola, estado, reglas, v):

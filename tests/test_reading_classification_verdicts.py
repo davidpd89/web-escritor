@@ -162,5 +162,35 @@ class Fusion(unittest.TestCase):
         self.assertTrue(pub.allowed_path(va.VERDICTS))
 
 
+class Parada(unittest.TestCase):
+    """Del 01/12 al 03/12 el conductor no arrancaba (sin playwright en el worktree): cientos de lotes en falso cada
+    noche y la tarea acababa en 0. Ahora se para en el acto y la salida no es 0."""
+
+    def correr(self, preguntar):
+        import argparse
+        from unittest.mock import patch
+        data = catalogo(*[libro(f'isbn-{n:03d}') for n in range(300)])
+        llamadas = []
+
+        def falso(texto, puerto):
+            llamadas.append(1)
+            return preguntar()
+
+        with tempfile.TemporaryDirectory() as tmp,              patch.object(va, 'ESTADO', Path(tmp) / 'estado.json'), patch.object(va, 'METRICAS', Path(tmp) / 'm.jsonl'),              patch.object(va, 'catalogo_main', return_value=data), patch.object(va, 'veredictos_main', return_value={}),              patch.object(va, 'edge_vivo', return_value=True), patch.object(va, 'preguntar', side_effect=falso):
+            args = argparse.Namespace(puerto=9262, pestanas=1, lote=10, max_libros=0)
+            return va.run(args), len(llamadas)
+
+    def test_sin_respuesta_para_a_los_cuatro_lotes(self):
+        rc, n = self.correr(lambda: '')
+        self.assertEqual(rc, 4)
+        self.assertLess(n, 8)  # 30 lotes en cola: no se gastan todos
+
+    def test_conductor_roto_para_al_primero(self):
+        def roto():
+            raise va.ConductorRoto("Error: Cannot find module 'playwright' MODULE_NOT_FOUND")
+        rc, n = self.correr(roto)
+        self.assertEqual((rc, n), (5, 1))
+
+
 if __name__ == '__main__':
     unittest.main()

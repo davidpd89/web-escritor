@@ -1,11 +1,25 @@
 import { createRequire } from 'module';
 import fs from 'fs';
+import path from 'path';
+import { execFileSync } from 'child_process';
+import { fileURLToPath, pathToFileURL } from 'url';
 // Conductor de ChatGPT web por CDP: pregunta por stdin, respuesta por stdout, argv[2] opcional conversación a seguir.
 // GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Modo High y búsqueda web siempre.
 // La pregunta entra por stdin y la respuesta sale por stdout: sin rutas en argv (Sonar: path traversal).
 const PREGUNTA = fs.readFileSync(0, 'utf8');
-const require = createRequire(new URL('../package.json', import.meta.url));
-const { chromium } = require('playwright');
+// En un worktree sin node_modules (el árbol del bucle de textos) playwright sale del checkout principal: sin esto
+// el clasificador nocturno falló en silencio del 01/12 al 03/12 (MODULE_NOT_FOUND en cada lote).
+function cargar(mod) {
+  try {
+    return createRequire(new URL('../package.json', import.meta.url))(mod);
+  } catch (e) {
+    if (e.code !== 'MODULE_NOT_FOUND') throw e;
+    const comun = execFileSync('git', ['rev-parse', '--path-format=absolute', '--git-common-dir'],
+      { cwd: fileURLToPath(new URL('.', import.meta.url)), encoding: 'utf8' }).trim();
+    return createRequire(pathToFileURL(path.join(path.dirname(comun), 'package.json')))(mod);
+  }
+}
+const { chromium } = cargar('playwright');
 const browser = await chromium.connectOverCDP('http://127.0.0.1:' + (process.env.GPT_PUERTO || '9262'));
 // Pestaña propia: otras sesiones comparten este Edge y no se debe leer ni escribir en su conversación.
 const page = await browser.contexts()[0].newPage();
