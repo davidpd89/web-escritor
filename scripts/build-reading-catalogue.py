@@ -1760,13 +1760,11 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
     # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
     def work(b):
         return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
-    def same_work(x,y):
-        return x==y
     seen=[work(book)]
     picked=[]
     for row in heapq.nsmallest(6*4,ranked,key=lambda row:(-row[0],-row[1],row[2]['titulo'].casefold(),row[2]['id'])):
         w=work(row[2])
-        if any(same_work(w,v) for v in seen):
+        if w in seen:
             continue
         seen.append(w)
         picked.append(row)

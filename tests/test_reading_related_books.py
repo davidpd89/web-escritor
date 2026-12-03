@@ -64,7 +64,8 @@ class RelatedBooksTest(unittest.TestCase):
     def test_la_coleccion_no_separa_obras_y_la_entrega_si(self):
         data = {'categorias': [{'id': 'distopia', 'nombre': 'Distopía', 'tipo': 'genero', 'orden': 1}], 'libros': []}
         template = self.books[0]
-        book = lambda i, titulo, autor: {**template, 'id': i, 'slug': i, 'titulo': titulo, 'autores': [autor], 'categorias': ['distopia']}
+        def book(i, titulo, autor):
+            return {**template, 'id': i, 'slug': i, 'titulo': titulo, 'autores': [autor], 'categorias': ['distopia']}
         data['libros'] = [book('a', '1984 (Austral Mínima)', 'Orwell'), book('b', '1984 (Vintage)', 'Orwell'),
                           book('c', '1984 (Áncora & Delfín)', 'Orwell'), book('d', 'Saga (Libro 1)', 'Otro'),
                           book('e', 'Saga (Libro 2)', 'Otro'), book('f', 'Saga (Bolsillo)', 'Otro')]
