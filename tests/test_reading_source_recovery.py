@@ -247,6 +247,26 @@ class RecoveryTests(unittest.TestCase):
    self.assertIn('isbn-9780241838051',ids);self.assertNotIn('isbn-9780241838044',ids)
    self.assertIn('main-book',ids)
 
+ def test_author_enrichment_and_its_reports_survive_a_conflicting_main(self):
+  """Codex #1753: con choque solo viajaban autores nuevos; la foto de uno existente y el informe de Wikidata se perdían."""
+  authors,wiki,links='data/reading-authors.json','data/reading-authors-wikidata.json','data/reading-author-links.json'
+  def doc(*rows):return json.dumps({'schema_version':1,'autores':list(rows)})
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-datos-2026-12-03-autores'
+   repo.main_moves({authors:doc({'slug':'ana','nombre':'Ana'},{'slug':'luis','nombre':'Luis','biografia_breve':'vieja'}),
+                    wiki:json.dumps({'ana':{'busqueda':1}})})
+   repo.git('fetch','-q','origin');repo.git('switch','-q','-c',branch,'origin/main')
+   repo.write({authors:doc({'slug':'ana','nombre':'Ana','foto':{'src':'/assets/a.webp'}},{'slug':'luis','nombre':'Luis','biografia_breve':'de la carga'}),
+               wiki:json.dumps({'ana':{'busqueda':2},'luis':{'fallida':True}}),links:json.dumps({'https://ana.example':{'estado':200}})})
+   repo.commit('source');repo.git('push','-q','origin',branch);repo.git('switch','-q','--detach','origin/main')
+   repo.main_moves({CATALOGUE:books('a','b','c','d','e','f','main-book'),
+                    authors:doc({'slug':'ana','nombre':'Ana'},{'slug':'luis','nombre':'Luis','biografia_breve':'de main'})})
+   self.assertEqual(refresh.carry(branch,root=repo.work),[])
+   result={a['slug']:a for a in json.loads((repo.work/authors).read_text(encoding='utf-8'))['autores']}
+   self.assertEqual(result['ana']['foto'],{'src':'/assets/a.webp'})
+   self.assertEqual(result['luis']['biografia_breve'],'de main')
+   self.assertEqual(json.loads((repo.work/wiki).read_text(encoding='utf-8')),{'ana':{'busqueda':2},'luis':{'fallida':True}})
+   self.assertIn('https://ana.example',(repo.work/links).read_text(encoding='utf-8'))
  def test_existing_book_updates_survive_a_conflicting_main(self):
   """#1312 (CodeRabbit): con choque, solo se trasladaban altas y los cambios de libros existentes se perdían."""
   with tempfile.TemporaryDirectory() as tmp:

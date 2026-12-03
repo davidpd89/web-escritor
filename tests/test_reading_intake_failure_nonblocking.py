@@ -20,7 +20,7 @@ spec.loader.exec_module(refresh)
 
 class IntakeFailure(unittest.TestCase):
     def run_refresh(self, intake, market_error=None, issue_error=None, price_status=None, assemble_error=None,
-                    sinopsis_error=None):
+                    sinopsis_error=None, autores_error=None):
         config = {'autopublish': True, 'amazon_catalogo': {'enabled': True}}
         calls = MagicMock()
         with patch.object(refresh, 'read_json', return_value=config), \
@@ -32,7 +32,7 @@ class IntakeFailure(unittest.TestCase):
              patch.object(refresh, 'discard_intake_writes', calls.discard), \
              patch.object(refresh, 'write_if_changed'), \
              patch.object(refresh, 'market_refresh', calls.market), \
-             patch.object(refresh, 'sinopsis_refresh', calls.sinopsis), \
+             patch.object(refresh, 'sinopsis_refresh', calls.sinopsis),              patch.object(refresh, 'autores_refresh', calls.autores), \
              patch.object(refresh, 'follow_main'), \
              patch.object(refresh, 'save_checkpoint', return_value='cp'), \
              patch.object(refresh, 'health_report'), \
@@ -42,6 +42,8 @@ class IntakeFailure(unittest.TestCase):
             calls.market.return_value = True
             calls.sinopsis.return_value = False
             calls.sinopsis.side_effect = sinopsis_error
+            calls.autores.return_value = False
+            calls.autores.side_effect = autores_error
             calls.market.side_effect = market_error
             calls.issue.side_effect = issue_error
             calls.assemble.side_effect = assemble_error
@@ -71,6 +73,22 @@ class IntakeFailure(unittest.TestCase):
                     self.assertIsNone(error)
                     calls.assemble.assert_called_once()
                     restaurar.assert_called_once()
+
+    def test_author_enrichment_runs_every_night_and_its_failure_stays_alone(self):
+        # 03/12: el enriquecimiento de autores (fotos, vida, identificadores) era un script a mano que no corría.
+        def ok(config, publish):
+            return {'new_books': [], 'updated_books': [], 'stats': {'accepted': 0}}
+        with patch.object(refresh.git_estado, 'foto'):
+            calls, error = self.run_refresh(ok)
+            self.assertIsNone(error)
+            calls.autores.assert_called_once()
+            for fallo in (TimeoutError('wikidata'), SystemExit(1)):
+                with self.subTest(fallo=fallo), patch.object(refresh.git_estado, 'restaurar') as restaurar:
+                    calls, error = self.run_refresh(ok, autores_error=fallo)
+                    self.assertIsNone(error)
+                    calls.assemble.assert_called_once()
+                    restaurar.assert_called_once()
+                    self.assertIn('fichas de autor', calls.issue.call_args.args[0])
 
     def test_failed_intake_still_refreshes_prices_and_covers_then_degrades_green(self):
         """R2-07 (GPT, 26/11): el rojo final cortaba la cadena y lanzaba un reintento de lo ya publicado."""
@@ -195,7 +213,7 @@ class IntakeFailure(unittest.TestCase):
                  patch.object(refresh, 'amazon_intake', side_effect=intake), \
                  patch.object(refresh, 'write_if_changed'), \
                  patch.object(refresh, 'market_refresh', side_effect=market_boom), \
-                 patch.object(refresh, 'sinopsis_refresh', return_value=False), \
+                 patch.object(refresh, 'sinopsis_refresh', return_value=False),                  patch.object(refresh, 'autores_refresh', return_value=False), \
                  patch.object(refresh, 'follow_main'), \
                  patch.object(refresh, 'save_checkpoint', calls.save), \
                  patch.object(refresh, 'health_report'), \
@@ -233,6 +251,22 @@ class IntakeFailure(unittest.TestCase):
             self.assertEqual(json.loads((root / 'data/reading-catalogue.json').read_text()), {'libros': []})
             self.assertFalse((root / 'assets/reading-covers/isbn-1.webp').exists())
             self.assertTrue((root / 'nuevo-fuera.txt').exists())
+
+
+class AutoresRefresh(unittest.TestCase):
+    def test_a_wikidata_only_change_counts_and_a_link_check_failure_does_not_stop_it(self):
+        # Codex #1753: solo se miraba reading-authors.json y el informe de Wikidata se perdía con el checkpoint.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            (root / 'data/reading-authors.json').write_text('{}', encoding='utf-8')
+            def run(r, stop, log):
+                (r / 'data/reading-authors-wikidata.json').write_text('{"ana": 1}', encoding='utf-8')
+                return {}
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.authors_enrich, 'run', side_effect=run),                  patch.object(refresh.authors_enrich.third_party_links, 'check', side_effect=OSError('red')),                  patch.object(refresh.publisher.publication, 'limite_del_job', return_value=None):
+                self.assertTrue(refresh.autores_refresh())
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.authors_enrich, 'run', return_value={}),                  patch.object(refresh.authors_enrich.third_party_links, 'check', return_value={}),                  patch.object(refresh.publisher.publication, 'limite_del_job', return_value=None):
+                self.assertFalse(refresh.autores_refresh())
 
 
 if __name__ == '__main__':
