@@ -8,21 +8,32 @@ aquí se pasa a N+1 en TRACKED_ASSETS y en todos los ficheros seguidos que citan
 y se registra el hash nuevo. Lo demás (rebase sobre main, builders, comprobaciones) ya lo hace
 scripts/rebase-regenerando.py; el workflow regenerar-pr.yml encadena los dos.
 """
-import importlib.util
+import argparse
 import re
+import shutil
 import subprocess
 import sys
+import types
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CHEQUEO = ROOT / 'scripts/check-asset-versions.py'
+GIT = shutil.which('git') or 'git'
+MAX_RONDAS = 20
 
 
 def versiones(chequeo=CHEQUEO):
-    spec = importlib.util.spec_from_file_location('check_asset_versions', chequeo)
-    assert spec and spec.loader, f'falta {chequeo}'
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
+    """Carga check-asset-versions.py desde el fuente, nunca desde __pycache__.
+
+    Con SourceFileLoader, reescribir `"x": "1"` → `"x": "2"` en el mismo segundo deja tamaño y fecha iguales y se
+    reutiliza el .pyc de la carga anterior con las versiones viejas (Codex #1768).
+    """
+    chequeo = Path(chequeo)
+    if not chequeo.is_file():
+        raise SystemExit(f'falta {chequeo}')
+    mod = types.ModuleType('check_asset_versions')
+    mod.__file__ = str(chequeo)
+    exec(compile(chequeo.read_text(encoding='utf-8'), str(chequeo), 'exec'), mod.__dict__)  # noqa: S102
     return mod
 
 
@@ -50,7 +61,7 @@ def subir_version(asset, version, root=ROOT, chequeo=CHEQUEO):
         print(f'::warning::{asset}: versión «{version}» no numérica; súbela a mano')
         return None
     nueva = str(int(version) + 1)
-    salida = subprocess.run(['git', 'grep', '-lzF', f'{asset}?v={version}'], cwd=root, capture_output=True,
+    salida = subprocess.run([GIT, 'grep', '-lzF', f'{asset}?v={version}'], cwd=root, capture_output=True,
                             text=True, encoding='utf-8', check=False).stdout
     tocados = 0
     for nombre in filter(None, salida.split('\0')):
@@ -72,15 +83,39 @@ def subir_version(asset, version, root=ROOT, chequeo=CHEQUEO):
     return nueva
 
 
-def main():
-    cambiados = assets_cambiados(versiones())
-    for asset, version in cambiados:
-        subir_version(asset, version)
-    if not cambiados:
+def detectar(chequeo):
+    return assets_cambiados(versiones(chequeo))
+
+
+def regenerar(root=ROOT, detectar=detectar, subir=subir_version):
+    """Sube versiones hasta que no quede asset cambiado sin subir. Devuelve los assets subidos.
+
+    Subir `core.mjs` reescribe `core.mjs?v=N` dentro de los assets que lo importan, que pasan a estar cambiados
+    con su versión de siempre: hacen falta más rondas (Codex #1768). Un asset ya subido no vuelve a salir, porque
+    su versión registrada en el lock es la vieja.
+    """
+    chequeo = Path(root) / 'scripts/check-asset-versions.py'
+    subidos = []
+    for _ in range(MAX_RONDAS):
+        cambiados = detectar(chequeo)
+        if not cambiados:
+            return subidos
+        for asset, version in cambiados:
+            subir(asset, version, root=root, chequeo=chequeo)
+            subidos.append(asset)
+    raise SystemExit(f'las versiones no convergen tras {MAX_RONDAS} rondas: {subidos}')
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    # El workflow ejecuta la copia de main sobre la rama de la PR, que puede no tener este script (Codex #1768).
+    ap.add_argument('--raiz', type=Path, default=ROOT, help='checkout donde subir versiones')
+    raiz = ap.parse_args(argv).raiz.resolve()
+    if not regenerar(raiz):
         print('Ningún asset versionado cambió sin subir versión')
         return 0
-    # Módulo recién cargado: TRACKED_ASSETS ya trae las versiones nuevas y registra solo esas.
-    return versiones().update_hashes()
+    # Recién cargado: TRACKED_ASSETS ya trae las versiones nuevas y registra solo esas.
+    return versiones(raiz / 'scripts/check-asset-versions.py').update_hashes()
 
 
 if __name__ == '__main__':

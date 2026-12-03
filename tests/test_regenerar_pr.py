@@ -1,4 +1,5 @@
 import importlib.util
+import os
 import subprocess
 import tempfile
 import unittest
@@ -29,7 +30,7 @@ class AssetsCambiadosTest(unittest.TestCase):
             load_hash_lock=lambda: {'a.css': {'version': '3', 'sha256': 'viejo'},
                                     'b.css': {'version': '5', 'sha256': 'igual'},
                                     'c.css': {'version': '1', 'sha256': 'otro'}},
-            resolve_asset_path=lambda a: Path(a),
+            resolve_asset_path=Path,
             sha256_of=lambda p: 'igual' if p.name == 'b.css' else 'nuevo')
         # b sin cambios; c ya subió versión sin registrar (lo arregla --update-hashes); d sin entrada.
         self.assertEqual(rp.assets_cambiados(mod), [('a.css', '3')])
@@ -61,6 +62,41 @@ class SubirVersionTest(unittest.TestCase):
 
     def test_version_no_numerica_no_toca_nada(self):
         self.assertIsNone(rp.subir_version('a.css', '2024-rc', root=Path('.'), chequeo=Path('no-existe')))
+
+
+class RegenerarTest(unittest.TestCase):
+    def test_sube_los_importadores_en_rondas_sucesivas(self):
+        # core cambió; subirlo reescribe su ?v= dentro de widget, que pasa a estar cambiado en la ronda 2.
+        rondas = [[('core.mjs', '4')], [('widget.js', '7')], []]
+        subidos = []
+        hecho = rp.regenerar(root=Path('.'), detectar=lambda _c: rondas.pop(0),
+                             subir=lambda a, v, **_: subidos.append((a, v)))
+        self.assertEqual(hecho, ['core.mjs', 'widget.js'])
+        self.assertEqual(subidos, [('core.mjs', '4'), ('widget.js', '7')])
+
+    def test_sin_convergencia_falla_en_vez_de_girar(self):
+        with self.assertRaises(SystemExit):
+            rp.regenerar(root=Path('.'), detectar=lambda _c: [('a.css', '1')], subir=lambda *a, **k: None)
+
+    def test_sin_cambios_no_sube_nada(self):
+        self.assertEqual(rp.regenerar(root=Path('.'), detectar=lambda _c: [], subir=None), [])
+
+
+class VersionesTest(unittest.TestCase):
+    def test_recarga_el_fuente_aunque_tamano_y_fecha_coincidan(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            chequeo = Path(tmp) / 'check-asset-versions.py'
+            chequeo.write_text('TRACKED_ASSETS = {"x.css": "1"}\n', encoding='utf-8')
+            self.assertEqual(rp.versiones(chequeo).TRACKED_ASSETS, {'x.css': '1'})
+            fecha = chequeo.stat().st_mtime_ns
+            chequeo.write_text('TRACKED_ASSETS = {"x.css": "2"}\n', encoding='utf-8')
+            os.utime(chequeo, ns=(fecha, fecha))
+            self.assertEqual(rp.versiones(chequeo).TRACKED_ASSETS, {'x.css': '2'})
+
+    def test_carga_el_chequeo_real_del_repo(self):
+        mod = rp.versiones()
+        self.assertTrue(mod.TRACKED_ASSETS)
+        self.assertTrue(callable(mod.update_hashes))
 
 
 if __name__ == '__main__':

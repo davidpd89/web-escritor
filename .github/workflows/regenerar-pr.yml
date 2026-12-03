@@ -49,6 +49,15 @@ jobs:
           sparse-checkout: |
             /*
             !/assets/no usadas/
+      - name: Fijar el commit revisado
+        id: base
+        run: |
+          # Lease del push: el SHA que se ha regenerado, no origin/<rama> tras el fetch del rebase, que avanzaría con
+          # un push ajeno y lo pisaría (Codex #1768).
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          # La herramienta sale de la revisión del workflow (main): una rama anterior a ella no la tiene.
+          mkdir -p "$RUNNER_TEMP/herramientas"
+          git show "$GITHUB_SHA:scripts/regenerar_pr.py" > "$RUNNER_TEMP/herramientas/regenerar_pr.py"
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -64,7 +73,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          python scripts/regenerar_pr.py
+          python "$RUNNER_TEMP/herramientas/regenerar_pr.py" --raiz .
           if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
             git commit -qam 'Subir versión de assets cambiados'
           fi
@@ -78,6 +87,7 @@ jobs:
       - name: Empujar a la rama de la PR
         env:
           RAMA: ${{ steps.pr.outputs.rama }}
+          SHA: ${{ steps.base.outputs.sha }}
           REPO: ${{ github.repository }}
           REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
           REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
@@ -86,7 +96,7 @@ jobs:
           # Con la App: un push con GITHUB_TOKEN no dispara la CI de la PR y la dejaría sin checks.
           token="$(node scripts/app_token.mjs)"
           echo "::add-mask::$token"
-          if [ "$(git rev-parse HEAD)" = "$(git rev-parse "origin/$RAMA")" ]; then echo 'Nada que empujar'; exit 0; fi
+          if [ "$(git rev-parse HEAD)" = "$SHA" ]; then echo 'Nada que empujar'; exit 0; fi
           # La cabecera de GITHUB_TOKEN que deja checkout (la usó el fetch del rebase) ganaría a la de la URL.
           git config --local --unset-all http.https://github.com/.extraheader || true
-          git push --force-with-lease="$RAMA:origin/$RAMA" "https://x-access-token:${token}@github.com/${REPO}.git" "HEAD:refs/heads/$RAMA"
+          git push --force-with-lease="$RAMA:$SHA" "https://x-access-token:${token}@github.com/${REPO}.git" "HEAD:refs/heads/$RAMA"
