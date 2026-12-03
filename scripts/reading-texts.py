@@ -563,6 +563,40 @@ def json_label(answer):
     return 'JSON_VALIDO' if extract_json(answer or '') is not None else 'JSON_TRUNCADO'
 
 
+def needs_login(pg, cc):
+    """ChatGPT sin sesión útil: pantalla de login o sin editor (cookie caducada que ya no abre el chat)."""
+    if 'auth' in pg.url or 'login' in pg.url or cc._login_button_visible(pg):
+        return True
+    try:
+        pg.locator('[contenteditable="true"]').first.wait_for(state='visible', timeout=20000)
+        return False
+    except Exception:  # noqa: BLE001 - sin editor no se puede escribir
+        return True
+
+
+def open_logged_in(pg, cc, port):
+    """Abre el proyecto; si pide login, copia la sesión de otro Edge vivo (`chatgpt_edge.ensure_session`) y recarga.
+    03/12: el Edge de textos se reinicia por memoria sin sesión (o con la cookie caducada) y cada lote se apartaba
+    con ChatGPTLoginRequired toda la noche aunque otros Edge tenían sesión. Solo si ninguno la tiene se avisa a David."""
+    pg.goto(cc.PROJECT_URL, wait_until='domcontentloaded', timeout=40000)
+    pg.wait_for_timeout(6000)
+    if not needs_login(pg, cc):
+        return
+    try:
+        import chatgpt_edge
+        recovered = chatgpt_edge.ensure_session(port, force=True)
+    except Exception as exc:  # noqa: BLE001 - RRSS sin ensure_session: se avisa como antes
+        print(f'  sin copia de sesión: {type(exc).__name__}', flush=True)
+        recovered = False
+    if recovered:
+        pg.goto(cc.PROJECT_URL, wait_until='domcontentloaded', timeout=40000)
+        pg.wait_for_timeout(6000)
+        if not needs_login(pg, cc):
+            return
+    cc.notify_login_needed(port)
+    raise cc.ChatGPTLoginRequired('ChatGPT pide iniciar sesión: lo hace David')
+
+
 def chat(question, port, wait_min, follow_up):
     """Un chat nuevo con varios turnos: tras cada respuesta, `follow_up(respuesta, turno)` da el siguiente mensaje
     o None. El turno del navegador se toma solo para escribir; la espera de cada respuesta va sin él."""
@@ -589,11 +623,7 @@ def chat(question, port, wait_min, follow_up):
                     # 02/12: la pestaña se anota como propia (id CDP + PID). Sin eso, `close_if_idle` de OTRO proceso en el mismo Edge la veía
                     # ajena y cerraba el navegador a media respuesta (autores con TargetClosedError en bucle mientras corrían las editoriales).
                     owned = bc.register_owned(pg, target)
-                    pg.goto(cc.PROJECT_URL, wait_until='domcontentloaded', timeout=40000)
-                    pg.wait_for_timeout(6000)
-                    if 'auth' in pg.url or 'login' in pg.url or cc._login_button_visible(pg):
-                        cc.notify_login_needed(target)
-                        raise cc.ChatGPTLoginRequired('ChatGPT pide iniciar sesión: lo hace David')
+                    open_logged_in(pg, cc, target)
                     cc.assert_expected_project(pg.url)
                     instant_power(pg)
                 pg.locator('[contenteditable="true"]').first.fill(message)
@@ -771,6 +801,18 @@ def git(*args, cwd=ROOT, capture=False):
     if capture:
         return subprocess.check_output(['git', *args], cwd=cwd, text=True, encoding='utf-8')
     subprocess.run(['git', *args], cwd=cwd, check=True)
+
+
+def refreshed_catalogue(data, seen):
+    """(catálogo, id de su blob en origin/main): solo se vuelve a leer si main lo cambió.
+
+    03/12: el bucle releía tras cada lote los 49 MB del catálogo; con la RAM llena el proceso paginaba y pasaba
+    más de 20 min en json.loads sin pedir textos. La carga cambia el catálogo pocas veces al día."""
+    git('fetch', '-q', 'origin', 'main')
+    blob = git('rev-parse', 'origin/main:data/reading-catalogue.json', capture=True).strip()
+    if blob == seen:
+        return data, seen
+    return json.loads(git('show', blob, capture=True)), blob
 
 
 def git_add(paths, cwd=ROOT):
@@ -969,6 +1011,7 @@ def start_publish():
 def loop(args):
     state = read_json(STATE, {})
     data = read_json(ROOT / 'data/reading-catalogue.json')
+    seen = None  # id del catálogo de main ya leído
     catalogue.index_categories(data)
     deadline = time.time() + args.hours * 3600
     done = since_publish = owed = 0
@@ -1017,8 +1060,7 @@ def loop(args):
             time.sleep(600)
         if args.refresh_data:
             try:
-                git('fetch', '-q', 'origin', 'main')
-                data = json.loads(git('show', 'origin/main:data/reading-catalogue.json', capture=True))
+                data, seen = refreshed_catalogue(data, seen)
             except (subprocess.CalledProcessError, ValueError) as exc:  # p. ej. la publicación tiene la referencia bloqueada
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
     if publishing is not None:
