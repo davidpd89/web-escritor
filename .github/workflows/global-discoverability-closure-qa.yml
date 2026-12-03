@@ -69,6 +69,8 @@ jobs:
 
       - name: Materializar generados
         uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'  # --check-contents exige pagefind/pagefind-ui.js (ya no versionado)
 
       - name: Staging/gated publication gate (real dist + fixture regression)
         run: |

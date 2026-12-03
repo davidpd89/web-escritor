@@ -141,20 +141,6 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Set up Node for Pagefind
-        if: steps.html.outputs.changed == 'true'
-        uses: actions/setup-node@v7
-        with:
-          node-version: '22'
-
-      - name: Install pinned Pagefind dependency
-        if: steps.html.outputs.changed == 'true'
-        run: npm ci
-
-      - name: Rebuild Pagefind only when radar HTML changed
-        if: steps.html.outputs.changed == 'true'
-        run: python scripts/build-pagefind-index.py
-
       # An expired call leaves the HTML; its exact lychee exception would then
       # fail the hygiene gate on this very PR (2026-11-04, Madrid microrrelatos).
       - name: Prune lychee exceptions the radar no longer publishes
@@ -168,7 +154,6 @@ jobs:
           set -euo pipefail
           python scripts/check-radar-clock-current.py --today "${{ steps.clock.outputs.today }}"
           python scripts/check-professional-resources.py
-          python scripts/build-pagefind-index.py --check
           git diff --check
 
       - name: Enforce generated-file allowlist
@@ -179,7 +164,7 @@ jobs:
           bad=0
           while IFS= read -r path; do
             case "$path" in
-              data/radar-opportunities.json|convocatorias-escritores/index.html|convocatorias-escritores/opportunities.json|convocatorias-escritores/deadlines.ics|.lycheeignore|pagefind/*|editoriales/*.html)
+              data/radar-opportunities.json|convocatorias-escritores/index.html|convocatorias-escritores/opportunities.json|convocatorias-escritores/deadlines.ics|.lycheeignore|editoriales/*.html)
                 ;;
               *)
                 echo "Unexpected generated change: $path"
@@ -218,8 +203,7 @@ jobs:
             convocatorias-escritores/opportunities.json \
             convocatorias-escritores/deadlines.ics \
             .lycheeignore \
-            editoriales/ \
-            pagefind/
+            editoriales/
           git commit -m "chore(resources): refresh radar clock ${today}"
           git push origin "HEAD:refs/heads/$branch"
 
@@ -227,7 +211,7 @@ jobs:
             --base main \
             --head "$branch" \
             --title "chore(resources): refresh radar clock ${today}" \
-            --body "Actualización automática del radar al día civil de Madrid \`${today}\`. Solo artefactos deterministas permitidos y Pagefind cuando cambia el HTML. Se ejecutan explícitamente las pruebas sobre este commit; solo se fusiona si todas pasan y las reglas de main lo permiten. Después se solicita el despliegue de Pages. Si alguna fase falla, la ejecución queda en rojo."
+            --body "Actualización automática del radar al día civil de Madrid \`${today}\`. Solo artefactos deterministas permitidos; Pagefind se construye en el deploy. Se ejecutan explícitamente las pruebas sobre este commit; solo se fusiona si todas pasan y las reglas de main lo permiten. Después se solicita el despliegue de Pages. Si alguna fase falla, la ejecución queda en rojo."
 
           # GITHUB_TOKEN does not start normal PR/push CI. Dispatch real CI
           # explicitly, wait for every result, merge through main rules and

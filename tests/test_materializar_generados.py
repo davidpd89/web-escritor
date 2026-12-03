@@ -140,6 +140,28 @@ jobs:
         self.assertFalse(cubre('reading-texts.py'))  # radar run 46933948762: StaleMerge falso tras 75 min
 
 
+    def test_pagefind_fuera_de_git_con_cache_propia(self):
+        """pagefind/ no se versiona: la acción lo construye con `pagefind: 'true'` y su clave sigue al HTML."""
+        import re
+        self.assertIn('/pagefind/', (ROOT / '.gitignore').read_text(encoding='utf-8').splitlines())
+        texto = (ROOT / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
+        self.assertIn("default: 'false'", texto.split('outputs:')[0])
+        self.assertRegex(texto, r"key: pagefind-v\d+-\$\{\{ hashFiles\('\*\*/\*\.html'")
+        self.assertIn('python3 scripts/build-pagefind-index.py', texto)
+        # Todo job que exige pagefind-ui.js (--check-contents) o lee pagefind/ en los contratos lo materializa antes.
+        for wf, lector in (('required-merge-gate.yml', 'Run universal Python contracts'),
+                           ('global-discoverability-closure-qa.yml', '--check-contents'),
+                           ('content-index-check.yml', '--check-contents'),
+                           ('assistant-hardening-qa.yml', 'run: python3 tests/test-build-pagefind-index.py')):
+            y = (ROOT / '.github/workflows' / wf).read_text(encoding='utf-8')
+            m = re.search(r"uses: \./\.github/actions/materializar\n\s+with:\n(?:\s+#[^\n]*\n)*\s+pagefind:([^\n]+)", y)
+            self.assertIsNotNone(m, wf)
+            self.assertNotEqual(m.group(1).strip("'"), 'false', wf)
+            self.assertLess(m.start(), y.index(lector), wf)
+        radar = (ROOT / '.github/workflows/radar-clock-refresh.yml').read_text(encoding='utf-8')
+        self.assertNotIn('build-pagefind-index', radar)
+
+
 class AsegurarAntesDeLaSuite(unittest.TestCase):
     """Paso 3: la suite lee lo generado del árbol; tras el corte se materializa una vez, no test a test."""
 

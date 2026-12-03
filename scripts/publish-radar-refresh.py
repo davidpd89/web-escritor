@@ -871,9 +871,9 @@ def run(branch: str, timeout: int = 5400):
         raise ValueError('Only generated radar-clock branches are accepted')
     allowed = {'convocatorias-escritores/index.html', 'convocatorias-escritores/opportunities.json',
                'convocatorias-escritores/deadlines.ics', 'data/radar-opportunities.json', '.lycheeignore'}
-    publish_generated(branch, lambda p: p in allowed or p.startswith('pagefind/')
-                      or (p.startswith('editoriales/') and p.endswith('.html')), WORKFLOWS, timeout=timeout,
-                      ceder_a=CARGA)
+    # pagefind/ ya no se versiona (lo construye el deploy): el radar no lo publica.
+    publish_generated(branch, lambda p: p in allowed or (p.startswith('editoriales/') and p.endswith('.html')),
+                      WORKFLOWS, timeout=timeout, ceder_a=CARGA)
 
 
 if __name__ == '__main__':

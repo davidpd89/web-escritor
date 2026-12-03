@@ -140,6 +140,19 @@ def run() -> None:
             "8. el label canónico del registry se inyecta como título de búsqueda Pagefind",
         )
 
+    # Pagefind fuera de git: sin índice en disco y sin versionar, --check no tiene nada obsoleto que vigilar (SKIP, 0);
+    # si sigue versionado pero falta en disco, falla como antes.
+    with tempfile.TemporaryDirectory() as tmp_skip:
+        repo = Path(tmp_skip)
+        git = lambda *a: subprocess.run(["git", *a], cwd=repo, check=True, capture_output=True)
+        git("init", "-q")
+        check(bpi.check(repo, repo / "pagefind") == 0, "8b. --check sin pagefind/ ni versionado -> SKIP (0)")
+        (repo / "pagefind").mkdir()
+        (repo / "pagefind" / "pagefind.js").write_text("x", encoding="utf-8")
+        git("add", "pagefind/pagefind.js")
+        shutil.rmtree(repo / "pagefind")
+        check(bpi.check(repo, repo / "pagefind") == 1, "8c. --check con pagefind/ versionado y ausente -> FAIL (1)")
+
     # --- ciclo build() / --check sobre un pagefind real, sin red externa ---
     # La puerta (run-python-contracts.sh) ejecuta tests/test-*.py sin npm ci (a
     # diferencia de assistant-hardening-qa.yml, que si lo tiene). Sin `npx`

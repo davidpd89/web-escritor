@@ -17,8 +17,12 @@ assert 'gh pr merge --auto' not in workflow
 # An expired call must not leave its lychee exception behind to fail the bot's PR:
 # the refresh prunes it, and workflow allowlist, git add and publisher all accept it.
 prune = workflow.index('python tests/test-lychee-ignore-hygiene.py --prune-unused')
-assert workflow.index('python scripts/build-pagefind-index.py') < prune < workflow.index('name: Validate regenerated artifacts')
-assert 'deadlines.ics|.lycheeignore|pagefind/*|editoriales/*.html)' in workflow
+assert prune < workflow.index('name: Validate regenerated artifacts')
+assert 'deadlines.ics|.lycheeignore|editoriales/*.html)' in workflow
+# Pagefind fuera de git: el radar no lo reconstruye ni lo añade a su PR (reaparecería versionado).
+assert 'build-pagefind-index' not in workflow
+assert 'pagefind/' not in workflow.split('git add --')[1].split('git commit')[0]
+assert "p.startswith('pagefind/')" not in (ROOT/'scripts/publish-radar-refresh.py').read_text(encoding='utf-8')
 # The editorial stale warnings (>90 days) also follow the real clock and the merge gate checks them with the real
 # date (check-professional-resources). The clock refresh detects that drift, regenerates and publishes them: on 10/11
 # the intake that used to regenerate them failed and every PR went red at release-readiness.
@@ -26,8 +30,7 @@ clock = workflow[workflow.index('name: Resolve Madrid civil date'):workflow.inde
 assert 'python scripts/check-professional-resources.py' in clock
 regen = workflow[workflow.index('name: Regenerate deterministic'):workflow.index('name: Detect whether')]
 assert 'python scripts/build-editoriales.py --data data/editoriales.json --output .' in regen
-assert '            editoriales/ \
-' in workflow
+assert '            editoriales/\n' in workflow
 publisher = (ROOT/'scripts/publish-radar-refresh.py').read_text(encoding='utf-8')
 assert "p.startswith('editoriales/') and p.endswith('.html')" in publisher
 assert '            .lycheeignore \\\n' in workflow

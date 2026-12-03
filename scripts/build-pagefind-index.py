@@ -342,7 +342,19 @@ def build(root: Path, out_dir: Path, src_dir: Path) -> int:
     return 0
 
 
+def versionado(root: Path) -> bool:
+    """True mientras pagefind/ siga en git (antes del corte de la fase 5)."""
+    salida = subprocess.run(["git", "ls-files", "--", "pagefind/pagefind.js"], cwd=root, capture_output=True,
+                            text=True, encoding="utf-8")
+    return bool(salida.stdout.strip())
+
+
 def check(root: Path, out_dir: Path) -> int:
+    if not out_dir.exists() and not versionado(root):
+        # Fase 5: el índice no se versiona; lo construyen el deploy y la acción materializar. Sin índice en disco
+        # no hay nada obsoleto que vigilar (si está en disco, se comprueba igual que antes).
+        print(f"SKIP: {out_dir} no se versiona y no está construido; lo construye el deploy.")
+        return 0
     if not out_dir.exists():
         print(f"FAIL: {out_dir} does not exist -- run `python scripts/build-pagefind-index.py` first.", file=sys.stderr)
         return 1

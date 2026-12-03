@@ -82,3 +82,7 @@ qa-artifacts/
 
 # Config local del bot de comunidad (copia de wrangler.community-bot.example.jsonc)
 /wrangler.community-bot.jsonc
+
+# Fase 5, primer paso: el índice de Pagefind no se versiona. Lo construyen el deploy (construir-como-despliegue) y la
+# acción .github/actions/materializar con `pagefind: 'true'` (con su propia caché) en los jobs que lo leen.
+/pagefind/
