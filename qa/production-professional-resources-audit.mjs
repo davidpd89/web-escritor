@@ -3,6 +3,7 @@ import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
 import fs from 'node:fs';
 import { siteCivilDate } from './site-civil-clock.mjs';
 import { assertProductionRelease } from './production-release-marker.mjs';
+import { childName, parseSitemap } from './sitemap-urls.mjs';
 
 const ROOT=process.cwd();
 const ORIGIN=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
@@ -63,7 +64,7 @@ await pool(routes,10,async x=>{try{const r=await retry(x.url);assert.equal(r.sta
 assert.deepEqual(failures,[],failures.join('\n'));
 
 const es=await retry('/editoriales-sitemap.xml');assert.equal(es.status,200);assert.deepEqual(locs(es.body),locs(read('editoriales-sitemap.xml')),'editorial sitemap');
-const sm=await retry('/sitemap.xml');assert.equal(sm.status,200);const all=locs(sm.body);assert.equal(new Set(all).size,all.length,'duplicate sitemap URLs');for(const x of routes)assert.ok(all.includes(new URL(x.url,ORIGIN).href),`sitemap missing ${x.url}`);
+const sm=await retry('/sitemap.xml');assert.equal(sm.status,200);const all=(await parseSitemap(sm.body,async loc=>{const r=await retry('/'+childName(loc));assert.equal(r.status,200,`sitemap child ${loc}`);return r.body})).map(x=>x.trim());assert.equal(new Set(all).size,all.length,'duplicate sitemap URLs');for(const x of routes)assert.ok(all.includes(new URL(x.url,ORIGIN).href),`sitemap missing ${x.url}`);
 await exact('/llms.txt','llms.txt');await exact('/llms-full.txt','llms-full.txt');
 for(const p of ['/editoriales','/convocatorias-escritores','/metodologia-editorial']){const r=await retry(p);assert.equal(r.status,200);assert.equal(new URL(r.url).pathname,p+'/')}
 const miss=await retry('/editoriales/__qa-missing__/');assert.equal(miss.status,404,'missing editorial must 404');

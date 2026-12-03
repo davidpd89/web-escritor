@@ -6,6 +6,7 @@ on:
       - 'ferias.html'
       - 'assets/v1-ferias.css'
       - 'sitemap.xml'
+      - 'sitemap-*.xml'
       - 'tests/test-ferias-parity.py'
       - 'qa/ferias-archive-browser.mjs'
       - '.github/workflows/ferias-archive-parity-qa.yml'
@@ -40,6 +41,7 @@ jobs:
         run: python scripts/build-sitemap.py --check
 
   browser-qa:
+    needs: contract   # r23: sin contrato verde no se gasta navegador
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:

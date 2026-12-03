@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { readSitemapLocs, sitemapChildren } from '../qa/sitemap-urls.mjs';
 
 const ROOT = process.cwd();
 const DIST = process.env.SITEWIDE_DIST || path.join(ROOT, '.preview-dist-sitewide-qa');
@@ -99,8 +100,10 @@ if (fs.existsSync(robotsPath)) {
 const sitemapPath = path.join(DIST, 'sitemap.xml');
 check('sitemap.xml', fs.existsSync(sitemapPath), 'sitemap.xml missing in dist');
 if (fs.existsSync(sitemapPath)) {
-  const sitemap = fs.readFileSync(sitemapPath, 'utf8');
-  check('sitemap.xml', sitemap.includes('<urlset') && sitemap.includes('https://davidportodiaz.com/'), 'sitemap.xml invalid structure');
+  // sitemap.xml es un índice de hijos sitemap-<grupo>.xml: el lector único los sigue dentro del dist.
+  const locs = readSitemapLocs(DIST);
+  check('sitemap.xml', locs.some((loc) => loc === 'https://davidportodiaz.com/'), 'sitemap.xml invalid structure (sin portada)');
+  for (const child of sitemapChildren(DIST)) check(child, fs.existsSync(path.join(DIST, child)), `${child} missing in dist`);
 }
 
 const llmsPath = path.join(DIST, 'llms.txt');

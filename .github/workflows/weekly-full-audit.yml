@@ -37,6 +37,7 @@ jobs:
         small-ui-audit.yml
         lighthouse-ci.yml
         pa11y-baseline.yml
+        recommendations-browser-qa.yml
     steps:
       # El job no queda en verde por haber lanzado: espera cada ejecución nueva y falla si alguna no termina en success.
       - name: Lanzar la auditoría completa sobre main y esperar su resultado

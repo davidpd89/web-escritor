@@ -8,8 +8,11 @@ espera aquí, sin gastar CI, hasta que no quede ninguna ejecución de los flujos
 se puede fusionar.
 
 No bloquea: las PR de la propia carga (automation/…), la etiqueta `sin-congelar` (emergencias) ni cuando no se puede
-mirar (abre en vez de cerrar: un fallo de gh no debe parar el repositorio). Pasado el tope (la carga más larga
-observada tarda ~4 h) también abre, avisando.
+mirar (abre en vez de cerrar: un fallo de gh no debe parar el repositorio).
+
+Falla rápido (02/12): esperar dentro del check ocupaba un runner hasta 330 min por PR; con 15 PR abiertas, 15 de los
+20 huecos de Actions quedaban parados durante toda la carga. Ahora, con carga en marcha, el check cae en segundos y el
+segador (`descongelar`, al acabar la carga y cada hora) relanza las puertas que cayeron así (`relanzar_esperas`).
 
     python scripts/congelar_main.py            # lee HEAD_REF y ETIQUETAS del entorno (las pone el workflow)
     python scripts/congelar_main.py congelar   # al empezar una carga: las PR abiertas ajenas pasan a borrador
@@ -35,7 +38,7 @@ FLUJOS = ('reading-catalogue-sync.yml', 'radar-clock-refresh.yml')
 ACTIVOS = ('in_progress', 'queued', 'waiting', 'pending', 'requested')
 EXENTAS = ('automation/', 'revision/')  # la carga y su refresco publican por aquí; las de revisión no se fusionan
 ETIQUETA = 'sin-congelar'
-TOPE_MIN = 300
+TOPE_MIN = 0  # minutos de espera dentro del check antes de fallar: 0 = falla al primer vistazo (relanza el segador)
 CADA_S = 120
 ETIQUETA_CARGA = 'congelada-por-carga'
 # Pasar a borrador desactiva el auto-merge y volver a «lista» no lo reactiva: sin anotarlo, una reparación que iba a
@@ -50,6 +53,9 @@ CARGA = 'reading-catalogue-sync.yml'
 # runners que el ensayo necesitaba (46432990464, 21 min en cola).
 ENSAYO = 'Ensayo sin publicar'
 ERRORES = 3  # consultas fallidas seguidas antes de abrir: un 502 suelto de gh no abre main en plena carga
+PUERTA = 'required-merge-gate.yml'
+JOB_ESPERA = 'Espera a la carga'
+MAX_INTENTOS = 20  # GitHub admite 50 reintentos por run; más de 20 noches seguidas cayendo es otra cosa
 
 
 def _gh(*args):
@@ -61,14 +67,22 @@ def gh_runs(flujo):
     return gh_listas.ultimas(_gh, 'run', 'list', '-w', flujo, '--json', 'databaseId,status,createdAt,event,displayTitle', n=20)
 
 
-def activas(consulta=gh_runs, flujos=FLUJOS):
+# 03/12: la espera ocupa un runner mientras mira. Contaba también las ejecuciones en cola: con Actions saturado, el
+# refresco del radar 47102839699 llevaba 1,5 h en cola y varias «Espera a la carga» ocupaban runners esperándolo, que
+# eran justo los que necesitaba para arrancar. Una ejecución en cola aún no escribe en main y, si es una carga, al
+# arrancar pasa a borrador las PR abiertas (congelar). Para la espera solo bloquea lo que ya corre; el segador sigue
+# contando las de cola (una carga en cola mantiene congeladas las PR).
+CORRIENDO = ('in_progress',)
+
+
+def activas(consulta=gh_runs, flujos=FLUJOS, estados=ACTIVOS):
     """[(flujo, id, estado, desde)] de las ejecuciones sin terminar. Propaga el error si no se puede mirar.
 
     CARGA_PROPIA es el id de la carga que llama al acabar: sigue «en curso» mientras corre su último paso y, sin
     descontarla, nunca se descongelaría a sí misma."""
     propia = os.environ.get('CARGA_PROPIA', '').strip()
     return [(f, r['databaseId'], r['status'], r['createdAt']) for f in flujos for r in consulta(f)
-            if r.get('status') in ACTIVOS and not (f == CARGA and r.get('displayTitle') == ENSAYO)
+            if r.get('status') in estados and not (f == CARGA and r.get('displayTitle') == ENSAYO)
             and not (f == CARGA and propia and str(r['databaseId']) == propia)]
 
 
@@ -78,7 +92,7 @@ def exenta(head_ref, etiquetas):
 
 def esperar(head_ref='', etiquetas='', consulta=gh_runs, dormir=time.sleep, ahora=time.monotonic,
             tope_s=TOPE_MIN * 60, cada_s=CADA_S, imprimir=print):
-    """0 = se puede fusionar (libre, exenta, no se pudo mirar o tope agotado)."""
+    """0 = se puede fusionar (libre, exenta o no se pudo mirar); 1 = carga en marcha pasado el tope (la relanza el segador)."""
     if exenta(head_ref, etiquetas):
         imprimir(f'Exenta de la congelación ({head_ref or "sin rama"}; etiquetas: {etiquetas or "ninguna"}).')
         return 0
@@ -87,11 +101,11 @@ def esperar(head_ref='', etiquetas='', consulta=gh_runs, dormir=time.sleep, ahor
     errores = 0
     while True:
         try:
-            ocupadas = activas(consulta)
+            ocupadas = activas(consulta, estados=CORRIENDO)
             errores = 0
         except (subprocess.SubprocessError, OSError, ValueError) as exc:
             errores += 1
-            if errores >= ERRORES or ahora() - inicio >= tope_s:
+            if errores >= ERRORES:
                 imprimir(f'::warning::No se pudo mirar si hay carga ({type(exc).__name__}, {errores} veces); no se congela.')
                 return 0
             imprimir(f'No se pudo mirar si hay carga ({type(exc).__name__}); reintento en {cada_s} s.')
@@ -100,20 +114,21 @@ def esperar(head_ref='', etiquetas='', consulta=gh_runs, dormir=time.sleep, ahor
         if not ocupadas:
             imprimir('Main libre: no hay carga ni refresco del radar en marcha.')
             return 0
-        if ahora() - inicio >= tope_s:
-            imprimir(f'::warning::Congelación agotada tras {tope_s // 60} min con {len(ocupadas)} ejecución(es) activa(s); se abre.')
-            return 0
         ids = sorted(o[1] for o in ocupadas)
         if ids != avisadas:
             avisadas = ids
             for flujo, ident, estado, desde in ocupadas:
-                imprimir(f'Main congelado: {flujo} {ident} {estado} (desde {desde}). Espero a que acabe.')
+                imprimir(f'Main congelado: {flujo} {ident} {estado} (desde {desde}).')
+        if ahora() - inicio >= tope_s:
+            imprimir('::error::Main congelado por la carga. Este check falla ya en vez de ocupar un runner horas; '
+                     'el segador (reading-catalogue-reaper.yml) lo relanza solo cuando acabe la carga.')
+            return 1
         dormir(cada_s)
 
 
 def _abiertas(gh=_gh):
     return gh_listas.lista(gh, 'pr', 'list', '--base', 'main', '--state', 'open',
-                           '--json', 'number,headRefName,isDraft,labels,autoMergeRequest')
+                           '--json', 'number,headRefName,headRefOid,isDraft,labels,autoMergeRequest')
 
 
 def _nombres(pr):
@@ -179,7 +194,56 @@ def _recongelar(gh, prs, imprimir, dormir):
             _congelar_una(gh, pr, auto, imprimir, ERRORES, dormir)
 
 
-def descongelar(gh=_gh, consulta=gh_runs, imprimir=print, dormir=time.sleep, pausa_s=CONFIRMAR_S):
+def _gh_relanzar(*args):
+    """gh con TOKEN_RELANZAR (GITHUB_TOKEN con actions: write) si lo hay: el token de la App no tiene por qué poder
+    relanzar runs."""
+    env = dict(os.environ)
+    if env.get('TOKEN_RELANZAR'):
+        env['GH_TOKEN'] = env['TOKEN_RELANZAR']
+    return subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', check=True, timeout=120,
+                          env=env).stdout
+
+
+def relanzar_esperas(gh=_gh, relanzar=_gh_relanzar, imprimir=print):
+    """Relanza (solo lo fallido) la última puerta de cada PR abierta cuyo job de espera cayó: con la congelación
+    rápida, eso es una puerta que se probó en plena carga. Se llama con main libre; falla abierto.
+
+    La última puerta se busca por el commit de cada PR (no en una ventana global de runs: con muchas PR, la de una
+    PR quieta salía de la ventana y no se relanzaba nunca). Las exentas también se relanzan: una PR a la que se pone
+    `sin-congelar` después de caer no tiene otro evento que repita su puerta (Codex, #1732)."""
+    try:
+        prs = _abiertas(gh)
+    except (subprocess.SubprocessError, OSError, ValueError, gh_listas.Truncada) as exc:
+        imprimir(f'::warning::No se pudieron mirar las puertas por relanzar ({type(exc).__name__}).')
+        return []
+    hechas = []
+    for pr in prs:
+        try:
+            runs = gh_listas.ultimas(gh, 'run', 'list', '-w', PUERTA, '--event', 'pull_request', '--commit',
+                                     str(pr.get('headRefOid') or ''),
+                                     '--json', 'databaseId,headSha,status,conclusion,attempt', n=1)
+        except (subprocess.SubprocessError, OSError, ValueError) as exc:
+            imprimir(f'::warning::PR #{pr["number"]}: no se pudo mirar su puerta ({type(exc).__name__}).')
+            continue
+        run = runs[0] if runs else None
+        if (not pr.get('headRefOid') or not run or run.get('status') != 'completed'
+                or run.get('conclusion') != 'failure' or int(run.get('attempt') or 1) >= MAX_INTENTOS):
+            continue
+        ident = str(int(run['databaseId']))
+        try:
+            espera = gh('api', f'repos/{{owner}}/{{repo}}/actions/runs/{ident}/jobs', '--jq',
+                        f'.jobs[] | select(.name == "{JOB_ESPERA}") | .conclusion').split()
+            if 'failure' not in espera:
+                continue  # cayó la batería, no la espera: eso no se arregla relanzando
+            relanzar('run', 'rerun', ident, '--failed')
+            hechas.append(pr['number'])
+        except (subprocess.SubprocessError, OSError) as exc:
+            imprimir(f'::warning::PR #{pr["number"]}: no se pudo relanzar su puerta ({type(exc).__name__}).')
+    imprimir(f'Puertas relanzadas tras la carga: {hechas or "ninguna"}.')
+    return hechas
+
+
+def descongelar(gh=_gh, consulta=gh_runs, imprimir=print, dormir=time.sleep, pausa_s=CONFIRMAR_S, relanzar=None):
     """Devuelve a «lista para revisar» las PR que congeló la carga, si no queda ninguna carga activa ni en cola.
 
     Con auto-merge anotado al congelar, lo vuelve a activar. Las etiquetas solo se quitan si todo salió bien: una PR a
@@ -235,6 +299,8 @@ def descongelar(gh=_gh, consulta=gh_runs, imprimir=print, dormir=time.sleep, pau
         _recongelar(gh, tocadas, imprimir, dormir)
         return []
     imprimir(f'Descongeladas: {hechas or "ninguna"}.')
+    if relanzar:
+        relanzar_esperas(gh, relanzar, imprimir)
     return hechas
 
 
@@ -244,7 +310,7 @@ def main(argv=None):
         congelar()
         return 0
     if accion == ['descongelar']:
-        descongelar()
+        descongelar(relanzar=_gh_relanzar)
         return 0
     return esperar(os.environ.get('HEAD_REF', ''), os.environ.get('ETIQUETAS', ''))
 

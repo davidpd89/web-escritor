@@ -3,7 +3,6 @@ import vm from 'node:vm';
 import { readFileSync } from 'node:fs';
 
 const origin = 'https://local.test';
-const url = origin + '/sitemap.xml';
 const handlers = {};
 const stored = new Map();
 let online = true;
@@ -26,24 +25,30 @@ vm.runInNewContext(readFileSync('service-worker.js', 'utf8'), {
   }
 });
 
-async function requestSitemap() {
+async function requestSitemap(url) {
   let pending;
   handlers.fetch({
     request: new Request(url),
     respondWith: value => { pending = value; },
     waitUntil: () => {}
   });
-  assert.ok(pending, '/sitemap.xml: el worker no interceptó la petición');
+  assert.ok(pending, url + ': el worker no interceptó la petición');
   return pending;
 }
 
-const first = await requestSitemap();
-assert.equal(first.status, 200, '/sitemap.xml: HTTP inicial incorrecto');
-assert.equal(await first.text(), '<urlset>PUBLICADO</urlset>');
-assert.ok(stored.has(url), '/sitemap.xml: no se almacenó la respuesta válida');
+// sitemap.xml es un índice de hijos sitemap-<grupo>.xml: todos siguen la misma política (red primero, copia sin conexión).
+for (const url of [origin + '/sitemap.xml', origin + '/sitemap-libros-a.xml', origin + '/sitemap-libros-a-2.xml']) {
+  online = true;
+  const first = await requestSitemap(url);
+  if (!first) throw new Error(url + ': sin respuesta inicial');
+  assert.equal(first.status, 200, url + ': HTTP inicial incorrecto');
+  assert.equal(await first.text(), '<urlset>PUBLICADO</urlset>');
+  assert.ok(stored.has(url), url + ': no se almacenó la respuesta válida');
 
-online = false;
-const offline = await requestSitemap();
-assert.equal(offline.status, 200, '/sitemap.xml: HTTP sin conexión incorrecto');
-assert.equal(await offline.text(), '<urlset>PUBLICADO</urlset>', '/sitemap.xml: se perdió la copia publicada');
+  online = false;
+  const offline = await requestSitemap(url);
+  if (!offline) throw new Error(url + ': sin respuesta sin conexión');
+  assert.equal(offline.status, 200, url + ': HTTP sin conexión incorrecto');
+  assert.equal(await offline.text(), '<urlset>PUBLICADO</urlset>', url + ': se perdió la copia publicada');
+}
 console.log('PASS sitemap offline fallback');

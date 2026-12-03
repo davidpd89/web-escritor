@@ -30,6 +30,7 @@ def allowed_path(path):
         r'assets/pinterest/feeds/[a-z0-9-]+\.xml|'
         r'data/reading-texts/(?:isbn-97[89][0-9]{10}|lib-[0-9]{4})\.json|'
         r'data/reading-author-texts/[a-z0-9]+(?:-[a-z0-9]+)*\.json|'
+        r'sitemap-[a-z0-9]+(?:-[a-z0-9]+)*\.xml|'  # hijos del índice sitemap.xml (sitemap_urls.CHILD_NAME)
         r'data/reading-publisher-texts/[a-z0-9]+(?:-[a-z0-9]+)*\.json|'
         r'pagefind/[A-Za-z0-9_./-]+)', path)) and '..' not in path.split('/')
 
@@ -277,8 +278,9 @@ def run(branch, timeout=None):
                        '-f', f'expected_head_sha={pr["headRefOid"]}')
         esperar_cabeza_nueva(branch, pr['headRefOid'])
     # Las fichas no tocan recursos profesionales ni convocatorias: esos navegadores solo alargaban la cola.
+    # reading-intake-qa ya no se despacha (r23, 02/12): sus tests los corre la puerta obligatoria en el mismo commit.
     workflows = tuple(dict.fromkeys((*(w for w in publication.WORKFLOWS if w not in UNRELATED_WORKFLOWS),
-                                    'reading-intake-qa.yml', 'recommendations-browser-qa.yml', 'reading-pinterest-rss-qa.yml')))
+                                    'recommendations-browser-qa.yml', 'reading-pinterest-rss-qa.yml')))
     try:
         publication.publish_generated(branch, allowed_path, workflows, timeout=timeout, deploy_before=True)
     except publication.StaleMerge:

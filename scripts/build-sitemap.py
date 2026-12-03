@@ -2,6 +2,12 @@
 """Deterministic sitemap generator for web-escritor.
 
 Writes sitemap.xml using HTTPS canonical domain https://davidportodiaz.com.
+
+sitemap.xml is a <sitemapindex> of children sitemap-<group>.xml (02/12/2026): the protocol caps each file at
+50,000 URLs and 50 MB and the catalogue grows every night. Books are grouped by the first character of their slug,
+so a new book only touches its own child; any child that would pass MAX_URLS or MAX_BYTES is split into numbered
+parts automatically, so the limit can never block a build. Read it with scripts/sitemap_urls.py or
+qa/sitemap-urls.mjs, never by searching <url> in sitemap.xml.
 Rules (see 27_REPOSITORIOS_Y_MEJORAS_IMPLEMENTABLES_2026-08-16.md §13):
 - noindex pages are excluded;
 - drafts, examples and local-only folders are excluded;
@@ -39,6 +45,10 @@ def _publisher():
 
 DOMAIN = "https://davidportodiaz.com"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+# Well under the protocol limits (50,000 URLs, 50 MB per file): splitting is automatic, never an error.
+MAX_URLS = 40_000
+MAX_BYTES = 40 * 1024 * 1024
+CHILD_GLOB = "sitemap-*.xml"
 
 EXCLUDE_DIRS = {
     "node_modules",
@@ -266,44 +276,106 @@ def normalize_xml(text: str) -> str:
 
 
 def parse_existing(path: Path) -> dict[str, str | None]:
+    """URLs y lastmod publicados en `path` (índice o urlset), vía el lector único."""
     if not path.exists():
         return {}
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import sitemap_urls
     try:
-        root = ET.fromstring(path.read_text(encoding="utf-8"))
-    except ET.ParseError:
+        return sitemap_urls.read(path.parent, path.name)
+    except (ET.ParseError, OSError, ValueError):
         return {}
-    out: dict[str, str | None] = {}
-    for url in root.findall(f"{{{NS}}}url"):
-        loc_el = url.find(f"{{{NS}}}loc")
-        if loc_el is None or not loc_el.text:
-            continue
-        lm_el = url.find(f"{{{NS}}}lastmod")
-        out[loc_el.text.strip()] = lm_el.text.strip() if lm_el is not None and lm_el.text else None
+
+
+def group_of(loc: str) -> str:
+    """Child sitemap of a URL. Stable: a URL never changes group while its path stays the same."""
+    path = urlsplit(loc).path
+    m = re.match(r"^/recomendaciones/libros/([^/])", path)
+    if m:
+        c = m.group(1).lower()
+        if "a" <= c <= "z":
+            return f"libros-{c}"
+        return "libros-num" if c.isdigit() else "libros-otros"
+    if path.startswith("/recomendaciones/autores/"):
+        return "autores"
+    if path.startswith(("/recomendaciones/editoriales/", "/editoriales/")):
+        return "editoriales"
+    return "paginas"
+
+
+def split_groups(urls: dict[str, str | None], max_urls: int = MAX_URLS, max_bytes: int = MAX_BYTES) -> dict[str, dict[str, str | None]]:
+    """{nombre de hijo: urls}. A group over the limits becomes <group>, <group>-2, <group>-3..."""
+    groups: dict[str, dict[str, str | None]] = {}
+    for loc, lastmod in urls.items():
+        groups.setdefault(group_of(loc), {})[loc] = lastmod
+    out: dict[str, dict[str, str | None]] = {}
+    for name in sorted(groups):
+        items = list(groups[name].items())
+        parts: list[list[tuple[str, str | None]]] = [[]]
+        size = 0
+        for loc, lastmod in items:
+            entry = len(loc) + (len(lastmod) if lastmod else 0) + 64
+            if parts[-1] and (len(parts[-1]) >= max_urls or size + entry > max_bytes):
+                parts.append([])
+                size = 0
+            parts[-1].append((loc, lastmod))
+            size += entry
+        for i, part in enumerate(parts, 1):
+            out[f"sitemap-{name}.xml" if i == 1 else f"sitemap-{name}-{i}.xml"] = dict(part)
     return out
 
 
+def render_index(children: dict[str, dict[str, str | None]]) -> str:
+    index = ET.Element("sitemapindex", xmlns=NS)
+    for name, urls in children.items():
+        node = ET.SubElement(index, "sitemap")
+        ET.SubElement(node, "loc").text = f"{DOMAIN}/{name}"
+        dates = [d for d in urls.values() if d]
+        if dates:
+            ET.SubElement(node, "lastmod").text = max(dates)
+    return ET.tostring(index, encoding="utf-8", xml_declaration=True).decode("utf-8")
+
+
+def render_files(urls: dict[str, str | None], index_name: str = "sitemap.xml") -> dict[str, str]:
+    """{fichero: contenido}: el índice y sus hijos, en la misma carpeta."""
+    children = split_groups(urls)
+    files = {index_name: render_index(children)}
+    files.update({name: render_xml(child) for name, child in children.items()})
+    return files
+
+
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Generate deterministic sitemap.xml")
+    ap = argparse.ArgumentParser(description="Generate deterministic sitemap.xml (index) and its sitemap-*.xml children")
     ap.add_argument("--root", default=".", help="site root to scan")
-    ap.add_argument("--output", default="sitemap.xml", help="output file")
+    ap.add_argument("--output", default="sitemap.xml", help="index file; children go next to it")
     ap.add_argument("--check", action="store_true", help="compare with existing output; exit 2 if different")
     args = ap.parse_args()
 
     root = Path(args.root).resolve()
     output = Path(args.output).resolve()
+    folder = output.parent
     urls = collect_urls(root)
-    generated = render_xml(urls)
+    files = render_files(urls, output.name)
+    stale = sorted(p for p in folder.glob(CHILD_GLOB) if p.name not in files)
 
     if args.check:
-        existing_raw = output.read_text(encoding="utf-8") if output.exists() else ""
-        if normalize_xml(existing_raw) != normalize_xml(generated):
-            old = parse_existing(output)
+        differ = [name for name, text in files.items()
+                  if not (folder / name).is_file()
+                  or normalize_xml((folder / name).read_text(encoding="utf-8")) != normalize_xml(text)]
+        if differ or stale:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import sitemap_urls
+            try:
+                old = sitemap_urls.read(folder, output.name)
+            except (OSError, ValueError, ET.ParseError):
+                old = {}
             added = sorted(set(urls) - set(old))
             removed = sorted(set(old) - set(urls))
-            changed = sorted(
-                loc for loc in set(urls) & set(old) if urls[loc] != old[loc]
-            )
+            changed = sorted(loc for loc in set(urls) & set(old) if urls[loc] != old[loc])
             print("SITEMAP OUTDATED", file=sys.stderr)
+            print(f"  files ({len(differ)}): {', '.join(differ[:10])}", file=sys.stderr)
+            if stale:
+                print(f"  stale children: {', '.join(p.name for p in stale)}", file=sys.stderr)
             if added:
                 print(f"  added ({len(added)}):", ", ".join(added[:10]), file=sys.stderr)
             if removed:
@@ -311,11 +383,14 @@ def main() -> int:
             if changed:
                 print(f"  lastmod changed ({len(changed)}):", ", ".join(changed[:10]), file=sys.stderr)
             return 2
-        print(f"SITEMAP OK: {len(urls)} URLs")
+        print(f"SITEMAP OK: {len(urls)} URLs in {len(files) - 1} children")
         return 0
 
-    output.write_text(generated, encoding="utf-8", newline="\n")
-    print(f"GENERATED: {len(urls)} URLs -> {output}")
+    for name, text in files.items():
+        (folder / name).write_text(text, encoding="utf-8", newline="\n")
+    for path in stale:
+        path.unlink()
+    print(f"GENERATED: {len(urls)} URLs in {len(files) - 1} children -> {output}")
     return 0
 
 

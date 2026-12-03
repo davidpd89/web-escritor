@@ -54,9 +54,20 @@ class CongelarMainTest(unittest.TestCase):
         self.assertIn('Main congelado: reading-catalogue-sync.yml', salida)
 
     def test_el_refresco_del_radar_tambien_congela(self):
-        _, t, salida = self.esperar(consulta_de({'radar-clock-refresh.yml': 'queued'}, {}))
+        _, t, salida = self.esperar(consulta_de({'radar-clock-refresh.yml': 'in_progress'}, {}))
         self.assertEqual(t, 10)
         self.assertIn('radar-clock-refresh.yml', salida)
+
+    def test_lo_que_esta_en_cola_no_retiene_el_runner(self):
+        """03/12: esperas que ocupaban runners por un radar en cola que necesitaba esos runners para arrancar."""
+        for estado in ('queued', 'waiting', 'pending', 'requested'):
+            for flujo in c.FLUJOS:
+                rc, t, salida = self.esperar(consulta_de({flujo: estado}))
+                self.assertEqual((rc, t), (0, 0), (flujo, estado))
+                self.assertIn('Main libre', salida)
+
+    def test_el_segador_si_cuenta_la_carga_en_cola(self):
+        self.assertTrue(c.activas(consulta_de({'reading-catalogue-sync.yml': 'queued'}), (c.CARGA,)))
 
     def test_la_pr_de_la_carga_y_las_de_revision_no_esperan(self):
         ocupada = consulta_de({'reading-catalogue-sync.yml': 'in_progress'})
@@ -67,7 +78,7 @@ class CongelarMainTest(unittest.TestCase):
     def test_etiqueta_de_emergencia(self):
         ocupada = consulta_de({'reading-catalogue-sync.yml': 'in_progress'})
         self.assertEqual(self.esperar(ocupada, etiquetas='bug, sin-congelar')[:2], (0, 0))
-        self.assertEqual(self.esperar(ocupada, etiquetas='sin-congelar-no')[0], 0)  # no exenta, pero acaba por el tope
+        self.assertEqual(self.esperar(ocupada, etiquetas='sin-congelar-no')[0], 1)  # no exenta: cae al agotar el tope
 
     def test_si_no_se_puede_mirar_no_congela(self):
         def roto(flujo):
@@ -92,10 +103,16 @@ class CongelarMainTest(unittest.TestCase):
         self.assertIn('Main libre', salida)
         self.assertGreaterEqual(t, 20)
 
-    def test_tope_agotado_abre_con_aviso(self):
+    def test_tope_agotado_falla_para_que_lo_relance_el_segador(self):
         rc, t, salida = self.esperar(consulta_de({'reading-catalogue-sync.yml': 'in_progress'}), tope_s=50)
-        self.assertEqual((rc, t), (0, 50))
-        self.assertIn('Congelación agotada', salida)
+        self.assertEqual((rc, t), (1, 50))
+        self.assertIn('lo relanza', salida)
+
+    def test_por_defecto_falla_al_primer_vistazo_sin_ocupar_runner(self):
+        reloj, salida = Reloj(), []
+        rc = c.esperar('fix/algo', '', consulta_de({'reading-catalogue-sync.yml': 'in_progress'}), reloj.dormir,
+                       reloj.ahora, imprimir=salida.append)
+        self.assertEqual((rc, reloj.t), (1, 0))
 
     def test_ejecucion_terminada_no_cuenta(self):
         self.assertEqual(c.activas(consulta_de({'reading-catalogue-sync.yml': 'completed'})), [])
@@ -400,6 +417,108 @@ class CongelarPrAbiertasTest(unittest.TestCase):
                 llamadas = (tmp / 'llamadas').read_text().splitlines()
                 self.assertEqual([ll.split()[0] for ll in llamadas], esperado)
                 self.assertTrue(all('motivo=cadena' in ll for ll in llamadas))
+
+
+
+class RelanzarEsperas(unittest.TestCase):
+    """Con la congelación rápida, el segador relanza al acabar la carga las puertas que cayeron en la espera."""
+
+    def gh(self, prs, runs, espera):
+        import json
+        llamadas = []
+
+        def gh(*args):
+            llamadas.append(args)
+            if args[:2] == ('pr', 'list'):
+                return json.dumps(prs)
+            if args[:2] == ('run', 'list'):
+                sha = args[args.index('--commit') + 1]
+                return json.dumps([r for r in runs if r['headSha'] == sha][:1])  # gh: más reciente primero
+            if args[0] == 'api' and args[1].endswith('/jobs'):
+                return espera[args[1].split('/')[-2]]
+            raise AssertionError(args)
+        return gh, llamadas
+
+    def pr(self, numero, sha, rama='fix/x', labels=()):
+        return {'number': numero, 'headRefName': rama, 'headRefOid': sha, 'labels': [{'name': n} for n in labels]}
+
+    def ejecucion(self, ident, sha, conclusion='failure', attempt=1):
+        return {'databaseId': ident, 'headSha': sha, 'status': 'completed', 'conclusion': conclusion, 'attempt': attempt}
+
+    def relanzar(self, prs, runs, espera):
+        gh, _ = self.gh(prs, runs, espera)
+        relanzadas = []
+        hechas = c.relanzar_esperas(gh, lambda *a: relanzadas.append(a), lambda *_: None)
+        return hechas, relanzadas
+
+    def test_relanza_solo_la_que_cayo_en_la_espera(self):
+        prs = [self.pr(1, 'a'), self.pr(2, 'b'), self.pr(3, 'c'), self.pr(4, 'd')]
+        runs = [self.ejecucion(10, 'a'), self.ejecucion(20, 'b'), self.ejecucion(30, 'c', 'success'), self.ejecucion(9, 'd', 'failure')]
+        espera = {'10': 'failure', '20': 'success', '9': 'cancelled'}
+        hechas, relanzadas = self.relanzar(prs, runs, espera)
+        self.assertEqual(hechas, [1])
+        self.assertEqual(relanzadas, [('run', 'rerun', '10', '--failed')])
+
+    def test_vale_la_ultima_puerta_del_commit(self):
+        # La más reciente del commit pasó (ya se relanzó): la caída anterior no se toca.
+        hechas, _ = self.relanzar([self.pr(1, 'a')], [self.ejecucion(11, 'a', 'success'), self.ejecucion(10, 'a')], {'10': 'failure'})
+        self.assertEqual(hechas, [])
+
+    def test_exenta_tras_caer_tambien_se_relanza_y_tope_de_intentos(self):
+        # Poner `sin-congelar` después de caer no lanza otra puerta (el workflow no escucha `labeled`).
+        prs = [self.pr(2, 'b', labels=('sin-congelar',)), self.pr(3, 'c')]
+        runs = [self.ejecucion(20, 'b'), self.ejecucion(30, 'c', attempt=c.MAX_INTENTOS)]
+        hechas, _ = self.relanzar(prs, runs, {'20': 'failure', '30': 'failure'})
+        self.assertEqual(hechas, [2])
+
+    def test_busca_por_commit_de_cada_pr_sin_ventana_global(self):
+        prs = [self.pr(1, 'a')]
+        runs = [self.ejecucion(900 + i, f'otra{i}', 'success') for i in range(150)] + [self.ejecucion(10, 'a')]
+        gh, llamadas = self.gh(prs, runs, {'10': 'failure'})
+        hechas = c.relanzar_esperas(gh, lambda *a: None, lambda *_: None)
+        self.assertEqual(hechas, [1])
+        lista = next(a for a in llamadas if a[:2] == ('run', 'list'))
+        self.assertEqual(lista[lista.index('--commit') + 1], 'a')
+
+    def test_si_gh_falla_no_rompe(self):
+        def roto(*args):
+            raise subprocess.CalledProcessError(1, 'gh')
+        salida = []
+        self.assertEqual(c.relanzar_esperas(roto, roto, salida.append), [])
+        self.assertIn('No se pudieron mirar', salida[0])
+
+    def test_si_falla_la_consulta_de_una_pr_sigue_con_las_demas(self):
+        import json
+        prs = [self.pr(1, 'a'), self.pr(2, 'b')]
+
+        def gh(*args):
+            if args[:2] == ('pr', 'list'):
+                return json.dumps(prs)
+            if args[:2] == ('run', 'list'):
+                if args[args.index('--commit') + 1] == 'a':
+                    raise subprocess.CalledProcessError(1, 'gh')
+                return json.dumps([self.ejecucion(20, 'b')])
+            return 'failure'
+        salida = []
+        self.assertEqual(c.relanzar_esperas(gh, lambda *a: None, salida.append), [2])
+        self.assertTrue(any('PR #1' in s for s in salida))
+
+    def test_descongelar_relanza_solo_con_main_libre(self):
+        gh, _ = self.gh([], [self.ejecucion(10, 'a')], {'10': 'failure'})
+        llamadas = []
+        ocupada = consulta_de({'reading-catalogue-sync.yml': 'in_progress'})
+        c.descongelar(gh, ocupada, lambda *_: None, lambda s: None, 0, relanzar=lambda *a: llamadas.append(a))
+        self.assertEqual(llamadas, [], 'con carga en marcha no se relanza nada')
+        gh, _ = self.gh([self.pr(1, 'a')], [self.ejecucion(10, 'a')], {'10': 'failure'})
+        c.descongelar(gh, consulta_de({}), lambda *_: None, lambda s: None, 0, relanzar=lambda *a: llamadas.append(a))
+        self.assertEqual(llamadas, [('run', 'rerun', '10', '--failed')])
+
+    def test_el_segador_puede_relanzar(self):
+        import yaml
+        job = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8'))['jobs']['descongelar']
+        self.assertEqual(job['permissions']['actions'], 'write')
+        paso = next(s for s in job['steps'] if 'congelar_main.py descongelar' in s.get('run', ''))
+        self.assertIn('TOKEN_RELANZAR', paso['env'])
 
 
 if __name__ == '__main__':

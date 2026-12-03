@@ -1,9 +1,11 @@
 import json
 import re
 import unittest
-import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,8 +31,7 @@ class OfflineIndexationBoundary(unittest.TestCase):
         launch_urls = [manifest['start_url']] + [item['url'] for item in manifest.get('shortcuts', [])]
         for url in launch_urls:
             self.assertNotEqual(urlsplit(url).path, '/offline.html', f'manifest.json: destino de lanzamiento offline {url}')
-        tree = ET.parse(ROOT / 'sitemap.xml')
-        locations = [element.text for element in tree.iter() if element.tag.rsplit('}', 1)[-1] == 'loc']
+        locations = sitemap_urls.locs(ROOT)
         self.assertGreater(len(locations), 0, 'sitemap.xml: no se encontraron URLs')
         for location in locations:
             self.assertNotEqual(urlsplit(location).path, '/offline.html', f'sitemap.xml: documento offline indexable {location}')

@@ -10,11 +10,15 @@ sueltas (portada, cuaderno, atlas, herramientas, índices) entran siempre.
 import argparse
 import json
 import re
+import sys
 from collections import defaultdict
 from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
 
 LIMITE = 100
-LOC = re.compile(r'<loc>https://davidportodiaz\.com([^<]*)</loc>')
 
 
 def familia(ruta):
@@ -53,8 +57,8 @@ def main(argv=None):
     # dos shards a ambos lados de medianoche repartirían muestras distintas y alguna página quedaría sin auditar.
     p.add_argument('--dia', type=int, default=None)
     args = p.parse_args(argv)
-    with open(args.sitemap, encoding='utf-8') as f:
-        rutas = LOC.findall(f.read())
+    sitemap = Path(args.sitemap)
+    rutas = sitemap_urls.paths(sitemap.parent, sitemap.name)
     dia = args.dia if args.dia is not None else datetime.now(timezone.utc).date().toordinal()
     mias = shard(elegir(rutas, dia), args.shard, args.shards)
     with open(args.config, encoding='utf-8') as f:

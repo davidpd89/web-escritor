@@ -138,6 +138,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with: {name: pro-resources-browser-qa, path: 'qa-artifacts/browser/', if-no-files-found: error, retention-days: 14}
   lighthouse:
+    needs: data-and-browser   # r23: sin datos y navegador verdes no se gasta Lighthouse
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:

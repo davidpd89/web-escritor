@@ -2,13 +2,14 @@
 """Integración entre el registro editorial y el sitemap publicado."""
 import json
 import sys
-import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://davidportodiaz.com'
-NS = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
 
 class Head(HTMLParser):
     def __init__(self):
@@ -32,8 +33,7 @@ class Head(HTMLParser):
 
 registry = json.loads((ROOT / 'data/content-registry.json').read_text(encoding='utf-8'))
 defaults = registry.get('defaults', {})
-sitemap = ET.parse(ROOT / 'sitemap.xml').getroot()
-urls = {e.findtext(NS + 'loc') for e in sitemap.findall(NS + 'url')}
+urls = set(sitemap_urls.locs(ROOT))
 errors = []
 checked = 0
 for entry in registry['entries']:

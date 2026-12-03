@@ -21,12 +21,12 @@ class Login(Exception):
     pass
 
 
-def fakes(log, login=False):
+def fakes(log, login=False, recover=None):
     page = mock.MagicMock(url='https://chatgpt.com/g/proyecto')
     browser = mock.MagicMock(contexts=[mock.MagicMock(**{'new_page.return_value': page})])
     cc = types.SimpleNamespace(
         browser_target=lambda: (9261, 'chatgpt_browser'), PROJECT_URL='https://chatgpt.com/g/proyecto', SEND_BUTTON='button',
-        _login_button_visible=lambda pg: login, notify_login_needed=lambda t: None, ChatGPTLoginRequired=Login,
+        _login_button_visible=lambda pg: login(), notify_login_needed=lambda t: None, ChatGPTLoginRequired=Login,
         assert_expected_project=lambda url: None, _wait_answer=lambda pg, minutes, label: ('{"ok": 1}', None),
         _close_dedicated_if_idle=lambda: log.append('close_if_idle'))
     bc = types.ModuleType('browser_common')
@@ -37,14 +37,17 @@ def fakes(log, login=False):
     al.browser_session = lambda **kw: contextlib.nullcontext()
     sync_api = types.ModuleType('playwright.sync_api')
     sync_api.sync_playwright = lambda: mock.MagicMock()
-    modules = {'browser_common': bc, 'action_ledger': al, 'playwright': types.ModuleType('playwright'), 'playwright.sync_api': sync_api}
+    ce = types.ModuleType('chatgpt_edge')
+    ce.ensure_session = lambda port, force=False: log.append(('copia', port, force)) or (recover() if recover else False)
+    modules = {'chatgpt_edge': ce, 'browser_common': bc, 'action_ledger': al, 'playwright': types.ModuleType('playwright'), 'playwright.sync_api': sync_api}
     return cc, modules
 
 
 class ChatTabOwnershipTest(unittest.TestCase):
-    def run_chat(self, login=False):
+    def run_chat(self, login=False, recover=None):
         log = []
-        cc, modules = fakes(log, login)
+        state = {'login': login}
+        cc, modules = fakes(log, lambda: state['login'], recover and (lambda: recover(state)))
         with mock.patch.dict(sys.modules, modules), mock.patch.object(texts, 'rrss', return_value=cc), \
                 mock.patch.object(texts, 'instant_power'):
             try:
@@ -59,7 +62,12 @@ class ChatTabOwnershipTest(unittest.TestCase):
 
     def test_tab_is_forgotten_when_the_chat_fails(self):
         log = self.run_chat(login=True)
-        self.assertEqual(log, [('register', 9261), ('forget', 'T1'), 'close_if_idle', 'login'])
+        self.assertEqual(log, [('register', 9261), ('copia', 9261, True), ('forget', 'T1'), 'close_if_idle', 'login'])
+
+    def test_expired_session_is_copied_from_another_edge_and_the_chat_goes_on(self):
+        # 03/12: sesión perdida al reiniciar el Edge; otro Edge vivo la tiene: se copia, se recarga y no se aparta el lote
+        log = self.run_chat(login=True, recover=lambda state: state.update(login=False) or True)
+        self.assertEqual(log, [('register', 9261), ('copia', 9261, True), ('forget', 'T1'), 'close_if_idle'])
 
 
 class StuckBatchTest(unittest.TestCase):
@@ -83,6 +91,30 @@ class StuckBatchTest(unittest.TestCase):
     def test_when_every_book_is_parked_they_are_retried(self):
         books = [{'id': 'a'}, {'id': 'b'}]
         self.assertEqual(texts.next_batch(books, {'a', 'b'}, 5), books)
+
+
+class CatalogueRefreshTest(unittest.TestCase):
+    """03/12: releer 49 MB tras cada lote, con la RAM llena, dejó el bucle 20 min en json.loads."""
+
+    def test_catalogue_is_parsed_again_only_when_main_changes_it(self):
+        calls, blob = [], {'id': 'a1'}
+
+        def git(*args, capture=False):
+            calls.append(args[0])
+            if args[0] == 'rev-parse':
+                return blob['id'] + chr(10)
+            if args[0] == 'show':
+                return '{"libros": [{"id": "%s"}]}' % args[1]
+            return None
+        with mock.patch.object(texts, 'git', side_effect=git):
+            data, seen = texts.refreshed_catalogue({'libros': []}, None)
+            self.assertEqual((data['libros'][0]['id'], seen), ('a1', 'a1'))
+            same, seen = texts.refreshed_catalogue(data, seen)
+            self.assertIs(same, data)
+            blob['id'] = 'b2'
+            data, seen = texts.refreshed_catalogue(data, seen)
+            self.assertEqual(seen, 'b2')
+        self.assertEqual(calls.count('show'), 2)
 
 
 if __name__ == '__main__':

@@ -11,7 +11,6 @@ Las herramientas deterministas miden; el experto LLM lee el resumen y propone (i
 Lista del equipo y estado: .ci/empleados-expertos.md.
 """
 import argparse
-import html
 import json
 import os
 import re
@@ -30,6 +29,7 @@ import gh_listas  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
 PROMPTS = ROOT / '.github' / 'empleados'
 # Todo lo que lee o escribe el script vive aquí: ningún argumento puede sacar una ruta fuera.
 DATOS = Path(os.environ.get('EMPLEADOS_DATOS') or ROOT / '.empleados').resolve()
@@ -81,10 +81,6 @@ def descargar(url, limite=5_000_000):
     req = urllib.request.Request(url_segura(url), headers={'User-Agent': UA})
     with _ABRIR(req, timeout=30) as r:  # noqa: S310 - url_segura: solo HTTPS del sitio propio
         return r.status, r.read(limite).decode('utf-8', 'replace')
-
-
-def urls_sitemap(xml):
-    return [html.unescape(u) for u in re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', xml)]  # &amp; -> &
 
 
 def ordenar_muestra(urls, n):
@@ -415,8 +411,9 @@ def main(argv=None):
             with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
                 f.write(f'rol={rol}\n')
     elif a.orden == 'muestra':
-        _, xml = descargar(a.sitemap)
-        ruta_segura(a.salida).write_text('\n'.join(ordenar_muestra(urls_sitemap(xml), a.n)) + '\n', encoding='utf-8')
+        # sitemap.xml es un índice: el lector descarga también cada hijo con el mismo `descargar` (solo HTTPS propio).
+        urls = list(sitemap_urls.fetch(a.sitemap, lambda u: descargar(u)[1]))
+        ruta_segura(a.salida).write_text('\n'.join(ordenar_muestra(urls, a.n)) + '\n', encoding='utf-8')
     elif a.orden == 'resumir-siteone':
         try:
             datos = json.loads(ruta_segura(a.json).read_text(encoding='utf-8'))

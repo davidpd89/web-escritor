@@ -63,7 +63,9 @@ const INTERNAL_ROUTES = [
 
 const MACHINE_ROUTES = [
   ['/robots.txt', 'Sitemap:'],
-  ['/sitemap.xml', '<urlset'],
+  // 02/12: <urlset> o índice de hijos sitemap-<grupo>.xml. Exigir solo el índice tumbaba el smoke de producción de la PR
+  // que lo introduce (producción aún sirve el formato anterior); los hijos se comprueban leyendo el índice (checkSitemapChildren).
+  ['/sitemap.xml', /<(?:urlset|sitemapindex)\b/],
   ['/llms.txt', 'David Porto'],
   ['/editoriales-sitemap.xml', '<urlset'],
   ['/convocatorias-escritores/opportunities.json', '"items"'],
@@ -195,7 +197,18 @@ async function checkMachineRoute(pathname, marker) {
     throw new Error(`${pathname}: request failed (${err?.name || 'error'}: ${err?.message || err})`);
   }
   assert.equal(response.status, 200, `${pathname}: expected HTTP 200, got ${response.status}`);
-  assert.ok(response.body.includes(marker), `${pathname}: missing expected marker ${JSON.stringify(marker)}`);
+  const found = marker instanceof RegExp ? marker.test(response.body) : response.body.includes(marker);
+  assert.ok(found, `${pathname}: missing expected marker ${marker instanceof RegExp ? marker : JSON.stringify(marker)}`);
+  return response.body;
+}
+
+async function checkSitemapChildren(indexBody) {
+  // Cada hijo declarado en el índice responde 200 con <urlset>; se piden por ruta contra BASE_URL (vale para staging y producción).
+  if (!/<sitemapindex\b/.test(indexBody)) return 0;
+  const paths = [...indexBody.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+  assert.ok(paths.length > 0, '/sitemap.xml: índice sin hijos <loc>');
+  for (const pathname of paths) await checkMachineRoute(pathname, '<urlset');
+  return paths.length;
 }
 
 async function checkReleaseIdentity() {
@@ -259,8 +272,12 @@ async function main() {
 
   for (const [route, marker] of MACHINE_ROUTES) {
     try {
-      await checkMachineRoute(route, marker);
+      const body = await checkMachineRoute(route, marker);
       console.log(`OK machine ${route}`);
+      if (route === '/sitemap.xml') {
+        const children = await checkSitemapChildren(body);
+        if (children) console.log(`OK machine /sitemap.xml -> ${children} hijos`);
+      }
     } catch (err) {
       failures.push(String(err?.message || err));
       console.error(`FAIL machine ${route}: ${err?.message || err}`);

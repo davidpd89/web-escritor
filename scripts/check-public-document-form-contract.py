@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Sitewide public-document and form-accessibility contract."""
 from __future__ import annotations
-import re, sys, xml.etree.ElementTree as ET
+import re, sys
 from dataclasses import dataclass
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
 
 ROOT=Path(__file__).resolve().parents[1]
 EXTRA_PUBLIC_HTML=("404.html","offline.html","privacidad.html","aviso-legal.html")
@@ -94,8 +96,7 @@ class Parser(HTMLParser):
         return self.errors
 
 def public_html_files():
-    root=ET.parse(ROOT/"sitemap.xml").getroot(); ns={"sm":"http://www.sitemaps.org/schemas/sitemap/0.9"}
-    urls=[n.text.strip() for n in root.findall(".//sm:loc",ns) if n.text and n.text.strip()]
+    urls=sitemap_urls.locs(ROOT)
     files=[]; seen=set()
     for url in urls:
         p=route_to_file(url)

@@ -1,7 +1,9 @@
 from html.parser import HTMLParser
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
-import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://davidportodiaz.com/'
@@ -32,8 +34,7 @@ assert canon == [ORIGIN], f'index.html: canonical inesperado: {canon!r}'
 assert og == [ORIGIN], f'index.html: og:url inesperado: {og!r}'
 assert len(desc) == 1 and desc[0], f'index.html: description inválida: {desc!r}'
 assert ''.join(p.titles).strip(), 'index.html: falta title'
-xml = ET.parse(ROOT / 'sitemap.xml').getroot()
-locs = [e.text for e in xml.iter() if e.tag.rsplit('}', 1)[-1] == 'loc']
+locs = sitemap_urls.locs(ROOT)
 assert locs.count(ORIGIN) == 1, f'sitemap.xml: portada {ORIGIN} aparece {locs.count(ORIGIN)} veces'
 assert urlsplit(canon[0]).fragment == '', f'index.html: canonical con fragmento: {canon[0]}'
 print('OK: identidad SEO de portada')

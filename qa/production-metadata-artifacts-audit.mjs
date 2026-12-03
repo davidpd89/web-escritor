@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
 import fs from 'node:fs';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
+import { sitemapChildren } from './sitemap-urls.mjs';
 
 const ORIGIN=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const SHA=(process.env.EXPECTED_RELEASE_SHA||'').trim().toLowerCase();
@@ -128,7 +129,9 @@ await pool([...socialImages],4,async route=>{
 
 const artifacts=[
   {route:'/manifest.json',file:'manifest.json',type:/application\/(?:manifest\+json|json)|text\/json/i,validate:b=>JSON.parse(b)},
-  {route:'/sitemap.xml',file:'sitemap.xml',type:/(?:application|text)\/xml/i,validate:b=>assert.match(b,/<urlset\b/i)},
+  {route:'/sitemap.xml',file:'sitemap.xml',type:/(?:application|text)\/xml/i,validate:b=>assert.match(b,/<(?:urlset|sitemapindex)\b/i)},
+  // Hijos del indice sitemap.xml: cada uno debe servirse identico a la release.
+  ...sitemapChildren('.').map(f=>({route:'/'+f,file:f,type:/(?:application|text)\/xml/i,validate:b=>assert.match(b,/<urlset\b/i)})),
   {route:'/editoriales-sitemap.xml',file:'editoriales-sitemap.xml',type:/(?:application|text)\/xml/i,validate:b=>assert.match(b,/<urlset\b/i)},
   {route:'/cuaderno/feed.xml',file:'cuaderno/feed.xml',type:/(?:application|text)\/(?:atom\+)?xml/i,validate:b=>assert.match(b,/<(?:feed|rss)\b/i)},
   {route:'/convocatorias-escritores/deadlines.ics',file:'convocatorias-escritores/deadlines.ics',type:null,validate:b=>{assert.match(b,/BEGIN:VCALENDAR/);assert.match(b,/END:VCALENDAR/)}},
