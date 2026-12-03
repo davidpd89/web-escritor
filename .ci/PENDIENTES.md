@@ -190,3 +190,12 @@ Regla: empezar una, terminarla y seguir con la siguiente. Todo gratuito; decido 
 - [ ] (futuro r3 P0) Medir cola/duración/consumo de jobs; consolidar checks obligatorios; menos checkouts y matrices.
 - [ ] (futuro r5 P0) Search Console: medir indexación por cohortes (API inspección 2.000/día; necesita cuenta de servicio → David). Control editorial antes de indexar fichas escasas; duplicados obra/edición; sitemaps troceados con lastmod real.
 - [ ] (futuro r4) salió duplicada de r2: repetir la ronda de hosting/escala.
+
+## 03/12 tarde
+
+- [~] **#1758** recommendations rojo en todas las PR desde las 09:00: lo causa #1713 (Retry-After de Pages dentro de la petición de imagen, que hace pasar de 30 s el evento load de `page.goto`). Arreglo de la clase de fallo: la acción portadas-qa clona los almacenes y el servidor lee de disco. Falta ver en CI que recommendations pasa y cuánto tarda el clon. Va primero en la cola: desbloquea #1702, #1752 y #1726.
+- [~] **#1759** lychee fijada al SHA de v2.9.0 (la única acción de terceros) + concurrency en live-production-pwa-qa, npm-supply-chain-watch y staging-smoke-test.
+- [~] **#1755** umbrales relativos para la desaparición de libros: bloquea por encima de max(25; 0,5 %); el paso a borrador solo avisa.
+- [~] **#1757** pulso: tareas de Windows, progreso en los registros, estado_local y workflows; aviso por ntfy; healthchecks vigila al vigilante. **David:** crear una cuenta en healthchecks.io y pasar la URL de ping (`HEALTHCHECKS_PULSO_URL`).
+- [x] Rondas GPT de vigilancia r1-r4. Me quedo con estas reglas, que pulso ya cumple: cola desconocida ≠ vacía, progreso solo cuando hay trabajo, y healthchecks solo como vigilante del vigilante (limitación documentada: con varias ejecuciones solo vigila la última). Se descarta el supervisor propio con Workers y D1 (r4 trae un ZIP con 16 tests): va contra «adoptar, no desarrollar».
+- [ ] Amazon: bucle.py con `checkout -f` y `clean -fd`, relanzado a las 13:21; el checkout del árbol de 3,5 GB es lento. Comprobar las líneas `isbn-N: ok`.
