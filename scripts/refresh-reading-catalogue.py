@@ -923,11 +923,19 @@ class PaginasDeSonda:
         self.reconstruir = reconstruir
         self.guarda = None
         self.originales = set()
+        self.indice = None
+        self.indice_original = None
 
     def preparar(self):
         if self.guarda is None:
             self.guarda = Path(tempfile.mkdtemp(prefix='sonda-paginas-'))
             self.originales = set(paginas_nuevas())
+            # El índice tal cual (altas con `git add -N` o preparadas): `restaurar` lo devuelve byte a byte.
+            ruta = subprocess.run(['git', 'rev-parse', '--git-path', 'index'], cwd=ROOT, capture_output=True,
+                                  text=True, check=True, encoding='utf-8').stdout.strip()
+            self.indice = Path(ruta) if Path(ruta).is_absolute() else ROOT / ruta
+            self.indice_original = self.indice.read_bytes() if self.indice.exists() else None
+        quitadas = []
         for rel in paginas_nuevas():
             src, dst = ROOT / rel, self.guarda / rel
             if rel in self.originales and not dst.exists() and src.exists():
@@ -935,6 +943,12 @@ class PaginasDeSonda:
                 shutil.move(str(src), str(dst))
             else:
                 src.unlink(missing_ok=True)
+            quitadas.append(rel)
+        # Fuera también del índice (Codex P1 en #1634): build-site-shell lee cada HTML de `git ls-files` sin mirar
+        # si existe, y una página retirada pero registrada tumbaba la reconstrucción con FileNotFoundError.
+        if quitadas:
+            subprocess.run(['git', 'update-index', '-z', '--force-remove', '--stdin'], cwd=ROOT, check=True,
+                           input=''.join(r + '\0' for r in quitadas).encode('utf-8'), capture_output=True)
         self.reconstruir()
 
     def restaurar(self):
@@ -943,7 +957,6 @@ class PaginasDeSonda:
         for rel in paginas_nuevas():
             if rel not in self.originales:
                 (ROOT / rel).unlink(missing_ok=True)
-                subprocess.run(['git', 'rm', '-q', '--cached', '--ignore-unmatch', '--', rel], cwd=ROOT, check=True)
         for src in self.guarda.rglob('*'):
             if src.is_file():
                 dst = ROOT / src.relative_to(self.guarda)
@@ -951,6 +964,8 @@ class PaginasDeSonda:
                 shutil.move(str(src), str(dst))
         shutil.rmtree(self.guarda, ignore_errors=True)
         self.guarda = None
+        if self.indice_original is not None:
+            self.indice.write_bytes(self.indice_original)
         self.reconstruir()
 
 

@@ -169,8 +169,14 @@ class SondaConPaginasTest(unittest.TestCase):
             original = cat.read_bytes()
             vistos = []
 
+            fantasmas = []
+
             def puerta(*args):  # lee las páginas, no el catálogo
                 vistos.append(pagina('n2').exists())
+                # build-site-shell lee cada HTML de `git ls-files`: una retirada que siga en el índice lo tumba.
+                indice = subprocess.run(['git', 'ls-files', '-z', '*.html'], cwd=root, capture_output=True,
+                                        text=True, check=True).stdout.split('\0')
+                fantasmas.extend(r for r in indice if r and not (root / r).exists())
                 return [{'test': 'm.Og.test_x', 'texto': 'og:type distinto'}] if pagina('n2').exists() else []
             with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'data_contract_failures', puerta),                     patch.object(refresh.reading_quarantine, 'committed',
                                  lambda r: {'libros': [libro('a')], 'libro_categorias': []}):
@@ -178,6 +184,7 @@ class SondaConPaginasTest(unittest.TestCase):
                                                     reconstruir=reconstruir)
             self.assertEqual(list(found), ['n2'])
             self.assertIn(False, vistos)  # alguna sonda vio la página retirada
+            self.assertEqual(fantasmas, [])  # ninguna sonda dejó en el índice una página retirada (Codex P1)
             self.assertEqual(cat.read_bytes(), original)
             self.assertEqual({i: pagina(i).read_bytes() for i in ('a', 'n1', 'n2')}, antes)
             estado = subprocess.run(['git', 'status', '--porcelain'], cwd=root, capture_output=True, text=True).stdout
