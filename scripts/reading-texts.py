@@ -31,6 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos ta
 import git_estado
 import materializar_generados as materializar
 import gh_listas
+import push_rama
 import reading_taxonomy
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -924,7 +925,7 @@ def _publish_once(out, publisher):
     git('switch', '-q', '-c', branch, cwd=tree)
     git_add(paths, cwd=tree)
     git('commit', '-q', '-m', title, cwd=tree)
-    git('push', '-q', 'origin', 'HEAD:refs/heads/' + branch, cwd=tree)
+    push_rama.empujar(branch, cwd=tree)  # aguanta que main cambie un workflow tras el checkout
     body = tree.parent / 'pr-body.md'
     body.write_text(f'Añade texto propio validado a {count} fichas: por qué leerlo, para quién, tono, libros afines del catálogo y preguntas frecuentes.\n\n'
                     'Cada texto pasa el validador de scripts/reading-texts.py (sin copia de la sinopsis, sin cifras, nombres ni premios sin respaldo). '
