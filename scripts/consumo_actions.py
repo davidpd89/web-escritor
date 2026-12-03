@@ -10,7 +10,7 @@ Sin esto no se puede decir si un cambio de CI ahorra (P0 de las rondas GPT r18/r
 Uso:
   python scripts/consumo_actions.py --dias 7                # resumen en markdown
   python scripts/consumo_actions.py --dias 1 --jobs         # con minutos por job (1 llamada extra por run)
-  python scripts/consumo_actions.py --dias 7 --json out.json
+  python scripts/consumo_actions.py --dias 7
 """
 import argparse
 import collections
@@ -118,7 +118,6 @@ def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('--dias', type=int, default=7)
     p.add_argument('--jobs', action='store_true', help='suma minutos por job (una llamada por run)')
-    p.add_argument('--json', help='guarda las filas en este fichero')
     a = p.parse_args(argv)
     desde = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=a.dias)
     runs = [r for r in runs_desde(desde) if _fecha(r['created_at']) >= desde]
@@ -139,9 +138,6 @@ def main(argv=None):
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as fh:
             fh.write(texto)
-    if a.json:
-        with open(a.json, 'w', encoding='utf-8') as fh:
-            json.dump(filas, fh, ensure_ascii=False, indent=2)
     return 0
 
 
