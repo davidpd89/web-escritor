@@ -141,7 +141,7 @@ def run() -> None:
         )
 
     # --- ciclo build() / --check sobre un pagefind real, sin red externa ---
-    # tool-tests.yml ejecuta tests/test-*.py sin Node/npm instalados (a
+    # La puerta (run-python-contracts.sh) ejecuta tests/test-*.py sin npm ci (a
     # diferencia de assistant-hardening-qa.yml, que si lo tiene). Sin `npx`
     # en el PATH esta parte no es comprobable aqui -- se omite explicitamente
     # en vez de contarla como fallo, para que este mismo fichero sirva en

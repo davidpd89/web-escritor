@@ -297,6 +297,8 @@ jobs:
         if: github.event_name == 'pull_request'
         uses: ./.github/actions/materializar
 
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
       - name: Start local branch server for pull-request focus audit
         if: github.event_name == 'pull_request'
         shell: bash
