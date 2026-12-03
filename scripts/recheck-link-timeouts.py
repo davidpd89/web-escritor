@@ -53,7 +53,8 @@ def third_party_faults(report: str) -> dict[str, str]:
     return faults
 
 
-def timeout_urls(report: str) -> list[str]:
+def timeout_urls(report: str, preexisting=lambda url: False) -> list[str]:
+    """`preexisting(url)`: enlace externo que ya estaba en la base de la PR; se recomprueba con cualquier estado (03/12)."""
     lines = report_lines(report)
     third_party = third_party_faults(report)
     # Never hide HTTP errors, unsupported URLs or an unexpected report format.
@@ -70,7 +71,8 @@ def timeout_urls(report: str) -> list[str]:
     failures = [(status, url) for status, url, _ in lines]
     if not lines or any(
         not url.startswith(('https://', 'http://'))
-        or (status not in retryable and not (status == 'ERROR' and transport.search(detail)) and url not in third_party)
+        or (status not in retryable and not (status == 'ERROR' and transport.search(detail)) and url not in third_party
+             and not preexisting(url))
         for status, url, detail in lines
     ):
         raise ValueError('Only timeout, transient 5xx or transport failures can be rechecked')
@@ -162,7 +164,7 @@ def run(report: Path, output: Path, quarantine: Path | None = None, today: date 
         base: str | None = None) -> int:
     try:
         text = report.read_text(encoding='utf-8')
-        urls = timeout_urls(text)
+        urls = timeout_urls(text, lambda url: bool(base) and not own_url(url) and in_base(url, base))
         third_party = third_party_faults(text)
         active = load_quarantine(quarantine, today or date.today()) if quarantine else {}
     except (ValueError, OSError, KeyError, TypeError) as error:
@@ -199,10 +201,13 @@ def run(report: Path, output: Path, quarantine: Path | None = None, today: date 
             result['quarantine'] = entry
             warnings.append(f'- `{result["url"]}` HTTP {result.get("status") or "000"}: '
                             f'{entry["reason"]} (cuarentena hasta {entry["expires"]})')
+    # 03/12: también un 404/410. El radar regenera la página de convocatorias, cuyas cerradas se conservan un año con
+    # su fuente; esa fuente desaparece al cerrar el concurso (fmdva.org, 404) y el radar cayó en rojo tres noches
+    # seguidas (46984378968, 46994240359, 47031173218) por enlaces que ya estaban en main y que su PR no añadía. Una
+    # PR que no trae el enlace no lo arregla quedándose en rojo; el escaneo semanal (sin base) sigue siendo estricto.
     preexisting = []
     for result in results:
-        unreachable = re.fullmatch(r'(?:000|5\d\d)?', str(result.get('status') or ''))
-        if (base and not result['ok'] and 'quarantine' not in result and unreachable
+        if (base and not result['ok'] and 'quarantine' not in result
                 and not own_url(result['url']) and in_base(result['url'], base)):
             result['preexisting'] = base
             preexisting.append(f'- `{result["url"]}` HTTP {result.get("status") or "000"}: '
@@ -233,7 +238,10 @@ def run(report: Path, output: Path, quarantine: Path | None = None, today: date 
             if external:
                 handle.write('\n## Fallos del servidor de un tercero (no bloquean; revisar el dato si persiste)\n\n'
                              + '\n'.join(external) + '\n')
-    for line in warnings + external:
+            if preexisting:
+                handle.write('\n## Enlaces externos caídos que ya estaban en la base (no bloquean esta PR; '
+                             'el escaneo semanal los exige)\n\n' + '\n'.join(preexisting) + '\n')
+    for line in warnings + external + preexisting:
         print(f'::warning::{line}')
     return 0 if all(result['ok'] or 'quarantine' in result or 'preexisting' in result or 'third_party' in result
                     for result in results) else 1

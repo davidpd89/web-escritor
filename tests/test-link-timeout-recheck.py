@@ -165,7 +165,17 @@ with tempfile.TemporaryDirectory() as tmp:
     assert run_pr(None, ok) == 1, 'without a base (push/schedule on main) a down host stays fatal'
     gone = dict(ok, **{'https://www.umbrieleditores.com/': {'url': 'https://www.umbrieleditores.com/', 'ok': False,
                                                            'status': '404', 'exit': 22}})
-    assert run_pr('base', gone) == 1, 'a pre-existing link that answers 404 is a gone page and fails'
+    # 03/12: el radar cayó tres noches por fuentes 404 de convocatorias cerradas que ya estaban en main.
+    assert run_pr('base', gone) == 0, 'a pre-existing link that answers 404 only warns on a PR that does not add it'
+    assert run_pr(None, gone) == 1, 'without a base a 404 stays fatal'
+    # El informe de lychee con un 404 ya presente en la base llega a recomprobarse; uno nuevo sigue siendo fatal.
+    (tmp/'out.md').write_text('| Errors | 1 |\n* [404] <https://www.umbrieleditores.com/> | Rejected status code: 404\n',
+                              encoding='utf-8')
+    assert run_pr('base', gone) == 0, 'a 404 already in the base is rechecked, not rejected as unrecheckable'
+    (tmp/'out.md').write_text('| Errors | 1 |\n* [404] <https://nuevo.example/> | Rejected status code: 404\n',
+                              encoding='utf-8')
+    assert run_pr('base', {'https://nuevo.example/': {'url': 'https://nuevo.example/', 'ok': False, 'status': '404',
+                                                      'exit': 22}}) == 1, 'a 404 the PR adds fails'
 # Second pass: an external host the runner could not reach is checked once more before it counts (main, 18/11).
 with tempfile.TemporaryDirectory() as tmp:
     tmp = Path(tmp)
