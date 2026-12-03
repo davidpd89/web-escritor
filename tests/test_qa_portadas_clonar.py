@@ -49,5 +49,14 @@ class Clonar(unittest.TestCase):
         self.assertEqual(len(llamadas), 1)
 
 
+class DestinoTest(unittest.TestCase):
+    def test_solo_acepta_destinos_dentro_del_temporal(self):
+        dentro = Path(tempfile.gettempdir()) / 'qa-portadas-almacen'
+        self.assertEqual(clonador.destino_seguro(str(dentro)), dentro.resolve())
+        self.assertIsNone(clonador.destino_seguro(str(Path(tempfile.gettempdir()) / '..' / 'fuera')))
+        self.assertIsNone(clonador.destino_seguro(tempfile.gettempdir()))  # la raíz misma, no
+        self.assertEqual(clonador.main([str(Path(tempfile.gettempdir()).parent / 'x')]), 2)
+
+
 if __name__ == '__main__':
     unittest.main()

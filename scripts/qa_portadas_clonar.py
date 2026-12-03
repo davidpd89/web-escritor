@@ -17,6 +17,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -52,11 +53,21 @@ def clonar(repo: str, destino: Path, *, run=subprocess.run) -> Path | None:
     return target
 
 
+def destino_seguro(arg: str) -> Path | None:
+    """El clon solo se escribe bajo RUNNER_TEMP o el temporal del sistema (SonarCloud S8707: ruta del argumento)."""
+    destino = Path(arg).resolve()
+    raices = [Path(r).resolve() for r in (os.environ.get('RUNNER_TEMP'), tempfile.gettempdir()) if r]
+    return destino if any(destino != r and destino.is_relative_to(r) for r in raices) else None
+
+
 def main(argv: list[str]) -> int:
     if len(argv) != 1:
         print(__doc__)
         return 2
-    destino = Path(argv[0])
+    destino = destino_seguro(argv[0])
+    if destino is None:
+        print(f'::error::El destino del clon debe estar dentro del temporal del runner o del sistema: {argv[0]!r}')
+        return 2
     destino.mkdir(parents=True, exist_ok=True)
     lista = repos(json.loads(MANIFEST.read_text(encoding='utf-8')))
     with ThreadPoolExecutor(max_workers=max(1, len(lista))) as pool:
