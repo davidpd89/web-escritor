@@ -3,6 +3,22 @@
 Lista única que sobrevive a los compact. Se lee al retomar y cada tarea se marca al cerrarla, con su PR o su prueba.
 Leyenda: `[ ]` pendiente · `[~]` en curso o esperando a la CI · `[x]` hecho y comprobado.
 
+## Peticiones de David (03/12)
+
+- [x] Organización: **no se traslada** (mismo cupo de 20 jobs, rompe Apps; los 3,5 GB se arreglan sacando el HTML generado de git).
+- [~] 10 rondas GPT sobre problemas futuros evitables (con repos y ejemplos reales): r1-r8 hechas; faltan r9-r10 y repetir r4/r6 (r6 salió idéntica a r5).
+- [~] Fallos silenciosos (procesos parados sin aviso, como el clasificador 3 días con 0 aceptados): rondas `vigilancia` en curso → **pulso** por proceso (última ejecución, progreso > 0, duración) con aviso ntfy/healthchecks; cubrir tareas Windows (textos, fichas, clasificación, promo) y workflows de Actions.
+- [~] Umbrales que tumban cargas (p. ej. el 25 de #1755): ronda `umbrales` en curso → relativos al tamaño, aviso frente a bloqueo, y repasar todos los umbrales de la carga.
+- [ ] Registros para David: healthchecks.io, aistudio.google.com (Gemini), console.groq.com, Bing Webmaster Tools, cuenta de servicio de Search Console.
+- [ ] Estrellas por vías legítimas: Show HN (news.ycombinator.com/showhn.html), r/SideProject, listas awesome. Nada de intercambios.
+- [ ] Monetización: Awin (Casa del Libro, Fnac), Kobo, Brevo (newsletter), AdSense, Worker+D1 para medir clics.
+- [ ] SEO y visibilidad en IA: aplicar r13 (hubs, enlazado, llms.txt, datos estructurados).
+- [~] Fotos de autores y entradilla con quién es (Wikidata): #1753. Pie «foto: X cc: Y» fuera de la ficha (créditos en página aparte): #1752.
+- [ ] Libros mal clasificados: el clasificador vuelve a funcionar desde el 03/12 a las 12:40; comprobar `aceptados>0` en metricas.jsonl el 04/12.
+- [ ] UX de fichas y páginas de autor: formato sutil (jerarquía, bloques, datos clave arriba).
+- [ ] Cuellos de botella de Actions: medir con `consumo_actions.py --jobs` (#1726) y atacar el mayor.
+- [ ] 100 % de libros y autores automatizado: altas → texto → foto → clasificación sin intervención.
+
 ## Peticiones de David (01-02/12): estado de cada una
 
 Prioridad (02/12 12:52): libros recomendados y autores al 100 %; editoriales al final.
@@ -129,3 +145,48 @@ Antes de cada una: `carga_en_curso.py`, leer los revisores y comprobar que queda
   - medir el tráfico que llega desde las IA: CTR de búsqueda generativa en Search Console (desde el 01/12) y AI Performance en Bing.
 - [ ] Groq: David inicia sesión en console.groq.com (Edge 9261) para crear la clave. Gemini ya tiene clave gratuita; ningún workflow la usa todavía.
 
+
+## 03/12 mañana (resumen pedido por David)
+
+- [ ] **David:** App reparadora → Permissions → Actions: Read and write (sin esto la descongelación no cierra).
+- [x] Edge 9224 colgado (puerto abierto, /json/version sin respuesta) + sesión caducada: rearrancado y sesión copiada del 9261 (41 cookies). Lotes apartados esta noche: revisar que se reintenten.
+- [x] Edge 9261 se había cerrado solo: rearrancado con perfil .edge-gpt-9261.
+- [ ] Rondas GPT x5 (scratchpad rondas/): actions, sesion, revisores, ramas → aplicar con PR.
+- [ ] Quitar el job «Espera a la carga» del merge gate (ocupa runner hasta 330 min; redundante con etiqueta). Decisión mía errónea.
+- [ ] Cancelados 40 % por update-branch + cancel-in-progress: merge queue o serie sin cancelar.
+- [ ] Watchdog de Edge colgado en bucle.py (json/version con timeout → matar y rearrancar) y sesión viva por /api/auth/session, no por cookie.
+- [x] #1720 rehecha sobre main y subida (a39640d719a).
+- [ ] Fusionar en serie: 1746, 1745, 1747, 1749, 1748, 1720, 1634, 1724, 1717, 1716. Conflictos 1726/1728 (tras ronda actions), 1702.
+- [x] Ramas remotas 350 → 140 (64 con PR cerrada/fusionada + 148 sin PR anteriores al 26/11; SHA guardados en el informe del 03/12).
+- [x] 10 worktrees fusionados quitados (+8 GB; disco 96 %).
+- [ ] 100 ramas automation/* sin política de caducidad → ronda «ramas».
+- [ ] (03/12 10:20) #1702 vs #1751: al fusionar la segunda, `refreshed_catalogue` (reading-texts.py) debe usar `catalogue_store.from_git` y comparar el id del árbol `origin/main:data/reading-catalogue` (no el blob JSON).
+- [ ] (03/12) Bucle libros 141876 corre el código viejo (60bd82ab): el arreglo de relectura (#1751) entra al reiniciar el bucle a las 00:05.
+
+## Peticiones de David (03/12 10:50): orden de trabajo
+
+Regla: empezar una, terminarla y seguir con la siguiente. Todo gratuito; decido yo, con consulta a GPT, sin esperar a David.
+
+- [x] Organización: GPT (ronda org) dice NO trasladar aún; Merge Queue duplica la CI (futuro r3). Antes, quitar las causas de saturación (#1724 fusionada 03/12).
+- [ ] 10 rondas GPT sobre problemas futuros evitables ya, con repos y casos reales verificados.
+- [ ] Fotos de autor: #1752 (créditos a página aparte) en cola; #1753 (enriquecimiento como fase de la carga + foto de respaldo de Wikipedia filtrada por apellido) con dry_run 47085873708 en cola.
+- [ ] Libros mal clasificados: el clasificador aceptó 0 del 01/12 al 03/12 (playwright ausente en wt-textos-bucle). #1754 + NODE_PATH en bucle.py local; tarea relanzada 03/12 ~11:50. Comprobar metricas.jsonl con aceptados > 0.
+- [ ] Formato y UX de fichas de libro y páginas de autor: mejoras sutiles de lectura.
+- [ ] SEO y recomendación por IA: aplicar lo investigado (r13) a textos, datos estructurados, llms.txt e IndexNow.
+- [ ] Monetización: lista de lo investigado (r13/r17) y lo que se integra ya.
+- [ ] Cuellos de botella de Actions: más rondas y medidas.
+- [ ] Fichas de autor: optimización de `pending` (#1751): la equivalencia no concluye (nuevo 0,1 s; main pasa del plazo con N=60). Comparar con N=10 o dejarlo.
+- [x] (03/12: YA CUBIERTO — build-reading-catalogue.py render_outputs exige sin huérfanas; drop_orphan_pages solo quita páginas que no están en HEAD) P0 (futuro r2): guarda en PR contra desaparición masiva de libros publicados frente a main (hoy solo ::warning:: en refresh-reading-catalogue.py:712); contemplar renombrados a→b y retirados.
+- [ ] Decirle a David dónde registrarse (Gemini, Groq, Healthchecks, Bing...) y las vías legítimas de estrellas (no hay intercambios: incumplen las normas de GitHub).
+
+- [x] 03/12 Crédito «Foto: xxx · CC» fuera del retrato → nota al pie + ImageObject JSON-LD: PR #1756 (encolar tras Codex)
+- [ ] #1634: hallazgos Codex del 28/11 resueltos en 40ba9fb; re-review pedido; reencolar
+- [x] 03/12 DECISIÓN organización: NO trasladar web-escritor. Medido: desde 02/12 web-escritor >1000 runs, resto de repos de la cuenta 1. Org gratuita = mismo tope de 20 jobs; nadie compite; el traslado rompe Apps/conectores y apagó CodeQL en automatizasinhumo.
+- [ ] Tamaño 3,5 GB: dejar de versionar HTML generado (build en Actions → artefacto/Workers Static Assets, #1623). Primero `git count-objects -vH` + `git filter-repo --analyze` en clon aparte; plan en .ci antes de tocar main (ronda GPT futuro r1 P0-3).
+- [x] Actions: concurrencia cancel-in-progress — comprobado 03/12: los 76 flujos de PR ya la tienen.
+- [x] 03/12 12:10 Clasificador: causa real del 0 aceptados = Edge 9262 con extensiones (Keepa) → /json/version responde pero connectOverCDP cuelga 45 s. bucle.py local: Edge con --disable-extensions y cdp_vivo = Playwright se engancha. Consultando de nuevo 12:15. Confirmar aceptados>0 en metricas.jsonl de la noche.
+- [ ] Merge Queue: solo en repo público de ORGANIZACIÓN (futuro r3, docs GitHub). Revisitar el traslado cuando los jobs por PR bajen (con cola se duplican). No antes.
+- [ ] (futuro r2 P0) ISBN normalizados/validados; no sobrescribir con vacío; importación idempotente con hash; bloqueo de borrados masivos (ya anotado arriba).
+- [ ] (futuro r3 P0) Medir cola/duración/consumo de jobs; consolidar checks obligatorios; menos checkouts y matrices.
+- [ ] (futuro r5 P0) Search Console: medir indexación por cohortes (API inspección 2.000/día; necesita cuenta de servicio → David). Control editorial antes de indexar fichas escasas; duplicados obra/edición; sitemaps troceados con lastmod real.
+- [ ] (futuro r4) salió duplicada de r2: repetir la ronda de hosting/escala.
