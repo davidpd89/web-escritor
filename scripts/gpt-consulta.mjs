@@ -75,11 +75,33 @@ if ((await box.innerText().catch(() => '')).trim() && !(await ocupados.count()))
 const recorte = (t) => t.split('ChatGPT dijo:').length - 1 > previas ? t.slice(t.lastIndexOf('ChatGPT dijo:')) : '';
 // Espera real: la respuesta tras el último «ChatGPT dijo:» debe existir y no crecer durante 40 s (máx. 25 min).
 const ultima = async () => { let t = ''; try { t = await page.locator('main').last().innerText({timeout: 60000}); } catch (e) { return prev; } return recorte(t).replace(/ChatGPT puede cometer errores[\s\S]*$/, ''); };
-let prev = '', estable = 0;
+let prev = '', estable = 0, reintentos = 0, recargas = 0;
+// ChatGPT corta a veces la respuesta con «Error en la secuencia de mensajes» y un botón «Reintentar» (03/12):
+// sin pulsarlo, el bucle esperaba 25 min a una respuesta que ya no llega. Se pulsa hasta 2 veces y luego se falla rápido.
+const reintentar = page.locator('main').getByRole('button', {name: /^(Reintentar|Retry|Volver a intentarlo|Try again)$/});
 for (let i = 0; i < 300; i++) {
   await page.waitForTimeout(5000);
-  const cur = await ultima();
   const ocupado = await ocupados.count();
+  if (!ocupado && await reintentar.count()) {
+    if (++reintentos > 2) { console.error('ChatGPT devuelve error tras 2 reintentos', page.url()); await cerrar(5); }
+    console.error(`error de ChatGPT: reintento ${reintentos}`);
+    await reintentar.last().click({timeout: 15000}).catch(() => {});
+    estable = 0; prev = '';
+    await page.waitForTimeout(8000);
+    continue;
+  }
+  // «Conexión interrumpida. Esperando la respuesta completa» (03/12): el servidor acaba la respuesta, pero la pestaña
+  // no la recibe hasta recargar; sin esto esperaba 25 min y salía «sin respuesta completa» con la respuesta hecha.
+  const pagina = await page.locator('main').last().innerText({timeout: 30000}).catch(() => '');
+  if (/Conexión interrumpida|Connection interrupted|Esperando la respuesta completa|Waiting for the full response/i.test(pagina.slice(-600))) {
+    if (++recargas > 3) { console.error('conexión interrumpida tras 3 recargas', page.url()); await cerrar(5); }
+    console.error(`conexión interrumpida: recarga ${recargas}`);
+    await page.reload({timeout: 90000}).catch(() => {});
+    estable = 0; prev = '';
+    await page.waitForTimeout(15000);
+    continue;
+  }
+  const cur = await ultima();
   const pensando = /Pensando|Thinking|Buscando|Searching|Razonando/.test(cur.slice(0, 400)) && cur.length < 3000;
   // Una respuesta corta también vale si el JSON ya está cerrado (--lote 1 o el último libro; Codex #1599).
   const completa = cur.length > 1500 || /"(?:libros|issues)"[\s\S]*\]\s*\}/.test(cur);
