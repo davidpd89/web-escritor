@@ -16,6 +16,17 @@ from unittest.mock import MagicMock, patch
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from test_reading_branch_retry import refresh  # noqa: E402
 
+
+def duerme_refresh(sleep):
+    """Sustituye solo el `time` que ve refresh. Parchear time.sleep global capturaba también el sondeo de
+    subprocess.wait(timeout) en Linux (0.001, 0.002... 0.05) y el recuento de esperas fallaba solo en CI."""
+    import time
+    import types
+    propio = types.SimpleNamespace(**{n: getattr(time, n) for n in dir(time) if not n.startswith('__')})
+    propio.sleep = sleep
+    return patch.object(refresh, 'time', propio)
+
+
 SAVED = refresh.CHECKPOINT_PREFIX + '2026-11-25-1'
 REPORT = {'new_books': ['isbn-1'], 'updated_books': [], 'stats': {}}
 
@@ -121,7 +132,7 @@ class ErrorDeRedSuelto(unittest.TestCase):
             repo = Repo(tmp)
             repo.main_moves({'otro.txt': 'x\n'})
             with patch.object(refresh.subprocess, 'run', side_effect=run), \
-                    patch.object(refresh.time, 'sleep', side_effect=esperas.append):
+                    duerme_refresh(esperas.append):
                 self.assertEqual(refresh.follow_main(root=repo.work), repo.git('rev-parse', 'origin/main'))
                 self.assertEqual(refresh.checkpoints(root=repo.work), [])
         self.assertEqual(fallos, {'fetch': 0, 'ls-remote': 0})
@@ -149,10 +160,10 @@ class ErrorDeRedSuelto(unittest.TestCase):
 
     def test_un_error_local_no_se_repite(self):
         import subprocess
-        with tempfile.TemporaryDirectory() as tmp, patch.object(refresh.time, 'sleep') as dormir:
+        with tempfile.TemporaryDirectory() as tmp, duerme_refresh(MagicMock()) as propio:
             with self.assertRaises(subprocess.CalledProcessError):
                 refresh.git('rev-parse', 'HEAD', root=Path(tmp))
-            dormir.assert_not_called()
+            propio.sleep.assert_not_called()
 
 
 if __name__ == '__main__':
