@@ -84,9 +84,9 @@ def anotar(firmas, entorno):
         pass
 
 
-def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=print):
-    """('en_curso' si se agota ESPERA_MIN, o el estado final, run). None si no hay forma de saberlo."""
-    limite = reloj() + ESPERA_MIN * 60
+def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=print, espera_min=ESPERA_MIN):
+    """('en_curso' si se agota espera_min, o el estado final, run). None si no hay forma de saberlo."""
+    limite = reloj() + espera_min * 60
     while True:
         try:
             runs = consulta()
@@ -101,7 +101,7 @@ def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=
                          f'{str(ultima.get("headSha", ""))[:10]} está sin comprobar.')
             return situacion, run
         if reloj() >= limite:
-            imprimir(f'::warning::{FLUJO} sigue en curso tras {ESPERA_MIN} min (run {run.get("databaseId")}): la carga sigue.')
+            imprimir(f'::warning::{FLUJO} sigue en curso tras {espera_min} min (run {run.get("databaseId")}): la carga sigue.')
             return situacion, run
         imprimir(f'{FLUJO} en curso (run {run.get("databaseId")}): espero {CADA_S}s.')
         dormir(CADA_S)
@@ -112,7 +112,10 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
     """0 si la carga puede seguir; 1 si main falla de verdad en su HEAD (con la firma anotada)."""
     entorno = os.environ if entorno is None else entorno
     existe = existe or (lambda f: Path(f).is_file())
-    final = esperar(consulta, dormir, reloj, imprimir)
+    # r29 (02/12): el job `contratos` ya esperó hasta ESPERA_MIN fuera del presupuesto; esperar otra vez aquí restaba
+    # hasta 45 min más a la carga. Con esa espera hecha, una sola consulta: si sigue en curso, la carga sigue.
+    ya_esperado = entorno.get('MAIN_VERDE_YA_ESPERADO') == 'true'
+    final = esperar(consulta, dormir, reloj, imprimir, espera_min=0 if ya_esperado else ESPERA_MIN)
     if final is None or final[0] == 'en_curso':
         return 0
     situacion, run = final

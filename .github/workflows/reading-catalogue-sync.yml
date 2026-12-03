@@ -37,6 +37,12 @@ on:
 permissions:
   contents: read
 
+# r31 (02/12): un git colgado (red lenta de GitHub) no se come el límite del job; falla rápido y lo recoge el reintento.
+env:
+  GIT_TERMINAL_PROMPT: '0'
+  GIT_HTTP_LOW_SPEED_LIMIT: '1000'
+  GIT_HTTP_LOW_SPEED_TIME: '120'
+
 jobs:
   clock:
     runs-on: ubuntu-latest
@@ -169,6 +175,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
+          # El job `contratos` ya esperó (r29): aquí una sola consulta, sin restar otros 45 min a la carga.
+          MAIN_VERDE_YA_ESPERADO: ${{ needs.contratos.result == 'success' || needs.contratos.result == 'failure' }}
         run: python scripts/main_verde.py
       - name: Restore public editorial response cache
         if: inputs.dry_run || steps.libro.outputs.cargar == 'true'

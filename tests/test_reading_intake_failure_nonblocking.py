@@ -209,7 +209,10 @@ class IntakeFailure(unittest.TestCase):
             self.assertTrue((root / 'assets/reading-covers/alta.webp').exists())
             self.assertTrue((root / 'assets/reading-covers/vieja.webp').exists())
             self.assertFalse((root / 'assets/reading-covers/precio.webp').exists())
-            calls.save.assert_called_once()
+            # r29: las altas se guardan antes de precios y el guardado final reescribe esa misma rama.
+            self.assertEqual(calls.mock_calls[0][0], 'save')
+            self.assertEqual(calls.save.call_count, 2)
+            self.assertEqual(calls.save.call_args.kwargs['branch'], calls.save.return_value)
             calls.guardar.assert_called_once()
             self.assertEqual(calls.assemble.call_args.args[0]['new_books'], ['alta'])
             self.assertFalse(calls.assemble.call_args.kwargs['changed'])
