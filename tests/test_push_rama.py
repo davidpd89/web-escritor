@@ -37,7 +37,7 @@ class PushRamaTest(unittest.TestCase):
         git(base, 'init', '-q', '--bare', '-b', 'main', str(self.remoto))
         hook = self.remoto / 'hooks' / 'pre-receive'
         hook.write_text(HOOK, encoding='utf-8', newline='\n')
-        os.chmod(hook, 0o755)
+        os.chmod(hook, 0o700)  # solo el dueño: lo ejecuta git como el mismo usuario
         git(base, 'clone', '-q', str(self.remoto), str(self.otro))
         self.identidad(self.otro)
         git(self.otro, 'switch', '-q', '-c', 'main')
