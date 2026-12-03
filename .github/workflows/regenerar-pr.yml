@@ -1,0 +1,104 @@
+name: Regenerar artefactos de una PR
+
+# Una PR que toca builders o assets versionados queda roja en content-indexes («?v=N was not bumped»,
+# «Catálogo desactualizado») hasta que alguien regenera miles de páginas; los worktrees parciales no pueden
+# (#1752, #1766). Esto lo hace en la rama de la PR: sube `?v=N` (scripts/regenerar_pr.py), rebasa sobre main
+# regenerando lo generado (scripts/rebase-regenerando.py, que acaba con los --check de los builders) y empuja
+# con la App, para que el push dispare la CI de la PR. Si algo sigue fallando, no empuja nada.
+on:
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Número de la PR
+        required: true
+      rederivar_catalogo:
+        description: El cambio de la PR en data/reading-catalogue.json sale solo de repair_classification
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: regenerar-pr-${{ inputs.pr }}
+  cancel-in-progress: false
+
+jobs:
+  regenerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Rama de la PR
+        id: pr
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          PR: ${{ inputs.pr }}
+        run: |
+          datos="$(gh pr view "$PR" --json headRefName,isCrossRepository,state -q '[.headRefName, .isCrossRepository, .state] | @tsv')"
+          IFS=$'\t' read -r rama ajena estado <<< "$datos"
+          if [ "$estado" != OPEN ] || [ "$ajena" != false ]; then echo "::error::PR $PR: $estado, ajena=$ajena"; exit 1; fi
+          echo "rama=$rama" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.pr.outputs.rama }}
+          filter: blob:none
+          fetch-depth: 0
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+      - name: Fijar el commit revisado
+        id: base
+        run: |
+          # Lease del push: el SHA que se ha regenerado, no origin/<rama> tras el fetch del rebase, que avanzaría con
+          # un push ajeno y lo pisaría (Codex #1768).
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          # La herramienta sale de la revisión del workflow (main): una rama anterior a ella no la tiene.
+          mkdir -p "$RUNNER_TEMP/herramientas"
+          git show "$GITHUB_SHA:scripts/regenerar_pr.py" > "$RUNNER_TEMP/herramientas/regenerar_pr.py"
+          git show "$GITHUB_SHA:scripts/requirements.lock" > "$RUNNER_TEMP/herramientas/requirements.lock"
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Dependencias de los builders y de Pagefind
+        run: |
+          # Solo ruedas con hash y sin scripts de npm (Sonar S8541/S6505/S8544): requirements.lock sale de
+          # requirements.txt con `uv pip compile --generate-hashes` (tests/test_requirements_lock.py los mantiene a la par).
+          python -m pip install --only-binary :all: --require-hashes --requirement "$RUNNER_TEMP/herramientas/requirements.lock"
+          npm ci --ignore-scripts
+      - name: Subir versión de assets cambiados
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python "$RUNNER_TEMP/herramientas/regenerar_pr.py" --raiz .
+          if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+            git commit -qam 'Subir versión de assets cambiados'
+          fi
+      - name: Rebase sobre main y regenerar
+        env:
+          REDERIVAR: ${{ inputs.rederivar_catalogo }}
+        run: |
+          extra=()
+          if [ "$REDERIVAR" = true ]; then extra=(--rederivar-catalogo); fi
+          python scripts/rebase-regenerando.py "${extra[@]}"
+      - name: Empujar a la rama de la PR
+        env:
+          RAMA: ${{ steps.pr.outputs.rama }}
+          SHA: ${{ steps.base.outputs.sha }}
+          REPO: ${{ github.repository }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
+        run: |
+          # Con la App: un push con GITHUB_TOKEN no dispara la CI de la PR y la dejaría sin checks.
+          token="$(node scripts/app_token.mjs)"
+          echo "::add-mask::$token"
+          if [ "$(git rev-parse HEAD)" = "$SHA" ]; then echo 'Nada que empujar'; exit 0; fi
+          # La cabecera de GITHUB_TOKEN que deja checkout (la usó el fetch del rebase) ganaría a la de la URL.
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git push --force-with-lease="$RAMA:$SHA" "https://x-access-token:${token}@github.com/${REPO}.git" "HEAD:refs/heads/$RAMA"
