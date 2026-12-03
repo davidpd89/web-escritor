@@ -69,7 +69,7 @@ def restore(base, head):
     hecha a mano). Una retirada legítima no se pierde: la cuarentena y los vetados retiran pasando a borrador."""
     gone = shrink(base, head)[0]
     before = published(base)
-    head['libros'].extend(json.loads(json.dumps(before[i])) for i in gone)
+    head.setdefault('libros', []).extend(json.loads(json.dumps(before[i])) for i in gone)
     return gone
 
 
@@ -113,7 +113,7 @@ def tree_catalogue():
 
 
 def _git(*args):
-    r = subprocess.run(['git', *args], capture_output=True)
+    r = subprocess.run(['git', *args], capture_output=True, check=False)
     return r.stdout.decode('utf-8') if r.returncode == 0 else None
 
 
