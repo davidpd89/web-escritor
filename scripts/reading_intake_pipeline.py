@@ -39,6 +39,8 @@ from reading_titles import proper_words, tidy_title
 from urllib.parse import urlsplit
 from reading_author_wikipedia import WikipediaSummaries, fill_missing_bios
 
+MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
+
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('catalogue_builder', ROOT / 'scripts/build-reading-catalogue.py')
 builder = importlib.util.module_from_spec(spec)
@@ -226,7 +228,11 @@ def make_book(record, publisher, tag, today, cover, dimensions):
     if subject:
         description += f' La editorial la incluye en {subject.lower()}.'
     published = record['fecha_publicacion_edicion']
-    description += f' Publicación editorial: {published}.'
+    try:  # fecha legible en la página: «18 de julio de 2023», no «2023-07-18»
+        d = date.fromisoformat(published)
+        description += f' Publicación editorial: {d.day} de {MESES[d.month - 1]} de {d.year}.'
+    except (TypeError, ValueError):
+        description += f' Publicación editorial: {published}.'
     book = {
         'id': 'isbn-' + ident, 'slug': slug(clean_title(record['titulo'])) + '-' + ident,
         'titulo': clean_title(record['titulo']), 'autores': record['autores'], 'estado': 'publicado',

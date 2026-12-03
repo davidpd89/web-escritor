@@ -108,5 +108,13 @@ class CardContractTest(unittest.TestCase):
         incumplen('ficha publicada conforme al contrato de la tarjeta', fallos)
 
 
+
+class HumanDatesTest(unittest.TestCase):
+    def test_iso_dates_in_the_description_read_as_spanish_long_dates(self):
+        # 2240 libros guardaban «Publicación editorial: 2023-07-18» (03/12)
+        self.assertEqual(m.human_dates('Publicación editorial: 2023-07-18.'), 'Publicación editorial: 18 de julio de 2023.')
+        self.assertEqual(m.human_dates('ISBN 9788499-2023-99-99'), 'ISBN 9788499-2023-99-99')  # no es fecha
+
+
 if __name__ == '__main__':
     unittest.main()

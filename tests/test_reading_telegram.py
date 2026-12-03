@@ -373,6 +373,9 @@ class ReadingTelegramTests(unittest.TestCase):
                 "en tapa dura. Consta de 536 páginas. Publicación editorial: 2026-11-10."}
         self.assertEqual(edition_note(book), "Edición de Ediciones B en castellano, en tapa dura. Consta de 536 páginas.")
         self.assertEqual(edition_note({"titulo": "X", "autores": []}), "")
+        # la carga escribe ya la fecha larga (03/12): también se quita
+        book["descripcion_breve"] = book["descripcion_breve"].replace("2026-11-10", "10 de noviembre de 2026")
+        self.assertEqual(edition_note(book), "Edición de Ediciones B en castellano, en tapa dura. Consta de 536 páginas.")
 
     def test_discord_channel_requires_a_real_webhook(self):
         self.config["channels"] = [
