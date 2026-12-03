@@ -23,7 +23,9 @@ jobs:
   espera:
     name: Espera a la carga
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    # Ya no espera: con carga en marcha falla en segundos y el segador la relanza al acabar (antes ocupaba un runner
+    # hasta 330 min por PR y con 15 PR abiertas dejaba 5 huecos de Actions para todo lo demás).
+    timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -31,8 +33,9 @@ jobs:
           filter: blob:none
           sparse-checkout: scripts
 
-      # Congelación de main: una PR ajena a la carga espera aquí (sin gastar CI) mientras haya una carga de libros o un
-      # refresco del radar en marcha. Falla abierta y con tope; exentas: automation/, revision/ y la etiqueta sin-congelar.
+      # Congelación de main: una PR ajena a la carga cae aquí mientras haya una carga de libros o un refresco del radar
+      # en marcha; reading-catalogue-reaper.yml la relanza al acabar. Si no puede mirar, abre; exentas: automation/,
+      # revision/ y la etiqueta sin-congelar.
       - name: Esperar a que acabe la carga
         if: github.event_name == 'pull_request'
         env:
