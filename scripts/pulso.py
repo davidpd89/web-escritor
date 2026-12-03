@@ -75,11 +75,18 @@ def chequear_log(c, t, previo):
     ruta = Path(os.path.expandvars(c['ruta']))
     if not ruta.exists():
         return False, f'no existe {ruta}', previo
-    cuenta = len(re.findall(c['patron'], ruta.read_text(encoding='utf-8', errors='replace'), re.M))
+    texto = ruta.read_text(encoding='utf-8', errors='replace')
+    progresos = list(re.finditer(c['patron'], texto, re.M))
+    cuenta = len(progresos)
     antes, desde = previo.get('cuenta'), _fecha(previo.get('desde')) or t
     if antes is None or cuenta != antes:
         desde = t  # crece (o rotó): hay progreso desde ahora
     nuevo = {'cuenta': cuenta, 'desde': desde.isoformat()}
+    # Parada deliberada (p. ej. guardia «run desactivado» del bucle de Amazon): si lo último que dice el registro es
+    # la pausa, no es una caída. Vuelve a vigilarse en cuanto aparezca progreso después de la pausa.
+    pausas = list(re.finditer(c['pausa'], texto, re.M)) if c.get('pausa') else []
+    if pausas and (not progresos or pausas[-1].start() > progresos[-1].start()):
+        return True, f'parada deliberada: {pausas[-1].group(0)[:80]}', nuevo
     escrito = dt.datetime.fromtimestamp(ruta.stat().st_mtime, dt.timezone.utc)
     max_h = c.get('max_horas', 26)
     if horas(escrito, t) > max_h:

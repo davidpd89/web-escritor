@@ -59,6 +59,7 @@
   {
    "nombre": "progreso amazon",
    "ruta": "C:/GIT/wt-amazon-audit/.local/reading-amazon-audit/bucle.log",
+   "pausa": "^run desactivado:.*",
    "patron": "^isbn-\\d+: ok",
    "max_horas": 30
   },
