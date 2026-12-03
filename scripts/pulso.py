@@ -46,18 +46,6 @@ PAUSAS = {
 RAICES_LOG = tuple(os.path.realpath(r) for r in (Path(ROOT.anchor) / 'GIT', ROOT, tempfile.gettempdir()))
 
 
-def ruta_log(raw):
-    """La ruta real del registro si está dentro de RAICES_LOG; si no, None."""
-    real = os.path.realpath(os.path.expandvars(raw))
-    for raiz in RAICES_LOG:
-        try:
-            if os.path.commonpath([raiz, real]) == raiz:
-                return real
-        except ValueError:  # otra unidad en Windows
-            continue
-    return None
-
-
 def ahora():
     return dt.datetime.now(dt.timezone.utc)
 
@@ -104,13 +92,14 @@ def chequear_log(c, t, previo):
     patron, pausa = PATRONES.get(c['patron']), PAUSAS.get(c['pausa']) if c.get('pausa') else None
     if patron is None or (c.get('pausa') and pausa is None):
         return False, f"patrón desconocido: {c['patron']!r}/{c.get('pausa')!r} (ver PATRONES y PAUSAS)", previo
-    real = ruta_log(c['ruta'])
-    if real is None:
+    # La ruta viene de config/pulso.json: solo registros bajo RAICES_LOG (Sonar S2083/S6549 la ve en la misma función).
+    real = os.path.realpath(os.path.expandvars(c['ruta']))
+    if not any(real.startswith(raiz.rstrip(os.sep) + os.sep) for raiz in RAICES_LOG):
         return False, f"ruta fuera de las raíces permitidas: {c['ruta']}", previo
-    ruta = Path(real)
-    if not ruta.exists():
-        return False, f'no existe {ruta}', previo
-    texto = ruta.read_text(encoding='utf-8', errors='replace')
+    if not os.path.exists(real):
+        return False, f'no existe {real}', previo
+    with open(real, encoding='utf-8', errors='replace') as fh:
+        texto = fh.read()
     progresos = list(re.finditer(patron, texto, re.M))
     cuenta = len(progresos)
     antes, desde = previo.get('cuenta'), _fecha(previo.get('desde')) or t
@@ -122,7 +111,7 @@ def chequear_log(c, t, previo):
     pausas = list(re.finditer(pausa, texto, re.M)) if pausa else []
     if pausas and (not progresos or pausas[-1].start() > progresos[-1].start()):
         return True, f'parada deliberada: {pausas[-1].group(0)[:80]}', nuevo
-    escrito = dt.datetime.fromtimestamp(ruta.stat().st_mtime, dt.timezone.utc)
+    escrito = dt.datetime.fromtimestamp(os.path.getmtime(real), dt.timezone.utc)
     max_h = c.get('max_horas', 26)
     if horas(escrito, t) > max_h:
         return False, f'el registro no se escribe desde hace {horas(escrito, t):.0f} h', nuevo
