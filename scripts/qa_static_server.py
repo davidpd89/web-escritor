@@ -86,6 +86,11 @@ def _get(url: str, *, abrir=urllib.request.urlopen, dormir=time.sleep, reloj=tim
         intento += 1
 
 
+def _clones() -> list[Path]:
+    """Directorios con los almacenes clonados (QA_COVERS_DIRS, separados por os.pathsep); vacío si no hay."""
+    return [Path(p) for p in os.environ.get('QA_COVERS_DIRS', '').split(os.pathsep) if p.strip()]
+
+
 def store_file(path: str, served: Path, root: Path = cover_store.ROOT, *, get=_get) -> Path | None:
     """Copia en caché de una portada del almacén que no está en `served`; None si no es del almacén.
 
@@ -97,6 +102,9 @@ def store_file(path: str, served: Path, root: Path = cover_store.ROOT, *, get=_g
         return None
     if (served / 'assets/reading-covers' / name).is_file():
         return None
+    for clon in _clones():  # copias de los almacenes (scripts/qa_portadas_clonar.py): sin red ni 429
+        if (clon / name).is_file():
+            return clon / name
     cached = CACHE / name
     if cached.is_file():
         return cached

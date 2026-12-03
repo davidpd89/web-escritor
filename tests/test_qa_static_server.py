@@ -36,6 +36,17 @@ class StoreBytes(unittest.TestCase):
             self.assertEqual(server.store_bytes('/assets/reading-covers/isbn-1.webp', self.served, self.root, get=self.get), b'IMG')
         self.assertEqual(self.urls, ['https://example.github.io/portadas/isbn-1.webp'])
 
+    def test_almacen_clonado_se_sirve_sin_red(self):
+        # 03/12: esperar el Retry-After de Pages agotaba los 30 s de page.goto; con el clon no hay petición a Pages
+        clon = self.root / 'clon'
+        clon.mkdir()
+        (clon / 'isbn-1.webp').write_bytes(b'CLON')
+        import os
+        import unittest.mock
+        with unittest.mock.patch.dict(os.environ, {'QA_COVERS_DIRS': os.pathsep.join([str(self.root / 'nada'), str(clon)])}):
+            self.assertEqual(server.store_bytes('/assets/reading-covers/isbn-1.webp', self.served, self.root, get=self.get), b'CLON')
+        self.assertEqual(self.urls, [])
+
     def test_disco_y_ajenas_no_pasan_por_el_almacen(self):
         (self.served / 'assets/reading-covers/isbn-1.webp').write_bytes(b'LOCAL')
         self.assertIsNone(server.store_bytes('/assets/reading-covers/isbn-1.webp', self.served, self.root, get=self.get))
@@ -204,6 +215,16 @@ class Workflows(unittest.TestCase):
                     if 'actions/portadas-qa' in str(paso.get('uses', '')) and 'matrix.' not in str((paso.get('with') or {}).get('parte', '')):
                         falta.append(f'{wf.name}:{nombre}')
         self.assertEqual(falta, [], 'pasar `with: parte: ${{ matrix.<eje> }}` a portadas-qa en los jobs con matriz')
+
+    def test_la_accion_clona_los_almacenes_antes_de_la_cache(self):
+        import yaml
+        accion = yaml.safe_load((ROOT / '.github/actions/portadas-qa/action.yml').read_text(encoding='utf-8'))
+        pasos = [str(p.get('run', '')) + str(p.get('uses', '')) for p in accion['runs']['steps']]
+        clon = next((i for i, p in enumerate(pasos) if 'qa_portadas_clonar.py' in p), None)
+        cache = next((i for i, p in enumerate(pasos) if 'actions/cache' in p), None)
+        self.assertIsNotNone(clon, 'falta el paso de clonado')
+        self.assertIsNotNone(cache, 'falta el paso de caché')
+        self.assertLess(clon, cache)
 
     def test_ningun_workflow_usa_http_server_plano(self):
         plain = re.compile(r'python3? -m http\.server')
