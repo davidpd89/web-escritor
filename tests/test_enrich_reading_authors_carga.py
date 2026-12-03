@@ -120,6 +120,20 @@ class FotoDeRespaldo(unittest.TestCase):
         get_json.assert_not_called()
         photo_file.assert_called_once_with('File:Eva.jpg', 'nueva', ROOT)
 
+    def test_lead_image_must_name_the_author_and_not_be_a_grave(self):
+        # Casos reales de la sonda del 03/12 (imagen principal de Wikipedia de autores sin P18).
+        casos = {('Kishimoto', 'Manga_bookshop_in_Hanoi,_Vietnam.jpg'): False,
+                 ('Juan Muñoz', 'Cruz_y_Raya.jpg'): False,
+                 ('J. G. Ballard', 'Grave_of_J._G._Ballard_in_Kensal_Green_Cemetery.jpg'): False,
+                 ('Ben Lerner', 'Ben-lerner1_(cropped).JPG'): True,
+                 ('Patricia García-Rojo', 'Patricia_García-Rojo.jpg'): True,
+                 ('Eric Hobsbawm', 'Eminent_Historian_Professor_Eric_Hobsbawm_at_the_interactive_session.jpg'): True}
+        for (nombre, fichero), esperado in casos.items():
+            with self.subTest(nombre):
+                entidad = human('Q9', nombre, sitelinks={'eswiki': {'title': nombre}})
+                with patch.object(enrich, 'get_json', return_value={'query': {'pages': [{'pageimage': fichero}]}}),                      patch.object(enrich.time, 'sleep'),                      patch.object(enrich, 'photo_file', return_value={'url': 'u'}):
+                    self.assertEqual(enrich.photo(entidad, 'x', ROOT) is not None, esperado)
+
 
 if __name__ == '__main__':
     unittest.main()

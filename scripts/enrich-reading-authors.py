@@ -58,7 +58,8 @@ PHOTO_WIDTH = 320
 PHOTO_SEARCH = 2
 RECHECK_DAYS = 60  # un autor que Wikidata no conocía se vuelve a buscar pasado este plazo
 WIKIS = ('es', 'en', 'ca', 'gl', 'eu', 'fr', 'it', 'de', 'pt')
-NOT_PORTRAIT = re.compile(r'(firma|signature|signatur|autograph|logo|escudo|coat[ _]of[ _]arms|\.svg$|\.pdf$|\.djvu$)', re.I)
+NOT_PORTRAIT = re.compile(r'(firma|signature|signatur|autograph|logo|escudo|coat[ _]of[ _]arms|grave|tumba|cemetery|cementerio|'
+                          r'statue|estatua|monument|placa|plaque|\.svg$|\.pdf$|\.djvu$)', re.I)
 
 
 def norm(text: str) -> str:
@@ -210,11 +211,23 @@ def lead_images(entity: dict) -> list[str]:
 def photo(entity: dict, slug: str, root: Path) -> dict | None:
     """P18 y, si falta o no vale (licencia, firma, escudo), la imagen principal libre de su Wikipedia."""
     p18 = [v for v in values(entity, 'P18') if isinstance(v, str)][:1]
-    for source in (lambda: p18, lambda: [n for n in lead_images(entity) if n not in p18]):
+    sources = (lambda: p18, lambda: [n for n in lead_images(entity) if n not in p18])
+    for source in sources:
         for name in source():
-            if not NOT_PORTRAIT.search(name) and (found := photo_file('File:' + name, slug, root)):
+            if NOT_PORTRAIT.search(name) or (source is not sources[0] and not names_author(name, entity)):
+                continue
+            if found := photo_file('File:' + name, slug, root):
                 return found
     return None
+
+
+def names_author(filename: str, entity: dict) -> bool:
+    """La imagen principal de un artículo puede ser su tumba, una portada o una librería (sonda del 03/12:
+    Kishimoto -> librería de manga, Juan Muñoz -> una revista): solo vale si el fichero nombra el apellido."""
+    plain = norm(filename)
+    surnames = {norm(label['value']).split()[-1] for label in (entity.get('labels') or {}).values()
+                if norm(label.get('value', '')).split()}
+    return any(len(s) >= 3 and s in plain for s in surnames)
 
 
 def photo_file(title: str, slug: str, root: Path) -> dict | None:
