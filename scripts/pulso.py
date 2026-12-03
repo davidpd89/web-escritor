@@ -228,6 +228,9 @@ def main(argv=None):
     tmp.write_text(json.dumps({**nuevo, '_logs': logs}, ensure_ascii=False, indent=1), encoding='utf-8')
     tmp.replace(ruta_estado)
     url = os.environ.get('HEALTHCHECKS_PULSO_URL')
+    if url and not url.startswith('https://'):  # DeepSource: urlopen también abre file:// y ftp://
+        print('HEALTHCHECKS_PULSO_URL no es https://: se ignora', file=sys.stderr)
+        url = None
     if url:  # dead man's switch externo: si deja de llegar, healthchecks.io avisa (PC apagado o pulso roto)
         mal = sum(1 for b, _ in resultados.values() if b is False)
         try:

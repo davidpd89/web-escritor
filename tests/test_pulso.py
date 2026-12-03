@@ -179,5 +179,16 @@ class Main(unittest.TestCase):
         self.assertFalse(estado['wf']['bien'])
 
 
+    def test_healthchecks_url_that_is_not_https_is_never_opened(self):
+        # DeepSource (03/12): urlopen abre también file:// o ftp://; la URL viene del entorno
+        d = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        cfg = d / 'c.json'
+        cfg.write_text(json.dumps({'comprobaciones': []}), encoding='utf-8')
+        abiertas = []
+        with unittest.mock.patch.object(pulso, 'ESTADO_DIR', d),                 unittest.mock.patch.object(pulso.urllib.request, 'urlopen', lambda u, **_: abiertas.append(u)),                 unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': 'file:///etc/passwd'}):
+            self.assertEqual(pulso.main(['--config', str(cfg)]), 0)
+        self.assertEqual(abiertas, [])
+
+
 if __name__ == '__main__':
     unittest.main()
