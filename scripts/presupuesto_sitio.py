@@ -23,6 +23,7 @@ repone el DNS, el plan dice «primario» pero Pages sirve el dominio, y la carga
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -52,9 +53,20 @@ def workers_primario(plan_path=PLAN_WORKERS):
             and plan.get('bloqueante') is True)
 
 
+DOMINIO = 'davidportodiaz.com'
+_HOST = re.compile(r'(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)*davidportodiaz\.com')
+
+
+def host_propio(host):
+    """Solo se consulta el dominio propio o un subdominio suyo (Sonar S5144: el host sale de un fichero)."""
+    return isinstance(host, str) and _HOST.fullmatch(host) is not None
+
+
 def sirve_pages(host, abrir=urllib.request.urlopen):
     """True si GitHub Pages contesta por `host` (cabecera x-github-request-id o server GitHub.com). Sin respuesta =
-    True: ante la duda, el freno de espacio sigue (fallar cerrado)."""
+    True: ante la duda, el freno de espacio sigue (fallar cerrado). Un host ajeno no se consulta y también frena."""
+    if not host_propio(host):
+        return True
     try:
         with abrir(urllib.request.Request(f'https://{host}/version.json', method='HEAD',
                                           headers={'User-Agent': 'presupuesto-sitio'}), timeout=20) as r:

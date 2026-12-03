@@ -288,13 +288,20 @@ class PrimarioEfectivo(unittest.TestCase):
         return path
 
     def test_pages_headers_or_no_answer_keep_the_brake(self):
-        self.assertTrue(ps.sirve_pages('x.com', lambda *a, **k: _Resp({'X-GitHub-Request-Id': '1'})))
-        self.assertTrue(ps.sirve_pages('x.com', lambda *a, **k: _Resp({'Server': 'GitHub.com'})))
-        self.assertFalse(ps.sirve_pages('x.com', lambda *a, **k: _Resp({'Server': 'cloudflare'})))
+        self.assertTrue(ps.sirve_pages('davidportodiaz.com', lambda *a, **k: _Resp({'X-GitHub-Request-Id': '1'})))
+        self.assertTrue(ps.sirve_pages('davidportodiaz.com', lambda *a, **k: _Resp({'Server': 'GitHub.com'})))
+        self.assertFalse(ps.sirve_pages('davidportodiaz.com', lambda *a, **k: _Resp({'Server': 'cloudflare'})))
 
         def caido(*a, **k):
             raise ps.urllib.error.URLError('sin red')
-        self.assertTrue(ps.sirve_pages('x.com', caido))
+        self.assertTrue(ps.sirve_pages('davidportodiaz.com', caido))
+
+    def test_foreign_host_is_never_requested_and_keeps_the_brake(self):
+        def no(*a, **k):
+            raise AssertionError('no debe consultar un host ajeno')
+        for host in ('x.com', 'davidportodiaz.com.evil.io', '169.254.169.254', 'a/b.davidportodiaz.com', None):
+            self.assertTrue(ps.sirve_pages(host, no))
+        self.assertTrue(ps.host_propio('piloto.davidportodiaz.com'))
 
     def test_primary_plan_counts_only_once_pages_no_longer_serves_the_apex(self):
         with tempfile.TemporaryDirectory() as tmp:
