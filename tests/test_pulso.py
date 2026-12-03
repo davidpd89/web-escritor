@@ -181,8 +181,10 @@ class Main(unittest.TestCase):
                 unittest.mock.patch.object(pulso, 'ultimo_exito', lambda *_: T - dt.timedelta(hours=50)), \
                 unittest.mock.patch.object(pulso, 'ntfy', lambda titulo, texto, **_: enviados.append(texto)), \
                 unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': ''}):
-            self.assertEqual(pulso.main(['--config', str(cfg)]), 0)
-            self.assertEqual(pulso.main(['--config', str(cfg)]), 0)
+            # Salida 1 mientras algo esté parado (Sonar: main devolvía siempre 0).
+            self.assertEqual(pulso.main(['--config', str(cfg)]), 1)
+            self.assertEqual(pulso.main(['--config', str(cfg)]), 1)
+            self.assertEqual(pulso.main(['--config', str(cfg), '--sin-avisos']), 1)
         self.assertEqual(len(enviados), 1)
         self.assertIn('wf', enviados[0])
         estado = json.loads((d / 'pulso-estado.json').read_text(encoding='utf-8'))

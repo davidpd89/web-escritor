@@ -223,8 +223,10 @@ def main(argv=None):
     resultados, logs = comprobar(config, estado, t)
     for n, (bien, texto) in resultados.items():
         print(f"{'OK ' if bien else ('?? ' if bien is None else 'MAL')} {n}: {texto}")
+    # Salida 1 si algo está parado: quien lo lance (o el Programador de tareas) lo ve sin leer el registro.
+    mal = sum(1 for b, _ in resultados.values() if b is False)
     if a.sin_avisos:
-        return 0
+        return int(bool(mal))
     caidos, recuperados, nuevo = decidir_avisos(resultados, {k: v for k, v in estado.items() if k != '_logs'}, t)
     if caidos:
         ntfy(f'Pulso: {len(caidos)} proceso(s) parados', '\n'.join(f'• {n}: {x}' for n, x in caidos))
@@ -239,12 +241,11 @@ def main(argv=None):
         print('HEALTHCHECKS_PULSO_URL no es https://: se ignora', file=sys.stderr)
         url = None
     if url:  # dead man's switch externo: si deja de llegar, healthchecks.io avisa (PC apagado o pulso roto)
-        mal = sum(1 for b, _ in resultados.values() if b is False)
         try:
             urllib.request.urlopen(url.rstrip('/') + ('/fail' if mal else ''), timeout=20).close()
         except OSError as e:
             print(f'healthchecks falló: {e}', file=sys.stderr)
-    return 0
+    return int(bool(mal))
 
 
 if __name__ == '__main__':
