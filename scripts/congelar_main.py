@@ -3,15 +3,16 @@
 
 Cada avance de main durante la PR de datos repite su CI (~75 min) y la ingesta sale con código 75 (StaleMerge); el
 24/11 una fusión durante el refresco del radar lo dejó sin regenerar y dos cargas salieron rojas. Hasta ahora era una
-norma («consultar carga_en_curso.py antes de fusionar»); este check la hace vinculante: una PR ajena a la carga
-espera aquí, sin gastar CI, hasta que no quede ninguna ejecución de los flujos que escriben en main, y solo entonces
-se puede fusionar.
+norma («consultar carga_en_curso.py antes de fusionar»); este check la hace vinculante: una PR ajena a la carga que se
+abre o actualiza con una carga o un refresco del radar en marcha pasa a borrador (no se puede fusionar) y la puerta sigue
+sin esperar; el segador la devuelve cuando no queda ninguna. Hasta el 03/12 esperaba aquí con un runner ocupado
+(hasta 5 h), y esas esperas llenaban la cola que necesitaba la propia CI del radar.
 
 No bloquea: las PR de la propia carga (automation/…), la etiqueta `sin-congelar` (emergencias) ni cuando no se puede
-mirar (abre en vez de cerrar: un fallo de gh no debe parar el repositorio). Pasado el tope (la carga más larga
-observada tarda ~4 h) también abre, avisando.
+mirar (abre en vez de cerrar: un fallo de gh no debe parar el repositorio). Si no consigue pasarla a borrador, la
+puerta sale roja (mejor que verde y fusionable en plena carga).
 
-    python scripts/congelar_main.py            # lee HEAD_REF y ETIQUETAS del entorno (las pone el workflow)
+    python scripts/congelar_main.py aparcar    # check de la PR: lee PR_NUMBER, HEAD_REF, ETIQUETAS y AUTO_MERGE
     python scripts/congelar_main.py congelar   # al empezar una carga: las PR abiertas ajenas pasan a borrador
     python scripts/congelar_main.py descongelar  # al acabar una carga (segador): vuelven, si no queda otra
 
@@ -35,8 +36,6 @@ FLUJOS = ('reading-catalogue-sync.yml', 'radar-clock-refresh.yml')
 ACTIVOS = ('in_progress', 'queued', 'waiting', 'pending', 'requested')
 EXENTAS = ('automation/', 'revision/')  # la carga y su refresco publican por aquí; las de revisión no se fusionan
 ETIQUETA = 'sin-congelar'
-TOPE_MIN = 300
-CADA_S = 120
 ETIQUETA_CARGA = 'congelada-por-carga'
 # Pasar a borrador desactiva el auto-merge y volver a «lista» no lo reactiva: sin anotarlo, una reparación que iba a
 # entrar sola se quedaba abierta tras la noche (caso 1 de la ronda 2 GPT, 25/11).
@@ -71,39 +70,44 @@ def exenta(head_ref, etiquetas):
     return head_ref.startswith(EXENTAS) or ETIQUETA in [e.strip() for e in etiquetas.split(',')]
 
 
-def esperar(head_ref='', etiquetas='', consulta=gh_runs, dormir=time.sleep, ahora=time.monotonic,
-            tope_s=TOPE_MIN * 60, cada_s=CADA_S, imprimir=print):
-    """0 = se puede fusionar (libre, exenta, no se pudo mirar o tope agotado)."""
+def aparcar(numero, head_ref='', etiquetas='', con_auto=False, consulta=gh_runs, gh=None, dormir=time.sleep,
+            imprimir=print):
+    """0 = la puerta sigue (libre, exenta, aparcada en borrador o no se pudo mirar); 1 = no se pudo aparcar.
+
+    Antes esperaba aquí hasta 5 h con un runner ocupado: el 02/12 las PR que esperaban al radar llenaban la cola que
+    el propio radar necesitaba para la CI de su PR, y el radar caía por plazo (bloqueo circular). Ahora, con carga o
+    radar en marcha, la PR pasa a borrador con la etiqueta de la carga (como hace `congelar` al empezar la carga) y el
+    segador la devuelve cuando no queda ninguna; la puerta sigue probando sin esperar, y su resultado vale al soltarla."""
     if exenta(head_ref, etiquetas):
         imprimir(f'Exenta de la congelación ({head_ref or "sin rama"}; etiquetas: {etiquetas or "ninguna"}).')
         return 0
-    inicio = ahora()
-    avisadas = None
-    errores = 0
-    while True:
+    ocupadas = None
+    for intento in range(1, ERRORES + 1):
         try:
             ocupadas = activas(consulta)
-            errores = 0
+            break
         except (subprocess.SubprocessError, OSError, ValueError) as exc:
-            errores += 1
-            if errores >= ERRORES or ahora() - inicio >= tope_s:
-                imprimir(f'::warning::No se pudo mirar si hay carga ({type(exc).__name__}, {errores} veces); no se congela.')
+            if intento == ERRORES:
+                imprimir(f'::warning::No se pudo mirar si hay carga ({type(exc).__name__}, {intento} veces); no se congela.')
                 return 0
-            imprimir(f'No se pudo mirar si hay carga ({type(exc).__name__}); reintento en {cada_s} s.')
-            dormir(cada_s)
-            continue
-        if not ocupadas:
-            imprimir('Main libre: no hay carga ni refresco del radar en marcha.')
-            return 0
-        if ahora() - inicio >= tope_s:
-            imprimir(f'::warning::Congelación agotada tras {tope_s // 60} min con {len(ocupadas)} ejecución(es) activa(s); se abre.')
-            return 0
-        ids = sorted(o[1] for o in ocupadas)
-        if ids != avisadas:
-            avisadas = ids
-            for flujo, ident, estado, desde in ocupadas:
-                imprimir(f'Main congelado: {flujo} {ident} {estado} (desde {desde}). Espero a que acabe.')
-        dormir(cada_s)
+            dormir(REINTENTO_S)
+    if not ocupadas:
+        imprimir('Main libre: no hay carga ni refresco del radar en marcha.')
+        return 0
+    for flujo, ident, estado, desde in ocupadas:
+        imprimir(f'Main congelado: {flujo} {ident} {estado} (desde {desde}).')
+    gh = gh or _gh
+    for nombre in (ETIQUETA_CARGA, ETIQUETA_AUTO):
+        try:
+            gh('label', 'create', nombre, '--force', '--color', 'BFD4F2', '--description', 'scripts/congelar_main.py')
+        except (subprocess.SubprocessError, OSError):
+            pass  # si ya existe y falla al recrearla, el `pr edit` lo dirá
+    if _congelar_una(gh, {'number': numero}, con_auto, imprimir, ERRORES, dormir):
+        imprimir(f'PR #{numero} aparcada en borrador: vuelve sola cuando acabe (segador, cada hora).')
+        return 0
+    # Sin borrador se podría fusionar en plena carga: mejor roja (se relanza al acabar) que verde y suelta.
+    imprimir(f'::error::No se pudo aparcar la PR #{numero}; relanza la puerta cuando acabe la carga.')
+    return 1
 
 
 def _abiertas(gh=_gh):
@@ -182,10 +186,10 @@ def descongelar(gh=_gh, consulta=gh_runs, imprimir=print, dormir=time.sleep, pau
     try:
         # La lista va antes de mirar si hay carga: lo que congele una carga que arranque después no está en ella.
         prs = [pr for pr in _abiertas(gh) if ETIQUETA_CARGA in _nombres(pr)]
-        quedan = activas(consulta, (CARGA,))
+        quedan = activas(consulta)
         if not quedan and prs and pausa_s:
             dormir(pausa_s)
-            quedan = activas(consulta, (CARGA,))
+            quedan = activas(consulta)
     except (subprocess.SubprocessError, OSError, ValueError, gh_listas.Truncada) as exc:
         imprimir(f'::warning::No se pudo descongelar ({type(exc).__name__}); lo hará el final de la próxima carga.')
         return []
@@ -241,7 +245,11 @@ def main(argv=None):
     if accion == ['descongelar']:
         descongelar()
         return 0
-    return esperar(os.environ.get('HEAD_REF', ''), os.environ.get('ETIQUETAS', ''))
+    if accion == ['aparcar']:
+        return aparcar(os.environ['PR_NUMBER'], os.environ.get('HEAD_REF', ''), os.environ.get('ETIQUETAS', ''),
+                       os.environ.get('AUTO_MERGE', '') == 'true')
+    print('Uso: congelar_main.py aparcar|congelar|descongelar', file=sys.stderr)
+    return 2
 
 
 if __name__ == '__main__':

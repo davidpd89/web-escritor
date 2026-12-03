@@ -35,50 +35,59 @@ class Reloj:
 
 
 class CongelarMainTest(unittest.TestCase):
-    def esperar(self, consulta, head_ref='fix/algo', etiquetas='', tope_s=1000):
+    """El check de la PR ya no espera (03/12): aparca en borrador y sigue, sin ocupar un runner durante la carga."""
+
+    def aparcar(self, consulta, head_ref='fix/algo', etiquetas='', con_auto=False, rompe=()):
         reloj = Reloj()
         salida = []
-        rc = c.esperar(head_ref, etiquetas, consulta, reloj.dormir, reloj.ahora, tope_s, 10, salida.append)
-        return rc, reloj.t, '\n'.join(salida)
+        gh = GhFalso([{'number': 9, 'headRefName': head_ref, 'isDraft': False}], rompe=rompe)
+        rc = c.aparcar(9, head_ref, etiquetas, con_auto, consulta, gh, reloj.dormir, salida.append)
+        return rc, reloj.t, '\n'.join(salida), gh
 
-    def test_libre_pasa_enseguida(self):
-        rc, t, salida = self.esperar(consulta_de({}))
+    def test_libre_pasa_enseguida_sin_tocar_la_pr(self):
+        rc, t, salida, gh = self.aparcar(consulta_de({}))
         self.assertEqual((rc, t), (0, 0))
         self.assertIn('Main libre', salida)
+        self.assertEqual(gh.estado()[9], (False, False))
 
-    def test_espera_a_que_acabe_la_carga_y_luego_pasa(self):
-        rc, t, salida = self.esperar(consulta_de({'reading-catalogue-sync.yml': 'in_progress'},
-                                                 {'reading-catalogue-sync.yml': 'in_progress'}, {}))
-        self.assertEqual(rc, 0)
-        self.assertEqual(t, 20, 'duerme dos rondas y la tercera la encuentra libre')
+    def test_con_carga_aparca_en_borrador_sin_esperar(self):
+        rc, t, salida, gh = self.aparcar(consulta_de({'reading-catalogue-sync.yml': 'in_progress'}))
+        self.assertEqual((rc, t), (0, 0), 'no duerme: el runner queda libre al momento')
+        self.assertEqual(gh.estado()[9], (True, True), 'borrador y con la etiqueta que suelta el segador')
         self.assertIn('Main congelado: reading-catalogue-sync.yml', salida)
 
     def test_el_refresco_del_radar_tambien_congela(self):
-        _, t, salida = self.esperar(consulta_de({'radar-clock-refresh.yml': 'queued'}, {}))
-        self.assertEqual(t, 10)
+        rc, _, salida, gh = self.aparcar(consulta_de({'radar-clock-refresh.yml': 'queued'}))
+        self.assertEqual(rc, 0)
+        self.assertEqual(gh.estado()[9], (True, True))
         self.assertIn('radar-clock-refresh.yml', salida)
 
-    def test_la_pr_de_la_carga_y_las_de_revision_no_esperan(self):
+    def test_anota_el_auto_merge_para_reactivarlo(self):
+        _, _, _, gh = self.aparcar(consulta_de({'reading-catalogue-sync.yml': 'in_progress'}), con_auto=True)
+        self.assertIn(c.ETIQUETA_AUTO, [e['name'] for e in gh.prs[9]['labels']])
+
+    def test_la_pr_de_la_carga_y_las_de_revision_no_se_aparcan(self):
         ocupada = consulta_de({'reading-catalogue-sync.yml': 'in_progress'})
         for rama in ('automation/reading-catalogue-2026-11-24', 'automation/radar-clock-refresh', 'revision/paquete-06'):
-            rc, t, _ = self.esperar(ocupada, head_ref=rama)
-            self.assertEqual((rc, t), (0, 0), rama)
+            rc, _, _, gh = self.aparcar(ocupada, head_ref=rama)
+            self.assertEqual((rc, gh.estado()[9]), (0, (False, False)), rama)
 
     def test_etiqueta_de_emergencia(self):
         ocupada = consulta_de({'reading-catalogue-sync.yml': 'in_progress'})
-        self.assertEqual(self.esperar(ocupada, etiquetas='bug, sin-congelar')[:2], (0, 0))
-        self.assertEqual(self.esperar(ocupada, etiquetas='sin-congelar-no')[0], 0)  # no exenta, pero acaba por el tope
+        self.assertEqual(self.aparcar(ocupada, etiquetas='bug, sin-congelar')[3].estado()[9], (False, False))
+        self.assertEqual(self.aparcar(ocupada, etiquetas='sin-congelar-no')[3].estado()[9], (True, True))
 
     def test_si_no_se_puede_mirar_no_congela(self):
         def roto(flujo):
             raise subprocess.CalledProcessError(1, 'gh')
-        rc, t, salida = self.esperar(roto)
-        self.assertEqual((rc, t), (0, 10 * (c.ERRORES - 1)), 'reintenta antes de abrir')
+        rc, t, salida, gh = self.aparcar(roto)
+        self.assertEqual((rc, t), (0, c.REINTENTO_S * (c.ERRORES - 1)), 'reintenta antes de abrir')
         self.assertIn('No se pudo mirar', salida)
+        self.assertEqual(gh.estado()[9], (False, False))
 
     def test_un_fallo_suelto_de_gh_no_abre_main_en_plena_carga(self):
         """Caso 7 de la revisión GPT (25/11): un 502 de gh abría main con la carga en marcha."""
-        ocupada = consulta_de({'reading-catalogue-sync.yml': 'in_progress'}, {'reading-catalogue-sync.yml': 'in_progress'}, {})
+        ocupada = consulta_de({'reading-catalogue-sync.yml': 'in_progress'})
         fallos = {'n': 1}
 
         def a_ratos(flujo):
@@ -86,16 +95,19 @@ class CongelarMainTest(unittest.TestCase):
                 fallos['n'] -= 1
                 raise subprocess.CalledProcessError(1, 'gh')
             return ocupada(flujo)
-        rc, t, salida = self.esperar(a_ratos)
-        self.assertEqual(rc, 0)
-        self.assertIn('Main congelado', salida)
-        self.assertIn('Main libre', salida)
-        self.assertGreaterEqual(t, 20)
+        rc, _, _, gh = self.aparcar(a_ratos)
+        self.assertEqual((rc, gh.estado()[9]), (0, (True, True)))
 
-    def test_tope_agotado_abre_con_aviso(self):
-        rc, t, salida = self.esperar(consulta_de({'reading-catalogue-sync.yml': 'in_progress'}), tope_s=50)
-        self.assertEqual((rc, t), (0, 50))
-        self.assertIn('Congelación agotada', salida)
+    def test_si_no_se_puede_aparcar_la_puerta_sale_roja(self):
+        rc, _, salida, _ = self.aparcar(consulta_de({'reading-catalogue-sync.yml': 'in_progress'}), rompe=(9,))
+        self.assertEqual(rc, 1, 'verde y fusionable en plena carga sería peor')
+        self.assertIn('No se pudo aparcar', salida)
+
+    def test_lo_aparcado_por_el_radar_no_se_suelta_mientras_siga(self):
+        gh = GhFalso([{'number': 9, 'headRefName': 'fix/algo', 'isDraft': True, 'labels': [c.ETIQUETA_CARGA]}])
+        radar = consulta_de({'radar-clock-refresh.yml': 'in_progress'})
+        self.assertEqual(c.descongelar(gh, radar, imprimir=lambda *_: None, pausa_s=0), [])
+        self.assertEqual(gh.estado()[9], (True, True))
 
     def test_ejecucion_terminada_no_cuenta(self):
         self.assertEqual(c.activas(consulta_de({'reading-catalogue-sync.yml': 'completed'})), [])
@@ -227,7 +239,7 @@ class CongelarPrAbiertasTest(unittest.TestCase):
         """Caso 2 de la ronda 2: A acaba y B ya está despachada, pero el listado aún no la muestra."""
         gh = GhFalso(self.PRS)
         c.congelar(gh, imprimir=lambda *_: None)
-        vistas = iter([libre, ocupada])
+        vistas = iter([libre, libre, ocupada, ocupada])  # dos flujos por mirada: carga y radar
         pausas = []
         self.assertEqual(c.descongelar(gh, lambda f: next(vistas)(f), imprimir=lambda *_: None,
                                        dormir=pausas.append), [])
@@ -242,13 +254,13 @@ class CongelarPrAbiertasTest(unittest.TestCase):
             with self.subTest(final=final.__name__):
                 gh = GhFalso([{**pr, 'autoMergeRequest': {'m': 1} if pr['number'] == 1 else None} for pr in self.PRS])
                 c.congelar(gh, imprimir=lambda *_: None)
-                vistas, llamadas = [libre, libre, final], []
+                vistas, llamadas = [libre] * 4 + [final], []  # carga y radar dos veces; el arranque, solo carga
 
                 def consulta(flujo):
                     llamadas.append(flujo)
                     return vistas[len(llamadas) - 1](flujo)
                 self.assertEqual(c.descongelar(gh, consulta, imprimir=lambda *_: None, dormir=lambda _: None), [])
-                self.assertEqual(len(llamadas), 3)
+                self.assertEqual(len(llamadas), 5)
                 self.assertEqual(gh.estado()[1], (True, True))
                 self.assertEqual(gh.estado()[2], (True, False), 'el borrador del autor no se toca')
                 c.descongelar(gh, libre, imprimir=lambda *_: None, pausa_s=0)
@@ -270,7 +282,7 @@ class CongelarPrAbiertasTest(unittest.TestCase):
     def test_si_falla_volver_a_borrador_sigue_marcada_y_sin_auto_merge(self):
         gh = GhFalso([{'number': 1, 'headRefName': 'fix/algo', 'isDraft': False, 'autoMergeRequest': {'m': 1}}])
         c.congelar(gh, imprimir=lambda *_: None)
-        vistas, salida = iter([libre, libre, ocupada]), []
+        vistas, salida = iter([libre] * 4 + [ocupada]), []
 
         def sin_etiquetar(*args):
             if '--add-label' in args:
@@ -325,7 +337,7 @@ class CongelarPrAbiertasTest(unittest.TestCase):
         esperan = [f.name for f in sorted((ROOT / '.github/workflows').glob('*.yml'))
                    for linea in f.read_text(encoding='utf-8').splitlines()
                    if not linea.lstrip().startswith('#')
-                   and linea.rstrip().endswith('scripts/congelar_main.py') and 'run:' in linea]
+                   and linea.rstrip().endswith('scripts/congelar_main.py aparcar') and 'run:' in linea]
         self.assertEqual(esperan, ['required-merge-gate.yml'])
 
     def test_el_final_de_toda_carga_llega_al_segador(self):

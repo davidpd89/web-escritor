@@ -23,11 +23,12 @@ class GateEsperaTests(unittest.TestCase):
         for nombre, job in JOBS.items():
             self.assertLessEqual(job['timeout-minutes'], TOPE_RUNNER, nombre)
 
-    def test_la_espera_va_aparte_y_le_cabe_su_tope(self):
-        congelar = _modulo('congelar_main', 'scripts/congelar_main.py')
-        self.assertTrue(any('congelar_main.py' in s.get('run', '') for s in JOBS['espera']['steps']))
+    def test_la_espera_va_aparte_y_no_ocupa_un_runner_durante_la_carga(self):
+        # 02/12: las esperas de hasta 330 min llenaban la cola que necesitaba la CI del radar (bloqueo circular).
+        self.assertTrue(any('congelar_main.py aparcar' in s.get('run', '') for s in JOBS['espera']['steps']))
         self.assertFalse(any('congelar_main.py' in s.get('run', '') for s in JOBS['required-merge-gate']['steps']))
-        self.assertGreater(JOBS['espera']['timeout-minutes'], congelar.TOPE_MIN)
+        self.assertLessEqual(JOBS['espera']['timeout-minutes'], 10)
+        self.assertEqual(JOBS['espera']['permissions'].get('pull-requests'), 'write', 'aparca en borrador')
 
     def test_la_puerta_no_puede_quedar_saltada(self):
         self.assertNotIn('if', JOBS['espera'])

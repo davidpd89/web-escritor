@@ -18,12 +18,18 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # La espera va en un job propio: dentro de la puerta, 301 min de carga más ~60 de pruebas pasaban de los 360 min que
-  # dura como mucho un job en un runner de GitHub (#1620, run 46205615492) y la PR salía roja sin ningún fallo.
+  # Job propio y de segundos: con una carga o un refresco del radar en marcha aparca la PR en borrador (no se puede
+  # fusionar) y el segador la suelta al acabar. Hasta el 03/12 esperaba aquí hasta 330 min con un runner ocupado, y
+  # esas esperas llenaban la cola que necesitaba la CI de la propia carga y del radar.
   espera:
     name: Espera a la carga
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read         # listar las ejecuciones de la carga y del radar
+      pull-requests: write  # pasar la PR a borrador y etiquetarla
+      issues: write         # crear la etiqueta si falta
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -31,16 +37,17 @@ jobs:
           filter: blob:none
           sparse-checkout: scripts
 
-      # Congelación de main: una PR ajena a la carga espera aquí (sin gastar CI) mientras haya una carga de libros o un
-      # refresco del radar en marcha. Falla abierta y con tope; exentas: automation/, revision/ y la etiqueta sin-congelar.
-      - name: Esperar a que acabe la carga
+      # Falla abierta si no se puede mirar; exentas: automation/, revision/ y la etiqueta sin-congelar.
+      - name: Aparcar la PR si hay carga
         if: github.event_name == 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
           HEAD_REF: ${{ github.event.pull_request.head.ref }}
           ETIQUETAS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
-        run: python3 scripts/congelar_main.py
+          AUTO_MERGE: ${{ github.event.pull_request.auto_merge != null }}
+        run: python3 scripts/congelar_main.py aparcar
 
   required-merge-gate:
     name: Required merge gate
