@@ -32,12 +32,14 @@ def human(qid, name, p18=None, sitelinks=None):
 class Pendientes(unittest.TestCase):
     def test_new_authors_photo_retries_and_old_misses_are_looked_at(self):
         viejo = (HOY - dt.timedelta(days=enrich.RECHECK_DAYS + 1)).isoformat()
+        D = enrich.DESCRIPCION
         casos = {
             'nuevo': ({}, None, True),
             'casado-sin-ids': ({}, {'qid': 'Q1'}, True),
             'casado-sin-foto-busqueda-vieja': ({}, {'qid': 'Q1', 'ids': [], 'fotos': True}, True),
-            'casado-sin-foto-busqueda-actual': ({}, {'qid': 'Q1', 'ids': [], 'fotos': enrich.PHOTO_SEARCH}, False),
-            'casado-con-foto': ({'foto': {'url': 'x'}}, {'qid': 'Q1', 'ids': []}, False),
+            'casado-sin-foto-busqueda-actual': ({}, {'qid': 'Q1', 'ids': [], 'fotos': enrich.PHOTO_SEARCH, 'descripcion': D}, False),
+            'casado-con-foto': ({'foto': {'url': 'x'}}, {'qid': 'Q1', 'ids': [], 'descripcion': D}, False),
+            'casado-sin-buscar-descripcion': ({'foto': {'url': 'x'}}, {'qid': 'Q1', 'ids': []}, True),
             'sin-casar-sin-fecha': ({}, {'qid': None, 'motivo': 'sin candidato'}, True),
             'sin-casar-viejo': ({}, {'qid': None, 'fecha': viejo}, True),
             'sin-casar-reciente': ({}, {'qid': None, 'fecha': HOY.isoformat()}, False),
@@ -46,7 +48,18 @@ class Pendientes(unittest.TestCase):
             with self.subTest(nombre):
                 self.assertEqual(enrich.unfinished(autor, entrada, True, HOY), esperado)
         # Sin almacén de fotos no se reintenta la foto.
-        self.assertFalse(enrich.unfinished({}, {'qid': 'Q1', 'ids': []}, False, HOY))
+        self.assertFalse(enrich.unfinished({}, {'qid': 'Q1', 'ids': [], 'descripcion': D}, False, HOY))
+
+
+class Descripcion(unittest.TestCase):
+    def test_spanish_short_description_only(self):
+        casos = {'economista indio': 'economista indio', 'Escritora española': 'escritora española',
+                 'página de desambiguación de Wikimedia': None, '': None, '1961': None,
+                 'ONU funcionario': 'ONU funcionario', 'x' * 121: None}
+        for texto, esperado in casos.items():
+            with self.subTest(texto[:30]):
+                self.assertEqual(enrich.description({'descriptions': {'es': {'value': texto}}}), esperado)
+        self.assertIsNone(enrich.description({'descriptions': {'en': {'value': 'Indian economist'}}}))
 
 
 class Pasada(unittest.TestCase):
@@ -80,6 +93,16 @@ class Pasada(unittest.TestCase):
         informe = self.leer('reading-authors-wikidata.json')
         self.assertEqual(informe['nueva'], {'qid': None, 'motivo': 'sin candidato', 'fecha': HOY.isoformat()})
         self.assertEqual(informe['conocida']['fecha'], '2026-01-01')  # la que no cupo queda para otra noche
+
+    def test_matched_author_gets_wikidata_description_once(self):
+        ent = human('Q7', 'Eva Nueva')
+        ent['descriptions'] = {'es': {'value': 'novelista chilena'}}
+        with patch.object(enrich, 'search', return_value=['Q7']), patch.object(enrich, 'entities', return_value={'Q7': ent}):
+            stats = enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
+        nueva = next(a for a in self.leer('reading-authors.json')['autores'] if a['slug'] == 'nueva')
+        self.assertEqual(nueva['wikidata_descripcion'], 'novelista chilena')
+        self.assertEqual(stats['descripciones'], 1)
+        self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['descripcion'], enrich.DESCRIPCION)
 
     def test_nothing_pending_writes_nothing(self):
         antes = (self.root / 'data/reading-authors.json').read_bytes()

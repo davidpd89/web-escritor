@@ -97,5 +97,22 @@ class AuthorIndexPagesTest(unittest.TestCase):
             self.assertIn(f'href="/recomendaciones/autores/pagina/{page.parent.name}/"', site_map)
 
 
+class AuthorLeadTest(unittest.TestCase):
+    """Sin biografía, la entradilla dice quién es el autor (Wikidata) en vez de solo sus géneros (03/12)."""
+
+    def test_wikidata_description_with_years_comes_first(self):
+        a = {'nombre': 'Abhijit Banerjee', 'wikidata_descripcion': 'economista indio', 'nacimiento': '1961-02-21'}
+        self.assertEqual(builder.author_lead(a, ['economía y empresa'], True, 'x'),
+                         'Abhijit Banerjee (1961) es economista indio. En este catálogo, sobre todo economía y empresa.'
+                         ' Aquí están sus libros publicados en España y los próximos lanzamientos.')
+        muerto = {**a, 'fallecimiento': '2020'}
+        self.assertTrue(builder.author_lead(muerto, [], True, 'x').startswith('Abhijit Banerjee (1961–2020) fue economista indio.'))
+
+    def test_without_description_keeps_genre_line_and_collectives_the_count(self):
+        a = {'nombre': 'Ana Pérez'}
+        self.assertTrue(builder.author_lead(a, ['novela'], True, 'x').startswith('Ana Pérez escribe sobre todo novela.'))
+        self.assertEqual(builder.author_lead({**a, 'wikidata_descripcion': 'grupo'}, ['novela'], False, 'recuento'), 'recuento')
+
+
 if __name__ == '__main__':
     unittest.main()

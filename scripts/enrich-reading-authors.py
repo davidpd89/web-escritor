@@ -102,7 +102,7 @@ def entities(ids: list[str]) -> dict:
     out = {}
     for i in range(0, len(ids), 50):
         data = get_json(WD, {'action': 'wbgetentities', 'ids': '|'.join(ids[i:i + 50]),
-                             'props': 'labels|aliases|claims|sitelinks', 'languages': 'es|en|ca|gl|eu|fr|it|de|pt'})
+                             'props': 'labels|aliases|descriptions|claims|sitelinks', 'languages': 'es|en|ca|gl|eu|fr|it|de|pt'})
         out.update(data.get('entities', {}))
         time.sleep(PAUSE)
     return out
@@ -184,6 +184,18 @@ def identifiers(entity: dict) -> dict:
     if web:
         out['web'] = web[0]
     return out
+
+
+DESCRIPCION = 1  # versión de la búsqueda de descripción: subirla vuelve a mirar a los casados
+
+
+def description(entity: dict) -> str | None:
+    """Descripción corta en español de Wikidata («economista indio», «escritora española»): dato verificable para la
+    ficha, en vez de la frase genérica sacada de los géneros. Solo español; nada de páginas de desambiguación."""
+    text = re.sub(r'\s+', ' ', entity.get('descriptions', {}).get('es', {}).get('value', '')).strip().rstrip('.')
+    if not 3 <= len(text) <= 120 or re.search(r'desambiguaci|wikimedia|^\d', text, re.I):
+        return None
+    return text[0].lower() + text[1:] if text[:2].istitle() and not text.split()[0].isupper() else text
 
 
 def strip_html(text: str) -> str:
@@ -268,7 +280,8 @@ def unfinished(author: dict, entry: dict | None, photos: bool, today: dt.date) -
         return True
     if not entry.get('qid'):
         return entry.get('fecha', '') < (today - dt.timedelta(days=RECHECK_DAYS)).isoformat()
-    return 'ids' not in entry or (photos and not author.get('foto') and entry.get('fotos') != PHOTO_SEARCH)
+    return ('ids' not in entry or entry.get('descripcion') != DESCRIPCION
+            or (photos and not author.get('foto') and entry.get('fotos') != PHOTO_SEARCH))
 
 
 def save(payload: dict, report: dict, root: Path) -> None:
@@ -292,7 +305,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     pending.sort(key=lambda a: 0 if a['slug'] not in report else 1 if report[a['slug']].get('qid') else 2)
     if limit:
         pending = pending[:limit]
-    stats = {'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'sin casar': 0}
+    stats = {'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0}
     for n, author in enumerate(pending, 1):
         if stop():
             log(f'Autores: plazo agotado tras {n - 1}/{len(pending)}; el resto, en la próxima pasada')
@@ -312,6 +325,10 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             for name, link in ids.items():
                 author.setdefault('identificadores', {}).setdefault(name, link)
             author.setdefault('wikidata', qid)
+            if (desc := description(entity)) and not author.get('wikidata_descripcion'):
+                author['wikidata_descripcion'] = desc
+                stats['descripciones'] += 1
+            report[author['slug']]['descripcion'] = DESCRIPCION
             born, died = life(entity, 'P569'), life(entity, 'P570')
             if born and not author.get('nacimiento'):
                 author['nacimiento'] = born

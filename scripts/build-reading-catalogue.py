@@ -1947,6 +1947,21 @@ def author_text_sections(a, t, selected, related_by_name):
     return nav_html, before, after
 
 
+def author_lead(a, genre_names, person_like, summary):
+    """Entradilla de un autor sin biografía: quién es según Wikidata («economista indio», con años) si se sabe, y si no
+    la frase de géneros. Un colectivo se queda con el recuento."""
+    tail = ' Aquí están sus libros publicados en España y los próximos lanzamientos.'
+    dead = bool(a.get('fallecimiento'))
+    if person_like and a.get('wikidata_descripcion'):
+        born = (a.get('nacimiento') or '')[:4]
+        years = born + ('–' + a['fallecimiento'][:4] if dead and born else '')
+        return (a['nombre'] + (' (' + years + ')' if years else '') + (' fue ' if dead else ' es ') + a['wikidata_descripcion'] + '.'
+                + (' En este catálogo, sobre todo ' + ' y '.join(genre_names) + '.' if genre_names else '') + tail)
+    if genre_names and person_like:
+        return a['nombre'] + (' escribió sobre todo ' if dead else ' escribe sobre todo ') + ' y '.join(genre_names) + '.' + tail
+    return summary
+
+
 def render_author(a,data,books,template,all_authors=(),anchor=None):
     selected=_newest_first([b for b in books if a['nombre'] in b['autores']])
     canonical=SITE+author_url(a)
@@ -1959,7 +1974,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     summary=a['nombre']+': '+str(count)+(' libro disponible' if count==1 else ' libros disponibles')+' en este catálogo.'
     has_bio=bool(a.get('biografia_breve')) or a.get('tipo') != 'bibliografico'
     genre_names=[g['nombre'].lower() for g in genres[:2]]
-    genre_line=(a['nombre']+(' escribió sobre todo ' if a.get('fallecimiento') else ' escribe sobre todo ')+' y '.join(genre_names)+'. Aquí están sus libros publicados en España y los próximos lanzamientos.') if genre_names and person_like else summary
+    genre_line=author_lead(a,genre_names,person_like,summary)
     own=AUTHOR_TEXTS.get(a.get('slug')) if person_like else None
     bio=a.get('biografia_breve') or (a['descripcion'] if a.get('tipo') != 'bibliografico' else genre_line)
     if own:
