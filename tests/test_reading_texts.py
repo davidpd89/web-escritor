@@ -5,6 +5,7 @@ Usa datos y plantillas reales. No abre el navegador ni consulta ChatGPT.
 import copy
 import os
 import importlib.util
+import itertools
 import json
 import tempfile
 import unittest
@@ -354,17 +355,17 @@ class ReadingTextsTest(unittest.TestCase):
             out, state = Path(tmp), {}
             weak = {**self.good, 'bloques': [self.block, *self.others[:2]]}
             self.assertEqual(texts.save_results([self.payload], [weak], state, out), (1, 0))
-            self.assertIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state)])
+            self.assertIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
             prompt = texts.build_prompt([self.payload], state)
             self.assertIn('faltan módulos: lecturas_afines', prompt)
             self.assertNotIn('afines_ids', prompt)
             self.assertEqual(texts.save_results([self.payload], [{**self.good, 'bloques': [self.block, self.others[0]]}], state, out), (0, 1))
             self.assertEqual(len(texts.read_json(out / (self.book['id'] + '.json'))['bloques']), 3)
             self.assertEqual(texts.save_results([self.payload], [self.good], state, out), (1, 0))
-            self.assertNotIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state)])
+            self.assertNotIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
             state[self.book['id']]['intentos'] = texts.MAX_ATTEMPTS
             (out / (self.book['id'] + '.json')).unlink()
-            self.assertNotIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state)])
+            self.assertNotIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
 
     def test_catalogue_taxonomy_is_rejected_and_stale_saved_blocks_are_repaired(self):
         """«Comparte las categorías X» describe el menú de la web: el validador lo rechaza, también en lo ya guardado."""
@@ -377,7 +378,7 @@ class ReadingTextsTest(unittest.TestCase):
             old = {'id': self.book['id'], 'familia': self.payload['familia'], 'bloques': [self.block, *self.others[:2], taxonomy],
                    'descartados': [], 'version': texts.VERSION, 'fuente_hash': texts.source_hash(self.payload)}
             texts.write_json(out / (self.book['id'] + '.json'), old)
-            self.assertIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state)])
+            self.assertIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
             self.assertIn('lecturas_afines: nombra las categorías', texts.build_prompt([self.payload], state))
             # La reparación trae solo el módulo afectado y se combina con los bloques válidos ya guardados.
             repair = {'id': self.book['id'], 'bloques': [self.block, self.others[2]]}
@@ -390,8 +391,9 @@ class ReadingTextsTest(unittest.TestCase):
     def test_affines_survive_catalogue_growth(self):
         """Un libro con afines no los pierde porque su tema se vuelva común: llevado al límite (ningún afín pasa el
         umbral de rareza), sigue teniendo afines y su segundo módulo. Así una carga no tumba a un libro ya publicado."""
-        con_afines = [b for b in texts.published(self.data)
-                      if texts.affine_books(self.data, b, {c['id'] for c in builder.categories(self.data, b)})][:40]
+        # Generador: los 40 primeros, sin calcular los afines de todo el catálogo (140 s con 17.290 libros).
+        con_afines = list(itertools.islice((b for b in texts.published(self.data)
+                                            if texts.affine_books(self.data, b, {c['id'] for c in builder.categories(self.data, b)})), 40))
         self.assertTrue(con_afines)
         with mock.patch.object(texts, 'MIN_AFFINITY', float('inf')):
             for b in con_afines:
