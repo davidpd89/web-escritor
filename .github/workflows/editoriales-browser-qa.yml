@@ -68,6 +68,8 @@ jobs:
       - name: Materializar generados
         uses: ./.github/actions/materializar
 
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
       - name: Start local static server
         run: |
           python3 scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/editoriales-qa-server.log 2>&1 &
