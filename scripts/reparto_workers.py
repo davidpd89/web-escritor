@@ -26,6 +26,7 @@ import os
 import shutil
 import subprocess
 import sys
+import tempfile
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -463,6 +464,22 @@ def humo(resumen, abrir=urllib.request.urlopen):
     return fallos
 
 
+def raices_permitidas():
+    """Donde puede leer o escribir el CLI: el repo, el temporal del runner y el del sistema."""
+    raices = [ROOT, Path(tempfile.gettempdir())]
+    if os.environ.get('RUNNER_TEMP'):
+        raices.append(Path(os.environ['RUNNER_TEMP']))
+    return [r.resolve() for r in raices]
+
+
+def ruta_cli(raw):
+    """Ruta de argv acotada a raices_permitidas() (Sonar S8707: ruta de la línea de órdenes sin acotar)."""
+    ruta = Path(raw).resolve()
+    if not any(ruta.is_relative_to(r) for r in raices_permitidas()):
+        raise SystemExit(f'Ruta fuera del repo y del temporal: {ruta}')
+    return ruta
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     sub = ap.add_subparsers(dest='orden', required=True)
@@ -474,6 +491,9 @@ def main(argv=None):
     for s in (p, r, d, rp):
         s.add_argument('--plan', default=str(PLAN))
     a = ap.parse_args(argv)
+    for campo in ('plan', 'dist', 'out', 'repartido'):
+        if getattr(a, campo, None):
+            setattr(a, campo, str(ruta_cli(getattr(a, campo))))
     plan = leer_plan(a.plan)
 
     if a.orden == 'planificar':
