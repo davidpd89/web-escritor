@@ -28,6 +28,12 @@ class AuthorCountTest(unittest.TestCase):
             # Mismo recuento (ediciones) que el resumen de «Su obra en este catálogo»; la lista agrupa otras ediciones.
             self.assertIn(': ' + found.group(1) + (' libro disponible' if found.group(1) == '1' else ' libros disponibles'), html)
 
+            # Las ediciones agrupadas en «Otras ediciones» no llevan botón: basta con que salga alguno de los precios.
+            prices = [' · ' + builder.money(o['precio_centimos']) + ' <span aria-hidden="true">↗</span>' for b in books
+                      if a['nombre'] in b['autores'] and (o := builder.main_offer(b, builder.data_anchor(books)))]
+            if prices:
+                self.assertTrue(any(p in html for p in prices), a['nombre'])
+
 
 if __name__ == '__main__':
     unittest.main()
