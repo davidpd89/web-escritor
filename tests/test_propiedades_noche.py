@@ -124,8 +124,10 @@ class LibroDeLaNoche(RuleBasedStateMachine):
     def juez(self):
         cargar, porque = noche.decidir(self.libro, self.now)
         r = noche.resumen(self.libro, self.now)
-        if r['fallidos'] >= noche.MAX_FALLIDOS:
+        if noche.agotada(r):
             assert not cargar, porque
+        if r['fallidos'] - r['cortes'] >= noche.MAX_FALLIDOS or r['cortes'] >= noche.MAX_CORTES:
+            assert noche.agotada(r)
 
     def entrada(self, run, intento):
         return next((i for i in (self.libro or {}).get('intentos', [])

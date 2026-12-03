@@ -79,7 +79,7 @@ def publish(event):
         if args[:3] == ('api', '--method', 'POST') and args[3].endswith('/dispatches'):
             state['dispatched'] |= args[3].split('/')[-2] == workflow  # tras fusionar se despacha Pages
             return json.dumps({'workflow_run_id': 5})
-        if args[0] == 'api' and args[1].endswith('/jobs'):
+        if args[0] == 'api' and args[1].split('?')[0].endswith('/jobs'):
             return json.dumps({'jobs': [{'name': module.REQUIRED_JOBS[workflow], 'status': 'completed',
                                          'conclusion': 'success', 'html_url': 'job'}]})
         if args[0] == 'api' and '/compare/' in args[1]:

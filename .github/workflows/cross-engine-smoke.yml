@@ -31,6 +31,7 @@ on:
       - '!data/reading-quarantine.json'
       - '!data/reading-texts/*.json'
       - '!data/reading-author-texts/*.json'
+      - '!data/reading-publisher-texts/*.json'
       - '!data/content-registry.json'
       - '!recomendaciones/index.html'
       - '!recomendaciones/autores/index.html'
@@ -93,6 +94,8 @@ jobs:
 
       - name: Materializar generados
         uses: ./.github/actions/materializar
+
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
 
       - name: Run Books index cross-engine design smoke
         shell: bash

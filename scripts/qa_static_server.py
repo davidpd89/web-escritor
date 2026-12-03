@@ -13,12 +13,17 @@ Uso (mismos argumentos que http.server): qa_static_server.py [PUERTO] [--bind H]
 from __future__ import annotations
 
 import argparse
+import datetime
+import email.utils
 import functools
 import mimetypes
+import os
 import re
 import sys
 import tempfile
 import threading
+import time
+import urllib.error
 import urllib.request
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -27,17 +32,58 @@ from urllib.parse import unquote, urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_cover_store as cover_store  # noqa: E402
 
-CACHE = Path(tempfile.gettempdir()) / 'qa-covers-store-cache'
+# La caché sobrevive entre runs con .github/actions/portadas-qa (QA_COVERS_CACHE): las portadas son de solo añadir y
+# con nombre versionado, así que una copia vieja nunca es incorrecta y cada run solo baja las que faltan.
+CACHE = Path(os.environ.get('QA_COVERS_CACHE') or Path(tempfile.gettempdir()) / 'qa-covers-store-cache')
 _lock = threading.Lock()
+_por_nombre: dict[str, threading.Lock] = {}
+# 02/12/2026: GitHub Pages devolvía 429 a miles de portadas pedidas en paralelo por la QA de navegador; el servidor
+# lo convertía en 404 y la QA fallaba por errores de consola y portadas sin decodificar. Ahora se espera lo que pide
+# el servicio (Retry-After) o una espera creciente, sin tope propio de peticiones; solo un plazo total por portada
+# (QA_COVERS_PLAZO segundos, 0 = sin plazo) para que un almacén caído no cuelgue el run.
+REINTENTABLES = {429, 500, 502, 503, 504}
+PLAZO = float(os.environ.get('QA_COVERS_PLAZO', '300'))
 mimetypes.add_type('image/webp', '.webp')
 # Solo nombres planos de imagen: nada de rutas, «..» ni otros tipos (el servidor nunca sirve HTML del almacén).
 STORE_NAME = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]*\.(webp|jpg|jpeg|png|avif)')
 mimetypes.add_type('image/avif', '.avif')
 
 
-def _get(url: str) -> bytes:
-    with urllib.request.urlopen(url, timeout=30) as response:  # noqa: S310 (URL https del manifiesto)
-        return response.read()
+def _espera(error: Exception, intento: int) -> float:
+    retry_after = getattr(error, 'headers', None) and error.headers.get('Retry-After')
+    if retry_after and retry_after.strip().isdigit():
+        return float(retry_after)
+    if retry_after:  # también admite la forma de fecha HTTP (RFC 9110)
+        try:
+            fecha = email.utils.parsedate_to_datetime(retry_after)
+            return max(0.0, (fecha - datetime.datetime.now(datetime.timezone.utc)).total_seconds())
+        except (TypeError, ValueError):
+            pass
+    return float(min(2 ** intento, 60))
+
+
+def _get(url: str, *, abrir=urllib.request.urlopen, dormir=time.sleep, reloj=time.monotonic, plazo: float | None = None) -> bytes:
+    plazo = PLAZO if plazo is None else plazo
+    inicio, intento = reloj(), 0
+    while True:
+        try:
+            # El plazo es total: cada intento solo puede bloquear lo que queda de él (sin plazo, 30 s por intento).
+            restante = plazo - (reloj() - inicio) if plazo else 30
+            if restante <= 0:
+                raise TimeoutError(f'plazo de {plazo} s agotado para {url}')
+            with abrir(url, timeout=min(30, restante)) as response:  # noqa: S310 (URL https del manifiesto)
+                return response.read()
+        except urllib.error.HTTPError as error:
+            if error.code not in REINTENTABLES:
+                raise
+            fallo = error
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            fallo = error
+        espera = _espera(fallo, intento)
+        if plazo and reloj() - inicio + espera > plazo:
+            raise fallo
+        dormir(espera)
+        intento += 1
 
 
 def store_file(path: str, served: Path, root: Path = cover_store.ROOT, *, get=_get) -> Path | None:
@@ -52,11 +98,17 @@ def store_file(path: str, served: Path, root: Path = cover_store.ROOT, *, get=_g
     if (served / 'assets/reading-covers' / name).is_file():
         return None
     cached = CACHE / name
-    if not cached.is_file():
-        content = cover_store.read_bytes(path, root, get=get)
-        with _lock:
+    if cached.is_file():
+        return cached
+    with _lock:
+        candado = _por_nombre.setdefault(name, threading.Lock())
+    with candado:  # una sola descarga por portada aunque la pidan varias páginas a la vez
+        if not cached.is_file():
+            content = cover_store.read_bytes(path, root, get=get)
             CACHE.mkdir(parents=True, exist_ok=True)
-            cached.write_bytes(content)
+            tmp = cached.with_name(cached.name + f'.{threading.get_ident()}.part')
+            tmp.write_bytes(content)
+            os.replace(tmp, cached)  # nunca queda a medias en la caché que se guarda entre runs
     return cached
 
 

@@ -67,6 +67,8 @@ jobs:
       - name: Materializar generados
         uses: ./.github/actions/materializar
 
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
       - name: Start static server
         shell: bash
         run: |

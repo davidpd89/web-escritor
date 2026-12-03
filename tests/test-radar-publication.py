@@ -104,7 +104,7 @@ def scenario(failure=None, skipped_job=False, conflict=False, pr_runs=(), blocke
             return json.dumps({'workflow_run_id': 20 if name == 'deploy-pages.yml' else 2})
         if args[:3] == ('run', 'view', '20'):
             return json.dumps({'databaseId': 20, 'headSha': 'merged-sha', 'status': 'completed', 'conclusion': 'success'})
-        if args[0] == 'api' and args[-1].endswith('/jobs'):
+        if args[0] == 'api' and args[-1].split('?')[0].endswith('/jobs'):
             if lag['left']:
                 # Run already completed, job record not yet closed.
                 lag['left'] -= 1
