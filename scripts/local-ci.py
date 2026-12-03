@@ -458,7 +458,7 @@ def node_modules_listos(root=None):
 
 
 def ci_python():
-    """Python con solo scripts/requirements.txt, como el job python-tests del CI (cacheado por hash del fichero).
+    """Python con solo scripts/requirements.txt, como los contratos Python de la puerta obligatoria (cacheado por hash del fichero).
 
     Sin esto, un test que importa un paquete instalado aquí pero no en el runner (PyYAML, 2026-11-09) pasa la puerta
     local y cae en el CI."""

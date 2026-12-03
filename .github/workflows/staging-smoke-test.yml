@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: '25 1 * * *'
 
+concurrency:
+  # Monitor de producción: una sola pasada a la vez; la nueva espera, no se apilan (r23, 02/12)
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
 
