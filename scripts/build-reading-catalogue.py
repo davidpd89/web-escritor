@@ -1987,7 +1987,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     life=life_line(a) if person_like else ''
     chips=''.join('<li><a href="'+AUTHORS_BASE+'#genero='+esc(g['id'])+'">'+esc(g['nombre'])+'</a></li>' for g in genres[:3])
     cta=('<p class="catalogue-author-cta"><a class="catalogue-buy-link" href="'+esc(amazon_author_destination(a))+'"'+sponsored+'>Sus libros en Amazon <span aria-hidden="true">↗</span>'+NEW_TAB+'</a></p>') if person_like else ''
-    photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+(('<figcaption>'+photo_credit(a)+'</figcaption>') if a.get('foto') else '')+'</figure>') if person_like else ''
+    photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+'</figure>') if person_like else ''
     faq=author_faq(a,selected,genres,anchor) if person_like else []
     toc=before=after=''
     if own:
@@ -2004,14 +2004,14 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
           +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
           +'<p>'+esc(bio)+'</p>'+biography_source+links+cta+'</div></header>'+toc+before
           +'<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">'+items+'</ul></section>'
-          +after+context+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+          +after+context+faq_html+(photo_credit(a) if person_like else '')+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     person={'@type':'Person' if person_like else 'Organization','@id':canonical+'#person','name':a['nombre'],'url':canonical,'description':bio}
     if a.get('nacimiento'):
         person['birthDate']=a['nacimiento']
     if a.get('fallecimiento'):
         person['deathDate']=a['fallecimiento']
     if a.get('foto'):
-        person['image']=SITE+a['foto']['url']
+        person['image']=photo_schema(a)
     if genres and person_like:
         person['knowsAbout']=[g['nombre'] for g in genres[:5]]
     same=[a['biografia_fuente_url']] if a.get('biografia_fuente_url') else ([source['url'] for source in a['fuentes']] if a.get('tipo') != 'bibliografico' else [])
@@ -2166,11 +2166,24 @@ def author_photo(a, lazy=True):
 
 
 def photo_credit(a):
+    """Atribución CC de la foto: nota al pie de la ficha, no debajo del retrato (David, 03/12)."""
     foto = a.get('foto')
     if not foto:
         return ''
-    return ('<small class="catalogue-photo-credit">Foto: <a href="' + esc(foto['fuente_url']) + '" target="_blank" rel="noopener noreferrer">' + esc(foto['autor']) + NEW_TAB + '</a> · '
-            + ('<a href="' + esc(foto['licencia_url']) + '" target="_blank" rel="noopener noreferrer license">' + esc(foto['licencia']) + NEW_TAB + '</a>' if foto.get('licencia_url') else esc(foto['licencia'])) + '</small>')
+    licence = ('<a href="' + esc(foto['licencia_url']) + '" target="_blank" rel="noopener noreferrer license">' + esc(foto['licencia']) + NEW_TAB + '</a>'
+               if foto.get('licencia_url') else esc(foto['licencia']))
+    return ('<p class="catalogue-photo-credit">Retrato: <a href="' + esc(foto['fuente_url']) + '" target="_blank" rel="noopener noreferrer">'
+            + esc(foto['autor']) + NEW_TAB + '</a> · ' + licence + '</p>')
+
+
+def photo_schema(a):
+    """La foto como ImageObject: autoría y licencia legibles por buscadores (insignia «Con licencia» en Imágenes)."""
+    foto = a['foto']
+    node = {'@type': 'ImageObject', 'contentUrl': SITE + foto['url'], 'url': SITE + foto['url'], 'creditText': foto['autor'],
+            'creator': {'@type': 'Person', 'name': foto['autor']}, 'acquireLicensePage': foto['fuente_url']}
+    if foto.get('licencia_url'):
+        node['license'] = foto['licencia_url']
+    return node
 
 
 def author_rows(authors, books, data, publishers, anchor):
@@ -2268,7 +2281,7 @@ def author_card(r, lazy=True):
     life = life_line(a)
     count = str(len(bs)) + (' libro' if len(bs) == 1 else ' libros') + ' en el catálogo'
     return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{author_photo(a, lazy)}</a>'
-            + f'<div>{photo_credit(a)}' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
+            + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
             + f'<h3><a {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{esc(a["nombre"])}</a></h3>'
             + (f'<p class="catalogue-author-life">{esc(life)}</p>' if life else '')
             + (f'<p class="catalogue-author">{esc(r["imprint"])}</p>' if r['imprint'] else '')
@@ -2357,7 +2370,7 @@ def render_authors_index(authors, books, template, data=None, page_number=1, pub
     main = (f'<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue catalogue-authors-hub"{root_attrs} data-family="recomendaciones">'
             f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
             f'<header class="recommendations-hero catalogue-hero"><p class="eyebrow">Catálogo · Autores</p><h1>{heading}</h1><p>Descubre a los autores de los libros recomendados: qué escriben, sus últimos y próximos libros, y dónde encontrarlos.</p></header>'
-            + quiz + catalogue + '<p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a> · <a class="text-action" href="/recomendaciones/editoriales/">Editoriales del catálogo</a></p></main>')
+            + quiz + catalogue + '<p class="catalogue-photo-credit">Fotografías de Wikimedia Commons con licencia libre; autoría y licencia de cada una al pie de la ficha del autor.</p><p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a> · <a class="text-action" href="/recomendaciones/editoriales/">Editoriales del catálogo</a></p></main>')
     title = 'Autores de los libros recomendados | David Porto Díaz' if first else f'Autores de los libros recomendados: página {page_number} | David Porto Díaz'
     description = (f'{len(rows)} autores de los libros recomendados: filtra por tipo de libro, género y edad, y descubre sus últimos y próximos lanzamientos.' if first
                    else f'Página {page_number} del índice de autores de los libros recomendados. Vuelve al índice para filtrar y buscar entre todos.')

@@ -97,5 +97,28 @@ class AuthorIndexPagesTest(unittest.TestCase):
             self.assertIn(f'href="/recomendaciones/autores/pagina/{page.parent.name}/"', site_map)
 
 
+class PhotoCreditTest(unittest.TestCase):
+    """David (03/12): nada de «Foto: xxx · CC xxx» bajo el retrato; la atribución CC va al pie y en el JSON-LD."""
+    FOTO = {'url': '/x.webp', 'ancho': 320, 'alto': 400, 'autor': 'Ana Fotógrafa', 'fuente_url': 'https://commons.wikimedia.org/wiki/File:X.jpg',
+            'licencia': 'CC BY-SA 4.0', 'licencia_url': 'https://creativecommons.org/licenses/by-sa/4.0/'}
+
+    def setUp(self):
+        self.author = {'slug': 'eva', 'nombre': 'Eva Nueva', 'foto': self.FOTO, 'fuentes': [], 'descripcion': 'Escritora.'}
+        self.book = {'id': '1', 'titulo': 'Libro', 'autores': ['Eva Nueva'], 'slug': 'libro', 'edicion': '1', 'fecha_actualizacion': '2026-12-01',
+                     'portada_local': '/c.webp', 'portada_ancho': 1, 'portada_alto': 1}
+        self.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+
+    def test_credit_is_a_footnote_not_a_caption_and_search_engines_get_it(self):
+        html = builder.render_author(self.author, {'categorias': [], 'libro_categorias': []}, [self.book], self.template, [self.author], '2026-12-03')
+        self.assertNotIn('figcaption', html)
+        self.assertEqual(html.count('Retrato: '), 1)
+        self.assertGreater(html.index('Retrato: '), html.index('id="author-books"'))  # al pie, tras los libros
+        self.assertIn('"creditText": "Ana Fotógrafa"', html)
+        self.assertIn('"license": "https://creativecommons.org/licenses/by-sa/4.0/"', html)
+
+    def test_no_photo_no_credit(self):
+        self.assertEqual(builder.photo_credit({'nombre': 'X'}), '')
+
+
 if __name__ == '__main__':
     unittest.main()
