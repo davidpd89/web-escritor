@@ -8,7 +8,8 @@ Por qué (03/12/2026): con 90 GB liberados a mano, a los pocos días volvían a 
 - carpetas de sesiones de Claude en `%TEMP%\\claude`.
 
 Norma: nadie borra a mano. Esta orden corre sola (tarea de Windows, `--instalar`) cada 3 horas y:
-1. quita los worktrees de `.worktrees/` cuya PR está MERGED/CLOSED y no tienen cambios sin commit;
+1. quita los worktrees (de este repo y de los repos hermanos de la misma carpeta, estén donde estén) cuya PR
+   está MERGED/CLOSED, sin cambios sin commit ni proceso que los use, y los restos que `worktree remove` deja;
 2. borra en `%TEMP%` lo temporal con más de `--horas` sin tocar y que ningún proceso vivo menciona en su línea
    de órdenes (un perfil de navegador en uso nunca se toca, sea cual sea su edad);
 3. avisa (código 2) si el disco queda por debajo de `--minimo-gb` libres.
@@ -154,7 +155,10 @@ def main(argv: list[str] | None = None) -> int:
         return instalar()
     if not a.sin_worktrees:
         script = Path(__file__).with_name('worktrees.py')
+        # Todos los repos hermanos (C:/GIT/*): los worktrees de automatizasinhumo o RRSS también ocupan disco.
+        hermanos = sorted(d for d in ROOT.parent.iterdir() if (d / '.git').is_dir()) if ROOT.parent.is_dir() else []
         cmd = [sys.executable, str(script), 'limpiar'] + (['--borrar'] if a.borrar else [])
+        cmd += [x for d in hermanos for x in ('--repo', str(d))]
         subprocess.run(cmd, cwd=ROOT, env={**os.environ, 'WEB_ESCRITOR_REPO': str(ROOT), 'PYTHONIOENCODING': 'utf-8'},
                        stdout=sys.stdout, stderr=sys.stderr, **SIN_VENTANA)
     temp = Path(os.environ.get('TEMP') or os.environ.get('TMPDIR') or '/tmp')

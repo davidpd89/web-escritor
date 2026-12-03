@@ -7,15 +7,22 @@ y lo que ya está en commit sigue en la rama aunque no esté descargado.
 
   python scripts/worktrees.py nuevo <nombre> <rama> [--desde origin/main]   # worktree en checkout parcial
   python scripts/worktrees.py ligero <nombre>                                # pasar uno existente a parcial
-  python scripts/worktrees.py limpiar [--borrar]                             # PR MERGED/CLOSED y limpio = fuera
+  python scripts/worktrees.py limpiar [--borrar] [--repo RUTA ...]          # PR MERGED/CLOSED y limpio = fuera
 
-`limpiar` solo toca .worktrees/ de este repo y nunca un worktree con cambios sin commit.
+`limpiar` recorre todos los worktrees de cada repo (este y los `--repo`, estén en .worktrees/ o fuera, p. ej.
+C:/GIT/wt-*, C:/GIT/ash-*) y nunca toca: el worktree principal, uno bloqueado o sin rama, uno con cambios o
+ficheros nuevos sin commit, ni uno que un proceso vivo menciona en su línea de órdenes.
+En Windows `git worktree remove` deja a veces `node_modules` (rutas largas, ficheros abiertos): el resto se borra
+en la misma pasada y, si no se puede, se apunta en `restos.txt` y se reintenta en la siguiente (así se acumularon
+~60 carpetas huérfanas en C:/GIT antes del 03/12/2026).
 """
 from __future__ import annotations
 
 import argparse
 import json
 import os
+import shutil
+import stat
 import subprocess
 import sys
 from pathlib import Path
@@ -53,47 +60,125 @@ def nuevo(nombre: str, rama: str, desde: str) -> Path:
     return path
 
 
-def worktrees() -> list[dict]:
-    out, cur, res = git('worktree', 'list', '--porcelain').stdout, {}, []
+RESTOS = Path(__file__).with_name('restos.txt')
+
+
+def worktrees(repo: Path = REPO) -> list[dict]:
+    out, cur, res = git('worktree', 'list', '--porcelain', cwd=repo).stdout, {}, []
     for line in out.splitlines() + ['']:
         if not line:
             if cur:
                 res.append(cur)
             cur = {}
-        elif ' ' in line:
-            k, v = line.split(' ', 1)
+        else:
+            k, _, v = line.partition(' ')
             cur[k] = v
     return res
 
 
-def estado_pr(rama: str) -> str:
-    r = subprocess.run(['gh', 'pr', 'list', '--head', rama, '--state', 'all', '--json', 'state', '-L', '1'],
-                       cwd=REPO, capture_output=True, text=True, encoding='utf-8', **SIN_VENTANA)
+def slug(repo: Path) -> str:
+    """owner/nombre del remoto origin ('' si no es GitHub): `gh -R` explícito, el cwd no basta fuera del repo."""
+    url = git('remote', 'get-url', 'origin', cwd=repo, check=False).stdout.strip()
+    if 'github.com' not in url:
+        return ''
+    return url.split('github.com', 1)[1].lstrip(':/').removesuffix('.git')
+
+
+def estado_pr(rama: str, repo: Path = REPO) -> str:
+    gh_repo = slug(repo)
+    r = subprocess.run(['gh', 'pr', 'list', '--head', rama, '--state', 'all', '--json', 'state', '-L', '1']
+                       + (['-R', gh_repo] if gh_repo else []),
+                       cwd=repo, capture_output=True, text=True, encoding='utf-8', **SIN_VENTANA)
     if r.returncode:
         return 'DESCONOCIDO'
     prs = json.loads(r.stdout or '[]')
     return prs[0]['state'] if prs else 'SIN-PR'
 
 
-def limpiar(borrar: bool) -> int:
-    quitados = 0
-    for wt in worktrees():
-        path = Path(wt['worktree'])
-        if path.parent.resolve() != BASE.resolve() or 'locked' in wt:
+def lineas_de_procesos() -> str | None:
+    """Órdenes de los procesos vivos en minúsculas; None si no se pueden leer (entonces no se borra nada)."""
+    if os.name != 'nt':
+        r = subprocess.run(['ps', '-eo', 'args'], capture_output=True, text=True, errors='replace')
+    else:
+        r = subprocess.run(['powershell', '-NoProfile', '-Command',
+                            'Get-CimInstance Win32_Process | ForEach-Object { $_.CommandLine }'],
+                           capture_output=True, text=True, encoding='utf-8', errors='replace', **SIN_VENTANA)
+    return r.stdout.lower().replace('\\', '/') if r.returncode == 0 else None
+
+
+def en_uso(path: Path, procesos: str | None) -> bool:
+    return procesos is None or str(path).lower().replace('\\', '/') in procesos
+
+
+def rmtree(path: Path) -> bool:
+    """Borra un resto de worktree: quita el solo-lectura y usa el prefijo de rutas largas en Windows."""
+    def quitar_solo_lectura(func, p, _exc):
+        try:
+            os.chmod(p, stat.S_IWRITE)
+            func(p)
+        except OSError:
+            pass
+    destino = str(path.resolve())
+    if os.name == 'nt' and not destino.startswith('\\\\?\\'):
+        destino = '\\\\?\\' + destino
+    gancho = {'onexc' if sys.version_info >= (3, 12) else 'onerror': quitar_solo_lectura}
+    shutil.rmtree(destino, **gancho)
+    return not path.exists()
+
+
+def restos_pendientes() -> list[Path]:
+    if not RESTOS.is_file():
+        return []
+    return [Path(x) for x in RESTOS.read_text(encoding='utf-8').splitlines() if x.strip()]
+
+
+def limpiar_restos(nuevos: list[Path], borrar: bool, procesos: str | None) -> None:
+    """Restos que dejó un `worktree remove`: solo si siguen sin .git y nadie los usa."""
+    quedan = []
+    for path in dict.fromkeys(restos_pendientes() + nuevos):
+        if not path.exists():
             continue
-        rama = wt.get('branch', '').removeprefix('refs/heads/')
-        estado = estado_pr(rama) if rama else 'SIN-RAMA'
-        sucio = bool(git('status', '--porcelain', '--untracked-files=no', cwd=path, check=False).stdout.strip())
-        apto = estado in ('MERGED', 'CLOSED') and not sucio
-        print(f"{'fuera ' if apto else 'queda '} {path.name:18} {rama:42} {estado}{' (cambios sin commit)' if sucio else ''}")
-        if apto and borrar:
-            r = git('worktree', 'remove', '--force', str(path), check=False)
-            if r.returncode:
-                print('   no se pudo quitar:', r.stderr.strip()[:200])
+        if (path / '.git').exists() or en_uso(path, procesos) or not borrar:
+            quedan.append(path)
+            continue
+        if not rmtree(path):
+            quedan.append(path)
+    if quedan:
+        RESTOS.write_text('\n'.join(map(str, quedan)) + '\n', encoding='utf-8')
+        print(f'{len(quedan)} resto(s) pendiente(s) en {RESTOS.name}')
+    elif RESTOS.is_file():
+        RESTOS.unlink()
+
+
+def limpiar(borrar: bool, repos: list[Path] | None = None) -> int:
+    quitados, restos = 0, []
+    procesos = lineas_de_procesos()
+    for repo in dict.fromkeys([REPO, *(repos or [])]):
+        if not (repo / '.git').exists():
+            continue
+        lista = worktrees(repo)
+        for wt in lista[1:]:  # el primero es el worktree principal
+            path = Path(wt['worktree'])
+            if 'locked' in wt or 'prunable' in wt or not path.is_dir():
                 continue
-            git('branch', '-D', rama, check=False)
-            quitados += 1
-    git('worktree', 'prune', check=False)
+            rama = wt.get('branch', '').removeprefix('refs/heads/')
+            estado = estado_pr(rama, repo) if rama else 'SIN-RAMA'
+            sucio = bool(git('status', '--porcelain', cwd=path, check=False).stdout.strip())
+            usado = en_uso(path, procesos)
+            apto = estado in ('MERGED', 'CLOSED') and not sucio and not usado
+            nota = ' (cambios sin commit)' if sucio else ' (en uso)' if usado else ''
+            print(f"{'fuera ' if apto else 'queda '} {path.name:24} {rama:42} {estado}{nota}")
+            if apto and borrar:
+                r = git('worktree', 'remove', '--force', str(path), cwd=repo, check=False)
+                if r.returncode and (path / '.git').exists():
+                    print('   no se pudo quitar:', r.stderr.strip()[:200])
+                    continue
+                if path.exists():
+                    restos.append(path)
+                git('branch', '-D', rama, cwd=repo, check=False)
+                quitados += 1
+        git('worktree', 'prune', cwd=repo, check=False)
+    limpiar_restos(restos, borrar, procesos)
     print(f'{quitados} worktree(s) quitado(s)' if borrar else '(informe; --borrar para quitar los marcados «fuera»)')
     return 0
 
@@ -106,7 +191,9 @@ def main(argv: list[str] | None = None) -> int:
     n.add_argument('rama')
     n.add_argument('--desde', default='origin/main')
     sub.add_parser('ligero').add_argument('nombre')
-    sub.add_parser('limpiar').add_argument('--borrar', action='store_true')
+    lim = sub.add_parser('limpiar')
+    lim.add_argument('--borrar', action='store_true')
+    lim.add_argument('--repo', action='append', type=Path, default=[], help='otro repo cuyos worktrees revisar')
     a = p.parse_args(argv)
     os.environ.setdefault('MSYS_NO_PATHCONV', '1')
     if a.orden == 'nuevo':
@@ -115,7 +202,7 @@ def main(argv: list[str] | None = None) -> int:
     if a.orden == 'ligero':
         ligero(BASE / a.nombre)
         return 0
-    return limpiar(a.borrar)
+    return limpiar(a.borrar, a.repo)
 
 
 if __name__ == '__main__':
