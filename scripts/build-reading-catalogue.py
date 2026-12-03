@@ -1040,10 +1040,10 @@ def author_url(a):
 def author_links(b, authors=None, compact=False):
     authors = author_records() if authors is None else authors
     links = []
-    destination = 'libros' if compact else 'información y libros'
+    # Enlace interno: misma pestaña (03/12). En otra pestaña el lector perdía la ficha y el móvil acumulaba pestañas.
     for name in b['autores']:
         a = next((a for a in authors if a['nombre'] == name), None)
-        links.append(f'<a href="{author_url(a)}" target="_blank" rel="noopener" aria-label="{esc(name)}: {destination} (otra pestaña)">{esc(name)} <span aria-hidden="true">↗</span></a>' if a else esc(name))
+        links.append(f'<a href="{author_url(a)}">{esc(name)}</a>' if a else esc(name))
     return ', '.join(links)
 
 
