@@ -1,0 +1,241 @@
+"""Pulso de los procesos: avisa al móvil cuando algo deja de correr, se cuelga o corre sin avanzar.
+
+La autorreparación solo veía éxito o fallo de lo que terminaba. Lo que no arrancaba o no avanzaba pasaba días sin que
+nadie lo supiera: el auditor de Amazon no corrió del 18/11 al 03/12 (checkout abortado cada hora), los expertos del
+01/12 al 03/12 (sin playwright en el worktree) y el clasificador 3 días con 0 aceptados. Aquí se mide el trabajo útil,
+no el código de salida:
+
+- `tarea`: tarea programada de Windows con último resultado distinto de 0, o sin correr en `max_horas`.
+- `log`: el número de líneas de progreso (`patron`) no crece en `max_horas`, o el registro no se escribe.
+- `local`: JSON de `estado_local` (publicaciones locales) en marcha demasiado tiempo, fallido o viejo.
+- `workflow`: workflow de Actions sin un run con éxito en `max_horas`.
+
+Avisa por ntfy solo al cambiar de estado (bien → mal, mal → bien) y repite cada `RECORDATORIO_H` mientras siga mal,
+para no acostumbrar a ignorarlo. Si existe `HEALTHCHECKS_PULSO_URL` hace ping al acabar: es el aviso externo de que el
+propio pulso (o el PC) dejó de correr. Lo lanza `night-autorepair.cmd` cada hora, aparte de la autorreparación.
+
+Uso: python scripts/pulso.py [--config config/pulso.json] [--sin-avisos]
+"""
+from __future__ import annotations
+
+import argparse, datetime as dt, json, os, re, subprocess, sys, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ESTADO_DIR = Path(os.environ.get('AUTOREPAIR_ESTADO_DIR') or
+                  Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'web-escritor-autorepair')
+RECORDATORIO_H = 24
+# Get-ScheduledTaskInfo: 0 bien, 267009 en marcha, 267011 aún no ha corrido, 267014 parada por el usuario.
+RESULTADOS_BIEN = {0, 267009, 267011}
+
+
+def ahora():
+    return dt.datetime.now(dt.timezone.utc)
+
+
+def _fecha(s):
+    if not s:
+        return None
+    d = dt.datetime.fromisoformat(str(s).replace('Z', '+00:00'))
+    return d if d.tzinfo else d.astimezone()
+
+
+def horas(desde, hasta):
+    return (hasta - desde).total_seconds() / 3600
+
+
+# --- Comprobaciones: cada una devuelve (bien, texto) ------------------------------------------------------------
+
+def tarea_info(nombre):
+    """Último resultado y última ejecución de una tarea programada (PowerShell; vacío si no existe)."""
+    ps = (f"$t=Get-ScheduledTask -TaskName '{nombre}' -ErrorAction Stop; $i=$t|Get-ScheduledTaskInfo;"
+          "[pscustomobject]@{estado=[string]$t.State;resultado=$i.LastTaskResult;"
+          "ultima=$i.LastRunTime.ToUniversalTime().ToString('o')}|ConvertTo-Json -Compress")
+    r = subprocess.run(['powershell', '-NoProfile', '-NonInteractive', '-Command', ps],
+                       capture_output=True, text=True, encoding='utf-8', errors='replace')
+    return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
+
+
+def chequear_tarea(c, t, info=tarea_info):
+    i = info(c['tarea'])
+    if not i:
+        return False, f"la tarea {c['tarea']} no existe"
+    if i.get('estado') == 'Disabled':
+        return True, 'desactivada'
+    res, ultima = i.get('resultado'), _fecha(i.get('ultima'))
+    if res not in RESULTADOS_BIEN:
+        return False, f'último resultado {res} (no es 0)'
+    if ultima and ultima.year > 2000 and horas(ultima, t) > c.get('max_horas', 26):
+        return False, f'sin correr desde hace {horas(ultima, t):.0f} h'
+    return True, f'resultado {res}'
+
+
+def chequear_log(c, t, previo):
+    """Cuenta líneas de progreso. El estado guarda la cuenta y desde cuándo no crece; si baja, el log rotó."""
+    ruta = Path(os.path.expandvars(c['ruta']))
+    if not ruta.exists():
+        return False, f'no existe {ruta}', previo
+    cuenta = len(re.findall(c['patron'], ruta.read_text(encoding='utf-8', errors='replace'), re.M))
+    antes, desde = previo.get('cuenta'), _fecha(previo.get('desde')) or t
+    if antes is None or cuenta != antes:
+        desde = t  # crece (o rotó): hay progreso desde ahora
+    nuevo = {'cuenta': cuenta, 'desde': desde.isoformat()}
+    escrito = dt.datetime.fromtimestamp(ruta.stat().st_mtime, dt.timezone.utc)
+    max_h = c.get('max_horas', 26)
+    if horas(escrito, t) > max_h:
+        return False, f'el registro no se escribe desde hace {horas(escrito, t):.0f} h', nuevo
+    if horas(desde, t) > max_h:
+        return False, f'{horas(desde, t):.0f} h sin progreso ({cuenta} líneas «{c["patron"]}»)', nuevo
+    return True, f'{cuenta} líneas de progreso', nuevo
+
+
+def chequear_local(c, t, carpeta=None):
+    ruta = (carpeta or ESTADO_DIR / 'locales') / f"{c['local']}.json"
+    try:
+        d = json.loads(ruta.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return False, f'sin estado en {ruta.name}'
+    inicio = _fecha(d.get('createdAt'))
+    if d.get('status') == 'in_progress' and inicio and horas(inicio, t) > c.get('max_en_marcha', 6):
+        return False, f'en marcha desde hace {horas(inicio, t):.0f} h (colgada)'
+    if d.get('conclusion') == 'failure':
+        return False, 'última publicación fallida'
+    if inicio and horas(inicio, t) > c.get('max_horas', 30):
+        return False, f'sin publicar desde hace {horas(inicio, t):.0f} h'
+    return True, d.get('conclusion') or d.get('status') or '?'
+
+
+def ultimo_exito(workflow, repo):
+    r = subprocess.run(['gh', 'run', 'list', '-R', repo, '-w', workflow, '-s', 'success', '-L', '1',
+                        '--json', 'createdAt', '-q', '.[0].createdAt'],
+                       capture_output=True, text=True, encoding='utf-8', errors='replace')
+    if r.returncode != 0:
+        raise RuntimeError(r.stderr.strip()[:200])
+    return _fecha(r.stdout.strip())
+
+
+def chequear_workflow(c, t, exito=ultimo_exito):
+    try:
+        f = exito(c['workflow'], c.get('repo', 'davidpd89/web-escritor'))
+    except RuntimeError as e:  # gh caído no es el workflow parado: no se avisa por esto
+        return None, f'gh no responde: {e}'
+    if not f:
+        return False, 'ningún run con éxito'
+    if horas(f, t) > c.get('max_horas', 30):
+        return False, f'último éxito hace {horas(f, t):.0f} h'
+    return True, f'éxito hace {horas(f, t):.0f} h'
+
+
+# --- Avisos -------------------------------------------------------------------------------------------------------
+
+def tema_ntfy():
+    if os.environ.get('PULSO_NTFY_TOPIC') or os.environ.get('RRSS_NTFY_TOPIC'):
+        return os.environ.get('PULSO_NTFY_TOPIC') or os.environ['RRSS_NTFY_TOPIC']
+    env = Path(os.environ.get('PULSO_ENV_RRSS', r'C:\GIT\RRSS_DavidPorto\.env'))
+    try:
+        for linea in env.read_text(encoding='utf-8').splitlines():
+            k, _, v = linea.partition('=')
+            if k.strip() == 'RRSS_NTFY_TOPIC':
+                return v.strip().strip('"\'')
+    except OSError:
+        pass
+    return ''
+
+
+def ntfy(titulo, texto, prioridad='high'):
+    tema = tema_ntfy()
+    if not tema:
+        print('sin tema de ntfy: aviso solo en el registro', file=sys.stderr)
+        return False
+    req = urllib.request.Request(f'https://ntfy.sh/{tema}', data=texto.encode('utf-8'), method='POST',
+                                 headers={'Title': titulo.encode('utf-8').decode('latin-1', 'replace'),
+                                          'Priority': prioridad, 'Tags': 'rotating_light'})
+    try:
+        urllib.request.urlopen(req, timeout=20).close()
+        return True
+    except OSError as e:
+        print(f'ntfy falló: {e}', file=sys.stderr)
+        return False
+
+
+def decidir_avisos(resultados, estado, t):
+    """Qué avisar: cambios de estado y recordatorios. Devuelve (caídos, recuperados, estado nuevo)."""
+    caidos, recuperados, nuevo = [], [], {}
+    for nombre, (bien, texto) in resultados.items():
+        prev = estado.get(nombre, {})
+        if bien is None:  # no se pudo comprobar: se conserva lo anterior
+            nuevo[nombre] = prev
+            continue
+        e = {**prev, 'bien': bien, 'texto': texto}
+        if not bien:
+            ultimo = _fecha(prev.get('avisado'))
+            if prev.get('bien', True) or not ultimo or horas(ultimo, t) >= RECORDATORIO_H:
+                caidos.append((nombre, texto))
+                e['avisado'] = t.isoformat()
+            e.setdefault('caido_desde', t.isoformat())
+        else:
+            if prev.get('bien') is False:
+                recuperados.append((nombre, texto))
+            e.pop('avisado', None); e.pop('caido_desde', None)
+        nuevo[nombre] = e
+    return caidos, recuperados, nuevo
+
+
+def comprobar(config, estado, t, tarea=None, exito=None, locales=None):
+    tarea, exito = tarea or tarea_info, exito or ultimo_exito  # se resuelven al llamar: los tests los sustituyen
+    resultados, logs = {}, estado.get('_logs', {})
+    for c in config['comprobaciones']:
+        n = c['nombre']
+        try:
+            if 'tarea' in c:
+                resultados[n] = chequear_tarea(c, t, tarea)
+            elif 'patron' in c:
+                bien, texto, logs[n] = chequear_log(c, t, logs.get(n, {}))
+                resultados[n] = (bien, texto)
+            elif 'local' in c:
+                resultados[n] = chequear_local(c, t, locales)
+            elif 'workflow' in c:
+                resultados[n] = chequear_workflow(c, t, exito)
+        except Exception as e:  # una comprobación rota se avisa como tal, no tumba las demás
+            resultados[n] = (False, f'la comprobación falló: {type(e).__name__}: {e}')
+    return resultados, logs
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    p.add_argument('--config', default=str(ROOT / 'config/pulso.json'))
+    p.add_argument('--sin-avisos', action='store_true', help='solo muestra el estado')
+    a = p.parse_args(argv)
+    config = json.loads(Path(a.config).read_text(encoding='utf-8'))
+    ruta_estado = ESTADO_DIR / 'pulso-estado.json'
+    try:
+        estado = json.loads(ruta_estado.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        estado = {}
+    t = ahora()
+    resultados, logs = comprobar(config, estado, t)
+    for n, (bien, texto) in resultados.items():
+        print(f"{'OK ' if bien else ('?? ' if bien is None else 'MAL')} {n}: {texto}")
+    if a.sin_avisos:
+        return 0
+    caidos, recuperados, nuevo = decidir_avisos(resultados, {k: v for k, v in estado.items() if k != '_logs'}, t)
+    if caidos:
+        ntfy(f'Pulso: {len(caidos)} proceso(s) parados', '\n'.join(f'• {n}: {x}' for n, x in caidos))
+    if recuperados:
+        ntfy('Pulso: recuperado', '\n'.join(f'• {n}: {x}' for n, x in recuperados), prioridad='default')
+    ESTADO_DIR.mkdir(parents=True, exist_ok=True)
+    tmp = ruta_estado.with_suffix('.tmp')
+    tmp.write_text(json.dumps({**nuevo, '_logs': logs}, ensure_ascii=False, indent=1), encoding='utf-8')
+    tmp.replace(ruta_estado)
+    url = os.environ.get('HEALTHCHECKS_PULSO_URL')
+    if url:  # dead man's switch externo: si deja de llegar, healthchecks.io avisa (PC apagado o pulso roto)
+        mal = sum(1 for b, _ in resultados.values() if b is False)
+        try:
+            urllib.request.urlopen(url.rstrip('/') + ('/fail' if mal else ''), timeout=20).close()
+        except OSError as e:
+            print(f'healthchecks falló: {e}', file=sys.stderr)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
