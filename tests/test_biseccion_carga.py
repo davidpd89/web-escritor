@@ -9,6 +9,7 @@ PR (código).
 import contextlib
 import importlib.util
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -134,6 +135,69 @@ class SondaSobreElCatalogoTest(unittest.TestCase):
                 with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'data_contract_failures', puerta),                         patch.object(refresh.reading_quarantine, 'committed', lambda r: {'libros': [], 'libro_categorias': []}):
                     self.assertEqual(refresh.bisect_unattributed([{'test': 'm.C.test_x', 'texto': 'x'}]), {})
                 self.assertEqual(path.read_bytes(), original)
+
+
+class SondaConPaginasTest(unittest.TestCase):
+    """Codex P1 en #1634: un contrato que lee las páginas generadas no pasa retirando el libro solo del catálogo."""
+
+    def git(self, root, *args):
+        subprocess.run(['git', *args], cwd=root, check=True, capture_output=True)
+
+    def test_contrato_de_pagina_nombra_al_culpable_y_todo_vuelve_a_como_estaba(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            cat = root / refresh.reading_quarantine.CATALOGUE
+            cat.parent.mkdir(parents=True)
+
+            def pagina(i):
+                return root / 'recomendaciones' / 'libros' / i / 'index.html'
+
+            def reconstruir():  # builder falso: una página por libro del catálogo
+                for b in json.loads(cat.read_text(encoding='utf-8'))['libros']:
+                    pagina(b['id']).parent.mkdir(parents=True, exist_ok=True)
+                    pagina(b['id']).write_text('og ' + b['id'], encoding='utf-8')
+            cat.write_text(json.dumps({'libros': [libro('a')], 'libro_categorias': []}), encoding='utf-8')
+            reconstruir()
+            self.git(root, 'init', '-q')
+            self.git(root, 'add', '-A')
+            self.git(root, '-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'base')
+            cat.write_text(json.dumps({'libros': [libro('a'), libro('n1'), libro('n2')], 'libro_categorias': []}),
+                           encoding='utf-8')
+            reconstruir()
+            self.git(root, 'add', '-N', 'recomendaciones/libros/n1/index.html')  # una registrada, otra suelta
+            antes = {i: pagina(i).read_bytes() for i in ('a', 'n1', 'n2')}
+            original = cat.read_bytes()
+            vistos = []
+
+            def puerta(*args):  # lee las páginas, no el catálogo
+                vistos.append(pagina('n2').exists())
+                return [{'test': 'm.Og.test_x', 'texto': 'og:type distinto'}] if pagina('n2').exists() else []
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'data_contract_failures', puerta),                     patch.object(refresh.reading_quarantine, 'committed',
+                                 lambda r: {'libros': [libro('a')], 'libro_categorias': []}):
+                found = refresh.bisect_unattributed([{'test': 'm.Og.test_x', 'texto': 'og:type distinto'}],
+                                                    reconstruir=reconstruir)
+            self.assertEqual(list(found), ['n2'])
+            self.assertIn(False, vistos)  # alguna sonda vio la página retirada
+            self.assertEqual(cat.read_bytes(), original)
+            self.assertEqual({i: pagina(i).read_bytes() for i in ('a', 'n1', 'n2')}, antes)
+            estado = subprocess.run(['git', 'status', '--porcelain'], cwd=root, capture_output=True, text=True).stdout
+            self.assertIn(' A recomendaciones/libros/n1/index.html', estado)  # sigue registrada con -N
+            self.assertNotIn(' D ', estado)
+
+    def test_contrato_de_catalogo_no_reconstruye_paginas(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / refresh.reading_quarantine.CATALOGUE
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps({'libros': [libro('n1'), libro('n2')], 'libro_categorias': []}), encoding='utf-8')
+            llamadas = []
+
+            def puerta(*args):
+                return [{'test': 'm.C.t', 'texto': 'x'}] if 'n1' in path.read_text(encoding='utf-8') else []
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'data_contract_failures', puerta),                     patch.object(refresh.reading_quarantine, 'committed', lambda r: {'libros': [], 'libro_categorias': []}):
+                found = refresh.bisect_unattributed([{'test': 'm.C.t', 'texto': 'x'}], reconstruir=lambda: llamadas.append(1))
+            self.assertEqual(list(found), ['n1'])
+            self.assertEqual(llamadas, [])
 
 
 class FixturesYCargaTest(unittest.TestCase):

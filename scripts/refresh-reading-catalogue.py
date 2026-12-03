@@ -900,10 +900,66 @@ def code_contract_failures(only=None):
 RESERVA_PUBLICAR = 75 * 60  # lo que necesitan la PR, su CI y la publicación tras abrirla
 
 
-def bisect_unattributed(unattributed):
+def paginas_nuevas():
+    """Páginas generadas que HEAD no tiene (las de las altas de esta noche y sus derivadas: autores, sellos,
+    continuaciones), estén sin seguimiento o registradas con `git add -N`."""
+    dirs = list(materializar.RUTAS_NUEVAS)
+    sueltas = subprocess.run(['git', 'ls-files', '-z', '--others', '--exclude-standard', '--', *dirs], cwd=ROOT,
+                             capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
+    altas = subprocess.run(['git', 'diff', '--name-only', '-z', '--diff-filter=A', 'HEAD', '--', *dirs], cwd=ROOT,
+                           capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
+    return sorted({r for r in sueltas + altas if r.endswith('.html')})
+
+
+class PaginasDeSonda:
+    """Páginas coherentes con el catálogo de cada sonda (Codex P1 en #1634). Un contrato que lee las páginas
+    generadas (p. ej. el Open Graph de recomendaciones/libros/*/index.html) seguiría fallando aunque la sonda
+    retire el libro del catálogo, porque su página seguiría en disco: la bisección no hallaría a nadie y la carga
+    entera caería. En modo páginas, cada sonda aparta las páginas nuevas (las guarda la primera vez y descarta las
+    de sondas anteriores) y reconstruye con el catálogo de la sonda; `restaurar` las devuelve tal cual y reconstruye
+    con el catálogo completo, sin dejar en el índice rutas de sonda que ya no existen."""
+
+    def __init__(self, reconstruir):
+        self.reconstruir = reconstruir
+        self.guarda = None
+        self.originales = set()
+
+    def preparar(self):
+        if self.guarda is None:
+            self.guarda = Path(tempfile.mkdtemp(prefix='sonda-paginas-'))
+            self.originales = set(paginas_nuevas())
+        for rel in paginas_nuevas():
+            src, dst = ROOT / rel, self.guarda / rel
+            if rel in self.originales and not dst.exists() and src.exists():
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.move(str(src), str(dst))
+            else:
+                src.unlink(missing_ok=True)
+        self.reconstruir()
+
+    def restaurar(self):
+        if self.guarda is None:
+            return
+        for rel in paginas_nuevas():
+            if rel not in self.originales:
+                (ROOT / rel).unlink(missing_ok=True)
+                subprocess.run(['git', 'rm', '-q', '--cached', '--ignore-unmatch', '--', rel], cwd=ROOT, check=True)
+        for src in self.guarda.rglob('*'):
+            if src.is_file():
+                dst = ROOT / src.relative_to(self.guarda)
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.move(str(src), str(dst))
+        shutil.rmtree(self.guarda, ignore_errors=True)
+        self.guarda = None
+        self.reconstruir()
+
+
+def bisect_unattributed(unattributed, reconstruir=None):
     """{id: motivo} de los libros de esta carga sin los que pasan los contratos que fallan sin nombrar ninguno
-    (scripts/biseccion_carga.py); {} si ni retirándolos todos pasan o no queda plazo. Cada sonda reescribe solo el
-    catálogo y repite esos contratos; el catálogo vuelve siempre a como estaba."""
+    (scripts/biseccion_carga.py); {} si ni retirándolos todos pasan o no queda plazo. Cada sonda reescribe el
+    catálogo y repite esos contratos; si ni retirando todos los candidatos del catálogo pasan, el contrato lee las
+    páginas generadas y la búsqueda se repite reconstruyéndolas en cada sonda (PaginasDeSonda). Catálogo y páginas
+    vuelven siempre a como estaban."""
     bis = biseccion_carga
     ids = bis.ids_solo(unattributed)
     path = ROOT / reading_quarantine.CATALOGUE
@@ -914,12 +970,20 @@ def bisect_unattributed(unattributed):
     hasta = os.environ.get('PUBLICAR_HASTA', '').strip()
     hasta = int(hasta) - RESERVA_PUBLICAR if hasta.isdigit() else None
     sondas = []
+    paginas = PaginasDeSonda(reconstruir or (lambda: materializar.construir(ROOT)))
+    modo = {'paginas': False}
 
     def falla(quitar):
+        if hasta is not None and time.time() >= hasta:
+            raise bis.SinTiempo(f'bisección sin terminar tras {len(sondas)} sondas')
         sondas.append(len(quitar))
         write_changed(path, bis.retirar(data, published, quitar))
         try:
+            if modo['paginas']:
+                paginas.preparar()
             got = data_contract_failures('--solo', ','.join(ids))
+        except subprocess.CalledProcessError as exc:  # un builder falló con el catálogo de la sonda
+            raise bis.SinResolver(f'bisección abandonada: no se pudieron reconstruir las páginas ({exc})') from exc
         except RuntimeError as exc:  # la puerta no cargó: ni pasa ni falla
             raise bis.SinResolver(f'bisección abandonada: la sonda no se pudo evaluar ({exc})') from exc
         finally:
@@ -933,11 +997,21 @@ def bisect_unattributed(unattributed):
     print(f'Bisección: {len(cands)} libros de la carga contra {len(ids)} contratos sin libro', flush=True)
     try:
         found = bis.culpables(cands, falla, hasta=hasta, reloj=time.time)
+        if found is None and cands and falla(cands):
+            # Ni sin ningún alta pasa con solo el catálogo: si el contrato lee páginas, con ellas reconstruidas sí.
+            modo['paginas'] = True
+            print('Bisección: el contrato lee las páginas generadas; se reconstruyen en cada sonda', flush=True)
+            found = bis.culpables(cands, falla, hasta=hasta, reloj=time.time)
     except (bis.SinTiempo, bis.SinResolver) as exc:
         print(f'::warning::{exc}', flush=True)
         found = None
     finally:
         path.write_bytes(original)
+        try:
+            paginas.restaurar()
+        except (OSError, subprocess.CalledProcessError) as exc:
+            # Sin las páginas como estaban no se sigue (nunca se publica con las de una sonda); no es determinista: se reintenta.
+            raise RuntimeError(f'no se pudieron restaurar las páginas tras la bisección: {exc}') from exc
     print(f'Bisección: {len(sondas)} sondas; culpables: {found or "ninguno"}', flush=True)
     why = '; '.join(ids)[:200]
     return {i: f'contrato sin libro {why}: falla con este libro y pasa sin él (bisección)' for i in found or ()}
