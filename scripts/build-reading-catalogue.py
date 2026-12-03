@@ -1754,7 +1754,25 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         # Orden fijo (no depende del hash) y redondeo a 9 decimales: empates reales que math.log resolvía por el
         # último bit distinto en Windows y en Linux cambiaban los relacionados entre local y CI (PR #1227).
         ranked.append((same_author,round(sum(weight[c] for c in sorted(shared)),9),candidate))
-    ranked=heapq.nsmallest(6,ranked,key=lambda row:(-row[0],-row[1],row[2]['titulo'].casefold(),row[2]['id']))
+    # r30 (02/12): otra edición de la misma obra no es una recomendación (347 fichas se recomendaban a sí mismas
+    # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
+    # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
+    # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
+    def work(b):
+        return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
+    def same_work(x,y):
+        return x==y
+    seen=[work(book)]
+    picked=[]
+    for row in heapq.nsmallest(6*4,ranked,key=lambda row:(-row[0],-row[1],row[2]['titulo'].casefold(),row[2]['id'])):
+        w=work(row[2])
+        if any(same_work(w,v) for v in seen):
+            continue
+        seen.append(w)
+        picked.append(row)
+        if len(picked)==6:
+            break
+    ranked=picked
     if not ranked:
         return ''
     return '<section class="catalogue-related" aria-labelledby="related-books"><h2 id="related-books">También te puede interesar</h2><ul>'+''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(candidate['titulo'])+'</a><p>'+esc(', '.join(candidate['autores']))+'</p></li>' for _,_,candidate in ranked[:6])+'</ul></section>'

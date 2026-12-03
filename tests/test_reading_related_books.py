@@ -46,6 +46,39 @@ class RelatedBooksTest(unittest.TestCase):
                 malos.setdefault(x['id'], f"{motivo}: {b['id']}")
         incumplen('relacionados del mismo público y edad cercana', malos)
 
+    def test_otra_edicion_de_la_misma_obra_no_es_una_recomendacion(self):
+        """r30 (02/12): «1984» de Orwell recomendaba sus otras dos ediciones; ni a sí misma ni dos veces la misma obra ajena."""
+        def obra(b):
+            # Regla propia: la colección («(Vintage)») no separa obras; un número («(Libro 2)») sí.
+            return frozenset(b['autores']), builder.edition_key(b['titulo']), tuple(re.findall(r'\d+', b['titulo']))
+        malos = {}
+        for b in self.books:
+            vistos = [obra(b)]
+            for x in self.related(b):
+                o = obra(x)
+                if o in vistos:
+                    malos.setdefault(b['id'], f"recomienda otra edición de la misma obra: {x['id']}")
+                vistos.append(o)
+        incumplen('relacionados sin otra edición de la misma obra', malos)
+
+    def test_la_coleccion_no_separa_obras_y_la_entrega_si(self):
+        data = {'categorias': [{'id': 'distopia', 'nombre': 'Distopía', 'tipo': 'genero', 'orden': 1}], 'libros': []}
+        template = self.books[0]
+        book = lambda i, titulo, autor: {**template, 'id': i, 'slug': i, 'titulo': titulo, 'autores': [autor], 'categorias': ['distopia']}
+        data['libros'] = [book('a', '1984 (Austral Mínima)', 'Orwell'), book('b', '1984 (Vintage)', 'Orwell'),
+                          book('c', '1984 (Áncora & Delfín)', 'Orwell'), book('d', 'Saga (Libro 1)', 'Otro'),
+                          book('e', 'Saga (Libro 2)', 'Otro'), book('f', 'Saga (Bolsillo)', 'Otro')]
+        original = builder.categories
+        builder.categories = lambda d, b, index=None: [c for c in d['categorias'] if c['id'] in b['categorias']]
+        try:
+            html = builder.related_books(data, data['libros'][0])
+        finally:
+            builder.categories = original
+        self.assertNotIn('/b/', html)
+        self.assertNotIn('/c/', html)
+        self.assertIn('/d/', html)
+        self.assertIn('/e/', html, 'otra entrega numerada es otra obra')
+
     def test_rare_shared_categories_outrank_common_ones(self):
         """Con «Romance» y «Hockey» delante, gana quien comparte «Hockey» aunque su título vaya después en el alfabeto."""
         data = {'categorias': [{'id': 'romance', 'nombre': 'Romance', 'tipo': 'genero', 'orden': 1},
