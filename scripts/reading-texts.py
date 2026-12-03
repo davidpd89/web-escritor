@@ -218,9 +218,14 @@ def affine_index(data):
             by_cat.setdefault(c, []).append(i)
         for a in set(x['autores']):
             by_author.setdefault(a, []).append(i)
-    result = (rows, counts, by_cat, by_author, position)
+    # Firma de todo lo que decide los afines: si el lote siguiente trae el mismo catálogo (lo normal en el bucle,
+    # que llama a pending() en cada lote), los afines ya calculados valen y no se repiten los 17.290 (~4 min por lote).
+    signature = (tuple((x['id'], frozenset(cats), age, public, authors, folded) for x, cats, age, public, authors, folded in rows),
+                 tuple((c['id'], c['nombre'], c['tipo']) for c in data['categorias']))
+    memo = AFFINE_INDEX[3] if AFFINE_INDEX is not None and AFFINE_INDEX[2] == signature else {}
+    result = (rows, counts, by_cat, by_author, position, memo)
     if key is not None and key[0] is data:
-        AFFINE_INDEX = (key, result)
+        AFFINE_INDEX = (key, result, signature, memo)
     return result
 
 
@@ -235,7 +240,15 @@ def affine_books(data, b, cat_ids):
     """
     names = {c['id']: c['nombre'] for c in data['categorias'] if c['tipo'] in ('genero', 'tematica')}
     wanted = cat_ids & set(names)
-    index, counts, by_cat, by_author, position = affine_index(data)
+    index, counts, by_cat, by_author, position, memo = affine_index(data)
+    # Se guardan posiciones, no libros: con un catálogo igual pero recargado, el afín es el dict actual (su sinopsis).
+    memo_key = (b['id'], frozenset(cat_ids), frozenset(b['autores']), b.get('edad_recomendada'), MIN_AFFINITY, AFFINES)
+    if memo_key not in memo:
+        memo[memo_key] = _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids)
+    return [(index[i][0], list(labels)) for i, labels in memo[memo_key]]
+
+
+def _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids):
     own = index[position[b['id']]][1] if b['id'] in position else set()
     df = {c: counts.get(c, 0) - (c in own) + 1 for c in wanted}
     total = len(index) - (b['id'] in position) + 1
@@ -263,7 +276,7 @@ def affine_books(data, b, cat_ids):
             weak.append(row)
     # nsmallest equivale a sorted(...)[:n] y no ordena todo el catálogo por libro; los nombres, solo de los elegidos.
     best = heapq.nsmallest(AFFINES, rows or weak, key=lambda r: r[:3])
-    return [(index[i][0], sorted(names[c] for c in shared) or ['autor']) for _, _, _, i, shared in best]
+    return [(i, tuple(sorted(names[c] for c in shared) or ['autor'])) for _, _, _, i, shared in best]
 
 
 GENEROS = tuple(name for _id, name in reading_taxonomy.asked_genres()) + ('Otro',)  # los activos del catálogo
