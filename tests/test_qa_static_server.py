@@ -220,8 +220,11 @@ class Workflows(unittest.TestCase):
         import yaml
         accion = yaml.safe_load((ROOT / '.github/actions/portadas-qa/action.yml').read_text(encoding='utf-8'))
         pasos = [str(p.get('run', '')) + str(p.get('uses', '')) for p in accion['runs']['steps']]
-        clon = next(i for i, p in enumerate(pasos) if 'qa_portadas_clonar.py' in p)
-        self.assertLess(clon, next(i for i, p in enumerate(pasos) if 'actions/cache' in p))
+        clon = next((i for i, p in enumerate(pasos) if 'qa_portadas_clonar.py' in p), None)
+        cache = next((i for i, p in enumerate(pasos) if 'actions/cache' in p), None)
+        self.assertIsNotNone(clon, 'falta el paso de clonado')
+        self.assertIsNotNone(cache, 'falta el paso de caché')
+        self.assertLess(clon, cache)
 
     def test_ningun_workflow_usa_http_server_plano(self):
         plain = re.compile(r'python3? -m http\.server')

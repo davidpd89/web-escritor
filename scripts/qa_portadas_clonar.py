@@ -43,7 +43,7 @@ def clonar(repo: str, destino: Path, *, run=subprocess.run) -> Path | None:
         return target
     try:
         r = run(['git', 'clone', '-q', '--depth', '1', '--single-branch', '--no-tags',
-                 f'https://github.com/{repo}.git', str(target)], capture_output=True, text=True, timeout=PLAZO)
+                 f'https://github.com/{repo}.git', str(target)], capture_output=True, text=True, timeout=PLAZO, check=False)
     except subprocess.TimeoutExpired:
         print(f'::warning::Clon del almacén {repo} sin terminar en {PLAZO} s; las portadas se bajarán de Pages.')
         return None
