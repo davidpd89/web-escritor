@@ -62,13 +62,17 @@ def host_propio(host):
     return isinstance(host, str) and _HOST.fullmatch(host) is not None
 
 
+_SONDAS = {DOMINIO: f'https://{DOMINIO}/version.json', f'www.{DOMINIO}': f'https://www.{DOMINIO}/version.json'}
+
+
 def sirve_pages(host, abrir=urllib.request.urlopen):
     """True si GitHub Pages contesta por `host` (cabecera x-github-request-id o server GitHub.com). Sin respuesta =
     True: ante la duda, el freno de espacio sigue (fallar cerrado). Un host ajeno no se consulta y también frena."""
-    if not host_propio(host):
+    url = _SONDAS.get(host) if host_propio(host) else None  # URL constante: nunca se arma con el host (S5144)
+    if url is None:
         return True
     try:
-        with abrir(urllib.request.Request(f'https://{host}/version.json', method='HEAD',
+        with abrir(urllib.request.Request(url, method='HEAD',
                                           headers={'User-Agent': 'presupuesto-sitio'}), timeout=20) as r:
             cab = {k.lower(): v for k, v in r.headers.items()}
     except urllib.error.HTTPError as e:

@@ -302,6 +302,17 @@ class PrimarioEfectivo(unittest.TestCase):
         for host in ('x.com', 'davidportodiaz.com.evil.io', '169.254.169.254', 'a/b.davidportodiaz.com', None):
             self.assertTrue(ps.sirve_pages(host, no))
         self.assertTrue(ps.host_propio('piloto.davidportodiaz.com'))
+        self.assertTrue(ps.sirve_pages('piloto.davidportodiaz.com', no))  # solo apex y www tienen sonda fija
+
+    def test_the_probe_url_is_a_constant(self):
+        vistas = []
+
+        def abrir(req, **k):
+            vistas.append(req.full_url)
+            return _Resp({'Server': 'cloudflare'})
+        ps.sirve_pages('davidportodiaz.com', abrir)
+        ps.sirve_pages('www.davidportodiaz.com', abrir)
+        self.assertEqual(vistas, ['https://davidportodiaz.com/version.json', 'https://www.davidportodiaz.com/version.json'])
 
     def test_primary_plan_counts_only_once_pages_no_longer_serves_the_apex(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -469,15 +469,22 @@ def raices_permitidas():
     raices = [ROOT, Path(tempfile.gettempdir())]
     if os.environ.get('RUNNER_TEMP'):
         raices.append(Path(os.environ['RUNNER_TEMP']))
-    return [r.resolve() for r in raices]
+    return [os.path.realpath(r) for r in raices]
 
 
 def ruta_cli(raw):
-    """Ruta de argv acotada a raices_permitidas() (Sonar S8707: ruta de la línea de órdenes sin acotar)."""
-    ruta = Path(raw).resolve()
-    if not any(ruta.is_relative_to(r) for r in raices_permitidas()):
-        raise SystemExit(f'Ruta fuera del repo y del temporal: {ruta}')
-    return ruta
+    """Ruta de argv acotada a raices_permitidas() (Sonar S8707: realpath + commonpath, el patrón que reconoce)."""
+    if raw is None:
+        return None
+    real = os.path.realpath(raw)
+    for raiz in raices_permitidas():
+        try:
+            dentro = os.path.commonpath([raiz, real]) == raiz
+        except ValueError:  # otra unidad en Windows
+            dentro = False
+        if dentro:
+            return real
+    raise SystemExit(f'Ruta fuera del repo y del temporal: {real}')
 
 
 def main(argv=None):
@@ -491,9 +498,10 @@ def main(argv=None):
     for s in (p, r, d, rp):
         s.add_argument('--plan', default=str(PLAN))
     a = ap.parse_args(argv)
-    for campo in ('plan', 'dist', 'out', 'repartido'):
-        if getattr(a, campo, None):
-            setattr(a, campo, str(ruta_cli(getattr(a, campo))))
+    a.plan = ruta_cli(a.plan)
+    a.dist = ruta_cli(getattr(a, 'dist', None))
+    a.out = ruta_cli(getattr(a, 'out', None))
+    a.repartido = ruta_cli(getattr(a, 'repartido', None))
     plan = leer_plan(a.plan)
 
     if a.orden == 'planificar':
@@ -519,7 +527,7 @@ def main(argv=None):
         print('Sin CLOUDFLARE_API_TOKEN/CLOUDFLARE_ACCOUNT_ID: no se despliega a Workers.')
         return 1 if plan.get('bloqueante') else 0  # tras el corte, sin credenciales no hay producción
     if a.orden == 'reponer':
-        repartido = Path(a.repartido)
+        repartido = Path(ruta_cli(a.repartido))
         if not (repartido / REGISTRO_DNS).exists():
             print('Nada que reponer.')
             return 0

@@ -392,9 +392,9 @@ class PlanVersionado(unittest.TestCase):
 class RutasCli(unittest.TestCase):
     def test_acota_rutas_de_argv(self):
         # Sonar S8707: rutas de la línea de órdenes solo dentro del repo o de un temporal
-        self.assertEqual(rw.ruta_cli(ROOT / 'config'), (ROOT / 'config').resolve())
+        self.assertEqual(Path(rw.ruta_cli(ROOT / 'config')), (ROOT / 'config').resolve())
         with tempfile.TemporaryDirectory() as tmp:
-            self.assertEqual(rw.ruta_cli(tmp), Path(tmp).resolve())
+            self.assertEqual(Path(rw.ruta_cli(tmp)), Path(tmp).resolve())
         fuera = Path(ROOT.anchor) / 'no-es-del-repo'
         with unittest.mock.patch.object(rw.tempfile, 'gettempdir', return_value=str(ROOT / 'tests')),                 unittest.mock.patch.dict(rw.os.environ, {'RUNNER_TEMP': ''}):
             with self.assertRaises(SystemExit):
