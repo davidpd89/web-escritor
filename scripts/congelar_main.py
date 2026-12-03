@@ -206,9 +206,9 @@ def relanzar_esperas(gh=_gh, relanzar=_gh_relanzar, imprimir=print):
     hechas = []
     for pr in prs:
         try:
-            runs = json.loads(gh('run', 'list', '-w', PUERTA, '--event', 'pull_request', '--commit',
-                                 str(pr.get('headRefOid') or ''), '-L', '1',
-                                 '--json', 'databaseId,headSha,status,conclusion,attempt') or '[]')
+            runs = gh_listas.ultimas(gh, 'run', 'list', '-w', PUERTA, '--event', 'pull_request', '--commit',
+                                     str(pr.get('headRefOid') or ''),
+                                     '--json', 'databaseId,headSha,status,conclusion,attempt', n=1)
         except (subprocess.SubprocessError, OSError, ValueError) as exc:
             imprimir(f'::warning::PR #{pr["number"]}: no se pudo mirar su puerta ({type(exc).__name__}).')
             continue
