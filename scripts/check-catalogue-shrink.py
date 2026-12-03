@@ -60,6 +60,19 @@ def shrink(base, head):
     return sorted(gone), sorted(drafted), len(before)
 
 
+def restore(base, head):
+    """Devuelve a `head` (en el sitio) los libros publicados en la base que han desaparecido; lista de ids devueltos.
+
+    Invariante de conservación (03/12, «conservar, no bloquear»): la carga nocturna llama a esto antes de la
+    cuarentena, así que un fallo de la ingesta que pierde libros publicados no los quita de la web ni tumba la carga:
+    vuelven tal como estaban publicados y se avisa. La puerta de abajo solo para lo que no pasa por la carga (una PR
+    hecha a mano). Una retirada legítima no se pierde: la cuarentena y los vetados retiran pasando a borrador."""
+    gone = shrink(base, head)[0]
+    before = published(base)
+    head['libros'].extend(json.loads(json.dumps(before[i])) for i in gone)
+    return gone
+
+
 def evaluate(base, head, labels=()):
     """(errores que tumban la PR, avisos que no). Con la etiqueta no hay errores."""
     gone, drafted, total = shrink(base, head)
