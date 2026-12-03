@@ -191,6 +191,19 @@ class Parada(unittest.TestCase):
         rc, n = self.correr(roto)
         self.assertEqual((rc, n), (5, 1))
 
+    def test_la_parada_la_decide_el_codigo_de_salida_no_el_texto(self):
+        import subprocess
+        from unittest.mock import patch
+
+        def salida(code, stderr):
+            return subprocess.CompletedProcess([], code, stdout='', stderr=stderr)
+
+        with patch.object(va.subprocess, 'run', return_value=salida(va.SIN_DEPENDENCIA, 'otro texto')):
+            with self.assertRaises(va.ConductorRoto):
+                va.preguntar('p', 9262)
+        with patch.object(va.subprocess, 'run', return_value=salida(1, "Cannot find module 'x' MODULE_NOT_FOUND")):
+            self.assertEqual(va.preguntar('p', 9262), '')
+
 
 if __name__ == '__main__':
     unittest.main()

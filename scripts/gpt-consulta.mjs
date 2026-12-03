@@ -14,12 +14,23 @@ function cargar(mod) {
     return createRequire(new URL('../package.json', import.meta.url))(mod);
   } catch (e) {
     if (e.code !== 'MODULE_NOT_FOUND') throw e;
-    const comun = execFileSync('git', ['rev-parse', '--path-format=absolute', '--git-common-dir'],
-      { cwd: fileURLToPath(new URL('.', import.meta.url)), encoding: 'utf8' }).trim();
+    let comun;
+    try {
+      comun = execFileSync('git', ['rev-parse', '--path-format=absolute', '--git-common-dir'],
+        { cwd: fileURLToPath(new URL('.', import.meta.url)), encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    } catch { throw e; }  // fuera de un repo: el fallo es el de la dependencia, no el de git
     return createRequire(pathToFileURL(path.join(path.dirname(comun), 'package.json')))(mod);
   }
 }
-const { chromium } = cargar('playwright');
+// Sin la dependencia, repetir no arregla nada: salida 78 (EX_CONFIG) para que el llamador pare en vez de reintentar.
+let chromium;
+try {
+  ({ chromium } = cargar('playwright'));
+} catch (e) {
+  if (e.code !== 'MODULE_NOT_FOUND') throw e;
+  console.error(e.message);
+  process.exit(78);
+}
 const browser = await chromium.connectOverCDP('http://127.0.0.1:' + (process.env.GPT_PUERTO || '9262'));
 // Pestaña propia: otras sesiones comparten este Edge y no se debe leer ni escribir en su conversación.
 const page = await browser.contexts()[0].newPage();

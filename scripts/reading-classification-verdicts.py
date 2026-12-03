@@ -285,6 +285,17 @@ def opciones_r4(tid_semilla: str, e: dict):
 
 # ---------------------------------------------------------------- ChatGPT
 
+def cerrar_colgado(puerto: int) -> None:
+    """Edge con el puerto abierto pero el CDP mudo (03/12): relanzarlo con el mismo perfil solo entrega la URL al
+    proceso colgado, así que antes se cierra el que escucha en ese puerto."""
+    if os.name != 'nt':
+        return
+    net = subprocess.run(['netstat', '-ano', '-p', 'TCP'], capture_output=True, text=True, errors='replace').stdout
+    for pid in set(re.findall(rf'127\.0\.0\.1:{puerto}\s+\S+\s+LISTENING\s+(\d+)', net)):
+        subprocess.run(['taskkill', '/PID', pid, '/T', '/F'], capture_output=True)
+    time.sleep(3)
+
+
 def edge_vivo(puerto: int) -> bool:
     url = f'http://127.0.0.1:{puerto}/json/version'
     for intento in range(2):
@@ -299,10 +310,14 @@ def edge_vivo(puerto: int) -> bool:
             if not edge:
                 return False
             perfil = Path.home() / f'.edge-gpt-{puerto}'
+            cerrar_colgado(puerto)
             subprocess.Popen([edge, f'--remote-debugging-port={puerto}', f'--user-data-dir={perfil}', '--no-first-run',
                               'https://chatgpt.com/'], creationflags=getattr(subprocess, 'DETACHED_PROCESS', 0))
             time.sleep(25)
     return False
+
+
+SIN_DEPENDENCIA = 78  # salida de gpt-consulta.mjs cuando no puede cargar playwright
 
 
 class ConductorRoto(RuntimeError):
@@ -318,7 +333,7 @@ def preguntar(texto_prompt: str, puerto: int) -> str:
     except subprocess.TimeoutExpired:
         return ''
     if r.returncode:
-        if 'MODULE_NOT_FOUND' in r.stderr or 'Cannot find module' in r.stderr:
+        if r.returncode == SIN_DEPENDENCIA:
             raise ConductorRoto(r.stderr.strip()[-300:])
         print('  conductor:', r.stderr.strip()[-300:], flush=True)
         return ''
