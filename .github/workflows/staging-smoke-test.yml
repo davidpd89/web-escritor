@@ -8,6 +8,11 @@ on:
 permissions:
   contents: read
 
+# Un relanzamiento manual no se solapa con la pasada diaria (03/12).
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   smoke:
     runs-on: ubuntu-latest
