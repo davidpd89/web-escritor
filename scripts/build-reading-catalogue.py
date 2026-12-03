@@ -1784,6 +1784,40 @@ def render_detail_page(template,main,canonical,title,description,schema,b=None):
     return inject_shell_auto(page)
 
 
+
+META_LIMIT = 160
+
+
+def fill_meta(base, extras, limit=META_LIMIT):
+    """Alarga una meta corta con datos reales, por orden de prioridad, mientras quepa en `limit`.
+
+    Bing marcaba «meta descriptions demasiado cortas» en ~600 fichas de autor y ~160 de editorial (02/12/2026): la
+    frase fija daba 70-110 caracteres. Cada extra es una frase completa; uno que no cabe se salta y se prueba el siguiente,
+    así nunca se corta una frase a medias."""
+    out = base
+    for extra in extras:
+        if extra and len(out) + 1 + len(extra) <= limit:
+            out += ' ' + extra
+    return out
+
+
+def _join_es(items):
+    """Une en español («a, b y c»); si algún elemento ya lleva « y » (p. ej. «cómic y novela gráfica»), solo comas."""
+    items = [x for x in items if x]
+    if len(items) < 2:
+        return items[0] if items else ''
+    if any(' y ' in x for x in items):
+        return ', '.join(items)
+    return ', '.join(items[:-1]) + ' y ' + items[-1]
+
+
+def _years_phrase(selected):
+    years = sorted({d[:4] for b in selected if (d := b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d[:4].isdigit()})
+    if not years:
+        return ''
+    return 'Ediciones de ' + years[0] + '.' if len(years) == 1 else 'Ediciones de ' + years[0] + ' a ' + years[-1] + '.'
+
+
 def author_genres(data, selected):
     """Géneros del autor por número de libros (los temas no cuentan como «escribe»)."""
     counted = {}
@@ -2031,6 +2065,9 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     if own:
         meta=a['nombre']+': por dónde empezar a leerle, sus libros en orden de publicación'+(', sagas' if own.get('sagas') else '')+' y biografía.'
     if len(meta)>160: meta=a['nombre']+': '+str(count)+(' libro recomendado' if count==1 else ' libros recomendados')+(', biografía, géneros y editoriales.' if has_bio else ', géneros y editoriales.')
+    meta=fill_meta(meta,[('Géneros: '+_join_es(genre_names)+'.') if genre_names else '',
+                         ('Sellos: '+_join_es(sorted({b['editorial'] for b in selected if b.get('editorial')})[:3])+'.') if publishers else '',
+                         _years_phrase(selected)])
     if own and a.get('fallecimiento'):
         title=a['nombre']+(' ('+a['nacimiento'][:4]+'–'+a['fallecimiento'][:4]+')' if a.get('nacimiento') else '')+': libros en orden y biografía'
     elif own:
@@ -2099,7 +2136,10 @@ def render_publisher(p, data, books, template, author_names=(), authors=()):
             org['foundingDate'] = str(own['fundacion'])
     schema = {'@context': 'https://schema.org', '@graph': [org, {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': p['nombre'] + ' · Libros del catálogo', 'dateModified': max(collection_modified(p, selected), (own or {}).get('fecha_revision', '')), 'mainEntity': {'@id': canonical + '#org'}, 'hasPart': [{'@id': SITE + url(b) + '#book'} for b in selected]},
                                                   _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Editoriales del catálogo', '/recomendaciones/editoriales/'), (p['nombre'], publisher_url(p))])]}
-    return render_detail_page(template, main, canonical, p['nombre'] + ' · Libros del catálogo | David Porto Díaz', summary, schema, selected[0] if selected else None)
+    topic_names = [c['nombre'].lower() for c in topics.values() if c['tipo'] == 'genero'][:3]
+    meta = summary if len(summary) <= META_LIMIT else first_sentence(summary)
+    meta = fill_meta(meta, [('Autores: ' + _join_es(authors[:3]) + '.') if authors else '', ('Géneros: ' + _join_es(topic_names) + '.') if topic_names else '', _years_phrase(selected)])
+    return render_detail_page(template, main, canonical, p['nombre'] + ' · Libros del catálogo | David Porto Díaz', meta, schema, selected[0] if selected else None)
 
 
 def first_sentence(text, limit=160):
