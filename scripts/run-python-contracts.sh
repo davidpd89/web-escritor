@@ -21,15 +21,15 @@ datos_antes=$(git status --porcelain=v1 -uno -- data 2>/dev/null)
 # uno de 15 min podía empezar el último y alargar la puerta; así el total se acerca a max(el más lento, suma/4).
 ordenados() {
   local lista=tests/contratos-lentos.txt
-  { [ -f "$lista" ] && grep -v '^#' "$lista" | while read -r f; do [ -n "$f" ] && [ -e "$f" ] && [[ "$f" == $1 ]] && echo "$f"; done
-    for f in $1; do [ -e "$f" ] && echo "$f"; done; } | awk '!visto[$0]++'
+  { [[ -f "$lista" ]] && grep -v '^#' "$lista" | while read -r f; do [[ -n "$f" && -e "$f" && "$f" == $1 ]] && echo "$f"; done
+    for f in $1; do [[ -e "$f" ]] && echo "$f"; done; } | awk '!visto[$0]++'
 }
 
 case "$modo" in
   guion)
     for f in $(ordenados 'tests/test-*.py'); do
       { t=$SECONDS; python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
-      while [ "$(jobs -rp | wc -l)" -ge 4 ]; do wait -n; done
+      while [[ "$(jobs -rp | wc -l)" -ge 4 ]]; do wait -n; done
     done
     wait
     for f in tests/test-*.py; do
@@ -40,7 +40,7 @@ case "$modo" in
   subrayado)
     for f in $(ordenados 'tests/test_*.py'); do
       { t=$SECONDS; rc=0; python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?; [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ] || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
-      while [ "$(jobs -rp | wc -l)" -ge 4 ]; do wait -n; done
+      while [[ "$(jobs -rp | wc -l)" -ge 4 ]]; do wait -n; done
     done
     wait
     if [ -s "$logs/failed" ]; then

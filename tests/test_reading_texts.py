@@ -32,6 +32,21 @@ class ReadingTextsTest(unittest.TestCase):
     def setUpClass(cls):
         cls.data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
         texts.catalogue.index_categories(cls.data)  # recorren todo el catálogo real: sin índice, el coste es cúbico
+        # payload() de cada libro publicado (~18 ms con 17.000 libros) se pedía en ocho recorridos del catálogo entero
+        # (pending() y tres tests): 32 min de puerta. Es determinista para los mismos datos: se calcula una vez por
+        # libro y se entrega una copia, para que ningún test cambie lo que ve el siguiente.
+        real, memo = texts.payload, {}
+
+        def payload(data, b):
+            if data is not cls.data:
+                return real(data, b)
+            key = (id(b), texts.MIN_AFFINITY)  # el mismo objeto libro: una copia retocada se calcula aparte
+            if key not in memo or memo[key][0] is not b:
+                memo[key] = (b, real(data, b))
+            return copy.deepcopy(memo[key][1])
+        patcher = mock.patch.object(texts, 'payload', payload)
+        patcher.start()
+        cls.addClassCleanup(patcher.stop)
         cls.book = next(b for b in texts.published(cls.data)
                         if {'encaje_documentado', 'lecturas_afines'} <= {m['modulo'] for m in texts.payload(cls.data, b)['modulos_permitidos']})
         cls.payload = texts.payload(cls.data, cls.book)
