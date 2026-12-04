@@ -5,13 +5,12 @@ Solo lo abierto; lo hecho queda en los informes `.ci/estado-*.md` y en git. `[ ]
 
 ## 04/12: main y cola (orden de David: main → tiempos de Actions → todas las PR con GPT)
 
-- [~] #1799 arreglo de main (concurrency duplicada + fallback de `bypass_usado`): puerta en cola. Fusionar primero.
-- [~] Serie después: #1794 (lote CI herramientas, 34 hilos cerrados) → #1798 (puerta en 2 jobs paralelos, ~115 → ~55 min,
-  pip con lock y hashes) → rebase de #1797 → #1702 (trocear catálogo) → #1778 (pagefind fuera de git, rebase subido 035bba90).
-- [~] #1793 (UX fichas): `regenerar-pr` cae con «Catálogo desactualizado: data/content-registry.json» = builder del
-  catálogo no idempotente con el registro. Reproducción local en curso; arreglar la clase y relanzar `regenerar-pr -f pr=1793`.
-- [~] La puerta se relanzaba entera con `edited`: resuelto en #1798 (`pr-marcadores.yml` de segundos + agregador con
-  `always()`). Tras fusionar: añadir «Marcadores de salto de CI» al ruleset 21661257 y despacharlo en las PR abiertas.
+- Hecho: #1799 (main), #1798 (puerta en 2 jobs), «Marcadores de salto de CI» en el ruleset.
+- Hecho: #1797, #1778 (pagefind fuera de git), #1702 (catálogo troceado).
+- [~] Vigilante en serie (solo DeepSource rojo = apto): #1800 (Search Console; tras fusionar
+  `gh workflow run gsc-sitemaps.yml`) → #1801 (guion en dos jobs) → #1793 (UX fichas, rebasada sin los commits
+  «Regenerar artefactos»: si la CI pide páginas, `regenerar-pr.yml`).
+- Hecho: navigation_ux ya no está entre los 15 contratos más lentos de main (#1765/#1723); sin consulta extra.
 - [ ] #1714 (este informe) y #1733 (tope 850 MB, borrador hasta el corte a Workers).
 - [ ] Prohibidas: no tocar #1563; no fusionar #1744, #1701, #1784.
 
@@ -45,13 +44,15 @@ Solo lo abierto; lo hecho queda en los informes `.ci/estado-*.md` y en git. `[ ]
 ## SEO, IA y monetización
 
 - [ ] Hubs y enlazado (r13/r27), puerta de indexación por puntos, «libros parecidos», órdenes de sagas.
-- [ ] Search Console: API de inspección por cohortes (cuenta de servicio → David); AI Performance de Bing.
-- [ ] Clics de afiliado medidos en un Worker; módulo de tiendas por ISBN cuando David tenga altas (Awin, Kobo, IberLibro).
+- [ ] Search Console: cuenta de servicio hecha (GSC_SA_JSON, Completo); sitemaps en #1800; después inspección por cohortes.
+- [ ] Afiliados: plan en `.ci/estado-2026-12-04.md` (medir clics en Worker primero; alta solo si una tienda cubre
+  lo que Amazon no: segunda mano/agotados → IberLibro; ebook → Kobo vía Rakuten).
 
 ## Esperando a David
 
-- [ ] Registros (`.ci/registros-david-2026-12-03.md`), estrellas (`.ci/estrellas-2026-12-03.md`), `HEALTHCHECKS_PULSO_URL`,
-  clave Groq, DNS antes del corte a Workers, decisión título de tarjeta → ficha propia o Amazon.
+- [ ] Estrellas (`.ci/estrellas-2026-12-03.md`), DNS antes del corte a Workers, decisión título de tarjeta → ficha
+  propia o Amazon. Altas del 9280 hechas (healthchecks, Gemini, Groq, Bing, GSC); afiliados (Awin, Rakuten,
+  IberLibro) solo con plan que aporte algo que Amazon no da.
 
 ## Revisores y calidad
 
