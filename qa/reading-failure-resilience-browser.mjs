@@ -135,14 +135,25 @@ async function runCase(width,mode){
     release();
     await context.close();
   }
-  results.push(result);
   console.log(`${result.status.toUpperCase()} ${width} ${mode}${result.error?' '+result.error.split('\n')[0]:''}`);
+  return result;
+}
+
+// Un caso que falla se repite una vez (como `retries: 1` de Playwright): si pasa a la segunda queda como FLAKY en el
+// informe y no tumba el check; si vuelve a fallar es un fallo real (04/12: 1 de 12 casos con timeout intermitente
+// en 390 px rompía main sin defecto reproducible).
+async function runCaseWithRetry(width,mode){
+  const first=await runCase(width,mode);
+  if(first.status!=='fail'){results.push(first);return;}
+  const second=await runCase(width,mode);
+  if(second.status!=='fail'){second.status='flaky';second.firstError=first.error;}
+  results.push(second);
 }
 
 try{
   for(const width of [390,1280]){
     for(const mode of ['connection-failure','http-503','malformed-json','wrong-shape','delayed-empty','script-unavailable']){
-      await runCase(width,mode);
+      await runCaseWithRetry(width,mode);
     }
   }
 }finally{
