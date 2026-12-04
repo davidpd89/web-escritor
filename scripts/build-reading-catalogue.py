@@ -25,6 +25,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from reading_intake_core import strip_shouting, decode_text_entities
+from reading_titles import display_title
 import reading_cover_store as cover_store
 import reading_author_links as third_party_links
 import site_clock
@@ -568,7 +569,8 @@ def card_synopsis(b, limit=None, anchor=None):
 
 def card_title(b):
     """Título de la tarjeta en dos líneas: primero la versión sin serie ni subtítulo, y si aún no cabe, «…»."""
-    name = next((t for t in short_titles(b['titulo']) if len(t) <= CARD_TITLE_CHARS), short_titles(b['titulo'])[-1])
+    titles = short_titles(display_title(b['titulo']))
+    name = next((t for t in titles if len(t) <= CARD_TITLE_CHARS), titles[-1])
     return cut(name, CARD_TITLE_CHARS)
 
 
@@ -660,6 +662,14 @@ def load_author_texts(root):
 PUBLISHER_TEXTS_DIR = 'data/reading-publisher-texts'
 PUBLISHER_TEXTS = {}
 PUBLISHER_TEXT_KEYS = ('intro', 'historia', 'faq', 'fuentes')
+# Campos que pinta cada entrada anidada: una entrada incompleta («faq»: [{}]) rompía la construcción con KeyError.
+PUBLISHER_NESTED_KEYS = {'colecciones': ('nombre', 'descripcion'), 'faq': ('pregunta', 'respuesta'), 'fuentes': ('titulo', 'url')}
+
+
+def _entradas_completas(t):
+    return all(isinstance(t.get(k, []), list)
+               and all(isinstance(x, dict) and all(isinstance(x.get(c), str) and x[c].strip() for c in campos) for x in t.get(k, []))
+               for k, campos in PUBLISHER_NESTED_KEYS.items())
 
 
 def load_publisher_texts(root):
@@ -672,8 +682,8 @@ def load_publisher_texts(root):
         except ValueError:
             t = None
         ok = isinstance(t, dict) and t.get('slug') == path.stem and t.get('identificado') is True and all(t.get(k) for k in PUBLISHER_TEXT_KEYS) \
-            and all(isinstance(t.get(k, []), list) for k in ('colecciones', 'faq', 'fuentes')) \
-            and all(isinstance(x, dict) and re.fullmatch(r'https://[^\s<>"]+', str(x.get('url', ''))) for x in t['fuentes'])
+            and isinstance(t.get('intro'), str) and isinstance(t.get('historia'), str) and _entradas_completas(t) \
+            and all(re.fullmatch(r'https://[^\s<>"]+', x['url']) for x in t['fuentes'])
         if not ok:
             print(f'::warning::{path.name}: texto de editorial ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
@@ -959,6 +969,16 @@ def author_records(root=ROOT):
     return AUTHOR_CACHE[key]
 
 
+# Hosts cuya página identifica a la persona (sameAs). Una ficha de editorial o una reseña habla de ella pero no
+# es su identidad: va como `citation` de la página (r24: sameAs con planetadelibros/penguinlibros confundía entidades).
+AUTHORITY_HOSTS = ('wikipedia.org', 'wikidata.org', 'viaf.org', 'isni.org', 'bne.es', 'goodreads.com', 'openlibrary.org')
+
+
+def is_authority_url(link):
+    host = (urlparse(link).hostname or '').lower()
+    return any(host == h or host.endswith('.' + h) for h in AUTHORITY_HOSTS)
+
+
 # Fichas de autoridad del autor (sameAs), en el orden en que se enseñan.
 AUTHOR_ID_LABELS = {'web': 'Web oficial', 'wikipedia': 'Wikipedia', 'bne': 'Biblioteca Nacional de España', 'viaf': 'VIAF', 'isni': 'ISNI', 'goodreads': 'Goodreads'}
 
@@ -1051,10 +1071,10 @@ def author_url(a):
 def author_links(b, authors=None, compact=False):
     authors = author_records() if authors is None else authors
     links = []
-    destination = 'libros' if compact else 'información y libros'
+    # Enlace interno: misma pestaña (03/12). En otra pestaña el lector perdía la ficha y el móvil acumulaba pestañas.
     for name in b['autores']:
         a = next((a for a in authors if a['nombre'] == name), None)
-        links.append(f'<a href="{author_url(a)}" target="_blank" rel="noopener" aria-label="{esc(name)}: {destination} (otra pestaña)">{esc(name)} <span aria-hidden="true">↗</span></a>' if a else esc(name))
+        links.append(f'<a href="{author_url(a)}">{esc(name)}</a>' if a else esc(name))
     return ', '.join(links)
 
 
@@ -1086,6 +1106,16 @@ def print_list_prices(b):
         if o['formato'] not in DIGITAL_FORMATS:
             out |= {o.get('precio_centimos'), o.get('precio_referencia_centimos')}
     return out - {None}
+
+
+def main_offer(b, anchor):
+    """Oferta a la que lleva el botón principal, con precio comprobado y vigente; None si no la hay.
+
+    Es la misma cifra que la caja de formatos muestra: el botón la repite y el JSON-LD la declara como Offer.
+    """
+    destination = amazon_destination(b)
+    return next((o for o in purchase_formats(b) if o.get('precio_centimos') and destination
+                 and amazon_es(o['url']) == destination and offer_is_current(o, anchor)), None)
 
 
 def offer_is_current(o, anchor):
@@ -1635,7 +1665,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     quiz='<details class="catalogue-quiz"><summary>¿Qué te apetece leer? Haz el test y encuentra tu próximo libro</summary><div class="catalogue-quiz__panel"><p>Puedes recorrer las páginas del catálogo para consultar todas las fichas.</p></div></details>' if books and page_number == 1 else ''
     page=template.replace('{{catalogue}}',quiz+catalogue)
     if page_number == 1:
-        page = page.replace('<link rel="stylesheet" href="/assets/reading-catalogue.css?v=37">', '<link rel="stylesheet" href="/assets/reading-catalogue.css?v=37"><link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=2">', 1)
+        page = page.replace('<link rel="stylesheet" href="/assets/reading-catalogue.css?v=41">', '<link rel="stylesheet" href="/assets/reading-catalogue.css?v=41"><link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=2">', 1)
     page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-version="{version}" data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
@@ -1680,7 +1710,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         extra+='<details class="catalogue-details"><summary>Opiniones y referencias externas ('+str(len(external))+')</summary><ul>'+''.join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener noreferrer">{esc(r["titulo"])}{NEW_TAB}</a></li>' for r in external)+'</ul></details>'
     destination=amazon_destination(b)
     main_format=primary_format(b)
-    buy_label=amazon_action_label(b)+(' · '+FORMATS[main_format] if main_format else '')
+    offer=main_offer(b, cached(data,'anchor',lambda:data_anchor(published_books(data))))
+    buy_label=amazon_action_label(b)+(' · '+FORMATS[main_format] if main_format else '')+(' · '+money(offer['precio_centimos']) if offer else '')
     buy=format_box(b, anchor=cached(data,'anchor',lambda:data_anchor(published_books(data))))+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')
     cover=image(b, sizes='(max-width: 600px) 65vw, 400px')
     amazon_href = amazon_destination(b)
@@ -1694,7 +1725,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     main+=details+extra+'</div></article>'+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':b['titulo'],'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/editoriales/'+b['editorial_slug']+'/'} if b.get('editorial_slug') else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(b['titulo'],url(b))])]}]}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':b['titulo'],'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/editoriales/'+b['editorial_slug']+'/'} if b.get('editorial_slug') else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(b['titulo'],url(b))])]}]}
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
@@ -1813,7 +1844,7 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
     ranked=picked
     if not ranked:
         return ''
-    return '<section class="catalogue-related" aria-labelledby="related-books"><h2 id="related-books">También te puede interesar</h2><ul>'+''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(candidate['titulo'])+'</a><p>'+esc(', '.join(candidate['autores']))+'</p></li>' for _,_,candidate in ranked[:6])+'</ul></section>'
+    return '<section class="catalogue-related" aria-labelledby="related-books"><h2 id="related-books">También te puede interesar</h2><ul>'+''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p></li>' for _,_,candidate in ranked[:6])+'</ul></section>'
 
 
 def render_detail_page(template,main,canonical,title,description,schema,b=None):
@@ -2105,13 +2136,15 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     for b,others in group_editions(selected):
         metadata=' · '.join(str(v) for v in (publication_date_label(b),b.get('editorial'),(str(b['numero_paginas'])+' páginas') if b.get('numero_paginas') else '') if v)
         buy=amazon_destination(b)
+        # Precio vigente del formato al que lleva el botón, el mismo que el botón de la ficha del libro.
+        price=(' · '+money(o['precio_centimos'])) if anchor and (o:=main_offer(b,anchor)) else ''
         more=('<p>Otras ediciones: '+', '.join('<a href="'+url(o)+'">'+esc(' · '.join(str(v) for v in (o.get('editorial'),publication_date_label(o)) if v) or o['titulo'])+'</a>' for o in others)+'</p>') if others else ''
         items+=('<li><a href="'+url(b)+'">'+image(b,True)+'<span>'+esc(b['titulo'])+'</span></a><p>'+esc(metadata)+'</p>'+more
-                +('<a class="catalogue-buy-link" href="'+esc(buy)+'"'+sponsored+' aria-label="Comprar «'+esc(b['titulo'])+'» en Amazon (otra pestaña)">'+amazon_action_label(b)+' <span aria-hidden="true">↗</span></a>' if buy else '')+'</li>')
+                +('<a class="catalogue-buy-link" href="'+esc(buy)+'"'+sponsored+' aria-label="Comprar «'+esc(b['titulo'])+'» en Amazon'+price+' (otra pestaña)">'+amazon_action_label(b)+price+' <span aria-hidden="true">↗</span></a>' if buy else '')+'</li>')
     life=life_line(a) if person_like else ''
     chips=''.join('<li><a href="'+AUTHORS_BASE+'#genero='+esc(g['id'])+'">'+esc(g['nombre'])+'</a></li>' for g in genres[:3])
     cta=('<p class="catalogue-author-cta"><a class="catalogue-buy-link" href="'+esc(amazon_author_destination(a))+'"'+sponsored+'>Sus libros en Amazon <span aria-hidden="true">↗</span>'+NEW_TAB+'</a></p>') if person_like else ''
-    photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+(('<figcaption>'+photo_credit(a)+'</figcaption>') if a.get('foto') else '')+'</figure>') if person_like else ''
+    photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+'</figure>') if person_like else ''
     faq=author_faq(a,selected,genres,anchor) if person_like else []
     toc=before=after=''
     if own:
@@ -2125,27 +2158,30 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     crumbs=''.join('<li><a href="'+href+'">'+esc(label)+'</a></li>' for label,href in trail[:-1])+'<li aria-current="page">'+esc(a['nombre'])+'</li>'
     main=('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>'+crumbs+'</ol></nav>'
           '<header class="catalogue-author-hero'+(' catalogue-author-hero--photo' if photo else '')+'">'+photo+'<div><p class="eyebrow">Autores · Libros recomendados</p><h1>'+esc(a['nombre'])+'</h1>'
-          +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
+          +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count"><a href="#author-books">'+str(count)+(' libro' if count==1 else ' libros')+' en el catálogo</a></p>'+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
           +'<p>'+esc(bio)+'</p>'+biography_source+links+cta+'</div></header>'+toc+before
           +'<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">'+items+'</ul></section>'
-          +after+context+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+          +after+context+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
+          +(('<p class="catalogue-source"><a href="'+PHOTO_CREDITS_URL+'#'+esc(a['slug'])+'">Créditos de la foto</a></p>') if photo and a.get('foto') else '')+'</main>')
     person={'@type':'Person' if person_like else 'Organization','@id':canonical+'#person','name':a['nombre'],'url':canonical,'description':bio}
     if a.get('nacimiento'):
         person['birthDate']=a['nacimiento']
     if a.get('fallecimiento'):
         person['deathDate']=a['fallecimiento']
     if a.get('foto'):
-        person['image']=SITE+a['foto']['url']
+        person['image']=photo_object(a)
     if genres and person_like:
         person['knowsAbout']=[g['nombre'] for g in genres[:5]]
-    same=[a['biografia_fuente_url']] if a.get('biografia_fuente_url') else ([source['url'] for source in a['fuentes']] if a.get('tipo') != 'bibliografico' else [])
+    sources=[a['biografia_fuente_url']] if a.get('biografia_fuente_url') else ([source['url'] for source in a['fuentes']] if a.get('tipo') != 'bibliografico' else [])
+    same=[u for u in sources if is_authority_url(u)]
+    cited=list(dict.fromkeys(u for u in sources if not is_authority_url(u)))
     if a.get('wikidata'):
         same.append('https://www.wikidata.org/wiki/'+a['wikidata'])
     same+=[a['identificadores'][k] for k in AUTHOR_ID_LABELS if k in a.get('identificadores',{}) and (k!='web' or third_party_links.alive(a['identificadores'][k]))]
     if same:
         person['sameAs']=list(dict.fromkeys(same))
     modified=max(collection_modified(a,selected),(own or {}).get('fecha_revision',''))
-    graph=[person,{'@type':'CollectionPage','@id':canonical,'url':canonical,'name':a['nombre']+' · Información y libros','dateModified':modified,'mainEntity':{'@id':canonical+'#person'},'hasPart':[{'@id':SITE+url(b)+'#book'} for b in selected]},_breadcrumb_schema(trail)]
+    graph=[person,{'@type':'CollectionPage','@id':canonical,'url':canonical,'name':a['nombre']+' · Información y libros','dateModified':modified,'mainEntity':{'@id':canonical+'#person'},'hasPart':[{'@id':SITE+url(b)+'#book'} for b in selected],**({'citation':cited} if cited else {})},_breadcrumb_schema(trail)]
     if own:
         graph.append({'@type':'ItemList','@id':canonical+'#obras','name':'Libros de '+a['nombre']+' en orden de publicación','itemListOrder':'https://schema.org/ItemListOrderAscending',
                       'itemListElement':[{'@type':'ListItem','position':i,'item':{'@type':'Book','name':w['titulo'],**({'datePublished':str(w['anio'])} if str(w['anio'])<=(anchor or data_anchor(books))[:4] else {}),'author':{'@id':canonical+'#person'}}} for i,w in enumerate(own['obras'],1)]})
@@ -2295,12 +2331,39 @@ def author_photo(a, lazy=True):
             + (' loading="lazy"' if lazy else ' fetchpriority="high"') + ' decoding="async">')
 
 
+PHOTO_CREDITS_URL = AUTHORS_BASE + 'creditos-fotos/'
+
+
+def photo_object(a):
+    # La atribución que piden las licencias CC va en los datos de la imagen y en la página de créditos, no bajo la foto
+    foto = a['foto']
+    image = {'@type': 'ImageObject', 'contentUrl': SITE + foto['url'], 'creditText': foto['autor'] + ' · ' + foto['licencia'],
+             'creator': {'@type': 'Person', 'name': foto['autor']}, 'acquireLicensePage': foto['fuente_url']}
+    if foto.get('licencia_url'):
+        image['license'] = foto['licencia_url']
+    return image
+
+
 def photo_credit(a):
-    foto = a.get('foto')
-    if not foto:
-        return ''
-    return ('<small class="catalogue-photo-credit">Foto: <a href="' + esc(foto['fuente_url']) + '" target="_blank" rel="noopener noreferrer">' + esc(foto['autor']) + NEW_TAB + '</a> · '
-            + ('<a href="' + esc(foto['licencia_url']) + '" target="_blank" rel="noopener noreferrer license">' + esc(foto['licencia']) + NEW_TAB + '</a>' if foto.get('licencia_url') else esc(foto['licencia'])) + '</small>')
+    foto = a['foto']
+    licence = ('<a href="' + esc(foto['licencia_url']) + '" target="_blank" rel="noopener noreferrer license">' + esc(foto['licencia']) + NEW_TAB + '</a>'
+               if foto.get('licencia_url') else esc(foto['licencia']))
+    return ('<li id="' + esc(a['slug']) + '"><a href="' + author_url(a) + '">' + esc(a['nombre']) + '</a>: foto de <a href="' + esc(foto['fuente_url'])
+            + '" target="_blank" rel="noopener noreferrer">' + esc(foto['autor']) + NEW_TAB + '</a> · ' + licence + '</li>')
+
+
+def render_photo_credits(authors, template):
+    shown = sorted((a for a in authors if a.get('foto')), key=lambda a: a['nombre'].casefold())
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Autores', AUTHORS_BASE), ('Créditos de las fotos', PHOTO_CREDITS_URL)]
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">Créditos de las fotos</li>'
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
+            '<h1>Créditos de las fotos de autores</h1><p>Las fotos de las fichas de autor tienen licencia libre. Aquí figuran su autor, su licencia y la página de origen.</p>'
+            '<ul class="catalogue-photo-credits">' + ''.join(photo_credit(a) for a in shown) + '</ul>'
+            '<div class="catalogue-end"><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a></div></main>')
+    canonical = SITE + PHOTO_CREDITS_URL
+    schema = {'@context': 'https://schema.org', '@graph': [{'@type': 'WebPage', '@id': canonical, 'url': canonical, 'name': 'Créditos de las fotos de autores', 'dateModified': max((a.get('fecha_verificacion') or '' for a in shown), default='') or '2026-10-20'}, _breadcrumb_schema(trail)]}
+    return render_detail_page(template, main, canonical, 'Créditos de las fotos de autores | David Porto Díaz',
+                              'Autor, licencia y origen de cada foto de las fichas de autor de los libros recomendados.', schema)
 
 
 def author_rows(authors, books, data, publishers, anchor):
@@ -2398,7 +2461,7 @@ def author_card(r, lazy=True):
     life = life_line(a)
     count = str(len(bs)) + (' libro' if len(bs) == 1 else ' libros') + ' en el catálogo'
     return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{author_photo(a, lazy)}</a>'
-            + f'<div>{photo_credit(a)}' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
+            + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
             + f'<h3><a {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{esc(a["nombre"])}</a></h3>'
             + (f'<p class="catalogue-author-life">{esc(life)}</p>' if life else '')
             + (f'<p class="catalogue-author">{esc(r["imprint"])}</p>' if r['imprint'] else '')
@@ -2569,6 +2632,10 @@ def registry_entries(books):
 RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-')
 
 
+# Ids que solo crea este builder: si ya no se generan, la entrada vieja se retira (retired_entries), no se arrastra.
+GENERATED_ID_PREFIXES = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-index-', 'reading-page-')
+
+
 def retired_entries(previous, current):
     """Fichas que existían y ya no se generan (libro retirado, autor o sello sin libros): siguen en el registro como
     «deprecated», sin página, fuera de índices y del sitemap. El retiro queda declarado y no parece un enlace perdido;
@@ -2576,6 +2643,16 @@ def retired_entries(previous, current):
     live = {e['id'] for e in current}
     return [{**e, 'status': 'deprecated', 'searchIndex': False, 'sitemap': False, 'sourceFile': ''}
             for e in previous if e['id'].startswith(RETIRABLE) and e['id'] not in live]
+
+
+def merge_registry(previous, generated):
+    """Registro nuevo = entradas ajenas + las generadas + las retiradas. Idempotente por construcción: lo que este
+    builder genera sustituye a su versión anterior, se llame como se llame (filtrar solo por prefijo duplicaba en
+    cada pasada ids nuevos como reading-autores-creditos-fotos y el --check nunca cuadraba)."""
+    own = {e['id'] for e in generated}
+    foreign = [e for e in previous if e['id'] not in own and not e['id'].startswith(GENERATED_ID_PREFIXES)]
+    merged = foreign + list(generated)
+    return merged + retired_entries(previous, merged)
 
 
 def render_map(original, books, authors=(), publishers=(), author_pages=1):
@@ -2586,7 +2663,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1):
     links = ''.join(f'<li><a href="{url(b)}">{esc(b["titulo"])} — {esc(", ".join(b["autores"]))}</a></li>' for b in books)
     continuation_links = ''.join(f'<li><a href="{catalogue_page_url(n)}">Catálogo: página {n}</a></li>' for n in range(2, math.ceil(len(books) / CATALOGUE_PAGE_SIZE) + 1))
     author_links = ''.join(f'<li><a href="{author_url(a)}">{esc(a["nombre"])}</a></li>' for a in authors if any(a['nombre'] in b['autores'] for b in books))
-    block = start + '<section class="directory-section"><h2>Libros recomendados</h2><p><a href="/recomendaciones/">Explorar el catálogo de lectura</a> · <a href="/recomendaciones/autores/">Autores</a> · <a href="/recomendaciones/editoriales/">Editoriales del catálogo</a></p><details class="directory-reading-books"><summary>Ver las fichas de lectura</summary><ul class="directory-list">' + links + '</ul></details></section>' + end + '\n'
+    block = start + '<section class="directory-section"><h2>Libros recomendados</h2><p><a href="/recomendaciones/">Explorar el catálogo de lectura</a> · <a href="/recomendaciones/autores/">Autores</a> · <a href="/recomendaciones/editoriales/">Editoriales del catálogo</a> · <a href="' + PHOTO_CREDITS_URL + '">Créditos de las fotos de autores</a></p><details class="directory-reading-books"><summary>Ver las fichas de lectura</summary><ul class="directory-list">' + links + '</ul></details></section>' + end + '\n'
     if author_links:
         block = block.replace('</section>', '<details class="directory-reading-books"><summary>Ver autores del catálogo</summary><ul class="directory-list">' + author_links + '</ul></details></section>')
     continuation_links += ''.join(f'<li><a href="{authors_page_url(n)}">Autores: página {n}</a></li>' for n in range(2, author_pages + 1))
@@ -2625,6 +2702,7 @@ def render_outputs(root, data):
     author_pages = max(1, math.ceil(len(author_rows(active_authors, books, data, catalogue_publishers, data_anchor(books))) / CATALOGUE_PAGE_SIZE))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(active_authors, books, template, data, number, catalogue_publishers)
+    outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
         outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages)
@@ -2644,13 +2722,14 @@ def render_outputs(root, data):
     require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas')
     registry = json.loads((root / 'data/content-registry.json').read_text(encoding='utf-8'))
     previous = list(registry['entries'])
-    registry['entries'] = [e for e in registry['entries'] if not e['id'].startswith(('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-index-', 'reading-page-'))] + registry_entries(books)
+    registry['entries'] = registry_entries(books)
     registry['entries'] += [{'id': 'reading-author-' + a['slug'], 'url': author_url(a), 'label': a['nombre'], 'shortLabel': a['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': author_url(a).lstrip('/') + 'index.html'} for a in active_authors]
     registry['entries'] += [{'id': 'reading-publisher-' + p['slug'], 'url': publisher_url(p), 'label': p['nombre'], 'shortLabel': p['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': publisher_url(p).lstrip('/') + 'index.html'} for p in active_publishers]
     registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
     registry['entries'] += [{'id':f'reading-page-{n}','url':catalogue_page_url(n),'label':f'Libros recomendados: página {n}','shortLabel':f'Página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':catalogue_page_url(n).lstrip('/')+'index.html'} for n in range(2, max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)) + 1)]
+    registry['entries'].append({'id':'reading-autores-creditos-fotos','url':PHOTO_CREDITS_URL,'label':'Créditos de las fotos de autores','shortLabel':'Créditos de fotos','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':PHOTO_CREDITS_URL.lstrip('/')+'index.html'})
     registry['entries'] += [{'id':f'reading-page-autores-{n}','url':authors_page_url(n),'label':f'Autores: página {n}','shortLabel':f'Autores · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':authors_page_url(n).lstrip('/')+'index.html'} for n in range(2, author_pages + 1)]
-    registry['entries'] += retired_entries(previous, registry['entries'])
+    registry['entries'] = merge_registry(previous, registry['entries'])
     outputs['data/content-registry.json'] = json.dumps(registry, ensure_ascii=False, indent=2) + '\n'
     return books, outputs
 

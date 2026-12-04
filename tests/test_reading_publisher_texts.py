@@ -74,6 +74,17 @@ class BuilderTest(unittest.TestCase):
             (folder / 'roto.json').write_text('{', encoding='utf-8')
             self.assertEqual(list(builder.load_publisher_texts(Path(tmp))), ['sello-norte'])
 
+    def test_incomplete_nested_entries_are_ignored_not_a_crash(self):
+        # «faq»: [{}] pasaba la validación y la construcción caía con KeyError al pintar la ficha (Codex, #1721).
+        rotos = {'faq-vacia': {'faq': [{}]}, 'coleccion-sin-texto': {'colecciones': [{'nombre': 'X'}]},
+                 'fuente-sin-titulo': {'fuentes': [{'url': 'https://x.es/'}]}, 'faq-no-lista': {'faq': 'texto'}}
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / builder.PUBLISHER_TEXTS_DIR
+            folder.mkdir(parents=True)
+            for slug, over in rotos.items():
+                (folder / f'{slug}.json').write_text(json.dumps({**self.text(), 'slug': slug, **over}), encoding='utf-8')
+            self.assertEqual(builder.load_publisher_texts(Path(tmp)), {})
+
     def test_publisher_page_shows_history_collections_faq_and_schema(self):
         template = (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
         data = {'categorias': [], 'libros': [], 'libro_categorias': []}

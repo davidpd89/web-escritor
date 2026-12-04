@@ -49,12 +49,13 @@ def alive(url: str, root: Path = ROOT) -> bool:
 
 
 def urls(root: Path = ROOT) -> list[str]:
-    """Las URL de terceros que pinta una ficha de autor."""
+    """Las URL de terceros que pinta una ficha de autor o de sello (las fuentes de sus textos propios)."""
     found = []
     for author in json.loads((root / 'data/reading-authors.json').read_text(encoding='utf-8')).get('autores', []):
         if web := author.get('identificadores', {}).get('web'):
             found.append(web)
-    for path in sorted(glob.glob(str(root / 'data/reading-author-texts/*.json'))):
+    textos = glob.glob(str(root / 'data/reading-author-texts/*.json')) + glob.glob(str(root / 'data/reading-publisher-texts/*.json'))
+    for path in sorted(textos):
         found += [s['url'] for s in json.loads(Path(path).read_text(encoding='utf-8')).get('fuentes', []) if s.get('url')]
     return sorted(set(found))
 
