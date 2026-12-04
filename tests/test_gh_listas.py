@@ -17,7 +17,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import gh_listas  # noqa: E402
 
 AYUDANTES = {'lista', 'ultimas', 'rest_todas', 'rest_ultimas'}
-LISTABLES = {'run', 'pr', 'issue', 'release', 'workflow', 'label', 'repo', 'secret', 'variable', 'cache'}
+# `gh secret list` y `gh variable list` no tienen --limit: devuelven todo, no hay corte silencioso que vigilar (03/12).
+LISTABLES = {'run', 'pr', 'issue', 'release', 'workflow', 'label', 'repo', 'cache'}
 
 
 def _nombre(func):

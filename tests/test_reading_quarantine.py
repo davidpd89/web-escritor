@@ -274,7 +274,9 @@ class QuarantineTest(unittest.TestCase):
             out = Path(tmp) / 'fallos.json'
             sys.path.insert(0, tmp)
             try:
+                # Solo el contrato falso: los contratos en script recorren el catálogo real (~5 min en CI) y aquí no aportan.
                 with mock.patch.object(check, 'contracts', lambda: ['contrato_falso']), \
+                        mock.patch.object(check, 'run_scripts', lambda *a, **k: []), \
                         mock.patch.object(sys, 'argv', ['check', '--fallos', str(out)]):
                     self.assertEqual(check.main(), 1)
             finally:
@@ -333,6 +335,7 @@ class QuarantineTest(unittest.TestCase):
             sys.path.insert(0, tmp)
             try:
                 with mock.patch.object(check, 'contracts', lambda: ['contrato_declara']), \
+                        mock.patch.object(check, 'run_scripts', lambda *a, **k: []), \
                         mock.patch.object(sys, 'argv', ['check', '--fallos', str(out)]):
                     self.assertEqual(check.main(), 1)
             finally:
