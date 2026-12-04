@@ -12,7 +12,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORIOS = ('scripts', 'qa', 'tests', 'research')
 PERMITIDOS = {'scripts/reading_catalogue_store.py', 'qa/lib/reading-catalogue.mjs', 'tests/test_catalogo_troceado_guardia.py',
-              'tests/test_check_reading_data_cobertura.py'}  # este último lleva el patrón como texto de un caso de prueba
+              'tests/test_check_reading_data_cobertura.py',  # este lleva el patrón como texto de un caso de prueba
+              # Lee a propósito las dos formas (fichero único y trozos) y corre suelto en la puerta, antes de instalar nada.
+              'scripts/check-catalogue-shrink.py'}
+# Líneas sueltas que nombran el catálogo sin leerlo: (fichero, fragmento de la línea).
+LINEAS_PERMITIDAS = {
+    ('scripts/check-reading-data.py', 'AMPLIA_RASTROS'),  # busca la cadena en el código de los tests, no lee el catálogo
+}
 PATRONES = (
     re.compile(r"ROOT\b[^\n]*reading-catalogue\.json['\"]\)?\s*\)?\.(read_text|read_bytes|open)\("),
     re.compile(r"open\(\s*ROOT\b[^\n]*reading-catalogue\.json"),
@@ -42,6 +48,8 @@ class CatalogoTroceado(unittest.TestCase):
                 constantes = {m.group(1) for linea in lineas if (m := CONSTANTE.match(linea))}
                 indirecta = re.compile(r"\.CATALOG(UE)?\b" + ''.join(rf"|\b{c}\b" for c in constantes))
                 for n, linea in enumerate(lineas, 1):
+                    if any(rel == f and frag in linea for f, frag in LINEAS_PERMITIDAS):
+                        continue
                     fuera_de_tests = carpeta != 'tests'
                     a_mano = fuera_de_tests and 'catalogue_store' not in linea and LECTOR.search(linea) and indirecta.search(linea)
                     if any(p.search(linea) for p in PATRONES) or (fuera_de_tests and GIT_SHOW.search(linea)) or a_mano:

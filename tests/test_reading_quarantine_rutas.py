@@ -24,7 +24,7 @@ class RutasRetiradas(unittest.TestCase):
                     unittest.mock.patch.object(q.subprocess, 'run') as run:
                 quitadas = q.drop_retired_pages({}, raiz)
             self.assertEqual(quitadas, ['recomendaciones/libros/a/index.html'])
-            self.assertEqual(run.call_args.kwargs['input'], 'recomendaciones/libros/a/index.html')
+            self.assertEqual(run.call_args.kwargs['input'], b'recomendaciones/libros/a/index.html')
             self.assertNotIn('recomendaciones/libros/a/index.html', run.call_args[0][0])
             self.assertFalse(buena.exists())
             self.assertTrue(fuera.exists())
