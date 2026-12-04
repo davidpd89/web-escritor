@@ -144,6 +144,50 @@ def route_in_sitemap(route: str, sitemap_urls: set[str]) -> bool:
     return f"{SITE}{route}" in sitemap_urls
 
 
+# Workflow que corre en todas las PR sin filtro de rutas y es check obligatorio (content-indexes en el ruleset).
+CONTENT_INDEX_WORKFLOW = ROOT / ".github/workflows/content-index-check.yml"
+
+
+def workflow_commands(path: Path) -> set[str]:
+    """Comandos `run:` del workflow, uno por línea (`|`) o plegados (`>`), con los espacios normalizados."""
+    commands: set[str] = set()
+    lines = path.read_text(encoding="utf-8").splitlines()
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        stripped = line.lstrip()
+        i += 1
+        if stripped.startswith("- "):
+            stripped = stripped[2:].lstrip()
+        if not stripped.startswith("run:"):
+            continue
+        value = stripped[4:].strip()
+        if value not in ("|", ">"):
+            commands.add(" ".join(value.split()))
+            continue
+        indent = len(line) - len(stripped)
+        block = []
+        while i < len(lines) and (not lines[i].strip() or len(lines[i]) - len(lines[i].lstrip()) > indent):
+            block.append(lines[i].strip())
+            i += 1
+        if value == ">":
+            commands.add(" ".join(" ".join(block).split()))
+        else:
+            commands.update(" ".join(b.split()) for b in block if b)
+    return commands
+
+
+def checks_to_run(skip_covered: bool) -> tuple[list[tuple[str, str]], list[tuple[str, str]]]:
+    """(a ejecutar, omitidos). Con skip_covered se omiten los que content-index-check ya ejecuta igual en la PR:
+    la puerta los repetía (~13 min de «release evidence» en la run 47430813429)."""
+    if not skip_covered:
+        return list(CHECKS), []
+    covered = workflow_commands(CONTENT_INDEX_WORKFLOW)
+    run_list = [c for c in CHECKS if " ".join(c[1].split()) not in covered]
+    skipped = [c for c in CHECKS if " ".join(c[1].split()) in covered]
+    return run_list, skipped
+
+
 def status_label(code: int) -> str:
     return "PASS" if code == 0 else "FAIL"
 
@@ -154,7 +198,7 @@ def clip(text: str, limit: int = 900) -> str:
     return text[:limit] + "\n... [truncated]"
 
 
-def build_report(output: Path) -> int:
+def build_report(output: Path, skip_covered: bool = False) -> int:
     now = dt.datetime.now(dt.timezone.utc).isoformat()
     head = git_output(["rev-parse", "HEAD"])
     branch = git_output(["branch", "--show-current"])
@@ -165,10 +209,13 @@ def build_report(output: Path) -> int:
     failures = 0
     # Las comprobaciones son independientes y de solo lectura: en serie tardaban ~18 min. Se ejecutan a la vez y el
     # informe conserva el orden declarado en CHECKS.
-    workers = min(len(CHECKS), max(2, os.cpu_count() or 2))
+    checks, skipped = checks_to_run(skip_covered)
+    workers = min(len(checks), max(2, os.cpu_count() or 2))
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        outcomes = list(pool.map(lambda check: run(check[1]), CHECKS))
-    for (label, command), (code, out) in zip(CHECKS, outcomes):
+        outcomes = list(pool.map(lambda check: run(check[1]), checks))
+    for label, command in skipped:
+        print(f"release-readiness: omitido (lo ejecuta content-index-check en la PR): {label}")
+    for (label, command), (code, out) in zip(checks, outcomes):
         checks_data.append(
             {
                 "label": label,
@@ -297,10 +344,15 @@ def main() -> int:
         default="docs/RELEASE-READINESS-V1.md",
         help="Output markdown file path (relative to repo root)",
     )
+    parser.add_argument(
+        "--omitir-cubiertos",
+        action="store_true",
+        help="Omitir los checks que content-index-check.yml ya ejecuta con el mismo comando (solo en la puerta de PR)",
+    )
     args = parser.parse_args()
     output = ROOT / args.output
     output.parent.mkdir(parents=True, exist_ok=True)
-    code = build_report(output)
+    code = build_report(output, skip_covered=args.omitir_cubiertos)
     print(f"release-readiness: wrote {output.relative_to(ROOT)}")
     if code != 0:
         print("release-readiness: BLOCKED (one or more checks failed)")

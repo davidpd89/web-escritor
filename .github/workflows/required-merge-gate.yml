@@ -278,7 +278,9 @@ jobs:
         run: python tests/test-release-identity.py
 
       - name: Generate consolidated static release evidence
-        run: python scripts/release-readiness.py --output .ci/release-readiness.md
+        # Sin los checks que content-index-check (obligatorio, todas las PR) ya ejecuta igual; postdeploy-deep-audit
+        # sigue corriendo la lista completa sobre main.
+        run: python scripts/release-readiness.py --output .ci/release-readiness.md --omitir-cubiertos
 
       - name: Verify generated site shell is current
         run: python scripts/build-site-shell.py --check
