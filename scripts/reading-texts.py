@@ -942,10 +942,28 @@ def _publish_once(out, publisher):
     return True
 
 
+def publisher_de_main():
+    """Publicador (lista blanca de rutas, CI, fusión) tal como está en origin/main, no el de este checkout.
+
+    Los builders corren en el árbol de main, pero este checkout puede ir días por detrás: el 03/12 su allowed_path
+    no conocía los sitemap-*.xml que main ya generaba y la publicación fallaba con «Cambios fuera de los
+    artefactos permitidos». Código y lista blanca deben salir de la misma revisión que los builders.
+    """
+    base = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
+    tree = base.clean_main_tree(ROOT, ROOT / '.local/reading-texts/main')
+    path = tree / 'scripts/publish-reading-refresh.py'
+    if not path.is_file():
+        return base
+    spec = importlib.util.spec_from_file_location('publish_reading_refresh_main', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
 def publish(out=OUT):
     """Revalida los textos guardados sobre main si otra publicación lo adelanta; nunca vuelve a pedirlos a la IA."""
-    publisher = load_module('publish_reading_refresh', 'scripts/publish-reading-refresh.py')
     for attempt in range(1, 4):
+        publisher = publisher_de_main()
         try:
             return _publish_once(out, publisher)
         except publisher.publication.StaleMerge:

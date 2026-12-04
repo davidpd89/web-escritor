@@ -31,7 +31,7 @@ class TextPublicationRetryTests(unittest.TestCase):
   result,pub=self.exercise([Stale('main advanced'),Stale('main advanced again'),None])
   self.assertIs(result,True)
   self.assertEqual(pub.run.call_count,3)
-  self.assertEqual(pub.clean_main_tree.call_count,3)
+  self.assertEqual(pub.clean_main_tree.call_count,6)  # una al elegir el publicador de main y otra al publicar
  def test_concurrent_changes_stop_after_three_attempts(self):
   result,pub=self.exercise([Stale('1'),Stale('2'),Stale('3'),None])
   self.assertIsInstance(result,Stale)
@@ -47,6 +47,19 @@ class TextPublicationRetryTests(unittest.TestCase):
   result,pub=self.exercise([RuntimeError('genuine test failure'),None])
   self.assertIsInstance(result,RuntimeError)
   self.assertEqual(pub.run.call_count,1)
+
+class PublisherFromMainTests(unittest.TestCase):
+ def test_allowed_paths_come_from_main_not_from_a_stale_checkout(self):
+  # 03/12: el checkout del bucle iba por detrás de main; sus allowed_path rechazaban sitemap-*.xml que los builders
+  # de main ya generaban. El publicador debe cargarse del árbol de main.
+  with tempfile.TemporaryDirectory() as tmp:
+   tree=Path(tmp)/'main';(tree/'scripts').mkdir(parents=True)
+   (tree/'scripts/publish-reading-refresh.py').write_text('MARCA = "main"'+chr(10)+'def allowed_path(p):'+chr(10)+'    return p.startswith("sitemap-")'+chr(10))
+   stale=types.SimpleNamespace(clean_main_tree=Mock(return_value=tree),allowed_path=lambda p:False,MARCA='checkout')
+   with patch.object(texts,'load_module',lambda *a:stale),patch.object(texts,'ROOT',Path(tmp)):
+    chosen=texts.publisher_de_main()
+   self.assertEqual(chosen.MARCA,'main')
+   self.assertTrue(chosen.allowed_path('sitemap-libros-a.xml'))
 
 class VerdictsOnlyTriggerTests(unittest.TestCase):
  STATE={'a':{'aceptado':{'h':'1'}},'b':{'aceptado':{'h':'2'}},'c':{'intentos':1}}
