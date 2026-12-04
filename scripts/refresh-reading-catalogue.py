@@ -685,7 +685,7 @@ def discard_intake_writes(root=ROOT):
     tracked = [p for p in INTAKE_PATHS if subprocess.run(['git', 'ls-files', '--', p], cwd=root, check=True,
                                                          capture_output=True, text=True).stdout.strip()]
     if tracked:
-        subprocess.run(['git', 'checkout', 'HEAD', '--', *tracked], cwd=root, check=True)
+        subprocess.run(['git', 'checkout', 'HEAD', '--', *tracked], cwd=root, check=True)   # argv-acotado: subconjunto de INTAKE_PATHS
     subprocess.run(['git', 'clean', '-fdq', '--', *INTAKE_PATHS], cwd=root, check=True)
 
 

@@ -36,8 +36,8 @@ class PendingPublicationTests(unittest.TestCase):
                 return json.dumps({'headRefOid': 'b' * 40} if args[-1] == 'headRefOid' and changed else pr)
             if args[0] == 'api' and '/compare/' in args[-1]:
                 return json.dumps({'behind_by': behind})
-            if args[0] == 'api' and args[-1].endswith('/status'):
-                return json.dumps({'statuses': [{'context': 'reflow-sitewide', 'state': 'failure' if failed else 'success'}]})
+            if args[0] == 'api' and '/status?' in args[-1]:
+                return json.dumps([{'statuses': [{'context': 'reflow-sitewide', 'state': 'failure' if failed else 'success'}]}])
             if args[0] == 'api' and '/commits' in args[-1]:
                 return json.dumps([commits])
             if args[0] == 'api':
@@ -53,19 +53,31 @@ class PendingPublicationTests(unittest.TestCase):
     def test_external_reviewer_status_does_not_mark_the_batch_red(self):
         """DeepSource o CodeRabbit en rojo no son la verificación del lote: se publica tal cual."""
         def status(*args):
-            return json.dumps({'statuses': [{'context': 'DeepSource: Python', 'state': 'failure'},
-                                            {'context': 'CodeRabbit', 'state': 'error'},
-                                            {'context': 'reflow-sitewide', 'state': 'success'}]})
+            return json.dumps([{'statuses': [{'context': 'DeepSource: Python', 'state': 'failure'},
+                                             {'context': 'CodeRabbit', 'state': 'error'},
+                                             {'context': 'reflow-sitewide', 'state': 'success'}]}])
         with patch.object(publisher.publication, 'gh', side_effect=status):
             self.assertEqual(publisher.failed_checks('o/r', 's'), [])
 
     def test_own_failed_status_still_marks_the_batch_red(self):
         def status(*args):
-            return json.dumps({'statuses': [{'context': 'DeepSource: Python', 'state': 'failure'},
-                                            {'context': 'reading-catalogue-publication', 'state': 'failure'},
-                                            {'context': 'reflow-sitewide', 'state': 'failure'}]})
+            return json.dumps([{'statuses': [{'context': 'DeepSource: Python', 'state': 'failure'},
+                                             {'context': 'reading-catalogue-publication', 'state': 'failure'}]},
+                               {'statuses': [{'context': 'reflow-sitewide', 'state': 'failure'}]}])
         with patch.object(publisher.publication, 'gh', side_effect=status):
             self.assertEqual(publisher.failed_checks('o/r', 's'), ['reading-catalogue-publication', 'reflow-sitewide'])
+
+    def test_own_failure_on_a_later_status_page_is_seen(self):
+        """r22: más de 30 contextos; el fallo propio en la página 2 también tumba el lote."""
+        llamadas = []
+
+        def status(*args):
+            llamadas.append(args)
+            return json.dumps([{'statuses': [{'context': f'externo-{i}', 'state': 'success'} for i in range(100)]},
+                               {'statuses': [{'context': 'reflow-sitewide', 'state': 'failure'}]}])
+        with patch.object(publisher.publication, 'gh', side_effect=status):
+            self.assertEqual(publisher.failed_checks('o/r', 's'), ['reflow-sitewide'])
+        self.assertIn('--paginate', llamadas[0])
 
     def test_current_batch_resumes_without_closing_or_regenerating(self):
         calls, gh = self.check_case(behind=0)
