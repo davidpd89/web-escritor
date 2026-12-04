@@ -84,8 +84,10 @@ def prs_del_commit(repo: str, sha: str, consultar=None) -> list[dict]:
     prs = consultar("api", f"repos/{repo}/commits/{sha}/pulls") or []
     if any(p.get("merge_commit_sha") == sha for p in prs):
         return prs
-    recientes = consultar("api", f"repos/{repo}/pulls?state=closed&base=main&sort=updated&direction=desc"
-                                 "&per_page=100") or []
+    # Ventana a propósito: una fusión recién hecha está entre las 100 PR cerradas actualizadas más recientes.
+    recientes = gh_listas.rest_ultimas(lambda ruta: consultar("api", ruta) or [],
+                                       f"repos/{repo}/pulls?state=closed&base=main&sort=updated&direction=desc",
+                                       None, 100)
     return prs + [p for p in recientes if p.get("merge_commit_sha") == sha]
 
 
