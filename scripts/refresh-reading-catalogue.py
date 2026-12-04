@@ -994,10 +994,10 @@ def paginas_nuevas():
     """Páginas generadas que HEAD no tiene (las de las altas de esta noche y sus derivadas: autores, sellos,
     continuaciones), estén sin seguimiento o registradas con `git add -N`."""
     dirs = list(materializar.RUTAS_NUEVAS)
-    sueltas = subprocess.run(['git', 'ls-files', '-z', '--others', '--exclude-standard', '--', *dirs], cwd=ROOT,
-                             capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
-    altas = subprocess.run(['git', 'diff', '--name-only', '-z', '--diff-filter=A', 'HEAD', '--', *dirs], cwd=ROOT,
-                           capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
+    sueltas = subprocess.run(['git', 'ls-files', '-z', '--others', '--exclude-standard', '--', *dirs],  # argv-acotado
+                            cwd=ROOT, capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
+    altas = subprocess.run(['git', 'diff', '--name-only', '-z', '--diff-filter=A', 'HEAD', '--', *dirs],  # argv-acotado
+                           cwd=ROOT, capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
     return sorted({r for r in sueltas + altas if r.endswith('.html')})
 
 
