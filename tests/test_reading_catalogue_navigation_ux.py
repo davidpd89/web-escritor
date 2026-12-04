@@ -22,6 +22,8 @@ class CatalogueNavigationUX(unittest.TestCase):
         builder.OWN_TEXTS.clear()
         builder.OWN_TEXTS.update(builder.load_own_texts(ROOT))
         cls.books = builder.validate(cls.data, ROOT)
+        # Con el índice activo, como en el build: lo común a las ~180 páginas se calcula una vez (era 42 min, 04/12).
+        builder.index_categories(cls.data)
         cls.hub = '\n'.join(builder.render_hub(cls.data, cls.books, cls.template, n)
                             for n in range(1, max(1, builder.math.ceil(len(cls.books) / builder.CATALOGUE_PAGE_SIZE)) + 1))
 
@@ -61,11 +63,14 @@ class CatalogueNavigationUX(unittest.TestCase):
         for key, label in builder.FORMATS.items():
             self.assertIn(f'value="precio_{key}">{label} · del más barato al más caro', sort)
         self.assertIn('data-filter="precio_formato"', self.hub)
+        # Una pasada por el hub: buscar cada ficha en el hub entero era libros x hub (~40 min, 04/12).
+        cards = {}
+        for m in re.finditer(r'data-book-id="([^"]+)"[^>]*', self.hub):
+            cards.setdefault(m.group(1), m.group(0))
         for b in self.books:
             expected = ' '.join(f"{o['formato']}:{o['precio_centimos']}" for o in builder.amazon_prices(b))
-            self.assertIn(f'data-book-id="{b["id"]}"', self.hub)
-            card = re.search(r'data-book-id="' + re.escape(b['id']) + r'"[^>]*', self.hub).group(0)
-            actual = re.search(r'data-format-prices="([^"]*)"', card)
+            self.assertIn(b['id'], cards)
+            actual = re.search(r'data-format-prices="([^"]*)"', cards[b['id']])
             self.assertEqual(actual.group(1) if actual else '', expected, b['id'])
 
 

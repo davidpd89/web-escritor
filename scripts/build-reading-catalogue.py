@@ -138,7 +138,13 @@ def esc(value):
 
 
 def https(raw):
-    if not isinstance(raw, str) or re.search(r"[\s<>\x00-\x1f]", raw):
+    # La cuarentena valida el catálogo entero una vez por libro apartado: ~150 000 URL por pasada (04/12).
+    return isinstance(raw, str) and _https(raw)
+
+
+@functools.lru_cache(maxsize=1 << 18)
+def _https(raw):
+    if re.search(r"[\s<>\x00-\x1f]", raw):
         return False
     try:
         p = urlparse(raw)
@@ -1560,25 +1566,42 @@ def catalogue_pager(number, pages, base='/recomendaciones/'):
             + f'<span class="catalogue-pagination__position">Página {number} de {pages}</span>' + jump + '</nav>')
 
 
-def render_hub(data, books, template, page_number=1):
-    anchor = data_anchor(books) or None
-    cards = []
-    groups = {}
-    books = sorted(books, key=lambda b: (b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial') or str(b.get('anio_publicacion', '')), b['titulo'].casefold()), reverse=True)
+def _hub_shared(data, books):
+    """Lo que todas las páginas del catálogo comparten: orden, fecha de referencia, versión y grupos.
+
+    Recalculado en cada una de las ~180 páginas (hash JSON y categorías de los 17.000 libros por página), el listado
+    crecía con el cuadrado del catálogo: 42 min solo en test_reading_catalogue_navigation_ux (04/12). Con índice
+    activo se calcula una vez por lista de libros; sin él (tests sueltos), al vuelo como antes.
+    """
+    cache = catalogue_cache(data)
+    hit = cache.get('hub') if cache is not None else None
+    if hit is not None and hit[0] is books and hit[1] == len(books):
+        return hit[2]
+    ordered = sorted(books, key=lambda b: (b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial') or str(b.get('anio_publicacion', '')), b['titulo'].casefold()), reverse=True)
     # Los próximos lanzamientos van detrás: así el HTML ya coincide con la vista por defecto («Ya publicados»)
     # y el primer filtrado del JS no mueve la página (CLS); sin JS siguen todas las fichas.
-    anchor = data_anchor(books)
-    books.sort(key=lambda b: b.get('fecha_publicacion', '') > anchor)
+    anchor = data_anchor(ordered)
+    ordered.sort(key=lambda b: b.get('fecha_publicacion', '') > anchor)
+    version = hashlib.sha256(json.dumps(ordered, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
+    index = category_index(data)
+    groups = {}
+    for book in ordered:
+        group = book_group(categories(data, book, index))
+        groups[group] = groups.get(group, 0) + 1
+    shared = (ordered, anchor, version, index, groups)
+    if cache is not None:
+        cache['hub'] = (books, len(books), shared)
+    return shared
+
+
+def render_hub(data, books, template, page_number=1):
+    cards = []
+    books, anchor, version, index, groups = _hub_shared(data, books)
     page_count = max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE))
     require(type(page_number) is int and 1 <= page_number <= page_count, 'Página de catálogo fuera de rango')
     offset = (page_number - 1) * CATALOGUE_PAGE_SIZE
     visible_books = books[offset:offset + CATALOGUE_PAGE_SIZE]
     canonical = SITE + catalogue_page_url(page_number)
-    version = hashlib.sha256(json.dumps(books, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
-    index = category_index(data)
-    for book in books:
-        group = book_group(categories(data, book, index))
-        groups[group] = groups.get(group, 0) + 1
     for i,b in enumerate(visible_books):
         cats = categories(data,b,index)
         group = book_group(cats)
@@ -1605,7 +1628,16 @@ def render_hub(data, books, template, page_number=1):
     show = '<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos">Todos</option></select></label>'
     upcoming = ('<div class="catalogue-shortcuts"><a class="catalogue-upcoming-link" href="#estado=proximos" data-catalogue-upcoming>Ver los próximos lanzamientos →</a>'
                 + community_cta() + '</div>')
-    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor)).replace('<form class=', '<form id="catalogue-search-form" class=',1)
+    # Los recuentos son de todo el catálogo, no de la página: con índice activo, una vez por lista de libros.
+    cache = catalogue_cache(data)
+    hit = cache.get('hub_facets') if cache is not None else None
+    if hit is not None and hit[0] is books:
+        counts = hit[1]
+    else:
+        counts = facet_counts(data, books, anchor)
+        if cache is not None:
+            cache['hub_facets'] = (books, counts)
+    filters = render_filters(data, group_options(groups), counts).replace('<form class=', '<form id="catalogue-search-form" class=',1)
     if page_number > 1:
         filters = show = sort = upcoming = ''
     static_count = f'Mostrando {offset + 1}–{offset + len(visible_books)} de {len(books)} libros' if books else '0 libros'
