@@ -125,7 +125,10 @@ class ErrorDeRedSuelto(unittest.TestCase):
                 self.assertEqual(refresh.follow_main(root=repo.work), repo.git('rev-parse', 'origin/main'))
                 self.assertEqual(refresh.checkpoints(root=repo.work), [])
         self.assertEqual(fallos, {'fetch': 0, 'ls-remote': 0})
-        self.assertTrue(len(esperas) == 4 and all(s > 0 for s in esperas), esperas)
+        # refresh.time es el módulo time compartido: también caza el sondeo interno de subprocess con timeout
+        # (0.001 → 0.05 s) cuando git tarda; solo cuentan las esperas de reintento (main-contratos, 04/12).
+        reintentos = [s for s in esperas if s >= 1]
+        self.assertEqual(len(reintentos), 4, esperas)
 
     def test_el_nombre_del_checkpoint_sobrevive_a_un_502(self):
         """S01 (ronda 5): save_checkpoint() pide el nombre con fresh_branch(), que hace su propio ls-remote."""
