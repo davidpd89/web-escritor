@@ -2,6 +2,7 @@
 # Contratos Python del repositorio, en paralelo (4 a la vez: los vCPU del runner).
 #
 #   bash scripts/run-python-contracts.sh guion      # tests/test-*.py, un proceso por fichero
+#   bash scripts/run-python-contracts.sh guion 1/2  # solo la mitad 1 de 2 (la puerta lo parte en dos runners)
 #   bash scripts/run-python-contracts.sh subrayado  # tests/test_*.py vía unittest discover (rc 5 = sin tests, vale)
 #
 # Lo usan la puerta de las PR (required-merge-gate.yml) y main tras cada fusión (main-contratos.yml): las dos corren
@@ -9,8 +10,13 @@
 # (la imprime confirmar_fallos.py) la leen publish-radar-refresh.py (fallo_determinista) y night-autorepair.py: no cambiar su forma.
 set -uo pipefail
 
-modo="${1:?uso: run-python-contracts.sh guion|subrayado}"
-logs="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/contracts-$modo"
+modo="${1:?uso: run-python-contracts.sh guion|subrayado [N/M]}"
+# Trozo opcional N/M (04/12): guion tardaba 26 min frente a ~15 de los demás jobs de la puerta. Se reparte la lista
+# ya ordenada por lentitud de forma alterna (1.º, 3.º, 5.º... al trozo 1), así cada trozo recibe lentos y rápidos.
+trozo="${2:-1/1}"
+[[ "$trozo" =~ ^([1-9][0-9]*)/([1-9][0-9]*)$ ]] && (( BASH_REMATCH[1] <= BASH_REMATCH[2] ))   || { echo "trozo inválido: $trozo (N/M con 1 <= N <= M)" >&2; exit 2; }
+n_trozo=${BASH_REMATCH[1]}; m_trozo=${BASH_REMATCH[2]}
+logs="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/contracts-$modo-$n_trozo-de-$m_trozo"
 rm -rf "$logs"; mkdir -p "$logs"
 # Los datos versionados (data/) no los puede tocar ningún test: corren en paralelo y uno que escriba el catálogo real
 # rompe a todos los demás con errores sin relación (04/12, #1795: assemble con read_json falseado reescribía
@@ -29,13 +35,13 @@ ordenados() {
 
 case "$modo" in
   guion)
-    for f in $(ordenados 'tests/test-*.py'); do
+    mios=$(ordenados 'tests/test-*.py' | awk -v n="$n_trozo" -v m="$m_trozo" '(NR - 1) % m == n - 1')
+    for f in $mios; do
       { t=$SECONDS; python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
       while [[ "$(jobs -rp | wc -l)" -ge 4 ]]; do wait -n; done
     done
     wait
-    for f in tests/test-*.py; do
-      [ -e "$f" ] || continue
+    for f in $(sort <<< "$mios"); do
       echo "::group::$f"; cat "$logs/${f##*/}.log"; echo "::endgroup::"
     done
     ;;
@@ -68,4 +74,4 @@ if [ -s "$logs/failed" ]; then
   [ "$modo" = guion ] && tipo=script || tipo=unittest
   python scripts/confirmar_fallos.py --modo "$tipo" "$logs/failed" || exit 1
 fi
-echo "$(ls "$logs"/*.log 2>/dev/null | wc -l) ficheros de contratos ($modo) OK"
+echo "$(ls "$logs"/*.log 2>/dev/null | wc -l) ficheros de contratos ($modo, trozo $trozo) OK"

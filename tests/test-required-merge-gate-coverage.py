@@ -15,7 +15,9 @@ workflow += (ROOT / "scripts" / "run-node-contracts.sh").read_text(encoding="utf
 required_fragments = [
     "name: Required merge gate",
     "scripts/requirements.txt",
-    "for f in tests/test-*.py",
+    # guion recorre ordenados() y lo reparte en trozos N/M (04/12); las mitades las comprueba test_gate_espera.py.
+    "mios=$(ordenados 'tests/test-*.py' | awk",
+    "(NR - 1) % m == n - 1",
     # Los underscore-named corren un fichero por proceso, en paralelo; debe recorrerlos todos.
     # Recorre ordenados(): primero tests/contratos-lentos.txt y luego todo el patrón (03/12).
     "for f in $(ordenados 'tests/test_*.py')",
