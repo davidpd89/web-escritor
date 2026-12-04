@@ -41,6 +41,7 @@ class MontajeLimite(unittest.TestCase):
              patch.object(refresh.reading_quarantine, 'split_flagged',
                           side_effect=lambda *_: ({f'isbn-{len(vueltas)}': 'motivo'}, [])), \
              patch.object(refresh, 'read_json', return_value={'libros': []}), \
+             patch.object(refresh.catalogue_store, 'load', return_value={'libros': []}), \
              patch.object(refresh.subprocess, 'check_output', return_value=''), \
              patch.object(refresh, 'command'), patch.object(refresh, 'drop_orphan_pages'), \
              patch.object(refresh, 'drop_checkpoint') as drop, \
