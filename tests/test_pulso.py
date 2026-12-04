@@ -4,8 +4,10 @@ Casos reales del 18/11-03/12: el auditor de Amazon sin correr 15 días (checkout
 (tarea con resultado 1) y el clasificador con 0 aceptados (log que crece sin progreso).
 """
 import datetime as dt
+
 import importlib.util
 import json
+import os
 import tempfile
 import unittest
 import unittest.mock
@@ -18,10 +20,8 @@ spec.loader.exec_module(pulso)
 
 T = dt.datetime(2026, 12, 3, 12, tzinfo=dt.timezone.utc)
 
-
 def hace(h):
     return (T - dt.timedelta(hours=h)).isoformat()
-
 
 class Tareas(unittest.TestCase):
     def tarea(self, **info):
@@ -43,7 +43,6 @@ class Tareas(unittest.TestCase):
         self.assertTrue(self.tarea(estado='Disabled', resultado=1, ultima=hace(100))[0])
         self.assertFalse(self.tarea()[0])
 
-
 class Logs(unittest.TestCase):
     def setUp(self):
         d = tempfile.TemporaryDirectory()
@@ -56,6 +55,7 @@ class Logs(unittest.TestCase):
 
     def escribir(self, texto):
         self.log.write_text(texto, encoding='utf-8')
+        os.utime(self.log, (T.timestamp(), T.timestamp()))  # escrito en T, no con el reloj real (04/12)
 
     def test_cuenta_que_crece_es_progreso(self):
         self.escribir('isbn-1: ok\nisbn-2: ok\n')
@@ -90,7 +90,6 @@ class Logs(unittest.TestCase):
         self.escribir('run desactivado: x\nisbn-1: ok\n')  # vuelve a correr: se vigila de nuevo
         self.assertFalse(pulso.chequear_log(c, T, {'cuenta': 1, 'desde': hace(31)})[0])
 
-
     def test_patron_o_ruta_fuera_de_lo_permitido_avisa_sin_leer(self):
         # Sonar S2631/S2083 (03/12): la configuración nombra patrones del código y solo rutas de C:/GIT o temporales
         self.escribir('isbn-1: ok\n')
@@ -98,7 +97,6 @@ class Logs(unittest.TestCase):
         self.assertIn('patrón desconocido', pulso.chequear_log({**self.c, 'pausa': 'otra'}, T, {})[1])
         fuera = {**self.c, 'ruta': str(Path(pulso.ROOT.anchor) / 'Windows' / 'win.ini')}
         self.assertIn('fuera de las raíces', pulso.chequear_log(fuera, T, {})[1])
-
 
 class Locales(unittest.TestCase):
     def setUp(self):
@@ -123,7 +121,6 @@ class Locales(unittest.TestCase):
     def test_sin_fichero_avisa(self):
         self.assertFalse(pulso.chequear_local({'local': 'otro'}, T, self.dir)[0])
 
-
 class Workflows(unittest.TestCase):
     def test_exito_viejo_avisa_y_gh_caido_no_cuenta(self):
         c = {'workflow': 'radar.yml', 'max_horas': 30}
@@ -134,7 +131,6 @@ class Workflows(unittest.TestCase):
         def caido(*_):
             raise RuntimeError('HTTP 502')
         self.assertIsNone(pulso.chequear_workflow(c, T, caido)[0])
-
 
 class Avisos(unittest.TestCase):
     def test_avisa_al_caer_no_cada_hora_y_recuerda_a_las_24_h(self):
@@ -160,7 +156,6 @@ class Avisos(unittest.TestCase):
         caidos, recuperados, nuevo = pulso.decidir_avisos({'a': (None, 'gh caído')}, estado, T)
         self.assertEqual((caidos, recuperados, nuevo), ([], [], estado))
 
-
 class Comprobar(unittest.TestCase):
     def test_una_comprobacion_rota_es_un_fallo_y_no_tumba_las_demas(self):
         config = {'comprobaciones': [{'nombre': 'rota', 'tarea': 'x'}, {'nombre': 'wf', 'workflow': 'w.yml'}]}
@@ -184,7 +179,6 @@ class Comprobar(unittest.TestCase):
             if 'ruta' in c:
                 self.assertNotIn('\\', c['ruta'], 'rutas con / (un heredoc se comió las barras invertidas)')
 
-
 class Main(unittest.TestCase):
     def test_avisa_por_ntfy_una_vez_y_guarda_el_estado(self):
         d = Path(self.enterContext(tempfile.TemporaryDirectory()))
@@ -206,7 +200,6 @@ class Main(unittest.TestCase):
         estado = json.loads((d / 'pulso-estado.json').read_text(encoding='utf-8'))
         self.assertFalse(estado['wf']['bien'])
 
-
     def test_la_configuracion_no_se_elige_por_argumentos(self):
         # Sonar S2083/S2631 (03/12): de la configuración salen rutas de registros y patrones; no viene de argv.
         with self.assertRaises(SystemExit):
@@ -222,7 +215,6 @@ class Main(unittest.TestCase):
         with unittest.mock.patch.object(pulso, 'ESTADO_DIR', d), unittest.mock.patch.object(pulso, 'CONFIG', cfg),                 unittest.mock.patch.object(pulso.urllib.request, 'urlopen', lambda u, **_: abiertas.append(u)),                 unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': 'file:///etc/passwd'}):
             self.assertEqual(pulso.main([]), 0)
         self.assertEqual(abiertas, [])
-
 
 if __name__ == '__main__':
     unittest.main()
