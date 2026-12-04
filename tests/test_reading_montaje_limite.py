@@ -1,6 +1,7 @@
 """Un montaje que no cabe en el job se aplaza con los datos a salvo, en vez de acabar cancelado por GitHub (29/11)."""
 import importlib.util
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import MagicMock, patch
@@ -29,7 +30,12 @@ class MontajeLimite(unittest.TestCase):
                 raise FinDePrueba
             vueltas.append(1)
             reloj[0] += dura_vuelta
-        with patch.object(publication, 'limite_del_job', return_value=float(restante)), \
+        # ROOT a un temporal: con read_json falseado, conservar_publicados «devolvía» los publicados al catálogo
+        # real y lo reescribía como {'libros': [...]}, rompiendo a los tests que corrían a la vez (04/12, #1795).
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        with patch.object(refresh, 'ROOT', Path(tmp.name)), \
+             patch.object(publication, 'limite_del_job', return_value=float(restante)), \
              patch.object(refresh.time, 'monotonic', side_effect=lambda: reloj[0]), \
              patch.object(refresh.reading_quarantine, 'apply', return_value=[]), \
              patch.object(refresh.reading_quarantine, 'split_flagged',

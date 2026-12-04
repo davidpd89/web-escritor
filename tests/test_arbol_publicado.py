@@ -32,6 +32,8 @@ PREGUNTAN_AL_INDICE = {
     'scripts/revision_existente.py', 'tests/test_materializar_generados.py', 'tests/test_arbol_publicado.py',
     # El trinquete de bytes de control mira el código fuente versionado, no las páginas generadas.
     'tests/test_source_control_bytes.py',
+    # Comprueban qué deja en el índice de un repo temporal la bisección (rutas fantasma) y git_estado (quitar/preparar).
+    'tests/test_biseccion_carga.py', 'tests/test_carga_r22_latentes.py',
 }
 FORMAS = (
     ['git', 'ls-files', '-z', '*.html'],

@@ -12,6 +12,10 @@ set -uo pipefail
 modo="${1:?uso: run-python-contracts.sh guion|subrayado}"
 logs="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/contracts-$modo"
 rm -rf "$logs"; mkdir -p "$logs"
+# Los datos versionados (data/) no los puede tocar ningún test: corren en paralelo y uno que escriba el catálogo real
+# rompe a todos los demás con errores sin relación (04/12, #1795: assemble con read_json falseado reescribía
+# data/reading-catalogue.json como {'libros': [...]}). Se compara el estado de git antes y después.
+datos_antes=$(git status --porcelain=v1 -uno -- data 2>/dev/null)
 
 case "$modo" in
   guion)
@@ -39,6 +43,13 @@ case "$modo" in
     ;;
   *) echo "modo desconocido: $modo" >&2; exit 2 ;;
 esac
+
+datos_despues=$(git status --porcelain=v1 -uno -- data 2>/dev/null)
+if [ "$datos_antes" != "$datos_despues" ]; then
+  echo "::error::Un test ($modo) escribió en los datos versionados del repo; debe usar un directorio temporal:"
+  diff <(echo "$datos_antes") <(echo "$datos_despues") | sed -n '/^>/p'
+  exit 1
+fi
 
 # Las más lentas: crecen con el catálogo y sin esto no se ve cuál se lleva la puerta.
 if [ -s "$logs/tiempos" ]; then echo 'Contratos más lentos:'; sort -rn "$logs/tiempos" | sed -n '1,15p'; fi
