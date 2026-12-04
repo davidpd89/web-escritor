@@ -4,8 +4,9 @@ on:
   pull_request:
     branches:
       - main
-    # edited: re-check title/body, which become the squash commit message.
-    types: [opened, synchronize, reopened, edited]
+    # Sin `edited`: cambiar título o cuerpo cancelaba la puerta en curso (misma concurrency) y la repetía entera
+    # (~115 min). El título y el cuerpo, que acaban en el commit squash, los vigila pr-marcadores.yml en segundos.
+    types: [opened, synchronize, reopened]
   workflow_dispatch:
 
 permissions:
