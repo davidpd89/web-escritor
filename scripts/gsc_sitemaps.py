@@ -24,7 +24,7 @@ API = 'https://www.googleapis.com/webmasters/v3/sites/'
 
 def llamar(metodo, url, token):
     req = Request(url, method=metodo, headers={'Authorization': 'Bearer ' + token})
-    with urlopen(req, timeout=60) as resp:  # noqa: S310 (URL fija de googleapis)
+    with urlopen(req, timeout=60) as resp:  # noqa: S310  # skipcq: BAN-B310 - URL fija https de googleapis
         cuerpo = resp.read()
     return json.loads(cuerpo) if cuerpo.strip() else {}
 
