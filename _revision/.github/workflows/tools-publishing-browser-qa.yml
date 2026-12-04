@@ -1,0 +1,122 @@
+name: Publishing tools browser QA
+
+on:
+  pull_request:
+    paths:
+      - 'herramientas/metadatos-libro/**'
+      - 'herramientas/json-ld-escritores/**'
+      - 'herramientas/kit-prensa-escritores/**'
+      - 'herramientas/auditor-pagina-libro/**'
+      - 'herramientas/tarjeta-estoy-leyendo/**'
+      - 'assets/metadatos-libro.js'
+      - 'assets/jsonld-escritores-core.js'
+      - 'assets/jsonld-escritores.js'
+      - 'assets/kit-prensa-core.js'
+      - 'assets/kit-prensa-escritor.js'
+      - 'assets/book-page-audit-rules.js'
+      - 'assets/auditor-pagina-libro.js'
+      - 'assets/tarjeta-estoy-leyendo-core.js'
+      - 'assets/tarjeta-estoy-leyendo.js'
+      - 'assets/v1-tools-publishing.css'
+      - 'tests/test-metadatos-libro.mjs'
+      - 'tests/test-jsonld-escritores-core.mjs'
+      - 'tests/test-kit-prensa-core.mjs'
+      - 'tests/test-book-page-audit-rules.mjs'
+      - 'tests/test-tarjeta-estoy-leyendo.mjs'
+      - 'qa/tools-publishing-browser.mjs'
+      - 'qa/tarjeta-estoy-leyendo-browser.mjs'
+      - 'qa/text-spacing-publishing.css'
+      - 'qa/validate-press-kit.py'
+      - 'qa/publishing-metadata-preservation.mjs'
+      - '.github/workflows/tools-publishing-browser-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  browser-qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Preserve production metadata
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || 'origin/implementacion-web-2026' }}
+        run: node qa/publishing-metadata-preservation.mjs
+
+      - name: Install CI/QA dependencies (Node)
+        run: npm ci
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium (with OS deps)
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+
+      - name: Install Playwright OS deps only (browser cached)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: bash scripts/ci/playwright-install-deps.sh deps chromium
+
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
+      - name: Start local static server
+        run: |
+          python3 scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/publishing-qa-server.log 2>&1 &
+          echo $! > /tmp/publishing-qa-server.pid
+          for i in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:4173/herramientas/metadatos-libro/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/publishing-qa-server.log
+          exit 1
+
+      - name: Run publishing browser QA
+        env:
+          QA_ORIGIN: http://127.0.0.1:4173
+          QA_OUT: qa-artifacts
+        run: node qa/tools-publishing-browser.mjs
+
+      - name: Run embeddable reading card QA
+        env:
+          QA_ORIGIN: http://127.0.0.1:4173
+        run: node qa/tarjeta-estoy-leyendo-browser.mjs
+
+      - name: Inspect generated press-kit ZIP
+        run: python3 qa/validate-press-kit.py qa-artifacts/press-kit-qa.zip
+
+      - name: Upload publishing QA evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: publishing-tools-browser-qa
+          path: qa-artifacts/
+          if-no-files-found: warn
+          retention-days: 14
