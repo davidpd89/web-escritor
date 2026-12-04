@@ -9,11 +9,20 @@ horaria (night-autorepair.cmd), sin gastar un runner de Actions. Nunca toca main
 runners delante de la carga nocturna (p. ej. la puerta de #1775 cerrada). Se cancelan si los lanzó un push o la PR;
 un `workflow_dispatch` a mano sobre esa rama (ensayo dry_run) se respeta.
 
+04/12: jobs «in_progress» desde hacía 2 días (y uno desde el 15/11) seguían contando en las 20 plazas. Un runner
+alojado corta un job a las 6 h, así que un job en curso con más de ZOMBI_HORAS ya no corre: su run se fuerza a cerrar,
+sea de la rama que sea (main incluido: no hay nada vivo que proteger).
+
 Uso: python scripts/cancelar_obsoletos.py [--aplicar]   (sin --aplicar solo lista)
 """
 import json
 import subprocess
 import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gh_listas  # noqa: E402
 
 REPO = 'davidpd89/web-escritor'
 ESTADOS = ('queued', 'in_progress', 'waiting', 'pending')
@@ -50,6 +59,34 @@ def huerfanos(cabezas, cerradas, runs):
     return fuera
 
 
+ZOMBI_HORAS = 6.5  # tope de GitHub para un job en runner alojado: 6 h; margen de media hora
+
+
+def _fecha(texto):
+    return datetime.fromisoformat(texto.replace('Z', '+00:00')) if texto else None
+
+
+def zombis(runs, jobs_de, ahora=None):
+    """Runs con algún job «in_progress» arrancado hace más de ZOMBI_HORAS: ya no corre, solo ocupa plaza.
+    `jobs_de(id)` devuelve los jobs del run; solo se piden para runs en curso creados antes del límite."""
+    ahora = ahora or datetime.now(timezone.utc)
+    limite = ahora - timedelta(hours=ZOMBI_HORAS)
+    vistos, fuera = set(), []
+    for r in runs:
+        creado = _fecha(r.get('createdAt'))
+        if r.get('status') != 'in_progress' or r['databaseId'] in vistos or not creado or creado > limite:
+            continue
+        vistos.add(r['databaseId'])
+        if any(j.get('status') == 'in_progress' and (_fecha(j.get('started_at')) or ahora) < limite
+               for j in jobs_de(r['databaseId'])):
+            fuera.append(r)
+    return fuera
+
+
+def _jobs(run_id):
+    return gh_listas.rest_todas(lambda ruta: gh('api', ruta), f'repos/{REPO}/actions/runs/{run_id}/jobs', 'jobs')
+
+
 def orden_cancelar(run):
     # También en curso: un gate en espera desde hacía 2 h siguió «in_progress» tras gh run cancel (03/12). El commit
     # ya está superado, así que no hay pasos de limpieza que merezca la pena esperar.
@@ -58,18 +95,22 @@ def orden_cancelar(run):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    cabezas = {p['headRefName']: p['headRefOid'] for p in gh(
-        'pr', 'list', '-R', REPO, '--state', 'open', '-L', '200', '--json', 'headRefName,headRefOid')}
-    cerradas = {p['headRefName'] for p in gh(
-        'pr', 'list', '-R', REPO, '--state', 'closed', '-L', '300', '--json', 'headRefName')}
+    cabezas = {p['headRefName']: p['headRefOid'] for p in gh_listas.lista(
+        gh, 'pr', 'list', '-R', REPO, '--state', 'open', '--json', 'headRefName,headRefOid', tope=500)}
+    # Las cerradas más recientes bastan: una rama con runs vivos se cerró hace poco (ventana a propósito).
+    cerradas = {p['headRefName'] for p in gh_listas.ultimas(
+        gh, 'pr', 'list', '-R', REPO, '--state', 'closed', '--json', 'headRefName', n=300)}
     runs = []
     for estado in ESTADOS:
-        runs += gh('run', 'list', '-R', REPO, '--status', estado, '-L', '300',
-                   '--json', 'databaseId,headBranch,headSha,workflowName,status,event')
+        runs += gh_listas.lista(gh, 'run', 'list', '-R', REPO, '--status', estado,
+                                '--json', 'databaseId,headBranch,headSha,workflowName,status,event,createdAt',
+                                tope=1000)
     viejos = superados(cabezas, runs)
     sueltos = huerfanos(cabezas, cerradas, runs)
-    print(f'{len(runs)} activos, {len(viejos)} de commits superados, {len(sueltos)} de PR cerradas')
-    viejos += sueltos
+    muertos = [r for r in zombis(runs, _jobs) if r not in viejos and r not in sueltos]
+    print(f'{len(runs)} activos, {len(viejos)} de commits superados, {len(sueltos)} de PR cerradas, '
+          f'{len(muertos)} zombis')
+    viejos += sueltos + muertos
     for r in viejos:
         print(f"  {r['databaseId']} {r['headBranch'][:40]} {r['workflowName'][:40]}")
         if '--aplicar' in argv:

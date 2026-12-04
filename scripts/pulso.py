@@ -22,6 +22,9 @@ from __future__ import annotations
 import argparse, datetime as dt, json, os, re, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gh_listas  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 ESTADO_DIR = Path(os.environ.get('AUTOREPAIR_ESTADO_DIR') or
                   Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'web-escritor-autorepair')
@@ -136,13 +139,17 @@ def chequear_local(c, t, carpeta=None):
     return True, d.get('conclusion') or d.get('status') or '?'
 
 
-def ultimo_exito(workflow, repo):
-    r = subprocess.run(['gh', 'run', 'list', '-R', repo, '-w', workflow, '-s', 'success', '-L', '1',
-                        '--json', 'createdAt', '-q', '.[0].createdAt'],
-                       capture_output=True, text=True, encoding='utf-8', errors='replace')
+def _gh(*args):
+    r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', errors='replace')
     if r.returncode != 0:
         raise RuntimeError(r.stderr.strip()[:200])
-    return _fecha(r.stdout.strip())
+    return r.stdout
+
+
+def ultimo_exito(workflow, repo):
+    ultimos = gh_listas.ultimas(_gh, 'run', 'list', '-R', repo, '-w', workflow, '-s', 'success',
+                                '--json', 'createdAt', n=1)
+    return _fecha(ultimos[0]['createdAt']) if ultimos else None
 
 
 def chequear_workflow(c, t, exito=ultimo_exito):
