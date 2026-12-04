@@ -31,7 +31,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # Decide antes de arrancar los 8 runners si hay algo que medir y con cuántos shards (scripts/ci_plan.py).
+  # Decide antes de arrancar los runners (4 en main, 2 en una PR) si hay algo que medir y con cuántos shards (scripts/ci_plan.py).
   plan:
     uses: ./.github/workflows/ci-plan.yml
     with:

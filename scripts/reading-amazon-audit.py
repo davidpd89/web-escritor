@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
+import push_rama  # noqa: E402
 from reading_amazon_market import audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -263,7 +264,7 @@ def publish():
     git('switch', '-q', '-c', branch, cwd=tree)
     git_estado.preparar(tree, paths)  # sin fallar por un borrado ya en el índice (#1318)
     git('commit', '-q', '-m', title, cwd=tree)
-    git('push', '-q', 'origin', 'HEAD:refs/heads/' + branch, cwd=tree)
+    push_rama.empujar(branch, cwd=tree)  # aguanta que main cambie un workflow tras el checkout
     body = LOCAL / 'pr-body.md'
     body.write_text('Auditoría continua de la ficha de Amazon de cada libro publicado (scripts/reading-amazon-audit.py): '
                     'añade los formatos que Amazon vende y la web no mostraba, cambia las portadas generadas por la real '

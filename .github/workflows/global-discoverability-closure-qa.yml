@@ -88,7 +88,7 @@ jobs:
 
       - name: AI discoverability and canonical entities
         run: |
-          python scripts/check-ai-discoverability.py
+          python scripts/check-ai-discoverability.py --site-root . --strict-pages
           python scripts/check-canonical-entity-ids.py
           python tests/test-machine-authority.py
 

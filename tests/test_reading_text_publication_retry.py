@@ -1,4 +1,4 @@
-import contextlib,json,sys,tempfile,types,unittest
+import contextlib,json,subprocess,sys,tempfile,types,unittest
 from pathlib import Path
 from unittest.mock import Mock,patch
 sys.path.insert(0,str(Path(__file__).resolve().parent))
@@ -23,7 +23,7 @@ class TextPublicationRetryTests(unittest.TestCase):
     (texts,'valid_blocks',lambda *a:[{}]*10),(texts,'write_json',lambda *a:None),
     (texts,'git',lambda *a,**k:' M data/reading-texts/book.json\n' if k.get('capture') else None),
     (texts,'git_add',lambda *a,**k:None),(texts.git_estado,'rutas',lambda *a,**k:['data/reading-texts/book.json']),(texts.catalogue,'index_categories',lambda *a:None),
-    (texts.subprocess,'run',lambda *a,**k:None),(texts.materializar,'construir',lambda *a,**k:None),(texts.materializar,'comprobar',lambda *a,**k:None),(texts,'chat',lambda *a,**k:self.fail('Saved texts must not be regenerated'))]
+    (texts.subprocess,'run',lambda *a,**k:subprocess.CompletedProcess(a,0,'','')),(texts.materializar,'construir',lambda *a,**k:None),(texts.materializar,'comprobar',lambda *a,**k:None),(texts,'chat',lambda *a,**k:self.fail('Saved texts must not be regenerated'))]
    for owner,name,value in patches:stack.enter_context(patch.object(owner,name,value))
    try:return texts.publish(out),pub
    except Exception as exc:return exc,pub

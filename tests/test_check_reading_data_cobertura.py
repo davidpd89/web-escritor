@@ -39,6 +39,7 @@ CODIGO = {
     'test_reading_source_recovery.RecoveryTests.test_a_book_without_provenance_is_set_aside_and_the_rest_is_recovered',
     'test_reading_source_recovery.RecoveryTests.test_a_legacy_manifest_without_digests_sets_its_books_aside_instead_of_failing',
     'test_reading_texts.ReadingTextsTest.test_book_page_renders_modules_before_editorial_synopsis',
+    'test_reading_texts.ReadingTextsTest.test_affines_are_reused_between_batches_only_while_the_catalogue_is_the_same',
     'test_presupuesto_sitio.MedidaYRegistro.test_unreadable_or_incomplete_measurement_is_no_measurement',
 }
 ITERABLES = ('published(', 'libros', 'books')

@@ -1,0 +1,109 @@
+{
+ "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: nombre del patrón de progreso (PATRONES en pulso.py); pausa: nombre de PAUSAS; local: JSON de estado_local; workflow: Actions. max_horas = horas sin correr o sin avanzar antes de avisar.",
+ "comprobaciones": [
+  {
+   "nombre": "tarea web-escritor-autorepair",
+   "tarea": "web-escritor-autorepair",
+   "max_horas": 3
+  },
+  {
+   "nombre": "tarea web-escritor-clasificacion",
+   "tarea": "web-escritor-clasificacion",
+   "max_horas": 26
+  },
+  {
+   "nombre": "tarea web-escritor-expertos",
+   "tarea": "web-escritor-expertos",
+   "max_horas": 26
+  },
+  {
+   "nombre": "tarea web-escritor-textos",
+   "tarea": "web-escritor-textos",
+   "max_horas": 26
+  },
+  {
+   "nombre": "tarea web-escritor-social-refresh",
+   "tarea": "web-escritor-social-refresh",
+   "max_horas": 26
+  },
+  {
+   "nombre": "tarea WEB_Libros_Almacen_Portadas",
+   "tarea": "WEB_Libros_Almacen_Portadas",
+   "max_horas": 26
+  },
+  {
+   "nombre": "tarea WEB_Libros_Telegram_Vigilante",
+   "tarea": "WEB_Libros_Telegram_Vigilante",
+   "max_horas": 26
+  },
+  {
+   "nombre": "tarea RRSS Vigilante novedad del dia",
+   "tarea": "RRSS Vigilante novedad del dia",
+   "max_horas": 26
+  },
+  {
+   "nombre": "tarea RRSS Novedad resumen",
+   "tarea": "RRSS Novedad resumen",
+   "max_horas": 26
+  },
+  {
+   "nombre": "tarea RRSS_informe_diario",
+   "tarea": "RRSS_informe_diario",
+   "max_horas": 26
+  },
+  {
+   "nombre": "progreso clasificador",
+   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-classification-review/bucle.log",
+   "patron": "clasificador",
+   "max_horas": 30
+  },
+  {
+   "nombre": "progreso textos",
+   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/bucle.log",
+   "patron": "textos",
+   "max_horas": 30
+  },
+  {
+   "nombre": "progreso fichas de autor",
+   "ruta": "C:/GIT/wt-textos-bucle/.local/reading-texts/bucle_fichas.log",
+   "patron": "fichas",
+   "max_horas": 30
+  },
+  {
+   "nombre": "progreso expertos",
+   "ruta": "C:/GIT/wt-textos-bucle/.local/expertos-gpt/bucle.log",
+   "patron": "expertos",
+   "max_horas": 50
+  },
+  {
+   "nombre": "publicación textos",
+   "local": "publicacion-textos",
+   "max_horas": 30
+  },
+  {
+   "nombre": "carga nocturna",
+   "workflow": "reading-catalogue-sync.yml",
+   "max_horas": 30
+  },
+  {
+   "nombre": "despliegue",
+   "workflow": "deploy-pages.yml",
+   "max_horas": 30
+  },
+  {
+   "nombre": "radar",
+   "workflow": "radar-clock-refresh.yml",
+   "max_horas": 30
+  },
+  {
+   "nombre": "telegram",
+   "workflow": "reading-telegram-publish.yml",
+   "max_horas": 30
+  },
+  {
+   "nombre": "smoke producción",
+   "workflow": "production-smoke-monitor.yml",
+   "max_horas": 13
+  }
+ ]
+}

@@ -8,7 +8,7 @@ spec = importlib.util.spec_from_file_location("skipci", ROOT / "scripts" / "chec
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)
 
-for bad in ("docs: x [skip ci]", "x [CI SKIP]", "y [skip actions]", "z\n\nskip-checks: true"):
+for bad in ("docs: x [skip ci]", "x [CI SKIP]", "y [skip actions]", "w [no ci]", "z\n\nskip-checks: true"):
     assert mod.find_markers([("c", bad)]), bad
 for ok in ("feat: skip ci tooling docs", "fix: skip checks list", "", None):
     assert not mod.find_markers([("c", ok)]), ok

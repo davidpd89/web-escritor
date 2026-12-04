@@ -42,6 +42,13 @@ DEFAULT_PATHS = [
     "/cuaderno/",
     "/autor.html",
     "/prensa.html",
+    # Familias del catálogo (r27): son las páginas que más enlazan y citan los asistentes. Solo hubs estables;
+    # las fichas sueltas de autor/editorial cambian con cada carga y ya las vigilan sus propios contratos.
+    "/recomendaciones/",
+    "/recomendaciones/autores/",
+    "/recomendaciones/editoriales/",
+    "/editoriales/",
+    "/metodologia-editorial/",
 ]
 
 @dataclass

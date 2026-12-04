@@ -142,7 +142,8 @@ class RealCatalogueTests(unittest.TestCase):
     def test_repair_is_idempotent(self):
         again = copy.deepcopy(self.data)
         t.repair_classification(again)
-        changed = sorted(i for i in set(self.after) | set(labels(again)) if self.after.get(i) != labels(again).get(i))
+        second = labels(again)  # una vez: dentro de la comprensión era cuadrático (767 s con el catálogo de 12/2026)
+        changed = sorted(i for i in set(self.after) | set(second) if self.after.get(i) != second.get(i))
         self.assertEqual(changed, [], 'libros cuya clasificación cambia en una segunda pasada')
         self.assertEqual(again, self.data)
 

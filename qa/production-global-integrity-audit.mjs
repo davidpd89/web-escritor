@@ -20,6 +20,9 @@ const canonicalUrl=u=>{const v=String(u||'').trim();return v===ORIGIN?ORIGIN+'/'
 async function get(route){
   return fetchWithBackoff(auditUrl(route,ORIGIN),{redirect:'follow',headers:{'cache-control':'no-cache','user-agent':'david-porto-global-production-integrity/1.0'}});
 }
+function getWith(route,opts){
+  return fetchWithBackoff(auditUrl(route,ORIGIN),{redirect:'follow',headers:{'cache-control':'no-cache','user-agent':'david-porto-global-production-integrity/1.0'}},opts);
+}
 async function pool(xs,n,fn){
   let i=0;
   await Promise.all(Array.from({length:n},async()=>{
@@ -43,10 +46,15 @@ const entries=registry.entries.map(x=>({...defs,...x}));
 const pages=entries.filter(x=>x.status==='public'&&String(x.sourceFile||'').endsWith('.html')&&!metaRefresh(read(x.sourceFile)));
 
 const failures=[];
-await pool(pages,12,async x=>{
+// Clase de fallo «red»: un timeout o error de red sin respuesta HTTP no es un defecto de la página. Se aparta y se
+// reintenta al final en serie con más plazo; solo cuenta como fallo si tampoco responde así (04/12: 1 timeout entre
+// ~18.000 rutas tumbaba la auditoría y el mensaje ni siquiera decía qué URL era).
+const networkRetry=[];
+const isNetworkError=e=>e?.name==='TimeoutError'||e?.name==='AbortError'||(e instanceof TypeError&&/fetch failed|network/i.test(e.message));
+async function checkPage(x,fetchOpts){
   try{
     const local=expectedPublished(read(x.sourceFile),{html:true});  // vista publicada (portadas del almacén)
-    const r=await get(x.url);
+    const r=await (fetchOpts?getWith(x.url,fetchOpts):get(x.url));
     assert.equal(r.status,200,x.url+' status');
     const ct=(r.headers.get('content-type')||'').toLowerCase();
     assert.match(ct,/text\/html|application\/xhtml\+xml/,x.url+' content-type '+ct);
@@ -73,8 +81,14 @@ await pool(pages,12,async x=>{
     if(!/\b404\b/.test(heads(local))) assert.doesNotMatch(heads(body),/\b404\b/,x.url+' soft-404 signal (title/h1)');
     assert.doesNotMatch(visible,/página no encontrada|page not found/i,x.url+' soft-404 signal');
     assert.ok(!/id=["']not-found-title["']/.test(body),x.url+' soft-404 signal (404 shell)');
-  }catch(e){failures.push(String(e?.message||e))}
-});
+  }catch(e){
+    if(!fetchOpts&&isNetworkError(e)) networkRetry.push(x);
+    else failures.push(x.url+': '+String(e?.message||e));
+  }
+}
+await pool(pages,12,x=>checkPage(x,null));
+for(const x of networkRetry) await checkPage(x,{attempts:3,timeoutMs:60000});
+if(networkRetry.length) console.log('Reintentadas por red en serie: '+networkRetry.length+' ('+networkRetry.slice(0,5).map(x=>x.url).join(', ')+')');
 
 for(const [route,file] of [
   ['/robots.txt','robots.txt'],

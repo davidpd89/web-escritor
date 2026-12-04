@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos ta
 import git_estado
 import ci_checks
 import gh_listas
+import push_rama
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('publication', ROOT / 'scripts/publish-radar-refresh.py')
@@ -90,7 +91,7 @@ def refresh(*, publish=False):
     command('git', 'config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com')
     command('git', 'switch', '-c', branch)
     command('git', 'commit', '-m', 'Actualizar el directorio del Atlas ' + day)
-    command('git', 'push', 'origin', 'HEAD:refs/heads/' + branch)
+    push_rama.empujar(branch, cwd=ROOT)  # aguanta que main cambie un workflow tras el checkout
     body = ROOT / '.ci/atlas-directory-pr-body.md'
     body.parent.mkdir(parents=True, exist_ok=True)
     body.write_text('Actualiza el directorio del Atlas literario con lugares de Wikidata (datos CC0): librerías, bibliotecas, '

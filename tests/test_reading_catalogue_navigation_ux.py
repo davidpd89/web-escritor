@@ -21,14 +21,16 @@ class CatalogueNavigationUX(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
+        # Índice y derivados como en main(): sin él, cada una de las ~180 páginas recalculaba categorías y recuentos
+        # para todo el catálogo y este fichero tardaba 28 min, la ruta crítica de la puerta (03/12).
+        builder.index_categories(cls.data)
         cls.template = (ROOT / "scripts/templates/reading-catalogue.html.tmpl").read_text(encoding="utf-8")
         builder.OWN_TEXTS.clear()
         builder.OWN_TEXTS.update(builder.load_own_texts(ROOT))
         cls.books = builder.validate(cls.data, ROOT)
         # Sin el índice de main(), cada tarjeta recalcula las categorías activas: 181 páginas × 10 s = 30 min.
         builder.index_categories(cls.data)
-        cls.hub = '\n'.join(builder.render_hub(cls.data, cls.books, cls.template, n)
-                            for n in range(1, max(1, builder.math.ceil(len(cls.books) / builder.CATALOGUE_PAGE_SIZE)) + 1))
+        cls.hub = '\n'.join(builder.render_hub_pages(cls.data, cls.books, cls.template))
 
     def test_amazon_box_follows_the_heading_before_the_orientation_texts(self):
         priced = [b for b in self.books if builder.amazon_prices(b) and builder.own_text_section(b, self.data)]

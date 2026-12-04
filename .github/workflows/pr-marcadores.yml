@@ -1,0 +1,64 @@
+name: Marcadores de salto de CI
+
+# Título, cuerpo y commits de la PR acaban en el commit squash; un marcador de salto de CI ahí deja main sin
+# Deploy Pages. La puerta obligatoria ya no escucha `edited` (relanzaba ~115 min por retocar el título), así que
+# esta comprobación de segundos es la que vigila las ediciones.
+on:
+  pull_request:
+    branches:
+      - main
+    types: [opened, synchronize, reopened, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  marcadores:
+    name: Marcadores de salto de CI
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          fetch-depth: 0
+          sparse-checkout: scripts
+
+      # workflow_dispatch sobre la rama de una PR (p. ej. para dar el check a PR ya abiertas): toma base, título y
+      # cuerpo de la PR abierta de esa rama.
+      - name: Datos de la PR
+        id: pr
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          EVENTO: ${{ github.event_name }}
+          RAMA: ${{ github.ref_name }}
+        run: |
+          if [ "$EVENTO" = workflow_dispatch ]; then
+            gh pr view "$RAMA" --json baseRefOid,title,body > "$RUNNER_TEMP/pr.json"
+            python3 - "$RUNNER_TEMP/pr.json" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, sys
+          print("base=" + json.load(open(sys.argv[1], encoding="utf-8"))["baseRefOid"])
+          PY
+          fi
+
+      - name: Rechazar marcadores
+        env:
+          EVENTO: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || steps.pr.outputs.base }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          if [ "$EVENTO" = workflow_dispatch ]; then
+            export PR_TITLE="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1],encoding="utf-8"))["title"])' "$RUNNER_TEMP/pr.json")"
+            export PR_BODY="$(python3 -c 'import json,sys;print(json.load(open(sys.argv[1],encoding="utf-8"))["body"] or "")' "$RUNNER_TEMP/pr.json")"
+          fi
+          python3 scripts/check-no-skip-ci-markers.py
