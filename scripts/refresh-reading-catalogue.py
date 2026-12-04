@@ -1008,6 +1008,35 @@ def drop_orphan_pages(quarantined):
                 path.unlink(missing_ok=True)
 
 
+_shrink_spec = importlib.util.spec_from_file_location('check_catalogue_shrink', ROOT / 'scripts/check-catalogue-shrink.py')
+assert _shrink_spec and _shrink_spec.loader, 'falta scripts/check-catalogue-shrink.py'
+shrink_guard = importlib.util.module_from_spec(_shrink_spec)
+_shrink_spec.loader.exec_module(shrink_guard)
+
+
+def conservar_publicados(report, root=None):
+    """Un libro publicado que la ingesta pierde vuelve a su versión publicada (HEAD) en vez de tumbar la carga.
+
+    03/12: la puerta de desaparición masiva (scripts/check-catalogue-shrink.py) tumbaba la carga entera por un fallo
+    de datos; lo anómalo se conserva y el resto publica. Devuelve los ids devueltos y los anota en el informe."""
+    # ROOT se resuelve al llamar, no al importar: un valor por defecto lo congelaba y los tests leían el repo real.
+    root = root or ROOT
+    path = root / reading_quarantine.CATALOGUE
+    if not path.is_file():
+        return []
+    publicado = reading_quarantine.committed(root)
+    if not publicado:
+        return []
+    data = read_json(path)
+    devueltos = shrink_guard.restore(publicado, data)
+    if devueltos:
+        write_changed(path, data)
+        report.setdefault('stats', {})['conservados'] = len(devueltos)
+        print(f'::warning::La ingesta perdía {len(devueltos)} libros publicados; se conservan como estaban: '
+              f'{", ".join(devueltos[:20])}', flush=True)
+    return devueltos
+
+
 def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido."""
     changed_ratings = changed
@@ -1017,6 +1046,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     held_path = ROOT / reading_quarantine.QUARANTINE
     held_before = {h['libro']['id'] for h in read_json(held_path)['libros']} if held_path.exists() else set()
     cover_store.reconcile_local(ROOT)
+    conservar_publicados(report)
     quarantined = reading_quarantine.apply(ROOT)
     # Una regla corregida libera libros apartados: eso también se publica, aunque no haya novedades.
     released = held_before - {h['libro']['id'] for h in quarantined}

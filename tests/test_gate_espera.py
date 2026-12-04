@@ -1,6 +1,5 @@
 """La espera a la carga no come el plazo de la puerta y la puerta nunca queda saltada (= aprobada)."""
 import importlib.util
-import re
 import unittest
 from pathlib import Path
 
@@ -43,9 +42,8 @@ class GateEsperaTests(unittest.TestCase):
 
     def test_gate_local_conoce_todas_las_expresiones(self):
         local = _modulo('gate_local', 'scripts/gate-local.py')
-        valores = dict.fromkeys(('head.sha', 'base.sha', 'pull_request.title', 'pull_request.body'), 'x')
-        valores['needs.espera.result'] = re.search(r"'needs.espera.result': '(\w+)'",
-                                                   (ROOT / 'scripts/gate-local.py').read_text(encoding='utf-8')).group(1)
+        # Las claves salen de local_values(): una expresión nueva del gate exige darle valor local, no tocar este test.
+        valores = local.local_values()
         for paso in local.steps():
             for texto in [paso['run'], *map(str, (paso.get('env') or {}).values())]:
                 local.expand(texto, valores)
