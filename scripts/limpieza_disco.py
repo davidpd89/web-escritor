@@ -173,6 +173,9 @@ def main(argv: list[str] | None = None) -> int:
         # Todos los repos hermanos (C:/GIT/*): los worktrees de automatizasinhumo o RRSS también ocupan disco.
         hermanos = sorted(d for d in ROOT.parent.iterdir() if (d / '.git').is_dir()) if ROOT.parent.is_dir() else []
         cmd = [sys.executable, str(script), 'limpiar'] + (['--borrar'] if a.borrar else [])
+        # Disco justo antes de empezar: también salen los worktrees de PR abiertas ya en origin e inactivos.
+        if shutil.disk_usage(ROOT).free / 1e9 < a.minimo_gb:
+            cmd.append('--presion')
         cmd += [x for d in hermanos for x in ('--repo', str(d))]
         subprocess.run(cmd, cwd=ROOT, env={**os.environ, 'WEB_ESCRITOR_REPO': str(ROOT), 'PYTHONIOENCODING': 'utf-8'},
                        stdout=sys.stdout, stderr=sys.stderr, **SIN_VENTANA)

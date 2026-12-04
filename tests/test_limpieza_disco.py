@@ -173,6 +173,59 @@ class PuntaASalvoTest(unittest.TestCase):
         self.assertTrue(wt.punta_a_salvo(self.repo, ''))
 
 
+class PresionDeDiscoTest(unittest.TestCase):
+    """04/12: 32 worktrees de PR abiertas (~1,3 GB c/u) y la limpieza no quitaba ninguno con 22 GB libres."""
+    def setUp(self):
+        import subprocess
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = Path(self.tmp.name) / 'repo'
+        self.repo.mkdir()
+        def g(*a, cwd=self.repo):
+            return subprocess.run(['git', *a], cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
+        self.g = g
+        g('init', '-q', '-b', 'main')
+        g('config', 'user.name', 't'); g('config', 'user.email', 't@example.invalid')
+        (self.repo / 'recomendaciones').mkdir()
+        (self.repo / 'recomendaciones/f.html').write_text('x')
+        (self.repo / 'a').write_text('1')
+        g('add', '-A'); g('commit', '-q', '-m', 'base')
+        self.wt = self.repo / '.worktrees' / 'abierta'
+        g('worktree', 'add', '-q', '-b', 'abierta', str(self.wt))
+        self.cabeza = g('rev-parse', 'HEAD', cwd=self.wt)
+        envejecer(Path(g('rev-parse', '--absolute-git-dir', cwd=self.wt)) / 'logs' / 'HEAD', 13 * 3600)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def limpiar(self, presion, cabeza=None):
+        m = unittest.mock
+        with m.patch.object(wt, 'REPO', self.repo), \
+                m.patch.object(wt, 'pr_de_rama', return_value=('OPEN', cabeza or self.cabeza)), \
+                m.patch.object(wt, 'lineas_de_procesos', return_value=''), \
+                m.patch.object(wt, 'limpiar_restos'):
+            wt.limpiar(True, [self.repo], presion=presion)
+
+    def test_sin_presion_la_pr_abierta_queda_pero_pasa_a_parcial(self):
+        self.limpiar(presion=False)
+        self.assertTrue(self.wt.exists())
+        self.assertTrue(wt.es_ligero(self.wt))
+        self.assertTrue((self.wt / 'a').exists())
+        self.assertFalse((self.wt / 'recomendaciones/f.html').exists())
+
+    def test_con_presion_sale_si_ya_esta_en_origin_e_inactiva(self):
+        self.limpiar(presion=True)
+        self.assertFalse(self.wt.exists())
+
+    def test_con_presion_conserva_commits_sin_subir(self):
+        self.limpiar(presion=True, cabeza='0' * 40)
+        self.assertTrue(self.wt.exists())
+
+    def test_con_presion_conserva_lo_tocado_hace_poco(self):
+        envejecer(Path(self.g('rev-parse', '--absolute-git-dir', cwd=self.wt)) / 'logs' / 'HEAD', 3600)
+        self.limpiar(presion=True)
+        self.assertTrue(self.wt.exists())
+
+
 class SlugTest(unittest.TestCase):
     def test_remotos_https_y_ssh(self):
         for url in ('https://github.com/o/r.git', 'git@github.com:o/r.git', 'https://github.com/o/r'):
