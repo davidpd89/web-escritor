@@ -33,7 +33,9 @@ class GateEsperaTests(unittest.TestCase):
         self.assertNotIn('if', JOBS['espera'])
         puerta = JOBS['required-merge-gate']
         self.assertEqual(puerta['needs'], ['espera', *TRABAJOS])
-        self.assertEqual(puerta['if'], '${{ !cancelled() }}')
+        # always() y no !cancelled(): con una dependencia cancelada el agregador quedaba saltado y GitHub da por
+        # aprobado un check obligatorio saltado; los pasos test rechazan cancelled y skipped.
+        self.assertEqual(puerta['if'], '${{ always() }}')
         # Todo corre tras la espera, y la puerta exige cada resultado: saltados o cancelados = roja.
         # Jobs sueltos, sin matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
         for job in TRABAJOS:
