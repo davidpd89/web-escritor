@@ -61,7 +61,8 @@ def subir_version(asset, version, root=ROOT, chequeo=CHEQUEO):
         print(f'::warning::{asset}: versión «{version}» no numérica; súbela a mano')
         return None
     nueva = str(int(version) + 1)
-    salida = subprocess.run([GIT, 'grep', '-lzF', f'{asset}?v={version}'], cwd=root, capture_output=True,
+    # tests/ fuera: sus fixtures citan versiones fijas a propósito y subirlas rompe el test (04/12, #1789).
+    salida = subprocess.run([GIT, 'grep', '-lzF', f'{asset}?v={version}', '--', '.', ':(exclude)tests/'], cwd=root, capture_output=True,
                             text=True, encoding='utf-8', check=False).stdout
     tocados = 0
     for nombre in filter(None, salida.split('\0')):
