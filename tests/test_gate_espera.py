@@ -94,6 +94,15 @@ class GateEsperaTests(unittest.TestCase):
         self.assertEqual(len(nombres), len(set(nombres)))
         self.assertEqual(sum(1 for p in local.steps() if p.get('paralelo')), 3)
 
+    def test_cada_job_de_contratos_construye_pagefind_antes(self):
+        """Pagefind ya no va en git (#1778): la mitad 2 del guion nació sin construirlo y cayó (04/12, #1801)."""
+        for job in (j for j in TRABAJOS if j.startswith('contratos-')):
+            pasos = JOBS[job]['steps']
+            materializar = [i for i, s in enumerate(pasos) if s.get('uses') == './.github/actions/materializar'
+                            and (s.get('with') or {}).get('pagefind') == 'true']
+            contratos = [i for i, s in enumerate(pasos) if 'run-python-contracts.sh' in s.get('run', '')]
+            self.assertTrue(materializar and contratos and materializar[0] < contratos[0], job)
+
 
 if __name__ == '__main__':
     unittest.main()

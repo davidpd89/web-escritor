@@ -132,6 +132,12 @@ jobs:
           # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
           python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
 
+      # Igual que la mitad 1: los contratos que leen pagefind/ pueden caer en cualquier mitad.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
       - name: Run universal Python contracts
         shell: bash
         run: bash scripts/run-python-contracts.sh guion 2/2
