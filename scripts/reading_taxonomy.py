@@ -147,6 +147,44 @@ def derived_categories(assigned: set[str], title: str) -> list[str]:
     return out
 
 
+ALL = None  # quitar todas las filas del libro
+
+
+class RelEdits:
+    """Cambios de `libro_categorias` acumulados en un repaso y aplicados de una vez al final.
+
+    Reconstruir la lista entera por cada libro reparado era cuadrático (reparados × relaciones): con 17.000 libros
+    `repair_classification` tardaba 65 s en cada carga, cuarentena y alta (02/12). El resultado es idéntico,
+    también en el orden: las filas que se quedan conservan su posición y las nuevas van al final en el orden en que
+    se añadieron (la idempotencia compara listas, no conjuntos)."""
+
+    def __init__(self):
+        self.drop: dict = {}
+        self.add: list = []
+
+    def remove(self, book_id: str, cats=ALL) -> None:
+        if cats is not ALL:
+            cats = set(cats)
+        if cats is ALL or self.drop.get(book_id, ()) is ALL:
+            self.drop[book_id] = ALL
+        else:
+            self.drop.setdefault(book_id, set()).update(cats)
+        if self.add:  # lo añadido antes en este repaso también se quita, como hacía el filtro inmediato
+            self.add = [r for r in self.add if r['libro_id'] != book_id or (cats is not ALL and r['categoria_id'] not in cats)]
+
+    def append(self, book_id: str, cat: str) -> None:
+        self.add.append({'libro_id': book_id, 'categoria_id': cat})
+
+    def apply(self, catalogue: dict) -> None:
+        if self.drop:
+            drop = self.drop
+            catalogue['libro_categorias'] = [
+                r for r in catalogue['libro_categorias']
+                if r['libro_id'] not in drop or (drop[r['libro_id']] is not ALL and r['categoria_id'] not in drop[r['libro_id']])]
+        catalogue['libro_categorias'] += self.add
+        self.drop, self.add = {}, []
+
+
 def apply_derived(catalogue: dict) -> dict[str, list[str]]:
     """Añade en el catálogo la clasificación propia que falte (idempotente; respeta categorias_excluidas)."""
     repair_classification(catalogue)
@@ -383,6 +421,7 @@ def repair_amazon_rules(catalogue: dict, by_book: dict, fallback: GenreFallback)
     cerrado AMAZON_SUBJECTS; aquí una etiqueta de regla sigue si la respaldan la materia guardada o el título, o si
     es el género de respaldo del libro."""
     repaired = []
+    edits = RelEdits()
     for book in catalogue['libros']:
         if AMAZON_SOURCE not in (book.get('fuente_bibliografica_url') or ''):
             continue
@@ -400,10 +439,10 @@ def repair_amazon_rules(catalogue: dict, by_book: dict, fallback: GenreFallback)
                 drop = set()
         if not drop:
             continue
-        catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias']
-                                         if not (r['libro_id'] == book['id'] and r['categoria_id'] in drop)]
+        edits.remove(book['id'], drop)
         by_book[book['id']] = assigned - drop
         repaired.append(book['id'])
+    edits.apply(catalogue)
     return repaired
 
 
@@ -432,15 +471,16 @@ def children_drop(book: dict, assigned: set) -> set:
 def repair_children_genres(catalogue: dict, by_book: dict) -> list:
     """Quita de los libros infantiles los géneros de adultos; el género principal queda «Infantil y juvenil»."""
     repaired = []
+    edits = RelEdits()
     for book in catalogue['libros']:
         assigned = by_book.get(book['id'], set())
         drop = children_drop(book, assigned)
         if not drop:
             continue
-        catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias']
-                                         if not (r['libro_id'] == book['id'] and r['categoria_id'] in drop)]
+        edits.remove(book['id'], drop)
         by_book[book['id']] = assigned - drop
         repaired.append(book['id'])
+    edits.apply(catalogue)
     return repaired
 
 
@@ -578,6 +618,7 @@ def apply_second_opinion(catalogue: dict, by_book: dict, opinions: dict | None =
     opinions = load_opinions() if opinions is None else opinions
     known = {c['id'] for c in catalogue['categorias']}
     repaired = []
+    edits = RelEdits()
     for book in catalogue['libros']:
         op = opinions.get(book['id'])
         if not op or op.get('coincide') or not str(op.get('motivo') or '').strip():
@@ -593,11 +634,12 @@ def apply_second_opinion(catalogue: dict, by_book: dict, opinions: dict | None =
         drop = {i for i in assigned & FICTION_GENRES if gpt_genre and i != gpt_genre and title_only(i, subject_text(book))}
         if not add and not drop:
             continue
-        catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias']
-                                         if not (r['libro_id'] == book['id'] and r['categoria_id'] in drop)]
-        catalogue['libro_categorias'] += [{'libro_id': book['id'], 'categoria_id': c} for c in sorted(add)]
+        edits.remove(book['id'], drop)
+        for c in sorted(add):
+            edits.append(book['id'], c)
         by_book[book['id']] = (assigned - drop) | add
         repaired.append(book['id'])
+    edits.apply(catalogue)
     return repaired
 
 
@@ -611,16 +653,17 @@ def repair_juvenile_audience(catalogue: dict, by_book: dict) -> list:
     """Altas de Amazon: el nodo «Libros juveniles» (público) se leía como la materia «Novela juvenil» y el
     «Manifiesto comunista» salía como narrativa juvenil (2026-11-16). Se quita el género y queda el público."""
     repaired = []
+    edits = RelEdits()
     for book in catalogue['libros']:
         assigned = by_book.get(book['id'], set())
         if AMAZON_SOURCE not in (book.get('fuente_bibliografica_url') or '') or not juvenile_audience_only(assigned):
             continue
-        catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias']
-                                         if not (r['libro_id'] == book['id'] and r['categoria_id'] == JUVENILE_NOVEL)]
+        edits.remove(book['id'], {JUVENILE_NOVEL})
         if JUVENILE_AUDIENCE not in assigned:
-            catalogue['libro_categorias'].append({'libro_id': book['id'], 'categoria_id': JUVENILE_AUDIENCE})
+            edits.append(book['id'], JUVENILE_AUDIENCE)
         by_book[book['id']] = (assigned - {JUVENILE_NOVEL}) | {JUVENILE_AUDIENCE}
         repaired.append(book['id'])
+    edits.apply(catalogue)
     return repaired
 
 
@@ -694,6 +737,7 @@ def axis_side(book: dict, assigned: set):
 def repair_axis(catalogue: dict, by_book: dict) -> list:
     """Deja cada libro en una sola cara del eje ficción/no ficción quitando los géneros de la otra."""
     repaired = []
+    edits = RelEdits()
     for book in catalogue['libros']:
         assigned = by_book.get(book['id'], set())
         side = axis_side(book, assigned)
@@ -705,13 +749,13 @@ def repair_axis(catalogue: dict, by_book: dict) -> list:
         title = book.get('titulo') or ''
         was = set(derived_categories(assigned - DERIVED_IDS, title))
         drop |= (assigned & was) - set(derived_categories(assigned - drop - DERIVED_IDS, title))
-        catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias']
-                                         if not (r['libro_id'] == book['id'] and r['categoria_id'] in drop)]
+        edits.remove(book['id'], drop)
         by_book[book['id']] = assigned - drop
         if JUVENILE_NOVEL in drop and JUVENILE_AUDIENCE not in assigned:
-            catalogue['libro_categorias'].append({'libro_id': book['id'], 'categoria_id': JUVENILE_AUDIENCE})
+            edits.append(book['id'], JUVENILE_AUDIENCE)
             by_book[book['id']].add(JUVENILE_AUDIENCE)
         repaired.append(book['id'])
+    edits.apply(catalogue)
     return repaired
 
 
@@ -736,6 +780,7 @@ def title_only_fiction(book: dict, assigned: set) -> set:
 
 def repair_title_only_fiction(catalogue: dict, by_book: dict) -> list:
     repaired = []
+    edits = RelEdits()
     for book in catalogue['libros']:
         assigned = by_book.get(book['id'], set())
         drop = title_only_fiction(book, assigned)
@@ -744,10 +789,10 @@ def repair_title_only_fiction(catalogue: dict, by_book: dict) -> list:
         title = book.get('titulo') or ''
         was = set(derived_categories(assigned - DERIVED_IDS, title))
         drop |= (assigned & was) - set(derived_categories(assigned - drop - DERIVED_IDS, title))
-        catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias']
-                                         if not (r['libro_id'] == book['id'] and r['categoria_id'] in drop)]
+        edits.remove(book['id'], drop)
         by_book[book['id']] = assigned - drop
         repaired.append(book['id'])
+    edits.apply(catalogue)
     return repaired
 
 
@@ -782,12 +827,12 @@ def repair_inherited_health(catalogue: dict, by_book: dict) -> list:
     """Quita «nutrición y bienestar» heredada y la retira de la materia guardada (si no, la regla de «salud» la
     daría por respaldada en la siguiente pasada)."""
     repaired = []
+    edits = RelEdits()
     for book in catalogue['libros']:
         assigned = by_book.get(book['id'], set())
         if not inherited_health(book, assigned):
             continue
-        catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias']
-                                         if not (r['libro_id'] == book['id'] and r['categoria_id'] == HEALTH_ID)]
+        edits.remove(book['id'], {HEALTH_ID})
         by_book[book['id']] = assigned - {HEALTH_ID}
         if ESOTERIC.search(normalize_text(book.get('titulo') or '')) and ESOTERIC_ID not in assigned:
             if all(c['id'] != ESOTERIC_ID for c in catalogue['categorias']):
@@ -795,13 +840,14 @@ def repair_inherited_health(catalogue: dict, by_book: dict) -> list:
                 catalogue['categorias'].append({'id': ESOTERIC_ID, 'slug': ESOTERIC_ID, 'nombre': name,
                                                 'tipo': 'genero', 'descripcion': desc,
                                                 'orden': 230 + len(catalogue['categorias']), 'activa': True})
-            catalogue['libro_categorias'].append({'libro_id': book['id'], 'categoria_id': ESOTERIC_ID})
+            edits.append(book['id'], ESOTERIC_ID)
             by_book[book['id']].add(ESOTERIC_ID)
         book['descripcion_breve'] = re.sub(
             r'(La editorial la incluye en )([^.]*)\.',
             lambda m: m[1] + ', '.join(x for x in m[2].split(', ') if normalize_text(x) != 'salud') + '.',
             book.get('descripcion_breve') or '')
         repaired.append(book['id'])
+    edits.apply(catalogue)
     return repaired
 
 
@@ -880,6 +926,7 @@ def apply_verdicts(catalogue: dict, by_book: dict, verdicts: dict | None = None)
                                             'descripcion': desc, 'orden': order, 'activa': True})
             genre_ids.add(gid)
     repaired = []
+    edits = RelEdits()
     for book in catalogue['libros']:
         v = verdicts.get(book['id'])
         if not v:
@@ -903,10 +950,12 @@ def apply_verdicts(catalogue: dict, by_book: dict, verdicts: dict | None = None)
             final.add(JUVENILE_AUDIENCE)
         if final == assigned:
             continue
-        catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias'] if r['libro_id'] != book['id']]
-        catalogue['libro_categorias'] += [{'libro_id': book['id'], 'categoria_id': c} for c in sorted(final)]
+        edits.remove(book['id'])
+        for c in sorted(final):
+            edits.append(book['id'], c)
         by_book[book['id']] = final
         repaired.append(book['id'])
+    edits.apply(catalogue)
     return repaired
 
 
@@ -920,16 +969,16 @@ def repair_classification(catalogue, today=None):
     dates = {book['id']: book.get('fecha_actualizacion') for book in catalogue['libros']}
     position = {(r['libro_id'], r['categoria_id']): i for i, r in enumerate(catalogue['libro_categorias'])}
     repaired = []
+    edits = RelEdits()
     for book in catalogue['libros']:
         assigned = by_book.get(book['id'], set())
         legacy = 'tema-diccionarios-y-referencia' in assigned and not (assigned & FICTION_GENRES)
         inferred = 'ensayo' in assigned and reference_work(book.get('titulo',''), assigned)
         if not book['id'].startswith('isbn-') or not (legacy or inferred):
             continue
-        catalogue['libro_categorias'] = [r for r in catalogue['libro_categorias']
-            if not (r['libro_id']==book['id'] and r['categoria_id'] in {'ensayo', 'tema-diccionarios-y-referencia'})]
+        edits.remove(book['id'], {'ensayo', 'tema-diccionarios-y-referencia'})
         if REFERENCE_ID not in assigned:
-            catalogue['libro_categorias'].append({'libro_id':book['id'],'categoria_id':REFERENCE_ID})
+            edits.append(book['id'], REFERENCE_ID)
         if not any(c['id']==REFERENCE_ID for c in catalogue['categorias']):
             catalogue['categorias'].append({'id':REFERENCE_ID,'slug':REFERENCE_ID,'nombre':'Guías y referencia',
                 'tipo':'genero','descripcion':'Guías, diccionarios y obras de consulta.','orden':217,'activa':True})
@@ -939,6 +988,7 @@ def repair_classification(catalogue, today=None):
         if today:
             book['fecha_actualizacion'] = today
         repaired.append(book['id'])
+    edits.apply(catalogue)
     by_book = {}
     for rel in catalogue['libro_categorias']:
         by_book.setdefault(rel['libro_id'], set()).add(rel['categoria_id'])

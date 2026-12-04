@@ -86,7 +86,7 @@ def _materializar_si_falta(root: Path) -> None:
 def listar(root: Path, *patrones: str) -> list[str]:
     """`git ls-files -- patrones` ∪ lo generado en disco que casa con ellos. Ordenado como git, sin repetidos."""
     _materializar_si_falta(Path(root))
-    salida = subprocess.run(['git', 'ls-files', '-z', '--', *patrones], cwd=root, capture_output=True, check=True)
+    salida = subprocess.run(['git', 'ls-files', '-z', '--', *patrones], cwd=root, capture_output=True, check=True)   # argv-acotado: patrones, no rutas
     versionado = {p for p in salida.stdout.decode('utf-8').split('\0') if p}
     extra = {p for p in generados_en_disco(root) if not patrones or any(_coincide(p, x) for x in patrones)}
     return sorted(versionado | extra, key=lambda p: p.encode('utf-8'))

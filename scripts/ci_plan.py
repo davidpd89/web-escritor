@@ -65,8 +65,10 @@ PLAN_FILES = ('scripts/ci_plan.py', '.github/workflows/ci-plan.yml')
 # reparte en 4 shards: las fichas salen de la misma plantilla y medir muchas por PR costaba horas de runner. Las
 # páginas sueltas, los índices y las 5 fichas más pesadas de cada tipo se auditan siempre; main y la auditoría
 # nocturna (03:17) siguen con el presupuesto completo.
-FULL_SHARDS = {'reflow': 8, 'pa11y': 4}
-PR_SHARDS = {'reflow': 4, 'pa11y': 4}
+# 03/12: el reflow mide 3 rutas a la vez por runner (REFLOW_CONCURRENCY, x2,2 con informes idénticos), así que
+# 4 shards en main y 2 en una PR tardan lo mismo que 8 y 4 y dejan libres la mitad de los runners.
+FULL_SHARDS = {'reflow': 4, 'pa11y': 4}
+PR_SHARDS = {'reflow': 2, 'pa11y': 4}
 DETAIL_BUDGET_MAIN, DETAIL_BUDGET_PR = 1000, 250
 
 

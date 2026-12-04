@@ -19,6 +19,9 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    'test_carga_conserva_publicados.Restaurar.test_devuelve_solo_los_desaparecidos_publicados',
+    'test_carga_conserva_publicados.ConservarEnLaCarga.test_la_carga_devuelve_lo_que_la_ingesta_pierde',
+    'test_biseccion_carga.SondaSobreElCatalogoTest.test_cada_sonda_deja_el_catalogo_como_estaba',
     'test_reading_amazon_audit.AmazonAuditTests.test_every_published_book_is_due_oldest_first_without_a_cap',
     'test_reading_amazon_audit.AmazonAuditTests.test_cover_follows_the_book_in_main_not_the_kind_stored_in_the_record',
     'test_reading_amazon_audit.AmazonAuditTests.test_cover_cap_goes_to_the_books_closest_to_today',
@@ -37,6 +40,7 @@ CODIGO = {
     'test_reading_source_recovery.RecoveryTests.test_a_legacy_manifest_without_digests_sets_its_books_aside_instead_of_failing',
     'test_reading_texts.ReadingTextsTest.test_git_output_is_read_as_utf8_whatever_the_console_codepage',
     'test_reading_texts.ReadingTextsTest.test_book_page_renders_modules_before_editorial_synopsis',
+    'test_reading_texts.ReadingTextsTest.test_affines_are_reused_between_batches_only_while_the_catalogue_is_the_same',
     'test_presupuesto_sitio.MedidaYRegistro.test_unreadable_or_incomplete_measurement_is_no_measurement',
 }
 ITERABLES = ('published(', 'libros', 'books')

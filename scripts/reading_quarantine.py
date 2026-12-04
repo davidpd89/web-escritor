@@ -29,7 +29,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from git_estado import en_commit
+from git_estado import en_commit, quitar_del_indice
 from reading_intake_fetch import write_if_changed
 from reading_ratings_refresh import write_changed
 
@@ -450,6 +450,53 @@ def repair_retire_non_reading(books, root, today):
     return retired
 
 
+VETADOS = 'data/reading-vetados.json'
+
+
+def _clave(texto):
+    import unicodedata
+    # Un campo que no es texto (editorial: 123) no veta: lo rechaza build.validate() y la cuarentena aparta ese libro;
+    # un TypeError aquí, que corre antes de isolate(), tumbaría el lote entero (Codex, #1719).
+    plano = unicodedata.normalize('NFKD', texto if isinstance(texto, str) else '').encode('ascii', 'ignore').decode().lower()
+    return ' '.join(re.findall(r'[a-z0-9]+', plano))
+
+
+def vetado(book, vetos):
+    """Motivo si el libro está en data/reading-vetados.json (ISBN, título completo o sello exacto), o None."""
+    if str(book.get('isbn13') or '') in vetos['isbn13']:
+        return 'isbn'
+    if _clave(book.get('titulo')) in vetos['titulos']:
+        return 'titulo'
+    if _clave(book.get('editorial')) in vetos['editoriales']:
+        return 'editorial'
+    return None
+
+
+def cargar_vetos(root):
+    path = Path(root) / VETADOS
+    if not path.exists():
+        return {'isbn13': set(), 'titulos': set(), 'editoriales': set()}
+    datos = json.loads(path.read_text(encoding='utf-8'))
+    return {'isbn13': {str(i) for i in datos.get('isbn13', [])},
+            'titulos': {_clave(t) for t in datos.get('titulos', [])},
+            'editoriales': {_clave(e) for e in datos.get('editoriales', [])}}
+
+
+def repair_retire_vetados(books, root, today):
+    """Retira (borrador) lo que David pidió quitar de la web (02/12/2026: «El camino correcto de la vida» y todo
+    Ediciones Gerbe). Corre en cada carga, así que una nueva alta o edición del mismo libro o sello vuelve a borrador
+    antes de publicarse, sin parar la carga; drop_retired_pages quita después las fichas que se quedan sin libro."""
+    vetos = cargar_vetos(root)
+    retired = 0
+    for book in books:
+        if book.get('estado') != 'borrador' and vetado(book, vetos):
+            book['estado'] = 'borrador'
+            book['fecha_actualizacion'] = today
+            unprice(book)
+            retired += 1
+    return retired
+
+
 def unprice(book):
     """Un borrador no lleva precio: el barrido diario solo revisa publicados y el precio quedaría congelado."""
     for option in book.get('formatos_compra', []):
@@ -464,7 +511,8 @@ def repair_normalizar(books, root, today):
     return reading_normalizar.normalizar(books)
 
 
-REPAIRS = (repair_catalogue_publishers, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading)
+REPAIRS = (repair_catalogue_publishers, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading,
+           repair_retire_vetados)
 
 
 def retired_pages(data, root):
@@ -495,7 +543,7 @@ def drop_retired_pages(data, root):
     """Quita del árbol y del índice de git las páginas de retired_pages. Devuelve las rutas quitadas."""
     pages = retired_pages(data, root)
     if pages:
-        subprocess.run(['git', 'rm', '-q', '--cached', '--ignore-unmatch', '--', *pages], cwd=root, check=False)
+        quitar_del_indice(root, pages)   # por stdin: miles de fichas retiradas no rozan el límite de argv
         for page in pages:
             (root / page).unlink(missing_ok=True)
     return pages
@@ -520,6 +568,9 @@ def apply(root=ROOT, today=None, flagged=None):
     # Ids que entran a la cuarentena (catálogo + apartados de noches anteriores), antes de que isolate saque altas.
     entering = {'libros': [{'id': i} for i in {b['id'] for b in data['libros']} | {h['libro']['id'] for h in held}]}
     clean, out = isolate(data, root, published, held, today=today, flagged=flagged)
+    # isolate() puede devolver la versión publicada anterior de un libro vetado (vuelve sin pasar por las
+    # reparaciones): el veto se aplica también a lo restaurado para que no siga en la web (Codex, #1719).
+    repair_retire_vetados(clean['libros'], root, today)
     LAST['alert'] = rate_alert(out, entering, published)
     if clean != original:  # mismo formato que el último escritor del catálogo (precios), sin reordenar claves
         write_changed(path, clean)

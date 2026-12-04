@@ -221,7 +221,8 @@ jobs:
             editoriales/ \
             pagefind/
           git commit -m "chore(resources): refresh radar clock ${today}"
-          git push origin "HEAD:refs/heads/$branch"
+          # Reaplica el commit sobre main si se fusionó una PR que toca workflows tras el checkout (run 47210994559).
+          python scripts/push_rama.py "$branch"
 
           gh pr create \
             --base main \
@@ -232,4 +233,18 @@ jobs:
           # GITHUB_TOKEN does not start normal PR/push CI. Dispatch real CI
           # explicitly, wait for every result, merge through main rules and
           # explicitly dispatch Pages. A failed phase fails this job too.
-          python scripts/publish-radar-refresh.py --branch "$branch"
+          rc=0
+          python scripts/publish-radar-refresh.py --branch "$branch" || rc=$?
+          # 75 = StaleMerge: main avanzó durante la CI y lo generado quedó desfasado. Se regenera desde main en otra
+          # ejecución ahora mismo (la concurrencia la encola tras esta), con un tope diario para no girar en bucle.
+          if [ "$rc" -eq 75 ]; then
+            hoy=$(date -u +%Y-%m-%d)
+            relanzados=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/radar-clock-refresh.yml/runs?event=workflow_dispatch&created=%3E%3D${hoy}&per_page=1"               -q .total_count)
+            if [ "$relanzados" -lt 4 ]; then
+              gh workflow run radar-clock-refresh.yml --ref main
+              echo "::warning::StaleMerge: radar relanzado desde main (${relanzados} relanzamientos hoy)."
+            else
+              echo "::error::StaleMerge y ya van ${relanzados} relanzamientos hoy; queda para el siguiente cron."
+            fi
+          fi
+          exit "$rc"

@@ -1,0 +1,12 @@
+{
+  "_doc": "Libros y sellos que David no quiere en la web. La carga los pasa a borrador en cada noche (reading_quarantine.repair_retire_vetados), así que no vuelven aunque la API los traiga, y sus fichas, las de sus autores y sellos que se queden sin libros salen solas (drop_retired_pages). Para vetar otro: añadir su ISBN-13, su título o el nombre del sello. Los títulos y sellos se comparan sin tildes ni mayúsculas y completos, no por trozos.",
+  "isbn13": [
+    "9788409931279"
+  ],
+  "titulos": [
+    "El camino correcto de la vida"
+  ],
+  "editoriales": [
+    "Ediciones Gerbe"
+  ]
+}

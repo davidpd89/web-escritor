@@ -17,7 +17,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import gh_listas  # noqa: E402
 
 AYUDANTES = {'lista', 'ultimas', 'rest_todas', 'rest_ultimas'}
-LISTABLES = {'run', 'pr', 'issue', 'release', 'workflow', 'label', 'repo', 'secret', 'variable', 'cache'}
+# `gh secret list` y `gh variable list` no tienen --limit: devuelven todo, no hay corte silencioso que vigilar (03/12).
+LISTABLES = {'run', 'pr', 'issue', 'release', 'workflow', 'label', 'repo', 'cache'}
 
 
 def _nombre(func):
@@ -46,7 +47,8 @@ def infracciones(fuente, nombre='x.py'):
                 yield f'{nombre}:{nodo.lineno} --limit'
             elif 'per_page=' in nodo.value:
                 c = llamada(nodo)
-                if c is None or '--paginate' not in list(_textos(c)):
+                # `&page=` en la misma URL: el código recorre las páginas él mismo (consumo_actions.runs_desde).
+                if (c is None or '--paginate' not in list(_textos(c))) and not (c and any('&page=' in t for t in _textos(c))):
                     yield f'{nombre}:{nodo.lineno} per_page sin --paginate'
         elif isinstance(nodo, ast.Call) and _nombre(nodo.func) not in AYUDANTES:
             fijos = [a.value for a in nodo.args if isinstance(a, ast.Constant)]
@@ -63,6 +65,8 @@ CONTINUACION = ('\\', '^', '`')  # bash, cmd, PowerShell
 
 # Ventanas declaradas fuera de Python: (fichero, trozo de la línea) -> por qué cortar no cambia la respuesta.
 VENTANAS = {
+    ('.github/workflows/radar-clock-refresh.yml', 'runs?event=workflow_dispatch&created='):
+        'lee solo total_count (el recuento total del filtro), no los elementos: per_page=1 no recorta nada',
     ('.github/workflows/radar-source-monitor.yml', 'gh issue list --state open --search'):
         'solo pregunta si existe una issue con ese título: si hay alguna, la primera página la trae',
     ('.github/workflows/reading-coverage-check.yml', 'gh issue list --state open --search'):

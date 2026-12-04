@@ -18,14 +18,16 @@ class CatalogueNavigationUX(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.data = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))
+        # Índice y derivados como en main(): sin él, cada una de las ~180 páginas recalculaba categorías y recuentos
+        # para todo el catálogo y este fichero tardaba 28 min, la ruta crítica de la puerta (03/12).
+        builder.index_categories(cls.data)
         cls.template = (ROOT / "scripts/templates/reading-catalogue.html.tmpl").read_text(encoding="utf-8")
         builder.OWN_TEXTS.clear()
         builder.OWN_TEXTS.update(builder.load_own_texts(ROOT))
         cls.books = builder.validate(cls.data, ROOT)
-        # Con el índice activo, como en el build: lo común a las ~180 páginas se calcula una vez (era 42 min, 04/12).
+        # Sin el índice de main(), cada tarjeta recalcula las categorías activas: 181 páginas × 10 s = 30 min.
         builder.index_categories(cls.data)
-        cls.hub = '\n'.join(builder.render_hub(cls.data, cls.books, cls.template, n)
-                            for n in range(1, max(1, builder.math.ceil(len(cls.books) / builder.CATALOGUE_PAGE_SIZE)) + 1))
+        cls.hub = '\n'.join(builder.render_hub_pages(cls.data, cls.books, cls.template))
 
     def test_amazon_box_follows_the_heading_before_the_orientation_texts(self):
         priced = [b for b in self.books if builder.amazon_prices(b) and builder.own_text_section(b, self.data)]
@@ -63,14 +65,16 @@ class CatalogueNavigationUX(unittest.TestCase):
         for key, label in builder.FORMATS.items():
             self.assertIn(f'value="precio_{key}">{label} · del más barato al más caro', sort)
         self.assertIn('data-filter="precio_formato"', self.hub)
-        # Una pasada por el hub: buscar cada ficha en el hub entero era libros x hub (~40 min, 04/12).
+        # Un solo recorrido del HTML. Buscar cada libro con una regex sobre el hub entero era cuadrático
+        # (libros × tamaño del hub) y tardaba 18,5 min en CI el 02/12.
         cards = {}
         for m in re.finditer(r'data-book-id="([^"]+)"[^>]*', self.hub):
             cards.setdefault(m.group(1), m.group(0))
         for b in self.books:
             expected = ' '.join(f"{o['formato']}:{o['precio_centimos']}" for o in builder.amazon_prices(b))
             self.assertIn(b['id'], cards)
-            actual = re.search(r'data-format-prices="([^"]*)"', cards[b['id']])
+            card = cards[b['id']]
+            actual = re.search(r'data-format-prices="([^"]*)"', card)
             self.assertEqual(actual.group(1) if actual else '', expected, b['id'])
 
 

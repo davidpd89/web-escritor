@@ -240,9 +240,11 @@ def failed_checks(repo, sha):
     Solo cuentan los estados del publicador. Los revisores externos (DeepSource, CodeRabbit, SonarCloud…) también
     escriben estados en el commit; uno rojo por un aviso de estilo hacía que un lote verde se cerrara y se
     regenerara desde cero (14/11, DeepSource: Python «Blocking issues» en una PR sin cambios de Python)."""
-    status = json.loads(publication.gh('api', f'repos/{repo}/commits/{sha}/status'))
+    # El estado combinado trae 30 contextos por página por defecto (r22, 02/12): con revisores externos y jobs
+    # propios un fallo del publicador podía quedar en la segunda página y no verse. Se pagina entero.
+    pages = json.loads(publication.gh('api', '--paginate', '--slurp', f'repos/{repo}/commits/{sha}/status?per_page=100'))
     own = own_contexts()
-    return sorted({s['context'] for s in status.get('statuses', [])
+    return sorted({s['context'] for page in pages for s in page.get('statuses', [])
                    if s['state'] in ('failure', 'error') and s['context'] in own})
 
 

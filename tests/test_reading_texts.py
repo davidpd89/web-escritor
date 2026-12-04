@@ -5,6 +5,7 @@ Usa datos y plantillas reales. No abre el navegador ni consulta ChatGPT.
 import copy
 import os
 import importlib.util
+import itertools
 import json
 import tempfile
 import unittest
@@ -32,15 +33,23 @@ class ReadingTextsTest(unittest.TestCase):
     def setUpClass(cls):
         cls.data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
         texts.catalogue.index_categories(cls.data)  # recorren todo el catálogo real: sin índice, el coste es cúbico
-        # Afines y payload de cada libro publicado, una sola vez (04/12): tres tests los recalculaban para los 17 000
-        # libros (~28 ms cada uno) y el fichero tardaba 22 min en la puerta. Mismo cálculo y mismos argumentos.
-        cls.published = texts.published(cls.data)
-        cls.affines = {b['id']: texts.affine_books(cls.data, b, {c['id'] for c in builder.categories(cls.data, b)})
-                       for b in cls.published}
-        with mock.patch.object(texts, 'affine_books', lambda _data, b, _cats: cls.affines[b['id']]):
-            cls.payloads = {b['id']: texts.payload(cls.data, b) for b in cls.published}
-        cls.book = next(b for b in cls.published
-                        if {'encaje_documentado', 'lecturas_afines'} <= {m['modulo'] for m in cls.payloads[b['id']]['modulos_permitidos']})
+        # payload() de cada libro publicado (~18 ms con 17.000 libros) se pedía en ocho recorridos del catálogo entero
+        # (pending() y tres tests): 32 min de puerta. Es determinista para los mismos datos: se calcula una vez por
+        # libro y se entrega una copia, para que ningún test cambie lo que ve el siguiente.
+        real, memo = texts.payload, {}
+
+        def payload(data, b):
+            if data is not cls.data:
+                return real(data, b)
+            key = (id(b), texts.MIN_AFFINITY)  # el mismo objeto libro: una copia retocada se calcula aparte
+            if key not in memo or memo[key][0] is not b:
+                memo[key] = (b, real(data, b))
+            return copy.deepcopy(memo[key][1])
+        patcher = mock.patch.object(texts, 'payload', payload)
+        patcher.start()
+        cls.addClassCleanup(patcher.stop)
+        cls.book = next(b for b in texts.published(cls.data)
+                        if {'encaje_documentado', 'lecturas_afines'} <= {m['modulo'] for m in texts.payload(cls.data, b)['modulos_permitidos']})
         cls.payload = texts.payload(cls.data, cls.book)
         cls.affine = next(iter(cls.payload['afines_ids']))
         cls.block = {'modulo': 'encaje_documentado', 'evidencias': ['categorias', 'sinopsis_editorial'],
@@ -55,11 +64,6 @@ class ReadingTextsTest(unittest.TestCase):
         ]
         cls.good = {'id': cls.book['id'], 'bloques': [cls.block, *cls.others]}
 
-    def pending_ids(self, out, state):
-        """pending() real con los payloads de setUpClass: cada llamada recalculaba los 17 000 (~210 s)."""
-        with mock.patch.object(texts, 'payload', lambda _data, b: self.payloads[b['id']]):
-            return [b['id'] for b in texts.pending(self.data, out, state)]
-
     def check(self, **changes):
         block = copy.deepcopy(self.block)
         block.update(changes)
@@ -70,8 +74,8 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(texts.family({'infantil', 'cocina'}, 'x' * 300), 'infantil')
         self.assertEqual(texts.family({'fantasia'}, 'x' * 300), 'narrativa')
         self.assertEqual(texts.family({'fantasia'}, 'breve'), 'residual')
-        for b in self.published:
-            p = self.payloads[b['id']]
+        for b in texts.published(self.data):
+            p = texts.payload(self.data, b)
             for m in p['modulos_permitidos']:
                 self.assertIn(p['familia'], texts.MODULES[m['modulo']][0], b['id'])
 
@@ -79,8 +83,8 @@ class ReadingTextsTest(unittest.TestCase):
         # Solo lo que depende del libro: «lecturas_afines» sale del resto del catálogo y aparece o desaparece cuando
         # crece (una etiqueta deja de ser rara). Exigir 2 módulos contándolo paraba cargas enteras por un libro que no
         # había cambiado; el generador ya escribe min(MIN_BLOCKS, módulos) bloques.
-        for b in self.published:
-            mods = {m['modulo'] for m in self.payloads[b['id']]['modulos_permitidos']}
+        for b in texts.published(self.data):
+            mods = {m['modulo'] for m in texts.payload(self.data, b)['modulos_permitidos']}
             self.assertIn('para_quien', mods, b['id'])
 
     def test_a_book_left_with_only_its_own_module_keeps_its_published_text(self):
@@ -366,17 +370,17 @@ class ReadingTextsTest(unittest.TestCase):
             out, state = Path(tmp), {}
             weak = {**self.good, 'bloques': [self.block, *self.others[:2]]}
             self.assertEqual(texts.save_results([self.payload], [weak], state, out), (1, 0))
-            self.assertIn(self.book['id'], self.pending_ids(out, state))
+            self.assertIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
             prompt = texts.build_prompt([self.payload], state)
             self.assertIn('faltan módulos: lecturas_afines', prompt)
             self.assertNotIn('afines_ids', prompt)
             self.assertEqual(texts.save_results([self.payload], [{**self.good, 'bloques': [self.block, self.others[0]]}], state, out), (0, 1))
             self.assertEqual(len(texts.read_json(out / (self.book['id'] + '.json'))['bloques']), 3)
             self.assertEqual(texts.save_results([self.payload], [self.good], state, out), (1, 0))
-            self.assertNotIn(self.book['id'], self.pending_ids(out, state))
+            self.assertNotIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
             state[self.book['id']]['intentos'] = texts.MAX_ATTEMPTS
             (out / (self.book['id'] + '.json')).unlink()
-            self.assertNotIn(self.book['id'], self.pending_ids(out, state))
+            self.assertNotIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
 
     def test_catalogue_taxonomy_is_rejected_and_stale_saved_blocks_are_repaired(self):
         """«Comparte las categorías X» describe el menú de la web: el validador lo rechaza, también en lo ya guardado."""
@@ -389,7 +393,7 @@ class ReadingTextsTest(unittest.TestCase):
             old = {'id': self.book['id'], 'familia': self.payload['familia'], 'bloques': [self.block, *self.others[:2], taxonomy],
                    'descartados': [], 'version': texts.VERSION, 'fuente_hash': texts.source_hash(self.payload)}
             texts.write_json(out / (self.book['id'] + '.json'), old)
-            self.assertIn(self.book['id'], self.pending_ids(out, state))
+            self.assertIn(self.book['id'], [b['id'] for b in texts.pending(self.data, out, state, only={self.book['id']})])
             self.assertIn('lecturas_afines: nombra las categorías', texts.build_prompt([self.payload], state))
             # La reparación trae solo el módulo afectado y se combina con los bloques válidos ya guardados.
             repair = {'id': self.book['id'], 'bloques': [self.block, self.others[2]]}
@@ -402,18 +406,40 @@ class ReadingTextsTest(unittest.TestCase):
     def test_affines_survive_catalogue_growth(self):
         """Un libro con afines no los pierde porque su tema se vuelva común: llevado al límite (ningún afín pasa el
         umbral de rareza), sigue teniendo afines y su segundo módulo. Así una carga no tumba a un libro ya publicado."""
-        con_afines = [b for b in self.published if self.affines[b['id']]][:40]
+        # Generador: los 40 primeros, sin calcular los afines de todo el catálogo (140 s con 17.290 libros).
+        con_afines = list(itertools.islice((b for b in texts.published(self.data)
+                                            if texts.affine_books(self.data, b, {c['id'] for c in builder.categories(self.data, b)})), 40))
         self.assertTrue(con_afines)
         with mock.patch.object(texts, 'MIN_AFFINITY', float('inf')):
             for b in con_afines:
                 self.assertTrue(texts.affine_books(self.data, b, {c['id'] for c in builder.categories(self.data, b)}), b['id'])
 
+    def test_affines_are_reused_between_batches_only_while_the_catalogue_is_the_same(self):
+        """El bucle llama a pending() en cada lote y este renueva el índice: los afines de los 17.290 libros se
+        recalculaban cada vez (~4 min por lote). Con el mismo catálogo se reutilizan; si cambia, se recalculan."""
+        cats = {c['id'] for c in builder.categories(self.data, self.book)}
+        try:
+            first = texts.affine_books(self.data, self.book, cats)
+            texts.catalogue.index_categories(self.data)  # lo que hace pending() en el lote siguiente
+            with mock.patch.object(texts, '_affine_positions', wraps=texts._affine_positions) as computed:
+                self.assertEqual(texts.affine_books(self.data, self.book, cats), first)
+            computed.assert_not_called()
+            gone = first[0][0]['id']
+            changed = {**self.data, 'libros': [{**b, 'estado': 'retirado'} if b['id'] == gone else b for b in self.data['libros']]}
+            texts.catalogue.index_categories(changed)
+            again = texts.affine_books(changed, self.book, cats)
+            self.assertNotIn(gone, [x['id'] for x, _ in again])
+            texts.AFFINE_INDEX = None
+            self.assertEqual(again, texts.affine_books(changed, self.book, cats))
+        finally:
+            texts.catalogue.index_categories(self.data)
+
     def test_affines_share_audience_and_are_described_by_content_not_labels(self):
         """Afines del mismo público y descritos por su sinopsis: así el texto compara libros, no etiquetas del menú."""
         compared = 0
-        for b in self.published:
+        for b in texts.published(self.data):
             cats = {c['id'] for c in builder.categories(self.data, b)}
-            for x, _ in self.affines[b['id']]:
+            for x, _ in texts.affine_books(self.data, b, cats):
                 if set(x['autores']) & set(b['autores']):
                     continue
                 compared += 1
@@ -421,7 +447,7 @@ class ReadingTextsTest(unittest.TestCase):
                 self.assertFalse(texts.audience(cats) and texts.audience(other) and texts.audience(cats) != texts.audience(other), (b['id'], x['id']))
                 ages = texts.min_age(b), texts.min_age(x)
                 self.assertFalse(None not in ages and abs(ages[0] - ages[1]) > 4, (b['id'], x['id']))
-            for line in self.payloads[b['id']]['evidencias'].get('afines_catalogo', []):
+            for line in texts.payload(self.data, b)['evidencias'].get('afines_catalogo', []):
                 self.assertNotIn('comparte:', line, b['id'])
                 self.assertRegex(line, r'^«.+», de .+: \S', b['id'])
         self.assertGreater(compared, 100)

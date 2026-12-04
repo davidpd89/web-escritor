@@ -76,6 +76,21 @@ def resultados(repo: str, head: str) -> dict[str, str]:
     return {k: v for k, (_, v) in out.items()}
 
 
+def prs_del_commit(repo: str, sha: str, consultar=None) -> list[dict]:
+    """PRs del commit. `commits/{sha}/pulls` a veces vuelve vacío para una fusión recién hecha (04/12: #1795 y
+    #1790, con mergeCommit correcto en la PR): entonces se busca entre las últimas PR cerradas contra main la que
+    tenga ese `merge_commit_sha`, antes de declarar bypass."""
+    consultar = consultar or gh_json
+    prs = consultar("api", f"repos/{repo}/commits/{sha}/pulls") or []
+    if any(p.get("merge_commit_sha") == sha for p in prs):
+        return prs
+    # Ventana a propósito: una fusión recién hecha está entre las 100 PR cerradas actualizadas más recientes.
+    recientes = gh_listas.rest_ultimas(lambda ruta: consultar("api", ruta) or [],
+                                       f"repos/{repo}/pulls?state=closed&base=main&sort=updated&direction=desc",
+                                       None, 100)
+    return prs + [p for p in recientes if p.get("merge_commit_sha") == sha]
+
+
 def commits_del_push(repo: str, before: str | None, sha: str) -> list[str]:
     """Primer padre desde `before` hasta `sha`: un push puede traer varios commits sin PR."""
     if not before or set(before) == {"0"}:
@@ -115,7 +130,7 @@ def main() -> int:
         print("AVISO: el ruleset de main no declara checks requeridos; solo se comprueba la PR", flush=True)
     fallos = 0
     for sha in commits_del_push(a.repo, a.before, a.sha):
-        prs = gh_json("api", f"repos/{a.repo}/commits/{sha}/pulls") or []
+        prs = prs_del_commit(a.repo, sha)
         propia = next((x for x in prs if x.get("merge_commit_sha") == sha), None)
         res = resultados(a.repo, propia["head"]["sha"]) if propia else {}
         motivos = evaluar(sha, prs, req, res)
