@@ -25,8 +25,7 @@ class StaleRelanzaTest(unittest.TestCase):
             raise mod.StaleMerge('main cambió')
         with unittest.mock.patch.object(sys, 'argv', ['x', '--branch', 'automation/radar-clock-2026-12-04-1']), \
                 unittest.mock.patch.dict(sys.modules), \
-                unittest.mock.patch('publication_stub', create=True) if False else unittest.mock.patch.object(
-                    mod, 'run', falla):
+                unittest.mock.patch.object(mod, 'run', falla):
             src = SCRIPT.read_text(encoding='utf-8')
             bloque = src[src.index("if __name__ == '__main__':"):].replace("if __name__ == '__main__':", 'if True:')
             with self.assertRaises(SystemExit) as salida:

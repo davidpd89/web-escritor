@@ -175,8 +175,8 @@ def tema_ntfy():
             k, _, v = linea.partition('=')
             if k.strip() == 'RRSS_NTFY_TOPIC':
                 return v.strip().strip('"\'')
-    except OSError:
-        pass
+    except OSError:  # .env.local ilegible = sin tema: el aviso queda solo en el registro
+        return ''
     return ''
 
 
