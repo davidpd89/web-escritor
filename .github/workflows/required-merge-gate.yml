@@ -45,10 +45,90 @@ jobs:
           ETIQUETAS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
         run: python3 scripts/congelar_main.py
 
-  required-merge-gate:
-    name: Required merge gate
+  # Los contratos Python en jobs propios y en paralelo (04/12): en serie dentro de la puerta sumaban 38 + 51 min y,
+  # con los ~25 del resto, la puerta tardaba ~115 min (run 47311448638). Así tarda lo que el más lento de los tres.
+  # Dos jobs y no una matriz: GitHub agrega a veces como `success` una matriz con una entrada cancelada por falta de
+  # runner (GitHub Community, 30/10/2026); con jobs sueltos la puerta comprueba cada resultado por separado.
+  # El mismo script, 4 ficheros a la vez en cada job (los vCPU del runner), corre en main (main-contratos.yml).
+  contratos-guion:
+    name: Contratos Python (guion)
     needs: espera
-    if: always()
+    if: needs.espera.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install shared Python dependencies
+        run: python -m pip install --requirement scripts/requirements.txt
+
+      - name: Run universal Python contracts
+        shell: bash
+        run: bash scripts/run-python-contracts.sh guion
+
+  contratos-subrayado:
+    name: Contratos Python (subrayado)
+    needs: espera
+    if: needs.espera.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install shared Python dependencies
+        run: python -m pip install --requirement scripts/requirements.txt
+
+      - name: Run underscore-named Python contracts
+        shell: bash
+        # discover -p <fichero> conserva el sys.path y la carga de siempre; el resumen lista los que fallan.
+        run: bash scripts/run-python-contracts.sh subrayado
+
+  # Las comprobaciones del artefacto (~25 min) corren en paralelo con los contratos: con la puerta detrás de los
+  # contratos, la duración era contratos + resto (51 + 25 min) y no el más lento de los tres (revisión GPT 04/12).
+  comprobaciones:
+    name: Comprobaciones del artefacto
+    needs: espera
+    if: needs.espera.result == 'success'
     runs-on: ubuntu-latest
     # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
     timeout-minutes: 180
@@ -62,13 +142,6 @@ jobs:
             /*
             !/assets/no usadas/
           fetch-depth: 0
-
-      # `always()` evita que el job quede saltado (GitHub da por aprobado un obligatorio saltado) si la espera falla
-      # o se cancela; este paso lo deja en rojo en segundos, sin gastar la batería.
-      - name: Exigir que la espera acabara bien
-        env:
-          ESPERA: ${{ needs.espera.result }}
-        run: test "$ESPERA" = success
 
       # A [skip ci] marker in any PR commit ends up in the squash commit and
       # silently prevents Deploy Pages on push to main.
@@ -92,6 +165,8 @@ jobs:
         uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
 
       - name: Set up Node
         uses: actions/setup-node@v7
@@ -110,18 +185,6 @@ jobs:
       # Required merge gate and GitHub itself would not enforce the red test.
       - name: Install shared Python dependencies
         run: python -m pip install --requirement scripts/requirements.txt
-
-      - name: Run universal Python contracts
-        shell: bash
-        # 4 a la vez (los vCPU del runner): en serie pasaban de 6 min y el job rozaba su límite.
-        # El mismo script corre en main tras cada fusión (main-contratos.yml).
-        run: bash scripts/run-python-contracts.sh guion
-
-      - name: Run underscore-named Python contracts
-        shell: bash
-        # Un proceso por fichero, 4 a la vez como el paso anterior: en serie los 259 eran el cuello de la puerta.
-        # discover -p <fichero> conserva el sys.path y la carga de siempre; el resumen lista los que fallan.
-        run: bash scripts/run-python-contracts.sh subrayado
 
       - name: Verify third-party integration governance
         run: python scripts/check-third-party-integrations.py --check
@@ -212,3 +275,26 @@ jobs:
             .ci/performance-budget.json
           if-no-files-found: warn
           retention-days: 14
+
+  # Solo agrega: `!cancelled()` y no `always()`, porque al cancelar un run GitHub reevalúa el `if` de los jobs activos y
+  # con `always()` el de una PR ya superada por otro push seguía ocupando un runner (docs «Workflow cancellation»).
+  # Sin el `if`, un fallo previo dejaría la puerta saltada, y GitHub da por aprobado un obligatorio saltado.
+  required-merge-gate:
+    name: Required merge gate
+    needs: [espera, contratos-guion, contratos-subrayado, comprobaciones]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Exigir que la espera acabara bien
+        env:
+          ESPERA: ${{ needs.espera.result }}
+        run: test "$ESPERA" = success
+
+      # Saltados (espera fallida) o cancelados no pueden dar la puerta por buena.
+      - name: Exigir que contratos y comprobaciones pasaran
+        env:
+          GUION: ${{ needs.contratos-guion.result }}
+          SUBRAYADO: ${{ needs.contratos-subrayado.result }}
+          COMPROBACIONES: ${{ needs.comprobaciones.result }}
+        run: test "$GUION" = success && test "$SUBRAYADO" = success && test "$COMPROBACIONES" = success

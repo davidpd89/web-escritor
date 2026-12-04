@@ -13,7 +13,7 @@ import subprocess
 import sys
 
 MARKER = re.compile(
-    r"\[(?:skip ci|ci skip|skip actions|actions skip)\]|\bskip-checks:\s*true\b",
+    r"\[(?:skip ci|ci skip|no ci|skip actions|actions skip)\]|\bskip-checks:\s*true\b",
     re.IGNORECASE,
 )
 

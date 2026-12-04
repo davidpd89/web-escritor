@@ -36,8 +36,13 @@ def git(*args):
 
 
 def steps(path=WORKFLOW):
-    job = yaml.safe_load(path.read_text(encoding='utf-8'))['jobs']['required-merge-gate']
-    return [s for s in job['steps'] if 'run' in s and s.get('if') != 'always()'] + list(EXTRA)
+    jobs = yaml.safe_load(path.read_text(encoding='utf-8'))['jobs']
+    # Los contratos Python van en jobs propios (04/12): su paso de ejecución, con el nombre de PARALLEL.
+    contratos = [s for job in ('contratos-guion', 'contratos-subrayado') for s in jobs[job]['steps']
+                 if s.get('name') in PARALLEL]
+    # La puerta solo agrega resultados; las comprobaciones del artefacto van en su propio job.
+    return contratos + [s for job in ('required-merge-gate', 'comprobaciones') for s in jobs[job]['steps']
+                        if 'run' in s and s.get('if') != 'always()'] + list(EXTRA)
 
 
 def expand(text, values):
@@ -57,6 +62,8 @@ def local_values():
     title = git('log', '-1', '--format=%s')
     return {'head.sha': head, 'base.sha': base, 'pull_request.title': title, 'pull_request.body': '',
             'needs.espera.result': 'success',
+            # Los jobs paralelos de la puerta: en local sus pasos se ejecutan en serie y aquí se dan por buenos.
+            **{f'needs.{job}.result': 'success' for job in ('contratos-guion', 'contratos-subrayado', 'comprobaciones')},
             # En local no hay etiquetas de PR: las puertas que se saltan con una etiqueta se ejecutan enteras.
             'pull_request.labels': ''}
 
