@@ -2632,6 +2632,10 @@ def registry_entries(books):
 RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-')
 
 
+# Ids que solo crea este builder: si ya no se generan, la entrada vieja se retira (retired_entries), no se arrastra.
+GENERATED_ID_PREFIXES = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-index-', 'reading-page-')
+
+
 def retired_entries(previous, current):
     """Fichas que existían y ya no se generan (libro retirado, autor o sello sin libros): siguen en el registro como
     «deprecated», sin página, fuera de índices y del sitemap. El retiro queda declarado y no parece un enlace perdido;
@@ -2639,6 +2643,16 @@ def retired_entries(previous, current):
     live = {e['id'] for e in current}
     return [{**e, 'status': 'deprecated', 'searchIndex': False, 'sitemap': False, 'sourceFile': ''}
             for e in previous if e['id'].startswith(RETIRABLE) and e['id'] not in live]
+
+
+def merge_registry(previous, generated):
+    """Registro nuevo = entradas ajenas + las generadas + las retiradas. Idempotente por construcción: lo que este
+    builder genera sustituye a su versión anterior, se llame como se llame (filtrar solo por prefijo duplicaba en
+    cada pasada ids nuevos como reading-autores-creditos-fotos y el --check nunca cuadraba)."""
+    own = {e['id'] for e in generated}
+    foreign = [e for e in previous if e['id'] not in own and not e['id'].startswith(GENERATED_ID_PREFIXES)]
+    merged = foreign + list(generated)
+    return merged + retired_entries(previous, merged)
 
 
 def render_map(original, books, authors=(), publishers=(), author_pages=1):
@@ -2708,14 +2722,14 @@ def render_outputs(root, data):
     require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas')
     registry = json.loads((root / 'data/content-registry.json').read_text(encoding='utf-8'))
     previous = list(registry['entries'])
-    registry['entries'] = [e for e in registry['entries'] if not e['id'].startswith(('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-index-', 'reading-page-'))] + registry_entries(books)
+    registry['entries'] = registry_entries(books)
     registry['entries'] += [{'id': 'reading-author-' + a['slug'], 'url': author_url(a), 'label': a['nombre'], 'shortLabel': a['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': author_url(a).lstrip('/') + 'index.html'} for a in active_authors]
     registry['entries'] += [{'id': 'reading-publisher-' + p['slug'], 'url': publisher_url(p), 'label': p['nombre'], 'shortLabel': p['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': publisher_url(p).lstrip('/') + 'index.html'} for p in active_publishers]
     registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
     registry['entries'] += [{'id':f'reading-page-{n}','url':catalogue_page_url(n),'label':f'Libros recomendados: página {n}','shortLabel':f'Página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':catalogue_page_url(n).lstrip('/')+'index.html'} for n in range(2, max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)) + 1)]
     registry['entries'].append({'id':'reading-autores-creditos-fotos','url':PHOTO_CREDITS_URL,'label':'Créditos de las fotos de autores','shortLabel':'Créditos de fotos','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':PHOTO_CREDITS_URL.lstrip('/')+'index.html'})
     registry['entries'] += [{'id':f'reading-page-autores-{n}','url':authors_page_url(n),'label':f'Autores: página {n}','shortLabel':f'Autores · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':authors_page_url(n).lstrip('/')+'index.html'} for n in range(2, author_pages + 1)]
-    registry['entries'] += retired_entries(previous, registry['entries'])
+    registry['entries'] = merge_registry(previous, registry['entries'])
     outputs['data/content-registry.json'] = json.dumps(registry, ensure_ascii=False, indent=2) + '\n'
     return books, outputs
 
