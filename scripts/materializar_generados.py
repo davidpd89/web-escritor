@@ -41,8 +41,14 @@ CHECKS = ('build-reading-catalogue.py', 'build-page-order.py', 'build-site-shell
           'build-pagefind-index.py')
 RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 # Entradas de los builders: la misma lista que la clave de caché de .github/actions/materializar (lo comprueba un test).
-FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/site_shell.py', 'scripts/reading*.py', 'scripts/templates/**',
-           'scripts/materializar_generados.py', '**/*.html.tmpl', '**/*.html')
+# Es el cierre exacto de imports de BUILDERS, no un glob ancho: con 'scripts/reading*.py', tocar reading-texts.py (que
+# solo escribe data/) contaba como «main cambió entradas» y el radar abortaba con StaleMerge tras 75 min de CI.
+# tests/test_materializar_generados.py recalcula el cierre y falla si un builder importa algo que no está aquí.
+FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py',
+           'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/reading_author_links.py',
+           'scripts/reading_cover_store.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
+           'scripts/reading_taxonomy.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/templates/**',
+           '**/*.html.tmpl', '**/*.html')
 TESTIGO = 'assets/page-order.generated.js'   # si está versionado, lo generado sigue en git (antes del corte)
 HUELLA = Path('.local') / 'materializado.huella'
 
