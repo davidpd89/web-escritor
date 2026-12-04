@@ -2,10 +2,12 @@
 import importlib.util
 import json
 import re
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
 spec = importlib.util.spec_from_file_location('reading_author_count', ROOT / 'scripts/build-reading-catalogue.py')
 builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
@@ -13,7 +15,12 @@ spec.loader.exec_module(builder)
 
 class AuthorCountTest(unittest.TestCase):
     def test_recuento_bajo_el_h1_igual_que_la_lista(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        try:
+            from reading_catalogue_store import load  # catálogo troceado (#1702): el JSON único deja de existir
+        except ImportError:
+            def load(p):
+                return json.loads(Path(p).read_text(encoding='utf-8'))
+        data = load(ROOT / 'data/reading-catalogue.json')
         books = builder.published_books(data)
         builder.index_categories(data)
         authors = [a for a in builder.author_records(ROOT) if any(a['nombre'] in b['autores'] for b in books[:300])][:5]
