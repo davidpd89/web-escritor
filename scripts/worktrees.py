@@ -7,7 +7,7 @@ y lo que ya está en commit sigue en la rama aunque no esté descargado.
 
   python scripts/worktrees.py nuevo <nombre> <rama> [--desde origin/main]   # worktree en checkout parcial
   python scripts/worktrees.py ligero <nombre>                                # pasar uno existente a parcial
-  python scripts/worktrees.py limpiar [--borrar] [--repo RUTA ...]          # PR MERGED/CLOSED y limpio = fuera
+  python scripts/worktrees.py limpiar [--borrar] [--presion] [--repo RUTA ...]  # PR MERGED/CLOSED y limpio = fuera
 
 `limpiar` recorre todos los worktrees de cada repo (este y los `--repo`, estén en .worktrees/ o fuera, p. ej.
 C:/GIT/wt-*, C:/GIT/ash-*) y nunca toca: el worktree principal, uno bloqueado o sin rama, uno con cambios o
@@ -15,6 +15,12 @@ ficheros nuevos sin commit, ni uno que un proceso vivo menciona en su línea de 
 En Windows `git worktree remove` deja a veces `node_modules` (rutas largas, ficheros abiertos): el resto se borra
 en la misma pasada y, si no se puede, se apunta en `restos.txt` y se reintenta en la siguiente (así se acumularon
 ~60 carpetas huérfanas en C:/GIT antes del 03/12/2026).
+
+Con `--borrar`, todo worktree limpio y sin uso de este repo que siga completo pasa a parcial (`ligero`, ~1 GB menos).
+Con `--presion` (la tarea lo pasa cuando quedan menos de LIMPIEZA_MINIMO_GB libres) también sale uno de PR abierta
+si está limpio, sin uso, su punta es la cabeza de la PR (todo está en origin) y nadie lo toca hace INACTIVO_HORAS:
+se recrea con `nuevo <nombre> <rama>`. El 04/12/2026 había 32 worktrees de PR abiertas, casi todos completos, y la
+limpieza no quitaba ninguno (22 GB libres).
 """
 from __future__ import annotations
 
@@ -61,6 +67,24 @@ def nuevo(nombre: str, rama: str, desde: str) -> Path:
 
 
 RESTOS = Path(__file__).with_name('restos.txt')
+INACTIVO_HORAS = float(os.environ.get('WORKTREE_INACTIVO_HORAS', 12))
+
+
+def horas_sin_tocar(path: Path) -> float:
+    """Horas desde el último movimiento de HEAD del worktree (checkout, commit, reset, pull).
+
+    El reflog y no el índice: `git status` y el paso a parcial reescriben el índice y reiniciarían el reloj."""
+    import time
+    gitdir = git('rev-parse', '--absolute-git-dir', cwd=path, check=False).stdout.strip()
+    marcas = [Path(gitdir) / 'logs' / 'HEAD', Path(gitdir) / 'HEAD'] if gitdir else []
+    for marca in marcas:
+        if marca.exists():
+            return (time.time() - marca.stat().st_mtime) / 3600
+    return 0.0
+
+
+def es_ligero(path: Path) -> bool:
+    return git('config', '--get', 'core.sparseCheckout', cwd=path, check=False).stdout.strip() == 'true'
 
 
 def worktrees(repo: Path = REPO) -> list[dict]:
@@ -165,8 +189,8 @@ def limpiar_restos(nuevos: list[Path], borrar: bool, procesos: str | None) -> No
         RESTOS.unlink()
 
 
-def limpiar(borrar: bool, repos: list[Path] | None = None) -> int:
-    quitados, restos = 0, []
+def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False) -> int:
+    quitados, aligerados, restos = 0, 0, []
     procesos = lineas_de_procesos()
     for repo in dict.fromkeys([REPO, *(repos or [])]):
         if not (repo / '.git').exists():
@@ -179,13 +203,18 @@ def limpiar(borrar: bool, repos: list[Path] | None = None) -> int:
             rama = wt.get('branch', '').removeprefix('refs/heads/')
             estado, cabeza = pr_de_rama(rama, repo) if rama else ('SIN-RAMA', '')
             # --porcelain incluye los ficheros sin seguimiento: un fichero nuevo sin commit también conserva.
-            sucio = bool(git('status', '--porcelain', cwd=path, check=False).stdout.strip())
+            sucio = bool(git('--no-optional-locks', 'status', '--porcelain', cwd=path, check=False).stdout.strip())
             usado = en_uso(path, procesos)
             cerrada = estado in ('MERGED', 'CLOSED')
             nuevo_commit = cerrada and not punta_a_salvo(path, cabeza)
-            apto = cerrada and not sucio and not usado and not nuevo_commit
+            # Disco justo: una PR abierta cuya punta ya está en origin se recrea con `nuevo` cuando haga falta.
+            en_origin = (presion and estado == 'OPEN' and bool(cabeza)
+                         and git('rev-parse', 'HEAD', cwd=path, check=False).stdout.strip() == cabeza
+                         and horas_sin_tocar(path) >= INACTIVO_HORAS)
+            apto = (cerrada and not nuevo_commit or en_origin) and not sucio and not usado
             nota = (' (cambios sin commit)' if sucio else ' (en uso)' if usado
-                    else ' (commits tras la PR)' if nuevo_commit else '')
+                    else ' (commits tras la PR)' if nuevo_commit else ' (abierta, ya en origin)' if apto and en_origin
+                    else '')
             print(f"{'fuera ' if apto else 'queda '} {path.name:24} {rama:42} {estado}{nota}")
             if apto and borrar:
                 r = git('worktree', 'remove', '--force', str(path), cwd=repo, check=False)
@@ -196,9 +225,14 @@ def limpiar(borrar: bool, repos: list[Path] | None = None) -> int:
                     restos.append(path)
                 git('branch', '-D', rama, cwd=repo, check=False)
                 quitados += 1
+            elif borrar and repo == REPO and not sucio and not usado and not es_ligero(path):
+                # Lo generado (fichas, Pagefind, portadas) sale del disco; lo commiteado sigue en la rama.
+                if git('sparse-checkout', 'set', '--no-cone', *EXCLUIR, cwd=path, check=False).returncode == 0:
+                    print('   pasado a parcial (ligero)')
+                    aligerados += 1
         git('worktree', 'prune', cwd=repo, check=False)
     limpiar_restos(restos, borrar, procesos)
-    print(f'{quitados} worktree(s) quitado(s)' if borrar else '(informe; --borrar para quitar los marcados «fuera»)')
+    print(f'{quitados} worktree(s) quitado(s), {aligerados} pasado(s) a parcial' if borrar else '(informe; --borrar para quitar los marcados «fuera»)')
     return 0
 
 
@@ -212,6 +246,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser('ligero').add_argument('nombre')
     lim = sub.add_parser('limpiar')
     lim.add_argument('--borrar', action='store_true')
+    lim.add_argument('--presion', action='store_true', help='disco justo: también PR abiertas ya en origin e inactivas')
     lim.add_argument('--repo', action='append', type=Path, default=[], help='otro repo cuyos worktrees revisar')
     a = p.parse_args(argv)
     os.environ.setdefault('MSYS_NO_PATHCONV', '1')
@@ -221,7 +256,7 @@ def main(argv: list[str] | None = None) -> int:
     if a.orden == 'ligero':
         ligero(BASE / a.nombre)
         return 0
-    return limpiar(a.borrar, a.repo)
+    return limpiar(a.borrar, a.repo, a.presion)
 
 
 if __name__ == '__main__':
