@@ -57,17 +57,22 @@ def main(argv=None):
             llamar('PUT', base + '/' + quote(SITEMAP, safe=''), token)
             print('Enviado', SITEMAP)
         datos = llamar('GET', base, token)
+        sitemaps = list(datos.get('sitemap') or [])
+        # sitemap.xml es un índice: los errores de un hijo (sitemap-libros-N.xml) no salen en la lista de enviados.
+        for indice in [s for s in sitemaps if s.get('isSitemapsIndex')]:
+            hijos = llamar('GET', base + '?sitemapIndex=' + quote(indice['path'], safe=''), token)
+            sitemaps += hijos.get('sitemap') or []
     except HTTPError as e:
         print(f'Search Console respondió {e.code}: {e.read()[:300].decode("utf-8", "replace")}', file=sys.stderr)
         return 1
-    filas, con_errores = resumen(datos.get('sitemap') or [])
+    filas, con_errores = resumen(sitemaps)
     texto = '\n'.join(['## Search Console: sitemaps', ''] + filas) + '\n'
     print(texto)
     salida = os.environ.get('GITHUB_STEP_SUMMARY')
     if salida:
         with open(salida, 'a', encoding='utf-8') as f:
             f.write(texto)
-    if not datos.get('sitemap'):
+    if not sitemaps:
         print('Search Console no lista ningún sitemap', file=sys.stderr)
         return 1
     return 1 if con_errores else 0

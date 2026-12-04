@@ -19,7 +19,9 @@ class GscSitemapsTest(unittest.TestCase):
 
         def falsa(metodo, url, token):
             llamadas.append((metodo, url))
-            return respuesta if metodo == 'GET' else {}
+            if metodo != 'GET':
+                return {}
+            return respuesta.get('hijos', {}) if 'sitemapIndex=' in url else respuesta
 
         with mock.patch.dict('os.environ', {'GSC_TOKEN': 'x'}, clear=False), mock.patch.object(gsc, 'llamar', falsa):
             return gsc.main(list(argv)), llamadas
@@ -33,6 +35,14 @@ class GscSitemapsTest(unittest.TestCase):
     def test_errores_o_lista_vacia_salen_con_1(self):
         self.assertEqual(self.ejecutar({'sitemap': [dict(LEIDO, errors='3')]})[0], 1)
         self.assertEqual(self.ejecutar({})[0], 1)
+
+    def test_los_errores_de_un_hijo_del_indice_tumban(self):
+        indice = dict(LEIDO, isSitemapsIndex=True)
+        hijo = dict(LEIDO, path='https://davidportodiaz.com/sitemap-libros-3.xml', errors='1')
+        rc, llamadas = self.ejecutar({'sitemap': [indice], 'hijos': {'sitemap': [hijo]}})
+        self.assertEqual(rc, 1)
+        self.assertTrue(llamadas[-1][1].endswith('?sitemapIndex=https%3A%2F%2Fdavidportodiaz.com%2Fsitemap.xml'))
+        self.assertEqual(self.ejecutar({'sitemap': [indice], 'hijos': {'sitemap': [dict(hijo, errors='0')]}})[0], 0)
 
     def test_sin_enviar_solo_consulta(self):
         _rc, llamadas = self.ejecutar({'sitemap': [LEIDO]}, '--sin-enviar')
