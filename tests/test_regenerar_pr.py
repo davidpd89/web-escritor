@@ -49,6 +49,9 @@ class SubirVersionTest(unittest.TestCase):
             (raiz / 'recomendaciones/año.html').write_text(
                 '<link href="../assets/reading-catalogue.css?v=36"><link href="../assets/otro.css?v=36">',
                 encoding='utf-8')
+            (raiz / 'tests').mkdir()
+            fixture = "CSS = 'reading-catalogue.css?v=36'\n"
+            (raiz / 'tests/test_x.py').write_text(fixture, encoding='utf-8')
             subprocess.run(['git', 'init', '-q'], cwd=raiz, check=True)
             subprocess.run(['git', 'add', '.'], cwd=raiz, check=True)
 
@@ -59,6 +62,8 @@ class SubirVersionTest(unittest.TestCase):
             self.assertIn('reading-catalogue.css?v=37', (raiz / 'scripts/build-x.py').read_text(encoding='utf-8'))
             self.assertEqual((raiz / 'recomendaciones/año.html').read_text(encoding='utf-8'),
                              '<link href="../assets/reading-catalogue.css?v=37"><link href="../assets/otro.css?v=36">')
+            # Los fixtures de tests/ citan versiones fijas a propósito (#1789 reescribía este mismo test).
+            self.assertEqual((raiz / 'tests/test_x.py').read_text(encoding='utf-8'), fixture)
 
     def test_version_no_numerica_no_toca_nada(self):
         self.assertIsNone(rp.subir_version('a.css', '2024-rc', root=Path('.'), chequeo=Path('no-existe')))

@@ -99,6 +99,8 @@ jobs:
           token="$(node scripts/app_token.mjs)"
           echo "::add-mask::$token"
           if [ "$(git rev-parse HEAD)" = "$SHA" ]; then echo 'Nada que empujar'; exit 0; fi
-          # La cabecera de GITHUB_TOKEN que deja checkout (la usó el fetch del rebase) ganaría a la de la URL.
-          git config --local --unset-all http.https://github.com/.extraheader || true
-          git push --force-with-lease="$RAMA:$SHA" "https://x-access-token:${token}@github.com/${REPO}.git" "HEAD:refs/heads/$RAMA"
+          # La cabecera de GITHUB_TOKEN que deja checkout ganaría a la de la URL y el push sale 403 como
+          # github-actions[bot]. checkout@v7 la guarda en un fichero aparte (includeIf), así que --unset-all en
+          # .git/config no la quitaba: ningún run de este workflow llegó a empujar (03-04/12). Un valor vacío en la
+          # línea de órdenes vacía la lista de cabeceras, venga de donde venga.
+          git -c http.https://github.com/.extraheader= push --force-with-lease="$RAMA:$SHA" "https://x-access-token:${token}@github.com/${REPO}.git" "HEAD:refs/heads/$RAMA"
