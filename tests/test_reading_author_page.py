@@ -59,6 +59,24 @@ class SimilarAuthorsTest(unittest.TestCase):
         names = [o['nombre'] for o in builder.similar_authors({'nombre': 'Romántica'}, self.data, self.books, self.authors)]
         self.assertNotIn('Straub', names)  # solo comparten la edad, que no cuenta
 
+    def test_the_model_is_built_once_per_catalogue(self):
+        # 04/12: dos llamadas por autor recorrían el catálogo entero (234 s del build con 17.290 libros).
+        calls = []
+        original = builder.categories
+        builder.categories = lambda *a, **k: calls.append(1) or original(*a, **k)
+        try:
+            for a in self.authors:
+                builder.similar_authors(a, self.data, self.books, self.authors)
+                builder.similar_authors(a, self.data, self.books, self.authors, limit=8)
+        finally:
+            builder.categories = original
+        self.assertEqual(len(calls), len(self.books))
+
+    def test_a_new_book_list_rebuilds_the_model(self):
+        self.assertIn('Straub', [o['nombre'] for o in builder.similar_authors({'nombre': 'King'}, self.data, self.books, self.authors)])
+        fewer = [b for b in self.books if b['id'] != 'b']
+        self.assertNotIn('Straub', [o['nombre'] for o in builder.similar_authors({'nombre': 'King'}, self.data, fewer, self.authors)])
+
 
 class PublicationBoundsTest(unittest.TestCase):
     def test_month_or_year_only_books_keep_bounds_like_book_cards(self):
