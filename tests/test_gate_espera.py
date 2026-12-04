@@ -87,6 +87,13 @@ class GateEsperaTests(unittest.TestCase):
                 local.expand(texto, valores)
         self.assertEqual(valores['needs.espera.result'], 'success')
 
+    def test_gate_local_da_a_cada_paso_su_propio_log(self):
+        """Las dos mitades del guion se llaman igual en el workflow: en local cada una escribe su log (Codex, #1801)."""
+        local = _modulo('gate_local', 'scripts/gate-local.py')
+        nombres = [p['name'] for p in local.steps()]
+        self.assertEqual(len(nombres), len(set(nombres)))
+        self.assertEqual(sum(1 for p in local.steps() if p.get('paralelo')), 3)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -38,7 +38,9 @@ def git(*args):
 def steps(path=WORKFLOW):
     jobs = yaml.safe_load(path.read_text(encoding='utf-8'))['jobs']
     # Los contratos Python van en jobs propios (04/12): su paso de ejecución, con el nombre de PARALLEL.
-    contratos = [s for job in ('contratos-guion', 'contratos-guion-2', 'contratos-subrayado') for s in jobs[job]['steps']
+    # Cada paso lleva su job en el nombre: las dos mitades del guion se llaman igual y compartían log (Codex, #1801).
+    contratos = [dict(s, name=f"{s['name']} ({job})", paralelo=True)
+                 for job in ('contratos-guion', 'contratos-guion-2', 'contratos-subrayado') for s in jobs[job]['steps']
                  if s.get('name') in PARALLEL]
     # La puerta solo agrega resultados; las comprobaciones del artefacto van en su propio job.
     return contratos + [s for job in ('required-merge-gate', 'comprobaciones') for s in jobs[job]['steps']
@@ -104,12 +106,12 @@ def main():
               'los códigos de salida de unittest pueden diferir (p. ej. 5 = NO TESTS RAN en >= 3.12)', flush=True)
     results = []
     with ThreadPoolExecutor(max_workers=len(PARALLEL) + 1) as pool:
-        futures = [pool.submit(run_step, s, values, logs, bash) for s in chosen if s['name'] in PARALLEL]
+        futures = [pool.submit(run_step, s, values, logs, bash) for s in chosen if s.get('paralelo')]
 
         def chain():
             done = []
             for s in chosen:
-                if s['name'] not in PARALLEL:
+                if not s.get('paralelo'):
                     done.append(run_step(s, values, logs, bash))
                     name, rc, secs, _ = done[-1]
                     print(f"{'ok   ' if rc == 0 else 'FALLA'} {secs:6.0f}s  {name}", flush=True)
