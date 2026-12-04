@@ -1,0 +1,49 @@
+name: Search Console sitemaps
+
+# Envía sitemap.xml a Search Console y deja su estado (leído, errores, URL enviadas) en el resumen del run (04/12).
+# Cuenta de servicio con permiso Completo; su JSON solo vive en el secreto GSC_SA_JSON. El token sale del gcloud que
+# ya trae el runner: sin acciones de terceros ni dependencias nuevas.
+on:
+  workflow_dispatch:
+    inputs:
+      enviar:
+        description: Enviar el sitemap además de consultar su estado
+        type: boolean
+        default: true
+  schedule:
+    - cron: '17 6 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gsc-sitemaps
+  cancel-in-progress: false
+
+jobs:
+  sitemaps:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout: scripts
+
+      - name: Enviar y comprobar
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+          ENVIAR: ${{ github.event_name == 'schedule' || inputs.enviar }}
+        run: |
+          set -euo pipefail
+          test -n "$GSC_SA_JSON" || { echo "::error::Falta el secreto GSC_SA_JSON"; exit 1; }
+          clave="$RUNNER_TEMP/gsc-sa.json"
+          trap 'rm -f "$clave"' EXIT
+          (umask 077; printf '%s' "$GSC_SA_JSON" > "$clave")
+          export CLOUDSDK_CONFIG="$RUNNER_TEMP/gcloud"
+          gcloud auth activate-service-account --key-file="$clave" --quiet >/dev/null 2>&1
+          GSC_TOKEN="$(gcloud auth print-access-token --scopes=https://www.googleapis.com/auth/webmasters)"
+          echo "::add-mask::$GSC_TOKEN"
+          export GSC_TOKEN
+          if [ "$ENVIAR" = true ]; then python3 scripts/gsc_sitemaps.py; else python3 scripts/gsc_sitemaps.py --sin-enviar; fi
