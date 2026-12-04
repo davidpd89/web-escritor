@@ -38,5 +38,30 @@ class EvaluarTests(unittest.TestCase):
         self.assertEqual(bu.evaluar(SHA, [pr()], REQ, res), [])
 
 
+class PrsDelCommitTests(unittest.TestCase):
+    def consultar(self, asociadas, recientes):
+        llamadas = []
+
+        def f(*args):
+            llamadas.append(args[1])
+            return asociadas if "/commits/" in args[1] else recientes
+        return f, llamadas
+
+    def test_empty_association_falls_back_to_recent_merged_prs(self):
+        # 04/12: commits/{sha}/pulls vacío para #1795 aunque la PR tenía ese mergeCommit -> falso bypass
+        f, _ = self.consultar([], [pr(merge="b" * 40), pr()])
+        prs = bu.prs_del_commit("o/r", SHA, f)
+        self.assertEqual(bu.evaluar(SHA, prs, REQ, {"Required merge gate": "success", "lighthouse": "success"}), [])
+
+    def test_associated_pr_skips_the_fallback(self):
+        f, llamadas = self.consultar([pr()], [])
+        self.assertEqual(bu.prs_del_commit("o/r", SHA, f), [pr()])
+        self.assertEqual(len(llamadas), 1)
+
+    def test_seeded_commit_still_fires_after_fallback(self):
+        f, _ = self.consultar([], [pr(merge="b" * 40)])
+        self.assertIn("no es el commit de fusión", bu.evaluar(SHA, bu.prs_del_commit("o/r", SHA, f), REQ, {})[0])
+
+
 if __name__ == "__main__":
     unittest.main()
