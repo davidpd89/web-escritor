@@ -63,6 +63,8 @@ CONTINUACION = ('\\', '^', '`')  # bash, cmd, PowerShell
 
 # Ventanas declaradas fuera de Python: (fichero, trozo de la línea) -> por qué cortar no cambia la respuesta.
 VENTANAS = {
+    ('.github/workflows/radar-clock-refresh.yml', 'runs?event=workflow_dispatch&created='):
+        'lee solo total_count (el recuento total del filtro), no los elementos: per_page=1 no recorta nada',
     ('.github/workflows/radar-source-monitor.yml', 'gh issue list --state open --search'):
         'solo pregunta si existe una issue con ese título: si hay alguna, la primera página la trae',
     ('.github/workflows/reading-coverage-check.yml', 'gh issue list --state open --search'):
