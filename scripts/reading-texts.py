@@ -1028,11 +1028,13 @@ def publish_due(args, now, last):
 def start_publish():
     """Publicación en segundo plano: el bucle sigue generando mientras corren las pruebas locales y el CI de la PR."""
     (ROOT / '.local/reading-texts').mkdir(parents=True, exist_ok=True)  # el bucle de autores puede ir primero
-    log = open(ROOT / '.local/reading-texts/publish.log', 'a', encoding='utf-8')
-    log.write(f'--- {datetime.now(ZoneInfo("Europe/Madrid")):%Y-%m-%d %H:%M} publicación\n')
-    log.flush()
-    return subprocess.Popen([sys.executable, '-u', str(Path(__file__).resolve()), 'publish'], cwd=ROOT, stdout=log, stderr=log,
-                            creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+    # El hijo hereda su propio descriptor del log; el del padre se cierra al salir del with (antes quedaba uno
+    # abierto por cada publicación del bucle: PTC-W0010 de DeepSource).
+    with open(ROOT / '.local/reading-texts/publish.log', 'a', encoding='utf-8') as log:
+        log.write(f'--- {datetime.now(ZoneInfo("Europe/Madrid")):%Y-%m-%d %H:%M} publicación\n')
+        log.flush()
+        return subprocess.Popen([sys.executable, '-u', str(Path(__file__).resolve()), 'publish'], cwd=ROOT, stdout=log,
+                                stderr=log, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
 
 
 def loop(args):
