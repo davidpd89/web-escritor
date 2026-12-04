@@ -2,8 +2,15 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 
-from reading_ratings_refresh import key
+
+# Vive aquí y no en reading_ratings_refresh: el builder del catálogo importa este módulo (display_title) y con aquel
+# arrastraba la API de valoraciones y su reloj (datetime.now) a la cadena de páginas (04/12, #1793).
+def key(value: str) -> str:
+    folded = unicodedata.normalize("NFKD", value.casefold())
+    no_marks = "".join(ch for ch in folded if not unicodedata.combining(ch))
+    return " ".join(re.sub("[^a-z0-9]+", " ", no_marks).split())
 
 
 ARTICLE_AT_END = re.compile(r'^(.+?),\s*(el|la|los|las|lo|un|una|unos|unas)$', re.I)

@@ -12,7 +12,6 @@ import os
 import re
 import sys
 import time
-import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -20,6 +19,8 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+
+from reading_titles import key  # noqa: F401  (se reexporta: otros módulos lo importan de aquí)
 
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://www.googleapis.com/books/v1/volumes"
@@ -43,10 +44,6 @@ def isbn13(raw: str) -> str | None:
                       for i, c in enumerate(raw)) % 10 == 0 else None
 
 
-def key(value: str) -> str:
-    folded = unicodedata.normalize("NFKD", value.casefold())
-    no_marks = "".join(ch for ch in folded if not unicodedata.combining(ch))
-    return " ".join(re.sub("[^a-z0-9]+", " ", no_marks).split())
 
 
 def title_matches(title: str, canonical: str) -> bool:

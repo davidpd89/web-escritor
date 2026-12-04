@@ -2361,7 +2361,7 @@ def render_photo_credits(authors, template):
             '<ul class="catalogue-photo-credits">' + ''.join(photo_credit(a) for a in shown) + '</ul>'
             '<div class="catalogue-end"><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a></div></main>')
     canonical = SITE + PHOTO_CREDITS_URL
-    schema = {'@context': 'https://schema.org', '@graph': [{'@type': 'WebPage', '@id': canonical, 'url': canonical, 'name': 'Créditos de las fotos de autores'}, _breadcrumb_schema(trail)]}
+    schema = {'@context': 'https://schema.org', '@graph': [{'@type': 'WebPage', '@id': canonical, 'url': canonical, 'name': 'Créditos de las fotos de autores', 'dateModified': max((a.get('fecha_verificacion') or '' for a in shown), default='') or '2026-10-20'}, _breadcrumb_schema(trail)]}
     return render_detail_page(template, main, canonical, 'Créditos de las fotos de autores | David Porto Díaz',
                               'Autor, licencia y origen de cada foto de las fichas de autor de los libros recomendados.', schema)
 

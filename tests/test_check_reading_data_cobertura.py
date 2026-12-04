@@ -19,6 +19,8 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    # Render de 5 fichas de autor (recuento bajo el h1): prueba de plantilla, no un contrato de datos por libro.
+    'test_reading_author_count.AuthorCountTest.test_recuento_bajo_el_h1_igual_que_la_lista',
     'test_carga_conserva_publicados.Restaurar.test_devuelve_solo_los_desaparecidos_publicados',
     'test_carga_conserva_publicados.ConservarEnLaCarga.test_la_carga_devuelve_lo_que_la_ingesta_pierde',
     'test_biseccion_carga.SondaSobreElCatalogoTest.test_cada_sonda_deja_el_catalogo_como_estaba',
