@@ -180,6 +180,12 @@ class ContractTests(unittest.TestCase):
         self.record['cover_use_basis'] = 'Cubierta editorial para identificación bibliográfica.'
         self.book = make_book(self.record, {'name': 'Salamandra', 'slug': 'salamandra'}, 'davidporto-21', '2026-10-20', '/assets/reading-covers/test.png', (600, 900))
 
+    def test_publication_date_is_written_as_a_spanish_long_date(self):
+        # la ficha mostraba «Publicación editorial: 2023-07-18» (03/12)
+        self.assertNotRegex(self.book['descripcion_breve'], r'\d{4}-\d{2}-\d{2}')
+        if len(self.record.get('fecha_publicacion_edicion') or '') == 10:
+            self.assertRegex(self.book['descripcion_breve'], r'Publicación editorial: \d{1,2} de [a-z]+ de \d{4}\.')
+
     def test_nightly_quota_fits_the_run_ceilings(self):
         config = json.loads((ROOT / 'data/reading-intake-config.json').read_text(encoding='utf-8'))
         self.assertGreaterEqual(config['max_new_books'], 60)

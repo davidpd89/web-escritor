@@ -512,8 +512,19 @@ def tags(cats, compact=False, limit=None):
     return group(cats)
 
 
+ISO_DATE = re.compile(r'\b(\d{4})-(\d{2})-(\d{2})\b')
+
+
+def human_dates(text):
+    """«Publicación editorial: 2023-07-18» → «18 de julio de 2023»: la carga guardaba la fecha ISO en la descripción."""
+    def long(m):
+        year, month, day = (int(x) for x in m.groups())
+        return f'{day} de {MONTHS_ES[month]} de {year}' if 1 <= month <= 12 and 1 <= day <= 31 else m.group(0)
+    return ISO_DATE.sub(long, text)
+
+
 def synopsis(b):
-    return strip_shouting(' '.join(decode_text_entities(b.get('sinopsis_breve') or b['descripcion_breve']).split()))
+    return human_dates(strip_shouting(' '.join(decode_text_entities(b.get('sinopsis_breve') or b['descripcion_breve']).split())))
 
 
 def clip(text, limit):

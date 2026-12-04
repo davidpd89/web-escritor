@@ -80,7 +80,7 @@ def edition_note(book: dict) -> str:
     lead = f"{book.get('titulo', '')}, de {', '.join(book.get('autores') or [])}. "
     if text.startswith(lead):
         text = text[len(lead):]
-    text = re.sub(r"\s*Publicación editorial: [\d-]+\.?$", "", text)
+    text = re.sub(r"\s*Publicación editorial: (?:[\d-]+|\d{1,2} de [a-z]+ de \d{4})\.?$", "", text)
     return text[:1].upper() + text[1:]
 
 
