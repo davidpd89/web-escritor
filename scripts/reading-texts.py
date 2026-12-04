@@ -1069,6 +1069,31 @@ def loop(args):
         publish()
 
 
+REEXEC_ENV = 'TEXTOS_PUBLICACION_REEXEC'
+
+
+def alinear_con_main(root=None, run=subprocess.run):
+    """Adelanta este checkout a origin/main si va por detrás sin trabajo propio; True si lo movió.
+
+    03/12: el checkout del bucle (wt-textos-bucle) llevaba días en #1721 y publicaba con el código y la lista blanca
+    de rutas de entonces, mientras los builders de main ya generaban sitemap-*.xml: «Cambios fuera de los artefactos
+    permitidos». Ningún paso lo actualizaba. Solo avanza en línea recta y con el árbol limpio; nunca pisa cambios.
+    """
+    root = root or ROOT
+
+    def g(*args):
+        return run(['git', *args], cwd=root, capture_output=True, text=True, encoding='utf-8')
+
+    if g('fetch', '-q', 'origin', 'main').returncode:
+        return False
+    head, main = g('rev-parse', 'HEAD').stdout.strip(), g('rev-parse', 'origin/main').stdout.strip()
+    if not head or not main or head == main or g('merge-base', '--is-ancestor', 'HEAD', 'origin/main').returncode:
+        return False
+    if g('status', '--porcelain', '--untracked-files=no').stdout.strip():
+        return False
+    return g('checkout', '-q', '--detach', 'origin/main').returncode == 0
+
+
 def main(argv=None):
     sys.stdout.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -1092,6 +1117,10 @@ def main(argv=None):
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
+    if args.cmd == 'publish' and not os.environ.get(REEXEC_ENV) and alinear_con_main():
+        print('Checkout adelantado a origin/main: relanzo la publicación con su código', flush=True)
+        return subprocess.run([sys.executable, '-u', str(Path(__file__).resolve()), *(argv if argv is not None else sys.argv[1:])],
+                              cwd=ROOT, env={**os.environ, REEXEC_ENV: '1'}, check=False).returncode
     data = read_json(ROOT / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     if args.cmd == 'pending':

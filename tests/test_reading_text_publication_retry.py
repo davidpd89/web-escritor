@@ -48,6 +48,35 @@ class TextPublicationRetryTests(unittest.TestCase):
   self.assertIsInstance(result,RuntimeError)
   self.assertEqual(pub.run.call_count,1)
 
+class AlignCheckoutTests(unittest.TestCase):
+ # 03/12: el checkout del bucle iba días por detrás de main y publicaba con una lista blanca vieja (sitemap-*.xml).
+ def git(self,cwd,*a):
+  import subprocess
+  return subprocess.run(['git','-c','user.email=t@t','-c','user.name=t',*a],cwd=cwd,check=True,capture_output=True,text=True).stdout.strip()
+ def repos(self,tmp):
+  origin=Path(tmp)/'origin';origin.mkdir();self.git(origin,'init','-q','-b','main')
+  (origin/'f.txt').write_text('1');self.git(origin,'add','.');self.git(origin,'commit','-qm','a')
+  clone=Path(tmp)/'clone';self.git(tmp,'clone','-q',str(origin),str(clone));self.git(clone,'checkout','-q','--detach')
+  (origin/'f.txt').write_text('2');self.git(origin,'commit','-qam','b')
+  return origin,clone
+ def test_stale_clean_checkout_is_moved_to_origin_main(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   origin,clone=self.repos(tmp)
+   self.assertTrue(texts.alinear_con_main(clone))
+   self.assertEqual(self.git(clone,'rev-parse','HEAD'),self.git(origin,'rev-parse','HEAD'))
+   self.assertFalse(texts.alinear_con_main(clone))
+ def test_local_changes_are_never_overwritten(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   origin,clone=self.repos(tmp);(clone/'f.txt').write_text('mio')
+   self.assertFalse(texts.alinear_con_main(clone))
+   self.assertEqual((clone/'f.txt').read_text(),'mio')
+ def test_own_commits_are_kept(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   origin,clone=self.repos(tmp);(clone/'g.txt').write_text('x');self.git(clone,'add','.');self.git(clone,'commit','-qm','mio')
+   head=self.git(clone,'rev-parse','HEAD')
+   self.assertFalse(texts.alinear_con_main(clone))
+   self.assertEqual(self.git(clone,'rev-parse','HEAD'),head)
+
 class VerdictsOnlyTriggerTests(unittest.TestCase):
  STATE={'a':{'aceptado':{'h':'1'}},'b':{'aceptado':{'h':'2'}},'c':{'intentos':1}}
  def test_counts_only_verdicts_main_does_not_have(self):
