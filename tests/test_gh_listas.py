@@ -47,7 +47,8 @@ def infracciones(fuente, nombre='x.py'):
                 yield f'{nombre}:{nodo.lineno} --limit'
             elif 'per_page=' in nodo.value:
                 c = llamada(nodo)
-                if c is None or '--paginate' not in list(_textos(c)):
+                # `&page=` en la misma URL: el código recorre las páginas él mismo (consumo_actions.runs_desde).
+                if (c is None or '--paginate' not in list(_textos(c))) and not (c and any('&page=' in t for t in _textos(c))):
                     yield f'{nombre}:{nodo.lineno} per_page sin --paginate'
         elif isinstance(nodo, ast.Call) and _nombre(nodo.func) not in AYUDANTES:
             fijos = [a.value for a in nodo.args if isinstance(a, ast.Constant)]

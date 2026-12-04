@@ -54,8 +54,9 @@ class RepartoTest(unittest.TestCase):
         self.assertNotRegex(disparo, r'(?m)^\s+pull_request:')
         self.assertNotRegex(disparo, r'(?m)^\s+push:')
         contratos = (RAIZ / 'scripts' / 'run-python-contracts.sh').read_text(encoding='utf-8')
-        self.assertIn('for f in tests/test_*.py', contratos)
-        self.assertIn('for f in tests/test-*.py', contratos)
+        # Los recorre todos (en orden de lentitud, con ordenados()): ninguno queda fuera de la puerta.
+        self.assertIn("ordenados 'tests/test_*.py'", contratos)
+        self.assertIn("ordenados 'tests/test-*.py'", contratos)
         publicador = (RAIZ / 'scripts' / 'publish-reading-refresh.py').read_text(encoding='utf-8')
         self.assertNotIn("'reading-intake-qa.yml'", publicador)
 

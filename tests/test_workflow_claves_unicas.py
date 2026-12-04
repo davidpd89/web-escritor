@@ -4,9 +4,9 @@
 por separado; al juntarse en main, GitHub rechazó los tres ficheros («workflow file issue») y dejaron de correr.
 PyYAML acepta la clave repetida en silencio (gana la última), por eso hace falta un cargador que la rechace.
 """
+import unittest
 from pathlib import Path
 
-import pytest
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,15 +34,21 @@ def _construct_mapping(loader, node, deep=False):
 _UniqueKeyLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _construct_mapping)
 
 
-def test_hay_workflows():
-    assert len(WORKFLOWS) > 10
+class ClavesUnicas(unittest.TestCase):
+    """Con unittest, no pytest: la puerta lo corre con `python -m unittest discover` y el runner no tiene pytest."""
+
+    def test_hay_workflows(self):
+        self.assertGreater(len(WORKFLOWS), 10)
+
+    def test_sin_claves_repetidas(self):
+        for path in WORKFLOWS:
+            with self.subTest(path.name):
+                yaml.load(path.read_text(encoding="utf-8"), Loader=_UniqueKeyLoader)
+
+    def test_el_cargador_detecta_la_repeticion(self):
+        with self.assertRaisesRegex(yaml.constructor.ConstructorError, "concurrency"):
+            yaml.load("concurrency: {a: 1}\njobs: {}\nconcurrency: {b: 2}\n", Loader=_UniqueKeyLoader)
 
 
-@pytest.mark.parametrize("path", WORKFLOWS, ids=lambda p: p.name)
-def test_sin_claves_repetidas(path):
-    yaml.load(path.read_text(encoding="utf-8"), Loader=_UniqueKeyLoader)
-
-
-def test_el_cargador_detecta_la_repeticion():
-    with pytest.raises(yaml.constructor.ConstructorError, match="concurrency"):
-        yaml.load("concurrency: {a: 1}\njobs: {}\nconcurrency: {b: 2}\n", Loader=_UniqueKeyLoader)
+if __name__ == "__main__":
+    unittest.main()

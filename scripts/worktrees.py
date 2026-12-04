@@ -25,13 +25,15 @@ limpieza no quitaba ninguno (22 GB libres).
 from __future__ import annotations
 
 import argparse
-import json
 import os
 import shutil
 import stat
 import subprocess
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gh_listas  # noqa: E402
 
 # Sin ventana de consola por cada git/gh/powershell cuando la tarea programada corre con pythonw.
 SIN_VENTANA = {'creationflags': subprocess.CREATE_NO_WINDOW} if os.name == 'nt' else {}
@@ -116,12 +118,16 @@ def estado_pr(rama: str, repo: Path = REPO) -> str:
 def pr_de_rama(rama: str, repo: Path = REPO) -> tuple[str, str]:
     """(estado, headRefOid) de la última PR de la rama; ('DESCONOCIDO', '') si gh falla."""
     gh_repo = slug(repo)
-    r = subprocess.run(['gh', 'pr', 'list', '--head', rama, '--state', 'all', '--json', 'state,headRefOid', '-L', '1']
-                       + (['-R', gh_repo] if gh_repo else []),
-                       cwd=repo, capture_output=True, text=True, encoding='utf-8', **SIN_VENTANA)
-    if r.returncode:
+    def gh(*args):
+        r = subprocess.run(['gh', *args] + (['-R', gh_repo] if gh_repo else []),
+                           cwd=repo, capture_output=True, text=True, encoding='utf-8', **SIN_VENTANA)
+        if r.returncode:
+            raise RuntimeError(r.stderr)
+        return r.stdout
+    try:   # la última PR de la rama, a propósito: una ventana de 1, no la lista entera
+        prs = gh_listas.ultimas(gh, 'pr', 'list', '--head', rama, '--state', 'all', '--json', 'state,headRefOid', n=1)
+    except RuntimeError:
         return 'DESCONOCIDO', ''
-    prs = json.loads(r.stdout or '[]')
     return (prs[0]['state'], prs[0].get('headRefOid') or '') if prs else ('SIN-PR', '')
 
 
