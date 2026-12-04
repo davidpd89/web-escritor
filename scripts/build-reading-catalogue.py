@@ -1763,7 +1763,7 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
     inside=book['id'] in pool['cats']  # el propio libro no cuenta en el total ni en la rareza de sus categorías
     total=len(pool['books'])-inside+1
     df={c:1+pool['counts'].get(c,0)-(inside and c in own) for c in wanted}
-    public,age=audience(own),min_age(book)
+    own_public,age=audience(own),min_age(book)
     authors=set(book['autores'])
     weight={c:math.log(total/df[c]) for c in wanted}  # mismo valor y mismo orden de suma que antes
     # Puntuación acumulada por categoría en orden fijo: cada candidato suma sus categorías compartidas en el mismo
@@ -1788,7 +1788,7 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         same_author=not authors.isdisjoint(candidate['autores'])
         if not same_author:
             other,other_age=publics[candidate['id']],ages[candidate['id']]
-            if (public and other and public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
+            if (own_public and other and own_public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
                 continue
         # Clave de orden ya montada: (autor propio primero, más puntuación, título, id), como la key de antes.
         ranked.append((-same_author,-round(score.get(n,0),9),ties[n],n))
@@ -1957,7 +1957,7 @@ def group_editions(selected):
     return sorted(out, key=lambda pair: first[id(pair[0])])
 
 
-_SIMILAR_MODEL = {}
+_SIMILAR_MODEL: dict = {}
 
 
 def similar_model(data, books):
