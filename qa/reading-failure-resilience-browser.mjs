@@ -104,7 +104,8 @@ async function runCase(width,mode){
       assert.deepEqual(await visible(page),[selected.id],'Shared search survives reload with failed market');
       assert.equal(await page.locator('[data-filter="orden"]').inputValue(),'fecha_asc','Shared ordering survives reload');
     }
-    const card=page.locator('[data-catalogue-book]').filter({has:page.locator(`a[href="/recomendaciones/libros/${selected.slug}/"]`)}).first();
+    // Solo tarjetas visibles: filtrar con `has` las ~17.000 del catálogo completo superaba a veces los 8 s en 390 px.
+    const card=page.locator('[data-catalogue-book]:not([hidden])').filter({has:page.locator(`a[href="/recomendaciones/libros/${selected.slug}/"]`)}).first();
     const amazon=card.locator('.catalogue-card__buy');
     assert.equal(await amazon.getAttribute('target'),'_blank','Purchase still opens another tab');
     assert.equal(new URL(await amazon.getAttribute('href')).searchParams.get('tag'),'davidporto-21','Purchase retains the affiliate tag');
