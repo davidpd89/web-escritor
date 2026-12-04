@@ -1,0 +1,136 @@
+name: Samuel ecosystem browser QA
+
+on:
+  pull_request:
+    paths:
+      - 'libros/samuel-entre-mundos/**'
+      - 'fragmento/**'
+      - 'universo/noveris/**'
+      - 'clubes-de-lectura/samuel-entre-mundos/**'
+      - 'assets/v1-samuel.css'
+      - 'assets/fragmento.css'
+      - 'assets/samuel-quiz.js'
+      - 'assets/samuel-buy-modal.js'
+      - 'assets/samuel-buy-modal.css'
+      - 'assets/noveris.css'
+      - 'assets/clubes-samuel.css'
+      - 'tests/test-samuel-ecosystem-parity.py'
+      - 'qa/samuel-book-fragment-browser.mjs'
+      - 'qa/samuel-ecosystem-browser.mjs'
+      - 'qa/samuel-design-browser.mjs'
+      - 'qa/samuel-design-cross-engine.mjs'
+      - 'qa/samuel-ecosystem-text-resilience.css'
+      - 'qa/samuel-ecosystem-lighthouserc.json'
+      - '.github/workflows/samuel-ecosystem-browser-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  browser-qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      QA_ORIGIN: http://127.0.0.1:4173
+      QA_OUT: qa-artifacts/samuel-ecosystem
+      PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Static authority and parity contract
+        run: python3 tests/test-samuel-ecosystem-parity.py
+
+      - name: Install CI/QA dependencies (Node)
+        run: npm ci
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium (with OS deps)
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+
+      - name: Install Playwright OS deps only (browser cached)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: bash scripts/ci/playwright-install-deps.sh deps chromium
+
+      # Los .deb de poppler se guardan en caché: si apt se queda sin red (11/11: DNS de Azure caído durante
+      # horas), se instalan con dpkg sin descargar nada. Solo se baja lo que falta en la imagen fijada.
+      - name: Cache poppler-utils packages
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/poppler-debs
+          key: poppler-debs-ubuntu-24.04-v1
+
+      - name: Install poppler-utils
+        run: |
+          debs=~/.cache/poppler-debs
+          if ls "$debs"/*.deb >/dev/null 2>&1 && sudo dpkg -i "$debs"/*.deb; then
+            exit 0
+          fi
+          bash scripts/ci/apt-ready.sh || true
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --download-only poppler-utils
+          mkdir -p "$debs"
+          cp /var/cache/apt/archives/*.deb "$debs"/ 2>/dev/null || true
+          sudo apt-get install -y -qq poppler-utils
+
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
+      - name: Run Samuel ecosystem browser QA
+        run: |
+          set -e
+          python3 scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/samuel-ecosystem-http.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for i in {1..30}; do
+            if curl -fsS http://127.0.0.1:4173/libros/samuel-entre-mundos/ >/dev/null \
+              && curl -fsS http://127.0.0.1:4173/fragmento/ >/dev/null \
+              && curl -fsS http://127.0.0.1:4173/universo/noveris/ >/dev/null; then
+              break
+            fi
+            sleep 0.5
+          done
+          node qa/samuel-book-fragment-browser.mjs
+          node qa/samuel-ecosystem-browser.mjs
+
+      - name: Run focused Lighthouse gate
+        run: |
+          set -e
+          npx lhci collect --config=./qa/samuel-ecosystem-lighthouserc.json
+          npx lhci assert --config=./qa/samuel-ecosystem-lighthouserc.json
+          mkdir -p qa-artifacts/samuel-ecosystem/lighthouse
+          cp -R .lighthouseci/. qa-artifacts/samuel-ecosystem/lighthouse/
+
+      - name: Upload Samuel ecosystem QA evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: samuel-ecosystem-qa
+          path: qa-artifacts/samuel-ecosystem/
+          if-no-files-found: warn
+          retention-days: 14

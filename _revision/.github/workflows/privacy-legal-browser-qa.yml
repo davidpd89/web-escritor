@@ -1,0 +1,114 @@
+name: Privacy legal browser QA
+
+on:
+  pull_request:
+    paths:
+      - 'privacidad.html'
+      - 'aviso-legal.html'
+      - 'assets/v1-legal.css'
+      - 'qa/privacy-contract-browser.mjs'
+      - 'qa/newsletter-worker-contract.mjs'
+      - '.github/workflows/privacy-legal-browser-qa.yml'
+      - 'script.js'
+      - 'cloudflare-worker-subscribe.js'
+      - 'assets/assistant.js'
+      - 'asistente/**'
+      - 'lectores-beta/**'
+      - 'qa/lectores-beta-browser.mjs'
+      - 'scripts/check-no-stale-contact-email.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  privacy-legal:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install CI/QA dependencies (Node)
+        run: npm ci
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium (with OS deps)
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+
+      - name: Install Playwright OS deps only (browser cached)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: bash scripts/ci/playwright-install-deps.sh deps chromium
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
+      - name: Start static server
+        run: |
+          python scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/privacy-server.log 2>&1 &
+          for i in {1..30}; do curl --fail --silent http://127.0.0.1:4173/privacidad.html >/dev/null && exit 0; sleep 1; done
+          cat /tmp/privacy-server.log; exit 1
+      - name: Browser privacy contract QA
+        env:
+          PRIVACY_BASE_URL: http://127.0.0.1:4173
+          PRIVACY_ARTIFACT_DIR: artifacts/privacy-legal
+        run: node qa/privacy-contract-browser.mjs
+      - name: Newsletter Worker contract
+        if: always()
+        run: node qa/newsletter-worker-contract.mjs
+      - name: Newsletter client contract
+        if: always()
+        run: node tests/test-newsletter-client-contract.mjs
+      - name: Lectores beta browser QA
+        if: always()
+        run: node qa/lectores-beta-browser.mjs
+      - name: Check no stale contact email
+        if: always()
+        run: python3 scripts/check-no-stale-contact-email.py --check
+      - name: Use lockfile-pinned Lighthouse CI
+        if: always()
+        run: echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
+      - name: Configure Lighthouse
+        if: always()
+        run: |
+          cat > /tmp/privacy-lighthouserc.json <<'JSON'
+          {"ci":{"collect":{"staticDistDir":"./","url":["http://localhost/privacidad.html","http://localhost/aviso-legal.html"],"numberOfRuns":1,"settings":{"chromeFlags":"--no-sandbox","skipAudits":["is-crawlable"]}},"assert":{"assertions":{"categories:performance":["warn",{"minScore":0.85}],"categories:accessibility":["error",{"minScore":0.97}],"categories:best-practices":["warn",{"minScore":0.95}],"categories:seo":["error",{"minScore":0.98}],"largest-contentful-paint":["warn",{"maxNumericValue":3500}],"cumulative-layout-shift":["error",{"maxNumericValue":0.1}],"total-blocking-time":["warn",{"maxNumericValue":400}]}}}}
+          JSON
+      - name: Lighthouse collect
+        if: always()
+        run: lhci collect --config=/tmp/privacy-lighthouserc.json
+      - name: Lighthouse assert
+        if: always()
+        run: lhci assert --config=/tmp/privacy-lighthouserc.json
+      - name: Upload QA artifacts
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: privacy-legal-qa
+          path: |
+            artifacts/privacy-legal/
+            .lighthouseci/
+            /tmp/privacy-server.log
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 14
