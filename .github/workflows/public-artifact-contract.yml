@@ -35,6 +35,8 @@ jobs:
 
       - name: Materializar generados
         uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'  # --check-contents exige pagefind/pagefind-ui.js (ya no se versiona)
 
       - name: Compile public artifact builder
         run: python -m py_compile scripts/build-public-dist.py tests/test-public-artifact-contract.py

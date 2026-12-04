@@ -149,10 +149,15 @@ jobs:
         self.assertRegex(texto, r"key: pagefind-v\d+-\$\{\{ hashFiles\('\*\*/\*\.html'")
         self.assertIn('python3 scripts/build-pagefind-index.py', texto)
         # Todo job que exige pagefind-ui.js (--check-contents) o lee pagefind/ en los contratos lo materializa antes.
-        for wf, lector in (('required-merge-gate.yml', 'Run universal Python contracts'),
-                           ('global-discoverability-closure-qa.yml', '--check-contents'),
-                           ('content-index-check.yml', '--check-contents'),
-                           ('assistant-hardening-qa.yml', 'run: python3 tests/test-build-pagefind-index.py')):
+        lectores = {'required-merge-gate.yml': 'Run universal Python contracts',
+                    'assistant-hardening-qa.yml': 'run: python3 tests/test-build-pagefind-index.py'}
+        # Clase, no lista: todo workflow que ejecuta --check-contents (salvo el deploy, que construye como producción).
+        for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
+            if f.name != 'deploy-pages.yml' and re.search(r'build-public-dist\.py[^\n]*--check-contents',
+                                                          f.read_text(encoding='utf-8')):
+                lectores.setdefault(f.name, '--check-contents')
+        self.assertIn('public-artifact-contract.yml', lectores)
+        for wf, lector in lectores.items():
             y = (ROOT / '.github/workflows' / wf).read_text(encoding='utf-8')
             m = re.search(r"uses: \./\.github/actions/materializar\n\s+with:\n(?:\s+#[^\n]*\n)*\s+pagefind:([^\n]+)", y)
             self.assertIsNotNone(m, wf)
