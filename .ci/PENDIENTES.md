@@ -10,7 +10,8 @@ Solo lo abierto; lo hecho queda en los informes `.ci/estado-*.md` y en git. `[ ]
   pip con lock y hashes) → rebase de #1797 → #1702 (trocear catálogo) → #1778 (pagefind fuera de git, rebase subido 035bba90).
 - [~] #1793 (UX fichas): `regenerar-pr` cae con «Catálogo desactualizado: data/content-registry.json» = builder del
   catálogo no idempotente con el registro. Reproducción local en curso; arreglar la clase y relanzar `regenerar-pr -f pr=1793`.
-- [ ] La puerta se relanza entera con `edited` (título/cuerpo): limitarla a cambios de título o base.
+- [~] La puerta se relanzaba entera con `edited`: resuelto en #1798 (`pr-marcadores.yml` de segundos + agregador con
+  `always()`). Tras fusionar: añadir «Marcadores de salto de CI» al ruleset 21661257 y despacharlo en las PR abiertas.
 - [ ] #1714 (este informe) y #1733 (tope 850 MB, borrador hasta el corte a Workers).
 - [ ] Prohibidas: no tocar #1563; no fusionar #1744, #1701, #1784.
 
