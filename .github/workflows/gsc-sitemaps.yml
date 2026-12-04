@@ -11,7 +11,7 @@ on:
         type: boolean
         default: true
   schedule:
-    - cron: '17 6 * * 1'
+    - cron: '17 5 * * 1'
 
 permissions:
   contents: read
@@ -34,7 +34,7 @@ jobs:
       - name: Enviar y comprobar
         env:
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
-          ENVIAR: ${{ github.event_name == 'schedule' || inputs.enviar }}
+          ENVIAR: ${{ inputs.enviar }}
         run: |
           set -euo pipefail
           test -n "$GSC_SA_JSON" || { echo "::error::Falta el secreto GSC_SA_JSON"; exit 1; }
@@ -46,4 +46,4 @@ jobs:
           GSC_TOKEN="$(gcloud auth print-access-token --scopes=https://www.googleapis.com/auth/webmasters)"
           echo "::add-mask::$GSC_TOKEN"
           export GSC_TOKEN
-          if [ "$ENVIAR" = true ]; then python3 scripts/gsc_sitemaps.py; else python3 scripts/gsc_sitemaps.py --sin-enviar; fi
+          if [ "$GITHUB_EVENT_NAME" = schedule ] || [ "$ENVIAR" = true ]; then python3 scripts/gsc_sitemaps.py; else python3 scripts/gsc_sitemaps.py --sin-enviar; fi

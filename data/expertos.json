@@ -89,10 +89,9 @@
       "id": "seo-google",
       "nombre": "SEO en Google y buscadores",
       "mision": "Saber qué indexa Google y con qué consultas llega la gente.",
-      "workflows": [],
-      "vacante": "No hay nadie leyendo Search Console de forma automática. Necesita una cuenta de servicio de Google (gratuita) guardada como secreto.",
+      "workflows": ["gsc-sitemaps"],
       "pendientes": [
-        {"herramienta": "Search Console API", "motivo": "Informe semanal de páginas no indexadas y consultas; requiere que David cree la cuenta de servicio y la añada a la propiedad."}
+        {"herramienta": "Search Console API (cobertura y consultas)", "motivo": "gsc-sitemaps ya envía el sitemap y resume su estado cada lunes con la cuenta de servicio; falta el informe de páginas no indexadas y de consultas."}
       ]
     },
     {
