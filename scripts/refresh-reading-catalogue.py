@@ -21,6 +21,7 @@ import git_estado
 import gh_listas
 import reading_cover_store as cover_store
 import reading_quarantine
+import biseccion_carga
 import catalogo_estado as estado
 import presupuesto_sitio as presupuesto
 import materializar_generados as materializar
@@ -969,15 +970,156 @@ def open_issue(title, body, label='fallo'):
         print(f'::warning::No se pudo abrir la issue «{title}»: {exc}', flush=True)
 
 
-def data_contract_failures():
+def data_contract_failures(*extra):
     """Corre los contratos de datos; devuelve sus fallos ([{test, texto}], vacío si pasan)."""
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / 'fallos.json'
-        code = subprocess.run([sys.executable, 'scripts/check-reading-data.py', '--fallos', str(out)], cwd=ROOT).returncode
+        code = subprocess.run([sys.executable, 'scripts/check-reading-data.py', *extra, '--fallos', str(out)], cwd=ROOT).returncode
         failures = json.loads(out.read_text(encoding='utf-8')) if out.exists() else []
     if code and not failures:
         raise RuntimeError(f'check-reading-data salió con {code} sin fallos de contrato (error de carga de los tests)')
     return failures
+
+
+def code_contract_failures(only=None):
+    """Pasada amplia: tests de código que leen el catálogo real (check-reading-data.py --amplia). Con `only`, solo
+    esos ids (lo que falló en la vuelta anterior)."""
+    return data_contract_failures(*(['--solo', ','.join(only)] if only else ['--amplia']))
+
+
+RESERVA_PUBLICAR = 75 * 60  # lo que necesitan la PR, su CI y la publicación tras abrirla
+
+
+def paginas_nuevas():
+    """Páginas generadas que HEAD no tiene (las de las altas de esta noche y sus derivadas: autores, sellos,
+    continuaciones), estén sin seguimiento o registradas con `git add -N`."""
+    dirs = list(materializar.RUTAS_NUEVAS)
+    sueltas = subprocess.run(['git', 'ls-files', '-z', '--others', '--exclude-standard', '--', *dirs], cwd=ROOT,
+                             capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
+    altas = subprocess.run(['git', 'diff', '--name-only', '-z', '--diff-filter=A', 'HEAD', '--', *dirs], cwd=ROOT,
+                           capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
+    return sorted({r for r in sueltas + altas if r.endswith('.html')})
+
+
+class PaginasDeSonda:
+    """Páginas coherentes con el catálogo de cada sonda (Codex P1 en #1634). Un contrato que lee las páginas
+    generadas (p. ej. el Open Graph de recomendaciones/libros/*/index.html) seguiría fallando aunque la sonda
+    retire el libro del catálogo, porque su página seguiría en disco: la bisección no hallaría a nadie y la carga
+    entera caería. En modo páginas, cada sonda aparta las páginas nuevas (las guarda la primera vez y descarta las
+    de sondas anteriores) y reconstruye con el catálogo de la sonda; `restaurar` las devuelve tal cual y reconstruye
+    con el catálogo completo, sin dejar en el índice rutas de sonda que ya no existen."""
+
+    def __init__(self, reconstruir):
+        self.reconstruir = reconstruir
+        self.guarda = None
+        self.originales = set()
+        self.indice = None
+        self.indice_original = None
+
+    def preparar(self):
+        if self.guarda is None:
+            self.guarda = Path(tempfile.mkdtemp(prefix='sonda-paginas-'))
+            self.originales = set(paginas_nuevas())
+            # El índice tal cual (altas con `git add -N` o preparadas): `restaurar` lo devuelve byte a byte.
+            ruta = subprocess.run(['git', 'rev-parse', '--git-path', 'index'], cwd=ROOT, capture_output=True,
+                                  text=True, check=True, encoding='utf-8').stdout.strip()
+            self.indice = Path(ruta) if Path(ruta).is_absolute() else ROOT / ruta
+            self.indice_original = self.indice.read_bytes() if self.indice.exists() else None
+        quitadas = []
+        for rel in paginas_nuevas():
+            src, dst = ROOT / rel, self.guarda / rel
+            if rel in self.originales and not dst.exists() and src.exists():
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.move(str(src), str(dst))
+            else:
+                src.unlink(missing_ok=True)
+            quitadas.append(rel)
+        # Fuera también del índice (Codex P1 en #1634): build-site-shell lee cada HTML de `git ls-files` sin mirar
+        # si existe, y una página retirada pero registrada tumbaba la reconstrucción con FileNotFoundError.
+        if quitadas:
+            subprocess.run(['git', 'update-index', '-z', '--force-remove', '--stdin'], cwd=ROOT, check=True,
+                           input=''.join(r + '\0' for r in quitadas).encode('utf-8'), capture_output=True)
+        self.reconstruir()
+
+    def restaurar(self):
+        if self.guarda is None:
+            return
+        for rel in paginas_nuevas():
+            if rel not in self.originales:
+                (ROOT / rel).unlink(missing_ok=True)
+        for src in self.guarda.rglob('*'):
+            if src.is_file():
+                dst = ROOT / src.relative_to(self.guarda)
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.move(str(src), str(dst))
+        shutil.rmtree(self.guarda, ignore_errors=True)
+        self.guarda = None
+        if self.indice_original is not None:
+            self.indice.write_bytes(self.indice_original)
+        self.reconstruir()
+
+
+def bisect_unattributed(unattributed, reconstruir=None):
+    """{id: motivo} de los libros de esta carga sin los que pasan los contratos que fallan sin nombrar ninguno
+    (scripts/biseccion_carga.py); {} si ni retirándolos todos pasan o no queda plazo. Cada sonda reescribe el
+    catálogo y repite esos contratos; si ni retirando todos los candidatos del catálogo pasan, el contrato lee las
+    páginas generadas y la búsqueda se repite reconstruyéndolas en cada sonda (PaginasDeSonda). Catálogo y páginas
+    vuelven siempre a como estaban."""
+    bis = biseccion_carga
+    ids = bis.ids_solo(unattributed)
+    path = ROOT / reading_quarantine.CATALOGUE
+    original = path.read_bytes()
+    data = json.loads(original)
+    published = reading_quarantine.committed(ROOT)
+    cands = bis.candidatos(data, published)
+    hasta = os.environ.get('PUBLICAR_HASTA', '').strip()
+    hasta = int(hasta) - RESERVA_PUBLICAR if hasta.isdigit() else None
+    sondas = []
+    paginas = PaginasDeSonda(reconstruir or (lambda: materializar.construir(ROOT)))
+    modo = {'paginas': False}
+
+    def falla(quitar):
+        if hasta is not None and time.time() >= hasta:
+            raise bis.SinTiempo(f'bisección sin terminar tras {len(sondas)} sondas')
+        sondas.append(len(quitar))
+        write_changed(path, bis.retirar(data, published, quitar))
+        try:
+            if modo['paginas']:
+                paginas.preparar()
+            got = data_contract_failures('--solo', ','.join(ids))
+        except subprocess.CalledProcessError as exc:  # un builder falló con el catálogo de la sonda
+            raise bis.SinResolver(f'bisección abandonada: no se pudieron reconstruir las páginas ({exc})') from exc
+        except RuntimeError as exc:  # la puerta no cargó: ni pasa ni falla
+            raise bis.SinResolver(f'bisección abandonada: la sonda no se pudo evaluar ({exc})') from exc
+        finally:
+            path.write_bytes(original)
+        colgados = bis.sin_terminar(got)
+        if colgados:
+            raise bis.SinResolver(f'bisección abandonada: sonda sin terminar en {", ".join(colgados)[:200]}')
+        if bis.no_cargo(got):
+            raise bis.SinResolver(f'bisección abandonada: módulo sin cargar en {", ".join(bis.no_cargo(got))[:200]}')
+        return bool(got)
+    print(f'Bisección: {len(cands)} libros de la carga contra {len(ids)} contratos sin libro', flush=True)
+    try:
+        found = bis.culpables(cands, falla, hasta=hasta, reloj=time.time)
+        if found is None and cands and falla(cands):
+            # Ni sin ningún alta pasa con solo el catálogo: si el contrato lee páginas, con ellas reconstruidas sí.
+            modo['paginas'] = True
+            print('Bisección: el contrato lee las páginas generadas; se reconstruyen en cada sonda', flush=True)
+            found = bis.culpables(cands, falla, hasta=hasta, reloj=time.time)
+    except (bis.SinTiempo, bis.SinResolver) as exc:
+        print(f'::warning::{exc}', flush=True)
+        found = None
+    finally:
+        path.write_bytes(original)
+        try:
+            paginas.restaurar()
+        except (OSError, subprocess.CalledProcessError) as exc:
+            # Sin las páginas como estaban no se sigue (nunca se publica con las de una sonda); no es determinista: se reintenta.
+            raise RuntimeError(f'no se pudieron restaurar las páginas tras la bisección: {exc}') from exc
+    print(f'Bisección: {len(sondas)} sondas; culpables: {found or "ninguno"}', flush=True)
+    why = '; '.join(ids)[:200]
+    return {i: f'contrato sin libro {why}: falla con este libro y pasa sin él (bisección)' for i in found or ()}
 
 
 def entradas(quarantined, ids):
@@ -1070,6 +1212,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     def registrar(_root):
         git_estado.preparar(ROOT, [*staged, 'assets/pinterest/feeds'])
     flagged = {}
+    wide = None  # pasada amplia: None = entera; lista = repetir esos ids; [] = ya pasó
     # Sin tope de rondas: cada vuelta o pasa, o para (no nombra libros nuevos ni la cuarentena hace nada con los ya
     # nombrados), o avanza; con 1000 altas por tanda caben más de 3 tandas de problemas encadenados, y el catálogo
     # es finito. Un libro repetido no es automáticamente «la regla rota»: 16/11, isbn-9791388205675 volvía a
@@ -1086,10 +1229,32 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
         materializar.comprobar(ROOT, assets=False)
         # Solo los contratos de datos: el código ya lo probó la batería completa del Required merge gate en main.
         failures = data_contract_failures()
+        stage = 'datos'
+        if not failures and wide != []:
+            # Con los datos en verde, una vez los tests de código que leen el catálogo real (28/11: usaban el primer
+            # libro como ejemplo y la PR salía roja sin nombrar ninguno). Luego solo lo que falló.
+            targeted = bool(wide)
+            failures, stage = code_contract_failures(wide), 'código'
+            wide = biseccion_carga.ids_solo(failures)
+            if not failures and targeted:
+                # Lo que falló ya pasa, pero apartar libros cambia el catálogo (otro «primer libro»): la pasada amplia
+                # entera se repite antes de dar el lote por bueno (CodeRabbit en #1634).
+                failures = code_contract_failures(None)
+                wide = biseccion_carga.ids_solo(failures)
         vuelta = time.monotonic() - inicio
         if not failures:
             break
         named, unattributed = reading_quarantine.split_flagged(failures, read_json(ROOT / reading_quarantine.CATALOGUE))
+        if not named:
+            # Sin libro nombrado: se busca por bisección entre los libros de esta noche el que lo provoca.
+            named = bisect_unattributed(unattributed)
+            unattributed = [] if named else unattributed
+        if not named and stage == 'código':
+            # Ni sin los libros de esta noche pasa: es código de main, no un dato. No se pierde el lote por ello; la
+            # QA de la PR decide con la batería completa (antes de esta pasada era igual).
+            print('::warning::Tests de código que fallan también sin los libros de la carga: '
+                  + '; '.join(f['test'] for f in unattributed)[:600], flush=True)
+            break
         if not named:
             raise ReglaRota('regla: contratos sin libro', 'check-reading-data falló en contratos que no nombran ningún libro: '
                                + '; '.join(f['test'] for f in unattributed)[:600])

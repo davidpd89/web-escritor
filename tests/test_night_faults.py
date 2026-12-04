@@ -63,6 +63,7 @@ class RunnerMuertoTrasElCheckpoint(unittest.TestCase):
             p(refresh.materializar, 'construir', paso('construir'))
             p(refresh.materializar, 'comprobar', paso('comprobar'))
             p(refresh, 'data_contract_failures', paso('contratos', []))
+            p(refresh, 'code_contract_failures', lambda *a: [])
             p(refresh, 'quarantine_alert', lambda *a: None)
             p(refresh, 'quarantine_alert_note', lambda: '')
             p(refresh, 'quarantine_summary', lambda *a: '')
@@ -127,6 +128,7 @@ class ErrorDeRedSuelto(unittest.TestCase):
                 fallos[orden] -= 1
                 raise subprocess.CalledProcessError(128, cmd, b'', b'fatal: The requested URL returned error: 502')
             return real(cmd, *a, **kw)
+
         from test_reading_branch_retry import Repo
         with tempfile.TemporaryDirectory() as tmp:
             repo = Repo(tmp)
