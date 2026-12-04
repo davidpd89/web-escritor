@@ -344,8 +344,10 @@ def build(root: Path, out_dir: Path, src_dir: Path) -> int:
 
 def check(root: Path, out_dir: Path) -> int:
     if not out_dir.exists():
-        print(f"FAIL: {out_dir} does not exist -- run `python scripts/build-pagefind-index.py` first.", file=sys.stderr)
-        return 1
+        # pagefind/ no se versiona (.gitignore): lo construyen el deploy y la acción materializar. Sin índice en disco
+        # no hay nada obsoleto que vigilar (si está en disco, se comprueba igual que antes).
+        print(f"SKIP: {out_dir} no se versiona y no está construido; lo construye el deploy.")
+        return 0
     required = ["pagefind.js", MANIFEST_NAME]
     missing = [name for name in required if not (out_dir / name).exists()]
     if missing:

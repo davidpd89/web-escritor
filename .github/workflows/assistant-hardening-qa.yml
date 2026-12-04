@@ -105,6 +105,8 @@ jobs:
         run: bash scripts/ci/playwright-install-deps.sh deps chromium
       - name: Materializar generados
         uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
 

@@ -75,6 +75,15 @@ def preparar(cwd, paths, env=None):
         dirs.update('/'.join(parts[:i]) for i in range(1, len(parts)))
     # lexists: un enlace simbólico colgante existe para git aunque su destino no (Codex, #1315).
     keep = [p for p in paths if os.path.lexists(Path(cwd) / p) or p.rstrip('/') in known or p.rstrip('/') in dirs]
+    # Una ruta ignorada y sin seguimiento (pagefind/ desde que no se versiona) hace fallar `git add` aunque exista:
+    # no hay nada que preparar, se omite. Lo seguido nunca sale de check-ignore.
+    if keep:
+        ign = subprocess.run(['git', 'check-ignore', '-z', '--stdin'], cwd=cwd, capture_output=True, env=env,
+                             input='\0'.join(p.rstrip('/') for p in keep).encode('utf-8', 'surrogateescape'))
+        if ign.returncode not in (0, 1):
+            raise subprocess.CalledProcessError(ign.returncode, ign.args, ign.stdout, ign.stderr)
+        ignoradas = set(filter(None, ign.stdout.decode('utf-8', 'surrogateescape').split('\0')))
+        keep = [p for p in keep if p.rstrip('/') not in ignoradas or p.rstrip('/') in known or p.rstrip('/') in dirs]
     comprobar_tamano(cwd, keep)
     if keep:
         subprocess.run(['git', 'add', '-A', '--pathspec-from-file=-', '--pathspec-file-nul'], cwd=cwd, check=True,

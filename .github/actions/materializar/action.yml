@@ -4,6 +4,13 @@ description: >
   fuentes no cambiaron; si cambiaron, lo construye con scripts/materializar_generados.py y lo guarda. Mientras lo
   generado siga versionado, un acierto restaura lo mismo que ya trae el checkout; tras el corte (fase 5 de
   docs/arquitectura-catalogo) es lo único que lo produce.
+inputs:
+  pagefind:
+    description: >
+      'true' para dejar también pagefind/ (ya no se versiona): caché propia por el HTML versionado + el builder +
+      el lockfile; si falla, npm ci y build-pagefind-index.py (~1 min con 18 000 páginas).
+    required: false
+    default: 'false'
 outputs:
   cache-hit:
     description: true si vino de la caché
@@ -43,3 +50,21 @@ runs:
           pagefind
           data/content-registry.json
         key: ${{ steps.restore.outputs.cache-primary-key }}
+    # Pagefind fuera de git (primer paso del corte): el índice depende del HTML versionado, no del código, así que
+    # una PR que no cambia HTML acierta con la caché que deja main (main-contratos.yml).
+    - id: pagefind-restore
+      if: inputs.pagefind == 'true'
+      uses: actions/cache/restore@v5
+      with:
+        path: pagefind
+        key: pagefind-v1-${{ hashFiles('**/*.html', 'data/content-registry.json', 'scripts/build-pagefind-index.py', 'package-lock.json') }}
+    - if: inputs.pagefind == 'true' && steps.pagefind-restore.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        [ -x node_modules/.bin/pagefind ] || npm ci --ignore-scripts --no-audit --no-fund
+        python3 scripts/build-pagefind-index.py
+    - if: inputs.pagefind == 'true' && steps.pagefind-restore.outputs.cache-hit != 'true'
+      uses: actions/cache/save@v5
+      with:
+        path: pagefind
+        key: ${{ steps.pagefind-restore.outputs.cache-primary-key }}

@@ -88,6 +88,9 @@ jobs:
         run: python scripts/build-public-dist.py --check-assetsignore
       - name: Materializar generados
         uses: ./.github/actions/materializar
+        with:
+          # --check-contents exige pagefind-ui.js y el --check del índice compara pagefind/ (ya no versionado).
+          pagefind: ${{ matrix.grupo == 'general' }}
 
       - name: Check public dist excludes internal-only content
         if: matrix.grupo == 'general'

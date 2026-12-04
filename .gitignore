@@ -62,9 +62,8 @@ dist/
 lh.html
 
 # Ephemeral copy scripts/build-pagefind-index.py feeds to the pagefind CLI --
-# deleted again as soon as the build finishes. pagefind/ itself (the actual
-# search index) IS committed: `import('/pagefind/pagefind.js')` needs to
-# resolve on a repo that ships as static files with no build step.
+# deleted again as soon as the build finishes. pagefind/ itself is ignored too
+# (see /pagefind/ below): deploy and CI build it with their own cache.
 .pagefind-src/
 .pagefind.staging-*/
 .pagefind.backup-*/
@@ -82,3 +81,7 @@ qa-artifacts/
 
 # Config local del bot de comunidad (copia de wrangler.community-bot.example.jsonc)
 /wrangler.community-bot.jsonc
+
+# Fase 5, primer paso: el índice de Pagefind no se versiona. Lo construyen el deploy (construir-como-despliegue) y la
+# acción .github/actions/materializar con `pagefind: 'true'` (con su propia caché) en los jobs que lo leen.
+/pagefind/

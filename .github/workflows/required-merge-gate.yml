@@ -85,6 +85,13 @@ jobs:
           # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
           python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
 
+      # Antes de los contratos: tres leen pagefind/ del disco (presupuesto por página, sumideros del bundle,
+      # corrupción). Mientras el resto siga versionado solo construye Pagefind (caché propia).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
       - name: Run universal Python contracts
         shell: bash
         run: bash scripts/run-python-contracts.sh guion
@@ -122,6 +129,13 @@ jobs:
         run: |
           # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
           python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
+
+      # Antes de los contratos: tres leen pagefind/ del disco (presupuesto por página, sumideros del bundle,
+      # corrupción). Mientras el resto siga versionado solo construye Pagefind (caché propia).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
 
       - name: Run underscore-named Python contracts
         shell: bash
@@ -193,6 +207,13 @@ jobs:
           # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
           python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
 
+      # Contratos Node (test-seo-discoverability-smoke) y test-staging-publication-gate construyen el dist real, que
+      # exige pagefind/pagefind-ui.js: Pagefind ya no se versiona.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
       - name: Verify third-party integration governance
         run: python scripts/check-third-party-integrations.py --check
 
@@ -249,8 +270,11 @@ jobs:
       - name: Verify generated staging publication policy
         run: python scripts/build-public-dist.py --check-assetsignore
 
+      # El artefacto exige pagefind-ui.js: Pagefind ya no se versiona.
       - name: Materializar generados
         uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
 
       - name: Build final public artifact
         run: python scripts/build-public-dist.py --out .preview-dist

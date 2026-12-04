@@ -94,6 +94,23 @@ class RutasTest(unittest.TestCase):
             self.assertEqual(sorted(staged.splitlines()),
                              ['A	rec/nuevo/index.html', 'D	rec/otro/index.html', 'D	rec/viejo/index.html'])
 
+    def test_preparar_omite_lo_ignorado_sin_seguimiento(self):
+        """pagefind/ fuera de git (#1778): merge-main lo sigue pasando; `git add pagefind` fallaba por ignorado."""
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            git(repo, 'init', '-q')
+            git(repo, 'config', 'user.email', 'qa@example.invalid'); git(repo, 'config', 'user.name', 'qa')
+            (repo / '.gitignore').write_text('/pagefind/\n/seguido.txt\n', encoding='utf-8')
+            (repo / 'seguido.txt').write_text('a', encoding='utf-8')
+            git(repo, 'add', '-f', 'seguido.txt', '.gitignore'); git(repo, 'commit', '-qm', 'base')
+            (repo / 'pagefind').mkdir(); (repo / 'pagefind/pagefind.js').write_text('//', encoding='utf-8')
+            (repo / 'seguido.txt').write_text('b', encoding='utf-8')
+            (repo / 'nuevo.html').write_text('x', encoding='utf-8')
+            self.assertEqual(git_estado.preparar(repo, ['pagefind', 'seguido.txt', 'nuevo.html']),
+                             ['seguido.txt', 'nuevo.html'])
+            preparadas = subprocess.check_output(['git', 'diff', '--cached', '--name-only'], cwd=repo, text=True)
+            self.assertEqual(sorted(preparadas.split()), ['nuevo.html', 'seguido.txt'])
+
     def test_preparar_incluye_un_enlace_simbolico_colgante(self):
         """Codex en #1315: `exists()` sigue el enlace; uno colgante se omitía sin prepararse."""
         with tempfile.TemporaryDirectory() as tmp:
