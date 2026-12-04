@@ -1560,25 +1560,43 @@ def catalogue_pager(number, pages, base='/recomendaciones/'):
             + f'<span class="catalogue-pagination__position">Página {number} de {pages}</span>' + jump + '</nav>')
 
 
-def render_hub(data, books, template, page_number=1):
-    anchor = data_anchor(books) or None
-    cards = []
-    groups = {}
+def hub_context(data, books):
+    """Lo que no depende de la página: orden, ancla, versión y grupos de todo el catálogo.
+
+    Se calculaba en cada página y con 181 páginas el coste era cuadrático (03/12: 27 min en la puerta).
+    render_hub_pages lo calcula una vez para todas.
+    """
     books = sorted(books, key=lambda b: (b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial') or str(b.get('anio_publicacion', '')), b['titulo'].casefold()), reverse=True)
     # Los próximos lanzamientos van detrás: así el HTML ya coincide con la vista por defecto («Ya publicados»)
     # y el primer filtrado del JS no mueve la página (CLS); sin JS siguen todas las fichas.
     anchor = data_anchor(books)
     books.sort(key=lambda b: b.get('fecha_publicacion', '') > anchor)
-    page_count = max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE))
+    index = category_index(data)
+    groups = {}
+    for book in books:
+        group = book_group(categories(data, book, index))
+        groups[group] = groups.get(group, 0) + 1
+    return {'books': books, 'anchor': anchor, 'index': index, 'groups': groups,
+            'page_count': max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)),
+            'version': hashlib.sha256(json.dumps(books, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16],
+            'modified': max((b['fecha_actualizacion'] for b in books), default='2026-10-20')}
+
+
+def render_hub_pages(data, books, template):
+    """Todas las páginas del catálogo, de la 1 a la última, con el contexto común calculado una sola vez."""
+    ctx = hub_context(data, books)
+    return [render_hub(data, books, template, n, ctx) for n in range(1, ctx['page_count'] + 1)]
+
+
+def render_hub(data, books, template, page_number=1, ctx=None):
+    ctx = ctx or hub_context(data, books)
+    cards = []
+    books, anchor, index, groups = ctx['books'], ctx['anchor'], ctx['index'], ctx['groups']
+    page_count, version = ctx['page_count'], ctx['version']
     require(type(page_number) is int and 1 <= page_number <= page_count, 'Página de catálogo fuera de rango')
     offset = (page_number - 1) * CATALOGUE_PAGE_SIZE
     visible_books = books[offset:offset + CATALOGUE_PAGE_SIZE]
     canonical = SITE + catalogue_page_url(page_number)
-    version = hashlib.sha256(json.dumps(books, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
-    index = category_index(data)
-    for book in books:
-        group = book_group(categories(data, book, index))
-        groups[group] = groups.get(group, 0) + 1
     for i,b in enumerate(visible_books):
         cats = categories(data,b,index)
         group = book_group(cats)
@@ -1605,9 +1623,10 @@ def render_hub(data, books, template, page_number=1):
     show = '<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos">Todos</option></select></label>'
     upcoming = ('<div class="catalogue-shortcuts"><a class="catalogue-upcoming-link" href="#estado=proximos" data-catalogue-upcoming>Ver los próximos lanzamientos →</a>'
                 + community_cta() + '</div>')
-    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor)).replace('<form class=', '<form id="catalogue-search-form" class=',1)
+    # Los filtros solo van en la página 1: facet_counts recorre todo el catálogo y no se calcula para las demás.
+    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor)).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if page_number > 1:
-        filters = show = sort = upcoming = ''
+        show = sort = upcoming = ''
     static_count = f'Mostrando {offset + 1}–{offset + len(visible_books)} de {len(books)} libros' if books else '0 libros'
     catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>El catálogo</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + upcoming + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if books else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div><noscript><p>Puedes consultar todas las fichas recorriendo las páginas del catálogo. Los filtros requieren JavaScript.</p></noscript></div></div></section>'
     if page_number > 1:
@@ -1617,7 +1636,7 @@ def render_hub(data, books, template, page_number=1):
     if page_number == 1:
         page = page.replace('<link rel="stylesheet" href="/assets/reading-catalogue.css?v=37">', '<link rel="stylesheet" href="/assets/reading-catalogue.css?v=37"><link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=2">', 1)
     page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-version="{version}" data-family=')
-    modified=max((b['fecha_actualizacion'] for b in books),default='2026-10-20')
+    modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
     if books:
         schema={'@context':'https://schema.org','@type':'ItemList','@id':canonical+'#catalogo','name':'Libros recomendados','numberOfItems':len(visible_books),'itemListElement':[{'@type':'ListItem','position':i+1,'item':{'@type':'Book','@id':SITE+url(b)+'#book','name':b['titulo'],'url':SITE+url(b),'image':SITE+b['portada_local']}} for i,b in enumerate(visible_books)]}
@@ -1744,7 +1763,7 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
     inside=book['id'] in pool['cats']  # el propio libro no cuenta en el total ni en la rareza de sus categorías
     total=len(pool['books'])-inside+1
     df={c:1+pool['counts'].get(c,0)-(inside and c in own) for c in wanted}
-    public,age=audience(own),min_age(book)
+    own_public,age=audience(own),min_age(book)
     authors=set(book['autores'])
     weight={c:math.log(total/df[c]) for c in wanted}  # mismo valor y mismo orden de suma que antes
     # Puntuación acumulada por categoría en orden fijo: cada candidato suma sus categorías compartidas en el mismo
@@ -1769,7 +1788,7 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         same_author=not authors.isdisjoint(candidate['autores'])
         if not same_author:
             other,other_age=publics[candidate['id']],ages[candidate['id']]
-            if (public and other and public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
+            if (own_public and other and own_public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
                 continue
         # Clave de orden ya montada: (autor propio primero, más puntuación, título, id), como la key de antes.
         ranked.append((-same_author,-round(score.get(n,0),9),ties[n],n))
@@ -1938,7 +1957,7 @@ def group_editions(selected):
     return sorted(out, key=lambda pair: first[id(pair[0])])
 
 
-_SIMILAR_MODEL = {}
+_SIMILAR_MODEL: dict = {}
 
 
 def similar_model(data, books):
@@ -2591,9 +2610,10 @@ def render_outputs(root, data):
     index_categories(data)
     authors = author_records(root)
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
-    outputs = {'recomendaciones/index.html': render_hub(data, books, template)}
-    for number in range(2, max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)) + 1):
-        outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = render_hub(data, books, template, number)
+    hubs = render_hub_pages(data, books, template)
+    outputs = {'recomendaciones/index.html': hubs[0]}
+    for number, page in enumerate(hubs[1:], start=2):
+        outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     for b in books:
         outputs[url(b).lstrip('/') + 'index.html'] = render_book(data, b, template)
     active_authors = [a for a in authors if any(a['nombre'] in b['autores'] for b in books)]

@@ -54,33 +54,47 @@ class PorJob(unittest.TestCase):
 
 
 
-class RunsPorDia(unittest.TestCase):
-    def test_one_query_per_day_and_no_duplicates(self):
+class RunsSinFiltros(unittest.TestCase):
+    """02/12: más de 1.000 runs en un día. El tope de la API solo existe con filtros (created, branch...): se pagina
+    el listado sin filtros, de más reciente a más antiguo, y se corta al pasar `desde`."""
+
+    def api_falsa(self, total, inicio=dt.datetime(2026, 12, 3, 23, 59, tzinfo=dt.timezone.utc), paso_min=1):
         pedidas = []
 
         def api(ruta):
             pedidas.append(ruta)
-            return {'workflow_runs': [{'id': 7}, {'id': len(pedidas) * 100}]}
-        runs = ca.runs_desde(dt.datetime(2026, 11, 30, 15, tzinfo=dt.timezone.utc), api=api, hoy=dt.date(2026, 12, 2))
-        self.assertEqual([r.split('created=')[1].split('&')[0] for r in pedidas], 
-                         [f'{d}T00:00:00Z..{d}T23:59:59Z' for d in ('2026-11-30', '2026-12-01', '2026-12-02')])
-        self.assertEqual(sorted(r['id'] for r in runs), [7, 100, 200, 300])
+            pagina = int(ruta.split('&page=')[1].split('&')[0])
+            ids = range((pagina - 1) * 100, min(pagina * 100, total))
+            return {'workflow_runs': [{'id': i, 'created_at': (inicio - dt.timedelta(minutes=i * paso_min))
+                                       .strftime('%Y-%m-%dT%H:%M:%SZ')} for i in ids]}
+        return api, pedidas
 
-    def test_a_day_over_the_search_cap_is_split_in_halves(self):
-        # 02/12: más de 1.000 runs en un día; el día entero salía Truncada y no había medida.
-        pedidas = []
+    def test_mas_de_mil_runs_en_un_dia_no_se_truncan(self):
+        api, pedidas = self.api_falsa(5000, paso_min=0.5)  # 2.880 runs en 24 h
+        runs = ca.runs_desde(dt.datetime(2026, 12, 3, tzinfo=dt.timezone.utc), api=api)
+        self.assertEqual(len(runs), 2879)
+        self.assertTrue(all('created=' not in r and 'branch=' not in r for r in pedidas))
+        self.assertEqual(len(pedidas), 29)  # corta en la página que ya llega a antes de `desde`
 
+    def test_corta_en_desde_y_acepta_una_fecha(self):
+        api, pedidas = self.api_falsa(10_000, paso_min=60)
+        runs = ca.runs_desde(dt.date(2026, 12, 3), api=api)
+        self.assertEqual([r['id'] for r in runs], list(range(24)))
+        self.assertEqual(len(pedidas), 1)
+
+    def test_repetidos_por_desplazamiento_se_quitan(self):
         def api(ruta):
-            rango = ruta.split('created=')[1].split('&')[0]
-            pagina = int(ruta.split('page=')[1].split('&')[0]) if 'page=' in ruta else 1
-            pedidas.append(rango)
-            if rango.startswith('2026-12-02T00:00:00Z..2026-12-02T23'):  # el día entero: siempre página llena
-                return {'workflow_runs': [{'id': pagina * 1000 + i} for i in range(100)]}
-            return {'workflow_runs': [{'id': hash(rango) % 10_000_000}]}
-        runs = ca.runs_desde(dt.date(2026, 12, 2), api=api, hoy=dt.date(2026, 12, 2))
-        self.assertEqual(len(runs), 2)
-        self.assertIn('2026-12-02T00:00:00Z..2026-12-02T11:59:59Z', pedidas)
-        self.assertIn('2026-12-02T12:00:00Z..2026-12-02T23:59:59Z', pedidas)
+            pagina = int(ruta.split('&page=')[1].split('&')[0])
+            base = (pagina - 1) * 100 - (pagina - 1)  # cada página repite el último de la anterior
+            return {'workflow_runs': [{'id': i, 'created_at': '2026-12-03T10:00:00Z'} for i in range(base, base + 100)]
+                    if pagina < 3 else []}
+        runs = ca.runs_desde(dt.date(2026, 12, 3), api=api)
+        self.assertEqual(len(runs), len({r['id'] for r in runs}))
+
+    def test_sin_fin_avisa_en_vez_de_cortar_en_silencio(self):
+        api = lambda ruta: {'workflow_runs': [{'id': ruta, 'created_at': '2026-12-03T10:00:00Z'}] * 100}  # noqa: E731
+        with self.assertRaises(ca.gh_listas.Truncada):
+            ca.runs_desde(dt.date(2026, 12, 3), api=api, max_paginas=3)
 
 
 if __name__ == '__main__':

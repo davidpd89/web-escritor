@@ -43,34 +43,28 @@ def minutos(a, b):
     return (b - a).total_seconds() / 60
 
 
-def _franja(api, ini, fin, minima=dt.timedelta(minutes=10)):
-    """Runs creados en [ini, fin]. Si pasan de 1.000 (el tope de la búsqueda) parte la franja en dos (03/12: el 02/12
-    tuvo más de 1.000 runs y el día entero salía Truncada)."""
-    rango = f'{ini:%Y-%m-%dT%H:%M:%S}Z..{fin:%Y-%m-%dT%H:%M:%S}Z'
-    try:
-        return gh_listas.rest_todas(api, f'repos/{REPO}/actions/runs?created={rango}', 'workflow_runs',
-                                    max_paginas=10)  # 10 x 100 = tope de la búsqueda: más es Truncada, no media franja
-    except gh_listas.Truncada:
-        if fin - ini <= minima:
-            raise
-        medio = ini + (fin - ini) / 2
-        medio = medio.replace(microsecond=0)
-        return _franja(api, ini, medio, minima) + _franja(api, medio + dt.timedelta(seconds=1), fin, minima)
+def runs_desde(desde, api=_gh, max_paginas=2000):
+    """Runs creados desde `desde`, paginando el listado SIN filtros (de más reciente a más antiguo) hasta pasar `desde`.
 
-
-def runs_desde(desde, api=_gh, hoy=None):
-    """Runs creados desde `desde`, un día por consulta (partido si hace falta): la búsqueda de la API corta en 1.000
-    resultados y un `created>=` de una semana (~3.000 runs) salía truncado sin avisar. Sin repetidos por id."""
-    hoy = hoy or dt.datetime.now(dt.timezone.utc).date()
-    dia, vistos, salida = desde.date() if isinstance(desde, dt.datetime) else desde, set(), []
-    while dia <= hoy:
-        ini = dt.datetime.combine(dia, dt.time())
-        for r in _franja(api, ini, ini + dt.timedelta(days=1, seconds=-1)):
-            if r.get('id') not in vistos:
+    El tope de 1.000 resultados de la API solo aplica con actor/branch/created/event/head_sha/status (docs de
+    «List workflow runs for a repository»); el 02/12 hubo más de 1.000 runs en un día y partir `created` por franjas
+    era un parche. Sin filtros no hay tope: se corta en la primera página que ya llega a antes de `desde`. Los runs nuevos
+    desplazan la paginación mientras se lee, así que se quitan repetidos por id."""
+    if not isinstance(desde, dt.datetime):
+        desde = dt.datetime.combine(desde, dt.time(), dt.timezone.utc)
+    if desde.tzinfo is None:
+        desde = desde.replace(tzinfo=dt.timezone.utc)
+    vistos, salida = set(), []
+    for pagina in range(1, max_paginas + 1):
+        items = api(f'repos/{REPO}/actions/runs?per_page={gh_listas.POR_PAGINA}&page={pagina}')['workflow_runs']
+        for r in items:
+            if r.get('id') not in vistos and (_fecha(r.get('created_at')) or desde) >= desde:
                 vistos.add(r.get('id'))
                 salida.append(r)
-        dia += dt.timedelta(days=1)
-    return salida
+        fechas = [_fecha(r.get('created_at')) for r in items if r.get('created_at')]
+        if len(items) < gh_listas.POR_PAGINA or (fechas and min(fechas) < desde):
+            return salida
+    raise gh_listas.Truncada(f'runs desde {desde:%Y-%m-%d}: más de {max_paginas} páginas')
 
 
 def jobs_de(run_id, api=_gh):

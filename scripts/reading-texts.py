@@ -31,6 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos ta
 import git_estado
 import materializar_generados as materializar
 import gh_listas
+import push_rama
 import reading_taxonomy
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -217,9 +218,14 @@ def affine_index(data):
             by_cat.setdefault(c, []).append(i)
         for a in set(x['autores']):
             by_author.setdefault(a, []).append(i)
-    result = (rows, counts, by_cat, by_author, position)
+    # Firma de todo lo que decide los afines: si el lote siguiente trae el mismo catálogo (lo normal en el bucle,
+    # que llama a pending() en cada lote), los afines ya calculados valen y no se repiten los 17.290 (~4 min por lote).
+    signature = (tuple((x['id'], frozenset(cats), age, public, authors, folded) for x, cats, age, public, authors, folded in rows),
+                 tuple((c['id'], c['nombre'], c['tipo']) for c in data['categorias']))
+    memo = AFFINE_INDEX[3] if AFFINE_INDEX is not None and AFFINE_INDEX[2] == signature else {}
+    result = (rows, counts, by_cat, by_author, position, memo)
     if key is not None and key[0] is data:
-        AFFINE_INDEX = (key, result)
+        AFFINE_INDEX = (key, result, signature, memo)
     return result
 
 
@@ -234,7 +240,15 @@ def affine_books(data, b, cat_ids):
     """
     names = {c['id']: c['nombre'] for c in data['categorias'] if c['tipo'] in ('genero', 'tematica')}
     wanted = cat_ids & set(names)
-    index, counts, by_cat, by_author, position = affine_index(data)
+    index, counts, by_cat, by_author, position, memo = affine_index(data)
+    # Se guardan posiciones, no libros: con un catálogo igual pero recargado, el afín es el dict actual (su sinopsis).
+    memo_key = (b['id'], frozenset(cat_ids), frozenset(b['autores']), b.get('edad_recomendada'), MIN_AFFINITY, AFFINES)
+    if memo_key not in memo:
+        memo[memo_key] = _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids)
+    return [(index[i][0], list(labels)) for i, labels in memo[memo_key]]
+
+
+def _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids):
     own = index[position[b['id']]][1] if b['id'] in position else set()
     df = {c: counts.get(c, 0) - (c in own) + 1 for c in wanted}
     total = len(index) - (b['id'] in position) + 1
@@ -262,7 +276,7 @@ def affine_books(data, b, cat_ids):
             weak.append(row)
     # nsmallest equivale a sorted(...)[:n] y no ordena todo el catálogo por libro; los nombres, solo de los elegidos.
     best = heapq.nsmallest(AFFINES, rows or weak, key=lambda r: r[:3])
-    return [(index[i][0], sorted(names[c] for c in shared) or ['autor']) for _, _, _, i, shared in best]
+    return [(i, tuple(sorted(names[c] for c in shared) or ['autor'])) for _, _, _, i, shared in best]
 
 
 GENEROS = tuple(name for _id, name in reading_taxonomy.asked_genres()) + ('Otro',)  # los activos del catálogo
@@ -303,13 +317,15 @@ def source_hash(p):
     return hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
 
 
-def pending(data, out=OUT, state=None):
+def pending(data, out=OUT, state=None, only=None):
     state = {} if state is None else state
     # Cada payload busca afines entre todo el catálogo: sin el índice, categories() recorre todas las relaciones
     # por libro y afín, y el coste crece con el cubo del catálogo (con 1.800 libros, horas).
     catalogue.index_categories(data)
     rows = []
     for b in published(data):
+        if only is not None and b['id'] not in only:  # solo esos libros: el resto del catálogo cuenta para los afines
+            continue
         p = payload(data, b)
         if not p['modulos_permitidos']:
             continue
@@ -924,7 +940,7 @@ def _publish_once(out, publisher):
     git('switch', '-q', '-c', branch, cwd=tree)
     git_add(paths, cwd=tree)
     git('commit', '-q', '-m', title, cwd=tree)
-    git('push', '-q', 'origin', 'HEAD:refs/heads/' + branch, cwd=tree)
+    push_rama.empujar(branch, cwd=tree)  # aguanta que main cambie un workflow tras el checkout
     body = tree.parent / 'pr-body.md'
     body.write_text(f'Añade texto propio validado a {count} fichas: por qué leerlo, para quién, tono, libros afines del catálogo y preguntas frecuentes.\n\n'
                     'Cada texto pasa el validador de scripts/reading-texts.py (sin copia de la sinopsis, sin cifras, nombres ni premios sin respaldo). '

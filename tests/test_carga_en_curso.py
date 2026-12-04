@@ -22,6 +22,17 @@ class CargaEnCursoTest(unittest.TestCase):
     def test_la_pr_de_textos_propios_no_es_una_carga(self):
         self.assertEqual(carga.motivos([], [{'number': 5, 'headRefName': 'automation/reading-catalogue-textos-2026-11-18-005202'}]), [])
 
+    def test_el_radar_en_curso_tambien_para_las_fusiones(self):
+        # 04/12: la cola fusionó durante la CI del radar, este cayó en StaleMerge y la carga falló por radar caducado.
+        r = carga.motivos([{'databaseId': 4, 'status': 'in_progress', 'createdAt': 'x', 'flujo': 'radar-clock-refresh.yml',
+                            'displayTitle': carga.ENSAYO}], [])
+        self.assertEqual(len(r), 1)
+        self.assertIn('radar-clock-refresh.yml', r[0])
+
+    def test_vigila_los_mismos_flujos_que_la_espera_de_la_puerta(self):
+        self.assertEqual(carga.FLUJOS, carga.congelar_main.FLUJOS)
+        self.assertIn('radar-clock-refresh.yml', carga.FLUJOS)
+
 
 if __name__ == '__main__':
     unittest.main()
