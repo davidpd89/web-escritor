@@ -9,6 +9,8 @@ import unittest
 from datetime import date
 from pathlib import Path
 from unittest.mock import patch
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -130,7 +132,7 @@ class Canal(unittest.TestCase):
 @unittest.skipUnless((ROOT / 'data/reading-catalogue.json').exists(), 'sin data/ (checkout parcial)')
 class Datos(unittest.TestCase):
     def test_toda_sinopsis_de_respaldo_lleva_fuente_https(self):
-        libros = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros']
+        libros = catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']
         incumplen('sinopsis de respaldo con fuente https', sin_fuente(libros))
 
 

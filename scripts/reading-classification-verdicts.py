@@ -34,6 +34,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from itertools import islice
 from pathlib import Path
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -345,10 +346,8 @@ def preguntar(texto_prompt: str, puerto: int) -> str:
 def catalogo_main() -> dict:
     """El catálogo de origin/main (el del árbol puede ir atrasado respecto a la carga de esta noche)."""
     subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], cwd=ROOT, check=False)
-    r = subprocess.run(['git', 'show', 'origin/main:data/reading-catalogue.json'], cwd=ROOT, capture_output=True)
-    if r.returncode == 0:
-        return json.loads(r.stdout.decode('utf-8'))
-    return read_json(ROOT / 'data/reading-catalogue.json')
+    found = catalogue_store.from_git(ROOT, 'origin/main')
+    return found if found is not None else catalogue_store.load(ROOT / 'data/reading-catalogue.json')
 
 
 def veredictos_main() -> dict:
@@ -489,7 +488,7 @@ def fusionar(tree: Path, estado_path: Path = ESTADO) -> int:
     nuevos = aceptados(read_json(estado_path, {}))
     if not nuevos:
         return 0
-    data = read_json(tree / 'data/reading-catalogue.json')
+    data = catalogue_store.load(tree / 'data/reading-catalogue.json')
     libros = publicados(data)
     actuales = read_json(tree / VERDICTS, {})
     def vigente(i):  # un veredicto de main con la ficha de hoy (manual o anterior) no se pisa
@@ -510,15 +509,15 @@ def publicar_cmd(args) -> int:
         from reading_taxonomy import load_verdicts, repair_classification, _published_verdicts
         _published_verdicts.cache_clear()
         path = ROOT / 'data/reading-catalogue.json'
-        data = read_json(path)
+        data = catalogue_store.load(path)
         repair_classification(data, today=date.today().isoformat())
         assert load_verdicts(), 'el código no lee el fichero de veredictos recién escrito'
-        print('Catálogo rederivado' if write_changed(path, data) else 'Catálogo ya derivado', flush=True)
+        print('Catálogo rederivado' if catalogue_store.save(path, data) else 'Catálogo ya derivado', flush=True)
     return 0
 
 
 def estado_cmd(_args) -> int:
-    data = read_json(ROOT / 'data/reading-catalogue.json')
+    data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     estado = read_json(ESTADO, {})
     cola = pendientes(data, {**read_json(ROOT / VERDICTS, {}), **aceptados(estado)}, estado)
     fases = Counter(next((k for k in ('r4', 'r3', 'r2') if k in estado.get(i, {})), 'nuevo') for i in cola)

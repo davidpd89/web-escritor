@@ -16,6 +16,7 @@ import json
 import sys
 from datetime import date
 from pathlib import Path
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 RETIREMENTS = ROOT / 'data/reading-author-retirements.json'
@@ -74,7 +75,7 @@ def main():
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     cat_path, auth_path = ROOT / 'data/reading-catalogue.json', ROOT / 'data/reading-authors.json'
-    catalogue, authors = read(cat_path), read(auth_path)
+    catalogue, authors = catalogue_store.load(cat_path), read(auth_path)
     changed = []
     for book in catalogue['libros']:
         fixed = split_authors(book['autores'])
@@ -98,7 +99,7 @@ def main():
     ids = {ident for ident, _, _ in changed}
     update_authors(authors, catalogue, [b for b in catalogue['libros'] if b['id'] in ids], date.today().isoformat())
     # Mismo serializador que el refresco de precios: conserva el orden de claves del catálogo.
-    write_changed(cat_path, catalogue)
+    catalogue_store.save(cat_path, catalogue)
     write_if_changed(auth_path, authors)
     recorded = record_retirements(retired, changed, authors, date.today().isoformat())
     removed = remove_retired_pages(retired, recorded)

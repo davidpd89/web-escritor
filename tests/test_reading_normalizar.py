@@ -4,6 +4,8 @@ import json
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -85,7 +87,7 @@ class NormalizarTest(unittest.TestCase):
         self.assertEqual(b['sinopsis_completa'], texto)
 
     def test_el_catalogo_real_apenas_cambia(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         libros = copy.deepcopy(data['libros'][::10])
         cambios = n.normalizar(libros)
         self.assertLessEqual(cambios, len(libros) * 0.02, 'la normalización no debe reescribir lo ya publicado')

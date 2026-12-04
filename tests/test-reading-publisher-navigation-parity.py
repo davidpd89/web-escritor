@@ -5,6 +5,9 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from contrato_libros import incumplen
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -19,7 +22,7 @@ class PublisherLinks(HTMLParser):
             if 'catalogue-publisher' in values.get('class', '').split():
                 self.links.append(values.get('href', ''))
 
-catalogue = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
 errors = []
 malos = {}  # id del libro -> motivo
 checked = 0

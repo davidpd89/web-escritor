@@ -13,6 +13,8 @@ import re
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tests'))
@@ -95,7 +97,7 @@ class ValidatorTest(unittest.TestCase):
 
 class PublishedBooksMatchSchemaTest(unittest.TestCase):
     def test_every_published_book_matches_the_schema(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         bad = {}
         for book in data['libros']:
             if book.get('estado') == 'publicado':

@@ -32,6 +32,7 @@ import git_estado
 import materializar_generados as materializar
 import gh_listas
 import reading_taxonomy
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-texts/out'
@@ -804,15 +805,23 @@ def git(*args, cwd=ROOT, capture=False):
 
 
 def refreshed_catalogue(data, seen):
-    """(catálogo, id de su blob en origin/main): solo se vuelve a leer si main lo cambió.
+    """(catálogo, id de su objeto en origin/main): solo se vuelve a leer si main lo cambió.
 
     03/12: el bucle releía tras cada lote los 49 MB del catálogo; con la RAM llena el proceso paginaba y pasaba
-    más de 20 min en json.loads sin pedir textos. La carga cambia el catálogo pocas veces al día."""
+    más de 20 min en json.loads sin pedir textos. La carga cambia el catálogo pocas veces al día. El id es el del
+    árbol de trozos (o el del JSON único): se lee con el store desde la misma revisión que dio el id."""
     git('fetch', '-q', 'origin', 'main')
-    blob = git('rev-parse', 'origin/main:data/reading-catalogue.json', capture=True).strip()
-    if blob == seen:
+    commit = git('rev-parse', 'origin/main', capture=True).strip()
+    try:
+        key = git('rev-parse', f'{commit}:{catalogue_store.SHARDS}', capture=True).strip()
+    except subprocess.CalledProcessError:
+        key = git('rev-parse', f'{commit}:{catalogue_store.LEGACY}', capture=True).strip()
+    if key == seen:
         return data, seen
-    return json.loads(git('show', blob, capture=True)), blob
+    fresh = catalogue_store.from_git(ROOT, commit)
+    if fresh is None:
+        raise ValueError(f'origin/main ({commit[:12]}) no tiene catálogo')
+    return fresh, key
 
 
 def git_add(paths, cwd=ROOT):
@@ -863,7 +872,7 @@ def _publish_once(out, publisher):
         print(f'Carga del catálogo en CI ({batch}): los textos esperan a la siguiente publicación', flush=True)
         return DEFERRED
     tree = publisher.clean_main_tree(ROOT, ROOT / '.local/reading-texts/main')
-    data = read_json(tree / 'data/reading-catalogue.json')
+    data = catalogue_store.load(tree / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     books = {b['id']: b for b in published(data)}
     target = tree / 'data/reading-texts'
@@ -1010,7 +1019,7 @@ def start_publish():
 
 def loop(args):
     state = read_json(STATE, {})
-    data = read_json(ROOT / 'data/reading-catalogue.json')
+    data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     seen = None  # id del catálogo de main ya leído
     catalogue.index_categories(data)
     deadline = time.time() + args.hours * 3600
@@ -1092,7 +1101,7 @@ def main(argv=None):
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
-    data = read_json(ROOT / 'data/reading-catalogue.json')
+    data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     if args.cmd == 'pending':
         rows = pending(data, state=read_json(STATE, {}))

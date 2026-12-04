@@ -6,6 +6,9 @@ import unittest
 from pathlib import Path
 
 from contrato_libros import incumplen
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('reading_catalogue_related', ROOT / 'scripts/build-reading-catalogue.py')
@@ -16,7 +19,7 @@ spec.loader.exec_module(builder)
 class RelatedBooksTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         cls.books = [b for b in cls.data['libros'] if b['estado'] == 'publicado']
         cls.by_url = {builder.url(b): b for b in cls.books}
         builder.index_categories(cls.data)  # sin índice, cada ficha recorre todas las relaciones: minutos

@@ -10,6 +10,9 @@ import tempfile
 import unittest
 from unittest import mock
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -30,7 +33,7 @@ builder = texts.catalogue
 class ReadingTextsTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         texts.catalogue.index_categories(cls.data)  # recorren todo el catálogo real: sin índice, el coste es cúbico
         cls.book = next(b for b in texts.published(cls.data)
                         if {'encaje_documentado', 'lecturas_afines'} <= {m['modulo'] for m in texts.payload(cls.data, b)['modulos_permitidos']})
@@ -161,8 +164,9 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual(texts.validate_block(p, block), [])
 
     def test_git_output_is_read_as_utf8_whatever_the_console_codepage(self):
-        data = json.loads(texts.git('show', 'HEAD:data/reading-catalogue.json', capture=True))
-        self.assertTrue(any('ñ' in json.dumps(b, ensure_ascii=False) or 'á' in json.dumps(b, ensure_ascii=False) for b in data['libros']))
+        # Un trozo del catálogo troceado: lo que se prueba es la decodificación de la salida de git, no la forma.
+        shard = texts.git('show', 'HEAD:data/reading-catalogue/libros/00.json', capture=True)
+        self.assertTrue('ñ' in shard or 'á' in shard)
 
     def test_publish_stages_thousands_of_long_paths_without_hitting_the_command_line_limit(self):
         with tempfile.TemporaryDirectory() as tmp:

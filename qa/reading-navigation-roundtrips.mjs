@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createServer} from 'node:http';
 import {execFileSync} from 'node:child_process';
+import {readCatalogue} from './lib/reading-catalogue.mjs';
 
 const root=process.cwd(),out=process.env.QA_ARTIFACT_DIR||'.ci/navigation-roundtrips';
 fs.mkdirSync(out,{recursive:true});
@@ -13,7 +14,7 @@ const registry=new Map(read('data/content-registry.json').entries.map(e=>[e.id,e
 const nav=read('data/navigation.json');
 const menu=nav.menu['recommendations-hub'].map(item=>({label:item.label,href:registry.get(item.targetId).url}));
 const footer=[...new Set([...nav.menu['recommendations-hub'].map(item=>item.targetId),'reading-index-editoriales'])].map(id=>({label:registry.get(id).label,href:registry.get(id).url}));
-const books=read('data/reading-catalogue.json').libros.filter(b=>b.estado==='publicado'&&b.isbn13);
+const books=readCatalogue().libros.filter(b=>b.estado==='publicado'&&b.isbn13);
 const book=books.find(b=>b.id.startsWith('isbn-'))||books[0];
 assert(book,'A real published ISBN is required for these journeys.');
 const authors=read('data/reading-authors.json').autores;

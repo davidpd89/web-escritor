@@ -5,6 +5,8 @@ import re
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tests'))
@@ -74,7 +76,7 @@ class CardContractTest(unittest.TestCase):
 
     def test_published_detail_pages_respect_the_contract(self):
         # Antes lo hacía el navegador libro a libro (más de 15 min en CI); aquí cubre todas las fichas en segundos.
-        books = [b for b in json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros']
+        books = [b for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']
                  if b['estado'] == 'publicado']
         self.assertGreater(len(books), 100)
         known_authors = {a['nombre'] for a in m.author_records()}

@@ -338,10 +338,16 @@ class MainJsonSizeGuardTests(unittest.TestCase):
             return {"libros": []}
 
     def test_real_data_files_fit_under_cap_with_margin(self):
-        # 75 % of the cap leaves weeks of ingesta runway before the publisher would break.
+        # 75 % of the cap leaves weeks of ingesta runway before the publisher would break. The catalogue is
+        # fetched shard by shard (data/reading-catalogue/), so the cap applies to its largest file.
+        import reading_catalogue_store as catalogue_store
         headroom = int(MAX_MAIN_JSON_BYTES * 0.75)
-        for name in ("reading-catalogue.json", "reading-intake-config.json"):
-            size = (DATA / name).stat().st_size
+        sizes = {
+            "reading-catalogue": catalogue_store.largest_file_bytes(DATA / "reading-catalogue.json"),
+            "reading-intake-config.json": (DATA / "reading-intake-config.json").stat().st_size,
+        }
+        for name, size in sizes.items():
+            self.assertGreater(size, 0, name)
             self.assertLessEqual(
                 size,
                 headroom,
@@ -349,11 +355,22 @@ class MainJsonSizeGuardTests(unittest.TestCase):
                 "raise MAX_MAIN_JSON_BYTES before the scheduled publisher rejects it.",
             )
 
-    def test_real_catalogue_size_is_accepted_by_main_json(self):
-        size = (DATA / "reading-catalogue.json").stat().st_size
-        resp = self._Resp(b"x" * size)
-        with patch.object(reading_telegram_worker.requests, "get", return_value=resp):
-            self.assertEqual(main_json("reading-catalogue.json"), {"libros": []})
+    def test_main_catalogue_rebuilds_the_sharded_catalogue_from_main(self):
+        import reading_catalogue_store as catalogue_store
+        catalogue = {"categorias": [{"slug": "x"}], "libros": [{"id": f"lib-{i}"} for i in range(40)],
+                     "libro_categorias": [], "schema_version": 1}
+        files = catalogue_store.split(catalogue)
+        seen = []
+
+        def get(url, **kwargs):
+            rel = url.split("/data/reading-catalogue/", 1)[1]
+            seen.append(rel)
+            body = files[rel].encode("utf-8")
+            return type("R", (), {"status_code": 200, "content": body})()
+
+        with patch.object(reading_telegram_worker.requests, "get", side_effect=get):
+            self.assertEqual(reading_telegram_worker.main_catalogue(), catalogue)
+        self.assertEqual(sorted(seen), sorted(files))
 
     def test_oversized_or_error_response_is_rejected(self):
         oversized = self._Resp(b"x" * (MAX_MAIN_JSON_BYTES + 1))
@@ -486,6 +503,7 @@ class CoverResolverTests(unittest.TestCase):
         from zoneinfo import ZoneInfo
         with tempfile.TemporaryDirectory() as tmp, \
                 patch.object(reading_telegram_worker, "main_json", side_effect=AssertionError), \
+                patch.object(reading_telegram_worker, "main_text", side_effect=AssertionError), \
                 patch.object(reading_telegram_worker, "datetime") as clock:
             clock.now.return_value = datetime(2026, 11, 10, 9, 0, tzinfo=ZoneInfo("Europe/Madrid"))
             report = reading_telegram_worker.cycle(Path(tmp), live=True)
@@ -496,7 +514,8 @@ class CoverResolverTests(unittest.TestCase):
         from datetime import datetime
         from zoneinfo import ZoneInfo
         late = datetime(2026, 11, 20, 22, 5, tzinfo=ZoneInfo("Europe/Madrid"))
-        with tempfile.TemporaryDirectory() as tmp,                 patch.object(reading_telegram_worker, "main_json", side_effect=AssertionError),                 patch.object(reading_telegram_worker, "datetime") as clock:
+        with tempfile.TemporaryDirectory() as tmp,                 patch.object(reading_telegram_worker, "main_json", side_effect=AssertionError), \
+                patch.object(reading_telegram_worker, "main_text", side_effect=AssertionError),                 patch.object(reading_telegram_worker, "datetime") as clock:
             clock.now.return_value = late
             report = reading_telegram_worker.cycle(Path(tmp), live=True, scheduled=True)
             self.assertEqual(report["status"], "closed")

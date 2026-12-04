@@ -32,6 +32,8 @@ from pathlib import Path
 from git_estado import en_commit, quitar_del_indice
 from reading_intake_fetch import write_if_changed
 from reading_ratings_refresh import write_changed
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOGUE = 'data/reading-catalogue.json'
@@ -74,10 +76,9 @@ def committed(root):
     libro contaría como nuevo, el tope crecería al catálogo entero y los publicados se apartarían de la web en vez
     de volver a su versión buena."""
     try:
-        if not en_commit(root, 'HEAD', [CATALOGUE]):
+        if not en_commit(root, 'HEAD', [CATALOGUE]) and not en_commit(root, 'HEAD', [catalogue_store.SHARDS + '/' + catalogue_store.META]):
             return None
-        out = subprocess.run([GIT, 'show', 'HEAD:' + CATALOGUE], cwd=root, capture_output=True, check=True)
-        return json.loads(out.stdout.decode('utf-8'))
+        return catalogue_store.from_git(root, 'HEAD')
     except (subprocess.CalledProcessError, ValueError, OSError) as exc:
         raise RuntimeError(f'Cuarentena: no se puede leer el catálogo publicado (HEAD:{CATALOGUE}): {exc}') from exc
 
@@ -541,7 +542,10 @@ def retired_pages(data, root):
 
 def drop_retired_pages(data, root):
     """Quita del árbol y del índice de git las páginas de retired_pages. Devuelve las rutas quitadas."""
-    pages = retired_pages(data, root)
+    base = Path(root).resolve()
+    # Sonar S6350: las rutas salen del catálogo; solo pasan a git las relativas que quedan dentro del árbol.
+    pages = [p for p in retired_pages(data, root)
+             if not p.startswith(('-', '/')) and (base / p).resolve().is_relative_to(base)]
     if pages:
         quitar_del_indice(root, pages)   # por stdin: miles de fichas retiradas no rozan el límite de argv
         for page in pages:
@@ -557,7 +561,7 @@ def apply(root=ROOT, today=None, flagged=None):
     today = today or date.today().isoformat()
     path, held_path = root / CATALOGUE, root / QUARANTINE
     published = committed(root)  # antes que nada: sin la versión publicada no se toca el árbol (F4)
-    data = json.loads(path.read_text(encoding='utf-8'))
+    data = catalogue_store.load(path)
     original = json.loads(json.dumps(data))
     held = json.loads(held_path.read_text(encoding='utf-8'))['libros'] if held_path.exists() else []
     for repair in REPAIRS:
@@ -573,7 +577,7 @@ def apply(root=ROOT, today=None, flagged=None):
     repair_retire_vetados(clean['libros'], root, today)
     LAST['alert'] = rate_alert(out, entering, published)
     if clean != original:  # mismo formato que el último escritor del catálogo (precios), sin reordenar claves
-        write_changed(path, clean)
+        catalogue_store.save(path, clean)
     if out or held_path.exists():
         write_if_changed(held_path, {'schema_version': 1, 'libros': out})
     drop_retired_pages(clean, root)

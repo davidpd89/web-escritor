@@ -2,6 +2,9 @@ import json
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://davidportodiaz.com'
@@ -15,7 +18,7 @@ class Links(HTMLParser):
         if tag == 'a':
             self.links.append(dict(attrs))
 
-catalogue = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
 checked_pages = 0
 checked_external = 0
 for book in catalogue['libros']:

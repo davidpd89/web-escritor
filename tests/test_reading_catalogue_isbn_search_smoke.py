@@ -17,6 +17,8 @@ import re
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CARD = re.compile(r'<[a-z]+\s[^>]*\bdata-catalogue-book\b[^>]*>')
@@ -97,14 +99,14 @@ class BusquedaPorIsbn(unittest.TestCase):
         self.assertIn('no publicados: libro-d', detectados)
 
     def test_cada_libro_publicado_se_encuentra_por_su_isbn(self):
-        catalogue = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         fallos = problemas(catalogue, publicadas(ROOT))
         self.assertFalse(fallos, '\n'.join(fallos[:200]))
 
 
 def main():
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT
-    catalogue = json.loads((root / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+    catalogue = catalogue_store.load(root / 'data/reading-catalogue.json')
     page = publicadas(root)
     fallos = problemas(catalogue, page)
     if fallos:

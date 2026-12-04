@@ -52,7 +52,7 @@ read_json, write_json, fold, clean_text = au.read_json, au.write_json, au.fold, 
 # ---------------------------------------------------------------- qué sellos y con qué datos
 
 def context(root=ROOT):
-    data = read_json(root / 'data/reading-catalogue.json')
+    data = rt.catalogue_store.load(root / 'data/reading-catalogue.json')  # JSON único o troceado
     catalogue.index_categories(data)
     books = [b for b in data['libros'] if b['estado'] == 'publicado']
     publishers = read_json(root / 'data/reading-publishers.json')['editoriales']

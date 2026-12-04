@@ -3,12 +3,15 @@ import re
 import unittest
 from datetime import date, datetime, timezone
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
 class CommercialEvidenceDatesSmoke(unittest.TestCase):
     def test_published_commercial_evidence_has_real_dates(self):
-        catalogue = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         today = datetime.now(timezone.utc).date()
         checked = 0
         for book in catalogue['libros']:

@@ -2,14 +2,17 @@
 import html
 import json
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 
 def render_books(publisher_slug, root=None):
     root = Path(root) if root else Path(__file__).resolve().parents[1]
     path = root / 'data/reading-catalogue.json'
-    if not path.exists():
+    if not catalogue_store.exists(path):
         return ''
-    books = [b for b in json.loads(path.read_text(encoding='utf-8'))['libros']
+    books = [b for b in catalogue_store.load(path)['libros']
              if b['estado'] == 'publicado' and b.get('editorial_slug') == publisher_slug]
     if not books:
         return ''

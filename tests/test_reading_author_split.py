@@ -3,6 +3,8 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -53,7 +55,7 @@ class AuthorSplitTest(unittest.TestCase):
 
     def test_published_catalogue_has_one_person_per_author(self):
         # Mismo criterio que `scripts/normalize-reading-authors.py --check`, pero nombrando los libros.
-        libros = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))["libros"]
+        libros = catalogue_store.load(ROOT / "data/reading-catalogue.json")["libros"]
         incumplen("una persona por autor", {b["id"]: f'{b["autores"]} -> {split_authors(b["autores"])}'
                                             for b in libros if split_authors(b["autores"]) != b["autores"]})
 
@@ -63,7 +65,7 @@ class AuthorSplitTest(unittest.TestCase):
         registro = json.loads((ROOT / "data/reading-authors.json").read_text(encoding="utf-8"))["autores"]
         slugs = {a["slug"] for a in registro}
         heir_name = {a["slug"]: a["nombre"] for a in registro}
-        libros = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))["libros"]
+        libros = catalogue_store.load(ROOT / "data/reading-catalogue.json")["libros"]
         autores_publicados = {n for b in libros if b.get("estado") == "publicado" for n in b.get("autores", [])}
         for record in retired["retiradas"]:
             old = record["url"].strip("/").split("/")[-1]

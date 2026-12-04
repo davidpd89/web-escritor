@@ -12,8 +12,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_quarantine as q  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
-DATA = json.loads((ROOT / q.CATALOGUE).read_text(encoding='utf-8'))
+DATA = catalogue_store.load(ROOT / q.CATALOGUE)
 # Los casos toman «los N primeros libros» como publicados. Un borrador entre ellos no se valida y el caso deja de
 # probar lo que dice; el catálogo crece cada noche y el corte acaba llegando a uno (25/11: tope 78 -> 81 alcanzó
 # isbn-9791387526863, borrador, y la puerta de la carga cayó). Publicados primero, en orden estable.

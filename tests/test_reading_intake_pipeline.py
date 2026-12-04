@@ -13,6 +13,8 @@ from unittest.mock import patch
 from urllib.request import Request
 from pathlib import Path
 from PIL import Image, ImageDraw
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -269,7 +271,7 @@ class ContractTests(unittest.TestCase):
         self.assertLessEqual(len(builder.book_title(special, books)), 75)
 
     def test_catalogue_titles_are_bounded_distinct_and_name_the_author(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         books = [b for b in data['libros'] if b['estado'] == 'publicado']
         titles = {b['id']: builder.book_title(b, books) for b in books}
         repeated = collections.Counter(titles.values())
@@ -299,7 +301,7 @@ class ContractTests(unittest.TestCase):
         self.assertEqual(payload['autores'], [profile])
 
     def test_category_and_format_enter_existing_builder(self):
-        original = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        original = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         data = {'schema_version': 1, 'categorias': original['categorias'], 'libros': [self.book], 'libro_categorias': []}
         cats = classify(self.record, data)
         data['libro_categorias'] = [{'libro_id': self.book['id'], 'categoria_id': c} for c in cats]
@@ -319,7 +321,7 @@ class ContractTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'data').mkdir()
-            source = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+            source = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
             source['libros'], source['libro_categorias'] = [], []
             (root / 'data/reading-catalogue.json').write_text(json.dumps(source), encoding='utf-8')
             (root / 'data/reading-authors.json').write_text(json.dumps({'schema_version': 1, 'autores': []}), encoding='utf-8')
@@ -351,7 +353,7 @@ class ContractTests(unittest.TestCase):
                 second = pipeline.ingest(config, root, root / '.cache', apply=True, today=today)
             self.assertEqual(first['stats']['accepted'], 1, first['state'])
             self.assertIn('proassetspdlcom.cdnstatics2.com', FakeHTTP.hosts)
-            saved = json.loads((root / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+            saved = catalogue_store.load(root / 'data/reading-catalogue.json')
             book = saved['libros'][0]
             self.assertEqual((book['isbn13'], book['pvp_centimos'], book['editorial']), ('9788432251436', 2090, 'Seix Barral'))
             self.assertEqual(book['fuente_bibliografica_url'], page_url)
@@ -367,7 +369,7 @@ class ContractTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'data').mkdir()
-            source = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+            source = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
             source['libros'], source['libro_categorias'] = [], []
             (root / 'data/reading-catalogue.json').write_text(json.dumps(source), encoding='utf-8')
             (root / 'data/reading-authors.json').write_text(json.dumps({'schema_version': 1, 'autores': []}), encoding='utf-8')
@@ -389,7 +391,7 @@ class ContractTests(unittest.TestCase):
             with patch.object(pipeline, 'CachedHTTP', FakeHTTP):
                 result = pipeline.ingest(config, root, root / '.cache', apply=True, today='2026-11-02', isbns=[ISBN, '9788433951670'])
             self.assertEqual(result['stats']['accepted'], 1, result['state'])
-            book = json.loads((root / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros'][0]
+            book = catalogue_store.load(root / 'data/reading-catalogue.json')['libros'][0]
             self.assertEqual((book['isbn13'], book['fuente_bibliografica_url'], book['pvp_centimos']), (ISBN, PAGE, 1990))
             self.assertEqual(book['titulo'], 'El destape gay')
             with Image.open(root / book['portada_local'].lstrip('/')) as cover:
@@ -403,7 +405,7 @@ class ContractTests(unittest.TestCase):
             with self.subTest(today), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 (root / 'data').mkdir()
-                source = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+                source = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
                 source['libros'], source['libro_categorias'] = [], []
                 (root / 'data/reading-catalogue.json').write_text(json.dumps(source), encoding='utf-8')
                 (root / 'data/reading-authors.json').write_text(json.dumps({'schema_version': 1, 'autores': []}), encoding='utf-8')
@@ -437,7 +439,7 @@ class ContractTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'data').mkdir()
-            source = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+            source = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
             manual = copy.deepcopy(next(b for b in source['libros'] if b['slug'] == 'coraline'))
             source['libros'] = [manual]
             source['libro_categorias'] = [r for r in source['libro_categorias'] if r['libro_id'] == manual['id']]
@@ -488,7 +490,7 @@ class ContractTests(unittest.TestCase):
             responses[URL] = responses[URL].replace(b'240', b'244')
             with patch.object(pipeline, 'CachedHTTP', FakeHTTP):
                 third = pipeline.ingest(config, root, root / '.cache', apply=True, today='2026-10-28')
-            refreshed = json.loads((root / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+            refreshed = catalogue_store.load(root / 'data/reading-catalogue.json')
             self.assertEqual(third['stats']['updated'], 2)
             self.assertEqual(third['stats']['accepted'], 0)
             self.assertEqual(refreshed['libros'][0], manual)
@@ -504,7 +506,7 @@ class ContractTests(unittest.TestCase):
             responses[URL] = document(description='').encode()
             with patch.object(pipeline, 'CachedHTTP', FakeHTTP):
                 missing = pipeline.ingest(config, root, root / '.cache', apply=True, today='2026-11-05')
-            preserved = json.loads((root / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+            preserved = catalogue_store.load(root / 'data/reading-catalogue.json')
             self.assertEqual(preserved['libros'][1],refreshed['libros'][1])
             self.assertIn('Sinopsis editorial ausente',missing['state']['items']['isbn13:9780140328721']['ultima_revision_error'])
             responses[URL] = complete
@@ -515,7 +517,7 @@ class ContractTests(unittest.TestCase):
             evidence = fourth['state']['items']['isbn13:9780140328721']
             self.assertEqual(evidence['estado_ingesta'], 'publicado')
             self.assertIn('ultima_revision_error', evidence)
-            final = json.loads((root / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+            final = catalogue_store.load(root / 'data/reading-catalogue.json')
             self.assertEqual(final['libros'][1], refreshed['libros'][1])
 
 
@@ -524,7 +526,7 @@ class ContractTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             (root / 'data').mkdir()
-            source = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+            source = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
             source['libros'], source['libro_categorias'] = [], []
             (root / 'data/reading-catalogue.json').write_text(json.dumps(source), encoding='utf-8')
             (root / 'data/reading-authors.json').write_text(json.dumps({'schema_version': 1, 'autores': []}), encoding='utf-8')
@@ -553,7 +555,7 @@ class ContractTests(unittest.TestCase):
             item = result['state']['items']['isbn13:9780140328721']
             self.assertEqual(item['estado_ingesta'], 'pendiente_datos')
             self.assertIn('Datos insuficientes para orientar', item['motivo'])
-            self.assertEqual(json.loads((root / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros'], [])
+            self.assertEqual(catalogue_store.load(root / 'data/reading-catalogue.json')['libros'], [])
 
 
 class PendingRetryTests(unittest.TestCase):

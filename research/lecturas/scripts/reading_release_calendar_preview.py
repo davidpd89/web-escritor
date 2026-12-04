@@ -14,6 +14,10 @@ import re
 from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlencode
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "scripts"))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 ISBN = re.compile(r"^97[89][0-9]{10}$")
@@ -141,7 +145,7 @@ def main() -> int:
     args = p.parse_args()
     if args.out.exists():
         p.error("La carpeta ya existe; no sobrescribir publicación o manifiestos")
-    raw = json.loads(args.catalogue.read_text(encoding="utf-8"))
+    raw = catalogue_store.load(args.catalogue)
     if raw.get("schema_version") != 1 or not isinstance(raw.get("libros"), list):
         p.error("Formato real de data/reading-catalogue.json no reconocido")
     found = entries(raw["libros"], args.today)

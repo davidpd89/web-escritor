@@ -7,6 +7,9 @@ import json
 import re
 import unittest
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("reading_catalogue_navigation_ux", ROOT / "scripts/build-reading-catalogue.py")
@@ -17,7 +20,7 @@ spec.loader.exec_module(builder)
 class CatalogueNavigationUX(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))
+        cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         cls.template = (ROOT / "scripts/templates/reading-catalogue.html.tmpl").read_text(encoding="utf-8")
         builder.OWN_TEXTS.clear()
         builder.OWN_TEXTS.update(builder.load_own_texts(ROOT))
@@ -105,7 +108,7 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         self.assertEqual(builder.format_discounts(book), '')
 
     def test_published_cards_show_every_current_discount(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         books = [b for b in data['libros'] if b['estado'] == 'publicado']
         anchor = builder.data_anchor(books)
         pages = [ROOT / 'recomendaciones/index.html', *sorted((ROOT / 'recomendaciones/pagina').glob('*/index.html'))]
@@ -120,7 +123,7 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         # no da valoraciones: ni caja en la tarjeta, ni filtro, ni orden por nota.
         pages = [ROOT / 'recomendaciones/index.html', *sorted((ROOT / 'recomendaciones/pagina').glob('*/index.html'))]
         hub = ''.join(p.read_text(encoding='utf-8') for p in pages)
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         kinds = {c['id']: c['tipo'] for c in data['categorias']}
         for hidden in ('temporada', 'tematica', 'contenido', 'epoca'):
             self.assertNotIn(f'data-facet="{hidden}"', hub)

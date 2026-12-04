@@ -25,6 +25,7 @@ import git_estado  # noqa: E402
 import gh_listas  # noqa: E402
 from reading_amazon_market import audit_book, apply_audit, cover_kind, fetch_amazon_image, fetch_amazon_page, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LOCAL = ROOT / '.local/reading-amazon-audit'
 RECORD = LOCAL / 'audit.json'
@@ -103,7 +104,7 @@ def loop(args):
         if data is None or time.time() - loaded > 1800:  # libros nuevos de la ingesta
             try:
                 git('fetch', '-q', 'origin', 'main')
-                data, loaded = json.loads(git('show', 'origin/main:data/reading-catalogue.json', capture=True)), time.time()
+                data, loaded = catalogue_store.from_git(ROOT, 'origin/main'), time.time()
             except (subprocess.CalledProcessError, ValueError) as exc:
                 print(f'Catálogo sin refrescar: {exc}', flush=True)
                 if data is None:
@@ -196,7 +197,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     if convert is None:
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
-    data = read_json(tree / 'data/reading-catalogue.json')
+    data = catalogue_store.load(tree / 'data/reading-catalogue.json')
     stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0}
     published = [(book, records[book['id']]) for book in data['libros']
                  if book.get('estado') == 'publicado' and records.get(book['id'])]
@@ -218,7 +219,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     public = {}
     for book, record in published:
         public[book['id']] = public_record(book, record)
-    write_json(tree / 'data/reading-catalogue.json', data)
+    catalogue_store.save(tree / 'data/reading-catalogue.json', data)
     write_json(tree / PUBLISHED, {'nota': 'Registro por libro de la ficha de Amazon frente a lo que muestra la web; '
                                           'lo escribe scripts/reading-amazon-audit.py.',
                                   'libros': dict(sorted(public.items()))})

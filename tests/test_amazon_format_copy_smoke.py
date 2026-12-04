@@ -2,6 +2,8 @@ import json
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -11,7 +13,7 @@ FORMATS = {'tapa-blanda', 'tapa-dura', 'ebook', 'audiolibro'}
 
 class AmazonFormatCopySmoke(unittest.TestCase):
     def test_published_purchase_formats_are_distinct_and_recognisable(self):
-        catalogue = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         checked = 0
         for book in catalogue['libros']:
             if book.get('estado') != 'publicado':

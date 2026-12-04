@@ -2,10 +2,11 @@ import { chromium } from 'playwright';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {readCatalogue} from './lib/reading-catalogue.mjs';
 
 const BASE = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const OUT = process.env.RECOMMENDATIONS_ARTIFACT_DIR || '.ci/reading-catalogue';
-const publicData = JSON.parse(await fs.readFile('data/reading-catalogue.json', 'utf8'));
+const publicData = readCatalogue();
 const realCount = publicData.libros.filter(b => b.estado === 'publicado').length;
 await fs.mkdir(OUT, { recursive: true });
 const fixturePath = `${OUT}/fixture.json`;

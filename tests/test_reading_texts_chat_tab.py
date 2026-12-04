@@ -103,10 +103,13 @@ class CatalogueRefreshTest(unittest.TestCase):
             calls.append(args[0])
             if args[0] == 'rev-parse':
                 return blob['id'] + chr(10)
-            if args[0] == 'show':
-                return '{"libros": [{"id": "%s"}]}' % args[1]
             return None
-        with mock.patch.object(texts, 'git', side_effect=git):
+
+        def from_git(root, ref):
+            calls.append('show')
+            return {'libros': [{'id': blob['id']}]}
+        with mock.patch.object(texts, 'git', side_effect=git), \
+                mock.patch.object(texts.catalogue_store, 'from_git', side_effect=from_git):
             data, seen = texts.refreshed_catalogue({'libros': []}, None)
             self.assertEqual((data['libros'][0]['id'], seen), ('a1', 'a1'))
             same, seen = texts.refreshed_catalogue(data, seen)

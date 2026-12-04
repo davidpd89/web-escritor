@@ -50,7 +50,7 @@ DATA_FAMILIES = ('test_market_*.py', 'test_*_smoke.py')
 # de las 00:17 abrió su PR con un título de ficha de 206 caracteres; tests/test-page-order.py (solo en la puerta de
 # la PR) lo rechazó 2,5 h después y se perdió la noche. Entran todos los que lean estos rastros, también los que se
 # añadan; SCRIPTS_CODIGO son los que prueban código con datos propios o tardan minutos (el código lo prueba la puerta).
-SCRIPT_RASTROS = ('reading-catalogue.json', 'page-order', 'recomendaciones')
+SCRIPT_RASTROS = ('reading-catalogue', 'catalogue_store', 'page-order', 'recomendaciones')
 SCRIPTS_CODIGO = {
     'test-reading-publication.py', 'test-reading-import.py', 'test-reading-catalogue.py',
     'test-publish-pages-superseded.py', 'test-publish-qa-refresh.py', 'test-ci-content-lane.py',

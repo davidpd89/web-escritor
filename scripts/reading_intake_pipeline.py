@@ -38,6 +38,8 @@ from reading_ttl_source import consulta_ttl, ttl_sinopsis, sitemap_children, sit
 from reading_titles import proper_words, tidy_title
 from urllib.parse import urlsplit
 from reading_author_wikipedia import WikipediaSummaries, fill_missing_bios
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
 
@@ -615,7 +617,7 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
         raise SourceError('Conector editorial no revisado')
     fetch_hosts = [h for p in providers for h in p['hosts']] + (list(PLANETA_COVER_HOSTS) if any(p['provider'] == 'planeta' for p in providers) else []) + [h for p in providers if p['provider'] == 'generic' for h in p['cover_hosts']]
     http = CachedHTTP(cache / 'http', fetch_hosts, budget=max_requests or config['max_requests'], delay=config['request_delay_seconds'])
-    catalogue = read_json(root / 'data/reading-catalogue.json')
+    catalogue = catalogue_store.load(root / 'data/reading-catalogue.json')
     authors = read_json(root / 'data/reading-authors.json')
     registry = read_json(root / 'data/editoriales.json')
     catalogue_publishers = read_json(root / 'data/reading-publishers.json', {'schema_version': 1, 'editoriales': []})
@@ -888,7 +890,7 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                 if book.get(field):
                     book[field] = tidy_prose(book[field])
         builder.validate(catalogue, root)
-        write_if_changed(root / 'data/reading-catalogue.json', catalogue)
+        catalogue_store.save(root / 'data/reading-catalogue.json', catalogue, sort_keys=True)
         write_if_changed(root / 'data/reading-authors.json', authors)
         write_if_changed(root / 'data/reading-intake-state.json', state)
     return {'schema_version': 1, 'generated_at': datetime.now(ZoneInfo('Europe/Madrid')).isoformat(), 'mode': 'applied' if apply else 'dry-run', 'stats': stats, 'updated_books': [b['id'] for b in updated_books], 'new_books': [{'id': b['id'], 'isbn13': b['isbn13'], 'titulo': b['titulo'], 'editorial': b['editorial'], 'url': builder.url(b)} for b in new_books], 'state': state}

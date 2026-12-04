@@ -16,6 +16,9 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from icalendar import Calendar
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/reading-catalogue.json'
@@ -73,7 +76,7 @@ def calendar_events(payload):
 
 class ReleaseCalendarCrossParity(unittest.TestCase):
     def test_committed_calendar_matches_all_published_book_pages(self):
-        data = json.loads(DATA.read_text(encoding='utf-8'))
+        data = catalogue_store.load(DATA)
         published = [b for b in data['libros'] if b['estado'] == 'publicado']
         anchor = max(
             (b.get('fecha_actualizacion') or b.get('fecha_verificacion') or '')
@@ -115,7 +118,7 @@ class ReleaseCalendarCrossParity(unittest.TestCase):
                 )
 
     def test_unpublished_update_cannot_desynchronize_calendar_and_link(self):
-        source = json.loads(DATA.read_text(encoding='utf-8'))
+        source = catalogue_store.load(DATA)
         data = copy.deepcopy(source)
         published_book = next(
             b for b in data['libros']

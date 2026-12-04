@@ -10,6 +10,9 @@ import tempfile
 import unittest
 from pathlib import Path
 from PIL import Image
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location(
@@ -29,7 +32,7 @@ class MultiBookContractTests(unittest.TestCase):
         (self.root / "assets/reading-covers").mkdir(parents=True, exist_ok=True)
         (self.root / "editoriales/salamandra").mkdir(parents=True, exist_ok=True)
         (self.root / "editoriales/salamandra/index.html").write_text("<!doctype html>", encoding="utf-8")
-        original = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))
+        original = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         self.data = {"schema_version": 1, "categorias": original["categorias"],
                      "libros": [], "libro_categorias": []}
         source = original["libros"][0]

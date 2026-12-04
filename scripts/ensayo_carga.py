@@ -29,6 +29,7 @@ build = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(build)
 import reading_normalizar  # noqa: E402
 import reading_quarantine  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LARGO = ' '.join(['historia universal del pensamiento y de las ideas'] * 5)
 
@@ -129,7 +130,7 @@ def resultado(data, libro):
 
 
 def ensayo(muestra=40, semilla=1, por_mutacion=3):
-    data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+    data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     publicados = [b for b in data['libros'] if b.get('estado') == 'publicado' and b.get('formatos_compra')]
     elegidos = random.Random(semilla).sample(publicados, min(muestra, len(publicados)))
     # Subconjunto: validar los 7.500 libros por caso tardaba ~10 s; con la muestra y sus relaciones, décimas.
@@ -160,7 +161,7 @@ def aplicar(nombre, semilla=1):
     if not re.fullmatch(r'[A-Za-z0-9_-]{1,40}', nombre):
         raise SystemExit('--aplicar: nombre de worktree inválido')
     ruta = ROOT / '.worktrees' / nombre / 'data/reading-catalogue.json'
-    data = json.loads(ruta.read_text(encoding='utf-8'))
+    data = catalogue_store.load(ruta)
     publicados = [b for b in data['libros'] if b.get('estado') == 'publicado' and b.get('formatos_compra')]
     elegidos = random.Random(semilla).sample(publicados, len(MUTACIONES))
     aplicado = {}
@@ -170,7 +171,7 @@ def aplicar(nombre, semilla=1):
         except (KeyError, TypeError, IndexError):
             continue
         aplicado[b['id']] = nombre
-    ruta.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    catalogue_store.save(ruta, data)
     return aplicado
 
 

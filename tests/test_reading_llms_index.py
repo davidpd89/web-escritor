@@ -5,6 +5,8 @@ import sys
 import re
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / 'recomendaciones/llms.txt'
@@ -20,7 +22,7 @@ spec.loader.exec_module(brc)
 class ReadingLlmsIndexTest(unittest.TestCase):
     def setUp(self):
         self.text = INDEX.read_text(encoding='utf-8')
-        self.data = data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        self.data = data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         self.books = [b for b in data['libros'] if b['estado'] == 'publicado']
         self.entries = dict(re.findall(r'^- \[(?:\\.|[^\]\\])+\]\((' + re.escape(SITE) + r'/recomendaciones/libros/[^)]+/)\): (.+)$', self.text, re.M))
 

@@ -7,6 +7,9 @@ import json
 import re
 import unittest
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("reading_catalogue_geo", ROOT / "scripts/build-reading-catalogue.py")
@@ -17,7 +20,7 @@ spec.loader.exec_module(builder)
 class CatalogueGEO(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))
+        cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         cls.template = (ROOT / "scripts/templates/reading-catalogue.html.tmpl").read_text(encoding="utf-8")
         builder.OWN_TEXTS.clear()
         builder.OWN_TEXTS.update(builder.load_own_texts(ROOT))

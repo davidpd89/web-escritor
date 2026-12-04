@@ -7,6 +7,8 @@ from datetime import datetime
 from pathlib import Path
 from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -56,7 +58,7 @@ class AmazonAuditTests(unittest.TestCase):
             record = audit_book({**BOOK}, lambda url: PAGE + DESCRIPTION, '2026-11-03')
             stats = audit.apply_records(tree, {'lib-1': record, 'lib-2': record}, 'davidporto-21', covers=0)
             self.assertEqual(stats['synopses_added'], 1)
-            books = json.loads((tree / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros']
+            books = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros']
             self.assertEqual(books[0]['sinopsis_fuente_url'], 'https://www.amazon.es/dp/8498382378')
             self.assertEqual(books[0]['sinopsis_tipo'], 'extracto_editorial')
             self.assertTrue(books[0]['sinopsis_completa'].startswith('Dicen que las princesas'))
@@ -79,7 +81,7 @@ class AmazonAuditTests(unittest.TestCase):
             record = audit_book({**BOOK}, lambda url: PAGE + styled, '2026-11-03')
             self.assertIsNotNone(gate.search(record['sinopsis_amazon']))  # el texto crudo sí trae el espacio
             audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', covers=0)
-            saved = json.loads((tree / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros'][0]
+            saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
             for field in ('sinopsis_breve', 'sinopsis_completa'):
                 self.assertIsNone(gate.search(saved.get(field) or ''), (field, saved.get(field)))
             self.assertTrue(saved['sinopsis_completa'].startswith('Dicen que las princesas'))
@@ -153,7 +155,7 @@ class AmazonAuditTests(unittest.TestCase):
             stats = audit.apply_records(tree, {'lib-1': record}, 'davidporto-21', fetch_bytes=lambda url: b'img',
                                         convert=lambda raw: (b'big', b'small', (800, 1200)))
             self.assertEqual(stats, {'formats_added': 3, 'covers_replaced': 1, 'synopses_added': 0, 'ratings': 0})
-            saved = json.loads((tree / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros'][0]
+            saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros'][0]
             self.assertTrue(saved['portada_sustituida'])
             self.assertEqual((tree / 'assets/reading-covers/isbn-9788498382372-320.webp').read_bytes(), b'small')
             public = json.loads((tree / 'data/reading-amazon-audit.json').read_text(encoding='utf-8'))['libros']['lib-1']
@@ -216,7 +218,7 @@ class AmazonAuditTests(unittest.TestCase):
             stats = audit.apply_records(tree, {'lib-1': record, 'lib-2': record}, 'davidporto-21', fetch_bytes=lambda url: b'img',
                                         convert=lambda raw: (b'big', b'small', (800, 1200)))
             self.assertEqual(stats['covers_replaced'], 1)
-            saved = {b['id']: b for b in json.loads((tree / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros']}
+            saved = {b['id']: b for b in catalogue_store.load(tree / 'data/reading-catalogue.json')['libros']}
             self.assertTrue(saved['lib-1']['portada_sustituida'])
             self.assertTrue(saved['lib-1']['autorizacion_o_base_uso'].startswith('Cubierta de la edición tomada de su ficha de Amazon'))
             self.assertNotIn('portada_sustituida', saved['lib-2'])
@@ -235,7 +237,7 @@ class AmazonAuditTests(unittest.TestCase):
                                         convert=lambda raw, n=iter(range(99)): (b'big%d' % next(n), b'small', (800, 1200)),
                                         today=datetime(2026, 11, 8).date(), covers=2)
             self.assertEqual(stats['covers_replaced'], 2)
-            saved = json.loads((tree / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['libros']
+            saved = catalogue_store.load(tree / 'data/reading-catalogue.json')['libros']
             self.assertEqual(sorted(b['id'] for b in saved if b.get('portada_sustituida')), ['lib-month', 'lib-today'])
 
 

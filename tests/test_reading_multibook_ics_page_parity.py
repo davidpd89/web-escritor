@@ -3,6 +3,9 @@ import importlib.util
 import json
 import unittest
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('reading_builder_ics_parity', ROOT / 'scripts/build-reading-catalogue.py')
@@ -11,7 +14,7 @@ spec.loader.exec_module(builder)
 
 class MultiBookIcsParityTests(unittest.TestCase):
     def test_future_dates_match_calendar_and_book_pages(self):
-        original = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        original = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         books = [copy.deepcopy(b) for b in original['libros'] if b['estado'] == 'publicado'][:3]
         self.assertEqual(len(books), 3)

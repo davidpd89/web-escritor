@@ -17,6 +17,7 @@ from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 EXCLUDED = {".git", ".preview-dist", "node_modules", "artifacts", "tests", "qa", "docs"}
@@ -148,8 +149,8 @@ def audit(root: Path, expected: str) -> dict:
             check(relative, url)
 
     catalogue_path = root / "data/reading-catalogue.json"
-    if catalogue_path.is_file():
-        data = json.loads(catalogue_path.read_text(encoding="utf-8"))
+    if catalogue_store.exists(catalogue_path):
+        data = catalogue_store.load(catalogue_path)
         books = [b for b in data.get("libros", []) if b.get("estado") == "publicado"]
         counts["published_books"] = len(books)
         for b in books:

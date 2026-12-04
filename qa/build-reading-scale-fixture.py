@@ -7,12 +7,14 @@ import sys
 import tempfile
 from pathlib import Path
 from PIL import Image
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('scale_builder',ROOT/'scripts/build-reading-catalogue.py')
 builder=importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
-data=json.loads((ROOT/'data/reading-catalogue.json').read_text(encoding='utf-8'))
+data=catalogue_store.load(ROOT/'data/reading-catalogue.json')
 template=(ROOT/'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
 seed=data['libros'][0]
 data['libros']=[]

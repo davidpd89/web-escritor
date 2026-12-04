@@ -35,10 +35,12 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             scripts/catalogo_duplicados.py
+            scripts/reading_catalogue_store.py
             scripts/gh_listas.py
             scripts/issue_vivo.py
             tests/test_catalogo_duplicados.py
             data/reading-catalogue.json
+            data/reading-catalogue
       - name: Instalar RapidFuzz
         id: instalar
         continue-on-error: true

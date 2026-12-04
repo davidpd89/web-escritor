@@ -29,6 +29,7 @@ from urllib.parse import urlencode, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_cover_store as cover_store  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = Path("data/reading-pinterest-boards.json")
@@ -274,7 +275,7 @@ def main() -> int:
         ZoneInfo("Europe/Madrid")).date()
     root = args.root.resolve()
     config = json_read(root / CONFIG)
-    data = json_read(root / CATALOG)
+    data = catalogue_store.load(root / CATALOG)
     state = json_read(root / STATE) if (root / STATE).exists() else {
         "schema_version": 1, "pins": {}
     }

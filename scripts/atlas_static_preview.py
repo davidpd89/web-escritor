@@ -255,6 +255,17 @@ def pages_from(data: dict, reading_links: dict[str, str] | None = None) -> dict[
     return pages
 
 
+DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+
+
+def catalogue_path(raw: Path) -> Path:
+    """El catálogo solo se lee de data/ del repo (Sonar S8707: ruta de argv sin acotar)."""
+    path = raw.resolve()
+    if not path.is_relative_to(DATA_DIR):
+        raise ValueError(f"--reading-catalogue fuera de {DATA_DIR}")
+    return path
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("snapshot", type=Path, help="Snapshot editorial APROBADO")
@@ -268,7 +279,11 @@ def main() -> int:
     reading_links = None
     if args.reading_catalogue:
         from atlas_reading_crosslinks import canonical_links
-        reading = json.loads(args.reading_catalogue.read_text(encoding="utf-8"))
+        import reading_catalogue_store as catalogue_store
+        try:
+            reading = catalogue_store.load(catalogue_path(args.reading_catalogue))
+        except ValueError as exc:
+            p.error(str(exc))
         reading_links = canonical_links(data, reading)
     for url, content in pages_from(data, reading_links).items():
         relative = url.removeprefix("/")

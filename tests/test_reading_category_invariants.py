@@ -13,10 +13,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_quarantine as q  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 import reading_taxonomy as t  # noqa: E402
 from catalogo_amazon import AMAZON_SUBJECTS  # noqa: E402
 
-DATA = json.loads((ROOT / q.CATALOGUE).read_text(encoding='utf-8'))
+DATA = catalogue_store.load(ROOT / q.CATALOGUE)
 AMAZON = 'https://www.' + t.AMAZON_SOURCE + 'B000000000'
 
 

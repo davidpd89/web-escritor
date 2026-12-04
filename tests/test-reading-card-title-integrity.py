@@ -4,6 +4,9 @@ import re
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("reading_title_builder", ROOT / "scripts/build-reading-catalogue.py")
@@ -53,7 +56,7 @@ class CardParser(HTMLParser):
 
 class CardTitleIntegrityTest(unittest.TestCase):
     def test_long_titles_are_not_shortened(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         html = ''.join(page.read_text(encoding='utf-8') for page in [ROOT / 'recomendaciones/index.html', *ROOT.glob('recomendaciones/pagina/*/index.html')])
         parser = CardParser()
         parser.feed(html)

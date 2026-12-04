@@ -12,6 +12,9 @@ import csv
 import json
 from datetime import date
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_TEXT = 2000
@@ -69,7 +72,7 @@ def approved_rows(rows, books: list[dict]) -> list[dict]:
 
 
 def export(csv_path: Path, catalogue: Path, destination: Path) -> int:
-    data = json.loads(catalogue.read_text(encoding="utf-8"))
+    data = catalogue_store.load(catalogue)
     with csv_path.open("r", encoding="utf-8-sig", newline="") as handle:
         rows = csv.DictReader(handle)
         reviews = approved_rows(rows, data["libros"])

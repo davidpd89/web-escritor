@@ -2,6 +2,7 @@ import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
+import {readCatalogue} from './lib/reading-catalogue.mjs';
 
 const base=process.env.RECOMMENDATIONS_BASE_URL||'http://127.0.0.1:4173';
 const out=process.env.RECOMMENDATIONS_ARTIFACT_DIR||'.ci/reading-v2';
@@ -212,7 +213,7 @@ try {
   }
   const staticContext=await catalogueContext({javaScriptEnabled:false});
   const staticPage=await staticContext.newPage(); await staticPage.goto(base+'/recomendaciones/');
-  const published=JSON.parse(await fs.readFile('data/reading-catalogue.json','utf8')).libros.filter(b=>b.estado==='publicado').length;
+  const published=readCatalogue().libros.filter(b=>b.estado==='publicado').length;
   assert.equal(await staticPage.locator('[data-catalogue-book]:visible').count(),Math.min(published,96));
   assert.equal(await staticPage.locator('.catalogue-quiz button').count(),0);
   await staticPage.locator('.catalogue-quiz>summary').click();

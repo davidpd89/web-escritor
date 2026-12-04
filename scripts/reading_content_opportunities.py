@@ -11,6 +11,9 @@ import json
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -147,7 +150,7 @@ def main():
     root = args.root
     def read(name):
         return json.loads((root / name).read_text(encoding="utf-8"))
-    result = audit(read("data/reading-catalogue.json"),
+    result = audit(catalogue_store.load(root / "data/reading-catalogue.json"),
                    read("data/reading-authors.json"),
                    read("data/editoriales.json"),
                    read("assets/reading-market.json"), today)

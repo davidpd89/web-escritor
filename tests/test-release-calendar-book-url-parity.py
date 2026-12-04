@@ -2,13 +2,16 @@
 """Protege los enlaces de retorno desde el calendario de lanzamientos."""
 import json
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CALENDAR = ROOT / 'recomendaciones/proximos-lanzamientos.ics'
 DATA = ROOT / 'data/reading-catalogue.json'
 
 assert CALENDAR.is_file(), 'Falta recomendaciones/proximos-lanzamientos.ics'
-books = json.loads(DATA.read_text(encoding='utf-8'))['libros']
+books = catalogue_store.load(DATA)['libros']
 published = {book['id'].lower(): book for book in books if book['estado'] == 'publicado'}
 raw = CALENDAR.read_text(encoding='utf-8-sig')
 lines = raw.replace('\r\n', '\n').replace('\r', '\n').split('\n')

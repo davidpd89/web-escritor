@@ -12,6 +12,7 @@ from urllib.parse import quote
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import reading_cover_store as cover_store  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 SRC = ROOT / "data" / "reading-catalogue.json"
@@ -25,7 +26,7 @@ def edad_minima(texto):
 
 
 def main():
-    cat = json.loads(SRC.read_text(encoding="utf-8"))
+    cat = catalogue_store.load(SRC)
     nombres = {c["id"]: c["nombre"] for c in cat["categorias"] if c.get("activa", True)}
     por_libro = {}
     for rel in cat["libro_categorias"]:

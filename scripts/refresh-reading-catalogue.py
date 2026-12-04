@@ -28,6 +28,7 @@ import materializar_generados as materializar
 from reading_intake_pipeline import ingest, sinopsis_de_respaldo, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
 from reading_ratings_refresh import refresh as refresh_ratings, google_response, hardcover_response, write_changed
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 TEXTS_PREFIX = 'automation/reading-catalogue-textos-'
@@ -43,7 +44,7 @@ spec.loader.exec_module(authors_enrich)
 
 # Lo que la ingesta consulta fuera (fichas, pendientes, valoraciones, precios, portadas, audio). Todo lo demás
 # (fichas HTML, pagefind, mapas, registro) se reconstruye con el código actual y nunca se arrastra.
-SOURCE_PATHS = ('data/reading-catalogue.json', 'assets/reading-market.json', 'data/reading-authors.json',
+SOURCE_PATHS = ('data/reading-catalogue.json', 'data/reading-catalogue', 'assets/reading-market.json', 'data/reading-authors.json',
                 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-quarantine.json', 'data/reading-covers-store.json', 'assets/reading-covers', 'assets/reading-audio',
                 'data/reading-authors-wikidata.json', 'data/reading-author-links.json')
 
@@ -164,13 +165,13 @@ def carry(branch, root=ROOT, skipped=None):
     head, latest = (git('rev-parse', ref, root=root).decode().strip() for ref in ('origin/' + branch, 'origin/main'))
     base = git('merge-base', latest, head, root=root).decode().strip()
     patch = git('diff', '--binary', base, head, '--', *SOURCE_PATHS, root=root)
-    before = catalogue_ids(git('show', latest + ':data/reading-catalogue.json', root=root))
+    before = catalogue_store.ids(catalogue_store.from_git(root, latest) or {'libros': []})
     if not patch:
         return None
     if not replay(patch, latest, root):
         from reading_source_recovery import recover
         return recover(root, head, base, latest, skipped)
-    added = sorted(catalogue_ids((root / 'data/reading-catalogue.json').read_bytes()) - before)
+    added = sorted(catalogue_store.ids(catalogue_store.load(root / 'data/reading-catalogue.json')) - before)
     # Un punto de guardado ya publicado no provoca otra publicación vacía ni rebobina la siguiente noche.
     if not added and not git('diff', 'HEAD', '--', *SOURCE_PATHS, root=root).strip():
         return None
@@ -255,7 +256,7 @@ def radar_isbns(config):
     from reading_amazon_radar import run as amazon_radar
     isbns, tag = [], config['amazon_partner_tag']
     try:
-        radar = amazon_radar(CreatorsPrices(amazon_id, amazon_secret, tag), read_json(ROOT / 'data/reading-catalogue.json'),
+        radar = amazon_radar(CreatorsPrices(amazon_id, amazon_secret, tag), catalogue_store.load(ROOT / 'data/reading-catalogue.json'),
                              config.get('publisher_aliases', []), tag, pages=int(config['amazon_radar'].get('pages', 10)), collect=isbns,
                              max_requests=int(config['amazon_radar'].get('max_requests', 10)),
                              max_depth=int(config['amazon_radar'].get('max_depth', 0)))
@@ -711,13 +712,13 @@ def amazon_intake(config, publish):
     settings = config['amazon_catalogo']
     estado.restaurar()
     catalogue_path = ROOT / 'data/reading-catalogue.json'
-    before = catalogue_ids(catalogue_path.read_bytes())
+    before = catalogue_store.ids(catalogue_store.load(catalogue_path))
     day = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     altas = int(settings.get('altas', 1000))
     if publish:
         # R5-1: Pages admite 1 GB. Sin sitio (o sin medida) no hay altas; precios y fechas siguen. No es un fallo:
         # la noche acaba degradada y no despierta al reparador. `--altas 0` no sirve: catalogo_amazon lo toma por 1000.
-        libros_ahora = presupuesto.publicados(json.loads(catalogue_path.read_bytes()))
+        libros_ahora = presupuesto.publicados(catalogue_store.load(catalogue_path))
         altas = min(altas, presupuesto.cupo_de_hoy(estado.WORK, day, libros_ahora))
         if altas <= 0:
             motivo = presupuesto.motivo_sin_cupo(estado.WORK, day, libros_ahora)
@@ -732,7 +733,7 @@ def amazon_intake(config, publish):
     phase, requests = ('todo', int(settings.get('peticiones', 600))) if publish else ('descargar', 20)
     import catalogo_amazon
     code = catalogo_amazon.main([phase, '--dia', day, '--peticiones', str(requests), '--altas', str(altas)])
-    new = sorted(catalogue_ids(catalogue_path.read_bytes()) - before)
+    new = sorted(catalogue_store.ids(catalogue_store.load(catalogue_path)) - before)
     if publish:
         presupuesto.anotar(estado.WORK, day, len(new))
     summary = read_json(catalogo_amazon.WORK / f'informe-{day}.json', {})
@@ -777,10 +778,10 @@ def sinopsis_refresh(config, *, publish):
     registro de intentos. En prueba consulta unas pocas y no escribe: el ensayo comprueba la fase de verdad."""
     path, state_path = ROOT / 'data/reading-catalogue.json', ROOT / 'data/reading-intake-state.json'
     stats = {}
-    if path.stat().st_size >= CATALOGO_MAXIMO:
+    if catalogue_store.largest_file_bytes(path) >= CATALOGO_MAXIMO:
         print('::warning::El catálogo roza el límite de GitHub por fichero: sin sinopsis nuevas', flush=True)
         return False
-    books = read_json(path)
+    books = catalogue_store.load(path)
     state = read_json(state_path, {'schema_version': 1, 'items': {}})
     sin = [b for b in books['libros'] if not b.get('sinopsis_breve')]
     limite = publisher.publication.limite_del_job()
@@ -797,7 +798,7 @@ def sinopsis_refresh(config, *, publish):
     write_if_changed(ROOT / '.ci/reading-intake/sinopsis-report.json', stats)
     if not publish:
         return False
-    changed = write_changed(path, books)
+    changed = catalogue_store.save(path, books)
     return write_changed(state_path, state) or changed
 
 
@@ -816,7 +817,7 @@ def market_refresh(config):
     ratings_stats = {}
     changed_ratings = False
     if ratings_config.get('enabled', False):
-        books = read_json(ROOT / 'data/reading-catalogue.json')
+        books = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         now = datetime.now(timezone.utc)
         google_key = os.getenv('GOOGLE_BOOKS_API_KEY', '').strip()
         hardcover_key = os.getenv('HARDCOVER_API_KEY', '').strip()
@@ -849,25 +850,25 @@ def market_refresh(config):
         # Audible and many Kindle/hardcover editions never show up in Creators search: the format
         # selector of the book's own Amazon page lists them. The API sweep below prices them.
         from reading_amazon_market import discover_page_formats, fetch_amazon_page
-        books=read_json(ROOT/'data/reading-catalogue.json')
+        books=catalogue_store.load(ROOT/'data/reading-catalogue.json')
         format_stats=discover_page_formats(books,fetch_amazon_page,config['amazon_partner_tag'],
                                            datetime.now(timezone.utc),limit=int(amazon_config['page_formats_per_run']))
         print('Formatos Amazon (ficha): '+json.dumps(format_stats,ensure_ascii=True),flush=True)
-        changed_ratings=write_changed(ROOT/'data/reading-catalogue.json',books) or changed_ratings
+        changed_ratings=catalogue_store.save(ROOT/'data/reading-catalogue.json',books) or changed_ratings
     if amazon_config.get('real_covers_per_run'):
         from reading_amazon_market import discover_real_covers, fetch_amazon_image, fetch_amazon_page
         from reading_intake_pipeline import amazon_cover_bytes as cover_bytes
-        books=read_json(ROOT/'data/reading-catalogue.json')
+        books=catalogue_store.load(ROOT/'data/reading-catalogue.json')
         cover_stats=discover_real_covers(books,ROOT,fetch_amazon_page,fetch_amazon_image,cover_bytes,
                                          datetime.now(timezone.utc),limit=int(amazon_config['real_covers_per_run']))
         print('Portadas Amazon: '+json.dumps(cover_stats,ensure_ascii=True),flush=True)
-        changed_ratings=write_changed(ROOT/'data/reading-catalogue.json',books) or changed_ratings
+        changed_ratings=catalogue_store.save(ROOT/'data/reading-catalogue.json',books) or changed_ratings
     amazon_id=os.getenv('AMAZON_CREATORS_CLIENT_ID','').strip()
     amazon_secret=os.getenv('AMAZON_CREATORS_CLIENT_SECRET','').strip()
     if amazon_config.get('enabled') and amazon_id and amazon_secret:
         from reading_amazon_market import CreatorsPrices, fetch_amazon_image, refresh_offers, swap_cover
         from reading_intake_pipeline import amazon_cover_bytes as cover_bytes
-        books=read_json(ROOT/'data/reading-catalogue.json')
+        books=catalogue_store.load(ROOT/'data/reading-catalogue.json')
         tag=config['amazon_partner_tag']
         now=datetime.now(timezone.utc)
         provider=CreatorsPrices(amazon_id,amazon_secret,tag)
@@ -886,7 +887,7 @@ def market_refresh(config):
         MARKET_STATUS['precios']=price_stats.get('status')
         write_if_changed(ROOT/'.ci/reading-intake/prices-report.json',price_stats)
         print('Precios Amazon: '+json.dumps(price_stats,ensure_ascii=True),flush=True)
-        changed_ratings=write_changed(ROOT/'data/reading-catalogue.json',books) or changed_ratings
+        changed_ratings=catalogue_store.save(ROOT/'data/reading-catalogue.json',books) or changed_ratings
         # Puestos de «más vendidos»: dato de mercado con caducidad, fuera de la ficha del libro.
         changed_ratings=write_changed(market_path,market) or changed_ratings
     return changed_ratings
@@ -1133,7 +1134,7 @@ def entradas(quarantined, ids):
 
 def drop_orphan_pages(quarantined):
     """La página de un libro nuevo apartado ya se generó y registró: el builder no borra, así que se quita aquí."""
-    live = {b['slug'] for b in read_json(ROOT / reading_quarantine.CATALOGUE)['libros']}
+    live = {b['slug'] for b in catalogue_store.load(ROOT / reading_quarantine.CATALOGUE)['libros']}
     for h in quarantined:
         slug = h['libro'].get('slug')
         page = f'recomendaciones/libros/{slug}/index.html'
@@ -1206,7 +1207,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # Un contrato de datos que nombra libros (p. ej. una sinopsis que empieza gritando) los aparta y se reconstruye;
     # si un fallo no nombra ningún libro, o vuelve a señalar los mismos, es una regla rota y la carga para (10/11).
     # La cuarentena solo existe si alguna vez apartó un libro: git add falla con una ruta que no existe.
-    staged = ('assets/page-order.generated.js', 'assets/reading-market.json', 'data/reading-catalogue.json', 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json',
+    staged = ('assets/page-order.generated.js', 'assets/reading-market.json', *catalogue_store.add_pathspecs(ROOT), 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json',
               'data/reading-quarantine.json', 'data/content-registry.json', 'assets/reading-covers', 'assets/reading-audio', 'recomendaciones', 'editoriales', 'editoriales-sitemap.xml', 'mapa-del-sitio/index.html')
     # Register new routes before builders that deliberately consume git ls-files.
     def registrar(_root):
@@ -1244,7 +1245,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
         vuelta = time.monotonic() - inicio
         if not failures:
             break
-        named, unattributed = reading_quarantine.split_flagged(failures, read_json(ROOT / reading_quarantine.CATALOGUE))
+        named, unattributed = reading_quarantine.split_flagged(failures, catalogue_store.load(ROOT / reading_quarantine.CATALOGUE))
         if not named:
             # Sin libro nombrado: se busca por bisección entre los libros de esta noche el que lo provoca.
             named = bisect_unattributed(unattributed)

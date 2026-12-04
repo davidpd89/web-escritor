@@ -35,6 +35,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 
 from catalogo_amazon import MOTIVO_CUPO, TTL_CARD_LINK, TTL_CATEGORIES, isbn10, isbn13, ttl_listing_url  # noqa: E402
 from reading_ttl_source import ttl_publication_date  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 LINK_ISBN = re.compile(r'_([\d-]{13,17})$')
 MAX_PAGINAS = 15  # por listado; hoy+2 cabe de sobra en las primeras páginas
@@ -232,7 +233,7 @@ def main(argv=None):
                 for modo, orden in (('novedades', 'desc'), ('proximas_apariciones', 'asc'))]
     libros, a_medias, rondas, motivo = recoger(presupuesto.fetch, listados, desde, hasta,
                                                lambda texto: print(texto, file=sys.stderr, flush=True))
-    catalogo = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+    catalogo = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     publicados = {b.get('isbn13') for b in catalogo.get('libros', [])}
     semillas, pendientes, descartados = estado_rama(args.estado)
     pendientes = pendientes_por_isbn(pendientes)

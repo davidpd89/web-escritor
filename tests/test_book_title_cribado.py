@@ -8,12 +8,15 @@ import importlib.util
 import json
 import unittest
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('rcb', ROOT / 'scripts/build-reading-catalogue.py')
 build = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(build)
-DATA = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+DATA = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
 PUBLICADOS = [b for b in DATA['libros'] if b.get('estado') == 'publicado']
 # book_title solo compara con fichas de la misma firma: pasarle el grupo da lo mismo que el catálogo entero y evita
 # un recorrido de 16 000 libros por llamada (el test pasaba de 30 min y tool-tests de 2 h, 01/12).

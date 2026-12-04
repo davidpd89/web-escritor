@@ -57,6 +57,7 @@ from reading_ratings_refresh import isbn13, key  # noqa: E402
 from reading_taxonomy import node_audience, node_root, non_reading_reason  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
 from reading_titles import proper_words, tidy_title  # noqa: E402,F401
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 WORK = ROOT / '.local/catalogo'
 SEARCH = 'https://creatorsapi.amazon/catalog/v1/searchItems'
@@ -1599,7 +1600,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     from reading_taxonomy import apply_derived
     from reading_ttl_source import typographic_cover
 
-    catalogue = read_json(root / 'data/reading-catalogue.json')
+    catalogue = catalogue_store.load(root / 'data/reading-catalogue.json')
     base_categories = {c['id'] for c in catalogue['categorias']}
     store = read_json(root / 'data/reading-publishers.json', {'schema_version': 1, 'editoriales': []})
     registry = read_json(root / 'data/editoriales.json')
@@ -1755,7 +1756,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     used = {r['categoria_id'] for r in catalogue['libro_categorias']}
     catalogue['categorias'] = [c for c in catalogue['categorias'] if c['id'] in used or c['id'] in base_categories]
     builder.validate(catalogue, root)
-    write_json(root / 'data/reading-catalogue.json', catalogue)
+    catalogue_store.save(root / 'data/reading-catalogue.json', catalogue, sort_keys=True)
     registrar_ingesta(root, day, [b for b in catalogue['libros'] if b['id'] in added])
     # Solo los libros que han quedado publicados apuntan autores y sellos pendientes de ficha.
     for book in [b for b in catalogue['libros'] if b['id'] in added]:
@@ -1942,7 +1943,7 @@ def main(argv=None):
         # cola. Cuenta obras (grupo), no ASIN: cada obra trae varias ediciones. Las semillas esperan en semillas.json.
         backlog = len({row.get('grupo', asin) for asin, row in read_json(pending_path(), {}).items()
                        if row.get('motivo') == MOTIVO_CUPO})
-        known = {b.get('isbn13') for b in read_json(ROOT / 'data/reading-catalogue.json')['libros']}
+        known = {b.get('isbn13') for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']}
         dated = cfg.get('semillas_fechas', {})
         if dated.get('peticiones', 300):  # lo que sale cada día, sin depender de qué sellos conozcamos
             try:
@@ -1980,7 +1981,7 @@ def main(argv=None):
             report['descargar'] = descargar(provider(tag), tag, args.dia, max_requests=budget, retry_budget=0,
                                             max_depth=args.profundidad if args.profundidad is not None else cfg.get('max_depth', 3))
     if args.fase in ('transformar', 'aplicar', 'todo'):
-        catalogue = read_json(ROOT / 'data/reading-catalogue.json')
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         result = transformar(args.dia, catalogue, write_pending=args.fase == 'transformar')
         report['transformar'] = {k: v for k, v in result.items() if k not in ('fallos', 'resueltos', 'cola')} | {'rechazos': len(result['fallos'])}
         if args.fase in ('aplicar', 'todo'):
@@ -1988,13 +1989,13 @@ def main(argv=None):
             previous = result['resueltos']
             candidates, deferred = priorizar(pool, args.dia, limit, {a: r.get('primera', args.dia) for a, r in previous.items()})
             report['aplicar'] = aplicar(args.dia, tag, candidates, result['fallos']) | {'aplazados': len(deferred)}
-            published = {b['isbn13'] for b in read_json(ROOT / 'data/reading-catalogue.json')['libros']}
+            published = {b['isbn13'] for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']}
             report['aplicar']['reencolados'] = reencolar(
                 args.dia, deferred, [r for r in candidates if r['isbn13'] not in published], previous, result['cola'])
         else:
             write_json(WORK / f'fallos-{args.dia}.json', summarize(result['fallos']))
     if args.fase in ('revisar', 'todo'):
-        review = revisar(args.dia, read_json(ROOT / 'data/reading-catalogue.json'))
+        review = revisar(args.dia, catalogue_store.load(ROOT / 'data/reading-catalogue.json'))
         report['revisar'] = {k: (len(v) if isinstance(v, list) else v) for k, v in review.items()}
     report['segundos'] = round(time.monotonic() - started)
     write_json(WORK / f'informe-{args.dia}.json', report)

@@ -6,6 +6,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -19,9 +21,9 @@ class EnrichmentTests(unittest.TestCase):
     def test_editorial_outage_preserves_catalogue_and_allows_independent_refresh(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp); (root/'data').mkdir()
-            for name in ('reading-catalogue.json','reading-authors.json','editoriales.json'):
+            for name in ('reading-authors.json','editoriales.json'):
                 (root/'data'/name).write_bytes((ROOT/'data'/name).read_bytes())
-            data=json.loads((root/'data/reading-catalogue.json').read_text(encoding='utf-8'))
+            data=catalogue_store.load(ROOT/'data/reading-catalogue.json')
             data['libros']=[book for book in data['libros'] if book['id']=='lib-0001']
             path=root/'data/reading-catalogue.json'
             path.write_text(json.dumps(data),encoding='utf-8'); before=path.read_bytes()
@@ -114,7 +116,7 @@ class EnrichmentTests(unittest.TestCase):
         original=json.loads((ROOT/'data/reading-authors.json').read_text(encoding='utf-8'))['autores'][0]
         self.assertNotEqual(original.get('tipo'), 'bibliografico')
         authors={'autores':[copy.deepcopy(original)]}
-        books=json.loads((ROOT/'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        books=catalogue_store.load(ROOT/'data/reading-catalogue.json')
         update_authors(authors,books,books['libros'],'2026-10-22')
         self.assertEqual(authors['autores'][0],original)
 
