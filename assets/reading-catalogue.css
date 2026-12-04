@@ -264,8 +264,9 @@ html.v1 .catalogue-author-figure figcaption{margin-top:.5rem;}
 html.v1 .catalogue-author-hero .catalogue-author-life{font-size:1rem;}
 html.v1 .catalogue-author-hero div>p:not([class]){max-width:65ch;line-height:1.65;}
 html.v1 .catalogue-author-cta{margin:1.25rem 0 0;}
-/* 03/12: el botón heredaba la fuente de titular y partía la flecha a otra línea; «Otras ediciones» salía a 1,7rem. */
-html.v1 .catalogue-author-books .catalogue-buy-link{margin-top:auto;gap:.4rem;justify-content:center;flex-direction:row;padding:.6rem .8rem;font:700 .85rem/1.2 var(--font-ui);letter-spacing:.01em;text-transform:none;white-space:nowrap;}
+/* 03/12: el botón heredaba la fuente de titular; «Otras ediciones» salía a 1,7rem. Sin nowrap (04/12): con el precio
+   desbordaba a 320 px con letra al 200 % (reflow WCAG 1.4.10). */
+html.v1 .catalogue-author-books .catalogue-buy-link{margin-top:auto;gap:.4rem;justify-content:center;flex-direction:row;padding:.6rem .8rem;font:700 .85rem/1.2 var(--font-ui);letter-spacing:.01em;text-transform:none;white-space:normal;flex-wrap:wrap;text-wrap:balance;}
 @media(max-width:450px){html.v1 .catalogue-author-books .catalogue-buy-link{gap:.25rem;padding:.55rem .4rem;font-size:.74rem;}}
 html.v1 .catalogue-author-books p a{font:inherit;}
 html.v1 .catalogue-author-books li>a:not(.catalogue-buy-link) span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4;overflow:hidden;}

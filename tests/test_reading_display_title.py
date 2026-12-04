@@ -34,14 +34,22 @@ class DisplayTitleTest(unittest.TestCase):
         self.assertEqual(display_title('(Novela)'), '(Novela)')
 
     def test_siempre_prefijo_y_nunca_vacio_en_el_catalogo(self):
+        # Contrato por libro (está en DATA_CONTRACTS): nombra los libros para que la carga los aparte.
         import json
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from contrato_libros import incumplen
         ruta = Path(__file__).resolve().parents[1] / 'data/reading-catalogue.json'
-        libros = json.loads(ruta.read_text(encoding='utf-8'))['libros']
-        for b in libros:
+        try:
+            from reading_catalogue_store import load  # catálogo troceado
+        except ImportError:
+            def load(p):
+                return json.loads(Path(p).read_text(encoding='utf-8'))
+        malos = {}
+        for b in load(ruta)['libros']:
             corto = display_title(b['titulo'])
-            self.assertTrue(corto, b['id'])
-            self.assertTrue(b['titulo'].strip().startswith(corto), b['id'])
-
+            if not corto or not b['titulo'].strip().startswith(corto):
+                malos[b['id']] = f'título mostrado «{corto}» no es prefijo de «{b["titulo"]}»'
+        incumplen('display_title vacío o no prefijo del título', malos)
 
 if __name__ == '__main__':
     unittest.main()

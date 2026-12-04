@@ -104,7 +104,7 @@ try {
   for (const f of formats) { assert.equal(new URL(f.href).searchParams.get('tag'), 'davidporto-21'); assert.match(f.rel, /sponsored/); }
   assert.equal(await live.locator('footer a[href="/recomendaciones/politica-de-recomendaciones/"]').count(), 1);
   const author = live.locator('main a[href="/recomendaciones/autores/neil-gaiman/"]').first();
-  assert.equal(await author.getAttribute('target'), '_blank');
+  assert.equal(await author.getAttribute('target'), null, 'la ficha de autor es del sitio: misma pestaña');
   await live.goto(`${base}/recomendaciones/autores/neil-gaiman/`);
   assert.equal(await live.locator('main h1').innerText(), 'Neil Gaiman');
   // Datos reales: el autor gana libros con cada carga; se exige al menos Coraline, no un número fijo.

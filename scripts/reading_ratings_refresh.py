@@ -20,7 +20,8 @@ from urllib.request import Request, urlopen
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
-from reading_titles import key  # noqa: F401  (se reexporta: otros módulos lo importan de aquí)
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # importable suelto (tests por fichero)
+from reading_titles import key  # noqa: E402,F401  (se reexporta: otros módulos lo importan de aquí)
 
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://www.googleapis.com/books/v1/volumes"
