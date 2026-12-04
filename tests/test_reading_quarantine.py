@@ -1,6 +1,6 @@
 """Cuarentena por libro: un dato malo aparta su libro y el resto del lote sigue validando."""
-import copy
 import json
+import marshal
 import re
 import shutil
 import sys
@@ -20,9 +20,14 @@ DATA = json.loads((ROOT / q.CATALOGUE).read_text(encoding='utf-8'))
 DATA['libros'].sort(key=lambda b: b.get('estado') != 'publicado')
 
 
+def clone(value):
+    """Copia profunda del JSON del catálogo; marshal es ~2,5 veces más rápido que deepcopy con 17 000 libros (04/12)."""
+    return marshal.loads(marshal.dumps(value))
+
+
 def without(n):
     """Catálogo sin el libro n y ese libro con sus categorías: así el libro llega como nuevo en la carga."""
-    data = copy.deepcopy(DATA)
+    data = clone(DATA)
     book = data['libros'].pop(n)
     cats = sorted(r['categoria_id'] for r in data['libro_categorias'] if r['libro_id'] == book['id'])
     data['libro_categorias'] = [r for r in data['libro_categorias'] if r['libro_id'] != book['id']]
@@ -32,7 +37,7 @@ def without(n):
 class QuarantineTest(unittest.TestCase):
     def test_bad_new_book_leaves_the_batch(self):
         before, book, cats = without(0)
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         data['libros'][0]['autores'] = []
         clean, out = q.isolate(data, ROOT, before, today='2026-11-03')
         self.assertEqual([h['libro']['id'] for h in out], [book['id']])
@@ -41,7 +46,7 @@ class QuarantineTest(unittest.TestCase):
         self.assertEqual(clean, before)
 
     def test_bad_update_keeps_the_published_version(self):
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         data['libros'][3]['descripcion_breve'] = 'corta'
         clean, out = q.isolate(data, ROOT, DATA)
         self.assertEqual(out[0]['libro']['descripcion_breve'], 'corta')
@@ -69,7 +74,7 @@ class QuarantineTest(unittest.TestCase):
             again = q.isolate(clean, ROOT, data, held, today='2026-11-04', flagged=why)[1]
             self.assertEqual(again[0]['intentos'], 2)
             # Una reparación cambió el dato.
-            fixed = copy.deepcopy(held)
+            fixed = clone(held)
             fixed[0]['libro']['descripcion_breve'] += ' Edición revisada.'
             self.assertEqual(q.isolate(clean, ROOT, data, fixed, today='2026-11-04')[1], [])
             # La carga trajo el libro de nuevo: manda lo recién consultado.
@@ -80,7 +85,7 @@ class QuarantineTest(unittest.TestCase):
 
     def test_held_by_the_schema_is_always_retried(self):
         data, _, _ = without(2)
-        bad = copy.deepcopy(DATA)
+        bad = clone(DATA)
         bad['libros'][2]['autores'] = []
         with unittest.mock.patch.object(q, 'codigo', return_value='v1'):
             self.assertNotIn('huella', q.isolate(bad, ROOT, data, today='2026-11-03')[1][0])
@@ -94,17 +99,17 @@ class QuarantineTest(unittest.TestCase):
         self.assertEqual(out[0]['desde'], '2026-10-01')
 
     def test_rule_errors_still_stop_the_batch(self):
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         data['categorias'][0]['tipo'] = 'inventado'
         with self.assertRaises(q.build.ValidationError):
             q.isolate(data, ROOT, DATA)
-        broken = copy.deepcopy(DATA)
+        broken = clone(DATA)
         broken['libros'][0]['descripcion_breve'] = 'corta'
         with self.assertRaises(q.build.ValidationError):  # publicado y sin cambios: no se despublica en silencio
             q.isolate(broken, ROOT, broken)
 
     def test_too_many_books_is_a_rule_problem(self):
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         _, published_cap = q.limit(DATA, DATA)
         # Solo los publicados: un borrador no pasa por la regla de descripción y no cuenta como revertido (el
         # catálogo real los mezcla; con «los primeros N» el tope se quedaba corto el 25/11 y la carga caía).
@@ -118,10 +123,10 @@ class QuarantineTest(unittest.TestCase):
     def test_q01_few_new_books_publish_the_valid_ones_with_alert(self):
         """Q01: llegan 5 altas y 3 traen datos rotos: se publican las 2 buenas y salta la alerta."""
         ids = {b['id'] for b in DATA['libros'][:5]}
-        before = copy.deepcopy(DATA)
+        before = clone(DATA)
         before['libros'] = [b for b in before['libros'] if b['id'] not in ids]
         before['libro_categorias'] = [r for r in before['libro_categorias'] if r['libro_id'] not in ids]
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         for b in data['libros'][:3]:
             b['autores'] = []
         clean, out = q.isolate(data, ROOT, before, today='2026-11-15')
@@ -132,14 +137,14 @@ class QuarantineTest(unittest.TestCase):
 
     def test_q02_published_regression_stops_or_reverts(self):
         """Q02: con 5.000 publicados, más del 1 % roto para la carga; por debajo, vuelven a HEAD y se publica."""
-        big = copy.deepcopy(DATA)
+        big = clone(DATA)
         while len(big['libros']) < 5000:
             big['libros'] += [dict(b, id=f"{b['id']}-x{len(big['libros'])}") for b in DATA['libros'][:5000 - len(big['libros'])]]
         big['libros'] = big['libros'][:5000]
         _, published_cap = q.limit(big, big)
         self.assertEqual(published_cap, 50)
         for broken, stops in ((80, True), (40, False)):
-            data = copy.deepcopy(DATA)
+            data = clone(DATA)
             for b in data['libros'][:broken]:
                 b['descripcion_breve'] = 'corta'
             # Mismos topes que con 5.000 publicados, validando sobre el catálogo real (los clones no pasarían validate).
@@ -158,7 +163,7 @@ class QuarantineTest(unittest.TestCase):
 
     def test_price_night_does_not_inflate_the_new_books_cap(self):
         """Antes el tope salía de los libros «cambiados»: una noche de precios lo subía a ~2.500."""
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         for b in data['libros']:
             b['precio_cambiado_test'] = 1
         new_cap, published_cap = q.limit(data, DATA)
@@ -168,7 +173,7 @@ class QuarantineTest(unittest.TestCase):
     def test_duplicate_cover_blames_the_changed_book(self):
         # Ingesta 42588397174: el tomo que cambió tomó la portada de otro ya publicado; se apartaba al publicado
         # (sin cambios) y la carga entera fallaba.
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         for key in ('portada_local', 'portada_ancho', 'portada_alto'):
             data['libros'][0][key] = data['libros'][5][key]
         clean, out = q.isolate(data, ROOT, DATA)
@@ -179,7 +184,7 @@ class QuarantineTest(unittest.TestCase):
     def test_book_flagged_by_a_data_contract_leaves_the_batch(self):
         # 10/11: una sinopsis gritada falló en check-reading-data, fuera de la validación, y tumbó la carga entera.
         before, book, cats = without(0)
-        clean, out = q.isolate(copy.deepcopy(DATA), ROOT, before, flagged={book['id']: 'contrato de datos x: sinopsis gritada'})
+        clean, out = q.isolate(clone(DATA), ROOT, before, flagged={book['id']: 'contrato de datos x: sinopsis gritada'})
         self.assertEqual([h['libro']['id'] for h in out], [book['id']])
         self.assertIn('sinopsis gritada', out[0]['motivo'])
         self.assertEqual(clean, before)
@@ -190,14 +195,14 @@ class QuarantineTest(unittest.TestCase):
         # PR (#1387), la cuarentena no tenía a qué revertirlo (ya era su versión buena) y paraba el lote entero
         # cada noche. Revertir sería un no-op: el libro sale de publicación hasta que se corrija el dato.
         book_id = DATA['libros'][0]['id']
-        clean, out = q.isolate(copy.deepcopy(DATA), ROOT, DATA, flagged={book_id: 'contrato de datos x: un solo módulo'})
+        clean, out = q.isolate(clone(DATA), ROOT, DATA, flagged={book_id: 'contrato de datos x: un solo módulo'})
         self.assertEqual([h['libro']['id'] for h in out], [book_id])
         retired = next(b for b in clean['libros'] if b['id'] == book_id)
         self.assertEqual(retired['estado'], 'borrador')
         self.assertNotIn(book_id, {b['id'] for b in clean['libros'] if b['estado'] == 'publicado'})
 
     def test_flagged_published_book_without_changes_keeps_its_price_history_in_quarantine(self):
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         book_id = next(b['id'] for b in data['libros'] if b.get('formatos_compra'))
         clean, out = q.isolate(data, ROOT, DATA, flagged={book_id: 'x'})
         priced = next(b for b in DATA['libros'] if b['id'] == book_id)
@@ -247,8 +252,8 @@ class QuarantineTest(unittest.TestCase):
 
     def test_count_contract_blames_the_changed_books_not_the_published_ones(self):
         """Un contrato de recuento nombra publicados intactos y un alta: sale el alta, los publicados siguen."""
-        data = copy.deepcopy(DATA)
-        new = copy.deepcopy(data['libros'][0])
+        data = clone(DATA)
+        new = clone(data['libros'][0])
         new['id'] = 'alta-de-prueba-cuenta'
         data['libros'].append(new)
         stale = [b['id'] for b in DATA['libros'][1:3]]
@@ -368,10 +373,10 @@ class QuarantineTest(unittest.TestCase):
         """Llegan 100 libros, 20 traen datos rotos: los 80 válidos siguen y los 20 quedan trazados."""
         incoming = DATA['libros'][:100]
         ids = {b['id'] for b in incoming}
-        before = copy.deepcopy(DATA)
+        before = clone(DATA)
         before['libros'] = [b for b in before['libros'] if b['id'] not in ids]
         before['libro_categorias'] = [r for r in before['libro_categorias'] if r['libro_id'] not in ids]
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         bad = {b['id'] for b in data['libros'][:100:5]}
         for b in data['libros'][:100:5]:
             b['autores'] = []
@@ -390,10 +395,10 @@ class QuarantineTest(unittest.TestCase):
     def test_more_than_half_the_batch_is_global(self):
         incoming = DATA['libros'][:30]
         ids = {b['id'] for b in incoming}
-        before = copy.deepcopy(DATA)
+        before = clone(DATA)
         before['libros'] = [b for b in before['libros'] if b['id'] not in ids]
         before['libro_categorias'] = [r for r in before['libro_categorias'] if r['libro_id'] not in ids]
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         for b in data['libros'][:16]:
             b['autores'] = []
         with self.assertRaisesRegex(q.build.ValidationError, 'Error global'):
@@ -401,7 +406,7 @@ class QuarantineTest(unittest.TestCase):
 
     def test_attempts_accumulate_and_pending_recover_after_fix(self):
         data, book, cats = without(4)
-        broken = copy.deepcopy(book)
+        broken = clone(book)
         broken['autores'] = []
         held = [{'libro': broken, 'categorias': cats, 'motivo': 'x', 'desde': '2026-10-01', 'intentos': 2}]
         _, out = q.isolate(data, ROOT, data, held, today='2026-11-04')
@@ -445,7 +450,7 @@ class QuarantineTest(unittest.TestCase):
 
 
     def test_book_with_only_inactive_categories_is_named(self):
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         book = next(b for b in data['libros'] if b['estado'] == 'publicado')
         own = {r['categoria_id'] for r in data['libro_categorias'] if r['libro_id'] == book['id']}
         for c in data['categorias']:
@@ -502,7 +507,7 @@ MUTACIONES = {
 
 def mutado(n, cambio):
     data, book, _ = without(n)
-    roto = copy.deepcopy(DATA)
+    roto = clone(DATA)
     cambio(roto['libros'][n])
     return data, roto, book
 
@@ -513,7 +518,7 @@ class RelacionRotaTest(unittest.TestCase):
     def test_libro_id_no_cadena_es_validation_error(self):
         for roto in ([], {}, None, 7):
             with self.subTest(roto=roto):
-                data = copy.deepcopy(DATA)
+                data = clone(DATA)
                 data['libro_categorias'][0]['libro_id'] = roto
                 with self.assertRaises(q.build.ValidationError):
                     q.build.validate(data, ROOT)
@@ -555,7 +560,7 @@ class FallosEstructuradosTest(unittest.TestCase):
                     self.assertEqual(clean, antes)
 
     def test_portada_duplicada_trae_la_gemela_como_dato(self):
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         for key in ('portada_local', 'portada_ancho', 'portada_alto'):
             data['libros'][0][key] = data['libros'][5][key]
         with self.assertRaises(q.build.ValidationError) as ctx:
@@ -573,11 +578,11 @@ class FallosEstructuradosTest(unittest.TestCase):
             self.assertTrue(ctx.exception.general)
             with unittest.mock.patch.object(q.build, 'publisher_records', lambda root=None: q.build.load_publisher_records(roto)):
                 with self.assertRaises(q.build.ValidationError) as ctx:
-                    q.build.validate(copy.deepcopy(DATA), ROOT)
+                    q.build.validate(clone(DATA), ROOT)
                 self.assertIsNone(ctx.exception.libro)
                 self.assertTrue(ctx.exception.general)
                 with self.assertRaises(q.build.ValidationError):
-                    q.isolate(copy.deepcopy(DATA), ROOT, DATA, today='2026-11-17')
+                    q.isolate(clone(DATA), ROOT, DATA, today='2026-11-17')
 
     def test_la_cuarentena_no_lee_mensajes_con_regex(self):
         """Guarda: dentro de isolate no hay `re.` ni se busca el culpable en el texto del fallo."""
@@ -597,8 +602,8 @@ class DuenoSiempreTest(unittest.TestCase):
 
     def test_un_libro_con_id_invalido_se_aparta_sin_tumbar_el_lote(self):
         before, book, _ = without(0)
-        data = copy.deepcopy(before)
-        malo = copy.deepcopy(book)
+        data = clone(before)
+        malo = clone(book)
         malo['id'] = 'Id Malo'
         data['libros'].append(malo)
         clean, out = q.isolate(data, ROOT, before, today='2026-11-16')
@@ -607,8 +612,8 @@ class DuenoSiempreTest(unittest.TestCase):
 
     def test_un_id_repetido_aparta_la_segunda_ficha(self):
         before, book, _ = without(0)
-        data = copy.deepcopy(DATA)
-        copia = copy.deepcopy(data['libros'][1])
+        data = clone(DATA)
+        copia = clone(data['libros'][1])
         copia['slug'] = copia['slug'] + '-bis'
         data['libros'].append(copia)
         clean, out = q.isolate(data, ROOT, DATA, today='2026-11-16')
@@ -616,14 +621,14 @@ class DuenoSiempreTest(unittest.TestCase):
         self.assertEqual(len(out), 1)
 
     def test_una_relacion_rota_se_quita_sin_tumbar_el_lote(self):
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         data['libro_categorias'].append({'libro_id': 'libro-que-no-existe', 'categoria_id': DATA['categorias'][0]['id']})
         clean, out = q.isolate(data, ROOT, DATA, today='2026-11-16')
         self.assertEqual((clean, out), (DATA, []))
 
     def test_una_relacion_a_una_categoria_inexistente_aparta_su_libro(self):
         before, book, _ = without(0)
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         data['libro_categorias'].append({'libro_id': book['id'], 'categoria_id': 'categoria-que-no-existe'})
         clean, out = q.isolate(data, ROOT, before, today='2026-11-16')
         self.assertEqual([h['libro']['id'] for h in out], [book['id']])
@@ -631,14 +636,14 @@ class DuenoSiempreTest(unittest.TestCase):
 
     def test_mismo_isbn_aparta_el_que_cambio_aunque_sea_el_primero(self):
         # El fallo salta en la segunda ficha (sin cambios); la culpable es la primera, que tomó su ISBN.
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         for libro in data['libros'][:2]:
             libro.pop('amazon_busqueda_isbn', None)  # la búsqueda Amazon repite el ISBN y fallaría antes
         data['libros'][0]['isbn13'] = DATA['libros'][1]['isbn13']
         with self.assertRaises(q.build.ValidationError) as ctx:
-            q.build.validate(copy.deepcopy(data), ROOT)
+            q.build.validate(clone(data), ROOT)
         self.assertEqual({ctx.exception.libro, ctx.exception.otro}, {DATA['libros'][0]['id'], DATA['libros'][1]['id']})
-        antes = copy.deepcopy(DATA)
+        antes = clone(DATA)
         antes['libros'][1].pop('amazon_busqueda_isbn', None)
         clean, out = q.isolate(data, ROOT, antes, today='2026-11-16')
         self.assertEqual([h['libro']['id'] for h in out], [DATA['libros'][0]['id']])
@@ -652,18 +657,18 @@ class DuenoSiempreTest(unittest.TestCase):
         }
         for nombre, cambio in cambios.items():
             with self.subTest(nombre):
-                data = copy.deepcopy(DATA)
+                data = clone(DATA)
                 cambio(data['libros'][0], data['libros'][1])
                 with self.assertRaises(q.build.ValidationError) as ctx:
                     q.build.validate(data, ROOT)
                 self.assertEqual({ctx.exception.libro, ctx.exception.otro}, {DATA['libros'][0]['id'], DATA['libros'][1]['id']})
 
     def test_si_cambiaron_los_dos_se_apartan_los_dos(self):
-        before = copy.deepcopy(DATA)
+        before = clone(DATA)
         ids = {DATA['libros'][0]['id'], DATA['libros'][1]['id']}
         before['libros'] = [b for b in before['libros'] if b['id'] not in ids]
         before['libro_categorias'] = [r for r in before['libro_categorias'] if r['libro_id'] not in ids]
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         data['libros'][0].pop('amazon_busqueda_isbn', None)
         data['libros'][0]['isbn13'] = DATA['libros'][1]['isbn13']
         clean, out = q.isolate(data, ROOT, before, today='2026-11-16')
@@ -672,17 +677,17 @@ class DuenoSiempreTest(unittest.TestCase):
 
     def test_una_excepcion_al_recorrer_una_ficha_es_de_esa_ficha(self):
         before, book, _ = without(0)
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         data['libros'][0]['amazon_busqueda_isbn'] = 123  # urlparse revienta con un entero
         with self.assertRaises(q.build.ValidationError) as ctx:
-            q.build.validate(copy.deepcopy(data), ROOT)
+            q.build.validate(clone(data), ROOT)
         self.assertEqual((ctx.exception.libro, ctx.exception.regla), (book['id'], 'excepcion'))
         clean, out = q.isolate(data, ROOT, before, today='2026-11-16')
         self.assertEqual([h['libro']['id'] for h in out], [book['id']])
         self.assertEqual(clean, before)
 
     def test_el_esquema_global_sigue_sin_dueno(self):
-        data = copy.deepcopy(DATA)
+        data = clone(DATA)
         data['extra'] = 1
         with self.assertRaises(q.build.ValidationError) as ctx:
             q.build.validate(data, ROOT)

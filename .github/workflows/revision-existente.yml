@@ -38,9 +38,23 @@ jobs:
             !/assets/no usadas/
           fetch-depth: 0
       - env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # La PR y los comentarios con la App, no con GITHUB_TOKEN (04/12): CodeRabbit se salta las PR de
+          # github-actions[bot] («Bot user detected») y la revisión diaria salía sin revisar. El push sigue con la
+          # credencial del checkout (GITHUB_TOKEN) y los commits llevan [skip ci]: tampoco con la App lanza CI.
+          GITHUB_TOKEN_RESERVA: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
           GRUPO: ${{ inputs.grupo }}
+        shell: bash
         run: |
+          set -euo pipefail
+          if [ -n "${REPARADOR_APP_ID:-}" ] && token="$(node scripts/app_token.mjs)"; then
+            export GH_TOKEN="$token"
+          else
+            echo '::warning::Sin token de la App: la PR sale de github-actions[bot] y CodeRabbit no la revisa'
+            export GH_TOKEN="$GITHUB_TOKEN_RESERVA"
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python scripts/revision_existente.py cerrar --publicar
