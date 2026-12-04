@@ -17,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from reading_editorial_sources import CachedHTTP, SourceError, penguin_edition
 from reading_intake_fetch import read_json, write_if_changed
 from reading_taxonomy import apply_derived, extra_categories
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 HOST = 'https://www.penguinlibros.com/es/'
@@ -66,7 +67,7 @@ def main():
     args = parser.parse_args()
     today = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     path = ROOT / 'data/reading-catalogue.json'
-    catalogue = read_json(path)
+    catalogue = catalogue_store.load(path)
     http = CachedHTTP(ROOT / '.ci/reading-editorial-cache/http', ['www.penguinlibros.com'], budget=args.max, delay=1.5)
     report = {'libros': 0, 'pvp': 0, 'sinopsis': 0, 'categorias_nuevas': 0, 'errores': []}
     for book in catalogue['libros']:
@@ -87,7 +88,7 @@ def main():
     report['clasificacion_propia'] = sum(map(len, apply_derived(catalogue).values()))
     print(json.dumps(report, ensure_ascii=False))
     if args.apply:
-        write_if_changed(path, catalogue)
+        catalogue_store.save(path, catalogue, sort_keys=True)
 
 
 if __name__ == '__main__':

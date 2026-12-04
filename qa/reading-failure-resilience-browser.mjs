@@ -3,10 +3,11 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
+import {readCatalogue} from './lib/reading-catalogue.mjs';
 
 const origin=(process.env.QA_BASE_URL||'http://127.0.0.1:4175').replace(/\/$/,'');
 const out=process.env.QA_ARTIFACT_DIR||'.ci/reading-resilience';
-const catalogue=JSON.parse(await fs.readFile('data/reading-catalogue.json','utf8'));
+const catalogue=readCatalogue();
 const books=catalogue.libros.filter(b=>b.estado==='publicado');
 const staticIds=new Set([...((await fs.readFile('recomendaciones/index.html','utf8')).matchAll(/data-book-id="([^"]+)"/g))].map(m=>m[1]));
 const selected=books.find(b=>b.isbn13&&staticIds.has(b.id));

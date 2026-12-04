@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import issue_vivo  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOGO = ROOT / 'data' / 'reading-catalogue.json'
@@ -179,7 +180,7 @@ def main(argv=None):
     parser.add_argument('--issue', action='store_true', help='abre, actualiza o cierra el issue «duplicados» (solo main)')
     parser.add_argument('--repo', default=os.environ.get('GITHUB_REPOSITORY'))
     args = parser.parse_args(argv)
-    libros = json.loads(Path(args.catalogo).read_text(encoding='utf-8')).get('libros', [])
+    libros = catalogue_store.load(args.catalogo).get('libros', [])
     hallazgos, ediciones = buscar(libros, args.umbral)
     texto = informe(hallazgos, ediciones, len(libros))
     if args.salida:

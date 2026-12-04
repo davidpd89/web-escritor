@@ -8,6 +8,9 @@ import io
 import json
 import subprocess
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 
 def git(root, *args, data=None):
@@ -15,6 +18,9 @@ def git(root, *args, data=None):
 
 
 def document(root, ref, path, default):
+    if path == catalogue_store.LEGACY:  # troceado o fichero único, según la revisión
+        found = catalogue_store.from_git(root, ref)
+        return default if found is None else found
     result = subprocess.run(['git', 'show', ref + ':' + path], cwd=root, capture_output=True)
     return json.loads(result.stdout) if result.returncode == 0 else default
 
@@ -292,6 +298,9 @@ def recover(root, source, base, latest, skipped=None):
     for name, value in changed.items():
         target = root / name
         target.parent.mkdir(parents=True, exist_ok=True)
+        if name == catalogue_store.LEGACY:
+            catalogue_store.save(target, value, sort_keys=True)
+            continue
         target.write_text(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8')
     for target, sha in entries:
         target.parent.mkdir(parents=True, exist_ok=True)

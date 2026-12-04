@@ -2,6 +2,9 @@ import json
 import re
 import unittest
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOGUE = ROOT / 'data/reading-catalogue.json'
@@ -9,7 +12,7 @@ PLACEHOLDERS = re.compile(r'\b(?:lorem ipsum|texto de prueba|texto pendiente|pen
 
 class PublishedCommercialCopySmoke(unittest.TestCase):
     def test_published_commercial_cards_have_real_copy(self):
-        catalogue = json.loads(CATALOGUE.read_text(encoding='utf-8'))
+        catalogue = catalogue_store.load(CATALOGUE)
         books = [book for book in catalogue['libros'] if book.get('estado') == 'publicado' and (book.get('url_amazon_afiliada') or book.get('formatos_compra') or book.get('amazon_busqueda_isbn'))]
         self.assertTrue(books, 'data/reading-catalogue.json: no se encontraron libros publicados con acceso comercial')
         for book in books:

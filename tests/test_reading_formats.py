@@ -3,6 +3,9 @@ import importlib.util
 import json
 import unittest
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('reading_catalogue_formats', ROOT / 'scripts/build-reading-catalogue.py')
@@ -96,7 +99,7 @@ class FormatBoxTest(unittest.TestCase):
         self.assertIn('Ficha: ' + m.SITE + m.url(BOOK), ics)
 
     def test_real_catalogue_has_no_catch_all_type(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         groups = {m.book_group(m.categories(data, b)) for b in data['libros'] if b['estado'] == 'publicado'}
         self.assertNotIn('otros', groups)
         self.assertIn('poesia', groups)

@@ -14,6 +14,9 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from icalendar import Calendar
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -76,7 +79,7 @@ class CalendarContract(unittest.TestCase):
     def test_releases_ics_required_properties_and_published_editions(self):
         blob = (ROOT / "recomendaciones/proximos-lanzamientos.ics").read_bytes()
         events = parse_required_events(blob)
-        catalogue = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))
+        catalogue = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         published = {b["id"]: b for b in catalogue["libros"] if b["estado"] == "publicado"}
         for uid, event in events.items():
             self.assertTrue(uid.endswith("@davidportodiaz.com"))

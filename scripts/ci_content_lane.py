@@ -52,6 +52,8 @@ CONTENT_GLOBS = (
     'assets/reading-audio/*.mp3',
     'assets/pinterest/feeds/*.xml',
     'data/reading-catalogue.json',
+    'data/reading-catalogue/*.json',
+    'data/reading-catalogue/libros/*.json',
     'data/reading-authors.json',
     'data/reading-publishers.json',
     'data/reading-intake-state.json',

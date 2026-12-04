@@ -16,6 +16,9 @@ from urllib.parse import urlsplit
 from reading_editorial_sources import CachedHTTP, ProductHTML, PRODUCT_PATH, SourceError, penguin_edition
 from reading_ratings_refresh import isbn13, title_matches, author_matches
 from reading_intake_fetch import read_json, write_if_changed
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 HOST = 'www.penguinlibros.com'
@@ -208,7 +211,7 @@ def main():
     if not args.live_pilot:
         parser.error('La red exige --live-pilot')
     config = read_json(ROOT / 'data/reading-intake-config.json')
-    dataset = read_json(ROOT / 'data/reading-catalogue.json')
+    dataset = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     out = ROOT / 'assets/reading-free-prices.json'
     before = read_json(out, {'schema_version': 1, 'offers': []})
     http = CachedHTTP(ROOT / '.ci/reading-editorial-cache/http', [HOST],

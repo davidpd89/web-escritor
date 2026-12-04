@@ -4,6 +4,9 @@ import json
 import os
 from pathlib import Path
 from unittest.mock import patch
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('reading_publication_test', ROOT / 'scripts/publish-reading-refresh.py')
@@ -20,7 +23,7 @@ for path in ['data/reading-catalogue.json', 'recomendaciones/libros/obra-9780140
 # no estaba admitida y la ejecución 41981533719 falló al ensamblar la PR).
 builder_spec = importlib.util.spec_from_file_location('reading_builder_contract', ROOT / 'scripts/build-reading-catalogue.py')
 builder = importlib.util.module_from_spec(builder_spec); builder_spec.loader.exec_module(builder)
-_, builder_outputs = builder.render_outputs(ROOT, json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8')))
+_, builder_outputs = builder.render_outputs(ROOT, catalogue_store.load(ROOT / 'data/reading-catalogue.json'))
 rejected = sorted(p for p in builder_outputs if not m.allowed_path(p))
 assert not rejected, 'El publicador rechazaría salidas del builder: ' + ', '.join(rejected)
 for path in ['scripts/run.py', '.github/workflows/anything.yml', 'data/editoriales.json',

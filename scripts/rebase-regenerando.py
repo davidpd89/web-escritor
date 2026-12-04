@@ -30,8 +30,14 @@ CATALOGO = 'data/reading-catalogue.json'
 sys.path.insert(0, str(ROOT / 'scripts'))
 import git_estado  # noqa: E402
 import materializar_generados as materializar  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 generado = materializar.generado
+
+
+def derivado(ruta: str, derivados) -> bool:
+    """Una ruta declarada derivada, o un fichero dentro de una carpeta declarada (el catálogo troceado)."""
+    return any(ruta == d or ruta.startswith(d + '/') for d in derivados)
 
 
 def clasificar(estado) -> tuple[list[str], list[str]]:
@@ -72,7 +78,7 @@ def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
         if not rebase_en_curso():
             sys.exit(f'El rebase falló sin conflicto:\n{r.stdout}{r.stderr}')
         conflictos = en_conflicto()
-        reales = [p for p in conflictos if not generado(p) and p not in derivados]
+        reales = [p for p in conflictos if not generado(p) and not derivado(p, derivados)]
         if reales or not conflictos:
             git('rebase', '--abort', check=False)
             if not conflictos:  # 04/12 (#1793) salía «Conflictos…: ?» sin decir por qué se había parado git
@@ -80,6 +86,10 @@ def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
             sys.exit('Conflictos que no son generados (los resuelve una persona): ' + ', '.join(reales))
         # En un rebase, «ours» es la base (main): lo generado se reconstruye al final desde las fuentes resultantes.
         presentes = set(git('ls-tree', '-r', '--name-only', '-z', 'HEAD').stdout.split('\0'))
+        if any(derivado(p, derivados) for p in conflictos if p.startswith(catalogue_store.SHARDS + '/')):
+            # Un trozo del catálogo en conflicto: se toma de main el catálogo entero, no trozo a trozo (meta.json
+            # lleva el orden de todos los libros y un catálogo mezclado no se podría leer). Se rederiva al final.
+            conflictos = sorted(set(conflictos) | {p for p in presentes if p.startswith(catalogue_store.SHARDS + '/')})
         conservar = [p for p in conflictos if p in presentes]
         borrados = [p for p in conflictos if p not in presentes]
         if conservar:
@@ -98,9 +108,9 @@ def rederivar_catalogo(root: Path = ROOT) -> bool:
     from reading_ratings_refresh import write_changed
     from reading_taxonomy import repair_classification
     path = root / CATALOGO
-    data = json.loads(path.read_text(encoding='utf-8'))
+    data = catalogue_store.load(path)
     repair_classification(data, today=date.today().isoformat())
-    return write_changed(path, data)
+    return catalogue_store.save(path, data)
 
 
 def regenerar() -> None:
@@ -120,7 +130,7 @@ def main() -> int:
     if not a.sin_fetch:
         git('fetch', '-q', 'origin')
     print(f'Rebase sobre {a.onto}')
-    rebasar(a.onto, frozenset({CATALOGO}) if a.rederivar_catalogo else frozenset())
+    rebasar(a.onto, frozenset(catalogue_store.PATHSPECS) if a.rederivar_catalogo else frozenset())
     if a.rederivar_catalogo:
         print('Catálogo rederivado' if rederivar_catalogo() else 'Catálogo ya derivado')
     print('Regenerando artefactos')

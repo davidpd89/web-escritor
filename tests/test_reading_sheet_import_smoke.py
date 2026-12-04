@@ -10,6 +10,9 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 spec = importlib.util.spec_from_file_location('import_reading_sheet', ROOT / 'scripts/import-reading-sheet.py')
 sheet = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(sheet)
@@ -28,11 +31,11 @@ class SheetImportReproducesCatalogue(unittest.TestCase):
     def test_every_automatic_book_has_its_intake_record(self):
         state_path = ROOT / 'data/reading-intake-state.json'
         state = read('data/reading-intake-state.json') if state_path.exists() else {'items': {}}
-        missing = unregistered(read('data/reading-catalogue.json'), state)
+        missing = unregistered(catalogue_store.load(ROOT / 'data/reading-catalogue.json'), state)
         self.assertEqual(missing, [], 'Libros automáticos sin registro de ingesta: ' + ' '.join(missing))
 
     def test_sheet_import_reproduces_the_catalogue(self):
-        catalogue = read('data/reading-catalogue.json')
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         try:
             data, _ = sheet.convert(read('data/reading-sheet-snapshot.json'), read('data/reading-import-review.json'),
                                     json.loads(json.dumps(catalogue)), ROOT)
@@ -49,7 +52,7 @@ class MarketFieldsSurviveTheSheet(unittest.TestCase):
     """26/11: el mercado marcó lib-0001 como `publico_amazon` infantil y la hoja lo borraba: contrato roto y cuarentena."""
 
     def test_market_annotation_on_a_sheet_book_is_reproduced(self):
-        catalogue = read('data/reading-catalogue.json')
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         book = next(b for b in catalogue['libros'] if b['id'].startswith('lib-'))
         book['publico_amazon'] = 'infantil'
         data, _ = sheet.convert(read('data/reading-sheet-snapshot.json'), read('data/reading-import-review.json'),
@@ -58,7 +61,7 @@ class MarketFieldsSurviveTheSheet(unittest.TestCase):
         self.assertEqual(got.get('publico_amazon'), 'infantil')
 
     def test_cover_replaced_by_the_market_on_a_sheet_book_is_reproduced(self):
-        catalogue = read('data/reading-catalogue.json')
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         book = next(b for b in catalogue['libros'] if b['id'].startswith('lib-') and b.get('portada_local'))
         book.update(portada_sustituida=True, portada_fuente_url='https://m.media-amazon.com/images/I/x.jpg',
                     autorizacion_o_base_uso='Portada de la ficha de Amazon', portada_fecha_revision='2026-11-26')

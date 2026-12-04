@@ -32,6 +32,8 @@ from reading_generic_source import generic_edition, reviewed_hosts
 from reading_intake_core import isbn13, normalize_text
 from reading_planeta_source import planeta_edition
 from reading_ttl_source import HOST as TTL_HOST, ttl_edition
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 from reading_telegram import (
     SEND_AT,
     SEND_UNTIL,
@@ -66,6 +68,31 @@ def atomic_json(path, data):
         json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     temporary.replace(path)
+
+
+def main_text(name):
+    response = requests.get(MAIN + name, timeout=30, allow_redirects=False)
+    if response.status_code != 200 or len(response.content) > MAX_MAIN_JSON_BYTES:
+        raise ValueError("Main catalogue/configuration unavailable")
+    return response.content.decode("utf-8")
+
+
+def main_catalogue():
+    """El catálogo de main troceado (`data/reading-catalogue/`): meta.json dice qué libros hay y en qué trozo."""
+    folder = catalogue_store.SHARDS.removeprefix("data/") + "/"
+    fetched = {catalogue_store.META: main_text(folder + catalogue_store.META)}
+    order = (json.loads(fetched[catalogue_store.META]).get("troceado") or {}).get("orden") or []
+    names = sorted({catalogue_store.shard_name(i) for i in order})
+
+    def read(rel):
+        if rel not in fetched:
+            fetched[rel] = main_text(folder + rel)
+        return fetched[rel]
+
+    data = catalogue_store.join(read, names)
+    if not isinstance(data, dict):
+        raise ValueError("Main JSON is not an object")
+    return data
 
 
 def main_json(name):
@@ -367,7 +394,7 @@ def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False
         atomic_json(root / "last-run.json", report)
         return report
     # The scheduler serializes cycles, in addition to SQLite delivery claims.
-    catalogue = main_json("reading-catalogue.json")
+    catalogue = main_catalogue()
     intake = main_json("reading-intake-config.json")
     today = datetime.now(ZoneInfo("Europe/Madrid")).date()
     clients = {}

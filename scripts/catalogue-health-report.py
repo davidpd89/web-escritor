@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_cover_store as cover_store  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 OUT = ROOT / '.ci/salud-catalogo'
 SAMPLE = 25
 
@@ -127,7 +128,7 @@ def main(argv=None):
     parser.add_argument('--root', type=Path, default=ROOT)
     args = parser.parse_args(argv)
     root = args.root
-    catalogue = json.loads((root / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+    catalogue = catalogue_store.load(root / 'data/reading-catalogue.json')
     books, typographic, sections = check(catalogue, root)
     out = root / '.ci/salud-catalogo'
     # La copia en .local/catalogo viaja de una noche a otra en la rama catalogo-estado (catalogo_estado.FILES);

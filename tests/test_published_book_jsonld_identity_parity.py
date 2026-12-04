@@ -3,6 +3,8 @@ import sys
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tests'))
@@ -43,7 +45,7 @@ def nodes(data):
 class JsonLdIdentityParity(unittest.TestCase):
     def test_published_books_keep_name_and_isbn_in_json_ld(self):
         """Cada ficha publicada con ISBN repite título e ISBN en su JSON-LD; el fallo nombra el libro (id), no la ruta."""
-        catalogue = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         bad, checked = {}, 0
         for book in catalogue['libros']:
             if book['estado'] != 'publicado' or not book.get('isbn13'):

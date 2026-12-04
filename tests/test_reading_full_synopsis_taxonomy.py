@@ -6,6 +6,8 @@ import sys
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -67,7 +69,7 @@ class FullSynopsisTests(unittest.TestCase):
         self.assertIsNone(re.search(r'\w [,.;:)]', editorial_excerpt(html)))
 
     def test_published_synopses_have_no_space_before_punctuation(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         bad = [b['id'] for b in data['libros'] for k in ('sinopsis_completa', 'sinopsis_breve') if re.search(r'\w [,.;:)]', b.get(k) or '')]
         self.assertEqual(bad, [])
 
@@ -172,7 +174,7 @@ class TaxonomyTests(unittest.TestCase):
 
     def test_published_catalogue_has_no_redundant_topics(self):
         import json
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         ids = {c['id'] for c in data['categorias']}
         for duplicate in ('tema-narrativa', 'tema-novela-literaria', 'tema-tematicas', 'tema-salud', 'tema-manga'):
             self.assertNotIn(duplicate, ids)

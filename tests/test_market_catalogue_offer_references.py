@@ -1,13 +1,16 @@
 import json
 import unittest
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def priced():
     """Amazon prices now live per format in the catalogue (formatos_compra)."""
-    catalogue = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+    catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     return [(book, option) for book in catalogue['libros']
             for option in book.get('formatos_compra', []) if 'precio_centimos' in option]
 

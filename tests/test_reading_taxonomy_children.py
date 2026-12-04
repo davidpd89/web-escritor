@@ -3,6 +3,8 @@ import json
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -83,7 +85,7 @@ class ChildrenGenreTests(unittest.TestCase):
         self.assertNotIn('infantil', by_book['b'])
 
     def test_published_catalogue_has_no_adult_genre_on_children_or_seasons(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         by_book = {}
         for r in data['libro_categorias']:
             by_book.setdefault(r['libro_id'], set()).add(r['categoria_id'])

@@ -40,13 +40,13 @@ class RenderBooksTest(unittest.TestCase):
     def test_lee_el_catalogo_una_vez_por_build(self):
         self.escribir([_libro('b', 's1')], 1000)
         lecturas = []
-        original = rpl.json.loads
-        rpl.json.loads = lambda t: lecturas.append(1) or original(t)
+        original = rpl.catalogue_store.load
+        rpl.catalogue_store.load = lambda p: lecturas.append(1) or original(p)
         try:
             for _ in range(5):
                 rpl.render_books('s1', self.root)
         finally:
-            rpl.json.loads = original
+            rpl.catalogue_store.load = original
         self.assertEqual(len(lecturas), 1)
 
     def test_un_catalogo_nuevo_invalida_el_indice(self):

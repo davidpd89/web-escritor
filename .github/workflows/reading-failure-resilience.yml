@@ -8,6 +8,8 @@ on:
       - 'assets/v1-shell.js'
       - 'recomendaciones/**'
       - 'data/reading-catalogue.json'
+      - 'data/reading-catalogue/*.json'
+      - 'data/reading-catalogue/libros/*.json'
       - 'qa/reading-failure-resilience-browser.mjs'
       - '.github/workflows/reading-failure-resilience.yml'
   push:
@@ -17,6 +19,8 @@ on:
       - 'assets/reading-market.json'
       - 'recomendaciones/**'
       - 'data/reading-catalogue.json'
+      - 'data/reading-catalogue/*.json'
+      - 'data/reading-catalogue/libros/*.json'
       - 'qa/reading-failure-resilience-browser.mjs'
       - '.github/workflows/reading-failure-resilience.yml'
   schedule:

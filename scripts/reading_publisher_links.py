@@ -1,7 +1,9 @@
 """Publisher back-links derived exclusively from the public reading catalogue."""
 import html
-import json
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 # build-editoriales.py pide los libros de 150 sellos: releer y parsear el catálogo entero en cada uno costaba
 # ~0,8 s por ficha (2 min por build; 7 min de la CI de content-indexes, que construye cuatro veces). El índice por
@@ -9,12 +11,20 @@ from pathlib import Path
 _INDICE = {}
 
 
+def _huella(path):
+    """Ruta, mtime y tamaño de lo que se lee: el fichero único o todos los trozos de la carpeta."""
+    if catalogue_store.is_sharded(path):
+        ficheros = sorted(p for p in catalogue_store.shard_dir(path).rglob('*.json') if p.is_file())
+    else:
+        ficheros = [path]
+    return tuple((str(p.resolve()), p.stat().st_mtime_ns, p.stat().st_size) for p in ficheros)
+
+
 def _por_sello(path):
-    st = path.stat()
-    clave = (str(path.resolve()), st.st_mtime_ns, st.st_size)
+    clave = _huella(path)
     if clave not in _INDICE:
         indice = {}
-        for b in json.loads(path.read_text(encoding='utf-8'))['libros']:
+        for b in catalogue_store.load(path)['libros']:
             if b['estado'] == 'publicado' and b.get('editorial_slug'):
                 indice.setdefault(b['editorial_slug'], []).append(b)
         _INDICE.clear()
@@ -25,7 +35,7 @@ def _por_sello(path):
 def render_books(publisher_slug, root=None):
     root = Path(root) if root else Path(__file__).resolve().parents[1]
     path = root / 'data/reading-catalogue.json'
-    if not path.exists():
+    if not catalogue_store.exists(path):
         return ''
     books = _por_sello(path).get(publisher_slug, [])
     if not books:

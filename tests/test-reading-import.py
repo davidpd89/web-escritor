@@ -2,6 +2,9 @@ import copy
 import importlib.util
 import json
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT=Path(__file__).resolve().parents[1]
 def module(name,file):
@@ -13,7 +16,7 @@ imp=module('reading_import_test','import-reading-sheet.py')
 discovery=module('reading_discovery_test','discover-reading-books.py')
 snapshot=json.loads((ROOT/'data/reading-sheet-snapshot.json').read_text(encoding='utf-8'))
 review=json.loads((ROOT/'data/reading-import-review.json').read_text(encoding='utf-8'))
-existing=json.loads((ROOT/'data/reading-catalogue.json').read_text(encoding='utf-8'))
+existing=catalogue_store.load(ROOT/'data/reading-catalogue.json')
 data,report=imp.convert(snapshot,review,existing,ROOT)
 assert data==existing
 assert len(data['libros'])==len(existing['libros']) and len(data['libro_categorias'])==len(existing['libro_categorias'])

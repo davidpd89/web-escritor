@@ -18,6 +18,8 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://www.googleapis.com/books/v1/volumes"
@@ -346,7 +348,7 @@ def main() -> int:
     now = datetime.fromisoformat(args.now.replace("Z", "+00:00")) if args.now else datetime.now(timezone.utc)
     if now.tzinfo is None:
         parser.error("--now debe contener zona horaria")
-    catalogue = json.loads(args.catalogue.read_text(encoding="utf-8"))
+    catalogue = catalogue_store.load(args.catalogue)
     market = json.loads(args.market.read_text(encoding="utf-8"))
     result, stats = refresh(catalogue, market, provider, now=now, budget=args.budget,
                             source="goodreads" if args.goodreads else "hardcover" if args.hardcover else "google_books")

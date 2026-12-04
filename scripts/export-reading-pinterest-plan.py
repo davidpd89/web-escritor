@@ -23,7 +23,7 @@ spec.loader.exec_module(feed)
 
 def export(root: Path, today: date) -> list[dict]:
     config = feed.json_read(root / feed.CONFIG)
-    data = feed.json_read(root / feed.CATALOG)
+    data = feed.catalogue_store.load(root / feed.CATALOG)
     state = feed.json_read(root / feed.STATE) if (root / feed.STATE).is_file() else {
         "schema_version": 1, "pins": {}
     }

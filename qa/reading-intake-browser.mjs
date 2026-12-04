@@ -1,9 +1,10 @@
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
+import {readCatalogue} from './lib/reading-catalogue.mjs';
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
-const catalogue = JSON.parse(await fs.readFile('data/reading-catalogue.json', 'utf8'));
+const catalogue = readCatalogue();
 // El catálogo no crea fichas: autores y editoriales sin página se muestran en texto, sin enlace.
 const authorPages = new Set(JSON.parse(await fs.readFile('data/reading-authors.json', 'utf8')).autores.map(a => a.nombre));
 const books = catalogue.libros.filter(b => b.estado === 'publicado');

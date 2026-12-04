@@ -8,6 +8,9 @@ import json
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location(
@@ -40,7 +43,7 @@ class LinkCollector(HTMLParser):
 class AffiliateNavigationTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))
+        cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         cls.template = (ROOT / "scripts/templates/reading-catalogue.html.tmpl").read_text(encoding="utf-8")
         cls.books = builder.validate(cls.data, ROOT)
         cls.coraline = next(b for b in cls.books if b["id"] == "lib-0001")

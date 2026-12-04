@@ -56,7 +56,7 @@ class PaginasDerivadasHuerfanasTest(unittest.TestCase):
             put('recomendaciones/pagina/3/index.html')
             put('recomendaciones/autores/nuevo/index.html')
             git('add', '-A')
-            with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'read_json', lambda p: {'libros': []}):
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.catalogue_store, 'load', lambda p: {'libros': []}):
                 refresh.drop_orphan_pages([])
             self.assertTrue((root / 'recomendaciones/pagina/2/index.html').exists())
             self.assertFalse((root / 'recomendaciones/pagina/3/index.html').exists())

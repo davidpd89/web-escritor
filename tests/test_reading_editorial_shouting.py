@@ -5,6 +5,8 @@ import re
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -76,7 +78,7 @@ class PublishedCatalogueTests(unittest.TestCase):
         spec = importlib.util.spec_from_file_location("builder", ROOT / "scripts/build-reading-catalogue.py")
         cls.builder = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(cls.builder)
-        cls.data = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))
+        cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
 
     def test_no_meta_description_or_card_opens_with_a_shouted_tagline(self):
         shout = re.compile(self.SHOUT)

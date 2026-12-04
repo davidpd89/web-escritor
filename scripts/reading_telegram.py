@@ -23,6 +23,8 @@ from reading_amazon_market import asin_from_url, generated_cover
 
 import reading_cover_store as cover_store
 from reading_taxonomy import REVIEWED_CATEGORY_EXCLUSIONS
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 
 def cover_url(book: dict, cover_root: Path | None = None) -> str | None:
@@ -118,7 +120,7 @@ def from_reading_catalogue(
     path: Path, channels_path: Path, groups: dict | None = None, cover_root: Path | None = None
 ) -> dict:
     """Adapt the existing catalogue, preserving reviewed Amazon destinations."""
-    source = json.loads(path.read_text(encoding="utf-8"))
+    source = catalogue_store.load(path)
     config = json.loads(channels_path.read_text(encoding="utf-8"))
     if config.get("enabled") is not True:
         raise ValueError("Telegram configuration is disabled")

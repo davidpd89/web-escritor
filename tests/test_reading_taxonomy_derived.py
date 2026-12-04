@@ -4,6 +4,8 @@ import json
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -35,7 +37,7 @@ class DerivedTaxonomyTests(unittest.TestCase):
         self.assertEqual({c['id'] for c in catalogue['categorias']} >= {'romantasy'}, True)
 
     def test_published_catalogue_is_closed_under_derivation(self):
-        catalogue = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         trial = copy.deepcopy(catalogue)
         self.assertEqual(apply_derived(trial), {}, 'Ejecuta backfill-reading-metadata.py o apply_derived')
         self.assertEqual(len(trial['categorias']), len(catalogue['categorias']))

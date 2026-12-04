@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_taxonomy as tax  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 sys.path.insert(0, str(ROOT / 'tests'))
 from contrato_libros import incumplen  # noqa: E402
 
@@ -69,7 +70,7 @@ class RepairTests(unittest.TestCase):
 
 class PublishedCatalogueTests(unittest.TestCase):
     def test_affected_books_are_repaired(self):
-        data = json.loads((ROOT / 'data' / 'reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data' / 'reading-catalogue.json')
         by_book = {}
         for r in data['libro_categorias']:
             by_book.setdefault(r['libro_id'], set()).add(r['categoria_id'])

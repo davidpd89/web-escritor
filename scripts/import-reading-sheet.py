@@ -13,6 +13,8 @@ import sys
 import urllib.request
 from pathlib import Path
 from PIL import Image
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 TABS = ('01_LIBROS', '02_CATEGORIAS', '03_PORTADAS', '04_ENLACES', '05_FUENTES')
@@ -200,13 +202,13 @@ def main():
         from zoneinfo import ZoneInfo
         snapshot['retrieved_at'] = datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat()
     target = ROOT / 'data/reading-catalogue.json'
-    data, report = convert(snapshot, review, json.loads(target.read_text(encoding='utf-8')), ROOT)
+    data, report = convert(snapshot, review, catalogue_store.load(target), ROOT)
     text = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
     if args.check:
-        if json.loads(target.read_text(encoding='utf-8')) != data:
+        if catalogue_store.load(target) != data:
             raise SystemExit('Importación desactualizada')
     else:
-        target.write_text(text, encoding='utf-8')
+        catalogue_store.save(target, data)
         if args.live:
             args.snapshot.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     if args.report:

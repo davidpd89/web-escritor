@@ -240,6 +240,7 @@ class AssembleTest(unittest.TestCase):
             for owner, name, value in [
                     (refresh, 'ROOT', Path(tmp)), (refresh, 'command', lambda *a: None), (refresh, 'push', lambda *a, **k: None),
                     (refresh, 'bot_identity', lambda: None), (refresh, 'read_json', lambda p: {'rss_enabled': False, 'libros': []}),
+                    (refresh.catalogue_store, 'load', lambda p: {'libros': []}),
                     (refresh, 'quarantine_summary', lambda *a: ''), (refresh, 'quarantine_alert', lambda *a: None),
                     (refresh, 'data_contract_failures', lambda *a: datos.pop(0) if datos else []),
                     (refresh, 'code_contract_failures', code), (refresh, 'bisect_unattributed', lambda u: dict(bisect.pop(0) if isinstance(bisect, list) else bisect)),

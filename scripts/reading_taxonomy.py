@@ -11,6 +11,9 @@ from functools import lru_cache
 from pathlib import Path
 
 from reading_intake_core import normalize_text
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 # (patrón sobre texto normalizado, id, nombre, tipo). El orden fija la prioridad si hay tope.
 RULES = (
@@ -588,7 +591,7 @@ NOT_ASKED = {'romantasy', 'fantasia-juvenil', 'fantasia-oscura'}
 def asked_genres(path: Path = CATALOGUE_FILE) -> tuple[tuple[str, str], ...]:
     """(id, nombre) de los géneros que la segunda opinión puede elegir, en el orden del catálogo."""
     try:
-        cats = json.loads(path.read_text(encoding='utf-8'))['categorias']
+        cats = catalogue_store.load(path)['categorias']
     except (OSError, ValueError, KeyError, TypeError):
         cats = []
     found = [(c['id'], ASKED_LABEL.get(c['id'], c['nombre'])) for c in sorted(cats, key=lambda c: (c.get('orden', 0), c['id']))

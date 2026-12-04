@@ -7,6 +7,8 @@ import sys
 import tempfile
 from pathlib import Path
 from PIL import Image
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('reading_catalogue', ROOT / 'scripts/build-reading-catalogue.py')
@@ -15,7 +17,7 @@ spec.loader.exec_module(m)
 
 
 def fixture(root):
-    data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+    data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     data['libros'] = [{
         'id': 'contrato-uno', 'slug': 'contrato-uno', 'titulo': 'Título de prueba técnica',
         'autores': ['Autora técnica'], 'estado': 'publicado',
@@ -52,7 +54,7 @@ with tempfile.TemporaryDirectory() as tmp:
     root = Path(tmp)
     data = fixture(root)
     assert len(m.validate(data, root)) == 1
-    original = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+    original = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     assert len(m.validate(original, ROOT)) == sum(b['estado'] == 'publicado' for b in original['libros'])
     template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     assert m.render_hub(original, m.validate(original, ROOT), template) == (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')

@@ -3,8 +3,9 @@ import json
 import re
 import unittest
 from pathlib import Path
-import sys as _sys
-_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -24,7 +25,7 @@ class CollectionLastmodTest(unittest.TestCase):
         self.assertEqual([u for u, lastmod in urls if not lastmod], [])
 
     def test_author_date_is_never_older_than_its_books(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         books = [b for b in data['libros'] if b['estado'] == 'publicado']
         for path in sorted((ROOT / 'recomendaciones/autores').glob('*/index.html'))[:40]:
             html = path.read_text(encoding='utf-8')

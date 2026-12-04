@@ -8,6 +8,8 @@ import json
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -20,7 +22,7 @@ spec.loader.exec_module(texts)
 
 class SecondOpinionGenres(unittest.TestCase):
     def test_every_active_genre_can_be_chosen(self):
-        cats = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))['categorias']
+        cats = catalogue_store.load(ROOT / 'data/reading-catalogue.json')['categorias']
         active = {c['id'] for c in cats if c['tipo'] == 'genero' and c['activa']} - tax.NOT_ASKED
         chosen = {tax.gpt_genre_id(name) for name in texts.GENEROS} - {None}
         self.assertEqual(chosen, active)

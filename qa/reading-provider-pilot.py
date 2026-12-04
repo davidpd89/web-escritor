@@ -10,8 +10,10 @@ sys.path.insert(0,str(ROOT/'scripts'))
 from reading_ratings_refresh import refresh,google_response,hardcover_response,write_changed
 from reading_goodreads import GoodreadsPublic
 from reading_amazon_market import CreatorsPrices,refresh_offers
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
-catalogue=json.loads((ROOT/'data/reading-catalogue.json').read_text(encoding='utf-8'))
+catalogue=catalogue_store.load(ROOT/'data/reading-catalogue.json')
 market=json.loads((ROOT/'assets/reading-market.json').read_text(encoding='utf-8'))
 now=datetime.now(timezone.utc)
 reports={}

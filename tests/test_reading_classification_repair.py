@@ -12,12 +12,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_quarantine as q  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 from reading_amazon_market import item_non_reading  # noqa: E402
 from reading_taxonomy import (FALLBACK_GENRES, READER_TYPES, GenreFallback, collection_genre,  # noqa: E402
                               non_reading_reason, repair_classification)  # noqa: E402
 from reading_taxonomy import AMAZON_SOURCE, FICTION_GENRES, NON_FICTION_GENRES  # noqa: E402
 
-DATA = json.loads((ROOT / q.CATALOGUE).read_text(encoding='utf-8'))
+DATA = catalogue_store.load(ROOT / q.CATALOGUE)
 BOOKS = {b['id']: b for b in DATA['libros']}
 NACHO, MADRID, CONSPIRACY = 'isbn-9788419913982', 'isbn-9788449602122', 'isbn-9791388204272'
 WATASHI, SORRY, MYSTERY = 'isbn-9788419441928', 'isbn-9788495794161', 'isbn-9788425375989'

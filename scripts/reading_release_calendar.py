@@ -13,6 +13,9 @@ import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://davidportodiaz.com"
@@ -153,7 +156,7 @@ def main():
     today = exact_day(args.today) if args.today else datetime.now(ZoneInfo("Europe/Madrid")).date()
     if today is None:
         parser.error("--today debe ser una fecha ISO completa")
-    catalogue = json.loads(args.catalogue.read_text(encoding="utf-8"))
+    catalogue = catalogue_store.load(args.catalogue)
     files = outputs(catalogue, today, future_days=args.future_days, past_days=args.past_days)
     if not args.preview:
         if args.out is None:

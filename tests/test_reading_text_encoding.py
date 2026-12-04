@@ -9,6 +9,8 @@ import json
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tests'))
@@ -36,7 +38,7 @@ def suspicious(book):
 
 class ReadingTextEncodingTest(unittest.TestCase):
     def test_published_books_have_no_mojibake(self):
-        data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         bad = {b['id']: 'texto con señales de codificación rota: ' + ' '.join(sorted(map(ascii, found)))
                for b in data['libros'] if b.get('estado') == 'publicado' and (found := suspicious(b))}
         incumplen('texto sin mojibake', bad)

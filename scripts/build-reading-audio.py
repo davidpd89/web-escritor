@@ -9,6 +9,9 @@ import asyncio
 import hashlib
 import json
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -19,7 +22,7 @@ def main():
     parser.add_argument('--voice', default='es-ES-ElviraNeural')
     parser.add_argument('--content', choices=['descripcion', 'fragmento'], default='descripcion')
     args=parser.parse_args()
-    data=json.loads((ROOT/'data/reading-catalogue.json').read_text(encoding='utf-8'))
+    data=catalogue_store.load(ROOT/'data/reading-catalogue.json')
     book=next(b for b in data['libros'] if b['slug']==args.book)
     if args.content == 'fragmento':
         if book.get('fragmento_uso_autorizado') is not True or not book.get('fragmento_base_uso') or not book.get('fragmento_texto'):

@@ -32,6 +32,7 @@ import urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import gh_listas  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 MB = 1024 * 1024
@@ -260,7 +261,7 @@ def main(argv=None):
     m.add_argument('--out', default=f'{ARTEFACTO}.json')
     m.add_argument('--max-mb', type=int, default=MAX_MB)
     args = parser.parse_args(argv)
-    medida = medir(args.dist, json.loads(Path(args.catalogo).read_text(encoding='utf-8')))
+    medida = medir(args.dist, catalogue_store.load(args.catalogo))
     Path(args.out).write_text(json.dumps(medida, indent=2) + '\n', encoding='utf-8')
     print(f"Sitio: {medida['bytes'] / MB:.1f} MB, {medida['ficheros']} ficheros, {medida['libros']} libros, "
           f"{medida['coste_por_libro'] / 1024:.1f} KB por libro")

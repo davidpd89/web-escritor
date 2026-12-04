@@ -5,6 +5,8 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -14,7 +16,7 @@ import atlas_static_preview as preview  # noqa: E402
 sys.path.insert(0, str(ROOT / "tests"))
 from test_atlas_static_preview import fixture  # noqa: E402
 
-REAL = json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))
+REAL = catalogue_store.load(ROOT / "data/reading-catalogue.json")
 
 
 def snapshot_with_real_book(book_id):
@@ -62,6 +64,9 @@ class RealCatalogueBridge(unittest.TestCase):
                                 capture_output=True)
             self.assertEqual(ok.returncode, 0, ok.stderr)
             self.assertEqual(len(list(out.rglob("index.html"))), 3)
+            fuera = subprocess.run([sys.executable, str(ROOT / "scripts/atlas_static_preview.py"), str(snap),
+                                    "--out", str(out), "--reading-catalogue", str(snap)], capture_output=True)
+            self.assertNotEqual(fuera.returncode, 0)  # catálogo fuera de data/: se rechaza (S8707)
 
 
 class PublicationGate(unittest.TestCase):

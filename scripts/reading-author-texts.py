@@ -28,6 +28,8 @@ import unicodedata
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-author-texts/out'
@@ -67,7 +69,7 @@ def words(text):
 # ---------------------------------------------------------------- qué autores y con qué datos
 
 def context(root=ROOT):
-    data = read_json(root / 'data/reading-catalogue.json')
+    data = catalogue_store.load(root / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     books = [b for b in data['libros'] if b['estado'] == 'publicado']
     authors = [a for a in read_json(root / 'data/reading-authors.json')['autores'] if a.get('slug')]

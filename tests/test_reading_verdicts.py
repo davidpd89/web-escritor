@@ -9,6 +9,8 @@ import json
 import sys
 import unittest
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -58,7 +60,7 @@ class VerdictLayer(unittest.TestCase):
 class PublishedCatalogue(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         cls.verdicts = tax.load_verdicts()
 
     def mismatches(self, data):

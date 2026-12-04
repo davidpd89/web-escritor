@@ -5,8 +5,11 @@ import json
 import unittest
 from datetime import date
 from pathlib import Path
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 TODAY = date(2026, 10, 22)
 
 
@@ -25,9 +28,13 @@ class RepositoryReviewPipelineTests(unittest.TestCase):
         planner = load_module("gpt_editoriales_review_plan")
         paths = [ROOT / "data" / name for name in (
             "editoriales.json", "reading-publishers.json", "reading-catalogue.json")]
-        before = [hashlib.sha256(path.read_bytes()).hexdigest() for path in paths]
-        directory, publishers, books = [json.loads(path.read_text(encoding="utf-8"))
-                                        for path in paths]
+        def huella(path):  # el catálogo es una carpeta troceada: se compara su contenido
+            if path.name == "reading-catalogue.json":
+                return catalogue_store.load(path)
+            return hashlib.sha256(path.read_bytes()).hexdigest()
+        before = [huella(path) for path in paths]
+        directory, publishers, books = [catalogue_store.load(path) if path.name == "reading-catalogue.json"
+                                        else json.loads(path.read_text(encoding="utf-8")) for path in paths]
         research = ROOT / "docs/research/gpt"
         observations = json.loads((research / "editoriales-e4-observaciones-2026-10-22.json").read_text(encoding="utf-8"))
         hosts = json.loads((research / "editoriales-e4-trusted-hosts-2026-10-22.json").read_text(encoding="utf-8"))
@@ -53,7 +60,7 @@ class RepositoryReviewPipelineTests(unittest.TestCase):
         self.assertNotIn("@", json.dumps(queue))
         self.assertFalse(any(task["kind"] == "review_manuscript_change" and
                              task["slug"] == "alfaguara" for task in queue["tasks"]))
-        self.assertEqual(before, [hashlib.sha256(path.read_bytes()).hexdigest() for path in paths])
+        self.assertEqual(before, [huella(path) for path in paths])
 
 
 if __name__ == "__main__":

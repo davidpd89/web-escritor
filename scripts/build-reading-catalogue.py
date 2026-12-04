@@ -28,6 +28,7 @@ from reading_intake_core import strip_shouting, decode_text_entities
 import reading_cover_store as cover_store
 import reading_author_links as third_party_links
 import site_clock
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://davidportodiaz.com"
@@ -2665,7 +2666,7 @@ def main():
     global HOY  # skipcq: PYL-W0603 - parámetro del proceso, se fija una vez al arrancar
     HOY = dia_del_despliegue(args.hoy, os.environ)
     try:
-        data = json.loads((args.data or root / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+        data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
         books, outputs = render_outputs(root, data)
         drift = []
         for rel, text in outputs.items():

@@ -21,6 +21,8 @@ from zoneinfo import ZoneInfo
 
 from reading_intake_core import google_books_candidate, google_books_query, isbn13
 from reading_intake_publishers import resolve_publishers
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://www.googleapis.com/books/v1/volumes"
@@ -52,7 +54,7 @@ def write_if_changed(path: Path, value: dict) -> bool:
 
 def existing_isbns(path: Path) -> set[str]:
     """Existing published ISBNs are never re-imported as a new work."""
-    data = read_json(path)
+    data = catalogue_store.load(path)
     return {valid for b in data.get("libros", [])
             if (valid := isbn13(b.get("isbn13", ""))) is not None}
 

@@ -34,6 +34,8 @@ PREGUNTAN_AL_INDICE = {
     'tests/test_source_control_bytes.py',
     # Comprueban qué deja en el índice de un repo temporal la bisección (rutas fantasma) y git_estado (quitar/preparar).
     'tests/test_biseccion_carga.py', 'tests/test_carga_r22_latentes.py',
+    # El catálogo troceado: si git aún sigue el JSON único (borrado pendiente) y si la cuarentena lo sacó del índice.
+    'scripts/reading_catalogue_store.py', 'tests/test_reading_quarantine_rutas.py',
 }
 FORMAS = (
     ['git', 'ls-files', '-z', '*.html'],

@@ -5,6 +5,9 @@ import re
 from pathlib import Path
 
 from contrato_libros import incumplen
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("page_order", ROOT / "scripts/build-page-order.py")
@@ -26,7 +29,7 @@ for family in data["families"]:
             malos[href] = f"título de {len(title or '')} caracteres o ficha inexistente"
     assert family["hub"]["href"].startswith("/") and family["hub"]["label"]
 libros = {f"/recomendaciones/libros/{b['slug']}/": b["id"]
-          for b in json.loads((ROOT / "data/reading-catalogue.json").read_text(encoding="utf-8"))["libros"]}
+          for b in catalogue_store.load(ROOT / "data/reading-catalogue.json")["libros"]}
 incumplen("ficha hermana con título y página", {libros[h]: m_ for h, m_ in malos.items() if h in libros})
 assert not malos, malos
 # Orden alfabético estable y sin acentos en editoriales

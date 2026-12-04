@@ -3,9 +3,12 @@ from collections import Counter
 from html.parser import HTMLParser
 import json
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-raw = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+raw = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
 expected = Counter(book['id'] for book in raw['libros'] if book['estado'] == 'publicado')
 
 class Cards(HTMLParser):

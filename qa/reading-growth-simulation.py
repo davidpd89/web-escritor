@@ -23,6 +23,8 @@ import re
 import sys
 import time
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('growth_builder', ROOT / 'scripts/build-reading-catalogue.py')
@@ -112,7 +114,7 @@ def main():
     parser.add_argument('--json', type=Path)
     parser.add_argument('--materializar', action='store_true', help='escribe en el árbol las páginas del último tamaño')
     args = parser.parse_args()
-    data = json.loads((ROOT / 'data/reading-catalogue.json').read_text(encoding='utf-8'))
+    data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     filas, fallos = [], []
     for extra in args.extra:
         ultimo = args.materializar and extra == args.extra[-1]
