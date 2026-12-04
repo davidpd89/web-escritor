@@ -501,7 +501,6 @@ def tags(cats, compact=False, limit=None):
     def group(items):
         # La época ya no es filtro del catálogo: se muestra como etiqueta sin enlace.
         return '<ul class="catalogue-tags' + (' catalogue-tags--compact' if compact else '') + '">' + ''.join(f'<li><span>{esc(c["nombre"])}</span></li>' if c['tipo'] == 'epoca' else f'<li><a href="/recomendaciones/#{esc(c["tipo"])}={esc(c["id"])}">{esc(c["nombre"])}</a></li>' for c in items) + '</ul>'
-    priority={'genero':0,'tematica':2,'epoca':3,'contenido':4,'edad':5}
     if compact:
         # La edad ya la sugiere la portada: se queda en filtros y ficha, no en la tarjeta.
         cats = [c for c in cats if c['tipo'] != 'edad']
@@ -1728,7 +1727,8 @@ def related_pool(data):
             by_cat.setdefault(c, []).append(n)
         for name in x['autores']:
             by_author.setdefault(name, []).append(n)
-    pool.update(by_cat=by_cat, by_author=by_author)
+    # Desempate (título sin mayúsculas, id) calculado una vez por libro y no en cada comparación de cada ficha.
+    pool.update(by_cat=by_cat, by_author=by_author, ties=[(x['titulo'].casefold(), x['id']) for x in books])
     if indexed:
         _RELATED_POOL.clear()
         _RELATED_POOL.update(pool, index=CATEGORY_INDEX)
@@ -1737,8 +1737,9 @@ def related_pool(data):
 
 def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     # Cada categoría compartida pesa por lo rara que es («Hockey» dice más que «Romance») y no se cruzan públicos.
-    own={c['id'] for c in categories(data,book)}
-    wanted={c['id'] for c in categories(data,book) if c['tipo'] in {'genero','tematica'}}
+    mine=categories(data,book)
+    own={c['id'] for c in mine}
+    wanted={c['id'] for c in mine if c['tipo'] in {'genero','tematica'}}
     pool=related_pool(data)
     inside=book['id'] in pool['cats']  # el propio libro no cuenta en el total ni en la rareza de sus categorías
     total=len(pool['books'])-inside+1
@@ -1746,25 +1747,32 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
     public,age=audience(own),min_age(book)
     authors=set(book['autores'])
     weight={c:math.log(total/df[c]) for c in wanted}  # mismo valor y mismo orden de suma que antes
-    ranked=[]
-    near=set()
-    for c in wanted:
-        near.update(pool['by_cat'].get(c,()))
+    # Puntuación acumulada por categoría en orden fijo: cada candidato suma sus categorías compartidas en el mismo
+    # orden que sum(weight[c] for c in sorted(shared)), así que da los mismos floats sin intersecar un conjunto por
+    # candidato (las categorías comunes traen miles: 308 s del build con 17.290 libros, 04/12/2026). Orden fijo y
+    # redondeo a 9 decimales: empates que math.log resolvía por el último bit cambiaban los relacionados entre
+    # Windows y Linux (PR #1227).
+    score={}
+    for c in sorted(wanted):
+        w=weight[c]
+        for n in pool['by_cat'].get(c,()):
+            score[n]=score.get(n,0)+w
+    near=set(score)
     for name in authors:
         near.update(pool['by_author'].get(name,()))
-    for candidate in (pool['books'][n] for n in sorted(near)):
+    ranked=[]
+    books_,publics,ages,ties=pool['books'],pool['publics'],pool['ages'],pool['ties']
+    for n in near:
+        candidate=books_[n]
         if candidate['id']==book['id']:
             continue
-        shared=wanted & pool['cats'][candidate['id']]
-        same_author=bool(authors.intersection(candidate['autores']))
-        if not shared and not same_author:
-            continue
-        other,other_age=pool['publics'][candidate['id']],pool['ages'][candidate['id']]
-        if not same_author and ((public and other and public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4)):
-            continue
-        # Orden fijo (no depende del hash) y redondeo a 9 decimales: empates reales que math.log resolvía por el
-        # último bit distinto en Windows y en Linux cambiaban los relacionados entre local y CI (PR #1227).
-        ranked.append((same_author,round(sum(weight[c] for c in sorted(shared)),9),candidate))
+        same_author=not authors.isdisjoint(candidate['autores'])
+        if not same_author:
+            other,other_age=publics[candidate['id']],ages[candidate['id']]
+            if (public and other and public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
+                continue
+        # Clave de orden ya montada: (autor propio primero, más puntuación, título, id), como la key de antes.
+        ranked.append((-same_author,-round(score.get(n,0),9),ties[n],n))
     # r30 (02/12): otra edición de la misma obra no es una recomendación (347 fichas se recomendaban a sí mismas
     # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
     # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
@@ -1773,12 +1781,13 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
     seen=[work(book)]
     picked=[]
-    for row in heapq.nsmallest(6*4,ranked,key=lambda row:(-row[0],-row[1],row[2]['titulo'].casefold(),row[2]['id'])):
-        w=work(row[2])
+    for row in heapq.nsmallest(6*4,ranked):
+        candidate=books_[row[3]]
+        w=work(candidate)
         if w in seen:
             continue
         seen.append(w)
-        picked.append(row)
+        picked.append((None,None,candidate))
         if len(picked)==6:
             break
     ranked=picked
@@ -1929,33 +1938,52 @@ def group_editions(selected):
     return sorted(out, key=lambda pair: first[id(pair[0])])
 
 
-def similar_authors(a, data, books, all_authors, limit=6):
-    """Autores con los mismos géneros, pesando más los géneros poco frecuentes (un género que escriben
-    todos no acerca a nadie) y normalizando por la amplitud de cada autor (coseno)."""
+_SIMILAR_MODEL = {}
+
+
+def similar_model(data, books):
+    """Géneros por autor, pesos y normas: no dependen del autor que se pinta, así que se calculan una vez por
+    (data, books). Recalculados en cada llamada (dos por autor) recorrían el catálogo entero: 234 s de 1.307 en el
+    build local con 17.290 libros y 810 autores (04/12/2026)."""
+    key = (id(data), id(books), len(books))
+    hit = _SIMILAR_MODEL.get('model')
+    if hit and hit[0] == key and hit[1] is data and hit[2] is books:
+        return hit[3]
+    index = category_index(data)
     by_author = {}
     for b in books:
-        ids = {c['id'] for c in public(categories(data, b)) if c['tipo'] == 'genero'}
+        ids = {c['id'] for c in public(categories(data, b, index)) if c['tipo'] == 'genero'}
         for name in b['autores']:
             by_author.setdefault(name, set()).update(ids)
-    mine = by_author.get(a['nombre'], set())
-    if not mine:
-        return []
     total = len(by_author)
     df = {}
     for ids in by_author.values():
         for g in ids:
             df[g] = df.get(g, 0) + 1
     weight = {g: math.log(total / df[g]) for g in df}
-    # Sumas en orden fijo y puntuación redondeada: iterar un set de cadenas cambia con PYTHONHASHSEED y los
-    # empates decididos por el último bit hacían que cada build reordenara «Si te gusta» (salida no determinista).
-    norm_mine = math.sqrt(sum(weight[g] ** 2 for g in sorted(mine))) or 1
+    # Sumas en orden fijo: iterar un set de cadenas cambia con PYTHONHASHSEED y los empates decididos por el último
+    # bit hacían que cada build reordenara «Si te gusta» (salida no determinista).
+    norms = {name: math.sqrt(sum(weight[g] ** 2 for g in sorted(ids))) for name, ids in by_author.items()}
+    model = (by_author, weight, norms)
+    _SIMILAR_MODEL['model'] = (key, data, books, model)
+    return model
+
+
+def similar_authors(a, data, books, all_authors, limit=6):
+    """Autores con los mismos géneros, pesando más los géneros poco frecuentes (un género que escriben
+    todos no acerca a nadie) y normalizando por la amplitud de cada autor (coseno)."""
+    by_author, weight, norms = similar_model(data, books)
+    mine = by_author.get(a['nombre'], set())
+    if not mine:
+        return []
+    norm_mine = norms[a['nombre']] or 1
     ranked = []
     for other in all_authors:
         theirs = by_author.get(other['nombre'], set())
         shared = mine & theirs
         if other['nombre'] == a['nombre'] or other['nombre'] in COLLECTIVE_AUTHORS or not shared:
             continue
-        score = round(sum(weight[g] ** 2 for g in sorted(shared)) / (norm_mine * (math.sqrt(sum(weight[g] ** 2 for g in sorted(theirs))) or 1)), 9)
+        score = round(sum(weight[g] ** 2 for g in sorted(shared)) / (norm_mine * (norms[other['nombre']] or 1)), 9)
         if score >= 0.35:
             ranked.append((-score, other['nombre'], other))
     return [o for _, _, o in sorted(ranked, key=lambda t: (t[0], t[1]))[:limit]]

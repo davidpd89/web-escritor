@@ -90,6 +90,12 @@ jobs:
         with:
           node-version: '22'
 
+      # 04/12: #1766 cambió reading-catalogue.css sin subir ?v=; solo lo vigilaba content-indexes, que no es
+      # obligatorio, y entró con la puerta verde dejando en rojo cada PR posterior. Comprobarlo cuesta segundos y no
+      # depende de datos de la carga: va en la puerta. Arreglo: gh workflow run regenerar-pr.yml -f pr=N.
+      - name: Check runtime asset cache-busting versions
+        run: python scripts/check-asset-versions.py
+
       # This workflow is a required ruleset context. Universal repository
       # contracts must therefore execute here too; otherwise a red optional
       # workflow can coexist with a green
