@@ -207,6 +207,13 @@ jobs:
           # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
           python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
 
+      # Contratos Node (test-seo-discoverability-smoke) y test-staging-publication-gate construyen el dist real, que
+      # exige pagefind/pagefind-ui.js: Pagefind ya no se versiona.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
       - name: Verify third-party integration governance
         run: python scripts/check-third-party-integrations.py --check
 
