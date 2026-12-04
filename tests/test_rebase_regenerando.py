@@ -58,6 +58,19 @@ class RealGitConflictsTest(unittest.TestCase):
         self.assertEqual((self.root/'pagefind/fragment/new.pf_fragment').read_text(),'main')
         self.assertTrue((self.root/'data/new.json').exists())
         self.assertEqual(self.git('status','--porcelain'),'')
+    def test_a_stop_without_conflicts_says_why_git_stopped(self):
+        """04/12 (#1793): salía «Conflictos que no son generados: ?» y el motivo real de git se perdía."""
+        parada = subprocess.CompletedProcess([], 1, 'salida de git', 'motivo de git')
+        llamadas = []
+        def git(*args, check=True):
+            llamadas.append(args)
+            return parada if args[0] == 'rebase' and args[1] != '--abort' else subprocess.CompletedProcess([], 0, '', '')
+        with patch.object(rr, 'git', git), patch.object(rr, 'rebase_en_curso', lambda: True),                 patch.object(rr, 'en_conflicto', lambda: []):
+            with self.assertRaises(SystemExit) as fin:
+                rr.rebasar('main')
+        self.assertIn('motivo de git', str(fin.exception.code))
+        self.assertIn('salida de git', str(fin.exception.code))
+        self.assertIn(('rebase', '--abort'), llamadas)
     def test_real_source_conflict_aborts_without_overwriting_the_branch(self):
         self.git('switch','-qc','feature');self.write('scripts/source.py','feature');self.commit('source feature')
         original=self.git('rev-parse','HEAD')

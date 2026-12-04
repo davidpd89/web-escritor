@@ -75,7 +75,9 @@ def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
         reales = [p for p in conflictos if not generado(p) and p not in derivados]
         if reales or not conflictos:
             git('rebase', '--abort', check=False)
-            sys.exit('Conflictos que no son generados (los resuelve una persona): ' + ', '.join(reales or ['?']))
+            if not conflictos:  # 04/12 (#1793) salía «Conflictos…: ?» sin decir por qué se había parado git
+                sys.exit(f'El rebase se paró sin conflictos:\n{r.stdout}{r.stderr}')
+            sys.exit('Conflictos que no son generados (los resuelve una persona): ' + ', '.join(reales))
         # En un rebase, «ours» es la base (main): lo generado se reconstruye al final desde las fuentes resultantes.
         presentes = set(git('ls-tree', '-r', '--name-only', '-z', 'HEAD').stdout.split('\0'))
         conservar = [p for p in conflictos if p in presentes]
