@@ -880,4 +880,10 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--branch', required=True)
     args = parser.parse_args()
-    run(args.branch)
+    try:
+        run(args.branch)
+    except StaleMerge as exc:
+        # El workflow lo ve por el código y se relanza ya, sin esperar al siguiente cron (04/12: entre crons pasaban
+        # horas y la carga de la noche fallaba entera por radar caducado).
+        print(f'::warning::{exc}', flush=True)
+        sys.exit(STALE_EXIT_CODE)

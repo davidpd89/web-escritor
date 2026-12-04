@@ -19,4 +19,9 @@ rem Se copian el script y todos los modulos locales que importa (tests/test_nigh
 for %%M in (night-autorepair estado_local ci_checks turno_issues gh_listas) do (
   git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/%%M.py > "%DIR%\%%M.py" || exit /b 1
 )
+rem Pulso (scripts/pulso.py): avisa de procesos parados o sin avanzar. Va antes y encadenado con &&: si falta o
+rem falla, no frena la autorreparacion ni cambia su codigo de salida, que es el de la ultima orden.
+git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/pulso.py > "%DIR%\pulso.py" 2>nul && git -C "%AUTOREPAIR_REPO%" show origin/main:config/pulso.json > "%DIR%\pulso.json" 2>nul && python "%DIR%\pulso.py" >> "%DIR%\pulso.log" 2>&1
+rem Runs de commits superados que cancel-in-progress deja en cola (03/12): mismo esquema, sin tocar la salida.
+git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/cancelar_obsoletos.py > "%DIR%\cancelar_obsoletos.py" 2>nul && python "%DIR%\cancelar_obsoletos.py" --aplicar >> "%DIR%\obsoletos.log" 2>&1
 python "%DIR%\night-autorepair.py" %* >> "%DIR%\salida.log" 2>&1

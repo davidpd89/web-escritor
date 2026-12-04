@@ -17,7 +17,9 @@ required_fragments = [
     "scripts/requirements.txt",
     "for f in tests/test-*.py",
     # Los underscore-named corren un fichero por proceso, en paralelo; debe recorrerlos todos.
-    "for f in tests/test_*.py",
+    # Recorre ordenados(): primero tests/contratos-lentos.txt y luego todo el patrón (03/12).
+    "for f in $(ordenados 'tests/test_*.py')",
+    'for f in $1; do [[ -e "$f" ]] && echo "$f"; done',
     'python -m unittest discover -s tests -p "${f##*/}"',
     "for f in tests/*.mjs",
     "python tests/test-release-identity.py",
@@ -53,3 +55,15 @@ assert not duplicados, (
     + ", ".join(duplicados)
 )
 print("PASS ningún workflow de PR duplica la batería de la puerta")
+
+# 03/12: el orden «lentos primero» no puede perder ni repetir ficheros.
+import re, shutil, subprocess
+script = (ROOT / "scripts" / "run-python-contracts.sh").read_text(encoding="utf-8")
+funcion = re.search(r"^ordenados\(\) \{.*?^\}", script, re.S | re.M).group(0)
+if shutil.which("bash"):
+    for patron in ("tests/test_*.py", "tests/test-*.py"):
+        salida = subprocess.run(["bash", "-c", funcion + f"\nordenados '{patron}'"], cwd=ROOT, capture_output=True,
+                                text=True, check=True).stdout.split()
+        esperado = sorted(p.relative_to(ROOT).as_posix() for p in ROOT.glob(patron))
+        assert sorted(salida) == esperado, f"ordenados({patron}) no devuelve cada fichero una vez"
+    print("PASS orden de contratos completo y sin repetidos")

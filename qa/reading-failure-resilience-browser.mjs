@@ -104,7 +104,8 @@ async function runCase(width,mode){
       assert.deepEqual(await visible(page),[selected.id],'Shared search survives reload with failed market');
       assert.equal(await page.locator('[data-filter="orden"]').inputValue(),'fecha_asc','Shared ordering survives reload');
     }
-    const card=page.locator('[data-catalogue-book]').filter({has:page.locator(`a[href="/recomendaciones/libros/${selected.slug}/"]`)}).first();
+    // Solo tarjetas visibles: filtrar con `has` las ~17.000 del catálogo completo superaba a veces los 8 s en 390 px.
+    const card=page.locator('[data-catalogue-book]:not([hidden])').filter({has:page.locator(`a[href="/recomendaciones/libros/${selected.slug}/"]`)}).first();
     const amazon=card.locator('.catalogue-card__buy');
     assert.equal(await amazon.getAttribute('target'),'_blank','Purchase still opens another tab');
     assert.equal(new URL(await amazon.getAttribute('href')).searchParams.get('tag'),'davidporto-21','Purchase retains the affiliate tag');
@@ -135,14 +136,25 @@ async function runCase(width,mode){
     release();
     await context.close();
   }
-  results.push(result);
   console.log(`${result.status.toUpperCase()} ${width} ${mode}${result.error?' '+result.error.split('\n')[0]:''}`);
+  return result;
+}
+
+// Un caso que falla se repite una vez (como `retries: 1` de Playwright): si pasa a la segunda queda como FLAKY en el
+// informe y no tumba el check; si vuelve a fallar es un fallo real (04/12: 1 de 12 casos con timeout intermitente
+// en 390 px rompía main sin defecto reproducible).
+async function runCaseWithRetry(width,mode){
+  const first=await runCase(width,mode);
+  if(first.status!=='fail'){results.push(first);return;}
+  const second=await runCase(width,mode);
+  if(second.status!=='fail'){second.status='flaky';second.firstError=first.error;}
+  results.push(second);
 }
 
 try{
   for(const width of [390,1280]){
     for(const mode of ['connection-failure','http-503','malformed-json','wrong-shape','delayed-empty','script-unavailable']){
-      await runCase(width,mode);
+      await runCaseWithRetry(width,mode);
     }
   }
 }finally{

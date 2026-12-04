@@ -47,6 +47,8 @@ class RutasTest(unittest.TestCase):
                     continue
                 text = path.read_text(encoding='utf-8', errors='ignore')
                 for chunk in asks.findall(text):
+                    if 'status' not in chunk and '-s' not in chunk.split():
+                        continue   # `worktree list --porcelain`, `blame --porcelain`: no son rutas de git status
                     cuts = '[3:]' in chunk or 'slice(3)' in chunk or 'cut -c4' in chunk
                     splits = 'splitlines' in chunk and '-z' not in chunk and '.strip()' not in chunk
                     if cuts or splits:

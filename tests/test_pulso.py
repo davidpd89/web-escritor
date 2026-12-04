@@ -1,0 +1,220 @@
+"""El pulso avisa de lo que deja de correr, se cuelga o corre sin avanzar, y no repite el aviso cada hora.
+
+Casos reales del 18/11-03/12: el auditor de Amazon sin correr 15 días (checkout abortado), los expertos sin playwright
+(tarea con resultado 1) y el clasificador con 0 aceptados (log que crece sin progreso).
+"""
+import datetime as dt
+
+import importlib.util
+import json
+import os
+import tempfile
+import unittest
+import unittest.mock
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('pulso', ROOT / 'scripts/pulso.py')
+pulso = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(pulso)
+
+T = dt.datetime(2026, 12, 3, 12, tzinfo=dt.timezone.utc)
+
+def hace(h):
+    return (T - dt.timedelta(hours=h)).isoformat()
+
+class Tareas(unittest.TestCase):
+    def tarea(self, **info):
+        return pulso.chequear_tarea({'tarea': 'x', 'max_horas': 26}, T, lambda _: info or None)
+
+    def test_resultado_distinto_de_cero_es_fallo(self):
+        self.assertFalse(self.tarea(estado='Ready', resultado=1, ultima=hace(1))[0])  # expertos sin playwright
+
+    def test_en_marcha_y_sin_correr_aun_son_bien(self):
+        self.assertTrue(self.tarea(estado='Running', resultado=267009, ultima=hace(1))[0])
+        self.assertTrue(self.tarea(estado='Ready', resultado=267011, ultima='1999-11-30T00:00:00+00:00')[0])
+
+    def test_sin_correr_en_plazo_es_fallo(self):
+        bien, texto = self.tarea(estado='Ready', resultado=0, ultima=hace(40))
+        self.assertFalse(bien)
+        self.assertIn('40 h', texto)
+
+    def test_desactivada_no_avisa_y_la_que_no_existe_si(self):
+        self.assertTrue(self.tarea(estado='Disabled', resultado=1, ultima=hace(100))[0])
+        self.assertFalse(self.tarea()[0])
+
+class Logs(unittest.TestCase):
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.log = Path(d.name) / 'bucle.log'
+        patrones = unittest.mock.patch.dict(pulso.PATRONES, {'prueba': r'^isbn-\d+: ok'})
+        patrones.start()
+        self.addCleanup(patrones.stop)
+        self.c = {'ruta': str(self.log), 'patron': 'prueba', 'max_horas': 30}
+
+    def escribir(self, texto):
+        self.log.write_text(texto, encoding='utf-8')
+        os.utime(self.log, (T.timestamp(), T.timestamp()))  # escrito en T, no con el reloj real (04/12)
+
+    def test_cuenta_que_crece_es_progreso(self):
+        self.escribir('isbn-1: ok\nisbn-2: ok\n')
+        bien, _, nuevo = pulso.chequear_log(self.c, T, {'cuenta': 1, 'desde': hace(100)})
+        self.assertTrue(bien)
+        self.assertEqual(nuevo, {'cuenta': 2, 'desde': T.isoformat()})
+
+    def test_log_que_se_escribe_sin_progreso_avisa(self):
+        # el clasificador: escribía cada hora «0/40 válidos» y nada avanzaba
+        self.escribir('isbn-1: ok\n--- árbol sucio\n')
+        bien, texto, nuevo = pulso.chequear_log(self.c, T, {'cuenta': 1, 'desde': hace(31)})
+        self.assertFalse(bien)
+        self.assertIn('sin progreso', texto)
+        self.assertEqual(nuevo['desde'], hace(31))  # no se reinicia mientras no crezca
+
+    def test_log_que_no_se_escribe_avisa(self):
+        self.escribir('isbn-1: ok\n')
+        bien, texto, _ = pulso.chequear_log(self.c, T + dt.timedelta(hours=40), {})
+        self.assertFalse(bien)
+        self.assertIn('no se escribe', texto)
+
+    def test_log_que_no_existe_avisa(self):
+        self.assertFalse(pulso.chequear_log(self.c, T, {})[0])
+
+    def test_pausa_deliberada_al_final_no_avisa_y_el_progreso_posterior_la_anula(self):
+        # bucle de Amazon: la guardia «run desactivado» sale con 1 cada hora a propósito (03/12)
+        c = {**self.c, 'pausa': 'run-desactivado'}
+        self.escribir('isbn-1: ok\nrun desactivado: lee fichas de amazon.es\n')
+        bien, texto, _ = pulso.chequear_log(c, T + dt.timedelta(hours=40), {'cuenta': 1, 'desde': hace(100)})
+        self.assertTrue(bien)
+        self.assertIn('parada deliberada', texto)
+        self.escribir('run desactivado: x\nisbn-1: ok\n')  # vuelve a correr: se vigila de nuevo
+        self.assertFalse(pulso.chequear_log(c, T, {'cuenta': 1, 'desde': hace(31)})[0])
+
+    def test_patron_o_ruta_fuera_de_lo_permitido_avisa_sin_leer(self):
+        # Sonar S2631/S2083 (03/12): la configuración nombra patrones del código y solo rutas de C:/GIT o temporales
+        self.escribir('isbn-1: ok\n')
+        self.assertIn('patrón desconocido', pulso.chequear_log({**self.c, 'patron': '(a+)+$'}, T, {})[1])
+        self.assertIn('patrón desconocido', pulso.chequear_log({**self.c, 'pausa': 'otra'}, T, {})[1])
+        fuera = {**self.c, 'ruta': str(Path(pulso.ROOT.anchor) / 'Windows' / 'win.ini')}
+        self.assertIn('fuera de las raíces', pulso.chequear_log(fuera, T, {})[1])
+
+class Locales(unittest.TestCase):
+    def setUp(self):
+        d = tempfile.TemporaryDirectory()
+        self.addCleanup(d.cleanup)
+        self.dir = Path(d.name)
+
+    def local(self, **estado):
+        (self.dir / 'pub.json').write_text(json.dumps(estado), encoding='utf-8')
+        return pulso.chequear_local({'local': 'pub', 'max_horas': 30, 'max_en_marcha': 6}, T, self.dir)
+
+    def test_colgada_fallida_o_vieja_avisan(self):
+        self.assertFalse(self.local(status='in_progress', createdAt=hace(7))[0])
+        self.assertFalse(self.local(status='completed', conclusion='failure', createdAt=hace(1))[0])
+        # Amazon: el último estado era del 18/11 y nadie lo miraba
+        self.assertFalse(self.local(status='completed', conclusion='success', createdAt=hace(24 * 15))[0])
+
+    def test_reciente_y_bien_no_avisa(self):
+        self.assertTrue(self.local(status='completed', conclusion='success', createdAt=hace(2))[0])
+        self.assertTrue(self.local(status='in_progress', createdAt=hace(2))[0])
+
+    def test_sin_fichero_avisa(self):
+        self.assertFalse(pulso.chequear_local({'local': 'otro'}, T, self.dir)[0])
+
+class Workflows(unittest.TestCase):
+    def test_exito_viejo_avisa_y_gh_caido_no_cuenta(self):
+        c = {'workflow': 'radar.yml', 'max_horas': 30}
+        self.assertFalse(pulso.chequear_workflow(c, T, lambda *_: T - dt.timedelta(hours=37))[0])
+        self.assertTrue(pulso.chequear_workflow(c, T, lambda *_: T - dt.timedelta(hours=2))[0])
+        self.assertFalse(pulso.chequear_workflow(c, T, lambda *_: None)[0])
+
+        def caido(*_):
+            raise RuntimeError('HTTP 502')
+        self.assertIsNone(pulso.chequear_workflow(c, T, caido)[0])
+
+class Avisos(unittest.TestCase):
+    def test_avisa_al_caer_no_cada_hora_y_recuerda_a_las_24_h(self):
+        caidos, _, estado = pulso.decidir_avisos({'a': (False, 'mal')}, {}, T)
+        self.assertEqual(caidos, [('a', 'mal')])
+        t2 = T + dt.timedelta(hours=1)
+        caidos, _, estado = pulso.decidir_avisos({'a': (False, 'mal')}, estado, t2)
+        self.assertEqual(caidos, [])
+        self.assertEqual(estado['a']['caido_desde'], T.isoformat())
+        caidos, _, _ = pulso.decidir_avisos({'a': (False, 'mal')}, estado, T + dt.timedelta(hours=24))
+        self.assertEqual(caidos, [('a', 'mal')])
+
+    def test_avisa_al_recuperarse_una_vez(self):
+        _, _, estado = pulso.decidir_avisos({'a': (False, 'mal')}, {}, T)
+        _, recuperados, estado = pulso.decidir_avisos({'a': (True, 'bien')}, estado, T)
+        self.assertEqual(recuperados, [('a', 'bien')])
+        self.assertNotIn('caido_desde', estado['a'])
+        _, recuperados, _ = pulso.decidir_avisos({'a': (True, 'bien')}, estado, T)
+        self.assertEqual(recuperados, [])
+
+    def test_no_comprobado_conserva_el_estado(self):
+        _, _, estado = pulso.decidir_avisos({'a': (False, 'mal')}, {}, T)
+        caidos, recuperados, nuevo = pulso.decidir_avisos({'a': (None, 'gh caído')}, estado, T)
+        self.assertEqual((caidos, recuperados, nuevo), ([], [], estado))
+
+class Comprobar(unittest.TestCase):
+    def test_una_comprobacion_rota_es_un_fallo_y_no_tumba_las_demas(self):
+        config = {'comprobaciones': [{'nombre': 'rota', 'tarea': 'x'}, {'nombre': 'wf', 'workflow': 'w.yml'}]}
+
+        def rota(_):
+            raise OSError('powershell no está')
+        res, _ = pulso.comprobar(config, {}, T, tarea=rota, exito=lambda *_: T)
+        self.assertFalse(res['rota'][0])
+        self.assertIn('OSError', res['rota'][1])
+        self.assertTrue(res['wf'][0])
+
+    def test_la_configuracion_real_carga_y_cada_entrada_tiene_un_tipo(self):
+        config = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
+        nombres = [c['nombre'] for c in config['comprobaciones']]
+        self.assertEqual(len(nombres), len(set(nombres)))
+        for c in config['comprobaciones']:
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow')), 1, c)
+            if 'patron' in c:
+                self.assertIn(c['patron'], pulso.PATRONES, c)
+                self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
+            if 'ruta' in c:
+                self.assertNotIn('\\', c['ruta'], 'rutas con / (un heredoc se comió las barras invertidas)')
+
+class Main(unittest.TestCase):
+    def test_avisa_por_ntfy_una_vez_y_guarda_el_estado(self):
+        d = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        cfg = d / 'c.json'
+        cfg.write_text(json.dumps({'comprobaciones': [{'nombre': 'wf', 'workflow': 'w.yml', 'max_horas': 30}]}),
+                       encoding='utf-8')
+        enviados = []
+        with unittest.mock.patch.object(pulso, 'ESTADO_DIR', d), \
+                unittest.mock.patch.object(pulso, 'CONFIG', cfg), \
+                unittest.mock.patch.object(pulso, 'ultimo_exito', lambda *_: T - dt.timedelta(hours=50)), \
+                unittest.mock.patch.object(pulso, 'ntfy', lambda titulo, texto, **_: enviados.append(texto)), \
+                unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': ''}):
+            # Salida 1 mientras algo esté parado (Sonar: main devolvía siempre 0).
+            self.assertEqual(pulso.main([]), 1)
+            self.assertEqual(pulso.main([]), 1)
+            self.assertEqual(pulso.main(['--sin-avisos']), 1)
+        self.assertEqual(len(enviados), 1)
+        self.assertIn('wf', enviados[0])
+        estado = json.loads((d / 'pulso-estado.json').read_text(encoding='utf-8'))
+        self.assertFalse(estado['wf']['bien'])
+
+    def test_la_configuracion_no_se_elige_por_argumentos(self):
+        # Sonar S2083/S2631 (03/12): de la configuración salen rutas de registros y patrones; no viene de argv.
+        with self.assertRaises(SystemExit):
+            pulso.main(['--config', 'otro.json'])
+        self.assertIn(pulso.CONFIG.parent, {Path(pulso.__file__).resolve().parent, ROOT / 'config'})
+
+    def test_healthchecks_url_that_is_not_https_is_never_opened(self):
+        # DeepSource (03/12): urlopen abre también file:// o ftp://; la URL viene del entorno
+        d = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        cfg = d / 'c.json'
+        cfg.write_text(json.dumps({'comprobaciones': []}), encoding='utf-8')
+        abiertas = []
+        with unittest.mock.patch.object(pulso, 'ESTADO_DIR', d), unittest.mock.patch.object(pulso, 'CONFIG', cfg),                 unittest.mock.patch.object(pulso.urllib.request, 'urlopen', lambda u, **_: abiertas.append(u)),                 unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': 'file:///etc/passwd'}):
+            self.assertEqual(pulso.main([]), 0)
+        self.assertEqual(abiertas, [])
+
+if __name__ == '__main__':
+    unittest.main()

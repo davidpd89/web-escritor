@@ -1,0 +1,10 @@
+# Orden de arranque de run-python-contracts.sh: los más lentos primero (tiempos de la puerta, 03/12).
+# Solo orden: un fichero que falte o sobre no cambia qué se ejecuta. Actualizar con la línea «Contratos más lentos».
+tests/test_reading_texts.py
+tests/test_reading_category_invariants.py
+tests/test_reading_quarantine.py
+tests/test-reading-publication.py
+tests/test_reading_intake_pipeline.py
+tests/test_reading_catalogue_navigation_ux.py
+tests/test_reading_related_books.py
+tests/test-professional-builders-idempotent.py

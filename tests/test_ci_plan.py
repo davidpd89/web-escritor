@@ -21,7 +21,7 @@ class Plan(unittest.TestCase):
     def test_fuera_de_una_pr_todo_completo(self):
         for event in ('push', 'schedule', 'workflow_dispatch', ''):
             r = ci_plan.plan('reflow', event, '', '', 'main')
-            self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, list(range(8)), 1000), event)
+            self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, list(range(4)), 1000), event)
         self.assertEqual(ci_plan.plan('pa11y', 'push', '', '', 'main')['shards'], [0, 1, 2, 3])
 
     def test_docs_y_scripts_no_arrancan_ninguna_suite(self):
@@ -43,15 +43,15 @@ class Plan(unittest.TestCase):
         self.assertFalse(plan('lighthouse', files, lane='content')['run'])
         self.assertTrue(plan('visual', files, lane='content')['run'])
 
-    def test_paginas_sueltas_un_shard_y_codigo_cuatro(self):
+    def test_paginas_sueltas_un_shard_y_codigo_dos(self):
         self.assertEqual(plan('reflow', ['sobre-mi/index.html'])['shards'], [0])
         r = plan('reflow', ['assets/css/site.css'])
-        self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, [0, 1, 2, 3], 250))
+        self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, [0, 1], 250))
         self.assertTrue(plan('reflow', ['scripts/build-reading-list.py'])['run'])
 
     def test_pagina_borrada_no_acota(self):
         r = plan('reflow', ['sobre-mi/index.html'], exists=lambda f: False)
-        self.assertEqual(r['shards'], [0, 1, 2, 3])
+        self.assertEqual(r['shards'], [0, 1])
 
     def test_relevancia_por_suite_igual_que_los_pasos_changes(self):
         self.assertTrue(plan('lighthouse', ['manifest.json'])['run'])
@@ -71,7 +71,7 @@ class Plan(unittest.TestCase):
             r = ci_plan.plan('reflow', 'pull_request', 'base', 'head', 'rama')
         finally:
             ci_plan.git = original
-        self.assertEqual((r['run'], r['shards']), (True, list(range(8))))
+        self.assertEqual((r['run'], r['shards']), (True, list(range(4))))
 
     def test_las_expresiones_coinciden_con_los_pasos_changes(self):
         # El paso `changes` sigue en cada workflow como segunda comprobación: si divergen, el plan arrancaría un

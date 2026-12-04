@@ -109,7 +109,7 @@ jobs:
       # canonico y comprueba que cada bot de busqueda alcance las rutas clave.
       - name: Check robots.txt and AI/search crawler access
         if: matrix.grupo == 'general'
-        run: python scripts/check-ai-discoverability.py
+        run: python scripts/check-ai-discoverability.py --site-root . --strict-pages
       - name: Check social cards (Open Graph / Twitter) on every indexable page
         if: matrix.grupo == 'paginas'
         run: python scripts/check-social-cards.py --strict
