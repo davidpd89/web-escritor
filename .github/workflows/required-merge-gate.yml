@@ -283,13 +283,13 @@ jobs:
           if-no-files-found: warn
           retention-days: 14
 
-  # Solo agrega: `!cancelled()` y no `always()`, porque al cancelar un run GitHub reevalúa el `if` de los jobs activos y
-  # con `always()` el de una PR ya superada por otro push seguía ocupando un runner (docs «Workflow cancellation»).
-  # Sin el `if`, un fallo previo dejaría la puerta saltada, y GitHub da por aprobado un obligatorio saltado.
+  # Solo agrega, y con `always()`: con `!cancelled()`, cancelar a mano la puerta del commit vigente dejaba este job
+  # saltado y GitHub da por aprobado un obligatorio saltado (PR fusionable sin contratos). Sin checkout y con test
+  # de cada resultado, en un run cancelado sale rojo en segundos; el runner que ocupa es despreciable.
   required-merge-gate:
     name: Required merge gate
     needs: [espera, contratos-guion, contratos-subrayado, comprobaciones]
-    if: ${{ !cancelled() }}
+    if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:

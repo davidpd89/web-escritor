@@ -31,6 +31,15 @@ class PuertaSinEdited(unittest.TestCase):
         self.assertTrue(any('scripts/check-no-skip-ci-markers.py' in r for r in pasos))
         self.assertEqual(datos['concurrency']['cancel-in-progress'], True)
 
+    def test_el_agregador_corre_siempre(self):
+        _, datos = _tipos('required-merge-gate.yml')
+        agregador = datos['jobs']['required-merge-gate']
+        # `!cancelled()` lo deja saltado al cancelar el run, y un obligatorio saltado cuenta como aprobado.
+        self.assertEqual(agregador['if'].replace(' ', ''), '${{always()}}')
+        exigidos = ' '.join(str(v) for p in agregador['steps'] for v in p.get('env', {}).values())
+        for job in agregador['needs']:
+            self.assertIn(f'needs.{job}.result', exigidos, f'el agregador no exige el resultado de {job}')
+
 
 if __name__ == '__main__':
     unittest.main()
