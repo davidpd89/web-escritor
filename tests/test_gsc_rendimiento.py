@@ -1,0 +1,87 @@
+"""Rendimiento e indexación de Search Console: informativo, solo un fallo de la API sale con 1."""
+import importlib.util
+import io
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+from urllib.error import HTTPError
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('gsc_rendimiento', ROOT / 'scripts/gsc_rendimiento.py')
+gsc = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(gsc)
+
+FILA = {'clicks': 3, 'impressions': 400, 'ctr': 0.0075, 'position': 8.2}
+SITEMAP = """<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://davidportodiaz.com/recomendaciones/libro-a/</loc></url>
+<url><loc>https://davidportodiaz.com/recomendaciones/libro-b/</loc></url>
+<url><loc>https://davidportodiaz.com/</loc></url>
+</urlset>"""
+
+
+def falsa(metodo, url, token, cuerpo=None):
+    if 'urlInspection' in url:
+        indexada = cuerpo['inspectionUrl'].endswith('/') and 'libro-b' not in cuerpo['inspectionUrl']
+        return {'inspectionResult': {'indexStatusResult': {
+            'verdict': 'PASS' if indexada else 'NEUTRAL',
+            'coverageState': 'Submitted and indexed' if indexada else 'Discovered - currently not indexed'}}}
+    dims = cuerpo['dimensions']
+    if not dims:
+        return {'rows': [{'clicks': 10, 'impressions': 900, 'ctr': 0.011, 'position': 12.3}]}
+    clave = 'libros | autores' if dims == ['query'] else 'https://davidportodiaz.com/recomendaciones/libro-a/'
+    return {'rows': [dict(FILA, keys=[clave]), dict(FILA, keys=['lejos'], position=35)]}
+
+
+class GscRendimientoTest(unittest.TestCase):
+    def test_oportunidades_solo_posicion_5_a_20_por_impresiones(self):
+        filas = [dict(FILA, keys=['a'], impressions=10), dict(FILA, keys=['b'], impressions=90),
+                 dict(FILA, keys=['c'], position=2), dict(FILA, keys=['d'], position=21)]
+        self.assertEqual([f['keys'][0] for f in gsc.oportunidades(filas)], ['b', 'a'])
+
+    def test_muestra_incluye_fijas_y_es_reproducible(self):
+        urls = [f'https://davidportodiaz.com/r/{i}/' for i in range(50)]
+        a, b = gsc.muestra(urls, 5, (2026, 49)), gsc.muestra(urls, 5, (2026, 49))
+        self.assertEqual(a, b)
+        self.assertEqual(a[:len(gsc.FIJAS)], [gsc.ORIGEN + p for p in gsc.FIJAS])
+        self.assertEqual(len(a), len(gsc.FIJAS) + 5)
+        self.assertEqual(len(gsc.muestra(urls[:2], 9, 1)), len(gsc.FIJAS) + 2)
+
+    def test_urls_del_sitemap_lee_hijos_y_salta_xml_roto(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, 'sitemap-libros-a.xml').write_text(SITEMAP, encoding='utf-8')
+            Path(tmp, 'sitemap-roto.xml').write_text('<urlset', encoding='utf-8')
+            Path(tmp, 'sitemap.xml').write_text(SITEMAP, encoding='utf-8')
+            self.assertEqual(len(gsc.urls_del_sitemap(Path(tmp))), 3)
+
+    def test_main_resume_y_guarda_json_sin_tumbar_por_no_indexadas(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, 'sitemap-libros-a.xml').write_text(SITEMAP, encoding='utf-8')
+            salida, resumen = Path(tmp, 'gsc.json'), Path(tmp, 'resumen.md')
+            entorno = {'GSC_TOKEN': 'x', 'GITHUB_STEP_SUMMARY': str(resumen)}
+            with mock.patch.dict('os.environ', entorno), mock.patch.object(gsc, 'llamar', falsa), \
+                    mock.patch.object(gsc, 'ROOT', Path(tmp)), mock.patch('sys.stdout', io.StringIO()):
+                rc = gsc.main(['--muestra', '5', '--salida', str(salida)])
+            self.assertEqual(rc, 0)
+            datos = json.loads(salida.read_text(encoding='utf-8'))
+            self.assertEqual([f['keys'][0] for f in datos['oportunidades']], ['libros | autores'])
+            texto = resumen.read_text(encoding='utf-8')
+            self.assertIn('Clics 10', texto)
+            self.assertIn(r'libros \| autores', texto)
+            self.assertIn('Discovered - currently not indexed', texto)
+            self.assertIn('/recomendaciones/libro-b/', texto)
+
+    def test_fallo_de_api_sale_con_1_y_sin_token_con_2(self):
+        def rota(*_a, **_k):
+            raise HTTPError('u', 403, 'prohibido', {}, io.BytesIO(b'sin permiso'))
+        with mock.patch.dict('os.environ', {'GSC_TOKEN': 'x'}), mock.patch.object(gsc, 'llamar', rota), \
+                mock.patch('sys.stderr', io.StringIO()):
+            self.assertEqual(gsc.main(['--muestra', '-1']), 1)
+        with mock.patch.dict('os.environ', {'GSC_TOKEN': ''}), mock.patch('sys.stderr', io.StringIO()):
+            self.assertEqual(gsc.main([]), 2)
+
+
+if __name__ == '__main__':
+    unittest.main()
