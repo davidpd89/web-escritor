@@ -74,7 +74,7 @@ def tarea_info(nombre):
           "[pscustomobject]@{estado=[string]$t.State;resultado=$i.LastTaskResult;"
           "ultima=$i.LastRunTime.ToUniversalTime().ToString('o')}|ConvertTo-Json -Compress")
     r = subprocess.run(['powershell', '-NoProfile', '-NonInteractive', '-Command', ps],
-                       capture_output=True, text=True, encoding='utf-8', errors='replace')
+                       capture_output=True, text=True, encoding='utf-8', errors='replace', check=False)
     return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
 
 
@@ -142,7 +142,7 @@ def chequear_local(c, t, carpeta=None):
 
 
 def _gh(*args):
-    r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', errors='replace')
+    r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', errors='replace', check=False)
     if r.returncode != 0:
         raise RuntimeError(r.stderr.strip()[:200])
     return r.stdout
