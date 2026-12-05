@@ -35,7 +35,7 @@ checks = 0
 
 
 def check(condition: bool, message: str) -> None:
-    global checks
+    global checks  # skipcq: PYL-W0603 - contador del script heredado
     checks += 1
     if not condition:
         failures.append(message)
@@ -107,15 +107,9 @@ def walk_urls(value, path: str = "$") -> None:
     if isinstance(value, dict):
         for key, child in value.items():
             child_path = f"{path}.{key}"
-            if isinstance(child, str) and (
-                child.startswith("http://")
-                or child.startswith("https://")
-                or key.lower().endswith("url")
-                or key.lower().endswith("website")
-                or key.lower() in {"wikidata", "orcid", "goodreads", "babelio", "storygraph", "amazonauthorcentral"}
-            ):
-                if child.startswith(("http://", "https://")):
-                    validate_absolute_http_url(child, child_path)
+            # Solo se valida lo que ya es URL absoluta; las claves *url/website relativas no entraban (mismo efecto).
+            if isinstance(child, str) and child.startswith(("http://", "https://")):
+                validate_absolute_http_url(child, child_path)
             walk_urls(child, child_path)
     elif isinstance(value, list):
         for i, child in enumerate(value):
@@ -205,7 +199,7 @@ def build_after_matrix(facts: dict, author_press: dict, man_press: dict, sam_pre
                 "fact": "manecillas.status",
                 "values": {
                     "editorial-facts.json": man["statusBeforePublication"],
-                    "press-kit/david-porto-diaz.json": next(b["status"] for b in author_press["books"] if b["title"] == man["title"]),
+                    "press-kit/david-porto-diaz.json": next(b["status"] for b in author_press["books"] if b["title"] == man["title"]),  # skipcq: PTC-W0063 - test: si falta el libro, StopIteration ya hace fallar la comprobación
                     "press-kit/las-manecillas-del-recuerdo.json": man_press["status"],
                     "ai/index.html": "published wording",
                     "llms.txt": "published wording",
@@ -275,7 +269,7 @@ def build_after_matrix(facts: dict, author_press: dict, man_press: dict, sam_pre
     }
 
 
-def main() -> int:
+def main() -> int:  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     parser = argparse.ArgumentParser()
     parser.add_argument("--artifact-dir", help="Write before/after drift and summary as CI artifacts")
     args = parser.parse_args()
@@ -317,7 +311,7 @@ def main() -> int:
     check(author_press["contact"]["contactPage"] == "https://davidportodiaz.com/prensa.html#contacto", "author public contact page mismatch")
     check(author_press["identifiers"] == author["identifiers"], "author identifier drift")
 
-    author_man = next(b for b in author_press["books"] if b["title"] == man["title"])
+    author_man = next(b for b in author_press["books"] if b["title"] == man["title"])  # skipcq: PTC-W0063 - test: si falta el libro, StopIteration ya hace fallar la comprobación
     check(man_press["title"] == man["title"] == author_man["title"], "Manecillas title drift")
     check(man_press["author"] == author["name"], "Manecillas author drift")
     check(man_press["publisher"] == man["publisher"] == author_man["publisher"], "Manecillas publisher drift")
@@ -331,7 +325,7 @@ def main() -> int:
     check(man["purchaseUrl"] is not None, "Manecillas purchase URL must be set once verified (2026-09: Kindle edition)")
     check(man["purchaseUrl"] == man_press["purchase"]["purchaseUrl"], "Manecillas purchase URL drift between editorial-facts.json and press-kit")
 
-    author_sam = next(b for b in author_press["books"] if b["title"] == sam["title"])
+    author_sam = next(b for b in author_press["books"] if b["title"] == sam["title"])  # skipcq: PTC-W0063 - test: si falta el libro, StopIteration ya hace fallar la comprobación
     check(sam_press["title"] == sam["title"] == author_sam["title"], "Samuel title drift")
     check(sam_press["author"] == author["name"], "Samuel author drift")
     check(sam_press["publisher"] == sam["publisher"] == author_sam["publisher"], "Samuel publisher drift")

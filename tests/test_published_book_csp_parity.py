@@ -1,4 +1,3 @@
-import json
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 import sys

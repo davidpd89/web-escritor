@@ -30,7 +30,8 @@ for ruta in ('scripts/**', 'tests/**', '.github/workflows/**'):
     assert f"'{ruta}'" in flujo, f'main-contratos.yml no se dispara con cambios en {ruta}'
 
 arbol = ast.parse((RAIZ / 'scripts/night-autorepair.py').read_text(encoding='utf-8'))
-vigilados = next(ast.literal_eval(n.value) for n in arbol.body
-                 if isinstance(n, ast.Assign) and any(getattr(t, 'id', '') == 'VIGILADOS' for t in n.targets))
+vigilados = next((ast.literal_eval(n.value) for n in arbol.body
+                  if isinstance(n, ast.Assign) and any(getattr(t, 'id', '') == 'VIGILADOS' for t in n.targets)), ())
+assert vigilados, 'night-autorepair.py ya no define VIGILADOS'
 assert 'main-contratos.yml' in vigilados, 'night-autorepair.py no vigila main-contratos.yml'
 print('main-contratos tras fusión: OK')
