@@ -43,7 +43,9 @@ jobs:
         continue-on-error: true
         run: |
           # basic: errores de tipos claros (atributos que no existen, llamadas con argumentos de más); sin pedir anotaciones.
-          npx --yes pyright@1.1.390 --level error --pythonversion 3.11 scripts > pyright.txt 2>&1 || true
+          # Se instala sin scripts de ciclo de vida y se ejecuta el binario local (npx sin --yes no descarga nada).
+          npm install --no-save --no-package-lock --ignore-scripts --prefix "$RUNNER_TEMP/pyright" pyright@1.1.390 > /dev/null
+          "$RUNNER_TEMP/pyright/node_modules/.bin/pyright" --level error --pythonversion 3.11 scripts > pyright.txt 2>&1 || true
       - name: Resumen
         if: always()
         run: |
@@ -86,7 +88,8 @@ jobs:
         continue-on-error: true
         run: |
           npm ci --ignore-scripts
-          npx --yes knip@5.41.1 --no-exit-code --no-progress --reporter compact > knip.txt 2>&1
+          npm install --no-save --ignore-scripts knip@5.41.1 > /dev/null
+          ./node_modules/.bin/knip --no-exit-code --no-progress --reporter compact > knip.txt 2>&1
       - name: Resumen
         if: always()
         run: |
