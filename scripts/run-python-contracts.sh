@@ -20,6 +20,11 @@ trozo="${2:-1/1}"
 n_trozo=${BASH_REMATCH[1]}; m_trozo=${BASH_REMATCH[2]}
 logs="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/contracts-$modo-$n_trozo-de-$m_trozo"
 rm -rf "$logs"; mkdir -p "$logs"
+# Sin red (05/12): tests/sin_red/sitecustomize.py corta toda conexión fuera de la máquina; un contrato que dependa de un
+# servidor externo fallaba según el día y la carga lo tomaba por código roto. Quien lo intente queda en $logs/red.
+# CONTRATOS_SIN_RED=0 lo desactiva para diagnosticar en local.
+export CONTRATOS_SIN_RED="${CONTRATOS_SIN_RED:-1}" CONTRATOS_RED_LOG="$logs/red"
+export PYTHONPATH="$PWD/tests/sin_red${PYTHONPATH:+:$PYTHONPATH}"
 # Los datos versionados (data/) no los puede tocar ningún test: corren en paralelo y uno que escriba el catálogo real
 # rompe a todos los demás con errores sin relación (04/12, #1795: assemble con read_json falseado reescribía
 # data/reading-catalogue.json como {'libros': [...]}). Se compara el estado de git antes y después.
@@ -39,7 +44,7 @@ case "$modo" in
   guion)
     mios=$(ordenados 'tests/test-*.py' | awk -v n="$n_trozo" -v m="$m_trozo" '{ i = NR - 1; p = i % m; if (int(i / m) % 2) p = m - 1 - p } p == n - 1')
     for f in $mios; do
-      { t=$SECONDS; python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
+      { t=$SECONDS; env CONTRATO_ACTUAL="$f" python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
       while [[ "$(jobs -rp | wc -l)" -ge 4 ]]; do wait -n; done
     done
     wait
@@ -49,7 +54,7 @@ case "$modo" in
     ;;
   subrayado)
     for f in $(ordenados 'tests/test_*.py'); do
-      { t=$SECONDS; rc=0; python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?; [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ] || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
+      { t=$SECONDS; rc=0; env CONTRATO_ACTUAL="$f" python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?; [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ] || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
       while [[ "$(jobs -rp | wc -l)" -ge 4 ]]; do wait -n; done
     done
     wait
@@ -65,6 +70,11 @@ if [ "$datos_antes" != "$datos_despues" ]; then
   echo "::error::Un test ($modo) escribió en los datos versionados del repo; debe usar un directorio temporal:"
   diff <(echo "$datos_antes") <(echo "$datos_despues") | sed -n '/^>/p'
   exit 1
+fi
+
+if [[ -s "$logs/red" ]]; then
+  echo "::warning title=Contratos sin red::$(cut -f1 "$logs/red" | sort -u | wc -l) contrato(s) intentaron salir a la red (bloqueado):"
+  sort "$logs/red" | uniq -c | sort -rn | sed -n '1,40p'
 fi
 
 # Las más lentas: crecen con el catálogo y sin esto no se ve cuál se lleva la puerta.

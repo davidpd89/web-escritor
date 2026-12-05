@@ -1,4 +1,5 @@
 name: Atlas directory sync
+run-name: ${{ inputs.dry_run && 'Ensayo sin publicar' || 'Atlas directory sync' }}
 
 on:
   schedule:

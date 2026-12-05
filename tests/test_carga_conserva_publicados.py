@@ -87,6 +87,25 @@ class ConservarEnLaCarga(unittest.TestCase):
             self.assertEqual(refresh.conservar_publicados({'stats': {}}, root), [])
             self.assertEqual(path.read_bytes(), antes)
 
+    def test_con_el_catalogo_troceado_tambien_conserva(self):
+        """#1702: el catálogo va en trozos; con is_file() sobre data/reading-catalogue.json la guarda no actuaba."""
+        store = refresh.catalogue_store
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / 'data/reading-catalogue.json'
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps({'libros': libros(300)}), encoding='utf-8')
+            store.convert(path)
+            self.assertFalse(path.is_file())
+            git = ['git', '-C', tmp, '-c', 'user.name=t', '-c', 'user.email=t@t']
+            subprocess.run([*git, 'init', '-q'], check=True)
+            subprocess.run([*git, 'add', '-A'], check=True)
+            subprocess.run([*git, 'commit', '-qm', 'base'], check=True)
+            store.save(path, {'libros': libros(250) + libros(1, 1000)})
+            self.assertEqual(len(refresh.conservar_publicados({'stats': {}}, root)), 50)
+            self.assertFalse(path.is_file(), 'sigue troceado')
+            self.assertEqual(len(store.load(path)['libros']), 301)
+
 
 if __name__ == '__main__':
     unittest.main()

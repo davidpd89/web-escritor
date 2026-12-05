@@ -127,6 +127,14 @@ class IntakeFailure(unittest.TestCase):
         calls.issue.assert_called_once()
         calls.assemble.assert_called_once()
 
+    def test_la_fase_caida_queda_para_el_libro_de_la_noche(self):
+        """05/12: degradada salía «publicado»; ahora deja sus fases en $RUNNER_TEMP para noche.py cerrar."""
+        with tempfile.TemporaryDirectory() as temp, patch.dict('os.environ', {'RUNNER_TEMP': temp}):
+            for fase in ('altas de Amazon', 'sinopsis', 'altas de Amazon'):
+                refresh.anotar_fase(fase)
+            self.assertEqual(json.loads(Path(temp, 'carga-degradada.json').read_text(encoding='utf-8')),
+                             ['altas de Amazon', 'sinopsis'])
+
     def test_price_provider_down_counts_as_a_failed_phase(self):
         """CodeRabbit #1595: refresh_offers no lanza con el proveedor caído; con las altas también caídas, era verde
         y el aviso decía que los precios sí se publicaron."""

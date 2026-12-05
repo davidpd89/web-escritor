@@ -48,6 +48,28 @@ class QuarantineAlertTest(unittest.TestCase):
         self.assertIn('--limit', busqueda)
         self.assertEqual([c for c in calls if c[:2] == ['issue', 'comment']], [['issue', 'comment', '5', '--body', 'nuevo']])
 
+    @staticmethod
+    def avisos(apartados):
+        abiertas = []
+        with mock.patch.dict(refresh.reading_quarantine.LAST, {'alert': False}), \
+                mock.patch.object(refresh, 'open_issue', lambda t, b: abiertas.append((t, b))), \
+                mock.patch.dict('os.environ', {'GITHUB_ACTIONS': 'true', 'DRY_RUN': '', 'GITHUB_STEP_SUMMARY': ''}):
+            refresh.quarantine_alert({'new_books': []}, apartados)
+        return abiertas
+
+    def test_un_libro_estancado_llega_a_la_reparadora_aunque_no_haya_alerta(self):
+        """Por debajo del 5 % nadie abría issue: el apartado se reintentaba cada noche sin arreglo (05/12)."""
+        estancado = {'libro': {'id': 'a'}, 'causa': 'sin isbn', 'motivo': 'x', 'intentos': refresh.ESTANCADO_INTENTOS}
+        nuevo = {'libro': {'id': 'b'}, 'causa': 'sin isbn', 'motivo': 'x', 'intentos': 1}
+        abiertas = self.avisos([estancado, nuevo])
+        self.assertEqual([t for t, _ in abiertas], ['Cuarentena: sin isbn'])
+        self.assertIn('`a`', abiertas[0][1])
+        self.assertNotIn('`b`', abiertas[0][1])
+
+    def test_apartados_recientes_sin_alerta_no_abren_issue(self):
+        self.assertEqual(self.avisos([{'libro': {'id': 'b'}, 'causa': 'c', 'motivo': 'x', 'intentos': 1},
+                                      {'libro': {'id': 'c'}, 'causa': 'c', 'motivo': 'x'}]), [])
+
 
 if __name__ == '__main__':
     unittest.main()
