@@ -82,8 +82,8 @@ Contexto 150k: anotar aquí cada avance.
 - [ ] Testeo de un mes estable sin intervención: inyección de fallos y contrato de estabilidad diario.
 - [ ] Backlog r25: borrados de rutas enteras fuera del checkpoint; `_git` sin `check` en materializar_generados.
 - [ ] Watchdog de Edge colgado en bucle.py; sesión viva por `/api/auth/session`.
-- [ ] 100 ramas `automation/*` sin caducidad.
-- [ ] Fallo de código (TypeError…) fuera de reglas se reintenta a ciegas hasta MAX_FALLIDOS.
+- [x] 100 ramas `automation/*` sin caducidad → #1850 (domingo 05:30, PR cerrada >14 días; 52 caducadas en seco).
+- [x] Fallo de código (TypeError…) fuera de reglas se reintenta a ciegas hasta MAX_FALLIDOS → #1849.
 
 ## Contenido
 
@@ -194,3 +194,8 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
 - #1833 textos (8356 fichas): fallos por cancelación; la publicación 21:09 la sustituye (construyendo en local).
 - [x] Pie «foto: xxx cc: xxx»: ya no sale bajo la foto (solo JSON-LD + /autores/creditos-fotos/). Comprobado en producción (stephen-king).
 - [ ] Textos fase 1 (GPT): regenerar-pr.yml ya hace materializar.construir+comprobar (rebase-regenerando.py) → _publish_once puede abrir la PR solo con data/ y despachar regenerar-pr (esperar por el run, no por la cabeza: sin diff no hay push). Ojo: medir antes la duración en Actions de una regeneración de catálogo entero (#1846 >75 min).
+
+## 05/12 noche
+- [ ] **David**: CrUX responde 403 `ACCESS_DENIED` (run 47566793976): la clave está restringida a otras APIs. Google Cloud → Credenciales → la clave de CRUX_API_KEY → «Restricciones de API» → añadir «Chrome UX Report API». El aviso ya lo dice (#1851).
+- [ ] Fusionar en serie: #1844 #1845 #1846 #1829 #1824 #1847 #1848 #1849 #1850 #1851.
+- [ ] Tras #1848: pasar wt-textos-bucle a origin/main (publicación de textos sin construir en el PC).
