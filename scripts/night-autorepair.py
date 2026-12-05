@@ -1077,6 +1077,7 @@ def aviso_escritorio(titulo, texto):
     if os.name != 'nt':
         return
     def limpio(t):
+        """Deja solo caracteres seguros para incrustar el texto en el script de PowerShell."""
         return re.sub(r"[^\w .:#()/-]", '', t)
 
     ps = ("[Windows.UI.Notifications.ToastNotificationManager,Windows.UI.Notifications,ContentType=WindowsRuntime]|Out-Null;"
