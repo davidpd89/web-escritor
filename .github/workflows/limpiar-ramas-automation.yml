@@ -24,7 +24,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          sparse-checkout: scripts/limpiar_ramas_automation.py
+          sparse-checkout: |
+            scripts/limpiar_ramas_automation.py
+            scripts/gh_listas.py
           sparse-checkout-cone-mode: false
       - name: Borrar ramas caducadas
         env:
