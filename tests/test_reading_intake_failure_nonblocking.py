@@ -268,6 +268,23 @@ class AutoresRefresh(unittest.TestCase):
             with patch.object(refresh, 'ROOT', root), patch.object(refresh.authors_enrich, 'run', return_value={}),                  patch.object(refresh.authors_enrich.third_party_links, 'check', return_value={}),                  patch.object(refresh.publisher.publication, 'limite_del_job', return_value=None):
                 self.assertFalse(refresh.autores_refresh())
 
+    def test_un_campo_fuera_del_contrato_falla_en_la_fase_y_no_en_assemble(self):
+        # 05/12: wikidata_descripcion pasó la fase y tumbó assemble horas después, con los precios de la noche.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            autor = {'slug': 'ana', 'nombre': 'Ana', 'descripcion': 'x', 'fuentes': [], 'fecha_verificacion': '2026-12-05',
+                     'nacimiento': '1950'}
+            ruta = root / 'data/reading-authors.json'
+            ruta.write_text(json.dumps({'schema_version': 1, 'autores': [autor]}), encoding='utf-8')
+
+            def run(r, stop, log):
+                ruta.write_text(json.dumps({'schema_version': 1, 'autores': [dict(autor, campo_nuevo='x')]}), encoding='utf-8')
+                return {}
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.authors_enrich, 'run', side_effect=run),                  patch.object(refresh.authors_enrich.third_party_links, 'check', return_value={}),                  patch.object(refresh.publisher.publication, 'limite_del_job', return_value=None):
+                with self.assertRaisesRegex(refresh.reading_quarantine.build.ValidationError, 'Campos de autor'):
+                    refresh.autores_refresh()
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -770,7 +770,12 @@ def autores_refresh():
         print('Enlaces de terceros: ' + json.dumps(authors_enrich.third_party_links.check(ROOT), ensure_ascii=True), flush=True)
     except Exception as exc:  # un fallo de red en las webs no tumba la fase de autores
         print(f'::warning::Comprobación de webs de autores fallida: {exc}', flush=True)
-    return [p.read_bytes() if p.exists() else None for p in paths] != before
+    after = [p.read_bytes() if p.exists() else None for p in paths]
+    if after[0] != before[0]:
+        # El contrato del builder, aquí y no en assemble: el 05/12 un campo nuevo (wikidata_descripcion) pasó la fase y
+        # tumbó la carga entera horas después, con los precios de toda la noche. Si falla, la fase se deshace y sigue.
+        reading_quarantine.build.load_author_records(paths[0])
+    return after != before
 
 
 def sinopsis_refresh(config, *, publish):
