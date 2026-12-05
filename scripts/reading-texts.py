@@ -1025,6 +1025,39 @@ def publish_due(args, now, last):
     return bool(args.publish_every)
 
 
+REALINEADO = 'TEXTOS_PUBLICA_ALINEADO'
+
+
+def alinear_con_main(root=ROOT, ejecutar=subprocess.run, entorno=os.environ, argv=None):
+    """Publica siempre con el código de origin/main, no con el de cuando arrancó el bucle.
+
+    El bucle vive 23,5 h en un checkout desacoplado y publica a las 21 h; el árbol que construye es el de origin/main
+    de ese momento. Con el publicador y su lista de artefactos permitidos de la víspera, un builder nuevo (los
+    sitemap-*.xml hijos, 03/12) producía rutas «fuera de lo permitido» y la publicación caía sin PR. Aquí el checkout
+    se adelanta a origin/main (solo si está desacoplado y sin cambios propios) y el proceso se relanza una vez con ese
+    código. Devuelve el código del relanzado, o None si se sigue con el código actual (ya alineado, sin red, rama o
+    cambios locales: nunca se pisa trabajo ajeno)."""
+    if entorno.get(REALINEADO):
+        return None
+
+    def g(*args):
+        return ejecutar(['git', *args], cwd=root, capture_output=True, text=True, encoding='utf-8', timeout=300)
+
+    try:
+        if g('fetch', '-q', 'origin', 'main').returncode or g('symbolic-ref', '-q', 'HEAD').returncode == 0:
+            return None
+        head, main = g('rev-parse', 'HEAD').stdout.strip(), g('rev-parse', 'origin/main').stdout.strip()
+        if not main or head == main or g('status', '--porcelain', '--untracked-files=no').stdout.strip():
+            return None
+        if g('checkout', '-q', '--detach', 'origin/main').returncode:
+            return None
+    except (subprocess.TimeoutExpired, OSError):
+        return None
+    print(f'Checkout adelantado de {head[:12]} a origin/main {main[:12]}; se relanza con su código', flush=True)
+    cmd = [sys.executable, '-u', str(Path(root, 'scripts/reading-texts.py')), *(argv or ['publish'])]
+    return ejecutar(cmd, cwd=root, env={**entorno, REALINEADO: '1'}).returncode
+
+
 def start_publish():
     """Publicación en segundo plano: el bucle sigue generando mientras corren las pruebas locales y el CI de la PR."""
     (ROOT / '.local/reading-texts').mkdir(parents=True, exist_ok=True)  # el bucle de autores puede ir primero
@@ -1121,6 +1154,10 @@ def main(argv=None):
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
+    if args.cmd == 'publish':
+        relanzado = alinear_con_main(argv=['publish'])
+        if relanzado is not None:
+            return relanzado
     data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     if args.cmd == 'pending':
