@@ -1,0 +1,91 @@
+name: Content parity — Libros + Manecillas
+
+on:
+  pull_request:
+    paths:
+      - 'libros/index.html'
+      - 'las-manecillas-del-recuerdo/**'
+      - 'assets/manecillas-*'
+      - 'assets/v1-book.css'
+      - 'assets/v1-fragments.css'
+      - 'assets/v1-fragments.js'
+      - 'qa/content-parity-manecillas.mjs'
+      - 'docs/CONTENT-PARITY-MANECILLAS-V1.md'
+      - '.github/workflows/content-parity-manecillas.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  content-parity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      QA_ORIGIN: http://127.0.0.1:4173
+      QA_OUT: qa-artifacts/content-parity-manecillas
+      PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install CI/QA dependencies (Node)
+        run: npm ci
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium (with OS deps)
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+
+      - name: Install Playwright OS deps only (browser cached)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: bash scripts/ci/playwright-install-deps.sh deps chromium
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
+      - name: Start static server
+        run: |
+          python3 scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/manecillas-parity-server.log 2>&1 &
+          for i in {1..30}; do
+            curl --fail --silent http://127.0.0.1:4173/las-manecillas-del-recuerdo/ > /dev/null && exit 0
+            sleep 1
+          done
+          cat /tmp/manecillas-parity-server.log
+          exit 1
+      - name: Run content parity QA
+        run: node qa/content-parity-manecillas.mjs
+      - name: Re-run fragment preservation/navigation QA
+        run: BASE_SHA="$PR_BASE_SHA" QA_OUT="qa-artifacts/fragments" node qa/manecillas-fragments-nav.mjs
+      - name: Run malformed fragment hash regression
+        run: node qa/manecillas-fragments-hash-regression.mjs
+      - name: Upload QA evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: content-parity-manecillas-v1
+          path: qa-artifacts/
+          if-no-files-found: error
+          retention-days: 14
