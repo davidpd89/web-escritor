@@ -1,5 +1,5 @@
 const CACHE_NAMESPACE = "david-porto-pwa";
-const CACHE_VERSION = `${CACHE_NAMESPACE}-v17`;
+const CACHE_VERSION = `${CACHE_NAMESPACE}-v18`;
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const PAGE_CACHE = `${CACHE_VERSION}-pages`;
 const CURRENT_CACHES = new Set([STATIC_CACHE, PAGE_CACHE]);
@@ -25,7 +25,15 @@ const LEGACY_PWA_CACHES = new Set([
   // prevents a returning visitor from being served the stale black-on-white
   // icon from CacheStorage after the restoration deploy.
   "david-porto-pwa-v15-static",
-  "david-porto-pwa-v15-pages"
+  "david-porto-pwa-v15-pages",
+  // v17 -> v18 (2026-12-05): since the apex moved to Cloudflare Workers
+  // (#1825) /offline.html answers 307 -> /offline. v17 precached that
+  // *redirected* response, and Chrome refuses a redirected response for a
+  // navigation (net::ERR_FAILED), so the offline page itself broke.
+  "david-porto-pwa-v16-static",
+  "david-porto-pwa-v16-pages",
+  "david-porto-pwa-v17-static",
+  "david-porto-pwa-v17-pages"
 ]);
 
 // Stable offline shell only. Editorial pages remain network-first and are not
@@ -49,6 +57,19 @@ function offlineResponse() {
   });
 }
 
+// A response that followed a redirect cannot answer a navigation: Chrome fails
+// it with net::ERR_FAILED. Any host may start redirecting a cached URL
+// (e.g. /offline.html -> /offline on Cloudflare Workers), so every response is
+// stored and served without the redirect flag.
+async function withoutRedirect(response) {
+  if (!response || !response.redirected) return response;
+  return new Response(await response.blob(), {
+    status: response.status,
+    statusText: response.statusText,
+    headers: response.headers
+  });
+}
+
 async function putIfCacheable(cache, request, response) {
   const cacheControl = response?.headers?.get("Cache-Control") || "";
   const restrictedCache = cacheControl.split(",").some((directive) =>
@@ -63,7 +84,7 @@ async function putIfCacheable(cache, request, response) {
   const compatibleMime = isJavaScript ? validJavaScriptMime : isCss ? mime === "text/css" : true;
   if (response && response.ok && response.status !== 206 && !restrictedCache && compatibleMime) {
     try {
-      await cache.put(request, response.clone());
+      await cache.put(request, await withoutRedirect(response.clone()));
     } catch (error) {
       // CacheStorage is optional: a failed write must not hide a valid
       // network response or trigger an offline/stale fallback.
@@ -79,6 +100,10 @@ self.addEventListener("install", (event) => {
     // Atomic by design: every APP_SHELL entry is contract-tested. If one is
     // missing, keep the previous worker rather than activating a partial shell.
     await cache.addAll(APP_SHELL.map((url) => new Request(url, { cache: "reload" })));
+    for (const url of APP_SHELL) {
+      const stored = await cache.match(url);
+      if (stored && stored.redirected) await cache.put(url, await withoutRedirect(stored));
+    }
     await self.skipWaiting();
   })());
 });
@@ -186,14 +211,14 @@ async function networkFirstPage(request) {
     try {
       const pageCache = await caches.open(PAGE_CACHE);
       const cached = await pageCache.match(request);
-      if (cached) return cached;
+      if (cached) return await withoutRedirect(cached);
     } catch (error) {
       console.warn("PWA page cache unavailable:", error);
     }
     try {
       const staticCache = await caches.open(STATIC_CACHE);
       const offline = await staticCache.match("/offline.html");
-      if (offline) return offline;
+      if (offline) return await withoutRedirect(offline);
     } catch (error) {
       console.warn("PWA offline cache unavailable:", error);
     }
