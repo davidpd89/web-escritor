@@ -943,6 +943,35 @@ def quarantine_alert_note():
 ESTANCADO_INTENTOS = 3   # cargas seguidas en cuarentena: el dato no se arregla solo, pasa al turno de issues
 
 
+def _marcar_alerta(report):
+    """La alerta de tasa se añade al informe guardado, no lo sustituye: un lote recuperado guarda ahí stats.accepted y
+    recuperado_de, y la cadena nocturna lee stats.accepted. Un fallo al escribirlo no tumba la publicación de lo válido."""
+    report['quarantine_rate_alert'] = True
+    path = ROOT / '.ci/reading-intake/publisher-report.json'
+    try:
+        saved = read_json(path) if path.exists() else {}
+        write_if_changed(path, {**report, **saved, 'quarantine_rate_alert': True})
+    except (OSError, ValueError) as exc:
+        print(f'::warning::No se pudo marcar la alerta en publisher-report.json: {exc}', flush=True)
+
+
+def _causas(apartados):
+    groups = {}
+    for h in apartados:
+        groups.setdefault(h.get('causa') or reading_quarantine.cause(h['motivo']), []).append(h['libro']['id'])
+    return groups
+
+
+def _abrir_issues_cuarentena(groups, alerta):
+    if not os.getenv('GITHUB_ACTIONS') or os.getenv('DRY_RUN') == 'true':  # el ensayo no abre issues reales
+        return
+    dia = f'{datetime.now(ZoneInfo("Europe/Madrid")):%Y-%m-%d}'
+    nota = '' if alerta else f' (llevan {ESTANCADO_INTENTOS} cargas o más)'
+    for why, ids in groups.items():
+        open_issue('Cuarentena: ' + why[:120], f'{len(ids)} libros apartados en la carga del {dia}{nota}: '
+                   + ', '.join(f'`{i}`' for i in ids[:30]) + (' …' if len(ids) > 30 else ''))
+
+
 def quarantine_alert(report, quarantined):
     """Libros apartados que piden arreglo: una issue `fallo` por causa, que consume el turno de issues de la reparadora.
 
@@ -954,31 +983,16 @@ def quarantine_alert(report, quarantined):
     if not alerta and not estancados:
         return
     if alerta:
-        report['quarantine_rate_alert'] = True
-        # Se añade al informe guardado, no se sustituye: un lote recuperado guarda ahí stats.accepted y recuperado_de,
-        # y la cadena nocturna lee stats.accepted. Un fallo al escribirlo no tumba la publicación de lo válido.
-        path = ROOT / '.ci/reading-intake/publisher-report.json'
-        try:
-            saved = read_json(path) if path.exists() else {}
-            write_if_changed(path, {**report, **saved, 'quarantine_rate_alert': True})
-        except (OSError, ValueError) as exc:
-            print(f'::warning::No se pudo marcar la alerta en publisher-report.json: {exc}', flush=True)
+        _marcar_alerta(report)
     avisados = quarantined if alerta else estancados
-    groups = {}
-    for h in avisados:
-        groups.setdefault(h.get('causa') or reading_quarantine.cause(h['motivo']), []).append(h['libro']['id'])
+    groups = _causas(avisados)
     que = 'Cuarentena alta' if alerta else f'Cuarentena estancada (≥{ESTANCADO_INTENTOS} cargas)'
     print(f'::warning::{que}: {len(avisados)} libros apartados en {len(groups)} causas; se publica lo válido', flush=True)
     summary = os.getenv('GITHUB_STEP_SUMMARY')
     if summary:
         with open(summary, 'a', encoding='utf-8') as fh:
             fh.write(f'**{que}** (una issue `fallo` por causa):\n\n' + quarantine_summary(avisados, set()))
-    if not os.getenv('GITHUB_ACTIONS') or os.getenv('DRY_RUN') == 'true':  # el ensayo no abre issues reales
-        return
-    for why, ids in groups.items():
-        open_issue('Cuarentena: ' + why[:120], f'{len(ids)} libros apartados en la carga del {datetime.now(ZoneInfo("Europe/Madrid")):%Y-%m-%d}'
-                   + ('' if alerta else f' (llevan {ESTANCADO_INTENTOS} cargas o más)') + ': '
-                   + ', '.join(f'`{i}`' for i in ids[:30]) + (' …' if len(ids) > 30 else ''))
+    _abrir_issues_cuarentena(groups, alerta)
 
 
 def open_issue(title, body, label='fallo'):

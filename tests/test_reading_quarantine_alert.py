@@ -48,9 +48,12 @@ class QuarantineAlertTest(unittest.TestCase):
         self.assertIn('--limit', busqueda)
         self.assertEqual([c for c in calls if c[:2] == ['issue', 'comment']], [['issue', 'comment', '5', '--body', 'nuevo']])
 
-    def avisos(self, apartados):
+    @staticmethod
+    def avisos(apartados):
         abiertas = []
-        with mock.patch.dict(refresh.reading_quarantine.LAST, {'alert': False}),                 mock.patch.object(refresh, 'open_issue', lambda t, b: abiertas.append((t, b))),                 mock.patch.dict('os.environ', {'GITHUB_ACTIONS': 'true', 'DRY_RUN': '', 'GITHUB_STEP_SUMMARY': ''}):
+        with mock.patch.dict(refresh.reading_quarantine.LAST, {'alert': False}), \
+                mock.patch.object(refresh, 'open_issue', lambda t, b: abiertas.append((t, b))), \
+                mock.patch.dict('os.environ', {'GITHUB_ACTIONS': 'true', 'DRY_RUN': '', 'GITHUB_STEP_SUMMARY': ''}):
             refresh.quarantine_alert({'new_books': []}, apartados)
         return abiertas
 
