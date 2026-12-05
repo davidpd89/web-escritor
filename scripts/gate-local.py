@@ -67,7 +67,9 @@ def local_values():
             # Los jobs paralelos de la puerta: en local sus pasos se ejecutan en serie y aquí se dan por buenos.
             **{f'needs.{job}.result': 'success' for job in ('contratos-guion', 'contratos-guion-2', 'contratos-subrayado', 'comprobaciones')},
             # En local no hay etiquetas de PR: las puertas que se saltan con una etiqueta se ejecutan enteras.
-            'pull_request.labels': ''}
+            'pull_request.labels': '',
+            # En local no corre content-index-check: release-readiness no omite nada (sin --omitir-cubiertos).
+            'github.event_name': ''}
 
 
 def run_step(step, values, logs, bash):

@@ -83,6 +83,8 @@ REQUIRED_JOBS = {
     'pa11y-baseline.yml': 'pa11y-baseline',
     'lighthouse-ci.yml': 'lighthouse',
     'visual-regression-qa.yml': 'Compare against committed baselines',
+    # Obligatorio en el ruleset: release-readiness de la puerta omite lo que este ya comprueba.
+    'content-index-check.yml': 'content-indexes',
 }
 
 
