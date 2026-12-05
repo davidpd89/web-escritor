@@ -43,7 +43,7 @@ class EnsayoTests(unittest.TestCase):
         self.assertEqual(carga_en_curso.ENSAYO, congelar_main.ENSAYO)
 
     def test_el_canario_tampoco_congela(self):
-        canario = congelar_main.ENSAYO + ': canario'
+        canario = congelar_main.ENSAYO + ' (canario)'
         self.assertEqual(self.activas(canario), [])
         self.assertEqual(carga_en_curso.motivos([run(canario)], []), [])
 

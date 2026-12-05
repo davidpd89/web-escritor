@@ -1,6 +1,6 @@
 name: Reading catalogue intake
 # Los ensayos llevan su propio nombre y no se anotan en el libro de la noche (scripts/noche.py).
-run-name: ${{ inputs.dry_run && (inputs.canario && 'Ensayo sin publicar: canario' || 'Ensayo sin publicar') || 'Reading catalogue intake' }}
+run-name: ${{ inputs.dry_run && (inputs.canario && 'Ensayo sin publicar (canario)' || 'Ensayo sin publicar') || 'Reading catalogue intake' }}
 
 on:
   schedule:

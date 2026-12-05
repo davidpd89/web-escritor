@@ -93,6 +93,9 @@ class WorkflowCanarioTest(unittest.TestCase):
 
     def test_la_carga_solo_usa_canario_en_un_ensayo(self):
         texto = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
+        # YAML válido con el disparador manual: un «: » en el run-name lo rompía y GitHub perdía workflow_dispatch.
+        wf = yaml.safe_load(texto)
+        self.assertIn('canario', wf[True]['workflow_dispatch']['inputs'])
         self.assertIn('CANARIO: ${{ inputs.dry_run && inputs.canario }}', texto)
         self.assertIn('refresh-reading-catalogue.py --canario', texto)
 
