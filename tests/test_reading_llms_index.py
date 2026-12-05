@@ -51,13 +51,18 @@ class ReadingLlmsIndexTest(unittest.TestCase):
         self.assertTrue(self.text.startswith('# '))
         self.assertIn('no atribuirlas a David Porto Díaz', self.text)
         self.assertNotIn('amazon.', self.text)
-        self.assertNotIn('<', self.text)
-        largas = {}
+        largas, angulos = {}, {}
         for line in self.text.splitlines():
-            if len(line) >= 700:
+            if len(line) >= 700 or '<' in line:
+                # Atribuido a su libro, como las líneas largas: el 05/12 un «<» global se cargó al primero de la
+                # cuarentena y revirtió el lote entero (carga 47474621678).
                 dueno = next((b['id'] for b in self.books if f"/libros/{b['slug']}/" in line), None)
-                largas[dueno or line[:60]] = f'línea de {len(line)} caracteres'
+                if len(line) >= 700:
+                    largas[dueno or line[:60]] = f'línea de {len(line)} caracteres'
+                if '<' in line:
+                    angulos[dueno or line[:60]] = 'lleva «<»: ' + line[max(0, line.index('<') - 30):line.index('<') + 30]
         incumplen('línea del índice llms de menos de 700 caracteres', largas)
+        incumplen('línea del índice llms sin «<» (texto plano)', angulos)
 
     def test_extreme_record_still_fits_one_line(self):
         # Lote 42436110753: una ficha desbordó la línea (1224 caracteres) y se revirtió toda la ingesta.
