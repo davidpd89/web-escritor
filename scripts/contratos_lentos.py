@@ -13,6 +13,7 @@ import argparse
 import json
 import os
 import re
+import shutil
 import statistics
 import subprocess
 import sys
@@ -44,23 +45,27 @@ def ordenar(observaciones):
     return sorted(observaciones, key=lambda f: (-statistics.median(observaciones[f]), f))
 
 
+GH = shutil.which('gh') or 'gh'
+
+
 def gh(*args):
+    """gh con argumentos fijos de este script: los ids que vienen de la API se fuerzan antes a entero."""
     env = dict(os.environ, MSYS_NO_PATHCONV='1')
-    return subprocess.run(['gh', *args], cwd=ROOT, env=env, capture_output=True, text=True, encoding='utf-8',
+    return subprocess.run([GH, *map(str, args)], cwd=ROOT, env=env, capture_output=True, text=True, encoding='utf-8',
                           errors='replace', check=True).stdout
 
 
 def recoger(runs):
     observaciones = {}
     for wf in WORKFLOWS:
-        lista = json.loads(gh('run', 'list', '-w', wf, '-s', 'success', '-L', str(runs), '--json', 'databaseId'))
+        lista = json.loads(gh('run', 'list', '-w', wf, '-s', 'success', '-L', int(runs), '--json', 'databaseId'))
         for run in lista:
-            jobs = json.loads(gh('api', f"repos/{{owner}}/{{repo}}/actions/runs/{run['databaseId']}/jobs?per_page=100"))
+            jobs = json.loads(gh('api', f"repos/{{owner}}/{{repo}}/actions/runs/{int(run['databaseId'])}/jobs?per_page=100"))
             for job in jobs['jobs']:
                 if 'ontratos' not in job['name'] or job.get('conclusion') != 'success':
                     continue
                 try:
-                    log = gh('api', f"repos/{{owner}}/{{repo}}/actions/jobs/{job['id']}/logs")
+                    log = gh('api', f"repos/{{owner}}/{{repo}}/actions/jobs/{int(job['id'])}/logs")
                 except subprocess.CalledProcessError:
                     continue
                 for fichero, segundos in tiempos_de_log(log).items():

@@ -68,7 +68,7 @@ if [ "$datos_antes" != "$datos_despues" ]; then
 fi
 
 # Las más lentas: crecen con el catálogo y sin esto no se ve cuál se lleva la puerta.
-if [ -s "$logs/tiempos" ]; then
+if [[ -s "$logs/tiempos" ]]; then
   echo 'Contratos más lentos:'; sort -rn "$logs/tiempos" | sed -n '1,15p'
   # Todos, plegados: de aquí saca scripts/contratos_lentos.py el orden de tests/contratos-lentos.txt.
   echo '::group::Tiempos de todos los contratos'; sort -rn "$logs/tiempos"; echo '::endgroup::'
@@ -80,4 +80,4 @@ if [ -s "$logs/failed" ]; then
   [ "$modo" = guion ] && tipo=script || tipo=unittest
   python scripts/confirmar_fallos.py --modo "$tipo" "$logs/failed" || exit 1
 fi
-echo "$(ls "$logs"/*.log 2>/dev/null | wc -l) ficheros de contratos ($modo, trozo $trozo) OK"
+echo "$(find "$logs" -maxdepth 1 -name '*.log' | wc -l) ficheros de contratos ($modo, trozo $trozo) OK"
