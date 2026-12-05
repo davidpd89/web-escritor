@@ -1,0 +1,127 @@
+"""Ficha de sello paginada de CATALOGUE_PAGE_SIZE en CATALOGUE_PAGE_SIZE (issue #1828).
+
+Penguin Bolsillo (895 libros) pesaba 856 KB en una sola página: la simulación de crecimiento la marcaba en rojo.
+Cada página lista solo su trozo; la primera conserva el texto del sello y las siguientes viven en .../pagina/N/.
+"""
+import importlib.util
+import json
+import re
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+spec = importlib.util.spec_from_file_location('builder_publisher_pages', ROOT / 'scripts/build-reading-catalogue.py')
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+pspec = importlib.util.spec_from_file_location('publish_refresh_pages', ROOT / 'scripts/publish-reading-refresh.py')
+publish = importlib.util.module_from_spec(pspec)
+pspec.loader.exec_module(publish)
+
+PUB = {'slug': 'sello-sur', 'nombre': 'Sello Sur', 'grupo': 'Grupo Faro', 'fuentes': []}
+SIZE = builder.CATALOGUE_PAGE_SIZE
+
+
+def libros(n, autores=1):
+    return [{'id': str(i), 'slug': f'libro-{i}', 'titulo': f'Libro {i}', 'autores': [f'Autor {i % autores}'],
+             'editorial_catalogo_slug': 'sello-sur', 'fecha_publicacion': f'{2000 + i // 365:04d}-01-01',
+             'fecha_actualizacion': '2026-12-01', 'portada_local': f'/assets/portadas/libro-{i}.webp',
+             'portada_ancho': 320, 'portada_alto': 480}
+            for i in range(n)]
+
+
+class PublisherPagesTest(unittest.TestCase):
+    def setUp(self):
+        self.template = (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
+        self.data = {'categorias': [], 'libros': [], 'libro_categorias': []}
+        builder.index_categories(self.data)
+        self.books = libros(2 * SIZE + 8)
+        textos = mock.patch.dict(builder.PUBLISHER_TEXTS, {}, clear=True)
+        textos.start()
+        self.addCleanup(textos.stop)
+        portada = mock.patch.object(builder, 'image', return_value='')  # la portada no es lo que se prueba
+        portada.start()
+        self.addCleanup(portada.stop)
+
+    def page(self, n, books=None):
+        return builder.render_publisher(PUB, self.data, self.books if books is None else books, self.template, page_number=n)
+
+    @staticmethod
+    def schema(page):
+        return json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S).group(1))
+
+    def test_cuenta_de_paginas(self):
+        self.assertEqual(builder.publisher_page_count(PUB, self.books), 3)
+        self.assertEqual(builder.publisher_page_count(PUB, []), 1)
+        self.assertEqual(builder.publisher_page_count(PUB, libros(SIZE)), 1)
+        self.assertEqual(builder.publisher_page_url(PUB, 1), '/recomendaciones/editoriales/sello-sur/')
+        self.assertEqual(builder.publisher_page_url(PUB, 3), '/recomendaciones/editoriales/sello-sur/pagina/3/')
+
+    def test_cada_pagina_lista_solo_su_trozo(self):
+        vistos = []
+        for n in (1, 2, 3):
+            page = self.page(n)
+            enlaces = re.findall(r'href="/recomendaciones/libros/(libro-\d+)/"', page)
+            parte = [h['@id'] for h in self.schema(page)['@graph'][1]['hasPart']]
+            self.assertEqual(len(parte), SIZE if n < 3 else 8, n)
+            self.assertEqual(len(set(enlaces)), len(parte), n)
+            vistos += enlaces
+        self.assertEqual(len(set(vistos)), len(self.books))
+
+    def test_canonical_paginador_y_entidad_comun(self):
+        segunda = self.page(2)
+        self.assertIn('<link rel="canonical" href="https://davidportodiaz.com/recomendaciones/editoriales/sello-sur/pagina/2/"', segunda)
+        self.assertIn('href="/recomendaciones/editoriales/sello-sur/pagina/3/"', segunda)
+        self.assertIn('rel="prev"', segunda)
+        self.assertIn('rel="next"', segunda)
+        self.assertIn('Sello Sur: página 2', segunda)
+        self.assertIn(f'Mostrando {SIZE + 1}–{2 * SIZE} de {len(self.books)} libros', segunda)
+        org = self.schema(segunda)['@graph'][0]
+        self.assertEqual(org['@id'], 'https://davidportodiaz.com/recomendaciones/editoriales/sello-sur/#org')
+        self.assertNotIn('rel="prev"', self.page(1))
+
+    def test_pocos_libros_sin_paginador(self):
+        page = self.page(1, libros(5))
+        self.assertNotIn('Mostrando', page)
+        self.assertNotIn('/pagina/', page)
+
+    def test_fuera_de_rango(self):
+        for n in (0, 4, '2'):
+            with self.assertRaises(builder.ValidationError):
+                self.page(n)
+
+    def test_muchos_autores_se_resumen(self):
+        page = self.page(1, libros(60, autores=40))
+        self.assertIn(f'y {40 - builder.PUBLISHER_AUTHORS_SHOWN} autores más', page)
+
+    def test_mapa_enlaza_las_continuaciones(self):
+        original = (ROOT / 'mapa-del-sitio/index.html').read_text(encoding='utf-8')
+        mapa = builder.render_map(original, self.books, [], [PUB], 1)
+        for n in (2, 3):
+            self.assertIn(f'href="/recomendaciones/editoriales/sello-sur/pagina/{n}/"', mapa)
+
+
+class PublisherPagesPublicationTest(unittest.TestCase):
+    def test_la_publicacion_admite_las_continuaciones(self):
+        self.assertTrue(publish.allowed_path('recomendaciones/editoriales/penguin-bolsillo/pagina/2/index.html'))
+        self.assertFalse(publish.allowed_path('recomendaciones/editoriales/penguin-bolsillo/pagina/x/index.html'))
+
+    def test_la_cuarentena_retira_las_que_sobran(self):
+        import reading_quarantine as q
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for n in (2, 3):
+                f = root / f'recomendaciones/editoriales/sello-sur/pagina/{n}/index.html'
+                f.parent.mkdir(parents=True)
+                f.write_text('x', encoding='utf-8')
+            data = {'libros': [dict(b, estado='publicado') for b in libros(SIZE + 1)]}
+            with mock.patch.object(q.build, 'author_records', return_value=[]), \
+                    mock.patch.object(q.build, 'publisher_records', return_value=[PUB]):
+                self.assertEqual(q.retired_pages(data, root), ['recomendaciones/editoriales/sello-sur/pagina/3/index.html'])
+
+
+if __name__ == '__main__':
+    unittest.main()
