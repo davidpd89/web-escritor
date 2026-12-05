@@ -141,9 +141,13 @@ jobs:
         # completa (código, plantilla o auditoría nocturna).
         run: |
           q='QA_ORIGIN=http://127.0.0.1:4173'
+          # Paridad: las consultas deterministas (cada orden, select y valor de faceta) corren siempre. En la vía de
+          # contenido el código del motor no cambia y basta una muestra de 50 aleatorias (consulta GPT 05/12); la vía
+          # completa y la auditoría nocturna siguen con el presupuesto entero.
+          if [ "$LANE" = "content" ]; then paridad='QA_PARITY_QUERIES=0 QA_PARITY_MIN_RANDOM=50 '; else paridad=''; fi
           pasos=(
             'python scripts/build-reading-catalogue.py --check'
-            "$q node qa/catalogue-filter-parity.mjs"
+            "$paridad$q node qa/catalogue-filter-parity.mjs"
             'node qa/reading-catalogue-browser.mjs'
             "$q node qa/catalogue-facet-count-dependent.mjs"
             "$q node qa/catalogue-pagination-shareable-url.mjs"

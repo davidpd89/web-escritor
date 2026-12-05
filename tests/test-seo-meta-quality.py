@@ -33,10 +33,10 @@ _spec = importlib.util.spec_from_file_location("check_seo_meta", CHECKER_PATH)
 checker = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(checker)
 
-# 1. Base run on real repository
-issues = checker.check_seo_meta_quality()
-assert not issues, f"check-seo-meta-quality failed on current repository:\n" + "\n".join(issues)
-print("  ok   1. Current repository satisfies all SEO meta quality and uniqueness contracts")
+# 1. El recorrido del sitio real no va aquí (05/12): lo ejecuta scripts/check-seo-meta-quality.py en la lista
+# CHECKS de release-readiness (puerta de cada PR) y en postdeploy-deep-audit. Repetirlo en este test triplicaba
+# el recorrido de las ~18.700 páginas por PR (aquí, en los contratos Python y en release-readiness).
+print("  ok   1. Sitewide run covered by scripts/check-seo-meta-quality.py (release-readiness)")
 
 # 2. Comprehensive mutation tests on synthesized directory trees
 with tempfile.TemporaryDirectory() as tmp_dir:

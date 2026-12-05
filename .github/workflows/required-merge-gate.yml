@@ -47,14 +47,15 @@ jobs:
         run: python3 scripts/congelar_main.py
 
   # Los contratos Python en jobs propios y en paralelo (04/12): en serie dentro de la puerta sumaban 38 + 51 min y,
-  # con los ~25 del resto, la puerta tardaba ~115 min (run 47311448638). Así tarda lo que el más lento de los tres.
+  # con los ~25 del resto, la puerta tardaba ~115 min (run 47311448638). Así tarda lo que el más lento.
   # Dos jobs y no una matriz: GitHub agrega a veces como `success` una matriz con una entrada cancelada por falta de
   # runner (GitHub Community, 30/10/2026); con jobs sueltos la puerta comprueba cada resultado por separado.
   # El mismo script, 4 ficheros a la vez en cada job (los vCPU del runner), corre en main (main-contratos.yml).
-  # guion va en dos mitades (04/12): entero tardaba 26 min y los demás jobs ~15; la puerta dura lo que el más lento.
-  # Dos jobs sueltos y no una matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
-  contratos-guion:
-    name: Contratos Python (guion 1/2)
+  # Todos los contratos (guion y subrayado) en tres trozos equilibrados por tiempo medido (05/12): con guion en dos
+  # mitades (12 min) y subrayado entero (18 min de mediana) en otro job, subrayado era la ruta crítica de la puerta.
+  # Tres jobs sueltos y no una matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
+  contratos-1:
+    name: Contratos Python (1/3)
     needs: espera
     if: needs.espera.result == 'success'
     runs-on: ubuntu-latest
@@ -94,56 +95,12 @@ jobs:
         with:
           pagefind: 'true'
 
-      - name: Run universal Python contracts
+      - name: Run Python contracts
         shell: bash
-        run: bash scripts/run-python-contracts.sh guion 1/2
+        run: bash scripts/run-python-contracts.sh todos 1/3
 
-  contratos-guion-2:
-    name: Contratos Python (guion 2/2)
-    needs: espera
-    if: needs.espera.result == 'success'
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !/assets/no usadas/
-          fetch-depth: 0
-
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: scripts/requirements.txt
-
-      - name: Set up Node
-        uses: actions/setup-node@v7
-        with:
-          node-version: '22'
-
-      - name: Install shared Python dependencies
-        run: |
-          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
-          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
-
-      # Igual que la mitad 1: los contratos que leen pagefind/ pueden caer en cualquier mitad.
-      - name: Materializar generados
-        uses: ./.github/actions/materializar
-        with:
-          pagefind: 'true'
-
-      - name: Run universal Python contracts
-        shell: bash
-        run: bash scripts/run-python-contracts.sh guion 2/2
-
-  contratos-subrayado:
-    name: Contratos Python (subrayado)
+  contratos-2:
+    name: Contratos Python (2/3)
     needs: espera
     if: needs.espera.result == 'success'
     runs-on: ubuntu-latest
@@ -183,10 +140,54 @@ jobs:
         with:
           pagefind: 'true'
 
-      - name: Run underscore-named Python contracts
+      - name: Run Python contracts
         shell: bash
-        # discover -p <fichero> conserva el sys.path y la carga de siempre; el resumen lista los que fallan.
-        run: bash scripts/run-python-contracts.sh subrayado
+        run: bash scripts/run-python-contracts.sh todos 2/3
+
+  contratos-3:
+    name: Contratos Python (3/3)
+    needs: espera
+    if: needs.espera.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install shared Python dependencies
+        run: |
+          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
+
+      # Antes de los contratos: tres leen pagefind/ del disco (presupuesto por página, sumideros del bundle,
+      # corrupción). Mientras el resto siga versionado solo construye Pagefind (caché propia).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
+      - name: Run Python contracts
+        shell: bash
+        run: bash scripts/run-python-contracts.sh todos 3/3
 
   # Las comprobaciones del artefacto (~25 min) corren en paralelo con los contratos: con la puerta detrás de los
   # contratos, la duración era contratos + resto (51 + 25 min) y no el más lento de los tres (revisión GPT 04/12).
@@ -362,7 +363,7 @@ jobs:
   # de cada resultado, en un run cancelado sale rojo en segundos; el runner que ocupa es despreciable.
   required-merge-gate:
     name: Required merge gate
-    needs: [espera, contratos-guion, contratos-guion-2, contratos-subrayado, comprobaciones]
+    needs: [espera, contratos-1, contratos-2, contratos-3, comprobaciones]
     if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -375,8 +376,8 @@ jobs:
       # Saltados (espera fallida) o cancelados no pueden dar la puerta por buena.
       - name: Exigir que contratos y comprobaciones pasaran
         env:
-          GUION: ${{ needs.contratos-guion.result }}
-          GUION_2: ${{ needs.contratos-guion-2.result }}
-          SUBRAYADO: ${{ needs.contratos-subrayado.result }}
+          CONTRATOS_1: ${{ needs.contratos-1.result }}
+          CONTRATOS_2: ${{ needs.contratos-2.result }}
+          CONTRATOS_3: ${{ needs.contratos-3.result }}
           COMPROBACIONES: ${{ needs.comprobaciones.result }}
-        run: test "$GUION" = success && test "$GUION_2" = success && test "$SUBRAYADO" = success && test "$COMPROBACIONES" = success
+        run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success

@@ -161,7 +161,7 @@ def in_base(url: str, base: str) -> bool:
 
 
 def run(report: Path, output: Path, quarantine: Path | None = None, today: date | None = None,
-        base: str | None = None) -> int:
+        base: str | None = None, after_merge: bool = False) -> int:
     try:
         text = report.read_text(encoding='utf-8')
         urls = timeout_urls(text, lambda url: bool(base) and not own_url(url) and in_base(url, base))
@@ -212,13 +212,25 @@ def run(report: Path, output: Path, quarantine: Path | None = None, today: date 
             result['preexisting'] = base
             preexisting.append(f'- `{result["url"]}` HTTP {result.get("status") or "000"}: '
                                f'el enlace ya estaba en {base}; esta PR no lo añade')
+    # 05/12 (run 47498860104): www.seicho-mm.jp agotaba el tiempo desde el runner y respondía 200 en 4 s desde
+    # España; el push a main quedó rojo por un enlace que su PR ya había revisado. Tras fusionar, un externo
+    # inalcanzable o 5xx es la red del runner o del tercero y ponerse rojo no arregla nada: avisa. 404, DNS, TLS y
+    # lo propio siguen siendo fatales, y el escaneo semanal (sin base) exige el enlace vivo.
+    merged = []
+    if after_merge:
+        for result in results:
+            if (not result['ok'] and 'quarantine' not in result and 'preexisting' not in result
+                    and not own_url(result['url']) and re.fullmatch(r'(?:000|5\d\d)?', str(result.get('status') or ''))):
+                result['after_merge'] = True
+                merged.append(f'- `{result["url"]}` HTTP {result.get("status") or "000"}: inalcanzable desde el runner '
+                              'tras fusionar; su PR ya lo revisó y el escaneo semanal lo exige')
     external = []
     for result in results:
         status = str(result.get('status') or '000')
         # The curl recheck must confirm the same fault: a 403 that now answers 404 is a gone page, not a block.
         confirmed = status == '403' if third_party.get(result['url'], '').startswith('HTTP 403') else status == '000'
         if (not result['ok'] and 'quarantine' not in result and 'preexisting' not in result
-                and result['url'] in third_party and confirmed):
+                and 'after_merge' not in result and result['url'] in third_party and confirmed):
             result['third_party'] = third_party[result['url']]
             external.append(f'- `{result["url"]}`: {result["third_party"]} (recomprobado: HTTP '
                             f'{result.get("status") or "000"})')
@@ -227,11 +239,12 @@ def run(report: Path, output: Path, quarantine: Path | None = None, today: date 
     for result in results:
         label = ('PASS' if result['ok'] else 'WARN quarantined' if 'quarantine' in result
                  else 'WARN preexisting' if 'preexisting' in result
+                 else 'WARN after-merge' if 'after_merge' in result
                  else 'WARN third-party' if 'third_party' in result else 'FAIL')
         note = f' (primer intento HTTP {result["intermittent"]})' if 'intermittent' in result else ''
         print(f'{label} native recheck: {result["url"]} HTTP {result.get("status", "unavailable")}{note}')
     summary = os.environ.get('GITHUB_STEP_SUMMARY')
-    if summary and (warnings or external or preexisting):
+    if summary and (warnings or external or preexisting or merged):
         with open(summary, 'a', encoding='utf-8') as handle:
             if warnings:
                 handle.write('## Hosts externos en cuarentena (no bloquean hasta que caduque)\n\n' + '\n'.join(warnings) + '\n')
@@ -241,10 +254,13 @@ def run(report: Path, output: Path, quarantine: Path | None = None, today: date 
             if preexisting:
                 handle.write('\n## Enlaces externos caídos que ya estaban en la base (no bloquean esta PR; '
                              'el escaneo semanal los exige)\n\n' + '\n'.join(preexisting) + '\n')
-    for line in warnings + external + preexisting:
+            if merged:
+                handle.write('\n## Externos inalcanzables tras fusionar (no bloquean main; el escaneo semanal los exige)\n\n'
+                             + '\n'.join(merged) + '\n')
+    for line in warnings + external + preexisting + merged:
         print(f'::warning::{line}')
     return 0 if all(result['ok'] or 'quarantine' in result or 'preexisting' in result or 'third_party' in result
-                    for result in results) else 1
+                    or 'after_merge' in result for result in results) else 1
 
 
 if __name__ == '__main__':
@@ -253,5 +269,8 @@ if __name__ == '__main__':
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--quarantine', type=Path)
     parser.add_argument('--base-ref', default='', help='PR base (origin/main): links already there only warn when down')
+    parser.add_argument('--after-merge', action='store_true',
+                        help='push a main: un externo inalcanzable/5xx solo avisa (su PR ya lo revisó)')
     args = parser.parse_args()
-    raise SystemExit(run(args.report, args.output, args.quarantine, base=args.base_ref or None))
+    raise SystemExit(run(args.report, args.output, args.quarantine, base=args.base_ref or None,
+                         after_merge=args.after_merge))

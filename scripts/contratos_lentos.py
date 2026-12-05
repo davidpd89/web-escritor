@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reescribe tests/contratos-lentos.txt con los tiempos reales de todos los contratos Python.
 
-run-python-contracts.sh arranca los ficheros en el orden de esa lista y reparte guion en trozos por ella: con solo
+run-python-contracts.sh arranca los ficheros en el orden de esa lista y reparte los trozos por ella: con solo
 8 lentos conocidos el resto iba alfabético y la mitad 1 tardó 1154 s frente a 535 s de la 2 (05/12). Este script
 lee el grupo «Tiempos de todos los contratos» de los logs de los últimos runs verdes (puerta y main) y ordena por
 la mediana de cada fichero.
@@ -25,7 +25,7 @@ import gh_listas  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 LISTA = ROOT / 'tests/contratos-lentos.txt'
 WORKFLOWS = ('main-contratos.yml', 'required-merge-gate.yml')
-CABECERA = ('# Orden de arranque de run-python-contracts.sh: los más lentos primero; reparte también los trozos de guion.\n'
+CABECERA = ('# Orden de arranque de run-python-contracts.sh: los más lentos primero; reparte también los trozos de la puerta.\n'
             '# Solo orden: un fichero que falte o sobre no cambia qué se ejecuta. Generado con scripts/contratos_lentos.py.\n')
 ANSI = re.compile(r'\x1b\[[0-9;]*m')
 LINEA = re.compile(r'^(?:\S+\s+)?(\d+) s (tests/\S+\.py)\s*$')

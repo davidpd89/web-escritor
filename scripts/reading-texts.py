@@ -255,30 +255,48 @@ def _affine_positions(index, counts, by_cat, by_author, position, names, wanted,
     total = len(index) - (b['id'] in position) + 1
     age, public = min_age(b), audience(cat_ids)
     weight = {c: math.log(total / df[c]) for c in wanted}
-    own_authors = set(b['autores'])
-    # Solo puede entrar quien comparte una categoría buscada o un autor (también en `weak`): esos son los candidatos.
-    candidates = sorted({i for c in wanted for i in by_cat.get(c, ())} | {i for a in own_authors for i in by_author.get(a, ())})
-    rows, weak = [], []
-    for i in candidates:
-        x, x_cats, other, other_public, x_authors, folded = index[i]
+    # Qué categorías buscadas comparte cada candidato, como máscara de bits acumulada por las listas invertidas: cruzar
+    # conjuntos candidato a candidato costaba ~24 ms por libro (7 min el catálogo entero en el bucle de textos y en el
+    # contrato). La puntuación depende solo de la máscara y se suma en orden fijo de categoría: el mismo par de libros
+    # da siempre la misma cifra, sin depender del orden interno de un conjunto.
+    order = sorted(wanted)
+    masks = {}
+    for bit, c in enumerate(order):
+        flag = 1 << bit
+        for i in by_cat.get(c, ()):
+            masks[i] = masks.get(i, 0) | flag
+    authored = {i for a in set(b['autores']) for i in by_author.get(a, ())}
+    for i in authored:
+        masks.setdefault(i, 0)
+    scores = {}
+
+    def score_of(mask):
+        if mask not in scores:
+            scores[mask] = sum(weight[c] for bit, c in enumerate(order) if mask >> bit & 1)
+        return scores[mask]
+
+    def admitted(i, strong):
+        x, _cats, other, other_public, _authors, folded = index[i]
         if x['id'] == b['id']:
-            continue
-        shared = wanted & x_cats
-        author = not own_authors.isdisjoint(x_authors)
+            return None
+        author = i in authored
         if not author and ((age is not None and other is not None and abs(age - other) > 4)
                            or (public and other_public and public != other_public)):
-            continue
-        # Mismo orden de suma que antes (el de `shared`): el resultado es idéntico bit a bit.
-        score = sum(weight[c] for c in shared)
-        row = (not author, -score, folded, i, shared)
-        if author or (shared and score >= MIN_AFFINITY):
-            rows.append(row)
-        elif shared:
-            weak.append(row)
-    # nsmallest equivale a sorted(...)[:n] y no ordena todo el catálogo por libro; los nombres, solo de los elegidos.
-    best = heapq.nsmallest(AFFINES, rows or weak, key=lambda r: r[:3])
-    return [(i, tuple(sorted(names[c] for c in shared) or ['autor'])) for _, _, _, i, shared in best]
+            return None
+        score = score_of(masks[i])
+        if author or (strong and score >= MIN_AFFINITY) or (not strong and masks[i]):
+            return (not author, -score, folded, i, masks[i])
+        return None
 
+    # Primero los fuertes (autor o rareza suficiente). Los débiles, que solo comparten tema, valen si no hay ninguno.
+    # Los candidatos van en orden de posición: nsmallest desempata como sorted(...)[:n], igual que antes.
+    ranked = sorted(masks)
+    rows = [r for i in ranked if (i in authored or score_of(masks[i]) >= MIN_AFFINITY) and (r := admitted(i, True))]
+    if not rows:
+        rows = [r for i in ranked if (r := admitted(i, False))]
+    best = heapq.nsmallest(AFFINES, rows, key=lambda r: r[:3])
+    return [(i, tuple(sorted(names[c] for bit, c in enumerate(order) if mask >> bit & 1) or ['autor']))
+            for _, _, _, i, mask in best]
 
 GENEROS = tuple(name for _id, name in reading_taxonomy.asked_genres()) + ('Otro',)  # los activos del catálogo
 PUBLICOS = ('infantil', 'juvenil', 'adultos')

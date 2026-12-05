@@ -86,7 +86,7 @@ class ConfirmarFallosTest(unittest.TestCase):
             '.github/workflows/required-merge-gate.yml', 'scripts/run-python-contracts.sh', 'scripts/run-node-contracts.sh'))
         self.assertNotIn("sed 's/^/FALLA: /'", gate)
         self.assertNotIn('echo "FALLA: ', gate)
-        for trozo in ('tipo=script', 'tipo=unittest', 'confirmar_fallos.py --modo "$tipo"', 'confirmar_fallos.py --modo node'):
+        for trozo in ('for tipo in script unittest', 'failed-$tipo', 'confirmar_fallos.py --modo "$tipo"', 'confirmar_fallos.py --modo node'):
             self.assertIn(trozo, gate)
 
 

@@ -18,7 +18,7 @@ puerta = (RAIZ / '.github/workflows/required-merge-gate.yml').read_text(encoding
 
 # Toda orden de contratos de la puerta corre también en main (R5-02, 25/11: los tests/*.mjs solo iban en la puerta).
 ordenes = set(re.findall(r'bash scripts/run-[\w-]+-contracts\.sh(?: \w+)?', puerta))
-assert {'bash scripts/run-python-contracts.sh guion', 'bash scripts/run-python-contracts.sh subrayado',
+assert {'bash scripts/run-python-contracts.sh todos',
         'bash scripts/run-node-contracts.sh'} <= ordenes, f'la puerta ya no usa los scripts de contratos: {ordenes}'
 for orden in sorted(ordenes):
     assert orden in flujo, f'main-contratos.yml no corre {orden!r} como la puerta'
