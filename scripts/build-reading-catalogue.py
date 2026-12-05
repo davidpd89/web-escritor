@@ -1587,13 +1587,24 @@ OVER_WEAK_COOKING = ('novela', 'infantil', 'poesia')
 
 
 # Mangas y cómics a los que la fuente no dio la categoría (p. ej. «Star Wars Thrawn 01 (manga)» solo trae
-# ciencia ficción): el formato lo dice el título o la colección.
-COMIC_TITLE = re.compile(r'\b(manga|c[oó]mics?|novela gr[aá]fica)\b', re.I)
+# ciencia ficción): el formato lo dice el título o la colección, pero solo como marca de formato: entre paréntesis
+# («(Manga Shonen)», «(Cómic infantil juvenil)»), tras un separador («1984. La novela gráfica», «Cómic 10») o como
+# «edición manga». La palabra suelta no basta: «El reino de Manga por Hombro» es infantil, y una novela ligera de
+# «Universo Planeta Manga» no es cómic (Codex, #1846).
+_FORMATO = r'(?:manga|c[oó]mics?|novela gr[aá]fica)'
+COMIC_TITLE = re.compile(rf'\([^()]*\b{_FORMATO}\b[^()]*\)|[:.\-–—]\s*(?:(?:la|el)\s+)?{_FORMATO}\b'
+                         rf'|\bedici[oó]n\s+{_FORMATO}\b|^\s*{_FORMATO}\b|^\s*planeta manga\b|\buniverso manga\b|\b{_FORMATO}\s+\d', re.I)
+NO_COMIC = re.compile(r'novela ligera|light novel|\(\s*novela\s*\)|\bmanga novela\b', re.I)
+
+
+def comic_por_formato(book):
+    texto = f"{book.get('titulo') or ''} ({book.get('coleccion') or ''})"
+    return bool(COMIC_TITLE.search(texto)) and not NO_COMIC.search(texto)
 
 
 def book_group(cats, book=None):
     ids = {c['id'] for c in cats}
-    if book and COMIC_TITLE.search(f"{book.get('titulo', '')} {book.get('coleccion') or ''}"):
+    if book and comic_por_formato(book):
         return 'comic'
     if WEAK_COOKING in ids and 'cocina' not in ids:
         other = next((gid for gid, _label, members in BOOK_GROUPS if gid != 'cocina' and ids & members), None)

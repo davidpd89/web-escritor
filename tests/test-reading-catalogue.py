@@ -146,6 +146,15 @@ with tempfile.TemporaryDirectory() as tmp:
     assert m.book_group([{'id': 'ciencia-ficcion'}], {'titulo': 'Star Wars Thrawn 01 (manga)'}) == 'comic'
     assert m.book_group([{'id': 'narrativa'}], {'titulo': 'Mangas verdes', 'coleccion': 'Novela gráfica'}) == 'comic'
     assert m.book_group([{'id': 'narrativa'}], {'titulo': 'La comicidad', 'coleccion': None}) == 'novela'
+    # La palabra suelta no es formato (Codex, #1846): infantil de «Manga por Hombro», novela ligera de colección «… Manga».
+    assert m.book_group([{'id': 'infantil'}], {'titulo': 'El reino de Manga por Hombro (Busca y encuentra en el castillo)'}) == 'infantil'
+    assert m.book_group([{'id': 'fantasia'}], {'titulo': 'Gryphoon (novela ligera)', 'coleccion': 'Kitsune Manga'}) == 'novela'
+    assert m.book_group([{'id': 'historia'}], {'titulo': 'Breve historia del cómic'}) == 'ensayo'
+    assert m.book_group([{'id': 'narrativa'}], {'titulo': 'Berserk: manga'}) == 'comic'
+    assert m.book_group([{'id': 'narrativa'}], {'titulo': 'Akira (edición en manga)'}) == 'comic'
+    assert m.book_group([{'id': 'narrativa'}], {'titulo': 'Astro Royale 1 (Shônen): Universo Manga'}) == 'comic'
+    assert m.book_group([{'id': 'infantil'}], {'titulo': 'Spider-Man. Equipos titánicos: Mi primer cómic 3'}) == 'comic'
+    assert m.book_group([{'id': 'narrativa'}], {'titulo': 'Planeta Manga: Aten'}) == 'comic'
     # «Nutrición y bienestar» sola no manda a Cocina una novela, un cuento infantil o un poemario (Estuche Time Keeper).
     weak = {'id': 'nutricion-y-bienestar'}
     assert m.book_group([weak, {'id': 'fantasia'}, {'id': 'romance'}]) == 'novela' and m.book_group([weak, {'id': 'infantil'}]) == 'infantil'
