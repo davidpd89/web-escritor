@@ -26,6 +26,7 @@ def hace(h):
 class Tareas(unittest.TestCase):
     @staticmethod
     def tarea(**info):
+        """Comprueba una tarea de Windows simulada con la información dada."""
         return pulso.chequear_tarea({'tarea': 'x', 'max_horas': 26}, T, lambda _: info or None)
 
     def test_resultado_distinto_de_cero_es_fallo(self):
@@ -134,14 +135,17 @@ class Workflows(unittest.TestCase):
         self.assertIsNone(pulso.chequear_workflow(c, T, caido)[0])
 
     def test_envio_diario_avisa_si_pasada_la_hora_no_hay_exito_hoy(self):
+        """Con desde_hora, sin éxito hoy en Madrid y pasada la hora, el pulso avisa."""
         c = {'workflow': 'tg.yml', 'max_horas': 30, 'desde_hora': 13}
         tarde = dt.datetime(2026, 12, 5, 13, 30, tzinfo=dt.timezone.utc)   # 14:30 Madrid
         pronto = dt.datetime(2026, 12, 5, 9, 0, tzinfo=dt.timezone.utc)    # 10:00 Madrid
 
         def ayer(*_):
+            """Último éxito: ayer."""
             return dt.datetime(2026, 12, 4, 20, tzinfo=dt.timezone.utc)
 
         def hoy(*_):
+            """Último éxito: hoy."""
             return dt.datetime(2026, 12, 5, 10, 40, tzinfo=dt.timezone.utc)
 
         self.assertFalse(pulso.chequear_workflow(c, tarde, ayer)[0])

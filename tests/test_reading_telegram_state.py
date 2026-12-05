@@ -36,6 +36,7 @@ class Session:
     big = False
 
     def get(self, url, *args, **kwargs):
+        """Simula contents (vacío si big) y blobs."""
         encoded = base64.b64encode(json.dumps(self.data).encode()).decode()
         if "/git/blobs/" in url:
             return Mock(status_code=200, json=lambda: {"content": encoded})
@@ -56,6 +57,7 @@ class Session:
 
 class RemoteTelegramStateTests(unittest.TestCase):
     def test_state_over_one_megabyte_loads_through_blob_api(self):
+        """Un state.json >1 MB llega vacío por contents y se lee por blobs."""
         session = Session()
         session.big = True
         session.data["deliveries"]["a" * 64] = "sent"
