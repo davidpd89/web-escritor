@@ -6,7 +6,7 @@ name: Regenerar artefactos de una PR
 # regenerando lo generado (scripts/rebase-regenerando.py, que acaba con los --check de los builders) y empuja
 # con la App, para que el push dispare la CI de la PR. Si algo sigue fallando, no empuja nada.
 # reading-texts.py localiza su ejecución por este nombre tras despacharla.
-run-name: Regenerar PR #${{ inputs.pr }}
+run-name: "Regenerar PR #${{ inputs.pr }}"
 on:
   workflow_dispatch:
     inputs:

@@ -956,7 +956,9 @@ def _publish_once(out, publisher):
     # Solo datos: las páginas (catálogo, editoriales, orden, índices) las regenera regenerar-pr.yml en Actions tras abrir
     # la PR (~10 min frente a 30-60 en este PC, que además se colgaba en build-site-shell). Los veredictos ya rederivan el
     # catálogo al publicarse; los builders solo escriben HTML e índices.
-    run('scripts/check-reading-data.py')  # el código lo prueba el Required merge gate; aquí, solo los datos
+    # Sin check-reading-data aquí: muchos de sus contratos comparan los datos con las páginas (dateModified, JSON-LD,
+    # afines) y las páginas aún no están regeneradas; un veredicto que cambia categorías paraba la publicación antes de
+    # abrir la PR (Codex/CodeRabbit, #1848). Los contratos corren en la CI de la PR, tras regenerar-pr.yml.
     paths = git_estado.rutas(tree)
     if not paths:
         print('Los textos ya están en main')

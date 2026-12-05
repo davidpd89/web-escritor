@@ -555,8 +555,16 @@ class RegenerarEnActionsTest(unittest.TestCase):
             texts.numero_pr('')
 
     def test_el_workflow_se_llama_por_su_pr(self):
-        flujo = (ROOT / '.github/workflows/regenerar-pr.yml').read_text(encoding='utf-8')
-        self.assertIn('run-name: Regenerar PR #${{ inputs.pr }}', flujo)
+        # Parseado, no texto: sin comillas, « #» abre un comentario YAML y el nombre se queda sin número (#1848).
+        import yaml
+        flujo = yaml.safe_load((ROOT / '.github/workflows/regenerar-pr.yml').read_text(encoding='utf-8'))
+        self.assertEqual(flujo['run-name'], 'Regenerar PR #${{ inputs.pr }}')
+
+    def test_no_se_comprueban_paginas_antes_de_regenerarlas(self):
+        """check-reading-data compara datos y páginas: antes de regenerar en Actions tumbaba los veredictos (#1848)."""
+        fuente = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
+        cuerpo = fuente[fuente.index('def _publish_once'):fuente.index('def regenerar_en_actions')]
+        self.assertNotIn("run('scripts/check-reading-data.py'", cuerpo)
 
 
 if __name__ == '__main__':
