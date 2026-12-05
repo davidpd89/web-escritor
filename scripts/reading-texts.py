@@ -108,8 +108,8 @@ FORMAT_LABELS = {'tapa-dura': 'Tapa dura', 'tapa-blanda': 'Tapa blanda', 'ebook'
 BASIC = {'titulo', 'autores', 'editorial', 'edicion', 'fecha_publicacion', 'numero_paginas', 'formato_edicion', 'idioma', 'isbn13'}
 
 
-def load_module(name, rel):
-    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
+def load_module(name, rel, root=None):
+    spec = importlib.util.spec_from_file_location(name, (root or ROOT) / rel)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -872,6 +872,32 @@ def publishable_blocks(p, record):
     return blocks if len(blocks) >= min(MIN_BLOCKS, len(p['modulos_permitidos'])) else []
 
 
+class _MainPublisher:
+    """Publicador y lista blanca del árbol de main; la excepción de «main avanzó» sigue siendo la del publicador del bucle."""
+
+    def __init__(self, own, main):
+        self._own, self._main = own, main
+        self.publication = own.publication
+
+    def __getattr__(self, name):
+        return getattr(self._main, name)
+
+    def run(self, branch):
+        try:
+            return self._main.run(branch)
+        except self._main.publication.StaleMerge as exc:
+            raise self._own.publication.StaleMerge(str(exc)) from exc
+
+
+def _publisher_of(tree, own):
+    """Los builders corren en el árbol de origin/main, así que su lista blanca (allowed_path) y su publicación han de
+    ser las de ese mismo árbol: con las del checkout del bucle (que se queda atrás) cada fichero nuevo que main
+    aprende a generar (sitemap-*.xml, 05/12) se rechazaba como «fuera de los artefactos permitidos»."""
+    if not (tree / 'scripts/publish-reading-refresh.py').exists():
+        return own
+    return _MainPublisher(own, load_module('publish_reading_refresh_main', 'scripts/publish-reading-refresh.py', tree))
+
+
 def _publish_once(out, publisher):
     """Copia los textos a un árbol limpio de origin/main y publica con el flujo protegido del barrido."""
     texts = sorted(out.glob('*.json'))
@@ -888,6 +914,7 @@ def _publish_once(out, publisher):
         print(f'Carga del catálogo en CI ({batch}): los textos esperan a la siguiente publicación', flush=True)
         return DEFERRED
     tree = publisher.clean_main_tree(ROOT, ROOT / '.local/reading-texts/main')
+    publisher = _publisher_of(tree, publisher)
     data = catalogue_store.load(tree / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     books = {b['id']: b for b in published(data)}

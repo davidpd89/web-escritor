@@ -73,3 +73,23 @@ class PublisherPreflightTests(unittest.TestCase):
    launch.assert_not_called()
 
 if __name__=='__main__':unittest.main()
+
+
+class MainPublisherTests(unittest.TestCase):
+ """05/12: la lista blanca salía del checkout del bucle (viejo) y rechazaba los sitemap-*.xml que ya genera main."""
+ def test_allowlist_and_run_come_from_the_main_tree_and_stale_merge_stays_catchable(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   tree=Path(tmp);(tree/'scripts').mkdir()
+   (tree/'scripts/publish-reading-refresh.py').write_text(
+    "class StaleMerge(RuntimeError):pass\n"
+    "class publication:\n  StaleMerge=StaleMerge\n"
+    "def allowed_path(p):return p.startswith('sitemap-')\n"
+    "def run(b):raise StaleMerge('main avanzo')\n")
+   own=types.SimpleNamespace(publication=types.SimpleNamespace(StaleMerge=Stale),allowed_path=lambda p:False,run=Mock())
+   pub=texts._publisher_of(tree,own)
+   self.assertTrue(pub.allowed_path('sitemap-libros-a.xml'))
+   self.assertFalse(own.allowed_path('sitemap-libros-a.xml'))
+   with self.assertRaises(Stale):pub.run('automation/reading-catalogue-textos-x')
+   own.run.assert_not_called()
+  with tempfile.TemporaryDirectory() as tmp:
+   self.assertIs(texts._publisher_of(Path(tmp),own),own)
