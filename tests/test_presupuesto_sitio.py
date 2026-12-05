@@ -149,6 +149,8 @@ class MedidaYRegistro(unittest.TestCase):
 
 
 class CargaSinPresupuesto(unittest.TestCase):
+    """Freno de espacio con Pages de primario. Sin fijarlo, primario_efectivo() consulta el apex real: tras el corte a
+    Workers (#1825, 05/12) devolvía True, el motivo pasaba a 'tope' y el test fallaba en main sin cambio de código."""
     @staticmethod
     def run_intake(cupo, nuevos=()):
         config = {'amazon_catalogo': {'enabled': True, 'altas': 1000, 'peticiones': 600}}
@@ -174,7 +176,7 @@ class CargaSinPresupuesto(unittest.TestCase):
                  patch.object(refresh, 'ROOT', root), \
                  patch.object(refresh.estado, 'restaurar'), \
                  patch.object(refresh.estado, 'WORK', work), \
-                 patch.object(refresh.presupuesto, 'cupo_de_hoy', return_value=cupo), \
+                 patch.object(refresh.presupuesto, 'cupo_de_hoy', return_value=cupo),                  patch.object(refresh.presupuesto, 'primario_efectivo', return_value=False), \
                  patch.object(refresh, 'write_if_changed'):
                 report = refresh.amazon_intake(config, publish=True)
                 ledger = json.loads((work / ps.LEDGER).read_text(encoding='utf-8')) if (work / ps.LEDGER).exists() else {}
