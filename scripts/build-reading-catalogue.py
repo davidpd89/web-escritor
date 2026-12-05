@@ -983,6 +983,12 @@ def is_authority_url(link):
 AUTHOR_ID_LABELS = {'web': 'Web oficial', 'wikipedia': 'Wikipedia', 'bne': 'Biblioteca Nacional de España', 'viaf': 'VIAF', 'isni': 'ISNI', 'goodreads': 'Goodreads'}
 
 
+# Campos opcionales de un autor. Todo campo que escriba un enriquecedor (enrich-reading-authors, biografías...) debe estar aquí:
+# si no, el contrato tumba la carga entera con «Campos de autor inválidos» (05/12: wikidata_descripcion).
+AUTHOR_OPTIONAL_FIELDS = frozenset({'biografia_breve', 'biografia_fuente_url', 'biografia_fecha_revision', 'biografia_fuente_nombre', 'biografia_ultimo_intento',
+                                    'nacimiento', 'fallecimiento', 'foto', 'wikidata', 'wikidata_descripcion', 'amazon_autor_id', 'identificadores'})
+
+
 @fallo_general
 def load_author_records(path):
     payload = json.loads(path.read_text(encoding='utf-8'))
@@ -990,8 +996,7 @@ def load_author_records(path):
     names, slugs = set(), set()
     for a in payload['autores']:
         required = {'slug', 'nombre', 'descripcion', 'fuentes', 'fecha_verificacion'}
-        optional = {'biografia_breve', 'biografia_fuente_url', 'biografia_fecha_revision', 'biografia_fuente_nombre', 'biografia_ultimo_intento',
-                    'nacimiento', 'fallecimiento', 'foto', 'wikidata', 'amazon_autor_id', 'identificadores'}
+        optional = AUTHOR_OPTIONAL_FIELDS
         required |= {'tipo'} if a.get('tipo') == 'bibliografico' else {'nacimiento'}
         require(required <= set(a) <= required | optional, 'Campos de autor inválidos')
         require(a['slug'] != 'pagina', 'Slug de autor reservado para la paginación del índice')
@@ -1002,6 +1007,7 @@ def load_author_records(path):
                     day(a[key], key)
         require(not (a.get('nacimiento') and a.get('fallecimiento')) or a['nacimiento'][:4] <= a['fallecimiento'][:4], 'Fallecimiento anterior al nacimiento')
         require(not a.get('wikidata') or re.fullmatch(r'Q[1-9]\d*', a['wikidata']), 'Wikidata de autor inválido')
+        require(a.get('wikidata_descripcion') is None or (isinstance(a['wikidata_descripcion'], str) and a['wikidata_descripcion'].strip()), 'Descripción de Wikidata inválida')
         require(not a.get('amazon_autor_id') or re.fullmatch(r'[A-Z0-9]{10}', a['amazon_autor_id']), 'ID de autor de Amazon inválido')
         ids = a.get('identificadores', {})
         require(isinstance(ids, dict) and set(ids) <= set(AUTHOR_ID_LABELS) and all(isinstance(v, str) and https(v) for v in ids.values()), 'Identificadores de autor inválidos')
