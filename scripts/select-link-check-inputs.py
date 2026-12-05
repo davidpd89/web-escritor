@@ -274,8 +274,8 @@ def new_links(root,base,pages):
     return found
 
 
-def synthetic_page(links):
-    rows=''.join(f'<li><a href="{html.escape(u,quote=True)}">{html.escape(u)}</a></li>\n' for u in sorted(links))
+def synthetic_page(targets):
+    rows=''.join(f'<li><a href="{html.escape(u,quote=True)}">{html.escape(u)}</a></li>\n' for u in sorted(targets))
     return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Enlaces nuevos</title></head>'
             '<body><ul>\n'+rows+'</ul></body></html>\n')
 

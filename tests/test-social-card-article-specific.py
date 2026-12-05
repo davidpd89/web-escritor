@@ -9,7 +9,9 @@ metadata, rather than merely avoiding one known generic URL.
 """
 from __future__ import annotations
 
-from html.parser import HTMLParser
+import os as _he_os, sys as _he_sys
+_he_sys.path.insert(0, _he_os.path.join(_he_os.path.dirname(_he_os.path.abspath(__file__)), '..', 'scripts'))
+from html_eventos import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]

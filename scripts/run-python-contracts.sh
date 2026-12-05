@@ -17,7 +17,9 @@ modo="${1:?uso: run-python-contracts.sh guion|subrayado|todos [N/M]}"
 # cada pareja y, con solo 8 lentos conocidos, la mitad 1 tardó 1154 s y la 2 535 s (05/12). La lista completa sale
 # de `python scripts/contratos_lentos.py`, que lee los tiempos de todos los contratos de los últimos runs.
 trozo="${2:-1/1}"
-[[ "$trozo" =~ ^([1-9][0-9]*)/([1-9][0-9]*)$ ]] && (( BASH_REMATCH[1] <= BASH_REMATCH[2] ))   || { echo "trozo inválido: $trozo (N/M con 1 <= N <= M)" >&2; exit 2; }
+if ! [[ "$trozo" =~ ^([1-9][0-9]*)/([1-9][0-9]*)$ ]] || (( BASH_REMATCH[1] > BASH_REMATCH[2] )); then
+  echo "trozo inválido: $trozo (N/M con 1 <= N <= M)" >&2; exit 2
+fi
 n_trozo=${BASH_REMATCH[1]}; m_trozo=${BASH_REMATCH[2]}
 logs="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/contracts-$modo-$n_trozo-de-$m_trozo"
 rm -rf "$logs"; mkdir -p "$logs"
@@ -26,12 +28,21 @@ rm -rf "$logs"; mkdir -p "$logs"
 # data/reading-catalogue.json como {'libros': [...]}). Se compara el estado de git antes y después.
 datos_antes=$(git status --porcelain=v1 -uno -- data 2>/dev/null)
 
+# 129 contratos recorren todas las páginas con HTMLParser y casi todo su tiempo era tokenizar la misma página una vez
+# por test (05/12: 7.441 s de 9.651 s). Se tokeniza una vez por job, en paralelo, y los tests reproducen los eventos
+# (scripts/html_eventos.py, paridad en tests/test_html_eventos.py). En local, solo si se define HTML_EVENTOS_DIR.
+if [[ -z "${HTML_EVENTOS_DIR:-}" && -n "${RUNNER_TEMP:-}" ]]; then export HTML_EVENTOS_DIR="$RUNNER_TEMP/html-eventos"; fi
+if [[ -n "${HTML_EVENTOS_DIR:-}" ]]; then
+  python scripts/html_eventos.py --calentar -j 4 || echo "::warning::html_eventos: sin caché previa; cada test tokeniza"
+fi
+
 # Los más lentos van primero (tests/contratos-lentos.txt, de la línea «Contratos más lentos»): en orden alfabético
 # uno de 15 min podía empezar el último y alargar la puerta; así el total se acerca a max(el más lento, suma/4).
 ordenados() {
   local lista=tests/contratos-lentos.txt
   { [[ -f "$lista" ]] && grep -v '^#' "$lista" | while read -r f; do [[ -n "$f" && -e "$f" ]] || continue
       # $1 es un patrón glob a propósito (tests/test_*.py): case lo compara como patrón sin el aviso de [[ == ]].
+      # shellcheck disable=SC2254
       case "$f" in $1) echo "$f" ;; esac; done
     for f in $1; do [[ -e "$f" ]] && echo "$f"; done; } | awk '!visto[$0]++'
 }

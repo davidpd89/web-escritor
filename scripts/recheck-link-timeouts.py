@@ -160,7 +160,7 @@ def in_base(url: str, base: str) -> bool:
     return False
 
 
-def run(report: Path, output: Path, quarantine: Path | None = None, today: date | None = None,
+def run(report: Path, output: Path, quarantine: Path | None = None, today: date | None = None,  # skipcq: PY-R1000 heredada (P2-1)
         base: str | None = None, after_merge: bool = False) -> int:
     try:
         text = report.read_text(encoding='utf-8')
