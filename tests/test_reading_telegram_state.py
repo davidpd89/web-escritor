@@ -33,13 +33,16 @@ class Session:
         self.puts = []
         self.fail = False
 
-    def get(self, *args, **kwargs):
+    big = False
+
+    def get(self, url, *args, **kwargs):
+        """Simula contents (vacío si big) y blobs."""
+        encoded = base64.b64encode(json.dumps(self.data).encode()).decode()
+        if "/git/blobs/" in url:
+            return Mock(status_code=200, json=lambda: {"content": encoded})
         return Mock(
             status_code=200,
-            json=lambda: {
-                "sha": self.sha,
-                "content": base64.b64encode(json.dumps(self.data).encode()).decode(),
-            },
+            json=lambda: {"sha": self.sha, "content": "" if self.big else encoded},
         )
 
     def put(self, *args, **kwargs):
@@ -53,6 +56,17 @@ class Session:
 
 
 class RemoteTelegramStateTests(unittest.TestCase):
+    def test_state_over_one_megabyte_loads_through_blob_api(self):
+        """Un state.json >1 MB llega vacío por contents y se lee por blobs."""
+        session = Session()
+        session.big = True
+        session.data["deliveries"]["a" * 64] = "sent"
+        state = GitHubState(
+            "o/r", "t", "private-stable-key-" * 3, "daily", session=session
+        ).load()
+        self.assertEqual(state.entries, {"a" * 64: "sent"})
+        self.assertEqual(state.sha, "initial")
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)

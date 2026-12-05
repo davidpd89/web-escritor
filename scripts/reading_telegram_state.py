@@ -21,9 +21,11 @@ import requests
 
 
 class GitHubState:
+    """Historial durable de entregas en una rama de GitHub (state.json)."""
     def __init__(
         self, repository, github_token, state_key, namespace="daily", session=None
     ):
+        """Valida repositorio, token y clave estable del historial."""
         if not re.fullmatch(r"[\w.-]+/[\w.-]+", repository) or namespace not in {
             "daily",
             "smoke",
@@ -48,12 +50,14 @@ class GitHubState:
 
     def key(self, chat, asin):
         # SQLite stores chat IDs as TEXT. Keep the same key when JSON supplies an integer.
+        """Clave HMAC (sin datos en claro) de una entrega chat+asin."""
         payload = json.dumps(
             ["telegram-delivery-v1", self.namespace, str(chat), asin], separators=(",", ":")
         ).encode()
         return hmac.new(self.secret, payload, hashlib.sha256).hexdigest()
 
     def load(self):
+        """Lee y valida el historial remoto (también si pasa de 1 MB)."""
         response = self.session.get(
             self.url, headers=self.headers, params={"ref": self.branch}, timeout=30
         )
@@ -61,7 +65,19 @@ class GitHubState:
             # A missing store must never be treated as a fresh, empty delivery history.
             raise RuntimeError("Remote delivery history unavailable")
         payload = response.json()
-        data = json.loads(base64.b64decode(payload["content"], validate=False))
+        content = payload.get("content")
+        if not content:
+            # The contents API returns an empty body above 1 MB; the blob API
+            # serves the same file (up to 100 MB) by its sha.
+            blob = self.session.get(
+                self.url.rsplit("/contents/", 1)[0] + f"/git/blobs/{payload['sha']}",
+                headers=self.headers,
+                timeout=60,
+            )
+            if blob.status_code != 200:
+                raise RuntimeError("Remote delivery history unavailable")
+            content = blob.json()["content"]
+        data = json.loads(base64.b64decode(content, validate=False))
         if data.get("schema_version") != 1 or not isinstance(
             data.get("deliveries"), dict
         ):
@@ -80,6 +96,7 @@ class GitHubState:
         return self
 
     def restore(self, db_path, catalog):
+        """Vuelca el historial remoto en la base SQLite local del ciclo."""
         db_path = Path(db_path)
         db_path.parent.mkdir(parents=True, exist_ok=True)
         with closing(sqlite3.connect(db_path)) as db:
@@ -98,6 +115,7 @@ class GitHubState:
             db.commit()
 
     def checkpoint(self, db_path):
+        """Sube a GitHub las entregas nuevas de la base local antes de seguir enviando."""
         if not self.sha:
             raise RuntimeError("Load remote state before checkpointing")
         updated = dict(self.entries)
@@ -147,6 +165,7 @@ class GitHubState:
         raise RuntimeError("Remote delivery checkpoint failed; sending is blocked")
 
     def _landed(self, updated):
+        """Indica si el checkpoint ya quedó escrito en remoto."""
         try:
             current = GitHubState.__new__(GitHubState)
             current.__dict__.update(self.__dict__)
@@ -160,6 +179,7 @@ class GitHubState:
 
 
 def remote_state(namespace="daily"):
+    """Carga el historial remoto con el entorno del workflow."""
     return GitHubState(
         os.environ["GITHUB_REPOSITORY"],
         os.environ["GITHUB_TOKEN"],

@@ -8,7 +8,7 @@ git -C "%AUTOREPAIR_REPO%" fetch -q origin main || exit /b 1
 rem La copia instalada se quedo vieja y la vigilancia murio el 18/11 (ModuleNotFoundError cada hora): primero se trae
 rem este mismo lanzador de origin/main y manda el. Sin call: no vuelve aqui
 rem y el codigo de salida llega a la tarea. Sin goto, que falla con finales de linea LF.
-if not defined AUTOREPAIR_FRESCO git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/night-autorepair.cmd > "%DIR%\lanzador-main.cmd" || exit /b 1
+if not defined AUTOREPAIR_FRESCO git -C "%AUTOREPAIR_REPO%" show refs/remotes/origin/main:scripts/night-autorepair.cmd > "%DIR%\lanzador-main.cmd" || exit /b 1
 rem El traspaso va entre parentesis: en un "if ... & orden" el & corta el if y la orden se ejecutaria siempre,
 rem tambien con AUTOREPAIR_FRESCO ya definida (el lanzador fresco se llamaria a si mismo sin fin).
 if not defined AUTOREPAIR_FRESCO (
@@ -17,11 +17,11 @@ if not defined AUTOREPAIR_FRESCO (
 )
 rem Se copian el script y todos los modulos locales que importa (tests/test_night_autorepair.py lo exige).
 for %%M in (night-autorepair estado_local ci_checks turno_issues gh_listas) do (
-  git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/%%M.py > "%DIR%\%%M.py" || exit /b 1
+  git -C "%AUTOREPAIR_REPO%" show refs/remotes/origin/main:scripts/%%M.py > "%DIR%\%%M.py" || exit /b 1
 )
 rem Pulso (scripts/pulso.py): avisa de procesos parados o sin avanzar. Va antes y encadenado con &&: si falta o
 rem falla, no frena la autorreparacion ni cambia su codigo de salida, que es el de la ultima orden.
-git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/pulso.py > "%DIR%\pulso.py" 2>nul && git -C "%AUTOREPAIR_REPO%" show origin/main:config/pulso.json > "%DIR%\pulso.json" 2>nul && python "%DIR%\pulso.py" >> "%DIR%\pulso.log" 2>&1
+git -C "%AUTOREPAIR_REPO%" show refs/remotes/origin/main:scripts/pulso.py > "%DIR%\pulso.py" 2>nul && git -C "%AUTOREPAIR_REPO%" show refs/remotes/origin/main:config/pulso.json > "%DIR%\pulso.json" 2>nul && python "%DIR%\pulso.py" >> "%DIR%\pulso.log" 2>&1
 rem Runs de commits superados que cancel-in-progress deja en cola (03/12): mismo esquema, sin tocar la salida.
-git -C "%AUTOREPAIR_REPO%" show origin/main:scripts/cancelar_obsoletos.py > "%DIR%\cancelar_obsoletos.py" 2>nul && python "%DIR%\cancelar_obsoletos.py" --aplicar >> "%DIR%\obsoletos.log" 2>&1
+git -C "%AUTOREPAIR_REPO%" show refs/remotes/origin/main:scripts/cancelar_obsoletos.py > "%DIR%\cancelar_obsoletos.py" 2>nul && python "%DIR%\cancelar_obsoletos.py" --aplicar >> "%DIR%\obsoletos.log" 2>&1
 python "%DIR%\night-autorepair.py" %* >> "%DIR%\salida.log" 2>&1
