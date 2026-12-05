@@ -179,9 +179,9 @@ NEW_LINKS='lychee/new-links.html'
 # con un subconjunto, un form[action] u object[data] nuevo pasaría sin comprobar.
 # Solo las etiquetas que llevan enlaces: recorrer cada <div>/<span> doblaba el tiempo en 18.000 páginas.
 _TAG=re.compile(rb'<(a|link|img|script|source|iframe|video|audio|track|embed|image|use|area|object|frame|form|button|input|blockquote|q|del|ins|body|html|table|td|th)\b([^>]*)>',re.I)
-_ATTR=re.compile(rb'(?:^|\s)(href|src|srcset|poster|action|data|cite|formaction|background|manifest|usemap)\s*=\s*(?:"([^"]*)"|\'([^\']*)\')',re.I)
+_ATTR=re.compile(rb'(?:^|\s)(href|src|srcset|poster|action|data|cite|formaction|background|manifest|usemap)\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s"\'=<>`]+))',re.I)
 _SKIP_REL=re.compile(rb'\brel\s*=\s*["\'][^"\']*\b(?:preconnect|dns-prefetch)\b',re.I)
-_RESOLVED={}
+_RESOLVED: dict[tuple[str,bool,bytes],list[str]]={}
 
 
 def _resolve(folder,srcset,raw):
@@ -220,7 +220,7 @@ def page_links(page,content):
         if tag.group(1).lower()==b'link' and _SKIP_REL.search(attrs):
             continue
         for m in _ATTR.finditer(attrs):
-            raw=m.group(2) if m.group(2) is not None else m.group(3) or b''
+            raw=next((g for g in m.groups()[1:] if g is not None),b'')  # comillas dobles, simples o sin comillas
             found.update(_resolve(folder,m.group(1).lower()==b'srcset',raw))
     return found
 

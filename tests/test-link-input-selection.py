@@ -195,5 +195,11 @@ class LinkInputSelectionTests(unittest.TestCase):
             self.assertIn(want,found)
         self.assertNotIn('https://pre.example',found)  # lychee no comprueba preconnect/dns-prefetch
 
+    def test_unquoted_attributes_are_links_too(self):
+        # Codex #1824: href=https://x sin comillas es HTML válido y lychee lo lee.
+        found=selector.page_links('libros/x.html',b'<a href=https://new.example/missing>x</a><img src=/i.jpg alt=x>')
+        self.assertIn('https://new.example/missing',found)
+        self.assertIn('/i.jpg',found)
+
 if __name__=='__main__':
     unittest.main()

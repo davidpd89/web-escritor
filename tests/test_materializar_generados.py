@@ -149,7 +149,7 @@ jobs:
         self.assertRegex(texto, r"key: pagefind-v\d+-\$\{\{ hashFiles\('\*\*/\*\.html'")
         self.assertIn('python3 scripts/build-pagefind-index.py', texto)
         # Todo job que exige pagefind-ui.js (--check-contents) o lee pagefind/ en los contratos lo materializa antes.
-        lectores = {'required-merge-gate.yml': 'Run universal Python contracts',
+        lectores = {'required-merge-gate.yml': 'Run Python contracts',
                     'assistant-hardening-qa.yml': 'run: python3 tests/test-build-pagefind-index.py'}
         # Clase, no lista: todo workflow que ejecuta --check-contents (salvo el deploy, que construye como producción).
         for f in sorted((ROOT / '.github/workflows').glob('*.yml')):

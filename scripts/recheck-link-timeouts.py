@@ -164,7 +164,7 @@ def run(report: Path, output: Path, quarantine: Path | None = None, today: date 
         base: str | None = None, after_merge: bool = False) -> int:
     try:
         text = report.read_text(encoding='utf-8')
-        urls = timeout_urls(text, lambda url: bool(base) and not own_url(url) and in_base(url, base))
+        urls = timeout_urls(text, lambda url: bool(base) and not own_url(url) and in_base(url, base or ''))
         third_party = third_party_faults(text)
         active = load_quarantine(quarantine, today or date.today()) if quarantine else {}
     except (ValueError, OSError, KeyError, TypeError) as error:

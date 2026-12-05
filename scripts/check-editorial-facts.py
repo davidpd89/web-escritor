@@ -209,10 +209,21 @@ def git_tracked_files() -> set[str]:
         return set()
 
 
+def _candidate_paths(tracked: set[str]):
+    # 05/12: con git se recorre la lista de seguidos, no el disco. rglob("*") bajaba por .worktrees/, node_modules/
+    # y las ~18.000 páginas generadas sin seguimiento para descartarlas después: 515 s de 984 en local para leer
+    # 3.509 ficheros. Mismo conjunto (solo seguidos que existen); sin git, el recorrido de siempre.
+    if tracked:
+        for rel_posix in sorted(tracked):
+            yield ROOT / rel_posix
+    else:
+        yield from ROOT.rglob("*")
+
+
 def public_text_files():
     tracked = git_tracked_files()
-    for path in ROOT.rglob("*"):
-        if not path.is_file() or path.suffix.lower() not in SCAN_SUFFIXES:
+    for path in _candidate_paths(tracked):
+        if path.suffix.lower() not in SCAN_SUFFIXES or not path.is_file():
             continue
         rel = path.relative_to(ROOT)
         if any(part in SKIP_PARTS or part.startswith(".preview-dist-") for part in rel.parts):

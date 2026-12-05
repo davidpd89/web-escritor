@@ -48,7 +48,7 @@ esac
 # Cada fichero según su forma: test-*.py es un guion (python f); test_*.py va por unittest discover (rc 5 = sin
 # tests, vale). Los fallos se apuntan por forma, porque confirmar_fallos.py los repite con la misma orden.
 correr() {
-  local f=$1 t=$SECONDS rc=0
+  local f="$1" t=$SECONDS rc=0
   case "${f##*/}" in
     test-*) python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed-script" ;;
     *) python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?
