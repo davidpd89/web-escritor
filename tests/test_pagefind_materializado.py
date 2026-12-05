@@ -35,18 +35,26 @@ def consumidores():
         hallados |= nuevos
 
 
+def _usados_sin_pagefind(job, consumen):
+    """Scripts que consumen el índice en un job que materializa sin pagefind: true (vacío si está bien)."""
+    pasos = job.get('steps') or []
+    texto = '\n'.join(str(p.get('run', '')) for p in pasos)
+    usados = sorted(c for c in consumen if c in texto)
+    materializa = [p for p in pasos if str(p.get('uses', '')).endswith('actions/materializar')]
+    if not usados or not materializa or CONSTRUYE.search(texto):
+        return []   # sin consumo, contra producción (no materializa) o construye el índice él mismo
+    if any(str((p.get('with') or {}).get('pagefind', '')).lower() == 'true' for p in materializa):
+        return []
+    return usados
+
+
 def jobs_sin_pagefind(consumen):
     fallos = []
     for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
         datos = yaml.safe_load(f.read_text(encoding='utf-8')) or {}
         for nombre, job in (datos.get('jobs') or {}).items():
-            pasos = job.get('steps') or []
-            texto = '\n'.join(str(p.get('run', '')) for p in pasos)
-            usados = sorted(c for c in consumen if c in texto)
-            materializa = [p for p in pasos if str(p.get('uses', '')).endswith('actions/materializar')]
-            if not usados or not materializa or CONSTRUYE.search(texto):
-                continue   # sin consumo, contra producción (no materializa) o construye el índice él mismo
-            if not any(str((p.get('with') or {}).get('pagefind', '')).lower() == 'true' for p in materializa):
+            usados = _usados_sin_pagefind(job, consumen)
+            if usados:
                 fallos.append(f'{f.name}:{nombre} -> {usados}')
     return fallos
 
