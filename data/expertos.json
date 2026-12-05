@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-11-16",
+  "actualizado": "2026-12-05",
   "nota": "Plantilla de empleados automáticos. Cada workflow de .github/workflows pertenece a un único departamento; scripts/empleados_latido.py lo comprueba y mide a diario quién ficha. Todo es gratuito: lo descartado dice por qué.",
   "plazos": {
     "radar-source-monitor": 6
@@ -31,9 +31,9 @@
       "id": "limpieza",
       "nombre": "Limpieza",
       "mision": "Código muerto, duplicados y formato.",
-      "workflows": ["duplicados-codigo"],
-      "pendientes": [
-        {"herramienta": "Knip", "motivo": "Ficheros y exportaciones sin uso en qa/ y tests/; hay cientos de .mjs y necesita configuración de entradas."}
+      "workflows": ["duplicados-codigo", "analisis-estatico"],
+      "cubiertos": [
+        {"herramienta": "Ruff, Pyright y Knip", "motivo": "analisis-estatico, semanal e informativo: errores de Python, tipos y código o dependencias npm sin uso."}
       ],
       "descartados": [
         {"herramienta": "Dependency Cruiser", "motivo": "El sitio no tiene módulos que se importen entre sí; el código muerto lo cubrirá Knip (pendiente)."}
@@ -53,7 +53,7 @@
       "nombre": "Dependencias",
       "mision": "Paquetes con vulnerabilidades conocidas o comprometidos, y versiones al día.",
       "workflows": ["npm-supply-chain-watch"],
-      "externos": ["Dependabot (.github/dependabot.yml, una PR agrupada al mes)", "OSV-Scanner (dentro de higiene-repo)"],
+      "externos": ["Dependabot (.github/dependabot.yml, una PR agrupada al mes)", "OSV-Scanner (dentro de higiene-repo)", "Dependency Review (dentro de higiene-repo, solo aviso en PR)"],
       "descartados": [
         {"herramienta": "Renovate", "motivo": "Hace lo mismo que Dependabot, que ya viene con GitHub y no necesita instalar otra app."},
         {"herramienta": "License Checker", "motivo": "Solo hay herramientas de CI en package.json: no se distribuye código de terceros."},
@@ -65,8 +65,8 @@
       "nombre": "Seguridad de GitHub y de la propia CI",
       "mision": "Que los workflows estén bien escritos, no filtren secretos y no den más permisos de los necesarios.",
       "workflows": ["higiene-repo", "empleados-latido", "bypass-usado", "ci-plan"],
-      "pendientes": [
-        {"herramienta": "OpenSSF Scorecard", "motivo": "Nota global del repositorio; se añade cuando actionlint y zizmor estén limpios, para no empezar con una lista de avisos ya conocidos."}
+      "cubiertos": [
+        {"herramienta": "OpenSSF Scorecard", "motivo": "Job de higiene-repo fuera de PR; deja la nota por apartado en el resumen sin bloquear."}
       ],
       "descartados": [
         {"herramienta": "Restic", "motivo": "Git y GitHub ya son la copia; no hay base de datos ni servidor que respaldar."},

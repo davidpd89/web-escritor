@@ -130,3 +130,62 @@ jobs:
           OSV: ${{ steps.osv.outcome }}
         run: |
           { echo "## OSV-Scanner: $OSV"; echo '```'; tail -n 120 osv.txt 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+  revision-dependencias:
+    name: Dependency Review
+    # Solo avisa: un bloqueo por una vulnerabilidad sin arreglo publicado dejaría a los agentes sin poder fusionar.
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Dependency Review
+        uses: actions/dependency-review-action@v4
+        with:
+          warn-only: true
+          fail-on-severity: high
+          comment-summary-in-pr: never
+
+  scorecard:
+    name: OpenSSF Scorecard
+    # Nota semanal del repositorio (protección de ramas, permisos de tokens, acciones fijadas…). Sin publicar en la
+    # API de OpenSSF ni subir SARIF: el resultado queda en el resumen para decidir qué mejorar.
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            .github
+            package.json
+            package-lock.json
+      - name: Scorecard
+        id: scorecard
+        continue-on-error: true
+        uses: ossf/scorecard-action@v2.4.0
+        with:
+          results_file: scorecard.json
+          results_format: json
+          publish_results: false
+      - name: Resumen
+        if: always()
+        env:
+          SCORECARD: ${{ steps.scorecard.outcome }}
+        run: |
+          {
+            echo "## OpenSSF Scorecard: $SCORECARD"
+            python3 -c "
+          import json
+          d = json.load(open('scorecard.json'))
+          print('Nota global:', d.get('score'))
+          print()
+          print('| Comprobación | Nota | Motivo |')
+          print('|---|---|---|')
+          for c in sorted(d.get('checks', []), key=lambda c: c.get('score', -1)):
+              print('|', c['name'], '|', c.get('score'), '|', (c.get('reason') or '').replace('|', '/'), '|')
+          " 2>/dev/null || echo 'sin resultado'
+          } >> "$GITHUB_STEP_SUMMARY"
