@@ -209,7 +209,16 @@ jobs:
           node --check qa/production-script-failure-resilience.mjs
           node tests/test-production-fetch.mjs
 
+      # En pull_request estos contratos y release-readiness ya corren en content-index-check y en la puerta
+      # obligatoria (43 de los 44 min del job en la run 47514572956). Aquí solo en push/dispatch; en la PR
+      # queda lo que no corre en otro sitio. tests/test_postdeploy_sin_duplicados.py vigila que siga cubierto.
+      - name: Contracts not covered by the PR gate
+        run: |
+          python scripts/check-orphan-assets.py --exclude-campaign-assets
+          python scripts/check-responsive-images.py
+
       - name: Re-run global static contracts after main integration
+        if: github.event_name != 'pull_request'
         shell: bash
         run: |
           set -euo pipefail
@@ -220,7 +229,6 @@ jobs:
           python scripts/check-breadcrumb-parity.py
           python scripts/check-heading-structure.py
           python scripts/check-jsonld-absolute-urls.py
-          python scripts/check-responsive-images.py
           python scripts/check-social-cards.py --strict
           python scripts/check-local-assets.py
           python scripts/check-internal-graph.py
@@ -237,13 +245,13 @@ jobs:
           python scripts/check-interaction-a11y-contracts.py
           python scripts/check-public-document-form-contract.py
           python scripts/check-hrefs.py
-          python scripts/check-orphan-assets.py --exclude-campaign-assets
 
       - name: Generate consolidated static evidence
+        if: github.event_name != 'pull_request'
         run: python scripts/release-readiness.py --output artifacts/postdeploy/static-readiness.md
 
       - name: Upload static evidence
-        if: always()
+        if: always() && github.event_name != 'pull_request'
         uses: actions/upload-artifact@v7
         with:
           name: postdeploy-static-evidence
