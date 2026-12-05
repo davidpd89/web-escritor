@@ -42,7 +42,7 @@ jobs:
         with:
           node-version: '22'
       - name: Install CI dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
       - name: Cache Playwright browser
         id: playwright-cache
         uses: actions/cache@v6

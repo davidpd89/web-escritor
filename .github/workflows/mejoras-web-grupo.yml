@@ -79,7 +79,7 @@ jobs:
 
       - name: Install CI dependencies (Node)
         if: ${{ contains(inputs.tests, 'node:') }}
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Install Playwright Chromium (solo si hay tests de navegador)
         if: ${{ contains(inputs.tests, 'node:') }}

@@ -98,7 +98,7 @@ jobs:
       - uses: actions/setup-node@v7
         with: {node-version: '22'}
       - name: Install CI/QA dependencies (Node)
-        run: npm ci
+        run: npm ci --ignore-scripts
       - name: Check radar client civil date across timezone boundaries
         run: node tests/test-radar-dates.mjs
 
@@ -154,7 +154,7 @@ jobs:
       - uses: actions/setup-node@v7
         with: {node-version: '22'}
       - name: Install lockfile-pinned Lighthouse CI
-        run: npm ci
+        run: npm ci --ignore-scripts
       - name: Use lockfile-pinned Lighthouse CI
         run: echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
       - name: Collect Lighthouse reports
