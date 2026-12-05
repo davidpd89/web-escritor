@@ -1378,6 +1378,23 @@ def firma_validacion(exc):
     return f'validación: {getattr(exc, "regla", None) or "regla sin nombre"} · {getattr(exc, "libro", None) or "sin libro"}'
 
 
+# Fallos del propio código, no del entorno: OSError, timeouts y CalledProcessError (red, git, gh) siguen reintentándose.
+ERRORES_DE_CODIGO = (TypeError, AttributeError, NameError, LookupError, AssertionError, ImportError, SyntaxError,
+                     ZeroDivisionError, RecursionError)
+
+
+def firma_codigo(exc):
+    """`código: TypeError en scripts/x.py:123` — el marco más profundo del repositorio, estable entre reintentos."""
+    lugar = 'sin lugar'
+    for marco in traceback.extract_tb(exc.__traceback__):
+        ruta = Path(marco.filename).resolve()
+        try:
+            lugar = f'{ruta.relative_to(ROOT).as_posix()}:{marco.lineno}'
+        except ValueError:
+            continue
+    return f'código: {type(exc).__name__} en {lugar}'
+
+
 def main(publish):
     try:
         refresh(publish=publish)
@@ -1401,6 +1418,12 @@ def main(publish):
         raise
     except ReglaRota as exc:
         publisher.publication.anotar_fallo([exc.firma])
+        raise
+    except ERRORES_DE_CODIGO as exc:
+        # Un error de programación (TypeError, KeyError…) da lo mismo con el mismo código y el mismo punto de guardado:
+        # sin firma, la noche lo reintentaba a ciegas hasta MAX_FALLIDOS. Se firma por tipo y lugar, no por texto, y el
+        # job rojo queda para la autorreparación; un arreglo en main cambia la huella y vuelve a cargar.
+        publisher.publication.anotar_fallo([firma_codigo(exc)])
         raise
 
 

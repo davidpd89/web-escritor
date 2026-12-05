@@ -63,6 +63,29 @@ class FalloDeValidacionTest(unittest.TestCase):
         self.lanzar(OSError('red caída'))
         self.assertFalse(self.fallo.exists())
 
+    def test_un_error_de_codigo_deja_tipo_y_lugar(self):
+        """05/12: un TypeError del propio código se reintentaba a ciegas hasta MAX_FALLIDOS."""
+        def roto(**_):
+            return None + 1
+        with unittest.mock.patch.dict(os.environ, {'RUNNER_TEMP': self.tmp.name}),              unittest.mock.patch.object(refresh, 'refresh', side_effect=roto), self.assertRaises(TypeError):
+            refresh.main(True)
+        escrito = json.loads(self.fallo.read_text(encoding='utf-8'))
+        self.assertEqual(escrito['clase'], noche.DETERMINISTA)
+        self.assertRegex(escrito['firma'], r'^código: TypeError en tests/test_carga_fallo_validacion\.py:\d+$')
+
+    def test_la_firma_de_codigo_no_depende_del_texto(self):
+        def firma(texto):
+            try:
+                raise KeyError(texto)
+            except KeyError as exc:
+                return refresh.firma_codigo(exc)
+        self.assertEqual(firma('uno'), firma('otro'))
+
+    def test_los_fallos_del_entorno_no_cuentan_como_codigo(self):
+        import subprocess
+        for error in (OSError, TimeoutError, subprocess.CalledProcessError, ValueError):
+            self.assertFalse(issubclass(error, refresh.ERRORES_DE_CODIGO), error)
+
     def test_con_la_firma_la_noche_no_gasta_el_reintento(self):
         libro = noche.abrir(None, T0, 1, 1, 'sha', 'manual', 'C1')[2]
         entrada = libro['intentos'][-1]
