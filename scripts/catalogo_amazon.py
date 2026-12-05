@@ -173,7 +173,7 @@ def load_env():
     """Lee .env.local (este checkout o el principal) sin pisar lo que ya trae el entorno."""
     candidates = [ROOT / '.env.local']
     try:
-        common = subprocess.run(['git', 'rev-parse', '--git-common-dir'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()  # skipcq: BAN-B607 - git del PATH del runner, argumentos fijos
+        common = subprocess.run(['git', 'rev-parse', '--git-common-dir'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
         candidates.append((ROOT / common).resolve().parent / '.env.local')
     except (OSError, subprocess.CalledProcessError):
         pass
@@ -189,7 +189,7 @@ def load_env():
 # Un cliente por tag para toda la ejecución (caso 5 de la ronda 2 GPT, 25/11): cada fase creaba el suyo y el
 # cortacircuitos volvía a cero, así que con Creators caído cada fase repetía sus CORTE caídas con reintentos.
 # Compartirlo también reutiliza el token y el ritmo de 1,1 s entre peticiones.
-_CLIENTES: dict = {}
+_CLIENTES = {}
 
 
 def provider(tag):
@@ -305,7 +305,7 @@ def ttl_listing_url(category, mode, order, page):
     return f'{TTL_HOST}/categoria/{category}?{mode}=true&idiomas%5B%5D=spa&sort=publication-date+{order}&page={page}'
 
 
-def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1.0):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1.0):
     """Novedades y próximas apariciones en castellano de todostuslibros → cola de semillas con su `fecha`.
     Por rondas (la página 1 de cada listado antes que la 2 de ninguno): si el cupo se acaba, lo que queda sin
     leer es lo más lejano. Cada listado para al salir de [hoy−back, hoy+ahead], al vaciarse o al repetirse.
@@ -417,7 +417,7 @@ def lineas_jsonl(path):
     Se lee en binario y cada línea se decodifica dentro de su propio try (r22, 02/12): un corte a mitad de un
     carácter de varios bytes (la «ñ» son dos) dejaba UTF-8 truncado y `read_text` lanzaba antes de llegar al
     try por línea, tumbando la fase entera por una sola línea rota."""
-    with open(path, 'rb') as fh:  # skipcq: PTC-W6004 - ruta propia del almacén del catálogo, no entrada externa
+    with open(path, 'rb') as fh:
         for number, raw_line in enumerate(fh, 1):
             if not raw_line.strip():
                 continue
@@ -510,7 +510,7 @@ def author_seed_isbns(item, wanted):
     return {i for i in isbns if i.startswith(('97884', '97913'))}
 
 
-def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, days=60):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, days=60):
     """Libros en Amazon de los autores que ya tienen ficha → cola de semillas (`fuente: autor`). La ficha del autor
     no crea nada: lo que falte entra por el camino normal (cuarentena, contrato) como cualquier otra semilla.
     Por turnos: primero los nunca buscados, luego los buscados hace más de `days` días, del más antiguo al más
@@ -563,7 +563,7 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, 
     return {'peticiones': used, 'autores': done, 'pendientes': len(turn) - done, 'nuevas': added, 'descartados': foreign, 'errores': errors}
 
 
-def por_isbn(prov, tag, day, out, budget, only_dated=False):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+def por_isbn(prov, tag, day, out, budget, only_dated=False):
     """Semillas que tocan hoy, de 10 en 10 (getItems por ISBN-10 o búsqueda «isbn|isbn|…», ver `seed_batches`).
     Solo cuentan (y pasan al raw) los resultados cuyo ISBN se pidió: otra edición no da por encontrada la
     semilla. Las que Amazon aún no tiene vuelven con el calendario de reintentos; agotado, se descartan con su
@@ -742,7 +742,7 @@ def record_asins(record):
 NEAR_PER_OLD = 3  # en reintentar: por cada obra que más lleva esperando, tres de fecha cercana
 
 
-def retry_order(rows, day):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+def retry_order(rows, day):
     """Pendientes que tocan hoy, por obras (mismo `grupo`: sus ediciones van seguidas y vuelven juntas).
 
     El portal es de novedades: primero las obras que salen más cerca de hoy (hoy, mañana, ayer…, en la ventana de
@@ -820,7 +820,7 @@ def reintentar(prov, tag, day, out, budget):
     return used, len(due)
 
 
-def descargar(prov, tag, day, max_requests=1500, max_depth=3, pages=10, root_node=BOOKS_NODE, retry_budget=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+def descargar(prov, tag, day, max_requests=1500, max_depth=3, pages=10, root_node=BOOKS_NODE, retry_budget=None):
     """Recorre el árbol de Libros por NewestArrivals; un nodo que llena sus 10 páginas se parte en
     hijos. Todo lo leído va a raw/<día>.jsonl al momento: un corte no pierde nada y se reanuda."""
     raw = WORK / 'raw' / f'{day}.jsonl'
@@ -958,7 +958,7 @@ def split_children(prov, tag, state, node):
     return cache[node]
 
 
-def por_sellos(prov, tag, day, max_requests=1500, pages=10, horizon_days=60, names=None, retry_budget=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+def por_sellos(prov, tag, day, max_requests=1500, pages=10, horizon_days=60, names=None, retry_budget=None):
     """Novedades por sello (brand + NewestArrivals): casi todo sale en español, al revés que por categorías,
     donde ~3 de cada 4 novedades son importaciones en inglés (medido el 2026-11-06). Un sello se deja de paginar
     al llegar a libros de hace más de `horizon_days`. Los sellos nuevos que aparecen en libros en español se
@@ -1307,7 +1307,7 @@ class Rejected(Exception):
     pass
 
 
-def to_record(entry, day, proper=None):  # skipcq: PY-R1000, PYL-W0613 - heredada (P2-1); day forma parte de la firma común de los conversores
+def to_record(entry, day, proper=None):
     """Un resultado de Amazon → registro con la forma que espera make_book. Lanza Rejected(motivo)."""
     item = amazon_dict(entry.get('item'))
     info = amazon_dict(item.get('itemInfo'))
