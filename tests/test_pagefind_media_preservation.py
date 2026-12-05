@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import re
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
@@ -35,17 +36,36 @@ def media(text):
 class PagefindMediaPreservation(unittest.TestCase):
     def test_registry_title_injection_preserves_media(self):
         registry = json.loads((ROOT / 'data/content-registry.json').read_text(encoding='utf-8'))
-        checked = 0
+        # Primera entrada con etiqueta por página, indexada una vez: buscarla en la lista por cada página era
+        # cuadrático (18.700 x 18.700) y se llevaba ~7 min de la puerta (05/12).
+        first = {}
+        for entry in registry['entries']:
+            if entry.get('label'):
+                first.setdefault(entry.get('sourceFile'), entry)
+        checked = parsed = 0
         for rel in BUILDER.eligible_pages(ROOT):
-            original = (ROOT / rel).read_text(encoding='utf-8')
-            entries = [entry for entry in registry['entries'] if entry.get('sourceFile') == rel and entry.get('label')]
-            if not entries:
+            entry = first.get(rel)
+            if entry is None:
                 continue
-            transformed = BUILDER.inject_registry_search_title(original, entries[0])
-            before = media(original)
-            after = media(transformed)
-            self.assertEqual(before, after, f'{rel}: Pagefind altera elementos o atributos multimedia')
+            original = (ROOT / rel).read_text(encoding='utf-8')
+            transformed = BUILDER.inject_registry_search_title(original, entry)
+            # Toda página: lo único que cambia es un trozo insertado en el primer </head>, y ese trozo es una sola
+            # etiqueta sin multimedia. Parsear las 18.700 páginas enteras dos veces se llevaba ~6 min (05/12).
+            head = re.search(r'</head\s*>', original, re.I)
+            if head is None:
+                self.assertEqual(transformed, original, rel)
+                continue
+            i, delta = head.start(), len(transformed) - len(original)
+            inserted = transformed[i:i + delta]
+            self.assertEqual(transformed[:i] + transformed[i + delta:], original, f'{rel}: cambia algo más que la inserción')
+            self.assertEqual(inserted.count('<'), 1, f'{rel}: la inserción abre más de una etiqueta: {inserted!r}')
+            self.assertEqual(media(inserted), [], f'{rel}: la inserción añade multimedia')
+            # Comparación completa con el parser en una muestra fija y en las etiquetas con caracteres especiales.
+            if checked % 50 == 0 or set(entry['label']) & set('<>&"\''):
+                self.assertEqual(media(original), media(transformed), f'{rel}: Pagefind altera elementos o atributos multimedia')
+                parsed += 1
             checked += 1
+        self.assertGreater(parsed, 0, 'No se comparó ninguna página con el parser')
         self.assertGreater(checked, 0, 'No se verificaron páginas indexables con etiqueta editorial')
 
 if __name__ == '__main__':
