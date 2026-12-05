@@ -27,7 +27,6 @@ import shutil
 import subprocess
 import sys
 import tempfile
-import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -466,7 +465,7 @@ def humo(resumen, abrir=urllib.request.urlopen):
             with abrir(urllib.request.Request(url, headers={'User-Agent': 'reparto-workers-humo'}), timeout=30) as r:
                 if r.status != 200:
                     fallos.append(f'{w}: {url} -> {r.status}')
-        except (urllib.error.URLError, OSError) as e:
+        except OSError as e:  # URLError hereda de OSError
             fallos.append(f'{w}: {url} -> {e}')
     return fallos
 
@@ -494,7 +493,7 @@ def ruta_cli(raw):
     raise SystemExit(f'Ruta fuera del repo y del temporal: {real}')
 
 
-def main(argv=None):
+def main(argv=None):  # skipcq: PY-R1000 - despacho plano de subórdenes, heredado; refactor en la orden P2-1
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     sub = ap.add_subparsers(dest='orden', required=True)
     p = sub.add_parser('planificar'); p.add_argument('--dist', required=True); p.add_argument('--escribir', action='store_true')
@@ -547,7 +546,7 @@ def main(argv=None):
     try:
         resumen = desplegar(a.repartido, token)
         fallos = humo(resumen)
-    except (subprocess.CalledProcessError, urllib.error.URLError, OSError, KeyError, IndexError, ValueError) as e:
+    except (subprocess.CalledProcessError, OSError, KeyError, IndexError, ValueError) as e:
         fallos = [f'despliegue a Workers: {e}']
     for x in fallos:
         print(f'::error::{x}')

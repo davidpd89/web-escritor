@@ -122,9 +122,8 @@ class MedidaYRegistro(unittest.TestCase):
     def test_anotar_never_leaves_a_half_written_ledger(self):
         with tempfile.TemporaryDirectory() as tmp:
             ps.anotar(tmp, '2026-11-01', 3)
-            with patch.object(ps.os, 'replace', side_effect=OSError('corte')):
-                with self.assertRaises(OSError):
-                    ps.anotar(tmp, '2026-11-01', 2)
+            with patch.object(ps.os, 'replace', side_effect=OSError('corte')), self.assertRaises(OSError):
+                ps.anotar(tmp, '2026-11-01', 2)
             self.assertEqual(ps._ledger(tmp), {'2026-11-01': 3})
 
     def test_malformed_ledger_counts_as_empty(self):
@@ -150,7 +149,8 @@ class MedidaYRegistro(unittest.TestCase):
 
 
 class CargaSinPresupuesto(unittest.TestCase):
-    def run_intake(self, cupo, nuevos=()):
+    @staticmethod
+    def run_intake(cupo, nuevos=()):
         config = {'amazon_catalogo': {'enabled': True, 'altas': 1000, 'peticiones': 600}}
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -205,7 +205,8 @@ class CargaSinPresupuesto(unittest.TestCase):
 class WorkersPrimario(unittest.TestCase):
     """Tras el corte del apex los Workers sirven el dominio: el 1 GB de Pages ya no frena ni la carga ni el despliegue."""
 
-    def _plan(self, tmp, **campos):
+    @staticmethod
+    def _plan(tmp, **campos):
         plan = {'host': 'piloto.davidportodiaz.com', 'zona': 'davidportodiaz.com', 'bloqueante': False}
         plan.update(campos)
         path = Path(tmp) / 'plan.json'
@@ -283,7 +284,8 @@ class _Resp:
 class PrimarioEfectivo(unittest.TestCase):
     """Un corte fallido repone el DNS a Pages pero deja el plan en «primario»: la carga tiene que seguir frenando."""
 
-    def _plan(self, tmp):
+    @staticmethod
+    def _plan(tmp):
         path = Path(tmp) / 'plan.json'
         path.write_text(json.dumps({'host': 'davidportodiaz.com', 'zona': 'davidportodiaz.com', 'bloqueante': True}),
                         encoding='utf-8')
