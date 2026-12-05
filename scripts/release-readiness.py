@@ -148,10 +148,18 @@ def route_in_sitemap(route: str, sitemap_urls: set[str]) -> bool:
 CONTENT_INDEX_WORKFLOW = ROOT / ".github/workflows/content-index-check.yml"
 
 
-def workflow_commands(path: Path) -> set[str]:
-    """Comandos `run:` del workflow, uno por línea (`|`) o plegados (`>`), con los espacios normalizados."""
+# La puerta materializa los generados antes de release-readiness: solo cuenta como cubierto lo que
+# content-index-check ejecuta después de su propio paso de materializar (mismo árbol cuando salgan de git).
+MATERIALIZE_STEP = "Materializar generados"
+
+
+def workflow_commands(path: Path, after_step: str | None = None) -> set[str]:
+    """Comandos `run:` del workflow, uno por línea (`|`) o plegados (`>`), con los espacios normalizados.
+
+    Con `after_step`, solo los de los pasos posteriores al paso con ese nombre."""
     commands: set[str] = set()
     lines = path.read_text(encoding="utf-8").splitlines()
+    collecting = after_step is None
     i = 0
     while i < len(lines):
         line = lines[i]
@@ -159,6 +167,9 @@ def workflow_commands(path: Path) -> set[str]:
         i += 1
         if stripped.startswith("- "):
             stripped = stripped[2:].lstrip()
+        if not collecting:
+            collecting = stripped == f"name: {after_step}"
+            continue
         if not stripped.startswith("run:"):
             continue
         value = stripped[4:].strip()
@@ -182,7 +193,7 @@ def checks_to_run(skip_covered: bool) -> tuple[list[tuple[str, str]], list[tuple
     la puerta los repetía (~13 min de «release evidence» en la run 47430813429)."""
     if not skip_covered:
         return list(CHECKS), []
-    covered = workflow_commands(CONTENT_INDEX_WORKFLOW)
+    covered = workflow_commands(CONTENT_INDEX_WORKFLOW, after_step=MATERIALIZE_STEP)
     run_list = [c for c in CHECKS if " ".join(c[1].split()) not in covered]
     skipped = [c for c in CHECKS if " ".join(c[1].split()) in covered]
     return run_list, skipped

@@ -59,9 +59,6 @@ jobs:
       - name: Check the prev/next page order is up to date
         if: matrix.grupo == 'general'
         run: python scripts/build-page-order.py --check
-      - name: Check canonical navigation coverage
-        if: matrix.grupo == 'general'
-        run: python scripts/check-navigation-coverage.py
       - name: Check visible and structured breadcrumb parity
         if: matrix.grupo == 'general'
         run: python scripts/check-breadcrumb-parity.py
@@ -71,18 +68,9 @@ jobs:
       - name: Check site shell is generated from navigation contract
         if: matrix.grupo == 'general'
         run: python scripts/build-site-shell.py --check
-      - name: Check indexable pages are not orphaned
-        if: matrix.grupo == 'paginas'
-        run: python scripts/check-internal-graph.py
-      - name: Check local asset references resolve to real files
-        if: matrix.grupo == 'paginas'
-        run: python scripts/check-local-assets.py
       - name: Check public HTML safety invariants
         if: matrix.grupo == 'paginas'
         run: python scripts/check-public-html-safety.py
-      - name: Check heading outline, skip-link focus and accessible names
-        if: matrix.grupo == 'paginas'
-        run: python scripts/check-heading-structure.py
       - name: Check .assetsignore still matches the public-dist exclude list
         if: matrix.grupo == 'general'
         run: python scripts/build-public-dist.py --check-assetsignore
@@ -92,6 +80,20 @@ jobs:
           # --check-contents exige pagefind-ui.js y el --check del índice compara pagefind/ (ya no versionado).
           pagefind: ${{ matrix.grupo == 'general' }}
 
+      # Los checks que release-readiness de la puerta omite (--omitir-cubiertos) van después de materializar: así
+      # ven el mismo árbol que la puerta cuando los generados salgan de git (tests/test_release_readiness_cubiertos.py).
+      - name: Check canonical navigation coverage
+        if: matrix.grupo == 'general'
+        run: python scripts/check-navigation-coverage.py
+      - name: Check indexable pages are not orphaned
+        if: matrix.grupo == 'paginas'
+        run: python scripts/check-internal-graph.py
+      - name: Check local asset references resolve to real files
+        if: matrix.grupo == 'paginas'
+        run: python scripts/check-local-assets.py
+      - name: Check heading outline, skip-link focus and accessible names
+        if: matrix.grupo == 'paginas'
+        run: python scripts/check-heading-structure.py
       - name: Check public dist excludes internal-only content
         if: matrix.grupo == 'general'
         run: |

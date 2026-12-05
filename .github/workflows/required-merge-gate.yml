@@ -278,9 +278,11 @@ jobs:
         run: python tests/test-release-identity.py
 
       - name: Generate consolidated static release evidence
-        # Sin los checks que content-index-check (obligatorio, todas las PR) ya ejecuta igual; postdeploy-deep-audit
-        # sigue corriendo la lista completa sobre main.
-        run: python scripts/release-readiness.py --output .ci/release-readiness.md --omitir-cubiertos
+        # En pull_request, sin los checks que content-index-check (obligatorio, todas las PR) ya ejecuta igual. Un
+        # lanzamiento manual no dispara content-index-check: ahí corre la lista completa, como postdeploy-deep-audit.
+        env:
+          OMITIR: ${{ github.event_name == 'pull_request' && '--omitir-cubiertos' || '' }}
+        run: python scripts/release-readiness.py --output .ci/release-readiness.md $OMITIR
 
       - name: Verify generated site shell is current
         run: python scripts/build-site-shell.py --check

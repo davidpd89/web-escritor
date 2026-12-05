@@ -53,9 +53,25 @@ class Cubiertos(unittest.TestCase):
                 {"python a.py --x", "python b.py --y", "python c.py", "python d.py --z"},
             )
 
-    def test_la_puerta_usa_la_bandera_y_postdeploy_no(self):
+    def test_solo_cuenta_lo_posterior_a_materializar(self):
+        text = (
+            "steps:\n"
+            "  - run: python antes.py\n"
+            "  - name: Materializar generados\n"
+            "    uses: ./.github/actions/materializar\n"
+            "  - run: python despues.py\n"
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "w.yml"
+            path.write_text(text, encoding="utf-8")
+            self.assertEqual(rr.workflow_commands(path, after_step=rr.MATERIALIZE_STEP), {"python despues.py"})
+        self.assertIn(f"- name: {rr.MATERIALIZE_STEP}\n", WORKFLOW)
+
+    def test_la_puerta_usa_la_bandera_solo_en_pull_request_y_postdeploy_no(self):
+        # Un workflow_dispatch de la puerta no dispara content-index-check: ahí no se puede omitir nada.
         gate = (ROOT / ".github/workflows/required-merge-gate.yml").read_text(encoding="utf-8")
-        self.assertRegex(gate, r"release-readiness\.py[^\n]*--omitir-cubiertos")
+        self.assertIn("github.event_name == 'pull_request' && '--omitir-cubiertos' || ''", gate)
+        self.assertRegex(gate, r"release-readiness\.py[^\n]*\$OMITIR")
         post = (ROOT / ".github/workflows/postdeploy-deep-audit.yml").read_text(encoding="utf-8")
         self.assertNotIn("--omitir-cubiertos", post)
         self.assertTrue(re.search(r"release-readiness\.py", post))
