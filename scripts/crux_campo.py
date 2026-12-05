@@ -35,7 +35,7 @@ def consultar(clave, cuerpo):
     req = Request(API + clave, data=json.dumps(cuerpo).encode('utf-8'), method='POST',
                   headers={'Content-Type': 'application/json'})
     with urlopen(req, timeout=60) as resp:  # noqa: S310  # skipcq: BAN-B310 - URL fija https de googleapis
-        return json.loads(resp.read())
+        return json.load(resp)
 
 
 def categoria(nombre, valor):

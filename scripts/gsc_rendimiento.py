@@ -19,7 +19,7 @@ import json
 import os
 import random
 import sys
-import xml.etree.ElementTree as ET
+import xml.etree.ElementTree as ET  # skipcq: BAN-B405 - solo lee sitemap-*.xml generados por el propio repo
 from collections import Counter
 from pathlib import Path
 from urllib.error import HTTPError
