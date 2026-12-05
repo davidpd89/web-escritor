@@ -19,7 +19,7 @@ import unicodedata
 import sys
 from datetime import date, timedelta
 from pathlib import Path
-from urllib.parse import parse_qs, quote, urlencode, urlparse
+from urllib.parse import parse_qs, quote, quote_plus, urlparse
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -1068,12 +1068,29 @@ def author_url(a):
     return '/recomendaciones/autores/' + a['slug'] + '/'
 
 
-def author_links(b, authors=None, compact=False):
+AUTHOR_BY_NAME: dict[int, tuple[list, int, dict]] = {}
+
+
+def author_index(authors):
+    """Nombre → primera ficha con ese nombre (lo mismo que buscar en la lista), una vez por lista y no por libro:
+    el recorrido lineal por cada autor de cada tarjeta costaba ~3 s por render del catálogo."""
+    hit = AUTHOR_BY_NAME.get(id(authors))
+    if hit is None or hit[0] is not authors or hit[1] != len(authors):
+        index = {}
+        for a in authors:
+            index.setdefault(a['nombre'], a)
+        AUTHOR_BY_NAME.clear()
+        AUTHOR_BY_NAME[id(authors)] = hit = (authors, len(authors), index)
+    return hit[2]
+
+
+def author_links(b, authors=None):
     authors = author_records() if authors is None else authors
+    by_name = author_index(authors)
     links = []
     # Enlace interno: misma pestaña (03/12). En otra pestaña el lector perdía la ficha y el móvil acumulaba pestañas.
     for name in b['autores']:
-        a = next((a for a in authors if a['nombre'] == name), None)
+        a = by_name.get(name)
         links.append(f'<a href="{author_url(a)}">{esc(name)}</a>' if a else esc(name))
     return ', '.join(links)
 
@@ -1232,14 +1249,20 @@ def amazon_es(link):
 SEARCH_INDEX = {'ebook': 'digital-text', 'audiolibro': 'audible', 'tapa-dura': 'stripbooks', 'tapa-blanda': 'stripbooks'}
 
 
+@functools.lru_cache(maxsize=None)
+def _search_query(raw, words):
+    """(k, tag) ya codificados como los deja urlencode; None sin etiqueta. Se calcula una vez por libro, no por formato."""
+    tag = (parse_qs(urlparse(raw).query).get('tag') or [''])[0]
+    return (quote_plus(words), quote_plus(tag)) if tag else None
+
+
 def amazon_format_search(b, f):
     """Búsqueda etiquetada por título y autor en la sección del formato: no se afirma que exista ni que falte."""
-    raw = b.get('amazon_busqueda_isbn') or ''
-    tag = (parse_qs(urlparse(raw).query).get('tag') or [''])[0]
-    if not tag:
-        return None
     words = ' '.join([b.get('titulo', '')] + list(b.get('autores', [])[:1])).strip()
-    return 'https://www.amazon.es/s?' + urlencode({'k': words, 'i': SEARCH_INDEX[f], 'tag': tag})
+    parts = _search_query(b.get('amazon_busqueda_isbn') or '', words)
+    if not parts:
+        return None
+    return f'https://www.amazon.es/s?k={parts[0]}&i={quote_plus(SEARCH_INDEX[f])}&tag={parts[1]}'
 
 
 def format_box(b, compact=False, anchor=None):
@@ -1648,7 +1671,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         else:
             cover_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (otra pestaña)"'
             title_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ficha de {esc(b["titulo"])} en otra pestaña"'
-        cards.append(f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {cover_link}>{image(b,i>1)}</a><div><p class="eyebrow catalogue-when">{release_line(b)}</p>{tags(cats, compact=True)}<h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b, compact=True)}</p>{byline(b)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<a class="text-action catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + '</div></li>')
+        cards.append(f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {cover_link}>{image(b,i>1)}</a><div><p class="eyebrow catalogue-when">{release_line(b)}</p>{tags(cats, compact=True)}<h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<a class="text-action catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + '</div></li>')
     sort = '<label>Ordenar por<select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Publicación · más reciente primero</option><option value="fecha_asc">Publicación · más antigua primero</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
     show = '<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos">Todos</option></select></label>'

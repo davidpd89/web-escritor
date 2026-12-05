@@ -174,13 +174,23 @@ def _is_shout(word: str) -> bool:
     return all(ch.isupper() for ch in letters)
 
 
+def _sin_gritos(text: str) -> bool:
+    """Atajo: sin cita inicial y con menos de 3 palabras en mayúsculas no hay nada que quitar ni bajar (la mayoría
+    de sinopsis). `isupper` es condición necesaria de `_is_shout` con letras, así que la salida es la misma; el
+    recorrido palabra a palabra costaba ~12 s por render del catálogo."""
+    return not _QUOTE.match(text) and sum(w.isupper() for w in text.split(" ")) < 3
+
+
 def strip_shouting(text: str) -> str:
     """Quita el marketing editorial pegado al inicio de un párrafo —titulares en mayúsculas
     de 3+ palabras y citas de prensa con su atribución— y pasa a minúscula los titulares que
     quedan dentro del texto («criar en EQUIPO DE VERDAD» → «criar en equipo de verdad»).
     Si quitar el titular dejara menos de 10 palabras, conserva el texto entero pero con esos tramos
     en minúscula: ninguna salida empieza gritando, sea cual sea la entrada."""
-    words = clean_title(text).split(" ")
+    cleaned = clean_title(text)
+    if _sin_gritos(cleaned):
+        return cleaned
+    words = cleaned.split(" ")
 
     def run_end(i):
         j = i
