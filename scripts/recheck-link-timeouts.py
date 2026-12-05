@@ -91,7 +91,7 @@ def timeout_urls(report: str, preexisting=lambda url: False) -> list[str]:  # sk
 def check_url(url: str) -> dict:
     # A second network stack and IPv4 route, not another scan of 1,495 URLs.
     # Keep HTTP failures/redirect loops fatal; no accepted status expansion.
-    result = subprocess.run([
+    result = subprocess.run([  # skipcq: BAN-B607 - curl del runner, URL como argumento
         'curl', '--ipv4', '--location', '--max-redirs', '10', '--fail',
         '--silent', '--show-error', '--connect-timeout', '10', '--max-time', '45',
         '--retry', '1', '--retry-delay', '2', '--user-agent', UA,
@@ -153,8 +153,8 @@ def quarantined(result: dict, active: dict[str, dict]) -> dict | None:
 # weekly schedule (no base ref) keeps failing, so a host that stays down is caught.
 def in_base(url: str, base: str) -> bool:
     for needle in dict.fromkeys((url, escape(url, quote=False))):
-        found = subprocess.run(['git', 'grep', '-q', '-F', '-e', needle, base, '--'],
-                               capture_output=True)
+        found = subprocess.run(['git', 'grep', '-q', '-F', '-e', needle, base, '--'],  # skipcq: BAN-B607 - git del runner
+                               capture_output=True, check=False)
         if found.returncode == 0:
             return True
     return False

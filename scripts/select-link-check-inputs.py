@@ -23,7 +23,7 @@ NOT_LINKED = ('scripts/', 'tests/', '.github/', '.ci/', 'docs/', 'data/', 'pagef
 
 
 def git(root, *args):
-    return subprocess.check_output(['git', *args], cwd=root).decode('utf-8')
+    return subprocess.check_output(['git', *args], cwd=root).decode('utf-8')  # skipcq: BAN-B607 - git del runner, argumentos fijos
 
 
 def public_html(paths):
@@ -38,7 +38,7 @@ def public_html(paths):
     return sorted(set(result))
 
 
-def select(root, event_name, event, ref, full_scan=False):
+def select(root, event_name, event, ref, full_scan=False):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     all_files=public_html(arbol_publicado.listar(root, '*.html'))
     if not all_files:
         raise ValueError('No HTML inputs; refusing an empty link check')  # el sitio sin páginas sí es un fallo
@@ -281,7 +281,7 @@ def synthetic_page(targets):
             '<body><ul>\n'+rows+'</ul></body></html>\n')
 
 
-if __name__=='__main__':
+def main():
     event=json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text(encoding='utf-8'))
     full=event.get('inputs',{}).get('full_scan',False)
     result=select(Path.cwd(),os.environ.get('GITHUB_EVENT_NAME',''),event,
@@ -311,3 +311,7 @@ if __name__=='__main__':
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as summary:
             summary.write(message+'\nFull-site audits run on schedule, on manual main dispatch, or with full_scan=true.\n')
+
+
+if __name__=='__main__':
+    main()
