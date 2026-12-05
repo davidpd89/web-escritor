@@ -721,6 +721,18 @@ class CodigoNuevoEnMainSinTope(unittest.TestCase):
             self.assertIsNone(na.codigo_nuevo_en_main('0' * 40, base='main', repo=tmp))
 
 
+class ComparacionConMainRemoto(unittest.TestCase):
+    def test_la_base_por_defecto_hace_fetch_de_main_y_del_sha(self):
+        """05/12: al pasar a la referencia completa dejó de cumplirse startswith('origin/') y no se hacía fetch."""
+        llamadas = []
+        guardar = na.sh
+        self.addCleanup(lambda: setattr(na, 'sh', guardar))
+        na.sh = lambda args, **kw: llamadas.append(args) or type('R', (), {'stdout': '', 'returncode': 0})()
+        na.codigo_nuevo_en_main('a' * 40)
+        self.assertEqual(llamadas[:2], [['git', 'fetch', '-q', 'origin', 'main'],
+                                        ['git', 'fetch', '-q', 'origin', 'a' * 40]])
+
+
 class GhApiSinRepo(unittest.TestCase):
     def test_gh_api_no_lleva_repo_y_el_resto_si(self):
         """Codex en #1339: `gh api … --repo` → «unknown flag: --repo» en cada pasada."""
