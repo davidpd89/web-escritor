@@ -8,7 +8,8 @@ no el código de salida:
 - `tarea`: tarea programada de Windows con último resultado distinto de 0, o sin correr en `max_horas`.
 - `log`: el número de líneas de progreso (`patron`) no crece en `max_horas`, o el registro no se escribe.
 - `local`: JSON de `estado_local` (publicaciones locales) en marcha demasiado tiempo, fallido o viejo.
-- `workflow`: workflow de Actions sin un run con éxito en `max_horas`.
+- `workflow`: workflow de Actions sin un run con éxito en `max_horas` (o, con `desde_hora`, sin éxito hoy en Madrid
+  pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
 
 Avisa por ntfy solo al cambiar de estado (bien → mal, mal → bien) y repite cada `RECORDATORIO_H` mientras siga mal,
 para no acostumbrar a ignorarlo. Si existe `HEALTHCHECKS_PULSO_URL` hace ping al acabar: es el aviso externo de que el
@@ -21,6 +22,7 @@ from __future__ import annotations
 
 import argparse, datetime as dt, json, os, re, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gh_listas  # noqa: E402
@@ -161,6 +163,11 @@ def chequear_workflow(c, t, exito=ultimo_exito):
         return False, 'ningún run con éxito'
     if horas(f, t) > c.get('max_horas', 30):
         return False, f'último éxito hace {horas(f, t):.0f} h'
+    if 'desde_hora' in c:
+        madrid = ZoneInfo('Europe/Madrid')
+        ahora = t.astimezone(madrid)
+        if ahora.hour >= c['desde_hora'] and f.astimezone(madrid).date() < ahora.date():
+            return False, f'sin éxito hoy a las {ahora:%H:%M}; último hace {horas(f, t):.0f} h'
     return True, f'éxito hace {horas(f, t):.0f} h'
 
 

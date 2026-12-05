@@ -375,7 +375,7 @@ def main_cambio_codigo(sha) -> list[str] | None:
     return codigo_nuevo_en_main(sha)
 
 
-def codigo_nuevo_en_main(sha, base='origin/main', repo=None) -> list[str] | None:
+def codigo_nuevo_en_main(sha, base='refs/remotes/origin/main', repo=None) -> list[str] | None:
     """`git diff --name-only sha...base` en local, filtrado a CODIGO_CI.
 
     No la API de compare: devuelve como mucho 300 ficheros de toda la comparación y, tras una fusión de datos con
@@ -449,7 +449,7 @@ def preparar_worktree(flujo, run_id):
     if wt.exists():   # algo la sigue teniendo abierta: otra ruta antes que perder la reparación
         wt = wt.with_name(f'{wt.name}-{int(time.time())}')
     sh(['git', 'branch', '-D', rama])
-    sh(['git', 'worktree', 'add', '-q', '-b', rama, str(wt), 'origin/main'], check=True, timeout=600)
+    sh(['git', 'worktree', 'add', '-q', '-b', rama, str(wt), 'refs/remotes/origin/main'], check=True, timeout=600)
     nm = REPO / 'node_modules'
     if nm.is_dir() and not (wt / 'node_modules').exists():
         sh(['cmd', '/c', 'mklink', '/J', str(wt / 'node_modules'), str(nm)] if os.name == 'nt' else ['ln', '-s', str(nm), str(wt / 'node_modules')])
@@ -774,7 +774,7 @@ def instantanea(flujo) -> str:
         except Exception as exc:
             partes.append(f'Ejecuciones: no disponibles ({exc})')
     try:
-        commits = sh(['git', 'log', '--format=%h %ad %s', '--date=format:%m-%d %H:%M', '-15', 'origin/main']).stdout.strip()
+        commits = sh(['git', 'log', '--format=%h %ad %s', '--date=format:%m-%d %H:%M', '-15', 'refs/remotes/origin/main']).stdout.strip()
     except Exception:
         commits = ''
     partes.append('Últimos commits de main:\n' + (commits or '(no disponibles)'))
@@ -1035,7 +1035,7 @@ def relanzar(flujo, run):
         return
     cwd = Path(run['cwd'])
     sh(['git', 'fetch', '-q', 'origin', 'main'], cwd=cwd, timeout=300)
-    sh(['git', 'checkout', '-q', '--detach', 'origin/main'], cwd=cwd)
+    sh(['git', 'checkout', '-q', '--detach', 'refs/remotes/origin/main'], cwd=cwd)
     with open(run['registro_ruta'], 'a', encoding='utf-8') as salida:
         salida.write(f"--- {dt.datetime.now():%Y-%m-%d %H:%M} relanzada por la autorreparación\n")
         salida.flush()
