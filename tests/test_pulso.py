@@ -136,8 +136,13 @@ class Workflows(unittest.TestCase):
         c = {'workflow': 'tg.yml', 'max_horas': 30, 'desde_hora': 13}
         tarde = dt.datetime(2026, 12, 5, 13, 30, tzinfo=dt.timezone.utc)   # 14:30 Madrid
         pronto = dt.datetime(2026, 12, 5, 9, 0, tzinfo=dt.timezone.utc)    # 10:00 Madrid
-        ayer = lambda *_: dt.datetime(2026, 12, 4, 20, tzinfo=dt.timezone.utc)
-        hoy = lambda *_: dt.datetime(2026, 12, 5, 10, 40, tzinfo=dt.timezone.utc)
+
+        def ayer(*_):
+            return dt.datetime(2026, 12, 4, 20, tzinfo=dt.timezone.utc)
+
+        def hoy(*_):
+            return dt.datetime(2026, 12, 5, 10, 40, tzinfo=dt.timezone.utc)
+
         self.assertFalse(pulso.chequear_workflow(c, tarde, ayer)[0])
         self.assertTrue(pulso.chequear_workflow(c, tarde, hoy)[0])
         self.assertTrue(pulso.chequear_workflow(c, pronto, ayer)[0])
