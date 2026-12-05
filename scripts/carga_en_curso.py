@@ -22,7 +22,7 @@ WORKFLOW = 'reading-catalogue-sync.yml'
 # escriben en main salen de un único sitio, el mismo que usa el check «Espera a la carga».
 FLUJOS = congelar_main.FLUJOS
 PREFIJO = 'automation/reading-catalogue-'
-ENSAYO = 'Ensayo sin publicar'  # run-name de un dry_run: no escribe en main, no hay que esperarlo
+ENSAYO = 'Ensayo sin publicar'  # run-name de un dry_run: no escribe en main, no hay que esperarlo (prefijo: también el canario)
 TEXTOS = 'automation/reading-catalogue-textos-'  # la PR de textos propios es de otro flujo, no es una carga
 
 
@@ -34,7 +34,7 @@ def motivos(ejecuciones, prs):
     """Por qué hay carga: ejecuciones sin terminar del workflow y PR de datos abiertas del bot."""
     razones = [f"{e.get('flujo', WORKFLOW)} {e['databaseId']} {e['status']} (desde {e['createdAt']})"
                for e in ejecuciones if e.get('status') != 'completed'
-               and not (e.get('flujo', WORKFLOW) == WORKFLOW and e.get('displayTitle') == ENSAYO)]
+               and not (e.get('flujo', WORKFLOW) == WORKFLOW and (e.get('displayTitle') or '').startswith(ENSAYO))]
     razones += [f"PR #{p['number']} de datos abierta ({p['headRefName']})" for p in prs
                 if p['headRefName'].startswith(PREFIJO) and not p['headRefName'].startswith(TEXTOS)]
     return razones

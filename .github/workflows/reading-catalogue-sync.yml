@@ -1,6 +1,6 @@
 name: Reading catalogue intake
 # Los ensayos llevan su propio nombre y no se anotan en el libro de la noche (scripts/noche.py).
-run-name: ${{ inputs.dry_run && 'Ensayo sin publicar' || 'Reading catalogue intake' }}
+run-name: ${{ inputs.dry_run && (inputs.canario && 'Ensayo sin publicar (canario)' || 'Ensayo sin publicar') || 'Reading catalogue intake' }}
 
 on:
   schedule:
@@ -34,6 +34,10 @@ on:
         default: manual
       almacen_portadas:
         description: 'Solo con dry_run: ensaya el almacén externo de portadas sin activar READING_COVERS_STORE (un ensayo no sube nada)'
+        type: boolean
+        default: false
+      canario:
+        description: 'Solo con dry_run: canario diurno (altas reales de una muestra, páginas y contratos; abre issue fallo si cae)'
         type: boolean
         default: false
 
@@ -235,6 +239,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
+          CANARIO: ${{ inputs.dry_run && inputs.canario }}
           GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
           HARDCOVER_API_KEY: ${{ secrets.HARDCOVER_API_KEY }}
           AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
@@ -246,7 +251,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [ "$DRY_RUN" = 'true' ]; then
+          if [ "$CANARIO" = 'true' ]; then
+            # Canario diurno (carga-canario.yml): mismo código que la noche con una muestra real; nunca publica.
+            python scripts/refresh-reading-catalogue.py --canario
+          elif [ "$DRY_RUN" = 'true' ]; then
             python scripts/refresh-reading-catalogue.py
             # El ensayo no abre PR: comprueba aparte que la App da token (R4-9), sin mostrarlo.
             if [ -n "${REPARADOR_APP_ID:-}" ]; then
