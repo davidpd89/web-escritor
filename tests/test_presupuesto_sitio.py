@@ -98,15 +98,17 @@ class MedidaYRegistro(unittest.TestCase):
             destino.write_text('{roto' if cmd[3] == '11' else '{"bytes": 5, "libros": 1, "coste_por_libro": 5}',
                                encoding='utf-8')
             return type('R', (), {'stdout': '', 'returncode': 0})()
-        with patch.object(ps.subprocess, 'run', fake):
+        with patch.object(ps.subprocess, 'run', fake), patch.object(ps.shutil, 'which', return_value='gh'):
             self.assertEqual(ps.ultima_medida()['bytes'], 5)
         self.assertIn('completed', llamadas[0], 'un despliegue fallido por tamaño también trae medida')
 
     def test_ultima_medida_without_gh_or_any_download_is_no_measurement(self):
         def sin_gh(cmd, **kw):
             raise FileNotFoundError('gh')
-        with patch.object(ps.subprocess, 'run', sin_gh):
+        with patch.object(ps.subprocess, 'run', sin_gh), patch.object(ps.shutil, 'which', return_value='gh'):
             self.assertIsNone(ps.ultima_medida())
+        with patch.object(ps.shutil, 'which', return_value=None):
+            self.assertIsNone(ps.ultima_medida(), 'sin gh en PATH no hay medida')
 
         def descarga_falla(cmd, **kw):
             if cmd[:3] == ['gh', 'run', 'list']:
@@ -114,7 +116,7 @@ class MedidaYRegistro(unittest.TestCase):
             if cmd[3] == '11':
                 raise ps.subprocess.TimeoutExpired(cmd, 120)
             return type('R', (), {'stdout': '', 'returncode': 1})()
-        with patch.object(ps.subprocess, 'run', descarga_falla):
+        with patch.object(ps.subprocess, 'run', descarga_falla), patch.object(ps.shutil, 'which', return_value='gh'):
             self.assertIsNone(ps.ultima_medida())
 
     def test_anotar_never_leaves_a_half_written_ledger(self):

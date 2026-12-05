@@ -88,7 +88,7 @@ def asignar(rels, plan):
     return salida
 
 
-def comprobar(plan, asignacion, dist=None):
+def comprobar(plan, asignacion, dist=None):  # skipcq: PY-R1000 - lista plana de reglas del plan, cada una con test
     errores, avisos = [], []
     vistos = {}
     for f in plan.get('fragmentos', []):
@@ -146,7 +146,7 @@ def _unidades(cuenta, objetivo, prefijo=''):
 def nombre_fragmento(plan, prefijos):
     """Nombre por contenido: replanificar crea Workers nuevos y los viejos siguen sirviendo hasta que su ruta se
     mueve (PUT); después se borran. Así un cambio de plan no deja URL sin fichero entre despliegues."""
-    huella = hashlib.sha1(chr(10).join(prefijos).encode()).hexdigest()[:8]
+    huella = hashlib.sha1(chr(10).join(prefijos).encode(), usedforsecurity=False).hexdigest()[:8]
     return f'{plan["prefijo_worker"]}-{huella}'
 
 
@@ -207,7 +207,7 @@ def _excede(plan, asignacion):
     return any(len(rels) + (1 if w != plan['nucleo'] else 0) > plan['maximo_ficheros'] for w, rels in asignacion.items())
 
 
-def repartir(dist, out, plan):
+def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del reparto, cubiertos por tests
     """Reparte `dist` en un directorio por Worker. Si un Worker pasa de `maximo_ficheros` (la carga creció desde el
     último plan versionado), replanifica en memoria y avisa: el despliegue no se para por crecer, y los fragmentos
     nuevos (nombre por contenido) conviven con los viejos hasta que `borrar_huerfanos` los limpia."""
@@ -264,7 +264,9 @@ def _api(metodo, ruta, token, cuerpo=None):
     datos = json.dumps(cuerpo).encode() if cuerpo is not None else None
     req = urllib.request.Request(API + ruta, data=datos, method=metodo,
                                  headers={'Authorization': f'Bearer {token}', 'Content-Type': 'application/json'})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    if not req.full_url.startswith('https://api.cloudflare.com/'):
+        raise ValueError(f'URL de API inesperada: {req.full_url}')
+    with urllib.request.urlopen(req, timeout=60) as r:  # skipcq: BAN-B310 - esquema https fijo, comprobado arriba
         return json.load(r)['result']
 
 
@@ -444,8 +446,11 @@ def desplegar(repartido, token, api=_api, wrangler=None):
 
 def _wrangler(repartido, w, resumen):
     print(f'::group::wrangler deploy {w} ({resumen["workers"][w]} ficheros)')
-    subprocess.run(['npx', '--yes', WRANGLER, 'deploy', '--config', str(Path(repartido) / w / 'wrangler.jsonc')],
-                   check=True, shell=os.name == 'nt')
+    npx = shutil.which('npx')  # npx.cmd en Windows: ruta completa, sin shell
+    if not npx:
+        raise FileNotFoundError('npx no está en PATH')
+    subprocess.run([npx, '--yes', WRANGLER, 'deploy', '--config', str(Path(repartido) / w / 'wrangler.jsonc')],
+                   check=True)
     print('::endgroup::')
 
 

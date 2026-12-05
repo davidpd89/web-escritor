@@ -24,6 +24,7 @@ import argparse
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -172,9 +173,12 @@ def ultima_medida(runs=5):
     """La medida del último despliegue terminado que la trae (gh); None si no hay ninguna legible.
 
     Cuenta también un despliegue fallido: el que no subió por pasar de 900 MB es justo la medida que frena las altas."""
+    gh_exe = shutil.which('gh')  # ruta completa: sin búsqueda en PATH al lanzar
+    if not gh_exe:
+        return None
     try:
         def gh(*args):
-            return subprocess.run(['gh', *args], cwd=ROOT, capture_output=True, text=True, check=True, timeout=60).stdout
+            return subprocess.run([gh_exe, *args], cwd=ROOT, capture_output=True, text=True, check=True, timeout=60).stdout
         ids = [str(r['databaseId']) for r in gh_listas.ultimas(  # ventana a propósito: los últimos `runs` despliegues
             gh, 'run', 'list', '--workflow', 'deploy-pages.yml', '--status', 'completed', '--json', 'databaseId', n=runs)]
     except (OSError, subprocess.SubprocessError):
@@ -182,8 +186,8 @@ def ultima_medida(runs=5):
     for run in ids:
         with tempfile.TemporaryDirectory() as tmp:
             try:
-                got = subprocess.run(['gh', 'run', 'download', run, '-n', ARTEFACTO, '-D', tmp],
-                                     cwd=ROOT, capture_output=True, text=True, timeout=120)
+                got = subprocess.run([gh_exe, 'run', 'download', run, '-n', ARTEFACTO, '-D', tmp],
+                                     cwd=ROOT, capture_output=True, text=True, check=False, timeout=120)
             except (OSError, subprocess.SubprocessError):
                 continue
             path = Path(tmp) / f'{ARTEFACTO}.json'
@@ -225,7 +229,7 @@ def cupo_de_hoy(work, day, libros_ahora, primario=None):
     return cupo
 
 
-def motivo_sin_cupo(work, day, libros_ahora, primario=None):
+def motivo_sin_cupo(work, day, _libros_ahora=None, primario=None):
     """Por qué hoy no caben altas: 'tope' (READING_TOPE_ALTAS_DIA alcanzado, decisión propia, no es sitio lleno),
     'sin-medida' o 'espacio'. Solo 'espacio' y 'sin-medida' piden el corte a Workers."""
     tope, hechas = tope_dia(), _ledger(work).get(day, 0)
