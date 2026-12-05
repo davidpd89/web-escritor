@@ -21,7 +21,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -426,7 +426,7 @@ def render_hub(atlas: Atlas, cards: list[dict]) -> str:
         [{
             "@type": "ItemList", "@id": ATLAS_URL + "#list",
             "itemListElement": [
-                {"@type": "ListItem", "position": i, "url": SITE + c["href"], "name": c["title"]}
+                {"@type": "ListItem", "position": i, "url": urljoin(SITE + "/", c["href"]), "name": c["title"]}
                 for i, c in enumerate(cards, 1) if c["href"]
             ],
         }],
