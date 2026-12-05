@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-11-16",
+  "actualizado": "2026-12-05",
   "nota": "Plantilla de empleados automáticos. Cada workflow de .github/workflows pertenece a un único departamento; scripts/empleados_latido.py lo comprueba y mide a diario quién ficha. Todo es gratuito: lo descartado dice por qué.",
   "plazos": {
     "radar-source-monitor": 6
@@ -31,9 +31,9 @@
       "id": "limpieza",
       "nombre": "Limpieza",
       "mision": "Código muerto, duplicados y formato.",
-      "workflows": ["duplicados-codigo"],
-      "pendientes": [
-        {"herramienta": "Knip", "motivo": "Ficheros y exportaciones sin uso en qa/ y tests/; hay cientos de .mjs y necesita configuración de entradas."}
+      "workflows": ["duplicados-codigo", "analisis-estatico"],
+      "cubiertos": [
+        {"herramienta": "Ruff, Pyright y Knip", "motivo": "analisis-estatico, semanal e informativo: errores de Python, tipos y código o dependencias npm sin uso."}
       ],
       "descartados": [
         {"herramienta": "Dependency Cruiser", "motivo": "El sitio no tiene módulos que se importen entre sí; el código muerto lo cubrirá Knip (pendiente)."}
@@ -53,7 +53,7 @@
       "nombre": "Dependencias",
       "mision": "Paquetes con vulnerabilidades conocidas o comprometidos, y versiones al día.",
       "workflows": ["npm-supply-chain-watch"],
-      "externos": ["Dependabot (.github/dependabot.yml, una PR agrupada al mes)", "OSV-Scanner (dentro de higiene-repo)"],
+      "externos": ["Dependabot (.github/dependabot.yml, una PR agrupada al mes)", "OSV-Scanner (dentro de higiene-repo)", "Dependency Review (dentro de higiene-repo, solo aviso en PR)"],
       "descartados": [
         {"herramienta": "Renovate", "motivo": "Hace lo mismo que Dependabot, que ya viene con GitHub y no necesita instalar otra app."},
         {"herramienta": "License Checker", "motivo": "Solo hay herramientas de CI en package.json: no se distribuye código de terceros."},
@@ -65,8 +65,8 @@
       "nombre": "Seguridad de GitHub y de la propia CI",
       "mision": "Que los workflows estén bien escritos, no filtren secretos y no den más permisos de los necesarios.",
       "workflows": ["higiene-repo", "empleados-latido", "bypass-usado", "ci-plan"],
-      "pendientes": [
-        {"herramienta": "OpenSSF Scorecard", "motivo": "Nota global del repositorio; se añade cuando actionlint y zizmor estén limpios, para no empezar con una lista de avisos ya conocidos."}
+      "cubiertos": [
+        {"herramienta": "OpenSSF Scorecard", "motivo": "Job de higiene-repo fuera de PR; deja la nota por apartado en el resumen sin bloquear."}
       ],
       "descartados": [
         {"herramienta": "Restic", "motivo": "Git y GitHub ya son la copia; no hay base de datos ni servidor que respaldar."},
@@ -111,8 +111,8 @@
       "nombre": "Peso del sitio",
       "mision": "Imágenes en su formato y tamaño, y el sitio dentro del límite del alojamiento.",
       "workflows": ["image-format-ladder-qa"],
-      "pendientes": [
-        {"herramienta": "Freno de tamaño (PR #1402)", "motivo": "Para la carga antes de llegar al tope de 1 GB de Pages; pendiente de fusionar."}
+      "cubiertos": [
+        {"herramienta": "Freno de tamaño (presupuesto_sitio.py, #1402)", "motivo": "deploy-pages mide el artefacto y frena las altas antes del tope de Pages (850 MiB); fusionado."}
       ],
       "descartados": [
         {"herramienta": "Size Limit", "motivo": "Está pensado para paquetes de JavaScript; aquí pesan las portadas y las páginas generadas."}
@@ -194,15 +194,15 @@
       "nombre": "Catálogo y validación de datos",
       "mision": "Que la carga nocturna entre entera, aparte el libro defectuoso y no rompa las fichas.",
       "workflows": ["atlas-catalogue-qa", "atlas-contract", "atlas-directory-sync", "catalogo-duplicados", "reading-catalogue-reaper", "reading-catalogue-sync", "reading-coverage-check", "reading-failure-resilience", "reading-growth-simulation", "reading-general-catalogue-ux-qa", "reading-intake-qa", "recommendations-browser-qa"],
-      "pendientes": [
-        {"herramienta": "JSON Schema del catálogo", "motivo": "schemas/ solo cubre el atlas; un esquema de data/reading-catalogue.json validaría cada libro antes de construir páginas."}
+      "cubiertos": [
+        {"herramienta": "JSON Schema del catálogo", "motivo": "schemas/reading-catalogue/libro-v1.schema.json, validado libro a libro en la puerta de datos (test_reading_catalogue_schema_smoke.py): nombra los ids y la cuarentena los aparta."}
       ],
       "descartados": [
         {"herramienta": "Spectral", "motivo": "No hay API ni OpenAPI que validar."},
         {"herramienta": "KeyBERT", "motivo": "Modelo pesado en cada ejecución de CI. Revisar si se hacen recomendaciones por parecido."},
         {"herramienta": "Sentence Transformers", "motivo": "Modelo pesado en cada ejecución de CI. Revisar si se hacen recomendaciones por parecido."},
         {"herramienta": "scikit-learn", "motivo": "Sin caso de uso hoy; revisar junto con las recomendaciones por parecido."},
-        {"herramienta": "Frictionless", "motivo": "Duplica el JSON Schema del catálogo, que ya está pendiente."},
+        {"herramienta": "Frictionless", "motivo": "Duplica el JSON Schema del catálogo, que ya valida cada libro."},
         {"herramienta": "OpenRefine", "motivo": "Herramienta manual de escritorio: no se puede dejar trabajando sola."},
         {"herramienta": "Open Library", "motivo": "Probada para sinopsis: 0 de 15 libros en español. Se usa todostuslibros."}
       ]
@@ -244,13 +244,11 @@
       "nombre": "Gestión de PR y mejoras",
       "mision": "Ordenar las PR y los turnos de mejora para que no se pisen.",
       "workflows": ["mejoras-web-grupo", "mejoras-web-preview", "qa-gpt-grupo", "regenerar-pr"],
-      "pendientes": [
-        {"herramienta": "Turno de issues (PR #1374)", "motivo": "Reparto y reparación nocturna de issues; falta dejar su CI en verde y fusionar."}
-      ],
       "descartados": [
         {"herramienta": "Danger JS", "motivo": "Las normas de PR ya las aplican el Required merge gate y la skill de revisión de carga."}
       ],
       "cubiertos": [
+        {"herramienta": "Turno de issues (turno_issues.py, #1374)", "motivo": "La pasada nocturna local (night-autorepair) consume una issue de fallo al día; fusionado."},
         {"herramienta": "WeKan", "motivo": "El tablero son los issues y las PR de GitHub; otro tablero duplica el trabajo."}
       ]
     },

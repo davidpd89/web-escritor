@@ -1,9 +1,24 @@
-# R4-9 (Fable 18/11, E11): la PR diaria de la carga la abre la App y CodeRabbit ya no la reconoce como bot.
-# Se excluye por título explícito: es un volcado de datos de miles de líneas, revisado por la puerta de datos.
+# CodeRabbit (plan OSS gratuito): el cupo es por número de revisiones, así que se gasta solo en código (05/12).
+# Sin esto, 45 PR en dos días y una revisión por cada push agotaban el cupo («Review limit reached»).
+# Para volver a revisar tras nuevos commits: comentar «@coderabbitai review» en la PR.
+language: es-ES
 reviews:
-  # El resumen va en su comentario, no en el cuerpo de la PR: cada edición del cuerpo dispara `edited` en
-  # required-merge-gate.yml, que cancela la puerta en curso y empieza otra (#1663, run 46327003046, 30/11).
-  high_level_summary_in_walkthrough: true
+  profile: chill
+  request_changes_workflow: false
   auto_review:
+    enabled: true
+    drafts: false
+    auto_incremental_review: false
     ignore_title_keywords:
       - "Actualizar catálogo de lectura"
+      - "Actualizar artefactos generados"
+      - "chore(social)"
+      - "chore(resources)"
+      - "Lote "
+  path_filters:
+    - "!recomendaciones/**"
+    - "!pagefind/**"
+    - "!assets/reading-covers/**"
+    - "!sitemap*.xml"
+    - "!data/reading-*.json"
+    - "!data/**/*.ndjson"
