@@ -27,6 +27,8 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -453,21 +455,44 @@ def _wrangler(repartido, w, resumen):
     print('::endgroup::')
 
 
-def humo(resumen, abrir=urllib.request.urlopen):
-    """Cada Worker sirve su muestra por el host público."""
+# Tras liberar el DNS del host (corte Pages -> Workers, #1825) el resolvedor del runner tarda en ver el registro nuevo:
+# el 05/12 las cinco muestras dieron «No address associated with hostname» y el despliegue salió rojo con la web
+# sirviendo bien. Fallos de red y 5xx se reintentan con espera creciente (~6 min en total); un 4xx no.
+ESPERAS_HUMO = (10, 20, 40, 60, 90, 120)
+
+
+def _probar(url, abrir):
+    try:
+        with abrir(urllib.request.Request(url, headers={'User-Agent': 'reparto-workers-humo'}), timeout=30) as r:
+            return None if r.status == 200 else (f'{r.status}', r.status >= 500)
+    except urllib.error.HTTPError as e:  # antes que OSError: también hereda de él
+        return f'{e.code}', e.code >= 500
+    except OSError as e:  # URLError (DNS, conexión), timeout
+        return f'{e}', True
+
+
+def humo(resumen, abrir=urllib.request.urlopen, esperar=time.sleep, esperas=ESPERAS_HUMO):
+    """Cada Worker sirve su muestra por el host público; los fallos transitorios se reintentan."""
     validar_resumen(resumen)
-    fallos = []
-    for w, rel in resumen['muestras'].items():
-        if not rel:
-            continue
-        url = f'https://{resumen["host"]}/' + (rel[:-len('index.html')] if rel.endswith('index.html') else rel)
-        try:
-            with abrir(urllib.request.Request(url, headers={'User-Agent': 'reparto-workers-humo'}), timeout=30) as r:
-                if r.status != 200:
-                    fallos.append(f'{w}: {url} -> {r.status}')
-        except OSError as e:  # URLError hereda de OSError
-            fallos.append(f'{w}: {url} -> {e}')
-    return fallos
+    pendientes = {w: f'https://{resumen["host"]}/' + (rel[:-len('index.html')] if rel.endswith('index.html') else rel)
+                  for w, rel in resumen['muestras'].items() if rel}
+    fallos = {}
+    for espera in (0, *esperas):
+        if espera:
+            print(f'humo: {len(pendientes)} muestra(s) sin responder; reintento en {espera} s')
+            esperar(espera)
+        for w, url in list(pendientes.items()):
+            r = _probar(url, abrir)
+            if r is None:
+                pendientes.pop(w)
+                fallos.pop(w, None)
+                continue
+            fallos[w] = f'{w}: {url} -> {r[0]}'
+            if not r[1]:
+                pendientes.pop(w)   # 4xx: definitivo, no mejora esperando
+        if not pendientes:
+            break
+    return list(fallos.values())
 
 
 def raices_permitidas():
