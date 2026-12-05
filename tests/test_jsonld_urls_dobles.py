@@ -8,16 +8,19 @@ concatene un dominio delante de una URL ya absoluta.
 from __future__ import annotations
 
 import re
-import subprocess
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+
 DOBLE = re.compile(r'https?://[a-z0-9.-]+\.[a-z]{2,}https?://', re.I)
 
 
 def html_versionado() -> list[Path]:
-    salida = subprocess.run(['git', 'ls-files', '-z', '*.html'], cwd=ROOT, capture_output=True, check=True).stdout
+    salida = arbol_publicado.check_output(['git', 'ls-files', '-z', '*.html'], cwd=ROOT)
     return [ROOT / p for p in salida.decode('utf-8').split('\0') if p]
 
 
