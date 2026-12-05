@@ -172,5 +172,32 @@ class FotoDeRespaldo(unittest.TestCase):
                     self.assertEqual(enrich.photo(entidad, 'x', ROOT) is not None, esperado)
 
 
+
+class ContratoDeSalida(unittest.TestCase):
+    """05/12: la pasada escribió `wikidata_descripcion` en 64 autores, el contrato del builder no lo admitía y la carga
+    entera cayó sin publicar los precios. Lo que escribe el enriquecedor tiene que pasar el contrato de autores."""
+
+    def test_autor_enriquecido_pasa_el_contrato_del_builder(self):
+        bspec = importlib.util.spec_from_file_location('reading_builder_enrich', ROOT / 'scripts/build-reading-catalogue.py')
+        build = importlib.util.module_from_spec(bspec)
+        bspec.loader.exec_module(build)
+        real = json.loads((ROOT / 'data/reading-authors.json').read_text(encoding='utf-8'))
+        base = next(a for a in real['autores'] if a.get('tipo') != 'bibliografico')
+        autor = {k: base[k] for k in ('slug', 'nombre', 'descripcion', 'fuentes', 'fecha_verificacion', 'nacimiento')}
+        ent = human('Q7', autor['nombre'], sitelinks={'eswiki': {'title': autor['nombre']}})
+        ent['descriptions'] = {'es': {'value': 'novelista chilena'}}
+        ent['claims']['P569'] = [{'mainsnak': {'snaktype': 'value', 'datavalue': {'value': {'time': '+1950-01-02T00:00:00Z', 'precision': 11}}}}]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            ruta = root / 'data/reading-authors.json'
+            ruta.write_text(json.dumps({'schema_version': 1, 'autores': [autor]}), encoding='utf-8')
+            with patch.object(enrich, 'search', return_value=['Q7']), patch.object(enrich, 'entities', return_value={'Q7': ent}):
+                enrich.run(root, photos=False, today=HOY, log=lambda m: None)
+            escrito = json.loads(ruta.read_text(encoding='utf-8'))['autores'][0]
+            self.assertGreater(set(escrito), set(autor), 'la pasada debería haber añadido campos')
+            build.load_author_records(ruta)  # ValidationError si escribe un campo que el contrato no admite
+
+
 if __name__ == '__main__':
     unittest.main()
