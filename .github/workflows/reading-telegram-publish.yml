@@ -91,6 +91,7 @@ jobs:
                   args += ['--scheduled']
           raise SystemExit(subprocess.call(args))
       - name: Aggregate operational result without private identifiers
+        id: result
         if: always()
         shell: python
         run: |
@@ -98,6 +99,8 @@ jobs:
           from pathlib import Path
           path = Path(os.environ['RUNNER_TEMP']) / 'reading-telegram' / 'last-run.json'
           data = json.loads(path.read_text()) if path.exists() else {'status': 'failed_before_cycle'}
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f"status={data['status']}\n")
           rows = data.get('deliveries', [])
           counts = {state: sum(row['status'].split(':', 1)[0] == state for row in rows)
                     for state in ['sent', 'skipped', 'uncertain', 'retry', 'rejected']}
@@ -134,3 +137,10 @@ jobs:
                   for fix in fixes[:200]:
                       out.write(f"- {fix.get('title')}: {fix.get('verdict')} ({fix.get('source') or '-'})\n")
               out.write('Durable state is checkpointed per batch of sends. No private runtime artifacts uploaded.\n')
+
+      # Marca que scripts/pulso.py busca cada día: el ciclo corrió en su ventana y acabó bien, hubiera o no algo
+      # que enviar. Un cron tardío («closed») también acaba en verde, pero no pasa por aquí. No renombrar sin
+      # cambiar `paso` en config/pulso.json (lo exige tests/test_pulso.py).
+      - name: Ciclo diario completado
+        if: ${{ !inputs.test_asin && steps.result.outputs.status == 'ok' }}
+        run: 'true'

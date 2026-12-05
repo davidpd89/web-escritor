@@ -98,7 +98,9 @@
   {
    "nombre": "telegram",
    "workflow": "reading-telegram-publish.yml",
-   "max_horas": 30
+   "max_horas": 30,
+   "desde_hora": 13,
+   "paso": "Ciclo diario completado"
   },
   {
    "nombre": "smoke producción",

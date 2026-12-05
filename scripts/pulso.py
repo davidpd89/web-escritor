@@ -8,7 +8,8 @@ no el código de salida:
 - `tarea`: tarea programada de Windows con último resultado distinto de 0, o sin correr en `max_horas`.
 - `log`: el número de líneas de progreso (`patron`) no crece en `max_horas`, o el registro no se escribe.
 - `local`: JSON de `estado_local` (publicaciones locales) en marcha demasiado tiempo, fallido o viejo.
-- `workflow`: workflow de Actions sin un run con éxito en `max_horas`.
+- `workflow`: workflow de Actions sin un run con éxito en `max_horas` (o, con `desde_hora`, sin éxito hoy en Madrid
+  pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
 
 Avisa por ntfy solo al cambiar de estado (bien → mal, mal → bien) y repite cada `RECORDATORIO_H` mientras siga mal,
 para no acostumbrar a ignorarlo. Si existe `HEALTHCHECKS_PULSO_URL` hace ping al acabar: es el aviso externo de que el
@@ -21,6 +22,7 @@ from __future__ import annotations
 
 import argparse, datetime as dt, json, os, re, subprocess, sys, tempfile, urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gh_listas  # noqa: E402
@@ -50,10 +52,12 @@ RAICES_LOG = tuple(os.path.realpath(r) for r in (Path(ROOT.anchor) / 'GIT', ROOT
 
 
 def ahora():
+    """Hora actual con zona horaria."""
     return dt.datetime.now(dt.timezone.utc)
 
 
 def _fecha(s):
+    """Convierte una fecha ISO (o vacío) en datetime con zona."""
     if not s:
         return None
     d = dt.datetime.fromisoformat(str(s).replace('Z', '+00:00'))
@@ -61,6 +65,7 @@ def _fecha(s):
 
 
 def horas(desde, hasta):
+    """Horas transcurridas entre dos fechas."""
     return (hasta - desde).total_seconds() / 3600
 
 
@@ -72,11 +77,12 @@ def tarea_info(nombre):
           "[pscustomobject]@{estado=[string]$t.State;resultado=$i.LastTaskResult;"
           "ultima=$i.LastRunTime.ToUniversalTime().ToString('o')}|ConvertTo-Json -Compress")
     r = subprocess.run(['powershell', '-NoProfile', '-NonInteractive', '-Command', ps],
-                       capture_output=True, text=True, encoding='utf-8', errors='replace')
+                       capture_output=True, text=True, encoding='utf-8', errors='replace', check=False)
     return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
 
 
 def chequear_tarea(c, t, info=tarea_info):
+    """Comprueba una tarea programada de Windows: (bien, texto)."""
     i = info(c['tarea'])
     if not i:
         return False, f"la tarea {c['tarea']} no existe"
@@ -124,6 +130,7 @@ def chequear_log(c, t, previo):
 
 
 def chequear_local(c, t, carpeta=None):
+    """Comprueba el JSON de estado de una publicación local: (bien, texto)."""
     ruta = (carpeta or ESTADO_DIR / 'locales') / f"{c['local']}.json"
     try:
         d = json.loads(ruta.read_text(encoding='utf-8'))
@@ -140,33 +147,58 @@ def chequear_local(c, t, carpeta=None):
 
 
 def _gh(*args):
-    r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', errors='replace')
+    """Ejecuta gh y devuelve su salida; RuntimeError si falla."""
+    r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', errors='replace', check=False)
     if r.returncode != 0:
         raise RuntimeError(r.stderr.strip()[:200])
     return r.stdout
 
 
 def ultimo_exito(workflow, repo):
+    """Fecha del último run con éxito de un workflow, o None."""
     ultimos = gh_listas.ultimas(_gh, 'run', 'list', '-R', repo, '-w', workflow, '-s', 'success',
                                 '--json', 'createdAt', n=1)
     return _fecha(ultimos[0]['createdAt']) if ultimos else None
 
 
-def chequear_workflow(c, t, exito=ultimo_exito):
+def ultimo_ciclo(workflow, repo, paso, gh=None):
+    """Fecha del último run con éxito que además ejecutó el paso `paso` (ciclo completado), o None."""
+    gh = gh or _gh
+    runs = gh_listas.ultimas(gh, 'run', 'list', '-R', repo, '-w', workflow, '-s', 'success',
+                             '--json', 'databaseId,createdAt', n=20)
+    for run in runs:
+        jobs = json.loads(gh('run', 'view', str(run['databaseId']), '-R', repo, '--json', 'jobs'))['jobs']
+        if any(p.get('name') == paso and p.get('conclusion') == 'success'
+               for job in jobs for p in job.get('steps') or []):
+            return _fecha(run['createdAt'])
+    return None
+
+
+def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
+    """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto)."""
     try:
-        f = exito(c['workflow'], c.get('repo', 'davidpd89/web-escritor'))
+        repo = c.get('repo', 'davidpd89/web-escritor')
+        # Con `paso`, la señal es el último run que completó su ciclo: un arranque que llega tarde acaba en «closed»
+        # con éxito sin hacer nada, y un día sin libros que enviar no escribe checkpoint pero sí está bien.
+        f = ciclo(c['workflow'], repo, c['paso']) if 'paso' in c else exito(c['workflow'], repo)
     except RuntimeError as e:  # gh caído no es el workflow parado: no se avisa por esto
         return None, f'gh no responde: {e}'
     if not f:
         return False, 'ningún run con éxito'
     if horas(f, t) > c.get('max_horas', 30):
         return False, f'último éxito hace {horas(f, t):.0f} h'
+    if 'desde_hora' in c:
+        madrid = ZoneInfo('Europe/Madrid')
+        en_madrid = t.astimezone(madrid)
+        if en_madrid.hour >= c['desde_hora'] and f.astimezone(madrid).date() < en_madrid.date():
+            return False, f'sin éxito hoy a las {en_madrid:%H:%M}; último hace {horas(f, t):.0f} h'
     return True, f'éxito hace {horas(f, t):.0f} h'
 
 
 # --- Avisos -------------------------------------------------------------------------------------------------------
 
 def tema_ntfy():
+    """Tema de ntfy desde el entorno o el .env de RRSS; vacío si no hay."""
     if os.environ.get('PULSO_NTFY_TOPIC') or os.environ.get('RRSS_NTFY_TOPIC'):
         return os.environ.get('PULSO_NTFY_TOPIC') or os.environ['RRSS_NTFY_TOPIC']
     env = Path(os.environ.get('PULSO_ENV_RRSS', r'C:\GIT\RRSS_DavidPorto\.env'))
@@ -181,6 +213,7 @@ def tema_ntfy():
 
 
 def ntfy(titulo, texto, prioridad='high'):
+    """Envía un aviso a ntfy; sin tema solo queda en el registro."""
     tema = tema_ntfy()
     if not tema:
         print('sin tema de ntfy: aviso solo en el registro', file=sys.stderr)
@@ -189,7 +222,7 @@ def ntfy(titulo, texto, prioridad='high'):
                                  headers={'Title': titulo.encode('utf-8').decode('latin-1', 'replace'),
                                           'Priority': prioridad, 'Tags': 'rotating_light'})
     try:
-        urllib.request.urlopen(req, timeout=20).close()
+        urllib.request.urlopen(req, timeout=20).close()  # skipcq: BAN-B310 (URL https fija de ntfy)
         return True
     except OSError as e:
         print(f'ntfy falló: {e}', file=sys.stderr)
@@ -220,6 +253,7 @@ def decidir_avisos(resultados, estado, t):
 
 
 def comprobar(config, estado, t, tarea=None, exito=None, locales=None):
+    """Ejecuta una comprobación de la configuración y devuelve (bien, texto)."""
     tarea, exito = tarea or tarea_info, exito or ultimo_exito  # se resuelven al llamar: los tests los sustituyen
     resultados, logs = {}, estado.get('_logs', {})
     for c in config['comprobaciones']:
@@ -240,6 +274,7 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None):
 
 
 def main(argv=None):
+    """Recorre todas las comprobaciones, avisa por ntfy al cambiar de estado y hace ping a healthchecks."""
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('--sin-avisos', action='store_true', help='solo muestra el estado')
     a = p.parse_args(argv)
@@ -272,7 +307,7 @@ def main(argv=None):
         url = None
     if url:  # dead man's switch externo: si deja de llegar, healthchecks.io avisa (PC apagado o pulso roto)
         try:
-            urllib.request.urlopen(url.rstrip('/') + ('/fail' if mal else ''), timeout=20).close()
+            urllib.request.urlopen(url.rstrip('/') + ('/fail' if mal else ''), timeout=20).close()  # skipcq: BAN-B310 (URL https de healthchecks.io definida por el usuario)
         except OSError as e:
             print(f'healthchecks falló: {e}', file=sys.stderr)
     return int(bool(mal))

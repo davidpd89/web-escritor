@@ -316,7 +316,7 @@ def actions_caido():
     """Descripción de la incidencia si GitHub Actions no está operativo; None si va bien o no se puede saber."""
     import urllib.request
     try:
-        with urllib.request.urlopen('https://www.githubstatus.com/api/v2/summary.json', timeout=20) as r:
+        with urllib.request.urlopen('https://www.githubstatus.com/api/v2/summary.json', timeout=20) as r:  # skipcq: BAN-B310 (URL fija https)
             datos = json.load(r)
     except Exception:
         return None
@@ -375,14 +375,14 @@ def main_cambio_codigo(sha) -> list[str] | None:
     return codigo_nuevo_en_main(sha)
 
 
-def codigo_nuevo_en_main(sha, base='origin/main', repo=None) -> list[str] | None:
+def codigo_nuevo_en_main(sha, base='refs/remotes/origin/main', repo=None) -> list[str] | None:
     """`git diff --name-only sha...base` en local, filtrado a CODIGO_CI.
 
     No la API de compare: devuelve como mucho 300 ficheros de toda la comparación y, tras una fusión de datos con
     miles de HTML, el código quedaba fuera de la lista (Fable C2, ronda 3). None si git no puede compararlos."""
     repo = repo or REPO
-    if base.startswith('origin/'):
-        sh(['git', 'fetch', '-q', 'origin', base.split('/', 1)[1]], cwd=repo, timeout=300)
+    if base.startswith('refs/remotes/origin/'):
+        sh(['git', 'fetch', '-q', 'origin', base.removeprefix('refs/remotes/origin/')], cwd=repo, timeout=300)
         sh(['git', 'fetch', '-q', 'origin', sha], cwd=repo, timeout=300)   # un SHA de rama de datos puede no estar
     r = sh(['git', 'diff', '--name-only', f'{sha}...{base}', '--', *CODIGO_CI], cwd=repo, timeout=300)
     if r.returncode != 0:
@@ -449,7 +449,7 @@ def preparar_worktree(flujo, run_id):
     if wt.exists():   # algo la sigue teniendo abierta: otra ruta antes que perder la reparación
         wt = wt.with_name(f'{wt.name}-{int(time.time())}')
     sh(['git', 'branch', '-D', rama])
-    sh(['git', 'worktree', 'add', '-q', '-b', rama, str(wt), 'origin/main'], check=True, timeout=600)
+    sh(['git', 'worktree', 'add', '-q', '-b', rama, str(wt), 'refs/remotes/origin/main'], check=True, timeout=600)
     nm = REPO / 'node_modules'
     if nm.is_dir() and not (wt / 'node_modules').exists():
         sh(['cmd', '/c', 'mklink', '/J', str(wt / 'node_modules'), str(nm)] if os.name == 'nt' else ['ln', '-s', str(nm), str(wt / 'node_modules')])
@@ -466,7 +466,10 @@ def quitar_worktree(wt):
     nm = wt / 'node_modules'
     if os.path.lexists(nm):
         # Primero el enlace, sin seguirlo: borrar su contenido sería borrar el node_modules del repo vivo.
-        sh(['cmd', '/c', 'rmdir', str(nm)]) if os.name == 'nt' else nm.unlink()
+        if os.name == 'nt':
+            sh(['cmd', '/c', 'rmdir', str(nm)])
+        else:
+            nm.unlink()
     sh(['git', 'worktree', 'remove', '--force', str(wt)])
     sh(['git', 'worktree', 'prune'])
     if wt.exists() and not os.path.lexists(nm):
@@ -774,7 +777,7 @@ def instantanea(flujo) -> str:
         except Exception as exc:
             partes.append(f'Ejecuciones: no disponibles ({exc})')
     try:
-        commits = sh(['git', 'log', '--format=%h %ad %s', '--date=format:%m-%d %H:%M', '-15', 'origin/main']).stdout.strip()
+        commits = sh(['git', 'log', '--format=%h %ad %s', '--date=format:%m-%d %H:%M', '-15', 'refs/remotes/origin/main']).stdout.strip()
     except Exception:
         commits = ''
     partes.append('Últimos commits de main:\n' + (commits or '(no disponibles)'))
@@ -904,7 +907,8 @@ def pasada(dry=False, solo=None, ahora=None):  # skipcq: PY-R1000 (orden P2-1: r
                 pr = gh_json('pr', 'view', str(previo['pr']), '--json', 'state,createdAt,statusCheckRollup')
                 if pr['state'] == 'MERGED':
                     log(f"{flujo}: PR #{previo['pr']} en main → relanzo el flujo")
-                    dry or relanzar(flujo, run)
+                    if not dry:
+                        relanzar(flujo, run)
                     previo.update(pr_cerrada=True, relanzado=ahora.isoformat())
                     anotar(previo, 'mergeada; se relanza el flujo para comprobarla')
                     continue
@@ -919,8 +923,9 @@ def pasada(dry=False, solo=None, ahora=None):  # skipcq: PY-R1000 (orden P2-1: r
                     previo.pop('auto_pendiente', None)
                 elif (motivo := pr_atascada(pr, ahora)):
                     log(f"{flujo}: PR #{previo['pr']} no puede entrar ({motivo}); la cierro y cuento el intento como fallido")
-                    dry or sh(['gh', 'pr', 'close', str(previo['pr']), '--repo', GH_REPO, '--delete-branch', '--comment',
-                               f'Cerrada por el turno de noche: {motivo}. El siguiente intento parte de este historial.'])
+                    if not dry:
+                        sh(['gh', 'pr', 'close', str(previo['pr']), '--repo', GH_REPO, '--delete-branch', '--comment',
+                            f'Cerrada por el turno de noche: {motivo}. El siguiente intento parte de este historial.'])
                     previo['pr_cerrada'] = True
                     anotar(previo, motivo)
             intentos = sum(1 for x in (previo or {}).get('intentos', []) if x.startswith(hoy))
@@ -935,7 +940,8 @@ def pasada(dry=False, solo=None, ahora=None):  # skipcq: PY-R1000 (orden P2-1: r
                 continue
             if infra and accion == 'relanzar':
                 log(f"{'[dry] ' if dry else ''}{flujo}: fallo de GitHub, no del código; relanzo {run['url']}")
-                dry or relanzar(flujo, run)
+                if not dry:
+                    relanzar(flujo, run)
                 estado.setdefault(flujo, {})['relanzado'] = ahora.isoformat()
                 continue
             if accion == 'nada':
@@ -954,7 +960,8 @@ def pasada(dry=False, solo=None, ahora=None):  # skipcq: PY-R1000 (orden P2-1: r
                 continue
             if accion == 'relanzar':
                 log(f"{'[dry] ' if dry else ''}{flujo}: primer fallo, relanzo {run['url']}")
-                dry or relanzar(flujo, run)
+                if not dry:
+                    relanzar(flujo, run)
                 estado.setdefault(flujo, {})['relanzado'] = ahora.isoformat()
                 continue
             # Con la carga en marcha se repara igual (antes se aplazaba, y la carga ocupa casi toda la noche: el 15/11 no
@@ -1035,7 +1042,7 @@ def relanzar(flujo, run):
         return
     cwd = Path(run['cwd'])
     sh(['git', 'fetch', '-q', 'origin', 'main'], cwd=cwd, timeout=300)
-    sh(['git', 'checkout', '-q', '--detach', 'origin/main'], cwd=cwd)
+    sh(['git', 'checkout', '-q', '--detach', 'refs/remotes/origin/main'], cwd=cwd)
     with open(run['registro_ruta'], 'a', encoding='utf-8') as salida:
         salida.write(f"--- {dt.datetime.now():%Y-%m-%d %H:%M} relanzada por la autorreparación\n")
         salida.flush()
@@ -1069,7 +1076,10 @@ def avisar(flujo, run, historial, issue=None):
 def aviso_escritorio(titulo, texto):
     if os.name != 'nt':
         return
-    limpio = lambda t: re.sub(r"[^\w .:#()/-]", '', t)
+    def limpio(t):
+        """Deja solo caracteres seguros para incrustar el texto en el script de PowerShell."""
+        return re.sub(r"[^\w .:#()/-]", '', t)
+
     ps = ("[Windows.UI.Notifications.ToastNotificationManager,Windows.UI.Notifications,ContentType=WindowsRuntime]|Out-Null;"
           "$x=[Windows.UI.Notifications.ToastNotificationManager]::GetTemplateContent("
           "[Windows.UI.Notifications.ToastTemplateType]::ToastText02);$t=$x.GetElementsByTagName('text');"
@@ -1104,7 +1114,7 @@ def tomar_cerrojo(ruta):
     suelta) o None si otro proceso lo tiene.
     """
     Path(ruta).parent.mkdir(parents=True, exist_ok=True)
-    f = open(ruta, 'a+')
+    f = open(ruta, 'a+')  # skipcq: PTC-W0010, PTC-W6004 (se devuelve abierto: el cerrojo vive con el fichero)
     try:
         if os.name == 'nt':
             import msvcrt
