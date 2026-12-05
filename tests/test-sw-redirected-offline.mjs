@@ -55,6 +55,7 @@ const offEvent = nav('/otra/');
 Object.defineProperty(offEvent.request, 'mode', {value: 'navigate'});
 listeners.get('fetch')(offEvent);
 const fallback = await served;
+assert.ok(fallback, 'offline navigation got no response');
 assert.equal(fallback.redirected, false, 'offline fallback is a redirected response (net::ERR_FAILED in Chrome)');
 assert.match(await fallback.text(), /Sin conexión/);
 
