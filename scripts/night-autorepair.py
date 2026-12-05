@@ -383,8 +383,10 @@ def codigo_nuevo_en_main(sha, base=MAIN_REF, repo=None) -> list[str] | None:
     No la API de compare: devuelve como mucho 300 ficheros de toda la comparación y, tras una fusión de datos con
     miles de HTML, el código quedaba fuera de la lista (Fable C2, ronda 3). None si git no puede compararlos."""
     repo = repo or REPO
-    if base.startswith('refs/remotes/origin/'):
-        sh(['git', 'fetch', '-q', 'origin', base.removeprefix('refs/remotes/origin/')], cwd=repo, timeout=300)
+    # MAIN_REF es la ref completa (refs/remotes/origin/main): con solo `origin/` se saltaba el fetch (Codex, #1845).
+    remota = re.sub(r'^(refs/remotes/)?origin/', '', base) if re.match(r'^(refs/remotes/)?origin/', base) else None
+    if remota:
+        sh(['git', 'fetch', '-q', 'origin', f'+refs/heads/{remota}:refs/remotes/origin/{remota}'], cwd=repo, timeout=300)
         sh(['git', 'fetch', '-q', 'origin', sha], cwd=repo, timeout=300)   # un SHA de rama de datos puede no estar
     r = sh(['git', 'diff', '--name-only', f'{sha}...{base}', '--', *CODIGO_CI], cwd=repo, timeout=300)
     if r.returncode != 0:

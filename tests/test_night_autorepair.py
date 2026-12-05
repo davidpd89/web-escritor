@@ -1058,3 +1058,22 @@ class EstadoAislado(unittest.TestCase):
             if 'night-autorepair' in texto or re.search(r'\bimport estado_local\b|\bestado_local\.', texto):
                 with self.subTest(f.name):
                     self.assertIn("os.environ['AUTOREPAIR_ESTADO_DIR']", texto)
+
+
+class FetchConRefCompletaTest(unittest.TestCase):
+    """MAIN_REF es refs/remotes/origin/main: el guard `startswith('origin/')` saltaba el fetch (Codex, #1845)."""
+
+    def test_ref_completa_y_corta_traen_main_y_el_sha(self):
+        for base in (na.MAIN_REF, 'origin/main'):
+            llamadas = []
+            original = na.sh
+            na.sh = lambda args, **kw: llamadas.append(list(args)) or subprocess.CompletedProcess(args, 0, '', '')
+            try:
+                na.codigo_nuevo_en_main('abc1234', base=base, repo='.')
+            finally:
+                na.sh = original
+            with self.subTest(base):
+                fetches = [a for a in llamadas if a[:2] == ['git', 'fetch']]
+                self.assertEqual(len(fetches), 2)
+                self.assertIn('+refs/heads/main:refs/remotes/origin/main', fetches[0])
+                self.assertIn('abc1234', fetches[1])
