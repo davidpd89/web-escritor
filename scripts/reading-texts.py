@@ -963,7 +963,19 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
         if run_check.returncode:
             print('Aviso: sin comprobar enlaces de autor y sello; las fuentes nuevas salen como texto', flush=True)
     def run(*cmd):
-        return subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
+        # 02/12 y 05/12: check-reading-data salió con 1 sin escribir nada en publish.log y no hubo forma de saber
+        # por qué. Su salida se captura y se vuelca aquí con el código (en hexadecimal: 0xC000013A es una consola
+        # cerrada; 1 sin salida, un taskkill) y la duración, para que el siguiente fallo se diagnostique solo.
+        start = time.monotonic()
+        done = subprocess.run([sys.executable, *cmd], cwd=tree, capture_output=True, text=True, encoding='utf-8',
+                              errors='replace', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'},
+                              creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+        print((done.stdout or '') + (done.stderr or ''), flush=True)
+        if done.returncode:
+            print(f'{cmd[0]}: salida {done.returncode} ({done.returncode & 0xFFFFFFFF:#x}) tras '
+                  f'{time.monotonic() - start:.0f} s', flush=True)
+            raise subprocess.CalledProcessError(done.returncode, [sys.executable, *cmd], done.stdout, done.stderr)
+        return done
     # Veredictos de clasificación aceptados (bucle de clasificación, mismo .local): se fusionan y el catálogo se
     # rederiva con el código de main, o los contratos de veredictos tumbarían la PR. Corre en el árbol de main.
     verdicts_file = tree / 'data/reading-classification-verdicts.json'

@@ -49,6 +49,8 @@ import turno_issues  # noqa: E402
 # El Programador de tareas ejecuta la copia de origin/main (ver night-autorepair.cmd); el repo vivo se indica aparte.
 REPO = Path(os.environ.get('AUTOREPAIR_REPO') or Path(__file__).resolve().parents[1])
 GH_REPO = 'davidpd89/web-escritor'
+# Ref completa: el 05/12 una rama local llamada «origin/main» volvió ambiguo «origin/main» y tumbó cada worktree add.
+MAIN_REF = 'refs/remotes/origin/main'
 ESTADO_DIR = estado_local.ESTADO_DIR   # %LOCALAPPDATA%/web-escritor-autorepair
 WT_BASE = Path(os.environ.get('AUTOREPAIR_WT_BASE') or REPO.parent)
 VIGILADOS = (
@@ -375,7 +377,7 @@ def main_cambio_codigo(sha) -> list[str] | None:
     return codigo_nuevo_en_main(sha)
 
 
-def codigo_nuevo_en_main(sha, base='refs/remotes/origin/main', repo=None) -> list[str] | None:
+def codigo_nuevo_en_main(sha, base=MAIN_REF, repo=None) -> list[str] | None:
     """`git diff --name-only sha...base` en local, filtrado a CODIGO_CI.
 
     No la API de compare: devuelve como mucho 300 ficheros de toda la comparación y, tras una fusión de datos con
@@ -449,7 +451,7 @@ def preparar_worktree(flujo, run_id):
     if wt.exists():   # algo la sigue teniendo abierta: otra ruta antes que perder la reparación
         wt = wt.with_name(f'{wt.name}-{int(time.time())}')
     sh(['git', 'branch', '-D', rama])
-    sh(['git', 'worktree', 'add', '-q', '-b', rama, str(wt), 'refs/remotes/origin/main'], check=True, timeout=600)
+    sh(['git', 'worktree', 'add', '-q', '-b', rama, str(wt), MAIN_REF], check=True, timeout=600)
     nm = REPO / 'node_modules'
     if nm.is_dir() and not (wt / 'node_modules').exists():
         sh(['cmd', '/c', 'mklink', '/J', str(wt / 'node_modules'), str(nm)] if os.name == 'nt' else ['ln', '-s', str(nm), str(wt / 'node_modules')])
@@ -777,7 +779,7 @@ def instantanea(flujo) -> str:
         except Exception as exc:
             partes.append(f'Ejecuciones: no disponibles ({exc})')
     try:
-        commits = sh(['git', 'log', '--format=%h %ad %s', '--date=format:%m-%d %H:%M', '-15', 'refs/remotes/origin/main']).stdout.strip()
+        commits = sh(['git', 'log', '--format=%h %ad %s', '--date=format:%m-%d %H:%M', '-15', MAIN_REF]).stdout.strip()
     except Exception:
         commits = ''
     partes.append('Últimos commits de main:\n' + (commits or '(no disponibles)'))
@@ -1042,11 +1044,13 @@ def relanzar(flujo, run):
         return
     cwd = Path(run['cwd'])
     sh(['git', 'fetch', '-q', 'origin', 'main'], cwd=cwd, timeout=300)
-    sh(['git', 'checkout', '-q', '--detach', 'refs/remotes/origin/main'], cwd=cwd)
+    sh(['git', 'checkout', '-q', '--detach', MAIN_REF], cwd=cwd)
     with open(run['registro_ruta'], 'a', encoding='utf-8') as salida:
         salida.write(f"--- {dt.datetime.now():%Y-%m-%d %H:%M} relanzada por la autorreparación\n")
         salida.flush()
-        banderas = (0x00000008 | 0x00000200) if os.name == 'nt' else 0   # DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP
+        # CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP, como lo lanza el bucle. Con DETACHED_PROCESS (sin consola) cada
+        # nieto de consola abría una propia; las dos publicaciones de textos relanzadas (02/12, 05/12) murieron sin salida.
+        banderas = (0x08000000 | 0x00000200) if os.name == 'nt' else 0
         subprocess.Popen(run['argv'], cwd=cwd, stdout=salida, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL,
                          creationflags=banderas, start_new_session=os.name != 'nt')
 
