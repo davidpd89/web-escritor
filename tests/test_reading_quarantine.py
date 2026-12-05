@@ -543,22 +543,25 @@ class FallosEstructuradosTest(unittest.TestCase):
         o ninguno; el apartado es siempre el que trae el fallo."""
         real = q.build.validate
         otro = DATA['libros'][7]['id']
-        for texto in (f'{otro}: mensaje reescrito', 'mensaje reescrito sin libro', f'Error en {otro}.campo: x'):
-            for nombre, (n, cambio) in MUTACIONES.items():
-                with self.subTest(texto=texto, regla=nombre):
-                    antes, roto, book = mutado(n, cambio)
+        textos = (f'{otro}: mensaje reescrito', 'mensaje reescrito sin libro', f'Error en {otro}.campo: x')
+        # Cada regla con un texto, rotando: todas las reglas y todos los textos salen, con 6 validaciones del
+        # catálogo entero en vez de 18 (el producto cruzado costaba 212 s en local, 05/12).
+        for i, (nombre, (n, cambio)) in enumerate(MUTACIONES.items()):
+            texto = textos[i % len(textos)]
+            with self.subTest(texto=texto, regla=nombre):
+                antes, roto, book = mutado(n, cambio)
 
-                    def reescrito(data, root, texto=texto):
-                        try:
-                            return real(data, root)
-                        except q.build.ValidationError as exc:
-                            exc.args = (texto,)
-                            raise
+                def reescrito(data, root, texto=texto):
+                    try:
+                        return real(data, root)
+                    except q.build.ValidationError as exc:
+                        exc.args = (texto,)
+                        raise
 
-                    with unittest.mock.patch.object(q.build, 'validate', reescrito):
-                        clean, out = q.isolate(roto, ROOT, antes, today='2026-11-17')
-                    self.assertEqual([h['libro']['id'] for h in out], [book['id']])
-                    self.assertEqual(clean, antes)
+                with unittest.mock.patch.object(q.build, 'validate', reescrito):
+                    clean, out = q.isolate(roto, ROOT, antes, today='2026-11-17')
+                self.assertEqual([h['libro']['id'] for h in out], [book['id']])
+                self.assertEqual(clean, antes)
 
     def test_portada_duplicada_trae_la_gemela_como_dato(self):
         data = clone(DATA)
