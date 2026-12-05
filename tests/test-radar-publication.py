@@ -36,7 +36,7 @@ assert "p.startswith('editoriales/') and p.endswith('.html')" in publisher
 assert '            .lycheeignore \\\n' in workflow
 assert "'.lycheeignore'}" in (ROOT/'scripts/publish-radar-refresh.py').read_text(encoding='utf-8')
 
-def scenario(failure=None, skipped_job=False, conflict=False, pr_runs=(), blocked=(), lagging_job=0, carga=0,
+def scenario(failure=None, skipped_job=False, plan_job=None, conflict=False, pr_runs=(), blocked=(), lagging_job=0, carga=0,
              rerun_lento=None):
     calls = []
     # Caso 15 (25/11): tras `run rerun` el listado devuelve aún `rerun_lento` veces el intento 1 fallido; luego el 2 verde.
@@ -114,9 +114,13 @@ def scenario(failure=None, skipped_job=False, conflict=False, pr_runs=(), blocke
                 return json.dumps({'jobs':[{'name':name,'status':'in_progress','conclusion':None,
                                            'html_url':'https://github.com/owner/repo/actions/runs/2/job/1'}
                                           for name in module.REQUIRED_JOBS.values()]})
-            return json.dumps({'jobs':[{'name':name,'status':'completed','conclusion':'skipped' if skipped_job else 'success',
-                                       'html_url':'https://github.com/owner/repo/actions/runs/2/job/1'}
-                                      for name in module.REQUIRED_JOBS.values()]})
+            jobs = [{'name':name,'status':'completed','conclusion':'skipped' if skipped_job else 'success',
+                     'html_url':'https://github.com/owner/repo/actions/runs/2/job/1'}
+                    for name in module.REQUIRED_JOBS.values()]
+            if plan_job:  # el plan de CI (#1724) decide saltar el job: cuenta como superado, igual que en el ruleset
+                jobs.insert(0, {'name':'plan / plan','status':'completed','conclusion':plan_job,
+                                'html_url':'https://github.com/owner/repo/actions/runs/2/job/0'})
+            return json.dumps({'jobs':jobs})
         return ''
     with patch.object(module, 'gh', gh), patch.object(module.time, 'sleep', lambda _s: None), \
             patch.dict(module.os.environ, {'GITHUB_RUN_ID': '4242'}):
@@ -126,7 +130,7 @@ def scenario(failure=None, skipped_job=False, conflict=False, pr_runs=(), blocke
                 raise AssertionError('a conflicting PR must not be reported as merged')
             except module.StaleMerge:
                 pass
-        elif (failure and rerun_lento is None) or skipped_job:
+        elif (failure and rerun_lento is None) or (skipped_job and plan_job != 'success'):
             try:
                 module.run('automation/radar-clock-test')
                 raise AssertionError('failed CI must stop publication')
@@ -145,7 +149,7 @@ def scenario(failure=None, skipped_job=False, conflict=False, pr_runs=(), blocke
     elif rerun_lento is not None:
         assert len(merges) == 1, 'el reintento verde se espera aunque el listado tarde en mostrarlo'
         assert sum(call[:2] == ('run','rerun') for call in calls) == 1
-    elif failure or skipped_job:
+    elif failure or (skipped_job and plan_job != 'success'):
         assert not merges and not deployments
         # A failed run gets exactly one rerun of its failed jobs before publication stops.
         assert sum(call[:2] == ('run','rerun') for call in calls) == (1 if failure else 0)
@@ -163,6 +167,10 @@ scenario()
 for workflow_name in module.WORKFLOWS:
     scenario(workflow_name)
 scenario(skipped_job=True)
+# 05/12 run 47486169725: lighthouse saltado por el plan (solo contenido generado) tumbó la carga.
+scenario(skipped_job=True, plan_job='success')
+# Un plan caído no autoriza saltos: el job tendría que haber corrido.
+scenario(skipped_job=True, plan_job='failure')
 reused = module.WORKFLOWS[:4]
 scenario(pr_runs=reused)
 scenario(reused[0], pr_runs=reused)
