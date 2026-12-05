@@ -6,7 +6,6 @@ import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado e
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 import re
-import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 

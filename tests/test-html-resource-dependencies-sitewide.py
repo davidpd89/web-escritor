@@ -5,7 +5,6 @@ import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado e
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
-import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 HOSTS = {'davidportodiaz.com', 'www.davidportodiaz.com'}

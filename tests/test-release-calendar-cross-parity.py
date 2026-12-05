@@ -9,7 +9,6 @@ from __future__ import annotations
 
 import copy
 import importlib.util
-import json
 import unittest
 from datetime import date, timedelta
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)

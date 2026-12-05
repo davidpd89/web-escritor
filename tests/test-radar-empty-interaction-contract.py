@@ -1,6 +1,5 @@
 from __future__ import annotations
 import importlib.util
-import re
 import sys
 from datetime import date
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)

@@ -4,7 +4,6 @@ Usa datos/plantillas reales. No hace peticiones HTTP y no modifica `main`.
 """
 import copy
 import importlib.util
-import json
 import unittest
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
@@ -46,7 +45,7 @@ class AffiliateNavigationTest(unittest.TestCase):
         cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
         cls.template = (ROOT / "scripts/templates/reading-catalogue.html.tmpl").read_text(encoding="utf-8")
         cls.books = builder.validate(cls.data, ROOT)
-        cls.coraline = next(b for b in cls.books if b["id"] == "lib-0001")
+        cls.coraline = next(b for b in cls.books if b["id"] == "lib-0001")  # skipcq: PTC-W0063 - test: si falta lib-0001 debe romper
         cls.imported = next(b for b in cls.books if b["id"].startswith("isbn-"))
 
     @staticmethod

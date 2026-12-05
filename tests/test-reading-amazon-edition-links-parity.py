@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Protege los destinos Amazon de cada formato de compra."""
-import json
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qs

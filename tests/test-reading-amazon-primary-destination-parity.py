@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Paridad de los enlaces principales Amazon de fichas publicadas."""
 import importlib.util
-import json
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 import sys
