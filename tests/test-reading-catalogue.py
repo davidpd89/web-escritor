@@ -140,6 +140,12 @@ with tempfile.TemporaryDirectory() as tmp:
     assert m.book_group([{'id': 'cocina'}, {'id': 'desarrollo-personal'}]) == 'cocina' and m.book_group([{'id': 'adultos'}]) == 'ensayo'
     assert m.book_group([{'id': 'poesia'}]) == 'poesia' and m.book_group([{'id': 'tema-viajes'}]) == 'viajes'
     assert m.book_group([{'id': 'biografias-y-memorias'}]) == 'ensayo' and m.book_group([{'id': 'tema-amor-y-pareja'}]) == 'novela'
+    # Cómic: grupo propio y con prioridad (antes caía en «Ensayo»); también por título si la fuente no lo etiquetó.
+    assert m.book_group([{'id': 'comic-y-novela-grafica'}, {'id': 'historia'}]) == 'comic'
+    assert m.book_group([{'id': 'comic-y-novela-grafica'}, {'id': 'infantil'}]) == 'comic'
+    assert m.book_group([{'id': 'ciencia-ficcion'}], {'titulo': 'Star Wars Thrawn 01 (manga)'}) == 'comic'
+    assert m.book_group([{'id': 'narrativa'}], {'titulo': 'Mangas verdes', 'coleccion': 'Novela gráfica'}) == 'comic'
+    assert m.book_group([{'id': 'narrativa'}], {'titulo': 'La comicidad', 'coleccion': None}) == 'novela'
     # «Nutrición y bienestar» sola no manda a Cocina una novela, un cuento infantil o un poemario (Estuche Time Keeper).
     weak = {'id': 'nutricion-y-bienestar'}
     assert m.book_group([weak, {'id': 'fantasia'}, {'id': 'romance'}]) == 'novela' and m.book_group([weak, {'id': 'infantil'}]) == 'infantil'
