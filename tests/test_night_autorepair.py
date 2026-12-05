@@ -729,7 +729,7 @@ class ComparacionConMainRemoto(unittest.TestCase):
         self.addCleanup(lambda: setattr(na, 'sh', guardar))
         na.sh = lambda args, **kw: llamadas.append(args) or type('R', (), {'stdout': '', 'returncode': 0})()
         na.codigo_nuevo_en_main('a' * 40)
-        self.assertEqual(llamadas[:2], [['git', 'fetch', '-q', 'origin', 'main'],
+        self.assertEqual(llamadas[:2], [['git', 'fetch', '-q', 'origin', '+refs/heads/main:refs/remotes/origin/main'],
                                         ['git', 'fetch', '-q', 'origin', 'a' * 40]])
 
 
