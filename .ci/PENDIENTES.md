@@ -24,6 +24,30 @@ Contexto 150k: anotar aquí cada avance.
 - GPT carga1 leída (09:20): P0 ámbito del error (libro/fase/artefacto/global; error sin ids nunca aparta libros; reverted = ids concretos), P0 skipped por plan (#1818 hecho), P0 tolerant reader autores (campos extra se aceptan, conservan y avisan; obligatorios estrictos), P1 preflight tamaño (altas off, precios siguen), P1 canario 2 h con fixtures adversariales fijos (mismo código de producción) + vigilante externo del cron. Huella del fallo rápido = código+fase+ámbito+regla.
 - test_reading_texts: 3006 s → 303 s; 260 s son test_affines_share_audience (affine_books 24 ms/libro × 17k, también en el bucle de textos). Worktree afinrapido: optimización exacta.
 
+### Avance 05/12 (tarde, 14:20)
+- Fable fuera: arquitectura = Claude + GPT. CodeRabbit en PR de bots (automático). Sonar `--ignore-scripts` hecho.
+- Tamaño del sitio: decidido corte del apex a Workers = #1825 (fusionar fuera de la carga; después humo, cabeceras, GSC, rebase #1733).
+- DeepSource Python rojo en casi todas las PR: avisan en ficheros TOCADOS (también líneas viejas). Script `$TEMP/gptq/dspr.sh PR [python|javascript]`
+  lee el panel por CDP 9263. Convención: heredadas → `skipcq: PY-R1000` con P2-1; resto se arregla. Hecho y subido: #1825 (96eefed), #1824 (bb2264e),
+  #1831 (768c9d3), #1826 (72d0eac). #1829: arreglos + `sonar.exclusions=recomendaciones/**,pagefind/**` (HTML generado daba nota C de seguridad
+  a toda PR que añade páginas, también las de carga) — tests en curso.
+- static-regression: #1824 lo saca de la PR (−43 min, guardián test_postdeploy_sin_duplicados).
+- #1832: recommendations en paralelo (pasos_paralelo.py, 3 a la vez; 17 min → ~5). GPT rec.txt relanzado (rec.out).
+- CrUX: 403 = falta habilitar Chrome UX Report API (pestaña abierta en Edge 9263) → pedir a David y relanzar gsc-sitemaps.yml.
+- GPT (rec.out, 05/12): confirma un job con pool de 3 (no matrix: +3-4 min de preparación por job). P1 pendientes:
+  servidor Chromium compartido (launchServer + connect, contexto propio por script), parity más barato por consulta
+  (una carga de página, sin networkidle; mantener 300 consultas y semilla fija + rotativa nocturna, failOnInterrupt),
+  build --check por hashes de blob git. Medir 3 runs con --jobs 2 y 3 antes de tocar más.
+- [ ] Orden de fusión: #1825 → #1826 → #1824 → #1829 → #1830 (+dispatch analisis-estatico) → #1831 → #1832, comprobando carga_en_curso.
+
+### Avance 05/12 (noche)
+- [x] #1826 fusionada (DeepSource JS .mjs = falso positivo). #1825 fusionada (corte apex); deploy 47531129212 cayó en el humo → #1836 (humo Workers/DNS), luego relanzar deploy y verificar humo/cabeceras/Workers.
+- [~] #1835: cuarentena estancada (≥3 cargas) abre issue para la reparadora aunque no haya alerta (cierra hueco DLQ). Checks en cola.
+- [~] #1733 rebasada (hubs de género, 2733 autores); regenerar-pr 47535932560 en cola; tests leen catalogue_store + sitemap_urls.
+- [~] #1824 rebasada sobre main 182bdb2 (paridad con muestra 50 en vía de contenido; release-readiness con timed_run de main). 136 tests locales OK.
+- Actions saturado (≈20 jobs en cola) = espera, no fallo. Orden: #1836 → deploy → #1835/#1829 → #1824 → #1733.
+- [ ] P0 GPT que quedan: canario diurno, errores globales tipificados, foto inmutable del raw. CI: Chromium compartido, build --check por hashes.
+
 ## 04/12: main y cola (orden de David: main → tiempos de Actions → todas las PR con GPT)
 
 - Hecho: #1799 (main), #1798 (puerta en 2 jobs), «Marcadores de salto de CI» en el ruleset.
@@ -133,3 +157,11 @@ Contexto 150k: anotar aquí cada avance.
   #1831 `--salida` limitada al directorio de trabajo.
 - [ ] **David**: DeepSource Python sale rojo en casi todas las PR y sin cuenta no se ven los avisos. Token de
   DeepSource (Settings → Tokens) a `gh secret set DEEPSOURCE_TOKEN` para leerlos por API y arreglarlos en lote.
+
+## Avance 05/12 (tarde, 15:40)
+- Fusionadas: #1831, #1830 (dispatch analisis-estatico 47530213152), #1825 (corte apex a Workers, fa4c5a49). Humo en producción: vigilante b9gmnfsqm.
+- #1826: DeepSource JS arreglado envolviendo production-pagefind-coverage.mjs en main() (el exclude de .deepsource.toml no rige en la PR).
+- #1824/#1829: skipcq de heredadas + arreglos reales (if colapsado, next con defecto). Push en biy6zota8.
+- #1827 static-regression rojo = dist sin Pagefind en release-readiness: se arregla al entrar #1824 (salta el paso en PR) y #1826. Fusionar #1827 después de ambas.
+- GPT carga nocturna: $TEMP/gptq/carga.out (ronda A/B/C).
+- Cola: #1826 → #1824 → #1829 → #1832 → #1827; luego rebasar #1733.
