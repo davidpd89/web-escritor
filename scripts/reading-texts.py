@@ -1012,8 +1012,8 @@ def numero_pr(url):
 def _regeneraciones(gh, pr):
     """Ejecuciones de regenerar-pr.yml para esta PR, por su run-name («Regenerar PR #N»), más recientes primero."""
     titulo = f'Regenerar PR #{pr}'
-    runs = json.loads(gh('run', 'list', '-w', REGENERAR, '-e', 'workflow_dispatch', '-L', '40',
-                         '--json', 'databaseId,displayTitle,status,conclusion') or '[]')
+    runs = gh_listas.ultimas(gh, 'run', 'list', '-w', REGENERAR, '-e', 'workflow_dispatch',
+                             '--json', 'databaseId,displayTitle,status,conclusion', n=40)
     return [r for r in runs if r.get('displayTitle') == titulo]
 
 
