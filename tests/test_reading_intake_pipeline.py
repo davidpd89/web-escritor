@@ -273,7 +273,12 @@ class ContractTests(unittest.TestCase):
     def test_catalogue_titles_are_bounded_distinct_and_name_the_author(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         books = [b for b in data['libros'] if b['estado'] == 'publicado']
-        titles = {b['id']: builder.book_title(b, books) for b in books}
+        # Agrupado por firma una vez, como same_author_books en la build (su caché solo vive dentro de main()):
+        # pasar la lista entera por libro era cuadrático y el test se llevaba 381 s de la puerta (05/12).
+        firmas = collections.defaultdict(list)
+        for b in books:
+            firmas[tuple(b['autores'])].append(b)
+        titles = {b['id']: builder.book_title(b, firmas[tuple(b['autores'])]) for b in books}
         repeated = collections.Counter(titles.values())
         incumplen('título único', {i: f'título repetido: {t}' for i, t in titles.items() if repeated[t] > 1})
         incumplen('título de 75 caracteres como mucho', {i: f'{len(t)} caracteres: {t}' for i, t in titles.items() if len(t) > 75})
