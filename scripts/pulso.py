@@ -163,7 +163,7 @@ def ultimo_exito(workflow, repo):
 
 def ultimo_commit(rama, repo):
     """Fecha del último commit de una rama (p. ej. el checkpoint de entregas de Telegram), o None."""
-    salida = _gh('api', f'repos/{repo}/commits?sha={rama}&per_page=1', '-q', '.[0].commit.committer.date').strip()
+    salida = _gh('api', f'repos/{repo}/branches/{rama}', '-q', '.commit.commit.committer.date').strip()
     return _fecha(salida) if salida else None
 
 
