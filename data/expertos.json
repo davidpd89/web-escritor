@@ -99,6 +99,9 @@
       "nombre": "Rendimiento",
       "mision": "Que la web cargue rápido en móvil y no empeore con cada cambio.",
       "workflows": ["performance-budget-qa", "live-compression-origin-audit"],
+      "cubiertos": [
+        {"herramienta": "Chrome UX Report API (Core Web Vitals de campo)", "motivo": "crux_campo.py dentro de gsc-sitemaps cada lunes: p75 de LCP, INP, CLS, FCP y TTFB de lectores reales (origen y páginas fijas, móvil y escritorio). Lighthouse solo mide laboratorio."}
+      ],
       "descartados": [
         {"herramienta": "sitespeed.io", "motivo": "Mide lo mismo que Lighthouse CI y el presupuesto de rendimiento, con ejecuciones más largas."}
       ]

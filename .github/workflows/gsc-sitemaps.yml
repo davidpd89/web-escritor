@@ -51,11 +51,20 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = schedule ] || [ "$ENVIAR" = true ]; then python3 scripts/gsc_sitemaps.py; else python3 scripts/gsc_sitemaps.py --sin-enviar; fi
           python3 scripts/gsc_rendimiento.py --salida gsc-rendimiento.json || echo "::warning::gsc_rendimiento.py falló (rc=$?)"
 
+      - name: Chrome UX Report (usuarios reales)
+        env:
+          # Clave propia si existe; si no, la de Google Books (mismo tipo de clave; si su proyecto no tiene la API
+          # habilitada, el script avisa con el enlace y sale con 0).
+          CRUX_API_KEY: ${{ secrets.CRUX_API_KEY || secrets.GOOGLE_BOOKS_API_KEY }}
+        run: python3 scripts/crux_campo.py --salida crux-campo.json || echo "::warning::crux_campo.py falló (rc=$?)"
+
       - name: Guardar rendimiento
         if: always()
         uses: actions/upload-artifact@v7
         with:
           name: gsc-rendimiento
-          path: gsc-rendimiento.json
+          path: |
+            gsc-rendimiento.json
+            crux-campo.json
           if-no-files-found: ignore
           retention-days: 90
