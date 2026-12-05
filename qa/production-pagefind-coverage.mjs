@@ -8,6 +8,8 @@ const S=(process.env.EXPECTED_RELEASE_SHA||'').trim();
 const registry=JSON.parse(fs.readFileSync('data/content-registry.json','utf8'));
 const defs=registry.defaults||{};
 
+// Sin await de nivel superior: el parser de DeepSource no lo admite en .mjs (#1826).
+async function main(){
 await assertProductionRelease({origin:O,sha:S,label:'pagefind-coverage'});
 
 const candidates=registry.entries.map(x=>({...defs,...x}))
@@ -60,3 +62,6 @@ try{
 for(const w of lowRank)console.log(`::warning title=Pagefind ranking::${w}`);
 assert.deepEqual(failures,[],failures.join('\n'));
 console.log(`PASS production Pagefind distributed coverage: ${sample.length} pages across ${byTerritory.size} territories`);
+}
+
+main().catch(e=>{console.error(e);process.exitCode=1});
