@@ -710,7 +710,7 @@ CANARIO_PETICIONES = 40
 CANARIO_ALTAS = 25
 
 
-def amazon_intake(config, publish, *, canario=False):
+def amazon_intake(config, publish, *, muestra=False):
     """Altas de scripts/catalogo_amazon.py (semillas por ISBN + sellos) con el estado de la rama catalogo-estado.
 
     Mismo informe que la ingesta editorial: `new_books` y `stats.accepted` encadenan el siguiente lote nocturno.
@@ -737,7 +737,7 @@ def amazon_intake(config, publish, *, canario=False):
                                                                    'degradada': 'tope' if motivo == 'tope' else 'presupuesto'}}
     # La prueba solo comprueba credenciales y fuentes con unas pocas peticiones: ni transforma ni gasta cuota.
     phase, requests = ('todo', int(settings.get('peticiones', 600))) if publish else ('descargar', 20)
-    if canario:
+    if muestra:
         # El canario sí transforma y aplica, con una muestra pequeña: el estado restaurado no se guarda (sin --publish).
         phase, requests, altas = 'todo', CANARIO_PETICIONES, min(altas, CANARIO_ALTAS)
     import catalogo_amazon
@@ -1213,11 +1213,12 @@ def preparar_lote(report):
     return held_before, quarantined, rss_changed, repaired
 
 
-def validar_lote(quarantined, *, guardado=None, checkpoint=None):
+def validar_lote(quarantined, *, guardado=None, checkpoint=None, estricto=False):
     """Reconstruye lo derivado y pasa los contratos hasta que el lote queda limpio, apartando los libros que nombran.
 
     Lo comparten la carga (assemble) y el canario diurno (--canario): el mismo código que publica es el que se ensaya.
-    Devuelve la cuarentena final; lanza ReglaRota si un fallo no se resuelve apartando libros."""
+    Devuelve la cuarentena final; lanza ReglaRota si un fallo no se resuelve apartando libros. Con estricto (el canario),
+    también si fallan tests de código sin libro: la carga lo deja a la QA de la PR, pero el canario debe avisar (Codex #1840)."""
     staged = ('assets/page-order.generated.js', 'assets/reading-market.json', *catalogue_store.add_pathspecs(ROOT), 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json',
               'data/reading-quarantine.json', 'data/content-registry.json', 'assets/reading-covers', 'assets/reading-audio', 'recomendaciones', 'editoriales', 'editoriales-sitemap.xml', 'mapa-del-sitio/index.html')
     # Register new routes before builders that deliberately consume git ls-files.
@@ -1261,7 +1262,7 @@ def validar_lote(quarantined, *, guardado=None, checkpoint=None):
             # Sin libro nombrado: se busca por bisección entre los libros de esta noche el que lo provoca.
             named = bisect_unattributed(unattributed)
             unattributed = [] if named else unattributed
-        if not named and stage == 'código':
+        if not named and stage == 'código' and not estricto:
             # Ni sin los libros de esta noche pasa: es código de main, no un dato. No se pierde el lote por ello; la
             # QA de la PR decide con la batería completa (antes de esta pasada era igual).
             print('::warning::Tests de código que fallan también sin los libros de la carga: '
@@ -1377,10 +1378,10 @@ def canario():
         print('Canario: la carga no usa el catálogo de Amazon; no hay altas que ensayar', flush=True)
         return
     try:
-        report = amazon_intake(config, False, canario=True)
+        report = amazon_intake(config, False, muestra=True)
         write_if_changed(ROOT / '.ci/reading-intake/publisher-report.json', report)
         _, quarantined, _, _ = preparar_lote(report)
-        quarantined = validar_lote(quarantined)
+        quarantined = validar_lote(quarantined, estricto=True)
     except (Exception, SystemExit) as exc:  # noqa: BLE001
         if isinstance(exc, SystemExit) and exc.code in (0, None):
             raise

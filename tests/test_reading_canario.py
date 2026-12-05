@@ -44,8 +44,8 @@ class CanarioTest(unittest.TestCase):
     def test_en_verde_no_publica_ni_abre_issue(self):
         intake, validar, issue = self.correr()
         self.assertEqual(intake.call_args.args[1], False, 'el canario nunca publica')
-        self.assertTrue(intake.call_args.kwargs['canario'])
-        validar.assert_called_once_with([])
+        self.assertTrue(intake.call_args.kwargs['muestra'])
+        validar.assert_called_once_with([], estricto=True)
         issue.assert_not_called()
 
     def test_un_fallo_abre_una_issue_por_causa_y_sigue_en_rojo(self):
@@ -58,6 +58,28 @@ class CanarioTest(unittest.TestCase):
         exc.firma = 'regla:portada'
         self.assertEqual(refresh.firma_canario(exc), 'regla:portada')
 
+    def validar_con_codigo_roto(self, estricto):
+        """Tests de código que fallan sin nombrar libro ni encontrarlo por bisección (código de main roto)."""
+        import contextlib
+        p = unittest.mock.patch.object
+        rotos = [{'test': 'tests/test_x.py::roto'}]
+        with contextlib.ExitStack() as pila:
+            for objetivo, nombre, valor in (
+                    (refresh, 'exigir_tiempo', None), (refresh.materializar, 'construir', None),
+                    (refresh.materializar, 'comprobar', None), (refresh, 'data_contract_failures', []),
+                    (refresh, 'code_contract_failures', rotos), (refresh.biseccion_carga, 'ids_solo', []),
+                    (refresh.reading_quarantine, 'split_flagged', ([], rotos)), (refresh, 'bisect_unattributed', []),
+                    (refresh.catalogue_store, 'load', {})):
+                pila.enter_context(p(objetivo, nombre, return_value=valor))
+            return refresh.validar_lote(['q'], estricto=estricto)
+
+    def test_la_carga_deja_el_codigo_roto_a_la_qa_de_la_pr(self):
+        self.assertEqual(self.validar_con_codigo_roto(False), ['q'])
+
+    def test_el_canario_avisa_del_codigo_roto(self):
+        with self.assertRaises(refresh.ReglaRota):
+            self.validar_con_codigo_roto(True)
+
     def test_una_salida_limpia_no_es_un_fallo(self):
         _, _, issue = self.correr(falla=SystemExit(0))
         issue.assert_not_called()
@@ -66,7 +88,8 @@ class CanarioTest(unittest.TestCase):
         _, _, issue = self.correr(falla=RuntimeError('x'), actions=False)
         issue.assert_not_called()
 
-    def test_sin_catalogo_amazon_no_ensaya(self):
+    @staticmethod
+    def test_sin_catalogo_amazon_no_ensaya():
         with unittest.mock.patch.object(refresh, 'read_json', return_value={}), \
                 unittest.mock.patch.object(refresh, 'amazon_intake') as intake:
             refresh.canario()

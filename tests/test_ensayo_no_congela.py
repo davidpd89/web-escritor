@@ -34,7 +34,8 @@ class EnsayoTests(unittest.TestCase):
     def test_el_run_name_del_flujo_es_el_que_se_compara(self):
         texto = (ROOT / '.github/workflows' / congelar_main.CARGA).read_text(encoding='utf-8')
         # Todo título de ensayo (también el canario, #1840) empieza por ENSAYO: los detectores comparan por prefijo.
-        linea = next(l for l in texto.splitlines() if l.startswith('run-name:'))
+        linea = next((l for l in texto.splitlines() if l.startswith('run-name:')), '')
+        self.assertTrue(linea, 'el flujo de la carga no tiene run-name')
         rama_ensayo = linea.split('inputs.dry_run &&', 1)[1].rsplit("|| 'Reading catalogue intake'", 1)[0]
         titulos = re.findall(r"'([^']+)'", rama_ensayo)
         self.assertTrue(titulos)
