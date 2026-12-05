@@ -161,10 +161,19 @@ def ultimo_exito(workflow, repo):
     return _fecha(ultimos[0]['createdAt']) if ultimos else None
 
 
-def chequear_workflow(c, t, exito=ultimo_exito):
+def ultimo_commit(rama, repo):
+    """Fecha del último commit de una rama (p. ej. el checkpoint de entregas de Telegram), o None."""
+    salida = _gh('api', f'repos/{repo}/commits?sha={rama}&per_page=1', '-q', '.[0].commit.committer.date').strip()
+    return _fecha(salida) if salida else None
+
+
+def chequear_workflow(c, t, exito=ultimo_exito, commit=None):
     """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto)."""
     try:
-        f = exito(c['workflow'], c.get('repo', 'davidpd89/web-escritor'))
+        repo = c.get('repo', 'davidpd89/web-escritor')
+        # Con `rama`, la señal es el último checkpoint de entregas: un ciclo programado que llega tarde acaba en
+        # «closed» con éxito sin enviar nada, y el éxito del workflow no prueba que se enviara.
+        f = (commit or ultimo_commit)(c['rama'], repo) if 'rama' in c else exito(c['workflow'], repo)
     except RuntimeError as e:  # gh caído no es el workflow parado: no se avisa por esto
         return None, f'gh no responde: {e}'
     if not f:

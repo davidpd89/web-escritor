@@ -99,7 +99,8 @@
    "nombre": "telegram",
    "workflow": "reading-telegram-publish.yml",
    "max_horas": 30,
-   "desde_hora": 13
+   "desde_hora": 13,
+   "rama": "automation/telegram-delivery-state"
   },
   {
    "nombre": "smoke producción",

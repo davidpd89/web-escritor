@@ -152,6 +152,22 @@ class Workflows(unittest.TestCase):
         self.assertTrue(pulso.chequear_workflow(c, tarde, hoy)[0])
         self.assertTrue(pulso.chequear_workflow(c, pronto, ayer)[0])
 
+    def test_con_rama_manda_el_checkpoint_no_el_exito_del_workflow(self):
+        """Un ciclo «closed» tardío es éxito del workflow pero no cuenta como envío."""
+        c = {'workflow': 'tg.yml', 'rama': 'estado', 'max_horas': 30, 'desde_hora': 13}
+        tarde = dt.datetime(2026, 12, 5, 17, 30, tzinfo=dt.timezone.utc)
+
+        def exito_hoy(*_):
+            return dt.datetime(2026, 12, 5, 17, 7, tzinfo=dt.timezone.utc)
+
+        def checkpoint_ayer(*_):
+            return dt.datetime(2026, 12, 4, 10, 38, tzinfo=dt.timezone.utc)
+
+        def checkpoint_hoy(*_):
+            return dt.datetime(2026, 12, 5, 10, 40, tzinfo=dt.timezone.utc)
+        self.assertFalse(pulso.chequear_workflow(c, tarde, exito_hoy, checkpoint_ayer)[0])
+        self.assertTrue(pulso.chequear_workflow(c, tarde, exito_hoy, checkpoint_hoy)[0])
+
 
 class Avisos(unittest.TestCase):
     def test_avisa_al_caer_no_cada_hora_y_recuerda_a_las_24_h(self):
