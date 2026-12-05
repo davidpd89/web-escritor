@@ -9,6 +9,8 @@ import unittest.mock  # también enlaza `unittest`
 from contextlib import redirect_stdout
 from pathlib import Path
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import noche  # noqa: E402
@@ -59,6 +61,9 @@ class ContratoWorkflowTest(unittest.TestCase):
         # El grupo va en el job intake: un respaldo en cola nunca sustituye a la carga encadenada pendiente.
         self.assertNotIn('\nconcurrency:', self.yaml)
         self.assertIn('    concurrency:\n      group: reading-catalogue-intake', self.yaml)
+        # Y en cola: sin queue: max GitHub deja un solo pendiente y el siguiente despacho lo cancela (05/12).
+        grupo = yaml.safe_load(self.yaml)['jobs']['intake']['concurrency']
+        self.assertEqual((grupo.get('cancel-in-progress'), grupo.get('queue')), (False, 'max'))
 
     def test_un_ensayo_no_entra_en_el_libro(self):
         paso = self.yaml[self.yaml.index('name: Take the night turn'):self.yaml.index('uses: actions/setup-node')]

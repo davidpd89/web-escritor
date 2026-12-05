@@ -1,4 +1,5 @@
 name: Reading Telegram publish
+run-name: ${{ inputs.test_asin && 'Ensayo con ASIN de prueba' || 'Reading Telegram publish' }}
 
 on:
   schedule:

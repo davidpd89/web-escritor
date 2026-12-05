@@ -451,10 +451,14 @@ class ContractTests(unittest.TestCase):
             (root / 'data/reading-catalogue.json').write_text(json.dumps(source), encoding='utf-8')
             (root / 'data/reading-authors.json').write_text(json.dumps({'schema_version': 1, 'autores': []}), encoding='utf-8')
             shutil.copy(ROOT / 'data/editoriales.json', root / 'data/editoriales.json')
+            # La portada real vive en el almacén externo; el contrato solo necesita que exista (sin red).
             for key in ('portada_local', 'audio_descripcion'):
                 target = root / manual[key].lstrip('/')
                 target.parent.mkdir(parents=True, exist_ok=True)
-                target.write_bytes(cover_store.read_bytes(manual[key], ROOT) if key == 'portada_local' else (ROOT / manual[key].lstrip('/')).read_bytes())
+                if key == 'portada_local':
+                    Image.new('RGB', (manual['portada_ancho'], manual['portada_alto']), 'navy').save(target, 'WEBP')
+                else:
+                    target.write_bytes((ROOT / manual[key].lstrip('/')).read_bytes())
             publisher = root / 'editoriales/salamandra/index.html'
             publisher.parent.mkdir(parents=True); publisher.touch()
             url2 = URL.replace('9780140328721', '9780140449136')
