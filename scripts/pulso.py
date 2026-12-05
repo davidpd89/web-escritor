@@ -165,9 +165,9 @@ def chequear_workflow(c, t, exito=ultimo_exito):
         return False, f'último éxito hace {horas(f, t):.0f} h'
     if 'desde_hora' in c:
         madrid = ZoneInfo('Europe/Madrid')
-        ahora = t.astimezone(madrid)
-        if ahora.hour >= c['desde_hora'] and f.astimezone(madrid).date() < ahora.date():
-            return False, f'sin éxito hoy a las {ahora:%H:%M}; último hace {horas(f, t):.0f} h'
+        en_madrid = t.astimezone(madrid)
+        if en_madrid.hour >= c['desde_hora'] and f.astimezone(madrid).date() < en_madrid.date():
+            return False, f'sin éxito hoy a las {en_madrid:%H:%M}; último hace {horas(f, t):.0f} h'
     return True, f'éxito hace {horas(f, t):.0f} h'
 
 
