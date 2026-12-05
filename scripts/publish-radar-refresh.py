@@ -88,6 +88,17 @@ REQUIRED_JOBS = {
 }
 
 
+def saltado_por_plan(jobs, job):
+    """Job obligatorio saltado porque el plan de CI (ci-plan.yml, #1724) decidió que no había nada que medir.
+
+    El ruleset cuenta un job saltado por su `if:` como superado; la carga debe opinar igual o cae cada noche que solo
+    trae contenido generado (05/12, run 47486169725: lighthouse `run=false` y «required job missing, skipped»). Solo
+    vale con un `plan / ...` en verde en el mismo run: si el plan cae, el `if: !cancelled()` hace que el job corra.
+    """
+    return job.get('conclusion') == 'skipped' and any(
+        j.get('name', '').split(' / ')[0] == 'plan' and j.get('conclusion') == 'success' for j in jobs)
+
+
 def report_job(repo, sha, context, state, url):
     # Dispatch runs are not associated with the PR's checks tab. Report the
     # actual job result on its exact commit, with a link to the real evidence.
@@ -785,7 +796,8 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                 # until the job itself closes; the deadline still bounds the wait.
                 if len(matching) == 1 and matching[0].get('status') != 'completed':
                     continue
-                if len(matching) != 1 or matching[0]['conclusion'] != 'success':
+                if len(matching) != 1 or not (matching[0]['conclusion'] == 'success'
+                                              or saltado_por_plan(jobs, matching[0])):
                     if manual:
                         report_job(repo, sha, context, 'failure', url)
                     raise RuntimeError(f'{workflow}: required job missing, skipped or unsuccessful')
