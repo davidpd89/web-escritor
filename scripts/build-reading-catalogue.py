@@ -326,10 +326,11 @@ def validate(data, root, actual):
         # la comprobación de duplicados es la misma para las dos (Codex/CodeRabbit #1495).
         stored = cover_store.stored_digest(cover, root)
         local = cover_store.local_file(cover, root)
-        file = local.resolve() if local else (root / cover.lstrip("/")).resolve()
         if local is None and stored:
             digest = stored
         else:
+            # resolve() solo aquí: con 17 000 portadas del almacén sin copia local era ~8 s por validación (05/12).
+            file = local.resolve() if local else (root / cover.lstrip("/")).resolve()
             inside = file.is_relative_to(raiz) or (stored is not None and local is not None)
             require(inside and file.is_file(), f"{name}: portada local inexistente")
             digest = _huella_portada(file)[0]
