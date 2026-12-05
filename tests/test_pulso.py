@@ -24,7 +24,8 @@ def hace(h):
     return (T - dt.timedelta(hours=h)).isoformat()
 
 class Tareas(unittest.TestCase):
-    def tarea(self, **info):
+    @staticmethod
+    def tarea(**info):
         return pulso.chequear_tarea({'tarea': 'x', 'max_horas': 26}, T, lambda _: info or None)
 
     def test_resultado_distinto_de_cero_es_fallo(self):

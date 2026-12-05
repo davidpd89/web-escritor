@@ -196,7 +196,7 @@ def ntfy(titulo, texto, prioridad='high'):
                                  headers={'Title': titulo.encode('utf-8').decode('latin-1', 'replace'),
                                           'Priority': prioridad, 'Tags': 'rotating_light'})
     try:
-        urllib.request.urlopen(req, timeout=20).close()
+        urllib.request.urlopen(req, timeout=20).close()  # skipcq: BAN-B310 (URL https fija de ntfy)
         return True
     except OSError as e:
         print(f'ntfy falló: {e}', file=sys.stderr)
@@ -279,7 +279,7 @@ def main(argv=None):
         url = None
     if url:  # dead man's switch externo: si deja de llegar, healthchecks.io avisa (PC apagado o pulso roto)
         try:
-            urllib.request.urlopen(url.rstrip('/') + ('/fail' if mal else ''), timeout=20).close()
+            urllib.request.urlopen(url.rstrip('/') + ('/fail' if mal else ''), timeout=20).close()  # skipcq: BAN-B310 (URL https de healthchecks.io definida por el usuario)
         except OSError as e:
             print(f'healthchecks falló: {e}', file=sys.stderr)
     return int(bool(mal))
