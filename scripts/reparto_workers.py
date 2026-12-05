@@ -240,8 +240,10 @@ def repartir(dist, out, plan):
         if w != plan['nucleo'] and (dist / '404.html').exists():
             shutil.copyfile(dist / '404.html', destino / '404.html')
         cabeceras = (dist / '_headers').read_text(encoding='utf-8') if (dist / '_headers').exists() else ''
+        # HSTS como GitHub Pages (05/12): tras el corte el apex lo sirve el Worker y sin esto se perdía.
+        cabeceras += '\n/*\n  Strict-Transport-Security: max-age=31556952\n'
         if plan.get('noindex'):
-            cabeceras += '\n/*\n  X-Robots-Tag: noindex\n'
+            cabeceras += '  X-Robots-Tag: noindex\n'
         if cabeceras.strip():
             destino.mkdir(parents=True, exist_ok=True)
             (destino / '_headers').write_text(cabeceras.lstrip('\n'), encoding='utf-8')
