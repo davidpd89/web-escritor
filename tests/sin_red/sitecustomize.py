@@ -43,7 +43,7 @@ def anotar(host, port):
         with open(destino, 'a', encoding='utf-8') as fh:
             fh.write(f'{contrato}\t{host}:{port}\n')
     except OSError:
-        pass
+        pass  # anotar es ayuda para el resumen; no debe cambiar el error que ve el test
 
 
 def bloquear(host, port):

@@ -43,7 +43,8 @@ print(' '.join(resultado))
 def correr(activo, log):
     env = dict(os.environ, PYTHONPATH=str(SIN_RED), CONTRATOS_SIN_RED='1' if activo else '0',
                CONTRATOS_RED_LOG=str(log), CONTRATO_ACTUAL='tests/test_x.py')
-    hecho = subprocess.run([sys.executable, '-c', PRUEBA], env=env, capture_output=True, text=True, timeout=60)
+    hecho = subprocess.run([sys.executable, '-c', PRUEBA], env=env, capture_output=True, text=True, timeout=60,
+                           check=False)
     return hecho.stdout.strip(), hecho.stderr
 
 
@@ -62,14 +63,15 @@ class ContratosSinRedTest(unittest.TestCase):
         sonda = ('import socket, sitecustomize; '
                  'print(sitecustomize.ACTIVO, socket.getaddrinfo.__module__, socket.socket.connect.__qualname__)')
         env = dict(os.environ, PYTHONPATH=str(SIN_RED), CONTRATOS_SIN_RED='0')
-        salida = subprocess.run([sys.executable, '-c', sonda], env=env, capture_output=True, text=True, timeout=60)
+        salida = subprocess.run([sys.executable, '-c', sonda], env=env, capture_output=True, text=True, timeout=60,
+                                check=False)
         self.assertEqual(salida.stdout.split(), ['False', 'socket', 'socket.connect'], salida.stderr)
 
     def test_el_runner_lo_activa_para_cada_contrato(self):
         texto = (ROOT / 'scripts' / 'run-python-contracts.sh').read_text(encoding='utf-8')
         self.assertIn('tests/sin_red', texto)
         self.assertIn('CONTRATOS_SIN_RED="${CONTRATOS_SIN_RED:-1}"', texto)
-        self.assertEqual(texto.count('export CONTRATO_ACTUAL="$f"'), 2)
+        self.assertEqual(texto.count('CONTRATO_ACTUAL="$f" python'), 2)
 
 
 if __name__ == '__main__':
