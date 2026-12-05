@@ -132,7 +132,7 @@ jobs:
 
       - name: Install lockfile-pinned QA dependencies
         if: steps.changes.outputs.relevant == 'true'
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Use lockfile-pinned Lighthouse CI
         if: steps.changes.outputs.relevant == 'true'

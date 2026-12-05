@@ -57,7 +57,7 @@ jobs:
           node-version: '22'
 
       - name: Install CI/QA dependencies (Node)
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Cache Playwright browsers
         id: playwright-cache

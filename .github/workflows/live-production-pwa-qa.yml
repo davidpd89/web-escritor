@@ -39,7 +39,7 @@ jobs:
         with:
           node-version: '22'
       - name: Install CI/QA dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
       - name: Syntax check
         run: node --check qa/live-production-pwa.mjs
       - name: Cache Playwright Chromium

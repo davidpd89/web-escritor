@@ -46,6 +46,22 @@ class NpmDesdeLockfileTest(unittest.TestCase):
                     fuera.append(f'{f.relative_to(ROOT)}: npx --yes {m.group(1)}')
         self.assertEqual(fuera, [], 'usar `npm ci` y `npx --no-install`')
 
+    def test_npm_ci_sin_scripts_de_instalacion(self):
+        """Sonar (seguridad, #1823): `npm ci` ejecuta los scripts de instalación de cualquier dependencia. El único
+        paquete con script es puppeteer (baja Chrome para pa11y-ci): donde se usa pa11y se baja aparte, explícito."""
+        sin, sin_chrome = [], []
+        for f in _ficheros():
+            texto = f.read_text(encoding='utf-8')
+            for linea in texto.splitlines():
+                codigo = linea.split('#', 1)[0]
+                if re.search(r'(?:^\s*(?:-\s+)?(?:run:\s*)?|&&\s*|;\s*)npm ci(?:\s|$)', codigo) and '--ignore-scripts' not in codigo:
+                    sin.append(f'{f.relative_to(ROOT)}: {linea.strip()}')
+            if 'pa11y-ci' in texto and re.search(r'^\s*(?:run:\s*)?npm ci', texto, re.M) \
+                    and 'puppeteer browsers install chrome' not in texto:
+                sin_chrome.append(str(f.relative_to(ROOT)))
+        self.assertEqual(sin, [], 'usar `npm ci --ignore-scripts`')
+        self.assertEqual(sin_chrome, [], 'pa11y-ci necesita `npx --no-install puppeteer browsers install chrome`')
+
     def test_detecta_el_caso_original(self):
         m = INSTALAR_FUERA.search('run: npm install --global pa11y-ci@5.0.0')
         self.assertEqual(_nombre(m.group(1).split()[0]), 'pa11y-ci')
