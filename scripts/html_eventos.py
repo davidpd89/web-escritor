@@ -114,7 +114,8 @@ def eventos(texto: str, convert_charrefs: bool = True, directorio: Path | None =
         return tokenizar(texto, convert_charrefs)
     ruta = _ruta(directorio, _clave(texto, convert_charrefs))
     try:
-        return marshal.loads(zlib.decompress(ruta.read_bytes()))
+        # Caché propia: solo la escribe este módulo en un directorio del runner (o del usuario), nunca datos de fuera.
+        return marshal.loads(zlib.decompress(ruta.read_bytes()))  # skipcq: BAN-B302
     except (OSError, ValueError, EOFError, TypeError, zlib.error):
         pass   # ausente o corrupto: se tokeniza y se reescribe
     evs = tokenizar(texto, convert_charrefs)
@@ -168,10 +169,14 @@ class HTMLParser(_hp.HTMLParser):
             self.__real = True
             return super().feed(data)
         evs = eventos(data, self.__convert, directorio)
-        corte = next(i for i, e in enumerate(evs) if e[0] == _CLOSE)
+        corte = next((i for i, e in enumerate(evs) if e[0] == _CLOSE), None)
+        if corte is None:          # caché sin marca de cierre (versión distinta): se tokeniza de verdad
+            self.__real = True
+            return super().feed(data)
         self.__pendientes = evs[corte + 1:]
         self.__reproducir(evs[:corte])
-        self.lineno, self.offset = evs[corte][1], evs[corte][2]
+        # lineno/offset son de ParserBase (los crea reset()); se restauran como los dejaría el tokenizador real.
+        self.lineno, self.offset = evs[corte][1], evs[corte][2]  # skipcq: PYL-W0201
         return None
 
     def close(self):
@@ -184,7 +189,7 @@ class HTMLParser(_hp.HTMLParser):
     def __reproducir(self, evs):
         handlers = {codigo: getattr(self, nombre) for codigo, nombre in _HANDLERS.items()}
         for e in evs:
-            self.lineno, self.offset = e[1], e[2]
+            self.lineno, self.offset = e[1], e[2]  # skipcq: PYL-W0201
             if e[0] != _FIN:
                 handlers[e[0]](*e[3:])
 

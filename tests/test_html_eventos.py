@@ -146,6 +146,13 @@ class Paridad(unittest.TestCase):
             z.write_bytes(b'basura')
         self.assertEqual(correr(registrador(html_eventos.HTMLParser), texto, True), esperado)
 
+    def test_cache_sin_marca_de_cierre_tokeniza_de_verdad(self):
+        texto = RELLENO + CASOS[0]
+        esperado = correr(registrador(Real), texto, True)
+        sin_cierre = [e for e in html_eventos.tokenizar(texto, True) if e[0] != html_eventos._CLOSE]
+        with mock.patch.object(html_eventos, 'eventos', return_value=sin_cierre):
+            self.assertEqual(correr(registrador(html_eventos.HTMLParser), texto, True), esperado)
+
 
 class Trinquete(unittest.TestCase):
     def test_los_contratos_usan_el_parser_con_cache(self):

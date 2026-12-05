@@ -17,10 +17,19 @@ modo="${1:?uso: run-python-contracts.sh guion|subrayado|todos [N/M]}"
 # cada pareja y, con solo 8 lentos conocidos, la mitad 1 tardó 1154 s y la 2 535 s (05/12). La lista completa sale
 # de `python scripts/contratos_lentos.py`, que lee los tiempos de todos los contratos de los últimos runs.
 trozo="${2:-1/1}"
-if ! [[ "$trozo" =~ ^([1-9][0-9]*)/([1-9][0-9]*)$ ]] || (( BASH_REMATCH[1] > BASH_REMATCH[2] )); then
+n_trozo=${trozo%%/*}; m_trozo=${trozo#*/}
+case "$n_trozo/$m_trozo" in
+  "$trozo") ;;
+  *) n_trozo=x ;;           # sin barra
+esac
+case "$n_trozo" in [1-9]*) ;; *) n_trozo=x ;; esac
+case "$m_trozo" in [1-9]*) ;; *) m_trozo=x ;; esac
+case "$n_trozo$m_trozo" in
+  *[!0-9]*) echo "trozo inválido: $trozo (N/M con 1 <= N <= M)" >&2; exit 2 ;;
+esac
+if [ "$n_trozo" -gt "$m_trozo" ]; then
   echo "trozo inválido: $trozo (N/M con 1 <= N <= M)" >&2; exit 2
 fi
-n_trozo=${BASH_REMATCH[1]}; m_trozo=${BASH_REMATCH[2]}
 logs="${RUNNER_TEMP:-${TMPDIR:-/tmp}}/contracts-$modo-$n_trozo-de-$m_trozo"
 rm -rf "$logs"; mkdir -p "$logs"
 # Los datos versionados (data/) no los puede tocar ningún test: corren en paralelo y uno que escriba el catálogo real

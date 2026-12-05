@@ -184,7 +184,7 @@ _SKIP_REL=re.compile(rb'\brel\s*=\s*["\'][^"\']*\b(?:preconnect|dns-prefetch)\b'
 _RESOLVED: dict[tuple[str,bool,bytes],list[str]]={}
 
 
-def _resolve(folder,srcset,raw):
+def _resolve(folder,srcset,raw):  # skipcq: PY-R1000
     """Destinos de un valor de atributo (memorizado: las mismas cabeceras y menús se repiten en miles de páginas)."""
     key=(folder,srcset,raw)
     if key in _RESOLVED:
@@ -230,7 +230,8 @@ def _blobs(root,rev,paths):
     out={}
     if not paths:
         return out
-    proc=subprocess.Popen(['git','cat-file','--batch'],cwd=root,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+    proc=subprocess.Popen(['git','cat-file','--batch'],  # skipcq: BAN-B607
+                         cwd=root,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
 
     def feed():
         for p in paths:
