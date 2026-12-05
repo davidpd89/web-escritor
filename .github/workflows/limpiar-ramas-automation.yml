@@ -1,0 +1,33 @@
+name: Limpiar ramas automation caducadas
+
+# Las PR de bots cerradas sin fusionar dejaban su rama para siempre (94 el 05/12). Borra las de PR cerrada o fusionada
+# hace más de 14 días; puntos de guardado, ramas de estado y ramas con PR abierta no se tocan
+# (scripts/limpiar_ramas_automation.py). Domingo 05:30 en Madrid: un job de segundos que no lanza CI.
+on:
+  schedule:
+    - cron: '30 5 * * 0'
+      timezone: Europe/Madrid
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: limpiar-ramas-automation
+  cancel-in-progress: false
+
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts/limpiar_ramas_automation.py
+          sparse-checkout-cone-mode: false
+      - name: Borrar ramas caducadas
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: python scripts/limpiar_ramas_automation.py --borrar
