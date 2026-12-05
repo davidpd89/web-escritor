@@ -52,10 +52,12 @@ RAICES_LOG = tuple(os.path.realpath(r) for r in (Path(ROOT.anchor) / 'GIT', ROOT
 
 
 def ahora():
+    """Hora actual con zona horaria."""
     return dt.datetime.now(dt.timezone.utc)
 
 
 def _fecha(s):
+    """Convierte una fecha ISO (o vacío) en datetime con zona."""
     if not s:
         return None
     d = dt.datetime.fromisoformat(str(s).replace('Z', '+00:00'))
@@ -63,6 +65,7 @@ def _fecha(s):
 
 
 def horas(desde, hasta):
+    """Horas transcurridas entre dos fechas."""
     return (hasta - desde).total_seconds() / 3600
 
 
@@ -79,6 +82,7 @@ def tarea_info(nombre):
 
 
 def chequear_tarea(c, t, info=tarea_info):
+    """Comprueba una tarea programada de Windows: (bien, texto)."""
     i = info(c['tarea'])
     if not i:
         return False, f"la tarea {c['tarea']} no existe"
@@ -126,6 +130,7 @@ def chequear_log(c, t, previo):
 
 
 def chequear_local(c, t, carpeta=None):
+    """Comprueba el JSON de estado de una publicación local: (bien, texto)."""
     ruta = (carpeta or ESTADO_DIR / 'locales') / f"{c['local']}.json"
     try:
         d = json.loads(ruta.read_text(encoding='utf-8'))
@@ -142,6 +147,7 @@ def chequear_local(c, t, carpeta=None):
 
 
 def _gh(*args):
+    """Ejecuta gh y devuelve su salida; RuntimeError si falla."""
     r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', errors='replace', check=False)
     if r.returncode != 0:
         raise RuntimeError(r.stderr.strip()[:200])
@@ -149,12 +155,14 @@ def _gh(*args):
 
 
 def ultimo_exito(workflow, repo):
+    """Fecha del último run con éxito de un workflow, o None."""
     ultimos = gh_listas.ultimas(_gh, 'run', 'list', '-R', repo, '-w', workflow, '-s', 'success',
                                 '--json', 'createdAt', n=1)
     return _fecha(ultimos[0]['createdAt']) if ultimos else None
 
 
 def chequear_workflow(c, t, exito=ultimo_exito):
+    """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto)."""
     try:
         f = exito(c['workflow'], c.get('repo', 'davidpd89/web-escritor'))
     except RuntimeError as e:  # gh caído no es el workflow parado: no se avisa por esto
@@ -174,6 +182,7 @@ def chequear_workflow(c, t, exito=ultimo_exito):
 # --- Avisos -------------------------------------------------------------------------------------------------------
 
 def tema_ntfy():
+    """Tema de ntfy desde el entorno o el .env de RRSS; vacío si no hay."""
     if os.environ.get('PULSO_NTFY_TOPIC') or os.environ.get('RRSS_NTFY_TOPIC'):
         return os.environ.get('PULSO_NTFY_TOPIC') or os.environ['RRSS_NTFY_TOPIC']
     env = Path(os.environ.get('PULSO_ENV_RRSS', r'C:\GIT\RRSS_DavidPorto\.env'))
@@ -188,6 +197,7 @@ def tema_ntfy():
 
 
 def ntfy(titulo, texto, prioridad='high'):
+    """Envía un aviso a ntfy; sin tema solo queda en el registro."""
     tema = tema_ntfy()
     if not tema:
         print('sin tema de ntfy: aviso solo en el registro', file=sys.stderr)
@@ -227,6 +237,7 @@ def decidir_avisos(resultados, estado, t):
 
 
 def comprobar(config, estado, t, tarea=None, exito=None, locales=None):
+    """Ejecuta una comprobación de la configuración y devuelve (bien, texto)."""
     tarea, exito = tarea or tarea_info, exito or ultimo_exito  # se resuelven al llamar: los tests los sustituyen
     resultados, logs = {}, estado.get('_logs', {})
     for c in config['comprobaciones']:
@@ -247,6 +258,7 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None):
 
 
 def main(argv=None):
+    """Recorre todas las comprobaciones, avisa por ntfy al cambiar de estado y hace ping a healthchecks."""
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('--sin-avisos', action='store_true', help='solo muestra el estado')
     a = p.parse_args(argv)
