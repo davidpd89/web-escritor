@@ -187,3 +187,10 @@ Contexto 150k: anotar aquí cada avance.
 9. Cargas pequeñas y frecuentes en vez de una de 3 h: estudiar con GPT (lotes que fallan aislados).
 10. Revisar riesgo de bucle de cambios que se contradicen: método (decisiones registradas, contratos, no rehacer).
 Después: más fuentes/registros (decir a David dónde registrarse), estrellas GitHub (foros), monetización (contar lo investigado), SEO textos (contar/aplicar), fotos de autores, quitar «foto: xxx cc: xxx» bajo la foto, libros mal clasificados, formato de fichas/autores (UX sutil), cuellos Actions, empleados 100 % autónomos e integrados (Coverage, Mutmut, UptimeRobot, Schema validator…), el jefe al tanto de todo.
+
+### Avance 05/12 22:00 (David durmiendo; alarmas cron 1:30-8:30)
+- [~] En cola, sin fallos (Actions saturado): #1844 filtros (verificado también en /autores/: Enter, lupa, ?q=, primer clic), #1845 autorreparación, #1846 grupo cómic (regenerar 47566113854 lleva >75 min, tope 90), #1829 sellos, #1824 CI rápida.
+- [~] #1838: update-branch (fallaba test_presupuesto_sitio ya arreglado en main por #1825). #1837 en cola.
+- #1833 textos (8356 fichas): fallos por cancelación; la publicación 21:09 la sustituye (construyendo en local).
+- [x] Pie «foto: xxx cc: xxx»: ya no sale bajo la foto (solo JSON-LD + /autores/creditos-fotos/). Comprobado en producción (stephen-king).
+- [ ] Textos fase 1 (GPT): regenerar-pr.yml ya hace materializar.construir+comprobar (rebase-regenerando.py) → _publish_once puede abrir la PR solo con data/ y despachar regenerar-pr (esperar por el run, no por la cabeza: sin diff no hay push). Ojo: medir antes la duración en Actions de una regeneración de catálogo entero (#1846 >75 min).
