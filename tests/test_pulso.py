@@ -132,6 +132,17 @@ class Workflows(unittest.TestCase):
             raise RuntimeError('HTTP 502')
         self.assertIsNone(pulso.chequear_workflow(c, T, caido)[0])
 
+    def test_envio_diario_avisa_si_pasada_la_hora_no_hay_exito_hoy(self):
+        c = {'workflow': 'tg.yml', 'max_horas': 30, 'desde_hora': 13}
+        tarde = dt.datetime(2026, 12, 5, 13, 30, tzinfo=dt.timezone.utc)   # 14:30 Madrid
+        pronto = dt.datetime(2026, 12, 5, 9, 0, tzinfo=dt.timezone.utc)    # 10:00 Madrid
+        ayer = lambda *_: dt.datetime(2026, 12, 4, 20, tzinfo=dt.timezone.utc)
+        hoy = lambda *_: dt.datetime(2026, 12, 5, 10, 40, tzinfo=dt.timezone.utc)
+        self.assertFalse(pulso.chequear_workflow(c, tarde, ayer)[0])
+        self.assertTrue(pulso.chequear_workflow(c, tarde, hoy)[0])
+        self.assertTrue(pulso.chequear_workflow(c, pronto, ayer)[0])
+
+
 class Avisos(unittest.TestCase):
     def test_avisa_al_caer_no_cada_hora_y_recuerda_a_las_24_h(self):
         caidos, _, estado = pulso.decidir_avisos({'a': (False, 'mal')}, {}, T)
