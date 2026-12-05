@@ -296,6 +296,13 @@ class PrimarioEfectivo(unittest.TestCase):
             raise ps.urllib.error.URLError('sin red')
         self.assertTrue(ps.sirve_pages('davidportodiaz.com', caido))
 
+    def test_http_error_without_github_headers_keeps_the_brake(self):
+        for code in (404, 502, 503):
+            def falla(*a, code=code, **k):
+                raise ps.urllib.error.HTTPError('https://davidportodiaz.com/version.json', code, 'x',
+                                                {'Server': 'cloudflare'}, None)
+            self.assertTrue(ps.sirve_pages('davidportodiaz.com', falla), code)
+
     def test_foreign_host_is_never_requested_and_keeps_the_brake(self):
         def no(*a, **k):
             raise AssertionError('no debe consultar un host ajeno')

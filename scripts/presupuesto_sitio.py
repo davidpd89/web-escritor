@@ -67,8 +67,10 @@ _SONDAS = {DOMINIO: f'https://{DOMINIO}/version.json', f'www.{DOMINIO}': f'https
 
 
 def sirve_pages(host, abrir=urllib.request.urlopen):
-    """True si GitHub Pages contesta por `host` (cabecera x-github-request-id o server GitHub.com). Sin respuesta =
-    True: ante la duda, el freno de espacio sigue (fallar cerrado). Un host ajeno no se consulta y también frena."""
+    """True si GitHub Pages contesta por `host` (cabecera x-github-request-id o server GitHub.com). Solo una respuesta
+    correcta sin cabeceras de GitHub prueba el corte: sin respuesta o con error HTTP (un 502 de Cloudflare no lleva
+    cabeceras de GitHub, CodeRabbit en #1825) es inconcluso y devuelve True, el freno de espacio sigue (fallar
+    cerrado). Un host ajeno no se consulta y también frena."""
     url = _SONDAS.get(host) if host_propio(host) else None  # URL constante: nunca se arma con el host (S5144)
     if url is None:
         return True
@@ -76,9 +78,7 @@ def sirve_pages(host, abrir=urllib.request.urlopen):
         with abrir(urllib.request.Request(url, method='HEAD',
                                           headers={'User-Agent': 'presupuesto-sitio'}), timeout=20) as r:
             cab = {k.lower(): v for k, v in r.headers.items()}
-    except urllib.error.HTTPError as e:
-        cab = {k.lower(): v for k, v in (e.headers or {}).items()}
-    except (urllib.error.URLError, OSError, ValueError):
+    except (urllib.error.URLError, OSError, ValueError):  # HTTPError incluido: inconcluso
         return True
     return 'x-github-request-id' in cab or cab.get('server', '').lower().startswith('github')
 
