@@ -26,6 +26,10 @@ class ContratosLentos(unittest.TestCase):
     def test_lee_solo_el_grupo_de_tiempos(self):
         self.assertEqual(cl.tiempos_de_log(LOG), {'tests/test-reading-publication.py': 297, 'tests/test-a.py': 12})
 
+    def test_lee_lineas_con_colores_ansi(self):
+        log = '##[group]Tiempos de todos los contratos\n\x1b[31m7 s tests/test-b.py\x1b[0m\n##[endgroup]\n'
+        self.assertEqual(cl.tiempos_de_log(log), {'tests/test-b.py': 7})
+
     def test_ordena_por_mediana_y_desempata_por_nombre(self):
         obs = {'tests/b.py': [10, 500, 12], 'tests/a.py': [100], 'tests/c.py': [100]}
         self.assertEqual(cl.ordenar(obs), ['tests/a.py', 'tests/c.py', 'tests/b.py'])

@@ -19,18 +19,22 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gh_listas  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 LISTA = ROOT / 'tests/contratos-lentos.txt'
 WORKFLOWS = ('main-contratos.yml', 'required-merge-gate.yml')
 CABECERA = ('# Orden de arranque de run-python-contracts.sh: los más lentos primero; reparte también los trozos de guion.\n'
             '# Solo orden: un fichero que falte o sobre no cambia qué se ejecuta. Generado con scripts/contratos_lentos.py.\n')
+ANSI = re.compile(r'\x1b\[[0-9;]*m')
 LINEA = re.compile(r'^(?:\S+\s+)?(\d+) s (tests/\S+\.py)\s*$')
 
 
 def tiempos_de_log(texto):
     """{fichero: segundos} del grupo «Tiempos de todos los contratos» de un log de job (con o sin marca de hora)."""
     dentro, out = False, {}
-    for linea in texto.splitlines():
+    for linea in ANSI.sub('', texto).splitlines():
         if 'Tiempos de todos los contratos' in linea and '##[group]' in linea:
             dentro = True
         elif dentro and '##[endgroup]' in linea:
@@ -55,18 +59,29 @@ def gh(*args):
                           errors='replace', check=True).stdout
 
 
+def leer_log(job_id):
+    """Registro del job; gh actual exige --allow-escape-sequences si trae colores y el antiguo no lo conoce."""
+    ruta = f'repos/{{owner}}/{{repo}}/actions/jobs/{int(job_id)}/logs'
+    for opciones in (['--allow-escape-sequences'], []):
+        try:
+            return gh('api', *opciones, ruta)
+        except subprocess.CalledProcessError:
+            continue
+    return None
+
+
 def recoger(runs):
     observaciones = {}
     for wf in WORKFLOWS:
-        lista = json.loads(gh('run', 'list', '-w', wf, '-s', 'success', '-L', int(runs), '--json', 'databaseId'))
+        lista = gh_listas.ultimas(gh, 'run', 'list', '-w', wf, '-s', 'success', '--json', 'databaseId', n=int(runs))
         for run in lista:
-            jobs = json.loads(gh('api', f"repos/{{owner}}/{{repo}}/actions/runs/{int(run['databaseId'])}/jobs?per_page=100"))
-            for job in jobs['jobs']:
+            jobs = gh_listas.rest_todas(lambda ruta: json.loads(gh('api', ruta)),
+                                        f"repos/{{owner}}/{{repo}}/actions/runs/{int(run['databaseId'])}/jobs", 'jobs')
+            for job in jobs:
                 if 'ontratos' not in job['name'] or job.get('conclusion') != 'success':
                     continue
-                try:
-                    log = gh('api', f"repos/{{owner}}/{{repo}}/actions/jobs/{int(job['id'])}/logs")
-                except subprocess.CalledProcessError:
+                log = leer_log(int(job['id']))
+                if log is None:
                     continue
                 for fichero, segundos in tiempos_de_log(log).items():
                     observaciones.setdefault(fichero, []).append(segundos)
