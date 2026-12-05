@@ -183,6 +183,17 @@ class Workflows(unittest.TestCase):
             texto = (ROOT / '.github/workflows' / c['workflow']).read_text(encoding='utf-8')
             self.assertIn(f"- name: {c['paso']}\n", texto)
 
+    def test_un_dia_sin_envio_no_marca_el_ciclo(self):
+        """CodeRabbit #1837: con todos los libros de hoy excluidos el ciclo acaba «ok» sin enviar nada; el paso
+        vigilado no debe correr entonces, o el pulso da por bueno un día sin Telegram."""
+        import yaml
+        wf = yaml.safe_load((ROOT / '.github/workflows/reading-telegram-publish.yml').read_text(encoding='utf-8'))
+        pasos = [p for job in wf['jobs'].values() for p in job.get('steps', [])]
+        ciclo = next(p for p in pasos if p.get('name') == 'Ciclo diario completado')
+        self.assertIn("steps.result.outputs.sin_envio != 'true'", ciclo['if'])
+        resultado = next(p for p in pasos if p.get('id') == 'result')
+        self.assertIn('sin_envio=', resultado['run'])
+
 class Avisos(unittest.TestCase):
     def test_avisa_al_caer_no_cada_hora_y_recuerda_a_las_24_h(self):
         caidos, _, estado = pulso.decidir_avisos({'a': (False, 'mal')}, {}, T)
