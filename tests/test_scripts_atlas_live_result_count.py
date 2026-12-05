@@ -1,4 +1,4 @@
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 import runpy
 import tempfile

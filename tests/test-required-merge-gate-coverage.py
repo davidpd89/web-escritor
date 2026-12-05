@@ -5,9 +5,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 workflow = (ROOT / ".github" / "workflows" / "required-merge-gate.yml").read_text(encoding="utf-8")
 # Los contratos Python viven en un script común con main-contratos.yml (main tras cada fusión): la puerta debe
-# llamarlo en los dos modos, y el script cuenta como parte de la puerta.
-for modo in ("guion", "subrayado"):
-    assert f"bash scripts/run-python-contracts.sh {modo}" in workflow, f"La puerta ya no corre los contratos ({modo})"
+# llamarlo con todos los contratos (guion y subrayado juntos, en trozos), y el script cuenta como parte de la puerta.
+assert "bash scripts/run-python-contracts.sh todos" in workflow, "La puerta ya no corre los contratos Python"
 workflow += (ROOT / "scripts" / "run-python-contracts.sh").read_text(encoding="utf-8")
 assert "bash scripts/run-node-contracts.sh" in workflow, "La puerta ya no corre los contratos Node"
 workflow += (ROOT / "scripts" / "run-node-contracts.sh").read_text(encoding="utf-8")
@@ -15,12 +14,11 @@ workflow += (ROOT / "scripts" / "run-node-contracts.sh").read_text(encoding="utf
 required_fragments = [
     "name: Required merge gate",
     "scripts/requirements.txt",
-    # guion recorre ordenados() y lo reparte en trozos N/M (04/12); las mitades las comprueba test_gate_espera.py.
-    "mios=$(ordenados 'tests/test-*.py' | awk",
+    # todos recorre ordenados() con guion y subrayado y lo reparte en trozos N/M (05/12); test_gate_espera.py
+    # comprueba que los trozos de la puerta los cubren todos.
+    "todos) patron='tests/test[-_]*.py' ;;",
+    'mios=$(ordenados "$patron" | awk',
     "if (int(i / m) % 2) p = m - 1 - p } p == n - 1",
-    # Los underscore-named corren un fichero por proceso, en paralelo; debe recorrerlos todos.
-    # Recorre ordenados(): primero tests/contratos-lentos.txt y luego todo el patrón (03/12).
-    "for f in $(ordenados 'tests/test_*.py')",
     'for f in $1; do [[ -e "$f" ]] && echo "$f"; done',
     'python -m unittest discover -s tests -p "${f##*/}"',
     "for f in tests/*.mjs",
@@ -63,7 +61,7 @@ import re, shutil, subprocess
 script = (ROOT / "scripts" / "run-python-contracts.sh").read_text(encoding="utf-8")
 funcion = re.search(r"^ordenados\(\) \{.*?^\}", script, re.S | re.M).group(0)
 if shutil.which("bash"):
-    for patron in ("tests/test_*.py", "tests/test-*.py"):
+    for patron in ("tests/test_*.py", "tests/test-*.py", "tests/test[-_]*.py"):
         salida = subprocess.run(["bash", "-c", funcion + f"\nordenados '{patron}'"], cwd=ROOT, capture_output=True,
                                 text=True, check=True).stdout.split()
         esperado = sorted(p.relative_to(ROOT).as_posix() for p in ROOT.glob(patron))

@@ -1,6 +1,6 @@
 import concurrent.futures
 import http.server
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 import os
 from pathlib import Path
 import threading

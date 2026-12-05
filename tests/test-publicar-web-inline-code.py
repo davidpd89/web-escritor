@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Comprueba la representación tipográfica de instrucciones técnicas reales."""
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]

@@ -2,7 +2,7 @@
 import json
 import re
 from collections import Counter
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 

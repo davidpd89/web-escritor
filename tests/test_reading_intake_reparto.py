@@ -55,8 +55,8 @@ class RepartoTest(unittest.TestCase):
         self.assertNotRegex(disparo, r'(?m)^\s+push:')
         contratos = (RAIZ / 'scripts' / 'run-python-contracts.sh').read_text(encoding='utf-8')
         # Los recorre todos (en orden de lentitud, con ordenados()): ninguno queda fuera de la puerta.
-        self.assertIn("ordenados 'tests/test_*.py'", contratos)
-        self.assertIn("ordenados 'tests/test-*.py'", contratos)
+        self.assertIn("todos) patron='tests/test[-_]*.py'", contratos)
+        self.assertIn('mios=$(ordenados "$patron"', contratos)
         publicador = (RAIZ / 'scripts' / 'publish-reading-refresh.py').read_text(encoding='utf-8')
         self.assertNotIn("'reading-intake-qa.yml'", publicador)
 

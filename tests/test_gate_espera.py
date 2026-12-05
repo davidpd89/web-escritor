@@ -7,7 +7,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 JOBS = yaml.safe_load((ROOT / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8'))['jobs']
-TRABAJOS = ['contratos-guion', 'contratos-guion-2', 'contratos-subrayado', 'comprobaciones']
+TRABAJOS = ['contratos-1', 'contratos-2', 'contratos-3', 'comprobaciones']
 TOPE_RUNNER = 360  # minutos: máximo de un job en un runner de GitHub, aunque timeout-minutes declare más
 
 
@@ -42,26 +42,28 @@ class GateEsperaTests(unittest.TestCase):
             self.assertEqual(JOBS[job]['needs'], 'espera')
             self.assertNotIn('strategy', JOBS[job])
         exige = [s for s in puerta['steps'] if s.get('env') == {
-            'GUION': '${{ needs.contratos-guion.result }}', 'GUION_2': '${{ needs.contratos-guion-2.result }}',
-            'SUBRAYADO': '${{ needs.contratos-subrayado.result }}',
+            'CONTRATOS_1': '${{ needs.contratos-1.result }}', 'CONTRATOS_2': '${{ needs.contratos-2.result }}',
+            'CONTRATOS_3': '${{ needs.contratos-3.result }}',
             'COMPROBACIONES': '${{ needs.comprobaciones.result }}'}]
         self.assertEqual([s['run'].strip() for s in exige],
-                         ['test "$GUION" = success && test "$GUION_2" = success && test "$SUBRAYADO" = success && test "$COMPROBACIONES" = success'])
+                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success'])
         self.assertTrue(all('if' not in s for s in exige))
 
-    def test_las_mitades_de_guion_cubren_todos_los_trozos(self):
-        """guion va partido en jobs sueltos (04/12): sus trozos N/M deben ser exactamente 1/M..M/M, sin huecos."""
+    def test_los_trozos_de_contratos_cubren_todos(self):
+        """Los contratos van partidos en jobs sueltos (05/12): sus trozos N/M deben ser exactamente 1/M..M/M, sin
+        huecos, y ningún job corre guion o subrayado entero aparte (repetiría la mitad de la batería)."""
         trozos = []
         for nombre, job in JOBS.items():
             for paso in job.get('steps', []):
                 orden = paso.get('run', '').split()
-                if orden[:3] == ['bash', 'scripts/run-python-contracts.sh', 'guion']:
+                self.assertNotIn(orden[2:3], (['guion'], ['subrayado']), nombre)
+                if orden[:3] == ['bash', 'scripts/run-python-contracts.sh', 'todos']:
                     trozos.append(orden[3] if len(orden) > 3 else '1/1')
         total = {t.split('/')[1] for t in trozos}
         self.assertEqual(len(total), 1, trozos)
         m = int(total.pop())
         self.assertEqual(sorted(trozos), sorted(f'{n}/{m}' for n in range(1, m + 1)))
-        self.assertEqual(len(trozos), sum(1 for j in TRABAJOS if j.startswith('contratos-guion')))
+        self.assertEqual(len(trozos), sum(1 for j in TRABAJOS if j.startswith('contratos-')))
 
     def test_la_puerta_solo_agrega_y_las_comprobaciones_van_en_paralelo(self):
         """Con la batería dentro de la puerta, duraba contratos + resto (51 + 25 min), no el más lento."""
@@ -88,7 +90,7 @@ class GateEsperaTests(unittest.TestCase):
         self.assertEqual(valores['needs.espera.result'], 'success')
 
     def test_gate_local_da_a_cada_paso_su_propio_log(self):
-        """Las dos mitades del guion se llaman igual en el workflow: en local cada una escribe su log (Codex, #1801)."""
+        """Los trozos se llaman igual en el workflow: en local cada una escribe su log (Codex, #1801)."""
         local = _modulo('gate_local', 'scripts/gate-local.py')
         nombres = [p['name'] for p in local.steps()]
         self.assertEqual(len(nombres), len(set(nombres)))

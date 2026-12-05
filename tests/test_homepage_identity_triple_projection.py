@@ -4,7 +4,7 @@ from pathlib import Path
 import sys as _sys
 _sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 
 ROOT = Path(__file__).resolve().parents[1]
 

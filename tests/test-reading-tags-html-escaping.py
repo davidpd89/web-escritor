@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import importlib.util
 import unittest
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]

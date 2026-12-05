@@ -1,5 +1,5 @@
 import unittest
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from test_atlas_static_preview import fixture, mod
 
 

@@ -40,8 +40,8 @@ jobs:
       fail-fast: false
       matrix:
         orden:
-          - bash scripts/run-python-contracts.sh guion
-          - bash scripts/run-python-contracts.sh subrayado
+          - bash scripts/run-python-contracts.sh todos 1/2
+          - bash scripts/run-python-contracts.sh todos 2/2
           - bash scripts/run-node-contracts.sh
     steps:
       - uses: actions/checkout@v7
