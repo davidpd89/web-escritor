@@ -365,7 +365,7 @@ def update_authors(payload, catalogue, new_books, today):
 COLLECTIVE_AUTHORS = frozenset({'Varios autores', 'Anónimo', 'Anonimo', 'VV.AA.', 'VV. AA.', 'AA.VV.', 'Autores varios'})
 NOT_A_PERSON = re.compile(r'\b(departamento|editorial|ediciones|coleccionables|equipo|grupo|instituto|asociaci[oó]n|'
                           r'fundaci[oó]n|universidad|ministerio|consejo|comit[eé]|redacci[oó]n|colectivo|lefebvre|'
-                          r'wolters|kluwer|aranzadi|iberley|studios?|entertainment|publishing|press|comics|magazine|s\.\s?[al]\.?|ltd|inc|gmbh)\b', re.I)
+                          r'wolters|kluwer|aranzadi|iberley|studios?|entertainment|publishing|press|comics|magazine|s\.\s?[al](?=\.?\s*$)|ltd|inc|gmbh)\b', re.I)
 MIN_BOOKS_NEW_AUTHOR = 2
 
 

@@ -64,6 +64,15 @@ class AltaAutores(unittest.TestCase):
             ruta.write_text(json.dumps(autores, ensure_ascii=False), encoding='utf-8')
             self.assertEqual(len(builder.load_author_records(ruta)), 2)
 
+    def test_iniciales_no_son_sufijo_de_sociedad(self):
+        """Codex #1853: «James S.A. Corey» casaba con S.A. y se quedaba sin ficha."""
+        autores = {'autores': []}
+        catalogo = {'libros': [libro(1, ['James S.A. Corey']), libro(2, ['James S.A. Corey']),
+                               libro(3, ['Grupo X, S.L.']), libro(4, ['Grupo X, S.L.']),
+                               libro(5, ['Planeta S. A.']), libro(6, ['Planeta S. A.'])]}
+        alta_autores(autores, catalogo, HOY)
+        self.assertEqual([a['nombre'] for a in autores['autores']], ['James S.A. Corey'])
+
     def test_es_idempotente_y_solo_actualiza_cuando_cambian_los_libros(self):
         autores = {'autores': []}
         alta_autores(autores, self.catalogo(), HOY)
@@ -160,6 +169,22 @@ class EnriquecimientoNocturno(unittest.TestCase):
         self.assertEqual((stats['altas'], stats['biografias']), (1, 1))
         self.assertEqual([a['nombre'] for a in datos['autores']], ['Federico García Lorca', 'Quino'])
         self.assertTrue(datos['autores'][0]['biografia_breve'])
+
+    def test_intento_sin_articulo_se_guarda_aunque_no_haya_peticiones(self):
+        """Codex #1853: sin sitelink no se pide nada a Wikipedia, pero la fecha del intento debe persistir."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            (root / 'data/reading-authors.json').write_text(json.dumps({'schema_version': 1, 'autores': [
+                {'slug': 'lorca', 'nombre': 'Federico García Lorca', 'tipo': 'bibliografico', 'wikidata': 'Q1',
+                 'descripcion': 'x' * 80, 'fuentes': [], 'fecha_verificacion': HOY}]}), encoding='utf-8')
+            (root / 'data/reading-authors-wikidata.json').write_text(json.dumps({'lorca': {'qid': 'Q1', 'ids': [], 'descripcion': enrich.DESCRIPCION}}), encoding='utf-8')
+            with patch.object(enrich, 'altas', return_value={'altas': 0, 'actualizados': 0}), \
+                    patch.object(enrich, 'eswiki_titles', return_value={}), \
+                    patch.object(enrich, 'search', return_value=[]) as search:
+                enrich.run(root, photos=False, today=dt.date(2026, 12, 5), stop=lambda: search.called, log=lambda m: None)
+            informe = json.loads((root / 'data/reading-authors-wikidata.json').read_text(encoding='utf-8'))
+        self.assertEqual(informe['lorca'].get('biografia'), HOY)
 
 
 if __name__ == '__main__':

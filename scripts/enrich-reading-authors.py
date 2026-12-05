@@ -335,6 +335,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     # Biografías por identidad Wikidata, antes del bucle: con cientos de altas el bucle agota el plazo de la noche y
     # las dejaría sin turno (también las de autores casados en pasadas anteriores, que el bucle ya no mira).
     bios = WikipediaSummaries(budget=10 ** 6)
+    intentos_antes = [(k, r.get('biografia')) for k, r in report.items()]
     try:
         stats['biografias'] = 0 if only else fill_bios_by_qid(payload, eswiki_titles, bios, report, today.isoformat(), stop=stop)
     except Exception as exc:  # Wikipedia caída no tumba la pasada: lo casado y las fotos se guardan igual
@@ -384,7 +385,9 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             if n % 25 == 0:
                 save(payload, report, root)
                 log(f'{n}/{len(pending)} {stats}')
-    if stats['mirados'] or stats['altas'] or stats['actualizados'] or bios.requests:
+    # Los intentos de biografía sin artículo no piden nada a Wikipedia pero sí fechan el informe: también se guardan.
+    intentos = intentos_antes != [(k, r.get('biografia')) for k, r in report.items()]
+    if stats['mirados'] or stats['altas'] or stats['actualizados'] or bios.requests or intentos:
         save(payload, report, root)
     return stats
 
