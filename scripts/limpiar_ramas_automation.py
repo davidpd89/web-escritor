@@ -14,9 +14,13 @@ Nunca se borran:
 from __future__ import annotations
 
 import argparse
-import json
 import subprocess
+import sys
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gh_listas  # noqa: E402
 
 PREFIJO = 'automation/'
 PROTEGIDAS = ('automation/reading-datos-', 'automation/reading-atascado-', 'automation/telegram-delivery-state',
@@ -56,8 +60,9 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     ramas = [r.removeprefix('refs/heads/') for r in _gh(
         'api', '--paginate', 'repos/{owner}/{repo}/git/matching-refs/heads/automation/', '-q', '.[].ref').split()]
-    prs = json.loads(_gh('pr', 'list', '--state', 'all', '--search', 'head:automation/', '-L', '1000',
-                         '--json', 'headRefName,state,closedAt'))
+    # Tope alto y Truncada si se llega: con la lista cortada, una rama con PR fuera de ella parecería huérfana.
+    prs = gh_listas.lista(_gh, 'pr', 'list', '--state', 'all', '--search', 'head:automation/',
+                          '--json', 'headRefName,state,closedAt', tope=5000)
     borrar = caducadas(ramas, prs, datetime.now(timezone.utc), args.dias)
     print(f'{len(ramas)} ramas automation/*; {len(borrar)} caducadas (PR cerrada hace más de {args.dias} días)')
     for rama in borrar:
