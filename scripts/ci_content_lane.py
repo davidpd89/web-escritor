@@ -77,6 +77,7 @@ CONTENT_GLOBS = (
     'recomendaciones/autores/*/index.html',
     'recomendaciones/autores/pagina/*/index.html',
     'recomendaciones/editoriales/*/index.html',
+    'recomendaciones/editoriales/*/pagina/*/index.html',
     'recomendaciones/proximos-lanzamientos.ics',
     'recomendaciones/llms.txt',
     'recomendaciones/ofertas.json',
@@ -95,7 +96,7 @@ BOT_REF = re.compile(r'automation/reading-catalogue-[A-Za-z0-9-]+')
 
 
 def git(*args: str) -> str:
-    return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True, check=True).stdout  # skipcq: BAN-B607 - git del PATH del runner
 
 
 def is_content(files: list[str]) -> bool:
@@ -136,7 +137,8 @@ def sample_routes(files: list[str], size=lambda f: (ROOT / f).stat().st_size, li
         kinds: dict[str, list[str]] = {}
         for route in routes:
             kinds.setdefault(page_kind(route), []).append(route)
-        queues, picked = [list(v) for _, v in sorted(kinds.items())], []
+        queues = [list(v) for _, v in sorted(kinds.items())]
+        picked: list[str] = []
         while len(picked) < limit:
             for queue in queues:
                 if queue and len(picked) < limit:

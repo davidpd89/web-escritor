@@ -537,6 +537,11 @@ def retired_pages(data, root):
     last_authors = max(1, -(-len(shown) // build.CATALOGUE_PAGE_SIZE))
     pages += [p.relative_to(root).as_posix() for p in (root / 'recomendaciones/autores/pagina').glob('*/index.html')
               if p.parent.name.isdigit() and int(p.parent.name) > last_authors]
+    # Continuaciones de sello (issue #1828): sobran las que pasan del último número con los libros publicados.
+    for p in (root / 'recomendaciones/editoriales').glob('*/pagina/*/index.html'):
+        n = sum(b.get('editorial_catalogo_slug') == p.parents[2].name for b in published)
+        if p.parent.name.isdigit() and int(p.parent.name) > max(1, -(-n // build.CATALOGUE_PAGE_SIZE)):
+            pages.append(p.relative_to(root).as_posix())
     return [p for p in pages if (root / p).exists()]
 
 
