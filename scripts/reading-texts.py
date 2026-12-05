@@ -28,7 +28,6 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import git_estado
-import materializar_generados as materializar
 import gh_listas
 import push_rama
 import reading_taxonomy
@@ -984,10 +983,12 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
         run('scripts/reading-classification-verdicts.py', 'publicar', '--estado', str(verdicts_state))
     verdicts_after = read_json(verdicts_file, {}) or {}
     verdicts_count = sum(1 for i, v in verdicts_after.items() if verdicts_before.get(i) != v)
-    # Cadena única de builders (la de la carga): un cambio de clasificación también mueve editoriales y orden.
-    materializar.construir(tree)
-    materializar.comprobar(tree)
-    run('scripts/check-reading-data.py')  # el código lo prueba el Required merge gate; aquí, solo los datos
+    # Solo datos: las páginas (catálogo, editoriales, orden, índices) las regenera regenerar-pr.yml en Actions tras abrir
+    # la PR (~10 min frente a 30-60 en este PC, que además se colgaba en build-site-shell). Los veredictos ya rederivan el
+    # catálogo al publicarse; los builders solo escriben HTML e índices.
+    # Sin check-reading-data aquí: muchos de sus contratos comparan los datos con las páginas (dateModified, JSON-LD,
+    # afines) y las páginas aún no están regeneradas; un veredicto que cambia categorías paraba la publicación antes de
+    # abrir la PR (Codex/CodeRabbit, #1848). Los contratos corren en la CI de la PR, tras regenerar-pr.yml.
     paths = git_estado.rutas(tree)
     if not paths:
         print('Los textos ya están en main')
@@ -1019,11 +1020,56 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     for old in gh_listas.lista(publisher.publication.gh, 'pr', 'list', '--state', 'open', '--json', 'number,headRefName'):
         if old['headRefName'].startswith('automation/reading-catalogue-textos-'):
             publisher.publication.gh('pr', 'close', str(old['number']), '--comment', 'Sustituida por una publicación de textos más reciente.')
-    publisher.publication.gh('pr', 'create', '--base', 'main', '--head', branch,
-                             '--title', title, '--body-file', str(body))
+    url = publisher.publication.gh('pr', 'create', '--base', 'main', '--head', branch,
+                                   '--title', title, '--body-file', str(body))
     git('switch', '-q', '--detach', cwd=tree)
+    regenerar_en_actions(publisher.publication.gh, numero_pr(url), rederivar=bool(verdicts_count))
     publisher.run(branch)
     return True
+
+
+# Regeneración en Actions (05/12): misma cadena materializar.construir + comprobar, sin ocupar el PC.
+REGENERAR = 'regenerar-pr.yml'
+REGENERAR_ESPERA = 100 * 60  # el job tiene timeout de 90 min; la cola de Actions puede sumar algo más
+REGENERAR_PAUSA = 30
+
+
+def numero_pr(url):
+    m = re.search(r'/pull/(\d+)', str(url or ''))
+    if not m:
+        raise RuntimeError(f'gh pr create no devolvió la URL de la PR: {url!r}')
+    return int(m.group(1))
+
+
+def _regeneraciones(gh, pr):
+    """Ejecuciones de regenerar-pr.yml para esta PR, por su run-name («Regenerar PR #N»), más recientes primero."""
+    titulo = f'Regenerar PR #{pr}'
+    runs = gh_listas.ultimas(gh, 'run', 'list', '-w', REGENERAR, '-e', 'workflow_dispatch',
+                             '--json', 'databaseId,displayTitle,status,conclusion', n=40)
+    return [r for r in runs if r.get('displayTitle') == titulo]
+
+
+def regenerar_en_actions(gh, pr, rederivar=False, espera=REGENERAR_ESPERA, pausa=REGENERAR_PAUSA,
+                         reloj=time.monotonic, dormir=time.sleep):
+    """Despacha regenerar-pr.yml para la PR y espera a SU ejecución (no a la cabeza: sin cambios no empuja nada).
+
+    Fallo o plazo vencido lanzan RuntimeError: la publicación sale con error y los textos se conservan para la
+    siguiente (after_publish). Con veredictos, el catálogo se rederiva sobre main si el rebase choca en él."""
+    previas = {r['databaseId'] for r in _regeneraciones(gh, pr)}
+    gh('workflow', 'run', REGENERAR, '-f', f'pr={pr}', '-f', 'rederivar_catalogo=' + ('true' if rederivar else 'false'))
+    print(f'Regenerando la PR #{pr} en Actions ({REGENERAR})', flush=True)
+    fin = reloj() + espera
+    while reloj() < fin:
+        dormir(pausa)
+        nuevas = [r for r in _regeneraciones(gh, pr) if r['databaseId'] not in previas]
+        if not nuevas or nuevas[0].get('status') != 'completed':
+            continue
+        run = nuevas[0]
+        if run.get('conclusion') == 'success':
+            print(f'Regeneración {run["databaseId"]} terminada', flush=True)
+            return run['databaseId']
+        raise RuntimeError(f'La regeneración {run["databaseId"]} de la PR #{pr} terminó en {run.get("conclusion")}')
+    raise RuntimeError(f'La regeneración de la PR #{pr} no terminó en {espera // 60} min')
 
 
 def publish(out=OUT):

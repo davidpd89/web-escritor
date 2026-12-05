@@ -511,5 +511,61 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertFalse(texts.instant_power(Page(found=False)))
 
 
+class RegenerarEnActionsTest(unittest.TestCase):
+    """05/12: la publicación de textos ya no construye el catálogo en el PC; despacha regenerar-pr.yml y espera."""
+
+    def gh_falso(self, estados):
+        """Devuelve, en cada consulta tras el despacho, el siguiente estado de la ejecución nueva."""
+        llamadas, vistas = [], iter(estados)
+        vieja = {'databaseId': 1, 'displayTitle': 'Regenerar PR #7', 'status': 'completed', 'conclusion': 'failure'}
+        otra = {'databaseId': 3, 'displayTitle': 'Regenerar PR #8', 'status': 'completed', 'conclusion': 'success'}
+
+        def gh(*args):
+            llamadas.append(args)
+            if args[:2] == ('workflow', 'run'):
+                return ''
+            despachado = any(a[:2] == ('workflow', 'run') for a in llamadas)
+            nueva = next(vistas, None) if despachado else None
+            runs = ([{'databaseId': 2, 'displayTitle': 'Regenerar PR #7', **nueva}] if nueva else []) + [otra, vieja]
+            return json.dumps(runs)
+        return gh, llamadas
+
+    def esperar(self, gh, **kw):
+        reloj = itertools.count(0, 30)
+        return texts.regenerar_en_actions(gh, 7, reloj=lambda: next(reloj), dormir=lambda s: None, **kw)
+
+    def test_espera_a_su_ejecucion_y_no_a_otra_ni_a_una_vieja(self):
+        gh, llamadas = self.gh_falso([None, {'status': 'in_progress'}, {'status': 'completed', 'conclusion': 'success'}])
+        self.assertEqual(self.esperar(gh, rederivar=True), 2)
+        self.assertIn(('workflow', 'run', 'regenerar-pr.yml', '-f', 'pr=7', '-f', 'rederivar_catalogo=true'), llamadas)
+
+    def test_una_regeneracion_fallida_no_publica(self):
+        gh, _ = self.gh_falso([{'status': 'completed', 'conclusion': 'failure'}])
+        with self.assertRaisesRegex(RuntimeError, 'failure'):
+            self.esperar(gh)
+
+    def test_plazo_vencido_no_publica(self):
+        gh, _ = self.gh_falso([{'status': 'queued'}] * 10)
+        with self.assertRaisesRegex(RuntimeError, 'no terminó'):
+            self.esperar(gh, espera=120)
+
+    def test_numero_de_pr_desde_la_url(self):
+        self.assertEqual(texts.numero_pr('https://github.com/davidpd89/web-escritor/pull/1850' + chr(10)), 1850)
+        with self.assertRaises(RuntimeError):
+            texts.numero_pr('')
+
+    def test_el_workflow_se_llama_por_su_pr(self):
+        # Parseado, no texto: sin comillas, « #» abre un comentario YAML y el nombre se queda sin número (#1848).
+        import yaml
+        flujo = yaml.safe_load((ROOT / '.github/workflows/regenerar-pr.yml').read_text(encoding='utf-8'))
+        self.assertEqual(flujo['run-name'], 'Regenerar PR #${{ inputs.pr }}')
+
+    def test_no_se_comprueban_paginas_antes_de_regenerarlas(self):
+        """check-reading-data compara datos y páginas: antes de regenerar en Actions tumbaba los veredictos (#1848)."""
+        fuente = (ROOT / 'scripts/reading-texts.py').read_text(encoding='utf-8')
+        cuerpo = fuente[fuente.index('def _publish_once'):fuente.index('def regenerar_en_actions')]
+        self.assertNotIn("run('scripts/check-reading-data.py'", cuerpo)
+
+
 if __name__ == '__main__':
     unittest.main()
