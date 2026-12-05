@@ -134,7 +134,7 @@ Contexto 150k: anotar aquí cada avance.
 
 ## 05/12 (tarde)
 - [ ] **David**: CodeRabbit no revisa las PR de revisión diaria: las abre el App `web-escritor-reparador` (bot) sin asiento. Asignarle asiento en app.coderabbit.ai → Subscription/Seats. Hasta entonces solo DeepSource/Sonar/Codex (Codex pide conectar cuenta).
-- [ ] Sonar (seguridad C en #1823): `npm ci` sin `--ignore-scripts` en 60 workflows. Único paquete con install script: puppeteer (Chrome de pa11y-ci). Forma segura: `npm ci --ignore-scripts` + `npx puppeteer browsers install chrome` solo donde se usa pa11y. Backlog (no bloquea, ruleset solo exige la puerta).
+- [x] Sonar (seguridad C en #1823; hecho en #1830): `npm ci` sin `--ignore-scripts` en 60 workflows. Único paquete con install script: puppeteer (Chrome de pa11y-ci). Forma segura: `npm ci --ignore-scripts` + `npx puppeteer browsers install chrome` solo donde se usa pa11y. Backlog (no bloquea, ruleset solo exige la puerta).
 - [x] check-editorial-facts: git ls-files en vez de rglob (376 s → 15 s local, mismo conjunto 3.509) — en #1824.
 - [x] #1824: Codex P1 (contrato del paso renombrado) y P2 (atributos sin comillas) arreglados.
 - [x] #1824: production-focus-contract materializa pagefind (rojo en main desde 04/12 18:55) + regla de clase en test_materializar_generados.
@@ -197,5 +197,9 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
 
 ## 05/12 noche
 - [ ] **David**: CrUX responde 403 `ACCESS_DENIED` (run 47566793976): la clave está restringida a otras APIs. Google Cloud → Credenciales → la clave de CRUX_API_KEY → «Restricciones de API» → añadir «Chrome UX Report API». El aviso ya lo dice (#1851).
-- [ ] Fusionar en serie: #1844 #1845 #1846 #1829 #1824 #1847 #1848 #1852 (lote de 1849-1851).
+- [ ] Fusionar en serie: #1844 #1845 #1846 #1847 #1848 #1852 #1853 #1837 (#1824, #1829 y #1838 ya MERGED). #1854 (textos) con regenerar-pr.
 - [ ] Tras #1848: pasar wt-textos-bucle a origin/main (publicación de textos sin construir en el PC).
+
+## 05/12 22:45
+- [ ] #1853 autores: altas cada noche (≥2 libros, sin sellos/colectivos) + biografías por QID; P2 de Codex arreglados (S.A. solo sufijo; intentos sin artículo se guardan).
+- [ ] Cola de Actions: 74 runs en cola por ~15 workflows por PR; 10 contextos obligatorios en el ruleset impiden filtros por ruta a nivel de workflow. Propuesta: un único workflow de QA de navegador con un `plan` y los contextos obligatorios como jobs (saltados = verdes).
