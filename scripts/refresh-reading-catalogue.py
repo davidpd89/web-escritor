@@ -940,31 +940,44 @@ def quarantine_alert_note():
     return '**Alerta de cuarentena:** más del 5 % de las altas apartadas; se publica lo válido y queda una issue `fallo` por causa.\n\n'
 
 
+ESTANCADO_INTENTOS = 3   # cargas seguidas en cuarentena: el dato no se arregla solo, pasa al turno de issues
+
+
 def quarantine_alert(report, quarantined):
-    """Muchas altas apartadas: se publica lo válido, pero la carga no se da por limpia y queda una issue por causa."""
-    if not reading_quarantine.LAST['alert']:
+    """Libros apartados que piden arreglo: una issue `fallo` por causa, que consume el turno de issues de la reparadora.
+
+    Dos entradas (ronda GPT de la carga, 05/12): muchas altas apartadas en una carga (alerta de tasa: la carga no es
+    limpia) o un libro que lleva ESTANCADO_INTENTOS cargas apartado. Sin la segunda, un apartado por debajo del 5 %
+    se reintentaba cada noche sin que nadie lo corrigiera: la cola de errores sin consumidor."""
+    alerta = reading_quarantine.LAST['alert']
+    estancados = [h for h in quarantined if int(h.get('intentos') or 1) >= ESTANCADO_INTENTOS]
+    if not alerta and not estancados:
         return
-    report['quarantine_rate_alert'] = True
-    # Se añade al informe guardado, no se sustituye: un lote recuperado guarda ahí stats.accepted y recuperado_de,
-    # y la cadena nocturna lee stats.accepted. Un fallo al escribirlo no tumba la publicación de lo válido.
-    path = ROOT / '.ci/reading-intake/publisher-report.json'
-    try:
-        saved = read_json(path) if path.exists() else {}
-        write_if_changed(path, {**report, **saved, 'quarantine_rate_alert': True})
-    except (OSError, ValueError) as exc:
-        print(f'::warning::No se pudo marcar la alerta en publisher-report.json: {exc}', flush=True)
+    if alerta:
+        report['quarantine_rate_alert'] = True
+        # Se añade al informe guardado, no se sustituye: un lote recuperado guarda ahí stats.accepted y recuperado_de,
+        # y la cadena nocturna lee stats.accepted. Un fallo al escribirlo no tumba la publicación de lo válido.
+        path = ROOT / '.ci/reading-intake/publisher-report.json'
+        try:
+            saved = read_json(path) if path.exists() else {}
+            write_if_changed(path, {**report, **saved, 'quarantine_rate_alert': True})
+        except (OSError, ValueError) as exc:
+            print(f'::warning::No se pudo marcar la alerta en publisher-report.json: {exc}', flush=True)
+    avisados = quarantined if alerta else estancados
     groups = {}
-    for h in quarantined:
+    for h in avisados:
         groups.setdefault(h.get('causa') or reading_quarantine.cause(h['motivo']), []).append(h['libro']['id'])
-    print(f'::warning::Cuarentena alta: {len(quarantined)} libros apartados en {len(groups)} causas; se publica lo válido', flush=True)
+    que = 'Cuarentena alta' if alerta else f'Cuarentena estancada (≥{ESTANCADO_INTENTOS} cargas)'
+    print(f'::warning::{que}: {len(avisados)} libros apartados en {len(groups)} causas; se publica lo válido', flush=True)
     summary = os.getenv('GITHUB_STEP_SUMMARY')
     if summary:
         with open(summary, 'a', encoding='utf-8') as fh:
-            fh.write('**Carga con alerta de cuarentena** (no es una carga limpia):\n\n' + quarantine_summary(quarantined, set()))
+            fh.write(f'**{que}** (una issue `fallo` por causa):\n\n' + quarantine_summary(avisados, set()))
     if not os.getenv('GITHUB_ACTIONS') or os.getenv('DRY_RUN') == 'true':  # el ensayo no abre issues reales
         return
     for why, ids in groups.items():
-        open_issue('Cuarentena: ' + why[:120], f'{len(ids)} libros apartados en la carga del {datetime.now(ZoneInfo("Europe/Madrid")):%Y-%m-%d}: '
+        open_issue('Cuarentena: ' + why[:120], f'{len(ids)} libros apartados en la carga del {datetime.now(ZoneInfo("Europe/Madrid")):%Y-%m-%d}'
+                   + ('' if alerta else f' (llevan {ESTANCADO_INTENTOS} cargas o más)') + ': '
                    + ', '.join(f'`{i}`' for i in ids[:30]) + (' …' if len(ids) > 30 else ''))
 
 
