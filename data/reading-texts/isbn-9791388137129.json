@@ -4,29 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La primera muerte de Lola Han (Roja y negra), de María Pérez Heredia, está dirigida a lectores que buscan misterio y thriller. Sus 384 páginas corresponden a una novela de ese ámbito, por lo que no se presenta como una lectura de ensayo, romance o narrativa contemporánea.",
+      "texto": "La primera muerte de Lola Han encaja con lectores adultos interesados en investigaciones policiales y asesinos en serie. La protagonista es una policía de veintisiete años que regresa a Zaragoza después de una misión fallida en Madrid; el escenario de un crimen y la posibilidad de que el asesino se haya fijado en ella marcan el conflicto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La primera muerte de Lola Han plantea una investigación policial sobre una serie de crímenes en Zaragoza. La protagonista, una agente apartada de un grupo de investigación tras una misión fallida, encuentra un escenario sangriento que desencadena la persecución de un asesino en serie con un posible interés personal en ella.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 384 páginas de La primera muerte de Lola Han (Roja y negra), de María Pérez Heredia, en una edición física de Reservoir Books. Es la opción para quien prefiere leer en papel y conservar el ejemplar completo en su biblioteca.",
+      "texto": "La tapa blanda reúne las 384 páginas de La primera muerte de Lola Han en un volumen de Reservoir Books, con el texto completo en castellano para leer en papel. Su extensión permite seguir la investigación policial en una sola edición física, sin dividir la novela en varios tomos. Es el formato disponible para esta edición.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, comparte con La primera muerte de Lola Han (Roja y negra) el género del thriller. La diferencia está en el planteamiento: el primero se presenta como un thriller de adviento, mientras que la novela de María Pérez Heredia sigue una investigación policial sobre un asesino en serie en Zaragoza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "311ea30a83ebc571",
+  "fuente_hash": "834189533f430d4e",
   "origen": "chatgpt-web"
 }

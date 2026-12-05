@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cenizas del mal (Novela de intriga), de Daldo Bonet, se dirige a lectores interesados en el misterio, el thriller y las novelas de intriga. Sus 464 páginas corresponden a una lectura de extensión considerable; no es una propuesta de fantasía, romance o divulgación práctica.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las cenizas del mal (Novela de intriga), de Daldo Bonet, está disponible en tapa blanda y Kindle. La edición física reúne sus 464 páginas en papel, mientras que la digital permite leer la novela desde un dispositivo electrónico sin transportar el ejemplar.",
+      "texto": "Las cenizas del mal (Novela de intriga), de Daldo Bonet, se dirige a lectores de misterio que prefieren una novela extensa frente a una narración breve. Sus 464 páginas y su identificación como novela de intriga la alejan de quienes buscan una lectura práctica, humorística o centrada en el romance.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de Grijalbo presenta las 464 páginas de Las cenizas del mal (Novela de intriga) en un volumen físico. Kindle ofrece una alternativa para leer esta novela extensa en el móvil o en un lector electrónico, sin necesidad de transportar el ejemplar impreso.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caso de la desaparición en el Jardín del Mar: Un misterio en la Costa Brava (KING) comparte con Las cenizas del mal (Novela de intriga) la autoría de Daldo Bonet y el género de misterio. El primero identifica una desaparición y sitúa su conflicto en la Costa Brava, mientras que el segundo se presenta de forma más general como novela de intriga, con 464 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2e26575990756b8",
+  "fuente_hash": "fa3fdf41539b0c19",
   "origen": "chatgpt-web"
 }

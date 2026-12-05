@@ -4,47 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estimula tu nervio vago: Edición limitada a precio especial (Colección Especial) se dirige a lectores interesados en la salud y el bienestar, especialmente en el nervio vago. Su enfoque temático lo diferencia de una novela o de una obra de ficción; quien busque una historia con personajes y argumento encontrará otro tipo de lectura.",
+      "texto": "Estimula tu nervio vago: Edición limitada a precio especial (Colección Especial) se dirige a lectores interesados en comprender la relación entre el sistema nervioso y la salud física. Trata cuestiones como el estrés, la digestión, la inflamación y los hábitos cotidianos, por lo que no es un libro de nutrición centrado exclusivamente en dietas o recetas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta presentación pertenece a la Colección Especial y se identifica como edición limitada a precio especial. Booket la publica como libro de bolsillo, con fecha editorial del 2027-01-08 e ISBN 9788413445885. Estos identificadores permiten reconocer el ejemplar concreto al buscarlo en librerías.",
+      "texto": "Esta edición de Booket pertenece a Colección Especial y se presenta como libro de bolsillo con tapa blanda. Reúne 400 páginas en castellano bajo el título de edición limitada a precio especial.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "fecha_publicacion",
-        "isbn13"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El contenido combina explicaciones sobre el funcionamiento del nervio vago con ejercicios y prácticas para estimularlo. Incluye propuestas relacionadas con la respiración, los automasajes, el tapping, el canto, la risa y los alimentos fermentados, además de abordar su relación con la digestión y la respuesta al estrés.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y pertenece al formato de bolsillo de Booket. Sus 400 páginas permiten consultar el contenido en un único ejemplar físico, transportarlo y volver a pasajes concretos durante la lectura. Es una alternativa en papel para quien prefiera prescindir de pantallas.",
+      "texto": "La tapa blanda reúne sus 400 páginas en una edición de bolsillo de Booket, adecuada para la consulta en papel y la lectura por capítulos. Es el formato disponible de esta edición, sin alternativa Kindle o audiolibro en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "5 semanas para desinflamarte (edición limitada), de Blanca García-Orea Haro, comparte el ámbito de la salud y el bienestar con Estimula tu nervio vago: Edición limitada a precio especial (Colección Especial). La diferencia es el asunto central anunciado: el primero aborda la desinflamación, mientras el segundo se concentra en la estimulación del nervio vago.",
+      "texto": "Más fibra, más vida: Alimenta tu microbiota, controla la glucosa y reduce la inflamación comparte el interés por la salud digestiva y la inflamación, aunque se centra en la alimentación y la microbiota. Estimula tu nervio vago: Edición limitada a precio especial (Colección Especial) amplía el enfoque hacia el sistema nervioso y prácticas como la respiración y los automasajes.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466394390"
+        "isbn-9788413445960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a9fe59c646b43d6",
+  "fuente_hash": "6087013b5461aca3",
   "origen": "chatgpt-web"
 }

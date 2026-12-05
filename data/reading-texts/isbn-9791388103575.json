@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kagurabachi nº 08: 8 (Manga Shonen) está dirigido a lectores interesados en el manga y el cómic, especialmente en publicaciones identificadas como shonen. Quienes busquen novelas convencionales o libros de desarrollo personal encontrarán aquí un formato de lectura diferente, con 192 páginas de contenido gráfico.",
+      "texto": "Kagurabachi nº 08: 8 (Manga Shonen) encaja con lectores juveniles interesados en el manga de fantasía y aventuras. Es una entrega de 192 páginas de Takeru Hokazono, por lo que responde a una lectura por volúmenes. Quienes prefieran una novela en prosa o una obra independiente encontrarán aquí un formato diferente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Kagurabachi nº 08: 8 (Manga Shonen). Sus 192 páginas ofrecen un volumen físico de extensión más breve que una novela convencional, pensado para la lectura en papel y para conservarlo junto a otros ejemplares de manga.",
+      "texto": "La tapa blanda de Kagurabachi nº 08: 8 (Manga Shonen) ofrece 192 páginas impresas en castellano, dentro de la edición de Planeta Cómic. Kindle permite leer el tomo en formato digital y llevarlo en un dispositivo compatible. La edición física responde al uso de colección, mientras que la digital evita transportar el ejemplar.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kagurabachi nº 07: 7 (Manga Shonen) y Kagurabachi nº 05: 5 (Manga Shonen) comparten autoría y orientación juvenil con esta entrega. Los títulos distinguen diferentes volúmenes de la colección de Takeru Hokazono, una diferencia relevante para quienes siguen el manga por orden numérico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388100338",
+        "isbn-9791388102233"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3ea591d9d99360b",
+  "fuente_hash": "2aec42f695d683e0",
   "origen": "chatgpt-web"
 }

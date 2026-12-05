@@ -4,10 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Ruina, de Lizzy Stewart, se dirige a lectores adultos de novela gráfica interesados en las relaciones de pareja, la amistad y las tensiones de la convivencia. Su conflicto gira alrededor del deseo, los celos y los límites de una vida compartida, por lo que no responde al planteamiento de un cómic de aventuras o acción.",
+      "texto": "La Ruina se dirige a lectores adultos interesados en novelas gráficas sobre amistades complejas, convivencia y relaciones de pareja. Su conflicto gira alrededor de una experiencia de vida comunitaria que pone a prueba los vínculos personales; no responde a la búsqueda de una historia de aventuras o acción.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -15,27 +14,43 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Esta novela gráfica examina las consecuencias de trasladar una antigua amistad universitaria a una convivencia entre dos parejas. La propuesta de compartir una casa rural pone a prueba los vínculos afectivos y convierte la búsqueda de libertad en un problema de intimidad, dependencia y espacio personal.",
+      "texto": "La Ruina es una novela gráfica contemporánea centrada en las tensiones que surgen al compartir una vivienda entre dos parejas. Lizzy Stewart aborda la amistad, los celos, el deseo y los límites de la libertad individual mediante un conflicto de convivencia que recupera relaciones iniciadas durante la universidad.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Ruina se presenta en tapa dura, con 320 páginas publicadas por Lumen en castellano. Es una edición física para leer y conservar la novela gráfica en papel, con encuadernación rígida; el formato permite consultar sus páginas sin depender de una pantalla.",
+      "texto": "La Ruina está disponible en tapa dura y Kindle, dos opciones para acceder a sus 320 páginas de novela gráfica. La edición física de Lumen reúne la obra en un volumen encuadernado, mientras que Kindle permite llevarla en un dispositivo compatible y consultar sus páginas sin transportar el libro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma",
+        "edicion",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Ruina y 1984. La novela gráfica: La Novela Gráfica/ Graphic Novel (Best Seller | Ficción) comparten el formato de novela gráfica. La obra de Lizzy Stewart examina las relaciones personales y la convivencia, mientras que el título asociado a George Orwell remite a una ficción de temática política y social.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466352062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75052e4d6887687c",
+  "fuente_hash": "9d5d4984c1630d0f",
   "origen": "chatgpt-web"
 }

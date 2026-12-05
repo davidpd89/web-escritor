@@ -1,40 +1,45 @@
 {
   "id": "isbn-9786287880863",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Plegarias nocturnas (Nueva edición) / Nighttime Prayers (New Edition) se dirige a lectores de narrativa contemporánea interesados en la familia y sus relaciones. Por su clasificación temática, queda fuera de una búsqueda centrada exclusivamente en fantasía o aventuras.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 312 páginas en papel con una encuadernación flexible; la tapa dura ofrece una cubierta más rígida para conservarlo o regalarlo. Kindle facilita llevar el texto en el móvil, mientras que el audiolibro permite escucharlo sin sostener el volumen.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Al faro: Nueva traducción al español: 82 (Clásicos en español) comparte con Plegarias nocturnas (Nueva edición) / Nighttime Prayers (New Edition) su ubicación en la narrativa literaria, aunque el primero se presenta como un clásico traducido. Celestino antes del alba (Andanzas) ofrece otra referencia de narrativa de autor distinto, mientras que el libro de Santiago Gamboa está clasificado también por sus temas familiares.",
+      "texto": "Plegarias nocturnas (Nueva edición) / Nighttime Prayers (New Edition) se orienta a lectores adultos de narrativa contemporánea con interés por los conflictos familiares. La obra de Santiago Gamboa se sitúa en el terreno de la ficción, por lo que no responde a la búsqueda de una guía sobre crianza o relaciones familiares.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La obra figura en tapa dura, tapa blanda, Kindle y audiolibro. La edición de Alfaguara en tapa blanda tiene 312 páginas; la tapa dura ofrece otra presentación física, Kindle permite leer en dispositivos compatibles y el audiolibro cambia la lectura por la escucha.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el viento hable: Edición limitada a precio especial (Colección Especial), de Ángela Banzas, aparece entre las lecturas relacionadas con Plegarias nocturnas (Nueva edición) / Nighttime Prayers (New Edition), aunque pertenece a otra autoría y se identifica como edición limitada. Las hijas del norte (SUMA), de Lucía Lago, constituye otra referencia de ficción, mientras que la obra de Santiago Gamboa incorpora expresamente la temática familiar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781836472568",
-        "isbn-9788411078535"
+        "isbn-9788408328414",
+        "isbn-9791387512002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6555e0ce1b16148",
+  "fuente_hash": "0176a91deedf4f91",
   "origen": "chatgpt-web"
 }

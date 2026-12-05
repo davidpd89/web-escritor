@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tabaiba dulce encaja con lectores de narrativa contemporánea que disfrutan de los relatos con elementos de fábula y conflictos sociales. Se aleja de las historias estrictamente realistas: Ana Marante introduce hadas, gnomos y brujas para abordar cuestiones como la soledad, la violencia y las consecuencias de la explotación turística.",
+      "texto": "Tabaiba dulce se dirige a lectores interesados en cuentos fantásticos que utilizan la imaginación para abordar conflictos sociales. Aunque aparecen personajes propios de las fábulas infantiles, sus temas incluyen violencia, pérdidas y soledad, por lo que encaja menos con quienes buscan cuentos exclusivamente infantiles.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una colección de relatos que utiliza la fábula y la imaginación infantil para examinar problemas de la sociedad contemporánea. Ana Marante mezcla criaturas fantásticas con personajes cotidianos, entre ellos adolescentes y monjas, y desarrolla historias relacionadas con el duelo, la violencia, el turismo y la soledad.",
+      "texto": "Ana Marante reúne relatos construidos mediante recursos de la fábula y personajes que pertenecen tanto al mundo cotidiano como al fantástico. Hadas, brujas y figuras del más allá intervienen en historias que examinan la explotación turística, la violencia y el aislamiento. La fantasía funciona como una forma de representar problemas reconocibles de la sociedad actual.",
       "evidencias": [
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Dieciséis está disponible en tapa blanda y contiene 154 páginas, una extensión contenida para un libro de relatos. El formato permite transportar en un solo volumen las distintas historias de Ana Marante y alternar su lectura, siguiendo los temas sociales y personales que comparten.",
+      "texto": "Tabaiba dulce cuenta con una edición en tapa blanda de 154 páginas, publicada por Editorial Dieciséis. La extensión y la organización en relatos permiten leer las historias por separado, con un volumen físico relativamente breve y manejable.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tabaiba dulce puede compararse con Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados), de Brandon Sanderson, por la presencia de fantasía y la estructura de colección. La diferencia está en que Ana Marante utiliza fábulas breves para tratar problemas sociales actuales, mientras que el otro título se presenta como una colección vinculada al Cosmere.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466397049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b4384d18190bc03",
+  "fuente_hash": "be055f33424a40b0",
   "origen": "chatgpt-web"
 }

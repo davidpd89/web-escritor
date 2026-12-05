@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espinas en el aire se dirige a lectores adultos de misterio y thriller psicológico interesados en enigmas relacionados con secretos familiares, pérdidas y acontecimientos del pasado. No plantea una historia romántica convencional: el amor y el duelo forman parte de una investigación marcada por una señal de radio inexplicable.",
+      "texto": "Espinas en el aire se dirige a lectores adultos de thriller psicológico interesados en secretos familiares y enigmas del pasado. La investigación de una señal de radio conecta una tragedia personal con una familia influyente y un misterio antiguo. Su componente de duelo y dolor lo aleja de quienes buscan una historia romántica ligera.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,7 +14,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El conflicto de Espinas en el aire parte de una emisión radiofónica recurrente cuyo origen nadie consigue localizar. Vera Chase, responsable de un pódcast de true crime, recibe el encargo de investigar ese fenómeno para Agatha Collins. La pesquisa conecta una familia influyente, un accidente y hechos antiguos que siguen condicionando el presente.",
+      "texto": "Espinas en el aire propone un thriller psicológico construido alrededor de una transmisión de radio cuyo origen permanece oculto. Vera Chase, periodista de sucesos en formato pódcast, investiga el enigma por encargo de Agatha Collins, mientras la misma música conecta con su propio accidente. El conflicto reúne una investigación presente, secretos familiares y hechos que se remontan a los años sesenta.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -23,18 +23,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Espinas en el aire ofrece dos opciones de lectura: tapa blanda y Kindle. La edición física de 424 páginas incorpora solapas y permite conservar el libro en papel; Kindle evita transportar ese volumen y facilita continuar la investigación de Vera Chase desde un dispositivo móvil.",
+      "texto": "La tapa blanda con solapas ofrece las 424 páginas de Espinas en el aire en una edición física que puede conservarse o regalarse. Kindle permite llevar la misma lectura en un dispositivo electrónico o en el móvil, sin transportar el volumen. Ambas opciones corresponden a una novela de misterio destinada al público adulto.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El susurro del fuego, de Javier Castillo, comparte autor y género de misterio con Espinas en el aire. En el primero, la investigación parte de una desaparición; en Espinas en el aire, el enigma gira alrededor de una emisión radiofónica recurrente y los secretos de una familia influyente. Ambos plantean investigaciones, pero sus conflictos iniciales son distintos.",
+      "texto": "El susurro del fuego, de Javier Castillo, comparte autor con Espinas en el aire y parte también de un crimen sin respuesta, mientras que este último desarrolla el misterio alrededor de una señal radiofónica y una familia poderosa. El juego del alma (edición limitada · cantos tintados) (Serie La chica de nieve) (Campaña | Edición con cantos tintados), del mismo autor, ofrece otra lectura de su narrativa de misterio. La diferencia documentada de esa edición está en sus cantos tintados.",
       "evidencias": [
         "titulo",
         "autores",
@@ -43,12 +44,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788466393867",
         "isbn-9788466390217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "910339d048780069",
+  "fuente_hash": "360cc7495a4dd7ef",
   "origen": "chatgpt-web"
 }

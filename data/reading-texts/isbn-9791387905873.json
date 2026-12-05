@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los silencios cómplices (Novela), de María Boado Olabarrieta, encaja con lectores que buscan misterio y thriller. Sus 544 páginas corresponden a una novela extensa, por lo que no se dirige a quien prefiere lecturas breves o busca principalmente romance, fantasía o narrativa de otros géneros.",
+      "texto": "Los silencios cómplices (Novela) encaja con lectores adultos que buscan una novela de misterio de cierta extensión. Sus 544 páginas y su clasificación editorial la sitúan lejos de las lecturas breves o de quienes prefieren una obra práctica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer Los silencios cómplices (Novela), de María Boado Olabarrieta, en papel a lo largo de sus 544 páginas. Es el formato disponible para quien prefiere pasar las páginas de un ejemplar físico en lugar de leer en una pantalla.",
+      "texto": "Los silencios cómplices (Novela) puede leerse en tapa blanda o Kindle. La primera opción permite recorrer sus 544 páginas en papel, mientras que Kindle facilita llevar una novela de esa extensión en un lector electrónico o en el móvil.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los silencios cómplices (Novela) puede compararse con 1001 Maneras de matarte por su vinculación con el misterio. La obra de María Boado Olabarrieta tiene 544 páginas, mientras que la de Lourdes Tello ofrece otra autoría dentro de este ámbito narrativo; la comparación permite elegir entre escritoras sin atribuirles tramas equivalentes.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2d64ab12a81908f",
+  "fuente_hash": "1fa2ad1c82c8de97",
   "origen": "chatgpt-web"
 }

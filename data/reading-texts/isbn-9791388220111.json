@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388220111",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas de la Biblia ilustrado se dirige a lectores interesados en los relatos bíblicos, sus personajes y sus conexiones con el arte y la cultura popular. Su presentación ilustrada y accesible lo diferencia de una lectura centrada exclusivamente en el estudio doctrinal o en el texto religioso original.",
+      "texto": "Atlas de la Biblia ilustrado se dirige a lectores interesados en conocer los relatos bíblicos mediante ilustraciones y referencias culturales. Su tratamiento del Antiguo y el Nuevo Testamento encaja con una lectura divulgativa, pero no con quien busque una novela de ficción o una narración de aventuras independiente de la tradición religiosa.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,18 +12,18 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Atlas de la Biblia ilustrado presenta contenidos del Antiguo y el Nuevo Testamento mediante un atlas ilustrado de divulgación cultural. Sophie Caux-Lourié y Anne-Laure Varoutsikos relacionan los personajes y relatos bíblicos con referencias artísticas y culturales, mediante un tratamiento accesible que incorpora el entretenimiento.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra aborda los personajes y episodios del Antiguo y el Nuevo Testamento desde una perspectiva ilustrada y cultural. Sophie Caux-Lourié y Anne-Laure Varoutsikos relacionan estos contenidos con el arte y la cultura popular, mediante una presentación accesible que combina divulgación religiosa y referencias culturales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atlas de la Biblia ilustrado se publica en tapa dura, con encuadernación en cartoné y sin sobrecubierta. Sus 160 páginas forman un volumen físico pensado para recorrer sus ilustraciones y referencias culturales en papel, tanto en una lectura continuada como en consultas posteriores.",
+      "texto": "Atlas de la Biblia ilustrado está disponible en tapa dura, con encuadernación en cartoné y 160 páginas. Este formato permite consultar sus contenidos ilustrados en papel y conservar el volumen en una estantería; también resulta apropiado para regalar un libro de temática bíblica y cultural.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -34,7 +34,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas de la Biblia ilustrado y Atlas de la mitología ilustrado pertenecen a una misma propuesta de atlas culturales ilustrados. El primero trata los relatos bíblicos y sus vínculos con el arte y la cultura popular; el segundo se centra en la mitología. Anne-Laure Varoutsikos participa en ambos, acompañada respectivamente por Sophie Caux-Lourié y Aude Goeminne.",
+      "texto": "Atlas de la mitología ilustrado comparte con Atlas de la Biblia ilustrado el planteamiento de atlas cultural ilustrado y la participación de Anne-Laure Varoutsikos, aunque aborda la mitología en lugar de los textos bíblicos. Devocionario también se relaciona con la tradición religiosa, pero recupera el modelo de los Libros de Horas medievales en vez de organizar una aproximación ilustrada a los relatos bíblicos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -42,12 +42,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388220104"
+        "isbn-9791388220104",
+        "isbn-9791388414084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec02a95f0d0e93e4",
+  "fuente_hash": "86d9f4c7ad6ad483",
   "origen": "chatgpt-web"
 }

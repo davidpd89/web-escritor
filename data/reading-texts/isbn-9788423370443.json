@@ -1,22 +1,31 @@
 {
   "id": "isbn-9788423370443",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El don de la terapia (Edición especial) está dirigido a quienes buscan reflexiones y orientaciones sobre la práctica de la psicoterapia, especialmente desde la relación entre terapeuta y paciente. Su enfoque profesional y práctico lo diferencia de una novela o de un manual centrado exclusivamente en hábitos cotidianos.",
+      "texto": "El don de la terapia (Edición especial) está dirigido a profesionales y lectores adultos interesados en la relación terapéutica y la práctica de la psicoterapia. Irvin D. Yalom utiliza su experiencia clínica para abordar el encuentro entre terapeuta y paciente. No es una novela ni un libro centrado en ejercicios recreativos de bienestar.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Se trata de una guía de psicoterapia que combina reflexión profesional y consejos para el ejercicio terapéutico. Irvin D. Yalom parte de cuarenta y cinco años de práctica y concede importancia a la autenticidad del vínculo con el paciente. Su planteamiento se orienta al trabajo clínico y a las decisiones que intervienen en una relación de ayuda.",
+      "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El don de la terapia (Edición especial), de Irvin D. Yalom, se presenta en tapa dura con sobrecubierta, publicada por Ediciones Destino. Esta edición en castellano contiene 304 páginas y tiene fecha de publicación del 2026-10-28; su presentación física permite distinguirla al buscar una edición concreta.",
+      "texto": "Ediciones Destino presenta El don de la terapia (Edición especial) en tapa dura con sobrecubierta y texto en castellano. El volumen tiene 304 páginas y su publicación está fechada el 28 de octubre de 2026. Esta presentación encuadernada distingue físicamente la edición especial de una posible edición de bolsillo.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
@@ -26,18 +35,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El don de la terapia (Edición especial) se ofrece en tapa dura, con 304 páginas y sobrecubierta. Es una presentación física que permite consultar de nuevo sus consejos sobre psicoterapia, marcar pasajes con separadores y conservar el ejemplar en una biblioteca profesional o personal.",
+      "texto": "El don de la terapia (Edición especial) está disponible en tapa dura con sobrecubierta y reúne 304 páginas. Es una presentación física adecuada para conservar el volumen, consultarlo durante el estudio de la psicoterapia o incorporarlo a una biblioteca profesional. Su encuadernación rígida también permite utilizarlo como ejemplar de regalo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde el diván (Áncora & Delfín) comparte autor con El don de la terapia (Edición especial), de Irvin D. Yalom, mientras que este último se presenta expresamente como una guía para la práctica psicoterapéutica. Atención y esfuerzo, de Daniel Kahneman, también aborda la psicología, pero se centra en cómo la mente reparte sus recursos de atención, no en la relación entre terapeuta y paciente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423363438",
+        "isbn-9791388387524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cce35ed6e3766f44",
+  "fuente_hash": "baa6b7ed3681274f",
   "origen": "chatgpt-web"
 }

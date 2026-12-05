@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos) se dirige a lectores de narrativa clásica que buscan una obra de Fiódor Dostoyevski en castellano. Sus 700 páginas requieren una lectura extensa, por lo que encaja menos con quienes prefieren libros breves.",
+      "texto": "Esta obra de Fiódor Dostoyevski se dirige a lectores adultos interesados en los clásicos literarios y la narrativa de fondo psicológico. Por su extensión de 700 páginas, encaja menos con quienes buscan una lectura breve o un primer acercamiento de pocas sesiones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos) se distingue por sus cantos tintados y su encuadernación en tapa dura. Alianza Editorial la publica en castellano, con 700 páginas y el ISBN 9791370093303, bajo su sello Alianza Clásicos.",
+      "texto": "Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos) se distingue por el acabado tintado de los bordes de sus páginas y la encuadernación en tapa dura. Alianza Editorial presenta esta edición en castellano con 700 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "isbn13",
-        "formato_edicion"
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos) reúne sus 700 páginas en un volumen físico con cantos tintados, apropiado para conservar en una biblioteca o regalar. Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el volumen impreso.",
+      "texto": "La tapa dura reúne las 700 páginas de Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos) en un volumen físico con cantos tintados, apropiado para conservar en una biblioteca. Kindle permite llevar esa lectura extensa en un dispositivo electrónico sin transportar el volumen impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El doble comparte autoría con Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos), pues ambas obras pertenecen a Fiódor Dostoyevski. También puede compararse con El pequeño héroe por esa misma autoría, aunque la edición de Crimen y castigo se distingue aquí por sus 700 páginas y sus cantos tintados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388472152",
+        "isbn-9791388472176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1192e9ec64b9dfc3",
+  "fuente_hash": "d281cf303045379d",
   "origen": "chatgpt-web"
 }

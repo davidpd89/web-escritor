@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vasmora (Edición limitada en español) (El Bosque Voraz 3) (Éxitos) se dirige a lectores de fantasía y aventuras que buscan una novela extensa. Sus 680 páginas implican una dedicación mayor que la de una lectura breve, por lo que encaja menos con quienes prefieren historias cortas o realistas. El título la identifica como el n.º 3 de El Bosque Voraz.",
+      "texto": "Vasmora (Edición limitada en español) (El Bosque Voraz 3) encaja con lectores adultos de romantasy que buscan fantasía oscura, relaciones amorosas enfrentadas a amenazas sobrenaturales y conflictos de venganza. Su ambientación gótica y la crueldad que sufre Maevyth la alejan de quien prefiera una historia romántica ligera o una fantasía sin violencia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Vasmora (Edición limitada en español) (El Bosque Voraz 3) combina fantasía oscura gótica y romance alrededor de una lucha por la supervivencia y la recuperación de una persona amada. La amenaza del dios durmiente y la persecución de Maevyth se cruzan con la venganza de Zevander, mientras el vínculo entre ambos queda expuesto a la posibilidad de una separación definitiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Plaza & Janés de Vasmora (Edición limitada en español) (El Bosque Voraz 3) (Éxitos) se publica en castellano y tapa dura. Tiene 680 páginas, fecha de publicación del 18 de marzo de 2027 e ISBN 9788401038204. La denominación comercial incluye expresamente «Edición limitada en español».",
+      "texto": "La edición limitada en español de Vasmora (Edición limitada en español) (El Bosque Voraz 3) incluye sobrecubierta con troquelado, detalles metalizados en los cantos y una ilustración en las cubiertas. Plaza & Janés publica este volumen en tapa dura, con 680 páginas y texto en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Vasmora (Edición limitada en español) (El Bosque Voraz 3) (Éxitos) está disponible en tapa dura. Sus 680 páginas hacen de esta edición un volumen considerable, más orientado a la lectura en casa y a conservarlo en una estantería que a transportarlo diariamente. La cubierta rígida también resulta práctica para proteger el ejemplar durante su conservación.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) y Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) son las comparaciones más directas con Vasmora (Edición limitada en español) (El Bosque Voraz 3) (Éxitos). Las tres obras llevan la firma de Keri Lake y sus títulos las identifican respectivamente como los números 1, 2 y 3 de El Bosque Voraz. La diferencia verificable es su numeración dentro de la serie.",
+      "texto": "Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) presenta el comienzo de la historia de Maevyth y su encuentro con un mundo de magia sombría. Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) desarrolla el conflicto posterior con Maevyth y Zevander frente a un poder antiguo. Vasmora (Edición limitada en español) (El Bosque Voraz 3) continúa esa misma historia y la lleva a su desenlace.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466393553",
@@ -48,8 +50,11 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
-  "fuente_hash": "aadeb6aa969ebc4d",
+  "fuente_hash": "cf74c4010c44823a",
   "origen": "chatgpt-web"
 }

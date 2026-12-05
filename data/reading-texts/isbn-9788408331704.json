@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carta de una desconocida (Austral Esenciales) está dirigida a lectores de clásicos literarios y narrativa contemporánea que buscan una obra de extensión reducida. Sus 112 páginas la distinguen de las novelas extensas y permiten abordar el texto en un volumen breve.",
+      "texto": "Carta de una desconocida (Austral Esenciales), de Stefan Zweig, se dirige a lectores adultos que buscan narrativa clásica en una edición breve. Con 112 páginas y su inclusión entre los clásicos, encaja menos con quien prefiere novelas extensas o lecturas de carácter práctico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Carta de una desconocida (Austral Esenciales) contiene 112 páginas en castellano y pertenece al sello Austral Editorial. Su extensión permite llevar el volumen en un bolso o mochila y leerlo en papel sin depender de un dispositivo electrónico.",
+      "texto": "La edición de Carta de una desconocida (Austral Esenciales) se presenta en tapa blanda, con 112 páginas en castellano publicadas por Austral Editorial. Es una opción física de extensión reducida para leer o conservar junto a otros clásicos del autor.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "editorial"
+        "editorial",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida (Austral Esenciales) puede compararse con Veinticuatro horas en la vida de una mujer por compartir autor, Stefan Zweig, y presentar títulos vinculados a figuras femeninas. También guarda relación de autoría con La curación por el espíritu, aunque esta última se identifica como un ensayo biográfico, frente a la clasificación narrativa y clásica de Carta de una desconocida (Austral Esenciales).",
+      "texto": "Carta de una desconocida (Austral Esenciales) puede compararse con Amok y Veinticuatro horas en la vida de una mujer, ambas de Stefan Zweig, por su autoría compartida. Frente a esos títulos, Carta de una desconocida (Austral Esenciales) ofrece una edición concreta de 112 páginas dentro de Austral Esenciales, una diferencia útil al elegir entre obras del mismo escritor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788466379021",
-        "isbn-9791387964443"
+        "isbn-9781021186362",
+        "isbn-9791387964443",
+        "isbn-9791387752637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d45236aef4856bf",
+  "fuente_hash": "78de824369c115f0",
   "origen": "chatgpt-web"
 }

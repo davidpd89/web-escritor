@@ -4,55 +4,65 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que busquen una novela de Megan Maxwell en una edición de bolsillo. Sus 560 páginas requieren una lectura de cierta extensión; quien prefiera divulgación o una obra breve encontrará aquí una propuesta distinta.",
+      "texto": "Tampoco pido tanto encaja con lectores adultos que buscan romance contemporáneo con contenido erótico explícito. La relación entre Carol y Daryl incluye distintas prácticas sexuales y una atracción que ambos intentan gestionar por su vínculo con Lola; no corresponde a quien prefiera historias románticas sin escenas sexuales.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tampoco pido tanto plantea una relación sentimental condicionada por la amistad y los vínculos familiares. Carol trabaja como bailarina y aspira a volver a la aviación, mientras Daryl es comandante; su relación evoluciona desde un acuerdo de atracción sin compromisos hacia una implicación emocional, con la sexualidad como parte central del relato.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tampoco pido tanto: Edición limitada a precio especial (Colección Especial) pertenece a la Colección Especial y se presenta como una edición limitada. Booket la publica en castellano, en formato de bolsillo y con 560 páginas, bajo el ISBN 9788408331599.",
+      "texto": "Tampoco pido tanto se publica en la Colección Especial de Booket como edición limitada a precio especial. Es un libro de bolsillo en castellano, con encuadernación en tapa blanda y 560 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
-        "isbn13"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda en formato de bolsillo de Booket. Permite llevar una novela de 560 páginas en una edición pensada para el transporte y la lectura fuera de casa, aunque su extensión sigue siendo considerable para un libro de bolsillo.",
+      "texto": "Tampoco pido tanto está disponible en tapa blanda, con 560 páginas. El formato de bolsillo permite leerlo en papel y transportarlo con facilidad; esta es la modalidad recogida para la edición de Booket incluida en el catálogo.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tampoco pido tanto: Edición limitada a precio especial (Colección Especial) puede compararse con Todo bajo control, menos tú por su autora, Megan Maxwell, y su vinculación al romance. Frente a esa otra obra, Tampoco pido tanto se presenta específicamente como una edición limitada de bolsillo de 560 páginas, dentro de la Colección Especial.",
+      "texto": "Tampoco pido tanto comparte autora con Nuestro largo adiós (Biblioteca Megan Maxwell), de Megan Maxwell, y con Todo bajo control, menos tú, también de Megan Maxwell. La comparación entre estos títulos permite situar las distintas obras dentro de la bibliografía de la misma escritora; esta novela se identifica particularmente por la relación entre Carol y Daryl y su contenido erótico explícito.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788408323297",
         "isbn-9788467083378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1bce46aab161816",
+  "fuente_hash": "8324ea51d1ed589f",
   "origen": "chatgpt-web"
 }

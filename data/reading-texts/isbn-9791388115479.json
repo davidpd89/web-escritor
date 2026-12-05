@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de historia política, pensamiento económico y conflictos de clase que quieran acercarse a un texto de Friedrich Engels. Su atención a la violencia y a la Alemania del siglo XIX lo aleja de quienes buscan una introducción general a la historia contemporánea sin enfoque político.",
+      "texto": "Se dirige a lectores adultos interesados en la historia política, la lucha de clases y el pensamiento de Friedrich Engels. Sus 96 páginas se concentran en la violencia y los conflictos políticos de la Alemania del siglo XIX; no es una narración de ficción ni un manual de economía práctica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El texto relaciona el uso de la violencia con los procesos históricos y la lucha entre clases sociales. Friedrich Engels aborda estas cuestiones a través de la figura de Bismarck y del contexto alemán del siglo XIX, dentro de un ensayo que conecta historia, economía y política.",
+      "texto": "El eje del libro es el papel de la violencia en los procesos históricos, con atención a Bismarck y la lucha de clases en la Alemania del siglo XIX. Friedrich Engels aborda estas cuestiones en un texto de pensamiento histórico y político, relacionado también con la filosofía y la economía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,32 +23,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición en tapa blanda de Biblioteca Nueva reúne 96 páginas en castellano. Su extensión reducida facilita leer el texto en pocas sesiones, transportarlo y recuperar pasajes para estudiar las cuestiones históricas y políticas que aborda.",
+      "texto": "Se presenta en tapa blanda, con 96 páginas en castellano publicadas por Biblioteca Nueva. Es una edición física de extensión breve que permite consultar y releer los argumentos en papel, así como señalar pasajes durante el estudio de la historia y el pensamiento político.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
         "idioma",
-        "titulo",
+        "editorial",
+        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El papel de la violencia en la historia comparte autor con El Manifiesto comunista, firmado por Karl Marx y Friedrich Engels, pero se concentra en la violencia, Bismarck y las clases sociales en la Alemania del siglo XIX. Anarquía capitalista, de Miguel Anxo Bastos Boubeta, también aborda cuestiones económicas y políticas, aunque desde las raíces del pensamiento anarcocapitalista y no desde el contexto histórico alemán.",
+      "texto": "El Manifiesto comunista. Ed. Especial (Ilustrados), de Karl Marx y Friedrich Engels, comparte autor y ámbito político con este texto, aunque aquí el foco está en la violencia histórica y Bismarck. El manifiesto comunista ilustrado: La serie completa en cuatro capítulos, junto con el texto original añade una presentación ilustrada del manifiesto, frente al volumen de 96 páginas dedicado a la historia.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388182457"
+        "isbn-9791388306594",
+        "isbn-9781926958408",
+        "isbn-9788466347617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9734dcc0c803064e",
+  "fuente_hash": "2b0b7139547348a6",
   "origen": "chatgpt-web"
 }

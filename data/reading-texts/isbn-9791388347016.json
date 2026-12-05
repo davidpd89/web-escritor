@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388347016",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los diarios de la boticaria (la novela original) 3 se dirige a lectores de narrativa juvenil e histórica interesados en intrigas palaciegas, secretos políticos y situaciones de peligro. Su trama recupera personajes y relaciones anteriores, por lo que resulta menos apropiada para quien busque una historia independiente.",
+      "texto": "Los diarios de la boticaria (la novela original) 3 encaja con lectores juveniles interesados en intrigas palaciegas, secretos políticos y personajes que resuelven situaciones mediante su ingenio. La combinación de un embarazo oculto, exigencias diplomáticas y peligros fuera de la corte lo aleja de quienes buscan una historia cotidiana sin amenazas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,31 +12,40 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los diarios de la boticaria (la novela original) 3 se presenta en tapa blanda, con 392 páginas en castellano. Es una edición física para seguir una trama extensa de misterios cortesanos, conservarla junto a otros volúmenes y retomar pasajes anteriores durante la lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "La tercera entrega combina misterio cortesano y conflictos relacionados con el poder imperial. Maomao debe proteger la confidencialidad del embarazo de Gyokuyou, mientras Jinshi afronta una petición diplomática y ambos terminan expuestos a riesgos durante una cacería. La investigación y las obligaciones de palacio articulan los conflictos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 392 páginas de esta entrega en un único volumen físico en castellano. Permite continuar la serie en papel y conservar el ejemplar junto a los anteriores, sin necesidad de un lector electrónico o una aplicación.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de la boticaria (la novela original) 3 continúa el entorno cortesano y los personajes de Los diarios de la boticaria (la novela original) 2. Mientras el segundo título sitúa a Maomao al servicio de Jinshi, el tercero introduce una delegación extranjera y nuevas amenazas relacionadas con la corte.",
+      "texto": "Los diarios de la boticaria (la novela original) 1 presenta la llegada de Maomao al palacio imperial, mientras Los diarios de la boticaria (la novela original) 2 sitúa su regreso al servicio de Jinshi. Los diarios de la boticaria (la novela original) 3 mantiene a ambos personajes en la corte, pero desplaza parte del conflicto hacia una visita extranjera y una cacería peligrosa. Comparten personajes y escenario, aunque cambian las circunstancias que deben afrontar.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387962821",
         "isbn-9791387962838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05c563f5d7a4c233",
+  "fuente_hash": "c1acb72cccaf873f",
   "origen": "chatgpt-web"
 }

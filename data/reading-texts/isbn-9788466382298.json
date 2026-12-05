@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788466382298",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hammerklavier y Ninguna parte (Best Seller | Ficción) encaja con lectores de narrativa contemporánea que buscan ficción literaria de Yasmina Reza. No responde al perfil de quien busca una guía práctica, un manual temático o una historia de fantasía.",
+      "texto": "Hammerklavier y Ninguna parte (Best Seller | Ficción) se dirige a lectores adultos interesados en la escritura de Yasmina Reza y en obras de extensión contenida. Sus 168 páginas pueden encajar en una lectura breve, pero no responden a quien busque un manual práctico o una novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la edición disponible de Hammerklavier y Ninguna parte (Best Seller | Ficción), en formato de bolsillo y con 168 páginas. Es una edición física de extensión contenida, pensada para quien prefiere leer en papel y llevar el libro consigo.",
+      "texto": "La edición de Hammerklavier y Ninguna parte (Best Seller | Ficción) se presenta en tapa blanda y contiene 168 páginas. El formato de bolsillo de Penguin Bolsillo facilita llevarlo durante los desplazamientos y guardarlo en espacios reducidos.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Babilonia (Best Seller | Ficción), de Yasmina Reza, es la comparación más directa por compartir autora con Hammerklavier y Ninguna parte (Best Seller | Ficción). La diferencia está en los títulos y en que esta ficha sitúa la obra en narrativa contemporánea; ambas permiten explorar la bibliografía de la misma escritora.",
+      "texto": "Babilonia (Best Seller | Ficción) comparte autoría con Hammerklavier y Ninguna parte (Best Seller | Ficción), aunque pertenece a la narrativa contemporánea y se presenta como una obra de ficción independiente. El alba, la tarde, o la noche (Crónica y Periodismo) ofrece otro punto de comparación dentro de Yasmina Reza, esta vez desde la crónica y el periodismo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466382328"
+        "isbn-9788466382328",
+        "isbn-9791387600679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2b6743232c63952",
+  "fuente_hash": "1643a06a92be406a",
   "origen": "chatgpt-web"
 }

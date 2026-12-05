@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No descendáis (Reservoir Narrativa) se dirige a lectores interesados en la narrativa contemporánea y en obras de Raúl E. Asencio. Sus 272 páginas ofrecen una extensión mayor que la de una lectura breve; no encaja con quien busque ensayo o prefiera libros de pocas páginas.",
+      "texto": "No descendáis (Reservoir Narrativa) se orienta a lectores adultos que buscan ficción contemporánea en castellano. La obra de Raúl E. Asencio tiene 272 páginas y está clasificada como narrativa contemporánea, por lo que no se presenta específicamente como literatura infantil, fantasía o novela romántica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 272 páginas en una edición física de Reservoir Books. Es el formato para quien prefiere leer en papel y conservar el ejemplar; su extensión permite tener en cuenta que se trata de un volumen más largo que los libros breves de narrativa.",
+      "texto": "No descendáis (Reservoir Narrativa) se publica en tapa blanda, con 272 páginas en castellano. Esta edición de Reservoir Books ofrece una lectura física de extensión intermedia, tanto para llevar el libro como para incorporarlo a una biblioteca personal.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No descendáis (Reservoir Narrativa) comparte su orientación narrativa con 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya. Mientras este último título anuncia una historia de aprendizaje personal, No descendáis (Reservoir Narrativa) presenta una advertencia como punto de partida titular.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34e67756ca5b3231",
+  "fuente_hash": "97b30fa5c9d079a4",
   "origen": "chatgpt-web"
 }

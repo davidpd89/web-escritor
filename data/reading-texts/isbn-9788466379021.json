@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788466379021",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La curación por el espíritu se dirige a lectores adultos interesados en la historia de la psicología y las relaciones entre mente, enfermedad y creencias. Stefan Zweig aborda estas cuestiones mediante tres figuras históricas, por lo que su enfoque biográfico se aleja de los manuales de desarrollo personal basados en ejercicios y consejos prácticos.",
+      "texto": "La curación por el espíritu se dirige a lectores adultos interesados en la historia de la psicología y las relaciones entre creencias, mente y enfermedad. Stefan Zweig examina las propuestas de tres personajes históricos; no es una guía práctica de tratamientos ni una novela centrada en personajes ficticios.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,32 +14,39 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La curación por el espíritu reúne 400 páginas en formato de bolsillo, apropiado para transportar y consultar pasajes concretos. Kindle permite llevar el ensayo en un lector electrónico o en el móvil, sin cargar con el volumen físico. Ambas opciones mantienen el acceso a una obra de carácter biográfico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Stefan Zweig estudia tres concepciones de la curación vinculadas a Franz Anton Mesmer, Mary Baker-Eddy y Sigmund Freud. El recorrido parte del magnetismo animal del siglo XVIII y llega al desarrollo del psicoanálisis, examinando la sugestión, la fe y el inconsciente. Su enfoque combina retrato biográfico e historia de las ideas psicológicas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de bolsillo en tapa blanda contiene 400 páginas y permite leer los tres retratos biográficos en un volumen físico de tamaño reducido. Kindle ofrece el mismo título en formato digital para leerlo en un dispositivo compatible, sin necesidad de transportar el ejemplar impreso.",
+      "evidencias": [
         "edicion",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La curación por el espíritu y El día que lo fuimos todo se relacionan por su interés en la experiencia humana y los cambios personales. Stefan Zweig examina las ideas sobre la curación a través de personajes históricos, mientras que Ángel Martín plantea una historia sobre acontecimientos que transforman la vida. El primero adopta una perspectiva ensayística y biográfica; el segundo, narrativa.",
+      "texto": "Nietzsche (Clásicos) comparte con La curación por el espíritu la autoría de Stefan Zweig y el interés por figuras relacionadas con la historia del pensamiento. Mientras el primero se centra en Nietzsche, el segundo examina las ideas sobre la curación de Franz Anton Mesmer, Mary Baker-Eddy y Sigmund Freud.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408327134"
+        "isbn-9791388182563"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c03479d3451db634",
+  "fuente_hash": "5d888905d33ac7b9",
   "origen": "chatgpt-web"
 }

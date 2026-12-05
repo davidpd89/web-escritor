@@ -4,10 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viaje está dirigido a lectores adultos interesados en la narrativa contemporánea y los viajes como ámbito literario. Eloy Moreno plantea una lectura cuyo argumento se mantiene deliberadamente reservado; encaja menos con quienes necesitan conocer el conflicto y los personajes antes de empezar.",
+      "texto": "El viaje encaja con lectores adultos de narrativa contemporánea que prefieren conocer la historia conforme avanzan en la lectura. Se ajusta menos a quienes necesitan conocer el argumento antes de escoger una novela, pues el autor y la editorial han optado por mantenerlo reservado.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -15,28 +14,29 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El viaje propone una lectura de narrativa contemporánea en la que el lector se enfrenta a la historia sin una descripción previa del argumento. Eloy Moreno y Ediciones B han optado por preservar ese desconocimiento y dejar que cada persona forme su interpretación durante la lectura.",
+      "texto": "El viaje es una novela contemporánea de Eloy Moreno construida alrededor de una decisión editorial: preservar el argumento antes de la lectura. El lector afronta sus 432 páginas sin una presentación previa de personajes o acontecimientos, con libertad para formar su propia interpretación.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viaje puede leerse en tapa blanda o en Kindle. La edición física reúne 432 páginas y lleva solapas, mientras que Kindle permite transportar el texto en un lector electrónico o dispositivo compatible sin cargar con el volumen impreso.",
+      "texto": "El viaje está disponible en tapa blanda y Kindle. La edición física de Ediciones B tiene 432 páginas y solapas, mientras que Kindle permite llevar la novela en un dispositivo electrónico sin transportar el volumen impreso.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viaje puede compararse con Invisible (edición Luna), también de Eloy Moreno, por su carácter narrativo y su autoría compartida. Mientras Invisible (edición Luna) plantea desde su presentación el deseo de volverse invisible, El viaje reserva su argumento y deja al lector entrar sin conocer previamente el conflicto.",
+      "texto": "El viaje puede compararse con Cuando era divertido (edición especial limitada Verano) (Best Seller | Ficción), otra obra de Eloy Moreno. Ambos comparten autoría y se presentan como ficción, pero El viaje mantiene deliberadamente oculto su argumento antes de la lectura. También se relaciona con Invisible (edición Luna), cuya presentación plantea expresamente una pregunta sobre la invisibilidad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -45,12 +45,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788413148779",
         "isbn-9788419514318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "689d39e927d69787",
+  "fuente_hash": "8033540bac275b20",
   "origen": "chatgpt-web"
 }

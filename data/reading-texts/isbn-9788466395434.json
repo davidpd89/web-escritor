@@ -4,52 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) se dirige a lectores de fantasía y aventuras dispuestos a abordar una novela larga. Cuenta con 760 páginas y el título la identifica como el n.º 2 de El Bosque Voraz; por género y extensión, se aleja de la narrativa realista breve.",
+      "texto": "Se dirige a lectores adultos de fantasía gótica que disfrutan de las maldiciones, los mundos hostiles y las relaciones amorosas condicionadas por el peligro. Encaja menos con quienes prefieren una fantasía luminosa o quieren evitar conflictos relacionados con la pérdida de la cordura.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura combina supervivencia sobrenatural y tensión romántica dentro de una fantasía oscura. El deterioro mental de Zevander introduce una amenaza creciente, mientras que la cercanía obligada y el vínculo predestinado condicionan su relación con Maevyth.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) pertenece al formato de bolsillo de Penguin Bolsillo. Está publicada en castellano, con tapa blanda, 760 páginas e ISBN 9788466395434; el título incluye la indicación «edición limitada».",
+      "texto": "La edición limitada de Penguin Bolsillo reúne 760 páginas en castellano con una presentación ornamental. Incorpora cantos metalizados, una sobrecubierta troquelada e ilustraciones en las tapas, además de otros acabados especiales.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "editorial",
-        "idioma",
-        "formato_edicion",
         "numero_paginas",
-        "isbn13"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) se presenta en tapa blanda y formato de bolsillo. Sus 760 páginas forman un volumen físico extenso, pensado para la lectura en papel; antes de elegirlo para desplazamientos frecuentes, conviene valorar la cantidad de páginas que reúne esta edición.",
+      "texto": "La tapa blanda permite conservar los elementos decorativos de esta edición limitada, especialmente los cantos metalizados y la sobrecubierta troquelada. Aunque pertenece al formato de bolsillo, sus 760 páginas conforman un volumen considerable para transportar o sostener durante sesiones prolongadas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) y Vasmora (Edición limitada en español) (El Bosque Voraz 3) (Éxitos) comparten con Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) la autoría de Keri Lake y la referencia a El Bosque Voraz. Sus títulos señalan los números 1, 3 y 2 respectivamente, lo que permite diferenciarlos sin atribuirles argumentos concretos.",
+      "texto": "Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) comparte protagonista, universo sobrenatural y autoría con esta secuela de Keri Lake. Mientras que el libro anterior plantea la entrada de Maevyth en un territorio prohibido, la continuación centra el peligro en la propagación de una maldición y el deterioro de Zevander.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466393553",
-        "isbn-9788401038204"
+        "isbn-9788466393553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d40a2438408e9d67",
+  "fuente_hash": "a9ac28548573e5b2",
   "origen": "chatgpt-web"
 }

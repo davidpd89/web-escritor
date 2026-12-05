@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788467085068",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "España. 50 años después se dirige a lectores interesados en la historia política reciente de España y en la evolución de sus instituciones democráticas. Su recorrido por los cambios sociales desde la Transición encaja menos con quien busca una novela de ficción o un estudio centrado exclusivamente en la actualidad inmediata.",
+      "texto": "España. 50 años después se dirige a lectores adultos interesados en la evolución política y social española desde la dictadura franquista hasta la democracia. Su enfoque histórico y de actualidad encaja menos con quienes buscan una narración de ficción o una historia centrada exclusivamente en acontecimientos anteriores a la Transición.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,35 +12,33 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "España. 50 años después es una obra de actualidad y análisis político que revisa la transformación española desde el final de la dictadura franquista. William Chislett combina el balance histórico con su experiencia como corresponsal y observador de la Transición, tomando las elecciones del 15 de junio de 1977 como referencia temporal.",
+      "modulo": "temas_y_enfoque",
+      "texto": "William Chislett examina las transformaciones de España durante los cincuenta años posteriores a las primeras elecciones democráticas tras el franquismo. El análisis parte del 15 de junio de 1977 y adopta la perspectiva de un antiguo corresponsal de The Times que presenció la Transición, combinando experiencia periodística y balance histórico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "España. 50 años después se publica en tapa blanda con solapas, una presentación física apropiada para consultar distintos momentos de la historia reciente española. Sus 304 páginas ofrecen una extensión concreta para quien prefiera leer y subrayar en papel el análisis de William Chislett.",
+      "texto": "España. 50 años después está disponible en tapa blanda, con una edición rústica con solapas de 304 páginas publicada por Editorial Espasa. Es una presentación física que permite consultar distintos periodos del análisis y volver a sus páginas sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El estado del Estado, de Enrique López López, comparte con España. 50 años después el interés por la situación política española, aunque plantea una reflexión sobre el presente frente al balance histórico de William Chislett. Crónica de un desafío al Estado, de Javier Alberto Zaragoza Aguado, se concentra en el conflicto catalán y el Procés, mientras España. 50 años después abarca una transformación nacional más extensa.",
+      "texto": "El estado del Estado, de Enrique López López, comparte con España. 50 años después el interés por la situación política española, aunque plantea una reflexión sobre el presente frente al balance de medio siglo de William Chislett. Crónica de un desafío al Estado, de Javier Alberto Zaragoza Aguado, también aborda la política española, pero concentra su relato en el Procés y los acontecimientos de 2017.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788423441303",
@@ -50,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11e25d1c4e9c43a7",
+  "fuente_hash": "512c1f6b43a4df18",
   "origen": "chatgpt-web"
 }

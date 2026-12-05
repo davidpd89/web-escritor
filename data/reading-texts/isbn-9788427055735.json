@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A cinco segundos de ti está dirigido a lectores a partir de 16 años interesados en el romance juvenil y los conflictos relacionados con la imagen pública. La presencia de redes sociales, heridas personales y acoso escolar lo aleja de quienes buscan una historia romántica sin problemas familiares o sociales.",
+      "texto": "A cinco segundos de ti encaja con lectores desde los 16 años interesados en el romance juvenil, las redes sociales y la presión por mantener una imagen pública. Resulta menos afín a quienes buscan una historia romántica desligada de los problemas familiares, la exposición digital o el acoso escolar.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,7 +14,7 @@
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A cinco segundos de ti está recomendado a partir de 16 años. La historia incluye acoso escolar hacia un menor, presión por mantener una imagen pública y una experiencia dolorosa que la protagonista oculta; estos asuntos pueden resultar sensibles para lectores afectados por situaciones similares.",
+      "texto": "La recomendación editorial de A cinco segundos de ti comienza a los 16 años. La historia aborda el bullying que sufre un niño de doce años, las heridas emocionales ocultas y la presión de las redes sociales, cuestiones que pueden afectar especialmente a lectores sensibles al acoso escolar.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -23,17 +23,15 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "A cinco segundos de ti pertenece al romance juvenil y aborda la distancia entre la identidad personal y la imagen proyectada en redes sociales. Sandra Miró sitúa el conflicto alrededor de una protagonista con numerosos seguidores, una herida emocional oculta y un problema de acoso escolar que afecta a su hermano.",
+      "texto": "Combina romance juvenil y conflicto familiar con una mirada a la identidad construida en las redes sociales. Gala Esteve vive de una imagen pública cuidadosamente elaborada, pero el acoso que sufre su hermano Curro introduce una tensión entre las apariencias, la responsabilidad familiar y los problemas que permanecen ocultos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A cinco segundos de ti está disponible en tapa blanda y Kindle. La edición de Ediciones Martínez Roca reúne 456 páginas en rústica con solapas, mientras que Kindle permite leer esa misma extensión desde un dispositivo electrónico o el móvil sin cargar con el volumen físico.",
+      "texto": "A cinco segundos de ti puede leerse en tapa blanda o Kindle. La edición física de Ediciones Martínez Roca tiene 456 páginas y solapas, mientras que Kindle permite consultar la misma obra sin transportar ese volumen de papel y continuar la lectura desde un dispositivo compatible.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -41,10 +39,25 @@
         "editorial",
         "numero_paginas"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A cinco segundos de ti comparte autora con Solo déjate llevar (Novela), de Sandra Miró. También puede compararse con 24 historias para enamorarte en navidad: Relatos navideños por su temática sentimental, aunque presenta una historia centrada en la exposición en redes sociales y el acoso escolar, en lugar de una colección de relatos navideños.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408326960",
+        "isbn-9788409929177"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3060481a657fee76",
+  "fuente_hash": "86f3837b5a316802",
   "origen": "chatgpt-web"
 }

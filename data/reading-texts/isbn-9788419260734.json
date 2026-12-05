@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carl el Mazmorrero (Character Limited Edition) (Nova) encaja con lectores de ciencia ficción que buscan una novela de 464 páginas. Su clasificación también incluye narrativa contemporánea; quienes prefieran lecturas breves o libros prácticos encontrarán aquí una extensión y un género diferentes.",
+      "texto": "Encaja con lectores adultos que disfrutan de las mazmorras, los videojuegos, la fantasía y las situaciones de supervivencia con elementos de ciencia ficción. La explotación de los supervivientes mediante un espectáculo intergaláctico y el enfrentamiento con criaturas y trampas marcan una lectura distinta de la fantasía juvenil de corte escolar o romántico.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Carl el Mazmorrero combina supervivencia, fantasía y ciencia ficción mediante una competición convertida en espectáculo televisivo. Carl y la Princesa Dónut deben avanzar por una prisión subterránea diseñada con trampas y criaturas fantásticas, mientras sus acciones son observadas por espectadores de toda la galaxia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carl el Mazmorrero (Character Limited Edition) (Nova) se presenta en tapa blanda, con 464 páginas en castellano. Esta encuadernación permite manejar el volumen durante la lectura y guardarlo en una estantería; su extensión requiere más espacio que una novela corta.",
+      "texto": "La edición en tapa blanda contiene 464 páginas y concentra la aventura en un único volumen de papel. Es el formato disponible de esta edición, pensado para quien prefiere leer sin pantalla y tener el ejemplar físicamente a mano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La desgracia inevitable (Carl el Mazmorrero 7) y El ojo de la novia frenopática (Carl el Mazmorrero 6) comparten autor, Matt Dinniman, y la referencia a Carl el Mazmorrero (Character Limited Edition) (Nova). Los otros títulos se identifican expresamente con los números 7 y 6, mientras que esta edición se distingue por la indicación Character Limited Edition.",
+      "texto": "La mascarada del carnicero (Carl el Mazmorrero 5) (Nova) y El ojo de la novia frenopática (Carl el Mazmorrero 6) pertenecen a la misma saga de Matt Dinniman. Los títulos permiten situarlos en entregas posteriores, mientras que Carl el Mazmorrero presenta a Carl y la Princesa Dónut en una mazmorra concebida como escenario de un programa televisivo intergaláctico.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410466784",
-        "isbn-9788410466470"
+        "isbn-9788410466470",
+        "isbn-9788410466388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23bc52f837ae6587",
+  "fuente_hash": "12f337d975efc4eb",
   "origen": "chatgpt-web"
 }

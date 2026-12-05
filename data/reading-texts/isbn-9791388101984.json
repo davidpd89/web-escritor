@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gundam the Origin nº 05: 5 (Manga Seinen) encaja con lectores de manga y narrativa gráfica juvenil que buscan una entrega identificada dentro de una serie. No responde a la búsqueda de una novela convencional en prosa ni a la de un volumen presentado como independiente. El título lo identifica como el n.º 5.",
+      "texto": "Gundam the Origin nº 05: 5 (Manga Seinen) se dirige a lectores de manga seinen y ciencia ficción. Sus 464 páginas en formato de cómic encajan con quienes buscan una lectura gráfica extensa, pero no con quienes prefieren una novela de ciencia ficción escrita únicamente en prosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gundam the Origin nº 05: 5 (Manga Seinen) se presenta en tapa blanda, con 464 páginas en castellano. Esta edición permite consultar las páginas impresas y mantener el volumen junto a otros ejemplares de la serie. Su extensión requiere más espacio de almacenamiento que un tomo breve.",
+      "texto": "Gundam the Origin nº 05: 5 (Manga Seinen) está disponible en tapa blanda, con 464 páginas en castellano. Es una edición física de Planeta Cómic que permite conservar el volumen junto a otros títulos de la colección y consultarlo sin dispositivos electrónicos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blue Lock nº 33 (Manga Shonen) y Gundam the Origin nº 05: 5 (Manga Seinen) comparten el formato narrativo del manga y la numeración de sus entregas. Se distinguen por su identificación editorial como shonen y seinen, respectivamente, además de sus autores: Yusuke Nomura y Muneyuki Kaneshiro frente a Yoshikazu Yasuhiko. Ambos títulos se presentan como entregas numeradas.",
+      "texto": "Gundam the Origin nº 04: 4 (Manga Seinen) comparte autor y colección con Gundam the Origin nº 05: 5 (Manga Seinen), cuyo título identifica este volumen como el n.º 5. Akira color 01 (Nuevo pvp): 1 también pertenece al ámbito de la ciencia ficción gráfica, pero es una obra de Katsuhiro Otomo, mientras que Gundam the Origin nº 05: 5 (Manga Seinen) está firmado por Yoshikazu Yasuhiko.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +32,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388101991"
+        "isbn-9791388100482",
+        "isbn-9788467968248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1ec14e010d2fe71",
+  "fuente_hash": "9bf7104847db6014",
   "origen": "chatgpt-web"
 }

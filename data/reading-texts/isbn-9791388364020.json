@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Textos recobrados: 1919-1929 (Hispánica) está orientado a quienes buscan escritos de Jorge Luis Borges relacionados con las primeras décadas del siglo XX. Su clasificación abarca relatos, historia y biografías y memorias, de modo que no se plantea como una novela de argumento continuo.",
+      "texto": "Textos recobrados: 1919-1929 (Hispánica) se orienta a lectores adultos interesados en los escritos de Jorge Luis Borges, especialmente en su vertiente poética y ensayística. Por su carácter de recopilación, no responde a la búsqueda de una novela con una trama única.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Textos recobrados: 1919-1929 (Hispánica) tiene 520 páginas en su edición de tapa blanda, una opción para leer y consultar los textos en papel. Kindle permite acceder al volumen digitalmente desde un dispositivo compatible y evita transportar esas páginas impresas.",
+      "texto": "Textos recobrados: 1919-1929 (Hispánica) está disponible en tapa blanda y Kindle. La edición física tiene 520 páginas y permite consultar el volumen en papel; Kindle facilita transportar y leer esa extensión en formato digital.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Textos recobrados 1956-1986 (Hispánica) comparte autor y colección con Textos recobrados: 1919-1929 (Hispánica), pero aborda otro periodo según las fechas de sus títulos. Ficciones (Hispánica) también pertenece a Jorge Luis Borges, aunque se presenta como una obra independiente y no como otro volumen identificado por un intervalo de años.",
+      "texto": "El oro de los tigres (Hispánica) comparte autor con Textos recobrados: 1919-1929 (Hispánica), aunque se presenta como un título independiente y no como una recopilación delimitada por esos años. El aprendizaje del escritor (Ensayo), también de Jorge Luis Borges, ofrece otra referencia vinculada al ensayo, frente al alcance poético y ensayístico de Textos recobrados: 1919-1929 (Hispánica).",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388364068",
-        "isbn-9791387846107"
+        "isbn-9788426431714",
+        "isbn-9791387846169"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1adaeaf00099f089",
+  "fuente_hash": "03495740d0965943",
   "origen": "chatgpt-web"
 }

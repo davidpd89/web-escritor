@@ -4,50 +4,64 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Love Song (edición en tapa dura con cantos pintados): La siguiente generación de Kiss Me, de la serie Off Campus (WonderLove) se dirige a lectores de romance interesados en historias vinculadas a una serie. Su planteamiento encaja menos con quienes buscan fantasía o novela histórica, ya que su clasificación editorial es romance.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Wonderbooks se distingue por la tapa dura y los cantos pintados anunciados en el título. Reúne 480 páginas en castellano y tiene fecha de publicación del 30 de noviembre de 2026. La presentación física es su rasgo diferenciador frente a otras opciones de lectura.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 480 páginas en una edición con cantos pintados, adecuada para conservar o regalar. La tapa blanda permite elegir una encuadernación flexible, mientras que Kindle facilita llevar el texto en un dispositivo de lectura o en el móvil. Las tres opciones corresponden al mismo título de Elle Kennedy.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "A mil por hora comparte con Love Song (edición en tapa dura con cantos pintados): La siguiente generación de Kiss Me, de la serie Off Campus (WonderLove) su orientación romántica. La obra de Hannah Grace plantea una relación entre un piloto de F1 y una mujer marcada por su pasado, mientras que el título de Elle Kennedy remite a la siguiente generación de Kiss Me. Son propuestas de autoras distintas y con puntos de partida diferentes.",
+      "texto": "Love Song (edición en tapa dura con cantos pintados): La siguiente generación de Kiss Me, de la serie Off Campus (WonderLove) encaja con lectores de romance contemporáneo interesados en los primeros amores, los sentimientos pendientes y la convivencia entre dos personas con una historia compartida. Quien prefiera una trama centrada en la música o en la superación personal, sin un conflicto sentimental como eje, encontrará aquí otro planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Love Song (edición en tapa dura con cantos pintados): La siguiente generación de Kiss Me, de la serie Off Campus (WonderLove) plantea un romance de segundas oportunidades y convivencia forzada. Blake Logan intenta rehacer su vida tras una infidelidad, mientras Wyatt Graham afronta un bloqueo creativo; los sentimientos que quedaron pendientes entre ambos complican su estancia compartida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición especial de Wonderbooks se presenta en tapa dura con cantos pintados y reúne 480 páginas en castellano. Corresponde a la publicación del 30 de noviembre de 2026 y forma parte de la nueva generación vinculada a Kiss Me y la serie Off Campus.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura con cantos pintados ofrece una presentación física de 480 páginas, adecuada para conservar como edición especial o regalar. La tapa blanda permite elegir una presentación física distinta, mientras que Kindle facilita llevar la lectura en el móvil o en un dispositivo electrónico.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inmune a ti (Kiss Me 3 - Off Campus 3) - Edición especial en tapa dura con cantos pintados: El libro que ha inspirado la serie Off Campus de Prime Video (Wonderlove), de Elle Kennedy, comparte autora y universo editorial con Love Song. Una chica en Londres: Por la autora de la serie «Kiss Me (Off Campus)» (Ficción crossover), también de Elle Kennedy, permite comparar su narrativa romántica con otra historia de la misma autora y una ambientación diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466683449"
+        "isbn-9788410425828",
+        "isbn-9788427248236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffe8fc3ea2e8dfd8",
+  "fuente_hash": "9ab524bc3f3186d8",
   "origen": "chatgpt-web"
 }

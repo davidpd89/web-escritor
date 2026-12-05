@@ -4,24 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marcada por los dioses (Novela) se dirige a lectores de fantasía que buscan una historia con romance y aventuras. Su combinación de géneros encaja menos con quienes prefieren narrativa realista sin elementos fantásticos ni tramas románticas.",
+      "texto": "Marcada por los dioses (Novela) se dirige a lectores adultos interesados en historias que combinan fantasía y romance. Sus 512 páginas corresponden a una novela extensa, menos ajustada a quienes buscan lecturas breves o ficción realista sin elementos fantásticos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marcada por los dioses (Novela) está disponible en tapa blanda, con una extensión de 512 páginas. Esta edición física permite conservar el volumen en la estantería y consultarlo sin dispositivos electrónicos; por su extensión, requiere más espacio que una lectura breve.",
+      "texto": "Marcada por los dioses (Novela) se publica en tapa blanda, con 512 páginas en castellano. Esta edición de Roca Editorial reúne la novela en un volumen físico que puede conservarse y consultarse sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marcada por los dioses (Novela) comparte el terreno fantástico con Alas de escarcha y oro: El canto del cisne, donde Eira oculta sus dones y debilidades. La obra de Ariadna Celdrán combina fantasía, romance y aventuras, mientras que la de Marta Morillo presenta expresamente el conflicto de una protagonista que esconde sus capacidades.",
+      "texto": "Marcada por los dioses (Novela) comparte con A una traición de perdernos (SIREN FANTASY) su orientación hacia la fantasía. También puede compararse con Alas de escarcha y oro: El canto del cisne, cuya presentación introduce dones ocultos y debilidades personales; la obra de Ariadna Celdrán se identifica, en cambio, por su combinación editorial de fantasía y romance.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,12 +33,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791387864293",
         "isbn-9791387949938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac93ccadddd3461c",
+  "fuente_hash": "1a0fb221f3d775cd",
   "origen": "chatgpt-web"
 }

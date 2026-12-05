@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La misteriosa taberna Yoneya se dirige a lectores de narrativa contemporánea interesados en los encuentros cotidianos, la gastronomía y los pequeños establecimientos de barrio. Su escenario principal, una taberna de siete asientos donde se ofrece comida caliente y sake, encaja menos con quienes prefieren aventuras de acción o historias ambientadas en grandes conflictos.",
+      "texto": "La misteriosa taberna Yoneya encaja con lectores interesados en las relaciones humanas y los pequeños espacios de encuentro cotidianos. Su ambientación alrededor de un establecimiento de barrio y sus visitantes se distancia de las preferencias de quienes buscan grandes aventuras.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,9 +13,8 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La misteriosa taberna Yoneya plantea una historia contemporánea alrededor de un local discreto de Shin-Koiwa, donde la comida y la bebida forman parte de la acogida a sus visitantes. Eiko Yamaguchi concentra el escenario en una taberna de siete asientos, con una escala narrativa ligada a un espacio reducido y reconocible.",
+      "texto": "Eiko Yamaguchi propone una novela contemporánea ambientada en una pequeña taberna de Shin-Koiwa. Los siete asientos del establecimiento, la comida caliente y el sake configuran un espacio de acogida para personas que atraviesan momentos de necesidad.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -23,19 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La misteriosa taberna Yoneya se publica en tapa blanda, concretamente en rústica con solapas, con 240 páginas en castellano. Esta edición de Neko Books ofrece un volumen físico de extensión moderada, manejable para llevar en el bolso o leer fuera de casa, y con solapas que permiten señalar el punto de lectura.",
+      "texto": "La misteriosa taberna Yoneya se publica en tapa blanda, en una edición rústica con solapas de Neko Books. Sus 240 páginas ofrecen una extensión relativamente breve para llevar en el bolso o leer en desplazamientos, sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La misteriosa taberna Yoneya y 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) permiten comparar distintas aproximaciones a las necesidades personales. Eiko Yamaguchi sitúa la acogida en una taberna, mientras que el título de Andrea Menéndez Faya pone el acento en aprender por cuenta propia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c25b0103f039b1df",
+  "fuente_hash": "6c31e6dca1c2092d",
   "origen": "chatgpt-web"
 }

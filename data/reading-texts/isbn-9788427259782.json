@@ -4,47 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan una obra de Charlotte Brontë que combine romance y narrativa clásica. Por su clasificación literaria y sus 600 páginas, se aleja de las lecturas breves y de quienes prefieren historias centradas en la acción.",
+      "texto": "Encaja con lectores adultos interesados en los clásicos románticos y las protagonistas que cuestionan las convenciones sociales. Se aleja de las historias sentimentales ligeras al abordar la desigualdad, la independencia personal y las restricciones religiosas.",
       "evidencias": [
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura romántica en la que la libertad individual tiene tanto peso como los sentimientos. La relación con Rochester plantea un conflicto entre el deseo amoroso y la necesidad de conservar la autonomía personal dentro de la sociedad victoriana.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por su sobrecubierta troquelada y su inclusión en La biblioteca de los libros prohibidos. Molino la presenta dentro de Ficción crossover, con el ISBN 9788427259782 como identificador de esta publicación concreta. El diseño de la cubierta es su principal rasgo diferenciador frente a otras presentaciones de la obra.",
+      "texto": "La edición de Molino incorpora una sobrecubierta troquelada y un prólogo firmado por Cristian Olivé. Pertenece a La biblioteca de los libros prohibidos y presenta la novela de Charlotte Brontë en un volumen de 600 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "isbn13"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, con 600 páginas en castellano. Es una presentación física que permite consultar y releer pasajes sin depender de una pantalla, aunque su extensión supone un volumen considerable para llevar a diario.",
+      "texto": "La tapa blanda permite disfrutar de la presentación especial en papel, incluida la sobrecubierta troquelada. Sus 600 páginas constituyen un volumen extenso para una lectura repartida en varias sesiones o para regalar a lectores de clásicos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el componente romántico con A mil por hora, de Hannah Grace, y Amor en pole position (Dirty Air 3), de Lauren Asher. La diferencia está en el enfoque: Jane Eyre pertenece a la narrativa clásica, mientras que las otras dos propuestas sitúan sus relaciones amorosas en el mundo de la Fórmula 1.",
+      "texto": "Jane Eyre (edición especial conmemorativa) (Ediciones Conmemorativas) ofrece otra presentación de la misma novela de Charlotte Brontë. La edición de Molino se distingue por su sobrecubierta troquelada y el prólogo de Cristian Olivé, mientras que la otra pertenece a una colección conmemorativa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466683449",
-        "isbn-9788427055674"
+        "isbn-9788491055266",
+        "isbn-9788491056027",
+        "isbn-9788419688132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c89c715de4217ab",
+  "fuente_hash": "13c223b9fca2574b",
   "origen": "chatgpt-web"
 }

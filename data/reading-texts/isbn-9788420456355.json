@@ -1,43 +1,42 @@
 {
   "id": "isbn-9788420456355",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por la senda de Guermantes (Literaturas) se orienta a lectores de clásicos y narrativa contemporánea interesados en la literatura de Marcel Proust. Sus 744 páginas requieren tiempo y continuidad, por lo que se aleja de quien busque una lectura breve; también figura vinculada a temas de familia y crianza.",
+      "texto": "Por la senda de Guermantes (Literaturas) se dirige a lectores adultos interesados en los clásicos y en la narrativa sobre las relaciones familiares. Sus 744 páginas plantean una lectura extensa, menos ajustada a quienes buscan una obra breve.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Por la senda de Guermantes (Literaturas) puede leerse en tapa blanda o Kindle. La edición impresa reúne 744 páginas y permite conservar el volumen en papel; Kindle facilita llevar esa misma obra en un lector electrónico o en el móvil sin cargar con un libro de semejante extensión.",
+      "texto": "La tapa blanda de Alfaguara reúne las 744 páginas de Por la senda de Guermantes (Literaturas) en un volumen físico. Kindle permite leer esa misma obra en un dispositivo electrónico, sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Celestino antes del alba (Andanzas) y Por la senda de Guermantes (Literaturas) comparten su presencia entre las lecturas de narrativa, pero corresponden a autores distintos: Reinaldo Arenas y Marcel Proust. Por la senda de Guermantes (Literaturas) se vincula además con los clásicos y los temas familiares, mientras que Celestino antes del alba (Andanzas) se presenta como otra obra de autoría individual.",
+      "texto": "A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas) comparte autoría con Por la senda de Guermantes (Literaturas), ambas de Marcel Proust. Por el camino de Swann (En busca del tiempo perdido 1): En busca del tiempo perdido / In Search of Lost Time (Literaturas) también pertenece a su obra, pero el título identifica expresamente otra entrega de la serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411078535"
+        "isbn-9788410299290",
+        "isbn-9788420479224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "483964fce56247ee",
+  "fuente_hash": "715e0b09642026f9",
   "origen": "chatgpt-web"
 }
