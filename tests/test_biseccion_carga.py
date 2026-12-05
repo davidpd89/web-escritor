@@ -123,6 +123,29 @@ class SondaSobreElCatalogoTest(unittest.TestCase):
             self.assertEqual(path.read_bytes(), original)
             self.assertTrue(all(a == ('--solo', 'm.C.test_x') for a in vistos))
 
+    def test_con_el_catalogo_troceado_sondea_y_lo_deja_como_estaba(self):
+        """#1702: sin data/reading-catalogue.json (catálogo en trozos) la bisección caía con FileNotFoundError
+        (canario #1840). Lee y escribe por el almacén y restaura cada trozo."""
+        store = refresh.catalogue_store
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / refresh.reading_quarantine.CATALOGUE
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps({'libros': [libro('a'), libro('n1'), libro('n2')], 'libro_categorias': []}), encoding='utf-8')
+            store.convert(path)
+            foto = store.snapshot(path)
+            self.assertFalse(path.is_file())
+
+            def puerta(*_):
+                ids = {b['id'] for b in store.load(path)['libros']}
+                return [{'test': 'm.C.test_x', 'texto': 'x'}] if 'n2' in ids else []
+            committed = lambda r: {'libros': [libro('a')], 'libro_categorias': []}  # noqa: E731
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'data_contract_failures', puerta):
+                with patch.object(refresh.reading_quarantine, 'committed', committed):
+                    found = refresh.bisect_unattributed([{'test': 'm.C.test_x', 'texto': 'x'}])
+            self.assertEqual(list(found), ['n2'])
+            self.assertEqual(store.snapshot(path), foto)
+
     def test_una_sonda_que_no_se_puede_evaluar_abandona_sin_apartar(self):
         for puerta in (lambda *a: (_ for _ in ()).throw(RuntimeError('sin fallos.json')),
                        lambda *a: [{'test': 'm', 'tipo': 'tiempo', 'texto': 'cualquier texto'}]):

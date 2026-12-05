@@ -1083,8 +1083,10 @@ def bisect_unattributed(unattributed, reconstruir=None):
     bis = biseccion_carga
     ids = bis.ids_solo(unattributed)
     path = ROOT / reading_quarantine.CATALOGUE
-    original = path.read_bytes()
-    data = json.loads(original)
+    # El catálogo va troceado (#1702): se lee y escribe por el almacén y se restaura fichero a fichero; leer
+    # data/reading-catalogue.json directamente tumbaba la bisección (canario #1840, FileNotFoundError).
+    original = catalogue_store.snapshot(path)
+    data = catalogue_store.load(path)
     published = reading_quarantine.committed(ROOT)
     cands = bis.candidatos(data, published)
     hasta = os.environ.get('PUBLICAR_HASTA', '').strip()
@@ -1097,7 +1099,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
         if hasta is not None and time.time() >= hasta:
             raise bis.SinTiempo(f'bisección sin terminar tras {len(sondas)} sondas')
         sondas.append(len(quitar))
-        write_changed(path, bis.retirar(data, published, quitar))
+        catalogue_store.save(path, bis.retirar(data, published, quitar))
         try:
             if modo['paginas']:
                 paginas.preparar()
@@ -1107,7 +1109,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
         except RuntimeError as exc:  # la puerta no cargó: ni pasa ni falla
             raise bis.SinResolver(f'bisección abandonada: la sonda no se pudo evaluar ({exc})') from exc
         finally:
-            path.write_bytes(original)
+            catalogue_store.restore(path, original)
         colgados = bis.sin_terminar(got)
         if colgados:
             raise bis.SinResolver(f'bisección abandonada: sonda sin terminar en {", ".join(colgados)[:200]}')
@@ -1126,7 +1128,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
         print(f'::warning::{exc}', flush=True)
         found = None
     finally:
-        path.write_bytes(original)
+        catalogue_store.restore(path, original)
         try:
             paginas.restaurar()
         except (OSError, subprocess.CalledProcessError) as exc:
@@ -1179,15 +1181,15 @@ def conservar_publicados(report, root=None):
     # ROOT se resuelve al llamar, no al importar: un valor por defecto lo congelaba y los tests leían el repo real.
     root = root or ROOT
     path = root / reading_quarantine.CATALOGUE
-    if not path.is_file():
+    if not catalogue_store.exists(path):  # troceado (#1702) o único: con is_file() la guarda no actuaba nunca
         return []
     publicado = reading_quarantine.committed(root)
     if not publicado:
         return []
-    data = read_json(path)
+    data = catalogue_store.load(path)
     devueltos = shrink_guard.restore(publicado, data)
     if devueltos:
-        write_changed(path, data)
+        catalogue_store.save(path, data)
         report.setdefault('stats', {})['conservados'] = len(devueltos)
         print(f'::warning::La ingesta perdía {len(devueltos)} libros publicados; se conservan como estaban: '
               f'{", ".join(devueltos[:20])}', flush=True)
