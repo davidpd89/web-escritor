@@ -663,6 +663,7 @@ def degrade(phase, exc, kept):
     La carga sale en verde para que la cadena siga y el reintento no repita lo ya publicado."""
     if exc is None:
         return
+    anotar_fase(phase)
     cause = f'{type(exc).__name__}: {exc}'[:300]
     text = f'Carga degradada: fallaron las {phase} ({cause}); {kept}.'
     print(f'::error::{text}', flush=True)
@@ -677,6 +678,21 @@ def degrade(phase, exc, kept):
                    f'{text}\n\nRun: {run}\n\n```\n{trace}\n```')
     except Exception as issue_exc:  # noqa: BLE001 - R3-09 GPT (26/11): sin issue, el aviso queda en el log y el resumen
         print(f'::warning::No se pudo abrir la issue de carga degradada: {type(issue_exc).__name__}: {issue_exc}', flush=True)
+
+
+def anotar_fase(phase):
+    """Apunta la fase caída en $RUNNER_TEMP/carga-degradada.json: el libro de la noche (noche.py cerrar) la cierra
+    `degradado` en vez de `publicado` y vuelve a cargar si faltó algo esencial. Fuera de Actions no hace nada."""
+    temp = os.environ.get('RUNNER_TEMP')
+    if not temp:
+        return
+    ruta = Path(temp, 'carga-degradada.json')
+    try:
+        fases = json.loads(ruta.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        fases = []
+    if phase not in fases:
+        ruta.write_text(json.dumps([*fases, phase], ensure_ascii=False), encoding='utf-8')
 
 
 INTAKE_PATHS = ('data', 'assets/reading-covers')
@@ -924,32 +940,59 @@ def quarantine_alert_note():
     return '**Alerta de cuarentena:** más del 5 % de las altas apartadas; se publica lo válido y queda una issue `fallo` por causa.\n\n'
 
 
-def quarantine_alert(report, quarantined):
-    """Muchas altas apartadas: se publica lo válido, pero la carga no se da por limpia y queda una issue por causa."""
-    if not reading_quarantine.LAST['alert']:
-        return
+ESTANCADO_INTENTOS = 3   # cargas seguidas en cuarentena: el dato no se arregla solo, pasa al turno de issues
+
+
+def _marcar_alerta(report):
+    """La alerta de tasa se añade al informe guardado, no lo sustituye: un lote recuperado guarda ahí stats.accepted y
+    recuperado_de, y la cadena nocturna lee stats.accepted. Un fallo al escribirlo no tumba la publicación de lo válido."""
     report['quarantine_rate_alert'] = True
-    # Se añade al informe guardado, no se sustituye: un lote recuperado guarda ahí stats.accepted y recuperado_de,
-    # y la cadena nocturna lee stats.accepted. Un fallo al escribirlo no tumba la publicación de lo válido.
     path = ROOT / '.ci/reading-intake/publisher-report.json'
     try:
         saved = read_json(path) if path.exists() else {}
         write_if_changed(path, {**report, **saved, 'quarantine_rate_alert': True})
     except (OSError, ValueError) as exc:
         print(f'::warning::No se pudo marcar la alerta en publisher-report.json: {exc}', flush=True)
+
+
+def _causas(apartados):
     groups = {}
-    for h in quarantined:
+    for h in apartados:
         groups.setdefault(h.get('causa') or reading_quarantine.cause(h['motivo']), []).append(h['libro']['id'])
-    print(f'::warning::Cuarentena alta: {len(quarantined)} libros apartados en {len(groups)} causas; se publica lo válido', flush=True)
+    return groups
+
+
+def _abrir_issues_cuarentena(groups, alerta):
+    if not os.getenv('GITHUB_ACTIONS') or os.getenv('DRY_RUN') == 'true':  # el ensayo no abre issues reales
+        return
+    dia = f'{datetime.now(ZoneInfo("Europe/Madrid")):%Y-%m-%d}'
+    nota = '' if alerta else f' (llevan {ESTANCADO_INTENTOS} cargas o más)'
+    for why, ids in groups.items():
+        open_issue('Cuarentena: ' + why[:120], f'{len(ids)} libros apartados en la carga del {dia}{nota}: '
+                   + ', '.join(f'`{i}`' for i in ids[:30]) + (' …' if len(ids) > 30 else ''))
+
+
+def quarantine_alert(report, quarantined):
+    """Libros apartados que piden arreglo: una issue `fallo` por causa, que consume el turno de issues de la reparadora.
+
+    Dos entradas (ronda GPT de la carga, 05/12): muchas altas apartadas en una carga (alerta de tasa: la carga no es
+    limpia) o un libro que lleva ESTANCADO_INTENTOS cargas apartado. Sin la segunda, un apartado por debajo del 5 %
+    se reintentaba cada noche sin que nadie lo corrigiera: la cola de errores sin consumidor."""
+    alerta = reading_quarantine.LAST['alert']
+    estancados = [h for h in quarantined if int(h.get('intentos') or 1) >= ESTANCADO_INTENTOS]
+    if not alerta and not estancados:
+        return
+    if alerta:
+        _marcar_alerta(report)
+    avisados = quarantined if alerta else estancados
+    groups = _causas(avisados)
+    que = 'Cuarentena alta' if alerta else f'Cuarentena estancada (≥{ESTANCADO_INTENTOS} cargas)'
+    print(f'::warning::{que}: {len(avisados)} libros apartados en {len(groups)} causas; se publica lo válido', flush=True)
     summary = os.getenv('GITHUB_STEP_SUMMARY')
     if summary:
         with open(summary, 'a', encoding='utf-8') as fh:
-            fh.write('**Carga con alerta de cuarentena** (no es una carga limpia):\n\n' + quarantine_summary(quarantined, set()))
-    if not os.getenv('GITHUB_ACTIONS') or os.getenv('DRY_RUN') == 'true':  # el ensayo no abre issues reales
-        return
-    for why, ids in groups.items():
-        open_issue('Cuarentena: ' + why[:120], f'{len(ids)} libros apartados en la carga del {datetime.now(ZoneInfo("Europe/Madrid")):%Y-%m-%d}: '
-                   + ', '.join(f'`{i}`' for i in ids[:30]) + (' …' if len(ids) > 30 else ''))
+            fh.write(f'**{que}** (una issue `fallo` por causa):\n\n' + quarantine_summary(avisados, set()))
+    _abrir_issues_cuarentena(groups, alerta)
 
 
 def open_issue(title, body, label='fallo'):
@@ -1074,8 +1117,10 @@ def bisect_unattributed(unattributed, reconstruir=None):
     bis = biseccion_carga
     ids = bis.ids_solo(unattributed)
     path = ROOT / reading_quarantine.CATALOGUE
-    original = path.read_bytes()
-    data = json.loads(original)
+    # El catálogo va troceado (#1702): se lee y escribe por el almacén y se restaura fichero a fichero; leer
+    # data/reading-catalogue.json directamente tumbaba la bisección (FileNotFoundError, ensayo del 05/12).
+    original = catalogue_store.snapshot(path)
+    data = catalogue_store.load(path)
     published = reading_quarantine.committed(ROOT)
     cands = bis.candidatos(data, published)
     hasta = os.environ.get('PUBLICAR_HASTA', '').strip()
@@ -1088,7 +1133,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
         if hasta is not None and time.time() >= hasta:
             raise bis.SinTiempo(f'bisección sin terminar tras {len(sondas)} sondas')
         sondas.append(len(quitar))
-        write_changed(path, bis.retirar(data, published, quitar))
+        catalogue_store.save(path, bis.retirar(data, published, quitar))
         try:
             if modo['paginas']:
                 paginas.preparar()
@@ -1098,7 +1143,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
         except RuntimeError as exc:  # la puerta no cargó: ni pasa ni falla
             raise bis.SinResolver(f'bisección abandonada: la sonda no se pudo evaluar ({exc})') from exc
         finally:
-            path.write_bytes(original)
+            catalogue_store.restore(path, original)
         colgados = bis.sin_terminar(got)
         if colgados:
             raise bis.SinResolver(f'bisección abandonada: sonda sin terminar en {", ".join(colgados)[:200]}')
@@ -1117,7 +1162,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
         print(f'::warning::{exc}', flush=True)
         found = None
     finally:
-        path.write_bytes(original)
+        catalogue_store.restore(path, original)
         try:
             paginas.restaurar()
         except (OSError, subprocess.CalledProcessError) as exc:
@@ -1170,15 +1215,15 @@ def conservar_publicados(report, root=None):
     # ROOT se resuelve al llamar, no al importar: un valor por defecto lo congelaba y los tests leían el repo real.
     root = root or ROOT
     path = root / reading_quarantine.CATALOGUE
-    if not path.is_file():
+    if not catalogue_store.exists(path):  # troceado (#1702) o único: con is_file() la guarda no actuaba nunca
         return []
     publicado = reading_quarantine.committed(root)
     if not publicado:
         return []
-    data = read_json(path)
+    data = catalogue_store.load(path)
     devueltos = shrink_guard.restore(publicado, data)
     if devueltos:
-        write_changed(path, data)
+        catalogue_store.save(path, data)
         report.setdefault('stats', {})['conservados'] = len(devueltos)
         print(f'::warning::La ingesta perdía {len(devueltos)} libros publicados; se conservan como estaban: '
               f'{", ".join(devueltos[:20])}', flush=True)

@@ -386,3 +386,43 @@ class CargaMuertaTest(unittest.TestCase):
         tarde = datetime(2026, 11, 21, 10, 0, tzinfo=UTC)
         libro, _ = noche.huerfana(self.libro_en_curso(), tarde, 77, 1)
         self.assertFalse(noche.toca_reintento(libro, tarde, 77, 1)[0])
+
+
+class EstadoPorFaseTest(unittest.TestCase):
+    """Ronda GPT de la carga (05/12): perder las altas y publicar precios no es «publicado»; la noche vuelve a cargar."""
+    T = datetime(2026, 11, 16, 1, 0, tzinfo=UTC)
+
+    def degradada(self, libro, run, firma, minuto):
+        libro = noche.abrir(libro, self.T + timedelta(minutes=minuto), run, 1, 's', 'cron')[2]
+        return noche.cerrar(ida_y_vuelta(libro), self.T + timedelta(minutes=minuto + 5), run, 1, 'degradado',
+                            clase='degradado', firma=firma)
+
+    def test_sin_una_fase_esencial_se_vuelve_a_cargar_hasta_el_tope(self):
+        for fase in noche.ESENCIALES:
+            libro = self.degradada(None, 1, fase, 0)
+            cargar, porque = noche.decidir(libro, self.T + timedelta(minutes=10))
+            self.assertTrue(cargar, porque)
+            for n in range(2, noche.MAX_DEGRADADAS + 1):
+                libro = self.degradada(libro, n, fase, 10 * n)
+            self.assertFalse(noche.decidir(libro, self.T + timedelta(minutes=99))[0], 'tope por noche')
+
+    def test_sin_sinopsis_la_noche_esta_hecha(self):
+        libro = self.degradada(None, 1, 'sinopsis, fichas de autor', 0)
+        self.assertFalse(noche.decidir(libro, self.T + timedelta(minutes=10))[0])
+
+    def test_cerrar_lee_las_fases_que_dejo_la_carga(self):
+        import tempfile
+        libro = noche.abrir(None, datetime.now(UTC), 9, 1, 's', 'cron')[2]
+        with tempfile.TemporaryDirectory() as temp:
+            Path(temp, noche.DEGRADADA).write_text(json.dumps(['altas de Amazon']), encoding='utf-8')
+            with unittest.mock.patch.object(noche, 'leer', return_value=libro), \
+                    unittest.mock.patch.object(noche, 'escribir') as escribir, \
+                    unittest.mock.patch.object(noche, '_aplazada', return_value=False), \
+                    unittest.mock.patch.object(noche, '_head', return_value='s'), \
+                    unittest.mock.patch.object(noche, '_codigo', return_value='c'), \
+                    unittest.mock.patch('sys.stdout', new_callable=io.StringIO), \
+                    unittest.mock.patch.dict('os.environ', {'RUNNER_TEMP': temp, 'GITHUB_RUN_ID': '9',
+                                                            'GITHUB_RUN_ATTEMPT': '1', 'GITHUB_STEP_SUMMARY': ''}):
+                self.assertEqual(noche.main(['cerrar', '--resultado', 'success']), 0)
+        entrada = escribir.call_args.args[0]['intentos'][-1]
+        self.assertEqual((entrada['resultado'], entrada['firma']), ('degradado', 'altas de Amazon'))
