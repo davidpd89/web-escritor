@@ -71,7 +71,7 @@ jobs:
           node tests/test-objeto-heredado-core.mjs
 
       - name: Install CI/QA dependencies (Node)
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Cache Playwright browsers
         id: playwright-cache

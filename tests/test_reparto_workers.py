@@ -137,7 +137,7 @@ class Repartir(unittest.TestCase):
             resumen = json.loads((out / 'reparto.json').read_text(encoding='utf-8'))
             self.assertTrue(resumen['rutas'])
             for rel in sitio(slugs):
-                w = next(w for w, rs in asignacion.items() if rel in rs)
+                w = next((w for w, rs in asignacion.items() if rel in rs), None)
                 self.assertTrue((out / w / 'dist' / rel).exists())
 
 
@@ -290,13 +290,15 @@ class LiberarHost(unittest.TestCase):
 class Desplegar(unittest.TestCase):
     """Orden sin hueco y vuelta atrás del DNS ante cualquier interrupción del núcleo."""
 
-    def _repartido(self, tmp):
+    @staticmethod
+    def _repartido(tmp):
         resumen = {'host': 'example.com', 'zona': 'example.com', 'nucleo': 'core', 'prefijo_worker': 'frag',
                    'workers': {'frag-01': 1, 'core': 1}, 'rutas': {'example.com/x/a*': 'frag-01'}, 'muestras': {}}
         (Path(tmp) / 'reparto.json').write_text(json.dumps(resumen), encoding='utf-8')
         return Path(tmp)
 
-    def _api(self, eventos):
+    @staticmethod
+    def _api(eventos):
         def api(metodo, ruta, token, cuerpo=None):
             if ruta.startswith('/zones?'):
                 return [{'id': 'Z'}]
@@ -372,7 +374,7 @@ class Validar(unittest.TestCase):
 class SinCredenciales(unittest.TestCase):
     def test_missing_credentials_only_fail_once_workers_is_production(self):
         import os
-        from unittest import mock
+        mock = unittest.mock
         with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(os.environ, {}, clear=True):
             for bloqueante, esperado in ((False, 0), (True, 1)):
                 ruta = Path(tmp) / 'plan.json'
@@ -396,9 +398,49 @@ class RutasCli(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(Path(rw.ruta_cli(tmp)), Path(tmp).resolve())
         fuera = Path(ROOT.anchor) / 'no-es-del-repo'
-        with unittest.mock.patch.object(rw.tempfile, 'gettempdir', return_value=str(ROOT / 'tests')),                 unittest.mock.patch.dict(rw.os.environ, {'RUNNER_TEMP': ''}):
-            with self.assertRaises(SystemExit):
-                rw.ruta_cli(fuera)
+        with unittest.mock.patch.object(rw.tempfile, 'gettempdir', return_value=str(ROOT / 'tests')), \
+                unittest.mock.patch.dict(rw.os.environ, {'RUNNER_TEMP': ''}), self.assertRaises(SystemExit):
+            rw.ruta_cli(fuera)
+
+
+class HumoTrasElCorte(unittest.TestCase):
+    """El DNS recién liberado tarda en propagarse: los fallos de red se reintentan, los 4xx no (05/12)."""
+    RESUMEN = {'host': 'h.example.com', 'zona': 'example.com', 'workers': {'core': 3, 'frag-01': 2},
+               'muestras': {'core': 'index.html', 'frag-01': 'recomendaciones/libros/a/index.html'}}
+
+    @staticmethod
+    def respuesta(status=200):
+        r = unittest.mock.MagicMock(status=status)
+        r.__enter__.return_value = r
+        return r
+
+    def abrir_con(self, guion):
+        """guion[url] = lista de resultados por intento (excepción o código)."""
+        def abrir(req, timeout):
+            paso = guion[req.full_url].pop(0)
+            if isinstance(paso, Exception):
+                raise paso
+            return self.respuesta(paso)
+        return abrir
+
+    def test_dns_que_tarda_en_propagarse_no_es_fallo(self):
+        import urllib.error
+        dns = urllib.error.URLError(OSError(-5, 'No address associated with hostname'))
+        guion = {'https://h.example.com/': [dns, dns, 200],
+                 'https://h.example.com/recomendaciones/libros/a/': [dns, 200]}
+        esperas = []
+        self.assertEqual(rw.humo(self.RESUMEN, abrir=self.abrir_con(guion), esperar=esperas.append, esperas=(1, 2, 3)), [])
+        self.assertEqual(esperas, [1, 2])
+
+    def test_4xx_no_se_reintenta_y_lo_que_no_responde_falla_al_final(self):
+        import urllib.error
+        caido = urllib.error.URLError('timed out')
+        guion = {'https://h.example.com/': [caido] * 3,
+                 'https://h.example.com/recomendaciones/libros/a/': [404]}
+        fallos = rw.humo(self.RESUMEN, abrir=self.abrir_con(guion), esperar=lambda s: None, esperas=(1, 2))
+        self.assertEqual(len(fallos), 2)
+        self.assertTrue(any('404' in f for f in fallos) and any('timed out' in f for f in fallos))
+        self.assertEqual(guion['https://h.example.com/recomendaciones/libros/a/'], [])
 
 
 if __name__ == '__main__':

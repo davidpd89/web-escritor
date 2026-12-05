@@ -51,7 +51,7 @@ jobs:
         with:
           node-version: '22'
       - name: Install existing browser dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
       - uses: actions/cache@v6
         id: browsers
         with:
