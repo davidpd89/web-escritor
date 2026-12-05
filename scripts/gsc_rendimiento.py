@@ -31,7 +31,7 @@ ORIGEN = 'https://davidportodiaz.com'
 API = 'https://www.googleapis.com/webmasters/v3/sites/'
 INSPECCION = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect'
 ROOT = Path(__file__).resolve().parents[1]
-NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}  # NOSONAR - nombre de espacio XML, no se descarga
 # Siempre se inspeccionan: la portada y las entradas de cada sección (si caen, cae todo lo de debajo).
 FIJAS = ['/', '/recomendaciones/', '/editoriales/', '/libros/samuel-entre-mundos/', '/las-manecillas-del-recuerdo/',
          '/recomendaciones/autores/']
@@ -148,7 +148,11 @@ def main(argv=None):
         with open(resumen, 'a', encoding='utf-8') as f:
             f.write(texto)
     if args.salida:
-        args.salida.write_text(json.dumps({'desde': inicio, 'hasta': fin, 'totales': totales, 'consultas': consultas,
+        salida = args.salida.resolve()
+        if not salida.is_relative_to(Path.cwd().resolve()):
+            print(f'--salida debe quedar dentro del directorio de trabajo: {salida}', file=sys.stderr)
+            return 2
+        salida.write_text(json.dumps({'desde': inicio, 'hasta': fin, 'totales': totales, 'consultas': consultas,
                                            'paginas': paginas, 'oportunidades': opps, 'inspecciones': inspecciones},
                                           ensure_ascii=False, indent=1), encoding='utf-8')
     return 0

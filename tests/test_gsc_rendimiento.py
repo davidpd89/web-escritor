@@ -62,9 +62,11 @@ class GscRendimientoTest(unittest.TestCase):
             salida, resumen = Path(tmp, 'gsc.json'), Path(tmp, 'resumen.md')
             entorno = {'GSC_TOKEN': 'x', 'GITHUB_STEP_SUMMARY': str(resumen)}
             with mock.patch.dict('os.environ', entorno), mock.patch.object(gsc, 'llamar', falsa), \
-                    mock.patch.object(gsc, 'ROOT', Path(tmp)), mock.patch('sys.stdout', io.StringIO()):
+                    mock.patch.object(gsc, 'ROOT', Path(tmp)), mock.patch('sys.stdout', io.StringIO()),                     mock.patch('pathlib.Path.cwd', return_value=Path(tmp)):
                 rc = gsc.main(['--muestra', '5', '--salida', str(salida)])
+                fuera = gsc.main(['--muestra', '-1', '--salida', str(Path(tmp).parent / 'fuera.json')])
             self.assertEqual(rc, 0)
+            self.assertEqual(fuera, 2)
             datos = json.loads(salida.read_text(encoding='utf-8'))
             self.assertEqual([f['keys'][0] for f in datos['oportunidades']], ['libros | autores'])
             texto = resumen.read_text(encoding='utf-8')
