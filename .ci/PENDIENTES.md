@@ -197,5 +197,5 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
 
 ## 05/12 noche
 - [ ] **David**: CrUX responde 403 `ACCESS_DENIED` (run 47566793976): la clave está restringida a otras APIs. Google Cloud → Credenciales → la clave de CRUX_API_KEY → «Restricciones de API» → añadir «Chrome UX Report API». El aviso ya lo dice (#1851).
-- [ ] Fusionar en serie: #1844 #1845 #1846 #1829 #1824 #1847 #1848 #1849 #1850 #1851.
+- [ ] Fusionar en serie: #1844 #1845 #1846 #1829 #1824 #1847 #1848 #1852 (lote de 1849-1851).
 - [ ] Tras #1848: pasar wt-textos-bucle a origin/main (publicación de textos sin construir en el PC).
