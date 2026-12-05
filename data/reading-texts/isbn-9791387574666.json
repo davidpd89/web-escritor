@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo que te he querido tanto encaja con lectores de narrativa familiar que buscan historias sobre el primer amor, las pérdidas y la reconstrucción de los vínculos. El protagonista tiene catorce años, pero el relato aborda también el desarraigo y el perdón; no responde a una búsqueda de romance ligero sin conflictos familiares.",
+      "texto": "Yo que te he querido tanto se dirige a lectores de narrativa contemporánea interesados en el duelo, las relaciones familiares y la reconstrucción personal. Aunque Luca tiene catorce años, la historia aborda una desaparición y una ruptura familiar, de modo que no se plantea como una lectura infantil ni como una novela romántica convencional.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La novela de Roberta Recchia combina una experiencia de crecimiento adolescente con las consecuencias de una desaparición sobre una familia. El traslado de Luca a casa de sus tíos introduce otro entorno afectivo y desplaza el conflicto hacia la confianza, la convivencia y la posibilidad de rehacer su vida.",
-      "evidencias": [
-        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina una experiencia de primer amor con las consecuencias de una desaparición que altera la vida de una familia. A través de Luca, Roberta Recchia aborda el desarraigo, la convivencia con otros familiares y la búsqueda de confianza y pertenencia durante el crecimiento del protagonista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Yo que te he querido tanto ofrece tapa blanda, Kindle y audiolibro, con 368 páginas en su edición impresa de Duomo Ediciones. La tapa blanda permite consultar el texto durante las sesiones de lectura, Kindle evita cargar con el volumen y el audiolibro ofrece la posibilidad de seguir la historia mediante escucha.",
+      "texto": "Yo que te he querido tanto está disponible en tapa blanda, Kindle y audiolibro. La edición física de Duomo Ediciones tiene 368 páginas; Kindle permite leerla en el móvil y el audiolibro ofrece la posibilidad de escuchar la historia durante desplazamientos o actividades cotidianas.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) y Yo que te he querido tanto comparten el interés por aprender a afrontar circunstancias personales. El título de Andrea Menéndez Faya pone el acento en mujeres que deben aprender por sí mismas, mientras que la novela de Roberta Recchia sigue a un adolescente que afronta una desaparición, un cambio de hogar y la necesidad de reconstruir sus vínculos familiares.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a2dbba9c3a98722",
+  "fuente_hash": "fe1a4883e0adaaad",
   "origen": "chatgpt-web"
 }

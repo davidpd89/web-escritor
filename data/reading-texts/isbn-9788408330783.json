@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dioses del juego 3. The Keeper se dirige a lectores de romance contemporáneo interesados en relaciones sentimentales vinculadas al deporte y a las responsabilidades familiares. La historia de un portero que prioriza su carrera y su hija encaja menos con quienes buscan una novela deportiva sin conflicto romántico.",
+      "texto": "Dioses del juego 3. The Keeper se dirige a lectores adultos de romance deportivo con protagonistas que afrontan responsabilidades familiares. El conflicto entre la carrera de un portero profesional, su hija y una posible relación sentimental lo aleja de las historias centradas exclusivamente en el deporte.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,32 +13,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dioses del juego 3. The Keeper, de Ana Huang, plantea un romance contemporáneo en el entorno del fútbol profesional. Su protagonista, Noah Wilson, es portero y padre soltero, y afronta posibles cambios sentimentales mientras se aproxima el Mundial. La presentación editorial identifica expresamente la obra como tercera entrega de su serie de romance deportivo.",
+      "texto": "Es una novela de romance deportivo contemporáneo en la que la vida familiar condiciona las decisiones sentimentales. Noah Wilson es portero, padre soltero y se prepara para el Mundial mientras intenta mantener sus prioridades personales. El título identifica esta entrega como la número 3.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dioses del juego 3. The Keeper se ofrece en tapa blanda, con 512 páginas y encuadernación rústica con solapas. Esta edición de Crossbooks permite leer la historia en papel y conservar el volumen junto a otros títulos de la serie, identificada en la presentación editorial como una tercera entrega.",
+      "texto": "La edición disponible en tapa blanda reúne 512 páginas en rústica con solapas, publicada por Crossbooks. Es una opción física para leer y conservar en papel, con una encuadernación flexible frente a la rigidez de una tapa dura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "edicion",
-        "editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Edición especial. Dioses del juego 3. The Keeper comparte con este libro la historia y la autoría de Ana Huang; la diferencia indicada está en su presentación como edición especial. The Defender (Dioses del juego, 2) (Novela) pertenece al mismo universo deportivo de la autora, pero su título señala otra entrega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408330806",
+        "isbn-9788408331575"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "75824ae4551b2bb9",
+  "fuente_hash": "6e97e847c067bef8",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enciende las luces de Navidad está dirigido a lectores a partir de 3 años que disfrutan de los libros para tocar y jugar. Sus 12 páginas y su planteamiento manipulativo se alejan de las lecturas infantiles centradas exclusivamente en el texto.",
+      "texto": "Está pensado para niños a partir de 3 años que disfrutan de los libros manipulativos y de las actividades relacionadas con la Navidad. Su propuesta de juego y exploración táctil se distancia de las lecturas infantiles centradas únicamente en seguir una historia escrita.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El libro propone una experiencia de manipulación vinculada a las luces de Navidad y al formato de los libros para tocar y jugar. Sus 12 páginas permiten recorrerlo en sesiones breves, con participación directa del niño y acompañamiento durante la lectura.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -12,26 +20,30 @@
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "Enciende las luces de Navidad se plantea como un libro manipulativo para explorar con las manos. Su propuesta de juego se vincula a las luces navideñas y al formato pop-up, con 12 páginas que permiten alternar la observación y la interacción física.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura reúne 12 páginas y está concebida como un libro infantil manipulativo. Su encuadernación rígida facilita sujetarlo mientras se exploran las páginas y resulta apropiada para conservarlo entre las lecturas navideñas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 12 páginas de Enciende las luces de Navidad en un volumen físico pensado para manipular. Este formato permite utilizar el libro como objeto de juego y conservarlo para futuras lecturas navideñas, sin depender de una pantalla.",
+      "modulo": "lecturas_afines",
+      "texto": "100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años también se dirige a edades tempranas, pero plantea preguntas sobre el mundo. Enciende las luces de Navidad se diferencia por su temática navideña y su carácter manipulativo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788353755235"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4c246e9d096ed0b",
+  "fuente_hash": "22be1d71a1a6cb44",
   "origen": "chatgpt-web"
 }

@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gran Hotel Monstruoso está pensado para el público infantil que disfruta de los álbumes ilustrados, el humor y los juegos de búsqueda. La presencia de fantasmas, muertos vivientes y escenarios terroríficos puede no encajar con niños que prefieran historias sin monstruos, aunque el tratamiento descrito es humorístico.",
+      "texto": "Gran Hotel Monstruoso está dirigido a niños que disfrutan explorando ilustraciones, levantando solapas y buscando personajes escondidos. Su combinación de humor y monstruos lo diferencia de los cuentos realistas y puede resultar menos adecuada para quienes prefieren historias sin elementos de miedo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Gran Hotel Monstruoso propone buscar a una fantasma traviesa mientras se exploran las distintas dependencias de un hotel habitado por monstruos. El lector abre las solapas para investigar los escenarios y encontrar sorpresas, de modo que la observación y la manipulación de las páginas forman parte de la actividad.",
+      "texto": "La lectura consiste en recorrer las dependencias de un hotel monstruoso y buscar a una fantasma traviesa mientras se levantan solapas. El recorrido incluye espacios como un spa de muertos vivientes, cocinas del inframundo y un concierto terrorífico, que sirven de escenarios para la exploración visual.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gran Hotel Monstruoso se presenta en tapa dura de cartoné, con 52 páginas y solapas que se abren durante la lectura. Esta edición física de Destino Infantil & Juvenil permite manipular directamente los elementos del álbum, algo necesario para participar en el juego de búsqueda que plantea.",
+      "texto": "Gran Hotel Monstruoso se presenta en tapa dura, con 52 páginas en castellano y una encuadernación de cartoné. El soporte físico permite manipular las solapas integradas en el álbum y volver a examinar las ilustraciones durante las búsquedas.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "editorial",
+        "idioma",
+        "edicion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gran Hotel Monstruoso comparte con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids) el uso del humor en la literatura infantil. El libro de María Rubio ofrece historias de lectura breve, mientras que el álbum de Albert Arrayás incorpora solapas e ilustraciones para buscar a una fantasma entre las dependencias de un hotel.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e5abd011b691b8d",
+  "fuente_hash": "4ff4cedbac6b79f5",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unos cuantos sueños (Best Seller | Ficción) está dirigido a lectores interesados en la narrativa contemporánea y las novelas de ficción. Chimamanda Ngozi Adichie firma esta edición de 536 páginas; no es un ensayo ni un libro de divulgación.",
+      "texto": "Unos cuantos sueños (Best Seller | Ficción), de Chimamanda Ngozi Adichie, encaja con lectores adultos interesados en relaciones personales, maternidad, identidad y experiencias de mujeres en distintos contextos sociales. Su estructura sigue a cuatro protagonistas y aborda tanto los vínculos afectivos como las decisiones vitales, por lo que no responde al formato de una historia centrada en una única protagonista.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Unos cuantos sueños (Best Seller | Ficción) construye una narración contemporánea alrededor de cuatro mujeres y sus circunstancias personales. Las experiencias transcurren entre Nigeria y Estados Unidos y abordan las relaciones sentimentales, la maternidad, los remordimientos y las dificultades para mantener la vida que cada protagonista ha construido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 536 páginas en formato físico de bolsillo, mientras que Kindle permite leer el libro en dispositivos electrónicos sin transportar el volumen. Ambas opciones están disponibles para Unos cuantos sueños (Best Seller | Ficción), de Chimamanda Ngozi Adichie.",
+      "texto": "La tapa blanda reúne sus 536 páginas en una edición de bolsillo de Penguin Bolsillo, para quienes prefieren conservar el libro físico. Kindle permite llevar el ejemplar completo en un dispositivo electrónico, mientras que el audiolibro facilita escuchar la narración durante otras actividades.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Medio sol amarillo (Best Seller | Ficción), de Chimamanda Ngozi Adichie, permite establecer una comparación directa por la autoría compartida. Unos cuantos sueños (Best Seller | Ficción) se articula alrededor de cuatro mujeres y sus relaciones personales en Nigeria y Estados Unidos; ambos títulos pertenecen a la narrativa de la misma escritora, aunque sus argumentos presentan planteamientos distintos.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466353564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9035ff4696f7694d",
+  "fuente_hash": "5b1c943496b37f72",
   "origen": "chatgpt-web"
 }

@@ -1,44 +1,45 @@
 {
   "id": "isbn-9788423371297",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las buenas intenciones (Crimen y misterio) se dirige a lectores interesados en el thriller, el crimen y los temas históricos. Su combinación de misterio e historia se aparta de las novelas que prescinden de la intriga y de las obras dedicadas exclusivamente a explicar acontecimientos históricos.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de Las buenas intenciones (Crimen y misterio), publicada por Booket, tiene 400 páginas en tapa blanda. Kindle permite leerla en formato digital desde un dispositivo compatible, mientras que el audiolibro sustituye la lectura visual por la escucha. El bolsillo conserva la opción de lectura en papel con un formato transportable.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Las buenas intenciones (Crimen y misterio), de Víctor del Árbol, comparte el ámbito del crimen con Bajo tierra seca: Edición limitada a precio especial (Colección Especial), de César Pérez Gellida, y Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo. La obra de Víctor del Árbol incorpora además una clasificación histórica, mientras que los otros títulos se presentan mediante referencias al crimen y a sus respectivas colecciones editoriales.",
+      "texto": "Las buenas intenciones (Crimen y misterio), de Víctor del Árbol, está dirigida a lectores adultos interesados en novelas de misterio y crimen. Sus 400 páginas ofrecen una extensión considerable; quienes prefieran lecturas infantiles o historias centradas en el humor encontrarán aquí otro género.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las buenas intenciones (Crimen y misterio) puede leerse en tapa blanda o Kindle, y también escucharse en audiolibro. La edición de bolsillo de Booket tiene 400 páginas y permite la lectura en papel; Kindle facilita llevarla en un dispositivo y el audiolibro permite seguirla sin leer en pantalla.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1001 Maneras de matarte, de Lourdes Tello, y Las buenas intenciones (Crimen y misterio), de Víctor del Árbol, presentan desde sus títulos referencias a la muerte o al crimen. La primera utiliza una formulación centrada en distintas maneras de matar; la segunda se identifica expresamente con el crimen y el misterio, dentro de una novela de 400 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423371259",
-        "isbn-9791387928285"
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf07803e455d8c80",
+  "fuente_hash": "64c10d8d1b0f21b6",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yu-Gi-Oh! nº 04/22 encaja con lectores de manga que buscan misterios relacionados con juegos, estudiantes y elementos sobrenaturales. No responde a quienes prefieren conflictos realistas, porque la llegada de Bakura al instituto de Yugi introduce un colgante semejante al Puzle Milenario y varios compañeros de juego que han quedado en coma.",
+      "texto": "Yu-Gi-Oh! nº 04/22 encaja con lectores juveniles de manga fantástico que buscan juegos vinculados a sucesos sobrenaturales y situaciones de peligro. La llegada de Bakura introduce un misterio relacionado con compañeros que han quedado en coma y un objeto semejante al Puzle Milenario. No está orientado a quienes prefieren historias realistas sin elementos mágicos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Yu-Gi-Oh! nº 04/22 propone un manga de misterio escolar en el que los juegos se relacionan con un poder milenario y acontecimientos difíciles de explicar. La aparición de Bakura, las pérdidas de conocimiento de sus compañeros y el parecido entre su colgante y el Puzle Milenario conducen a Yugi y sus amigos hasta la casa del recién llegado.",
+      "texto": "Yu-Gi-Oh! nº 04/22 combina fantasía y misterio sobrenatural dentro del manga juvenil. Los juegos adquieren una dimensión peligrosa cuando varios compañeros de Bakura quedan en coma, mientras un extraño colgante establece una conexión con el Puzle Milenario.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,17 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yu-Gi-Oh! nº 04/22 tiene 408 páginas y está disponible tanto en tapa blanda como en Kindle. La edición en rústica sin solapas con sobrecubierta permite conservar el manga en papel; Kindle permite llevar la lectura en un móvil o lector electrónico sin transportar el volumen impreso.",
+      "texto": "La edición en tapa blanda de Yu-Gi-Oh! nº 04/22 contiene 408 páginas en rústica sin solapas, publicada por Planeta Cómic. Permite leer las viñetas en papel y conservar el tomo junto a otros de la colección. Kindle ofrece una alternativa digital para consultar el manga desde un dispositivo compatible sin llevar el ejemplar físico.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "edicion",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yu-Gi-Oh! nº 05/22: 5 (Manga Shonen) pertenece a la misma serie de Kazuki Takahashi, aunque corresponde a una entrega posterior. El tomo anterior centra su conflicto en Bakura y los peligros sobrenaturales asociados a los juegos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388103995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6317b46f06f5e3f",
+  "fuente_hash": "fa606712cf5acf05",
   "origen": "chatgpt-web"
 }

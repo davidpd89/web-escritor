@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788467986389",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Antidoto 02: 2 se dirige a lectores que siguen las publicaciones de Wu Zhe y buscan una entrega identificada con el número 2. Sus 404 páginas en castellano suponen una lectura de extensión considerable; no corresponde a quien busca un volumen breve o una obra sin numeración en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Antidoto 02: 2 cuenta con una edición en tapa blanda de 404 páginas, publicada por Norma Editorial. El formato permite conservar esta entrega en papel junto a otros títulos de Wu Zhe, aunque su extensión exige más espacio que la de un volumen corto.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antidoto 01 ED. Especial: 1 comparte con Antidoto 02: 2 la autoría de Wu Zhe y el nombre Antidoto; los títulos los identifican con los números 1 y 2, respectivamente. Indomito: SA YE 01: 1 también es de Wu Zhe, pero pertenece a otra serie identificada en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467983289",
+        "isbn-9788467983685",
+        "isbn-9788467979688"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "0cd0a01be8cc27eb",
+  "origen": "chatgpt-web"
+}

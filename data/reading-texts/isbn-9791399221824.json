@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9791399221824",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "La pared y la espada se dirige a lectores de poesía en castellano que buscan una obra breve de Joaquín Hinojosa. Sus 80 páginas la distinguen de las recopilaciones extensas; no responde a quien busca una novela con una trama desarrollada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La pared y la espada está disponible en tapa blanda, con 80 páginas en castellano. Esta edición de Providence Ediciones permite leer el volumen en papel y conservarlo como libro físico de extensión reducida.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pared y la espada comparte su clasificación poética con (B)andadas y 12 sones para 12 poetas. La diferencia comprobable está en la autoría: Joaquín Hinojosa firma La pared y la espada, mientras que los otros títulos corresponden a David Rejas Plazas y a Anthony Geist y Paco Díez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9791387753689"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "19540a82edde859a",
+  "origen": "chatgpt-web"
+}

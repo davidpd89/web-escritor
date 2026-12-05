@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 4 años interesados en cómics humorísticos, superhéroes y aventuras ambientadas en otras épocas. La búsqueda de la profesora Catión introduce viajes temporales y un rescate en la Edad Media; resulta menos adecuado para quien busque una explicación histórica extensa o una narración realista.",
+      "texto": "Encaja con lectores a partir de 4 años que prefieren aventuras de superhéroes, humor y viajes temporales contados en viñetas. La misión de rescate en la Edad Media ofrece una historia independiente; no responde a quien busca una novela extensa o una narración centrada en texto continuo.",
       "evidencias": [
         "edad_recomendada",
         "categorias",
@@ -13,24 +13,21 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La nueva edición de Beascoa presenta esta aventura medieval en castellano, con tapa blanda y 64 páginas. Conserva la historia autoconclusiva y emplea cantos romos, además de una composición de seis viñetas como máximo por página. Su fecha de publicación es el 2026-11-05.",
+      "texto": "Beascoa recupera la aventura medieval de Artur Laperla en una edición actualizada que mantiene la historia original. El ejemplar tiene 64 páginas en tapa blanda, esquinas redondeadas y una distribución que limita a seis las viñetas de cada página.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "idioma",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La lectura está recomendada a partir de los 4 años y se presenta como un cómic de 64 páginas. La edición en castellano tiene tapa blanda, cantos romos y páginas organizadas en un máximo de seis viñetas. Combina el humor de los superhéroes con una aventura de rescate ambientada en la Edad Media.",
+      "texto": "La edad indicada comienza a partir de 4 años y el volumen tiene 64 páginas en castellano. Sus cantos romos y la distribución de hasta seis viñetas por página están pensados para una lectura visual accesible, con una aventura de superhéroes ambientada en la Edad Media.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "edicion",
         "idioma",
         "sinopsis_editorial",
         "categorias"
@@ -38,29 +35,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y señalar las viñetas directamente sobre las 64 páginas impresas, especialmente durante la lectura acompañada. Kindle ofrece acceso digital al cómic desde un dispositivo compatible, sin necesidad de llevar el libro físico. Para observar las ilustraciones, conviene considerar el tamaño de la pantalla disponible.",
+      "texto": "La tapa blanda permite manejar físicamente las 64 páginas y seguir las viñetas sobre papel, con cantos romos en esta edición infantil. Kindle permite llevar la misma aventura en un dispositivo y leerla sin transportar el ejemplar impreso, aunque la visualización de las viñetas depende del tamaño de pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Superpatata 8 - Los peligrosos caprichos de Augusta Ricachón (parte 1) (NUEVA EDICIÓN) comparte el humor y los superhéroes de Artur Laperla, pero plantea un conflicto relacionado con un pterosaurio. Superdónuts 3 - El destino de los dónuts, de Neill Cameron, también incorpora elementos extraordinarios y temporales, aunque sitúa su amenaza en el futuro en lugar de la Edad Media.",
+      "texto": "Superpatata 11 - El secuestro de Papá Noel comparte protagonista y autor, Artur Laperla, pero plantea un secuestro relacionado con Papá Noel en lugar de un rescate medieval. Superpatata 5 - Los robots del profesor Tornillo (nueva edición) (Mi primer cómic) pertenece a la misma serie y desplaza el foco hacia los robots, frente al viaje temporal de este volumen.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448874889",
-        "isbn-9788448873479"
+        "isbn-9788448874940",
+        "isbn-9788448874629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa39f9e362343d4b",
+  "fuente_hash": "83dc7760a8aa7904",
   "origen": "chatgpt-web"
 }

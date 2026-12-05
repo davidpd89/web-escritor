@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wonder - La lección de August (Nube de Tinta), de R.J. Palacio, se dirige a lectores interesados en libros de desarrollo personal. Su clasificación permite situarlo frente a quienes buscan este tipo de lectura, en lugar de ensayo o narrativa contemporánea.",
+      "texto": "Wonder - La lección de August (Nube de Tinta) se encuadra en la narrativa juvenil y se dirige a lectores de ese público que buscan una obra de ficción. Su clasificación lo distancia de los manuales prácticos y de la narrativa concebida específicamente para adultos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 416 páginas de Wonder - La lección de August (Nube de Tinta) en un volumen físico; Kindle permite leerlo en formato digital desde dispositivos compatibles. La primera opción responde a quien prefiere conservar un ejemplar en papel y la segunda a quien prioriza la lectura electrónica.",
+      "texto": "La tapa dura reúne las 416 páginas de Wonder - La lección de August (Nube de Tinta) en una edición física de Nube de Tinta, apropiada para conservar o regalar. Kindle ofrece una alternativa digital para leer en un dispositivo compatible sin transportar el volumen impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, comparte con Wonder - La lección de August (Nube de Tinta) su orientación hacia lectores juveniles, aunque el primero anuncia una historia amorosa articulada mediante cartas. El libro de R.J. Palacio se presenta como narrativa juvenil sin esa estructura epistolar en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddaefe11f56612f9",
+  "fuente_hash": "29609b25b2591e1d",
   "origen": "chatgpt-web"
 }

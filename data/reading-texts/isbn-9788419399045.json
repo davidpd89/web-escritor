@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desterrando: La arquitectura del genocidio (Historia) se dirige a lectores interesados en las relaciones entre historia, poder político y arquitectura. Sus 504 páginas plantean una lectura de no ficción centrada en estas cuestiones, alejada de quienes buscan una novela de entretenimiento.",
+      "texto": "Está dirigido a lectores adultos interesados en la historia contemporánea, el conflicto palestino-israelí y la investigación de violaciones de derechos humanos. También se ajusta a quienes buscan análisis geopolíticos apoyados en documentos y representaciones del territorio, más que una crónica narrativa de acontecimientos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la relación entre arquitectura, territorio y violencia política en Gaza desde la perspectiva de la investigación forense. Eyal Weizman estudia las transformaciones del espacio, los asentamientos, las barreras y las infraestructuras militares, incorporando imágenes, mapas y diagramas para documentar los acontecimientos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Desterrando: La arquitectura del genocidio (Historia) se presenta en tapa blanda, con 504 páginas en castellano. Este formato permite consultar y señalar pasajes durante una lectura de estudio, además de conservar el volumen como referencia física.",
+      "texto": "La tapa blanda reúne sus 504 páginas en una edición física que permite consultar el análisis junto con sus recursos gráficos. Es el formato disponible en la edición de Debate, sin alternativas de tapa dura, Kindle o audiolibro indicadas para este título.",
       "evidencias": [
-        "titulo",
+        "formato_edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El papel de la violencia en la historia: Texto esencial de Engels sobre violencia, Bismarck y lucha de clases en la Alemania del siglo XIX (No ficción) comparte con Desterrando: La arquitectura del genocidio (Historia) el interés por el poder y los procesos históricos. El primero aborda la violencia y la lucha de clases; el libro de Eyal Weizman incorpora la arquitectura al estudio del genocidio.",
+      "texto": "El laberinto de los extraviados: Occidente y sus adversarios (No Ficción - Sociedad y política), de Amin Maalouf, comparte el interés por los conflictos y las relaciones de poder en el mundo contemporáneo, aunque aborda un marco geopolítico más amplio. Estado de golpe. Una historia de guerra sucia: 210 (Investigación), de Ernesto Ekaizer, también trabaja sobre acontecimientos políticos e históricos, pero centra su investigación en la guerra sucia, frente al análisis territorial y arquitectónico de Eyal Weizman.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388115479"
+        "isbn-9791387739584",
+        "isbn-9791399081862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61672ffea513e0a9",
+  "fuente_hash": "55c98f370027123c",
   "origen": "chatgpt-web"
 }

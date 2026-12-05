@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vigilia (Biblioteca Formentor), de George Saunders, se dirige a lectores de narrativa contemporánea interesados en el humor y el duelo. Su combinación de temas puede encajar con quienes buscan una lectura sobre la superación personal, pero no con quienes prefieren la fantasía o una novela centrada exclusivamente en la acción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Vigilia (Biblioteca Formentor) reúne 248 páginas en una edición física de Seix Barral, apropiada para leer en papel y conservar en la estantería. Kindle permite llevar el mismo título en un lector electrónico o consultarlo desde el móvil, sin transportar el ejemplar impreso.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Vigilia (Biblioteca Formentor) puede compararse con Lo primero que se rompió fue el corazón (Hispánica) desde el interés por la narrativa y las emociones humanas. George Saunders firma una obra asociada al humor y al duelo, mientras que Julián Delgado Lopera ofrece otra autoría y otro título centrado expresamente en el corazón. La comparación permite distinguir entre una lectura de superación y otra cuyo título sitúa el conflicto afectivo en primer plano.",
+      "texto": "Vigilia (Biblioteca Formentor), de George Saunders, se dirige a lectores adultos interesados en narrativa contemporánea. Su clasificación editorial la diferencia de las obras presentadas específicamente como fantasía, por lo que conviene distinguir ambos enfoques al elegir lectura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Vigilia (Biblioteca Formentor) está disponible en tapa blanda y Kindle. La edición física de Seix Barral tiene 248 páginas y permite conservar el volumen en papel; Kindle ofrece la alternativa de leerlo en un dispositivo electrónico sin transportar el ejemplar impreso.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vigilia (Biblioteca Formentor) puede contrastarse con 4 dormitorios con piscina, de Inés Galiano, aunque las referencias editoriales no permiten atribuirles un mismo argumento. La diferencia comprobable está en la autoría: George Saunders firma Vigilia (Biblioteca Formentor), una obra que Seix Barral presenta como narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388473111"
+        "isbn-9788412958409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d59f9a82a329677",
+  "fuente_hash": "5c0edd409b67209d",
   "origen": "chatgpt-web"
 }

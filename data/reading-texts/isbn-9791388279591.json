@@ -4,25 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de misterio y thriller contemporáneo interesados en historias aparentemente independientes que terminan relacionadas. La estructura anunciada en el título, con tres historias y dos ciudades, lo diferencia de las novelas centradas en una única trama lineal sin conexiones por resolver.",
+      "texto": "La novela de Cesc Cornet encaja con lectores de misterio que disfrutan estableciendo conexiones entre historias aparentemente independientes. Su estructura de tres historias repartidas entre dos ciudades se aleja de las novelas centradas en una única trama desde el comienzo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Las sombras que nos acompañan reúne 416 páginas en un volumen físico publicado por Temas de Hoy. El papel permite retroceder entre las tres historias anunciadas en el título para revisar sus conexiones durante la lectura.",
+      "texto": "La edición de Temas de Hoy está disponible en tapa blanda y reúne 416 páginas en castellano. El formato físico permite utilizar marcadores para localizar pasajes anteriores y revisar las posibles conexiones entre las distintas historias.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las sombras que nos acompañan y Aguas turbulentas comparten el misterio narrativo y la relación entre diferentes acontecimientos. Cesc Cornet plantea tres historias situadas en dos ciudades, mientras que Rankin Ian vincula un pasado siniestro con el presente de Edimburgo. Corazón de sílex también parte de una incógnita, pero su conflicto inicial se concentra en una joven que ha perdido el recuerdo de la noche anterior.",
+      "texto": "25 días hasta Navidad comparte con la novela de Cesc Cornet el género del thriller. La diferencia está en su planteamiento narrativo: Per Jacobsen recurre al calendario de adviento, mientras que Cesc Cornet presenta tres historias distribuidas entre dos ciudades cuya relación no resulta evidente al principio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,13 +32,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370310318",
-        "isbn-9788467083330"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb6b5e2b6f8155d2",
+  "fuente_hash": "aaa3e0af607cf9e9",
   "origen": "chatgpt-web"
 }

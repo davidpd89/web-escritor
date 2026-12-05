@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No hay descanso para la mente ni el cuerpo (Reservoir Narrativa) está dirigido a lectores interesados en la narrativa contemporánea y en la obra de Harriet Armstrong. Sus 256 páginas corresponden a una novela, por lo que no encaja con quien busca un ensayo o un libro de carácter informativo.",
+      "texto": "No hay descanso para la mente ni el cuerpo (Reservoir Narrativa) se sitúa entre las lecturas de narrativa contemporánea para público adulto. Es una obra de 256 páginas en castellano, alejada por su clasificación de las propuestas centradas específicamente en fantasía, terror o aventuras.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas y permite leer la obra en un volumen físico de Reservoir Books. Es el formato disponible para quien prefiere tener el libro en papel y conservarlo después de la lectura.",
+      "texto": "La edición de No hay descanso para la mente ni el cuerpo (Reservoir Narrativa) se presenta en tapa blanda, publicada por Reservoir Books. Sus 256 páginas conforman un volumen físico que puede transportarse y prestarse sin necesidad de un dispositivo de lectura.",
       "evidencias": [
+        "titulo",
         "edicion",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No hay descanso para la mente ni el cuerpo (Reservoir Narrativa) y 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) pueden ponerse en relación como lecturas narrativas. Harriet Armstrong firma la primera, mientras que Andrea Menéndez Faya es la autora de la segunda, cuyo título hace explícita una referencia al aprendizaje personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4554a88debf7149",
+  "fuente_hash": "146bfd5cbfeb025f",
   "origen": "chatgpt-web"
 }

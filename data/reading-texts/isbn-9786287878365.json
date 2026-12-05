@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marina y el caso de plata / Marina and the Silver Case, de Verónica Villa Agudelo, se dirige a lectores que buscan narrativa contemporánea. Su extensión de 288 páginas permite plantear una lectura en formato de novela; no es la opción adecuada para quien busca un ensayo o un manual práctico.",
+      "texto": "Marina y el caso de plata / Marina and the Silver Case se dirige a lectores de misterio interesados en historias construidas alrededor de un caso. La obra de Verónica Villa Agudelo se aleja de los libros centrados exclusivamente en el romance o la fantasía, pues su clasificación principal corresponde al misterio y thriller.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 288 páginas publicada por Ediciones B. Es la alternativa disponible para quien prefiere leer en papel y guardar el libro en su biblioteca.",
+      "texto": "La tapa blanda de Ediciones B ofrece 288 páginas para leer y conservar en papel. La versión Kindle permite llevar Marina y el caso de plata / Marina and the Silver Case en un lector electrónico o en el móvil, sin cargar con el ejemplar físico.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marina y el caso de plata / Marina and the Silver Case comparte con 25 días hasta Navidad el género de misterio y suspense. Verónica Villa Agudelo presenta una historia vinculada a un caso concreto, mientras que Per Jacobsen sitúa su thriller en el marco temporal del adviento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db23bc482685edb1",
+  "fuente_hash": "ead872e35b0d0837",
   "origen": "chatgpt-web"
 }

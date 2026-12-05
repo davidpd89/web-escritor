@@ -1,46 +1,61 @@
 {
   "id": "isbn-9788491058779",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ilíada: Ediciones icónicas (Penguin Clásicos | Vintage), de Homero, se dirige a lectores interesados en los clásicos y su relación con la historia. Con 568 páginas, requiere más tiempo de lectura que una obra breve y queda fuera de la búsqueda de narrativa contemporánea exclusivamente actual.",
+      "texto": "Encaja con lectores interesados en la poesía épica, la cultura griega antigua y los conflictos relacionados con el honor y el destino. Sus más de quince mil versos y el tratamiento violento de la guerra pueden alejarlo de quienes buscan una narración breve o una introducción infantil a la mitología.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura épica centrada en las consecuencias personales y colectivas de la guerra. La acción abarca cincuenta y un días del conflicto y sitúa a Aquiles en el centro de una reflexión sobre la gloria, la ira y las obligaciones del héroe.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El elemento distintivo de esta edición es la traducción realizada por Fernando Gutiérrez. Penguin Clásicos presenta el poema épico en su colección Vintage, con 568 páginas en un volumen de bolsillo en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ilíada: Ediciones icónicas (Penguin Clásicos | Vintage) está disponible en tapa blanda, dentro de la colección de bolsillo de Penguin Clásicos. Sus 568 páginas permiten conservar el texto en un único volumen físico, tanto para lectura continuada como para consultar pasajes. Es la opción de compra individual indicada para esta edición.",
+      "texto": "La tapa blanda presenta las 568 páginas en un volumen de bolsillo, adecuado para alternar la lectura doméstica con los desplazamientos. El soporte físico permite marcar pasajes y volver a ellos durante una lectura pausada del poema épico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ilíada: Ediciones icónicas (Penguin Clásicos | Vintage) y Odisea: Ediciones icónicas (Penguin Clásicos | Vintage) comparten autor, Homero, y pertenecen a la misma línea de Penguin Clásicos. La primera tiene 568 páginas y se presenta en tapa blanda. Frente a estas ediciones individuales, Lata vintage Odisea (contiene: Odisea | Iliada): Ediciones icónicas (Penguin Clásicos | Vintage) reúne ambas obras en una presentación conjunta.",
+      "texto": "Odisea: Ediciones icónicas (Penguin Clásicos | Vintage) comparte autor, tradición épica y colección editorial, pero contrapone la aventura al conflicto bélico que domina este volumen. Ilíada (Austral Singular) permite acceder al mismo poema mediante una edición perteneciente a otra colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "formato_edicion",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058786",
+        "isbn-9788467055214",
         "isbn-9788491058762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6de0bfaabff4731",
+  "fuente_hash": "ebacfee6d0d94d28",
   "origen": "chatgpt-web"
 }

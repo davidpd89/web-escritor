@@ -1,30 +1,33 @@
 {
   "id": "isbn-9791387906276",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pocket Potters 8 - Profesora McGonagall (Harry Potter), de J.K. Rowling, se dirige a lectores interesados en la fantasía y en el personaje que identifica su título. Con 32 páginas, se aparta de las novelas extensas y encaja menos con quien busque una lectura larga.",
+      "texto": "Pocket Potters 8 - Profesora McGonagall (Harry Potter), de J.K. Rowling, se orienta al público infantil interesado en los personajes del universo Harry Potter. Sus 32 páginas permiten una lectura breve; quien busque las novelas completas de la saga encontrará aquí una propuesta de extensión diferente.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pocket Potters 8 - Profesora McGonagall (Harry Potter) está disponible en tapa dura, con 32 páginas en castellano. Su extensión permite consultarlo en sesiones cortas, mientras que la encuadernación rígida ofrece una presentación apropiada para conservarlo o regalarlo.",
+      "texto": "Pocket Potters 8 - Profesora McGonagall (Harry Potter) está disponible en tapa dura, con 32 páginas en castellano. La edición de Salamandra reúne el contenido en un volumen físico breve y de cubierta rígida, apropiado para conservarlo o regalarlo dentro de una colección de Harry Potter.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pocket Potters 8 - Profesora McGonagall (Harry Potter) comparte universo y autoría con Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, pero centra su título en la profesora McGonagall y no en criaturas fantásticas. Frente a Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) (Harry Potter), también de J.K. Rowling, se distingue por su enfoque en un personaje concreto.",
+      "texto": "Pocket Potters 8 - Profesora McGonagall (Harry Potter) comparte universo y autoría con Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling. El primero se centra, según su título, en la profesora McGonagall; el segundo dirige su atención a los animales fantásticos y se presenta como un libro de la biblioteca de Hogwarts.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +35,12 @@
       ],
       "enlaces": [
         "isbn-9788466395687",
-        "isbn-9788466395694"
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e19b7051555f48d8",
+  "fuente_hash": "1c801cfd04dd2ea1",
   "origen": "chatgpt-web"
 }

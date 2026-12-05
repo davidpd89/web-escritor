@@ -1,43 +1,46 @@
 {
   "id": "isbn-9788491052395",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La máquina del tiempo: Ediciones icónicas (Penguin Clásicos), de H.G. Wells, se dirige a lectores de clásicos, ciencia ficción y fantasía interesados en los viajes temporales. Con 152 páginas, resulta más breve que una novela extensa; no corresponde a una lectura de realismo cotidiano sin elementos especulativos.",
+      "texto": "La máquina del tiempo: Ediciones icónicas (Penguin Clásicos), de H.G. Wells, encaja con lectores que buscan clásicos literarios en ediciones breves de bolsillo. Sus 152 páginas ofrecen una extensión contenida frente a novelas más largas. No está orientado a quienes buscan un manual práctico o una obra de consulta especializada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La máquina del tiempo: Ediciones icónicas (Penguin Clásicos) cuenta con una edición de bolsillo en tapa blanda de 152 páginas, cómoda para transportar y guardar. La versión Kindle permite llevar el texto en formato digital y leerlo desde dispositivos compatibles.",
+      "texto": "Se puede elegir entre tapa blanda y Kindle para leer sus 152 páginas en castellano. La edición de bolsillo de Penguin Clásicos facilita llevar el libro físico, mientras que Kindle permite leerlo en un dispositivo compatible sin transportar el volumen. La elección depende de si se prefiere conservar el ejemplar impreso o utilizar lectura digital.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La máquina del tiempo: Ediciones icónicas (Penguin Clásicos) y Trilogia Nova, la (Compendium) son obras de ficción de H.G. Wells y William S. Burroughs, respectivamente; la primera se clasifica como ciencia ficción y clásico, mientras que la segunda se presenta como una recopilación de trilogía.",
+      "texto": "La máquina del tiempo: Ediciones icónicas (Penguin Clásicos) puede compararse con 1984 (edición especial limitada con cantos tintados), de George Orwell, por su vinculación con la narrativa literaria y las realidades distintas de la vida cotidiana. En 1984, el control de los ciudadanos por la Policía del Pensamiento constituye un conflicto explícito; el título de H.G. Wells sitúa el interés en el tiempo. También difieren en la edición: uno se presenta como libro de bolsillo y el otro anuncia cantos tintados.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "edicion",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788433949820"
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f39f1f747e20eba0",
+  "fuente_hash": "51d9c8b2175221a6",
   "origen": "chatgpt-web"
 }

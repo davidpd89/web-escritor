@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788491056287",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos de clásicos interesados en conflictos familiares, culpa y responsabilidad moral. La rivalidad entre un padre y sus hijos desemboca en un asesinato y un proceso judicial; no encaja con quien busca una lectura breve o alejada de la violencia familiar.",
+      "texto": "Se dirige a lectores adultos interesados en los clásicos extensos, los conflictos familiares y las cuestiones morales. La violencia entre parientes, el asesinato y el proceso judicial lo alejan de una lectura centrada en relaciones familiares cotidianas sin elementos criminales.",
       "evidencias": [
         "edad_recomendada",
         "categorias",
@@ -13,53 +13,53 @@
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Los hermanos Karamázov (edición especial en tapa dura) reúne 1112 páginas en un volumen de Penguin Clásicos. Incorpora la traducción de José Laín Entralgo y una introducción de David McDuff, especialista en la obra de Fiódor M. Dostoievski. Su publicación está fechada el 19 de noviembre de 2026.",
+      "modulo": "encaje_documentado",
+      "texto": "Los hermanos Karamázov (edición especial en tapa dura) combina el drama familiar con una investigación moral sobre la responsabilidad y la culpa. La muerte del padre y el juicio de uno de sus hijos articulan un conflicto en el que intervienen distintas posturas intelectuales y religiosas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "sinopsis_editorial",
-        "autores",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La novela examina las relaciones entre padres e hijos desde el enfrentamiento moral, religioso y afectivo. Los hermanos representan posturas distintas ante la violencia, la fe y las obligaciones familiares, mientras el asesinato paterno convierte esas tensiones en un conflicto judicial.",
-      "evidencias": [
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los hermanos Karamázov (edición especial en tapa dura) se presenta en tapa dura, con 1112 páginas en castellano. Es un volumen extenso para conservar en una biblioteca o regalar, especialmente cuando se busca una edición física que reúna el texto, la traducción de José Laín Entralgo y la introducción de David McDuff.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición especial de Penguin Clásicos incorpora la traducción de José Laín Entralgo y una introducción de David McDuff. Se publica en castellano, en tapa dura, con 1112 páginas, y reúne el texto de la novela con ese material introductorio.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece una encuadernación rígida para una novela de 1112 páginas, una extensión que conviene tener en cuenta al transportarla. Su presentación física también permite conservar en un mismo volumen la traducción de José Laín Entralgo y la introducción de David McDuff.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pobre gente comparte con Los hermanos Karamázov (edición especial en tapa dura) la autoría de Fiódor M. Dostoievski. Frente a esa afinidad, Los hermanos Karamázov (edición especial en tapa dura) sitúa su conflicto en una familia marcada por el asesinato del padre y el juicio de uno de sus hijos.",
+      "texto": "Los hermanos Karamázov (Penguin Clásicos | Vintage) permite comparar otra presentación de la misma novela de Fiódor M. Dostoievski, frente a esta edición especial en tapa dura. Estuche Dostoievski (contiene: Los hermanos Karamazov | Crimen y castigo) (Ediciones Conmemorativas) amplía la selección con otra obra del autor, en lugar de limitarse a un único título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788491058205"
+        "isbn-9788491058502",
+        "isbn-9788491058731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c91cc4ba4e1b02e0",
+  "fuente_hash": "82176946feadadb4",
   "origen": "chatgpt-web"
 }

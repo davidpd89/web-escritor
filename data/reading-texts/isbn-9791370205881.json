@@ -4,39 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro de Eduardo Caamaño se dirige a lectores interesados en la historia de la época victoriana. Su enfoque en un periodo histórico concreto encaja con quienes buscan conocer el pasado, pero menos con quienes prefieren novelas de ficción o estudios que abarquen varias épocas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Almuzara se presenta en tapa blanda, con 384 páginas en castellano. Permite leer y consultar el contenido en papel, aunque su extensión supone un volumen considerable para transportarlo a diario.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La obra de Eduardo Caamaño puede compararse con 76, de Felipe Pigna, por su relación con la historia. La primera aborda la época victoriana, mientras que el título de Felipe Pigna señala un periodo mediante una cifra, sin identificarlo expresamente. Ambas presentan autores diferentes y permiten aproximarse a asuntos históricos desde obras independientes.",
+      "texto": "La obra de Eduardo Caamaño sobre la época victoriana se dirige a lectores interesados en la historia de ese periodo. Sus 384 páginas ofrecen una extensión propia de un volumen histórico desarrollado, frente a las lecturas breves. Por su temática, no corresponde a quienes buscan ficción romántica o aventuras fantásticas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788408329695"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El libro de Eduardo Caamaño dedicado a la época victoriana está publicado en tapa blanda, con 384 páginas en castellano. La edición de Almuzara permite consultar el contenido histórico en papel, regresar a capítulos anteriores y conservar el volumen en una biblioteca personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "451258ab2113735b",
+  "fuente_hash": "69947b206007f218",
   "origen": "chatgpt-web"
 }

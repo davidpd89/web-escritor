@@ -1,42 +1,54 @@
 {
   "id": "isbn-9788426434869",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo mejor de Guille (Los amigos de Mafalda) (Lumen Gráfica) está dirigido a lectores de humor interesados en el personaje de Guille y su relación con el universo de Mafalda. Su temática se distingue de las obras centradas en aventuras fantásticas o relatos de suspense.",
+      "texto": "Lo mejor de Guille (Los amigos de Mafalda) (Lumen Gráfica) encaja con lectores de Quino y con quienes buscan humor en viñetas sobre la infancia, la familia y las relaciones entre generaciones. Su contenido se dirige también a lectores adultos interesados en el universo de Mafalda, más que a quienes buscan una narración continua o una historia de aventuras.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una recopilación de viñetas humorísticas centradas en la evolución de Guille dentro del entorno familiar de Mafalda. El volumen recorre distintas etapas del personaje, desde sus primeros celos y dibujos hasta sus preguntas sobre el mundo adulto, mediante situaciones cotidianas y diálogos breves.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo mejor de Guille (Los amigos de Mafalda) (Lumen Gráfica) se publica en tapa blanda, con 128 páginas en castellano. Es una edición de Lumen que puede guardarse en una estantería y recuperarse para consultas o relecturas sin manejar un volumen extenso.",
+      "texto": "La tapa blanda reúne 128 páginas de viñetas en un volumen de Lumen. Este formato permite hojear las escenas de Guille de manera independiente y volver a las tiras favoritas sin seguir una lectura lineal; es la edición en papel de Lo mejor de Guille (Los amigos de Mafalda) (Lumen Gráfica).",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colección Mafalda: 11 tomos en una lata (edición limitada) (Lumen Gráfica) comparte autor, Quino, y universo editorial con Lo mejor de Guille (Los amigos de Mafalda) (Lumen Gráfica). La colección reúne 11 tomos, mientras que Lo mejor de Guille concentra su propuesta en un personaje concreto y ocupa 128 páginas.",
+      "texto": "Colección Mafalda: 11 tomos en una lata (edición limitada) (Lumen Gráfica), también de Quino, permite ampliar la lectura al conjunto de personajes y situaciones de Mafalda. Lo mejor de Guille (Los amigos de Mafalda) (Lumen Gráfica), en cambio, concentra sus 128 páginas en las apariciones del hermano pequeño, con especial atención a su crecimiento y sus relaciones familiares.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426438188"
+        "isbn-9788426438188",
+        "isbn-9788426420008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5267496a437d1c1f",
+  "fuente_hash": "ee029cef5560518b",
   "origen": "chatgpt-web"
 }

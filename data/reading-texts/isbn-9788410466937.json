@@ -4,39 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las puertas de Anubis (edición ilustrada) (Nova), de Tim Powers, está dirigida a lectores de fantasía que también buscan una edición ilustrada. Sus 560 páginas plantean una lectura extensa, menos ajustada a quien prefiere libros breves o géneros alejados de lo fantástico.",
+      "texto": "Se dirige a lectores adultos que disfrutan de la fantasía histórica, las alteraciones temporales y las aventuras con elementos sobrenaturales. Encaja menos con quienes buscan ficción histórica realista, dado que la trama incorpora hechicería, transformaciones corporales y personajes capaces de alterar los acontecimientos del pasado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela plantea una aventura fantástica en la que el desplazamiento temporal permite combinar historia literaria y sucesos sobrenaturales. Brendan Doyle queda atrapado en el Londres de 1810, donde las amenazas físicas y mágicas complican su situación. El conflicto incorpora intentos de modificar acontecimientos históricos y criaturas capaces de cambiar de cuerpo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las puertas de Anubis (edición ilustrada) (Nova) se distingue por su presentación ilustrada y su encuadernación en tapa dura. La edición de Nova reúne 560 páginas en castellano, lleva el ISBN 9788410466937 y tiene como fecha de publicación el 2027-02-04.",
+      "texto": "La particularidad de esta edición de Nova es la incorporación de 10 ilustraciones realizadas por David Palumbo. La novela se presenta en castellano, con una extensión de 560 páginas y encuadernación en tapa dura, combinando la lectura del texto con el contenido artístico.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las puertas de Anubis (edición ilustrada) (Nova) se ofrece en tapa dura, una encuadernación apropiada para conservar una edición ilustrada de 560 páginas. Su formato físico favorece la consulta de las ilustraciones y la conservación en estantería, aunque resulta menos ligero para transportar que una edición de bolsillo.",
+      "texto": "La tapa dura proporciona un soporte resistente para conservar las 560 páginas de esta edición ilustrada. Las 10 ilustraciones de David Palumbo añaden un componente visual que favorece la elección del ejemplar físico cuando interesa tanto la novela como su presentación artística.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "*** the legend OF zelda perfect edition Box (Sin derecho a devolu, de Akira Himekawa, comparte con la novela de Tim Powers los elementos de acción y fantasía. Mientras el primero presenta su historia mediante el manga, Las puertas de Anubis (edición ilustrada) (Nova) combina los desplazamientos temporales con la hechicería y las referencias históricas en una novela ilustrada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467980028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4ce382cfd88fea4",
+  "fuente_hash": "61758fa5ed18a608",
   "origen": "chatgpt-web"
 }

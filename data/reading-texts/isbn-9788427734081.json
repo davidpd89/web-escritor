@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788427734081",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aventura de educar se dirige a padres, docentes y personas vinculadas a la formación que buscan reflexionar sobre su responsabilidad educativa. Aunque figura entre las aventuras, su contenido se centra en experiencias profesionales, valores y relaciones humanas, no en una trama de acción o misterio.",
+      "texto": "La aventura de educar se dirige a lectores adultos vinculados a la enseñanza, la crianza y el acompañamiento educativo, incluidos docentes y familias. Su carácter reflexivo, apoyado en experiencias profesionales y personales, encaja menos con quien necesita un manual de actividades de aula o instrucciones para resolver problemas escolares concretos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,41 +12,41 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La aventura de educar propone una lectura reflexiva construida a partir de experiencias en la enseñanza, la gestión educativa y la vida familiar. Juan Antonio Gomez Trinidad aborda la relación entre generaciones, la transmisión cultural y las decisiones morales mediante textos vinculados a situaciones cotidianas, en lugar de desarrollar una aventura ficticia.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra examina la educación como transmisión cultural y relación entre generaciones, atendiendo al papel de docentes y familias. Juan Antonio Gomez Trinidad reúne reflexiones nacidas de su experiencia como profesor, gestor, inspector, legislador y padre, y aborda la responsabilidad, el perdón, la confianza y las preguntas sobre la vida y la muerte.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La aventura de educar puede leerse en tapa blanda o Kindle. Sus 224 páginas en papel permiten señalar reflexiones y volver a ellas durante el trabajo educativo; la versión Kindle permite consultar el contenido desde un lector electrónico o un móvil sin transportar el ejemplar físico.",
+      "texto": "La aventura de educar está disponible en tapa blanda y Kindle. La edición en papel de Narcea Ediciones tiene 224 páginas y permite señalar reflexiones para retomarlas; Kindle ofrece una alternativa para leerlas en distintos dispositivos y conservar anotaciones digitales.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La aventura de educar y Abre el misterio 1 - El robo de las croquetas, de Carlos G. Gurpegui, presentan planteamientos muy distintos pese a su proximidad en el catálogo. El segundo parte de una desaparición que desencadena un misterio; el libro de Juan Antonio Gomez Trinidad utiliza experiencias educativas para examinar responsabilidades, valores y convivencia.",
+      "texto": "100 aforismos de liderazgo y management humanista comparte con La aventura de educar el interés por la dimensión humana de las responsabilidades, aunque se orienta al liderazgo y la gestión. La obra de Juan Antonio Gomez Trinidad se centra, en cambio, en las relaciones educativas, la transmisión cultural y las experiencias de quienes enseñan y acompañan el crecimiento de otras personas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427256644"
+        "isbn-9791388406195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26bba24a551e6591",
+  "fuente_hash": "54ccea1653e84a08",
   "origen": "chatgpt-web"
 }

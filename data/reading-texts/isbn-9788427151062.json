@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de todas las historias se dirige a lectores infantiles y juveniles interesados en conocer los relatos bíblicos mediante episodios ilustrados. También permite compartir la lectura en familia, aunque no encaja con quien busque una narración ajena a la tradición cristiana: aborda la creación, la historia de la salvación y figuras de la Iglesia.",
+      "texto": "La historia de todas las historias está dirigida a lectores infantiles y juveniles interesados en los relatos bíblicos y en su interpretación cristiana. Su planteamiento narrativo e ilustrado permite compartir la lectura en familia, mientras que su temática religiosa la diferencia de los cuentos de aventuras ajenos a la tradición bíblica.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,27 +13,44 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Ediciones Mensajero se identifica por el ISBN 9788427151062 y reúne 500 páginas en tapa dura. Está publicada en castellano e incorpora ilustraciones de Diana Renzina, además de referencias a santos, papas y Padres de la Iglesia que ayudan a relacionar los distintos acontecimientos bíblicos.",
+      "texto": "La edición de La historia de todas las historias publicada por Ediciones Mensajero está encuadernada en tapa dura y contiene 500 páginas en castellano. El texto de Emily Stimpson Chapman incorpora ilustraciones de Diana Renzina y referencias a figuras de la tradición cristiana que ayudan a relacionar los episodios bíblicos.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "isbn13",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
+        "idioma",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 500 páginas, con una encuadernación rígida adecuada para conservarla y consultarla. El volumen reúne los episodios bíblicos y las ilustraciones de Diana Renzina en papel, lo que permite compartir la lectura en familia sin utilizar dispositivos electrónicos.",
+      "texto": "La historia de todas las historias está disponible en tapa dura, con 500 páginas de narración religiosa ilustrada. La encuadernación física permite consultar las imágenes durante la lectura compartida y conservar el volumen para volver a sus distintos episodios.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Biblia (Cómic): 1 y La historia de todas las historias comparten la temática bíblica, pero la primera se presenta como cómic y la segunda utiliza una narración acompañada de ilustraciones. La Biblia para niños: Las mejores historias del Antiguo y del Nuevo Testamento | Libro infantil con juegos y actividades extra (Mi primera biblioteca) añade juegos y actividades, mientras que la obra de Emily Stimpson Chapman relaciona los relatos religiosos con figuras de la tradición cristiana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370181918",
+        "isbn-9788413617732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52ea5762e1c1f2c9",
+  "fuente_hash": "80d51246a34f9aac",
   "origen": "chatgpt-web"
 }
