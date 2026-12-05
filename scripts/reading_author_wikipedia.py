@@ -24,7 +24,9 @@ OCCUPATION = re.compile(
     r'\b(escritor|escritora|novelista|autor|autora|poeta|poetisa|periodista|dramaturgo|dramaturga|guionista|'
     r'historiador|historiadora|ensayista|ilustrador|ilustradora|cocinero|cocinera|chef|nutricionista|'
     r'psiquiatra|psic[oó]log[oa]|neurocirujano|neurocirujana|divulgador|divulgadora|m[eé]dico|m[eé]dica|'
-    r'traductor|traductora|cr[ií]tico|cr[ií]tica|presentador|presentadora|investigador|investigadora)\b', re.I)
+    r'traductor|traductora|cr[ií]tico|cr[ií]tica|presentador|presentadora|investigador|investigadora|'
+    r'mangaka|historietista|dibujante|creador|creadora|fil[oó]sof[oa]|economista|'
+    r'profesor|profesora|cient[ií]fic[oa]|bi[oó]log[oa]|f[ií]sic[oa]|qu[ií]mic[oa]|abogad[oa])\b', re.I)
 MAX_CHARS = 600
 MIN_CHARS = 60
 
@@ -38,6 +40,27 @@ def clean_extract(text: str) -> str:
     return (cut[:sentence + 1] if sentence >= MIN_CHARS else cut.rsplit(' ', 1)[0] + '…').strip()
 
 
+def _bio(response: dict) -> dict | None:
+    page = ((response.get('content_urls') or {}).get('desktop') or {}).get('page', '')
+    if not re.fullmatch(r'https://es\.wikipedia\.org/wiki/[^\s?#]+', page):
+        return None
+    extract = clean_extract(response.get('extract', ''))
+    if len(extract) < MIN_CHARS:
+        return None
+    return {'biografia_breve': extract, 'biografia_fuente_url': page, 'biografia_fuente_nombre': 'Wikipedia'}
+
+
+def select_bio_by_qid(qid: str, response: dict) -> dict | None:
+    """Biografía del artículo enlazado desde el elemento de Wikidata del autor: la identidad la da el Q-id (el
+    resumen trae `wikibase_item`), no el título ni la ocupación. 05/12: el filtro por título y ocupación dejaba
+    fuera a mangakas, filósofos o autores con el artículo titulado con su nombre completo."""
+    if not qid or not isinstance(response, dict) or response.get('type') != 'standard':
+        return None
+    if response.get('wikibase_item') != qid:
+        return None
+    return _bio(response)
+
+
 def select_wikipedia_bio(name: str, response: dict) -> dict | None:
     """Valida un resumen de Wikipedia para `name`; devuelve datos de biografía o None."""
     if not isinstance(response, dict) or response.get('type') != 'standard':
@@ -47,13 +70,7 @@ def select_wikipedia_bio(name: str, response: dict) -> dict | None:
         return None
     if not OCCUPATION.search(str(response.get('description', ''))):
         return None
-    page = ((response.get('content_urls') or {}).get('desktop') or {}).get('page', '')
-    if not re.fullmatch(r'https://es\.wikipedia\.org/wiki/[^\s?#]+', page):
-        return None
-    extract = clean_extract(response.get('extract', ''))
-    if len(extract) < MIN_CHARS:
-        return None
-    return {'biografia_breve': extract, 'biografia_fuente_url': page, 'biografia_fuente_nombre': 'Wikipedia'}
+    return _bio(response)
 
 
 class WikipediaSummaries:
@@ -101,4 +118,34 @@ def fill_missing_bios(authors: dict, lookup, today: str, *, max_authors=7) -> in
         if found:
             author.update(found, biografia_fecha_revision=today)
             changed += 1
+    return changed
+
+
+def fill_bios_by_qid(authors: dict, eswiki_titles, lookup, report: dict, today: str, *, stop=lambda: False,
+                     recheck_days=30) -> int:
+    """Biografías de los autores bibliográficos ya casados con Wikidata y sin biografía: título del artículo de
+    es.wikipedia por el enlace del elemento (`eswiki_titles(qids) -> {qid: título}`) y resumen validado por Q-id.
+    El último intento se anota en el informe de Wikidata (`report[slug]['biografia']`), no en la ficha: un autor
+    sin artículo se vuelve a mirar como mucho una vez cada `recheck_days`. Sin tope propio: lo para `stop()`."""
+    limit = date.fromisoformat(today).toordinal() - recheck_days
+    pending = [a for a in authors['autores'] if a.get('tipo') == 'bibliografico' and not a.get('biografia_breve')
+               and a.get('wikidata')
+               and date.fromisoformat((report.get(a['slug']) or {}).get('biografia') or '0001-01-01').toordinal() <= limit]
+    changed = 0
+    for start in range(0, len(pending), 50):
+        if stop() or getattr(lookup, 'unavailable', False):
+            break
+        batch = pending[start:start + 50]
+        titles = eswiki_titles([a['wikidata'] for a in batch])
+        for author in batch:
+            if stop() or getattr(lookup, 'unavailable', False):
+                return changed
+            title = titles.get(author['wikidata'])
+            found = select_bio_by_qid(author['wikidata'], lookup(title) or {}) if title else None
+            if getattr(lookup, 'unavailable', False):
+                return changed  # un 429 o una caída no cuenta como «sin artículo»: se reintenta la próxima pasada
+            report.setdefault(author['slug'], {})['biografia'] = today
+            if found:
+                author.update(found, biografia_fecha_revision=today)
+                changed += 1
     return changed
