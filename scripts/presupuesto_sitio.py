@@ -27,7 +27,6 @@ import re
 import subprocess
 import sys
 import tempfile
-import urllib.error
 import urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
@@ -78,7 +77,7 @@ def sirve_pages(host, abrir=urllib.request.urlopen):
         with abrir(urllib.request.Request(url, method='HEAD',
                                           headers={'User-Agent': 'presupuesto-sitio'}), timeout=20) as r:
             cab = {k.lower(): v for k, v in r.headers.items()}
-    except (urllib.error.URLError, OSError, ValueError):  # HTTPError incluido: inconcluso
+    except (OSError, ValueError):  # URLError y HTTPError son OSError: inconcluso
         return True
     return 'x-github-request-id' in cab or cab.get('server', '').lower().startswith('github')
 
