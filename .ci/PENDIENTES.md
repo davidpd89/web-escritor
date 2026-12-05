@@ -172,3 +172,5 @@ Contexto 150k: anotar aquí cada avance.
 - #1840 canario diurno (feat/canario-carga): preparar_lote/validar_lote compartidos con assemble; carga-canario.yml 11:17 UTC; ensayo 47538524138.
 - #1836: checks obligatorios en verde, esperaba content-indexes; tras fusionar relanzar deploy y verificar humo.
 - Backlog método: tests que tocan red real (bloqueo de red en conftest).
+- #1840 (05/12 tarde): YAML rechazado por GitHub = «: » en run-name sin comillas → título «Ensayo sin publicar (canario)» + test con yaml.safe_load. Codex P2: canario estricto (código de main roto → ReglaRota). 1er canario real (47542484260) halló bug: bisect_unattributed y conservar_publicados leían data/reading-catalogue.json (no existe desde troceado #1702) → snapshot/restore en reading_catalogue_store + guardián AST tests/test_catalogo_por_almacen.py. Falta: fusionar #1836, luego relanzar canario de #1840 (un canario en rama bloquea fusiones hasta que #1840 esté en main).
+- Todas las PR (1835/1829/1824/1733) caen en test_presupuesto_sitio → arreglado por #1836; update-branch en serie tras fusionarla.
