@@ -663,6 +663,7 @@ def degrade(phase, exc, kept):
     La carga sale en verde para que la cadena siga y el reintento no repita lo ya publicado."""
     if exc is None:
         return
+    anotar_fase(phase)
     cause = f'{type(exc).__name__}: {exc}'[:300]
     text = f'Carga degradada: fallaron las {phase} ({cause}); {kept}.'
     print(f'::error::{text}', flush=True)
@@ -677,6 +678,21 @@ def degrade(phase, exc, kept):
                    f'{text}\n\nRun: {run}\n\n```\n{trace}\n```')
     except Exception as issue_exc:  # noqa: BLE001 - R3-09 GPT (26/11): sin issue, el aviso queda en el log y el resumen
         print(f'::warning::No se pudo abrir la issue de carga degradada: {type(issue_exc).__name__}: {issue_exc}', flush=True)
+
+
+def anotar_fase(phase):
+    """Apunta la fase caída en $RUNNER_TEMP/carga-degradada.json: el libro de la noche (noche.py cerrar) la cierra
+    `degradado` en vez de `publicado` y vuelve a cargar si faltó algo esencial. Fuera de Actions no hace nada."""
+    temp = os.environ.get('RUNNER_TEMP')
+    if not temp:
+        return
+    ruta = Path(temp, 'carga-degradada.json')
+    try:
+        fases = json.loads(ruta.read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        fases = []
+    if phase not in fases:
+        ruta.write_text(json.dumps([*fases, phase], ensure_ascii=False), encoding='utf-8')
 
 
 INTAKE_PATHS = ('data', 'assets/reading-covers')
