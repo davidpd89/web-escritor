@@ -44,7 +44,7 @@ case "$modo" in
   guion)
     mios=$(ordenados 'tests/test-*.py' | awk -v n="$n_trozo" -v m="$m_trozo" '{ i = NR - 1; p = i % m; if (int(i / m) % 2) p = m - 1 - p } p == n - 1')
     for f in $mios; do
-      { t=$SECONDS; CONTRATO_ACTUAL="$f" python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
+      { t=$SECONDS; env CONTRATO_ACTUAL="$f" python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
       while [[ "$(jobs -rp | wc -l)" -ge 4 ]]; do wait -n; done
     done
     wait
@@ -54,7 +54,7 @@ case "$modo" in
     ;;
   subrayado)
     for f in $(ordenados 'tests/test_*.py'); do
-      { t=$SECONDS; rc=0; CONTRATO_ACTUAL="$f" python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?; [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ] || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
+      { t=$SECONDS; rc=0; env CONTRATO_ACTUAL="$f" python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?; [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ] || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
       while [[ "$(jobs -rp | wc -l)" -ge 4 ]]; do wait -n; done
     done
     wait
