@@ -12,6 +12,11 @@ on:
       - "package-lock.json"
       - "requirements*.txt"
   workflow_dispatch:
+    inputs:
+      historico:
+        description: 'gitleaks sobre todo el historial (no solo el último mes)'
+        type: boolean
+        default: false
   schedule:
     - cron: '23 5 * * 1'
 
@@ -70,7 +75,7 @@ jobs:
   secretos:
     name: gitleaks
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: ${{ inputs.historico && 120 || 20 }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -88,11 +93,16 @@ jobs:
         env:
           EVENTO: ${{ github.event_name }}
           BASE: ${{ github.event.pull_request.base.sha }}
+          HISTORICO: ${{ inputs.historico && '1' || '' }}
         run: |
-          # En una PR, solo sus commits; en el semanal, el último mes. --redact: el valor nunca sale en el log.
-          if [ "$EVENTO" = "pull_request" ]; then rango="$BASE..HEAD"; else rango="--since=35.days"; fi
+          # En una PR, solo sus commits; en el semanal, el último mes; a mano con «historico», todo. --redact: el
+          # valor nunca sale en el log. Fuera las salidas generadas (fichas, índice, portadas): son el 98 % de los
+          # cambios y, con el clon parcial, git bajaba blob a blob sus diffs; el semanal agotaba los 20 min y salía
+          # cancelado (23/11 y 30/11). Sin espacios en cada exclusión: gitleaks parte --log-opts por espacios.
+          if [ "$EVENTO" = "pull_request" ]; then rango="$BASE..HEAD"; elif [ -n "$HISTORICO" ]; then rango="HEAD"; else rango="--since=35.days"; fi
+          fuera="-- . :(exclude)recomendaciones :(exclude)pagefind :(exclude)assets/reading-covers"
           docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:v8.24.3 git /repo \
-            --redact --no-banner --log-opts="$rango" --report-format json --report-path /repo/gitleaks.json \
+            --redact --no-banner --log-opts="$rango $fuera" --report-format json --report-path /repo/gitleaks.json \
             > gitleaks.txt 2>&1
       - name: Resumen
         if: always()

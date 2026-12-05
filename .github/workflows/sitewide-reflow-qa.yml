@@ -131,7 +131,7 @@ jobs:
 
       - name: Install CI/QA dependencies (Node)
         if: steps.sel.outputs.run == 'true'
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: F.2 report classifier unit tests
         if: steps.sel.outputs.run == 'true'

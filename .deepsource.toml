@@ -10,7 +10,8 @@ version = 1
 #   skipcq: PY-R1000 / JS-R1005 con referencia a la orden P2-1 (refactor con hash idéntico). Lo nuevo se mide.
 
 test_patterns = ["tests/**"]
-exclude_patterns = ["**/*.mjs", "pagefind/**"]
+# Rutas de .mjs también explícitas: en #1826 «**/*.mjs» no apartó qa/production-pagefind-coverage.mjs.
+exclude_patterns = ["**/*.mjs", "*.mjs", "qa/**/*.mjs", "scripts/**/*.mjs", "pagefind/**"]
 
 [[analyzers]]
 name = "python"

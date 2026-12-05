@@ -91,7 +91,7 @@ jobs:
 
       - name: Install CI/QA dependencies (Node)
         if: steps.changes.outputs.relevant == 'true'
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Cache Playwright browsers
         if: steps.changes.outputs.relevant == 'true'
@@ -143,7 +143,7 @@ jobs:
           node-version: '22'
 
       - name: Install CI/QA dependencies (Node)
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Install Playwright Chromium (with OS deps)
         run: bash scripts/ci/playwright-install-deps.sh full chromium

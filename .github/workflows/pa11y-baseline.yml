@@ -117,7 +117,7 @@ jobs:
       # versión del rango y caía con 404 mientras npm propagaba una recién publicada (#1420, 17/11).
       - name: Install Pa11y CI
         if: steps.scope.outputs.run == 'true'
-        run: npm ci --no-audit --no-fund
+        run: npm ci --ignore-scripts --no-audit --no-fund && npx --no-install puppeteer browsers install chrome
 
       - name: Materializar generados
         if: steps.scope.outputs.run == 'true'
