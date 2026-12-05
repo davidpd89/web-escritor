@@ -2271,7 +2271,7 @@ def _breadcrumb_schema(trail):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': label, 'item': SITE + href} for i, (label, href) in enumerate(trail)]}
 
 
-def render_publisher(p, data, books, template, author_names=(), authors=(), page_number=1):
+def render_publisher(p, data, books, template, author_names=(), authors=(), page_number=1):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Ficha de un sello que aparece en el catálogo (distinta del directorio de manuscritos).
     Con más de CATALOGUE_PAGE_SIZE libros sigue en .../pagina/N/: cada página lista solo sus libros (issue #1828)."""
     every = publisher_books(p, books)
@@ -2317,7 +2317,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     sources = ('<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li><a href="' + esc(s['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(s['titulo']) + NEW_TAB + '</a></li>' for s in p['fuentes'])
                + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first else ''
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
+    cuerpo = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + '</header>' + own_before + context
             + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + '<ul class="catalogue-author-books">' + _book_items(selected) + '</ul>'
             + catalogue_pager(page_number, pages, publisher_url(p)) + '</section>' + own_after + sources
@@ -2338,7 +2338,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
         meta = fill_meta(meta, [('Autores: ' + _join_es(authors[:3]) + '.') if authors else '', ('Géneros: ' + _join_es(topic_names) + '.') if topic_names else '', _years_phrase(every)])
     else:
         meta = 'Página ' + str(page_number) + ' de ' + str(pages) + ' de los libros de ' + p['nombre'] + ' en el catálogo, de los más recientes a los más antiguos.'
-    return render_detail_page(template, main, canonical, name + ' | David Porto Díaz', meta, schema, selected[0] if selected else None)
+    return render_detail_page(template, cuerpo, canonical, name + ' | David Porto Díaz', meta, schema, selected[0] if selected else None)
 
 
 def first_sentence(text, limit=160):
@@ -2750,7 +2750,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1):  # s
     return original.replace('</main>', block + '</main>', 1)
 
 
-def render_outputs(root, data):
+def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
     books = validate(data, root)
     OWN_TEXTS.clear()

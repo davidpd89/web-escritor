@@ -189,7 +189,7 @@ def load_env():
 # Un cliente por tag para toda la ejecución (caso 5 de la ronda 2 GPT, 25/11): cada fase creaba el suyo y el
 # cortacircuitos volvía a cero, así que con Creators caído cada fase repetía sus CORTE caídas con reintentos.
 # Compartirlo también reutiliza el token y el ritmo de 1,1 s entre peticiones.
-_CLIENTES = {}
+_CLIENTES: dict = {}
 
 
 def provider(tag):

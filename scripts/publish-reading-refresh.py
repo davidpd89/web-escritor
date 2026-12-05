@@ -11,6 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('publication', ROOT / 'scripts/publish-radar-refresh.py')
+if spec is None or spec.loader is None:
+    raise ImportError('no se puede cargar scripts/publish-radar-refresh.py')
 publication = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(publication)
 
@@ -46,8 +48,8 @@ def is_worktree_root(tree):
     if not (tree / '.git').exists():
         return False
     # Un .git que apunta a un registro ya podado también hace fallar a git: el árbol se recrea.
-    result = subprocess.run(['git', 'rev-parse', '--show-toplevel'], cwd=tree, capture_output=True, text=True,
-                            encoding='utf-8')
+    result = subprocess.run(['git', 'rev-parse', '--show-toplevel'], cwd=tree, capture_output=True, text=True,  # skipcq: BAN-B607 - git del PATH
+                            encoding='utf-8', check=False)
     return result.returncode == 0 and Path(result.stdout.strip()).resolve() == tree.resolve()
 
 
@@ -74,7 +76,7 @@ def clean_main_tree(root, tree):
     publicación se para. Así se paró la auditoría de Amazon del 07/11 con 603 formatos y 116 portadas ya aplicados.
     """
     def git(*args, cwd=root):
-        subprocess.run(['git', *args], cwd=cwd, check=True)
+        subprocess.run(['git', *args], cwd=cwd, check=True)  # skipcq: BAN-B607 - git del PATH del runner
     git('fetch', '-q', 'origin', 'main')
     if not is_worktree_root(tree):
         set_aside_lost_tree(tree)
