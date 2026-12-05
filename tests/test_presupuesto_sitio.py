@@ -174,7 +174,8 @@ class CargaSinPresupuesto(unittest.TestCase):
                  patch.object(refresh, 'ROOT', root), \
                  patch.object(refresh.estado, 'restaurar'), \
                  patch.object(refresh.estado, 'WORK', work), \
-                 patch.object(refresh.presupuesto, 'cupo_de_hoy', return_value=cupo),                  patch.object(refresh.presupuesto, 'primario_efectivo', return_value=workers), \
+                 patch.object(refresh.presupuesto, 'cupo_de_hoy', return_value=cupo), \
+                 patch.object(refresh.presupuesto, 'primario_efectivo', return_value=workers), \
                  patch.object(refresh, 'write_if_changed'):
                 report = refresh.amazon_intake(config, publish=True)
                 ledger = json.loads((work / ps.LEDGER).read_text(encoding='utf-8')) if (work / ps.LEDGER).exists() else {}
