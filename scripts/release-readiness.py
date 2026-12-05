@@ -216,7 +216,7 @@ def clip(text: str, limit: int = 900) -> str:
     return text[:limit] + "\n... [truncated]"
 
 
-def build_report(output: Path, skip_covered: bool = False) -> int:
+def build_report(output: Path, skip_covered: bool = False) -> int:  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     now = dt.datetime.now(dt.timezone.utc).isoformat()
     head = git_output(["rev-parse", "HEAD"])
     branch = git_output(["branch", "--show-current"])
@@ -234,10 +234,10 @@ def build_report(output: Path, skip_covered: bool = False) -> int:
     # El paso tarda lo que su comprobación más lenta: se imprime para saber dónde recortar (05/12).
     slowest = sorted(zip(checks, outcomes), key=lambda pair: -pair[1][2])[:5]
     print("release-readiness: más lentas: " + "; ".join(f"{secs:.0f} s {label}" for (label, _), (_, _, secs) in slowest))
-    outcomes = [(code, out) for code, out, _ in outcomes]
+    resultados = [(code, out) for code, out, _ in outcomes]
     for label, command in skipped:
         print(f"release-readiness: omitido (lo ejecuta content-index-check en la PR): {label}")
-    for (label, command), (code, out) in zip(checks, outcomes):
+    for (label, command), (code, out) in zip(checks, resultados):
         checks_data.append(
             {
                 "label": label,

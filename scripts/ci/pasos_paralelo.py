@@ -30,7 +30,7 @@ def ejecutar(cmd: str, carpeta: Path, indice: int) -> tuple[str, int, float]:
     log = carpeta / f'{indice:02d}.log'
     inicio = time.monotonic()
     with log.open('wb') as salida:
-        rc = subprocess.run(['bash', '-c', cmd], stdout=salida, stderr=subprocess.STDOUT, check=False).returncode  # noqa: S603  # nosec B603 - comandos fijos del workflow
+        rc = subprocess.run(['bash', '-c', cmd], stdout=salida, stderr=subprocess.STDOUT, check=False).returncode  # noqa: S603  # nosec B603  # skipcq: BAN-B607 - bash del runner, comandos fijos del workflow
     dur = time.monotonic() - inicio
     texto = log.read_text(encoding='utf-8', errors='replace')
     with _lock:  # un grupo entero cada vez: los logs no se mezclan

@@ -14,7 +14,8 @@ import pasos_paralelo  # noqa: E402
 
 @unittest.skipUnless(shutil.which('bash'), 'necesita bash')
 class PasosParalelo(unittest.TestCase):
-    def correr(self, *cmds, jobs=3):
+    @staticmethod
+    def correr(*cmds, jobs=3):
         salida = io.StringIO()
         with contextlib.redirect_stdout(salida):
             rc = pasos_paralelo.main(['--jobs', str(jobs), *cmds])
