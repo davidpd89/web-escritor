@@ -1,53 +1,17 @@
 {
- "dia": "2026-12-04",
+ "dia": "2026-12-05",
  "intentos": [
   {
-   "run": 47235499766,
+   "run": 47453707305,
    "intento": 1,
-   "sha": "275ffb163806597a02fd65079a446bec2b5d068c",
+   "sha": "790ca45fcf21aa07067ff899ec58cf537fd7d3b9",
    "motivo": "respaldo",
-   "inicio": "2026-12-04T01:28:35Z",
-   "fin": "2026-12-04T01:30:17Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "main rojo: tests/test-radar-freshness-real-clock.py",
-   "codigo": "a08d919e7bce0ac759bb0bf68ec54c20eef58b00"
-  },
-  {
-   "run": 47258391038,
-   "intento": 1,
-   "sha": "275ffb163806597a02fd65079a446bec2b5d068c",
-   "motivo": "manual",
-   "inicio": "2026-12-04T03:21:00Z",
-   "fin": "2026-12-04T03:22:45Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "main rojo: tests/test-radar-freshness-real-clock.py",
-   "codigo": "a08d919e7bce0ac759bb0bf68ec54c20eef58b00"
-  },
-  {
-   "run": 47290532367,
-   "intento": 1,
-   "sha": "4a38ccf5c700531b0c0dd692d908f6ccdc99e173",
-   "motivo": "manual",
-   "inicio": "2026-12-04T07:54:19Z",
-   "fin": "2026-12-04T07:56:01Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "main rojo: tests/test_materializar_generados.py",
-   "codigo": "bd9be7afdc971d7edff512ce983415ddad7f19eb"
-  },
-  {
-   "run": 47305612522,
-   "intento": 1,
-   "sha": "4a38ccf5c700531b0c0dd692d908f6ccdc99e173",
-   "motivo": "manual",
-   "inicio": "2026-12-04T09:23:25Z",
-   "fin": "2026-12-04T09:25:32Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "main rojo: tests/test_materializar_generados.py",
-   "codigo": "bd9be7afdc971d7edff512ce983415ddad7f19eb"
+   "inicio": "2026-12-05T00:27:01Z",
+   "fin": null,
+   "resultado": "en_curso",
+   "clase": null,
+   "firma": null,
+   "codigo": "55e0e41d2dcdaa0346a9817254a448f8a8660b67"
   }
  ]
 }
