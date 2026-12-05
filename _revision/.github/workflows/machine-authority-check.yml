@@ -1,0 +1,116 @@
+name: Machine authority check
+
+on:
+  pull_request:
+    paths:
+      - 'ai/**'
+      - 'assets/v1-ai-authority.css'
+      - 'llms.txt'
+      - 'llms-full.txt'
+      - 'press-kit/*.json'
+      - 'robots.txt'
+      - 'editorial-facts.json'
+      - 'sitemap.xml'
+      - 'sitemap-*.xml'
+      - 'data/ai-discoverability-benchmark.json'
+      - 'tests/test-ai-discoverability-benchmark.py'
+      - 'tests/test-machine-authority.py'
+      - 'qa/machine-authority-browser.mjs'
+      - 'tests/fixtures/machine-authority-drift-before.json'
+      - '.github/workflows/machine-authority-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  machine-authority:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Validate machine authority contract
+        run: python tests/test-machine-authority.py --artifact-dir artifacts/machine-authority
+
+      - name: Validate AI discoverability benchmark corpus
+        run: python tests/test-ai-discoverability-benchmark.py
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install CI/QA dependencies (Node)
+        run: npm ci
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium (with OS deps)
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+
+      - name: Install Playwright OS deps only (browser cached)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: bash scripts/ci/playwright-install-deps.sh deps chromium
+
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
+      - name: Start static server
+        shell: bash
+        run: |
+          python scripts/qa_static_server.py 4173 --bind 127.0.0.1 > /tmp/machine-authority-server.log 2>&1 &
+          echo $! > /tmp/machine-authority-server.pid
+          for i in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:4173/ai/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/machine-authority-server.log
+          exit 1
+
+      - name: Browser QA and screenshots
+        env:
+          MACHINE_BASE_URL: http://127.0.0.1:4173
+          MACHINE_ARTIFACT_DIR: artifacts/machine-authority
+        run: node qa/machine-authority-browser.mjs
+
+      - name: Save server log
+        if: always()
+        run: |
+          mkdir -p artifacts/machine-authority
+          cp /tmp/machine-authority-server.log artifacts/machine-authority/server.log || true
+
+      - name: Upload machine authority artifacts
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: machine-authority-qa
+          path: artifacts/machine-authority/
+          if-no-files-found: warn
+          retention-days: 14
