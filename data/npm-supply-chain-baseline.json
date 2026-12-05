@@ -9,7 +9,29 @@
     "directDependenciesAllowed": 0,
     "auditScope": "Complete production and development tree from package-lock.json; Lighthouse CI 0.16.0, pa11y-ci 5.0.0"
   },
-  "advisories": [],
+  "advisories": [
+    {
+      "id": "GHSA-c6wh-w8c3-cv3g",
+      "package": "glob",
+      "severity": "moderate",
+      "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+      "affectedRange": "<=14.0.5",
+      "dependencyType": "transitive-dev",
+      "path": "pa11y-ci > globby > glob; @lhci/cli > chrome-launcher > rimraf > glob",
+      "production": false,
+      "reachability": "glob 7.2.3 is reached only through pa11y-ci 5.0.0 (globby) expanding the URL/config globs committed in the repo, and through chrome-launcher's rimraf deleting its own temp profile. The bypass needs an absolute ignore pattern and braces in root/cwd; neither tool passes absolute ignore patterns and the CI paths (/home/runner/work/web-escritor) have no braces. The 7.x line has no patched release (fix is 14.0.6, incompatible API), and the direct glob>=9 override already pins 14.0.7.",
+      "fixAvailable": true,
+      "decision": "accept-temporarily",
+      "owner": "CI-Tooling",
+      "reviewer": "David Porto Díaz / QA Automation",
+      "reviewedAt": "2026-12-05",
+      "reviewBy": "2026-12-29",
+      "sourceUrl": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+      "installedVersion": "7.2.3",
+      "lockfileNode": "node_modules/globby/node_modules/glob",
+      "fixedVersion": null
+    }
+  ],
   "notReportedAdvisories": [
     {
       "id": "GHSA-g3hv-75wg-m249",
