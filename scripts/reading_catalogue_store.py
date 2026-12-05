@@ -179,6 +179,28 @@ def save(path, data, sort_keys=False):
     return changed
 
 
+def snapshot(path):
+    """Bytes de cada fichero del catálogo (único o troceado), para devolverlo después exactamente como estaba."""
+    path = Path(path)
+    files = [path] if path.is_file() else []
+    folder = shard_dir(path)
+    if folder.is_dir():
+        files += [p for p in folder.rglob('*') if p.is_file()]
+    return {f: f.read_bytes() for f in files}
+
+
+def restore(path, snap):
+    """Devuelve el catálogo a una foto de snapshot(): reescribe sus ficheros y borra los que no estaban."""
+    path = Path(path)
+    actuales = set(snapshot(path))
+    for target in actuales - set(snap):
+        target.unlink()
+    for target, data in snap.items():
+        if not target.is_file() or target.read_bytes() != data:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+
+
 def convert(path):
     """Pasa un catálogo de fichero único a carpeta (una sola vez por repositorio)."""
     path = Path(path)

@@ -150,7 +150,7 @@ class MedidaYRegistro(unittest.TestCase):
 
 class CargaSinPresupuesto(unittest.TestCase):
     @staticmethod
-    def run_intake(cupo, nuevos=()):
+    def run_intake(cupo, nuevos=(), workers=False):
         config = {'amazon_catalogo': {'enabled': True, 'altas': 1000, 'peticiones': 600}}
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -175,6 +175,7 @@ class CargaSinPresupuesto(unittest.TestCase):
                  patch.object(refresh.estado, 'restaurar'), \
                  patch.object(refresh.estado, 'WORK', work), \
                  patch.object(refresh.presupuesto, 'cupo_de_hoy', return_value=cupo), \
+                 patch.object(refresh.presupuesto, 'primario_efectivo', return_value=workers), \
                  patch.object(refresh, 'write_if_changed'):
                 report = refresh.amazon_intake(config, publish=True)
                 ledger = json.loads((work / ps.LEDGER).read_text(encoding='utf-8')) if (work / ps.LEDGER).exists() else {}
@@ -190,6 +191,13 @@ class CargaSinPresupuesto(unittest.TestCase):
         self.assertEqual(report['stats']['accepted'], 0)
         self.assertEqual(report['stats']['degradada'], 'presupuesto')
         self.assertNotIn('error', report['stats'])
+
+    def test_con_workers_primario_sin_cupo_es_el_tope_y_no_avisa_de_sitio_lleno(self):
+        """05/12: sin este parche el test preguntaba a producción (primario_efectivo) y cayó tras el corte (#1825)."""
+        with patch.object(refresh, 'open_issue') as issue:
+            report, calls, _ = self.run_intake(0, workers=True)
+        issue.assert_not_called()
+        self.assertEqual((calls, report['stats']['degradada']), ([], 'tope'))
 
     def test_budget_caps_the_altas_argument_and_records_the_night(self):
         report, calls, ledger = self.run_intake(30, nuevos=['b', 'c'])

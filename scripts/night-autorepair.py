@@ -61,6 +61,9 @@ LOCAL = 'local:'         # flujos que corren en este equipo; su estado lo deja s
 PR_BLOQUEADA_MIN = 30    # todas las comprobaciones acabadas en rojo durante 30 min: la PR no va a entrar
 PR_CADUCA_H = 4          # una PR de reparación que no entra en 4 h no va a entrar
 HISTORIAL_MAX = 10
+# run-name de las ejecuciones que no publican; test_night_autorepair exige que todo flujo vigilado con modo ensayo lo use.
+ENSAYO = re.compile(r'Ensayo\b')
+VENTANA_ENSAYOS = 15   # ejecuciones que se miran para saltar los ensayos seguidos
 VENTANA_H = 36           # fallos más viejos no se tocan: otra ejecución posterior ya habrá dicho algo
 MAX_INTENTOS_DIA = 3     # reparaciones con IA por flujo y día; cada una sabe qué falló en las anteriores
 LIMITE = re.compile(r"usage limit|hit your limit|limit reached|rate.?limit|out of (extra )?usage|credit balance|quota|\b429\b", re.I)
@@ -295,11 +298,18 @@ def flujos_locales(carpeta: Path | None = None) -> list[str]:
 
 
 def ultima_ejecucion(flujo):
+    """Última ejecución real del flujo en main. Los ensayos (run-name «Ensayo…»: dry_run, ASIN de prueba) no dicen
+    nada del estado: uno verde tras un fallo hacía «olvidar» ese fallo y la carga se quedaba sin reparar (GPT, 05/12)."""
     if es_local(flujo):
         return estado_local.leer(flujo.removeprefix(LOCAL))
     runs = gh_listas.ultimas(gh_json, 'run', 'list', '--workflow', flujo, '--branch', 'main',
-                            '--json', 'databaseId,status,conclusion,attempt,url,createdAt,event,headSha', n=1)
-    return runs[0] if runs else None
+                            '--json', 'databaseId,status,conclusion,attempt,url,createdAt,event,headSha,displayTitle',
+                            n=VENTANA_ENSAYOS)
+    return next((r for r in runs if not es_ensayo(r)), None)
+
+
+def es_ensayo(run: dict) -> bool:
+    return bool(ENSAYO.match(run.get('displayTitle') or ''))
 
 
 def actions_caido():

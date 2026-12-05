@@ -61,7 +61,19 @@ class GitHubState:
             # A missing store must never be treated as a fresh, empty delivery history.
             raise RuntimeError("Remote delivery history unavailable")
         payload = response.json()
-        data = json.loads(base64.b64decode(payload["content"], validate=False))
+        content = payload.get("content")
+        if not content:
+            # The contents API returns an empty body above 1 MB; the blob API
+            # serves the same file (up to 100 MB) by its sha.
+            blob = self.session.get(
+                self.url.rsplit("/contents/", 1)[0] + f"/git/blobs/{payload['sha']}",
+                headers=self.headers,
+                timeout=60,
+            )
+            if blob.status_code != 200:
+                raise RuntimeError("Remote delivery history unavailable")
+            content = blob.json()["content"]
+        data = json.loads(base64.b64decode(content, validate=False))
         if data.get("schema_version") != 1 or not isinstance(
             data.get("deliveries"), dict
         ):

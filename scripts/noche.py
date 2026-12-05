@@ -70,6 +70,12 @@ DETERMINISTA = 'determinista'  # clase de un fallo que se repite igual con el mi
 # noche). Fuera queda solo lo que cambia de noche sin decidir nada: informes, métricas de redes, el índice generado.
 RUIDO = ('.ci', 'redes-sociales', 'pagefind', 'docs')
 FALLO = 'carga-fallo.json'     # en $RUNNER_TEMP; lo escribe el publicador (publish-radar-refresh.anotar_fallo)
+# Estado por fase (ronda GPT de la carga, 05/12): una carga que perdió las altas pero publicó precios salía en verde
+# y el libro la apuntaba `publicado`: la noche daba por hecha la carga y nadie volvía a pedir las altas.
+# refresh-reading-catalogue.degrade deja aquí las fases caídas y `cerrar` apunta `degradado` con ellas en la firma.
+DEGRADADA = 'carga-degradada.json'
+ESENCIALES = ('altas de Amazon', 'precios y portadas')  # sin ellas la noche no está hecha: se vuelve a cargar
+MAX_DEGRADADAS = 2           # cargas degradadas en lo esencial por noche: después se espera a mañana (y al reparador)
 
 
 def dia(now: datetime) -> str:
@@ -97,7 +103,13 @@ def resumen(libro: dict | None, now: datetime) -> dict:
         'ultimo': cerrados[-1] if cerrados else None,
         'fallidos': sum(e == 'fallido' for _, e in estados),
         'cortes': sum(e == 'fallido' and i.get('clase') == 'corte' for i, e in estados),
+        'degradadas': sum(e == 'degradado' and incompleta(i) for i, e in estados),
     }
+
+
+def incompleta(entrada: dict) -> bool:
+    """Una carga degradada a la que le faltó una fase esencial (altas o precios): la noche no está hecha."""
+    return any(fase in (entrada.get('firma') or '') for fase in ESENCIALES)
 
 
 def agotada(r: dict) -> str | None:
@@ -133,6 +145,11 @@ def decidir(libro: dict | None, now: datetime, codigo: str | None = None) -> tup
         # Un despacho (cadena o reintento) anotado cuyo `gh workflow run` falló o se perdió: nadie más lo cargaría.
         # El job intake lo hereda en `abrir` («despacho desalojado») o, si el despacho llegó, no carga dos veces.
         return True, f"despacho {r['pendientes'][0].get('motivo')} pendiente: lo resuelve el turno"
+    if r['ultimo'] and r['ultimo'][1] == 'degradado' and incompleta(r['ultimo'][0]):
+        if r['degradadas'] < MAX_DEGRADADAS:
+            return True, (f"la última carga de esta noche ({r['ultimo'][0].get('run')}) quedó degradada sin "
+                          f"{r['ultimo'][0].get('firma')}: se vuelve a cargar")
+        return False, f"{r['degradadas']} cargas degradadas en lo esencial esta noche: no se insiste hasta mañana"
     if r['ultimo'] and r['ultimo'][1] in ('publicado', 'degradado'):
         return False, f"la última carga de esta noche ({r['ultimo'][0].get('run')}) terminó {r['ultimo'][1]}"
     firma = repetiria(r['ultimo'], codigo)
@@ -337,6 +354,16 @@ def _fallo_anotado():
 INFORME = Path(__file__).resolve().parents[1] / '.ci/reading-intake/publisher-report.json'
 
 
+def _fases_degradadas():
+    """Fases que la carga dio por caídas sin tumbarla ($RUNNER_TEMP/carga-degradada.json); [] si no hay o no se lee."""
+    try:
+        with open(os.path.join(os.environ['RUNNER_TEMP'], DEGRADADA), encoding='utf-8') as fh:
+            fases = json.load(fh)
+        return [str(f) for f in fases] if isinstance(fases, list) else []
+    except (KeyError, OSError, ValueError):
+        return []
+
+
 def _aplazada(informe=None):
     """True si la carga salió bien pero dejó su PR de datos abierta o sin trasladar (refresh-reading-catalogue.chain_report).
     Sin informe legible, False: vale el resultado del paso."""
@@ -411,6 +438,8 @@ def _cerrar(now, run, intento, args) -> int:
     try:
         clase, firma = _fallo_anotado() if args.resultado == 'failure' else (None, None)
         resultado = 'aplazado' if args.resultado == 'success' and _aplazada() else args.resultado
+        if resultado == 'success' and (fases := _fases_degradadas()):
+            resultado, clase, firma = 'degradado', 'degradado', ', '.join(fases)
         sha, codigo = _head(), _codigo()
 
         def cierra(lib):

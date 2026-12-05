@@ -990,6 +990,44 @@ class DeshacerVaciaElIndice(unittest.TestCase):
             self.assertEqual(g('status', '--porcelain').stdout, '')
 
 
+class EnsayosNoSonEstado(unittest.TestCase):
+    """Un ensayo (dry_run, ASIN de prueba) en verde no tapa el fallo de la ejecución real anterior (05/12)."""
+
+    def test_salta_los_ensayos(self):
+        runs = [{'databaseId': 3, 'displayTitle': 'Ensayo sin publicar', 'conclusion': 'success'},
+                {'databaseId': 2, 'displayTitle': 'Ensayo con ASIN de prueba', 'conclusion': 'success'},
+                {'databaseId': 1, 'displayTitle': 'Reading catalogue intake', 'conclusion': 'failure'}]
+        original = na.gh_listas.ultimas
+        na.gh_listas.ultimas = lambda *a, n=1, **k: runs[:n]
+        try:
+            self.assertEqual(na.ultima_ejecucion('reading-catalogue-sync.yml')['databaseId'], 1)
+            runs[:] = runs[:2]
+            self.assertIsNone(na.ultima_ejecucion('reading-catalogue-sync.yml'))
+        finally:
+            na.gh_listas.ultimas = original
+
+    def test_flujos_vigilados_con_modo_ensayo_lo_marcan_en_run_name(self):
+        """Clase: todo flujo vigilado con entrada de ensayo debe titular esas ejecuciones «Ensayo…»."""
+        import yaml
+        raiz = Path(__file__).resolve().parents[1] / '.github' / 'workflows'
+        revisados = []
+        for flujo in na.VIGILADOS:
+            ruta = raiz / flujo
+            if na.es_local(flujo) or not ruta.exists():
+                continue
+            datos = yaml.safe_load(ruta.read_text(encoding='utf-8'))
+            disparo = datos.get('on', datos.get(True)) or {}
+            entradas = ((disparo.get('workflow_dispatch') or {}) if isinstance(disparo, dict) else {}).get('inputs') or {}
+            ensayo = [e for e in entradas if e in ('dry_run', 'test_asin') or 'ensayo' in e]
+            if ensayo:
+                revisados.append(flujo)
+                with self.subTest(flujo):
+                    run_name = str(datos.get('run-name', ''))
+                    self.assertTrue(all(e in run_name for e in ensayo), run_name)
+                    self.assertRegex(re.findall(r"'([^']*)'", run_name)[0], na.ENSAYO)
+        self.assertIn('reading-catalogue-sync.yml', revisados)
+
+
 if __name__ == '__main__':
     unittest.main()
 
