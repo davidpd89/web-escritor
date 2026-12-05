@@ -176,3 +176,14 @@ Contexto 150k: anotar aquí cada avance.
 - Todas las PR (1835/1829/1824/1733) caen en test_presupuesto_sitio → arreglado por #1836; update-branch en serie tras fusionarla.
 - Tiempos CI (05/12, medido): contratos sitewide (guion) ~100-214 s cada uno = html.parser re-parseando ~18k páginas por contrato (14 ms/pág). Caché de eventos pickle: replay 0,6 s/1500 pág pero unpickle 4,5 s y 69 MB/1500 (~830 MB total) → ~4x, no 10x. Alternativas a valorar con GPT: muestreo en PR (páginas tocadas + muestra; completo en main-contratos), o parser C (selectolax) en un lector común de arbol_publicado.
 - #1842 contratos sin red (sitecustomize): ver en su CI qué contratos salen a la red y arreglarlos con dobles.
+
+## Encargo de David 05/12 noche (orden de prioridad)
+0. URGENTE: pulso ntfy «publicación de textos colgada 7h» → revisar. Chrome UX Report API (Edge 9223): comprobar si quedó activa; relanzar gsc-sitemaps.yml. Responder sobre el canario (¿aporta o bloquea?).
+1. PR pendientes + todo lo que corre → listo, desplegado, probado. Cuestionar con GPT si lo pendiente se hace de la mejor forma; incorporar lo demostrado.
+2. Cada PR lenta: rondas GPT (varios mensajes/ronda) sobre por qué tarda, ejemplos reales actuales, incorporar al flujo (no parches). Norma: worktree fusionado = borrado automático; revisar restos y meterlos o tirarlos.
+3. Métricas de runs: API corta a 1000 runs/día (consulta por franjas) → buscar alternativas gratis.
+4. Seguro de emergencia de la carga: si la nocturna falla/bloquea, que un agente (3 Claude Pro + Codex; ojo términos: API/Codex nube/App reparador) diagnostique, arregle y continúe solo. Revisar por qué no pasa ya.
+5+8. Testeo extenso de FILTROS y BUSCADOR (libros y autores, web homogénea): primer clic no filtra hasta recargar; «Novela» no quita cómic; combinaciones (novela+poesía) no cambian; buscar «el camino»+Enter recarga sin nada; sin icono buscar. 10 rondas GPT, campo a campo, exploratorio, arreglo por clase.
+9. Cargas pequeñas y frecuentes en vez de una de 3 h: estudiar con GPT (lotes que fallan aislados).
+10. Revisar riesgo de bucle de cambios que se contradicen: método (decisiones registradas, contratos, no rehacer).
+Después: más fuentes/registros (decir a David dónde registrarse), estrellas GitHub (foros), monetización (contar lo investigado), SEO textos (contar/aplicar), fotos de autores, quitar «foto: xxx cc: xxx» bajo la foto, libros mal clasificados, formato de fichas/autores (UX sutil), cuellos Actions, empleados 100 % autónomos e integrados (Coverage, Mutmut, UptimeRobot, Schema validator…), el jefe al tanto de todo.
