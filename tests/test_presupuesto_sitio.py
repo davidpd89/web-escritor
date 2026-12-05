@@ -98,15 +98,17 @@ class MedidaYRegistro(unittest.TestCase):
             destino.write_text('{roto' if cmd[3] == '11' else '{"bytes": 5, "libros": 1, "coste_por_libro": 5}',
                                encoding='utf-8')
             return type('R', (), {'stdout': '', 'returncode': 0})()
-        with patch.object(ps.subprocess, 'run', fake):
+        with patch.object(ps.subprocess, 'run', fake), patch.object(ps.shutil, 'which', return_value='gh'):
             self.assertEqual(ps.ultima_medida()['bytes'], 5)
         self.assertIn('completed', llamadas[0], 'un despliegue fallido por tamaño también trae medida')
 
     def test_ultima_medida_without_gh_or_any_download_is_no_measurement(self):
         def sin_gh(cmd, **kw):
             raise FileNotFoundError('gh')
-        with patch.object(ps.subprocess, 'run', sin_gh):
+        with patch.object(ps.subprocess, 'run', sin_gh), patch.object(ps.shutil, 'which', return_value='gh'):
             self.assertIsNone(ps.ultima_medida())
+        with patch.object(ps.shutil, 'which', return_value=None):
+            self.assertIsNone(ps.ultima_medida(), 'sin gh en PATH no hay medida')
 
         def descarga_falla(cmd, **kw):
             if cmd[:3] == ['gh', 'run', 'list']:
@@ -114,15 +116,14 @@ class MedidaYRegistro(unittest.TestCase):
             if cmd[3] == '11':
                 raise ps.subprocess.TimeoutExpired(cmd, 120)
             return type('R', (), {'stdout': '', 'returncode': 1})()
-        with patch.object(ps.subprocess, 'run', descarga_falla):
+        with patch.object(ps.subprocess, 'run', descarga_falla), patch.object(ps.shutil, 'which', return_value='gh'):
             self.assertIsNone(ps.ultima_medida())
 
     def test_anotar_never_leaves_a_half_written_ledger(self):
         with tempfile.TemporaryDirectory() as tmp:
             ps.anotar(tmp, '2026-11-01', 3)
-            with patch.object(ps.os, 'replace', side_effect=OSError('corte')):
-                with self.assertRaises(OSError):
-                    ps.anotar(tmp, '2026-11-01', 2)
+            with patch.object(ps.os, 'replace', side_effect=OSError('corte')), self.assertRaises(OSError):
+                ps.anotar(tmp, '2026-11-01', 2)
             self.assertEqual(ps._ledger(tmp), {'2026-11-01': 3})
 
     def test_malformed_ledger_counts_as_empty(self):
@@ -148,7 +149,8 @@ class MedidaYRegistro(unittest.TestCase):
 
 
 class CargaSinPresupuesto(unittest.TestCase):
-    def run_intake(self, cupo, nuevos=()):
+    @staticmethod
+    def run_intake(cupo, nuevos=()):
         config = {'amazon_catalogo': {'enabled': True, 'altas': 1000, 'peticiones': 600}}
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -203,7 +205,8 @@ class CargaSinPresupuesto(unittest.TestCase):
 class WorkersPrimario(unittest.TestCase):
     """Tras el corte del apex los Workers sirven el dominio: el 1 GB de Pages ya no frena ni la carga ni el despliegue."""
 
-    def _plan(self, tmp, **campos):
+    @staticmethod
+    def _plan(tmp, **campos):
         plan = {'host': 'piloto.davidportodiaz.com', 'zona': 'davidportodiaz.com', 'bloqueante': False}
         plan.update(campos)
         path = Path(tmp) / 'plan.json'
@@ -281,7 +284,8 @@ class _Resp:
 class PrimarioEfectivo(unittest.TestCase):
     """Un corte fallido repone el DNS a Pages pero deja el plan en «primario»: la carga tiene que seguir frenando."""
 
-    def _plan(self, tmp):
+    @staticmethod
+    def _plan(tmp):
         path = Path(tmp) / 'plan.json'
         path.write_text(json.dumps({'host': 'davidportodiaz.com', 'zona': 'davidportodiaz.com', 'bloqueante': True}),
                         encoding='utf-8')
@@ -295,6 +299,13 @@ class PrimarioEfectivo(unittest.TestCase):
         def caido(*a, **k):
             raise ps.urllib.error.URLError('sin red')
         self.assertTrue(ps.sirve_pages('davidportodiaz.com', caido))
+
+    def test_http_error_without_github_headers_keeps_the_brake(self):
+        for code in (404, 502, 503):
+            def falla(*a, code=code, **k):
+                raise ps.urllib.error.HTTPError('https://davidportodiaz.com/version.json', code, 'x',
+                                                {'Server': 'cloudflare'}, None)
+            self.assertTrue(ps.sirve_pages('davidportodiaz.com', falla), code)
 
     def test_foreign_host_is_never_requested_and_keeps_the_brake(self):
         def no(*a, **k):
