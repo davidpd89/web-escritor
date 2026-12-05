@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Control de reserva de espacio para imágenes del mapa."""
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 import re
 import unittest

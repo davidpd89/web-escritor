@@ -1,7 +1,7 @@
 import json
 import pathlib
 import unittest
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 

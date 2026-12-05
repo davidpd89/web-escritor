@@ -149,7 +149,7 @@ jobs:
         self.assertRegex(texto, r"key: pagefind-v\d+-\$\{\{ hashFiles\('\*\*/\*\.html'")
         self.assertIn('python3 scripts/build-pagefind-index.py', texto)
         # Todo job que exige pagefind-ui.js (--check-contents) o lee pagefind/ en los contratos lo materializa antes.
-        lectores = {'required-merge-gate.yml': 'Run universal Python contracts',
+        lectores = {'required-merge-gate.yml': 'Run Python contracts',
                     'assistant-hardening-qa.yml': 'run: python3 tests/test-build-pagefind-index.py'}
         # Clase, no lista: todo workflow que ejecuta --check-contents (salvo el deploy, que construye como producción).
         for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
@@ -165,6 +165,26 @@ jobs:
             self.assertLess(m.start(), y.index(lector), wf)
         radar = (ROOT / '.github/workflows/radar-clock-refresh.yml').read_text(encoding='utf-8')
         self.assertNotIn('build-pagefind-index', radar)
+
+    def test_job_que_ejecuta_lectores_de_pagefind_lo_materializa(self):
+        """05/12: production-focus-contract materializaba sin pagefind y su prueba recibía 404 en pagefind.js.
+
+        Clase: todo job que materializa y ejecuta un script (node/python) que lee /pagefind/ pide `pagefind`.
+        """
+        import re
+        sin_pagefind = []
+        for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
+            for job in re.split(r'\n  (?=[A-Za-z0-9_-]+:\n)', f.read_text(encoding='utf-8'))[1:]:
+                if 'actions/materializar' not in job:
+                    continue
+                m = re.search(r"uses: \./\.github/actions/materializar\n\s+with:\n(?:\s+#[^\n]*\n)*\s+pagefind:([^\n]+)", job)
+                if m and m.group(1).strip().strip("'") != 'false':
+                    continue
+                for script in re.findall(r"\b(?:node|python3?)\s+((?:qa|tests|scripts)/[\w./-]+\.(?:mjs|js|py))", job):
+                    path = ROOT / script
+                    if path.is_file() and re.search(r'pagefind(?:\\?/|\.js)', path.read_text(encoding='utf-8', errors='replace')):
+                        sin_pagefind.append(f"{f.name}:{job.split(':')[0]} -> {script}")
+        self.assertEqual(sin_pagefind, [])
 
 
 class AsegurarAntesDeLaSuite(unittest.TestCase):

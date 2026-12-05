@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Protege la navegación hacia editoriales desde libros publicados."""
-import json
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 
 from contrato_libros import incumplen

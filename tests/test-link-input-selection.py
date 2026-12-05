@@ -147,6 +147,59 @@ class LinkInputSelectionTests(unittest.TestCase):
             with self.subTest(name=name),self.assertRaises(ValueError):
                 selector.public_html([name])
 
+    def test_partial_scan_checks_only_links_the_change_brings(self):
+        """05/12 (run 47496261497): un ?v= en la cabecera cambia las 18.424 páginas y lychee tardaba 22 min en 3,7 M
+        enlaces ya existentes. A lychee le llegan solo los destinos nuevos, una vez cada uno."""
+        head='<link rel="stylesheet" href="/assets/site.css?v={}"><link rel="preconnect" href="https://fonts.example">'
+        for page in ['index.html','books/index.html']:
+            (self.root/page).write_text(head.format(1)+'<a href="/books/">l</a><a href="https://old.example/x#a">o</a>',encoding='utf-8')
+        self.commit();base=self.git('rev-parse','HEAD').strip()
+        for page in ['index.html','books/index.html']:
+            (self.root/page).write_text(head.format(2)+'<a href="/books/">l</a><a href="https://old.example/x#b">o</a>',encoding='utf-8')
+        self.commit()
+        pages=selector.select(self.root,'pull_request',{'pull_request':{'base':{'sha':base}}},'refs/heads/main')['files']
+        self.assertEqual(pages,['books/index.html','index.html'])
+        self.assertEqual(selector.new_links(self.root,base,pages),{})
+        (self.root/'books/index.html').write_text(
+            head.format(2)+'<a href="../new.html#top">n</a><img srcset="a.webp 1x, /b.webp 2x"><a href="https://new.example/y?q=1&amp;r=2">x</a>'
+            '<a href="/assets/reading-covers/kept.webp">c</a>',encoding='utf-8')
+        (self.root/'new.html').write_text('<a href="//cdn.example/z">z</a><a href="#s">s</a>',encoding='utf-8')
+        manifest=self.root/'data/reading-covers-store.json';manifest.parent.mkdir()
+        manifest.write_text(json.dumps({'archivos':['kept.webp']}),encoding='utf-8');self.commit()
+        pages=selector.select(self.root,'pull_request',{'pull_request':{'base':{'sha':base}}},'refs/heads/main')['files']
+        links=selector.new_links(self.root,base,pages)
+        self.assertEqual(links,{'/new.html':'books/index.html','/books/a.webp':'books/index.html','/b.webp':'books/index.html',
+                                'https://new.example/y?q=1&r=2':'books/index.html','https://cdn.example/z':'new.html'})
+        page=selector.synthetic_page(links)
+        self.assertIn('href="https://new.example/y?q=1&amp;r=2"',page)
+        self.assertEqual(page.count('<li>'),5)
+
+    def test_pages_naming_a_removed_file_still_go_whole(self):
+        (self.root/'index.html').write_text('<a href="books/gone.html">g</a>',encoding='utf-8')
+        (self.root/'books/gone.html').write_text('<p>x</p>',encoding='utf-8');self.commit()
+        base=self.git('rev-parse','HEAD').strip()
+        self.git('rm','-q','books/gone.html');(self.root/'new.html').write_text('<p>n</p>',encoding='utf-8');self.commit()
+        result=selector.select(self.root,'pull_request',{'pull_request':{'base':{'sha':base}}},'refs/heads/main')
+        self.assertEqual(result['whole'],['index.html'])
+        self.assertEqual(result['files'],['index.html','new.html'])
+        workflow=(ROOT/'.github/workflows/broken-links.yml').read_text(encoding='utf-8')
+        self.assertNotIn('--verbose',workflow)  # 05/12: 3,7 M líneas de «OK» en el registro
+
+    def test_extractor_reads_every_link_attribute_lychee_reads(self):
+        # lychee-lib 0.24.2 (html5gum) lee también form[action], object[data], cite, formaction, background...
+        page=(b'<form action="/enviar/"></form><object data="https://o.example/x.pdf"></object>'
+              b'<blockquote cite="https://c.example/"></blockquote><button formaction="/b/"></button>'
+              b'<img srcset="/i-320.jpg 320w, /i-640.jpg 640w"><link rel="preconnect" href="https://pre.example">')
+        found=selector.page_links('libros/x.html',page)
+        for want in ('/enviar/','https://o.example/x.pdf','https://c.example/','/b/','/i-320.jpg','/i-640.jpg'):
+            self.assertIn(want,found)
+        self.assertNotIn('https://pre.example',found)  # lychee no comprueba preconnect/dns-prefetch
+
+    def test_unquoted_attributes_are_links_too(self):
+        # Codex #1824: href=https://x sin comillas es HTML válido y lychee lo lee.
+        found=selector.page_links('libros/x.html',b'<a href=https://new.example/missing>x</a><img src=/i.jpg alt=x>')
+        self.assertIn('https://new.example/missing',found)
+        self.assertIn('/i.jpg',found)
 
 if __name__=='__main__':
     unittest.main()

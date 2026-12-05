@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass, field
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from typing import Dict, List, Optional, Set, Tuple
 from urllib.parse import unquote
@@ -66,7 +66,7 @@ class AuditParser(HTMLParser):
                 return node
         return None
 
-    def handle_starttag(self, tag: str, attrs):
+    def handle_starttag(self, tag: str, attrs):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
         tag = tag.lower()
         a = self._attrs(attrs)
         line, _ = self.getpos()
@@ -140,7 +140,7 @@ class AuditParser(HTMLParser):
         for node in self.stack:
             node.text.append(data)
 
-    def audit(self) -> List[str]:
+    def audit(self) -> List[str]:  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
         errors = list(self.errors)
 
         for element_id, lines in sorted(self.ids.items()):

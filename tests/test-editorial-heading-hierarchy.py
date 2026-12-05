@@ -1,6 +1,6 @@
 import pathlib
 import unittest
-from html.parser import HTMLParser
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 PAGES = ['cuaderno/index.html', 'cuaderno/que-es-el-portal-fantasy/index.html', 'fragmento/index.html', 'las-manecillas-del-recuerdo/index.html', 'las-manecillas-del-recuerdo/fragmentos/index.html']

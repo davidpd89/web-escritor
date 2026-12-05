@@ -198,6 +198,23 @@ with tempfile.TemporaryDirectory() as tmp:
     assert run_seq(down, down)[:2] == (1, 2), 'a host still down after the pause stays fatal on main'
     assert run_seq({'ok': False, 'status': '503', 'exit': 22}, up)[:2] == (0, 2), '5xx gets the second pass too'
     assert run_seq({'ok': False, 'status': '404', 'exit': 22}, up)[:2] == (1, 1), 'a 404 is never retried'
+# After merge (push to main): the PR already checked its links; an unreachable/5xx host only warns (05/12, seicho-mm.jp).
+with tempfile.TemporaryDirectory() as tmp:
+    tmp = Path(tmp)
+    (tmp/'out.md').write_text('| Errors | 0 |\n* [TIMEOUT] <https://new.example/>\n', encoding='utf-8')
+    def run_am(answer, after_merge):
+        with patch.object(module, 'check_url', side_effect=lambda u: dict(answer, url=u)), \
+                patch.object(module.time, 'sleep'), \
+                patch.dict(os.environ, {'GITHUB_STEP_SUMMARY': str(tmp/'summary.md')}), \
+                redirect_stdout(io.StringIO()) as out:
+            code = module.run(tmp/'out.md', tmp/'res.json', after_merge=after_merge)
+        return code, out.getvalue()
+    unreachable = {'ok': False, 'status': '000', 'exit': 28}
+    code, out = run_am(unreachable, True)
+    assert code == 0 and 'after-merge' in out, 'after merge an unreachable external host only warns'
+    assert run_am({'ok': False, 'status': '503', 'exit': 22}, True)[0] == 0, 'a 5xx after merge only warns'
+    assert run_am({'ok': False, 'status': '404', 'exit': 22}, True)[0] == 1, 'a 404 stays fatal after merge'
+    assert run_am(unreachable, False)[0] == 1, 'without --after-merge (weekly scan) an unreachable host stays fatal'
 # The committed quarantine itself must be valid.
 module.load_quarantine(ROOT/'.linkcheck-quarantine.json', date.today())
 print('PASS link timeout recheck: only actual 2xx clears timeout/transport errors; HTTP errors, loops and unknown reports stay fatal; quarantine only excuses listed unreachable hosts until it expires')

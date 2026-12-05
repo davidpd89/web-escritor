@@ -26,6 +26,17 @@ class Cubiertos(unittest.TestCase):
             script = command.split()[1]
             self.assertIn(script, WORKFLOW)
 
+    def test_recorridos_que_los_tests_de_mutacion_ya_no_repiten(self):
+        # 05/12: test-dom-integrity.py y test-seo-meta-quality.py solo prueban mutaciones con fixtures; el recorrido
+        # del sitio real lo hacen estos dos comandos. Si salen de CHECKS (o la PR los omite), nadie recorre el sitio.
+        run, skipped = rr.checks_to_run(True)
+        cubiertos = {" ".join(c.split()) for _l, c in run + skipped}
+        for command in ("python scripts/check-dom-integrity.py", "python scripts/check-seo-meta-quality.py"):
+            self.assertIn(command, cubiertos)
+        for text in (ROOT / "tests/test-dom-integrity.py", ROOT / "tests/test-seo-meta-quality.py"):
+            self.assertNotRegex(text.read_text(encoding="utf-8"), r"check_(?:dom_integrity_sitewide|seo_meta_quality)\(\)",
+                                f"{text.name} vuelve a recorrer el sitio entero")
+
     def test_content_index_corre_en_todas_las_pr(self):
         # Si el workflow gana un filtro de rutas, una PR podría saltarse los checks omitidos de la puerta.
         on = WORKFLOW.split("\njobs:")[0]

@@ -24,7 +24,8 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 WORKFLOW = ROOT / '.github/workflows/required-merge-gate.yml'
 # Pasos largos e independientes del artefacto: corren en paralelo con el resto.
-PARALLEL = ('Run universal Python contracts', 'Run underscore-named Python contracts')
+PARALLEL = ('Run Python contracts',)
+CONTRATOS = ('contratos-1', 'contratos-2', 'contratos-3')
 # Comprobaciones de otros workflows de la PR que no están en el gate y se escapaban a Actions.
 # 07/11: #1213 pasó la puerta 26/26 y content-indexes falló por un CSS cambiado sin actualizar su hash.
 EXTRA = ({'name': 'Check runtime asset cache-busting versions (content-indexes)',
@@ -38,9 +39,9 @@ def git(*args):
 def steps(path=WORKFLOW):
     jobs = yaml.safe_load(path.read_text(encoding='utf-8'))['jobs']
     # Los contratos Python van en jobs propios (04/12): su paso de ejecución, con el nombre de PARALLEL.
-    # Cada paso lleva su job en el nombre: las dos mitades del guion se llaman igual y compartían log (Codex, #1801).
+    # Cada paso lleva su job en el nombre: los trozos se llaman igual y compartían log (Codex, #1801).
     contratos = [dict(s, name=f"{s['name']} ({job})", paralelo=True)
-                 for job in ('contratos-guion', 'contratos-guion-2', 'contratos-subrayado') for s in jobs[job]['steps']
+                 for job in CONTRATOS for s in jobs[job]['steps']
                  if s.get('name') in PARALLEL]
     # La puerta solo agrega resultados; las comprobaciones del artefacto van en su propio job.
     return contratos + [s for job in ('required-merge-gate', 'comprobaciones') for s in jobs[job]['steps']
@@ -65,7 +66,7 @@ def local_values():
     return {'head.sha': head, 'base.sha': base, 'pull_request.title': title, 'pull_request.body': '',
             'needs.espera.result': 'success',
             # Los jobs paralelos de la puerta: en local sus pasos se ejecutan en serie y aquí se dan por buenos.
-            **{f'needs.{job}.result': 'success' for job in ('contratos-guion', 'contratos-guion-2', 'contratos-subrayado', 'comprobaciones')},
+            **{f'needs.{job}.result': 'success' for job in (*CONTRATOS, 'comprobaciones')},
             # En local no hay etiquetas de PR: las puertas que se saltan con una etiqueta se ejecutan enteras.
             'pull_request.labels': '',
             # En local no corre content-index-check: release-readiness no omite nada (sin --omitir-cubiertos).
