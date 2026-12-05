@@ -135,35 +135,46 @@ jobs:
           LANE: ${{ steps.lane.outputs.lane }}
         # Todos los pasos corren aunque falle uno: la carga recibe la lista completa de fallos de una vez y no
         # uno por relanzamiento (15/11).
+        # Independientes y de solo lectura sobre el servidor de 4173: corren de 3 en 3 (eran 17 min en serie, 05/12).
+        # Ordenados del más lento al más rápido para repartir mejor. Todos corren aunque falle uno: la carga recibe la
+        # lista completa de fallos de una vez y no uno por relanzamiento (15/11). Los exhaustivos, solo en la vía
+        # completa (código, plantilla o auditoría nocturna).
         run: |
-          fallos=()
-          paso() { echo "::group::$1"; if ! bash -c "$1"; then fallos+=("$1"); echo "::error::Paso fallido: $1"; fi; echo '::endgroup::'; }
-          # Exhaustivos: solo en la vía completa (código, plantilla o auditoría nocturna).
-          exhaustivo() { if [ "$LANE" = "content" ]; then echo "vía de contenido: omito $1"; else paso "$1"; fi; }
-          paso 'python scripts/build-reading-catalogue.py --check'
-          paso 'python tests/test-reading-static-pagination.py'
-          paso 'python tests/test_reading_catalogue_isbn_search_smoke.py'
-          paso 'python tests/test-catalogue-performance-budget-coverage.py'
-          paso 'python tests/test-ahrefs-schema-regressions.py'
-          paso 'node qa/reading-catalogue-browser.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/reading-catalogue-script-failure-smoke.mjs'
-          paso 'node qa/reading-commerce-browser.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-ratings-trust.mjs'
-          paso 'node qa/reading-intake-browser.mjs'
-          paso 'node qa/reading-catalogue-v2-browser.mjs'
-          paso 'node qa/reading-type-selector-browser.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-mobile-discovery.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-pagination-shareable-url.mjs'
-          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-device-matrix.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-facet-count-parity.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-facet-count-dependent.mjs'
-          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-sequence-fuzz.mjs'
-          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-filter-matrix.mjs'
-          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-filter-interaction-matrix.mjs'
-          paso 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-filter-parity.mjs'
-          exhaustivo 'QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogue-random-walk.mjs'
-          paso 'node qa/reading-upcoming-browser.mjs'
-          if ((${#fallos[@]})); then printf 'PASO FALLIDO: %s\n' "${fallos[@]}"; exit 1; fi
+          q='QA_ORIGIN=http://127.0.0.1:4173'
+          pasos=(
+            'python scripts/build-reading-catalogue.py --check'
+            "$q node qa/catalogue-filter-parity.mjs"
+            'node qa/reading-catalogue-browser.mjs'
+            "$q node qa/catalogue-facet-count-dependent.mjs"
+            "$q node qa/catalogue-pagination-shareable-url.mjs"
+            'node qa/reading-catalogue-v2-browser.mjs'
+            'node qa/reading-intake-browser.mjs'
+            'node qa/reading-commerce-browser.mjs'
+            "$q node qa/catalogue-ratings-trust.mjs"
+            "$q node qa/catalogue-mobile-discovery.mjs"
+            "$q node qa/catalogue-facet-count-parity.mjs"
+            "$q node qa/reading-catalogue-script-failure-smoke.mjs"
+            'node qa/reading-type-selector-browser.mjs'
+            'node qa/reading-upcoming-browser.mjs'
+            'python tests/test-reading-static-pagination.py'
+            'python tests/test_reading_catalogue_isbn_search_smoke.py'
+            'python tests/test-catalogue-performance-budget-coverage.py'
+            'python tests/test-ahrefs-schema-regressions.py'
+          )
+          if [ "$LANE" = "content" ]; then
+            echo "vía de contenido: omito los exhaustivos (device-matrix, sequence-fuzz, filter-matrix, filter-interaction-matrix, random-walk)"
+          else
+            pasos=(
+              "${pasos[@]:0:3}"
+              "$q node qa/catalogue-sequence-fuzz.mjs"
+              "${pasos[@]:3}"
+              "$q node qa/catalogue-filter-matrix.mjs"
+              "$q node qa/catalogue-device-matrix.mjs"
+              "$q node qa/catalogue-random-walk.mjs"
+              "$q node qa/catalogue-filter-interaction-matrix.mjs"
+            )
+          fi
+          python scripts/ci/pasos_paralelo.py --jobs 3 "${pasos[@]}"
       - name: Use lockfile-pinned Lighthouse CI
         if: always()
         run: echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
