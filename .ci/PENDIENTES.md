@@ -203,3 +203,24 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
 ## 05/12 22:45
 - [ ] #1853 autores: altas cada noche (≥2 libros, sin sellos/colectivos) + biografías por QID; P2 de Codex arreglados (S.A. solo sufijo; intentos sin artículo se guardan).
 - [ ] Cola de Actions: 74 runs en cola por ~15 workflows por PR; 10 contextos obligatorios en el ruleset impiden filtros por ruta a nivel de workflow. Propuesta: un único workflow de QA de navegador con un `plan` y los contextos obligatorios como jobs (saltados = verdes).
+
+## 05/12 22:10
+- [~] #1855 PWA: el service worker guardaba la respuesta 307 de /offline.html (Workers) y la navegación sin red daba ERR_FAILED; Live production PWA QA rojo en main desde las 16:10. Arreglo por clase (`withoutRedirect` al precargar, guardar y servir; v18). En cola.
+- [x] CodeRabbit #1837 (pulso.py:193) respondido: atendido en #1845.
+- [ ] SEO/host: en Workers `x.html` responde 307 a `x` (html_handling auto-trailing-slash). Afecta a 7 páginas (autor, prensa, eventos, ferias, premios, privacidad, aviso-legal): canónica y sitemap-paginas apuntan a la URL que redirige y hay ~280.000 enlaces internos con salto. Opción elegida: pasar canónicas, sitemap y enlaces de la plantilla a la forma sin extensión (sirve igual en Pages); revisar comprobadores que exigen `autor.html` (check-global-discoverability, check-internal-graph, build-site-shell...). Descartado: Worker con run_worker_first (gasta invocaciones con cada rastreo).
+
+## 06/12 00:55 UTC — vigilancia de la carga
+- Fusionadas: #1845, #1848, #1847. wt-textos-bucle pasado a origin/main (e5d01bbc4b8); PID 139880 intacto; la #1857 (textos) ya sale con el flujo nuevo.
+- Arreglos: #1855 SonarCloud (tests/ como código de prueba en .sonarcloud.properties); #1852 sparse-checkout sin gh_listas.py; #1846 doble de book_group con firma vieja.
+- Carga 47587273380 en curso desde 00:20 (intake, publicando). NO fusionar hasta que acabe.
+- Listas para fusionar tras la carga (CLEAN): #1846, #1852, #1853, #1855.
+- #1844: conflicto en atlas-literario/index.html (generado) resuelto con main; regenerar-pr 47590473373.
+
+### 06/12 ~02:10 UTC — revisión horaria
+- Carga 47587273380 en intake (1h40, normal); 47595124502 en cola por concurrencia.
+- #1844: regenerar-pr abortó por conflicto en atlas-literario/index.html (solo ?v= en la rama). Arreglo de método:
+  #1858 (rebase-regenerando resuelve conflictos solo-versiones). Tras fusionar #1858: merge de main en la rama de
+  #1844 (para que use el script nuevo) y relanzar regenerar-pr -f pr=1844.
+- Pendiente fusionar tras la carga: #1846, #1852, #1853, #1855, #1858.
+- #1859 SEO URLs sin .html (7 páginas raíz: canónicas/og:url/JSON-LD/sitemap/enlaces) + scripts/rutas_publicas.py
+  como resolutor único + contrato tests/test_rutas_publicas.py. regenerar-pr 47596886261 lanzado. Fusionar tras CI.
