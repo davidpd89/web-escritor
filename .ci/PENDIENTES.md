@@ -167,7 +167,8 @@ Contexto 150k: anotar aquí cada avance.
 - Cola: #1826 → #1824 → #1829 → #1832 → #1827; luego rebasar #1733.
 
 ### Avance 05/12 (tarde-noche, 2)
-- #1839: test_presupuesto_sitio rojo en main tras #1825 (primario_efectivo consultaba el apex real) -> fijado a Pages. Fusionar en cuanto pase.
+- #1839 cerrada: duplicaba el arreglo de test_presupuesto_sitio que ya lleva #1836 (main rojo hasta fusionarla). #1836 + DeepSource arreglado (9fef669).
+- #1840: carga_en_curso/congelar_main toman ensayos por prefijo 'Ensayo sin publicar' (el canario bloqueaba fusiones).
 - #1840 canario diurno (feat/canario-carga): preparar_lote/validar_lote compartidos con assemble; carga-canario.yml 11:17 UTC; ensayo 47538524138.
 - #1836: checks obligatorios en verde, esperaba content-indexes; tras fusionar relanzar deploy y verificar humo.
 - Backlog método: tests que tocan red real (bloqueo de red en conftest).
