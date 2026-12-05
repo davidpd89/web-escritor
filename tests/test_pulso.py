@@ -152,22 +152,36 @@ class Workflows(unittest.TestCase):
         self.assertTrue(pulso.chequear_workflow(c, tarde, hoy)[0])
         self.assertTrue(pulso.chequear_workflow(c, pronto, ayer)[0])
 
-    def test_con_rama_manda_el_checkpoint_no_el_exito_del_workflow(self):
-        """Un ciclo «closed» tardío es éxito del workflow pero no cuenta como envío."""
-        c = {'workflow': 'tg.yml', 'rama': 'estado', 'max_horas': 30, 'desde_hora': 13}
+    def test_con_paso_manda_el_ciclo_completado_no_el_exito_del_workflow(self):
+        """Un run «closed» tardío es éxito del workflow, pero sin el paso del ciclo no cuenta."""
+        c = {'workflow': 'tg.yml', 'paso': 'Ciclo', 'max_horas': 30, 'desde_hora': 13}
         tarde = dt.datetime(2026, 12, 5, 17, 30, tzinfo=dt.timezone.utc)
+        pasos = {1: 'skipped', 2: 'success'}
 
-        def exito_hoy(*_):
-            return dt.datetime(2026, 12, 5, 17, 7, tzinfo=dt.timezone.utc)
+        def gh(*args):
+            """gh simulado: el run 1 es de hoy sin ciclo; el 2, de ayer con ciclo."""
+            if args[1] == 'list':
+                return json.dumps([{'databaseId': 1, 'createdAt': '2026-12-05T17:07:00Z'},
+                                   {'databaseId': 2, 'createdAt': '2026-12-04T10:30:00Z'}])
+            return json.dumps({'jobs': [{'steps': [{'name': 'Ciclo', 'conclusion': pasos[int(args[2])]}]}]})
 
-        def checkpoint_ayer(*_):
-            return dt.datetime(2026, 12, 4, 10, 38, tzinfo=dt.timezone.utc)
+        def ciclo(workflow, repo, paso):
+            """Consulta real sobre el gh simulado."""
+            return pulso.ultimo_ciclo(workflow, repo, paso, gh=gh)
 
-        def checkpoint_hoy(*_):
-            return dt.datetime(2026, 12, 5, 10, 40, tzinfo=dt.timezone.utc)
-        self.assertFalse(pulso.chequear_workflow(c, tarde, exito_hoy, checkpoint_ayer)[0])
-        self.assertTrue(pulso.chequear_workflow(c, tarde, exito_hoy, checkpoint_hoy)[0])
+        self.assertFalse(pulso.chequear_workflow(c, tarde, ciclo=ciclo)[0])
+        pasos[1] = 'success'
+        self.assertTrue(pulso.chequear_workflow(c, tarde, ciclo=ciclo)[0])
 
+    def test_el_paso_vigilado_existe_en_el_workflow(self):
+        """Renombrar o quitar el paso del ciclo en el workflow dejaría el aviso ciego o siempre en rojo."""
+        config = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
+        vigilados = [c for grupo in config.values() if isinstance(grupo, list)
+                     for c in grupo if isinstance(c, dict) and 'paso' in c]
+        self.assertTrue(vigilados)
+        for c in vigilados:
+            texto = (ROOT / '.github/workflows' / c['workflow']).read_text(encoding='utf-8')
+            self.assertIn(f"- name: {c['paso']}\n", texto)
 
 class Avisos(unittest.TestCase):
     def test_avisa_al_caer_no_cada_hora_y_recuerda_a_las_24_h(self):

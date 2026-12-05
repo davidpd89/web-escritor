@@ -161,19 +161,26 @@ def ultimo_exito(workflow, repo):
     return _fecha(ultimos[0]['createdAt']) if ultimos else None
 
 
-def ultimo_commit(rama, repo):
-    """Fecha del último commit de una rama (p. ej. el checkpoint de entregas de Telegram), o None."""
-    salida = _gh('api', f'repos/{repo}/branches/{rama}', '-q', '.commit.commit.committer.date').strip()
-    return _fecha(salida) if salida else None
+def ultimo_ciclo(workflow, repo, paso, gh=None):
+    """Fecha del último run con éxito que además ejecutó el paso `paso` (ciclo completado), o None."""
+    gh = gh or _gh
+    runs = gh_listas.ultimas(gh, 'run', 'list', '-R', repo, '-w', workflow, '-s', 'success',
+                             '--json', 'databaseId,createdAt', n=20)
+    for run in runs:
+        jobs = json.loads(gh('run', 'view', str(run['databaseId']), '-R', repo, '--json', 'jobs'))['jobs']
+        if any(p.get('name') == paso and p.get('conclusion') == 'success'
+               for job in jobs for p in job.get('steps') or []):
+            return _fecha(run['createdAt'])
+    return None
 
 
-def chequear_workflow(c, t, exito=ultimo_exito, commit=None):
+def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
     """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto)."""
     try:
         repo = c.get('repo', 'davidpd89/web-escritor')
-        # Con `rama`, la señal es el último checkpoint de entregas: un ciclo programado que llega tarde acaba en
-        # «closed» con éxito sin enviar nada, y el éxito del workflow no prueba que se enviara.
-        f = (commit or ultimo_commit)(c['rama'], repo) if 'rama' in c else exito(c['workflow'], repo)
+        # Con `paso`, la señal es el último run que completó su ciclo: un arranque que llega tarde acaba en «closed»
+        # con éxito sin hacer nada, y un día sin libros que enviar no escribe checkpoint pero sí está bien.
+        f = ciclo(c['workflow'], repo, c['paso']) if 'paso' in c else exito(c['workflow'], repo)
     except RuntimeError as e:  # gh caído no es el workflow parado: no se avisa por esto
         return None, f'gh no responde: {e}'
     if not f:
