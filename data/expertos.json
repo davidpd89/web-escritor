@@ -90,8 +90,8 @@
       "nombre": "SEO en Google y buscadores",
       "mision": "Saber qué indexa Google y con qué consultas llega la gente.",
       "workflows": ["gsc-sitemaps"],
-      "pendientes": [
-        {"herramienta": "Search Console API (cobertura y consultas)", "motivo": "gsc-sitemaps ya envía el sitemap y resume su estado cada lunes con la cuenta de servicio; falta el informe de páginas no indexadas y de consultas."}
+      "cubiertos": [
+        {"herramienta": "Search Console API (cobertura y consultas)", "motivo": "gsc-sitemaps envía el sitemap cada lunes y gsc_rendimiento.py deja consultas, páginas, oportunidades (posición 5-20) e indexación de una muestra del sitemap en el resumen y en el artefacto gsc-rendimiento."}
       ]
     },
     {
@@ -99,6 +99,9 @@
       "nombre": "Rendimiento",
       "mision": "Que la web cargue rápido en móvil y no empeore con cada cambio.",
       "workflows": ["performance-budget-qa", "live-compression-origin-audit"],
+      "cubiertos": [
+        {"herramienta": "Chrome UX Report API (Core Web Vitals de campo)", "motivo": "crux_campo.py dentro de gsc-sitemaps cada lunes: p75 de LCP, INP, CLS, FCP y TTFB de lectores reales (origen y páginas fijas, móvil y escritorio). Lighthouse solo mide laboratorio."}
+      ],
       "descartados": [
         {"herramienta": "sitespeed.io", "motivo": "Mide lo mismo que Lighthouse CI y el presupuesto de rendimiento, con ejecuciones más largas."}
       ]

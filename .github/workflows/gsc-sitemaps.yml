@@ -3,6 +3,8 @@ name: Search Console sitemaps
 # Envía sitemap.xml a Search Console y deja su estado (leído, errores, URL enviadas) en el resumen del run (04/12).
 # Cuenta de servicio con permiso Completo; su JSON solo vive en el secreto GSC_SA_JSON. El token sale del gcloud que
 # ya trae el runner: sin acciones de terceros ni dependencias nuevas.
+# Desde el 05/12 también deja rendimiento (consultas, páginas, oportunidades) e indexación de una muestra del sitemap
+# (gsc_rendimiento.py): informativo, un fallo suyo avisa sin tumbar el envío del sitemap.
 on:
   workflow_dispatch:
     inputs:
@@ -23,7 +25,7 @@ concurrency:
 jobs:
   sitemaps:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -47,3 +49,22 @@ jobs:
           echo "::add-mask::$GSC_TOKEN"
           export GSC_TOKEN
           if [ "$GITHUB_EVENT_NAME" = schedule ] || [ "$ENVIAR" = true ]; then python3 scripts/gsc_sitemaps.py; else python3 scripts/gsc_sitemaps.py --sin-enviar; fi
+          python3 scripts/gsc_rendimiento.py --salida gsc-rendimiento.json || echo "::warning::gsc_rendimiento.py falló (rc=$?)"
+
+      - name: Chrome UX Report (usuarios reales)
+        env:
+          # Clave propia si existe; si no, la de Google Books (mismo tipo de clave; si su proyecto no tiene la API
+          # habilitada, el script avisa con el enlace y sale con 0).
+          CRUX_API_KEY: ${{ secrets.CRUX_API_KEY || secrets.GOOGLE_BOOKS_API_KEY }}
+        run: python3 scripts/crux_campo.py --salida crux-campo.json || echo "::warning::crux_campo.py falló (rc=$?)"
+
+      - name: Guardar rendimiento
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: gsc-rendimiento
+          path: |
+            gsc-rendimiento.json
+            crux-campo.json
+          if-no-files-found: ignore
+          retention-days: 90
