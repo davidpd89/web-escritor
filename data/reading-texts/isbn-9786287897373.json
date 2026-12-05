@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jurado / The Runaway Jury encaja con lectores que buscan misterio y thriller en una narración extensa. Sus 592 páginas requieren una lectura más prolongada que la de una novela breve, por lo que resulta menos adecuado para quien prefiera historias cortas o géneros alejados del suspense.",
+      "texto": "El jurado / The Runaway Jury se dirige a lectores adultos que buscan una novela de misterio extensa. La obra de John Grisham tiene 592 páginas y pertenece a este género; no corresponde a una lectura breve ni a un manual sobre procedimientos judiciales.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El jurado / The Runaway Jury cuenta con una edición en tapa blanda de 592 páginas, publicada por Debolsillo. Su extensión favorece una lectura repartida en varias sesiones; el formato físico permite retomarla con un marcador y conservar el volumen en la biblioteca.",
+      "texto": "El jurado / The Runaway Jury se presenta en tapa blanda, con 592 páginas en castellano. La edición de Debolsillo permite leer y conservar una novela extensa en formato físico, sin depender de un lector electrónico ni de una aplicación de escucha.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tapadera (La tapadera 1) y El jurado / The Runaway Jury comparten autor, John Grisham, y pueden compararse desde el interés por el suspense. La primera sitúa su punto de partida en un graduado en Derecho que recibe ofertas de bufetes, mientras que El jurado / The Runaway Jury se presenta como una obra de misterio cuyo título remite a un jurado.",
+      "texto": "El jurado / The Runaway Jury comparte autor con La tapadera (La tapadera 1), de John Grisham. Ambas se pueden comparar desde la narrativa de misterio, aunque La tapadera (La tapadera 1) parte de un joven graduado en Derecho que recibe ofertas de distintos bufetes. El jurado / The Runaway Jury se presenta como una novela de misterio de 592 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18378df3be5dc0ae",
+  "fuente_hash": "57425e08964a19f4",
   "origen": "chatgpt-web"
 }

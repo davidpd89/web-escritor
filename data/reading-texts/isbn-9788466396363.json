@@ -4,43 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asesinato en la Casa Rosa (edición limitada) (Los crímenes de Loeiro 1) (Campaña | Ahora por menos) se dirige a lectores interesados en relatos de crímenes y en obras identificadas como parte de una serie. Sus 440 páginas en formato de bolsillo encajan menos con quien busca una lectura corta o una novela ajena a las investigaciones criminales.",
+      "texto": "Encaja con lectores adultos de novela negra que prefieren las investigaciones centradas en un círculo familiar de sospechosos. Quienes busquen una historia policial exclusivamente profesional encontrarán también un conflicto personal relacionado con la enfermedad del marido de la investigadora.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, presentada por Penguin Bolsillo como libro de bolsillo. Sus 440 páginas ofrecen una lectura extensa en un volumen flexible, más sencillo de transportar que una encuadernación rígida y adecuado para quien acostumbra a leer durante los desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una investigación criminal fuera de los cauces policiales habituales, condicionada por los intereses económicos y familiares de quienes participan en ella. La aparición de otro asesinato amplía el misterio inicial y obliga a examinar las relaciones entre los habitantes de una mansión. Abre la serie Los crímenes de Loeiro.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de Penguin Bolsillo se ofrece en castellano, como libro de bolsillo con encuadernación de tapa blanda. Tiene 440 páginas y su ISBN es 9788466396363. La identificación Los crímenes de Loeiro 1 figura en el título y permite reconocer esta entrega de Arantza Portabales dentro de la serie.",
+      "texto": "Penguin Bolsillo presenta el primer caso de Los crímenes de Loeiro en una edición limitada de bolsillo. El volumen tiene 440 páginas, está encuadernado en tapa blanda y contiene el texto en castellano. Su fecha de publicación es el 2027-02-04.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
         "formato_edicion",
         "idioma",
-        "isbn13"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de bolsillo permite transportar una novela de 440 páginas con mayor comodidad que una encuadernación rígida. Su extensión permite repartir la investigación en varias sesiones de lectura durante desplazamientos o en casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en la Casa Rosa (Los crímenes de Loeiro 1) (Narrativa) corresponde a la misma novela de Arantza Portabales, mientras que esta presentación pertenece a una edición limitada de bolsillo. También comparte el interés por la intriga con 25 días hasta Navidad, aunque este último plantea un thriller de adviento frente a una investigación de secretos familiares.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "edicion",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426426710",
+        "isbn-9788427055063"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: repite otro bloque",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "2585e0070e319ba4",
+  "fuente_hash": "2848ee63195667e2",
   "origen": "chatgpt-web"
 }

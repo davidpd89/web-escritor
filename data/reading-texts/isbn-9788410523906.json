@@ -1,45 +1,43 @@
 {
   "id": "isbn-9788410523906",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ni oriente ni occidente (Andalucía), de Antonio Zoido Naranjo, encaja con lectores interesados en el arte y el diseño vinculados a Andalucía. Su clasificación editorial lo sitúa en ese ámbito cultural, con una extensión de 448 páginas. No responde a la búsqueda de una novela de aventuras ni de una narración romántica.",
+      "texto": "Ni oriente ni occidente (Andalucía) se sitúa en el ámbito del arte y el diseño, con conexiones de clasificación con la historia, el ensayo y la filosofía. Está orientado a lectores adultos de no ficción interesados en estas disciplinas; no corresponde a quienes buscan una narración novelesca.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ni oriente ni occidente (Andalucía) se publica en tapa blanda y reúne 448 páginas en castellano. Es un volumen físico de extensión considerable, por lo que resulta más apropiado para una lectura prolongada que para una consulta de bolsillo muy breve. La edición corresponde a Almuzara y está firmada por Antonio Zoido Naranjo.",
+      "texto": "Ni oriente ni occidente (Andalucía) se publica en tapa blanda, en una edición de Almuzara de 448 páginas. Por su extensión, es un volumen pensado para una lectura prolongada o para consultar distintos pasajes en papel, más que para una lectura breve de una sola sesión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "720 retrats, de Xavier Mollà i Revert, y Ni oriente ni occidente (Andalucía), de Antonio Zoido Naranjo, coinciden en el ámbito del arte. El primero se identifica por sus retratos, mientras que el segundo lleva Andalucía en el título y se presenta dentro del arte y el diseño. Frente a una obra centrada en retratos, la de Antonio Zoido Naranjo plantea una referencia cultural y geográfica diferente.",
+      "texto": "Ni oriente ni occidente (Andalucía) puede situarse junto a De lo espiritual en el arte (Contemporánea), de Vasili Kandinsky, por su vinculación con el ámbito artístico. También comparte el terreno de la reflexión estética con Estética del cuidado: La práctica en la vida cotidiana (Caja Verde), de Yuriko Saito, aunque este último título delimita su asunto al cuidado cotidiano.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412678802"
+        "isbn-9788408267454",
+        "isbn-9788425452345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74402ef4ef1490cb",
+  "fuente_hash": "42265a25a103e4a8",
   "origen": "chatgpt-web"
 }

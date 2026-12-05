@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Voces de Chernóbil: Crónica del futuro (Historia), de Svetlana Alexievich, encaja con lectores de historia, memorias y ensayo. Su enfoque histórico y testimonial, anunciado en el título y su clasificación editorial, se aleja de la ficción de entretenimiento y de los manuales prácticos.",
+      "texto": "Encaja con lectores adultos interesados en testimonios personales, memoria histórica y las consecuencias humanas de los desastres tecnológicos. La obra se articula mediante las experiencias de quienes sobrevivieron a Chernóbil y sus familiares, por lo que no responde a quien busque una explicación técnica de la energía nuclear o una novela de ficción.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda las consecuencias humanas de la catástrofe de Chernóbil a través de las experiencias de supervivientes y familiares. Svetlana Alexievich recoge voces silenciadas durante años y examina cuestiones como el duelo, el amor, la muerte y la relación entre las personas afectadas y las autoridades de la antigua URSS.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Voces de Chernóbil: Crónica del futuro (Historia) puede leerse en tapa blanda o Kindle. La edición física de Debate tiene 408 páginas y permite conservar el volumen en papel; Kindle facilita llevar la lectura en un dispositivo electrónico sin transportar el libro.",
+      "texto": "La tapa blanda ofrece sus 408 páginas en una edición física de Debate. Kindle permite consultar el libro en formato digital, una alternativa para quienes prefieren leer sin transportar el volumen impreso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Voces de Chernóbil: Crónica del futuro (Historia) puede compararse con El mejor hotel de Kabul: Una historia en primera persona de Afganistán y sus gentes (Salamandra Miradas), de Lyse Doucet, por su vinculación con la historia y las experiencias humanas. El primero se sitúa en Chernóbil; el segundo presenta una perspectiva personal sobre Afganistán.",
+      "texto": "Voces de Chernóbil (edición especial): Crónica del futuro, de Svetlana Alexievich, es la comparación más directa: comparte autora y título principal, aunque corresponde a una edición especial. Una solitaria voz humana, también de Svetlana Alexievich, permite acercarse a otra obra de la misma autora y comparar su tratamiento de las experiencias humanas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387928360"
+        "isbn-9788466387590",
+        "isbn-9791388092503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f00a8c73d784f333",
+  "fuente_hash": "c9b752cb41f6d085",
   "origen": "chatgpt-web"
 }

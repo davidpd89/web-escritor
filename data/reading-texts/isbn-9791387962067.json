@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para Dafne 3 (Distrito Manhwa) encaja con lectores que buscan romance en formato de cómic y novela gráfica. Su planteamiento editorial se sitúa en el género romántico, por lo que no responde a quien busque principalmente terror, suspense o fantasía.",
+      "texto": "Para Dafne 3 (Distrito Manhwa) se dirige a lectores de romance en formato manhwa, especialmente a quienes siguen la obra de KKAM y 3_jokseom. Su propuesta se aleja de la novela sentimental en prosa y de los cómics centrados en el misterio o el terror; el título lo identifica como el n.º 3.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 288 páginas en un volumen físico. Es la alternativa disponible para quien prefiere leer cómic en papel, pasar sus páginas y conservar el ejemplar, en lugar de recurrir a una lectura digital.",
+      "texto": "Para Dafne 3 (Distrito Manhwa) se publica en tapa blanda y reúne 288 páginas en castellano. Esta edición física permite leer la narración gráfica en papel y mantener juntos los volúmenes de la obra; por su extensión, requiere más espacio que un tomo de manga de pocas páginas.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Para Dafne 2 es la comparación más directa: comparte a Dafne como referencia y está firmado por KKAM, 3_jokseom; su descripción menciona una cicatriz provocada por la flecha de Eros. Amarte hasta perder el aliento 1 (Shôjo), de Keiko Iwashita, permite ampliar la comparación dentro del romance en manga, aunque cambia la autoría y la identificación editorial de la obra.",
+      "texto": "Para Dafne 2 comparte autoría con Para Dafne 3 (Distrito Manhwa) y presenta un conflicto relacionado con la herida que una flecha de Eros provoca en Dafne; el título del volumen consultado lo identifica como el n.º 3. A Business Proposal nº 08: 8 (Manhwa), de Narak, Perilla y Haehwa, también pertenece al ámbito del manhwa romántico, pero cuenta con un equipo creativo diferente.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791387962050",
-        "isbn-9791387962494"
+        "isbn-9791387781552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63d45ad2553be304",
+  "fuente_hash": "fce9e30d24ff29ee",
   "origen": "chatgpt-web"
 }

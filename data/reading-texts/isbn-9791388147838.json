@@ -4,41 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Autobiografía de un yogui (Best Seller | No Ficción), de Paramahansa Yogananda, se dirige a lectores interesados en las memorias personales, la filosofía y la espiritualidad. Por su carácter autobiográfico y religioso, se distancia de los manuales prácticos de ejercicios físicos y de las novelas de ficción.",
+      "texto": "Se dirige a lectores adultos interesados en las memorias espirituales, la meditación y el pensamiento oriental. Su relato autobiográfico combina experiencias personales con enseñanzas religiosas, por lo que se aleja tanto de la ficción narrativa como de un manual práctico de ejercicios de yoga.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Penguin Bolsillo presenta 576 páginas en formato de bolsillo e incorpora una nueva traducción y un prólogo inédito de Pablo d'Ors. Conserva el relato autobiográfico de Paramahansa Yogananda en una presentación de tapa blanda destinada a la lectura continuada.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la búsqueda espiritual de Paramahansa Yogananda mediante sus recuerdos personales y los encuentros con maestros, sabios y místicos. La meditación, el yoga y el pensamiento oriental aparecen vinculados a su experiencia vital, con un enfoque autobiográfico que combina narración y enseñanzas espirituales.",
+      "evidencias": [
         "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Autobiografía de un yogui (Best Seller | No Ficción) tiene una edición en tapa blanda de 576 páginas, publicada por Penguin Bolsillo. El formato de bolsillo reúne el texto en un único volumen físico en castellano, tanto para una lectura continuada como para volver a consultar determinados pasajes.",
+      "texto": "La tapa blanda corresponde a una edición de bolsillo de 576 páginas publicada por Penguin Bolsillo. Su encuadernación flexible permite transportar el volumen y retomar la lectura de sus capítulos autobiográficos, aunque la extensión exige más espacio que un libro de bolsillo breve.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "editorial",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Autobiografía de un yogui (Best Seller | No Ficción) y Una vida con sentido: Lo que San Benito puede enseñarte hoy (No ficción crossover), de Marta González Cambronero (Sor Marta), comparten el interés por la espiritualidad. Paramahansa Yogananda escribe desde el ámbito autobiográfico, mientras que el título de Marta González Cambronero (Sor Marta) plantea las enseñanzas de San Benito para la vida actual.",
+      "texto": "Confesiones de un pecador: Ediciones icónicas (Penguin Clásicos | Vintage) comparte con Autobiografía de un yogui (Best Seller | No Ficción) la relación entre experiencia personal y espiritualidad. La obra de Paramahansa Yogananda se centra en el yoga, la meditación y los maestros del pensamiento oriental, mientras que el título de San Agustin remite a la confesión religiosa.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427259799"
+        "isbn-9788491058687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "feb78f4ace9aeea5",
+  "fuente_hash": "759cb48c99b768f4",
   "origen": "chatgpt-web"
 }

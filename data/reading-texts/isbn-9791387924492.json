@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guerra de las librerías (Lo más visto) está orientada a lectores de romance interesados también en el humor y las relaciones familiares. Su combinación de amor, pareja y familia se distancia de las lecturas centradas exclusivamente en la acción o en contenidos prácticos.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La guerra de las librerías (Lo más visto) tiene una edición en tapa blanda de 464 páginas, publicada en castellano por Montena. El formato permite leerla en papel y transportarla sin una cubierta rígida; por su extensión, ocupa más espacio que una novela breve.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La guerra de las librerías (Lo más visto) se puede comparar con Mentiras y deseo (Bourbon Boys 1) (Lo más visto) por su orientación romántica y sus elementos de humor. La obra de Ali Brady añade la familia entre sus temas, mientras que la de Victoria Wilder se identifica en el título como el n.º 1 de Bourbon Boys.",
+      "texto": "La guerra de las librerías encaja con lectores adultos de romance interesados en las relaciones que nacen de la rivalidad y en los escenarios relacionados con los libros. La historia combina competencia laboral, amistad digital y atracción sentimental; su conflicto gira alrededor de dos gerentes de librerías, no de una investigación criminal ni de una aventura de acción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La guerra de las librerías plantea un romance construido sobre una rivalidad profesional y una identidad desconocida en internet. Dos gerentes de establecimientos enfrentados compiten por conservar sus puestos tras la fusión de ambas tiendas, mientras desarrollan una amistad online sin saber que conversan entre ellos. El conflicto laboral y la relación sentimental avanzan de forma paralela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 464 páginas en una edición de Montena, pensada para quienes prefieren leer novelas extensas en papel. Es un volumen físico que permite conservar la historia junto a otros títulos románticos de la colección.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 citas y un café (ACTUAL), de Laura Alonso, comparte con La guerra de las librerías el punto de partida romántico, aunque esta última sitúa su relación en una competencia profesional entre dos librerías de Boston. 9 de noviembre (Bestseller), de Colleen Hoover, aporta otra referencia de romance contemporáneo; la novela de Ali Brady añade el componente de amistad anónima en un foro literario y rivalidad laboral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387972509"
+        "isbn-9791399120578",
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "273de372357b4c56",
+  "fuente_hash": "f2ec377882b91c46",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Tom Sawyer, de Mark Twain, encaja con lectores interesados en peripecias juveniles, personajes que desafían las normas y escenarios vinculados al río Mississippi. Su planteamiento se aleja de las novelas centradas principalmente en relaciones sentimentales o conflictos de la vida adulta.",
+      "texto": "Las aventuras de Tom Sawyer se dirige a lectores juveniles interesados en protagonistas traviesos, conflictos con las normas y peripecias arriesgadas. Su ambientación junto al río Mississippi y su carácter de novela de aventuras encajan menos con quienes buscan historias contemporáneas centradas en la vida escolar actual.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las aventuras de Tom Sawyer es una novela de aventuras protagonizada por un muchacho que desafía las reglas de su entorno. Mark Twain sitúa la acción en una población próxima al río Mississippi, donde las escapadas escolares y las decisiones del protagonista dan paso a situaciones peligrosas y disparatadas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +22,8 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Las aventuras de Tom Sawyer propone una narración de aventuras protagonizada por un muchacho que cuestiona las reglas de su entorno. La escuela, las escapadas y la vida junto al Mississippi forman el escenario de una historia donde la curiosidad y la desobediencia impulsan los acontecimientos.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura de Las aventuras de Tom Sawyer reúne 304 páginas en encuadernación de cartoné, adecuada para conservar el ejemplar físico. La tapa blanda ofrece otra opción impresa, mientras que Kindle permite leer la obra en formato digital y modificar el tamaño del texto.",
+      "texto": "La edición en tapa dura de Las aventuras de Tom Sawyer reúne 304 páginas en cartoné, una presentación física para conservar o regalar. También existe en tapa blanda, alternativa para transportar el libro con mayor comodidad, y en Kindle, que permite leer la novela en formato digital.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -33,22 +33,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Tom Sawyer y El mágico refugio de gatos de Agnes Aubert comparten el interés por personajes y situaciones alejados de la rutina, aunque la obra de Mark Twain se centra en las travesuras de un muchacho junto al Mississippi. Frente a El médico, de Noah Gordon, Las aventuras de Tom Sawyer sitúa el protagonismo en la infancia, la desobediencia escolar y las escapadas.",
+      "texto": "Las aventuras de Tom Sawyer puede compararse con El príncipe y el mendigo: 89 (NUEVA FONTANA), ya que ambas obras están firmadas por Mark Twain. La primera presenta las peripecias de un muchacho que desafía las normas junto al Mississippi; la segunda permite continuar con el mismo autor a través de otro título de su narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387749316",
-        "isbn-9788466394963"
+        "isbn-9788416827947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b81c5d5ffe7faef",
+  "fuente_hash": "6036b8e65560900d",
   "origen": "chatgpt-web"
 }

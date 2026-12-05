@@ -4,19 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minnesota (Best Seller | Ficción), de Jo Nesbo, se dirige a lectores de misterio y thriller que buscan una obra narrativa de este género. Por su clasificación y sus 376 páginas, encaja menos con quien prefiere libros prácticos de consulta o lecturas especialmente breves.",
+      "texto": "Minnesota (Best Seller | Ficción), de Jo Nesbo, se dirige a lectores adultos interesados en las novelas de misterio. Sus 376 páginas corresponden a una obra de ficción, por lo que encaja menos con quien busca investigación criminal de no ficción o un manual sobre procedimientos policiales.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Penguin Bolsillo reúne las 376 páginas de Minnesota (Best Seller | Ficción) en un formato transportable. Kindle permite continuar la lectura en el móvil y ajustar el tamaño de letra; el audiolibro ofrece la posibilidad de seguir la narración mediante escucha.",
+      "texto": "La edición de Penguin Bolsillo tiene 376 páginas en tapa blanda, una opción para quienes prefieren leer la novela en papel. Kindle permite llevarla en formato digital y el audiolibro ofrece una alternativa de escucha sin necesidad de seguir el texto en pantalla.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
@@ -24,20 +25,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sin piedad (Harry Hole 14) comparte autor, Jo Nesbo, y una orientación hacia la narrativa criminal con Minnesota (Best Seller | Ficción). Sin piedad (Harry Hole 14) presenta a Oleg Fauke en la sección de Homicidios de Oslo, mientras que Minnesota (Best Seller | Ficción) figura como una obra de misterio y thriller sin esa identificación de serie en el título.",
+      "texto": "El reino (Serie Reino 1) (Best Seller | Ficción) y Minnesota (Best Seller | Ficción) comparten autor, Jo Nesbo, y su pertenencia a la ficción. Minnesota se presenta como una novela de misterio, mientras que el título de El reino identifica expresamente su pertenencia a la Serie Reino 1.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387740382"
+        "isbn-9788466359900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b62b29c67355fd89",
+  "fuente_hash": "21e800fa8779d939",
   "origen": "chatgpt-web"
 }

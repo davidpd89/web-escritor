@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta antología se dirige a quienes prefieren leer relatos de distintos autores en lugar de seguir una única narración extensa. Sus 246 páginas reúnen una propuesta colectiva que encaja con el interés por la narrativa breve, pero no con quien busca una novela de argumento continuado.",
+      "texto": "Está dirigido a lectores adultos que prefieren relatos reunidos en un mismo volumen y quieren conocer textos de diferentes autores. Su estructura de antología se aparta de las novelas con una trama continua y de los libros concebidos alrededor de una única voz narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Esta antología propone una lectura de relatos escritos por trece autores, entre ellos Javier Vázquez Losada y Sofía Corrales Funes. Sus 246 páginas reúnen distintas aportaciones literarias en un volumen colectivo publicado por Editorial Graviola, con una estructura diferente de la novela de argumento único.",
+      "texto": "Propone una lectura fragmentada en relatos de autoría colectiva, frente a la estructura continua de una novela. La antología reúne distintas aportaciones literarias que permiten alternar textos y organizar la lectura en sesiones independientes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne los relatos en un volumen físico de 246 páginas publicado por Editorial Graviola. Este formato permite transportar el libro y alternar las lecturas sin depender de un dispositivo electrónico; también ofrece una opción de regalo en papel.",
+      "texto": "La edición disponible es en tapa blanda y contiene 246 páginas, una extensión que permite alternar la lectura de los relatos con otras actividades. El volumen físico reúne las distintas contribuciones en un solo libro, adecuado para consultar los textos por separado y volver a ellos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "12 sones para 12 poetas comparte con esta antología la reunión de distintas aportaciones literarias en un volumen. La diferencia está en la forma de expresión: aquella obra vincula poesía y música, mientras que esta colección reúne piezas de narrativa breve firmadas por diferentes autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cd02e7eb37f2291",
+  "fuente_hash": "88508d5ac6f0a52e",
   "origen": "chatgpt-web"
 }

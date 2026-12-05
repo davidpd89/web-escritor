@@ -4,27 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierra (Libros del Asteroide) encaja con lectores que buscan narrativa contemporánea y están dispuestos a leer una novela de 464 páginas. No responde a la búsqueda de un ensayo o de una obra clasificada dentro del romance.",
+      "texto": "Tierra (Libros del Asteroide), de Maggie O'Farrell, encaja con lectores adultos interesados en sagas familiares y acontecimientos históricos que atraviesan generaciones. Su recorrido por la colonización, la memoria y las consecuencias de la tragedia familiar puede resultar menos adecuado para quien busca una novela breve o centrada en una única época.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tierra (Libros del Asteroide), de Maggie O'Farrell, plantea una narración histórica y familiar que conecta el destino de varias generaciones con la transformación de un territorio. La historia parte del trabajo de cartografía en Irlanda y desarrolla temas como la colonización, la rebeldía, la pérdida y el reencuentro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tierra (Libros del Asteroide) ofrece dos opciones: tapa blanda, con sus 464 páginas en un volumen físico, y Kindle, para leer la obra en formato digital desde un dispositivo compatible. El papel permite conservar el ejemplar; Kindle facilita llevar la lectura sin transportar el libro.",
+      "texto": "La tapa blanda permite leer sus 464 páginas en papel, mientras que Kindle ofrece una alternativa digital para llevar la novela en un dispositivo o móvil. Ambos formatos están disponibles para Tierra (Libros del Asteroide), de Maggie O'Farrell.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tierra (Libros del Asteroide), de Maggie O'Farrell, puede compararse con Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica), de Santiago Posteguillo: ambas propuestas se sitúan en el terreno de la novela histórica. Se diferencian en su punto de partida: la primera sigue una familia y su relación con Irlanda, mientras que la segunda se presenta como el comienzo de una trilogía histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466681902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc489b031a9d332a",
+  "fuente_hash": "363e60b3af66576b",
   "origen": "chatgpt-web"
 }

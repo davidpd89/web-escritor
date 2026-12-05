@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El imperio de trigan Vol. 6 encaja con lectores de cómic y novela gráfica que buscan un volumen identificado expresamente con el número 6. La obra reúne 240 páginas y está firmada por Oliver Frey, Gerry Wood y Mike Butterworth. Su presentación como volumen numerado encaja menos con quien busca un título sin numeración dentro de una colección.",
+      "texto": "El imperio de trigan Vol. 6 se orienta a lectores de cómic interesados en las aventuras y la ciencia ficción. Su presentación como volumen de una colección lo distingue de una novela independiente en prosa; el título lo identifica como el n.º 6.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El imperio de trigan Vol. 6 tiene una edición en tapa dura de 240 páginas, publicada por Albion en castellano. El título lo identifica como el n.º 6, un detalle útil para ordenar los ejemplares de una colección en papel. La cubierta rígida proporciona una encuadernación apropiada para guardar el volumen en una estantería y consultarlo de nuevo.",
+      "texto": "El imperio de trigan Vol. 6 está disponible en tapa dura, con 240 páginas en castellano publicadas por Albion. Esta encuadernación rígida está orientada a conservar el volumen en una colección física y facilita su consulta repetida.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "idioma",
-        "formato_edicion"
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Burton & Cyb (Cómic Gold), de Antonio Segura, comparte con El imperio de trigan Vol. 6 su pertenencia al cómic, aunque se presenta como una obra con título propio y no como el volumen indicado de esta colección. Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), de Mike Maihack, también combina referencias espaciales y narrativa gráfica, pero su identificación infantil marca una diferencia de público.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370520144",
+        "isbn-9788427222823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df0bdc3ac56568a5",
+  "fuente_hash": "e2670b0677e18bf8",
   "origen": "chatgpt-web"
 }

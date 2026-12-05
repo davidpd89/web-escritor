@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788445023921",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragón: el mito alrededor del mundo (Minotauro Ilustrados) encaja con lectores interesados en la fantasía y en las figuras míticas de los dragones. Sus 104 páginas ofrecen una extensión delimitada para quienes prefieren libros breves; no responde, en cambio, al perfil de quien busca una novela extensa.",
+      "texto": "Dragón: el mito alrededor del mundo (Minotauro Ilustrados) se dirige a lectores interesados en la figura del dragón y su presencia en distintas tradiciones culturales. Es una obra ilustrada de 104 páginas, frente a las novelas de fantasía que desarrollan una historia mediante personajes y conflictos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para Dragón: el mito alrededor del mundo (Minotauro Ilustrados). Sus 104 páginas forman un volumen físico de extensión breve, adecuado para quien prefiere leer en papel y conservar el libro en su biblioteca.",
+      "texto": "La edición de Minotauro está disponible en tapa dura y reúne 104 páginas en castellano. Este formato proporciona una encuadernación rígida para consultar el volumen repetidamente, conservarlo en una biblioteca o entregarlo como regalo.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de Lovecraft (Minotauro Ilustrados) comparte con Dragón: el mito alrededor del mundo (Minotauro Ilustrados) su pertenencia a una colección ilustrada vinculada a lo fantástico. La diferencia está en el objeto de consulta: el primero se centra en Lovecraft, mientras que el segundo aborda el mito del dragón desde una perspectiva geográfica amplia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445022863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4a6d37ab6cadb60",
+  "fuente_hash": "e450d6b73257f2db",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dinosaurios / Dinosaurs: Libro Informativo Complementario de Magic Tree House #1 Dinosaurios Al Atardecer (Magic Tree House: Exploradores) se dirige al público infantil y juvenil interesado en los dinosaurios y la naturaleza. Su carácter informativo lo diferencia de una aventura de ficción, por lo que encaja menos con quien busca exclusivamente una historia narrada.",
+      "texto": "Este libro informativo infantil está orientado a lectores que quieren aprender sobre dinosaurios mediante una lectura de divulgación. No responde al mismo interés que una novela de aventuras fantásticas, aunque esté vinculado a la colección Magic Tree House.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,30 +12,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dinosaurios / Dinosaurs: Libro Informativo Complementario de Magic Tree House #1 Dinosaurios Al Atardecer (Magic Tree House: Exploradores) se ofrece en tapa blanda. Con 128 páginas en castellano, es un volumen físico de extensión contenida que puede transportarse para leer o consultar sus contenidos sobre dinosaurios.",
+      "texto": "Sus 128 páginas se presentan en tapa blanda, en una edición en castellano de Vintage Espanol. La extensión permite manejarlo como volumen de consulta sobre dinosaurios y conservarlo junto a otros libros informativos de la colección.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dinosaurios / Dinosaurs: Libro Informativo Complementario de Magic Tree House #1 Dinosaurios Al Atardecer (Magic Tree House: Exploradores) se vincula directamente con Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica), ambos de Mary Pope Osborne. El primero funciona como complemento informativo sobre dinosaurios, mientras que el segundo presenta una novela gráfica; cambia, por tanto, la finalidad de la lectura.",
+      "texto": "Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica) comparte los dinosaurios y la autoría de Mary Pope Osborne, pero utiliza la narración gráfica en lugar del enfoque informativo. La Independencia de Estados Unidos / American Revolution: Libro Informativo Complementario de Magic Tree House #22 Guerra Revolucionaria En Miércoles (Magic Tree House: Exploradores) mantiene el carácter divulgativo y cambia la ciencia por la historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9798890989642"
+        "isbn-9798890989642",
+        "isbn-9798890989420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a13e80b8be36a187",
+  "fuente_hash": "408fb17bc0ddee02",
   "origen": "chatgpt-web"
 }

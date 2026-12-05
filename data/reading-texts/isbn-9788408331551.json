@@ -4,36 +4,65 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rose in chains (Trilogía Evermore, 1): Edición limitada a precio especial (Colección Especial) se dirige a lectores de fantasía que buscan una novela extensa. Sus 608 páginas requieren más tiempo de lectura que una obra breve, por lo que encaja menos con quien prefiere historias cortas.",
+      "texto": "Rose in chains (Trilogía Evermore, 1) encaja con lectores adultos que buscan fantasía con romance, magia y conflictos entre reinos. Su protagonista atraviesa una situación de cautiverio, pérdida de poderes y enfrentamiento con quienes controlan su destino, por lo que puede resultar incómodo para quienes prefieren historias sin violencia ni relaciones marcadas por desequilibrios de poder.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Rose in chains (Trilogía Evermore, 1) combina fantasía política y romance en un escenario posterior a una guerra. La protagonista, Briony Rosewood, pierde sus poderes y queda bajo el control de Toven Hearst, mientras los secretos de la familia que la acoge abren otra posibilidad frente al conflicto entre Eversun y Bomard.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Rose in chains (Trilogía Evermore, 1): Edición limitada a precio especial (Colección Especial) se distingue por su presentación como edición limitada dentro de la Colección Especial. Publicada por Booket, corresponde al ISBN 9788408331551 y tiene como fecha de publicación editorial 2027-01-08.",
+      "texto": "Rose in chains (Trilogía Evermore, 1) se publica en la Colección Especial de Booket como edición limitada a precio especial. Es un libro de bolsillo en castellano, con encuadernación en tapa blanda y 608 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "isbn13",
-        "fecha_publicacion"
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible para Rose in chains (Trilogía Evermore, 1): Edición limitada a precio especial (Colección Especial) es la tapa blanda. Sus 608 páginas se presentan en un volumen físico de bolsillo, que permite leer sin dispositivo electrónico y conservar el ejemplar en una estantería.",
+      "texto": "La edición disponible de Rose in chains (Trilogía Evermore, 1) es de tapa blanda y reúne sus 608 páginas en un único volumen. El formato de bolsillo permite manejar el libro durante lecturas prolongadas; es la opción recogida en este catálogo para esta edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rose in chains (Trilogía Evermore, 1) puede compararse con A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, cuya identificación editorial también remite a la fantasía. Otra referencia es Academia selentia, de Judith Camacho: el título sitúa su propuesta en un entorno académico, frente al conflicto entre reinos y el cautiverio que articulan la obra de Julie Soto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387864293",
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26fccb99222865a0",
+  "fuente_hash": "535a6ecbe83ae3f8",
   "origen": "chatgpt-web"
 }

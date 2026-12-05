@@ -4,17 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La revuelta de los copistas se dirige a lectores interesados en la inteligencia artificial, la propiedad intelectual y las consecuencias políticas de convertir el conocimiento en un negocio. Su enfoque ensayístico encaja menos con quienes buscan un manual práctico de programación o una explicación exclusivamente técnica de los modelos de lenguaje.",
+      "texto": "La revuelta de los copistas está dirigido a lectores adultos interesados en la inteligencia artificial, la propiedad del conocimiento y las relaciones entre tecnología y poder. Xavier Nueno examina el papel de bibliotecas, trabajadores de la información y empresas tecnológicas. No está planteado como un manual para aprender a programar o utilizar herramientas de inteligencia artificial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Xavier Nueno analiza cómo el trabajo histórico de bibliotecarios, copistas y otros profesionales de la información se relaciona con el negocio actual de la inteligencia artificial. El ensayo examina la apropiación comercial del conocimiento, los litigios por derechos de autor y la posibilidad de considerar los modelos de lenguaje un recurso público, desde una perspectiva política e histórica.",
+      "texto": "La revuelta de los copistas analiza cómo el conocimiento acumulado en bibliotecas se transforma en un recurso comercial para la industria tecnológica. Xavier Nueno relaciona ese proceso con los litigios por derechos de autor, el trabajo histórico de organización de la información y los modelos de lenguaje. Su enfoque es político y cultural: cuestiona quién debe controlar los sistemas construidos con saber colectivo.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -22,18 +24,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La revuelta de los copistas se publica en tapa blanda, con 336 páginas que pueden consultarse físicamente para seguir sus argumentos sobre conocimiento y tecnología. La versión Kindle permite leer el ensayo en el móvil o en un lector electrónico, una alternativa para quienes prefieren transportar sus lecturas en formato digital.",
+      "texto": "La edición en tapa blanda de La revuelta de los copistas reúne 336 páginas publicadas por Editorial Anagrama, apropiadas para una lectura en papel con posibilidad de consultar pasajes anteriores. Kindle permite llevar el ensayo en formato digital y leerlo en dispositivos compatibles. Ambas opciones contienen una obra centrada en la inteligencia artificial y la circulación del conocimiento.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
+        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de perder el juicio, de Mauricio García Villegas, comparte con La revuelta de los copistas el interés por los problemas públicos relacionados con la información, aunque aborda la verdad, la propaganda y la polarización. Breve tratado sobre la polarización: Los ciegos y el elefante (Bolsillo), de Jaime Nubiola Aguilar, se sitúa también en el debate político. Xavier Nueno centra su ensayo en la inteligencia artificial y la apropiación comercial del conocimiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388387302",
+        "isbn-9788432175879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b2017ed4ae6296c",
+  "fuente_hash": "904bb605f8c79e3d",
   "origen": "chatgpt-web"
 }

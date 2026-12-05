@@ -1,41 +1,55 @@
 {
   "id": "isbn-9788403527027",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos interesados en las biografías, las memorias y las experiencias personales relacionadas con las relaciones de pareja y la transformación individual. Encaja con lectores que buscan testimonios sobre el matrimonio, la ruptura de expectativas familiares y la recuperación de la propia voz; no es una novela de ficción.",
+      "texto": "Extraños está dirigido a lectores adultos de memorias personales sobre rupturas matrimoniales, identidad y relaciones familiares. Su punto de partida es una separación vivida por Belle Burden, por lo que no corresponde a una novela romántica de ficción ni a un manual de consejos para parejas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Belle Burden reconstruye su matrimonio después de que su marido anuncie inesperadamente que quiere separarse. Examina las señales que había interpretado durante la convivencia, la influencia de su historia familiar y las expectativas sociales sobre la reacción femenina ante una traición.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas reúne sus 256 páginas en un ejemplar físico de extensión contenida. Kindle ofrece una alternativa digital para leerlo en pantalla y llevarlo en el móvil o en un lector electrónico.",
+      "texto": "La edición en tapa blanda con solapas contiene 256 páginas y permite leer el testimonio en papel. Kindle ofrece una alternativa digital para llevar la obra en el móvil o lector electrónico; el audiolibro permite seguir el relato autobiográfico mediante la escucha.",
       "evidencias": [
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo me gustaría contarte, de Ángel Gómez Merino, comparte con Extraños el interés por las experiencias personales y las expectativas que condicionan una vida. La diferencia está en el punto de partida: Belle Burden reconstruye su matrimonio y el cambio que provoca una ruptura inesperada, mientras que el otro título parte de los años vividos haciendo lo que se esperaba de uno.",
+      "texto": "Extraños y 25 últimos veranos (Memorias) comparten el ámbito de los relatos personales, aunque Belle Burden centra su libro en la ruptura de un matrimonio y sus consecuencias. Frente a 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), que anuncia consejos sobre longevidad, Extraños desarrolla una experiencia autobiográfica concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788403526723"
+        "isbn-9791387852290",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44f34ac1c17b29ee",
+  "fuente_hash": "495335980d415e0c",
   "origen": "chatgpt-web"
 }

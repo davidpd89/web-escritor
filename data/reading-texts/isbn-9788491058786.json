@@ -1,20 +1,21 @@
 {
   "id": "isbn-9788491058786",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lata vintage Odisea (contiene: Odisea | Iliada): Ediciones icónicas (Penguin Clásicos | Vintage) está dirigida a lectores interesados en los clásicos y la literatura de tradición histórica. Homero firma esta edición de bolsillo que reúne dos obras, Odisea e Iliada, en un mismo volumen.",
+      "texto": "Lata vintage Odisea (contiene: Odisea | Iliada): Ediciones icónicas (Penguin Clásicos | Vintage), de Homero, está dirigida a lectores de clásicos que quieren reunir ambas obras en una misma presentación. Encaja menos con quien busca únicamente una de las dos o prefiere narrativa contemporánea independiente de los textos clásicos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lata vintage Odisea (contiene: Odisea | Iliada): Ediciones icónicas (Penguin Clásicos | Vintage) reúne las dos obras de Homero, mientras que Ilíada: Ediciones icónicas (Penguin Clásicos | Vintage) se centra en una de ellas. También comparte contenido con Odisea: Ediciones icónicas (Penguin Clásicos | Vintage), que presenta la otra obra por separado; la diferencia está en elegir un volumen conjunto o ediciones individuales.",
+      "texto": "Lata vintage Odisea (contiene: Odisea | Iliada): Ediciones icónicas (Penguin Clásicos | Vintage) reúne obras que también aparecen por separado como Ilíada: Ediciones icónicas (Penguin Clásicos | Vintage) y Odisea: Ediciones icónicas (Penguin Clásicos | Vintage). Las tres opciones comparten autor, Homero, pero la lata agrupa los dos títulos y las otras ediciones permiten elegir cada obra individualmente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -28,6 +29,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a97e5679b406623",
+  "fuente_hash": "3e73a9395e017672",
   "origen": "chatgpt-web"
 }

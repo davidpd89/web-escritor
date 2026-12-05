@@ -1,29 +1,57 @@
 {
   "id": "isbn-9791387973407",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprender a sobrevivir: Lecciones de Japón y del mundo para comprender y prevenir los desastres del siglo XXI (GROU), de Carmen Grau, se dirige a lectores interesados en el desarrollo personal y en comprender la prevención de desastres. Su planteamiento no corresponde a quien busca una novela de ficción o una historia de aventuras.",
+      "texto": "Aprender a sobrevivir: Lecciones de Japón y del mundo para comprender y prevenir los desastres del siglo XXI se dirige a lectores adultos interesados en comprender los desastres y prepararse ante emergencias. Aborda terremotos, inundaciones e incendios desde la prevención y la gestión de riesgos, por lo que no es un manual especializado en una única disciplina científica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aprender a sobrevivir: Lecciones de Japón y del mundo para comprender y prevenir los desastres del siglo XXI estudia la relación entre prevención, vulnerabilidad y respuesta ante fenómenos extremos. Carmen Grau reúne investigación, vivencias y recomendaciones para identificar peligros, organizar la protección doméstica y coordinar la ayuda durante una emergencia. También examina cómo la memoria de las comunidades y la cooperación contribuyen a la recuperación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 240 páginas en un volumen físico publicado por Montena. Es el formato disponible para quien prefiere consultar y leer el libro en papel, conservarlo en su biblioteca o compartirlo como regalo.",
+      "texto": "La tapa blanda reúne sus 240 páginas en una edición de Montena para consultar en papel los contenidos sobre prevención y gestión de emergencias. Su extensión permite reunir en un solo volumen las experiencias, investigaciones y orientaciones prácticas que aborda Carmen Grau.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, comparte el enfoque divulgativo sobre problemas del mundo real, aunque se ocupa de su interpretación mediante datos y números. Aprender a sobrevivir: Lecciones de Japón y del mundo para comprender y prevenir los desastres del siglo XXI se concentra en los riesgos naturales y la preparación ante emergencias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466368216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f651ff2b4634bffa",
+  "fuente_hash": "b2d8b4507e65f4f4",
   "origen": "chatgpt-web"
 }

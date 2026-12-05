@@ -4,41 +4,64 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La máscara de la muerte roja y otros relatos (Minotauro Ilustrados) se dirige a lectores de terror interesados en relatos y ediciones ilustradas. Sus 56 páginas ofrecen una extensión breve; no responde a quien busca una novela larga de aventuras o una historia romántica contemporánea.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La máscara de la muerte roja y otros relatos (Minotauro Ilustrados) se publica en tapa dura y también está disponible en Kindle. La edición física de Minotauro reúne 56 páginas y pertenece a la colección Minotauro Ilustrados, con una presentación rígida para conservar o regalar; Kindle permite leer el contenido en formato digital.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La máscara de la muerte roja y otros relatos (Minotauro Ilustrados) y Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) comparten la autoría de Edgar Allan Poe y su relación con el terror. La primera edición incorpora también a Ismael Pinteño Visuara, pertenece a Minotauro Ilustrados y tiene 56 páginas; la segunda se identifica como una edición conmemorativa en tapa dura centrada en cuentos de misterio y terror.",
+      "texto": "La máscara de la muerte roja y otros relatos (Minotauro Ilustrados) encaja con lectores de Edgar Allan Poe interesados en el terror gótico, la muerte y los comportamientos extremos. Sus tres historias abordan el miedo, la crueldad y la venganza, por lo que se aleja de quienes buscan una narración extensa o una trama de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La máscara de la muerte roja y otros relatos (Minotauro Ilustrados) reúne tres narraciones de Edgar Allan Poe en las que aparecen distintas manifestaciones del horror humano. La selección contrapone el miedo a la muerte, la pérdida de la razón y la respuesta violenta ante la humillación, con ilustraciones de Ismael Pinteño Visuara.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Minotauro presenta los relatos de Edgar Allan Poe en un volumen ilustrado por Ismael Pinteño Visuara mediante técnicas tradicionales. La tapa dura reúne 56 páginas y forma parte de la colección Minotauro Ilustrados, una edición física de formato breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "afines_catalogo"
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece un volumen físico de 56 páginas, con las ilustraciones de Ismael Pinteño Visuara y una encuadernación pensada para conservarlo. Kindle permite acceder a los tres relatos desde un dispositivo electrónico, sin llevar el ejemplar impreso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas), de Edgar Allan Poe, comparte autor y territorio literario, aunque esta edición de Minotauro selecciona tres relatos concretos y los acompaña de ilustraciones. Cuentos góticos (Álbumes ilustrados), de Johann Wolfgang von Goethe, Jane Austin, Washington Irving, Mary Shelley, Frederick Marryat, Alfred Tennyson, Edgar Allan Poe, Emily Brontë, Gustavo Adolfo Bécquer, Christina Georgina Rossetti, Charles Dickens, Guy de Maupassant, Lafcadio Hearn, Grace James, Bram Stoker amplía la perspectiva con relatos de distintos autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058458"
+        "isbn-9788491058458",
+        "isbn-9788414073575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2fdc976f479b0187",
+  "fuente_hash": "6b24c6fc7ac90475",
   "origen": "chatgpt-web"
 }

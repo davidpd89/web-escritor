@@ -1,43 +1,56 @@
 {
   "id": "isbn-9788425377105",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuerpo equivocado (Novela de intriga) se orienta a lectores de misterio y thriller con interés por la historia. Sus 352 páginas ofrecen una extensión intermedia; encaja menos con quienes buscan fantasía, romance como género principal o una lectura exclusivamente documental.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El cuerpo equivocado (Novela de intriga) se publica en tapa blanda, con 352 páginas en castellano y edición de Grijalbo. La cubierta flexible facilita sostener el libro durante la lectura y transportarlo, mientras que su extensión permite distribuirlo en varias sesiones.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El cuerpo equivocado (Novela de intriga) comparte su orientación hacia el misterio con Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo. La obra de Jorge Ortega incorpora además una clasificación histórica, mientras que el título de Juan Carlos Galindo remite expresamente al ámbito criminal.",
+      "texto": "El cuerpo equivocado encaja con lectores adultos de novela negra, investigaciones criminales y tramas ambientadas en la España de los años sesenta. Su punto de partida incluye asesinatos, pérdida de memoria y un investigador sospechoso de los propios crímenes; no es una lectura de intriga ligera ni una propuesta infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El cuerpo equivocado combina investigación policial y novela histórica mediante dos líneas criminales que terminan relacionadas. La reconstrucción de los hechos por parte del brigada Andrés Valencia convive con la investigación de una estudiante de Derecho sobre el secuestro de una niña, en la Cuenca de 1961.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 352 páginas de El cuerpo equivocado en un volumen de cubierta flexible. Es el formato físico de esta edición de Grijalbo y permite llevar la novela durante los desplazamientos sin recurrir a un dispositivo electrónico.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "CANARIAS TERRITORIO DEL MISTERIO: Fenómenos, biografías y escenarios para el misterio en Canarias, de José Gregorio González Gutiérrez, comparte el interés por los asuntos misteriosos. La diferencia está en el enfoque: El cuerpo equivocado desarrolla una investigación criminal ficticia en la España de 1961, mientras que el otro título aborda fenómenos, biografías y escenarios canarios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387928285"
+        "isbn-9788409952021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4422c9c623275058",
+  "fuente_hash": "b6e3f39e369a264d",
   "origen": "chatgpt-web"
 }

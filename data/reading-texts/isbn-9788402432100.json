@@ -1,44 +1,52 @@
 {
   "id": "isbn-9788402432100",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes quieren dedicar tiempo a conocerse mejor en pareja y conservar su historia compartida. Nuestra historia de amor: El libro para conoceros mejor y seguir escribiendo vuestra historia (Bruguera Tendencias), de Madame G. Rouge, aborda el amor y las relaciones desde el desarrollo personal. No responde a la búsqueda de una novela romántica de ficción.",
+      "texto": "Nuestra historia de amor: El libro para conoceros mejor y seguir escribiendo vuestra historia (Bruguera Tendencias), de Madame G. Rouge, está pensado para parejas que quieren conservar recuerdos y dedicar tiempo a conversar sobre su relación. No plantea una lectura individual de consejos sentimentales, sino actividades compartidas, preguntas y espacios para documentar una historia en común.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Nuestra historia de amor: El libro para conoceros mejor y seguir escribiendo vuestra historia (Bruguera Tendencias) propone un diario participativo para reconstruir la trayectoria de una pareja mediante preguntas y desafíos. Su contenido combina cuestionarios sobre recuerdos, cupones para sorpresas románticas, anotaciones personales y espacios destinados a colocar fotografías.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Nuestra historia de amor: El libro para conoceros mejor y seguir escribiendo vuestra historia (Bruguera Tendencias) se presenta en tapa dura, con 192 páginas en castellano. Su encuadernación rígida permite conservarlo como recuerdo de pareja y entregarlo como regalo físico. Es la opción recogida en el catálogo para este título de Madame G. Rouge.",
+      "texto": "La tapa dura presenta Nuestra historia de amor: El libro para conoceros mejor y seguir escribiendo vuestra historia (Bruguera Tendencias) como un diario físico de 192 páginas. Es el formato que permite escribir directamente en sus espacios, completar los cuestionarios, pegar fotografías y conservar las aportaciones de ambos en un mismo ejemplar.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formato_edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conectados para el amor / Wired for Love, de Stan Tatkin, comparte el interés por las relaciones de pareja, pero se presenta desde una perspectiva vinculada al amor y la conexión. Nuestra historia de amor: El libro para conoceros mejor y seguir escribiendo vuestra historia (Bruguera Tendencias), de Madame G. Rouge, centra su propuesta en conocerse mejor y construir una historia compartida. Ambos tratan la pareja desde enfoques distintos.",
+      "texto": "Nuestra historia de amor: El libro para conoceros mejor y seguir escribiendo vuestra historia (Bruguera Tendencias) comparte con Familia, ¿contamos nuestra historia? (¿Me cuentas tu historia?) el propósito de conservar recuerdos personales mediante un libro participativo. La diferencia está en el destinatario: el primero se centra en la relación de pareja y el segundo plantea una historia compartida con toda la familia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073876056"
+        "isbn-9788401039836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f04730b61d36674",
+  "fuente_hash": "5f0c953049cdbbe0",
   "origen": "chatgpt-web"
 }

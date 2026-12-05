@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva está dormida se dirige a lectores de narrativa contemporánea interesados en la memoria familiar, los conflictos de identidad y las consecuencias personales de la historia política. Su combinación de recuerdos, tensiones territoriales y reconciliación se aleja de las historias centradas exclusivamente en la acción.",
+      "texto": "Eva está dormida se dirige a lectores adultos interesados en novelas históricas donde los conflictos políticos afectan a las relaciones familiares. Su combinación de memoria, identidad territorial y reconciliación se aleja de las aventuras históricas centradas principalmente en batallas o conquistas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,28 +13,42 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela de Francesca Melandri combina una historia familiar con el pasado político de Tirol del Sur. El desplazamiento de Eva para visitar a Vito Anania sirve de marco a los recuerdos de su infancia y a las consecuencias de la represión cultural, los enfrentamientos territoriales y las divisiones entre comunidades.",
+      "texto": "La novela entrelaza el recorrido de Eva hacia el sur de Italia con recuerdos de su infancia y de la historia de su familia. La represión cultural en el Tirol del Sur, las tensiones entre comunidades y los vínculos afectivos aportan el contexto histórico y emocional de la narración.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eva está dormida está disponible en Tapa blanda y Kindle. La edición física de Editorial Periférica reúne 408 páginas y permite conservar el volumen en papel; Kindle ofrece la alternativa de leer esta misma obra en un dispositivo electrónico o en el móvil, sin transportar el libro.",
+      "texto": "Eva está dormida se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Periférica reúne 408 páginas para leer y consultar en papel; Kindle permite llevar la novela en un dispositivo compatible y ajustar la presentación del texto durante la lectura.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica) comparte con Eva está dormida su pertenencia a la novela histórica, aunque remite a otro marco histórico y a una serie identificada en el título. Agripa (Novela histórica) también permite comparar el tratamiento narrativo del pasado, mientras que Francesca Melandri centra su obra en la memoria familiar y los conflictos territoriales del Tirol del Sur.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466681902",
+        "isbn-9788425373794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5a9bc40f6268554",
+  "fuente_hash": "e433ca0e3e69ac04",
   "origen": "chatgpt-web"
 }

@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Islotes (GROU) se sitúa entre las biografías, las memorias y el ensayo, por lo que encaja con lectores interesados en esos tipos de escritura. No responde a la búsqueda de una novela de ficción ni de un manual técnico; José Luis Marín Aznárez firma una obra de 192 páginas.",
+      "texto": "Encaja con lectores adultos interesados en relatos autobiográficos sobre enfermedad, identidad, familia y salud mental. La experiencia personal de José Luis Marín Aznárez con la diabetes tipo 1 vertebra la obra, que también aborda la vergüenza, el amor y el miedo a la muerte; no es un manual médico ni una guía de tratamiento de la diabetes.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Analiza cómo una enfermedad crónica puede modificar la percepción de uno mismo y la forma de relacionarse con los demás. José Luis Marín Aznárez parte de su experiencia con la diabetes tipo 1 para revisar los vínculos familiares, la psicoterapia, la culpa y el temor a morir, y plantear una reflexión sobre los límites del control personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Islotes (GROU) se presenta en tapa blanda y tiene 192 páginas. Este formato permite llevar el volumen en el bolso o la mochila y consultar pasajes en papel, sin depender de un dispositivo de lectura.",
+      "texto": "La tapa blanda concentra sus 192 páginas en una edición física de Montena. Su extensión permite reunir el relato autobiográfico en un único volumen impreso, el formato disponible para quienes prefieren leer en papel.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Islotes (GROU) puede compararse con Andrés Manuel. Una biografía en 50 episodios / Andrés Manuel: A Biography in 50 Episodes por su relación con la escritura biográfica, aunque este último anuncia una vida organizada en episodios. Alfred y Emily (Narrativa) ofrece otra referencia vinculada a la narración de vidas, mientras que Islotes (GROU) está clasificado también como ensayo.",
+      "texto": "Anécdotas de enfermeras: No hay leyendas urbanas, sino sentido del humor ante la pura realidad, de Elisabeth G. Iborra, comparte la aproximación a experiencias relacionadas con la salud. La diferencia está en el punto de partida: Islotes reconstruye la vivencia personal de una enfermedad y su relación con la identidad, mientras que el otro título se centra en las anécdotas de enfermeras.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426438515",
-        "isbn-9786073873154"
+        "isbn-9788483469606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32d6c50dbd3d7a02",
+  "fuente_hash": "eb1f806c7586acff",
   "origen": "chatgpt-web"
 }

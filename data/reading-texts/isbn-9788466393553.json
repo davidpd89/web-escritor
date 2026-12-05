@@ -4,52 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) se dirige a lectores de fantasía y aventuras que buscan una novela extensa. Sus 680 páginas requieren más tiempo que una lectura breve y su clasificación temática la aleja de la narrativa realista; el título la identifica como el n.º 1 de El Bosque Voraz.",
+      "texto": "Encaja con lectores adultos de fantasía romántica que buscan ambientes góticos, magia amenazante y relaciones marcadas por el peligro. Se aleja del romance cotidiano y de la fantasía amable, pues la supervivencia de la protagonista depende de afrontar criaturas hostiles y aceptar la protección de un asesino.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina fantasía oscura y tensión romántica dentro de una historia de supervivencia. La relación entre Maevyth Bronwick y Zevander Rydainn está condicionada por la necesidad de protección frente a los brujos. El conflicto enfrenta a la protagonista con un entorno mágico hostil y con su propia capacidad para adaptarse a él.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) es un libro de bolsillo publicado por Penguin Bolsillo en castellano. Tiene 680 páginas, encuadernación de tapa blanda e ISBN 9788466393553; el título incorpora la denominación «edición limitada».",
+      "texto": "La edición limitada de Penguin Bolsillo incorpora cantos metalizados, una sobrecubierta con troquel e ilustraciones en las tapas. Sus 680 páginas mantienen la presentación en libro de bolsillo, pero añaden elementos decorativos propios de una edición destinada al coleccionismo.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible de Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) es la tapa blanda en formato de bolsillo. Reúne 680 páginas en un volumen físico, apropiado para quien prefiere leer en papel y guardar la obra en su biblioteca; su extensión conviene tenerla presente si se transporta a diario.",
+      "texto": "La tapa blanda reúne las 680 páginas en una edición de bolsillo con acabados ornamentales. Aunque la encuadernación flexible facilita su manejo, la extensión del volumen y los elementos decorativos de la sobrecubierta requieren cierto cuidado durante el transporte y la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos) y Vasmora (Edición limitada en español) (El Bosque Voraz 3) (Éxitos) comparten con Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) la autoría de Keri Lake y la referencia a El Bosque Voraz. Los títulos los identifican respectivamente como los números 2, 3 y 1, una diferencia útil para distinguirlos dentro del conjunto.",
+      "texto": "Oscura (edición limitada) (El Bosque Voraz 2) (Campaña | Ahora por menos), de Keri Lake, es la continuación de esta historia de fantasía gótica. Ambos libros comparten protagonistas y ambientación fantástica, pero la primera entrega plantea el conflicto de supervivencia y la secuela introduce una nueva amenaza sobrenatural.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395434",
-        "isbn-9788401038204"
+        "isbn-9788466395434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cec6a983faba006",
+  "fuente_hash": "da77c0e6e8a00d2a",
   "origen": "chatgpt-web"
 }

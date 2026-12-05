@@ -1,46 +1,60 @@
 {
   "id": "isbn-9788491058762",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Odisea: Ediciones icónicas (Penguin Clásicos | Vintage), de Homero, se dirige a quienes buscan clásicos literarios relacionados con la historia. Su edición de 432 páginas responde menos a quienes prefieren una lectura breve de narrativa contemporánea reciente.",
+      "texto": "Se dirige a lectores interesados en las aventuras mitológicas, la literatura clásica y las historias de regreso al hogar. La intervención de los dioses y el carácter épico del relato lo diferencian de las novelas de aventuras realistas o de ambientación contemporánea.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una epopeya de aventuras en la que el regreso al hogar constituye el conflicto principal. Los obstáculos que afronta Ulises combinan la intervención divina, la navegación y el deseo de recuperar su lugar de origen, con elementos de la vida cotidiana del Mediterráneo antiguo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Su principal rasgo textual es la traducción de Joan Casas Fuster, que utiliza el nombre latino Ulises en lugar de Odiseo. Penguin Clásicos presenta esta versión en castellano dentro de su colección Vintage, con 432 páginas en formato de bolsillo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 432 páginas en una edición de bolsillo que permite realizar anotaciones y señalar episodios. Kindle facilita la lectura durante los desplazamientos desde un dispositivo compatible, con posibilidad de ajustar el tamaño del texto y consultar pasajes anteriores.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 432 páginas de Odisea: Ediciones icónicas (Penguin Clásicos | Vintage) en un libro de bolsillo publicado por Penguin Clásicos. Kindle permite leer la obra en formato digital y ajustar la presentación del texto en dispositivos compatibles; la edición física conserva el formato de la colección.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Ilíada: Ediciones icónicas (Penguin Clásicos | Vintage) comparte con Odisea: Ediciones icónicas (Penguin Clásicos | Vintage) autor y colección, pero corresponde a otra obra de Homero. Lata vintage Odisea (contiene: Odisea | Iliada): Ediciones icónicas (Penguin Clásicos | Vintage) reúne ambos títulos en un mismo conjunto, frente a la edición individual de Odisea.",
+      "texto": "Ilíada: Ediciones icónicas (Penguin Clásicos | Vintage) comparte autor y tradición épica, pero se concentra en el desenlace de la guerra de Troya, mientras este poema aborda el regreso posterior al conflicto. Odisea. Edición limitada con cantos decorados ofrece la misma obra con un acabado exterior decorativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491058779",
-        "isbn-9788491058786"
+        "isbn-9788408322108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e4f7023fa8e35c1",
+  "fuente_hash": "b0e9067f88ac8bc0",
   "origen": "chatgpt-web"
 }

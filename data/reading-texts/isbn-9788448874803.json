@@ -3,34 +3,63 @@
   "familia": "infantil",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores a partir de 7 años interesados en las aventuras de Aang y en los conflictos entre tradición y progreso. Su formato de cómic y su trama sobre las Tribus Agua lo alejan de quienes prefieren relatos independientes sin vínculos con un universo previo.",
+      "evidencias": [
+        "edad_recomendada",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Beascoa reúne 232 páginas en tapa dura y se distingue por incluir ilustraciones y contenido adicional. Su identificador es 9788448874803; el título la identifica como el n.º 5.",
+      "texto": "Esta edición de Beascoa se publicó el 29 de octubre de 2026 en castellano y tapa dura. Sus 232 páginas incorporan ilustraciones y contenido adicional, mientras que el título identifica la entrega con el número 5.",
       "evidencias": [
         "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial",
-        "isbn13",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación recogida para estas 232 páginas de cómic y fantasía. Permite consultar las ilustraciones y el contenido adicional en papel, tanto durante la lectura como al volver a una escena.",
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza a los 7 años y el libro tiene 232 páginas en tapa dura. Es una aventura gráfica de fantasía que combina ilustraciones con un conflicto sobre los cambios sociales en la Tribu Agua del Sur.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
+        "formato_edicion",
         "categorias",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne las 232 páginas, las ilustraciones y el contenido adicional en un volumen físico. Esta presentación permite consultar las escenas dibujadas directamente sobre papel y conservar el libro para posteriores lecturas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids) comparte con este libro la fantasía narrada en viñetas. La diferencia está en el universo: AVATAR. La leyenda de Aang 5 - Norte y sur continúa las aventuras de Aang y plantea un enfrentamiento entre las Tribus Agua, mientras que el otro título se presenta como una profecía.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427223516"
+      ]
     }
   ],
-  "descartados": [
-    "para_quien: copia 8 palabras seguidas de la sinopsis",
-    "lecturas_afines: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: lecturas_afines, para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "9cc912c315bdc505",
+  "fuente_hash": "b3f65fce094efa41",
   "origen": "chatgpt-web"
 }

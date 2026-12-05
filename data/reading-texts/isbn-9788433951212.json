@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una casa en Brandemburgo encaja con lectores de narrativa contemporánea interesados en la memoria histórica, los cambios políticos y las historias de varias generaciones. Jenny Erpenbeck construye el relato alrededor de doce vidas vinculadas a una misma propiedad. Su estructura coral se aleja de las novelas que siguen a un único protagonista durante toda la narración.",
+      "texto": "Una casa en Brandemburgo encaja con lectores adultos de novela histórica interesados en la memoria, el desarraigo y los cambios políticos vistos a través de vidas particulares. Su estructura coral, con doce trayectorias vinculadas a una vivienda, se aparta de las novelas centradas en un único protagonista y una aventura continua.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Jenny Erpenbeck construye una novela histórica coral cuyo elemento de continuidad es una casa situada junto a un lago de Brandemburgo. El relato atraviesa el siglo XX mediante doce vidas y relaciona los cambios de ocupantes con guerras, desplazamientos y transformaciones políticas de Alemania y Europa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +22,33 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Una casa en Brandemburgo es una novela coral sobre la relación entre los espacios, sus habitantes y la historia europea. Una vivienda junto a un lago sirve de punto común a doce trayectorias atravesadas por guerras, desplazamientos y transformaciones territoriales. El paso del tiempo y la pérdida del hogar articulan una narración que alterna experiencias individuales y acontecimientos colectivos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Una casa en Brandemburgo tiene 208 páginas y puede leerse en tapa blanda o Kindle. El ejemplar impreso permite recorrer físicamente las distintas historias ligadas a la casa, mientras que Kindle ofrece la misma obra en un formato digital transportable y accesible desde el móvil.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Una casa en Brandemburgo puede leerse en tapa blanda o Kindle. La edición de Editorial Anagrama tiene 208 páginas, una extensión que facilita transportar el ejemplar físico y consultar distintos pasajes de sus historias entrelazadas. La versión Kindle permite leerlo en el móvil o en un lector electrónico compatible, sin ocupar espacio en la estantería.",
+      "modulo": "lecturas_afines",
+      "texto": "Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica) comparte con Una casa en Brandemburgo su pertenencia a la novela histórica, aunque la segunda organiza su relato alrededor de una vivienda y sus sucesivos habitantes. Agripa (Novela histórica) es otra referencia del género, frente al enfoque coral y la memoria del lugar que caracterizan la obra de Jenny Erpenbeck.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466681902",
+        "isbn-9788425373794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c86eb3ce65db3bf5",
+  "fuente_hash": "4587288e7d4a7a2e",
   "origen": "chatgpt-web"
 }

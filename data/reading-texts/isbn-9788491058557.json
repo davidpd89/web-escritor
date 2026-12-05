@@ -1,57 +1,58 @@
 {
   "id": "isbn-9788491058557",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos interesados en el poder y la política dentro de la narrativa de Charles Dickens. Por su clasificación temática y sus 432 páginas, se aleja de las lecturas breves y de los manuales prácticos sobre cuestiones políticas.",
+      "texto": "Historia de dos ciudades (edición especial en tapa dura) (Ediciones Conmemorativas) se dirige a lectores adultos interesados en los clásicos y la novela histórica. Sus 432 páginas requieren una dedicación mayor que la de un relato breve y no responden a la búsqueda de una obra de divulgación histórica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Historia de dos ciudades (edición especial en tapa dura) (Ediciones Conmemorativas) pertenece a Penguin Clásicos y se presenta en tapa dura. Reúne 432 páginas en castellano, con publicación editorial fechada el 19 de noviembre de 2026 y el ISBN 9788491058557.",
+      "texto": "Penguin Clásicos presenta la obra de Charles Dickens en una edición especial conmemorativa de tapa dura. El volumen contiene 432 páginas en castellano, tiene el ISBN 9788491058557 y figura publicado el 19 de noviembre de 2026. La identificación editorial y la encuadernación permiten diferenciar esta presentación de otras.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 432 páginas, adecuada para conservar en una biblioteca o entregar como regalo. Su encuadernación rígida favorece el uso continuado y la protección del volumen frente al desgaste habitual de una cubierta flexible.",
+      "texto": "Esta edición de Historia de dos ciudades se ofrece en tapa dura, con una extensión de 432 páginas. La cubierta rígida favorece la conservación y el uso como ejemplar de biblioteca o regalo, mientras que su extensión exige tener en cuenta el peso y el espacio al transportarlo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "David Copperfield (edición especial en tapa dura) (Ediciones Conmemorativas) comparte con este libro la autoría de Charles Dickens y la presentación conmemorativa en tapa dura. Cuento de Navidad: 46 (Pequeños Placeres) también pertenece al mismo autor, pero se identifica con otra colección, mientras Historia de dos ciudades (edición especial en tapa dura) (Ediciones Conmemorativas) se vincula además con el poder y la política.",
+      "texto": "Canción de Navidad (Clasicos) y esta edición de Historia de dos ciudades comparten la autoría de Charles Dickens y su pertenencia a la literatura clásica. La segunda está identificada como novela histórica y cuenta con 432 páginas, mientras que la primera se presenta en el catálogo bajo otro título del mismo escritor.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
-        "edicion"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399221107",
-        "isbn-9788491058250"
+        "isbn-9791388398025",
+        "isbn-9791370313258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "278b09d25a9003c8",
+  "fuente_hash": "550e16e9d8380bf3",
   "origen": "chatgpt-web"
 }

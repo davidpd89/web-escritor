@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO), de Editorial Periférica, se dirige a lectores interesados en narrativa contemporánea. Sus 104 páginas lo sitúan en una extensión breve frente a las novelas largas; no está clasificado como romance, fantasía ni literatura juvenil.",
+      "texto": "¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO), de Editorial Periférica, se orienta a quienes buscan un volumen relacionado con la escritura y las páginas en blanco. Por su planteamiento indicado en el título, se distingue de una novela convencional destinada a seguir una trama ya escrita.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO) está disponible en tapa blanda. La edición de Editorial Periférica reúne 104 páginas en un volumen físico de extensión reducida, pensado para quien prefiere leer en papel y guardar el ejemplar.",
+      "texto": "¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO) tiene una edición en tapa blanda de 104 páginas. Su encuadernación flexible y su extensión reducida facilitan transportarlo en un bolso o una mochila frente a un volumen más grueso de tapa dura.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Me escribirás? (nueva edición 2026): Páginas en blanco (LARGO RECORRIDO) puede compararse con 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, por su vinculación con actividades personales. El primero se presenta mediante la referencia a páginas en blanco, mientras que el segundo centra su propuesta en juegos compartidos y convivencia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69424f9e7c55e431",
+  "fuente_hash": "caf3aadfc64840a1",
   "origen": "chatgpt-web"
 }

@@ -1,20 +1,32 @@
 {
   "id": "isbn-9791387924959",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Detectives de barrio 3 - ¿Quién la está liando en la feria? (Montena) está dirigido a lectores que buscan misterio, aventuras y humor. Su planteamiento se sitúa en la narrativa de intriga y entretenimiento; no responde a quien busque una lectura de desarrollo personal o divulgación.",
+      "texto": "Está pensado para niños y niñas a partir de 7 años que disfrutan de los detectives, las pistas y los misterios acompañados de humor. La investigación transcurre en una feria y gira alrededor de desapariciones, por lo que encaja con lectores infantiles que buscan aventuras detectivescas; no está planteado como un relato de investigación adulta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como una lectura narrativa de misterio en la que el lector puede seguir las pistas junto a Vero y Pepe Bollo. Los protagonistas investigan distintos rincones de la feria para averiguar dónde han ido los feriantes y qué está ocurriendo con las atracciones, mientras colaboran para resolver el caso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura y tiene 128 páginas, un volumen manejable para llevarlo o terminarlo en pocas sesiones. Es la opción para quien prefiere conservar el libro en papel y tener una encuadernación rígida.",
+      "texto": "La tapa dura reúne 128 páginas en una edición física de Montena. Su encuadernación permite conservar el ejemplar y compartirlo en lecturas infantiles, mientras que su extensión facilita abordar la historia de investigación en un volumen breve.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
@@ -22,20 +34,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Animalize 21 3. Animalize 21 y el misterioso show de teatro (Jóvenes influencers), de Animalize21, la presencia de un número en el título y un planteamiento editorial dirigido a lectores de entretenimiento. La diferencia está en sus referencias: Isaac Palmiola firma una propuesta de misterio, aventuras y humor, mientras que el otro título se identifica con Animalize21.",
+      "texto": "Detectives de barrio 1 - ¿Quién es el loro Culo? (Montena) y Detectives de barrio 2 - ¿Quién ha mangado el Quijote? (Montena) permiten comparar otros casos de Vero y Pepe dentro de la misma serie. El título identifica esta entrega como el n.º 3 y sitúa la investigación en una feria, con desapariciones que los protagonistas deben resolver siguiendo pistas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408328131"
+        "isbn-9791387809508",
+        "isbn-9791387972042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a838151b5daee26",
+  "fuente_hash": "7560fc807522dfd2",
   "origen": "chatgpt-web"
 }

@@ -1,43 +1,53 @@
 {
   "id": "isbn-9791387625108",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nuevo Diccionario Internacional Conciso de Teología y Exégesis del Nuevo Testamento: 0 está orientado a lectores que necesitan consultar conceptos teológicos y cuestiones de interpretación del Nuevo Testamento. Por su naturaleza de diccionario y sus 1520 páginas, responde a una búsqueda de referencia especializada más que a la lectura de una narración religiosa.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación de Nuevo Diccionario Internacional Conciso de Teología y Exégesis del Nuevo Testamento: 0, publicado por Clie. Sus 1520 páginas hacen de esta edición un volumen extenso, pensado para mantenerse en una biblioteca y consultarse por entradas, en lugar de transportarse habitualmente.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Nuevo Diccionario Internacional Conciso de Teología y Exégesis del Nuevo Testamento: 0 y Apuntes Sobre el Dharma: Fundamentos y práctica de un camino de liberación abordan asuntos religiosos desde perspectivas diferentes: el primero se centra en términos e interpretación del Nuevo Testamento, mientras que el segundo anuncia fundamentos y práctica de un camino espiritual. También se diferencia de Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, cuyo título plantea vivencias personales en vez de una obra de consulta teológica.",
+      "texto": "Nuevo Diccionario Internacional Conciso de Teología y Exégesis del Nuevo Testamento: 0 está dirigido a pastores, profesores, estudiantes y académicos que trabajan con textos del Nuevo Testamento. Su contenido se centra en el vocabulario griego y su interpretación teológica, por lo que no corresponde a una introducción general a la historia de las religiones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra reúne conceptos de teología y exégesis relacionados con las palabras griegas empleadas en las Escrituras. Su enfoque es la consulta y el estudio del Nuevo Testamento, con información sobre los textos y su dimensión teológica, a partir de los contenidos esenciales de un diccionario especializado de mayor extensión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura contiene las 1520 páginas de Nuevo Diccionario Internacional Conciso de Teología y Exégesis del Nuevo Testamento: 0. Es un volumen físico de gran extensión, planteado como obra de consulta para estudiar y revisar términos griegos, textos bíblicos y cuestiones teológicas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Biblia: Una enciclopedia ilustrada, de DK, comparte el interés por consultar y contextualizar los contenidos bíblicos, con mapas, yacimientos arqueológicos, objetos históricos y paneles informativos. Nuevo Diccionario Internacional Conciso de Teología y Exégesis del Nuevo Testamento: 0, de Christopher A Beetham, se concentra en cambio en el estudio del vocabulario griego, la interpretación de los textos y su dimensión teológica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388099496",
-        "isbn-9791399210088"
+        "isbn-9780241837702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10c5323c4f22807d",
+  "fuente_hash": "bdea0823b4aee7ce",
   "origen": "chatgpt-web"
 }

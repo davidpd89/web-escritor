@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Hace ruido o es silencioso? (Enciclomini) está dirigido a niños de 0 a 3 años que empiezan a distinguir objetos ruidosos y silenciosos mediante el juego. No responde a quien busca un cuento con trama: propone reconocer elementos de cada página y mover una rueda.",
+      "texto": "¿Hace ruido o es silencioso? (Enciclomini) está dirigido a niños de 0 a 3 años que empiezan a distinguir sonidos, silencios y objetos cotidianos. Su juego de observación y elección se aleja de los cuentos con una trama que seguir o de las lecturas destinadas a practicar frases.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -13,24 +13,25 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega observando los objetos de cada página y escogiendo si hacen ruido o permanecen en silencio. La rueda giratoria introduce una acción manual, de modo que el niño puede intervenir en la lectura y señalar su elección.",
+      "texto": "El juego consiste en observar los objetos dibujados y decidir cuáles producen sonidos y cuáles permanecen silenciosos. La rueda giratoria permite participar físicamente en cada elección, sin necesidad de acertar una respuesta única. También puede utilizarse durante la lectura compartida para nombrar objetos y practicar conceptos opuestos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Está pensado para niños de 0 a 3 años y tiene 12 páginas en tapa dura. Es un libro de cartón resistente con una rueda que gira, por lo que la interacción depende de mirar, tocar y elegir.",
+      "texto": "La edad indicada para ¿Hace ruido o es silencioso? (Enciclomini) es de 0 a 3 años. Tiene 12 páginas y una edición de tapa dura con páginas de cartón resistente, ilustraciones de colores y una rueda que se manipula con las manos. Su estructura combina observación y juego en lugar de una narración extensa.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 12 páginas permite manipular físicamente la rueda giratoria y observar las ilustraciones mientras se juega. El cartón resistente está pensado para manos pequeñas, de manera que la interacción ocurre sobre el propio libro.",
+      "texto": "La edición disponible es en tapa dura, con 12 páginas y una rueda giratoria integrada en el libro. El cartón resistente permite manipularlo durante el juego y compartir la lectura con un adulto. Es un formato físico pensado para tocar, observar y mover sus elementos, tanto en casa como en una lectura acompañada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -39,12 +40,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Da miedo o no da miedo? (Enciclomini) comparte con ¿Hace ruido o es silencioso? (Enciclomini) autora y orientación infantil. El primero plantea en su título una distinción relacionada con el miedo; el segundo trabaja el contraste entre ruido y silencio mediante una rueda giratoria.",
+      "texto": "¿Da miedo o no da miedo? (Enciclomini) comparte autoría con este libro y utiliza ilustraciones para explorar conceptos mediante la observación. Mientras uno aborda las diferentes reacciones ante el miedo, el otro trabaja la distinción entre sonidos y silencios.",
       "evidencias": [
+        "autores",
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9780241847633"
@@ -53,6 +53,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23cf97390293cb30",
+  "fuente_hash": "e00e9d0f7cd1d808",
   "origen": "chatgpt-web"
 }

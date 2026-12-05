@@ -4,52 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de manga que buscan aventuras y fantasía en formato de cómic, especialmente dentro de la colección Saiyuki. Al identificarse en el título como la edición definitiva 4, resulta menos adecuado para quien busque una historia independiente sin referencias a entregas anteriores.",
+      "texto": "Encaja con lectores juveniles aficionados al manga de fantasía, los combates y las aventuras protagonizadas por grupos de personajes con un pasado compartido. Al tratarse del último volumen de la serie, resulta menos adecuado para quienes buscan iniciarse en la historia o leer una aventura independiente.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura fantástica de acción en la que los conflictos personales tienen consecuencias sobre la lucha colectiva. La derrota frente a Kamisama obliga a los protagonistas a recomponer sus fuerzas, mientras Gojyo afronta asuntos pendientes de su pasado. La resolución de ambos conflictos articula el cierre de la serie.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Saiyuki: la edición definitiva 4 (Shônen) se presenta en tapa dura, con 552 páginas en castellano y el sello Distrito Manga. El título lo identifica como el n.º 4 de la edición definitiva, y esta entrega tiene fecha de publicación del 18 de febrero de 2027.",
+      "texto": "La edición de Distrito Manga reúne 552 páginas en tapa dura y está publicada en castellano. Corresponde al cuarto y último volumen de la aventura de Kazuya Minekura, por lo que completa la colección.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formato_edicion",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible de Saiyuki: la edición definitiva 4 (Shônen), con 552 páginas. Su encuadernación rígida favorece la conservación de un volumen extenso de manga y su colocación junto a otras entregas de la colección, aunque añade volumen al transportarlo.",
+      "texto": "La tapa dura es el formato disponible para este volumen de 552 páginas y favorece la conservación de la colección completa. Su extensión y encuadernación hacen que resulte más apropiado para leer en casa o guardar en la estantería que para llevar a diario en una bolsa pequeña.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "titulo",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Saiyuki: la edición definitiva 3 (Shônen) es la comparación más directa: comparte autor, colección y el recorrido de sus personajes hacia el Oeste, mientras que el título de esta entrega la identifica como el n.º 4. Astro Royale 1 (Shônen): Universo Manga también pertenece al ámbito del manga shônen, pero está firmado por Ken Wakui en lugar de Kazuya Minekura.",
+      "texto": "Saiyuki: la edición definitiva 3 (Shônen) comparte autoría, protagonistas y escenario narrativo con este volumen. Mientras la entrega anterior desarrolla los vínculos familiares y las tensiones internas del grupo durante su travesía, la cuarta concentra el conflicto en la recuperación tras una derrota y el enfrentamiento que cierra la aventura.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410305793",
-        "isbn-9791387962845"
+        "isbn-9788410305793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42e99453098889b1",
+  "fuente_hash": "2c7b6efc6143c768",
   "origen": "chatgpt-web"
 }

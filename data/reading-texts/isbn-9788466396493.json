@@ -4,54 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan historias familiares con elementos de misterio. La historia de Star, de Lucinda Riley, pertenece al universo de Las Siete Hermanas; se aleja de las expectativas de quien busca exclusivamente acción o investigación criminal, porque su clasificación también destaca la familia.",
+      "texto": "Encaja con lectores adultos interesados en los secretos familiares, la identidad personal y las relaciones sentimentales condicionadas por las convenciones sociales. Se aleja de quienes prefieren romances desarrollados en una única época y sin investigaciones sobre el pasado familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina romance, investigación familiar y ambientación histórica mediante historias situadas en épocas diferentes. Star D'Aplièse busca información sobre sus orígenes, mientras Flora MacNichol afronta un conflicto entre sus sentimientos y las exigencias familiares en la sociedad eduardiana. Es el tercer volumen de Las Siete Hermanas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Penguin Bolsillo se publica en castellano y en formato de bolsillo, con encuadernación de tapa blanda. Sus 592 páginas corresponden a la presentación identificada por el ISBN 9788466396493. El título incluye Las Siete Hermanas 3 y La historia de Star, referencias que permiten distinguir esta obra dentro de la serie de Lucinda Riley.",
+      "texto": "La tercera entrega de Las Siete Hermanas se presenta en una edición limitada de bolsillo de Penguin Bolsillo. Esta versión contiene 592 páginas en castellano, está encuadernada en tapa blanda y tiene fecha de publicación del 2027-02-04.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formato_edicion",
         "idioma",
-        "isbn13"
+        "formato_edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 592 páginas se ofrecen aquí en tapa blanda, dentro de la colección de bolsillo de Penguin Bolsillo. Esta presentación reúne una lectura extensa en un volumen físico que puede transportarse sin recurrir a un dispositivo electrónico. También permite conservar la obra en papel junto a otros títulos de la misma serie.",
+      "texto": "La tapa blanda de bolsillo permite leer las 592 páginas en un volumen con cubierta flexible. Su presentación facilita el transporte de una novela extensa y permite conservar la historia de Star junto a otras entregas impresas de Las Siete Hermanas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "editorial",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las siete hermanas (edición limitada) (Las Siete Hermanas 1): La historia de Maia (Campaña | Ahora por menos), de Lucinda Riley, comparte autoría, serie y enfoque familiar con este libro. La diferencia está en la protagonista identificada por cada título: Maia en aquel y Star en La hermana sombra (edición limitada) (Las Siete Hermanas 3): La historia de Star (Campaña | Ahora por menos).",
+      "texto": "Comparte autora y universo narrativo con Las siete hermanas (edición limitada) (Las Siete Hermanas 1): La historia de Maia (Campaña | Ahora por menos). El título de esa edición la identifica como el n.º 1 y centra la atención en Maia, mientras que esta tercera entrega desarrolla la búsqueda de los orígenes de Star y su relación con el pasado familiar.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466396486"
+        "isbn-9788466396486",
+        "isbn-9788466381178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ad1c4f1154030b6",
+  "fuente_hash": "66d35862c3a58cf2",
   "origen": "chatgpt-web"
 }

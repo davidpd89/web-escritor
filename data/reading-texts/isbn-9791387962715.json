@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cross Game 8 (Shônen) se dirige a lectores de manga que buscan continuar una colección de cómic japonés. El título lo identifica como el n.º 8, por lo que resulta menos adecuado para quienes prefieren empezar por una primera entrega o leer una historia independiente.",
+      "texto": "Encaja con lectores juveniles interesados en el manga deportivo, las relaciones sentimentales y las rivalidades entre equipos. También puede interesar a quienes siguen Cross Game, mientras que quienes busquen un romance independiente o una historia deportiva sin tramas personales encontrarán una propuesta diferente.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es el octavo tomo de una historia de manga que combina competición deportiva y relaciones personales. El argumento reúne las consecuencias de un torneo perdido, la aparición de Akane y los cambios en su relación con Kô, mientras la rivalidad con el Ryûô sigue presente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cross Game 8 (Shônen) está disponible en tapa blanda, con 296 páginas en castellano. Este formato permite conservar el volumen junto a las demás entregas de la colección y leer sus páginas impresas sin utilizar una pantalla.",
+      "texto": "La tapa blanda reúne sus 296 páginas en un volumen físico de manga, pensado para seguir la lectura secuencial de sus escenas. Es el formato disponible en esta edición de Distrito Manga, identificada como el octavo tomo de Cross Game.",
       "evidencias": [
-        "titulo",
+        "formato_edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cross Game 7 (Shônen) es la comparación más directa para Cross Game 8 (Shônen): ambos pertenecen a la misma colección y están firmados por Mitsuru Adachi. El título identifica al primero como el n.º 7, cuya descripción presenta un enfrentamiento deportivo entre Seishû y Ryûô, mientras que el segundo se identifica como el n.º 8.",
+      "texto": "Cross Game 7 (Shônen), de Mitsuru Adachi, es el volumen anterior de la misma serie y comparte sus personajes, el contexto del béisbol y la rivalidad con el Ryûô. A Business Proposal nº 08: 8 (Manhwa), de Narak, Perilla y Haehwa, también combina relaciones personales y romance en formato de cómic, aunque pertenece a otra obra y presenta una propuesta distinta de la historia deportiva de Mitsuru Adachi.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410305755"
+        "isbn-9788410305755",
+        "isbn-9791387781552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ee814369a4749a1",
+  "fuente_hash": "55a8e12281290be2",
   "origen": "chatgpt-web"
 }

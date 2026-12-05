@@ -4,51 +4,62 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) se orienta a lectores de misterio y thriller con interés también por la religión y la espiritualidad. Sus 608 páginas la alejan de quienes prefieren lecturas breves o buscan exclusivamente narrativa romántica.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La presentación de Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) corresponde a un libro de bolsillo de Booket, con cubierta flexible. Sus 608 páginas están en castellano y la fecha editorial es 2027-01-08; la denominación del título identifica esta versión como limitada a precio especial.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda en formato de bolsillo, con 608 páginas. Esta encuadernación facilita llevar el libro en una bolsa frente a una cubierta rígida, aunque la extensión sigue siendo considerable para leerlo fuera de casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Todas las noches, todas las ciudades comparte autoría con esta obra de Dolores Redondo y plantea una pregunta de identidad en su presentación. Las que no duermen NASH: Edición limitada a precio especial (Colección Especial) se distingue por combinar el misterio con referencias a religión y espiritualidad, mientras que la comparación con la otra obra parte de su autoría y de esa pregunta inicial.",
+      "texto": "Las que no duermen NASH encaja con lectores adultos interesados en investigaciones criminales, psicología forense y leyendas relacionadas con la brujería. La historia combina procedimientos científicos con el análisis psicológico y elementos ancestrales, por lo que se distancia del thriller centrado exclusivamente en la acción policial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investigación de Las que no duermen NASH se desarrolla a partir del hallazgo de un cadáver y la revisión de un caso criminal anterior. Nash Elizondo, psicóloga forense, afronta dos vías de investigación: el método científico y el estudio de los implicados junto con las creencias ancestrales de Navarra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Booket pertenece a la Colección Especial y se presenta como libro de bolsillo de 608 páginas. Está publicada en castellano y corresponde a una edición limitada a precio especial, diferenciada por su presentación editorial y formato.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es un libro de bolsillo de 608 páginas, adecuado para quien prefiere leer en papel y conservar un ejemplar físico. Su extensión permite desarrollar la investigación y sus distintas líneas narrativas en un único volumen.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperando al diluvio (Crimen y misterio), de Dolores Redondo, comparte autora y se dirige a lectores que quieren continuar explorando su narrativa de misterio. Las que no duermen NASH se distingue por situar a una psicóloga forense en el centro de una investigación vinculada a una leyenda de brujería. Todo esto te daré: Premio Planeta 2016 (Crimen y misterio), de Dolores Redondo, permite comparar otra obra de la misma autora desde una selección distinta de sus novelas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423370504"
+        "isbn-9788423369492",
+        "isbn-9788423369508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94028468d406963b",
+  "fuente_hash": "73423078cd573983",
   "origen": "chatgpt-web"
 }

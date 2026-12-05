@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel. ¿Dónde está Doctor Doom? (Varios) está dirigido al público infantil interesado en los personajes de Marvel. Por su orientación infantil y su título centrado en Doctor Doom, se distancia de las lecturas para adultos que buscan una narración extensa sobre el personaje.",
+      "texto": "Encaja con lectores infantiles interesados en los personajes de Marvel y las actividades de búsqueda. Sus 48 páginas se ajustan a quienes prefieren sesiones cortas de lectura frente a historias narrativas de mayor extensión.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marvel. ¿Dónde está Doctor Doom? (Varios) está disponible en tapa dura, con 48 páginas en castellano. Su encuadernación rígida permite conservar el volumen para posteriores consultas y facilita su presentación como regalo físico relacionado con Marvel.",
+      "texto": "La edición en tapa dura facilita la manipulación frecuente del libro y su conservación entre sesiones de lectura. Sus 48 páginas en castellano permiten utilizarlo durante periodos cortos y su encuadernación rígida resulta práctica para regalar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte personaje y autoría con Los Vengadores. La hora del Doctor Doom: Cuento (Marvel. Los Vengadores). La diferencia está en el planteamiento: la búsqueda de un personaje frente a la lectura de un cuento.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410362666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "795eb25e2ab3bbbd",
+  "fuente_hash": "cf897a014f8a9ed6",
   "origen": "chatgpt-web"
 }
