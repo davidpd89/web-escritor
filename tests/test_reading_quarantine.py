@@ -19,6 +19,14 @@ DATA = catalogue_store.load(ROOT / q.CATALOGUE)
 # probar lo que dice; el catálogo crece cada noche y el corte acaba llegando a uno (25/11: tope 78 -> 81 alcanzó
 # isbn-9791387526863, borrador, y la puerta de la carga cayó). Publicados primero, en orden estable.
 DATA['libros'].sort(key=lambda b: b.get('estado') != 'publicado')
+# Muestra real y coherente: isolate() repite build.validate() por cada libro que aparta y con los 17.000 libros
+# cada validación tardaba ~10 s; el fichero se llevaba 570 s de la puerta (05/12). Con 2.000 libros, ~1 s. Los
+# topes son proporcionales (q.limit), así que los casos siguen probando lo mismo; el catálogo entero lo validan
+# los contratos de datos, no la lógica de la cuarentena.
+MUESTRA = 2000
+DATA['libros'] = DATA['libros'][:MUESTRA]
+_ids = {b['id'] for b in DATA['libros']}
+DATA['libro_categorias'] = [r for r in DATA['libro_categorias'] if r['libro_id'] in _ids]
 
 
 def clone(value):
