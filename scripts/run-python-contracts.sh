@@ -12,7 +12,9 @@ set -uo pipefail
 
 modo="${1:?uso: run-python-contracts.sh guion|subrayado [N/M]}"
 # Trozo opcional N/M (04/12): guion tardaba 26 min frente a ~15 de los demás jobs de la puerta. Se reparte la lista
-# ya ordenada por lentitud de forma alterna (1.º, 3.º, 5.º... al trozo 1), así cada trozo recibe lentos y rápidos.
+# ya ordenada por lentitud en serpiente (1, 2, 2, 1, 1, 2...): alterno, el trozo 1 recibía siempre el más lento de
+# cada pareja y, con solo 8 lentos conocidos, la mitad 1 tardó 1154 s y la 2 535 s (05/12). La lista completa sale
+# de `python scripts/contratos_lentos.py`, que lee los tiempos de todos los contratos de los últimos runs.
 trozo="${2:-1/1}"
 [[ "$trozo" =~ ^([1-9][0-9]*)/([1-9][0-9]*)$ ]] && (( BASH_REMATCH[1] <= BASH_REMATCH[2] ))   || { echo "trozo inválido: $trozo (N/M con 1 <= N <= M)" >&2; exit 2; }
 n_trozo=${BASH_REMATCH[1]}; m_trozo=${BASH_REMATCH[2]}
@@ -35,7 +37,7 @@ ordenados() {
 
 case "$modo" in
   guion)
-    mios=$(ordenados 'tests/test-*.py' | awk -v n="$n_trozo" -v m="$m_trozo" '(NR - 1) % m == n - 1')
+    mios=$(ordenados 'tests/test-*.py' | awk -v n="$n_trozo" -v m="$m_trozo" '{ i = NR - 1; p = i % m; if (int(i / m) % 2) p = m - 1 - p } p == n - 1')
     for f in $mios; do
       { t=$SECONDS; python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed"; echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"; } &
       while [[ "$(jobs -rp | wc -l)" -ge 4 ]]; do wait -n; done
@@ -66,7 +68,11 @@ if [ "$datos_antes" != "$datos_despues" ]; then
 fi
 
 # Las más lentas: crecen con el catálogo y sin esto no se ve cuál se lleva la puerta.
-if [ -s "$logs/tiempos" ]; then echo 'Contratos más lentos:'; sort -rn "$logs/tiempos" | sed -n '1,15p'; fi
+if [[ -s "$logs/tiempos" ]]; then
+  echo 'Contratos más lentos:'; sort -rn "$logs/tiempos" | sed -n '1,15p'
+  # Todos, plegados: de aquí saca scripts/contratos_lentos.py el orden de tests/contratos-lentos.txt.
+  echo '::group::Tiempos de todos los contratos'; sort -rn "$logs/tiempos"; echo '::endgroup::'
+fi
 
 # Solo es FALLA (fallo determinista: la carga para sin reintentar la puerta) lo que falla dos veces seguidas sobre
 # la misma revisión; lo que pasa a la segunda sale como INESTABLE y no tumba el paso (scripts/confirmar_fallos.py).
@@ -74,4 +80,4 @@ if [ -s "$logs/failed" ]; then
   [ "$modo" = guion ] && tipo=script || tipo=unittest
   python scripts/confirmar_fallos.py --modo "$tipo" "$logs/failed" || exit 1
 fi
-echo "$(ls "$logs"/*.log 2>/dev/null | wc -l) ficheros de contratos ($modo, trozo $trozo) OK"
+echo "$(find "$logs" -maxdepth 1 -name '*.log' | wc -l) ficheros de contratos ($modo, trozo $trozo) OK"

@@ -17,7 +17,7 @@ required_fragments = [
     "scripts/requirements.txt",
     # guion recorre ordenados() y lo reparte en trozos N/M (04/12); las mitades las comprueba test_gate_espera.py.
     "mios=$(ordenados 'tests/test-*.py' | awk",
-    "(NR - 1) % m == n - 1",
+    "if (int(i / m) % 2) p = m - 1 - p } p == n - 1",
     # Los underscore-named corren un fichero por proceso, en paralelo; debe recorrerlos todos.
     # Recorre ordenados(): primero tests/contratos-lentos.txt y luego todo el patrón (03/12).
     "for f in $(ordenados 'tests/test_*.py')",
