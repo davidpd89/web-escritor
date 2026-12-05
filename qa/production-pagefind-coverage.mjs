@@ -24,8 +24,12 @@ for(const [territory,items] of [...byTerritory].sort(([a],[b])=>a.localeCompare(
 }
 assert.ok(sample.length>=12,`Pagefind distributed sample too small: ${sample.length}`);
 
+// Cobertura = la página está en el índice y su propia etiqueta la encuentra. El puesto no es cobertura: con 18.000
+// páginas, «Editorial La Calle» quedaba en el 33 tras fichas tituladas «La calle…» y el empleado llevaba noches en
+// rojo sin que faltara nada (05/12). Se recorre todo el resultado; quedar fuera de los TOP primeros solo avisa.
+const TOP=20, MAX_RESULTS=1500;
 const browser=await chromium.launch({headless:true});
-const failures=[];
+const failures=[], lowRank=[];
 try{
   const context=await browser.newContext({viewport:{width:1280,height:800},reducedMotion:'reduce'});
   const page=await context.newPage();
@@ -34,18 +38,25 @@ try{
   assert.equal(nav?.status(),200,'Pagefind coverage bootstrap failed');
   for(const x of sample){
     try{
-      const results=await page.evaluate(async query=>{
-        const pagefind=await import('/pagefind/pagefind.js');
-        const found=await pagefind.search(query);
-        return Promise.all((found.results||[]).slice(0,20).map(async r=>{const d=await r.data();return {url:d.url,title:d.meta?.title||'',score:r.score}}));
-      },x.label);
       const expected=new URL(x.url,O).pathname;
-      const paths=results.map(r=>new URL(r.url,O).pathname);
-      assert.ok(paths.includes(expected),`${x.territory}/${x.id}: search for "${x.label}" missing ${expected}; got ${paths.join(', ')}`);
+      const {total,rank,top}=await page.evaluate(async ([query,expected,TOP,MAX])=>{
+        const pagefind=await import('/pagefind/pagefind.js');
+        const all=(await pagefind.search(query)).results||[];
+        const urls=[];
+        for(let i=0;i<Math.min(all.length,MAX);i+=50){
+          urls.push(...await Promise.all(all.slice(i,i+50).map(async r=>(await r.data()).url)));
+          const hit=urls.findIndex(u=>new URL(u,location.origin).pathname===expected);
+          if(hit>=0)return {total:all.length,rank:hit,top:[]};
+        }
+        return {total:all.length,rank:-1,top:urls.slice(0,TOP)};
+      },[x.label,expected,TOP,MAX_RESULTS]);
+      assert.ok(rank>=0,`${x.territory}/${x.id}: search for "${x.label}" missing ${expected} among ${total} results; top: ${top.map(u=>new URL(u,O).pathname).join(', ')}`);
+      if(rank>=TOP)lowRank.push(`${x.territory}/${x.id}: "${x.label}" -> ${expected} at #${rank+1} of ${total}`);
     }catch(e){failures.push(String(e?.message||e))}
   }
   await context.close();
 }finally{await browser.close()}
 
+for(const w of lowRank)console.log(`::warning title=Pagefind ranking::${w}`);
 assert.deepEqual(failures,[],failures.join('\n'));
 console.log(`PASS production Pagefind distributed coverage: ${sample.length} pages across ${byTerritory.size} territories`);

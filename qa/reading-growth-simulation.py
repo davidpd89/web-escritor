@@ -34,7 +34,15 @@ builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
 # Los clones reutilizan la portada de su original (no se generan miles de imágenes); el resto de reglas sigue igual.
 _require = builder.require
-builder.require = lambda ok, message: _require(ok or 'portada duplicada' in message, message)
+
+
+def _require_sin_portada_duplicada(ok, message, *args, **kwargs):
+    """Reenvía todo lo que acepte el require real (libro, regla, otro...): con una firma fija, cada argumento nuevo
+    del builder tumbaba la simulación (TypeError por `regla`, 9 noches en rojo hasta el 05/12)."""
+    return _require(ok or 'portada duplicada' in message, message, *args, **kwargs)
+
+
+builder.require = _require_sin_portada_duplicada
 
 # Presupuestos por tamaño (por libro o absolutos). Si un tamaño los rompe, hay que paginar o partir antes de llegar.
 PRESUPUESTOS = {
