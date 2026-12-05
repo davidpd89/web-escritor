@@ -1400,6 +1400,9 @@ def llms_authors(names, limit=250):
     return ', '.join(shown) + (f' y {rest} más' if rest else '')
 
 
+SIN_ANGULOS = str.maketrans({'<': '‹', '>': '›'})
+
+
 def render_llms_index(data, books, authors, publishers):
     """Índice en texto plano (formato llms.txt) de todas las fichas, para buscadores y asistentes de IA."""
     formats = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
@@ -1438,7 +1441,8 @@ def render_llms_index(data, books, authors, publishers):
         head += (who and 'Para quién es: ' + who.rstrip('.') + '. ') + label
         # Cada línea cabe en 700 caracteres: la sinopsis de la editorial se queda con el espacio que deja lo propio.
         text = clip(synopsis(b), max(60, min(300, 690 - len(head))))
-        lines.append(head + text.rstrip('.') + ('' if text.endswith('…') else '.'))
+        # Red de seguridad: un «<» de un texto de origen no llega a llms.txt (05/12, «<>» en una sinopsis).
+        lines.append((head + text.rstrip('.') + ('' if text.endswith('…') else '.')).translate(SIN_ANGULOS))
     return '\n'.join(lines) + '\n'
 
 

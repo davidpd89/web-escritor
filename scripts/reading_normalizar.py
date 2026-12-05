@@ -17,7 +17,6 @@ from reading_intake_core import clean_author, clean_title, strip_shouting
 from reading_titles import fix_mojibake
 
 LIGADURAS = {0xFB00: 'ff', 0xFB01: 'fi', 0xFB02: 'fl', 0xFB03: 'ffi', 0xFB04: 'ffl', 0xFB05: 'st', 0xFB06: 'st'}
-TAG = re.compile(r'<[^>]+>')
 SCRIPT = re.compile(r'<(script|style)\b.*?</\1>', re.I | re.S)
 DMY = re.compile(r'^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})$')
 TITULO_MAX = 190  # se acorta a esto cuando pasa de 200
@@ -34,15 +33,23 @@ def _set(book, key, value):
 
 INVISIBLES = dict.fromkeys([0x200B, 0x2060, 0xFEFF, 0x00AD, *range(0x202A, 0x202F), *range(0x2066, 0x206A)])
 ENTIDAD = re.compile(r'&(?:#\d+|#x[0-9a-f]+|[a-z]+);', re.I)
+# Lo que queda de un HTML mal limpiado («<>», «<» suelto) y los sustitutos sueltos de un UTF-8 roto (U+DC81):
+# el 05/12 «. <>. Con el poder del �\udc81rbol» llegó a llms.txt y tumbó la carga entera.
+ETIQUETA = re.compile(r'</?[A-Za-z!][^<>]*>|<\s*>')  # solo lo que parece etiqueta: «5 < 7 y 8 > 2» se queda
+ANGULOS = str.maketrans({'<': '‹', '>': '›'})
+SUSTITUTO = re.compile('[\ud800-\udfff]')
 
 
 def texto_plano(value, parrafos=False):
     """Sin HTML, entidades ni espacios raros; NFC y ligaduras tipográficas a letras. Solo toca lo que lo necesita:
     un texto limpio sale idéntico (`parrafos` conserva los saltos de línea de las sinopsis)."""
     if '<' in value:
-        value = html.unescape(TAG.sub(' ', SCRIPT.sub(' ', value)))
+        value = html.unescape(ETIQUETA.sub(' ', SCRIPT.sub(' ', value)))
     elif ENTIDAD.search(value):
         value = html.unescape(value)
+    if '<' in value or '>' in value:  # también lo que el unescape acaba de destapar («&lt;b&gt;»)
+        value = ETIQUETA.sub(' ', value).translate(ANGULOS)
+    value = SUSTITUTO.sub('', value)
     value = fix_mojibake(unicodedata.normalize('NFC', value.translate(LIGADURAS).translate(INVISIBLES)))
     if parrafos:
         return '\n'.join(clean_title(linea) for linea in value.split('\n')).strip('\n ')

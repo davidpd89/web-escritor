@@ -80,6 +80,22 @@ class NormalizarTest(unittest.TestCase):
         n.normalizar([b])
         self.assertEqual(b, antes)
 
+    def test_restos_de_html_y_utf8_roto_no_llegan_a_la_sinopsis(self):
+        # Carga 47474621678 (05/12): «<>» y un sustituto suelto en isbn-9788410126787 tumbaron el lote en llms.txt.
+        for valor in ('Serie de anime. <>. Con el poder del �\udc81rbol del Mundo, Hikaru vuelve.',
+                      'Texto con &lt;i&gt;cursiva&lt;/i&gt; escapada y un < suelto que sobra.'):
+            b = libro(sinopsis_breve=valor)
+            n.normalizar([b])
+            self.assertNotIn('<', b['sinopsis_breve'])
+            self.assertNotIn('>', b['sinopsis_breve'])
+            b['sinopsis_breve'].encode('utf-8')  # sin sustitutos sueltos: escribible
+            self.assertEqual(n.normalizar([b]), 0, 'idempotente')
+
+    def test_comparaciones_no_se_toman_por_etiquetas(self):
+        b = libro(sinopsis_breve='Para quien sabe que 5 < 7 y que 8 > 2 sin hacer cuentas.')
+        n.normalizar([b])
+        self.assertIn('5 ‹ 7 y que 8 › 2', b['sinopsis_breve'])
+
     def test_parrafos_de_la_sinopsis_se_conservan(self):
         texto = 'Primer párrafo con texto suficiente.\n\nSegundo párrafo con más texto.'
         b = libro(sinopsis_completa=texto)
