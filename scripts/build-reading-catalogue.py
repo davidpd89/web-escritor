@@ -1065,6 +1065,24 @@ def publisher_url(p):
     return '/recomendaciones/editoriales/' + p['slug'] + '/'
 
 
+def publisher_page_url(p, number):
+    return catalogue_page_url(number, publisher_url(p))
+
+
+def publisher_books(p, books):
+    return _newest_first([b for b in books if b.get('editorial_catalogo_slug') == p['slug']])
+
+
+def publisher_page_count(p, books):
+    """Páginas de la ficha de un sello: de CATALOGUE_PAGE_SIZE en CATALOGUE_PAGE_SIZE, como el catálogo y los autores.
+    Penguin Bolsillo (895 libros) pesaba 856 KB en una sola página (issue #1828)."""
+    return max(1, math.ceil(len(publisher_books(p, books)) / CATALOGUE_PAGE_SIZE))
+
+
+# Autores nombrados en la ficha de un sello; con más, los que tienen más libros y «y N más» (issue #1828).
+PUBLISHER_AUTHORS_SHOWN = 24
+
+
 def author_url(a):
     return '/recomendaciones/autores/' + a['slug'] + '/'
 
@@ -2253,16 +2271,23 @@ def _breadcrumb_schema(trail):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': label, 'item': SITE + href} for i, (label, href) in enumerate(trail)]}
 
 
-def render_publisher(p, data, books, template, author_names=(), authors=()):
-    """Ficha de un sello que aparece en el catálogo (distinta del directorio de manuscritos)."""
-    selected = _newest_first([b for b in books if b.get('editorial_catalogo_slug') == p['slug']])
-    canonical = SITE + publisher_url(p)
-    count = len(selected)
-    topics = {c['id']: c for b in selected for c in categories(data, b) if c['tipo'] in {'genero', 'tematica'}}
+def render_publisher(p, data, books, template, author_names=(), authors=(), page_number=1):
+    """Ficha de un sello que aparece en el catálogo (distinta del directorio de manuscritos).
+    Con más de CATALOGUE_PAGE_SIZE libros sigue en .../pagina/N/: cada página lista solo sus libros (issue #1828)."""
+    every = publisher_books(p, books)
+    pages = max(1, math.ceil(len(every) / CATALOGUE_PAGE_SIZE))
+    require(type(page_number) is int and 1 <= page_number <= pages, 'Página de sello fuera de rango')
+    first = page_number == 1
+    offset = (page_number - 1) * CATALOGUE_PAGE_SIZE
+    selected = every[offset:offset + CATALOGUE_PAGE_SIZE]
+    canonical = SITE + publisher_page_url(p, page_number)
+    base = SITE + publisher_url(p)
+    count = len(every)
+    topics = {c['id']: c for b in every for c in categories(data, b) if c['tipo'] in {'genero', 'tematica'}}
     profiles_list = authors
     # Desempate por el nombre exacto: «Varios Autores»/«VARIOS AUTORES» empataban y el orden del set cambiaba la
     # página en cada ejecución (2026-11-06, --check fallaba en un sello distinto cada vez).
-    authors = sorted({name for b in selected for name in b['autores']}, key=lambda n: (n.casefold(), n))
+    authors = sorted({name for b in every for name in b['autores']}, key=lambda n: (n.casefold(), n))
     summary = p['nombre'] + ' (' + p['grupo'] + '): ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo, según las fichas oficiales de la editorial.'
     own = PUBLISHER_TEXTS.get(p['slug'])
     own_before, own_after = publisher_text_sections(p, own) if own else ('', '')
@@ -2272,28 +2297,48 @@ def render_publisher(p, data, books, template, author_names=(), authors=()):
         context += '<p>Géneros y temas de sus libros:</p>' + tags(list(topics.values()))
     if authors:
         profiles = {a['nombre']: a for a in profiles_list}
-        context += '<p>Autores: ' + ', '.join('<a href="' + author_url(profiles[n]) + '">' + esc(n) + '</a>' if n in profiles else esc(n) for n in authors) + '.</p>'
+        named = authors
+        if len(authors) > PUBLISHER_AUTHORS_SHOWN:
+            books_by = {n: sum(n in b['autores'] for b in every) for n in authors}
+            named = sorted(authors, key=lambda n: -books_by[n])[:PUBLISHER_AUTHORS_SHOWN]
+        rest = len(authors) - len(named)
+        context += ('<p>' + ('Autores con más libros' if rest else 'Autores') + ': '
+                    + ', '.join('<a href="' + author_url(profiles[n]) + '">' + esc(n) + '</a>' if n in profiles else esc(n) for n in named)
+                    + (' y ' + str(rest) + (' autor más' if rest == 1 else ' autores más') if rest else '') + '.</p>')
     context += '<p class="catalogue-source">Este sello no figura en nuestro <a href="/editoriales/">directorio de editoriales que aceptan manuscritos</a>.</p></section>'
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="/recomendaciones/editoriales/">Editoriales del catálogo</a></li><li aria-current="page">' + esc(p['nombre']) + '</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + esc(p['nombre']) + '</h1>' + ('<p>' + esc(own['intro']) + '</p>' if own else '') + '<p>' + esc(summary) + '</p></header>' + own_before + context
-            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">' + _book_items(selected) + '</ul></section>' + own_after
-            + '<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li><a href="' + esc(s['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(s['titulo']) + NEW_TAB + '</a></li>' for s in p['fuentes'])
-            + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
-            + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>'
-            '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Editoriales del catálogo', '/recomendaciones/editoriales/'), (p['nombre'], publisher_url(p))]
+    if not first:
+        trail.append(('Página ' + str(page_number), publisher_page_url(p, page_number)))
+        own_before = own_after = context = ''
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + esc(trail[-1][0]) + '</li>'
+    heading = esc(p['nombre']) if first else esc(p['nombre']) + ': página ' + str(page_number)
+    lead = (('<p>' + esc(own['intro']) + '</p>' if own else '') + '<p>' + esc(summary) + '</p>') if first else ('<p>' + esc(summary) + ' <a class="text-action" href="' + publisher_url(p) + '">Volver a la ficha del sello</a></p>')
+    position = ('<p class="catalogue-count-line">Mostrando ' + str(offset + 1) + '–' + str(offset + len(selected)) + ' de ' + str(count) + ' libros.</p>') if pages > 1 else ''
+    sources = ('<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li><a href="' + esc(s['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(s['titulo']) + NEW_TAB + '</a></li>' for s in p['fuentes'])
+               + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
+               + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first else ''
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
+            '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + '</header>' + own_before + context
+            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + '<ul class="catalogue-author-books">' + _book_items(selected) + '</ul>'
+            + catalogue_pager(page_number, pages, publisher_url(p)) + '</section>' + own_after + sources
+            + '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     # Un sello que comparte nombre con un autor (p. ej. «DK») se distingue para no mezclar entidades.
     org_name = p['nombre'] + ' (editorial)' if p['nombre'] in author_names else p['nombre']
-    org = {'@type': 'Organization', '@id': canonical + '#org', 'name': org_name, 'url': canonical, 'parentOrganization': {'@type': 'Organization', 'name': p['grupo']}}
+    org = {'@type': 'Organization', '@id': base + '#org', 'name': org_name, 'url': base, 'parentOrganization': {'@type': 'Organization', 'name': p['grupo']}}
     if own:
         org['description'] = own['intro']
         if own.get('fundacion'):
             org['foundingDate'] = str(own['fundacion'])
-    schema = {'@context': 'https://schema.org', '@graph': [org, {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': p['nombre'] + ' · Libros del catálogo', 'dateModified': max(collection_modified(p, selected), (own or {}).get('fecha_revision', '')), 'mainEntity': {'@id': canonical + '#org'}, 'hasPart': [{'@id': SITE + url(b) + '#book'} for b in selected]},
-                                                  _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Editoriales del catálogo', '/recomendaciones/editoriales/'), (p['nombre'], publisher_url(p))])]}
+    name = p['nombre'] + ' · Libros del catálogo' + ('' if first else ': página ' + str(page_number))
+    schema = {'@context': 'https://schema.org', '@graph': [org, {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': name, 'dateModified': max(collection_modified(p, every), (own or {}).get('fecha_revision', '')), 'mainEntity': {'@id': base + '#org'}, 'hasPart': [{'@id': SITE + url(b) + '#book'} for b in selected]},
+                                                  _breadcrumb_schema(trail)]}
     topic_names = [c['nombre'].lower() for c in topics.values() if c['tipo'] == 'genero'][:3]
-    meta = summary if len(summary) <= META_LIMIT else first_sentence(summary)
-    meta = fill_meta(meta, [('Autores: ' + _join_es(authors[:3]) + '.') if authors else '', ('Géneros: ' + _join_es(topic_names) + '.') if topic_names else '', _years_phrase(selected)])
-    return render_detail_page(template, main, canonical, p['nombre'] + ' · Libros del catálogo | David Porto Díaz', meta, schema, selected[0] if selected else None)
+    if first:
+        meta = summary if len(summary) <= META_LIMIT else first_sentence(summary)
+        meta = fill_meta(meta, [('Autores: ' + _join_es(authors[:3]) + '.') if authors else '', ('Géneros: ' + _join_es(topic_names) + '.') if topic_names else '', _years_phrase(every)])
+    else:
+        meta = 'Página ' + str(page_number) + ' de ' + str(pages) + ' de los libros de ' + p['nombre'] + ' en el catálogo, de los más recientes a los más antiguos.'
+    return render_detail_page(template, main, canonical, name + ' | David Porto Díaz', meta, schema, selected[0] if selected else None)
 
 
 def first_sentence(text, limit=160):
@@ -2683,7 +2728,7 @@ def merge_registry(previous, generated):
     return merged + retired_entries(previous, merged)
 
 
-def render_map(original, books, authors=(), publishers=(), author_pages=1):
+def render_map(original, books, authors=(), publishers=(), author_pages=1):  # skipcq: PY-R1000
     start, end = '<!-- reading-catalogue-map:start -->', '<!-- reading-catalogue-map:end -->'
     original = re.sub(re.escape(start) + r'[\s\S]*?' + re.escape(end) + r'\n?', '', original)
     if not books:
@@ -2695,6 +2740,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1):
     if author_links:
         block = block.replace('</section>', '<details class="directory-reading-books"><summary>Ver autores del catálogo</summary><ul class="directory-list">' + author_links + '</ul></details></section>')
     continuation_links += ''.join(f'<li><a href="{authors_page_url(n)}">Autores: página {n}</a></li>' for n in range(2, author_pages + 1))
+    continuation_links += ''.join(f'<li><a href="{publisher_page_url(p, n)}">{esc(p["nombre"])}: página {n}</a></li>' for p in publishers for n in range(2, publisher_page_count(p, books) + 1))
     if continuation_links:
         block = block.replace('<details', '<ul class="directory-list">' + continuation_links + '</ul><details', 1)
     publisher_links = ''.join(f'<li><a href="{publisher_url(p)}">{esc(p["nombre"])}</a></li>' for p in publishers if any(b.get('editorial_catalogo_slug') == p['slug'] for b in books))
@@ -2735,8 +2781,10 @@ def render_outputs(root, data):
     if map_path.exists():
         outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages)
     active_publishers = [p for p in catalogue_publishers if any(b.get('editorial_catalogo_slug') == p['slug'] for b in books)]
+    publisher_pages = {p['slug']: publisher_page_count(p, books) for p in active_publishers}
     for p in active_publishers:
-        outputs[publisher_url(p).lstrip('/') + 'index.html'] = render_publisher(p, data, books, template, {a['nombre'] for a in authors}, active_authors)
+        for number in range(1, publisher_pages[p['slug']] + 1):
+            outputs[publisher_page_url(p, number).lstrip('/') + 'index.html'] = render_publisher(p, data, books, template, {a['nombre'] for a in authors}, active_authors, number)
     outputs['recomendaciones/editoriales/index.html'] = render_publishers_index(catalogue_publishers, books, template, data)
     outputs[ICS_PATH] = render_release_ics(books)
     outputs[DEALS_PATH] = render_deals(books)
@@ -2747,6 +2795,7 @@ def render_outputs(root, data):
     orphans += [p for p in (root / 'recomendaciones/autores').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/autores/pagina').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/editoriales').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
+    orphans += [p for p in (root / 'recomendaciones/editoriales').glob('*/pagina/*/index.html') if p.relative_to(root).as_posix() not in outputs]
     require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas')
     registry = json.loads((root / 'data/content-registry.json').read_text(encoding='utf-8'))
     previous = list(registry['entries'])
@@ -2757,6 +2806,7 @@ def render_outputs(root, data):
     registry['entries'] += [{'id':f'reading-page-{n}','url':catalogue_page_url(n),'label':f'Libros recomendados: página {n}','shortLabel':f'Página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':catalogue_page_url(n).lstrip('/')+'index.html'} for n in range(2, max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)) + 1)]
     registry['entries'].append({'id':'reading-autores-creditos-fotos','url':PHOTO_CREDITS_URL,'label':'Créditos de las fotos de autores','shortLabel':'Créditos de fotos','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':PHOTO_CREDITS_URL.lstrip('/')+'index.html'})
     registry['entries'] += [{'id':f'reading-page-autores-{n}','url':authors_page_url(n),'label':f'Autores: página {n}','shortLabel':f'Autores · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':authors_page_url(n).lstrip('/')+'index.html'} for n in range(2, author_pages + 1)]
+    registry['entries'] += [{'id':f'reading-page-editorial-{p["slug"]}-{n}','url':publisher_page_url(p, n),'label':f'{p["nombre"]}: página {n}','shortLabel':f'{p["nombre"]} · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':publisher_page_url(p, n).lstrip('/')+'index.html'} for p in active_publishers for n in range(2, publisher_pages[p['slug']] + 1)]
     registry['entries'] = merge_registry(previous, registry['entries'])
     outputs['data/content-registry.json'] = json.dumps(registry, ensure_ascii=False, indent=2) + '\n'
     return books, outputs

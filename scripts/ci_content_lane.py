@@ -77,6 +77,7 @@ CONTENT_GLOBS = (
     'recomendaciones/autores/*/index.html',
     'recomendaciones/autores/pagina/*/index.html',
     'recomendaciones/editoriales/*/index.html',
+    'recomendaciones/editoriales/*/pagina/*/index.html',
     'recomendaciones/proximos-lanzamientos.ics',
     'recomendaciones/llms.txt',
     'recomendaciones/ofertas.json',

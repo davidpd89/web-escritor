@@ -24,7 +24,7 @@ def allowed_path(path):
     return path in EXACT or bool(re.fullmatch(
         r'(?:data/reading-catalogue/(?:meta|libro-categorias|libros/[0-9]{2})\.json|'
         r'recomendaciones/(?:libros|autores|editoriales)/[a-z0-9-]+/index\.html|'
-        r'recomendaciones/(?:autores/)?pagina/[0-9]+/index\.html|'
+        r'recomendaciones/(?:autores/|editoriales/[a-z0-9-]+/)?pagina/[0-9]+/index\.html|'
         r'editoriales/[a-z0-9-]+/index\.html|'
         r'assets/reading-covers/isbn-97[89][0-9]{10}(?:-320)?\.webp|'
         r'assets/reading-audio/[a-z0-9-]+-[a-f0-9]{12}\.mp3|'
