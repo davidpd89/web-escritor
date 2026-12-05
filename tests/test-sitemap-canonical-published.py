@@ -4,9 +4,7 @@ import sys as _sys
 _sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
-import os as _he_os, sys as _he_sys
-_he_sys.path.insert(0, _he_os.path.join(_he_os.path.dirname(_he_os.path.abspath(__file__)), '..', 'scripts'))
-from html_eventos import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://davidportodiaz.com'

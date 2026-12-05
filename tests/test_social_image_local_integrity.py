@@ -1,9 +1,7 @@
 import importlib.util
 import sys
 import unittest
-import os as _he_os, sys as _he_sys
-_he_sys.path.insert(0, _he_os.path.join(_he_os.path.dirname(_he_os.path.abspath(__file__)), '..', 'scripts'))
-from html_eventos import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 

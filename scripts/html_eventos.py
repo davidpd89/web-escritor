@@ -97,7 +97,7 @@ def tokenizar(texto: str, convert_charrefs: bool = True) -> list[tuple]:
 
 
 def _clave(texto: str, convert_charrefs: bool) -> str:
-    h = hashlib.sha1(VERSION)
+    h = hashlib.sha256(VERSION)
     h.update(sys.version.encode())   # html.parser cambia entre parches de Python (comentarios, script)
     h.update(b'1' if convert_charrefs else b'0')
     h.update(texto.encode('utf-8', 'surrogatepass'))
@@ -222,7 +222,7 @@ def main(argv=None) -> int:
     directorio = _directorio()
     if not a.calentar:
         ap.print_help()
-        return 0
+        return 2
     if directorio is None:
         print(f'{ENV} sin definir: nada que calentar')
         return 0
@@ -230,7 +230,7 @@ def main(argv=None) -> int:
     t = time.time()
     n = calentar(directorio, procesos=a.j)
     print(f'html_eventos: {n} páginas en caché ({directorio}) en {time.time() - t:.0f} s')
-    return 0
+    return 0 if n else 1   # sin páginas no hay caché: el guion avisa
 
 
 if __name__ == '__main__':

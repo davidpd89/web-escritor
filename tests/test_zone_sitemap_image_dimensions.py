@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """Control de reserva de espacio para imágenes del mapa."""
-import os as _he_os, sys as _he_sys
-_he_sys.path.insert(0, _he_os.path.join(_he_os.path.dirname(_he_os.path.abspath(__file__)), '..', 'scripts'))
-from html_eventos import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
+from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 import re
 import unittest

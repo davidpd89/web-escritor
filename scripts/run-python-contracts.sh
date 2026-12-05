@@ -63,7 +63,7 @@ correr() {
   case "${f##*/}" in
     test-*) python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed-script" ;;
     *) python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?
-       [ "$rc" -eq 0 ] || [ "$rc" -eq 5 ] || echo "$f" >> "$logs/failed-unittest" ;;
+       [[ "$rc" -eq 0 || "$rc" -eq 5 ]] || echo "$f" >> "$logs/failed-unittest" ;;
   esac
   echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"
 }
@@ -95,8 +95,8 @@ fi
 # la misma revisión; lo que pasa a la segunda sale como INESTABLE y no tumba el paso (scripts/confirmar_fallos.py).
 rc_final=0
 for tipo in script unittest; do
-  [ -s "$logs/failed-$tipo" ] || continue
+  [[ -s "$logs/failed-$tipo" ]] || continue
   python scripts/confirmar_fallos.py --modo "$tipo" "$logs/failed-$tipo" || rc_final=1
 done
-[ "$rc_final" -eq 0 ] || exit 1
+[[ "$rc_final" -eq 0 ]] || exit 1
 echo "$(find "$logs" -maxdepth 1 -name '*.log' | wc -l) ficheros de contratos ($modo, trozo $trozo) OK"
