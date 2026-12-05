@@ -249,7 +249,7 @@ def affine_books(data, b, cat_ids):
     return [(index[i][0], list(labels)) for i, labels in memo[memo_key]]
 
 
-def _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids):
+def _affine_positions(index, counts, by_cat, by_author, position, names, wanted, b, cat_ids):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     own = index[position[b['id']]][1] if b['id'] in position else set()
     df = {c: counts.get(c, 0) - (c in own) + 1 for c in wanted}
     total = len(index) - (b['id'] in position) + 1
@@ -893,8 +893,8 @@ def publishable_blocks(p, record):
 class _MainPublisher:
     """Publicador y lista blanca del árbol de main; la excepción de «main avanzó» sigue siendo la del publicador del bucle."""
 
-    def __init__(self, own, main):
-        self._own, self._main = own, main
+    def __init__(self, own, main_publisher):
+        self._own, self._main = own, main_publisher
         self.publication = own.publication
 
     def __getattr__(self, name):
@@ -916,7 +916,7 @@ def _publisher_of(tree, own):
     return _MainPublisher(own, load_module('publish_reading_refresh_main', 'scripts/publish-reading-refresh.py', tree))
 
 
-def _publish_once(out, publisher):
+def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Copia los textos a un árbol limpio de origin/main y publica con el flujo protegido del barrido."""
     texts = sorted(out.glob('*.json'))
     authors_out = AUTHOR_OUT if out == OUT else out.parent / 'author-texts-none'
@@ -963,7 +963,8 @@ def _publish_once(out, publisher):
         run_check = subprocess.run([sys.executable, 'scripts/reading_author_links.py', 'check'], cwd=tree, check=False)
         if run_check.returncode:
             print('Aviso: sin comprobar enlaces de autor y sello; las fuentes nuevas salen como texto', flush=True)
-    run = lambda *cmd: subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
+    def run(*cmd):
+        return subprocess.run([sys.executable, *cmd], cwd=tree, check=True)
     # Veredictos de clasificación aceptados (bucle de clasificación, mismo .local): se fusionan y el catálogo se
     # rederiva con el código de main, o los contratos de veredictos tumbarían la PR. Corre en el árbol de main.
     verdicts_file = tree / 'data/reading-classification-verdicts.json'
@@ -1034,13 +1035,13 @@ PUBLISH_DEFERRED = 75
 PUBLISH_RETRY = 1800
 
 
-def publish_now(args, now, last, pending, retry_at, clock):
+def publish_now(args, now, last, ready, retry_at, clock):
     """Lanzar la publicación: hay textos sin publicar y llega su hora, o vence el reintento de una aplazada."""
-    if not pending:
+    if not ready:
         return False
     if retry_at:
         return clock >= retry_at
-    return publish_due(args, now, last) and bool(args.publish_at or pending >= args.publish_every)
+    return publish_due(args, now, last) and bool(args.publish_at or ready >= args.publish_every)
 
 
 def unpublished_verdicts():
@@ -1050,10 +1051,10 @@ def unpublished_verdicts():
     if not accepted:
         return 0
     try:
-        main = json.loads(git('show', 'origin/main:data/reading-classification-verdicts.json', capture=True))
+        en_main = json.loads(git('show', 'origin/main:data/reading-classification-verdicts.json', capture=True))
     except (subprocess.CalledProcessError, ValueError):
-        main = {}
-    return sum((main.get(i) or {}).get('h') != a.get('h') for i, a in accepted.items())
+        en_main = {}
+    return sum((en_main.get(i) or {}).get('h') != a.get('h') for i, a in accepted.items())
 
 
 def after_publish(code, owed, clock):
@@ -1082,7 +1083,7 @@ def start_publish():
                                 stderr=log, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
 
 
-def loop(args):
+def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     state = read_json(STATE, {})
     data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     seen = None  # id del catálogo de main ya leído
@@ -1143,7 +1144,7 @@ def loop(args):
         publish()
 
 
-def main(argv=None):
+def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     sys.stdout.reconfigure(encoding='utf-8')
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest='cmd', required=True)

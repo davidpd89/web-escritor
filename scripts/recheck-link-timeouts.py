@@ -53,7 +53,7 @@ def third_party_faults(report: str) -> dict[str, str]:
     return faults
 
 
-def timeout_urls(report: str, preexisting=lambda url: False) -> list[str]:
+def timeout_urls(report: str, preexisting=lambda url: False) -> list[str]:  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """`preexisting(url)`: enlace externo que ya estaba en la base de la PR; se recomprueba con cualquier estado (03/12)."""
     lines = report_lines(report)
     third_party = third_party_faults(report)
@@ -96,7 +96,7 @@ def check_url(url: str) -> dict:
         '--silent', '--show-error', '--connect-timeout', '10', '--max-time', '45',
         '--retry', '1', '--retry-delay', '2', '--user-agent', UA,
         '--output', os.devnull, '--write-out', '%{http_code}', '--url', url,
-    ], capture_output=True, text=True, timeout=110)
+    ], capture_output=True, text=True, check=False, timeout=110)
     status = result.stdout.strip()
     ok = result.returncode == 0 and bool(re.fullmatch(r'2\d\d', status))
     return {'url': url, 'ok': ok, 'status': status, 'exit': result.returncode,
