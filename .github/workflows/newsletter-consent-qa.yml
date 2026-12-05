@@ -47,7 +47,7 @@ jobs:
           node-version: '22'
 
       - name: Install CI/QA dependencies (Node)
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Validate newsletter client contract
         run: node tests/test-newsletter-client-contract.mjs

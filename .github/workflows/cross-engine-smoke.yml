@@ -86,7 +86,7 @@ jobs:
           node-version: '22'
 
       - name: Install CI/QA dependencies (Node)
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Navegadores (Chromium, Firefox, WebKit) con caché de apt
         uses: ./.github/actions/navegadores

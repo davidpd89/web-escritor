@@ -282,7 +282,7 @@ jobs:
           node-version: '22'
 
       - name: Install CI/QA dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Cache Playwright Chromium
         id: playwright-focus-cache
@@ -302,6 +302,8 @@ jobs:
       - name: Materializar generados
         if: github.event_name == 'pull_request'
         uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'   # test-production-pagefind-retry sirve /pagefind/ local (fuera de git desde #1778)
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
 
@@ -449,7 +451,7 @@ jobs:
           node-version: '22'
 
       - name: Install CI/QA dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Navegadores (Chromium, Firefox, WebKit) con caché de apt
         uses: ./.github/actions/navegadores
@@ -493,7 +495,7 @@ jobs:
           node-version: '22'
 
       - name: Install CI/QA dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Cache Playwright browsers
         id: playwright-cache
@@ -590,7 +592,7 @@ jobs:
           node-version: '22'
 
       - name: Install CI/QA dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Cache Playwright Chromium
         id: playwright-rotating-cache
@@ -648,7 +650,7 @@ jobs:
           node-version: '22'
 
       - name: Install CI/QA dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       - name: Navegadores (Chromium, Firefox, WebKit) con caché de apt
         uses: ./.github/actions/navegadores

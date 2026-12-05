@@ -89,7 +89,7 @@ jobs:
           node-version: '22'
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       # El script construye el dist y su contrato exige pagefind/pagefind-ui.js, que ya no se versiona (#1778).
       - name: Materializar generados
