@@ -82,7 +82,7 @@ def activas(consulta=gh_runs, flujos=FLUJOS, estados=ACTIVOS):
     descontarla, nunca se descongelaría a sí misma."""
     propia = os.environ.get('CARGA_PROPIA', '').strip()
     return [(f, r['databaseId'], r['status'], r['createdAt']) for f in flujos for r in consulta(f)
-            if r.get('status') in estados and not (f == CARGA and (r.get('displayTitle') or '').startswith(ENSAYO))
+            if r.get('status') in estados and not (f == CARGA and r.get('displayTitle') == ENSAYO)
             and not (f == CARGA and propia and str(r['databaseId']) == propia)]
 
 

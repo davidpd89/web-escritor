@@ -1,7 +1,7 @@
 """Guardián (AST): el catálogo de lecturas se lee y escribe solo por scripts/reading_catalogue_store.py.
 
 Desde #1702 va troceado en data/reading-catalogue/; data/reading-catalogue.json ya no existe en el árbol. Código que
-lo abría directamente caía (la bisección de la carga: FileNotFoundError, canario #1840) o, peor, dejaba de actuar sin
+lo abría directamente caía (la bisección de la carga: FileNotFoundError en el ensayo del 05/12) o, peor, dejaba de actuar sin
 avisar (conservar_publicados miraba is_file() y la guarda contra encogimientos no hacía nada).
 """
 import ast

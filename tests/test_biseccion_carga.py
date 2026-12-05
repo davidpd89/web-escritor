@@ -125,7 +125,7 @@ class SondaSobreElCatalogoTest(unittest.TestCase):
 
     def test_con_el_catalogo_troceado_sondea_y_lo_deja_como_estaba(self):
         """#1702: sin data/reading-catalogue.json (catálogo en trozos) la bisección caía con FileNotFoundError
-        (canario #1840). Lee y escribe por el almacén y restaura cada trozo."""
+        (ensayo del 05/12). Lee y escribe por el almacén y restaura cada trozo."""
         store = refresh.catalogue_store
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

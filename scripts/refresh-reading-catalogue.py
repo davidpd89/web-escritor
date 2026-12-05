@@ -704,13 +704,7 @@ def health_report(config):
         print(f'Informe de salud no generado: {exc}', flush=True)
 
 
-# Canario diurno (--canario): muestra real pequeña por el mismo código que la carga, para ver de día lo que tumbaría
-# la noche (05/12: cinco caídas, todas errores globales tras 2,5 h que una muestra habría mostrado a mediodía).
-CANARIO_PETICIONES = 40
-CANARIO_ALTAS = 25
-
-
-def amazon_intake(config, publish, *, muestra=False):
+def amazon_intake(config, publish):
     """Altas de scripts/catalogo_amazon.py (semillas por ISBN + sellos) con el estado de la rama catalogo-estado.
 
     Mismo informe que la ingesta editorial: `new_books` y `stats.accepted` encadenan el siguiente lote nocturno.
@@ -737,9 +731,6 @@ def amazon_intake(config, publish, *, muestra=False):
                                                                    'degradada': 'tope' if motivo == 'tope' else 'presupuesto'}}
     # La prueba solo comprueba credenciales y fuentes con unas pocas peticiones: ni transforma ni gasta cuota.
     phase, requests = ('todo', int(settings.get('peticiones', 600))) if publish else ('descargar', 20)
-    if muestra:
-        # El canario sí transforma y aplica, con una muestra pequeña: el estado restaurado no se guarda (sin --publish).
-        phase, requests, altas = 'todo', CANARIO_PETICIONES, min(altas, CANARIO_ALTAS)
     import catalogo_amazon
     code = catalogo_amazon.main([phase, '--dia', day, '--peticiones', str(requests), '--altas', str(altas)])
     new = sorted(catalogue_store.ids(catalogue_store.load(catalogue_path)) - before)
@@ -1084,7 +1075,7 @@ def bisect_unattributed(unattributed, reconstruir=None):
     ids = bis.ids_solo(unattributed)
     path = ROOT / reading_quarantine.CATALOGUE
     # El catálogo va troceado (#1702): se lee y escribe por el almacén y se restaura fichero a fichero; leer
-    # data/reading-catalogue.json directamente tumbaba la bisección (canario #1840, FileNotFoundError).
+    # data/reading-catalogue.json directamente tumbaba la bisección (FileNotFoundError, ensayo del 05/12).
     original = catalogue_store.snapshot(path)
     data = catalogue_store.load(path)
     published = reading_quarantine.committed(ROOT)
@@ -1196,14 +1187,19 @@ def conservar_publicados(report, root=None):
     return devueltos
 
 
-def preparar_lote(report):
-    """Primera pasada del montaje (cuarentena, páginas y feeds) sobre el checkout actual. Devuelve los apartados de
-    antes, la cuarentena, si cambiaron los feeds y si la cuarentena reparó algo. La comparten assemble y el canario."""
+def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
+    """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido."""
+    changed_ratings = changed
+    guardado = checkpoint or source
+    exigir_tiempo(guardado)
+    # Un libro que incumple el contrato sale del lote (o vuelve a su versión publicada) en vez de pararlo.
     held_path = ROOT / reading_quarantine.QUARANTINE
     held_before = {h['libro']['id'] for h in read_json(held_path)['libros']} if held_path.exists() else set()
     cover_store.reconcile_local(ROOT)
     conservar_publicados(report)
     quarantined = reading_quarantine.apply(ROOT)
+    # Una regla corregida libera libros apartados: eso también se publica, aunque no haya novedades.
+    released = held_before - {h['libro']['id'] for h in quarantined}
     # A scheduled RSS item can become due without a new book or rating. Build
     # current pages first, then advance feeds inside this SAME daily writer.
     command(sys.executable, 'scripts/build-reading-catalogue.py')
@@ -1212,15 +1208,12 @@ def preparar_lote(report):
     rss_changed=bool(subprocess.check_output(['git','status','--porcelain','--untracked-files=all','--','assets/pinterest/feeds','data/reading-pinterest-state.json'],cwd=ROOT,text=True).strip())
     # Una reparación de la cuarentena (clasificación, retirada de no-libros) también se publica sin novedades.
     repaired = bool(subprocess.check_output(['git', 'status', '--porcelain', '--', reading_quarantine.CATALOGUE, 'recomendaciones/libros'], cwd=ROOT, text=True).strip())
-    return held_before, quarantined, rss_changed, repaired
-
-
-def validar_lote(quarantined, *, guardado=None, checkpoint=None, estricto=False):
-    """Reconstruye lo derivado y pasa los contratos hasta que el lote queda limpio, apartando los libros que nombran.
-
-    Lo comparten la carga (assemble) y el canario diurno (--canario): el mismo código que publica es el que se ensaya.
-    Devuelve la cuarentena final; lanza ReglaRota si un fallo no se resuelve apartando libros. Con estricto (el canario),
-    también si fallan tests de código sin libro: la carga lo deja a la QA de la PR, pero el canario debe avisar (Codex #1840)."""
+    if not (report['new_books'] or report['updated_books'] or released or changed_ratings or report['stats'].get('author_profiles_updated') or rss_changed or repaired):
+        drop_checkpoint(checkpoint)
+        return
+    # Un contrato de datos que nombra libros (p. ej. una sinopsis que empieza gritando) los aparta y se reconstruye;
+    # si un fallo no nombra ningún libro, o vuelve a señalar los mismos, es una regla rota y la carga para (10/11).
+    # La cuarentena solo existe si alguna vez apartó un libro: git add falla con una ruta que no existe.
     staged = ('assets/page-order.generated.js', 'assets/reading-market.json', *catalogue_store.add_pathspecs(ROOT), 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json',
               'data/reading-quarantine.json', 'data/content-registry.json', 'assets/reading-covers', 'assets/reading-audio', 'recomendaciones', 'editoriales', 'editoriales-sitemap.xml', 'mapa-del-sitio/index.html')
     # Register new routes before builders that deliberately consume git ls-files.
@@ -1264,7 +1257,7 @@ def validar_lote(quarantined, *, guardado=None, checkpoint=None, estricto=False)
             # Sin libro nombrado: se busca por bisección entre los libros de esta noche el que lo provoca.
             named = bisect_unattributed(unattributed)
             unattributed = [] if named else unattributed
-        if not named and stage == 'código' and not estricto:
+        if not named and stage == 'código':
             # Ni sin los libros de esta noche pasa: es código de main, no un dato. No se pierde el lote por ello; la
             # QA de la PR decide con la batería completa (antes de esta pasada era igual).
             print('::warning::Tests de código que fallan también sin los libros de la carga: '
@@ -1288,28 +1281,9 @@ def validar_lote(quarantined, *, guardado=None, checkpoint=None, estricto=False)
         if repeated and entradas(quarantined, named) == antes:
             raise ReglaRota('regla: contratos sin resolver', 'check-reading-data falló en contratos que no se resuelven apartando libros: '
                                + '; '.join(f['test'] for f in failures)[:600])
+        released = held_before - {h['libro']['id'] for h in quarantined}
         drop_orphan_pages(quarantined)
         guardar_apartados(checkpoint)
-    return quarantined
-
-
-def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
-    """Reconstruye todo lo derivado sobre el checkout actual, abre la PR y la publica por main protegido."""
-    changed_ratings = changed
-    guardado = checkpoint or source
-    exigir_tiempo(guardado)
-    # Un libro que incumple el contrato sale del lote (o vuelve a su versión publicada) en vez de pararlo.
-    held_before, quarantined, rss_changed, repaired = preparar_lote(report)
-    # Una regla corregida libera libros apartados: eso también se publica, aunque no haya novedades.
-    released = held_before - {h['libro']['id'] for h in quarantined}
-    if not (report['new_books'] or report['updated_books'] or released or changed_ratings or report['stats'].get('author_profiles_updated') or rss_changed or repaired):
-        drop_checkpoint(checkpoint)
-        return
-    # Un contrato de datos que nombra libros (p. ej. una sinopsis que empieza gritando) los aparta y se reconstruye;
-    # si un fallo no nombra ningún libro, o vuelve a señalar los mismos, es una regla rota y la carga para (10/11).
-    # La cuarentena solo existe si alguna vez apartó un libro: git add falla con una ruta que no existe.
-    quarantined = validar_lote(quarantined, guardado=guardado, checkpoint=checkpoint)
-    released = held_before - {h['libro']['id'] for h in quarantined}
     quarantine_alert(report, quarantined)
     command('git', 'diff', '--check')
     paths = git_estado.rutas(ROOT)
@@ -1361,49 +1335,6 @@ def firma_validacion(exc):
     return f'validación: {getattr(exc, "regla", None) or "regla sin nombre"} · {getattr(exc, "libro", None) or "sin libro"}'
 
 
-def firma_canario(exc):
-    """Título estable por clase de fallo (una issue por causa, no una por día)."""
-    if isinstance(exc, ReglaRota):
-        return exc.firma
-    if isinstance(exc, reading_quarantine.build.ValidationError):
-        return firma_validacion(exc)
-    primera = (str(exc).strip().splitlines() or [''])[0]
-    return f'{type(exc).__name__}: {primera}'[:120]
-
-
-def canario():
-    """Ensayo diurno de la carga: altas reales de una muestra, cuarentena, páginas y contratos (validar_lote), sin
-    PR, sin puntos de guardado y sin guardar el estado. Si falla, abre la issue `fallo` que consume la reparadora
-    (scripts/turno_issues.py) con horas de margen antes de la carga de la noche."""
-    config = read_json(ROOT / 'data/reading-intake-config.json')
-    if not config.get('amazon_catalogo', {}).get('enabled'):
-        print('Canario: la carga no usa el catálogo de Amazon; no hay altas que ensayar', flush=True)
-        return
-    try:
-        report = amazon_intake(config, False, muestra=True)
-        write_if_changed(ROOT / '.ci/reading-intake/publisher-report.json', report)
-        _, quarantined, _, _ = preparar_lote(report)
-        quarantined = validar_lote(quarantined, estricto=True)
-    except (Exception, SystemExit) as exc:  # noqa: BLE001
-        if isinstance(exc, SystemExit) and exc.code in (0, None):
-            raise
-        firma = firma_canario(exc)
-        print(f'::error::Canario de la carga en rojo: {firma}', flush=True)
-        if os.getenv('GITHUB_ACTIONS'):
-            run = f"{os.getenv('GITHUB_SERVER_URL', 'https://github.com')}/{os.getenv('GITHUB_REPOSITORY', '')}/actions/runs/{os.getenv('GITHUB_RUN_ID', '')}"
-            open_issue('Canario de la carga: ' + firma,
-                       f'El ensayo diurno ({datetime.now(ZoneInfo("Europe/Madrid")):%Y-%m-%d %H:%M}) falla con el código de main y una '
-                       f'muestra real: la carga de esta noche caería igual. Ejecución: {run}\n\n```\n{str(exc)[:1500]}\n```')
-        raise
-    texto = (f"Canario en verde: {len(report.get('new_books') or [])} altas de muestra, "
-             f"{len(quarantined)} libros en cuarentena tras los contratos.")
-    print(texto, flush=True)
-    summary = os.getenv('GITHUB_STEP_SUMMARY')
-    if summary:
-        with open(summary, 'a', encoding='utf-8') as fh:
-            fh.write(texto + '\n')
-
-
 def main(publish):
     try:
         refresh(publish=publish)
@@ -1433,11 +1364,5 @@ def main(publish):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--publish', action='store_true')
-    parser.add_argument('--canario', action='store_true', help='ensayo diurno con muestra real y contratos; nunca publica')
     args = parser.parse_args()
-    if args.canario and args.publish:
-        parser.error('--canario nunca publica: no admite --publish')
-    if args.canario:
-        canario()
-    else:
-        main(args.publish)
+    main(args.publish)
