@@ -3,14 +3,42 @@
 Lista única que sobrevive a los compact: se lee al retomar y se marca al cerrar cada tarea, con su PR o su prueba.
 Solo lo abierto; lo hecho queda en los informes `.ci/estado-*.md` y en git. `[ ]` pendiente · `[~]` en curso/CI.
 
+## 05/12 08:00 — orden vigente de David (por prioridad)
+
+1. Main 100 % estable (reflow «DK» → #1819).
+2. Tiempos de Actions: cada test/cola/CI/PR, consulta GPT individual por cada uno («igual o mejor, menos tiempo»).
+3. Fusionar todas las PR con GPT (pruebas y hechos).
+4. Carga nocturna sin fallos: rondas GPT sobre todo el sistema, code review, pruebas de fallos, anticiparse. Método, no parche.
+5. Responder sobre rotar 3 cuentas Claude Pro + Codex (respuesta: incumple términos; alternativas API/Max/Actions/Codex nube).
+6. Tests lentos (navigation_ux, test_reading_texts): alternativas con GPT.
+Contexto 150k: anotar aquí cada avance.
+
+### Avance 05/12 (mañana)
+- [x] #1812, #1814, #1815, #1816, #1818 fusionadas. #1820 (reparador, duplicada de #1818) cerrada. #1819 en cola (bgofd51kt).
+- Carga 05/12, 5 caídas = 5 clases: autores campo nuevo (#1809/#1810), reintento vetado «regla sin nombre» (diseño correcto: datos guardados, #1817 los publicó), «<» en llms.txt → >174 revertidos (#1813), lighthouse saltado (#1818), 850 MB = 0 altas (#1733/apex).
+  Patrón: error GLOBAL tras 2,5 h. Ronda GPT carga1 ($TEMP/gpt_carga1.out): canario diurno con muestra + aislamiento por fase + tolerant reader.
+- Tiempos PR de datos #1817: 20 min reloj / 180 min runner. Críticos: contratos subrayado 19, guion 2/2 18,5, recommendations 15,6 (filter-parity 243 s = presupuesto), artefacto 14, reflow 13,5, content-indexes páginas 13.
+  GPT t1 (filter-parity en vía de contenido) → $TEMP/gpt_t1.out. Siguientes: contratos, artefacto, reflow, content-indexes, navigation-menus, findability.
+- Edge 9263 se cae: relanzar con chatgpt_edge.edge_args(9263, ~/.edge-gpt-9263) + ensure_session(9263).
+
+- GPT carga1 leída (09:20): P0 ámbito del error (libro/fase/artefacto/global; error sin ids nunca aparta libros; reverted = ids concretos), P0 skipped por plan (#1818 hecho), P0 tolerant reader autores (campos extra se aceptan, conservan y avisan; obligatorios estrictos), P1 preflight tamaño (altas off, precios siguen), P1 canario 2 h con fixtures adversariales fijos (mismo código de producción) + vigilante externo del cron. Huella del fallo rápido = código+fase+ámbito+regla.
+- test_reading_texts: 3006 s → 303 s; 260 s son test_affines_share_audience (affine_books 24 ms/libro × 17k, también en el bucle de textos). Worktree afinrapido: optimización exacta.
+
 ## 04/12: main y cola (orden de David: main → tiempos de Actions → todas las PR con GPT)
 
 - Hecho: #1799 (main), #1798 (puerta en 2 jobs), «Marcadores de salto de CI» en el ruleset.
 - Hecho: #1797, #1778 (pagefind fuera de git), #1702 (catálogo troceado).
-- [~] Vigilante en serie (solo DeepSource rojo = apto): #1800 (Search Console; tras fusionar
-  `gh workflow run gsc-sitemaps.yml`) → #1801 (guion en dos jobs) → #1793 (UX fichas, rebasada sin los commits
-  «Regenerar artefactos»: si la CI pide páginas, `regenerar-pr.yml`).
+- Hecho: #1800 (Search Console: sitemap.xml enviado, 18 656 URL, 0 errores), #1801 (guion en dos jobs),
+  #1802 (pagefind materializado en todo job que construye el dist + guardián `test_pagefind_materializado`).
+- [~] #1793 (UX fichas): reflow rojo por `line-clamp:4` en títulos de autor (96 recortes al 200 %); quitado,
+  y enlaces de créditos de fotos a 24 px (puerta de tamaño de objetivo). Regenerada y en vigilante de fusión. Tras fusionar: comprobar en producción la ficha de autor sin el pie «Foto:».
 - Hecho: navigation_ux ya no está entre los 15 contratos más lentos de main (#1765/#1723); sin consulta extra.
+- Hecho: #1810, #1813; #1811 cerrada (duplicada de #1809). Carga relanzada a mano 05/12 05:54 (run 47486169725).
+- [~] En cola tras la carga: #1814 (reparto por tiempos), #1815 (cuarentena muestra), #1816 (Pagefind/títulos), #1812.
+  Tras #1814: `python scripts/contratos_lentos.py` y PR con `tests/contratos-lentos.txt`.
+- [x] Carga 47486169725: cayó por lighthouse saltado por el plan; #1817 fusionada a mano 05/12 07:39 (checks reales verdes). Arreglo de clase: #1818 (en cola).
+- [~] Main: reflow rojo por enlace de autor «DK» de 17 px → #1819 (regenerar 47495132352).
+- Hecho: #1805 + content-indexes en el ruleset 21661257 (05/12).
 - [ ] #1714 (este informe) y #1733 (tope 850 MB, borrador hasta el corte a Workers).
 - [ ] Prohibidas: no tocar #1563; no fusionar #1744, #1701, #1784.
 
@@ -20,7 +48,7 @@ Solo lo abierto; lo hecho queda en los informes `.ci/estado-*.md` y en git. `[ ]
   (datos / código / docs) con el check obligatorio siempre presente.
 - [ ] Sacar el HTML generado de git (3,5 GB): `git filter-repo --analyze` en clon aparte y plan en `.ci/` antes de tocar main.
 - [ ] Consulta de runs >1000/día: partir por franjas o GraphQL; desglose de consumo por job (`scripts/consumo_actions.py`).
-- [ ] Contratos lentos restantes: test_reading_texts (25 min local), quarantine 856 s, category_invariants 551 s.
+- [ ] Contratos lentos restantes: test_reading_texts (25 min local) (category_invariants: 11,8 s en main 05/12; el 551 s era la cuarentena, #1815).
 - [ ] Patrón cuadrático por revisar: `catalogo_amazon.py:1698`, `reading_quarantine.py:200/263/267`, `reading_intake_pipeline.py:817`.
 - [ ] Merge Queue solo en organización pública: no antes de bajar los jobs por PR (decidido: no trasladar).
 
@@ -59,3 +87,49 @@ Solo lo abierto; lo hecho queda en los informes `.ci/estado-*.md` y en git. `[ ]
 - [ ] DeepSource en lote aparte: `priority` muerto (build-reading-catalogue.py:504), B310 en almacen_portadas.py,
   TYP-060 en `_HUELLAS`, `libros_ahora` sin usar (#1709). Complejidad al backlog.
 - [ ] Pedir `@coderabbitai review` automáticamente al abrir la PR.
+- 05/12 tarde: filter-parity en vía de contenido = 141 deterministas + 50 aleatorias (GPT t1), en rama perf/afines-rapidos (afinrapido) junto a afines por máscara de bits; pendiente: comparar afines nuevo/viejo (b9wsvs9qj) y abrir PR.
+- release-readiness medido (local 4 hilos): editorial facts 984 s, a11y anti-patterns 668, document/form 629, DOM integrity 558 + mutación 558, time semantics 467, jsonld 440, discoverability 345. Consulta GPT $TEMP/gpt_rr.out (recorrido único / incremental / mutación con fixtures).
+- Carga P0 GPT: «sin ids no aparta» ya cubierto (split_flagged→unattributed para); autores: la fase valida con load_author_records y se deshace (refresh:775). Worktrees fusionados borrados.
+- 05/12: test-dom-integrity / test-seo-meta-quality ya no recorren el sitio (558 s → 0 s); recorrido real queda en
+  release-readiness CHECKS + postdeploy; guardia en test_release_readiness_cubiertos. release-readiness imprime las
+  12 comprobaciones más lentas (leer en la CI de la PR afinrapido y atacar editorial facts, a11y, document/form).
+- 05/12: revisión diaria del cron de hoy no saltó; lanzada a mano (run 47501946938) → #1823 (paquete-17).
+  CodeRabbit se salta PR de bots incluso con «full review»: solo vale `@coderabbitai review` de davidpd89 (puesto a
+  mano en #1823). Pendiente automatizarlo (comentario con usuario humano o config de CodeRabbit).
+- 05/12: vigilante del cron de la carga ya existe (00:17/01:47/03:17 + reloj externo); falta canario diurno
+  (dry_run 18-35 min) y huella del fallo. La carga del 05/12 cayó 7 veces 00:21-06:45 UTC; #1817 fusionó 07:39.
+- 05/12: TAMAÑO DEL SITIO (urgente): artefacto 928,8 MB (run 47498860102), Deploy cae a 900 MiB (943,7 MB): margen
+  ~14,9 MB, crece ~1,7 MB/día sin altas. Ficha media 36,5 KB: nav 26 %, head 21 %, footer 18 %, svg 8 %. Quitar
+  espacios solo da 3,6 %. Opciones: menú/pie compartidos, sprite SVG, recortar editoriales (norma 351 KB), corte apex
+  a Workers (depende del DNS de David; también destraba las altas frenadas a 850 MiB).
+- 05/12: extractor de enlaces de PR ampliado a las etiquetas/atributos de lychee 0.24.2 (form action, object data,
+  cite, formaction...), en afinrapido con test.
+- 05/12: GPT sobre release-readiness ($TEMP/gpt_art.out): P0 parseo compartido (un recorrido, selectolax/lxml,
+  benchmark 500 páginas), caché por hash, validación incremental; P1 matrix de 4 grupos (enlaces / estructura /
+  SEO / contenido) con job final que agrega -> 8,7 min a ~3 min. Empezar por la matrix (barata) y medir.
+
+## 05/12 (tarde)
+- [ ] **David**: CodeRabbit no revisa las PR de revisión diaria: las abre el App `web-escritor-reparador` (bot) sin asiento. Asignarle asiento en app.coderabbit.ai → Subscription/Seats. Hasta entonces solo DeepSource/Sonar/Codex (Codex pide conectar cuenta).
+- [ ] Sonar (seguridad C en #1823): `npm ci` sin `--ignore-scripts` en 60 workflows. Único paquete con install script: puppeteer (Chrome de pa11y-ci). Forma segura: `npm ci --ignore-scripts` + `npx puppeteer browsers install chrome` solo donde se usa pa11y. Backlog (no bloquea, ruleset solo exige la puerta).
+- [x] check-editorial-facts: git ls-files en vez de rglob (376 s → 15 s local, mismo conjunto 3.509) — en #1824.
+- [x] #1824: Codex P1 (contrato del paso renombrado) y P2 (atributos sin comillas) arreglados.
+- [x] #1824: production-focus-contract materializa pagefind (rojo en main desde 04/12 18:55) + regla de clase en test_materializar_generados.
+- [~] #1824: parseo compartido `scripts/html_eventos.py` (caché de eventos por SHA-1 del HTML, paridad en tests/test_html_eventos.py,
+  trinquete: ningún test importa html.parser). 129 contratos migrados; run-python-contracts.sh calienta la caché (RUNNER_TEMP).
+  Medido: interactive-names 60 s → 26 s, mismo resultado (442617 controles, 0 fallos); calentar 3.469 páginas 41 s con -j 4.
+  Falta: comparar tiempos de la puerta antes/después; si calentar pesa por trozo, caché de Actions por hash del HTML.
+- [x] #1824: DeepSource (shellcheck SC2254/SC2015, `links` sombreado, skipcq PY-R1000 heredada en recheck run).
+
+## 05/12 (noche)
+- [ ] **Fable** (GPT `gpt_ci.out`): coordinador único de Playwright (build una vez, 14 shards con blob reporter +
+  merge-reports; referencia Plausible tracker.yml / Cloudflare vinext) en vez de 55 workflows; grafo de impacto propio
+  (qué jobs corren por fichero tocado); `ubuntu-slim` en jobs ligeros; imagen Docker de Playwright. Merge queue
+  descartada: exige organización (decisión 03/12). Runners externos gratis: Blacksmith 3000 min, Ubicloud 1250.
+- [ ] GPT `gpt_tests.out`: xdist aporta poco (run-python-contracts ya va a 4 hilos ordenado por lentitud); el índice
+  HTML compartido ya existe (`html_eventos.py`, #1824). Pendiente: quitar navegador donde no hace falta JS.
+- [x] Dependency graph activado (vulnerability-alerts 204) para Dependency Review (#1830); dependabot_security_updates
+  sigue apagado a propósito (no abre PR que bloqueen).
+- [x] SonarCloud: #1830 scorecard por SHA, npm sin scripts, páginas generadas fuera del análisis (cubre #1829);
+  #1831 `--salida` limitada al directorio de trabajo.
+- [ ] **David**: DeepSource Python sale rojo en casi todas las PR y sin cuenta no se ven los avisos. Token de
+  DeepSource (Settings → Tokens) a `gh secret set DEEPSOURCE_TOKEN` para leerlos por API y arreglarlos en lote.
