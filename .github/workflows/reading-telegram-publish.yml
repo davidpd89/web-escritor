@@ -117,6 +117,11 @@ jobs:
           for fix in data.get('cover_fixes', []):
               if fix.get('caida'):
                   print(f"::error::Portada caída: {fix.get('id')}: {fix.get('verdict')} ({fix.get('url')})")
+          # Día con libros pero ninguno enviado (ni ya enviado antes): todos excluidos. El ciclo acaba «ok», pero no
+          # salió nada; sin esta marca el pulso lo daba por bueno (CodeRabbit, #1837).
+          constancia = any(row['status'].split(':', 1)[0] in ('sent', 'skipped') for row in rows)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write(f"sin_envio={'true' if excluded and not constancia else 'false'}\n")
           print('Telegram cycle:', data['status'], json.dumps(detail, sort_keys=True),
                 'pendientes de verificar hoy:', len(retrying), '| excluidos hoy:', len(excluded))
           # El motivo de cada pendiente de hoy (id público del libro + motivo, sin chats ni secretos): sin él,
@@ -142,5 +147,5 @@ jobs:
       # que enviar. Un cron tardío («closed») también acaba en verde, pero no pasa por aquí. No renombrar sin
       # cambiar `paso` en config/pulso.json (lo exige tests/test_pulso.py).
       - name: Ciclo diario completado
-        if: ${{ !inputs.test_asin && steps.result.outputs.status == 'ok' }}
+        if: ${{ !inputs.test_asin && steps.result.outputs.status == 'ok' && steps.result.outputs.sin_envio != 'true' }}
         run: 'true'
