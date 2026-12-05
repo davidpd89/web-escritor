@@ -1,19 +1,19 @@
 {
   "id": "isbn-9786073878289",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En lengua privada / In Private Language se sitúa entre el ensayo, los relatos y la narrativa contemporánea, por lo que encaja con lectores interesados en esas formas de escritura. Sus 240 páginas ofrecen una extensión moderada y se alejan de las expectativas de quien busca exclusivamente fantasía o una novela de género.",
+      "texto": "En lengua privada / In Private Language se dirige a lectores adultos interesados en los relatos y la literatura contemporánea. Su clasificación editorial también incluye el ensayo, por lo que se sitúa fuera de las lecturas infantiles y de quienes buscan específicamente una novela de aventuras.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 240 páginas de En lengua privada / In Private Language en un volumen físico manejable para leer y consultar. Kindle permite acceder al mismo título en formato digital desde dispositivos compatibles, sin necesidad de llevar el ejemplar en papel.",
+      "texto": "La tapa blanda presenta las 240 páginas de En lengua privada / In Private Language en una edición física manejable para leer y conservar. Kindle permite acceder al texto desde un lector electrónico o un móvil, sin necesidad de transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -22,20 +22,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En lengua privada / In Private Language comparte su vertiente ensayística con El genio griego: Ilíada o el poema de la fuerza y otros textos (Contemporánea | Narrativa), de Simone Weil. La obra de Emiliano Monge también se relaciona con los relatos y la narrativa contemporánea, mientras que el título de Simone Weil identifica expresamente la Ilíada como uno de sus asuntos.",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte con En lengua privada / In Private Language el formato de relatos, pero su título delimita el tema romántico y navideño frente al enfoque contemporáneo de Emiliano Monge. 12 sones para 12 poetas se distingue por su referencia a la poesía y su autoría compartida, mientras que En lengua privada / In Private Language figura como obra de un solo autor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466394604"
+        "isbn-9791387753689",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "996e691e61fd1bdb",
+  "fuente_hash": "5d7bc0e09a3aa644",
   "origen": "chatgpt-web"
 }

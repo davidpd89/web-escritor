@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La República / The Republic, de Jorge Volpi, se dirige a lectores que buscan narrativa contemporánea y prefieren la ficción a los textos de ensayo o desarrollo personal. Su extensión de 280 páginas permite identificarlo como una novela de formato relativamente breve frente a otros volúmenes más extensos.",
+      "texto": "Se orienta a lectores adultos interesados en la narrativa de Jorge Volpi y en obras presentadas dentro de la ficción contemporánea. Su clasificación comercial también la relaciona con la ciencia ficción, por lo que puede interesar a quienes buscan ese ámbito, aunque el argumento no permite concretar sus elementos especulativos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La República / The Republic, de Jorge Volpi, contiene 280 páginas. Es el formato disponible para quien prefiere tener el libro en papel, transportarlo o incorporarlo a su biblioteca sin depender de una pantalla.",
+      "texto": "La tapa blanda es el formato de esta edición de La República / The Republic, con 280 páginas en castellano. Permite leer la obra en papel y conservarla junto a otros títulos de Jorge Volpi, sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La República (Hispánica) es la comparación más directa porque comparte título y autoría con La República / The Republic, aunque los datos editoriales no permiten establecer diferencias de contenido entre ambas. Examen de mi padre (Mapa de las lenguas) (Hispánica) también pertenece a Jorge Volpi, pero se presenta con un título y un planteamiento temático distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975265",
+        "isbn-9788420431420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3181b2d03fbf27a",
+  "fuente_hash": "a6eac1e4c1aad89a",
   "origen": "chatgpt-web"
 }

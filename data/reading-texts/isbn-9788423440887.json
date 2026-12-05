@@ -1,29 +1,31 @@
 {
   "id": "isbn-9788423440887",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, se dirige a lectores interesados en la filosofía aplicada a las decisiones vitales y los cambios personales. Su planteamiento gira alrededor de la sabiduría, por lo que no responde a la búsqueda de una novela de ficción.",
+      "texto": "A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, aborda la orientación personal mediante ideas vinculadas a la sabiduría y la filosofía. Sus 184 páginas se centran en este enfoque, distinto del de una novela o un manual de formación técnica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto) está disponible en tapa dura. Sus 184 páginas forman un volumen relativamente breve, con una encuadernación rígida que protege las páginas durante las consultas posteriores y resulta apropiada para conservarlo en una biblioteca personal.",
+      "texto": "A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto) se presenta en tapa dura, con 184 páginas en castellano. Esta encuadernación proporciona una cubierta rígida para conservar el volumen y facilita su uso como libro de consulta personal en papel.",
       "evidencias": [
         "titulo",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amigos, aduladores, charlatanes, de Plutarco, y A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, pueden compararse desde el interés por la reflexión filosófica. El libro de Frédéric Lenoir organiza su propuesta alrededor de cinco pilares de sabiduría para afrontar cambios, mientras que el de Plutarco se presenta como una obra de otro contexto histórico.",
+      "texto": "A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto) comparte el interés por la orientación personal con Atrévete a ser normal: Por qué ser extraordinario cuando puedes ser feliz (Crecimiento personal), de Ichiro Kishimi. Frente a este último, que plantea la relación entre normalidad y felicidad, el libro de Frédéric Lenoir organiza su propuesta alrededor de la sabiduría y los tiempos de cambio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +33,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788441445307"
+        "isbn-9788425375712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abaf8c5f2f5edc3d",
+  "fuente_hash": "f775237d73f6599c",
   "origen": "chatgpt-web"
 }

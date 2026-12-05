@@ -4,40 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La estudiante de intercambio (SUMA), de Pablo Rivero, encaja con lectores que buscan narrativa contemporánea en castellano. Su clasificación como ficción narrativa la separa de las lecturas centradas en divulgar conocimientos o desarrollar argumentos ensayísticos.",
+      "texto": "La estudiante de intercambio encaja con lectores adultos que buscan thrillers domésticos con secretos familiares, sospechas y situaciones inquietantes. Su tratamiento del trauma, los cuidados, la soledad y los peligros de la Red la aleja de quienes prefieren un misterio ligero o una investigación sin conflictos personales.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La estudiante de intercambio plantea un thriller doméstico y polifónico alrededor de una convivencia familiar y la llegada de una estudiante extranjera. Los secretos, los cuidados, la soledad y las relaciones familiares generan un conflicto en el que las sospechas afectan a quienes comparten el mismo hogar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La estudiante de intercambio (SUMA) se publica en tapa blanda, con 384 páginas y edición de Suma de Letras. Esta presentación permite leerla en papel y llevarla de un lugar a otro sin el peso añadido de las cubiertas rígidas.",
+      "texto": "La tapa blanda concentra las 384 páginas de La estudiante de intercambio en un único volumen de Suma de Letras, con la novela completa en una edición física en castellano. Es una opción para quien prefiere leer en papel y conservar el libro, en lugar de recurrir a un dispositivo electrónico. La edición corresponde al sello SUMA.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La estudiante de intercambio (SUMA) puede compararse con Penitencia, ya que ambas obras están firmadas por Pablo Rivero. La primera se clasifica como narrativa contemporánea, mientras que la segunda aparece identificada como ficción; la coincidencia de autoría permite relacionarlas sin atribuirles el mismo argumento.",
+      "texto": "La canguro (edición limitada) (Campaña | Ahora por menos), de Pablo Rivero, comparte autoría y el planteamiento de convertir una situación cotidiana en una fuente de inquietud. La estudiante de intercambio centra su conflicto en la convivencia familiar y la llegada de una joven extranjera, mientras que La canguro parte de otra situación doméstica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466395779"
+        "isbn-9788466391184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "702dc34facf0d561",
+  "fuente_hash": "b96a526f12e81f35",
   "origen": "chatgpt-web"
 }

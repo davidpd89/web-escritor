@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hiroshima (Historia) se dirige a lectores interesados en la historia del siglo XX y en las biografías y memorias. Sus 192 páginas ofrecen una extensión relativamente contenida para ese ámbito; no corresponde a quienes buscan ficción fantástica o un manual práctico.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Hiroshima (Historia) está disponible en tapa blanda y Kindle, con una edición impresa de 192 páginas. La tapa blanda permite conservar y consultar el ejemplar físico, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Hiroshima (Historia) puede compararse con Campo de concentración: 82 (Biblioteca del Exilio) por su relación con episodios históricos y experiencias humanas vinculadas a ellos. John Hersey aborda una obra situada en la historia del siglo XX, mientras que el título de Eduardo de Ontañón remite específicamente al internamiento en un campo de concentración.",
+      "texto": "Hiroshima (Historia), de John Hersey, se orienta a lectores adultos interesados en la historia y en obras vinculadas a acontecimientos concretos. Su enfoque histórico lo distingue de las novelas de ficción y de los manuales generales que recorren numerosos periodos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda de Hiroshima (Historia) contiene 192 páginas en castellano y está publicada por Debate. Kindle ofrece una alternativa digital para leer la misma obra en un dispositivo electrónico, mientras que el volumen impreso permite conservarla y consultarla físicamente.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) también se ocupa de acontecimientos históricos, pero plantea una selección de episodios dirigida al público infantil. Hiroshima (Historia), de John Hersey, concentra su título en un lugar concreto y se presenta como una obra histórica de 192 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410148659"
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a82e21b1bdb8709",
+  "fuente_hash": "d5cde3636ad4f15f",
   "origen": "chatgpt-web"
 }

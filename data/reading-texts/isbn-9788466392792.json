@@ -4,41 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Precipicio (Best Seller | Ficción), de Robert Harris, se dirige a lectores interesados en la novela histórica y las cuestiones de poder y política. Su enfoque se aleja de quienes buscan fantasía o aventuras desligadas de los conflictos políticos.",
+      "texto": "Se dirige a lectores adultos interesados en thrillers políticos, investigaciones de inteligencia y ficción construida alrededor de acontecimientos históricos. También aborda una relación íntima que afecta a las decisiones de gobierno, por lo que puede interesar a quienes buscan conflictos donde la vida privada y los intereses de Estado se entrecruzan.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina ficción histórica e investigación política durante el verano de 1914, cuando Europa se aproxima a la guerra. La relación entre H.H. Asquith y Venetia Stanley se cruza con una filtración de documentos secretos y una investigación de inteligencia que amenaza con afectar al escenario internacional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Precipicio (Best Seller | Ficción) reúne 448 páginas en una edición de bolsillo de Penguin Bolsillo, pensada para llevar en el bolso o la mochila. Kindle permite leer esa misma obra desde un dispositivo electrónico sin transportar el volumen físico.",
+      "texto": "La tapa blanda reúne sus 448 páginas en un ejemplar de bolsillo, una opción para leer la novela en papel y llevarla consigo. Kindle permite acceder al texto desde dispositivos electrónicos y continuar la lectura sin transportar el volumen físico.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Precipicio (Best Seller | Ficción) y Esperanza en París: 1 (El legado del tiempo) figuran entre las lecturas relacionadas con la narrativa histórica, aunque pertenecen a autores distintos: Robert Harris y Miguel Tarín. Frente a La venganza de Odessa (Best Seller | Ficción), de Frederick Forsyth y Tony Kent, Precipicio se identifica específicamente con la novela histórica y el poder político.",
+      "texto": "Agripa (Novela histórica), de Robert Harris, comparte autoría y el interés por los conflictos de poder en un contexto histórico, aunque se sitúa en la Antigua Roma y Precipicio aborda la crisis política europea de 1914. Cónclave (edición especial limitada Navidad) (Best Seller | Ficción), también de Robert Harris, permite continuar con otra novela del mismo escritor.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399311907",
-        "isbn-9788466391207"
+        "isbn-9788425373794",
+        "isbn-9788466388641",
+        "isbn-9788466352697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8329d8c646b1fb61",
+  "fuente_hash": "c65bec0f2e7d4977",
   "origen": "chatgpt-web"
 }

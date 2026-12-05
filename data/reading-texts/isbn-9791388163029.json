@@ -1,32 +1,53 @@
 {
   "id": "isbn-9791388163029",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obsesión mortal, de Nora Roberts, está dirigido a lectores que buscan misterio y thriller, especialmente a quienes prefieren este tipo de ficción frente a otros géneros. Sus 528 páginas ofrecen una lectura de extensión considerable; no encaja con quien busque principalmente romance, fantasía o contenidos de desarrollo personal.",
+      "texto": "Encaja con lectores adultos que buscan suspense criminal combinado con una trama romántica y un conflicto de persecución. No responde al planteamiento de un romance ligero: la historia incluye una agresión violenta, la liberación anticipada de un agresor y una amenaza que vuelve a afectar a la protagonista.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Obsesión mortal (SUMA) combina suspense y romance mediante una amenaza que condiciona la vida de una escritora. La trama parte del acoso de un admirador, incorpora las consecuencias de una agresión y desarrolla el conflicto a partir de la libertad anticipada del responsable, con la protagonista enfrentada a una nueva situación de violencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 528 páginas de Obsesión mortal, de Nora Roberts, en una edición física de Suma de Letras. Es el formato disponible para quien prefiere leer en papel, transportar el libro y conservarlo en su biblioteca después de terminarlo.",
+      "texto": "La tapa blanda reúne sus 528 páginas en una edición física de Suma de Letras. Por su extensión, ofrece una novela completa en papel para seguir el desarrollo del conflicto y consultar sus distintos momentos de la trama.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blanca Navidad en Escocia: El mejor misterio con encanto escocés para iluminar estas Navidades. (En tierras de Escocia, Libro 6) comparte la combinación de misterio y romance. La diferencia está en el conflicto: Obsesión mortal (SUMA) aborda el acoso y la violencia contra una escritora, mientras que el otro título presenta un romance navideño con segundas oportunidades.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416502844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d2686c745c6a56c",
+  "fuente_hash": "06d93899677e7d67",
   "origen": "chatgpt-web"
 }

@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1984 (edición especial limitada con cantos tintados) se orienta a lectores adultos de clásicos interesados en la vigilancia política, la manipulación de la historia y el control de la verdad. No responde a una búsqueda de ficción alejada de la represión institucional o de los conflictos entre el individuo y el poder.",
+      "texto": "Dirigido a lectores adultos interesados en las distopías políticas y el control de la información. La vigilancia de los ciudadanos, la manipulación de la historia y el enfrentamiento con el poder ocupan el centro de la novela; no responde a una búsqueda de ciencia ficción centrada en avances tecnológicos.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,35 +13,52 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El relato plantea un orden político que vigila el pensamiento de la población y modifica la versión pública del pasado. Winston Smith participa en esa reescritura hasta que empieza a cuestionar la verdad impuesta por el Partido, enfrentándose así al funcionamiento del sistema.",
+      "texto": "1984 (edición especial limitada con cantos tintados) plantea una distopía sobre la vigilancia estatal y la fabricación de una verdad oficial. George Orwell sitúa a Winston Smith dentro del sistema encargado de alterar los registros históricos, hasta que empieza a cuestionar la autoridad que determina qué puede considerarse verdadero.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados y la tapa dura definen la presentación material de esta edición limitada. El volumen sigue el texto fijado por Peter Davison, incorpora un epílogo de Thomas Pynchon y utiliza la traducción de Miguel Temprano García, además de contar con el aval de The Orwell Estate.",
+      "texto": "Esta edición especial limitada de Penguin Clásicos se presenta en tapa dura con cantos tintados y 336 páginas. Reproduce el texto establecido por Peter Davison, incorpora la traducción de Miguel Temprano García y añade un epílogo de Thomas Pynchon dedicado al totalitarismo y la paranoia.",
       "evidencias": [
         "titulo",
+        "editorial",
         "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece las 336 páginas de 1984 (edición especial limitada con cantos tintados) en un volumen físico. Además del acabado de los cantos, incorpora un epílogo de Thomas Pynchon, de modo que la elección de esta edición incluye tanto sus características materiales como ese contenido adicional.",
+      "texto": "La tapa dura es el formato disponible de 1984 (edición especial limitada con cantos tintados). Sus 336 páginas, los cantos tintados y el epílogo de Thomas Pynchon configuran una edición física orientada tanto a la lectura como a conservar el volumen en una biblioteca.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (Platino Clásicos Ilustrados) presenta la misma obra de George Orwell en una edición ilustrada. 1984 (Vintage) comparte también título y autoría, mientras que esta edición especial se distingue por los cantos tintados, la traducción de Miguel Temprano García y el epílogo de Thomas Pynchon.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387952860",
+        "isbn-9791387788452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8babafa0e9209d11",
+  "fuente_hash": "510a7e594b2d527e",
   "origen": "chatgpt-web"
 }

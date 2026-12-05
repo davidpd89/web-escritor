@@ -4,55 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orgullo y prejuicio (Novela gráfica) Edición especial se dirige a lectores interesados en la novela gráfica y la narrativa histórica. Sus 320 páginas en tapa dura encajan con quienes prefieren una obra en formato de cómic, pero menos con quienes buscan una novela presentada únicamente como texto narrativo.",
+      "texto": "Esta versión de Orgullo y prejuicio se dirige a lectores interesados en el romance contado mediante novela gráfica. Su planteamiento visual la diferencia de una novela convencional en prosa, por lo que encaja menos con quienes buscan una lectura exclusivamente textual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición especial de Planeta Cómic presenta Orgullo y prejuicio (Novela gráfica) Edición especial en tapa dura y castellano. Cuenta con 320 páginas y tiene fecha de publicación del 25 de noviembre de 2026. Su identificación expresa como novela gráfica permite diferenciar esta presentación de una edición en prosa.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Orgullo y prejuicio (Novela gráfica) Edición especial está disponible en tapa dura, con 320 páginas. Esta encuadernación rígida permite conservar el volumen y consultar sus páginas en formato físico, algo relevante en una obra clasificada como cómic y novela gráfica. Es la presentación publicada por Planeta Cómic para esta edición especial.",
+      "modulo": "esta_edicion",
+      "texto": "La edición especial de Planeta Cómic reúne 320 páginas en tapa dura y está publicada en castellano. Apareció el 25 de noviembre de 2026 y se distingue de la edición titulada simplemente Orgullo y prejuicio (Novela gráfica) por su identificación expresa como edición especial.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
+        "editorial",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura es la presentación de esta edición especial de 320 páginas, pensada para manejarse como un volumen físico y conservarse en una biblioteca. Al tratarse de una novela gráfica, la lectura se realiza sobre páginas impresas que combinan narración visual y texto.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orgullo y prejuicio (Novela gráfica) Edición especial puede compararse con La balada del norte 03 (nueva edición) (Sillón Orejero) por su relación con la narrativa gráfica. La obra de Ana Oncina Tortosa se presenta como una edición especial de una novela gráfica, mientras que el título de Alfonso Zapico identifica una nueva edición y una entrega numerada. La diferencia explícita está en la presentación editorial y en la autoría de cada obra.",
+      "texto": "Orgullo y prejuicio (Novela gráfica) comparte título y autoría con esta edición especial de Ana Oncina Tortosa; la diferencia identificable está en la presentación editorial. A Business Proposal nº 08: 8 (Manhwa) también pertenece a la narrativa gráfica vinculada al romance, pero se identifica como manhwa y como entrega numerada de otra obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419670373"
+        "isbn-9791387780487",
+        "isbn-9791387781552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f6f3585b52c94bd",
+  "fuente_hash": "dba2afdc85f8fa63",
   "origen": "chatgpt-web"
 }

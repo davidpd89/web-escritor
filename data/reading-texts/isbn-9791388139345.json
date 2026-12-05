@@ -1,30 +1,56 @@
 {
   "id": "isbn-9791388139345",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fábrica del yo (No ficción), de Javier Lacort, se dirige a lectores interesados en el ensayo en castellano. Por su clasificación editorial, encaja menos con quienes buscan una novela de ficción o una historia construida alrededor de personajes.",
+      "texto": "La fábrica del yo encaja con lectores adultos interesados en cómo las pantallas y las redes sociales afectan a la atención, las relaciones y la construcción de la identidad. No está dirigido a quien busque un manual técnico sobre tecnología, sino a quien quiera examinar sus efectos en la vida cotidiana.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La fábrica del yo analiza cómo la conexión permanente transforma la identidad, el ocio y la manera de relacionarse con el entorno. Javier Lacort combina situaciones cotidianas, reflexiones y su experiencia tras abandonar Instagram para examinar la influencia de las pantallas y los algoritmos sobre la atención y las decisiones personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La fábrica del yo (No ficción) está disponible en tapa blanda, con 288 páginas publicadas por Roca Editorial. Es una edición física que permite consultar pasajes y volver a ellos sobre papel, además de transportarla sin la rigidez de una cubierta dura.",
+      "texto": "La tapa blanda reúne sus 288 páginas en un volumen de Roca Editorial para leer en papel y volver sobre sus reflexiones. Es el formato disponible en castellano de La fábrica del yo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 aforismos de liderazgo y management humanista, de Xavier Marcet, comparte el interés por reflexionar sobre la actividad humana y sus formas de organización. La fábrica del yo se ocupa de la identidad, la atención y la influencia de la tecnología en la vida cotidiana, mientras que el libro de Xavier Marcet aborda el liderazgo y el management.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388406195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4c05694bc3e1c7f",
+  "fuente_hash": "ef3632f18632a096",
   "origen": "chatgpt-web"
 }

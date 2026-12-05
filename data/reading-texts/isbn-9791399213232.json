@@ -1,34 +1,41 @@
 {
   "id": "isbn-9791399213232",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La escritora invisible se dirige a lectores juveniles interesados en la escritura, las redes sociales y los conflictos personales. Jordi Sierra i Fabra plantea las dificultades de una joven que compagina estudios, trabajo y aspiraciones literarias. No responde a quien busque una aventura fantástica o una historia centrada exclusivamente en el romance.",
+      "texto": "Se dirige a lectores juveniles interesados en las primeras experiencias laborales, la escritura y las relaciones personales. Su protagonista compagina estudios, trabajo y responsabilidades familiares, por lo que la historia se centra en conflictos cotidianos más que en aventuras fantásticas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La escritora invisible plantea una historia juvenil sobre la autoría, las oportunidades profesionales y los límites de una colaboración creativa. Carolina acepta escribir para una influencer, pero los desacuerdos complican el encargo mientras debe atender sus estudios, su relación sentimental y los problemas de su hermano.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La escritora invisible está disponible en tapa blanda, con 212 páginas en castellano. Esta edición de Munyx Editorial permite leerla en papel, transportarla en una mochila y conservarla en una estantería sin el volumen habitual de una tapa dura. Es la opción física recogida para este título.",
+      "texto": "La escritora invisible se presenta en tapa blanda, con 212 páginas en castellano. Es una edición física que permite llevar el libro en la mochila y retomarlo durante los desplazamientos o entre sesiones de lectura.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La escritora invisible y Radiografía de chica con tatuaje son obras de Jordi Sierra i Fabra con conflictos diferentes. La primera trata sobre una joven que trabaja como escritora fantasma para una creadora de contenidos y afronta problemas familiares y sentimentales. La segunda parte de una noche de pasión que termina en un crimen. Una aborda las tensiones del trabajo editorial y la otra presenta una situación criminal.",
+      "texto": "Radiografía de chica con tatuaje y La escritora invisible son obras de Jordi Sierra i Fabra con conflictos protagonizados por personajes jóvenes. La primera parte de una noche que desemboca en un crimen, mientras que la segunda se ocupa de la escritura profesional, las relaciones personales y las dificultades familiares de Carolina.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -39,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de68ce1ea7d191c6",
+  "fuente_hash": "f85c7d467cacc9f0",
   "origen": "chatgpt-web"
 }

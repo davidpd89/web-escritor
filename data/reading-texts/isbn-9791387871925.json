@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Causa de muerte (Doctora Kay Scarpetta 7) encaja con lectores de misterio criminal interesados en la investigación forense y los indicios materiales. Patricia Cornwell sitúa a Kay Scarpetta ante una muerte bajo el agua y una serie de incidentes que complican su trabajo. No está orientado a quien prefiera historias sin delitos, amenazas o procedimientos policiales.",
+      "texto": "Causa de muerte (Doctora Kay Scarpetta 7) encaja con lectores adultos de intriga criminal, investigaciones forenses y amenazas dirigidas contra quien investiga. La presencia de un cadáver, sabotajes y situaciones intimidatorias la aleja de una lectura centrada en conflictos cotidianos o relaciones sentimentales.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un thriller de investigación forense y la séptima entrega de la saga protagonizada por Kay Scarpetta. El caso arranca con la muerte del periodista Theodore Andrew Edding durante una inmersión y se complica con suplantaciones de identidad, sabotajes y conductas policiales sospechosas. El trabajo de laboratorio y el examen de indicios ocupan un lugar central.",
+      "texto": "Es una novela de misterio construida alrededor de una investigación forense que acaba comprometiendo la seguridad de la propia investigadora. La pesquisa combina indicios examinados en el laboratorio, actuaciones policiales sospechosas y episodios de intimidación; la descripción editorial la sitúa como séptima entrega de la serie.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Causa de muerte (Doctora Kay Scarpetta 7) puede leerse en tapa blanda o Kindle. La edición física de Penguin Bolsillo tiene 336 páginas y permite conservar el volumen junto a otros libros de la saga. Kindle ofrece la alternativa digital para llevar la lectura en un dispositivo compatible sin transportar el ejemplar de papel.",
+      "texto": "La tapa blanda de Penguin Bolsillo reúne 336 páginas y permite leer la novela en papel. La edición Kindle ofrece una alternativa digital para llevar la investigación en un lector electrónico o en el móvil, sin transportar el ejemplar físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cruel y extraño (Doctora Kay Scarpetta 4) y La granja de cuerpos (Doctora Kay Scarpetta 5) pertenecen a la misma serie de Patricia Cornwell. Causa de muerte (Doctora Kay Scarpetta 7) se distingue por una investigación de una muerte durante una inmersión y por las amenazas que rodean a la forense; el título lo identifica como el n.º 7.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387871918",
+        "isbn-9791388147586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "409a205efdc7138c",
+  "fuente_hash": "d99ad4763eab2a03",
   "origen": "chatgpt-web"
 }

@@ -1,35 +1,31 @@
 {
   "id": "isbn-9798890989666",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una Momia Al Amanecer (Novela Gráfica) / Mummies in the Morning Graphic Novel (Magic Tree House Novela Gráfica) se orienta a lectores de aventuras fantásticas contadas mediante novela gráfica. Sus 176 páginas en castellano responden a quien busca este formato narrativo, pero no a quien prefiere un ensayo histórico o una novela exclusivamente en prosa.",
+      "texto": "Se dirige a lectores infantiles que disfrutan de las aventuras fantásticas narradas mediante viñetas. La temática de las momias y el formato de novela gráfica encajan con quienes prefieren combinar texto e imágenes, frente a quienes buscan una lectura informativa sobre historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Una Momia Al Amanecer (Novela Gráfica) / Mummies in the Morning Graphic Novel (Magic Tree House Novela Gráfica) está disponible en tapa blanda. Sus 176 páginas permiten leer la historia en un volumen físico y conservar las páginas de la novela gráfica para volver a consultarlas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica) comparte con Una Momia Al Amanecer (Novela Gráfica) / Mummies in the Morning Graphic Novel (Magic Tree House Novela Gráfica) la autoría de Mary Pope Osborne y la colección Magic Tree House. Ambos títulos pertenecen a la novela gráfica de aventuras, aunque uno se identifica por los dinosaurios y el otro por las momias.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 176 páginas y permite seguir la novela gráfica en papel. Es una opción para leer en casa o transportar el volumen, especialmente cuando se prefiere pasar páginas físicas en lugar de utilizar una pantalla.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica), de Mary Pope Osborne, pertenece a la misma línea de novelas gráficas. Ambos títulos comparten autoría y formato, pero uno gira alrededor de los dinosaurios y Una Momia Al Amanecer (Novela Gráfica) / Mummies in the Morning Graphic Novel (Magic Tree House Novela Gráfica) sitúa las momias en el centro de su propuesta.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9798890989642"
@@ -38,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ef37808f6e12c9b",
+  "fuente_hash": "de8d01acdea729e4",
   "origen": "chatgpt-web"
 }

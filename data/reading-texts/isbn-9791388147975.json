@@ -4,26 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cambiar el juego (Game Changers 1): Game Changer (Best Seller | Ficción) está dirigido a lectores de romance y relatos sobre relaciones de pareja. El título lo identifica como el n.º 1 de Game Changers y la edición tiene 432 páginas. No responde tanto a quienes buscan una novela de misterio o fantasía.",
+      "texto": "Cambiar el juego (Game Changers 1): Game Changer (Best Seller | Ficción) encaja con lectores adultos que buscan una novela romántica de Rachel Reid. El título lo identifica como el n.º 1 de Game Changers y sus 432 páginas requieren más tiempo que una lectura breve; no responde a la búsqueda de un thriller.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cambiar el juego (Game Changers 1): Game Changer (Best Seller | Ficción) se ofrece en tapa blanda, Kindle y audiolibro. El ejemplar de bolsillo publicado por Penguin Bolsillo tiene 432 páginas y permite conservar una copia física. Kindle facilita la lectura en pantalla, mientras que el audiolibro permite escuchar la obra sin mantener el libro abierto.",
+      "texto": "La tapa blanda presenta las 432 páginas en una edición de bolsillo de Penguin Bolsillo, adecuada para llevar el libro durante los desplazamientos. Kindle permite leerlo desde el móvil o un lector electrónico, mientras que el audiolibro cambia la lectura por la escucha.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Más que rivales (Game Changers 2): Heated Rivalry (Best Seller | Ficción) comparte autora, Rachel Reid, y serie con Cambiar el juego (Game Changers 1): Game Changer (Best Seller | Ficción). Los títulos los distinguen por su posición en Game Changers: n.º 2 frente a n.º 1. La comparación permite elegir entre dos entregas de la misma autora en lugar de cambiar de serie.",
+      "texto": "Más que rivales (Game Changers 2): Heated Rivalry (Best Seller | Ficción) y Cambiar el juego (Game Changers 1): Game Changer (Best Seller | Ficción) comparten autora, Rachel Reid, y pertenecen a Game Changers. Sus títulos los identifican como los números 2 y 1, respectivamente, por lo que permiten distinguir qué entrega se está eligiendo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b53922437cac419a",
+  "fuente_hash": "1071cedd3b8de3f0",
   "origen": "chatgpt-web"
 }

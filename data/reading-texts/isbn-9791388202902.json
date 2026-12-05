@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario del Ángel Caído se orienta a lectores interesados en relatos de reflexión filosófica con elementos religiosos y referencias a la historia humana. Asier Pitillas Pascual utiliza la figura de Lucifer para examinar la libertad, el conocimiento y las contradicciones de la humanidad. Su propuesta se apoya en una voz narrativa sarcástica y melancólica, más que en una sucesión de enfrentamientos sobrenaturales.",
+      "texto": "Se dirige a lectores adultos interesados en la fantasía de trasfondo religioso y las reflexiones sobre la condición humana. Su protagonista, Lucifer, observa distintas épocas históricas con una mirada sarcástica y melancólica; encaja menos con quien busca fantasía centrada en combates o aventuras de acción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Diario del Ángel Caído presenta una narración en forma de diario desde la perspectiva de Lucifer, que observa el desarrollo de la humanidad a través de distintas épocas. Sus encuentros con figuras históricas sirven para contrastar la creatividad humana con la violencia y sus consecuencias. El relato utiliza una voz antigua, irónica y melancólica para plantear cuestiones sobre la libertad y la responsabilidad moral.",
+      "texto": "Diario del Ángel Caído adopta la perspectiva de Lucifer, que recorre la historia humana después de su expulsión del Paraíso. La narración combina encuentros con personajes históricos, observaciones irónicas y preguntas sobre la libertad, el conocimiento y la responsabilidad moral, en lugar de construir su conflicto alrededor de una lucha física.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diario del Ángel Caído se publica en tapa blanda, con 152 páginas. La edición física reúne las reflexiones y encuentros de Lucifer a lo largo de diferentes periodos históricos en un volumen de cubierta flexible. Por su extensión, puede transportarse para leer durante desplazamientos y conservarse en papel para volver a determinados pasajes.",
+      "texto": "La tapa blanda contiene las 152 páginas de Diario del Ángel Caído en castellano, dentro de una edición de Editorial Cuadranta. Su extensión permite manejar la obra en un solo volumen flexible y transportarla para leerla en distintos momentos, sin necesitar una encuadernación rígida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "titulo",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "4 dormitorios con piscina comparte con Diario del Ángel Caído su condición de obra narrativa incluida entre las lecturas relacionadas, pero presenta una autoría distinta: Inés Galiano frente a Asier Pitillas Pascual. Diario del Ángel Caído desarrolla una perspectiva sobrenatural sobre la historia humana y la libertad, mientras que el título de 4 dormitorios con piscina remite a un escenario doméstico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412958409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a309f1cdc6b249c8",
+  "fuente_hash": "f4a61be64c69b12a",
   "origen": "chatgpt-web"
 }

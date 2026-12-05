@@ -3,18 +3,27 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "El hombre de Damasco es una novela histórica de aventuras situada en el Imperio Romano durante el siglo I d. C. Alejandro Núñez Alonso construye el conflicto alrededor de Benasur de Judea, un comerciante marítimo que actúa contra Roma mientras se enfrenta a intereses políticos y redes de espionaje. La narración combina actividad comercial, conspiraciones y disputas entre gobernantes.",
+      "modulo": "para_quien",
+      "texto": "El hombre de Damasco se dirige a lectores adultos interesados en las intrigas políticas del Imperio Romano y en las relaciones entre comercio, poder y conspiración. Sus 992 páginas y su trama de emperadores, reyes y espías lo alejan de quienes buscan una novela breve o centrada exclusivamente en la acción.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El hombre de Damasco es una novela histórica ambientada en el Imperio Romano durante el siglo I d. C., con una trama centrada en las tensiones entre el poder imperial y sus adversarios. Benasur de Judea utiliza su posición como naviero y comerciante para conspirar contra Roma, dentro de una red de intereses políticos enfrentados.",
+      "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El hombre de Damasco está disponible en tapa dura y tapa blanda, dos opciones impresas para sus 992 páginas. La tapa dura, cuya edición de Istoría lleva sobrecubierta, ofrece una encuadernación rígida para conservar el volumen; la tapa blanda resulta más flexible al manejar una obra de esta extensión.",
+      "texto": "El hombre de Damasco está disponible en tapa dura y tapa blanda, dos opciones para leer sus 992 páginas. La edición de Istoría se presenta en tapa dura con sobrecubierta, adecuada para conservar el volumen en una biblioteca; la tapa blanda ofrece una encuadernación flexible para una lectura prolongada.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -22,24 +31,10 @@
         "edicion",
         "editorial"
       ]
-    },
-    {
-      "modulo": "para_quien",
-      "texto": "El hombre de Damasco, de Alejandro Núñez Alonso, se dirige a lectores de novela histórica y aventuras interesados en las intrigas del Imperio Romano. Su trama combina comercio, espionaje y conspiraciones políticas en el siglo I d. C. Con 992 páginas, se aleja de las narraciones breves y de las historias centradas únicamente en acontecimientos militares.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
     }
   ],
-  "descartados": [
-    "para_quien: nombres sin respaldo: Antigüedad",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "5235d78ac298856f",
+  "fuente_hash": "c657a1cff1c865c9",
   "origen": "chatgpt-web"
 }

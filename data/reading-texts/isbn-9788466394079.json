@@ -4,39 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guardiana de la rosa (Best Seller | Ficción) encaja con lectores que buscan aventuras dentro de la novela histórica. Sus 440 páginas plantean una lectura de extensión considerable, alejada de los libros breves. Por su clasificación editorial, resulta menos afín a quienes prefieren narrativa contemporánea sin componente histórico.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda de La guardiana de la rosa (Best Seller | Ficción) contiene 440 páginas y permite llevar el libro en papel. Kindle ofrece la alternativa de lectura digital, mientras que el audiolibro permite seguir la obra mediante escucha. La elección depende de si se prefiere leer en papel, en pantalla o escuchar.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La guardiana de la rosa (Best Seller | Ficción), de Nieves Corte, puede compararse con Astur (Saga de la Reconquista) (Éxitos), de Isabel San Sebastián, por su vinculación con la ficción de ambientación histórica. La primera está clasificada como novela histórica y aventuras; el título de la segunda identifica una saga centrada en la Reconquista. También se diferencian por su autoría.",
+      "texto": "Encaja con lectores adultos interesados en novelas históricas protagonizadas por mujeres y en conflictos relacionados con la dignidad femenina y la defensa de la escritura. Puede quedar lejos de quien busque una novela romántica o una reconstrucción histórica centrada exclusivamente en batallas y acontecimientos militares.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina una ambientación en el siglo XV con un conflicto alrededor de la libertad de expresión y la posición de las mujeres en el debate intelectual. La creación de la Orden de la Rosa sirve de eje para la intervención de Clémence de Saint-Sulpice en la defensa de Christine de Pizan.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne la historia en 440 páginas y permite conservarla en papel sin recurrir a un volumen de tapa dura. Kindle facilita la lectura en dispositivos electrónicos y el audiolibro permite seguir la narración mediante escucha, sin necesidad de leer físicamente el ejemplar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica), de Santiago Posteguillo, comparte la ambientación histórica y la reconstrucción de otra época, aunque La guardiana de la rosa centra su conflicto en las mujeres y el debate intelectual del siglo XV. Ambas obras se presentan como novelas históricas, pero parten de contextos y protagonistas diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401039539"
+        "isbn-9788466681902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38ed61aebde54fa1",
+  "fuente_hash": "f8f552dead5bb618",
   "origen": "chatgpt-web"
 }

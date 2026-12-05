@@ -4,50 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio y thriller en una obra de Carme Chaparro. Por su orientación hacia la intriga, resulta menos afín a quienes prefieren historias centradas en el romance o la fantasía.",
-      "evidencias": [
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Delito: Edición limitada a precio especial (Colección Especial) se publica en formato de bolsillo bajo el sello Booket. Esta presentación en castellano tiene 512 páginas, fecha editorial de 2027-01-08 y pertenece a una colección identificada expresamente como edición limitada.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 512 páginas en un libro de bolsillo que permite seguir la intriga en papel. El audiolibro cambia la lectura visual por la escucha, una opción para continuar la obra durante desplazamientos o actividades compatibles con el audio.",
-      "evidencias": [
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) es la comparación más directa por compartir la autoría de Carme Chaparro. Ambos títulos se presentan como ediciones limitadas, aunque Delito: Edición limitada a precio especial (Colección Especial) identifica expresamente su pertenencia a la Colección Especial y su orientación al misterio y al thriller.",
+      "texto": "Delito está dirigido a lectores adultos que buscan una investigación criminal con varios personajes y perspectivas conectadas por un mismo suceso. El protagonismo de un forense y una periodista sitúa la historia en el terreno del misterio policial, lejos de la novela romántica o de las narraciones centradas en conflictos cotidianos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Delito articula un caso criminal a través de dos figuras profesionales: Santi Munárriz, vinculado a la medicina forense, y Berta Gigliani, dedicada al periodismo. El misterio parte de un episodio ocurrido en un establecimiento hotelero madrileño y de una señal que permite abrir nuevas líneas de investigación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición limitada de Booket pertenece a la Colección Especial y se publica en formato de bolsillo. Sus 512 páginas reúnen la novela completa en un volumen de tapa blanda, en castellano.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece las 512 páginas de Delito en un ejemplar físico de bolsillo, para quien prefiere leer en papel. El audiolibro permite seguir la misma obra mediante escucha, sin depender de un ejemplar impreso ni de una pantalla.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Serie Delito (Delito + Castigo + Venganza) (Crimen y misterio), de Carme Chaparro, reúne esta novela junto con Castigo y Venganza, por lo que permite comparar la lectura individual con el conjunto de la serie. Venganza (Crimen y misterio), de Carme Chaparro, comparte autora y pertenece al mismo entorno de lecturas de misterio y crimen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388147593"
+        "isbn-9788467083545",
+        "isbn-9788467083484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "562b9f1bb060ff1e",
+  "fuente_hash": "03e2a8f75e359183",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dominio (edición especial limitada en tapa dura con los cantos pintados): Cómo el cristianismo dio forma a Occidente (ATICO HISTORIA) está dirigido a lectores de historia, ensayo y religión interesados en la influencia cultural del cristianismo. Su planteamiento histórico se diferencia de una narración de ficción o de un manual práctico de creencias.",
+      "texto": "Dominio (edición especial limitada en tapa dura con los cantos pintados): Cómo el cristianismo dio forma a Occidente (ATICO HISTORIA) se dirige a lectores interesados en la historia de la religión y su relación con la cultura occidental. Su enfoque histórico se diferencia de los libros orientados a la práctica religiosa o a la ficción de temática espiritual.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,20 +12,19 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por la tapa dura y los cantos pintados anunciados en el título, además de su carácter especial limitado. Publicada por Atico de los Libros, reúne 624 páginas en castellano y tiene fecha editorial del 30 de noviembre de 2026. Su ISBN 9791387592981 identifica esta presentación específica.",
+      "texto": "Atico de los Libros presenta esta edición especial limitada de Tom Holland en tapa dura con los cantos pintados. Contiene 624 páginas en castellano y se distingue por ese acabado exterior, señalado expresamente en el título, además de su encuadernación rígida.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro examina la relación entre el cristianismo y la formación histórica de Occidente. Tom Holland aborda esa cuestión en una obra clasificada como historia, ensayo y religión y espiritualidad. El enfoque anunciado sitúa la influencia de una tradición religiosa sobre una civilización como asunto central, más allá de la exposición de creencias aisladas.",
+      "texto": "Tom Holland examina el papel del cristianismo en la formación histórica de Occidente. El libro vincula historia y religión para abordar esa influencia cultural, con un planteamiento centrado en la evolución de las sociedades occidentales más que en instrucciones de práctica espiritual.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,17 +33,18 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de Dominio, que cuenta con 624 páginas. Los cantos pintados aportan un rasgo físico diferenciador para quien quiera conservarla o regalarla, mientras que la encuadernación rígida facilita su colocación en una biblioteca. Su extensión también permite plantear una lectura repartida en varias sesiones.",
+      "texto": "Esta edición de Dominio se ofrece en tapa dura y reúne 624 páginas, una extensión apropiada para consultar diferentes partes de la obra durante su lectura. Los cantos pintados aportan un acabado específico al ejemplar físico, relevante para quien busca esta presentación limitada de Tom Holland.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dominio puede compararse con Santas vivas: Del éxtasis al olvido (Historia), de Rebeca Sanmartín, por su relación con la historia religiosa. Tom Holland plantea una cuestión amplia, la influencia del cristianismo en Occidente, mientras que el título de Santas vivas delimita su atención a las santas y al tránsito del éxtasis al olvido. Ambos presentan escalas temáticas diferentes.",
+      "texto": "Asia Menor en tiempos de Pablo, Lucas y Juan: Aspectos sociales y económicos para la comprensión del Nuevo Testamento (Colección el Almendro) comparte con Dominio el interés por la historia vinculada al cristianismo, pero se concentra en un contexto geográfico y social concreto. Biblia contada para escepticos, la (Especial) también aborda materia religiosa, aunque desde una aproximación a la Biblia, frente al alcance histórico occidental de Tom Holland.",
       "evidencias": [
         "titulo",
         "autores",
@@ -52,12 +52,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430629725"
+        "isbn-9788425455346",
+        "isbn-9788408326793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba330de7a5964afb",
+  "fuente_hash": "0b239f45004ebf19",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un deseo para cada día encaja con lectores de narrativa contemporánea interesados en las relaciones familiares, las rupturas y las segundas oportunidades. Su ambientación navideña y sus conflictos personales pueden no encajar con quien busca una historia alejada de las celebraciones familiares o centrada en la acción.",
+      "texto": "Un deseo para cada día se dirige a lectores adultos interesados en las relaciones familiares, las segundas oportunidades y las historias ambientadas en Navidad. Encaja menos con quienes buscan aventuras o conflictos centrados en la acción, pues sus personajes afrontan problemas sentimentales, laborales y personales.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,24 +13,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un deseo para cada día plantea una lectura coral centrada en los conflictos personales de varios hermanos durante la Navidad. Las relaciones sentimentales, las dificultades laborales, los recuerdos de adolescencia y los cambios familiares articulan sus distintas líneas narrativas.",
+      "texto": "Eleonor Sager plantea una novela coral sobre tres hermanos que atraviesan momentos de cambio durante las fiestas navideñas. La narración combina una ruptura sentimental, una relación en crisis y el regreso al lugar de origen, con una estructura que permite leer un capítulo cada día de diciembre.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 448 páginas en una edición física para leer de forma continuada. Por su extensión, permite avanzar en distintos momentos y conservar el volumen como ejemplar de papel; es el formato disponible para esta edición.",
+      "texto": "Un deseo para cada día está disponible en tapa blanda, con 448 páginas en castellano publicadas por Duomo Ediciones. El formato permite utilizar un marcapáginas para seguir la lectura de un capítulo diario durante diciembre.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un deseo para cada día y 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) permiten establecer una comparación alrededor de las experiencias femeninas y los cambios personales. La novela de Eleonor Sager desarrolla esos conflictos mediante una familia reunida en Navidad, mientras que el título de Andrea Menéndez Faya sitúa el aprendizaje personal en su propio planteamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afd35d1edd72e312",
+  "fuente_hash": "86f65ffec7656c57",
   "origen": "chatgpt-web"
 }

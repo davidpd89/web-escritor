@@ -1,45 +1,43 @@
 {
   "id": "isbn-9791387904456",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Michael Pollan se dirige a lectores interesados en comprender la conciencia desde la filosofía, la psicología y la divulgación científica. Su enfoque temático se distancia de los manuales centrados en técnicas de productividad, organización personal o aprendizaje.",
+      "texto": "El libro de Michael Pollan encaja con lectores interesados en el estudio de la conciencia desde la ciencia, la filosofía y la psicología. Su temática se dirige a quienes buscan ampliar sus conocimientos sobre la mente humana, frente a quienes prefieren una novela de ficción.",
       "evidencias": [
         "autores",
-        "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Debate está disponible en tapa blanda, con 352 páginas en castellano. Este formato permite leer el estudio sobre la conciencia en papel, señalar pasajes y volver a las cuestiones filosóficas y psicológicas durante distintas sesiones de lectura.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda de Debate reúne 352 páginas en castellano. La encuadernación flexible facilita su transporte y permite alternar sesiones de lectura con anotaciones al margen sobre los conceptos científicos, filosóficos y psicológicos.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El perfecto cerebro imperfecto / The Perfect Imperfect Brain, de Eduardo Calixto, comparte el interés por la mente, aunque sitúa el cerebro en el centro de su planteamiento. El efecto ritual: El poder transformador de nuestros hábitos cotidianos (Divulgación), de Michael Norton, aborda los hábitos y sus efectos, mientras Michael Pollan centra su libro en la conciencia desde una perspectiva filosófica, psicológica y científica.",
+      "texto": "El yo digital: En qué nos estamos convirtiendo en la era del algoritmo comparte con el libro de Michael Pollan el interés por comprender la experiencia humana. Vittorio Gallese centra su propuesta en la identidad dentro del entorno tecnológico, mientras que Michael Pollan aborda la conciencia desde perspectivas científicas, filosóficas y psicológicas.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "categorias",
-        "titulo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788449346163",
-        "isbn-9786073880107"
+        "isbn-9788417951726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8cbca09c47cde79",
+  "fuente_hash": "ae9cf682854a9d0c",
   "origen": "chatgpt-web"
 }

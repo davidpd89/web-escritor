@@ -1,42 +1,44 @@
 {
   "id": "isbn-9788410467804",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Habitar el silencio (Vergara) encaja con lectores que buscan obras relacionadas con la familia y la crianza. Su clasificación temática lo distingue de las novelas familiares de ficción y de los libros centrados exclusivamente en el entretenimiento infantil.",
+      "texto": "Habitar el silencio (Vergara) se orienta a lectores adultos interesados en asuntos familiares y de crianza. Su clasificación editorial lo aproxima a ese ámbito, por lo que encaja menos con quienes buscan una novela de aventuras o una obra centrada en cuestiones científicas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Habitar el silencio (Vergara) se presenta en tapa blanda, con 288 páginas en castellano. La edición de Vergara ofrece una extensión que permite repartir la lectura en varias sesiones y volver a determinados pasajes en papel, sin depender de un dispositivo electrónico.",
+      "texto": "Habitar el silencio (Vergara) cuenta con una edición en tapa blanda de 288 páginas, publicada por Vergara en castellano. El formato permite leerlo en papel y conservarlo para consultas posteriores, sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Habitar el silencio (Vergara) comparte el ámbito familiar con Abuelas Y Abuelos (Álbumes Ilustrados castellano), aunque este último se presenta como álbum ilustrado y se centra en los abuelos. También puede compararse con Amar no duele (No ficción), de Júlia Martí, por su proximidad a las cuestiones personales y relacionales, aunque sus títulos apuntan a enfoques diferentes.",
+      "texto": "Habitar el silencio (Vergara) puede compararse con El amor de una madre por su vinculación con los asuntos familiares y los afectos. Laura Sánchez-Maroto firma una obra clasificada en familia y crianza, mientras que el título de Brian Edlin señala expresamente el amor maternal como asunto central.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491429586",
-        "isbn-9791388139017"
+        "isbn-9798182960311"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd6ff92231a60cab",
+  "fuente_hash": "7eba886cc131f7a0",
   "origen": "chatgpt-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9780241837597",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna: Una historia ilustrada (La guía visual definitiva) se dirige a adultos interesados en la astronomía, la historia de la exploración espacial y las representaciones culturales de la Luna. Su enfoque visual y divulgativo encaja menos con quienes buscan una novela de ficción o un tratado exclusivamente matemático.",
+      "texto": "La luna: Una historia ilustrada (La guía visual definitiva) está dirigida a adultos interesados en astronomía, exploración espacial e historia cultural. Combina explicaciones científicas con fotografías, documentos y mapas; responde menos a quienes buscan exclusivamente un manual técnico de astronomía o una narración de ficción.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -13,41 +13,39 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es una obra de divulgación ilustrada sobre la Luna, no una narración de ficción. Combina explicaciones científicas, historia y referencias culturales con fotografías, documentos, mapas y una guía de observación lunar. También aborda las misiones espaciales y los proyectos de exploración futuros.",
+      "modulo": "temas_y_enfoque",
+      "texto": "DK aborda el origen de la Luna, su influencia sobre las mareas y su presencia en mitologías, calendarios y manifestaciones artísticas. También recorre la exploración espacial, desde las primeras misiones hasta Artemis, e incorpora mapas y una guía de observación de accidentes lunares. El enfoque combina ciencia, historia y recursos visuales.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa dura, con 256 páginas en castellano y abundante contenido visual. Esta edición permite consultar mapas, fotografías e ilustraciones sobre papel y conservar el volumen como libro de referencia para la observación lunar.",
+      "texto": "La edición disponible es en tapa dura y contiene 256 páginas dedicadas a la Luna desde perspectivas científicas, históricas y culturales. El volumen incorpora fotografías, ilustraciones, documentos históricos y mapas, elementos que pueden consultarse directamente en sus páginas impresas durante la lectura o la observación lunar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La luna: Una historia ilustrada (La guía visual definitiva) puede compararse con Astrología, profecía y adivinación. Una historia ilustrada (Magia y misterio) (Enciclopedia visual), también de DK, por su presentación visual de asuntos relacionados con el cielo y su interpretación. La primera aborda la Luna desde la ciencia, la historia y la cultura; la segunda se centra, según su título, en prácticas de astrología y adivinación. Comparten autoría editorial y orientación ilustrada, pero difieren en el objeto de estudio.",
+      "texto": "El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual), de DK, comparte con La luna: Una historia ilustrada (La guía visual definitiva) el formato de obra visual divulgativa. El primero se centra en distintos tipos de aeronaves, mientras que el segundo estudia un cuerpo celeste e incorpora su historia cultural y una guía de observación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780241837603"
+        "isbn-9780241837696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4a3a36c2bd1937a",
+  "fuente_hash": "1a65ae18d660dd7f",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,49 @@
 {
   "id": "isbn-9788410943919",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid Capital del mundo: De cómo la villa castellana se convirtió en una ciudad de palacios (HISTORIA) se dirige a quienes se interesan por la historia urbana, la arquitectura y la transformación de Madrid. Su enfoque histórico y artístico se aleja de las novelas centradas en personajes y conflictos ficticios.",
+      "texto": "Madrid Capital del mundo: De cómo la villa castellana se convirtió en una ciudad de palacios (HISTORIA) se dirige a lectores adultos interesados en la evolución histórica de Madrid y su arquitectura palaciega. Por su asunto, encaja menos con quien busca una guía práctica de visitas o un manual de construcción contemporánea.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra aborda la transformación de Madrid desde su condición de villa castellana hasta su configuración como ciudad de palacios. El propio título sitúa la evolución urbana y arquitectónica en el centro de una lectura histórica, relacionando el desarrollo de la ciudad con sus edificios representativos.",
+      "evidencias": [
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 336 páginas y está publicada por La Esfera de los Libros. Para una lectura centrada en la evolución histórica y arquitectónica de Madrid, el volumen físico permite volver a pasajes anteriores y consultar distintos apartados durante la lectura.",
+      "texto": "Madrid Capital del mundo: De cómo la villa castellana se convirtió en una ciudad de palacios (HISTORIA) está disponible en tapa blanda y Kindle. La edición física de La Esfera de los Libros contiene 336 páginas para consultar en papel; Kindle permite llevar la obra en formato digital sin transportar el volumen.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid Capital del mundo: De cómo la villa castellana se convirtió en una ciudad de palacios (HISTORIA) y Arquitectura. Toda la historia comparten el interés por la historia arquitectónica. El primero delimita su estudio a la transformación urbana y palaciega de Madrid, mientras que el título de Denna Jones plantea un recorrido más general por la arquitectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63b8b27c34e0eea7",
+  "fuente_hash": "2f8cd0d1c43eb396",
   "origen": "chatgpt-web"
 }

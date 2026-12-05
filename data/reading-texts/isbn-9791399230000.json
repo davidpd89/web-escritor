@@ -4,7 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abajo el sistema se dirige a lectores interesados en las memorias musicales, el activismo y las experiencias de inmigración. El recorrido personal de Serj Tankian incluye su trayectoria con System of a Down y su compromiso político; encaja menos con quien busca un manual de música o un ensayo exclusivamente teórico.",
+      "texto": "Abajo el sistema, de Serj Tankian, se dirige a lectores adultos interesados en las memorias musicales, la inmigración y el activismo político. Su recorrido personal incluye experiencias de guerra, desplazamiento y conflictos entre creación artística y compromiso público; no es una guía técnica sobre música.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Abajo el sistema relata la trayectoria de Serj Tankian desde su infancia en Beirut y su traslado a Los Ángeles hasta su actividad musical con System of a Down. El relato combina experiencias de inmigración, decisiones profesionales, activismo y búsqueda espiritual. Su enfoque es autobiográfico y vincula la historia personal con acontecimientos políticos y culturales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +23,33 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Abajo el sistema aborda la identidad armenia, la emigración, la música y el despertar político desde la experiencia personal de Serj Tankian. El relato conecta su infancia en Beirut, el traslado a Los Ángeles y la decisión de abandonar una posible carrera jurídica y empresarial para dedicarse al rock. También examina las tensiones entre éxito comercial, expresión artística y censura radiofónica.",
+      "modulo": "que_formato_elegir",
+      "texto": "Abajo el sistema se ofrece en tapa blanda y Kindle. La edición impresa tiene 312 páginas y permite consultar físicamente las distintas etapas de la trayectoria de Serj Tankian. Kindle facilita continuar la lectura desde un dispositivo electrónico sin transportar el volumen de papel.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Abajo el sistema está disponible en tapa blanda y Kindle, con una edición física de 312 páginas publicada por Capitán Swing Libros. La tapa blanda permite conservar y consultar el volumen en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro físico.",
+      "modulo": "lecturas_afines",
+      "texto": "Abajo el sistema y Antes de irme (Espasa Actualidad) comparten el interés por las experiencias personales de figuras públicas. Serj Tankian relata su trayectoria musical, migratoria y activista, mientras que la obra de Miguel Ángel Revilla se presenta desde un ámbito de actualidad. La diferencia principal está en el contexto biográfico y profesional de sus autores.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467085044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a60a0a95c45c64ce",
+  "fuente_hash": "fa28e058eca4c29a",
   "origen": "chatgpt-web"
 }

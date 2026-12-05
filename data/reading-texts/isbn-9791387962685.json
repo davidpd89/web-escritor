@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Honey lemon soda 5 (Shôjo) encaja con lectores de manga que buscan romance y relaciones de pareja en una historia contemporánea. El título lo identifica como el n.º 5, por lo que resulta menos adecuado para quien quiere empezar una historia desde su primera entrega o busca aventuras de fantasía.",
+      "texto": "Honey lemon soda 5 (Shôjo) se dirige a lectores juveniles interesados en el manga romántico, las relaciones escolares y las historias de amistad. Su trama combina los cambios en el entorno de clase con los sentimientos de sus protagonistas; no corresponde a quien busca acción, misterio o una historia de fantasía.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Honey lemon soda 5 (Shôjo) presenta un romance juvenil que incorpora la amistad como parte de las relaciones entre sus protagonistas. El cambio de clase de Uka y Miura modifica su entorno cotidiano y abre nuevas relaciones personales, mientras el relato mantiene el foco en los vínculos afectivos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Honey lemon soda 5 (Shôjo) se publica en tapa blanda, con 336 páginas en castellano. La edición física permite leer las viñetas en papel y conservar este volumen junto a los demás de la colección, con una cubierta flexible para transportarlo.",
+      "texto": "La tapa blanda reúne 336 páginas en un volumen físico de manga. Es el formato de esta edición de Distrito Manga en castellano, con una extensión que permite seguir el desarrollo gráfico y narrativo de este quinto tomo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Honey lemon soda 4 (Shôjo) es la comparación más directa con Honey lemon soda 5 (Shôjo): ambos títulos pertenecen a la misma colección y están firmados por Mayu Murata, aunque sus números identifican entregas distintas. Amarte hasta perder el aliento 1 (Shôjo), de Keiko Iwashita, comparte la identificación shôjo, pero corresponde a otra obra y otra autora.",
+      "texto": "Honey lemon soda 5 (Shôjo) continúa la misma serie y mantiene la autoría de Mayu Murata que Honey lemon soda 4 (Shôjo). Este quinto tomo introduce el cambio de clase entre Uka y Miura y la aparición de nuevas amistades, mientras que ambos pertenecen a la misma historia romántica escolar.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387962487",
-        "isbn-9791387962494"
+        "isbn-9791387962487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99a6d99db1200d05",
+  "fuente_hash": "3fccbbce302b2a2e",
   "origen": "chatgpt-web"
 }

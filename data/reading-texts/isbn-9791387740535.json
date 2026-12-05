@@ -4,26 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Macanudo. La senda del pingüino (Reservoir Gráfica), de Liniers, se dirige a lectores que buscan cómic y novela gráfica. Quien prefiera novelas narrativas en prosa, en lugar de obras clasificadas dentro del lenguaje del cómic, encontrará aquí una propuesta de otro tipo.",
+      "texto": "Macanudo. La senda del pingüino encaja con lectores de cómic que disfrutan del humor absurdo, los personajes imaginarios y las reflexiones filosóficas en clave gráfica. Sus situaciones incluyen desde animales con inquietudes insólitas hasta criaturas fantásticas; no sigue una trama de aventuras convencional.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una recopilación de historietas breves que combina humor cotidiano, fantasía y observaciones sobre la existencia. Liniers construye situaciones independientes con pingüinos, brujas, amigos imaginarios y otros personajes, utilizando lo absurdo para plantear preguntas sobre el universo y las relaciones humanas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 192 páginas en un volumen físico publicado por Reservoir Books. Este formato permite conservar el cómic en papel y guardarlo en una biblioteca; también resulta una opción para regalar un ejemplar encuadernado en tapa rígida.",
+      "texto": "La tapa dura reúne las 192 páginas en un volumen encuadernado para leer, conservar o regalar. Es la edición en papel de Reservoir Books, con las historietas de Liniers recogidas en un único libro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La imaginación al poder (Best Seller | Cómic) y Para gustos, colores (Best Seller | Cómic), ambos de Liniers, comparten el formato de historieta y el humor basado en situaciones cotidianas. Macanudo. La senda del pingüino incorpora además personajes fantásticos y reflexiones sobre el universo, manteniendo la autoría y el planteamiento humorístico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466342254",
+        "isbn-9788466341851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c916fe0e7f87044c",
+  "fuente_hash": "40db08dc077e124a",
   "origen": "chatgpt-web"
 }

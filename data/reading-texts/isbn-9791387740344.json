@@ -4,27 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rebels (Reservoir Gráfica) se dirige a quienes leen obras históricas y relatos biográficos relacionados con el siglo XX. Con 448 páginas, se sitúa en una extensión considerable y resulta menos afín a los lectores que prefieren novelas de fantasía o ciencia ficción.",
+      "texto": "Rebels (Reservoir Gráfica), de Keum Suk Gendry-Kim, se dirige a lectores adultos interesados en el cómic y la novela gráfica relacionados con la historia y las biografías. Su clasificación lo sitúa fuera de la narrativa histórica presentada exclusivamente en prosa, por lo que responde a una forma de lectura distinta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rebels (Reservoir Gráfica) dispone de una edición en tapa blanda de 448 páginas, publicada en castellano por Reservoir Books. El formato de cubierta flexible permite manejar el volumen durante una lectura prolongada y guardarlo sin necesitar el espacio de una encuadernación rígida.",
+      "texto": "Rebels (Reservoir Gráfica) se publica en tapa blanda, con 448 páginas en castellano, bajo el sello Reservoir Books. El formato físico permite recorrer las páginas de esta obra gráfica y volver a consultar sus secuencias visuales sin depender de una pantalla.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rebels (Reservoir Gráfica) tiene una correspondencia directa en el catálogo con Rebeldes (Reservoir Gráfica), también de Keum Suk Gendry-Kim. Coinciden en su orientación histórica y biográfica, mientras que sus títulos utilizan denominaciones diferentes; ambos aparecen asociados a la misma autora.",
+      "texto": "Rebeldes (Reservoir Gráfica) comparte autora y colección editorial con Rebels (Reservoir Gráfica), ambas obras atribuidas a Keum Suk Gendry-Kim. El diario de Anne Frank (novela gráfica) (Best Seller | Ficción), de Anne Frank, ofrece otra referencia de lectura gráfica vinculada a un relato personal. Rebels se clasifica además en historia y biografías, mientras que El diario de Anne Frank identifica expresamente su presentación como novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +35,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387740320"
+        "isbn-9791387740320",
+        "isbn-9788466358460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5de9b8227918af2",
+  "fuente_hash": "8de2d330be47778f",
   "origen": "chatgpt-web"
 }

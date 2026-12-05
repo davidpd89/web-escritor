@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los fuegos de Diciembre se dirige a lectores de fantasía interesados en mundos imaginarios, amenazas colectivas e intrigas de corte. La presencia de una posible catástrofe y conflictos políticos lo aleja de quienes buscan una historia cotidiana sin elementos fantásticos.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Los fuegos de Diciembre es una novela independiente del Cosmere que combina fantasía y una misión para impedir una catástrofe. Diciembre debe conseguir que la corte escuche su advertencia mientras afronta obstáculos políticos y la desconfianza hacia su posición social. El relato incorpora también vínculos de amistad y una posible relación sentimental.",
+      "texto": "Los fuegos de Diciembre se dirige a lectores de fantasía que buscan una aventura con amenaza sobrenatural, intrigas de corte y una protagonista enfrentada a las expectativas sociales. La presencia de sangre demoníaca y una plaga destructiva puede alejar a quienes prefieren relatos realistas o conflictos cotidianos.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
@@ -21,17 +12,26 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 544 páginas en un volumen físico pensado para conservar y releer, mientras que Kindle permite transportar la novela en formato digital. La elección depende de si se prefiere una edición de estantería o leer una obra extensa desde un dispositivo.",
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela independiente del Cosmere que combina una misión para impedir una catástrofe con obstáculos políticos y tensiones románticas. Diciembre debe remontar el río Violeta para alertar a la corte, mientras afronta la incredulidad de las autoridades y las maniobras de un conde rebelde.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura de Nova reúne las 544 páginas en un volumen físico apropiado para conservar o regalar. La versión Kindle permite llevar esta novela extensa en un lector electrónico o en el móvil, sin cargar con el peso de la edición encuadernada.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Islas de la Ascuaoscura: Una novela del Cosmere comparte universo narrativo y autoría con Los fuegos de Diciembre, ambas obras de Brandon Sanderson. La segunda se presenta como una novela independiente centrada en Diciembre, una joven que intenta advertir a la corte de una catástrofe relacionada con los ríos de sangre demoníaca.",
+      "texto": "Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados) comparte universo y autoría con Los fuegos de Diciembre. Mientras el primero reúne una colección de textos del Cosmere, la novela de Brandon Sanderson presenta una historia independiente centrada en una amenaza sobrenatural y las intrigas cortesanas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -39,12 +39,12 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147364"
+        "isbn-9788466397049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac84487dafb243f9",
+  "fuente_hash": "770c3b1e79510aa1",
   "origen": "chatgpt-web"
 }

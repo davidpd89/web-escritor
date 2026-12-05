@@ -4,41 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vortibooks: Expediente Nexus (Vergara) se dirige a quienes buscan títulos relacionados con el ocio y el tiempo libre. Sus 240 páginas en castellano lo distinguen de los manuales breves de actividades; por su clasificación editorial, tampoco responde a una búsqueda específica de fantasía o romance.",
+      "texto": "Vortibooks: Expediente Nexus encaja con lectores adultos que disfrutan de los acertijos de lógica, los mapas y los retos de observación y deducción. No está planteado como una novela convencional de lectura lineal, sino como un librojuego en el que el lector participa resolviendo expedientes y reconstruyendo información.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Vortibooks: Expediente Nexus propone resolver casos mediante la observación, la deducción y la reconstrucción de información fragmentada. Sus 100 expedientes incluyen desafíos relacionados con mapas y diseños, además de actividades en las que hay que dibujar y establecer conexiones para recuperar estructuras originales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vortibooks: Expediente Nexus (Vergara) se presenta en tapa blanda, con 240 páginas en castellano. Esta edición de Vergara permite consultar el contenido en papel y transportarlo sin la rigidez de una cubierta dura; su extensión también cuenta a la hora de reservarle espacio en una estantería.",
+      "texto": "La tapa blanda reúne sus 240 páginas en un volumen físico para trabajar directamente sobre los retos y consultar los distintos expedientes. Es el formato disponible para esta edición de Vergara, una presentación en papel para quienes prefieren resolver actividades lejos de las pantallas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vortibooks: Expediente Pesadilla (Vergara) es la comparación más directa: comparte autor, David Velasco, y la denominación Vortibooks, pero presenta un expediente distinto. Frente a 100% Roblox. Pinta Píxeles: Libro para colorear (Libros basados en juegos), centrado en colorear, Vortibooks: Expediente Nexus (Vergara) se identifica por su propuesta de expediente.",
+      "texto": "Vortibooks: Expediente Pesadilla (Vergara), de David Velasco, comparte con este título la estructura de librojuego y la participación activa del lector. La diferencia está en el tipo de desafío: Expediente Nexus trabaja con casos, mapas y reconstrucciones, mientras que Expediente Pesadilla plantea ordenar situaciones oníricas y resolver problemas relacionados con los sueños.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388038921",
-        "isbn-9788408328384"
+        "isbn-9791388038921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a781cf2e3841bf13",
+  "fuente_hash": "a961c74732779c0c",
   "origen": "chatgpt-web"
 }

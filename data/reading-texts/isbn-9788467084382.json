@@ -1,54 +1,55 @@
 {
   "id": "isbn-9788467084382",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La caza del ejecutor: Edición limitada a precio especial (Colección Especial) se dirige a lectores de misterio, thriller y narraciones relacionadas con el poder político y la historia del siglo XX. Sus 560 páginas corresponden a una lectura extensa, alejada de los ensayos breves o los libros de consulta temática.",
+      "texto": "Dirigido a lectores adultos interesados en el misterio y el thriller, con una extensión de 560 páginas. Por su clasificación temática y longitud, se aleja de quienes buscan lecturas infantiles o narraciones breves.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de La caza del ejecutor: Edición limitada a precio especial (Colección Especial) se identifica expresamente como una edición limitada de la Colección Especial. Booket la publica en tapa dura, en castellano y con 560 páginas. El título incorpora la indicación de precio especial, sin que ello implique un formato diferente del señalado para esta edición.",
+      "texto": "Esta edición de La caza del ejecutor: Edición limitada a precio especial (Colección Especial) pertenece al sello Booket y se presenta en tapa dura. Publicada el 11 de noviembre de 2026, reúne 560 páginas en castellano y se identifica como una edición limitada dentro de la Colección Especial.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece las 560 páginas de La caza del ejecutor: Edición limitada a precio especial (Colección Especial) en un volumen físico, una opción para conservar o regalar esta edición. El audiolibro permite escuchar la obra durante desplazamientos u otras actividades sin mantener el libro abierto.",
+      "texto": "La tapa dura permite conservar las 560 páginas de esta edición de Booket en un volumen físico, apropiado para colocar en una biblioteca o regalar. El audiolibro ofrece la alternativa de escuchar la obra durante desplazamientos o actividades que no requieren atención visual.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El vuelo de los gansos, de Ángel Boixadós, comparte con La caza del ejecutor: Edición limitada a precio especial (Colección Especial), de Vicente Vallés, el interés por los conflictos relacionados con el poder. La obra de Vicente Vallés combina misterio, aventuras e historia del siglo XX, mientras que El vuelo de los gansos plantea el enfrentamiento al poder como una cuestión de principios.",
+      "texto": "1001 Maneras de matarte, de Lourdes Tello, ofrece otra opción relacionada con el crimen y la muerte, frente al enfoque de misterio y thriller de La caza del ejecutor: Edición limitada a precio especial (Colección Especial). Estuche de Vicente Vallés (ESPASA NARRATIVA) comparte la autoría de Vicente Vallés, pero se presenta como un estuche en lugar de una edición individual en tapa dura.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788425375040"
+        "isbn-9788467084474",
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1426d1c0d6565575",
+  "fuente_hash": "4607ff93bfa07cd8",
   "origen": "chatgpt-web"
 }

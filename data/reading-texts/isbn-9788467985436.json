@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sweet home 07 encaja con lectores de cómic y novela gráfica interesados en el terror y los relatos de supervivencia colectiva. La presencia de transformaciones monstruosas y la lucha por conseguir suministros sitúan esta entrega lejos del romance, la comedia o las historias de aventuras sin elementos de horror.",
+      "texto": "Sweet home 07 está dirigido a lectores de cómic de terror interesados en historias de supervivencia, transformaciones monstruosas y amenazas dentro de espacios cerrados. Su combinación de ansiedad, escasez de recursos y peligro físico puede resultar inadecuada para lectores sensibles al horror.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,26 +13,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sweet home 07 plantea una lectura de terror centrada en la supervivencia de un grupo sometido a una amenaza que también afecta a sus integrantes. La escasez de recursos y los cambios físicos de algunos personajes introducen conflictos tanto dentro del grupo como en sus intentos de encontrar una salida; está publicado en formato de cómic y novela gráfica.",
+      "texto": "Este volumen desarrolla un conflicto de supervivencia en Green Home, donde algunos residentes empiezan a transformarse y las provisiones disminuyen. Eunhyuk considera organizar una salida para conseguir suministros, una decisión que enfrenta el riesgo exterior con el deterioro de las condiciones dentro del edificio.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 424 páginas de Sweet home 07 en una edición física de Norma Editorial. Es el formato disponible para quienes prefieren conservar el cómic en papel y recorrer sus páginas en orden; su extensión permite identificarlo como un volumen de lectura considerable dentro del formato gráfico.",
+      "texto": "Sweet home 07 se presenta en tapa blanda, con 424 páginas en castellano publicadas por Norma Editorial. El formato permite leer físicamente las secuencias gráficas de este webtoon de terror y conservar el volumen junto a otros ejemplares de la colección.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Black Paradox (Novela gráfica), de Junji Ito, comparte con Sweet home 07 su pertenencia al cómic y su relación con el terror. Sweet home 07 concreta ese miedo en la supervivencia colectiva dentro de Green Home, con una amenaza de transformación y problemas de abastecimiento.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4717f091c8c4141e",
+  "fuente_hash": "6900293de6ce6563",
   "origen": "chatgpt-web"
 }

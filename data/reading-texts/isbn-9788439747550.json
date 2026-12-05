@@ -1,45 +1,65 @@
 {
   "id": "isbn-9788439747550",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de ciencia ficción y fantasía interesados en la obra de Philip K. Dick. Por su clasificación literaria, se distancia de quienes buscan exclusivamente ensayos sobre hechos reales, aunque también aparece vinculado a ese ámbito temático.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Sueñan los androides con ovejas eléctricas? (Random House) dispone de una edición en tapa dura de 360 páginas, publicada en castellano por Random House. La cubierta rígida resulta apropiada para conservar el ejemplar y mantenerlo en una biblioteca de ciencia ficción.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados), de Andy Weir, comparte con ¿Sueñan los androides con ovejas eléctricas? (Random House) su pertenencia a la ciencia ficción, pero destaca una presentación con cantos tintados. Al despertar, rompe el cascarón (Runas), de Becky Chambers, aporta otra referencia del mismo ámbito literario, con distinta autoría.",
+      "texto": "¿Sueñan los androides con ovejas eléctricas? (Random House) encaja con lectores adultos interesados en la ciencia ficción distópica, los androides y los límites entre lo humano y lo artificial. Su planteamiento se aleja de quienes buscan una historia tecnológica centrada en avances científicos sin conflictos sociales o dilemas sobre la identidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "¿Sueñan los androides con ovejas eléctricas? (Random House) combina ciencia ficción distópica con una trama de persecución de androides. El protagonista trabaja como cazador de estas máquinas en un entorno marcado por las consecuencias de una guerra global, mientras su objetivo personal introduce una tensión entre las necesidades materiales y la naturaleza de lo artificial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Random House publica esta versión en tapa dura con materiales complementarios de Philip K. Dick y otros dos autores. Contiene dos ensayos del escritor sobre la relación entre androides, máquinas y humanos, además de notas vinculadas a la novela. Rodrigo Fresán firma la introducción y Emmanuel Carrère aporta el prólogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne las 360 páginas de esta edición y permite conservar también sus textos complementarios en papel. Kindle ofrece una alternativa para llevar la novela y leerla en dispositivos electrónicos, sin depender del volumen físico.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (edición especial limitada con cantos tintados), de George Orwell, comparte con ¿Sueñan los androides con ovejas eléctricas? (Random House) la representación de una sociedad distópica marcada por el control y las consecuencias de un orden político opresivo. La novela de Philip K. Dick incorpora además androides y un conflicto sobre la frontera entre máquinas y seres humanos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370093488",
-        "isbn-9791388147470"
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df9de9b3ad44a7ac",
+  "fuente_hash": "1c5a58001cde7630",
   "origen": "chatgpt-web"
 }

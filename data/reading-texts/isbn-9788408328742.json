@@ -1,41 +1,41 @@
 {
   "id": "isbn-9788408328742",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes sienten curiosidad por el queso y buscan una lectura de divulgación gastronómica. Por su enfoque de ensayo sobre un alimento concreto, encaja menos con quien busca un recetario general o una novela.",
+      "texto": "¿Por qué el queso es azul?: Todo lo que siempre quisiste saber sobre el queso (Ensayo) está dirigido a lectores interesados en conocer este alimento desde una perspectiva explicativa. Su planteamiento temático se diferencia de los recetarios centrados en preparar platos y organizar menús.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 184 páginas del ensayo de Toni Gerez en una edición física de Planeta Gastro, apropiada para consultar y conservar. Kindle permite llevar el mismo título en un lector electrónico o en el móvil, sin cargar con el ejemplar impreso.",
+      "texto": "La tapa blanda ofrece las 184 páginas de ¿Por qué el queso es azul?: Todo lo que siempre quisiste saber sobre el queso (Ensayo) en un volumen físico de consulta. La versión Kindle permite acceder al contenido desde un lector electrónico o una aplicación compatible.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "autores",
-        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Chef sapiens: De los orígenes a la actualidad en 100 recetas saludables comparte el interés por la alimentación, pero aborda su evolución histórica mediante recetas saludables. ¿Por qué el queso es azul?: Todo lo que siempre quisiste saber sobre el queso (Ensayo) concentra la atención en un producto concreto y en las preguntas que suscita, en lugar de plantear un recorrido por distintas preparaciones culinarias.",
+      "texto": "101 recetas de pasta (SABORES) y 101 platos de pescado y marisco (SABORES) comparten con ¿Por qué el queso es azul?: Todo lo que siempre quisiste saber sobre el queso (Ensayo) el ámbito gastronómico. Los dos primeros títulos anuncian colecciones de recetas, mientras que la obra de Toni Gerez se centra en explicar cuestiones relacionadas con el queso.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466395939"
+        "isbn-9788425342295",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5d24081a528d651",
+  "fuente_hash": "3b71118e3776c494",
   "origen": "chatgpt-web"
 }

@@ -4,17 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Catulo / Marcial se dirige a lectores interesados en la poesía latina, el erotismo y la sátira de las costumbres. Ernesto Cardenal presenta versiones de poetas de la antigua Roma con una expresión contemporánea. Encaja menos con quien busque una novela histórica con personajes y acontecimientos desarrollados mediante una narración continua.",
+      "texto": "Catulo / Marcial se dirige a lectores interesados en la poesía latina, el erotismo literario y la sátira social. Las versiones realizadas por Ernesto Cardenal acercan estos textos al castellano contemporáneo; por su contenido y su naturaleza poética, se diferencia de las novelas de ambientación romana y de la poesía infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Catulo / Marcial propone una lectura poética de textos procedentes de la antigua Roma mediante versiones realizadas por Ernesto Cardenal. El volumen trata el erotismo, la sátira y los comportamientos sociales desde una expresión cercana al lector contemporáneo. Su contenido se organiza alrededor de la poesía latina reinterpretada, no de una narración histórica.",
+      "texto": "La propuesta combina poesía latina e interpretación literaria contemporánea mediante las versiones realizadas por Ernesto Cardenal. El erotismo y la sátira conviven con observaciones sobre la sociedad de la antigua Roma, dentro de una lectura centrada en el lenguaje poético.",
       "evidencias": [
         "titulo",
         "autores",
@@ -24,21 +25,21 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Espasa presenta Catulo / Marcial, de Ernesto Cardenal, en rústica con solapas y con una extensión de 128 páginas. La edición está en castellano, corresponde al ISBN 9788467084320 y tiene fecha editorial del 18 de noviembre de 2026.",
+      "texto": "Catulo / Marcial aparece en rústica con solapas bajo el sello Editorial Espasa, con 128 páginas en castellano. La edición, publicada el 18 de noviembre de 2026, reúne las versiones poéticas de Ernesto Cardenal en un volumen de extensión reducida.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "edicion",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Catulo / Marcial se publica en tapa blanda, con una encuadernación rústica con solapas y 128 páginas. Su extensión permite llevar el volumen en papel y volver a poemas concretos durante distintas sesiones de lectura, sin depender de un dispositivo electrónico.",
+      "texto": "Catulo / Marcial está disponible en tapa blanda, concretamente en rústica con solapas. Sus 128 páginas permiten llevar el volumen en papel y volver a poemas concretos sin depender de un dispositivo; la encuadernación flexible también facilita guardarlo junto a otras colecciones de poesía.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -46,10 +47,25 @@
         "numero_paginas",
         "categorias"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "20 poemas para ser leídos en el tranvía;, de Girondo Oliverio 1891-1967, comparte con Catulo / Marcial la presentación de poesía en un volumen, pero este último trabaja con versiones de autores latinos realizadas por Ernesto Cardenal. Por su parte, 12 sones para 12 poetas, de Anthony Geist y Paco Díez, anuncia una propuesta vinculada a distintos poetas, mientras Catulo / Marcial concentra su contenido en dos autores de la antigua Roma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387753689",
+        "isbn-9781021176967"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eee5ddbd8d31612",
+  "fuente_hash": "c4a15e481294e21c",
   "origen": "chatgpt-web"
 }
