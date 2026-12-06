@@ -348,6 +348,13 @@ jobs:
       - name: Compile public artifact builder
         run: python -m py_compile scripts/build-public-dist.py tests/test-public-artifact-contract.py
 
+      # El artefacto exige pagefind-ui.js (Pagefind ya no se versiona) y test-staging-publication-gate construye el
+      # dist real: se materializa antes de cualquier test que lo use.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
       - name: Run public-artifact boundary regression tests
         run: python tests/test-public-artifact-contract.py
 
@@ -356,12 +363,6 @@ jobs:
 
       - name: Verify generated staging publication policy
         run: python scripts/build-public-dist.py --check-assetsignore
-
-      # El artefacto exige pagefind-ui.js: Pagefind ya no se versiona.
-      - name: Materializar generados
-        uses: ./.github/actions/materializar
-        with:
-          pagefind: 'true'
 
       - name: Build final public artifact
         run: python scripts/build-public-dist.py --out .preview-dist
