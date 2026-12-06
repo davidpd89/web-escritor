@@ -32,7 +32,15 @@ jobs:
         uses: actions/checkout@v7
         with:
           filter: blob:none
-          sparse-checkout: scripts
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/
+            /tests/test_requirements_lock.py
+
+      # Un lock desfasado (Dependabot toca requirements*.txt, no el lock) tumbaba los contratos tras ~25 min de runners
+      # (#1882, CI-021). Aquí falla en segundos y sin esos jobs; el segador no lo relanza: mira solo el paso de abajo.
+      - name: Check lockfile consistency
+        run: python3 tests/test_requirements_lock.py
 
       # Congelación de main: una PR ajena a la carga cae aquí mientras haya una carga de libros o un refresco del radar
       # en marcha; reading-catalogue-reaper.yml la relanza al acabar. Si no puede mirar, abre; exentas: automation/,

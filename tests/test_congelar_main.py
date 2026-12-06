@@ -459,6 +459,42 @@ class RelanzarEsperas(unittest.TestCase):
         self.assertEqual(hechas, [1])
         self.assertEqual(relanzadas, [('run', 'rerun', '10', '--failed')])
 
+    def test_mira_el_paso_de_espera_no_el_job(self):
+        """CI-021: el job también comprueba el lock; si cae el lock, el paso de espera queda skipped y no se relanza."""
+        prs = [self.pr(1, 'a'), self.pr(2, 'b')]
+        runs = [self.ejecucion(10, 'a'), self.ejecucion(20, 'b')]
+        gh, llamadas = self.gh(prs, runs, {'10': 'failure', '20': 'skipped'})
+        relanzadas = []
+        self.assertEqual(c.relanzar_esperas(gh, lambda *a: relanzadas.append(a), lambda *_: None), [1])
+        self.assertEqual(relanzadas, [('run', 'rerun', '10', '--failed')])
+        jq = next(a for a in llamadas if a[0] == 'api')[-1]
+        self.assertIn(f'select(.name == "{c.JOB_ESPERA}")', jq)
+        self.assertIn(f'.steps[] | select(.name == "{c.PASO_ESPERA}") | .conclusion', jq)
+
+    def test_el_paso_y_el_preflight_existen_en_la_puerta(self):
+        texto = (Path(__file__).resolve().parents[1] / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8')
+        job = texto.split(f'name: {c.JOB_ESPERA}')[1].split('\n  contratos-1:')[0]
+        self.assertIn(f'- name: {c.PASO_ESPERA}', job)
+        self.assertIn('/tests/test_requirements_lock.py', job)
+        self.assertLess(job.index('python3 tests/test_requirements_lock.py'), job.index(f'- name: {c.PASO_ESPERA}'))
+
+    def test_si_falla_la_api_de_jobs_sigue_con_las_demas(self):
+        import json
+        prs = [self.pr(1, 'a'), self.pr(2, 'b')]
+
+        def gh(*args):
+            if args[:2] == ('pr', 'list'):
+                return json.dumps(prs)
+            if args[:2] == ('run', 'list'):
+                sha = args[args.index('--commit') + 1]
+                return json.dumps([self.ejecucion(10 if sha == 'a' else 20, sha)])
+            if '/runs/10/' in args[1]:
+                raise subprocess.CalledProcessError(1, 'gh')
+            return 'failure'
+        salida = []
+        self.assertEqual(c.relanzar_esperas(gh, lambda *a: None, salida.append), [2])
+        self.assertTrue(any('PR #1' in s for s in salida))
+
     def test_vale_la_ultima_puerta_del_commit(self):
         # La más reciente del commit pasó (ya se relanzó): la caída anterior no se toca.
         hechas, _ = self.relanzar([self.pr(1, 'a')], [self.ejecucion(11, 'a', 'success'), self.ejecucion(10, 'a')], {'10': 'failure'})

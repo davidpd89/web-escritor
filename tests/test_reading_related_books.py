@@ -23,10 +23,16 @@ class RelatedBooksTest(unittest.TestCase):
         cls.books = [b for b in cls.data['libros'] if b['estado'] == 'publicado']
         cls.by_url = {builder.url(b): b for b in cls.books}
         builder.index_categories(cls.data)  # sin índice, cada ficha recorre todas las relaciones: minutos
+        # Dos recorridos del catálogo entero pedían el mismo ranking por libro (2N); los datos no cambian entre
+        # tests, así que se calcula una vez (CI-019 de la auditoría de Actions, 177 s el fichero en #1881).
+        cls._related_cache = {}
 
     def related(self, b):
-        html = builder.related_books(self.data, b)
-        return [self.by_url[u] for u in dict.fromkeys(re.findall(r'<a href="([^"]+)">', html))]
+        cache = type(self)._related_cache
+        if b['id'] not in cache:
+            html = builder.related_books(self.data, b)
+            cache[b['id']] = tuple(self.by_url[u] for u in dict.fromkeys(re.findall(r'<a href="([^"]+)">', html)))
+        return cache[b['id']]
 
     def test_related_books_never_cross_audiences_or_distant_ages(self):
         malos = {}

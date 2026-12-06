@@ -169,7 +169,8 @@ def inject_registry_search_title(text: str, entry: dict | None) -> str:
         + html.escape(label, quote=True)
         + '">'
     )
-    return re.sub(r"</head\s*>", tag + "\n</head>", text, count=1, flags=re.I)
+    # Reemplazo como función: una cadena de re.sub interpreta las barras del título («C:\nuevo», «\1»), CI-018.
+    return re.sub(r"</head\s*>", lambda _m: tag + "\n</head>", text, count=1, flags=re.I)
 
 
 def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
