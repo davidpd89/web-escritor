@@ -409,7 +409,12 @@ def validate(data, root, actual):
     for b in books:
         if b["estado"] != "borrador":
             require(b["id"] in with_active, f"{b['id']}: sin categoría activa", libro=b['id'])
-    return [b for b in books if b["estado"] == "publicado"]
+    published = [b for b in books if b["estado"] == "publicado"]
+    # Toda forma de pintar pasa por aquí (render_outputs, tests que llaman a render_hub/render_book): fijar el
+    # barrido solo en render_outputs dejaba al resto pintando sin él y el hub no casaba con el generado (#1873).
+    global OFFERS_SWEEP  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
+    OFFERS_SWEEP = offers_sweep(published)
+    return published
 
 
 def url(b):
@@ -2790,9 +2795,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1):  # s
 
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
-    books = validate(data, root)
-    global OFFERS_SWEEP  # skipcq: PYL-W0603 - una vez por build, antes de pintar fichas y tarjetas
-    OFFERS_SWEEP = offers_sweep(books)
+    books = validate(data, root)  # fija OFFERS_SWEEP
     OWN_TEXTS.clear()
     OWN_TEXTS.update(load_own_texts(root))
     AUTHOR_TEXTS.clear()
