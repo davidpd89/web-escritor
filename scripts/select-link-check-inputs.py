@@ -225,11 +225,53 @@ def page_links(page,content):
     return found
 
 
+def _promisor_remote(root):
+    """Remoto del que un clon parcial pide los objetos ausentes, o None si el clon está completo.
+    Git antiguo lo anota en extensions.partialclone; el actual, como remote.<nombre>.promisor=true."""
+    try:
+        rows=git(root,'config','--get-regexp',r'^(extensions\.partialclone|remote\..*\.promisor)$').splitlines()
+    except subprocess.CalledProcessError:
+        return None
+    for row in rows:
+        key,_,value=row.partition(' ')
+        if key.lower()=='extensions.partialclone' and value.strip():
+            return value.strip()
+        if key.endswith('.promisor') and value.strip().lower()=='true':
+            return key[len('remote.'):-len('.promisor')]
+    return None
+
+
+def _prefetch(root,rev,paths):
+    """En un clon parcial (checkout con filter: blob:none) trae de una vez los blobs de `paths` en `rev`.
+
+    06/12/2026: `cat-file --batch` pide cada blob ausente en una petición propia; con las ~miles de fichas
+    de una PR de datos el paso consumió los 40 min del job (run 47606874095) y tumbó la publicación.
+    Es la misma petición por lotes que hace git (`fetch --filter=blob:none --stdin`). Si falla, git vuelve
+    a pedirlas una a una: más lento, pero el resultado no cambia."""
+    remote=_promisor_remote(root)
+    if not remote:
+        return 0  # clon completo: nada que traer
+    wanted=set(paths)
+    oids=[]
+    for row in git(root,'ls-tree','-r','-z','--full-tree',rev).split(chr(0)):
+        meta,_,path=row.partition(chr(9))
+        parts=meta.split()
+        if path in wanted and len(parts)==3 and parts[1]=='blob':
+            oids.append(parts[2])
+    if oids:
+        subprocess.run(['git','-c','fetch.negotiationAlgorithm=noop','fetch',remote,'--no-tags',  # skipcq: BAN-B607
+                        '--no-write-fetch-head','--recurse-submodules=no','--filter=blob:none','--stdin'],
+                       cwd=root,input=''.join(o+chr(10) for o in oids).encode('ascii'),check=False,
+                       stdout=subprocess.DEVNULL)
+    return len(oids)
+
+
 def _blobs(root,rev,paths):
     """Contenido de `paths` en `rev` de una sola pasada (git cat-file --batch); las que no existían faltan."""
     out={}
     if not paths:
         return out
+    _prefetch(root,rev,paths)
     proc=subprocess.Popen(['git','cat-file','--batch'],  # skipcq: BAN-B607
                          cwd=root,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
 
