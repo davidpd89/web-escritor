@@ -73,11 +73,8 @@ def jsonld_blocks(markup: str) -> list[str]:
 
 
 def git_tracked_html():
-    result = arbol_publicado.run(["git", "ls-files", "*.html"], cwd=ROOT, capture_output=True, text=True, check=True)
-    for line in result.stdout.splitlines():
-        line = line.strip()
-        if line:
-            yield ROOT / line
+    for rel in arbol_publicado.listar(ROOT, "*.html"):
+        yield ROOT / rel
 
 
 def is_relative_path(value: str) -> bool:

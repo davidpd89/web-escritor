@@ -23,6 +23,10 @@ import subprocess
 import sys
 from pathlib import Path
 
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+import git_estado  # noqa: E402  (CI-027: rutas de git leídas con -z)
+
 RAIZ = Path(__file__).resolve().parent.parent
 FUERA = ('lab/', 'node_modules/', 'assets/no usadas/')
 
@@ -33,9 +37,8 @@ QA = {
 
 
 def paginas(raiz: Path = RAIZ) -> list[str]:
-    salida = subprocess.run(['git', 'ls-tree', '-r', '--name-only', 'HEAD'], cwd=raiz, check=True,
-                            capture_output=True, text=True, encoding='utf-8').stdout
-    return [p for p in salida.splitlines() if p.endswith('.html') and not p.startswith(FUERA)]
+    return [p for p in git_estado.nombres(raiz, 'ls-tree', '-r', '--name-only', 'HEAD')
+            if p.endswith('.html') and not p.startswith(FUERA)]
 
 
 def numero_fragmentos(n_paginas: int, s_por_pagina: float, arranque_s: float, objetivo_s: float, **_) -> int:

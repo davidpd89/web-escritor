@@ -157,7 +157,7 @@ def publish(source: Path, clone: Path, remote: str, now: datetime | None = None,
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(text, encoding="utf-8", newline="")
         git(clone, "add", "--", REL)
-        changed = git(clone, "diff", "--cached", "--name-only").stdout.split()
+        changed = [p for p in git(clone, "diff", "-z", "--no-renames", "--cached", "--name-only").stdout.split("\0") if p]
         if changed != [REL]:
             git(clone, "reset", "--quiet", "--hard", f"origin/{BRANCH}")
             raise PublishError(f"refusing to publish: staged files are {changed}, expected only {REL}")

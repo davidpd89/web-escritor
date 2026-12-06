@@ -247,7 +247,10 @@ def seguridad(base):
         out += [f'- {bot}: {estado}' for bot, estado in robots_bots(robots, base)]
     except Exception as e:  # noqa: BLE001
         out.append(f'- ERROR {type(e).__name__}')
-    rutas = arbol_publicado.run(['git', 'ls-files'], cwd=ROOT, capture_output=True, text=True, check=False).stdout.splitlines()
+    try:
+        rutas = arbol_publicado.listar(ROOT)
+    except (OSError, subprocess.CalledProcessError):
+        rutas = []
     sens = ficheros_sensibles(rutas)
     out += ['', '## Ficheros con nombre sensible versionados (solo la ruta, nunca el contenido)']
     out += [f'- {r}' for r in sens[:50]] or ['- ninguno']
