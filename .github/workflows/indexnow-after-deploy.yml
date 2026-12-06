@@ -1,0 +1,98 @@
+name: IndexNow after deploy
+
+# CI-034 (auditoría de Actions, 06/12): la notificación iba como job de Deploy Pages y retenía su grupo de
+# concurrencia aunque la web ya estuviera publicada: el run 47681282436 tuvo notify-indexnow 15 min en cola sin runner,
+# con el siguiente despliegue esperando y sin evento «completed» para la auditoría de producción. Aquí va aparte: el
+# despliegue libera el candado al publicar y esto avisa después, con su propio grupo y su propio estado.
+on:
+  workflow_run:
+    workflows: ['Deploy Pages']
+    types: [completed]
+    # Deploy Pages admite workflow_dispatch en cualquier rama; solo se avisa de lo publicado desde main.
+    branches: [main]
+
+permissions:
+  actions: read   # artefacto y jobs del run padre
+  contents: read
+
+# Avisos en serie y sin cancelar: cada uno lleva las URL cambiadas de SU despliegue; saltarse uno las perdería.
+concurrency:
+  group: indexnow-after-deploy
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    name: Notify IndexNow after verified deploy
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # El cambio de día que «dia» descarta también acaba en success, sin build ni artefacto: eso es «no aplica».
+      - name: Did the parent run publish?
+        id: padre
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          deploy="$(gh api "repos/$REPO/actions/runs/$RUN_ID/jobs" --paginate \
+            -q '.jobs[] | select(.name == "deploy") | .conclusion')"
+          artefacto="$(gh api "repos/$REPO/actions/runs/$RUN_ID/artifacts" --paginate \
+            -q '.artifacts[] | select(.name == "indexnow-change-set" and (.expired | not)) | .id')"
+          if [ "$deploy" = success ] && [ -n "$artefacto" ]; then
+            echo "publicado=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "publicado=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=IndexNow no aplica::El run $RUN_ID no publicó (deploy=${deploy:-ninguno}); no hay URL que avisar."
+          fi
+
+      # Solo lo necesario y en el SHA desplegado (no el GITHUB_SHA del workflow_run, que es el de main ahora).
+      - name: Checkout deployed SHA
+        if: steps.padre.outputs.publicado == 'true'
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/indexnow.py
+            /59347d39b5684876a7ccc84382f31758.txt
+
+      - name: Set up Python
+        if: steps.padre.outputs.publicado == 'true'
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      # El artefacto es una lista de URL (datos): indexnow.py la valida contra el dominio antes de enviarla.
+      - name: Download IndexNow change set
+        if: steps.padre.outputs.publicado == 'true'
+        uses: actions/download-artifact@v8
+        with:
+          name: indexnow-change-set
+          path: .indexnow
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+
+      - name: Verify public IndexNow ownership key
+        if: steps.padre.outputs.publicado == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          key_file="59347d39b5684876a7ccc84382f31758.txt"
+          expected="$(tr -d '\r\n' < "$key_file")"
+          actual="$(curl --fail --silent --show-error --max-time 20 "https://davidportodiaz.com/$key_file" | tr -d '\r\n')"
+          if [ "$actual" != "$expected" ]; then
+            echo "IndexNow ownership key mismatch in production."
+            exit 1
+          fi
+          echo "IndexNow ownership key is live and matches the deployed contract."
+
+      - name: Submit changed URLs to IndexNow
+        if: steps.padre.outputs.publicado == 'true'
+        run: |
+          python scripts/indexnow.py submit \
+            --url-file .indexnow/indexnow-urls.json \
+            --key-file 59347d39b5684876a7ccc84382f31758.txt

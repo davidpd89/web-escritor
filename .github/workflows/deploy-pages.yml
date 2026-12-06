@@ -331,49 +331,5 @@ jobs:
           echo "Production verification failed after 3 attempts."
           exit 1
 
-  notify-indexnow:
-    name: Notify IndexNow after verified deploy
-    needs:
-      - build
-      - deploy
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - name: Checkout deployed SHA
-        uses: actions/checkout@v7
-        with:
-          filter: blob:none
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /*
-            !/assets/no usadas/
-
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.12'
-
-      - name: Download IndexNow change set
-        uses: actions/download-artifact@v8
-        with:
-          name: indexnow-change-set
-          path: .indexnow
-
-      - name: Verify public IndexNow ownership key
-        shell: bash
-        run: |
-          set -euo pipefail
-          key_file="59347d39b5684876a7ccc84382f31758.txt"
-          expected="$(tr -d '\r\n' < "$key_file")"
-          actual="$(curl --fail --silent --show-error --max-time 20 "https://davidportodiaz.com/$key_file" | tr -d '\r\n')"
-          if [ "$actual" != "$expected" ]; then
-            echo "IndexNow ownership key mismatch in production."
-            exit 1
-          fi
-          echo "IndexNow ownership key is live and matches the deployed contract."
-
-      - name: Submit changed URLs to IndexNow
-        run: |
-          python scripts/indexnow.py submit \
-            --url-file .indexnow/indexnow-urls.json \
-            --key-file 59347d39b5684876a7ccc84382f31758.txt
+  # La notificación a IndexNow va en indexnow-after-deploy.yml (workflow_run): aquí retenía el grupo de concurrencia
+  # del despliegue hasta conseguir runner (CI-034, 15 min en cola el 06/12).

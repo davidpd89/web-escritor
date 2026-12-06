@@ -54,5 +54,66 @@ class IndexNowNoBloqueaTest(unittest.TestCase):
         self.assertEqual(self.correr('')[:2], (0, 'vacio'))
 
 
+class IndexNowFueraDelDespliegueTest(unittest.TestCase):
+    """CI-034: el aviso no comparte run (ni grupo de concurrencia) con el despliegue."""
+
+    def setUp(self):
+        self.despliegue = yaml.safe_load((ROOT / '.github/workflows/deploy-pages.yml').read_text(encoding='utf-8'))
+        self.aviso = yaml.safe_load((ROOT / '.github/workflows/indexnow-after-deploy.yml').read_text(encoding='utf-8'))
+        self.job = self.aviso['jobs']['notify']
+        self.pasos = {s['name']: s for s in self.job['steps']}
+
+    def test_ningun_job_del_despliegue_envia_a_indexnow(self):
+        for nombre, job in self.despliegue['jobs'].items():
+            for step in job.get('steps', []):
+                self.assertNotIn('indexnow.py submit', step.get('run', ''), nombre)
+
+    def test_se_dispara_al_acabar_el_despliegue_de_main(self):
+        on = self.aviso[True] if True in self.aviso else self.aviso['on']   # YAML 1.1: «on» es True
+        self.assertEqual(on['workflow_run']['workflows'], [self.despliegue['name']])
+        self.assertEqual(on['workflow_run']['types'], ['completed'])
+        self.assertEqual(on['workflow_run']['branches'], ['main'])
+        self.assertNotEqual(self.aviso['concurrency']['group'], self.despliegue['concurrency']['group'])
+        self.assertFalse(self.aviso['concurrency']['cancel-in-progress'])
+        self.assertEqual(self.aviso['permissions'], {'actions': 'read', 'contents': 'read'})
+        self.assertIn("workflow_run.conclusion == 'success'", self.job['if'])
+
+    def test_usa_el_sha_y_el_artefacto_del_run_padre(self):
+        self.assertEqual(self.pasos['Checkout deployed SHA']['with']['ref'], '${{ github.event.workflow_run.head_sha }}')
+        bajada = self.pasos['Download IndexNow change set']['with']
+        self.assertEqual(bajada['run-id'], '${{ github.event.workflow_run.id }}')
+        subida = [s for j in self.despliegue['jobs'].values() for s in j.get('steps', [])
+                  if s.get('name') == 'Upload IndexNow change set']
+        self.assertEqual(subida[0]['with']['name'], bajada['name'])
+
+    def test_el_job_de_despliegue_que_consulta_existe(self):
+        self.assertIn('deploy', self.despliegue['jobs'])
+        self.assertIn('select(.name == "deploy")', self.pasos['Did the parent run publish?']['run'])
+        for nombre, paso in self.pasos.items():
+            if nombre != 'Did the parent run publish?':
+                self.assertEqual(paso.get('if'), "steps.padre.outputs.publicado == 'true'", nombre)
+
+    def test_sin_despliegue_no_aplica_y_no_falla(self):
+        """Cambio de día descartado: success sin deploy ni artefacto → publicado=false, rc 0."""
+        if not BASH:
+            self.skipTest('sin bash')
+        for deploy, artefacto, esperado in (('', '', 'false'), ('skipped', '', 'false'), ('success', '', 'false'),
+                                            ('success', '123', 'true')):
+            with tempfile.TemporaryDirectory() as tmp:
+                tmp = Path(tmp)
+                bin_ = tmp / 'bin'
+                bin_.mkdir()
+                (bin_ / 'gh').write_text('#!/bin/sh\ncase "$2" in */jobs) echo "%s";; *) echo "%s";; esac\n'
+                                         % (deploy, artefacto), encoding='utf-8')
+                (bin_ / 'gh').chmod(0o755)
+                salida = tmp / 'out'
+                env = {**os.environ, 'PATH': f'{bin_}{os.pathsep}{os.environ["PATH"]}', 'GITHUB_OUTPUT': str(salida),
+                       'RUN_ID': '1', 'REPO': 'o/r', 'GH_TOKEN': 'x'}
+                hecho = subprocess.run([BASH, '-c', self.pasos['Did the parent run publish?']['run']], env=env,
+                                       capture_output=True, text=True)
+                self.assertEqual(hecho.returncode, 0, hecho.stderr)
+                self.assertEqual(salida.read_text().strip(), f'publicado={esperado}', (deploy, artefacto))
+
+
 if __name__ == '__main__':
     unittest.main()
