@@ -125,12 +125,14 @@ class Repartir(unittest.TestCase):
             for w in ('core', 'frag-01'):
                 cfg = json.loads((out / w / 'wrangler.jsonc').read_text(encoding='utf-8'))
                 self.assertEqual(cfg['assets']['html_handling'], 'none')
+                # Cupo: sin 404-page el proxy fallido da 404 vacío; sin proxy cada /d/ ejecuta el script (1027 el 06/12).
+                self.assertEqual(cfg['assets']['not_found_handling'], '404-page')
                 self.assertEqual(cfg['assets']['binding'], 'ASSETS')
                 self.assertTrue((out / w / cfg['main']).is_file(), w)
                 self.assertFalse((out / w / 'dist' / cfg['main']).exists(), 'el script no se sirve como asset')
                 reglas = (out / w / 'dist/_redirects').read_text(encoding='utf-8').splitlines()
-                # 06/12: un proxy `/*/` con destino inexistente daba 404 vacío (sin noindex) y no invocaba el script.
-                self.assertEqual(reglas, ['/ /index.html 200'])
+                # /d/ como asset, sin invocar el script (cada invocación gasta cupo diario de Workers).
+                self.assertEqual(reglas, ['/ /index.html 200', '/*/ /:splat/index.html 200'])
             js = (out / 'core' / rw.SCRIPT).read_text(encoding='utf-8')
             self.assertIn('301', js)
             self.assertIn("'/404.html'", js)

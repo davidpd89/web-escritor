@@ -41,13 +41,17 @@ NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler
 
 # html_handling «auto-trailing-slash» (el modo por defecto) responde 307 /x.html -> /x, y todas las canónicas,
 # sitemaps y enlaces del sitio usan /x.html y /d/: producción redirigía su propia URL canónica (postdeploy-deep-audit
-# rojo desde el 05/12). Con «none» se sirve el fichero tal cual; `_redirects` solo hace proxy de / a /index.html y el
+# rojo desde el 05/12). Con «none» se sirve el fichero tal cual; `_redirects` hace proxy de / y de /d/ a su index.html y el
 # script corre cuando ningún asset coincide: /d/ sirve su index.html, 301 de /d a /d/ y de /x a /x.html (el contrato
 # de producción exige la barra y conservar la query) y, si no, la página 404 (con su noindex).
-# No hay proxy `/*/ -> /:splat/index.html`: con el destino inexistente, el proxy respondía un 404 VACÍO sin invocar el
-# script (auditoría posdespliegue roja el 06/12: /editoriales/x/ sin noindex). Probado con wrangler dev el 06/12.
+# CUPO: servir un asset no cuenta como invocación; correr el script sí (100.000 al día en el plan Free, después
+# error 1027 en todo el host). Sin el proxy `/*/`, cada ficha /recomendaciones/libros/<slug>/ ejecutaba el script:
+# 146.091 invocaciones el 06/12 y producción en 429. Con el proxy y `not_found_handling: 404-page`, /d/ existente se
+# sirve como asset y /d/ inexistente da la página 404 (con su noindex), los dos sin script; antes de 404-page el proxy
+# fallido respondía un 404 VACÍO (auditoría posdespliegue roja el 06/12). Al script solo llegan las rutas sin barra
+# ni asset (301 o 404). Probado con wrangler dev el 06/12 (cabecera marcadora en el script).
 SCRIPT = 'respaldo.mjs'
-REDIRECTS = '/ /index.html 200\n'
+REDIRECTS = '/ /index.html 200\n/*/ /:splat/index.html 200\n'
 RESPALDO_JS = '''// Generado por scripts/reparto_workers.py: solo corre cuando ninguna ruta de assets coincide.
 export default {
   async fetch(request, env) {
@@ -223,7 +227,7 @@ def wrangler_config(plan, worker):
     cfg = {'name': worker, 'compatibility_date': plan['compatibility_date'], 'workers_dev': False,
            'preview_urls': False, 'main': SCRIPT,
            'assets': {'directory': './dist', 'binding': 'ASSETS', 'html_handling': 'none',
-                      'not_found_handling': 'none'}}
+                      'not_found_handling': '404-page'}}
     if worker == plan['nucleo']:
         cfg['routes'] = [{'pattern': plan['host'], 'custom_domain': True}]
     return cfg
