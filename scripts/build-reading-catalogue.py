@@ -88,6 +88,10 @@ def facet_categories(cats):
 PRICE_FIELDS = {'precio_centimos', 'precio_referencia_centimos'}
 # Una oferta solo se muestra si Amazon la confirmó hace como mucho estos días; después desaparece sola.
 OFFER_MAX_DAYS = 3
+# Día del último barrido de precios (máxima fecha_verificacion con precio). Las ofertas reconfirmadas ese día
+# no llevan fecha en el HTML: el navegador la lee de ofertas-estado.json, así reconfirmar no reescribe fichas.
+OFFERS_SWEEP = ''
+OFFERS_STATE_PATH = 'recomendaciones/ofertas-estado.json'
 BOOK_FIELDS = set("id slug titulo autores descripcion_breve estado portada_local portada_fuente_url portada_edicion_verificada autorizacion_o_base_uso portada_fecha_revision portada_ancho portada_alto fuente_bibliografica_url fecha_verificacion descripcion_original_confirmada url_amazon_afiliada isbn13 edicion editorial fecha_publicacion anio_publicacion numero_paginas fuente_publicacion_url idioma edad_recomendada fuente_edad_url avisos_contenido lectura_personal_confirmada evidencia_lectura autoria_propia resenas fragmento_url fecha_actualizacion editorial_catalogo_slug pvp_centimos pvp_fecha_verificacion audio_descripcion audio_voz formatos_compra fragmento_texto fragmento_uso_autorizado fragmento_base_uso audio_fragmento".split())
 FORMATS = {"tapa-blanda": "Tapa blanda", "tapa-dura": "Tapa dura", "ebook": "Kindle", "audiolibro": "Audiolibro"}
 BOOK_FIELDS.update({'editorial_slug', 'formato_edicion', 'amazon_busqueda_isbn', 'fecha_publicacion_parcial', 'precios_amazon_revision', 'formatos_amazon_buscados', 'formatos_pagina_buscados', 'portadas_amazon_buscadas', 'portada_sustituida'})
@@ -1302,8 +1306,8 @@ def format_box(b, compact=False, anchor=None):
         if o:
             price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver precio'
             found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
-            # Porcentaje rojo junto al precio; el navegador lo quita si la comprobación caduca (data-offer-checked).
-            badge = f' <em class="catalogue-format__off" data-offer-checked="{esc(o["fecha_verificacion"])}">-{found[1]} %</em>' if found else ''
+            # Porcentaje rojo junto al precio; el navegador lo muestra solo si la comprobación sigue vigente.
+            badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
             said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
             cells.append(f'<li><a class="catalogue-format{" is-primary" if f == main else ""}" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} en Amazon (otra pestaña)</span></a></li>')
         elif (search := amazon_format_search(b, f)):
@@ -1485,12 +1489,23 @@ def age_order(c):
     return (2, ages[0], ages[-1] if len(ages) > 1 else 99)
 
 
+def offer_checked_attr(o):
+    """Fecha propia solo si la oferta no se reconfirmó en el último barrido; si no, la pone ofertas-estado.json."""
+    return '' if o['fecha_verificacion'] == OFFERS_SWEEP else f' data-offer-checked="{esc(o["fecha_verificacion"])}"'
+
+
+def offers_sweep(books):
+    """Último barrido: la fecha más reciente de una oferta con precio de Amazon."""
+    return max((o['fecha_verificacion'] for b in books for o in amazon_prices(b) if o.get('fecha_verificacion')), default='')
+
+
 def format_discounts(b, anchor=None):
-    """«formato:%:fecha» del descuento sobre el precio de referencia de Amazon; el navegador lo retira al caducar."""
+    """«formato:%» (reconfirmada en el último barrido) o «formato:%:fecha» del descuento sobre el precio de referencia de Amazon; el navegador lo retira al caducar."""
     out = []
     for o in amazon_prices(b):
         if found := price_discount(b, o, anchor):
-            out.append(f"{o['formato']}:{found[1]}:{o['fecha_verificacion']}")
+            checked = '' if o['fecha_verificacion'] == OFFERS_SWEEP else ':' + o['fecha_verificacion']
+            out.append(f"{o['formato']}:{found[1]}{checked}")
     return ' '.join(out)
 
 
@@ -1732,7 +1747,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     quiz='<details class="catalogue-quiz"><summary>¿Qué te apetece leer? Haz el test y encuentra tu próximo libro</summary><div class="catalogue-quiz__panel"><p>Puedes recorrer las páginas del catálogo para consultar todas las fichas.</p></div></details>' if books and page_number == 1 else ''
     page=template.replace('{{catalogue}}',quiz+catalogue)
     if page_number == 1:
-        page = page.replace('<link rel="stylesheet" href="/assets/reading-catalogue.css?v=43">', '<link rel="stylesheet" href="/assets/reading-catalogue.css?v=43"><link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=2">', 1)
+        page = page.replace('<link rel="stylesheet" href="/assets/reading-catalogue.css?v=45">', '<link rel="stylesheet" href="/assets/reading-catalogue.css?v=43"><link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=2">', 1)
     page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-version="{version}" data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
@@ -2774,6 +2789,8 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1):  # s
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
     books = validate(data, root)
+    global OFFERS_SWEEP  # skipcq: PYL-W0603 - una vez por build, antes de pintar fichas y tarjetas
+    OFFERS_SWEEP = offers_sweep(books)
     OWN_TEXTS.clear()
     OWN_TEXTS.update(load_own_texts(root))
     AUTHOR_TEXTS.clear()
@@ -2809,6 +2826,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs['recomendaciones/editoriales/index.html'] = render_publishers_index(catalogue_publishers, books, template, data)
     outputs[ICS_PATH] = render_release_ics(books)
     outputs[DEALS_PATH] = render_deals(books)
+    outputs[OFFERS_STATE_PATH] = json.dumps({'schema_version': 1, 'comprobado': OFFERS_SWEEP}) + '\n'
     outputs[LLMS_PATH] = render_llms_index(data, books, active_authors, active_publishers)
     existing = root / 'recomendaciones/libros'
     orphans = [p for p in existing.glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
