@@ -138,7 +138,7 @@ class RealGitConflictsTest(_RepoGit):
     def test_many_generated_paths_are_staged_without_windows_argv_limit(self):
         def generated():
             for i in range(400):self.write('pagefind/fragment/'+str(i)+'-'+'x'*75+'.pf_fragment','generated')
-        with patch.object(rr,'integrar'),patch.object(rr,'armonizar_versiones',return_value=[]),patch.object(rr,'regenerar',side_effect=generated),patch.object(rr.sys,'argv',['rebase-regenerando','--sin-fetch','--onto','main']):
+        with patch.object(rr,'integrar'),patch.object(rr,'regenerar',side_effect=generated),patch.object(rr.sys,'argv',['rebase-regenerando','--sin-fetch','--onto','main']):
             self.assertEqual(rr.main(),0)
         self.assertEqual(len(self.git('ls-tree','-r','--name-only','HEAD','--','pagefind/fragment').splitlines()),401)
 
@@ -260,30 +260,35 @@ class CoberturaBuildersTest(unittest.TestCase):
         for script, *_ in rr.materializar.INDEXAN:
             self.assertIn(script, nombres[ultimo_posterior:], script)
         self.assertEqual(nombres[-1], 'comprobar')
+        # Las versiones se sincronizan lo primero: Pagefind (en construir) indexa el HTML con sus ?v=.
+        self.assertEqual(llamadas[0], ('check-asset-versions.py', ('--sync-refs',)))
         self.assertIn(('build-atlas-pages.py', ('--data', 'data/atlas/catalogue.json', '--root', '.', '--check')), llamadas)
 
-
-class ArmonizarVersionesTest(unittest.TestCase):
-    """#1859: una página a mano que main tocó llega con la ?v= vieja; se iguala a la declarada en la rama."""
-
-    def test_stale_hand_pages_take_the_declared_version(self):
+    def test_sync_refs_lleva_al_declarado_sin_tocar_lo_demas(self):
+        spec = importlib.util.spec_from_file_location(
+            'cav', Path(__file__).resolve().parents[1] / 'scripts' / 'check-asset-versions.py')
+        cav = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cav)
+        v = cav.TRACKED_ASSETS['v1-shell.js']
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            pagina = root / 'recomendaciones' / 'magia' / 'index.html'
-            pagina.parent.mkdir(parents=True)
-            pagina.write_text('<script src="/assets/v1-shell.js?v=37"></script><a href="x?v=371">', encoding='utf-8')
-            otra = root / 'otra.html'
-            otra.write_text('<script src="/assets/v1-shell.js?v=38"></script>', encoding='utf-8')
-            salida = ('FAIL - 2 issue(s) across 2 page(s) checked:\n'
-                      '- recomendaciones/magia/index.html: v1-shell.js?v=37 (expected ?v=38)\n'
-                      '- recomendaciones/magia/index.html: v1-shell.js?v=37 (expected ?v=38) [via import()/href=]\n')
-            falso = subprocess.CompletedProcess([], 1, stdout=salida, stderr='')
-            with patch.object(rr.subprocess, 'run', return_value=falso):
-                tocadas = rr.armonizar_versiones(root)
-            self.assertEqual(tocadas, ['recomendaciones/magia/index.html'])
-            self.assertEqual(pagina.read_text(encoding='utf-8'),
-                             '<script src="/assets/v1-shell.js?v=38"></script><a href="x?v=371">')
-            self.assertIn('?v=38', otra.read_text(encoding='utf-8'))
+            vieja = root / 'vieja.html'
+            vieja.write_text('<script src="/assets/v1-shell.js?v=0viejo"></script>\r\n', encoding='utf-8', newline='')
+            sin = root / 'sin.html'
+            sin.write_text('<script src="/assets/v1-shell.js"></script>', encoding='utf-8')
+            js = root / 'x.js'
+            js.write_text('import("/assets/v1-shell.js?v=0viejo")', encoding='utf-8')
+            with patch.object(cav, 'ROOT', root), \
+                    patch.object(cav, 'git_tracked_html', lambda: iter([vieja, sin])), \
+                    patch.object(cav, 'git_tracked_js', lambda: iter([js])):
+                self.assertEqual(cav.sync_refs(), 0)
+            self.assertEqual(vieja.read_bytes(), f'<script src="/assets/v1-shell.js?v={v}"></script>\r\n'.encode())
+            self.assertEqual(sin.read_text(encoding='utf-8'), '<script src="/assets/v1-shell.js"></script>')
+            self.assertEqual(js.read_text(encoding='utf-8'), f'import("/assets/v1-shell.js?v={v}")')
+
+
+class HerramientaDeMainTest(unittest.TestCase):
+    """#1859: regenerar-pr ejecuta la herramienta de main, con sus módulos, sobre la rama."""
 
     def test_workflow_runs_main_revision_of_the_tool(self):
         """#1859: con el script de la rama, una PR antigua seguía sin los arreglos de la herramienta."""
@@ -317,7 +322,3 @@ class ArmonizarVersionesTest(unittest.TestCase):
                                capture_output=True, text=True, check=True)
             self.assertEqual(r.stdout.split(), ['True', 'True'])
 
-    def test_clean_checker_touches_nothing(self):
-        ok = subprocess.CompletedProcess([], 0, stdout='PASS', stderr='')
-        with patch.object(rr.subprocess, 'run', return_value=ok):
-            self.assertEqual(rr.armonizar_versiones(Path('.')), [])
