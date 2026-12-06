@@ -24,12 +24,15 @@ Entorno: SUITE, EVENT_NAME, BASE_SHA, HEAD_SHA, HEAD_REF, LANE_ROOT (checkout de
 """
 from __future__ import annotations
 
+import ast
+import fnmatch
 import importlib.util
 import json
 import os
 import re
 import subprocess
 import sys
+import warnings
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -108,11 +111,47 @@ def tracked(head: str):
     return exists
 
 
-def alcanzables(textos: list[str], scripts_dir: Path = HERE) -> set[str]:
-    """Nombres (stem) de scripts/*.py mencionados desde `textos` o, transitivamente, desde los scripts mencionados.
+# Con prefijo literal (`build-*`, `reading*`): un `*.py` suelto es un recorrido de carpeta (tests, linters), no la
+# carga de un script, y haría relevante todo scripts/.
+_GLOB_PY = re.compile(r'(?<![\w-])([\w-]+[*?][\w*?-]*)\.py\b')
 
-    Por mención y no por import: cubre `import x`, `from x import`, `scripts/x.py` en un `run:` y los
-    `spec_from_file_location(..., 'x-y.py')`. Un nombre común que coincida de más solo hace relevante un script más.
+
+def _codigo(texto: str) -> str:
+    """Lo que un script puede ejecutar o cargar: imports y literales de texto, sin comentarios ni docstrings.
+
+    Los comentarios citan scripts que no se usan (materializar_generados explica por qué NO incluye reading-texts) y
+    hinchaban el cierre. Si el texto no es Python válido se devuelve entero (ante la duda, relevante).
+    """
+    try:
+        with warnings.catch_warnings():
+            warnings.simplefilter('ignore')   # escapes inválidos de scripts ajenos: no son asunto del plan
+            arbol = ast.parse(texto)
+    except (SyntaxError, ValueError):
+        return texto
+    docstrings = {id(n.body[0].value) for n in ast.walk(arbol)
+                  if isinstance(n, (ast.Module, ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef))
+                  and n.body and isinstance(n.body[0], ast.Expr) and isinstance(n.body[0].value, ast.Constant)}
+    partes = []
+    for n in ast.walk(arbol):
+        if isinstance(n, ast.Import):
+            partes += [a.name for a in n.names]
+        elif isinstance(n, ast.ImportFrom):
+            partes += [n.module or ''] + [a.name for a in n.names]
+        elif isinstance(n, ast.Constant) and isinstance(n.value, str) and id(n) not in docstrings:
+            partes.append(n.value)
+    return '\n'.join(partes)
+
+
+def _sin_comentarios_yaml(texto: str) -> str:
+    return '\n'.join(linea for linea in texto.splitlines() if not linea.lstrip().startswith('#'))
+
+
+def alcanzables(textos: list[str], scripts_dir: Path = HERE) -> set[str]:
+    """Nombres (stem) de scripts/*.py citados desde `textos` (YAML) o, transitivamente, desde los scripts citados.
+
+    Por mención en el código y no solo por import: cubre `import x`, `from x import`, `scripts/x.py` en un `run:`,
+    `spec_from_file_location(..., 'x-y.py')`, tuplas de builders y globs como `scripts/build-*.py` (la clave de
+    caché de materializar). Un nombre que coincida de más solo hace relevante un script más.
     """
     nombres: dict[str, set[str]] = {}
     for p in scripts_dir.glob('*.py'):
@@ -121,13 +160,17 @@ def alcanzables(textos: list[str], scripts_dir: Path = HERE) -> set[str]:
     if not nombres:
         return set()
     rx = re.compile(r'(?<![\w-])(' + '|'.join(sorted(map(re.escape, nombres), key=len, reverse=True)) + r')(?![\w-])')
+    stems = {s for ss in nombres.values() for s in ss}
     vistos: set[str] = set()
-    pendientes = list(textos)
+    pendientes = [_sin_comentarios_yaml(t) for t in textos]
     while pendientes:
-        for m in rx.finditer(pendientes.pop()):
-            for stem in nombres[m.group(1)] - vistos:
-                vistos.add(stem)
-                pendientes.append((scripts_dir / f'{stem}.py').read_text(encoding='utf-8', errors='replace'))
+        texto = pendientes.pop()
+        hallados = {s for m in rx.finditer(texto) for s in nombres[m.group(1)]}
+        for g in _GLOB_PY.finditer(texto):
+            hallados |= {s for s in stems if fnmatch.fnmatchcase(s, g.group(1))}
+        for stem in hallados - vistos:
+            vistos.add(stem)
+            pendientes.append(_codigo((scripts_dir / f'{stem}.py').read_text(encoding='utf-8', errors='replace')))
     return vistos
 
 

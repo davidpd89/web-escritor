@@ -142,13 +142,21 @@ class Indices(unittest.TestCase):
         import tempfile
         with tempfile.TemporaryDirectory() as d:
             p = Path(d)
-            (p / 'build-a.py').write_text('import b_mod\n', encoding='utf-8')
+            (p / 'build-a.py').write_text('"""No usa suelto.py."""\nimport b_mod  # ni comentado_x\n',
+                                          encoding='utf-8')
             (p / 'b_mod.py').write_text("load('c-x.py')\n", encoding='utf-8')
             (p / 'c_x.py').write_text('', encoding='utf-8')
             (p / 'suelto.py').write_text('', encoding='utf-8')
+            (p / 'comentado_x.py').write_text('', encoding='utf-8')
             (p / 'build-ab.py').write_text('', encoding='utf-8')
-            self.assertEqual(ci_plan.alcanzables(['run: python scripts/build-a.py --check'], p),
-                             {'build-a', 'b_mod', 'c_x'})
+            (p / 'gen-1.py').write_text('', encoding='utf-8')
+            yaml_txt = '# suelto.py no\nrun: python scripts/build-a.py --check'
+            self.assertEqual(ci_plan.alcanzables([yaml_txt], p), {'build-a', 'b_mod', 'c_x'})
+            # Un glob (clave de caché de materializar) alcanza todo lo que encaja.
+            self.assertEqual(ci_plan.alcanzables(["hashFiles('scripts/gen-*.py')"], p), {'gen-1'})
+            # Python roto: se lee entero, ante la duda relevante.
+            (p / 'b_mod.py').write_text("def (:\n# suelto.py\n", encoding='utf-8')
+            self.assertIn('suelto', ci_plan.alcanzables([yaml_txt], p))
 
 
 class Workflows(unittest.TestCase):
