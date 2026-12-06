@@ -32,6 +32,9 @@ ROOT = Path(os.environ.get('REBASE_REGENERANDO_RAIZ') or Path(__file__).resolve(
 CATALOGO = 'data/reading-catalogue.json'
 
 sys.path.insert(0, str(ROOT / 'scripts'))
+# Primero los módulos que acompañan a este script (en Actions, los de main copiados junto a él): una rama antigua
+# no tiene, p. ej., git_estado.en_indice.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import git_estado  # noqa: E402
 import materializar_generados as materializar  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402

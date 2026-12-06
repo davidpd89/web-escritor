@@ -58,10 +58,11 @@ jobs:
           # un push ajeno y lo pisaría (Codex #1768).
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           # La herramienta sale de la revisión del workflow (main): una rama anterior a ella no la tiene.
+          # Con todos sus módulos: importarlos de la rama dejaba a una PR antigua sin las funciones nuevas
+          # (git_estado.en_indice, CodeRabbit #1873), y una lista a mano se queda corta con cada import nuevo.
           mkdir -p "$RUNNER_TEMP/herramientas"
-          git show "$GITHUB_SHA:scripts/regenerar_pr.py" > "$RUNNER_TEMP/herramientas/regenerar_pr.py"
-          git show "$GITHUB_SHA:scripts/rebase-regenerando.py" > "$RUNNER_TEMP/herramientas/rebase-regenerando.py"
-          git show "$GITHUB_SHA:scripts/requirements.lock" > "$RUNNER_TEMP/herramientas/requirements.lock"
+          set -o pipefail
+          git archive "$GITHUB_SHA" scripts | tar -x -C "$RUNNER_TEMP/herramientas"
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -72,13 +73,13 @@ jobs:
         run: |
           # Solo ruedas con hash y sin scripts de npm (Sonar S8541/S6505/S8544): requirements.lock sale de
           # requirements.txt con `uv pip compile --generate-hashes` (tests/test_requirements_lock.py los mantiene a la par).
-          python -m pip install --only-binary :all: --require-hashes --requirement "$RUNNER_TEMP/herramientas/requirements.lock"
+          python -m pip install --only-binary :all: --require-hashes --requirement "$RUNNER_TEMP/herramientas/scripts/requirements.lock"
           npm ci --ignore-scripts
       - name: Subir versión de assets cambiados
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          python "$RUNNER_TEMP/herramientas/regenerar_pr.py" --raiz .
+          python "$RUNNER_TEMP/herramientas/scripts/regenerar_pr.py" --raiz .
           if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
             git commit -qam 'Subir versión de assets cambiados'
           fi
@@ -89,7 +90,7 @@ jobs:
           extra=()
           if [ "$REDERIVAR" = true ]; then extra=(--rederivar-catalogo); fi
           # El de main, no el de la rama: una PR antigua no tendría los arreglos de la herramienta (#1859).
-          REBASE_REGENERANDO_RAIZ="$GITHUB_WORKSPACE" python "$RUNNER_TEMP/herramientas/rebase-regenerando.py" "${extra[@]}"
+          REBASE_REGENERANDO_RAIZ="$GITHUB_WORKSPACE" python "$RUNNER_TEMP/herramientas/scripts/rebase-regenerando.py" "${extra[@]}"
       - name: Empujar a la rama de la PR
         env:
           RAMA: ${{ steps.pr.outputs.rama }}

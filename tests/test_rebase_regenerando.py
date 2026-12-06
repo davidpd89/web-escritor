@@ -289,9 +289,33 @@ class ArmonizarVersionesTest(unittest.TestCase):
         """#1859: con el script de la rama, una PR antigua seguía sin los arreglos de la herramienta."""
         wf = (Path(__file__).resolve().parents[1] / '.github' / 'workflows' / 'regenerar-pr.yml').read_text(
             encoding='utf-8')
-        self.assertIn('git show "$GITHUB_SHA:scripts/rebase-regenerando.py"', wf)
+        # Con todos sus módulos (scripts/ entero de main): uno de la rama antigua no tenía git_estado.en_indice y una
+        # lista a mano se quedaba corta, el cierre de imports ya pasa por reading_taxonomy, reading_titles... (#1873).
+        self.assertIn('git archive "$GITHUB_SHA" scripts | tar -x -C "$RUNNER_TEMP/herramientas"', wf)
+        self.assertIn('python "$RUNNER_TEMP/herramientas/scripts/rebase-regenerando.py"', wf)
         self.assertNotIn('python scripts/rebase-regenerando.py', wf)
         self.assertIn('REBASE_REGENERANDO_RAIZ="$GITHUB_WORKSPACE"', wf)
+        fuente = (Path(__file__).resolve().parents[1] / 'scripts' / 'rebase-regenerando.py').read_text(encoding='utf-8')
+        self.assertIn('sys.path.insert(0, str(Path(__file__).resolve().parent))', fuente)
+
+    def test_copied_tool_imports_its_own_modules_over_the_branch(self):
+        """Copia de main en RUNNER_TEMP sobre una rama cuyo git_estado no tiene en_indice: gana la copia."""
+        import os
+        import shutil
+        import sys
+        origen = Path(__file__).resolve().parents[1] / 'scripts'
+        with tempfile.TemporaryDirectory() as tmp:
+            herramientas, rama = Path(tmp) / 'herramientas' / 'scripts', Path(tmp) / 'rama'
+            shutil.copytree(origen, herramientas, ignore=shutil.ignore_patterns('__pycache__'))
+            (rama / 'scripts').mkdir(parents=True)
+            (rama / 'scripts' / 'git_estado.py').write_text('VIEJO = True\n', encoding='utf-8')
+            codigo = ('import importlib.util, sys; s = importlib.util.spec_from_file_location("rr", sys.argv[1]); '
+                      'm = importlib.util.module_from_spec(s); s.loader.exec_module(m); '
+                      'print(hasattr(m.git_estado, "en_indice"), m.catalogue_store.allowed_roots()[-1] == m.ROOT.__fspath__())')
+            r = subprocess.run([sys.executable, '-c', codigo, str(herramientas / 'rebase-regenerando.py')],
+                               env={**os.environ, 'REBASE_REGENERANDO_RAIZ': str(rama), 'GITHUB_WORKSPACE': str(rama)},
+                               capture_output=True, text=True, check=True)
+            self.assertEqual(r.stdout.split(), ['True', 'True'])
 
     def test_clean_checker_touches_nothing(self):
         ok = subprocess.CompletedProcess([], 0, stdout='PASS', stderr='')

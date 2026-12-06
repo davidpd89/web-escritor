@@ -118,7 +118,9 @@ def join(read, names):
 
 def allowed_roots():
     """Dónde puede estar un catálogo: el repo y las carpetas temporales (tests, base de la PR en RUNNER_TEMP)."""
-    roots = [Path(__file__).resolve().parents[1], tempfile.gettempdir(), os.environ.get('RUNNER_TEMP', '')]
+    # GITHUB_WORKSPACE: regenerar-pr ejecuta una copia de este módulo desde RUNNER_TEMP sobre el checkout de la rama.
+    roots = [Path(__file__).resolve().parents[1], tempfile.gettempdir(), os.environ.get('RUNNER_TEMP', ''),
+             os.environ.get('GITHUB_WORKSPACE', '')]
     return [os.path.realpath(r) for r in roots if r]
 
 
