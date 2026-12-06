@@ -9,7 +9,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 GATED = ['pa11y-baseline.yml', 'lighthouse-ci.yml']
-ALWAYS = GATED + ['sitewide-reflow-qa.yml', 'visual-regression-qa.yml', 'public-artifact-contract.yml', 'required-merge-gate.yml']
+ALWAYS = GATED + ['sitewide-reflow-qa.yml', 'visual-regression-qa.yml', 'required-merge-gate.yml']
 
 errors = []
 for name in ALWAYS:

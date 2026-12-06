@@ -77,7 +77,7 @@
       "id": "seo-tecnico",
       "nombre": "SEO técnico",
       "mision": "Que cada página sea rastreable, tenga su canonical, sus datos estructurados y esté en los índices.",
-      "workflows": ["lighthouse-ci", "content-index-check", "public-artifact-contract", "machine-authority-check", "global-discoverability-closure-qa", "findability-browser-qa", "section-context-parity-qa", "public-time-semantics-qa"],
+      "workflows": ["lighthouse-ci", "content-index-check", "machine-authority-check", "global-discoverability-closure-qa", "findability-browser-qa", "section-context-parity-qa", "public-time-semantics-qa"],
       "descartados": [
         {"herramienta": "Unlighthouse", "motivo": "Recorrer el sitio entero con Lighthouse tarda horas con el catálogo actual; lighthouse-ci mide una muestra por PR."}
       ],

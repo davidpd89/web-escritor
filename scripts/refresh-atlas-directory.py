@@ -47,7 +47,7 @@ def refresh(*, publish=False):
         # Detrás de main o con un check en rojo (2026-11-09: webs muertas en broken-links): conservarla bloquea cada
         # sincronización siguiente; se cierra y se regenera con los datos y el código de hoy.
         # Solo la CI propia y los estados del publicador: un revisor externo en rojo no tira el lote.
-        failed = bool(ci_checks.rojos(info.get('statusCheckRollup'), publication.REQUIRED_JOBS.values(),
+        failed = bool(ci_checks.rojos(info.get('statusCheckRollup'), publication.required_contexts(),
                                       rojo={'FAILURE', 'TIMED_OUT', 'ERROR'}))
         stale = info.get('mergeStateStatus') in {'DIRTY', 'BEHIND'} or failed
         by_bot = info['author'].get('is_bot') and info['author'].get('login') == 'app/github-actions'
