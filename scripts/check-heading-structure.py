@@ -26,7 +26,8 @@ from __future__ import annotations
 
 import argparse
 import re
-from html.parser import HTMLParser
+import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))  # html_eventos al importarse por ruta
+from html_eventos import HTMLParser  # noqa: E402  (caché de eventos compartida por job)
 from pathlib import Path
 
 SKIP_PARTS = {
