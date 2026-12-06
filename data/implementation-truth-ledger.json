@@ -29,7 +29,7 @@
       "owner": "PR #106 / main",
       "evidence": [
         "scripts/build-public-dist.py",
-        ".github/workflows/public-artifact-contract.yml",
+        ".github/workflows/required-merge-gate.yml",
         "tests/test-public-artifact-contract.py",
         "tests/test-staging-publication-gate.py"
       ],

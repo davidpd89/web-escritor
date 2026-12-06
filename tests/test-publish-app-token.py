@@ -80,8 +80,8 @@ def publish(event):
             state['dispatched'] |= args[3].split('/')[-2] == workflow  # tras fusionar se despacha Pages
             return json.dumps({'workflow_run_id': 5})
         if args[0] == 'api' and args[1].split('?')[0].endswith('/jobs'):
-            return json.dumps({'jobs': [{'name': module.REQUIRED_JOBS[workflow], 'status': 'completed',
-                                         'conclusion': 'success', 'html_url': 'job'}]})
+            return json.dumps({'jobs': [{'name': name, 'status': 'completed', 'conclusion': 'success', 'html_url': 'job'}
+                                        for name in module.REQUIRED_JOBS[workflow]]})
         if args[0] == 'api' and '/compare/' in args[1]:
             return json.dumps({'ahead_by': 0, 'files': []})
         if args[:2] in {('pr', 'merge'), ('run', 'view')}:
@@ -99,6 +99,6 @@ state = publish('pull_request')
 assert not state['dispatched'] and state['reports'] == [], state
 # PR abierta con GITHUB_TOKEN (sin App o con el token fallido): despacho y estados a mano, como antes.
 state = publish('workflow_dispatch')
-assert state['dispatched'] and state['reports'] == ['pending', 'success'], state
+assert state['dispatched'] and state['reports'] == ['pending'] * 2 + ['success'] * 2, state  # un estado por contexto obligatorio de la puerta
 
 print('OK publicación: PR con la App y estados a mano solo en ejecuciones despachadas')
