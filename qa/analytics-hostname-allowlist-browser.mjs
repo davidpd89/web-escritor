@@ -20,6 +20,7 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const MIME = new Map([
@@ -31,10 +32,8 @@ const MIME = new Map([
 async function serveFakeOrigin(context, origin) {
   await context.route(`${origin}/**`, async (route) => {
     const url = new URL(route.request().url());
-    let clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
-    if (clean === '' || clean.endsWith('/')) clean += 'index.html';
-    const file = path.join(ROOT, clean);
-    if (!fs.existsSync(file) || !fs.statSync(file).isFile()) {
+    const file = publicFile(ROOT, url.pathname);  // como en producción: /autor → autor.html (#1859)
+    if (!file || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
       await route.fulfill({ status: 404, body: 'not found' });
       return;
     }

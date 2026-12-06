@@ -17,6 +17,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import rutas_publicas  # noqa: E402  (fichero <-> URL pública, única)
+
 CANONICAL_ORIGIN = "https://davidportodiaz.com"
 REQUIRED_SITEMAP = f"{CANONICAL_ORIGIN}/sitemap.xml"
 
@@ -40,8 +43,8 @@ DEFAULT_PATHS = [
     "/",
     "/las-manecillas-del-recuerdo/",
     "/cuaderno/",
-    "/autor.html",
-    "/prensa.html",
+    "/autor",
+    "/prensa",
     # Familias del catálogo (r27): son las páginas que más enlazan y citan los asistentes. Solo hubs estables;
     # las fichas sueltas de autor/editorial cambian con cada carga y ya las vigilan sus propios contratos.
     "/recomendaciones/",
@@ -67,13 +70,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def public_to_file(root: Path, public_path: str) -> Path:
-    clean = public_path.split("?", 1)[0].split("#", 1)[0]
-    if clean == "/":
-        return root / "index.html"
-    rel = clean.lstrip("/")
-    if rel.endswith("/"):
-        return root / rel / "index.html"
-    return root / rel
+    return rutas_publicas.fichero_de_ruta(root, public_path)
 
 
 def meta_robots_content(html: str) -> str:

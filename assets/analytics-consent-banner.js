@@ -171,7 +171,7 @@ function showAnalyticsConsentBanner() {
   acceptBtn.style.cssText = btnBaseCss + "border:1px solid var(--color-accent-strong,#0075b8);background:var(--color-accent-strong,#0075b8);color:#fff;";
 
   const link = document.createElement("a");
-  link.href = "/privacidad.html";
+  link.href = "/privacidad";
   link.textContent = "Privacidad";
   // padding bumps the link's own hit target to >=24x24 CSS px (WCAG 2.2
   // SC 2.5.8), which a plain text line this short falls short of on its

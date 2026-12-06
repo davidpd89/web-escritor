@@ -6,6 +6,7 @@ import { chromium, firefox, webkit } from 'playwright';
 import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 
 const idx = process.argv.indexOf('--root');
 if (idx < 0 || !process.argv[idx + 1]) {
@@ -23,7 +24,7 @@ const server = createServer((req, res) => {
   let filename;
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://127.0.0.1').pathname);
-    filename = path.resolve(ROOT, '.' + pathname, pathname.endsWith('/') ? 'index.html' : '');
+    filename = publicFile(ROOT, pathname) || ROOT;
     if (!filename.startsWith(ROOT + path.sep)) throw new Error('traversal');
   } catch {
     res.writeHead(400); res.end(); return;

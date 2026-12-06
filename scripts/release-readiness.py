@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
+import rutas_publicas  # noqa: E402  (fichero <-> URL pública, única)
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://davidportodiaz.com"
@@ -135,12 +136,7 @@ def load_sitemap_urls() -> set[str]:
 
 
 def route_to_repo_path(route: str) -> Path:
-    clean = route.lstrip("/")
-    if not clean:
-        return ROOT / "index.html"
-    if route.endswith("/"):
-        return ROOT / clean / "index.html"
-    return ROOT / clean
+    return rutas_publicas.fichero_de_ruta(ROOT, route)
 
 
 def route_in_sitemap(route: str, sitemap_urls: set[str]) -> bool:

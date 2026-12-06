@@ -3,13 +3,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createServer } from 'node:http';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 const root = process.cwd();
 const mime = {'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.woff2':'font/woff2'};
 const server = createServer((req,res) => {
   const pathname = new URL(req.url,'http://127.0.0.1').pathname;
   const rel = decodeURIComponent(pathname).replace(/^\/+/, '');
-  const file = path.resolve(root, rel.endsWith('/') || !rel ? `${rel}index.html` : rel);
+  const file = publicFile(root, '/' + rel) || root;
   if (!file.startsWith(root + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {res.writeHead(404).end();return;}
   res.writeHead(200,{'Content-Type':mime[path.extname(file)] || 'application/octet-stream'});
   res.end(fs.readFileSync(file));
@@ -56,8 +57,8 @@ try {
   // 3. Sin JS, el CTA llega a un contacto alternativo visible.
   {
     const {context,page} = await visit('/lectores-beta/enviar-manuscrito/',{javaScriptEnabled:false});
-    await page.locator('main a.primary-action[href="/prensa.html#contacto"]').click();
-    await page.waitForURL('**/prensa.html#contacto');
+    await page.locator('main a.primary-action[href="/prensa#contacto"]').click();
+    await page.waitForURL('**/prensa#contacto');
     assert.equal(await page.locator('#contacto').count(),1);
     assert.match(await page.locator('#contacto noscript').innerText(),/Instagram|LinkedIn/);
     for (const name of ['Instagram','LinkedIn'])

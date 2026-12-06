@@ -104,7 +104,7 @@ jobs:
             for (const width of [1440, 767, 390]) {
               const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: 'reduce' });
               const page = await context.newPage();
-              const response = await page.goto(`${process.env.QA_ORIGIN}/eventos.html`, { waitUntil: 'networkidle' });
+              const response = await page.goto(`${process.env.QA_ORIGIN}/eventos`, { waitUntil: 'networkidle' });
               assert.ok(response?.ok(), `${width}: Eventos no carga`);
               const geometry = await page.locator('#feria-libro-madrid-2026 .text-action').evaluate((el) => {
                 const rect = el.getBoundingClientRect();

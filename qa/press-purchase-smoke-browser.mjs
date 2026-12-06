@@ -8,7 +8,7 @@ try {
   const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
-  const response = await page.goto(ORIGIN + '/prensa.html', { waitUntil: 'domcontentloaded' });
+  const response = await page.goto(ORIGIN + '/prensa', { waitUntil: 'domcontentloaded' });
   assert.ok(response?.ok(), `/prensa.html: HTTP ${response?.status()}`);
 
   const links = page.locator('a[href^="https://amzn.to/"]');

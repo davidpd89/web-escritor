@@ -13,7 +13,7 @@ class CalendarAccessibilityVisibility(unittest.TestCase):
     def test_aria_hidden_ancestor_does_not_satisfy_link_contract(self):
         event = {
             '@type': 'Event',
-            '@id': 'https://davidportodiaz.com/eventos.html#accesible',
+            '@id': 'https://davidportodiaz.com/eventos#accesible',
             'name': 'Firma de libros',
             'startDate': '2030-06-10',
             'endDate': '2030-06-10',
@@ -30,7 +30,7 @@ class CalendarAccessibilityVisibility(unittest.TestCase):
     def test_visible_link_satisfies_contract(self):
         event = {
             '@type': 'Event',
-            '@id': 'https://davidportodiaz.com/eventos.html#accesible',
+            '@id': 'https://davidportodiaz.com/eventos#accesible',
             'name': 'Firma de libros',
             'startDate': '2030-06-10',
             'eventStatus': mod.EVENT_SCHEDULED,

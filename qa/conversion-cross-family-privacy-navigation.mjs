@@ -27,9 +27,9 @@ try {
     await dialog.waitFor();
     const privacy = dialog.getByRole('link', { name: /política de privacidad/i });
     assert.equal(await privacy.count(), 1, `${route}: enlace de privacidad ausente o duplicado`);
-    assert.equal(new URL(await privacy.getAttribute('href'), ORIGIN).pathname, '/privacidad.html', `${route}: destino de privacidad incorrecto`);
+    assert.equal(new URL(await privacy.getAttribute('href'), ORIGIN).pathname, '/privacidad', `${route}: destino de privacidad incorrecto`);
     await privacy.click();
-    await page.waitForURL('**/privacidad.html');
+    await page.waitForURL('**/privacidad');
     assert.match(await page.locator('h1').innerText(), /privacidad/i, `${route}: documento de privacidad sin encabezado`);
     assert.deepEqual(submissions, [], `${route}: se transmitió una suscripción sin consentimiento`);
     await context.close();

@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createServer } from 'node:http';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 export async function withPage(check, width = 390, height = 844) {
   const root = process.cwd();
@@ -10,7 +11,7 @@ export async function withPage(check, width = 390, height = 844) {
   const server = createServer((req,res) => {
     try {
       const pathname = decodeURIComponent(new URL(req.url,'http://localhost').pathname);
-      let file = path.resolve(root,'.' + pathname);
+      let file = publicFile(root, pathname) || path.resolve(root, '..');
       if (file !== root && !file.startsWith(root + path.sep)) throw Error('Invalid path');
       if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file,'index.html');
       if (!fs.existsSync(file) || !fs.statSync(file).isFile()) {res.writeHead(404);res.end('Not found');return;}

@@ -4,7 +4,7 @@ import path from 'node:path';
 
 const BASE = process.env.IDENTITY_BASE_URL || 'http://127.0.0.1:4173';
 const OUT = process.env.IDENTITY_ARTIFACT_DIR || 'artifacts/identity-public';
-const routes = ['/autor.html', '/prensa.html', '/premios.html', '/eventos.html', '/al-otro-lado/'];
+const routes = ['/autor', '/prensa', '/premios', '/eventos', '/al-otro-lado/'];
 const viewports = [
   { name: '320', width: 320, height: 780 },
   { name: '390', width: 390, height: 844 },
@@ -119,7 +119,7 @@ for (const viewport of viewports) {
 // Autor: portrait is a real img with intrinsic dimensions and remains visible.
 {
   const context = await newContext({ width: 390, height: 844 });
-  const { page } = await openChecked(context, '/autor.html');
+  const { page } = await openChecked(context, '/autor');
   const portrait = page.locator('.author-portrait img');
   check(await portrait.count() === 1, 'autor: expected one main portrait');
   const p = await portrait.evaluate((img) => ({
@@ -148,7 +148,7 @@ for (const viewport of viewports) {
       value: { writeText: async (text) => { window.__copiedText = text; } },
     });
   });
-  const { page } = await openChecked(context, '/prensa.html');
+  const { page } = await openChecked(context, '/prensa');
 
   const factSheets = await page.locator('#ficha-manecillas > div[style*="grid-template-columns"], #ficha > div[style*="grid-template-columns"]').evaluateAll((nodes) => nodes.map((node) => {
     const children = [...node.children].filter((child) => child instanceof HTMLElement);
@@ -208,7 +208,7 @@ for (const viewport of viewports) {
     Document.prototype.execCommand = function(command) { return command === 'copy'; };
   });
   const fallbackPage = await fallbackContext.newPage();
-  await fallbackPage.goto(BASE + '/prensa.html', { waitUntil: 'load' });
+  await fallbackPage.goto(BASE + '/prensa', { waitUntil: 'load' });
   await fallbackPage.locator('.copy-btn').first().click();
   await fallbackPage.waitForFunction(() => document.querySelector('.copy-btn')?.textContent.includes('Copiado'));
   check((await fallbackPage.locator('.copy-btn').first().textContent()).includes('Copiado'), 'prensa: fallback copy path did not report success');
@@ -218,7 +218,7 @@ for (const viewport of viewports) {
 // Premios: only true recognitions in award schema; trajectory and reception are separate.
 {
   const context = await newContext({ width: 1440, height: 1000 });
-  const { page } = await openChecked(context, '/premios.html');
+  const { page } = await openChecked(context, '/premios');
   const result = await page.evaluate(() => {
     const docs = [...document.querySelectorAll('script[type="application/ld+json"]')].map((s) => JSON.parse(s.textContent));
     const nodes = docs.flatMap((d) => d['@graph'] || [d]);
@@ -246,7 +246,7 @@ for (const viewport of viewports) {
   await context.close();
 
   const mobileContext = await newContext({ width: 390, height: 844 });
-  const { page: mobilePage } = await openChecked(mobileContext, '/premios.html');
+  const { page: mobilePage } = await openChecked(mobileContext, '/premios');
   const mobileColumns = await mobilePage.locator('.awards-ledger li').first().evaluate((item) => getComputedStyle(item).gridTemplateColumns);
   check(!mobileColumns.includes(' '), `premios: ledger does not collapse to one column at 390px (${mobileColumns})`);
   await mobileContext.close();
@@ -255,7 +255,7 @@ for (const viewport of viewports) {
 // Eventos: upcoming empty state first, only two authorized archive records, neither EventScheduled.
 {
   const context = await newContext({ width: 1440, height: 1000 });
-  const { page } = await openChecked(context, '/eventos.html');
+  const { page } = await openChecked(context, '/eventos');
   const state = await page.evaluate(() => {
     const main = document.querySelector('main');
     const docs = [...document.querySelectorAll('script[type="application/ld+json"]')].map((s) => JSON.parse(s.textContent));
@@ -321,7 +321,7 @@ for (const route of routes) {
 {
   const context = await newContext({ width: 390, height: 844 });
   const page = await context.newPage();
-  await page.goto(BASE + '/autor.html', { waitUntil: 'load' });
+  await page.goto(BASE + '/autor', { waitUntil: 'load' });
   await page.keyboard.press('Tab');
   check(await page.locator('.skip-link').evaluate((el) => el === document.activeElement), 'a11y: first Tab does not focus skip link');
   await context.close();
@@ -329,13 +329,13 @@ for (const route of routes) {
 
 // Required visual captures.
 const shots = [
-  ['/autor.html', 1440, 1000, 'autor-1440.png'],
-  ['/autor.html', 390, 844, 'autor-390.png'],
-  ['/prensa.html', 1440, 1000, 'prensa-1440.png'],
-  ['/prensa.html', 390, 844, 'prensa-390.png'],
-  ['/premios.html', 1440, 1000, 'premios-1440.png'],
-  ['/eventos.html', 1440, 1000, 'eventos-1440.png'],
-  ['/eventos.html', 390, 844, 'eventos-390.png'],
+  ['/autor', 1440, 1000, 'autor-1440.png'],
+  ['/autor', 390, 844, 'autor-390.png'],
+  ['/prensa', 1440, 1000, 'prensa-1440.png'],
+  ['/prensa', 390, 844, 'prensa-390.png'],
+  ['/premios', 1440, 1000, 'premios-1440.png'],
+  ['/eventos', 1440, 1000, 'eventos-1440.png'],
+  ['/eventos', 390, 844, 'eventos-390.png'],
 ];
 for (const [route, width, height, file] of shots) {
   const context = await newContext({ width, height });

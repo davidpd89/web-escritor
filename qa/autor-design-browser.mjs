@@ -44,14 +44,14 @@ try{
   for(const [name,width,height] of viewports){
     const c=await context(browser,{width,height});const p=await c.newPage();
     try{
-      const r=await p.goto(`${ORIGIN}/autor.html`,{waitUntil:'networkidle',timeout:20000});assert.ok(r?.ok(),`${name}: autor no carga`);
+      const r=await p.goto(`${ORIGIN}/autor`,{waitUntil:'networkidle',timeout:20000});assert.ok(r?.ok(),`${name}: autor no carga`);
       await p.evaluate(()=>document.fonts?.ready);await p.waitForTimeout(100);
       assert.equal(await p.locator('html').getAttribute('data-editorial-context'),'autor',`${name}: contexto Autor perdido`);
       assert.equal(await p.locator('main#contenido').getAttribute('data-family'),'identity',`${name}: familia identity alterada`);
-      assert.equal(await p.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/autor.html',`${name}: canonical alterado`);
+      assert.equal(await p.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/autor',`${name}: canonical alterado`);
       assert.equal(await p.locator('h1').count(),1,`${name}: H1 no único`);
       assert.equal((await p.locator('h1').textContent()).trim(),'David Porto Díaz',`${name}: H1 alterado`);
-      assert.equal(await p.locator('.section-context [aria-current="page"]').getAttribute('href'),'/autor.html',`${name}: navegación contextual no marca Autor`);
+      assert.equal(await p.locator('.section-context [aria-current="page"]').getAttribute('href'),'/autor',`${name}: navegación contextual no marca Autor`);
 
       assert.equal(await p.locator('.masthead-name-row__avatar').getAttribute('src'),'/assets/david-porto-avatar-masthead.webp',`${name}: asset de avatar eliminado del documento`);
       assert.equal(await p.locator('.masthead-name-row__avatar').evaluate(el=>getComputedStyle(el).display),'none',`${name}: avatar redundante reaparece en masthead`);
@@ -106,7 +106,7 @@ try{
     }catch(error){failures.push({viewport:name,width,height,error:error instanceof Error?error.message:String(error)});}finally{await c.close();}
   }
 
-  for(const route of ['/premios.html','/eventos.html','/prensa.html']){
+  for(const route of ['/premios','/eventos','/prensa']){
     const c=await context(browser,{width:1440,height:1000});const p=await c.newPage();
     try{
       const r=await p.goto(ORIGIN+route,{waitUntil:'networkidle'});assert.ok(r?.ok(),`${route}: control de aislamiento no carga`);
@@ -121,7 +121,7 @@ try{
   {
     const c=await context(browser,{width:390,height:844},false);const p=await c.newPage();
     try{
-      const r=await p.goto(`${ORIGIN}/autor.html`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Autor no carga');
+      const r=await p.goto(`${ORIGIN}/autor`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Autor no carga');
       assert.ok((await p.locator('main').innerText()).length>1000,'no-js: biografía deja de estar disponible');
       assert.equal(await p.locator('.author-portrait img').count(),1,'no-js: retrato principal ausente');
       assert.equal(await p.locator('#libros .id-card').count(),5,'no-js: obra publicada ausente');
@@ -133,7 +133,7 @@ try{
   {
     const c=await context(browser,{width:390,height:844});const p=await c.newPage();
     try{
-      await p.goto(`${ORIGIN}/autor.html`,{waitUntil:'networkidle'});
+      await p.goto(`${ORIGIN}/autor`,{waitUntil:'networkidle'});
       await inspectorStyles(c,p,'*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}');
       await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));await noOverflow(p,'text spacing');
       await p.evaluate(()=>document.documentElement.style.zoom='2');await noOverflow(p,'zoom 200%');
@@ -142,6 +142,6 @@ try{
   }
 }finally{await browser.close();}
 
-fs.writeFileSync(path.join(OUT,'autor-design-report.json'),JSON.stringify({route:'/autor.html',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
+fs.writeFileSync(path.join(OUT,'autor-design-report.json'),JSON.stringify({route:'/autor',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
 assert.deepEqual(failures,[],`Autor visual-system failures:\n${JSON.stringify(failures,null,2)}`);
 console.log(`Autor visual system: PASS (${viewports.length} viewports + 3 isolation controls + no-JS + WCAG stress)`);

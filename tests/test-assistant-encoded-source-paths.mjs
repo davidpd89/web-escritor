@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { isSafeInternalPath, isValidAssistantResponse } from '../assets/assistant-core.mjs';
 
-const accepted = ['/autor.html', '/libros/samuel-entre-mundos/', '/asistente/'];
+const accepted = ['/autor', '/libros/samuel-entre-mundos/', '/asistente/'];
 const rejected = [
   '//evil.example/a',
   '/a/../secret',

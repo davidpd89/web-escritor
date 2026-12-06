@@ -60,7 +60,7 @@ EXPECTED_EXPLORE_TERRITORY_IDS = [
     "press",
 ]
 REQUIRED_WORK_IDS = ("work-manecillas", "work-samuel")
-LEGAL_PUBLIC_NOINDEX = {"/privacidad.html", "/aviso-legal.html"}
+LEGAL_PUBLIC_NOINDEX = {"/privacidad", "/aviso-legal"}
 
 
 def tracked_files() -> list[str]:

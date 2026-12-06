@@ -322,7 +322,7 @@ def manecillas_semantic_errors(rel: str, text: str):
 def manecillas_offer_present(rel: str, text: str) -> bool:
     """True only if an Offer node is actually nested under a Manecillas Book,
     not merely co-present anywhere on a page that also mentions the title
-    (e.g. an unrelated Offer for Samuel's historical events on /eventos.html)."""
+    (e.g. an unrelated Offer for Samuel's historical events on /eventos)."""
     for doc in json_documents(rel, text):
         for obj in iter_dicts(doc):
             if obj.get("name") != BOOK.get("title") and obj.get("title") != BOOK.get("title"):

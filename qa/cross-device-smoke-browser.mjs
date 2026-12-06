@@ -8,6 +8,7 @@ import { createServer } from 'node:http';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const DIST = process.env.SITEWIDE_DIST || path.join(ROOT, '.preview-dist-sitewide-qa');
@@ -30,8 +31,7 @@ function createStaticServer(root) {
   return createServer((req, res) => {
     const parsed = new URL(req.url, 'http://127.0.0.1');
     let pathname = decodeURIComponent(parsed.pathname);
-    if (pathname.endsWith('/')) pathname += 'index.html';
-    const filePath = path.join(root, pathname);
+    const filePath = publicFile(root, pathname) || path.join(root, '..');
     if (!filePath.startsWith(root)) {
       res.writeHead(403).end('Forbidden');
       return;
@@ -65,16 +65,16 @@ const TARGET_ROUTES = [
   '/',
   '/las-manecillas-del-recuerdo/',
   '/libros/samuel-entre-mundos/',
-  '/autor.html',
+  '/autor',
   '/cuaderno/',
   '/cuaderno/que-es-el-portal-fantasy/',
   '/herramientas/',
   '/recomendaciones/',
   '/editoriales/',
   '/convocatorias-escritores/',
-  '/prensa.html',
-  '/eventos.html',
-  '/premios.html',
+  '/prensa',
+  '/eventos',
+  '/premios',
   '/accesibilidad/',
   '/herramientas/contador-palabras/',
   '/herramientas/legibilidad/',

@@ -6,6 +6,7 @@ import path from 'node:path';
 import {createServer} from 'node:http';
 import {execFileSync} from 'node:child_process';
 import {readCatalogue} from './lib/reading-catalogue.mjs';
+import { publicFile } from './lib/public-path.mjs';
 
 const root=process.cwd(),out=process.env.QA_ARTIFACT_DIR||'.ci/navigation-roundtrips';
 fs.mkdirSync(out,{recursive:true});
@@ -25,7 +26,7 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'t
 const server=createServer((req,res)=>{
   try{
     const url=new URL(req.url,'http://localhost');
-    let file=path.resolve(root,'.'+decodeURIComponent(url.pathname));
+    let file=publicFile(root,url.pathname)||path.resolve(root,'..');
     if(file!==root&&!file.startsWith(root+path.sep))throw new Error('Outside checkout');
     if(fs.existsSync(file)&&fs.statSync(file).isDirectory())file=path.join(file,'index.html');
     if(!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404);res.end('Not found');return;}

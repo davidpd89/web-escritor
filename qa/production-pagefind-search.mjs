@@ -90,7 +90,7 @@ async function audit(browser){
 
   for(const q of ['política de privacidad datos personales','aviso legal responsabilidad']){
     const results=await search(q);
-    assert.equal(results.some(x=>x.url==='/privacidad.html'||x.url==='/aviso-legal.html'),false,`noindex/legal page leaked for "${q}"`);
+    assert.equal(results.some(x=>x.url==='/privacidad'||x.url==='/aviso-legal'),false,`noindex/legal page leaked for "${q}"`);
   }
   const gated=await search('dónde empieza la jaula');
   assert.equal(gated.some(x=>x.url.includes('donde-empieza-la-jaula')),false,'gated route leaked into production search');

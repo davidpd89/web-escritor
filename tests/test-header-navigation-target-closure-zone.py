@@ -1,3 +1,6 @@
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública → fichero, como Workers)
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -42,8 +45,9 @@ for page in PAGES:
         if not target.is_relative_to(ROOT.resolve()):
             failures.append(f'{page}: escape de directorio: {href}')
             continue
-        candidates = [target / 'index.html', target] if raw.endswith('/') else [target, target / 'index.html']
-        if not any(p.is_file() for p in candidates):
+        # URL pública (sin .html desde #1859): se resuelve como Workers, con el resolutor único.
+        ruta = '/' + target.relative_to(ROOT.resolve()).as_posix() + ('/' if raw.endswith('/') else '')
+        if not rutas_publicas.fichero_de_ruta(ROOT, ruta.replace('//', '/')).is_file():
             failures.append(f'{page}: destino inexistente: {href}')
         checked += 1
 assert checked > 0

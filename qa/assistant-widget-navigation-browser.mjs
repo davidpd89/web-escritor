@@ -15,7 +15,7 @@ try {
   const pageErrors = [];
   page.on("pageerror", error => pageErrors.push(String(error)));
 
-  await page.goto(`${origin}/autor.html`, { waitUntil: "networkidle" });
+  await page.goto(`${origin}/autor`, { waitUntil: "networkidle" });
   await page.locator("[data-assistant-search-open]").click();
   const iframe = page.locator(".assistant-widget__frame");
   await iframe.waitFor({ state: "visible" });
@@ -29,7 +29,7 @@ try {
   check(Boolean(sourceHref), "assistant source href missing");
 
   await Promise.all([
-    page.waitForURL(url => url.pathname !== "/autor.html" && !url.pathname.startsWith("/asistente/embed"), { timeout: 5000 }),
+    page.waitForURL(url => url.pathname !== "/autor" && !url.pathname.startsWith("/asistente/embed"), { timeout: 5000 }),
     assistant.locator(".assistant-message__sources a").first().click(),
   ]);
 

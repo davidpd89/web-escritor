@@ -3,10 +3,10 @@ import { chromium } from 'playwright';
 
 const O=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const ROUTES=[
-  '/', '/autor.html', '/libros/', '/las-manecillas-del-recuerdo/',
+  '/', '/autor', '/libros/', '/las-manecillas-del-recuerdo/',
   '/libros/samuel-entre-mundos/', '/cuaderno/', '/herramientas/',
   '/editoriales/', '/convocatorias-escritores/', '/metodologia-editorial/',
-  '/prensa.html', '/mapa-del-sitio/'
+  '/prensa', '/mapa-del-sitio/'
 ];
 
 const browser=await chromium.launch({headless:true});

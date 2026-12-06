@@ -34,7 +34,7 @@ if(SHA)await assertProductionRelease({origin:ORIGIN,sha:SHA,label:'professional-
 // audited release, and every high-resolution media request must use the single
 // restricted Google Drive kit instead of the legacy email flow.
 const PRESS_MEDIA_DRIVE='https://drive.google.com/drive/folders/16DoCPC-s5ySXzxHwQX-6O6QOJ6FzXnMz?usp=sharing';
-const pressHtml=(await exact('/prensa.html','prensa.html')).body;
+const pressHtml=(await exact('/prensa','prensa.html')).body;
 assert.equal(pressHtml.split(PRESS_MEDIA_DRIVE).length-1,5,'prensa: deben existir exactamente 5 accesos al kit privado de Drive');
 assert.doesNotMatch(pressHtml,/bajo petici[oó]n/i,'prensa: reapareció copy legacy de petición por email');
 assert.doesNotMatch(pressHtml,/solicitar (?:foto|fotos|portada)[^<]{0,80}alta resoluci[oó]n/i,'prensa: reapareció CTA legacy de assets por email');

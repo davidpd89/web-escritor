@@ -133,7 +133,7 @@ if routes_path.exists():
     if len(sitemap) != EXPECTED_SITEMAP: fail(f"expected 55 in-sitemap routes, found {len(sitemap)}")
     paths = [r.get("path") for r in routes]
     if len(paths) != len(set(paths)): fail("duplicate route paths")
-    for must in ("/404.html", "/privacidad.html", "/aviso-legal.html"):
+    for must in ("/404.html", "/privacidad", "/aviso-legal"):
         match = next((r for r in routes if r.get("path") == must), None)
         if not match or match.get("inSitemap"): fail(f"missing/invalid off-sitemap operational route {must}")
     jaula = next((r for r in routes if r.get("path") == "/donde-empieza-la-jaula/"), None)
@@ -147,7 +147,7 @@ if routes_path.exists():
         if not sc: fail(f"sitemap route without scaffold: {r.get('path')}")
         elif sc not in EXTENSION_HTML | BASE_SCAFFOLDS: fail(f"unknown scaffold {sc} for {r.get('path')}")
     samuel = next((r for r in routes if r.get("path") == "/libros/samuel-entre-mundos/"), {})
-    awards = next((r for r in routes if r.get("path") == "/premios.html"), {})
+    awards = next((r for r in routes if r.get("path") == "/premios"), {})
     if samuel.get("scaffold") != "book-samuel.html": fail("Samuel must map to book-samuel.html")
     if awards.get("scaffold") != "awards.html": fail("Premios must map to awards.html")
 

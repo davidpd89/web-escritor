@@ -75,7 +75,7 @@ async function settleTypography(page,label){
   return result;
 }
 async function open(page,label='Prensa'){
-  const r=await page.goto(`${ORIGIN}/prensa.html`,{waitUntil:'load',timeout:20000});
+  const r=await page.goto(`${ORIGIN}/prensa`,{waitUntil:'load',timeout:20000});
   assert.ok(r?.ok(),'Prensa no carga');
   await ensureTypographyLoaded(page,`${label} warmup`);
   const reloaded=await page.reload({waitUntil:'load',timeout:20000});
@@ -135,10 +135,10 @@ try{
       assert.equal(await page.locator('main#contenido').getAttribute('data-family'),'identity',`${name}: familia identity alterada`);
       assert.equal(await page.locator('main#contenido').getAttribute('data-page'),'press',`${name}: owner local de Prensa no está activado`);
       assert.equal(await page.locator('link[rel="stylesheet"][href^="/assets/v1-press.css"]').count(),1,`${name}: stylesheet owner v1-press.css ausente o duplicado`);
-      assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/prensa.html',`${name}: canonical alterado`);
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/prensa',`${name}: canonical alterado`);
       assert.equal(await page.locator('h1').count(),1,`${name}: H1 no único`);
       assert.equal((await page.locator('h1').textContent()).trim(),'Kit de prensa',`${name}: H1 alterado`);
-      assert.equal(await page.locator('.section-context [aria-current="page"]').getAttribute('href'),'/prensa.html',`${name}: navegación contextual no marca Prensa`);
+      assert.equal(await page.locator('.section-context [aria-current="page"]').getAttribute('href'),'/prensa',`${name}: navegación contextual no marca Prensa`);
 
       const ids=['datos-rapidos','bios','ficha-manecillas','ficha','sinopsis','entrevistas','bookbloggers','charlas','cobertura','contacto'];
       for(const id of ids) assert.equal(await page.locator(`#${id}`).count(),1,`${name}: falta #${id}`);
@@ -193,7 +193,7 @@ try{
         const nodes=docs.flatMap(d=>d['@graph']||[d]);
         return nodes.map(n=>({type:n['@type'],id:n['@id']||null,url:n.url||null}));
       });
-      assert.ok(schema.some(n=>n.type==='WebPage'&&n.url==='https://davidportodiaz.com/prensa.html'),`${name}: WebPage schema de Prensa ausente`);
+      assert.ok(schema.some(n=>n.type==='WebPage'&&n.url==='https://davidportodiaz.com/prensa'),`${name}: WebPage schema de Prensa ausente`);
 
       const pressCardColumns=await page.locator('#bios .press-card').first().evaluate(el=>getComputedStyle(el).gridTemplateColumns);
       assert.equal(columns(pressCardColumns),width>900?2:1,`${name}: seam 901/900 de press-card cambió (${pressCardColumns})`);
@@ -222,7 +222,7 @@ try{
     }finally{await c.close();}
   }
 
-  for(const route of ['/autor.html','/premios.html','/eventos.html']){
+  for(const route of ['/autor','/premios','/eventos']){
     const c=await context(browser,{width:1440,height:1000});const page=await c.newPage();
     try{
       const r=await page.goto(ORIGIN+route,{waitUntil:'load'});assert.ok(r?.ok(),`${route}: aislamiento no carga`);
@@ -235,7 +235,7 @@ try{
   {
     const c=await context(browser,{width:390,height:900},false);const page=await c.newPage();
     try{
-      const r=await page.goto(`${ORIGIN}/prensa.html`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Prensa no carga');
+      const r=await page.goto(`${ORIGIN}/prensa`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Prensa no carga');
       assert.equal(await page.locator('#bios .press-card').count(),4,'no-js: bios/materiales incompletos');
       assert.equal(await page.locator('#entrevistas details').count(),5,'no-js: entrevistas incompletas');
       // email-reveal.js needs JS to run at all, so a no-JS visitor genuinely
@@ -259,9 +259,9 @@ try{
   {
     const c=await context(browser,{width:1440,height:1000});const page=await c.newPage();
     try{
-      await page.goto(`${ORIGIN}/prensa.html`,{waitUntil:'load'});
+      await page.goto(`${ORIGIN}/prensa`,{waitUntil:'load'});
       const trigger=page.locator('#contacto .contact-card--featured [data-email-reveal]');
-      assert.equal(await trigger.getAttribute('href'),'/prensa.html#contacto','contacto: trigger no es un enlace real antes de revelar');
+      assert.equal(await trigger.getAttribute('href'),'/prensa#contacto','contacto: trigger no es un enlace real antes de revelar');
       await trigger.click();
       const revealed=page.locator('#contacto .contact-card--featured a[href^="mailto:"]');
       assert.equal(await revealed.count(),1,'contacto: el clic no reveló un mailto real');
@@ -293,6 +293,6 @@ try{
   }
 }finally{await browser.close();}
 
-fs.writeFileSync(path.join(OUT,'prensa-design-report.json'),JSON.stringify({route:'/prensa.html',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
+fs.writeFileSync(path.join(OUT,'prensa-design-report.json'),JSON.stringify({route:'/prensa',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
 assert.deepEqual(failures,[],`Prensa visual-system contract failures:\n${JSON.stringify(failures,null,2)}`);
 console.log(`Prensa visual-system contract: PASS (${viewports.length} viewports + 3 isolation controls + no-JS + separated WCAG stress)`);

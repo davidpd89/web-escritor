@@ -18,9 +18,9 @@ const ROUTES=[
   '/editoriales/editorial-espasa/',
   '/convocatorias-escritores/',
   '/metodologia-editorial/',
-  '/prensa.html',
-  '/eventos.html',
-  '/ferias.html',
+  '/prensa',
+  '/eventos',
+  '/ferias',
   '/mapa-del-sitio/',
   '/lectores-beta/',
 ];
