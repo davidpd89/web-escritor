@@ -260,14 +260,15 @@ POSTERIORES = (
 
 
 def regenerar() -> None:
+    # Páginas escritas a mano que ningún builder reescribe y que una subida de versión desde worktree ligero
+    # dejó en el ?v= anterior (#1859): se llevan a la versión declarada antes de construir, porque Pagefind
+    # indexa el HTML entero y sincronizar después invalidaría su índice.
+    materializar._py(ROOT, 'check-asset-versions.py', '--sync-refs')
     for script, *args in SECUNDARIOS:
         materializar._py(ROOT, script, *args)
     materializar.construir(ROOT)
     for script, *args in POSTERIORES:
         materializar._py(ROOT, script, *args)
-    # Páginas escritas a mano que ningún builder reescribe y que una subida de versión desde worktree ligero
-    # dejó en el ?v= anterior (#1859): se llevan a la versión declarada antes de comprobar.
-    materializar._py(ROOT, 'check-asset-versions.py', '--sync-refs')
     for script, *args in SECUNDARIOS + POSTERIORES:
         materializar._py(ROOT, script, *args, '--check')
     materializar.comprobar(ROOT)

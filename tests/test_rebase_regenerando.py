@@ -215,10 +215,8 @@ class CoberturaBuildersTest(unittest.TestCase):
         self.assertLess(nombres.index('build-atlas-pages.py'), nombres.index('construir'))
         self.assertLess(nombres.index('construir'), nombres.index('build-human-site-stats.py'))
         self.assertEqual(nombres[-1], 'comprobar')
-        # Las versiones se sincronizan tras construir todo y antes de cualquier --check.
-        sync = llamadas.index(('check-asset-versions.py', ('--sync-refs',)))
-        self.assertLess(nombres.index('build-human-site-stats.py'), sync)
-        self.assertTrue(all('--check' not in a for _, a in llamadas[:sync]))
+        # Las versiones se sincronizan lo primero: Pagefind (en construir) indexa el HTML con sus ?v=.
+        self.assertEqual(llamadas[0], ('check-asset-versions.py', ('--sync-refs',)))
         self.assertIn(('build-atlas-pages.py', ('--data', 'data/atlas/catalogue.json', '--root', '.', '--check')), llamadas)
 
     def test_sync_refs_lleva_al_declarado_sin_tocar_lo_demas(self):
