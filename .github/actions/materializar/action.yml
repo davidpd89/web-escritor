@@ -18,7 +18,12 @@ outputs:
 runs:
   using: composite
   steps:
+    # Mientras lo generado siga versionado el checkout ya lo trae: restaurar la caché solo gastaba tiempo (CI-017).
+    - id: estado
+      shell: bash
+      run: python3 scripts/materializar_generados.py --versionado
     - id: restore
+      if: steps.estado.outputs.versionado != 'true'
       uses: actions/cache/restore@v5
       with:
         path: |

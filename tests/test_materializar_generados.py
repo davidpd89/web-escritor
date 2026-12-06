@@ -50,6 +50,30 @@ class AccionMaterializar(unittest.TestCase):
         self.assertIn('actions/cache/restore', texto)
         self.assertIn("steps.build.outputs.construido == 'true'", texto)
 
+    def test_no_restaura_si_lo_generado_viene_en_el_checkout(self):
+        """CI-017: el restore depende del estado de git, que sale del mismo testigo que asegurar()."""
+        texto = (ROOT / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
+        self.assertLess(texto.index('materializar_generados.py --versionado'), texto.index('actions/cache/restore'))
+        self.assertIn("if: steps.estado.outputs.versionado != 'true'", texto.split('- id: restore')[1].split('- id:')[0])
+
+    def test_versionado_sigue_al_indice_no_al_disco(self):
+        import subprocess
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            repo = Path(d)
+            subprocess.run(['git', 'init', '-q'], cwd=repo, check=True)
+            testigo = repo / mat.TESTIGO
+            testigo.parent.mkdir(parents=True)
+            testigo.write_text('x', encoding='utf-8')
+            self.assertFalse(mat.versionado(repo))           # solo en disco
+            subprocess.run(['git', 'add', mat.TESTIGO], cwd=repo, check=True)
+            self.assertTrue(mat.versionado(repo))            # versionado
+            subprocess.run(['git', 'rm', '-q', '--cached', mat.TESTIGO], cwd=repo, check=True)
+            self.assertFalse(mat.versionado(repo))           # tras el corte, aunque siga en disco
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(subprocess.CalledProcessError):
+                mat.versionado(Path(d))                      # git no responde: falla, no adivina
+
     def test_todo_workflow_que_lee_lo_generado_materializa_antes(self):
         """Paso 2/4: sirve el árbol (http.server) o construye la distribución (build-public-dist) → la acción va
         antes, en el mismo job. Un workflow nuevo sin ella falla aquí; `python scripts/adoptar_materializar.py` la pone."""

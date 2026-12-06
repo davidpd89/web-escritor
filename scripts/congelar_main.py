@@ -55,6 +55,8 @@ ENSAYO = 'Ensayo sin publicar'
 ERRORES = 3  # consultas fallidas seguidas antes de abrir: un 502 suelto de gh no abre main en plena carga
 PUERTA = 'required-merge-gate.yml'
 JOB_ESPERA = 'Espera a la carga'
+# El job de espera también comprueba el lock (CI-021): solo una caída en ESTE paso es congelación y se relanza.
+PASO_ESPERA = 'Esperar a que acabe la carga'
 MAX_INTENTOS = 20  # GitHub admite 50 reintentos por run; más de 20 noches seguidas cayendo es otra cosa
 
 
@@ -232,9 +234,10 @@ def relanzar_esperas(gh=_gh, relanzar=_gh_relanzar, imprimir=print):
         ident = str(int(run['databaseId']))
         try:
             espera = gh('api', f'repos/{{owner}}/{{repo}}/actions/runs/{ident}/jobs', '--jq',
-                        f'.jobs[] | select(.name == "{JOB_ESPERA}") | .conclusion').split()
+                        f'.jobs[] | select(.name == "{JOB_ESPERA}") | .steps[] '
+                        f'| select(.name == "{PASO_ESPERA}") | .conclusion').split()
             if 'failure' not in espera:
-                continue  # cayó la batería, no la espera: eso no se arregla relanzando
+                continue  # cayó la batería o el lock (el paso queda skipped), no la espera: relanzar no lo arregla
             relanzar('run', 'rerun', ident, '--failed')
             hechas.append(pr['number'])
         except (subprocess.SubprocessError, OSError) as exc:
