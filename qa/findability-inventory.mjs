@@ -35,6 +35,16 @@ const baseText=p=>execFileSync('git',['show',`${BASE}:${p}`],{encoding:'utf8',ma
 // target file does not exist, or its #anchor matches no id in that file.
 // Anything still reachable must be preserved, so this stays a real guard
 // against silently dropping working links.
+// 06/12 (#1859): `/autor.html` → `/autor` es el mismo destino servido por Workers (html_handling auto-trailing-slash),
+// no un destino perdido. Cualquier enlace que solo cambie a su URL pública sin `.html` cuenta como preservado.
+function publicRoute(href){
+  const m=/^([^?#]*)(.*)$/.exec(href);
+  return m[1].replace(/(^|\/)index\.html$/,'$1').replace(/\.html$/,'')+m[2];
+}
+function samePublicRoute(href,afterHrefs){
+  const target=publicRoute(href);
+  return target!==href&&afterHrefs.some(h=>publicRoute(h)===target)?`misma URL pública: ${target}`:'';
+}
 function brokenInBaseline(href){
   if(!href.startsWith('/')||href.startsWith('//'))return null;
   const [rawPath,hash]=href.split('#');
@@ -155,7 +165,7 @@ for(const p of paths){
   const beforeHtml=baseText(p),afterHtml=fs.readFileSync(p,'utf8');
   const before=inventory(beforeHtml),after=inventory(afterHtml);
   const removed=before.hrefs.filter(x=>!after.hrefs.includes(x)),added=after.hrefs.filter(x=>!before.hrefs.includes(x));
-  const removedJustification=Object.fromEntries(removed.map(h=>[h,brokenInBaseline(h)||landmarkRenamed(h,beforeHtml,afterHtml)||deprecatedDestination(h)||knownEditorialMigration(h)||retiredAuthorProfile(h)]));
+  const removedJustification=Object.fromEntries(removed.map(h=>[h,samePublicRoute(h,after.hrefs)||brokenInBaseline(h)||landmarkRenamed(h,beforeHtml,afterHtml)||deprecatedDestination(h)||knownEditorialMigration(h)||retiredAuthorProfile(h)]));
   const unjustified=removed.filter(h=>!removedJustification[h]);
   assert.deepEqual(unjustified,[],`${p}: destinos eliminados sin preservar: ${unjustified.join(', ')}`);
   report.pages[p]={before,after,addedDestinations:added,removedDestinations:removed,removedJustification,metadataChanges:{title:before.title===after.title?null:[before.title,after.title],description:before.description===after.description?null:[before.description,after.description],robots:before.robots===after.robots?null:[before.robots,after.robots],canonical:before.canonical===after.canonical?null:[before.canonical,after.canonical]}};
