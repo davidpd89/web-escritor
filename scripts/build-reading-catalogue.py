@@ -1734,7 +1734,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     if page_number == 1:
         # Sin fijar la ?v= de reading-catalogue.css: al subirla, un replace literal dejaba de inyectar en silencio.
         page = re.sub(r'(<link rel="stylesheet" href="/assets/reading-catalogue\.css\?v=\d+">)',
-                      r'<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=2">', page, count=1)
+                      r'\1<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=2">', page, count=1)
     page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-version="{version}" data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
