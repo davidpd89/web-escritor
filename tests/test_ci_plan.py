@@ -61,6 +61,36 @@ class Plan(unittest.TestCase):
         self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], exists=lambda f: False)['routes'], [])
         self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], lane='content')['routes'], [])
 
+    def test_lighthouse_y_visual_solo_sus_rutas_tocadas(self):
+        leer = lambda path: (ROOT / path).read_text(encoding='utf-8')  # noqa: E731
+
+        def p(suite, files, **kw):
+            return ci_plan.plan(suite, 'pull_request', 'base', 'head', 'rama', files=files, lane='full',
+                                exists=kw.get('exists', lambda f: True), leer=leer)
+        r = p('lighthouse', ['autor.html', 'sobre-mi/index.html'])
+        self.assertEqual((r['run'], r['shards'], r['routes']), (True, [0], ['/autor.html']))
+        r = p('visual', ['cuaderno/index.html', 'index.html'])
+        self.assertEqual((r['run'], r['routes']), (True, ['/', '/cuaderno/']))
+        for suite in ('lighthouse', 'visual'):
+            r = p(suite, ['sobre-mi/index.html'])
+            self.assertEqual((r['run'], r['routes']), (False, []), suite)  # la portada centinela no cuenta
+            for extra in ('assets/css/site.css', 'scripts/build-reading-list.py'):
+                r = p(suite, ['sobre-mi/index.html', extra])
+                self.assertEqual((r['run'], r['routes']), (True, []), (suite, extra))
+            r = p(suite, ['sobre-mi/index.html'], exists=lambda f: False)  # borrada: completa
+            self.assertEqual((r['run'], r['routes']), (True, []), suite)
+        # Sin poder leer la configuración de la base: suite completa.
+        r = plan('lighthouse', ['autor.html'])
+        self.assertEqual((r['run'], r['routes']), (True, []))
+
+    def test_rutas_de_suite_se_leen_de_la_config_real(self):
+        lh = ci_plan.suite_routes('lighthouse', (ROOT / 'lighthouserc.json').read_text(encoding='utf-8'))
+        self.assertIn('/autor.html', lh)
+        self.assertIn('/', lh)
+        vis = ci_plan.suite_routes('visual', (ROOT / 'qa/visual-regression-browser.mjs').read_text(encoding='utf-8'))
+        self.assertIn('/cuaderno/', vis)
+        self.assertGreaterEqual(len(vis), 5)
+
     def test_routes_por_env_y_no_interpoladas(self):
         wf = yaml.safe_load((ROOT / '.github/workflows/ci-plan.yml').read_text(encoding='utf-8'))
         self.assertIn('routes', wf[True]['workflow_call']['outputs'])
@@ -68,6 +98,11 @@ class Plan(unittest.TestCase):
         pa = (ROOT / '.github/workflows/pa11y-baseline.yml').read_text(encoding='utf-8')
         self.assertIn('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}', pa)
         self.assertEqual(pa.count('needs.plan.outputs.routes'), pa.count('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}'))
+        for wf in ('lighthouse-ci', 'visual-regression-qa'):
+            txt = (ROOT / f'.github/workflows/{wf}.yml').read_text(encoding='utf-8')
+            self.assertIn('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}', txt, wf)
+            self.assertEqual(txt.count('needs.plan.outputs.routes'),
+                             txt.count('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}'), wf)
 
     def test_relevancia_por_suite_igual_que_los_pasos_changes(self):
         self.assertTrue(plan('lighthouse', ['manifest.json'])['run'])

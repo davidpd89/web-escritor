@@ -136,9 +136,20 @@ jobs:
 
       # collect y assert van separados a proposito: con `lhci autorun`, un fallo
       # de assertions terminaba el proceso antes de los pasos siguientes.
+      # PLAN_ROUTES: si la PR solo toca páginas sueltas, el plan pasa las de lighthouserc.json que toca (una URL
+      # --url sustituye la lista entera de la configuración); vacío = las 12 de siempre.
       - name: Collect Lighthouse reports
         if: steps.changes.outputs.relevant == 'true'
-        run: lhci collect --config=./lighthouserc.json
+        env:
+          PLAN_ROUTES: ${{ needs.plan.outputs.routes }}
+        run: |
+          args=()
+          IFS=',' read -ra rutas <<< "$PLAN_ROUTES"
+          for r in "${rutas[@]}"; do
+            case "$r" in /*) args+=("--url=http://localhost$r") ;; esac
+          done
+          echo "Lighthouse: ${#args[@]} URL acotadas por el plan (0 = todas las de lighthouserc.json)"
+          lhci collect --config=./lighthouserc.json "${args[@]}"
 
       - name: Upload reports to temporary public storage
         if: always() && steps.changes.outputs.relevant == 'true'
