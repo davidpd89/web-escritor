@@ -219,10 +219,8 @@ class BuildError(RuntimeError):
 
 
 def normalise(path: str) -> str:
-    path = re.sub(r"/index\.html$", "/", path)
-    if len(path) > 1 and not path.endswith("/") and not path.lower().endswith(".html"):
-        path += "/"
-    return path
+    # Igual que normalise() de assets/v1-editorial-interior-v4.js: URL pública sin .html (rutas_publicas).
+    return re.sub(r"\.html$", "", re.sub(r"/index\.html$", "/", path, flags=re.I), flags=re.I)
 
 
 def find_context(current_path: str) -> Context | None:

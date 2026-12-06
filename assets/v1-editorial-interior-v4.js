@@ -12,9 +12,9 @@
 
   const normalise = (value) => {
     const url = new URL(value, location.origin);
-    let path = url.pathname.replace(/\/index\.html$/, '/');
-    if (path.length > 1 && !path.endsWith('/') && !/\.html$/i.test(path)) path += '/';
-    return path;
+    // URL pública (scripts/rutas_publicas.py): con o sin la extensión es la misma página; los directorios
+    // llegan con barra final porque Workers redirige /cuaderno → /cuaderno/.
+    return url.pathname.replace(/\/index\.html$/i, '/').replace(/\.html$/i, '');
   };
 
   const currentPath = normalise(location.pathname);
