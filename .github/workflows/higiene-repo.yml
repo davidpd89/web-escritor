@@ -149,7 +149,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Dependency Review
-        uses: actions/dependency-review-action@v4
+        uses: actions/dependency-review-action@v5
         with:
           warn-only: true
           fail-on-severity: high
