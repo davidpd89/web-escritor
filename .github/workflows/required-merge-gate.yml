@@ -286,12 +286,14 @@ jobs:
         run: python scripts/release-readiness.py --output .ci/release-readiness.md $OMITIR
 
       - name: Verify generated site shell is current
+        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/build-site-shell.py --check
 
       - name: Reject obsolete public contact email and obfuscated fragments
         run: python scripts/check-no-stale-contact-email.py --check
 
       - name: Verify public HTML safety invariants
+        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/check-public-html-safety.py
 
       - name: Verify no public email exposure
@@ -301,12 +303,14 @@ jobs:
         run: python scripts/check-public-text-encoding.py
 
       - name: Verify sitemap is current
+        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/build-sitemap.py --check
 
       - name: Verify public editorial facts projection is current
         run: python scripts/build-public-editorial-facts.py --check
 
       - name: Verify public breadcrumb hierarchy parity
+        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/check-breadcrumb-parity.py
 
       - name: Verify assistant source-index parity
@@ -363,6 +367,7 @@ jobs:
         run: python tests/test-staging-publication-gate.py
 
       - name: Verify generated staging publication policy
+        if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/build-public-dist.py --check-assetsignore
 
       - name: Build final public artifact

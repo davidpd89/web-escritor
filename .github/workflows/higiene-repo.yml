@@ -176,7 +176,7 @@ jobs:
       - name: Scorecard
         id: scorecard
         continue-on-error: true
-        uses: ossf/scorecard-action@62b2cac7ed8198b15735ed49ab1e5cf35480ba46  # v2.4.0
+        uses: ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5  # v2.6.0 (imagen en ghcr.io; la v2.4.0 en gcr.io ya no se descarga y tumbaba el job al prepararlo)
         with:
           results_file: scorecard.json
           results_format: json
