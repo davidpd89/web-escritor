@@ -32,7 +32,7 @@
         ['/las-manecillas-del-recuerdo/', 'La novela'],
         ['/las-manecillas-del-recuerdo/kindle/', 'Kindle'],
         ['/las-manecillas-del-recuerdo/fragmentos/', 'Fragmentos'],
-        ['/prensa.html#ficha-manecillas', 'Ficha de prensa']
+        ['/prensa#ficha-manecillas', 'Ficha de prensa']
       ]
     },
     {
@@ -61,7 +61,7 @@
       key: 'cuaderno', label: 'Cuaderno', home: '/cuaderno/',
       matches: (path) => path.startsWith('/cuaderno/'),
       links: [
-        ['/autor.html', '← Autor'],
+        ['/autor', '← Autor'],
         ['/cuaderno/', 'Archivo']
       ]
     },
@@ -110,24 +110,24 @@
       ]
     },
     {
-      key: 'autor', label: 'Autor', home: '/autor.html',
-      matches: (path) => path === '/autor.html' || path === '/premios.html' || path === '/al-otro-lado/' || path.startsWith('/lectores-beta/'),
+      key: 'autor', label: 'Autor', home: '/autor',
+      matches: (path) => path === '/autor' || path === '/premios' || path === '/al-otro-lado/' || path.startsWith('/lectores-beta/'),
       links: [
-        ['/autor.html', 'Autor'],
-        ['/premios.html', 'Premios'],
-        ['/eventos.html', 'Eventos'],
+        ['/autor', 'Autor'],
+        ['/premios', 'Premios'],
+        ['/eventos', 'Eventos'],
         ['/cuaderno/', 'Cuaderno'],
         ['/lectores-beta/', 'Lectores beta']
       ]
     },
     {
-      key: 'prensa', label: 'Prensa y agenda', home: '/prensa.html',
-      matches: (path) => path === '/prensa.html' || path === '/eventos.html' || path === '/ferias.html',
+      key: 'prensa', label: 'Prensa y agenda', home: '/prensa',
+      matches: (path) => path === '/prensa' || path === '/eventos' || path === '/ferias',
       links: [
-        ['/prensa.html', 'Prensa'],
-        ['/eventos.html', 'Eventos'],
-        ['/ferias.html', 'Ferias'],
-        ['/premios.html', 'Premios']
+        ['/prensa', 'Prensa'],
+        ['/eventos', 'Eventos'],
+        ['/ferias', 'Ferias'],
+        ['/premios', 'Premios']
       ]
     }
   ];

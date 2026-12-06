@@ -9,7 +9,7 @@ const baseRegistry = {
   policy: "deny-by-default",
   sources: [
     { id:"work-manecillas", url:"/las-manecillas-del-recuerdo/", title:"Las manecillas del recuerdo", visibility:"public" },
-    { id:"author", url:"/autor.html", title:"David Porto Díaz", visibility:"public" },
+    { id:"author", url:"/autor", title:"David Porto Díaz", visibility:"public" },
   ],
 };
 let registryPayload = baseRegistry;
@@ -152,7 +152,7 @@ assert.equal(capturedSearchRequest.ai_search_options.retrieval.fusion_method, "r
 assert.equal(capturedSearchRequest.ai_search_options.retrieval.context_expansion, 1);
 
 response = await worker.fetch(request(), makeEnv({
-  ASSISTANT_SEARCH:{ search:async()=>({chunks:[{text:"Bio",score:.7,item:{key:"https://davidportodiaz.com/autor.html",metadata:{}}}]}) },
+  ASSISTANT_SEARCH:{ search:async()=>({chunks:[{text:"Bio",score:.7,item:{key:"https://davidportodiaz.com/autor",metadata:{}}}]}) },
   AI:{ run:async()=>({response:"David es escritor. [author]"}) },
 }));
 assert.equal(response.status, 200);
@@ -238,7 +238,7 @@ openrouterHandler = async () => Response.json({ choices: [{ message: { content: 
 response = await worker.fetch(request(), makeEnv({
   GROQ_API_KEY: "groq-secret",
   OPENROUTER_API_KEY: "openrouter-secret",
-  ASSISTANT_SEARCH: { search: async () => ({ chunks: [{ text: "Bio", score: .7, item: { key: "https://davidportodiaz.com/autor.html", metadata: {} } }] }) },
+  ASSISTANT_SEARCH: { search: async () => ({ chunks: [{ text: "Bio", score: .7, item: { key: "https://davidportodiaz.com/autor", metadata: {} } }] }) },
   AI: { run: async () => { throw new Error("should not be called"); } },
 }));
 assert.equal(response.status, 200);

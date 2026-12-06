@@ -143,7 +143,7 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
   // builds the real mailto: link locally, only after a human click/keypress.
   function addEmailLink(parent, subject, text, className = '') {
     const link = make('a', className, text);
-    link.href = '/prensa.html#contacto';
+    link.href = '/prensa#contacto';
     link.setAttribute('data-email-reveal', '');
     if (subject) link.setAttribute('data-email-subject', subject);
     parent.append(link);
@@ -161,12 +161,12 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     title.id = 'home-events-title';
     titleWrap.append(title);
     head.append(titleWrap);
-    addTextLink(head, '/eventos.html', 'Ver agenda completa', 'yale-text-link');
+    addTextLink(head, '/eventos', 'Ver agenda completa', 'yale-text-link');
 
     const wrap = make('div', 'home-events__feature');
     const lead = make('article', 'home-event home-event--lead');
     const leadMedia = make('a', 'home-event__media');
-    leadMedia.href = '/eventos.html#feria-libro-madrid-2026';
+    leadMedia.href = '/eventos#feria-libro-madrid-2026';
     leadMedia.setAttribute('aria-label', 'Feria del Libro de Madrid');
     const leadImage = new Image();
     leadImage.loading = 'lazy';
@@ -179,14 +179,14 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     const leadTime = make('time', '', '10 junio 2026');
     leadTime.dateTime = '2026-06-10';
     const leadTitle = make('h3');
-    addTextLink(leadTitle, '/eventos.html#feria-libro-madrid-2026', 'Feria del Libro de Madrid');
+    addTextLink(leadTitle, '/eventos#feria-libro-madrid-2026', 'Feria del Libro de Madrid');
     lead.append(leadMedia, leadTime, leadTitle, make('p', '', 'Firma de Samuel entre mundos en el Parque del Retiro, caseta 337.'));
-    addTextLink(lead, '/eventos.html#feria-libro-madrid-2026', 'Abrir', 'home-event__link');
+    addTextLink(lead, '/eventos#feria-libro-madrid-2026', 'Abrir', 'home-event__link');
 
     const events = [
-      ['2026-05-23', '23 mayo 2026', 'Feria del Libro de Aranjuez', 'Firma de Samuel entre mundos en la Plaza de la Constitución.', '/eventos.html#feria-libro-aranjuez-2026'],
-      ['2026-01-31', '31 enero 2026', 'Presentación en La Vecinal', 'Encuentro con lectores, coloquio y firma de ejemplares en Madrid.', '/eventos.html#la-vecinal-2026'],
-      ['2026-01-15', '15 enero 2026', 'Presentación oficial de Samuel entre mundos', 'Presentación del debut de David Porto Díaz en Bar Aleatorio, Madrid.', '/eventos.html#bar-aleatorio-2026']
+      ['2026-05-23', '23 mayo 2026', 'Feria del Libro de Aranjuez', 'Firma de Samuel entre mundos en la Plaza de la Constitución.', '/eventos#feria-libro-aranjuez-2026'],
+      ['2026-01-31', '31 enero 2026', 'Presentación en La Vecinal', 'Encuentro con lectores, coloquio y firma de ejemplares en Madrid.', '/eventos#la-vecinal-2026'],
+      ['2026-01-15', '15 enero 2026', 'Presentación oficial de Samuel entre mundos', 'Presentación del debut de David Porto Díaz en Bar Aleatorio, Madrid.', '/eventos#bar-aleatorio-2026']
     ];
     const grid = make('div', 'home-events__grid');
     events.forEach(([datetime, date, eventTitle, text, href]) => {
@@ -362,7 +362,7 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     const rail = make('aside', 'yale-rail');
     rail.setAttribute('aria-label', 'Otros accesos destacados');
     [
-      ['Autor', 'David Porto Díaz', 'Biografía, fotografías y recursos para lectores, librerías y medios.', '/autor.html'],
+      ['Autor', 'David Porto Díaz', 'Biografía, fotografías y recursos para lectores, librerías y medios.', '/autor'],
       ['Comunidad', 'Lectores beta', 'Sé el primero en leer contenido y opina antes de que llegue a todos.', '/lectores-beta/'],
       ['Comprar', 'Comprar en Kindle', '', MANECILLAS_KINDLE_URL],
       ['Te leo', 'Escríbeme', '', AUTHOR_EMAIL_SENTINEL]
@@ -453,7 +453,7 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     const stack = make('div', 'yale-feature__stack');
     [
       ['Del cuaderno', 'Qué es el portal fantasy', 'Guía para lectores.', '/cuaderno/que-es-el-portal-fantasy/', ''],
-      ['Crónica', 'Samuel en la Feria del Libro de Madrid', '10 junio 2026.', '/eventos.html#feria-libro-madrid-2026', 'yale-feature-card--blue'],
+      ['Crónica', 'Samuel en la Feria del Libro de Madrid', '10 junio 2026.', '/eventos#feria-libro-madrid-2026', 'yale-feature-card--blue'],
       ['Comprar', 'Comprar en Amazon', '', SAMUEL_AMAZON_URL, '']
     ].forEach(([eyebrow, cardTitle, text, href, className]) => {
       const card = make('article', `yale-feature-card ${className}`.trim());
@@ -538,8 +538,8 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     [
       ['Del cuaderno', 'Qué es el portal fantasy', 'Una guía para entender puertas, grietas y mundos conectados.', '/cuaderno/que-es-el-portal-fantasy/'],
       ['Herramientas', 'Tengo un manuscrito y quiero opiniones', 'Acceso para autores que buscan lectores beta antes de mover su texto.', '/lectores-beta/enviar-manuscrito/'],
-      ['Prensa', 'Materiales para medios', 'Bio, fichas, portadas, fotos y datos verificados para entrevistas o librerías.', '/prensa.html'],
-      ['Agenda', 'Eventos y encuentros', 'Firmas, ferias, presentaciones y actividades con lectores.', '/eventos.html']
+      ['Prensa', 'Materiales para medios', 'Bio, fichas, portadas, fotos y datos verificados para entrevistas o librerías.', '/prensa'],
+      ['Agenda', 'Eventos y encuentros', 'Firmas, ferias, presentaciones y actividades con lectores.', '/eventos']
     ].forEach(([eyebrow, cardTitle, text, href], index) => {
       const card = make('article', `yale-tile${index === 1 ? ' yale-tile--blue' : ''}`);
       card.append(make('p', 'editorial-card__eyebrow', eyebrow));
@@ -583,7 +583,7 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     row.append(input, button);
     const consentNote = make('p', 'yale-signup__consent-note');
     const consentLink = make('a', '', 'política de privacidad');
-    consentLink.href = '/privacidad.html';
+    consentLink.href = '/privacidad';
     consentNote.append('Al enviar tu email, aceptas la ', consentLink, '.');
     const status = make('p', 'form-status');
     status.id = 'nl-status-home-yale';

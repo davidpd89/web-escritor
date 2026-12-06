@@ -53,11 +53,11 @@ const ORIGIN = `http://127.0.0.1:${server.address().port}`;
 // inline) + al menos una herramienta de manuscrito con su CSP propio mas
 // estricto, para confirmar que este test tambien la deja intacta.
 const PAGES = [
-  '/', '/autor.html', '/las-manecillas-del-recuerdo/', '/herramientas/',
-  '/herramientas/legibilidad/', '/eventos.html', '/ferias.html',
-  '/libros/samuel-entre-mundos/', '/premios.html', '/prensa.html',
+  '/', '/autor', '/las-manecillas-del-recuerdo/', '/herramientas/',
+  '/herramientas/legibilidad/', '/eventos', '/ferias',
+  '/libros/samuel-entre-mundos/', '/premios', '/prensa',
   '/universo/noveris/', '/cuaderno/', '/recomendaciones/',
-  '/mapa-del-sitio/', '/privacidad.html',
+  '/mapa-del-sitio/', '/privacidad',
 ];
 
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });

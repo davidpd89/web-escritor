@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
+import rutas_publicas  # noqa: E402  (fichero <-> URL pública, única)
 
 ROOT = Path(__file__).resolve().parents[1]
 EXTRA_PUBLIC_HTML = ("404.html", "offline.html", "privacidad.html", "aviso-legal.html")
@@ -61,13 +62,7 @@ def srcset_urls(value: str):
 
 
 def route_to_file(url: str) -> Path:
-    path = urlparse(url).path
-    if path in {"", "/"}:
-        return ROOT / "index.html"
-    rel = path.lstrip("/")
-    if path.endswith("/"):
-        rel += "index.html"
-    return ROOT / rel
+    return rutas_publicas.fichero_de_ruta(ROOT, urlparse(url).path)
 
 
 class AuditParser(HTMLParser):

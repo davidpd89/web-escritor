@@ -70,8 +70,8 @@ try {
   // 2. searchIndex:false content must not surface even via distinctive terms.
   const privacidad = await search(page, 'política de privacidad datos personales');
   assert.ok(
-    !privacidad.some((item) => item.url === '/privacidad.html'),
-    `/privacidad.html has searchIndex:false and must not appear, got: ${JSON.stringify(privacidad)}`,
+    !privacidad.some((item) => item.url === '/privacidad'),
+    `/privacidad has searchIndex:false and must not appear, got: ${JSON.stringify(privacidad)}`,
   );
 
   // 3. Gated/staging content (content-registry status != "public") must not surface.

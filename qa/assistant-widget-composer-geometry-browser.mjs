@@ -9,7 +9,7 @@ try {
   for (const [width, height] of sizes) {
     const context = await browser.newContext({ viewport: { width, height }, reducedMotion: 'reduce' });
     const page = await context.newPage();
-    await page.goto(`${origin}/autor.html`, { waitUntil: 'networkidle' });
+    await page.goto(`${origin}/autor`, { waitUntil: 'networkidle' });
     await page.locator('[data-assistant-search-open]').click();
     const panel = page.locator('.assistant-widget__panel');
     await panel.waitFor({ state: 'visible' });

@@ -10,7 +10,7 @@ const expectedUrls = [
   '/las-manecillas-del-recuerdo/',
   '/libros/',
   '/cuaderno/',
-  '/prensa.html'
+  '/prensa'
 ];
 
 assert(Array.isArray(manifest.shortcuts), 'manifest.shortcuts must be an array');

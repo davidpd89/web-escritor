@@ -21,7 +21,7 @@ const model = {
   addressRegion: 'Madrid',
   postalCode: '28013',
   addressCountry: 'España',
-  url: 'https://davidportodiaz.com/eventos.html',
+  url: 'https://davidportodiaz.com/eventos',
   description: 'Presentación con lectura de fragmentos; línea deliberadamente larga para forzar el plegado a 75 octetos y comprobar que al desplegar se reconstruye exactamente el texto original, incluidas las tildes y la ñ.',
 };
 

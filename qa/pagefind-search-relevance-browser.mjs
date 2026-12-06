@@ -75,7 +75,7 @@ assert.equal(emptyResults.length, 0, 'Inexistent query must return 0 results');
 
 // Noindex check: private/staging pages never leak in public search
 const noindexResults = await runSearch(page, 'aviso legal responsabilidad');
-const leaksNoindex = noindexResults.some(r => r.url === '/aviso-legal.html' || r.url === '/privacidad.html');
+const leaksNoindex = noindexResults.some(r => r.url === '/aviso-legal' || r.url === '/privacidad');
 assert.equal(leaksNoindex, false, 'Noindex pages must not appear in search results');
 
 await browser.close();

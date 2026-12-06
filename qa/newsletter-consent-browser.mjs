@@ -46,7 +46,7 @@ async function assertGeneralFlow(context, spec) {
   await form.waitFor({ state: 'attached' });
   assert.equal(await page.locator(spec.consentCheckbox).count(), 0,
     `${spec.name}: must not render a consent checkbox`);
-  assert.match(await form.locator('a[href="/privacidad.html"]').innerText(), /pol[ií]tica de privacidad/i,
+  assert.match(await form.locator('a[href="/privacidad"]').innerText(), /pol[ií]tica de privacidad/i,
     `${spec.name}: keeps a plain privacy-policy link`);
   await email.fill(`qa-${spec.source}@example.com`);
 
@@ -73,7 +73,7 @@ try {
     { name: 'Manecillas inline', path: '/las-manecillas-del-recuerdo/', form: '#newsletter-form-manecillas', email: '#nl-email-manecillas', consentCheckbox: '#nl-gdpr-manecillas', status: '#nl-status-manecillas', source: 'manecillas' },
     { name: 'Cuaderno inline', path: '/cuaderno/', form: '#newsletter-form-cuaderno', email: '#nl-email-cuaderno', consentCheckbox: '#nl-gdpr-cuaderno', status: '#nl-status-cuaderno', source: 'cuaderno' },
     { name: 'Explore with script.js', path: '/fragmento/', form: '#newsletter-form-explore', email: '#nl-email-explore', consentCheckbox: '#nl-gdpr-explore', status: '#nl-status-explore', source: 'explore', openExplore: true },
-    { name: 'Explore shell-only', path: '/privacidad.html', form: '#newsletter-form-explore', email: '#nl-email-explore', consentCheckbox: '#nl-gdpr-explore', status: '#nl-status-explore', source: 'explore', openExplore: true, shellOnly: true }
+    { name: 'Explore shell-only', path: '/privacidad', form: '#newsletter-form-explore', email: '#nl-email-explore', consentCheckbox: '#nl-gdpr-explore', status: '#nl-status-explore', source: 'explore', openExplore: true, shellOnly: true }
   ]) {
     await assertGeneralFlow(context, spec);
   }
@@ -93,7 +93,7 @@ try {
   const email = dialog.locator('#nl-popup-email');
   const submit = dialog.locator('#nl-popup-submit');
   assert.equal(await dialog.locator('#nl-popup-gdpr').count(), 0, 'popup must not render a consent checkbox');
-  assert.match(await dialog.locator('.nl-popup-consent a[href="/privacidad.html"]').innerText(), /pol[ií]tica de privacidad/i,
+  assert.match(await dialog.locator('.nl-popup-consent a[href="/privacidad"]').innerText(), /pol[ií]tica de privacidad/i,
     'popup keeps a plain privacy-policy link');
   await email.fill('qa-newsletter@example.com');
   await submit.click();
@@ -133,7 +133,7 @@ try {
     // plain non-blocking privacy-policy note replaces it, so submit only
     // needs a valid email.
     assert.equal(await page.locator('#nl-gdpr-home-yale').count(), 0, 'Home: yale strip must not render a consent checkbox');
-    assert.match(await form.locator('.yale-signup__consent-note a[href="/privacidad.html"]').innerText(), /pol[ií]tica de privacidad/i, 'Home: yale strip keeps a plain privacy-policy link');
+    assert.match(await form.locator('.yale-signup__consent-note a[href="/privacidad"]').innerText(), /pol[ií]tica de privacidad/i, 'Home: yale strip keeps a plain privacy-policy link');
     await email.fill('qa-home-yale@example.com');
 
     await form.locator('[type="submit"]').click();

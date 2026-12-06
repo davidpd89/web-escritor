@@ -47,7 +47,7 @@ const ROUTES = [
   '/recomendaciones/',
   '/herramientas/',
   '/asistente/',
-  '/aviso-legal.html',
+  '/aviso-legal',
 ];
 
 const VIEWPORTS = [
@@ -97,7 +97,7 @@ const MAX_DIFF_RATIO = 0.01;
 // check on their own -- soft-gating known engine/timing noise beats hiding
 // it or loosening MAX_DIFF_RATIO for every route.
 const SOFT_GATED_ROUTES = new Set([
-  '/aviso-legal.html',
+  '/aviso-legal',
   '/recomendaciones/',
   '/herramientas/',
   '/libros/samuel-entre-mundos/',

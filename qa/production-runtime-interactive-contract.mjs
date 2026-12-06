@@ -9,7 +9,7 @@ const ROUTES=[
   '/', '/libros/', '/las-manecillas-del-recuerdo/', '/libros/samuel-entre-mundos/',
   '/cuaderno/', '/herramientas/', '/asistente/', '/editoriales/',
   '/editoriales/editorial-espasa/', '/convocatorias-escritores/', '/metodologia-editorial/',
-  '/prensa.html', '/eventos.html', '/ferias.html', '/mapa-del-sitio/', '/lectores-beta/'
+  '/prensa', '/eventos', '/ferias', '/mapa-del-sitio/', '/lectores-beta/'
 ];
 
 await assertProductionRelease({origin:O,sha:S,label:'runtime-interactive'});

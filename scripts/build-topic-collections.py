@@ -192,7 +192,7 @@ SHELL_HEADER = '''  <a href="#contenido" class="skip-link">Saltar al contenido</
             <span class="explore-row__index">01</span>
             <span class="explore-row__body"><strong>Las manecillas del recuerdo</strong><small>La obra actual.</small></span>
           </a>
-          <a class="explore-row" href="/autor.html" data-preview="autor">
+          <a class="explore-row" href="/autor" data-preview="autor">
             <span class="explore-row__index">02</span>
             <span class="explore-row__body"><strong>Autor</strong><small>Biografía, obra y trayectoria.</small></span>
           </a>
@@ -208,7 +208,7 @@ SHELL_HEADER = '''  <a href="#contenido" class="skip-link">Saltar al contenido</
             <span class="explore-row__index">05</span>
             <span class="explore-row__body"><strong>Herramientas</strong><small>Utilidades gratuitas para escritores.</small></span>
           </a>
-          <a class="explore-row" href="/prensa.html" data-preview="prensa">
+          <a class="explore-row" href="/prensa" data-preview="prensa">
             <span class="explore-row__index">06</span>
             <span class="explore-row__body"><strong>Prensa y eventos</strong><small>Apariciones, materiales y agenda.</small></span>
           </a>
@@ -242,7 +242,7 @@ SHELL_FOOTER = '''  <footer class="site-footer">
       </div>
       <nav aria-label="Obra"><h2>Obra</h2><a href="/las-manecillas-del-recuerdo/">Las manecillas del recuerdo</a><a href="/libros/samuel-entre-mundos/">Samuel entre mundos</a><a href="/fragmento/">Fragmento gratis</a></nav>
       <nav aria-label="Leer y recursos"><h2>Leer</h2><a href="/cuaderno/">Cuaderno</a><a href="/herramientas/">Herramientas</a><a href="/mapa-del-sitio/">Mapa del sitio</a></nav>
-      <nav aria-label="Información"><h2>Información</h2><a href="/autor.html">Autor</a><a href="/prensa.html">Prensa</a><a href="/eventos.html">Eventos</a><a href="/privacidad.html">Privacidad</a><a href="/aviso-legal.html">Aviso legal</a><a href="/ai/">Para IA</a></nav>
+      <nav aria-label="Información"><h2>Información</h2><a href="/autor">Autor</a><a href="/prensa">Prensa</a><a href="/eventos">Eventos</a><a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a><a href="/ai/">Para IA</a></nav>
     </div>
   </footer>
 

@@ -55,9 +55,9 @@ test('enlaces no autorizados o editados no simulan conversiones', () => {
 });
 
 test('Amazon no interpreta customerReviews como compra aunque falte marcador', () => {
-  assert.equal(amazon(links.amazonSamuel, '/autor.html', false, false), null);
+  assert.equal(amazon(links.amazonSamuel, '/autor', false, false), null);
   assert.equal(amazon(links.amazonSamuel.toLowerCase().replace('#customerreviews', '#CUSTOMERREVIEWS'), '/', false, false), null);
-  assert.equal(amazon('https://www.amazon.es/dp/B0GB6LGQFH?tag=davidporto-21', '/autor.html', false, false), 'comprar-amazon');
+  assert.equal(amazon('https://www.amazon.es/dp/B0GB6LGQFH?tag=davidporto-21', '/autor', false, false), 'comprar-amazon');
   assert.equal(amazon('https://amzn.to/4zW6Yeu', '/', true, false), 'comprar-amazon-header');
 });
 

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 
 const ORIGIN = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
-const route = '/privacidad.html';
+const route = '/privacidad';
 const browser = await chromium.launch({ headless: true });
 
 try {

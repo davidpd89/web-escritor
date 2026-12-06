@@ -48,7 +48,7 @@ export const ASSISTANT_SOURCE_REGISTRY = [
   },
   {
     "id": "author",
-    "url": "/autor.html",
+    "url": "/autor",
     "title": "David Porto Díaz — autor",
     "territory": "autor",
     "priority": 1,
@@ -375,7 +375,7 @@ export const ASSISTANT_SOURCE_REGISTRY = [
   },
   {
     "id": "awards",
-    "url": "/premios.html",
+    "url": "/premios",
     "title": "Premios y reconocimientos",
     "territory": "autor",
     "priority": 2,
@@ -417,7 +417,7 @@ export const ASSISTANT_SOURCE_REGISTRY = [
   },
   {
     "id": "events",
-    "url": "/eventos.html",
+    "url": "/eventos",
     "title": "Eventos y firmas",
     "territory": "prensa-eventos",
     "priority": 2,
@@ -438,7 +438,7 @@ export const ASSISTANT_SOURCE_REGISTRY = [
   },
   {
     "id": "press",
-    "url": "/prensa.html",
+    "url": "/prensa",
     "title": "Prensa",
     "territory": "prensa-eventos",
     "priority": 2,

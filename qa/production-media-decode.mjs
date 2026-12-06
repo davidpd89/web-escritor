@@ -6,7 +6,7 @@ const O=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,
 const S=(process.env.EXPECTED_RELEASE_SHA||'').trim();
 const ROUTES=[
   '/',
-  '/autor.html',
+  '/autor',
   '/las-manecillas-del-recuerdo/',
   '/libros/samuel-entre-mundos/',
   '/cuaderno/',
@@ -14,7 +14,7 @@ const ROUTES=[
   '/editoriales/',
   '/convocatorias-escritores/',
   '/metodologia-editorial/',
-  '/prensa.html',
+  '/prensa',
   '/mapa-del-sitio/',
 ];
 await assertProductionRelease({origin:O,sha:S,label:'media'});

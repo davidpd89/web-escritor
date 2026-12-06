@@ -22,7 +22,7 @@ class TestRequests(unittest.TestCase):
         subjects = [a['data-email-subject'].strip() for a in links]
         self.assertTrue(all(subjects))
         for link in links:
-            self.assertEqual(link.get('href'), '/prensa.html#contacto')
+            self.assertEqual(link.get('href'), '/prensa#contacto')
             self.assertIn('data-email-reveal', link)
         combined = ' '.join(subjects).lower()
         for concept in ('presentación', 'taller', 'club de lectura'):

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { isValidAssistantResponse, formatCitationMarkers } from '../assets/assistant-core.mjs';
 
-const author = { id: 'author', title: 'Autor', url: '/autor.html' };
+const author = { id: 'author', title: 'Autor', url: '/autor' };
 const work = { id: 'work', title: 'Libro', url: '/libros/' };
 const response = (answer, sources, abstained = false) => ({
   protocol_version: 1, ok: true, answer, sources, abstained,

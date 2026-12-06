@@ -5,7 +5,7 @@ const BASE = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 const routes = [
   '/cuaderno/', '/cuaderno/que-es-el-portal-fantasy/',
   '/cuaderno/temas/', '/universo/noveris/',
-  '/ferias.html', '/fragmento/',
+  '/ferias', '/fragmento/',
   '/las-manecillas-del-recuerdo/', '/las-manecillas-del-recuerdo/fragmentos/'
 ];
 const browser = await chromium.launch({ headless: true });

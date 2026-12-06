@@ -20,11 +20,11 @@ try {
     const context=await browser.newContext({viewport:{width,height:900},reducedMotion:'reduce'});
     const page=await context.newPage();
     try {
-      const response=await page.goto(`${ORIGIN}/eventos.html`,{waitUntil:'load'});
-      assert.ok(response?.ok(),`/eventos.html ${width}px: HTTP incorrecto`);
+      const response=await page.goto(`${ORIGIN}/eventos`,{waitUntil:'load'});
+      assert.ok(response?.ok(),`/eventos ${width}px: HTTP incorrecto`);
       await page.evaluate(()=>document.fonts?.ready);
       const empty=page.locator('#proximos .event-empty');
-      assert.equal(await empty.count(),1,`/eventos.html ${width}px: falta el estado vacío real`);
+      assert.equal(await empty.count(),1,`/eventos ${width}px: falta el estado vacío real`);
       const result=await empty.evaluate(el=>{
         const title=el.querySelector('.event-empty__title');
         const box=el.getBoundingClientRect();
@@ -32,13 +32,13 @@ try {
         const style=getComputedStyle(title);
         return {box:{left:box.left,right:box.right,width:box.width},title:{left:titleBox.left,right:titleBox.right,width:titleBox.width},color:style.color,fontSize:parseFloat(style.fontSize),background:getComputedStyle(el).backgroundColor,visible:style.visibility!=='hidden'&&style.display!=='none',text:title.textContent.trim()};
       });
-      assert.ok(result.visible,`/eventos.html ${width}px: título oculto`);
-      assert.ok(result.text.length>10,`/eventos.html ${width}px: mensaje vacío incompleto`);
-      assert.ok(result.box.left>=-1&&result.box.right<=width+1,`/eventos.html ${width}px: caja fuera del viewport ${JSON.stringify(result.box)}`);
-      assert.ok(result.title.left>=result.box.left-1&&result.title.right<=result.box.right+1,`/eventos.html ${width}px: título desborda ${JSON.stringify(result.title)}`);
-      assert.ok(result.fontSize>=20,`/eventos.html ${width}px: título demasiado pequeño ${result.fontSize}px`);
+      assert.ok(result.visible,`/eventos ${width}px: título oculto`);
+      assert.ok(result.text.length>10,`/eventos ${width}px: mensaje vacío incompleto`);
+      assert.ok(result.box.left>=-1&&result.box.right<=width+1,`/eventos ${width}px: caja fuera del viewport ${JSON.stringify(result.box)}`);
+      assert.ok(result.title.left>=result.box.left-1&&result.title.right<=result.box.right+1,`/eventos ${width}px: título desborda ${JSON.stringify(result.title)}`);
+      assert.ok(result.fontSize>=20,`/eventos ${width}px: título demasiado pequeño ${result.fontSize}px`);
       const ratio=contrast(result.color,'rgb(241, 249, 255)');
-      assert.ok(ratio>=4.5,`/eventos.html ${width}px: contraste ${ratio.toFixed(2)}:1`);
+      assert.ok(ratio>=4.5,`/eventos ${width}px: contraste ${ratio.toFixed(2)}:1`);
     } finally {await context.close();}
   }
 } finally {await browser.close();}

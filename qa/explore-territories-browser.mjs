@@ -31,10 +31,10 @@ const browser = await chromium.launch({
 
 const TOP_LEVEL = [
   ['/libros/', 'Obras'],
-  ['/autor.html', 'Autor'],
+  ['/autor', 'Autor'],
   ['/recomendaciones/', 'Libros recomendados'],
   ['/herramientas/', 'Herramientas'],
-  ['/prensa.html', 'Prensa'],
+  ['/prensa', 'Prensa'],
 ];
 const WORKS = [
   '/las-manecillas-del-recuerdo/',

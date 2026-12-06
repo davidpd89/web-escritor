@@ -50,12 +50,12 @@ with tempfile.TemporaryDirectory() as tmp_dir:
         <meta property="og:url" content="https://davidportodiaz.com/" />
         </head><body><main>Contenido</main></body></html>""", encoding="utf-8")
 
-        # Page 2: /autor.html
+        # Page 2: /autor
         (tmp_path / "autor.html").write_text("""<!DOCTYPE html><html lang="es"><head>
         <title>Biografía del autor | David Porto Díaz</title>
         <meta name="description" content="Biografía completa, trayectoria literaria y libros publicados en español." />
-        <link rel="canonical" href="https://davidportodiaz.com/autor.html" />
-        <meta property="og:url" content="https://davidportodiaz.com/autor.html" />
+        <link rel="canonical" href="https://davidportodiaz.com/autor" />
+        <meta property="og:url" content="https://davidportodiaz.com/autor" />
         </head><body><main>Contenido</main></body></html>""", encoding="utf-8")
 
         # Page 3: /cuaderno/
@@ -78,8 +78,8 @@ with tempfile.TemporaryDirectory() as tmp_dir:
     (tmp_path / "autor.html").write_text("""<!DOCTYPE html><html lang="es"><head>
     <title>Inicio oficial | David Porto Díaz</title>
     <meta name="description" content="Biografía completa, trayectoria literaria y libros publicados en español." />
-    <link rel="canonical" href="https://davidportodiaz.com/autor.html" />
-    <meta property="og:url" content="https://davidportodiaz.com/autor.html" />
+    <link rel="canonical" href="https://davidportodiaz.com/autor" />
+    <meta property="og:url" content="https://davidportodiaz.com/autor" />
     </head><body><main>Contenido</main></body></html>""", encoding="utf-8")
     mut_a_errs = checker.check_seo_meta_quality(tmp_path)
     assert any("Duplicate <title>" in e for e in mut_a_errs), f"Failed to detect duplicate title: {mut_a_errs}"
@@ -93,8 +93,8 @@ with tempfile.TemporaryDirectory() as tmp_dir:
     (tmp_path / "autor.html").write_text("""<!DOCTYPE html><html lang="es"><head>
     <title>Biografía del autor | David Porto Díaz</title>
     <meta name="description" content="Página de inicio oficial con obras, biografía y recursos para lectores." />
-    <link rel="canonical" href="https://davidportodiaz.com/autor.html" />
-    <meta property="og:url" content="https://davidportodiaz.com/autor.html" />
+    <link rel="canonical" href="https://davidportodiaz.com/autor" />
+    <meta property="og:url" content="https://davidportodiaz.com/autor" />
     </head><body><main>Contenido</main></body></html>""", encoding="utf-8")
     mut_b_errs = checker.check_seo_meta_quality(tmp_path)
     assert any("Duplicate <meta name='description'>" in e for e in mut_b_errs), f"Failed to detect duplicate description: {mut_b_errs}"
@@ -108,9 +108,9 @@ with tempfile.TemporaryDirectory() as tmp_dir:
     (tmp_path / "autor.html").write_text("""<!DOCTYPE html><html lang="es"><head>
     <title>Biografía del autor | David Porto Díaz</title>
     <meta name="description" content="Biografía completa, trayectoria literaria y libros publicados en español." />
-    <link rel="canonical" href="https://davidportodiaz.com/autor.html" />
+    <link rel="canonical" href="https://davidportodiaz.com/autor" />
     <link rel="canonical" href="https://davidportodiaz.com/otro-autor.html" />
-    <meta property="og:url" content="https://davidportodiaz.com/autor.html" />
+    <meta property="og:url" content="https://davidportodiaz.com/autor" />
     </head><body><main>Contenido</main></body></html>""", encoding="utf-8")
     mut_c_errs = checker.check_seo_meta_quality(tmp_path)
     assert any("multiple <link rel='canonical'>" in e for e in mut_c_errs), f"Failed to detect multiple canonicals: {mut_c_errs}"
@@ -139,7 +139,7 @@ with tempfile.TemporaryDirectory() as tmp_dir:
     (tmp_path / "autor.html").write_text("""<!DOCTYPE html><html lang="es"><head>
     <title>Biografía del autor | David Porto Díaz</title>
     <meta name="description" content="Biografía completa, trayectoria literaria y libros publicados en español." />
-    <link rel="canonical" href="https://davidportodiaz.com/autor.html" />
+    <link rel="canonical" href="https://davidportodiaz.com/autor" />
     <meta property="og:url" content="https://davidportodiaz.com/otra-url-og.html" />
     </head><body><main>Contenido</main></body></html>""", encoding="utf-8")
     mut_e_errs = checker.check_seo_meta_quality(tmp_path)
@@ -152,8 +152,8 @@ with tempfile.TemporaryDirectory() as tmp_dir:
 
     # Mutation F: Missing title and missing description
     (tmp_path / "autor.html").write_text("""<!DOCTYPE html><html lang="es"><head>
-    <link rel="canonical" href="https://davidportodiaz.com/autor.html" />
-    <meta property="og:url" content="https://davidportodiaz.com/autor.html" />
+    <link rel="canonical" href="https://davidportodiaz.com/autor" />
+    <meta property="og:url" content="https://davidportodiaz.com/autor" />
     </head><body><main>Contenido</main></body></html>""", encoding="utf-8")
     mut_f_errs = checker.check_seo_meta_quality(tmp_path)
     assert any("missing or empty <title>" in e for e in mut_f_errs), f"Failed to detect missing title: {mut_f_errs}"

@@ -56,8 +56,8 @@ try {
   // 3. Sin JS, el CTA llega a un contacto alternativo visible.
   {
     const {context,page} = await visit('/lectores-beta/enviar-manuscrito/',{javaScriptEnabled:false});
-    await page.locator('main a.primary-action[href="/prensa.html#contacto"]').click();
-    await page.waitForURL('**/prensa.html#contacto');
+    await page.locator('main a.primary-action[href="/prensa#contacto"]').click();
+    await page.waitForURL('**/prensa#contacto');
     assert.equal(await page.locator('#contacto').count(),1);
     assert.match(await page.locator('#contacto noscript').innerText(),/Instagram|LinkedIn/);
     for (const name of ['Instagram','LinkedIn'])

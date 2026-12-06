@@ -57,14 +57,14 @@ const VIEWPORTS = [
 const PAGES = [
   '/', '/libros/', '/las-manecillas-del-recuerdo/', '/las-manecillas-del-recuerdo/fragmentos/',
   '/las-manecillas-del-recuerdo/kindle/', '/libros/samuel-entre-mundos/', '/fragmento/', '/universo/noveris/',
-  '/clubes-de-lectura/samuel-entre-mundos/', '/autor.html', '/premios.html', '/al-otro-lado/', '/cuaderno/',
+  '/clubes-de-lectura/samuel-entre-mundos/', '/autor', '/premios', '/al-otro-lado/', '/cuaderno/',
   '/cuaderno/que-es-el-portal-fantasy/', '/lectores-beta/', '/lectores-beta/enviar-manuscrito/',
   '/recomendaciones/', '/recomendaciones/autores/', '/recomendaciones/autores/stephen-king/',
   '/recomendaciones/libros/coraline/', '/recomendaciones/editoriales/', '/editoriales/', '/editoriales/minotauro/',
   '/metodologia-editorial/', '/atlas-literario/', '/atlas-literario/praga/', '/convocatorias-escritores/',
   '/herramientas/', '/herramientas/manuscrito/', '/herramientas/metadatos-libro/', '/clubes-de-lectura/preparar-sesion/',
-  '/recursos/ficha-historia-objeto-heredado/', '/prensa.html', '/eventos.html', '/ferias.html',
-  '/privacidad.html', '/aviso-legal.html', '/accesibilidad/', '/mapa-del-sitio/', '/redes-sociales/', '/apoyar/',
+  '/recursos/ficha-historia-objeto-heredado/', '/prensa', '/eventos', '/ferias',
+  '/privacidad', '/aviso-legal', '/accesibilidad/', '/mapa-del-sitio/', '/redes-sociales/', '/apoyar/',
   '/empieza-aqui/',
 ];
 // En estas se hace la prueba completa del ☰ (abrir todo, pulsar cada enlace,

@@ -38,14 +38,14 @@ class EventCalendarTests(unittest.TestCase):
     def timed_event(self) -> dict:
         return {
             "@type": "Event",
-            "@id": "https://davidportodiaz.com/eventos.html#presentacion-manecillas",
+            "@id": "https://davidportodiaz.com/eventos#presentacion-manecillas",
             "name": "Presentación: Las manecillas del recuerdo",
             "description": "Encuentro, firma; preguntas y línea larga con tildes áéíóú " * 3,
             "startDate": "2026-09-10T19:00:00+02:00",
             "endDate": "2026-09-10T20:30:00+02:00",
             "dateModified": "2026-08-23",
             "eventStatus": cal.EVENT_SCHEDULED,
-            "url": "https://davidportodiaz.com/eventos.html#presentacion-manecillas",
+            "url": "https://davidportodiaz.com/eventos#presentacion-manecillas",
             "location": {
                 "@type": "Place",
                 "name": "Librería Ñ",

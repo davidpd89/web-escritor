@@ -181,7 +181,7 @@ if (initialScrollHash && initialScrollHash !== "#") {
   // links + Explorar; MIGRATION-MATRIX.md marks the legacy bottom nav
   // "FUERA DE HOME" for those pages, not just excluded by path.
   if (document.documentElement.classList.contains("v1")) return;
-  const NO_BOTTOM_NAV_PATHS = new Set(["/privacidad.html", "/aviso-legal.html"]);
+  const NO_BOTTOM_NAV_PATHS = new Set(["/privacidad", "/aviso-legal"]);
   if (NO_BOTTOM_NAV_PATHS.has(window.location.pathname)) return;
 
   const items = [
@@ -189,7 +189,7 @@ if (initialScrollHash && initialScrollHash !== "#") {
     { href: "/las-manecillas-del-recuerdo/", label: "Novedad", icon: "◷" },
     { href: "/libros/", label: "Libros", icon: "◇" },
     { href: "/cuaderno/", label: "Cuaderno", icon: "✎" },
-    { href: "/prensa.html#contacto", label: "Contacto", icon: "@" }
+    { href: "/prensa#contacto", label: "Contacto", icon: "@" }
   ];
 
   const currentPath = window.location.pathname.replace(/\/index\.html$/, "/");
