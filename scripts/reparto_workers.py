@@ -2,8 +2,8 @@
 
 Pages admite 1 GB y la carga frena a 850 MB (scripts/presupuesto_sitio.py): con ~55 KB por libro caben ~15.000.
 Workers Static Assets sirve ficheros sin límite de peticiones ni de tamaño total, pero cada Worker admite 20.000
-ficheros (plan Free). El sitio se reparte entre varios Workers solo-assets (sin script: servir assets no cuenta como
-invocación, comprobado con GraphQL el 27/11) bajo el mismo host:
+ficheros (plan Free). El sitio se reparte entre varios Workers de assets (servir un asset no cuenta como invocación,
+comprobado con GraphQL el 27/11; el script de respaldo solo corre si no hay asset, ver RESPALDO_JS) bajo el mismo host:
 
 - el «núcleo» tiene el dominio propio (Custom Domain) y recibe todo lo que no reclama una ruta;
 - cada «fragmento» recibe por ruta de zona `host/<prefijo>*` las URL que empiezan por sus prefijos
@@ -39,6 +39,35 @@ WRANGLER = 'wrangler@4.169.0'
 MAX_BYTES_FICHERO = 25 * 1024 * 1024  # límite de Workers Static Assets por fichero
 NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler los interpreta, no los sirve
 
+# html_handling «auto-trailing-slash» (el modo por defecto) responde 307 /x.html -> /x, y todas las canónicas,
+# sitemaps y enlaces del sitio usan /x.html y /d/: producción redirigía su propia URL canónica (postdeploy-deep-audit
+# rojo desde el 05/12). Con «none» se sirve el fichero tal cual; `_redirects` hace proxy (200, sin invocar el script)
+# de / y /d/ a su index.html, y el script solo corre cuando ningún asset coincide: 301 de /d a /d/ y de /x a /x.html
+# (el contrato de producción exige la barra y conservar la query) y, si no, la página 404. Servir assets sigue sin
+# contar como invocación; solo los fallos la cuentan. Probado con wrangler dev el 06/12.
+SCRIPT = 'respaldo.mjs'
+REDIRECTS = '/ /index.html 200\n/*/ /:splat/index.html 200\n'
+RESPALDO_JS = '''// Generado por scripts/reparto_workers.py: solo corre cuando ninguna ruta de assets coincide.
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const ruta = url.pathname;
+    const ultimo = ruta.split('/').pop();
+    if (!ruta.endsWith('/') && !/[.][A-Za-z0-9]+$/.test(ultimo)) {
+      for (const [destino, fichero] of [[ruta + '/', ruta + '/index.html'], [ruta + '.html', ruta + '.html']]) {
+        const prueba = await env.ASSETS.fetch(new URL(fichero, url), { method: 'HEAD' });
+        if (prueba.ok) {
+          url.pathname = destino;
+          return Response.redirect(url.toString(), 301);
+        }
+      }
+    }
+    const nf = await env.ASSETS.fetch(new URL('/404.html', url));
+    return new Response(request.method === 'HEAD' ? null : nf.body, { status: 404, headers: nf.headers });
+  }
+};
+'''
+
 
 def leer_plan(path=PLAN):
     return json.loads(Path(path).read_text(encoding='utf-8'))
@@ -50,7 +79,7 @@ def ficheros(dist):
 
 
 def urls_de(rel):
-    """Rutas URL (sin la barra inicial) que sirve el fichero con html_handling auto-trailing-slash."""
+    """Rutas URL (sin la barra inicial) que atiende el fichero: la suya, `d/` y `d` (301) o `x` (301)."""
     urls = [rel]
     if rel == 'index.html':
         return urls + ['']
@@ -188,9 +217,9 @@ def planificar(rels, plan):
 
 def wrangler_config(plan, worker):
     cfg = {'name': worker, 'compatibility_date': plan['compatibility_date'], 'workers_dev': False,
-           'preview_urls': False,
-           'assets': {'directory': './dist', 'html_handling': 'auto-trailing-slash',
-                      'not_found_handling': '404-page'}}
+           'preview_urls': False, 'main': SCRIPT,
+           'assets': {'directory': './dist', 'binding': 'ASSETS', 'html_handling': 'none',
+                      'not_found_handling': 'none'}}
     if worker == plan['nucleo']:
         cfg['routes'] = [{'pattern': plan['host'], 'custom_domain': True}]
     return cfg
@@ -248,6 +277,8 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
         if cabeceras.strip():
             destino.mkdir(parents=True, exist_ok=True)
             (destino / '_headers').write_text(cabeceras.lstrip('\n'), encoding='utf-8')
+        (destino / '_redirects').write_text(REDIRECTS, encoding='utf-8')
+        (out / w / SCRIPT).write_text(RESPALDO_JS, encoding='utf-8')
         (out / w / 'wrangler.jsonc').write_text(json.dumps(wrangler_config(plan, w), indent=2), encoding='utf-8')
     rutas = {f'{plan["host"]}/{p}*': f['worker'] for f in plan.get('fragmentos', []) for p in f['prefijos']}
     resumen = {'host': plan['host'], 'zona': plan['zona'], 'nucleo': plan['nucleo'],
