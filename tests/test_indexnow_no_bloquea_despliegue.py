@@ -78,8 +78,14 @@ class IndexNowFueraDelDespliegueTest(unittest.TestCase):
         self.assertEqual(self.aviso['permissions'], {'actions': 'read', 'contents': 'read'})
         self.assertIn("workflow_run.conclusion == 'success'", self.job['if'])
 
-    def test_usa_el_sha_y_el_artefacto_del_run_padre(self):
-        self.assertEqual(self.pasos['Checkout deployed SHA']['with']['ref'], '${{ github.event.workflow_run.head_sha }}')
+    def test_ejecuta_codigo_de_main_y_solo_datos_del_run_padre(self):
+        """Sonar (#1897): workflow_run no ejecuta código del head_sha del padre, que podría venir de un fork."""
+        checkout = self.pasos['Checkout trusted main']['with']
+        self.assertNotIn('ref', checkout)
+        self.assertFalse(checkout['persist-credentials'])
+        self.assertNotIn('head_sha', (ROOT / '.github/workflows/indexnow-after-deploy.yml').read_text(encoding='utf-8'))
+        for condicion in ('head_repository.full_name == github.repository', "event != 'pull_request'"):
+            self.assertIn(condicion, self.job['if'])
         bajada = self.pasos['Download IndexNow change set']['with']
         self.assertEqual(bajada['run-id'], '${{ github.event.workflow_run.id }}')
         subida = [s for j in self.despliegue['jobs'].values() for s in j.get('steps', [])

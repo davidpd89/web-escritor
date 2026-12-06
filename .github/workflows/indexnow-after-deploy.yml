@@ -23,7 +23,12 @@ concurrency:
 jobs:
   notify:
     name: Notify IndexNow after verified deploy
-    if: github.event.workflow_run.conclusion == 'success'
+    # Solo runs del propio repo lanzados desde main (push, dispatch o schedule), nunca de una PR ni de un fork.
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.event != 'pull_request' &&
+      github.event.workflow_run.event != 'pull_request_target'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -48,12 +53,13 @@ jobs:
             echo "::notice title=IndexNow no aplica::El run $RUN_ID no publicó (deploy=${deploy:-ninguno}); no hay URL que avisar."
           fi
 
-      # Solo lo necesario y en el SHA desplegado (no el GITHUB_SHA del workflow_run, que es el de main ahora).
-      - name: Checkout deployed SHA
+      # Código de confianza: el de main ahora (sin ref), nunca el SHA del run padre (Sonar: código de un fork
+      # en workflow_run). Del run padre solo se usan DATOS: su artefacto con las URL, que indexnow.py valida.
+      - name: Checkout trusted main
         if: steps.padre.outputs.publicado == 'true'
         uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.workflow_run.head_sha }}
+          persist-credentials: false
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
