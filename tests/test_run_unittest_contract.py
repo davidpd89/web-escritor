@@ -53,6 +53,10 @@ CASOS = {
     'test_vacio.py': ('', 1),
     'test_solo_imports.py': ('import os\nimport sys\nsys.path.insert(0, ".")\n', 1),
     'test_solo_constantes.py': ('"""doc"""\nX = 1\nif __name__ == "__main__":\n    print(X)\n', 1),
+    # Estilo pytest (CI-036): unittest no las ve; van a pytest con sus fixtures.
+    'test_pytest_pasa.py': ('def test_a(tmp_path):\n    (tmp_path / "x").write_text("1")\n    assert (tmp_path / "x").exists()\n', 0),
+    'test_pytest_falla.py': ('def test_a(monkeypatch):\n    monkeypatch.setenv("X", "1")\n    assert False\n', 1),
+    'test_pytest_fixture_rota.py': ('def test_a(fixture_que_no_existe):\n    pass\n', 1),
 }
 
 
