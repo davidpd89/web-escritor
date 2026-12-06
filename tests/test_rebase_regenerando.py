@@ -127,7 +127,7 @@ class RealGitConflictsTest(_RepoGit):
     def test_many_generated_paths_are_staged_without_windows_argv_limit(self):
         def generated():
             for i in range(400):self.write('pagefind/fragment/'+str(i)+'-'+'x'*75+'.pf_fragment','generated')
-        with patch.object(rr,'integrar'),patch.object(rr,'regenerar',side_effect=generated),patch.object(rr.sys,'argv',['rebase-regenerando','--sin-fetch','--onto','main']):
+        with patch.object(rr,'integrar'),patch.object(rr,'armonizar_versiones',return_value=[]),patch.object(rr,'regenerar',side_effect=generated),patch.object(rr.sys,'argv',['rebase-regenerando','--sin-fetch','--onto','main']):
             self.assertEqual(rr.main(),0)
         self.assertEqual(len(self.git('ls-tree','-r','--name-only','HEAD','--','pagefind/fragment').splitlines()),401)
 
@@ -246,3 +246,31 @@ class CoberturaBuildersTest(unittest.TestCase):
         self.assertLess(nombres.index('construir'), nombres.index('build-human-site-stats.py'))
         self.assertEqual(nombres[-1], 'comprobar')
         self.assertIn(('build-atlas-pages.py', ('--data', 'data/atlas/catalogue.json', '--root', '.', '--check')), llamadas)
+
+
+class ArmonizarVersionesTest(unittest.TestCase):
+    """#1859: una página a mano que main tocó llega con la ?v= vieja; se iguala a la declarada en la rama."""
+
+    def test_stale_hand_pages_take_the_declared_version(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            pagina = root / 'recomendaciones' / 'magia' / 'index.html'
+            pagina.parent.mkdir(parents=True)
+            pagina.write_text('<script src="/assets/v1-shell.js?v=37"></script><a href="x?v=371">', encoding='utf-8')
+            otra = root / 'otra.html'
+            otra.write_text('<script src="/assets/v1-shell.js?v=38"></script>', encoding='utf-8')
+            salida = ('FAIL - 2 issue(s) across 2 page(s) checked:\n'
+                      '- recomendaciones/magia/index.html: v1-shell.js?v=37 (expected ?v=38)\n'
+                      '- recomendaciones/magia/index.html: v1-shell.js?v=37 (expected ?v=38) [via import()/href=]\n')
+            falso = subprocess.CompletedProcess([], 1, stdout=salida, stderr='')
+            with patch.object(rr.subprocess, 'run', return_value=falso):
+                tocadas = rr.armonizar_versiones(root)
+            self.assertEqual(tocadas, ['recomendaciones/magia/index.html'])
+            self.assertEqual(pagina.read_text(encoding='utf-8'),
+                             '<script src="/assets/v1-shell.js?v=38"></script><a href="x?v=371">')
+            self.assertIn('?v=38', otra.read_text(encoding='utf-8'))
+
+    def test_clean_checker_touches_nothing(self):
+        ok = subprocess.CompletedProcess([], 0, stdout='PASS', stderr='')
+        with patch.object(rr.subprocess, 'run', return_value=ok):
+            self.assertEqual(rr.armonizar_versiones(Path('.')), [])

@@ -108,6 +108,38 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
     return quedan
 
 
+FUERA_DE_VERSION = re.compile(
+    r'^- (?P<ruta>[^:\n]+): (?P<asset>[^?\s]+)\?v=(?P<vieja>\S+) \(expected \?v=(?P<nueva>[^)\s]+)\)', re.MULTILINE)
+
+
+def armonizar_versiones(root: Path = ROOT) -> list[str]:
+    """Pone en cada página la `?v=` que declara la rama y devuelve las rutas tocadas.
+
+    06/12 (#1859): la rama subió `v1-shell.js` a `?v=38`; main tocó a la vez tres páginas escritas a mano (no las
+    rehace ningún builder) y al integrar llegaron con `?v=37`. `check-asset-versions.py` las rechazaba y regenerar-pr
+    abortaba. Manda la versión que declara la rama: es la de los bytes del asset que se publican. La lista sale del
+    propio comprobador, así que cubre exactamente lo que exige.
+    """
+    r = subprocess.run([sys.executable, 'scripts/check-asset-versions.py'], cwd=root, capture_output=True,
+                       text=True, encoding='utf-8')
+    if r.returncode == 0:
+        return []
+    cambios: dict[str, set[tuple[str, str, str]]] = {}
+    for m in FUERA_DE_VERSION.finditer(r.stdout):
+        cambios.setdefault(m['ruta'].strip(), set()).add((m['asset'], m['vieja'], m['nueva']))
+    tocadas = []
+    for ruta, refs in cambios.items():
+        f = root / ruta
+        texto = f.read_text(encoding='utf-8')
+        nuevo = texto
+        for asset, vieja, nueva in refs:
+            nuevo = re.sub(re.escape(f'{asset}?v={vieja}') + r'(?![0-9A-Za-z._-])', f'{asset}?v={nueva}', nuevo)
+        if nuevo != texto:
+            f.write_text(nuevo, encoding='utf-8', newline='')
+            tocadas.append(ruta)
+    return tocadas
+
+
 def en_conflicto() -> list[str]:
     return [l for l in git('diff', '--name-only', '--diff-filter=U').stdout.splitlines() if l]
 
@@ -340,6 +372,8 @@ def main() -> int:
     integrar(a.onto,frozenset(catalogue_store.PATHSPECS) if a.rederivar_catalogo else frozenset())
     if a.rederivar_catalogo:
         print('Catálogo rederivado' if rederivar_catalogo() else 'Catálogo ya derivado')
+    for ruta in armonizar_versiones():
+        print(f'  {ruta}: ?v= igualada a la versión que declara la rama')
     print('Regenerando artefactos')
     regenerar()
     cambios, sueltos = clasificar(git_estado.entradas(ROOT))
