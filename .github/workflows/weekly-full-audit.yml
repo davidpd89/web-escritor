@@ -5,65 +5,89 @@ name: Nightly full audit
 # Cada madrugada (03:23 hora de Madrid en invierno, 04:23 en verano) se lanzan todos completos sobre main;
 # sitewide-reflow-qa no está porque su propio cron nocturno ya lo audita completo. tests/test-ci-content-lane.py exige que esta lista
 # incluya cada workflow con la exclusión de contenido.
+#
+# Dos fases cortas en vez de un job que esperaba hasta 170 min ocupando un runner a la hora de la carga nocturna
+# (06/12): «lanzar» a las 02:23 UTC y termina; «comprobar» a las 05:53 UTC lee el resultado de cada ejecución lanzada
+# desde entonces y falla si alguna no acabó en success o no terminó. Ese rojo es el que ve scripts/night-autorepair.py.
 
 on:
   schedule:
-    - cron: '23 2 * * *'
+    - cron: '23 2 * * *'    # lanzar
+    - cron: '53 5 * * *'    # comprobar (3 h 30 min después)
   workflow_dispatch:
+    inputs:
+      fase:
+        description: 'lanzar | comprobar'
+        type: choice
+        options: [lanzar, comprobar]
+        default: lanzar
 
 permissions:
   actions: write
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}
+  group: ${{ github.workflow }}-${{ github.event.schedule || inputs.fase }}
   cancel-in-progress: false
 
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+  VENTANA_MIN: '240'   # «comprobar» mira las ejecuciones por workflow_dispatch en main de las últimas 4 h
+  WORKFLOWS: >-
+    analytics-taxonomy-qa.yml
+    cross-engine-smoke.yml
+    csp-public-shell-qa.yml
+    navigation-roundtrip-audit.yml
+    public-time-semantics-qa.yml
+    runtime-scoping-qa.yml
+    sitewide-console-errors-qa.yml
+    small-ui-audit.yml
+    lighthouse-ci.yml
+    pa11y-baseline.yml
+    recommendations-browser-qa.yml
+
 jobs:
-  dispatch:
+  lanzar:
+    if: github.event.schedule == '23 2 * * *' || (github.event_name == 'workflow_dispatch' && inputs.fase == 'lanzar')
     runs-on: ubuntu-latest
-    timeout-minutes: 180
-    env:
-      GH_TOKEN: ${{ github.token }}
-      GH_REPO: ${{ github.repository }}
-      WORKFLOWS: >-
-        analytics-taxonomy-qa.yml
-        cross-engine-smoke.yml
-        csp-public-shell-qa.yml
-        navigation-roundtrip-audit.yml
-        public-time-semantics-qa.yml
-        runtime-scoping-qa.yml
-        sitewide-console-errors-qa.yml
-        small-ui-audit.yml
-        lighthouse-ci.yml
-        pa11y-baseline.yml
-        recommendations-browser-qa.yml
+    timeout-minutes: 10
     steps:
-      # El job no queda en verde por haber lanzado: espera cada ejecución nueva y falla si alguna no termina en success.
-      - name: Lanzar la auditoría completa sobre main y esperar su resultado
+      - name: Lanzar la auditoría completa sobre main
         run: |
-          last() { gh run list --workflow "$1" --branch main --event workflow_dispatch --limit 1 --json databaseId --jq '.[0].databaseId // 0'; }
-          failed=0; declare -A before
+          failed=0
           for wf in $WORKFLOWS; do
-            before[$wf]=$(last "$wf")
-            if ! gh workflow run "$wf" --ref main; then
+            if gh workflow run "$wf" --ref main; then
+              echo "- \`$wf\`: lanzado" >> "$GITHUB_STEP_SUMMARY"
+            else
               echo "- \`$wf\`: NO se pudo lanzar" >> "$GITHUB_STEP_SUMMARY"; failed=1
             fi
           done
-          deadline=$(( $(date +%s) + 170 * 60 ))
-          pending="$WORKFLOWS"
-          while [ -n "$pending" ] && [ "$(date +%s)" -lt "$deadline" ]; do
-            sleep 60; still=""
-            for wf in $pending; do
-              row=$(gh run list --workflow "$wf" --branch main --event workflow_dispatch --limit 5 --json databaseId,status,conclusion,url --jq "[.[] | select(.databaseId > ${before[$wf]})] | last // empty | [.status, .conclusion, .url] | @tsv" || true)
-              read -r status conclusion url <<< "$row"
-              if [ "$status" != "completed" ]; then still="$still $wf"; continue; fi
-              echo "- \`$wf\`: $conclusion — $url" >> "$GITHUB_STEP_SUMMARY"
-              [ "$conclusion" = "success" ] || failed=1
-            done
-            pending="${still# }"
-          done
-          for wf in $pending; do
-            echo "- \`$wf\`: sin terminar a tiempo" >> "$GITHUB_STEP_SUMMARY"; failed=1
+          exit $failed
+
+  comprobar:
+    if: github.event.schedule == '53 5 * * *' || (github.event_name == 'workflow_dispatch' && inputs.fase == 'comprobar')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # El verde no es «se lanzó»: cada workflow debe tener una ejecución reciente terminada en success.
+      - name: Comprobar el resultado de cada auditoría
+        run: |
+          desde=$(date -u -d "-${VENTANA_MIN} minutes" +%Y-%m-%dT%H:%M:%SZ)
+          failed=0
+          for wf in $WORKFLOWS; do
+            row=$(gh run list --workflow "$wf" --branch main --event workflow_dispatch --limit 10 \
+                    --json createdAt,status,conclusion,url \
+                    --jq "[.[] | select(.createdAt >= \"$desde\")] | first // empty | [.status, (.conclusion // \"-\"), .url] | @tsv") \
+              || { echo "- \`$wf\`: no se pudo consultar" >> "$GITHUB_STEP_SUMMARY"; failed=1; continue; }
+            if [ -z "$row" ]; then
+              echo "- \`$wf\`: sin ejecución desde $desde" >> "$GITHUB_STEP_SUMMARY"; failed=1; continue
+            fi
+            IFS=$'\t' read -r status conclusion url <<< "$row"
+            if [ "$status" != "completed" ]; then
+              echo "- \`$wf\`: sin terminar ($status) — $url" >> "$GITHUB_STEP_SUMMARY"; failed=1; continue
+            fi
+            echo "- \`$wf\`: $conclusion — $url" >> "$GITHUB_STEP_SUMMARY"
+            [ "$conclusion" = "success" ] || failed=1
           done
           exit $failed
