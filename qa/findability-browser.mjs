@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 const ORIGIN=process.env.QA_ORIGIN||'http://127.0.0.1:4173';
 const OUT=process.env.QA_OUT||'qa-artifacts';
@@ -33,11 +34,10 @@ function localTarget(href){
   if(u.origin!==ORIGIN)return null;
   return {pathname:decodeURIComponent(u.pathname),hash:decodeURIComponent(u.hash.slice(1))};
 }
+// Como en producción (Workers): /prensa → prensa.html (#1859).
 function fileFor(pathname){
-  if(pathname==='/')return 'index.html';
-  const p=pathname.replace(/^\//,'');
-  if(pathname.endsWith('/'))return path.join(p,'index.html');
-  return p;
+  const file=publicFile('.',pathname);
+  return file?path.relative(process.cwd(),file):pathname;
 }
 function validateInternalLinks(){
   const findings=[];

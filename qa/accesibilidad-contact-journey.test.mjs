@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 
 const root = process.cwd();
 const source = fs.readFileSync(path.join(root, 'accesibilidad/index.html'), 'utf8');
@@ -22,9 +23,8 @@ test('el recorrido de contacto termina en un mecanismo real', () => {
   }
   assert.ok(href.startsWith('/'), 'El destino debe ser interno o mailto');
   const url = new URL(href, 'https://davidportodiaz.com');
-  const relative = decodeURIComponent(url.pathname).replace(/^\//, '');
-  const file = path.join(root, relative.endsWith('/') ? relative + 'index.html' : relative);
-  assert.ok(fs.existsSync(file), `Destino inexistente: ${href}`);
+  const file = publicFile(root, url.pathname);  // como en producción: /contacto → contacto.html (#1859)
+  assert.ok(file && fs.existsSync(file), `Destino inexistente: ${href}`);
   const target = fs.readFileSync(file, 'utf8');
   if (url.hash) {
     const id = decodeURIComponent(url.hash.slice(1));

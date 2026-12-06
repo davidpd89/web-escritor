@@ -54,8 +54,11 @@ function brokenInBaseline(href){
   try {
     html=baseText(target);
   } catch (error) {
-    if(error.status===128)return `fichero inexistente en BASE_SHA: ${target}`;
-    throw error;
+    if(error.status!==128)throw error;
+    // Como en producción: /prensa sirve prensa.html (#1859).
+    const sinExtension=!/\.[^/]*$/.test(target);
+    try { if(!sinExtension)throw error; html=baseText(target+'.html'); target+='.html'; }
+    catch (err) { if(err.status===128)return `fichero inexistente en BASE_SHA: ${target}`; throw err; }
   }
   if(!hash)return null;
   const hasId=new RegExp(`\\bid\\s*=\\s*["']${hash.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}["']`,'i').test(html);
