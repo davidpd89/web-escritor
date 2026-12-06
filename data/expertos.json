@@ -64,7 +64,7 @@
       "id": "seguridad-github",
       "nombre": "Seguridad de GitHub y de la propia CI",
       "mision": "Que los workflows estén bien escritos, no filtren secretos y no den más permisos de los necesarios.",
-      "workflows": ["higiene-repo", "empleados-latido", "bypass-usado", "ci-plan"],
+      "workflows": ["higiene-repo", "limpiar-ramas-automation", "empleados-latido", "bypass-usado", "ci-plan"],
       "cubiertos": [
         {"herramienta": "OpenSSF Scorecard", "motivo": "Job de higiene-repo fuera de PR; deja la nota por apartado en el resumen sin bloquear."}
       ],

@@ -42,12 +42,18 @@ class CruxTest(unittest.TestCase):
 
     def test_403_avisa_y_sale_con_0(self):
         def prohibido(clave, cuerpo):
-            raise HTTPError('u', 403, 'no', {}, io.BytesIO(b'API not enabled'))
+            raise HTTPError('u', 403, 'no', {}, io.BytesIO(b'{"reason": "SERVICE_DISABLED"}'))
         salida = io.StringIO()
         with mock.patch.dict('os.environ', {'CRUX_API_KEY': 'k', 'GITHUB_STEP_SUMMARY': ''}), \
                 mock.patch.object(crux, 'consultar', prohibido), mock.patch('sys.stdout', salida):
             self.assertEqual(crux.main([]), 0)
         self.assertIn('chromeuxreport.googleapis.com', salida.getvalue())
+
+    def test_403_por_restriccion_de_la_clave_dice_donde_tocar(self):
+        """05/12: la API estaba habilitada pero la clave restringida a otras: el aviso mandaba a habilitarla."""
+        cuerpo = '{"status": "PERMISSION_DENIED", "reason": "ACCESS_DENIED"}'
+        self.assertIn('Restricciones de API', crux.motivo_403(cuerpo))
+        self.assertIn('apis/library', crux.motivo_403('PERMISSION_DENIED SERVICE_DISABLED'))
 
     def test_sin_clave_no_falla(self):
         with mock.patch.dict('os.environ', {'CRUX_API_KEY': '', 'GITHUB_STEP_SUMMARY': ''}), \

@@ -100,6 +100,18 @@ def avisar(texto):
             f.write(f'## Chrome UX Report\n\n{texto}\n')
 
 
+def motivo_403(cuerpo):
+    """Qué arreglar según el `reason` de Google: un 403 no siempre es «API sin habilitar»."""
+    if 'SERVICE_DISABLED' in cuerpo:
+        return ('La Chrome UX Report API no está habilitada en el proyecto de la clave: habilitarla en '
+                'https://console.cloud.google.com/apis/library/chromeuxreport.googleapis.com.')
+    if 'API_KEY_SERVICE_BLOCKED' in cuerpo or 'ACCESS_DENIED' in cuerpo or 'PERMISSION_DENIED' in cuerpo:
+        return ('La clave tiene restricciones que no incluyen la Chrome UX Report API: en '
+                'https://console.cloud.google.com/apis/credentials, editar la clave → «Restricciones de API» → '
+                'añadir «Chrome UX Report API» (o crear una clave restringida solo a ella).')
+    return 'CrUX denegó el acceso (403) a la clave.'
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--salida', type=Path, help='JSON con todo el detalle')
@@ -112,11 +124,10 @@ def main(argv=None):
     try:
         filas = medir(clave, objetivos)
     except HTTPError as e:
-        detalle = e.read()[:300].decode('utf-8', 'replace')
+        cuerpo = e.read().decode('utf-8', 'replace')
+        detalle = cuerpo[:300]
         if e.code == 403:
-            avisar('La clave no tiene habilitada la Chrome UX Report API: habilitarla en '
-                   'https://console.cloud.google.com/apis/library/chromeuxreport.googleapis.com '
-                   f'(proyecto de la clave). Respuesta: {detalle}')
+            avisar(motivo_403(cuerpo) + f' Respuesta: {detalle}')
             return 0
         print(f'CrUX respondió {e.code}: {detalle}', file=sys.stderr)
         return 1
