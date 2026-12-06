@@ -14,6 +14,13 @@ avanza; y cada puesta al día lanza ~50 jobs que dejan la carga sin runner. La c
 y al agotarlo FUSIONABA: #1433 entró en main a las 04:05Z con el lote 2 en curso y costó una hora más; de madrugada
 dejó el `intake` 15 min en cola. Aquí `main_puede_moverse` decide las dos cosas (poner al día y fusionar), sin tope:
 nunca en la ventana de carga ni con una carga en curso o en cola. Contrato: tests/test_cola_fusiones.py.
+
+Sin rama vieja (CI-023, 06/12): el ruleset no exige rama al día (strict=false), así que la cola es quien lo
+garantiza. Tras update-branch se vuelve a leer cabeza, main y mergeStateStatus; solo se fusiona si la PR está CLEAN,
+su cabeza es la que pasó los checks, main no se ha movido desde la puesta al día y con --match-head-commit. Si algo
+no cuadra (update-branch falla y sigue BEHIND, DIRTY, BLOCKED, UNKNOWN, main avanza, la cabeza cambia, el plazo
+de espera vence) la PR queda DIFERIDA: sigue la primera de la cola y el proceso sale con código 3 para reanudar
+después. Nunca se convierte en fusión ni en roja por salir de un bucle.
 """
 import argparse
 import datetime as dt
@@ -34,6 +41,13 @@ CARGA = 'reading-catalogue-sync.yml'
 VENTANA_CARGA = (dt.time(0, 0), dt.time(5, 30))
 LISTA, ROJAS, LOG = ROOT / '.ci/cola.txt', ROOT / '.ci/cola-rojas.txt', ROOT / '.ci/cola.log'
 VALIDOS = ('SUCCESS', 'SKIPPED', 'NEUTRAL')
+GH_TIMEOUT = 120            # s por llamada a gh: un gh colgado no deja la cola esperando para siempre
+PLAZO_MAIN_LIBRE = 6 * 3600  # s; vencido -> DIFERIDA (no un while True sin fin)
+DIFERIDA = 3                # código de salida: la primera PR sigue en la cola, reanudar más tarde
+
+
+class Diferida(Exception):
+    """La PR no se puede fusionar con seguridad ahora; se conserva en la cola."""
 
 
 def main_puede_moverse(ahora_utc, cargas_vivas):
@@ -66,7 +80,11 @@ def estado_checks(rollup, requeridos):
 
 
 def gh(*args, check=True):
-    r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', cwd=ROOT)
+    try:
+        r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', cwd=ROOT,
+                           timeout=GH_TIMEOUT)
+    except subprocess.TimeoutExpired as err:
+        raise RuntimeError(f'gh {" ".join(args)}: sin respuesta en {GH_TIMEOUT} s') from err
     if check and r.returncode:
         raise RuntimeError(f'gh {" ".join(args)}: {r.stderr.strip()}')
     return r
@@ -103,10 +121,38 @@ def say(msg):
         f.write(f'{dt.datetime.now(dt.timezone.utc):%Y-%m-%dT%H:%M:%SZ} {msg}\n')
 
 
-def esperar_main_libre(que):
+def esperar_main_libre(que, plazo=None):
+    plazo = PLAZO_MAIN_LIBRE if plazo is None else plazo
+    limite = time.monotonic() + plazo
     while not main_puede_moverse(dt.datetime.now(dt.timezone.utc), cargas_vivas()):
+        if time.monotonic() >= limite:
+            raise Diferida(f'main no quedó libre en {plazo // 60} min: no {que}')
         say(f'ventana/carga activa: no {que}')
         time.sleep(300)
+
+
+def foto(numero):
+    """Cabeza, base y mergeStateStatus de la PR y SHA actual de main (todo leído ahora, no recordado)."""
+    datos = json.loads(gh('pr', 'view', str(numero), '--json', 'headRefOid,mergeStateStatus,baseRefName').stdout)
+    main = gh('api', f'repos/{REPO}/commits/{datos["baseRefName"]}', '-q', '.sha').stdout.strip()
+    # Sin strict, GitHub puede decir CLEAN con la rama atrasada: se mide con compare, no con mergeStateStatus.
+    atras = gh('api', f'repos/{REPO}/compare/{main}...{datos["headRefOid"]}', '-q', '.behind_by').stdout.strip()
+    return {'head': datos['headRefOid'], 'estado': (datos.get('mergeStateStatus') or '').upper(), 'main': main,
+            'atras': int(atras) if atras.isdigit() else None}
+
+
+def motivo_para_no_fusionar(validada, ahora):
+    """None si se puede fusionar; si no, por qué se difiere. `validada` es la foto tras la puesta al día, cuyos
+    checks salieron en verde; `ahora` la de justo antes de fusionar."""
+    if ahora['head'] != validada['head']:
+        return f'la cabeza cambió ({validada["head"][:9]} -> {ahora["head"][:9]}) tras los checks'
+    if ahora['main'] != validada['main']:
+        return f'main avanzó ({validada["main"][:9]} -> {ahora["main"][:9]}) tras la puesta al día'
+    if ahora['atras'] != 0:
+        return f'la rama va {ahora["atras"] if ahora["atras"] is not None else "?"} commits por detrás de main'
+    if ahora['estado'] != 'CLEAN':
+        return f'mergeStateStatus={ahora["estado"] or "?"}'
+    return None
 
 
 def quitar(numero):
@@ -123,10 +169,18 @@ def apartar(numero, motivo):
 
 
 def procesar(numero):
+    """'fusionada' o 'apartada' (roja: sale de la cola). Lanza Diferida si no es seguro seguir (se conserva)."""
     esperar_main_libre(f'pongo al día #{numero}')
-    if gh('pr', 'update-branch', str(numero), check=False).returncode == 0:
+    puesta = gh('pr', 'update-branch', str(numero), check=False)
+    validada = foto(numero)
+    if puesta.returncode:
+        if validada['atras'] != 0 or validada['estado'] in ('BEHIND', 'DIRTY', 'UNKNOWN', ''):
+            raise Diferida(f'update-branch falló y no consta al día ({validada["estado"]}, atrás '
+                           f'{validada["atras"]}): {puesta.stderr.strip()[:200]}')
+        say(f'#{numero}: update-branch falló pero la rama ya estaba al día ({validada["estado"]})')
+    else:
         say(f'#{numero}: puesta al día con main')
-    say(f'#{numero}: espero checks')
+    say(f'#{numero}: espero checks de {validada["head"][:9]}')
     time.sleep(90)
     e = 'pendiente'
     for _ in range(120):
@@ -137,19 +191,29 @@ def procesar(numero):
         if not e.startswith('pendiente'):
             break
         time.sleep(120)
+    if e.startswith('pendiente'):
+        raise Diferida(f'checks sin terminar ({e})')
+    # Los checks leídos deben ser los de la cabeza puesta al día: si cambió mientras, no valen.
+    if foto(numero)['head'] != validada['head']:
+        raise Diferida('la cabeza cambió mientras corrían los checks')
     if e != 'verde':
-        return apartar(numero, f'no está en verde ({e})')
+        apartar(numero, f'no está en verde ({e})')
+        return 'apartada'
     esperar_main_libre(f'fusiono #{numero}')
-    s = ''
+    motivo = 'sin leer'
     for _ in range(10):
-        s = gh('pr', 'view', str(numero), '--json', 'mergeStateStatus', '-q', '.mergeStateStatus', check=False).stdout.strip()
-        if s not in ('BLOCKED', 'UNKNOWN'):
+        motivo = motivo_para_no_fusionar(validada, foto(numero))
+        # BLOCKED/UNKNOWN pueden ser transitorios justo tras acabar los checks; lo demás no se arregla esperando.
+        if motivo is None or not motivo.startswith('mergeStateStatus=') or motivo.split('=')[1] not in (
+                'BLOCKED', 'UNKNOWN'):
             break
         time.sleep(60)
-    if gh('pr', 'merge', str(numero), '--squash', check=False).returncode == 0:
-        say(f'#{numero} fusionada')
-    else:
-        apartar(numero, f'no se pudo fusionar ({s})')
+    if motivo:
+        raise Diferida(motivo)
+    if gh('pr', 'merge', str(numero), '--squash', '--match-head-commit', validada['head'], check=False).returncode:
+        raise Diferida('gh pr merge falló')
+    say(f'#{numero} fusionada')
+    return 'fusionada'
 
 
 def bucle():
@@ -157,8 +221,12 @@ def bucle():
         pendientes = [l for l in LISTA.read_text(encoding='utf-8').split() if l.isdigit()] if LISTA.exists() else []
         if not pendientes:
             say('cola vacía')
-            return
-        procesar(int(pendientes[0]))
+            return 0
+        try:
+            procesar(int(pendientes[0]))
+        except (Diferida, RuntimeError) as err:
+            say(f'#{pendientes[0]} DIFERIDA: {err}; sigue en la cola')
+            return DIFERIDA
         quitar(int(pendientes[0]))
 
 
@@ -168,6 +236,5 @@ if __name__ == '__main__':
     a = p.parse_args()
     if a.estado:
         print(estado_pr(a.estado))
-    else:
-        bucle()
-    sys.exit(0)
+        sys.exit(0)
+    sys.exit(bucle())

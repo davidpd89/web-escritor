@@ -58,5 +58,55 @@ class ZombisTest(unittest.TestCase):
         self.assertNotIn(5, pedidos)  # un run reciente ni se consulta
 
 
+
+class GhCaidoTest(unittest.TestCase):
+    """CI-024: un fallo de gh no es una lista vacía ni deja cancelaciones sin contar."""
+
+    def _run(self, rc=0, stdout='[]', timeout=False):
+        import subprocess
+        import types
+
+        def falso(args, **k):
+            self.assertEqual(k.get('timeout'), mod.GH_TIMEOUT)
+            if timeout:
+                raise subprocess.TimeoutExpired(args, k['timeout'])
+            return types.SimpleNamespace(returncode=rc, stdout=stdout, stderr='HTTP 502')
+        return falso
+
+    def test_error_timeout_o_basura_lanzan(self):
+        from unittest import mock
+        for kw in ({'rc': 1, 'stdout': ''}, {'timeout': True}, {'stdout': '<html>'}):
+            with mock.patch.object(mod.subprocess, 'run', self._run(**kw)), self.assertRaises(mod.GhError):
+                mod.gh('pr', 'list')
+        with mock.patch.object(mod.subprocess, 'run', self._run(stdout='')):
+            self.assertEqual(mod.gh('pr', 'list'), [])
+
+    def test_lista_abierta_caida_no_cancela_nada(self):
+        """Antes: abiertas=[] por error + cerradas OK = runs de PR vivas tomados por huérfanos."""
+        from unittest import mock
+
+        def gh(*args):
+            if '--state' in args and args[args.index('--state') + 1] == 'open':
+                raise mod.GhError('HTTP 502')
+            if '--state' in args:
+                return [{'headRefName': 'viva'}]
+            return [{'databaseId': 1, 'headBranch': 'viva', 'headSha': 'x', 'workflowName': 'w', 'status': 'queued',
+                     'event': 'pull_request', 'createdAt': '2026-12-06T00:00:00Z'}]
+        with mock.patch.object(mod, 'gh', gh), mock.patch.object(mod.subprocess, 'run') as run:
+            self.assertEqual(mod.main(['--aplicar']), 2)
+            run.assert_not_called()
+
+    def test_cancelacion_rechazada_da_rc_distinto_de_cero(self):
+        from unittest import mock
+        import types
+        run = {'databaseId': 5, 'headBranch': 'b', 'workflowName': 'w'}
+        with mock.patch.object(mod, 'a_cancelar', lambda: [run]), mock.patch.object(
+                mod.subprocess, 'run', lambda *a, **k: types.SimpleNamespace(returncode=1, stderr='HTTP 403')):
+            self.assertEqual(mod.main(['--aplicar']), 1)
+        with mock.patch.object(mod, 'a_cancelar', lambda: [run]), mock.patch.object(
+                mod.subprocess, 'run', lambda *a, **k: types.SimpleNamespace(returncode=0, stderr='')):
+            self.assertEqual(mod.main(['--aplicar']), 0)
+
+
 if __name__ == '__main__':
     unittest.main()
