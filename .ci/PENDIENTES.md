@@ -324,6 +324,8 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
     `armonizar_versiones`, que leía texto.
   - #1859 (URL sin .html): 11 contratos resolvían URL→fichero por su cuenta suponiendo `.html`. Ahora todos usan
     `scripts/rutas_publicas.py` (676e67f6e29). Falta la CI.
+  - 06/12 19:15: #1888 y #1889 MERGED. Backlog (CodeRabbit en #1889): `sync_refs`/REF_RE no ven las referencias
+    raíz `/script.js?v=` (universo/noveris, redes-sociales). Es un fallo previo: el comprobador tampoco las ve.
   - Backlog menor: añadir `scripts/ci/playwright-install-deps.sh` y `apt-ready.sh` a los paths de carcasa-publica-qa
     (CodeRabbit en #1888). Ofertas: el caso «HTML en caché + JSON nuevo» es improbable (#1873).
 - [ ] **Portada por bloques y navegación (idea de David, hoja de GPT v0.7).** Hoja: https://docs.google.com/spreadsheets/d/1eevF4Nl0NgNj9j10vr-xsfJNrw05fUEDc2_X9UXOpUs
@@ -400,3 +402,7 @@ Orden propuesto (ampliar el sistema actual ci_plan.py, no crear otro):
 - [x] #1886 MERGED (P2 de Codex respondidos y arreglados en f2571941936).
 - [~] #1873: 7 comentarios respondidos (9f87eb8ef54); caché HTML vieja → backlog #1596. regenerar-pr 47672320071 en curso.
 - [~] #1885 (selector desde ci_plan.RELEVANT) con la CI casi acabada → #1887 (rebase: conflicto ci_plan.py/test_ci_plan.py) → #1859 (regenerar).
+
+- 06/12 tarde: #1893 (Géneros en barra JS + contrato espejo) abierta, regenerar-pr 47685202333 en curso; fusionar cuando esté CLEAN y luego update-branch de #1859.
+- CrUX OK y automático en gsc-sitemaps. Portada: plan conjunto con David, prototipo local antes de main; #1892 no se fusiona.
+- Alarma única 21:25 (la de 9:25 borrada).
