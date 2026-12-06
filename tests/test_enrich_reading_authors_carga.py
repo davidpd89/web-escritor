@@ -104,6 +104,28 @@ class Pasada(unittest.TestCase):
         self.assertEqual(stats['descripciones'], 1)
         self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['descripcion'], enrich.DESCRIPCION)
 
+    def test_busqueda_vacia_no_deshace_un_qid_verificado(self):
+        """06/12: Michel Foucault (Q44272) pasó a «sin candidato» y su ficha seguía enlazando el QID: sameAs rojo."""
+        informe = self.leer('reading-authors-wikidata.json')
+        informe['nueva'] = {'qid': 'Q7', 'motivo': 'escritor', 'ids': []}
+        (self.root / 'data/reading-authors-wikidata.json').write_text(json.dumps(informe), encoding='utf-8')
+        pedidos = []
+
+        def entities(ids):
+            pedidos.append(list(ids))
+            return {}  # Wikidata no responde
+
+        with patch.object(enrich, 'search', return_value=[]), patch.object(enrich, 'entities', side_effect=entities):
+            enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
+        self.assertEqual(pedidos, [['Q7']])  # el QID conocido se pide aunque la búsqueda no lo traiga
+        self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['qid'], 'Q7')
+
+        # Con respuesta, se revalida: sigue casado aunque la búsqueda no lo encuentre.
+        with patch.object(enrich, 'search', return_value=[]), \
+                patch.object(enrich, 'entities', return_value={'Q7': human('Q7', 'Eva Nueva')}):
+            enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
+        self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['motivo'], 'escritor')
+
     def test_nothing_pending_writes_nothing(self):
         antes = (self.root / 'data/reading-authors.json').read_bytes()
         with patch.object(enrich, 'search') as search:

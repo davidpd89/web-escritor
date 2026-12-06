@@ -135,6 +135,10 @@ def writes(entity: dict) -> bool:
     return any(isinstance(v, dict) and v.get('id') in WRITING for v in values(entity, 'P106'))
 
 
+# Motivos con los que el QID cuenta como verificado (los mismos que acepta check-wikidata-sameas.py).
+VERIFICADO = frozenset({'escritor', 'escritor más conocido'})
+
+
 def choose(name: str, found: dict) -> tuple[str | None, str]:
     """Q-id del autor o None con el motivo (sin candidatos / ambiguo)."""
     wanted = norm(name)
@@ -320,7 +324,18 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             break
         stats['mirados'] += 1
         try:
-            found = entities(search(author['nombre']))
+            # Un QID ya verificado entra siempre entre los candidatos y se revalida con datos frescos: una búsqueda
+            # vacía o caída no deshace la verificación (06/12: Michel Foucault, Q44272, quedó «sin candidato» en el
+            # informe con la ficha aún enlazándolo, y check-wikidata-sameas tumbó la PR de la carga).
+            previo = report.get(author['slug']) or {}
+            conocido = previo.get('qid') if previo.get('motivo') in VERIFICADO else None
+            ids = search(author['nombre'])
+            if conocido and conocido not in ids:
+                ids.append(conocido)
+            found = entities(ids)
+            if conocido and conocido not in found:
+                log(f"Autores: {author['slug']} sin respuesta de Wikidata para {conocido}; se conserva lo verificado")
+                continue
             qid, why = choose(author['nombre'], found)
             report[author['slug']] = {'qid': qid, 'motivo': why, 'fecha': today.isoformat()}
             if not qid:
