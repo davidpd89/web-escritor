@@ -41,19 +41,23 @@ NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler
 
 # html_handling «auto-trailing-slash» (el modo por defecto) responde 307 /x.html -> /x, y todas las canónicas,
 # sitemaps y enlaces del sitio usan /x.html y /d/: producción redirigía su propia URL canónica (postdeploy-deep-audit
-# rojo desde el 05/12). Con «none» se sirve el fichero tal cual; `_redirects` hace proxy (200, sin invocar el script)
-# de / y /d/ a su index.html, y el script solo corre cuando ningún asset coincide: 301 de /d a /d/ y de /x a /x.html
-# (el contrato de producción exige la barra y conservar la query) y, si no, la página 404. Servir assets sigue sin
-# contar como invocación; solo los fallos la cuentan. Probado con wrangler dev el 06/12.
+# rojo desde el 05/12). Con «none» se sirve el fichero tal cual; `_redirects` solo hace proxy de / a /index.html y el
+# script corre cuando ningún asset coincide: /d/ sirve su index.html, 301 de /d a /d/ y de /x a /x.html (el contrato
+# de producción exige la barra y conservar la query) y, si no, la página 404 (con su noindex).
+# No hay proxy `/*/ -> /:splat/index.html`: con el destino inexistente, el proxy respondía un 404 VACÍO sin invocar el
+# script (auditoría posdespliegue roja el 06/12: /editoriales/x/ sin noindex). Probado con wrangler dev el 06/12.
 SCRIPT = 'respaldo.mjs'
-REDIRECTS = '/ /index.html 200\n/*/ /:splat/index.html 200\n'
+REDIRECTS = '/ /index.html 200\n'
 RESPALDO_JS = '''// Generado por scripts/reparto_workers.py: solo corre cuando ninguna ruta de assets coincide.
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const ruta = url.pathname;
     const ultimo = ruta.split('/').pop();
-    if (!ruta.endsWith('/') && !/[.][A-Za-z0-9]+$/.test(ultimo)) {
+    if (ruta.endsWith('/')) {
+      const indice = await env.ASSETS.fetch(new Request(new URL(ruta + 'index.html', url), request));
+      if (indice.status !== 404) return indice;
+    } else if (!/[.][A-Za-z0-9]+$/.test(ultimo)) {
       for (const [destino, fichero] of [[ruta + '/', ruta + '/index.html'], [ruta + '.html', ruta + '.html']]) {
         const prueba = await env.ASSETS.fetch(new URL(fichero, url), { method: 'HEAD' });
         if (prueba.ok) {
