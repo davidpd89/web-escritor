@@ -18,7 +18,7 @@ La lista actual cubre únicamente la cubierta de *Las manecillas del recuerdo* e
 
 ## Dependencia Python reproducible
 
-Pillow es la única dependencia Python no estándar que necesita este pipeline. Su autoridad es `scripts/requirements.txt`, actualmente fijada a `Pillow==12.3.0` para Python 3.12.
+Pillow es la única dependencia Python no estándar que necesita este pipeline. Su autoridad es `scripts/requirements.txt`, actualmente fijada a `Pillow==13.0.0` para Python 3.12.
 
 Tanto la batería global `Tool engine tests` como `Image format ladder QA` instalan ese mismo fichero. No hay un `pip install pillow` flotante ni versiones distintas por workflow. El manifest declara además `encoder.pillow_version`; builder y checker fallan si el entorno no coincide con la versión fijada.
 
@@ -31,7 +31,7 @@ Tanto la batería global `Tool engine tests` como `Image format ladder QA` insta
 - `source_sha256`: SHA-256 de los bytes del WebP;
 - `derivative_sha256`: SHA-256 de los bytes del AVIF.
 
-El manifest también fija el contrato del encoder (`format: AVIF`, `quality: 60`, `pillow_version: 12.3.0`). La frescura **no** depende de dimensiones, `mtime` ni fecha de ejecución.
+El manifest también fija el contrato del encoder (`format: AVIF`, `quality: 60`, `pillow_version: 13.0.0`). La frescura **no** depende de dimensiones, `mtime` ni fecha de ejecución.
 
 Esto cierra dos clases de obsolescencia silenciosa:
 
