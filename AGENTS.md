@@ -6,6 +6,10 @@
 - Terminar con un resumen conciso, el enlace al informe y un prompt breve para continuar en un chat nuevo sin copiar el historial completo.
 - Distinguir siempre lo comprobado de lo pendiente; una ejecución lanzada no equivale a una prueba aprobada.
 - Preferir scripts y resultados resumidos para trabajo repetitivo. Mostrar solo los registros necesarios para diagnosticar fallos.
+- En Windows (Git Bash) no escribir ficheros con heredoc (`<<EOF`) ni `sed` si el texto lleva barras invertidas: el
+  shell las colapsa o reinterpreta (`\n`, `\d`, rutas `C:\`) y el fichero sale corrupto sin aviso. Usar la
+  herramienta de edición del agente, o un script que lea el texto de un fichero ya escrito. En Claude Code lo
+  bloquea un hook de usuario (`~/.claude/hooks/heredoc_barras.py`).
 
 ## Review guidelines
 

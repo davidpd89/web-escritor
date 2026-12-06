@@ -156,7 +156,12 @@ jobs:
             if f.name != 'deploy-pages.yml' and re.search(r'build-public-dist\.py[^\n]*--check-contents',
                                                           f.read_text(encoding='utf-8')):
                 lectores.setdefault(f.name, '--check-contents')
-        self.assertIn('required-merge-gate.yml', lectores)
+        # El contrato del artefacto es un job de la puerta (06/12): su propio materializar va antes de su --check-contents.
+        self.assertFalse((ROOT / '.github/workflows/public-artifact-contract.yml').exists())
+        puerta = (ROOT / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8')
+        job = re.search(r'^  public-artifact-contract:\n((?:    .*\n|\s*\n)*)', puerta, re.M)
+        self.assertIsNotNone(job)
+        self.assertLess(job.group(1).index('uses: ./.github/actions/materializar'), job.group(1).index('--check-contents'))
         for wf, lector in lectores.items():
             y = (ROOT / '.github/workflows' / wf).read_text(encoding='utf-8')
             m = re.search(r"uses: \./\.github/actions/materializar\n\s+with:\n(?:\s+#[^\n]*\n)*\s+pagefind:([^\n]+)", y)

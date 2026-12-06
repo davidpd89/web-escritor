@@ -76,15 +76,22 @@ WORKFLOWS = (
     'visual-regression-qa.yml', 'pro-resources-qa.yml',
     'convocatorias-browser-qa.yml', 'content-index-check.yml', 'broken-links.yml',
 )
+# Workflow -> contextos obligatorios del ruleset que publica (nombres de job). Un workflow puede dar varios: la puerta
+# lleva también public-artifact-contract, que antes era un workflow suelto que repetía el mismo build (06/12).
 REQUIRED_JOBS = {
-    'required-merge-gate.yml': 'Required merge gate',
-    'sitewide-reflow-qa.yml': 'reflow-sitewide',
-    'pa11y-baseline.yml': 'pa11y-baseline',
-    'lighthouse-ci.yml': 'lighthouse',
-    'visual-regression-qa.yml': 'Compare against committed baselines',
+    'required-merge-gate.yml': ('Required merge gate', 'public-artifact-contract'),
+    'sitewide-reflow-qa.yml': ('reflow-sitewide',),
+    'pa11y-baseline.yml': ('pa11y-baseline',),
+    'lighthouse-ci.yml': ('lighthouse',),
+    'visual-regression-qa.yml': ('Compare against committed baselines',),
     # Obligatorio en el ruleset: release-readiness de la puerta omite lo que este ya comprueba.
-    'content-index-check.yml': 'content-indexes',
+    'content-index-check.yml': ('content-indexes',),
 }
+
+
+def required_contexts():
+    """Todos los contextos obligatorios, sin el workflow que los publica."""
+    return {context for contexts in REQUIRED_JOBS.values() for context in contexts}
 
 
 def saltado_por_plan(jobs, job):
@@ -667,8 +674,8 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
             # Una ejecución pull_request ya publica su comprobación en la PR: un estado a mano la duplicaría (r4 F6).
             print(f'REUSE pull_request run {pinned[workflow]} of {workflow} @ {sha}', flush=True)
             continue
-        if workflow in REQUIRED_JOBS:
-            report_job(repo, sha, REQUIRED_JOBS[workflow], 'pending', f'https://github.com/{repo}/pull/{pr["number"]}')
+        for context in REQUIRED_JOBS.get(workflow, ()):
+            report_job(repo, sha, context, 'pending', f'https://github.com/{repo}/pull/{pr["number"]}')
         previa = despachada(workflow)
         if previa is not None:
             print(f'REUSE workflow_dispatch run {previa} of {workflow} @ {sha}', flush=True)
@@ -721,7 +728,7 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                     and result['attempt'] <= relanzado[workflow]:
                 continue  # el reintento aún no figura: es el intento que ya falló
             url = f'https://github.com/{repo}/actions/runs/{result["databaseId"]}'
-            context = REQUIRED_JOBS.get(workflow)
+            contexts = REQUIRED_JOBS.get(workflow, ())
             # Solo las ejecuciones despachadas necesitan su estado a mano; las pull_request ya figuran en la PR.
             manual = source[workflow][0] == 'workflow_dispatch'
             if result['conclusion'] != 'success':
@@ -760,8 +767,9 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                     if entradas:
                         raise StaleMerge(f'la puesta al día de #{pr["number"]} trajo entradas de lo generado '
                                          f'({", ".join(entradas[:5])}); se regenera desde main')
-                    if context and manual:
-                        report_job(repo, sha, context, 'failure', url)
+                    if manual:
+                        for context in contexts:
+                            report_job(repo, sha, context, 'failure', url)
                     for other in pending - {workflow}:  # la cabeza vieja ya no se fusiona: libera la cola
                         for item in runs_on_sha(other, *source[other]):
                             if item['status'] != 'completed':
@@ -782,26 +790,30 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                     gh('run', 'rerun', str(result['databaseId']), '--failed')
                     print(f'RETRY {workflow} ({result["databaseId"]})', flush=True)
                     continue
-                if context and manual:
-                    report_job(repo, sha, context, 'failure', url)
+                if manual:
+                    for context in contexts:
+                        report_job(repo, sha, context, 'failure', url)
                 raise RuntimeError(f'{workflow} failed ({result["databaseId"]}); PR left open')
-            if context:
+            if contexts:
                 # Una matriz (reflow 8 shards, más reintentos) pasa de la página de 30: el job buscado quedaba fuera.
                 jobs = gh_listas.rest_todas(lambda ruta: json.loads(gh('api', ruta)),
                                             f'repos/{repo}/actions/runs/{result["databaseId"]}/jobs', 'jobs')
-                matching = [job for job in jobs if job['name'] == context]
+                por_contexto = {context: [job for job in jobs if job['name'] == context] for context in contexts}
                 # GitHub can report the run as completed while its job record still reads in_progress
                 # (lighthouse 42011162941: every step green, job closed minutes later). Keep polling
                 # until the job itself closes; the deadline still bounds the wait.
-                if len(matching) == 1 and matching[0].get('status') != 'completed':
+                if any(len(m) == 1 and m[0].get('status') != 'completed' for m in por_contexto.values()):
                     continue
-                if len(matching) != 1 or not (matching[0]['conclusion'] == 'success'
-                                              or saltado_por_plan(jobs, matching[0])):
+                malos = [context for context, m in por_contexto.items()
+                         if len(m) != 1 or not (m[0]['conclusion'] == 'success' or saltado_por_plan(jobs, m[0]))]
+                if malos:
                     if manual:
-                        report_job(repo, sha, context, 'failure', url)
-                    raise RuntimeError(f'{workflow}: required job missing, skipped or unsuccessful')
+                        for context in contexts:
+                            report_job(repo, sha, context, 'failure', url)
+                    raise RuntimeError(f'{workflow}: required job missing, skipped or unsuccessful: {", ".join(malos)}')
                 if manual:
-                    report_job(repo, sha, context, 'success', matching[0]['html_url'])
+                    for context, m in por_contexto.items():
+                        report_job(repo, sha, context, 'success', m[0]['html_url'])
             pending.remove(workflow)
             print(f'PASS {workflow} @ {sha}', flush=True)
         if pending:

@@ -316,6 +316,50 @@ jobs:
       - name: Verify assistant source-index parity
         run: node scripts/test-assistant-index-parity.mjs
 
+      - name: Upload release-readiness evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: required-merge-gate-evidence
+          path: |
+            .ci/release-readiness.md
+            .ci/performance-budget.json
+          if-no-files-found: warn
+          retention-days: 14
+
+  # Contrato del artefacto público: antes era un workflow propio que repetía estos pasos con su propio checkout y
+  # Pagefind (2-10 min de runner por PR). Mismo nombre de job = mismo check obligatorio del ruleset. Sin `needs`:
+  # arranca ya, en paralelo a la espera de la carga, igual que lo hacía el workflow suelto.
+  public-artifact-contract:
+    name: public-artifact-contract
+    needs: espera
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Compile public artifact builder
+        run: python -m py_compile scripts/build-public-dist.py tests/test-public-artifact-contract.py
+
+      # El artefacto exige pagefind-ui.js (Pagefind ya no se versiona) y test-staging-publication-gate construye el
+      # dist real: se materializa antes de cualquier test que lo use.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
       - name: Run public-artifact boundary regression tests
         run: python tests/test-public-artifact-contract.py
 
@@ -325,12 +369,6 @@ jobs:
       - name: Verify generated staging publication policy
         if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/build-public-dist.py --check-assetsignore
-
-      # El artefacto exige pagefind-ui.js: Pagefind ya no se versiona.
-      - name: Materializar generados
-        uses: ./.github/actions/materializar
-        with:
-          pagefind: 'true'
 
       - name: Build final public artifact
         run: python scripts/build-public-dist.py --out .preview-dist
@@ -352,23 +390,12 @@ jobs:
           python scripts/stamp-release-identity.py --out .preview-dist --sha "$SHA"
           python scripts/stamp-release-identity.py --check --out .preview-dist --sha "$SHA"
 
-      - name: Upload release-readiness evidence
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: required-merge-gate-evidence
-          path: |
-            .ci/release-readiness.md
-            .ci/performance-budget.json
-          if-no-files-found: warn
-          retention-days: 14
-
   # Solo agrega, y con `always()`: con `!cancelled()`, cancelar a mano la puerta del commit vigente dejaba este job
   # saltado y GitHub da por aprobado un obligatorio saltado (PR fusionable sin contratos). Sin checkout y con test
   # de cada resultado, en un run cancelado sale rojo en segundos; el runner que ocupa es despreciable.
   required-merge-gate:
     name: Required merge gate
-    needs: [espera, contratos-1, contratos-2, contratos-3, comprobaciones]
+    needs: [espera, contratos-1, contratos-2, contratos-3, comprobaciones, public-artifact-contract]
     if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -385,4 +412,5 @@ jobs:
           CONTRATOS_2: ${{ needs.contratos-2.result }}
           CONTRATOS_3: ${{ needs.contratos-3.result }}
           COMPROBACIONES: ${{ needs.comprobaciones.result }}
-        run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success
+          ARTEFACTO: ${{ needs.public-artifact-contract.result }}
+        run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$ARTEFACTO" = success
