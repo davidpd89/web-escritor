@@ -506,11 +506,12 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     head.append(titleWrap);
     addTextLink(head, '/herramientas/', 'Todas las herramientas', 'yale-text-link');
 
-    const grid = make('div', 'yale-tile-grid yale-tile-grid--tools');
+    const grid = make('div', 'yale-tile-grid yale-tile-grid--reading');
     [
       ['Hub', 'Recursos gratuitos', 'Utilidades para revisar textos, preparar materiales y trabajar una obra desde el navegador.', '/herramientas/', ''],
       ['Lectores beta', 'Tengo un manuscrito y me gustarían opiniones de lectores beta', 'Un punto de entrada para autores que buscan primeras lecturas antes de mover el texto.', '/lectores-beta/enviar-manuscrito/', 'yale-tile--blue'],
-      ['Manuscrito', 'Analizador de manuscrito', 'Una herramienta para ordenar capítulos, detectar señales del texto y revisar estructura.', '/herramientas/manuscrito/', '']
+      ['Manuscrito', 'Analizador de manuscrito', 'Una herramienta para ordenar capítulos, detectar señales del texto y revisar estructura.', '/herramientas/manuscrito/', ''],
+      ['Concursos', 'Convocatorias para escritores', 'Premios y concursos literarios abiertos, con plazos y bases.', '/convocatorias-escritores/', '']
     ].forEach(([eyebrow, cardTitle, text, href, className]) => {
       const card = make('article', `yale-tile ${className}`.trim());
       card.append(make('p', 'editorial-card__eyebrow', eyebrow));
@@ -525,24 +526,34 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     return section;
   }
 
-  function createYaleReadingGrid() {
-    const section = make('section', 'yale-home-section yale-home-section--reading');
-    section.setAttribute('aria-labelledby', 'yale-reading-title');
-    const head = make('div', 'yale-home-section__head');
-    head.append(make('p', 'editorial-card__eyebrow', 'Leer y recursos'));
-    const title = make('h2', '', 'Cuaderno, prensa y herramientas.');
-    title.id = 'yale-reading-title';
-    head.append(title);
+  // Bloques de la portada (data/home-blocks.json los usa también la CI): autor, catálogo, escritor y comunidad.
+  // Cada bloque es un <div> sin estilo propio, así que agruparlos no cambia el diseño de las secciones.
+  function createHomeBlock(name, label, sections) {
+    const block = make('div', 'home-block');
+    block.id = `home-${name}`;
+    block.dataset.homeBlock = name;
+    block.setAttribute('role', 'region');
+    block.setAttribute('aria-label', label);
+    sections.filter(Boolean).forEach((section) => block.append(section));
+    return block;
+  }
 
-    const grid = make('div', 'yale-tile-grid yale-tile-grid--reading');
-    [
-      ['Del cuaderno', 'Qué es el portal fantasy', 'Una guía para entender puertas, grietas y mundos conectados.', '/cuaderno/que-es-el-portal-fantasy/'],
-      ['Herramientas', 'Tengo un manuscrito y quiero opiniones', 'Acceso para autores que buscan lectores beta antes de mover su texto.', '/lectores-beta/enviar-manuscrito/'],
-      ['Prensa', 'Materiales para medios', 'Bio, fichas, portadas, fotos y datos verificados para entrevistas o librerías.', '/prensa.html'],
-      ['Agenda', 'Eventos y encuentros', 'Firmas, ferias, presentaciones y actividades con lectores.', '/eventos.html']
-    ].forEach(([eyebrow, cardTitle, text, href], index) => {
-      const card = make('article', `yale-tile${index === 1 ? ' yale-tile--blue' : ''}`);
-      card.append(make('p', 'editorial-card__eyebrow', eyebrow));
+  function createTileSection({ id, eyebrow, title, headLink, tiles, gridClass }) {
+    const section = make('section', `yale-home-section yale-home-section--${id}`);
+    section.setAttribute('aria-labelledby', `yale-${id}-title`);
+    const head = make('div', 'yale-home-section__head');
+    const titleWrap = make('div');
+    titleWrap.append(make('p', 'editorial-card__eyebrow', eyebrow));
+    const h2 = make('h2', '', title);
+    h2.id = `yale-${id}-title`;
+    titleWrap.append(h2);
+    head.append(titleWrap);
+    if (headLink) addTextLink(head, headLink[0], headLink[1], 'yale-text-link');
+
+    const grid = make('div', `yale-tile-grid ${gridClass}`);
+    tiles.forEach(([tileEyebrow, cardTitle, text, href, className]) => {
+      const card = make('article', `yale-tile ${className || ''}`.trim());
+      card.append(make('p', 'editorial-card__eyebrow', tileEyebrow));
       const h = make('h3');
       addTextLink(h, href, cardTitle);
       card.append(h, make('p', '', text));
@@ -551,6 +562,52 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     });
     section.append(head, grid);
     return section;
+  }
+
+  function createAuthorPress() {
+    return createTileSection({
+      id: 'press',
+      eyebrow: 'Autor',
+      title: 'Biografía, prensa y cuaderno.',
+      headLink: ['/autor.html', 'Sobre el autor'],
+      gridClass: 'yale-tile-grid--tools',
+      tiles: [
+        ['Biografía', 'David Porto Díaz', 'Trayectoria, fotografías y datos verificados del autor.', '/autor.html', ''],
+        ['Prensa', 'Materiales para medios', 'Bio, fichas, portadas y fotos para entrevistas o librerías.', '/prensa.html', 'yale-tile--blue'],
+        ['Cuaderno', 'Artículos y guías', 'Textos sobre lectura, géneros y el oficio de escribir.', '/cuaderno/', '']
+      ]
+    });
+  }
+
+  function createCatalogBlock() {
+    return createTileSection({
+      id: 'catalog',
+      eyebrow: 'Libros recomendados',
+      title: 'Qué leer ahora.',
+      headLink: ['/recomendaciones/', 'Todo el catálogo'],
+      gridClass: 'yale-tile-grid--reading',
+      tiles: [
+        ['Catálogo', 'Libros recomendados', 'Novedades y lecturas por género, edad y tema, con precios al día.', '/recomendaciones/', ''],
+        ['Autores', 'Por autor', 'Fichas de autores con sus libros recomendados.', '/recomendaciones/autores/', 'yale-tile--blue'],
+        ['Editoriales', 'Por editorial', 'Sellos y editoriales con su catálogo y sus novedades.', '/editoriales/', ''],
+        ['Atlas', 'Atlas literario', 'Lecturas situadas en el mapa: libros por lugar.', '/atlas-literario/', '']
+      ]
+    });
+  }
+
+  function createCommunityBlock() {
+    return createTileSection({
+      id: 'community',
+      eyebrow: 'Comunidad',
+      title: 'Habla de libros con otros lectores.',
+      headLink: ['/comunidad/', 'Toda la comunidad'],
+      gridClass: 'yale-tile-grid--tools',
+      tiles: [
+        ['Telegram', 'Canales de Telegram', 'Avisos de novedades y ofertas por género, sin ruido.', '/comunidad/#telegram', ''],
+        ['Discord', 'Servidor de Discord', 'Clubes de lectura, recomendaciones y charla entre lectores.', '/comunidad/#discord', 'yale-tile--blue'],
+        ['Lectores beta', 'Lee antes que nadie', 'Recibe textos antes de su publicación y opina.', '/lectores-beta/', '']
+      ]
+    });
   }
 
   function createYaleSignupStrip() {
@@ -607,12 +664,12 @@ import { EDITORIAL_PUBLIC_FACTS } from './editorial-public-facts.mjs';
     // of deleting it, so it stays visible for JS users too.
     const yaleFaq = document.getElementById('faq');
 
-    flow.append(createYaleHero());
-    flow.append(createYaleWorksGrid());
-    flow.append(createYaleSamuelFeature());
-    flow.append(createYaleToolsFeature());
-    flow.append(createEvents());
-    if (yaleFaq) flow.append(yaleFaq);
+    flow.append(createHomeBlock('author', 'El autor y sus obras', [
+      createYaleHero(), createYaleWorksGrid(), createYaleSamuelFeature(), createEvents(), createAuthorPress(), yaleFaq
+    ]));
+    flow.append(createHomeBlock('catalog', 'Libros recomendados', [createCatalogBlock()]));
+    flow.append(createHomeBlock('writer', 'Para escritores', [createYaleToolsFeature()]));
+    flow.append(createHomeBlock('community', 'Comunidad de lectores', [createCommunityBlock()]));
     flow.append(createYaleSignupStrip());
     flow.append(createInstallBlock());
     river.before(flow);
