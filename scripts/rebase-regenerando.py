@@ -20,6 +20,7 @@ Uso: python scripts/rebase-regenerando.py [--onto origin/main] [--sin-fetch] [--
 from __future__ import annotations
 
 import argparse
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -61,6 +62,50 @@ def git_paths(args, paths):
                           capture_output=True, check=True)
 
 
+VERSION = re.compile(r'([\w./-]+)\?v=(\d+)(?![\w.-])')
+
+
+def etapa(ruta: str, n: int) -> str | None:
+    """Contenido de la etapa `n` del índice en conflicto (1 base, 2 main, 3 la rama); None si no existe."""
+    r = subprocess.run(['git', 'show', f':{n}:{ruta}'], cwd=ROOT, capture_output=True, check=False)  # bytes: sin traducir 
+
+    if r.returncode != 0:
+        return None
+    try:
+        return r.stdout.decode('utf-8')
+    except UnicodeDecodeError:   # binario: no es un conflicto de versiones
+        return None
+
+
+def solo_versiones(base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Si lo único que la rama cambió frente a la base son `asset?v=N`, devuelve main con las versiones de la rama.
+
+    06/12 (#1844): subir `?v=` del CSS toca miles de páginas; cualquiera que main cambiara a la vez (el atlas, que
+    reescribe su bot) chocaba y regenerar-pr abortaba con «Conflictos que no son generados». Esa clase de conflicto
+    no necesita a una persona: el contenido es el de main y las versiones, las de la rama.
+    """
+    if base is None or main is None or rama is None or rama == base:
+        return None
+    if VERSION.sub(r'\1?v=', base) != VERSION.sub(r'\1?v=', rama):
+        return None
+    nuevas = {a: v for a, v in VERSION.findall(rama)}
+    return VERSION.sub(lambda m: f'{m.group(1)}?v={nuevas.get(m.group(1), m.group(2))}', main)
+
+
+def resolver_versiones(rutas: list[str]) -> list[str]:
+    """Resuelve los conflictos de solo-versiones (los deja preparados) y devuelve los que quedan."""
+    quedan = []
+    for ruta in rutas:
+        texto = solo_versiones(etapa(ruta, 1), etapa(ruta, 2), etapa(ruta, 3))
+        if texto is None:
+            quedan.append(ruta)
+            continue
+        (ROOT / ruta).write_text(texto, encoding='utf-8', newline='')
+        git('add', '--', ruta)
+        print(f'  {ruta}: solo versiones ?v= en la rama; contenido de main con esas versiones')
+    return quedan
+
+
 def en_conflicto() -> list[str]:
     return [l for l in git('diff', '--name-only', '--diff-filter=U').stdout.splitlines() if l]
 
@@ -78,12 +123,18 @@ def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
         if not rebase_en_curso():
             sys.exit(f'El rebase falló sin conflicto:\n{r.stdout}{r.stderr}')
         conflictos = en_conflicto()
-        reales = [p for p in conflictos if not generado(p) and not derivado(p, derivados)]
-        if reales or not conflictos:
+        reales = resolver_versiones([p for p in conflictos if not generado(p) and not derivado(p, derivados)])
+        resueltos = bool(conflictos) and not reales
+        conflictos = en_conflicto()
+        if reales or not (conflictos or resueltos):
             git('rebase', '--abort', check=False)
             if not conflictos:  # 04/12 (#1793) salía «Conflictos…: ?» sin decir por qué se había parado git
                 sys.exit(f'El rebase se paró sin conflictos:\n{r.stdout}{r.stderr}')
             sys.exit('Conflictos que no son generados (los resuelve una persona): ' + ', '.join(reales))
+        if not conflictos:   # solo había conflictos de versiones, ya resueltos
+            r = subprocess.run(['git', '-c', 'core.editor=true', 'rebase', '--continue'], cwd=ROOT, text=True,
+                               capture_output=True, encoding='utf-8')
+            continue
         # En un rebase, «ours» es la base (main): lo generado se reconstruye al final desde las fuentes resultantes.
         presentes = set(git('ls-tree', '-r', '--name-only', '-z', 'HEAD').stdout.split('\0'))
         if any(derivado(p, derivados) for p in conflictos if p.startswith(catalogue_store.SHARDS + '/')):
