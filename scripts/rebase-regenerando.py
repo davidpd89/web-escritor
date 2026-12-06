@@ -365,6 +365,14 @@ def regenerar() -> None:
     materializar.comprobar(ROOT)
 
 
+def resolver_commit(ref: str) -> str:
+    """`--onto` del usuario a SHA completo: lo que llega a git después es siempre un commit, nunca una opción."""
+    sha = git('rev-parse', '--verify', '--quiet', '--end-of-options', f'{ref}^{{commit}}', check=False).stdout.strip()
+    if not re.fullmatch(r'[0-9a-f]{40,64}', sha):
+        sys.exit(f'--onto no es un commit: {ref!r}')
+    return sha
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--onto', default='origin/main')
@@ -376,6 +384,7 @@ def main() -> int:
         sys.exit('Hay cambios sin commit: confírmalos antes de rebasar.')
     if not a.sin_fetch:
         git('fetch', '-q', 'origin')
+    a.onto = resolver_commit(a.onto)
     print(f'Integrar {a.onto}')
     integrar(a.onto,frozenset(catalogue_store.PATHSPECS) if a.rederivar_catalogo else frozenset())
     if a.rederivar_catalogo:

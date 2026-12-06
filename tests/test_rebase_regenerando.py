@@ -11,6 +11,17 @@ rr = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(rr)
 
 
+class ResolverCommitTest(unittest.TestCase):
+    def test_onto_con_forma_de_opcion_se_rechaza(self):
+        for malo in ('--upload-pack=touch x', '-h', 'no-existe-esta-rama'):
+            with self.subTest(malo=malo), self.assertRaises(SystemExit):
+                rr.resolver_commit(malo)
+
+    def test_onto_valido_sale_como_sha_completo(self):
+        sha = rr.resolver_commit('HEAD')
+        self.assertRegex(sha, r'^[0-9a-f]{40,64}$')
+
+
 class ClasificarTest(unittest.TestCase):
     def test_nuevo_no_generado_no_se_versiona(self):
         cambios, sueltos = rr.clasificar([
