@@ -1,53 +1,17 @@
 {
- "dia": "2026-12-05",
+ "dia": "2026-12-06",
  "intentos": [
   {
-   "run": 47453707305,
+   "run": 47587273380,
    "intento": 1,
-   "sha": "790ca45fcf21aa07067ff899ec58cf537fd7d3b9",
+   "sha": "f3330ba3f0488ba91173451a5780f8602a49114b",
    "motivo": "respaldo",
-   "inicio": "2026-12-05T00:27:01Z",
-   "fin": "2026-12-05T03:03:07Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "validación: regla sin nombre · sin libro",
-   "codigo": "55e0e41d2dcdaa0346a9817254a448f8a8660b67"
-  },
-  {
-   "run": 47472815217,
-   "intento": 1,
-   "sha": "516c550c2c414910f094d4a94a749a583a2fd392",
-   "motivo": "respaldo",
-   "inicio": "2026-12-05T03:27:43Z",
-   "fin": "2026-12-05T03:29:03Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "validación: regla sin nombre · sin libro",
-   "codigo": "050a359e22e0593e3b5f0dbfa4d5c3f20b4bd51b"
-  },
-  {
-   "run": 47474621678,
-   "intento": 1,
-   "sha": "e66c296f51419a8ca266127c5d55818d08ba1a55",
-   "motivo": "manual",
-   "inicio": "2026-12-05T04:16:24Z",
-   "fin": "2026-12-05T04:47:34Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "validación: regla sin nombre · sin libro",
-   "codigo": "de6542f2b296a2b1e411f097dfb33e4ecc8e1387"
-  },
-  {
-   "run": 47486169725,
-   "intento": 1,
-   "sha": "cb674e6a23df3b3352b73e1f1b0a00b556c97f83",
-   "motivo": "manual",
-   "inicio": "2026-12-05T06:11:45Z",
-   "fin": "2026-12-05T06:41:40Z",
-   "resultado": "fallido",
+   "inicio": "2026-12-06T00:21:44Z",
+   "fin": null,
+   "resultado": "en_curso",
    "clase": null,
    "firma": null,
-   "codigo": "03f92e3c40da7e893835b08c18a04ac7328f77b6"
+   "codigo": "e36088a3beeb43c4568a5f16da5799490e808430"
   }
  ]
 }
