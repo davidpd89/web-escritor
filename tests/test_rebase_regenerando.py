@@ -270,6 +270,14 @@ class ArmonizarVersionesTest(unittest.TestCase):
                              '<script src="/assets/v1-shell.js?v=38"></script><a href="x?v=371">')
             self.assertIn('?v=38', otra.read_text(encoding='utf-8'))
 
+    def test_workflow_runs_main_revision_of_the_tool(self):
+        """#1859: con el script de la rama, una PR antigua seguía sin los arreglos de la herramienta."""
+        wf = (Path(__file__).resolve().parents[1] / '.github' / 'workflows' / 'regenerar-pr.yml').read_text(
+            encoding='utf-8')
+        self.assertIn('git show "$GITHUB_SHA:scripts/rebase-regenerando.py"', wf)
+        self.assertNotIn('python scripts/rebase-regenerando.py', wf)
+        self.assertIn('REBASE_REGENERANDO_RAIZ="$GITHUB_WORKSPACE"', wf)
+
     def test_clean_checker_touches_nothing(self):
         ok = subprocess.CompletedProcess([], 0, stdout='PASS', stderr='')
         with patch.object(rr.subprocess, 'run', return_value=ok):

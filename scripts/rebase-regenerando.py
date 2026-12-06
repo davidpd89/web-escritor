@@ -20,12 +20,15 @@ Uso: python scripts/rebase-regenerando.py [--onto origin/main] [--sin-fetch] [--
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+# regenerar-pr.yml ejecuta este script desde la revisión de main (una rama antigua no tendría sus arreglos, #1859)
+# sobre el checkout de la rama: REBASE_REGENERANDO_RAIZ apunta a ese checkout.
+ROOT = Path(os.environ.get('REBASE_REGENERANDO_RAIZ') or Path(__file__).resolve().parents[1]).resolve()
 CATALOGO = 'data/reading-catalogue.json'
 
 sys.path.insert(0, str(ROOT / 'scripts'))

@@ -60,6 +60,7 @@ jobs:
           # La herramienta sale de la revisión del workflow (main): una rama anterior a ella no la tiene.
           mkdir -p "$RUNNER_TEMP/herramientas"
           git show "$GITHUB_SHA:scripts/regenerar_pr.py" > "$RUNNER_TEMP/herramientas/regenerar_pr.py"
+          git show "$GITHUB_SHA:scripts/rebase-regenerando.py" > "$RUNNER_TEMP/herramientas/rebase-regenerando.py"
           git show "$GITHUB_SHA:scripts/requirements.lock" > "$RUNNER_TEMP/herramientas/requirements.lock"
       - uses: actions/setup-python@v7
         with:
@@ -87,7 +88,8 @@ jobs:
         run: |
           extra=()
           if [ "$REDERIVAR" = true ]; then extra=(--rederivar-catalogo); fi
-          python scripts/rebase-regenerando.py "${extra[@]}"
+          # El de main, no el de la rama: una PR antigua no tendría los arreglos de la herramienta (#1859).
+          REBASE_REGENERANDO_RAIZ="$GITHUB_WORKSPACE" python "$RUNNER_TEMP/herramientas/rebase-regenerando.py" "${extra[@]}"
       - name: Empujar a la rama de la PR
         env:
           RAMA: ${{ steps.pr.outputs.rama }}
