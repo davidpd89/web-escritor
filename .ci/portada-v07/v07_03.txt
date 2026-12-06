@@ -1,0 +1,71 @@
+
+ |  |  | A | B | C | D | E | F
+ | 1
+ | REFERENCIAS SELECCIONADAS — QUÉ TOMAR Y QUÉ NO |  |  |  |  | 
+ | 2
+ | Filtrado de la matriz de 44 referencias del Drive y nuevas fuentes oficiales. No necesitamos acumular premios; necesitamos patrones aplicables. |  |  |  |  | 
+ | 3
+ | Tipo | Referencia | URL | Hallazgo verificado | Aplicación a David Porto | Límite
+ |  |  |  |  |  |  | 
+ | 4
+ | Propia · código | Home actual en main | https://github.com/davidpd89/web-escritor/blob/main/index.html | H1, intro cinematográfica, masthead y navegación actual; title y canonical de Home. | Es la fuente de verdad para el prototipo; conservar identidad y metadatos. | No confundir con las maquetas de agosto.
+ | 5
+ | Propia · código | Constructor editorial de Home | https://github.com/davidpd89/web-escritor/blob/main/assets/v1-home-editorial-v3.js | buildFlow() crea «Obra actual» y el resto de secciones en el orden actual. | Punto de inserción del módulo antes del hero, si Claude confirma la fuente canónica. | Mantener fallback y no duplicar contenido.
+ | 6
+ | Propia · navegación | Generador de shell | https://github.com/davidpd89/web-escritor/blob/main/scripts/build-site-shell.py | Genera masthead-nav desde data/navigation.json para mantener paridad con Explorar. | Mantener navegación global y sus seis territorios. | No editar para una mejora local de Home.
+ | 7
+ | Propia · navegación | Empieza aquí | https://github.com/davidpd89/web-escritor/blob/main/empieza-aqui/index.html | Ya contiene rutas de autor, lectura, escritura/publicación y prensa; id="escribir" enlaza herramientas, editoriales y convocatorias. | Reutilizar /empieza-aqui/#escribir como destino de la puerta para escritores. | No crear otro hub.
+ | 8
+ | Propia · rendimiento | Investigación LCP Home | https://github.com/davidpd89/web-escritor/blob/main/docs/tracking/performance-lighthouse-2026-09-09.md | Prueba causal local n=5 del 14/09; quitar el vídeo del markup empeora el LCP por el descubrimiento tardío del hero. Causa raíz del render delay abierta. | No tocar intro ni preload en esta fase; probar el nuevo módulo por separado. | Lab local, no datos de campo.
+ | 9
+ | Personal · rutas | Diana Firestone | https://www.dianafirestone.com/ | «Choose Your Path» separa escritores/storytellers de estudiantes/educadores con explicación breve. | Referencia directa para orientar públicos distintos desde una misma identidad. | Tiene dos públicos y deriva a otros dominios; no copiar su arquitectura completa.
+ | 10
+ | Personal · autor | Austin Kleon | https://austinkleon.com/ | Navegación simple: blog, libros, newsletter, speaking, about y contacto; obra actual visible. | Mantener la identidad de autor y las distintas facetas sin saturar la Home. | No copiar su minimalismo ni su escala.
+ | 11
+ | Editorial · varios públicos | Harvard University Press / AREA 17 | https://area17.com/clients/harvard-university-press | El proyecto buscó unificar la experiencia para lectores, autores, periodistas y educadores. | Una misma identidad puede atender públicos distintos con jerarquía clara. | Es una editorial institucional; tomar arquitectura, no estética.
+ | 12
+ | Cultural · escala | Museo Reina Sofía — nueva web 2025 | https://www.museoreinasofia.es/prensa/nota-de-prensa/el-museo-reina-sofia-renueva-su-pagina-web-con-un-nuevo-diseno-y-centrada-en/ | Rediseño centrado en usuarios, adaptable, accesible y escalable para más de 30.000 páginas. | Organizar el volumen en hubs y páginas internas sin convertir Home en inventario. | No copiar la estética museística.
+ | 13
+ | Contenido · taxonomía | PEN America / Kanopi | https://kanopi.com/case-study/pen-america/ | Caso de rediseño con rutas más claras, integración de tres sitios relacionados, taxonomía revisada (15.000 etiquetas reducidas a 100) y búsqueda/filtros mejorados. | Útil para el catálogo: mejorar taxonomía, enlaces entre contenido relacionado y búsqueda; no copiar la escala técnica. | Caso de agencia, no una prueba causal de ranking. Tomar arquitectura y proceso, no premios.
+ | 14
+ | UX · navegación | GOV.UK — Navigate a service | https://design-system.service.gov.uk/patterns/navigate-a-service/ | Recomienda simplificar primero el recorrido; navegación para contextos con varias tareas y sin orden lineal. | Las cuatro puertas deben resolver intenciones distintas y ser pocas y claras. | No convertirlas en un sitemap ni añadir más niveles.
+ | 15
+ | UX · validación | British Museum / Web Usability | https://www.webusability.co.uk/case-study/the-british-museum/ | Dos fases de investigación y pruebas con personas con discapacidades y perfiles neurodivergentes. | Validar el prototipo con personas que no conocen la web; observar tareas reales. | Los checkers automáticos no sustituyen pruebas humanas.
+ | 16
+ | SEO · enlaces | Google Search Central — Link best practices | https://developers.google.com/search/docs/crawling-indexing/links-crawlable | Google recomienda enlaces <a href>, texto conciso y descriptivo, sin acumular palabras clave. | Cada panel completo es un enlace real, con texto que anticipa el destino. | No garantiza ranking por añadir enlaces.
+ | 17
+ | SEO · contenido | Google Search Central — Helpful content | https://developers.google.com/search/docs/fundamentals/creating-helpful-content | Google pide contenido people-first, foco reconocible y valor original; desaconseja producir temas por tráfico sin experiencia. | Mantener la identidad de autor y desarrollar arqueología/digital en hubs con contenido propio. | No ampliar sectores solo para capturar búsquedas.
+ | 18
+ | Performance · LCP | web.dev — Optimize LCP | https://web.dev/articles/optimize-lcp | Objetivo LCP ≤2,5 s en el 75% de visitas; medir datos reales además de laboratorio. | No añadir medios al módulo y revisar el recurso LCP real tras la reordenación. | No diagnosticar solo por el score.
+ | 19
+ | Performance · medición | Google PageSpeed Insights — datos de campo y laboratorio | https://developers.google.com/speed/docs/insights/v5/about | PSI combina CrUX de usuarios reales (ventana móvil de 28 días, p75) con Lighthouse de laboratorio. Si faltan muestras URL, puede mostrar datos de origen o no mostrar campo. | Pedir PSI móvil y escritorio; registrar si el dato es de URL u origen y separar campo de diagnóstico Lighthouse. | No usar score Lighthouse como sustituto de CWV reales.
+ | 20
+ | UX · autor | Jane Friedman — Author websites | https://janefriedman.com/author-websites/ | Recomienda mostrar la obra más importante o reciente sin obligar a navegar ni desplazarse. | No empujar «Obra actual» bajo cuatro grandes tarjetas. Comparar la visibilidad con la Home existente. | Guía profesional, no ensayo causal sobre nuestro sitio.
+ | 21
+ | UX · varios públicos | The Creative Penn — Joanna Penn | https://www.thecreativepenn.com/ | Presentación breve; recursos para escribir/publicar; acceso a ficción y tiendas en dominios específicos. | Referencia directamente comparable: conservar identidad de escritor y separar proyectos independientes con enlaces honestos. No copiar su negocio ni su estructura completa. | No demuestra que separar dominios sea mejor en todos los casos.
+ | 22
+ | UX · catálogo | Baymard — Homepage & Category Navigation | https://baymard.com/homepage-and-category-usability/benchmark/page-types/homepage | Distingue navegación por categorías, búsqueda y recorridos de descubrimiento; los usuarios también llegan a fichas desde búsquedas y enlaces externos. | Ofrecer caminos claros y autónomos en hubs; la Home no debe ser entrada obligatoria. Reutilizar búsqueda y test existentes. | Investigación ecommerce: adaptar a catálogo editorial, no asumir mismos porcentajes.
+ | 23
+ | UX · entrada | Nielsen Norman Group — Homepage usability | https://www.nngroup.com/articles/113-design-guidelines-homepage-usability/ | Aconseja no hacer obligatoria la introducción animada. | Evaluar vídeo integrado/opcional frente a intro actual, con medición de tiempo hasta navegación y sin desmontar preload sin diagnóstico. | Guía histórica; validar con usuarios y dispositivos actuales.
+ | 24
+ | Performance · vídeo | web.dev — Video performance | https://web.dev/learn/performance/video-performance/ | Poster y estrategia de carga pueden reducir recursos; un vídeo puede ser candidato LCP. | Prototipo independiente de intro: poster visible, reproducción voluntaria, sin bloquear navegación. Medir LCP y disponibilidad real de controles. | No aplicar recetas automáticamente: la prueba de septiembre obliga a comprobar el descubrimiento de la imagen hero.
+ | 25
+ | SEO · arquitectura | Google Search Central — Ecommerce site structure | https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure | Los enlaces de navegación y cruzados ayudan a comprender la jerarquía y encontrar páginas. | Diferenciar editoriales del catálogo y recepción de originales; enlaces contextuales directos a hubs, sin multiplicar URLs. | No garantiza ranking ni exige cambiar slugs.
+ | 26
+ | Descubrimiento · filtros | The StoryGraph — Browse Books | https://app.thestorygraph.com/browse | El buscador permite filtrar por estados de ánimo, ritmo, género, extensión y año original. | Inspiración para pensar en cómo busca el lector: a veces por sensación o ritmo, no solo por género. No añadir mood/pace sin señales verificables por título. | Los atributos de comunidad no son automáticamente hechos editoriales; no copiar su taxonomía sin curación.
+ | 27
+ | Descubrimiento · selección | Bookshop.org — Our Curated Recommendations | https://bookshop.org/lists/our-curated-recommendations | Listas firmadas por un librero/curador, una nota breve de intención y metadatos de cada libro. | Conservar y ampliar las rutas temáticas existentes solo con selección justificada, criterio explícito y una razón concreta por libro. | Ejemplo comercial estadounidense; no demuestra conversiones para nuestro catálogo.
+ | 28
+ | Autor · webs | Reedsy — 13 Author Websites That Get It Right | https://reedsy.com/blog/guide/author-websites/ | Revisa webs de autores: libro visible, muestra gratuita, reseñas, newsletter y experiencias coherentes con el género. | Auditar si cada página de obra deja claro el siguiente paso: leer muestra, conocer el libro, comprar o apuntarse a novedades. En fantasía, el mundo puede prolongar la experiencia si ya hay material útil. | Inspiración cualitativa; el artículo no publica datos de conversión.
+ | 29
+ | Autor · modelo de negocio | The Creative Penn — Joanna Penn | https://www.thecreativepenn.com/ | Separa libros de ficción, recursos para escritores, herramientas, podcast, blog, comunidad y un recurso gratuito de entrada. | Mantener recorridos distintos para lectores y escritores; ofrecer una utilidad gratuita concreta como puerta de entrada, sin mezclarla con la compra de ficción. | Negocio consolidado; no copiar sus cifras ni su volumen de contenidos.
+ | 30
+ | Confianza · monetización | Jane Friedman — About / ethics statement | https://janefriedman.com/about/ | Explica qué recomendaciones son independientes y cómo declara patrocinios, publicidad y enlaces de afiliación. | Aplicar una explicación clara y visible de afiliación Amazon y posibles patrocinios; separar recomendación editorial de incentivo comercial. | Política personal de una autora, no plantilla legal ni modelo obligatorio.
+ | 31
+ | Datos estructurados · autoría | Schema.org — author | https://schema.org/author | La propiedad author admite Person u Organization. | Clasificar la autoría antes de generar JSON-LD: personas como Person y entidades corporativas como Organization; no forzar entidades colectivas a Person. | Semántica de Schema.org; corregir tipos no garantiza resultados enriquecidos.
+ | 32
+ | Afiliación · disclosure | Amazon Afiliados España — Identificación como Asociado | https://afiliados.amazon.es/help/node/topic/GHQNZAU6669EZS98 | Amazon pide que cada enlace de afiliado lleve una declaración clara y visible cerca del enlace, además de la identificación general del sitio. | Añadir una nota breve visible cerca de cada grupo de CTA afiliados y una declaración general visible en el sitio; aria-label y rel=sponsored no sustituyen el texto visible. | Fuente oficial del programa; revisar la ayuda vigente antes de cerrar cambios.
+ | 33
+ | Afiliación · acuerdo | Amazon Afiliados España — Acuerdo Operativo, cláusula 5 | https://afiliados.amazon.es/help/operating/agreement | La cláusula 5 exige mostrar de forma clara y prominente la declaración «En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables». | Conservar la declaración literal en una ubicación general claramente visible y comprobar su presencia en las plantillas públicas. | Acuerdo oficial; la versión publicada indica actualización a 15/10/2025.
+ | 34
+ | Afiliación · enlaces directos | Amazon Afiliados España — Requisitos para añadir enlaces | https://afiliados.amazon.es/help/operating/linking | Los enlaces que promocionan un producto concreto deben conducir directamente a su página de detalles. Las páginas de búsqueda se contemplan para listas de productos, no como sustituto automático de una ficha concreta. | Priorizar los 1.162 CTA de búsqueda ISBN: comprobar la edición exacta y cambiar a la ficha del producto o retirar el CTA afiliado cuando no se encuentre. | Fuente oficial del programa; distinguir un CTA de libro individual de una lista editorial.

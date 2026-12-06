@@ -1,0 +1,37 @@
+
+ |  |  | A | B | C | D | E
+ | 1
+ | SEO, UX, PERFORMANCE Y QA — CONTRATO V0.7 |  |  |  | 
+ | 2
+ | Pruebas limitadas a Home y sus cuatro destinos. No lanzar un escaneo global por un módulo localizado. |  |  |  | 
+ | 3
+ | Área | Criterio de aceptación | Comprobación | Prioridad | No hacer
+ |  |  |  |  |  | 
+ | 4
+ | H1 y metadatos | Conservar H1 «David Porto Díaz, escritor», title, meta description, canonical, robots, Open Graph y JSON-LD actuales. | Comparar HTML de main y preview antes/después. | P0 | No cambiar metadatos ni schema por iniciativa propia.
+ | 5
+ | Enlaces SEO | Los cuatro paneles son enlaces HTML normales con href y texto descriptivo, no navegación por onclick. | Inspeccionar HTML estático y DOM renderizado; probar destinos. | P0 | No usar «Más información», enlaces vacíos ni keyword stuffing.
+ | 6
+ | URLs y canonicals | Autor /autor.html; catálogo /recomendaciones/; escritor /empieza-aqui/#escribir; digital dominio externo. | Comprobar status final, canonical y hash #escribir en preview/producción. | P0 | No crear páginas, slugs, redirecciones ni aliases.
+ | 7
+ | Sitemap | Conservar el sitemap index y sus shards actuales. El main contiene sitemaps de autores, editoriales, libros y páginas. | Comprobar que la PR no cambia sitemap ni elimina URLs indexables. | P1 | No editar sitemap manualmente para una tarjeta nueva.
+ | 8
+ | Contenido actual | «Obra actual», Obras, Samuel, Herramientas, Eventos, FAQ, newsletter y demás contenido siguen presentes. | Comparar DOM visible y enlaces antes/después. | P0 | No borrar, resumir, ocultar ni duplicar secciones.
+ | 9
+ | Navegación | Header, Explorar y masthead-nav siguen funcionando en prototipos. Corregir destino Editoriales/Concursos solo como cambio de navegación separado. | Inspección de registry, fuente canónica y qa/home-map-interaction.mjs; cuantificar regeneración global antes de propuesta. | P0 | No modificar data/navigation.json, build-site-shell.py ni v1-shell.js.
+ | 10
+ | Fallback / JS | Los cuatro accesos deben seguir disponibles si JS está desactivado o el módulo editorial falla. | Probar JS normal, JS bloqueado y fallback estático. | P0 | No crear enlaces solo desde JS ni ocultar la sección hasta hidratar.
+ | 11
+ | Responsive | A: 2×2/columna. B: accesos compactos; no desbordamiento ni texto truncado. Obra visible pronto. | Probar 1440/1024/768/390/320 px, alturas 667/844 móvil y 900 escritorio; registrar posición de Obra actual. | P1 | No carrusel, scroll horizontal ni hover obligatorio.
+ | 12
+ | Accesibilidad | Un enlace por panel; orden de tabulación lógico; foco visible; contraste AA; lectura clara. | Teclado, zoom 200%, lector de pantalla básico y prefers-reduced-motion. | P1 | No botones anidados, iconos sin nombre ni motion necesario.
+ | 13
+ | Performance — nuevo módulo | Solo HTML/CSS ligero; reutilizar fuentes, tokens y componentes. Sin medios nuevos ni terceros. | Comparar preview con baseline en móvil/escritorio; cinco ejecuciones con misma configuración si Lighthouse varía. | P0 | No añadir vídeo, imágenes, fuentes, librerías o scripts para los paneles.
+ | 14
+ | Performance — intro | La intro bloquea interacción con main; se conserva en prototipo Home. Evaluar aparte variante opcional no bloqueante. | Medir tiempo hasta navegar, LCP/CLS, foco, red y retorno; no retirar preload sin diagnóstico de septiembre. | P0 | No eliminar el vídeo como «arreglo rápido» de LCP.
+ | 15
+ | CWV de campo | Objetivo Google a p75: LCP ≤2,5 s; INP ≤200 ms; CLS ≤0,1. No se ha consultado CrUX actual en esta revisión. | Obtener PSI móvil/escritorio y distinguir CrUX de Lighthouse. Si no hay muestra, anotarlo. | P1 | No confundir puntuación Lighthouse con CWV de usuarios reales.
+ | 16
+ | Prueba UX | Control actual vs A y B con 3–5 usuarios nuevos. Seis tareas definidas en 00 Concepto. | Registrar primer clic, éxito sin ayuda, tiempo, pasos y confusiones, alternando orden. Mantener obra visible; no extrapolar resultados. | P1 | No asumir que más tarjetas siempre mejoran UX.
+ | 17
+ | Release | Una rama aislada desde el main vigente, preview y PR localizada. Mantener los gates existentes. | Entregar capturas 390/1440, diff, enlaces y resultados de pruebas. | P0 | No merge, deploy, tocar workflows ni lanzar auditoría global.

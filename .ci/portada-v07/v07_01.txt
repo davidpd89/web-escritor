@@ -1,0 +1,23 @@
+
+ |  |  | A | B | C | D | E | F | G
+ | 1
+ | CUATRO PUERTAS — COPY Y DESTINOS V0.7 |  |  |  |  |  | 
+ | 2
+ | Cada panel tiene un único destino principal. Destinos comprobados en main; no crear rutas ni redirecciones. |  |  |  |  |  | 
+ | 3
+ | Área | Etiqueta | Título visible | Descripción propuesta | Destino | Verificación | Nota
+ |  |  |  |  |  |  |  | 
+ | 4
+ | Autor | AUTOR | Conoce mi faceta como escritor | Novelas, trayectoria, premios y contacto. | https://davidportodiaz.com/autor.html | Canonical /autor.html verificado en el código main. No he verificado el status HTTP de producción ni el alias /autor. | Claude debe comprobar destino final y canonical servido antes de implementar.
+ | 5
+ | Lector | LECTOR | Descubre nuevos libros | Recomendaciones, fichas, autores y editoriales del catálogo. | https://davidportodiaz.com/recomendaciones/ | Canonical verificado en recomendaciones/index.html. | No confundir /recomendaciones/editoriales/ (sellos del catálogo) con editoriales para manuscritos.
+ | 6
+ | Escritor | ESCRITOR | Escribir y publicar | Herramientas, editoriales y convocatorias para trabajar y publicar un manuscrito. | https://davidportodiaz.com/empieza-aqui/#escribir | El id="escribir" existe; la sección enlaza /herramientas/, /editoriales/ y /convocatorias-escritores/. | Destino más completo que /herramientas/ sola. No crear nuevo hub.
+ | 7
+ | Digital | PROYECTOS DIGITALES | Proyectos digitales | Automatización, herramientas y guías para negocios. | https://automatizasinhumo.com/ | Dominio externo; contenido público centrado en SaaS/IA/automatización. | No prometer creación de webs hasta que se publique una página de servicio.
+ | 8
+ | Fuera de las cuatro puertas | — | Prensa, eventos, lectores beta y Cuaderno | Siguen disponibles desde el header, Explorar y la guía Empieza aquí. | Navegación actual; /empieza-aqui/#prensa-medios | Rutas existentes. | No ocultar ni duplicar.
+ | 9
+ | Futuro | — | Historia y arqueología | Primero como artículos del Cuaderno, con fuentes y contexto. | https://davidportodiaz.com/cuaderno/ | Ruta actual. | Revaluar quinta puerta solo con volumen editorial suficiente.
+ | 10
+ | Distinción importante | — | Editoriales del catálogo ≠ editoriales para manuscritos | Una lista describe los sellos de los libros recomendados; la otra informa de recepción de originales. | /recomendaciones/editoriales/ y /editoriales/ | Ambas rutas existen y tienen canonicals propios. | No mezclar etiquetas ni enlaces.

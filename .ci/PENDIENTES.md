@@ -294,12 +294,15 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
   similar) que lea el texto nuevo de un fichero escrito con Write y lo aplique por bytes con LF; norma en AGENTS.md
   «Python/código con `\` → Write/Edit, nunca heredoc ni sed». Comprobar si un hook de Claude puede avisar al detectar
   `<<` con `\` en un comando Bash.
-- [ ] **Inventario de «empleados» gratuitos y su integración real.** Por cada uno: ¿corre solo en el flujo? ¿cuándo
+- [x] (bots de PR y servicios externos en .ci/inventario-empleados-2026-12-06.md; CrUX necesita a David) **Inventario de «empleados» gratuitos y su integración real.** Por cada uno: ¿corre solo en el flujo? ¿cuándo
   aportó por última vez? Si no aporta, motivo y arreglo. Lista mínima: CodeQL (sale «no configurado»), Codex,
   CodeRabbit, DeepSource, SonarCloud, Copilot CLI/Autofix, Dependabot, Gemini/Groq (.env.local), CrUX, GSC,
   PageSpeed, healthchecks, ntfy, Workers AI, revisión-existente diaria, reparador App. Salida: tabla en .ci/ con
   estado, evidencia (último run/comentario) y PR que lo engancha. Claude como jefe: lanza, lee y aplica.
-- [ ] **Auditoría de duplicidades en Actions** (Copilot CLI de solo lectura + Codex): workflows y jobs obligatorios que
+- [x] 06/12 (`.ci/auditoria-duplicados-actions-2026-12-06.md`): no hay trabajo pesado repetido; el cuello es la
+  cola (~45 jobs por PR frente al tope de 20). Siguiente: agrupar los ~20 QA de 1 min en un workflow por zona.
+  Pa11y por páginas: #1887.
+- [x] (texto original) **Auditoría de duplicidades en Actions** (Copilot CLI de solo lectura + Codex): workflows y jobs obligatorios que
   repiten trabajo (builds, checkouts, materializar, QA de navegador solapados). Salida: lista de fusiones/recortes con
   minutos ahorrados; aplicar en PR agrupadas sin perder cobertura.
 - [ ] **Peso del repo: assets de RRSS sin uso.** `assets/no usadas/` pesa 398 MB en main (347 ficheros: Alicia, etc.);
@@ -312,6 +315,17 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
 - [ ] **Fusionar en serie tarda 4-7 h (casi todo es esperar a Actions).** Hacer rondas con los empleados (GPT,
   Codex, CodeRabbit y Copilot CLI) para agilizarlo: merge queue o lotes, CI por zona tocada, cachés y menos
   update-branch. Medir los minutos antes y después.
+  - 06/12 17:10: #1890 content-indexes por plan. Simulado sobre 35 PR fusionadas: 105 → 79 jobs (-25 %); 13 de
+    35 corren solo `general`. Cierre de scripts por grupo con AST (98-105 de 241).
+  - CodeQL por lenguaje (idea de GPT): descartado, cada lenguaje tarda 1-2 min y un job de plan costaría lo mismo.
+  - #1889: P1 de Codex corregido (sincronizar ?v= antes de Pagefind).
+  - 06/12 18:40: #1873 y #1890 fusionadas. #1888 (carcasa en un job) y #1889 (versiones) con main integrado y
+    subidas: se espera su CI. #1889 deja un único mecanismo de versiones (`--sync-refs`); se quitó
+    `armonizar_versiones`, que leía texto.
+  - #1859 (URL sin .html): 11 contratos resolvían URL→fichero por su cuenta suponiendo `.html`. Ahora todos usan
+    `scripts/rutas_publicas.py` (676e67f6e29). Falta la CI.
+  - Backlog menor: añadir `scripts/ci/playwright-install-deps.sh` y `apt-ready.sh` a los paths de carcasa-publica-qa
+    (CodeRabbit en #1888). Ofertas: el caso «HTML en caché + JSON nuevo» es improbable (#1873).
 - [ ] **Portada por bloques y navegación (idea de David, hoja de GPT v0.7).** Hoja: https://docs.google.com/spreadsheets/d/1eevF4Nl0NgNj9j10vr-xsfJNrw05fUEDc2_X9UXOpUs
   (privada; pedir a David que la exporte o la pegue).
   Bloques grandes en la entrada:
@@ -327,19 +341,50 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
   Condiciones: NO rehacer la web, mejorar lo que ya existe. Que los bloques sirvan también para congelar zonas, de
   modo que la CI solo pruebe el bloque tocado (catálogo frente a autor) y Actions deje de ser el cuello de botella.
   Investigarlo con GPT antes de tocar nada.
-- [ ] **Assets sin uso fuera del repo.** Borrar todo lo que David pasó al pendrive (assets/no usadas, etc.) y las
+  - 06/12 19:00: David ha pasado el documento (zip en Downloads; texto en `.ci/portada-v07/v07_*.txt`). La
+    pestaña 04 (brief v0.8) pide **SOLO INSPECCIÓN**: control frente a A (paneles tras el masthead) frente a B
+    (la obra primero y accesos debajo). Además: el enlace «Editoriales» del submenú (/editoriales/ son
+    manuscritos), el CTA duplicado de Samuel, la intro (inert/LCP) y una prueba con 3-5 personas.
+    La enmienda v0.8 deja sin efecto las «cuatro tarjetas obligatorias».
+    → **#1892 no se fusiona** hasta entregar el informe y que David decida. Ojo: #1892 borró
+    createYaleReadingGrid, y el brief pide no activarla pero tampoco dice que se borre.
+    La pestaña 05 (auditoría del catálogo: autoría/entidades, aviso de afiliación, editoriales con 145 fichas
+    propias y 123 fallback, 1.162 enlaces por búsqueda ISBN) es otro trabajo y solo pide un informe.
+- [ ] **CrUX (06/12).** La API está habilitada en gen-lang-client-0235801970. La clave GEMINI de `.env.local` da
+  403 ACCESS_DENIED porque está restringida a Generative Language. El secreto `CRUX_API_KEY` se cambió el 06/12 a
+  las 08:43 y no se ha probado desde entonces: se lanzó gsc-sitemaps, run 47682840052. Si falla, añadir
+  Chrome UX Report API a las restricciones de esa clave en Credenciales (Edge 9263).
+- [x] **Promoción en Windows:** apagada a propósito porque no daba resultado (David, 06/12). Cerrado.
+- [ ] **Tamaño del repo:** lo decide Claude (David, 06/12). Orden: fusionar #1859 (sin HTML generado) y después
+  filter-repo con una copia mirror previa, sin carga, con pocas PR abiertas y re-clonando los worktrees.
+- [x] **Assets sin uso: decisión del 06/12 a las 17:00.**
+  - `assets/no usadas` ya salió de main con #1876.
+  - Quedan 15 ficheros sin referencia por nombre (1,9 MiB). Casi todos son falsos positivos: nombres generados o que
+    salen por patrón. RRSS usa medallon-samuel-entidad y diagrama-tecnico-canalizadores en su inventario.
+  - Sin uso real solo hay tres (unos 200 KiB): manuscrito-herramientas-placeholder.webp, community-avatars/todos.webp
+    y highlight-thin-blue.png.
+  - No se abre PR: dispararía Lighthouse y Visual y no reduce el pack de 5,29 GiB. El ahorro real pide filter-repo,
+    con la aprobación de David.
+  - 17:00: #1884 (404 de Workers con barra) fusionada en b57ec67. Comprobado 06/12 con curl: /__x__/ da 404 con
+    `<meta name="robots" content="noindex,follow">`.
+- [x] (cubierto por la entrada anterior) **Assets sin uso fuera del repo.** Borrar todo lo que David pasó al pendrive (assets/no usadas, etc.) y las
   publicaciones puntuales de RRSS que la web no enlaza. Comprobarlo antes con grep. Para el historial, filter-repo
   con su aprobación.
 - [ ] **README y documentación pública.** Valorar si explican de más cómo replicar la web. Pasar a privado o a local
   lo que no aporte SEO ni haga falta para la CI (¿repo privado? Ojo: Actions gratis y Pages dependen de que el repo
   sea público; medir el coste antes).
+  - 06/12, medido: un repo privado tiene 2.000 min/mes de Actions, y aquí se gastan muchas horas de runner al día
+    (4 suites con shards por PR), así que no es viable. Una PR solo de docs arranca 7 workflows sin filtro de rutas
+    y los pesados se saltan en el plan, de modo que recortar el README es barato. Decidir qué texto sobra, no el repo.
 - [ ] **Copilot:** confirmar en la facturación de GitHub que no cobra (plan gratuito; si se agota el cupo, se para).
+  06/12: la API de facturación exige el permiso `user`, que el token no tiene. David: `gh auth refresh -h github.com -s user`
+  o mirar https://github.com/settings/billing (presupuesto de peticiones premium a 0 €).
 
 ## CI por bloques (GPT 06/12 15:20, respuesta en la conversación de Actions)
 
 Ya hechos: concurrency con cancel-in-progress en todas las PR, gate sin sondeo, ruleset no strict.
 Orden propuesto (ampliar el sistema actual ci_plan.py, no crear otro):
-- [ ] P0 fiabilidad: en Pa11y, Lighthouse y Visual, si `git diff` falla el selector da relevant=false y salta la
+- [~] (#1885, CI en curso) P0 fiabilidad: en Pa11y, Lighthouse y Visual, si `git diff` falla el selector da relevant=false y salta la
   prueba. Si no se puede calcular, debe dar relevant=true.
 - [ ] Ampliar ci_plan.py con blocks/routes y sus contratos (tests/test_ci_plan.py 137-144,
   test_content_index_grupos.py, test-ci-content-lane.py). Primero el clasificador; las omisiones, en otra PR.
@@ -348,5 +393,10 @@ Orden propuesto (ampliar el sistema actual ci_plan.py, no crear otro):
 - [ ] Content indexes selectivo y conservador (10-20 min).
 - [ ] CodeQL: matriz por lenguaje cambiado; los tres lenguajes en el cron semanal (5-20 min).
 - [ ] CSP por dependencias reales; Lighthouse y Visual por URL o bloque afectados.
-- [ ] weekly-full-audit.yml 42-69: bucle que espera hasta 170 min ocupando un runner cada noche.
+- [~] (#1886: dos fases, lanzar 02:23 y comprobar 05:53 UTC) weekly-full-audit.yml 42-69: bucle que espera hasta 170 min ocupando un runner cada noche.
 - [ ] Medir los tiempos activos antes y después (objetivo: 6 PR en menos de 1,5 h, aún no garantizado).
+
+### 06/12 noche — fusión en serie
+- [x] #1886 MERGED (P2 de Codex respondidos y arreglados en f2571941936).
+- [~] #1873: 7 comentarios respondidos (9f87eb8ef54); caché HTML vieja → backlog #1596. regenerar-pr 47672320071 en curso.
+- [~] #1885 (selector desde ci_plan.RELEVANT) con la CI casi acabada → #1887 (rebase: conflicto ci_plan.py/test_ci_plan.py) → #1859 (regenerar).

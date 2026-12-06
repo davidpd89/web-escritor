@@ -1,0 +1,49 @@
+
+ |  |  | A | B | C
+ | 1
+ | BRIEF PARA CLAUDE — INSPECCIÓN PREVIA |  | 
+ | 2
+ | Brief de inspección v0.8: compara variantes; no autoriza código ni publicación. La pestaña 05 es un trabajo distinto. |  | 
+ | 3
+ | Sección | Contenido | Estado
+ |  |  |  | 
+ | 4
+ | PROMPT COMPLETO PARA PEGAR | Lee las pestañas 00 Concepto, 01 Rutas, 02 SEO y QA y 03 Referencias. La enmienda v0.8 prevalece sobre la propuesta de cuatro tarjetas obligatorias de v0.7. SOLO INSPECCIÓN, sin código, PR ni despliegue.
+1. Fija HEAD y compara main, rama local y HTML servido. Identifica fuente de Home, dependencias de v1-shell.js, data/navigation.json, build-site-shell.py y pruebas de navegación. Conserva H1, title, canonical, schema, URLs, contenidos y gates.
+2. Comprueba el submenú de Libros recomendados: «Editoriales» apunta a /editoriales/ (manuscritos) y «Concursos» a /convocatorias-escritores/. Verifica en registry y navegación qué ID corresponde a /recomendaciones/editoriales/. Propón corrección independiente desde la fuente canónica y cuantifica cuántas páginas regeneraría; no alteres el menú global en el prototipo Home.
+3. Verifica buildFlow(): createYaleReadingGrid() está definida pero no invocada. Identifica si sus enlaces ya aparecen en DOM, fallback o navegación; no activarla por defecto. Comprueba el punto seguro para añadir una sección HTML local sin que desaparezca al reemplazar .river-grid. Evitar duplicación con JS y sin JS.
+4. Compara tres diseños locales sin tocar producción: control = Home actual; A = cuatro paneles compactos después de masthead, antes de Obra actual; B = Obra actual permanece primero y cuatro accesos breves integrados junto a ella o inmediatamente debajo, sin otro menú ni imágenes nuevas. Reutiliza estilos. No exigir que todo quepa en móvil; evalúa alturas 667/844 px y escritorio 900 px, foco, overflow, visibilidad de obra y número de pasos. Los cuatro destinos de pestaña 01 son candidatos; para escritores compara /empieza-aqui/#escribir con enlace directo a /herramientas/ según tareas reales. Mantén Proyectos digitales como destino externo provisional; servicio de webs solo cuando haya oferta real.
+5. Intro: inspecciona primera visita, retorno, teclado, reduced-motion, ahorro de datos, bfcache y autoplay bloqueado. La navegación queda inert hasta doEnter + transición. Comparar en otro experimento A actual vs B no bloqueante con vídeo opcional, sin modificar preload a ciegas: existe diagnóstico LCP previo. Medir tiempo hasta contenido navegable, LCP/CLS, solicitudes, errores y foco. No es autorización para eliminar intro.
+6. Prueba cualitativa comparativa: encontrar novela de David, libro de otro autor, editorial para comprar/leer, editorial para enviar manuscrito, herramienta, proyecto digital. Registrar primer clic, éxito sin ayuda, pasos, tiempo y confusiones; alternar orden de prototipos entre 3–5 personas. No prometer significación estadística. Comparar HTML y DOM renderizado; ejecutar solo pruebas existentes afectadas. No modificar workflows.
+7. En createYaleSamuelFeature(), verifica que se muestra una tarjeta «Crónica: Samuel en la Feria del Libro de Madrid» del 10/06/2026, mientras el libro ya tiene un enlace vigente «Leer capítulo 1 gratis» a /fragmento/. Evalúa sustituir esa tarjeta duplicada por un acceso directo al capítulo gratuito, conservando el evento una sola vez en el archivo de eventos.
+8. Compara las apariciones de Las manecillas y Samuel en createYaleHero(), createYaleWorksGrid() y createYaleSamuelFeature(). Valora si la cuadrícula debe llamarse «Otras obras» y excluir la obra actual, y si la sección de Samuel debe convertirse en una experiencia de Noveris/muestra gratuita en vez de repetir cubierta, título y compra. No elimines enlaces ni crees contenido nuevo sin demostrar que mejora el recorrido.
+ENTREGA: informe breve con baseline, capturas, diferencias A/B/control, fallos verificados, archivos mínimos, regeneración prevista, métricas reales vs pendientes, recomendación de conservar/ajustar/descartar. Separar Home, corrección de navegación, CTA de Samuel e intro; no mezclar con auditoría del catálogo (pestaña 05). | Listo para inspección, no implementar
+ | 5
+ | ENTREGABLE ESPERADO | Informe de decisión control/A/B, rutas y fallos, visibilidad de obra, coste de regeneración, QA, riesgos y métricas. Intro y navegación como trabajos independientes. | Pendiente de Claude
+ | 6
+ | ESTADO | No se ha autorizado código, PR ni despliegue. | Pendiente de aprobación de David
+ | 7
+ | PROMPT CATÁLOGO — AUTORÍA, AFILIACIÓN Y EDITORIALES | Lee «05 Auditoría catálogo» y las referencias 26–34. Esta es una inspección independiente de Home. SOLO AUDITORÍA: no edites archivos, no abras PR y no despliegues.
+1. AUTORÍA Y ENTIDADES
+- Fija HEAD de main y revisa data/reading-authors.json, scripts/reading_intake_pipeline.py y scripts/build-reading-catalogue.py.
+- Verifica 802 registros, 798 autores activos y los perfiles corporativos/colectivos detectados (Disney, Marvel, The Pokemon Company, YOYO, Ediciones Susaeta, Susaeta Ediciones y Equipo Susaeta). Cuenta créditos y ISBN únicos por separado.
+- Comprueba COLLECTIVE_AUTHORS, NOT_A_PERSON, render_author(), render_book() y render_authors_index(). Confirma los tipos JSON-LD actuales en páginas de perfil e ISBN: Person/Organization.
+- Propón un campo explícito de tipo de entidad (persona, organización/entidad, colectivo genérico, pendiente), cómo validarlo y cómo aplicarlo al texto, FAQ, similitudes, CTA, Book.author, página de autor e ItemList.
+- Revisa «Ediciones Susaeta» / «Susaeta Ediciones» como posible alias, pero no fusiones ni redirijas sin evidencia bibliográfica.
+- Propón pruebas para autores humanos, organizaciones, equipos y «Varios autores»/«Anónimo».
+2. AFILIACIÓN AMAZON Y DIVULGACIÓN
+- Contrasta la ayuda y el Acuerdo Operativo vigentes de Amazon Afiliados España con las superficies reales: Home/header, páginas de obra, catálogo, fichas de libro, listas temáticas, páginas de autor, comunidad y footer.
+- Revisa aviso-legal.html, recomendaciones/politica-de-recomendaciones/, scripts/build-site-shell.py, scripts/templates/reading-catalogue.html.tmpl y los builders de catálogo.
+- Distingue la declaración general del sitio de la advertencia visible próxima a los enlaces. No consideres que aria-label o rel=sponsored sustituyen por sí solos el texto visible.
+- Propón la implementación mínima común, incluyendo JS/no-JS, móvil y enlaces generados; conserva rel=sponsored nofollow. No modifiques nada.
+3. EDITORIALES DEL CATÁLOGO
+- Verifica la lógica de scripts/build-reading-catalogue.py: editorial_catalogo_slug frente a editorial_slug. Comprueba los 268 destinos únicos: 145 fichas propias del catálogo y 123 fallback al directorio de manuscritos.
+- Comprueba scripts/reading_publisher_links.py y data/navigation.json. Valora un ancla estable para la sección «Libros de este sello en el catálogo de lectura» y etiquetas de navegación que distingan «Editoriales del catálogo» de «Editoriales que aceptan manuscritos».
+- No crear fichas vacías, duplicar canonicals ni mezclar entidades. Confirma los enlaces y el alcance de regeneración.
+4. ENLACES DE PRODUCTO AMAZON
+- Lee los 64 shards de data/reading-catalogue/libros/ y verifica el recuento: 18.266 libros publicados; 17.104 con al menos un ASIN directo; 1.162 solo con búsqueda ISBN; 0 sin destino. Distingue URL de producto directa de búsqueda ISBN, no las mezcles.
+- Revisa amazon_destination() en scripts/build-reading-catalogue.py y la product_verification_queue de scripts/audit-amazon-links.py. Contrasta los 1.162 fallback con los requisitos oficiales de Amazon para enlaces a productos concretos.
+- Distingue data/reading-amazon-audit.json (4.946 auditorías de fichas/formato/portada, última fecha 15/11/2026) del inventario de enlaces directos. Comprueba el barrido nocturno de refresh_offers y su ciclo de siete días.
+- Propón cómo priorizar la cola por impresiones/clics de GSC y cómo verificar ISBN, edición, idioma y formato antes de cambiar el destino. No conviertas ni elimines enlaces automáticamente.
+ENTREGA
+Informe breve por hallazgo: evidencia, impacto real, prioridad, archivos mínimos, pruebas necesarias, coste/impacto de CI y propuesta reversible. Separa correcciones de datos, JSON-LD, divulgación afiliada, navegación y enlaces de producto. Sin cambios de código ni PR. | Listo para inspección, no implementar
