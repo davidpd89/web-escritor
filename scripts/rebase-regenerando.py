@@ -355,6 +355,11 @@ def regenerar() -> None:
     materializar.construir(ROOT)
     for script, *args in POSTERIORES:
         materializar._py(ROOT, script, *args)
+    # Los posteriores reescriben páginas ya indexadas (las estadísticas van dentro de autor.html) y necesitan el
+    # sitio ya montado, así que no pueden ir antes: se repite lo que indexa (shell, sitemap, Pagefind), que es
+    # idempotente. Sin esto, cada cambio de recuentos dejaba Pagefind desfasado y el --check abortaba (06/12, #1873).
+    for script, *args in materializar.INDEXAN:
+        materializar._py(ROOT, script, *args)
     for script, *args in SECUNDARIOS + POSTERIORES:
         materializar._py(ROOT, script, *args, '--check')
     materializar.comprobar(ROOT)

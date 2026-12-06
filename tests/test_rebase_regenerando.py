@@ -244,6 +244,10 @@ class CoberturaBuildersTest(unittest.TestCase):
         nombres = [s for s, _ in llamadas]
         self.assertLess(nombres.index('build-atlas-pages.py'), nombres.index('construir'))
         self.assertLess(nombres.index('construir'), nombres.index('build-human-site-stats.py'))
+        # Lo que indexa va después del último posterior que reescribe páginas (autor.html): si no, Pagefind desfasado.
+        ultimo_posterior = max(nombres.index(s) for s, *_ in rr.POSTERIORES)
+        for script, *_ in rr.materializar.INDEXAN:
+            self.assertIn(script, nombres[ultimo_posterior:], script)
         self.assertEqual(nombres[-1], 'comprobar')
         self.assertIn(('build-atlas-pages.py', ('--data', 'data/atlas/catalogue.json', '--root', '.', '--check')), llamadas)
 
