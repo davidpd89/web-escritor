@@ -1,47 +1,47 @@
 {
   "id": "isbn-9788410362604",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spidey y su superequipo. Mi libro para llevar, de Marvel, se dirige a lectores interesados en aventuras de superhéroes y en el personaje de Spidey. Con 10 páginas y una edición de cartón, responde a la búsqueda de un libro corto, no a la de una narración extensa sobre el universo Marvel.",
+      "texto": "Encaja con niños a partir de 3 años interesados en los superhéroes y las aventuras en equipo. Sus 10 páginas están más orientadas a las primeras experiencias lectoras que a quienes buscan enfrentamientos extensos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Puede leerse en compañía y aprovechar el conflicto para plantear preguntas durante la historia. Los pequeños pueden imaginar cómo colaborarán los protagonistas para impedir que Rhino lleve a cabo su plan.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Spidey y su superequipo. Mi libro para llevar está editado en tapa dura, en forma de libro de cartón. Las 10 páginas concentran la publicación en un volumen reducido, que puede transportarse para lecturas breves. Libros Disney firma esta edición en castellano.",
+      "texto": "La tapa dura y las páginas de cartón aportan resistencia al manejo frecuente del cuento. Con 10 páginas, el volumen está pensado para lecturas breves que pueden realizarse también fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Spidey comparte autoría de Marvel con Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete, una publicación que combina lectura y materiales adicionales. El libro de Spidey contiene 10 páginas en cartón, mientras que el de Los Vengadores incorpora un cuento acompañado de figuritas y un tapete.",
+      "texto": "Spidey y su superequipo. Aventura pirata. Pequecuentos comparte protagonistas y autoría con este cuento de Marvel. La diferencia está en el conflicto: la aventura pirata da paso aquí a una misión para frustrar los planes de Rhino.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415343806"
+        "isbn-9788410362406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0865c90861c42622",
+  "fuente_hash": "024ffcd793cde3b4",
   "origen": "chatgpt-web"
 }

@@ -1,41 +1,48 @@
 {
   "id": "isbn-9791388137082",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Requiem for Gaza (Reservoir Gráfica) se dirige a quienes buscan lecturas de historia, ensayo y biografías o memorias relacionadas con Gaza. Por su orientación documental, encaja menos con lectores que prefieren novelas de ficción romántica o fantástica.",
+      "texto": "Está dirigida a lectores interesados en el periodismo gráfico, los conflictos internacionales y las experiencias de la población refugiada. Los testimonios sobre pérdidas familiares, destrucción y hambre pueden resultar especialmente duros para quienes buscan una lectura de evasión.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra documental que combina narración gráfica y escritura periodística para recoger experiencias de refugiados palestinos. El trabajo parte de entrevistas realizadas a veintinueve familias y aborda las consecuencias humanas del conflicto desde sus testimonios individuales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Requiem for Gaza (Reservoir Gráfica) está disponible en tapa dura, con 192 páginas en castellano. Esta encuadernación permite conservar el volumen como libro físico de consulta y protege sus páginas frente al uso habitual.",
+      "texto": "La edición en tapa dura consta de 192 páginas y presenta una combinación de viñetas y texto periodístico. El formato físico permite consultar las ilustraciones y releer los testimonios en papel, con cubiertas rígidas que protegen las páginas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Requiem for Gaza (Reservoir Gráfica) puede compararse con El mejor hotel de Kabul: Una historia en primera persona de Afganistán y sus gentes (Salamandra Miradas) por su vinculación con territorios marcados por acontecimientos históricos. El primero reúne la autoría de Joe Sacco y Chris Hedges y se sitúa en el ámbito del ensayo y la historia; el segundo presenta una historia en primera persona de Afganistán firmada por Lyse Doucet.",
+      "texto": "Palestina (Novela gráfica) y Gorazde (Novela gráfica) comparten con esta obra la autoría de Joe Sacco y el lenguaje gráfico. El rasgo diferencial de este volumen es la colaboración con Chris Hedges, que incorpora escritura periodística a la representación visual de los testimonios.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387928360"
+        "isbn-9788410492783",
+        "isbn-9788411618458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1388812e08429916",
+  "fuente_hash": "8bf351b54937394b",
   "origen": "chatgpt-web"
 }

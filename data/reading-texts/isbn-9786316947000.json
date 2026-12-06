@@ -1,31 +1,46 @@
 {
   "id": "isbn-9786316947000",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guerra estival (Umbriel narrativa), de Naomi Novik, está dirigida a lectores que buscan fantasía. Sus 128 páginas la sitúan entre las lecturas de extensión reducida, frente a quienes prefieren novelas de fantasía más largas.",
+      "texto": "Encaja con lectores de fantasía interesados en la magia vinculada a las palabras, las maldiciones y los conflictos entre pueblos enfrentados. Los vínculos fraternales y la responsabilidad por el daño causado ocupan el centro del relato, frente a las historias fantásticas centradas exclusivamente en el romance.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una fantasía de maldiciones y consecuencias familiares en un territorio marcado por una guerra prolongada. El poder profético de Celia convierte un reproche infantil en un problema que persiste durante años. La búsqueda de una solución vincula la reparación del daño personal con el enfrentamiento entre humanos y seres inmortales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra las 128 páginas de Guerra estival (Umbriel narrativa) en un ejemplar físico publicado por Umbriel. Su extensión permite llevar la edición en papel con mayor facilidad que un volumen de varios cientos de páginas.",
+      "texto": "La tapa blanda ofrece una edición de 128 páginas, adecuada para transportar un volumen de extensión reducida. Kindle permite acceder a la historia desde un lector electrónico o un dispositivo móvil, ajustar el tamaño de letra y continuar la lectura sin llevar el ejemplar físico.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte los elementos mágicos con 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn), de Sophie Escabasse; frente al formato de cómic, Naomi Novik desarrolla una narración sobre una maldición familiar y una guerra entre humanos e inmortales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468382968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f3b0f301b60d3c1",
+  "fuente_hash": "c258157a97d432b1",
   "origen": "chatgpt-web"
 }

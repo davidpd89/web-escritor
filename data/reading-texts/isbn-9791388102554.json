@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Overgeared nº 01: 1 (Manhwa) se dirige a lectores juveniles interesados en el cómic, la novela gráfica y la narrativa contemporánea. Encaja menos con quienes buscan novelas históricas en prosa o libros de divulgación, porque su clasificación editorial corresponde al ámbito gráfico y juvenil.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Overgeared nº 01: 1 (Manhwa) se publica en tapa blanda, con 288 páginas en castellano. La edición de Planeta Cómic permite leer y conservar el volumen en papel con una encuadernación flexible, frente a la rigidez de una tapa dura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Overgeared nº 01: 1 (Manhwa) puede compararse con Star Wars: Las crónicas Jedi nº 01: 1 (Star Wars: Cómics Tomo Marvel), también firmado por Varios autores. Ambos pertenecen al ámbito del cómic, pero el primero se identifica como manhwa juvenil y el segundo como un tomo de Star Wars centrado en las crónicas Jedi.",
+      "texto": "Overgeared nº 01: 1 (Manhwa) se dirige a lectores juveniles interesados en la fantasía, los videojuegos de rol y las historias de superación dentro de mundos virtuales. Su propuesta gira alrededor de un jugador que desarrolla habilidades de herrería y afronta nuevos desafíos; no está planteada como una novela realista ni como una guía técnica de videojuegos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura combina fantasía y aventuras con las mecánicas de un juego de realidad virtual. El protagonista, conocido como Grid, consigue una habilidad excepcional vinculada a la herrería y progresa dentro de Satisfy, donde aparecen rivales, alianzas y secretos que amplían el conflicto más allá de sus objetivos iniciales.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda de Planeta Cómic contiene 288 páginas y presenta la historia en formato manhwa impreso. Es la modalidad disponible para quienes prefieren leer sus páginas en papel y conservar el primer volumen de la serie identificada en el título.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Solo leveling 01 novela: 1, de Varios autores, es un título del catálogo que permite establecer una comparación dentro de las obras identificadas por referencias a la progresión y el universo fantástico. La diferencia editorial es clara: Overgeared nº 01: 1 (Manhwa) se presenta como manhwa y desarrolla su planteamiento mediante un protagonista especializado en herrería dentro de un videojuego.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388102349",
-        "isbn-9791388103506"
+        "isbn-9788467958881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08215aa3e15593a3",
+  "fuente_hash": "04c3f7f431db788f",
   "origen": "chatgpt-web"
 }

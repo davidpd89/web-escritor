@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387949884",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No eres tú, es el sistema se dirige a lectores juveniles interesados en comprender cómo influyen las estructuras sociales en sus decisiones cotidianas. Su enfoque divulgativo, que combina ensayo y narrativa, se aleja de las novelas centradas en una trama de ficción.",
+      "texto": "No eres tú, es el sistema se dirige a lectores juveniles interesados en comprender cómo las estructuras sociales influyen en sus decisiones cotidianas. Su combinación de ensayo y narrativa, con referencias a la cultura popular, se aleja de una novela de ficción y de un tratado exclusivamente académico.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -13,18 +13,8 @@
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "No eres tú, es el sistema está clasificado como lectura juvenil y aborda cuestiones de desigualdad, meritocracia y capitalismo desde la sociología crítica. Su contenido se centra en el análisis de la vida cotidiana y las relaciones sociales, con un tratamiento divulgativo de asuntos políticos y económicos.",
-      "evidencias": [
-        "titulo",
-        "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una obra de divulgación sociológica que combina recursos del ensayo y la narrativa para examinar comportamientos individuales y fenómenos colectivos. Miriam Jiménez Lastra utiliza referencias culturales y situaciones reconocibles para relacionar las experiencias personales con el funcionamiento del sistema social.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Miriam Jiménez Lastra examina la relación entre la vida cotidiana, la meritocracia y el capitalismo de plataformas desde la sociología crítica. Utiliza referencias como Apple, Ikea y Pokemon Go para conectar conceptos sociales con experiencias reconocibles, mediante una combinación de ensayo y narrativa.",
       "evidencias": [
         "autores",
         "sinopsis_editorial",
@@ -33,31 +23,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y releer sus 192 páginas en papel, con solapas en la edición de Alfaguara. Kindle ofrece el mismo título en formato digital para leerlo en el móvil o en un lector electrónico, sin transportar el volumen físico.",
+      "texto": "No eres tú, es el sistema está disponible en tapa blanda y Kindle. La edición física de Alfaguara contiene 192 páginas y solapas, mientras que la versión Kindle permite consultar sus explicaciones sociológicas en un lector electrónico o móvil.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "edicion",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando el mundo mira hacia otro lado: 24 mujeres en la guerra de Ucrania comparte con No eres tú, es el sistema el interés por cuestiones sociales que afectan a las personas. El primero se centra en mujeres y un conflicto bélico concreto, mientras que Miriam Jiménez Lastra explica fenómenos cotidianos mediante la sociología crítica.",
+      "texto": "No eres tú, es el sistema puede compararse con Asalto evangélico. Una religión al servicio del poder: 6 (A fondo), de Alejandro Pérez Polo, por su interés en las relaciones entre sociedad y poder. Miriam Jiménez Lastra utiliza la sociología y ejemplos cotidianos para explicar las estructuras sociales, mientras que la otra obra delimita su asunto a la relación entre religión y poder.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388406256"
+        "isbn-9788446059202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eca9ae3e395b3974",
+  "fuente_hash": "fb9fb46ac221fdbf",
   "origen": "chatgpt-web"
 }

@@ -1,42 +1,63 @@
 {
   "id": "isbn-9788467083880",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta edición de Orgullo y prejuicio. (Edición con cartel de serie): Con prológo de Dolly Alderton (Novela), de Jane Austen, se dirige a lectores de clásicos literarios. Su clasificación incluye historia y narrativa contemporánea, por lo que se aparta de las búsquedas centradas en manuales prácticos o divulgación técnica.",
+      "texto": "Encaja con lectores de romance clásico que disfrutan de los malentendidos amorosos, las diferencias de clase y las tensiones familiares relacionadas con el matrimonio. Su ambientación en la sociedad rural inglesa de principios del XIX lo distancia de las novelas románticas ambientadas en la actualidad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina comedia romántica y observación de las relaciones sociales. Los prejuicios personales, las diferencias económicas y las expectativas alrededor del matrimonio condicionan la manera en que los personajes interpretan las intenciones ajenas y modifican sus propios juicios.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de bolsillo de Booket contiene 368 páginas en castellano y presenta el cartel de la serie en su cubierta. Incorpora además un prólogo inédito de Dolly Alderton, centrado en la relación de la obra con la comedia romántica contemporánea.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Booket se presenta en tapa blanda y tamaño de libro de bolsillo, con 368 páginas. Es una opción impresa que ocupa menos espacio que los volúmenes de mayor tamaño y permite llevar la novela en el bolso o la mochila sin recurrir a un dispositivo electrónico.",
+      "texto": "La tapa blanda de bolsillo permite transportar las 368 páginas de esta edición y conservar físicamente su cubierta especial. Kindle facilita la lectura desde dispositivos compatibles y permite ajustar el tamaño de letra según las preferencias del lector.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orgullo y prejuicio. Edición ilustrada comparte obra y autoría con Orgullo y prejuicio. (Edición con cartel de serie): Con prológo de Dolly Alderton (Novela), de Jane Austen. La primera se distingue por su presentación ilustrada; la segunda, por incorporar un prólogo de Dolly Alderton y un cartel de serie en su edición.",
+      "texto": "Estuche Jane Austen (Contiene: Orgullo y prejuicio | Sentido y sensibilidad) (Campaña edición con cantos tintados) reúne esta novela con otra obra de Jane Austen. Frente a esa presentación conjunta, la edición de Booket permite adquirir la novela por separado e incorpora el prólogo de Dolly Alderton y una cubierta vinculada a la serie.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388220203",
-        "isbn-9788467070835"
+        "isbn-9788491058304",
+        "isbn-9788491057345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "181304f2bff3ddf8",
+  "fuente_hash": "3ea84b00d3004aad",
   "origen": "chatgpt-web"
 }

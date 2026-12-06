@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las almas feroces encaja con quien busca narrativa contemporánea de misterio, secretos vecinales y relaciones marcadas por el pasado. No se orienta a lectores que prefieren evitar historias construidas alrededor de la muerte de una joven y los conflictos íntimos de una comunidad.",
+      "texto": "Las almas feroces se dirige a lectores adultos interesados en los misterios criminales que exploran las relaciones dentro de comunidades pequeñas. La muerte de una joven y los secretos de sus vecinos sostienen una lectura más psicológica y coral que una aventura de acción continua.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,24 +13,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las almas feroces plantea un misterio coral alrededor de la muerte de Leo, con la sheriff Lauren Hobler entre quienes tratan de comprender lo ocurrido. La investigación convive con la vida en Mercy, donde los silencios y las relaciones entre vecinos sostienen el conflicto.",
+      "texto": "La novela parte del hallazgo del cadáver de Leo y desarrolla un misterio en torno a los habitantes de Mercy. La investigación de la sheriff Lauren Hobler se entrelaza con los conflictos personales de una comunidad donde los recuerdos, los silencios y la desconfianza condicionan las relaciones.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las almas feroces tiene 256 páginas y se ofrece en tapa blanda y Kindle. La primera permite leer y prestar el ejemplar en papel; la segunda facilita llevar la novela en el móvil sin sumar un volumen físico.",
+      "texto": "Las almas feroces está disponible en tapa blanda y Kindle. La edición física de Nórdica Libros contiene 256 páginas y permite conservar el libro en papel; Kindle facilita su lectura en dispositivos electrónicos y móviles sin necesidad de transportar el ejemplar.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las almas feroces y 25 días hasta Navidad comparten su pertenencia al thriller y la presencia de una intriga como eje de lectura. La novela de Marie Vingtras investiga una muerte en una comunidad pequeña y explora sus relaciones personales, mientras que la de Per Jacobsen se presenta como un thriller de Adviento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eaa518e084848ea3",
+  "fuente_hash": "ae9bdd2c5f4ee0d5",
   "origen": "chatgpt-web"
 }

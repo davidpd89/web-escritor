@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788423441365",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El póquer del mentiroso (Deusto), de Michael Lewis, se dirige a lectores interesados en economía y empresa. Su clasificación temática lo sitúa fuera de la narrativa fantástica y de los libros de actividades recreativas, por lo que responde a una búsqueda de lectura económica.",
+      "texto": "Se dirige a lectores interesados en la historia financiera, la banca de inversión y las relaciones de poder dentro de las empresas. Su perspectiva testimonial e irónica lo diferencia de los manuales destinados a enseñar estrategias de inversión o procedimientos financieros.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la cultura empresarial de Wall Street durante los años ochenta mediante la experiencia profesional de Michael Lewis en Salomon Brothers. Aborda la negociación de bonos, la competencia entre operadores y el papel de la persuasión en las operaciones financieras desde una perspectiva autobiográfica e irónica.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El póquer del mentiroso (Deusto) cuenta con una edición en tapa blanda de 336 páginas. El formato físico permite marcar pasajes y consultar apartados durante una lectura prolongada sobre economía y empresa.",
+      "texto": "La edición de Deusto presenta en tapa blanda 336 páginas sobre la experiencia del autor en la banca de inversión. El soporte físico permite marcar pasajes sobre las prácticas financieras y recuperar posteriormente las observaciones relacionadas con la cultura empresarial.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El póquer del mentiroso (Deusto) y Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) se relacionan por su atención a cuestiones económicas. Michael Lewis firma el primero, mientras que Miguel Anxo Bastos Boubeta aborda en el segundo las raíces del pensamiento anarcocapitalista. Este último anuncia expresamente una introducción económica y política.",
+      "texto": "Comparte el interés por el mundo financiero con Buffett: La construcción de un capitalista (IMPULSA), de Roger Lowenstein. Este último estudia la trayectoria de un inversor, mientras que Michael Lewis utiliza su experiencia laboral para examinar el comportamiento colectivo dentro de la banca de inversión.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388182457"
+        "isbn-9788411005630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edf270670fb7eafb",
+  "fuente_hash": "1099f22ac700eb7f",
   "origen": "chatgpt-web"
 }

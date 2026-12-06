@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788467986013",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Los días se dirige a quienes buscan cómic y novela gráfica en castellano, con una extensión de 136 páginas. No responde a la búsqueda de una novela escrita únicamente en prosa ni de una lectura de gran extensión.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Los días está disponible en tapa dura, con 136 páginas publicadas por Norma Editorial. Es una edición física que permite conservar el volumen en una estantería y consultarlo sin depender de dispositivos electrónicos.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los días puede compararse con Bolsa Fiódor Dostoievski por compartir la autoría de Agustin Comotto. La diferencia identificable está en sus títulos; para elegir entre ambos por argumento o tono haría falta conocer el contenido de cada obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388306341"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "9a5c31ed8d166a8b",
+  "origen": "chatgpt-web"
+}

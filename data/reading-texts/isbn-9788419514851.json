@@ -1,29 +1,54 @@
 {
   "id": "isbn-9788419514851",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wonder - La lección de August (Nube de Tinta), de R.J. Palacio, se dirige a lectores interesados en libros de desarrollo personal. Su clasificación permite situarlo frente a quienes buscan este tipo de lectura, en lugar de ensayo o narrativa contemporánea.",
+      "texto": "Está dirigido a lectores juveniles interesados en historias sobre la convivencia escolar, la aceptación personal y las relaciones entre compañeros. La experiencia de August ante su incorporación al colegio y las situaciones de rechazo que encuentra vertebran el relato; quienes busquen principalmente fantasía, acción o romance encontrarán una propuesta de temática diferente.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Wonder - La lección de August plantea una historia de crecimiento personal centrada en la incorporación de un niño al entorno escolar. La mirada de August permite abordar las diferencias físicas, el rechazo entre compañeros, la aceptación de uno mismo y el papel de la familia y las amistades durante esa etapa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 416 páginas de Wonder - La lección de August (Nube de Tinta) en un volumen físico; Kindle permite leerlo en formato digital desde dispositivos compatibles. La primera opción responde a quien prefiere conservar un ejemplar en papel y la segunda a quien prioriza la lectura electrónica.",
+      "texto": "La tapa dura reúne sus 416 páginas en una edición física de mayor consistencia, apropiada para conservar o regalar. Kindle ofrece una alternativa digital para leer el mismo libro en dispositivos electrónicos, sin necesidad de transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "111 cosas que podrías hacer en lugar de mirar el móvil (111 cosas) (No ficción juvenil), de Nora García, comparte el público juvenil, pero propone actividades de carácter práctico en lugar de una historia de ficción. Wonder - La lección de August, de R.J. Palacio, se centra en la experiencia escolar de un niño y en las relaciones personales que acompañan su crecimiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427235755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddaefe11f56612f9",
+  "fuente_hash": "4aef0eeb365abe14",
   "origen": "chatgpt-web"
 }

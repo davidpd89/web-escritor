@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nocturnos, de Javier Pérez Campos, se sitúa en el ámbito del esoterismo y la espiritualidad, con la noche y la supervivencia hasta el amanecer como referencias de su título. Encaja con lectores interesados en esos asuntos, pero no con quienes buscan específicamente una guía de salud, crianza o desarrollo personal.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Nocturnos se presenta en tapa blanda, dentro de la colección de bolsillo de Booket. Sus 400 páginas forman un volumen físico que permite leer, señalar pasajes y conservar el ejemplar en papel; es la opción de lectura recogida entre sus formatos disponibles.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Nocturnos y Alquimia de las nueve dimensiones: Cómo despertar el espectro completo de tu consciencia se aproximan desde el interés por lo espiritual y lo esotérico. Javier Pérez Campos utiliza la noche y la supervivencia como ejes de su título, mientras que Barbara Hand Clow centra el suyo en la consciencia y sus dimensiones.",
+      "texto": "Nocturnos: Nada nos hace sentir más vivos que ver salir el sol y saber que hemos sobrevivido a otra noche (Esoterismo) encaja con lectores adultos interesados en historias de terror, sucesos extraños y personajes ligados a episodios oscuros. No es una lectura centrada en prácticas espirituales, sino en relatos sobre crímenes, apariciones y fenómenos inquietantes.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una recopilación de historias aterradoras que combina crímenes reales, figuras vinculadas al folclore y episodios sobrenaturales. Entre sus protagonistas aparecen un científico obsesionado con superar los límites de la muerte, un supuesto vampirismo aristocrático y el incidente del paso Diatlov.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne sus 400 páginas en un libro de bolsillo, un formato manejable para leer fuera de casa. Es la única edición disponible en el catálogo para este título, publicada por Booket.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acuario 2027: Tu Guía de Horóscopos y Rituales comparte con Nocturnos: Nada nos hace sentir más vivos que ver salir el sol y saber que hemos sobrevivido a otra noche (Esoterismo) el acercamiento a lo esotérico. La diferencia está en el contenido: el libro de Javier Pérez Campos reúne historias de terror y sucesos inquietantes, mientras que el de Alina a Rubi se centra en horóscopos y rituales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798888505335"
+        "isbn-9798237693881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3ea9481d8b57060",
+  "fuente_hash": "d513762824686c11",
   "origen": "chatgpt-web"
 }

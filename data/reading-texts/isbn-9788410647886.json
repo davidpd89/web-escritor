@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Operación Blackout está orientada a lectores de thrillers de espionaje, conspiraciones internacionales y amenazas relacionadas con infraestructuras críticas. Jorge Gómez Pena sitúa el conflicto en torno a un apagón europeo y una investigación de inteligencia; encaja menos con quien prefiere misterios domésticos sin dimensión política o tecnológica.",
+      "texto": "Operación Blackout está dirigida a lectores adultos que buscan espionaje, conspiraciones internacionales y amenazas relacionadas con infraestructuras críticas. Su conflicto parte de un apagón eléctrico europeo y del regreso de un agente de inteligencia; no se centra en investigaciones policiales de ámbito doméstico ni en enigmas cotidianos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Operación Blackout es un thriller de espionaje construido alrededor de una crisis eléctrica que afecta a Europa. La investigación de un agente del CNI conecta el ataque con una trama internacional, de modo que el conflicto combina seguridad, operaciones encubiertas y decisiones de alcance colectivo.",
+      "texto": "Operación Blackout es un thriller de espionaje construido alrededor de una crisis energética y una operación de inteligencia. Anxo Pereira, antiguo agente del CNI, debe investigar una conspiración de alcance internacional, con decisiones que afectan a la seguridad colectiva y una amenaza que aumenta conforme avanza la investigación.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -23,17 +22,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Operación Blackout se ofrece en tapa blanda y Kindle, con 256 páginas en su edición impresa. El papel permite seguir la investigación en un volumen físico; Kindle facilita continuar la lectura en dispositivos electrónicos o en el móvil, sin transportar el libro.",
+      "texto": "Operación Blackout se publica en tapa blanda y Kindle, con una edición física de 256 páginas. La tapa blanda permite conservar y prestar el volumen, mientras que Kindle facilita llevar la novela en un dispositivo electrónico sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, comparte con Operación Blackout su orientación hacia el thriller, aunque el título de Per Jacobsen plantea una lectura vinculada al calendario de Adviento. Jorge Gómez Pena desarrolla, en cambio, una investigación de espionaje sobre un apagón europeo y una conspiración internacional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db8799cb54918e8c",
+  "fuente_hash": "2315fe615efa6654",
   "origen": "chatgpt-web"
 }

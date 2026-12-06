@@ -4,52 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes leen biografías y memorias y prefieren relatos vinculados a experiencias personales antes que ficción fantástica o aventuras inventadas. Su clasificación lo sitúa en la no ficción autobiográfica, por lo que no responde a quien busque una novela de fantasía o una trama de suspense.",
+      "texto": "Encaja con lectores adultos interesados en las memorias personales, el vínculo con los animales y la experiencia del duelo. No responde a la búsqueda de un manual de educación canina, pues su interés reside en las consecuencias emocionales de compartir la vida con un perro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de Su olor después de la lluvia (edición limitada) (Campaña | Ahora por menos) pertenece a Penguin Bolsillo y se presenta como libro de bolsillo en castellano. Contiene 304 páginas y lleva el ISBN 9791388147739. Su fecha de publicación editorial es 2027-02-04, y la denominación de edición limitada forma parte del título comercial que identifica esta presentación.",
+      "texto": "Esta edición limitada de Penguin Bolsillo pertenece a la campaña Ahora por menos y tiene fecha de publicación del 2027-02-04. Presenta en tapa blanda y 304 páginas el relato autobiográfico de Cédric Sapin-Defour sobre sus trece años de convivencia con Ubac. Su extensión y formato de bolsillo permiten disponer de un ejemplar físico manejable para leer durante desplazamientos o en sesiones breves.",
       "evidencias": [
         "titulo",
         "editorial",
+        "autores",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "isbn13",
-        "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el afecto entre especies, la percepción del tiempo y la aceptación de la pérdida desde una experiencia autobiográfica. Los trece años de convivencia con Ubac sirven al autor para examinar cómo los paseos, las rutinas compartidas y el envejecimiento modifican su manera de entender la existencia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo permite leer sus 304 páginas en un ejemplar físico que puede transportarse y guardarse en una estantería. Kindle ofrece la alternativa digital para consultar el texto desde un lector electrónico o un móvil compatible. La elección depende de si se prefiere conservar el volumen impreso o prescindir de él durante la lectura.",
+      "texto": "La tapa blanda de bolsillo reúne las 304 páginas en un volumen manejable para leer fuera de casa o conservar en la biblioteca personal. Kindle permite ajustar el tamaño de letra y retomar la lectura desde un dispositivo compatible sin transportar el ejemplar físico.",
       "evidencias": [
+        "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al andar: Vivencias del Camino de Santiago comparte con Su olor después de la lluvia (edición limitada) (Campaña | Ahora por menos) el interés por las vivencias personales, aunque el primero identifica expresamente el Camino de Santiago como marco. Admirados Soñadores ofrece otra comparación dentro de las lecturas de carácter personal, pero figura firmado por Juan Salazar Larraz, mientras que este libro es de Cédric Sapin-Defour.",
+      "texto": "100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia) comparte el interés por la manera de afrontar el paso del tiempo. El título de Dick Van Dyke plantea ese asunto mediante consejos sobre longevidad, mientras que Cédric Sapin-Defour lo examina a través de la convivencia con su perro y la experiencia de perderlo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412972573",
-        "isbn-9791388099496"
+        "isbn-9791387852290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "468d58dc4c8a61fe",
+  "fuente_hash": "dcb5784d59f4ea29",
   "origen": "chatgpt-web"
 }

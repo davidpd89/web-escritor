@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788448876043",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lyniel. El juego final - Edición de España (Primeras lecturas) está orientado a quienes comienzan a leer historias de aventuras y disfrutan del humor, la amistad y los vínculos familiares. Sus 96 páginas permiten abordar una lectura relativamente breve; encaja menos con quienes buscan narraciones extensas o conflictos propios de la ficción adulta.",
+      "texto": "Encaja con lectores infantiles que disfrutan de los videojuegos, las aventuras ilustradas y los desafíos entre amigos. Se aleja de las historias cotidianas tranquilas, pues introduce situaciones de peligro dentro de un entorno virtual.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como libro de lectura ilustrada, siguiendo los desafíos que afrontan los protagonistas dentro del videojuego. Las ilustraciones en color acompañan la narración y permiten alternar la lectura del texto con la observación de las escenas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lyniel. El juego final - Edición de España (Primeras lecturas) está disponible en tapa dura, con 96 páginas en castellano. La encuadernación rígida resulta práctica para conservar el ejemplar tras varias lecturas y ofrecerlo como regalo, mientras que su extensión facilita organizar la lectura en sesiones cortas.",
+      "texto": "La edición en tapa dura contiene 96 páginas con ilustraciones en color. La cubierta rígida aporta resistencia al manejo frecuente y permite conservar el libro para sucesivas lecturas infantiles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lyniel. El juego final - Edición de España (Primeras lecturas) puede compararse con El diario de una princesa desastrosa (Diarios) por su orientación hacia lectores infantiles y sus elementos de humor. Las Ratitas 18. Aventura K-pop (Jóvenes influencers) ofrece otra propuesta de aventuras, aunque su título sitúa la acción en torno al K-pop, frente al juego que identifica la obra de Lyna Vallejos y Daniel Morro.",
+      "texto": "Comparte con Abre el misterio 2 - ¡Esto huele a trampa!: Con páginas selladas (Ficción Kids), de Carlos G. Gurpegui, el protagonismo de las pruebas y los desafíos. La diferencia reside en el escenario: una aventura transcurre dentro de un videojuego y la otra gira alrededor de una competición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408331148",
-        "isbn-9788408328612"
+        "isbn-9788427257283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42d4c1a97d424926",
+  "fuente_hash": "21476f66358ff964",
   "origen": "chatgpt-web"
 }

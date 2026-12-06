@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una hermosa tragedia (Romántica) encaja con lectores de narrativa juvenil que buscan romance combinado con fantasía y aventuras. Quienes prefieran historias realistas sin elementos fantásticos encontrarán aquí una orientación distinta a sus gustos habituales.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Fandom Books permite leer sus 384 páginas en un volumen físico que puede prestarse o colocarse en la estantería. La edición Kindle ofrece el mismo título en formato digital, con la posibilidad de llevar la lectura en un móvil o lector electrónico sin transportar el libro impreso.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Una hermosa tragedia (Romántica) y Una tempestad para matar un beso: La balada del fuego solar 2 (Inlov Romantasy) comparten el terreno de la fantasía romántica. La diferencia identificable está en la presentación: el título de Julia Dippel señala una segunda entrega, mientras que el de De Elizabeth se presenta como una obra de romance, fantasía y aventuras juveniles.",
+      "texto": "Una hermosa tragedia (Romántica), de De Elizabeth, encaja con lectores adultos interesados en la fantasía sobrenatural, los fantasmas y los conflictos sentimentales. Combina una maldición, un antiguo sanatorio convertido en universidad y las relaciones entre estudiantes; se distancia de la fantasía juvenil centrada en protagonistas infantiles o de las historias románticas realistas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una hermosa tragedia (Romántica), de De Elizabeth, cruza el romance con el misterio sobrenatural y la fantasía oscura. El conflicto se articula alrededor de una representación de Romeo y Julieta, la reaparición de un fantasma y una maldición que conecta las historias personales de Mallory y Saskia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 384 páginas de Una hermosa tragedia (Romántica), de De Elizabeth, en una edición física de Fandom Books. Kindle ofrece la alternativa digital para leer el título desde dispositivos compatibles y llevarlo en el móvil sin transportar el ejemplar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, y Academia selentia, de Judith Camacho, figuran entre las lecturas afines a Una hermosa tragedia (Romántica), de De Elizabeth. Los títulos permiten establecer una comparación dentro de la ficción fantástica, aunque cambian las autorías y la denominación de cada obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788410399327"
+        "isbn-9791387864293",
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a0727da178242f4",
+  "fuente_hash": "e20e4d2c447a1ed6",
   "origen": "chatgpt-web"
 }

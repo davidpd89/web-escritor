@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Foxx (Los Soldados de Bedlam 3): El zorro y la diosa (Novela de intriga) encaja con lectores que buscan romance combinado con misterio y tensión narrativa. El título lo identifica como el n.º 3 de Los Soldados de Bedlam, por lo que quienes prefieren historias presentadas como independientes pueden optar por otra lectura.",
+      "texto": "Foxx (Los Soldados de Bedlam 3): El zorro y la diosa (Novela de intriga) encaja con lectores adultos de romance oscuro, relaciones prohibidas y protagonistas moralmente ambiguos. Quien busque una historia romántica ligera, alejada de los conflictos criminales y las relaciones de rivalidad, encontrará una propuesta distinta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La relación entre dos personas pertenecientes a bandos enfrentados articula este romance oscuro ambientado en un club de moteros. La proximidad forzosa, el amor prohibido y el enfrentamiento entre lealtad y deseo definen el conflicto, con un protagonista masculino de moralidad gris.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Foxx (Los Soldados de Bedlam 3): El zorro y la diosa (Novela de intriga) se ofrece en tapa blanda, con 416 páginas en castellano. La edición física permite mantener el volumen junto a otros libros de Los Soldados de Bedlam y continuar la lectura sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne sus 416 páginas en un volumen de Grijalbo, un formato físico para leer en papel y conservar en la estantería. Es la edición disponible en castellano de Foxx (Los Soldados de Bedlam 3): El zorro y la diosa (Novela de intriga).",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Apartamento 3B (Ficción), de Carolina Moura, y Foxx (Los Soldados de Bedlam 3): El zorro y la diosa (Novela de intriga), de Paisley Hope, comparten su identificación como obras de ficción. La segunda combina romance y misterio y su título la identifica como el n.º 3 de Los Soldados de Bedlam, mientras que la primera se presenta bajo una denominación general de ficción.",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte con Foxx (Los Soldados de Bedlam 3): El zorro y la diosa (Novela de intriga) el interés por las relaciones románticas. La diferencia está en el planteamiento: el primero reúne relatos vinculados a la Navidad, mientras que el segundo desarrolla una relación entre rivales en el entorno de un club de moteros.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425375415"
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8383483346523cb",
+  "fuente_hash": "695ac0eb9bdc6e4b",
   "origen": "chatgpt-web"
 }

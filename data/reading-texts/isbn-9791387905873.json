@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los silencios cómplices (Novela), de María Boado Olabarrieta, encaja con lectores que buscan misterio y thriller. Sus 544 páginas corresponden a una novela extensa, por lo que no se dirige a quien prefiere lecturas breves o busca principalmente romance, fantasía o narrativa de otros géneros.",
+      "texto": "Encaja con lectores de suspense interesados en los entornos rurales y en las consecuencias de mantener secretos entre varias personas. Su conflicto se distancia de las lecturas costumbristas que utilizan el medio rural únicamente como escenario de la vida cotidiana.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de suspense rural centrada en el peligro que supone ocultar información de manera colectiva. La complicidad y el silencio constituyen los ejes del conflicto, con especial atención a la amenaza derivada de aquello que varias personas mantienen en secreto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer Los silencios cómplices (Novela), de María Boado Olabarrieta, en papel a lo largo de sus 544 páginas. Es el formato disponible para quien prefiere pasar las páginas de un ejemplar físico en lugar de leer en una pantalla.",
+      "texto": "La edición en tapa blanda de Roca Editorial reúne 544 páginas en un volumen físico de encuadernación flexible. La versión Kindle permite llevar la novela completa en un lector electrónico o en el móvil, ajustar el tamaño de letra y retomar la lectura sin transportar el ejemplar impreso.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, comparte con esta novela su pertenencia al género del suspense. Mientras aquella obra adopta el planteamiento de un thriller de adviento, María Boado Olabarrieta sitúa el conflicto en un entorno rural marcado por los secretos compartidos y la complicidad.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2d64ab12a81908f",
+  "fuente_hash": "76667137a56c0032",
   "origen": "chatgpt-web"
 }

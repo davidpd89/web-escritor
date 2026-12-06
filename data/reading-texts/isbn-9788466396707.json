@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Moscú X (Best Seller | Ficción), de David McCloskey, se dirige a lectores de misterio y thriller interesados en conflictos relacionados con el poder y la política. Sus 560 páginas corresponden a una obra de narrativa contemporánea, no a un ensayo histórico ni a un manual de análisis político.",
+      "texto": "Está dirigido a lectores de novelas de espionaje interesados en la geopolítica, las operaciones encubiertas y las relaciones entre dinero y poder. Encaja menos con quienes buscan una investigación detectivesca tradicional, porque el conflicto se desarrolla entre servicios de inteligencia e intereses políticos internacionales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un thriller de espionaje internacional en el que las identidades fingidas y las lealtades enfrentadas condicionan las decisiones de los personajes. El conflicto incorpora la ocultación de grandes patrimonios y la rivalidad entre Estados Unidos y Rusia, desde una perspectiva centrada en las operaciones de inteligencia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de Moscú X (Best Seller | Ficción) contiene 560 páginas en tapa blanda, una opción física que puede guardarse en una estantería o transportarse. Kindle evita llevar ese volumen en papel y el audiolibro permite escuchar la obra en lugar de leerla en una pantalla o página impresa.",
+      "texto": "Con 560 páginas, la tapa blanda permite conservar la novela en papel dentro de una edición de bolsillo. Kindle reduce el espacio necesario para llevarla durante los desplazamientos. El audiolibro ofrece una alternativa para seguir las intrigas de espionaje sin dedicar tiempo exclusivamente a la lectura visual.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Moscú X (Best Seller | Ficción) comparte autoría con El persa (Novela (Best Seller)) y Estación Damasco (Best Seller | Ficción), ambos de David McCloskey. Frente a esos dos títulos, Moscú X (Best Seller | Ficción) figura expresamente entre el misterio, el thriller y la narrativa contemporánea, con el poder y la política como ámbitos temáticos. La comparación permite distinguirlo por esos temas y por su extensión de 560 páginas.",
+      "texto": "El persa (Novela (Best Seller)) comparte con esta obra la autoría de David McCloskey y el interés por los enfrentamientos internacionales encubiertos. La diferencia está en el escenario geopolítico: El persa (Novela (Best Seller)) aborda la confrontación entre Irán e Israel, mientras que esta novela explora las tensiones entre Estados Unidos y Rusia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387928612",
-        "isbn-9788466395632"
+        "isbn-9791387928612"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89248ecef07f271b",
+  "fuente_hash": "43e5121604e688f1",
   "origen": "chatgpt-web"
 }

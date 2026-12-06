@@ -1,32 +1,33 @@
 {
   "id": "isbn-9791387902339",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ice Age. El cómic está dirigido a lectores que buscan aventuras en formato de cómic, con la naturaleza como parte de su temática. Sus 32 páginas lo sitúan en una extensión breve, lejos de las novelas gráficas largas.",
+      "texto": "Está orientado al público infantil que prefiere las aventuras contadas mediante viñetas y disfruta del universo de Ice Age. Ice Age. El cómic, de Disney, tiene 32 páginas y se presenta como cómic, no como una novela extensa en prosa. Su formato responde a una lectura visual y breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 32 páginas en una edición física de Libros Disney, con cubierta rígida para conservarla y compartirla. Es la opción disponible para quien prefiere pasar las páginas en papel frente a leer en pantalla.",
+      "texto": "Ice Age. El cómic está disponible en tapa dura, con 32 páginas en castellano. La encuadernación rígida permite conservar el volumen y utilizarlo en lecturas repetidas, mientras que su extensión facilita leerlo en sesiones cortas. Es una edición física de Libros Disney.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "edicion",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ice Age. El cómic comparte con Princesas. Unicorn Wish 1, de Disney, el enfoque de aventuras y la autoría de Disney. La diferencia está en sus temas: el primero se centra en la naturaleza y el formato de cómic, mientras que el segundo incorpora magia y amistad.",
+      "texto": "Toy Story 5. La novela gráfica (DISNEY. TOY STORY 5) comparte con este libro la autoría de Disney y la narración mediante viñetas. La diferencia reside en el universo de ficción en el que transcurren sus respectivas historias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,12 +35,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901967"
+        "isbn-9791387902285"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91d7e38fd4c346a8",
+  "fuente_hash": "21723911981e7d0b",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kagurabachi nº 08: 8 (Manga Shonen) está dirigido a lectores interesados en el manga y el cómic, especialmente en publicaciones identificadas como shonen. Quienes busquen novelas convencionales o libros de desarrollo personal encontrarán aquí un formato de lectura diferente, con 192 páginas de contenido gráfico.",
+      "texto": "Se dirige a lectores juveniles de manga shonen interesados en persecuciones, enfrentamientos violentos y conflictos familiares. La presencia de un asesino y de escenas sangrientas lo distancia de las aventuras fantásticas destinadas a lectores que prefieren evitar la violencia gráfica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina aventuras fantásticas con un conflicto familiar relacionado con la memoria. La necesidad de proteger a Iori enfrenta a Chihiro con un perseguidor violento, mientras ella debe afrontar una decisión vinculada a su padre. El Hotel Satsuriku funciona como escenario de refugio y enfrentamiento.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Kagurabachi nº 08: 8 (Manga Shonen). Sus 192 páginas ofrecen un volumen físico de extensión más breve que una novela convencional, pensado para la lectura en papel y para conservarlo junto a otros ejemplares de manga.",
+      "texto": "La tapa blanda ofrece 192 páginas en castellano y permite incorporar el volumen físico a la colección de manga. Kindle facilita la lectura durante desplazamientos sin transportar el ejemplar, con la posibilidad de consultar las viñetas desde una pantalla compatible.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kagurabachi nº 07: 7 (Manga Shonen) y Kagurabachi nº 05: 5 (Manga Shonen) comparten serie, autor y orientación hacia el público shonen. Sus títulos identifican entregas anteriores al presente volumen de Takeru Hokazono, por lo que corresponden a distintos momentos de la misma historia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388100338",
+        "isbn-9791388102233"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3ea591d9d99360b",
+  "fuente_hash": "04634fedd9ff29bb",
   "origen": "chatgpt-web"
 }

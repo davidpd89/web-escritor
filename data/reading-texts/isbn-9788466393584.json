@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la obesidad, la nutrición y el bienestar desde una perspectiva centrada en el tratamiento y el entorno que favorece el aumento de peso. Todos gordos (con perdón): Tratar la obesidad en un mundo diseñado para engordar (Best Seller | No Ficción), de Julio Basulto, no está planteado como una novela ni como una obra de entretenimiento narrativo.",
+      "texto": "Encaja con lectores interesados en comprender la obesidad más allá de los hábitos individuales de alimentación. Su atención a los factores económicos, sociales y genéticos lo aleja de las lecturas centradas exclusivamente en dietas y fuerza de voluntad.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Penguin Bolsillo reúne 304 páginas en castellano y tapa blanda. Su presentación en libro de bolsillo permite disponer de un ejemplar físico manejable para consultar los apartados dedicados a la prevención y el tratamiento de la obesidad.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 304 páginas de esta edición de Penguin Bolsillo en un volumen compacto para consultar y transportar. Kindle permite leerlo en el móvil y buscar pasajes sobre nutrición; el audiolibro ofrece una alternativa para escucharlo durante desplazamientos o actividades cotidianas.",
+      "texto": "La tapa blanda permite marcar y recuperar los pasajes dedicados a las causas de la obesidad y su prevención. Kindle facilita las consultas digitales, mientras que el audiolibro permite seguir las explicaciones durante desplazamientos o actividades cotidianas.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dieta sin sofocos: Verdades y mentiras sobre la alimentación, el estilo de vida y las hormonas en la menopausia (Vergara) comparte autor, Julio Basulto, y el interés por la alimentación. Mientras ese título se centra en la menopausia y sus cambios hormonales, Todos gordos (con perdón): Tratar la obesidad en un mundo diseñado para engordar (Best Seller | No Ficción) aborda la obesidad y su tratamiento dentro de un entorno que favorece engordar.",
+      "texto": "Comparte autor y enfoque nutricional con Dieta sin sofocos: Verdades y mentiras sobre la alimentación, el estilo de vida y las hormonas en la menopausia (Vergara). Julio Basulto centra ese otro libro en la salud durante la menopausia, mientras que aquí examina las causas de la obesidad, su tratamiento y la discriminación asociada al peso.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388038006"
@@ -36,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6521f42081b11b23",
+  "fuente_hash": "3a3f2ea0f9535218",
   "origen": "chatgpt-web"
 }

@@ -1,30 +1,49 @@
 {
   "id": "isbn-9788448049225",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Machines (Música), de Jean-Michel Jarre, se presenta como un ensayo vinculado a la música. Se orienta a lectores interesados en textos de no ficción sobre ese ámbito, no a quienes buscan una novela o un manual de interpretación musical.",
+      "texto": "Se dirige a lectores interesados en la historia de la música electrónica y en las perspectivas de quienes han participado en su desarrollo. Su planteamiento histórico y artístico se diferencia de los manuales destinados a aprender producción musical, composición o manejo de instrumentos electrónicos.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la evolución de la música electrónica desde la perspectiva de Jean-Michel Jarre, coincidiendo con el 50 aniversario de Oxygene. Incorpora colaboraciones de profesionales como Armin van Buuren, Moby, Gary Numan y Hans Zimmer, ampliando el enfoque más allá de la trayectoria individual del autor.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Machines (Música) se publica en tapa dura, con 368 páginas en castellano. Esta presentación de Libros Cúpula ofrece una encuadernación rígida para la lectura en papel y su conservación en una biblioteca de libros sobre música.",
+      "texto": "La edición en tapa dura reúne 368 páginas en castellano. Su encuadernación rígida responde tanto a un uso de lectura personal como a la conservación del volumen en una biblioteca dedicada a la historia musical, donde puede consultarse de nuevo al explorar la obra de los artistas participantes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Machines. Edición limitada firmada: Historia de la música electrónica comparte autor y planteamiento histórico con Machines (Música). La diferencia editorial expresada en el título de la primera es su condición de edición limitada firmada, un elemento relevante para quienes coleccionan publicaciones relacionadas con Jean-Michel Jarre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448049706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04055fadb4efd41e",
+  "fuente_hash": "13e2f9480dffd466",
   "origen": "chatgpt-web"
 }

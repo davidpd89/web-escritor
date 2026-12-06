@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magos del cataclismo 1 (Shônen) está dirigido a quienes buscan fantasía y aventuras en formato manga. Su combinación de elementos fantásticos y narración gráfica lo diferencia de las novelas realistas y de los relatos escritos exclusivamente en prosa.",
+      "texto": "Magos del cataclismo 1 (Shônen) se dirige a lectores juveniles que buscan fantasía de ambientación mágica, personajes con poderes y aventuras en mundos devastados. Su punto de partida incluye la pérdida de recuerdos, un reino desaparecido y la relación entre un mago y un príncipe.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra plantea una aventura fantástica alrededor de un mago que debe afrontar la llegada inesperada de un posible aprendiz. La historia incorpora la destrucción de un reino, la identidad de un príncipe sin recuerdos y las consecuencias de un desastre provocado por un mutamundo.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Magos del cataclismo 1 (Shônen) cuenta con una edición en tapa blanda de 200 páginas, publicada en castellano. El formato físico permite leer las viñetas directamente sobre papel y conservar el volumen en una colección de manga.",
+      "texto": "La tapa blanda ofrece sus 200 páginas en un volumen físico, con un tamaño de lectura propio de un tomo de manga. Es el formato disponible para quienes prefieren conservar la edición impresa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astro Royale 1 (Shônen): Universo Manga y Magos del cataclismo 1 (Shônen) comparten la identificación shônen y el número 1 en sus títulos. La diferencia está en la autoría: Ken Wakui firma el primero y Yellow Tanabe el segundo, que se presenta dentro de la fantasía y las aventuras.",
+      "texto": "Aquel aventurero treintañero que se entreno hasta la muerte con los mas fuertes hasta volverse invencible 06, de Ken Ogino, Kiraku Kishima Tea, comparte la orientación hacia las aventuras que identifica este manga. Magos del cataclismo 1 (Shônen), de Yellow Tanabe, sitúa su conflicto en un mundo mágico marcado por la desaparición de un reino, mientras que el otro título pone el foco en un aventurero.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387962845"
+        "isbn-9791399264579"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0f29d7b4be12455",
+  "fuente_hash": "e06625fdcfeca5ab",
   "origen": "chatgpt-web"
 }

@@ -4,18 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guardiana de la rosa (Best Seller | Ficción) encaja con lectores que buscan aventuras dentro de la novela histórica. Sus 440 páginas plantean una lectura de extensión considerable, alejada de los libros breves. Por su clasificación editorial, resulta menos afín a quienes prefieren narrativa contemporánea sin componente histórico.",
+      "texto": "Encaja con lectores de novela histórica interesados en la participación de las mujeres en la cultura medieval y los antecedentes de la lucha por la igualdad. El conflicto gira alrededor de la actividad intelectual y la presión social, más que de las campañas militares o las conquistas territoriales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela histórica ambientada en el siglo XV cuyo conflicto nace de una controversia literaria. La defensa de Christine de Pizan frente al hostigamiento permite abordar la autoridad intelectual de las mujeres, la desigualdad y las consecuencias de cuestionar las convenciones de la época.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda de La guardiana de la rosa (Best Seller | Ficción) contiene 440 páginas y permite llevar el libro en papel. Kindle ofrece la alternativa de lectura digital, mientras que el audiolibro permite seguir la obra mediante escucha. La elección depende de si se prefiere leer en papel, en pantalla o escuchar.",
+      "texto": "La edición de bolsillo en tapa blanda permite transportar sus 440 páginas sin recurrir a un volumen de tapa dura. Kindle facilita la lectura en dispositivos electrónicos con tamaño de letra ajustable, mientras que el audiolibro permite seguir la narración durante desplazamientos o tareas cotidianas.",
       "evidencias": [
-        "titulo",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
@@ -23,20 +29,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La guardiana de la rosa (Best Seller | Ficción), de Nieves Corte, puede compararse con Astur (Saga de la Reconquista) (Éxitos), de Isabel San Sebastián, por su vinculación con la ficción de ambientación histórica. La primera está clasificada como novela histórica y aventuras; el título de la segunda identifica una saga centrada en la Reconquista. También se diferencian por su autoría.",
+      "texto": "A bordo del Destino: 347 (HQN) comparte con la novela de Nieves Corte el protagonismo de una joven que persigue un objetivo personal en otra ciudad. La obra de Maia Clark presenta una motivación sentimental, mientras que Nieves Corte desarrolla un conflicto relacionado con la defensa de las mujeres y su reconocimiento intelectual.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788401039539"
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38ed61aebde54fa1",
+  "fuente_hash": "f8f552dead5bb618",
   "origen": "chatgpt-web"
 }

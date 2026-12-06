@@ -1,43 +1,56 @@
 {
   "id": "isbn-9788418994722",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tren de la peste: 59 (Narrativa), de Rein Raud, encaja con lectores interesados en la narrativa contemporánea vinculada a la historia y al siglo XX. Su clasificación temática se aparta de quienes buscan específicamente romance o fantasía.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El tren de la peste: 59 (Narrativa) cuenta con una edición en tapa blanda de 336 páginas. Armaenia Editorial lo publica en castellano, en un volumen físico que puede transportarse y leerse sin dispositivos electrónicos.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El tren de la peste: 59 (Narrativa) puede compararse con Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) por su vinculación con la narrativa. La obra de Rein Raud figura entre la narrativa contemporánea y la historia, mientras que la de Lev Tolstoi se presenta en una edición conmemorativa de tapa dura.",
+      "texto": "El tren de la peste encaja con lectores adultos interesados en novelas históricas ambientadas en epidemias, conflictos humanos y contextos políticos convulsos. La historia combina una misión sanitaria en la Rusia imperial con las consecuencias posteriores de las decisiones tomadas durante aquella experiencia, por lo que se aleja de la novela histórica centrada exclusivamente en acontecimientos políticos o militares.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El tren de la peste combina ficción histórica, epidemia y supervivencia en dos momentos temporales. Rein Raud sitúa la primera parte en una misión médica por la Manchuria de 1911 y recupera sus consecuencias décadas después, en una prisión de Tallin. La experiencia real del abuelo del autor constituye la base de esta construcción narrativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 336 páginas de El tren de la peste en una edición física de Armaenia Editorial. Es la opción disponible para quien prefiere leer en papel y conservar el relato completo, desde los acontecimientos de 1911 hasta sus consecuencias posteriores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tren de la peste puede compararse con A bordo del Destino: 347 (HQN), de Maia Clark, porque ambos títulos sitúan parte de su planteamiento en torno a un viaje. Sin embargo, sus argumentos toman direcciones distintas: Rein Raud desarrolla una historia histórica sobre una epidemia y sus consecuencias, mientras que el libro de Maia Clark gira alrededor de un desplazamiento a Nueva York y un amor secreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058397"
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31db6332540673dd",
+  "fuente_hash": "df5183eac6d9f572",
   "origen": "chatgpt-web"
 }

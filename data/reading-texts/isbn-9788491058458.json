@@ -1,57 +1,62 @@
 {
   "id": "isbn-9788491058458",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) se dirige a lectores de relatos de terror y misterio clásico. Sus 224 páginas permiten abordar una colección de extensión contenida, pero su orientación temática encaja menos con quienes evitan las historias inquietantes.",
+      "texto": "Encaja con lectores interesados en iniciarse en el terror clásico mediante historias breves que combinan suspense y elementos sobrenaturales. También responde a quienes prefieren alternar lecturas independientes, pero se aleja de las expectativas de quien busca una novela con un argumento continuado.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La colección ofrece una lectura fragmentada en trece historias independientes, con el miedo y la incertidumbre como elementos centrales. Alterna situaciones de suspense con acontecimientos sobrenaturales, lo que permite explorar distintas manifestaciones del terror clásico. La estructura de relatos facilita dedicar cada sesión de lectura a un conflicto diferente.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición conmemorativa de Cuentos de misterio y terror, de Edgar Allan Poe, utiliza una encuadernación en tapa dura. Penguin Clásicos la publica en castellano el 19 de noviembre de 2026, con 224 páginas y el ISBN 9788491058458.",
+      "texto": "La edición conmemorativa de Penguin Clásicos reúne trece relatos de Edgar Allan Poe en un único volumen de 224 páginas encuadernado en tapa dura. Publicada en castellano el 19 de noviembre de 2026, permite acceder a varias historias representativas del terror y el misterio del autor sin adquirirlas por separado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "edicion",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "isbn13"
+        "formato_edicion",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta recopilación de 224 páginas de Edgar Allan Poe. Su extensión facilita manejar el volumen durante sesiones de lectura breves, mientras que la encuadernación rígida favorece su conservación y su presentación como regalo.",
+      "texto": "La tapa dura permite conservar la recopilación como volumen de consulta y relectura, con una extensión de 224 páginas. La división en trece relatos facilita leer una historia por sesión y retomar el libro en distintos momentos sin necesidad de seguir una trama continua.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La máscara de la muerte roja y otros relatos (Minotauro Ilustrados) comparte con Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) la autoría de Edgar Allan Poe y el formato de recopilación de relatos. La diferencia está en la edición: la primera pertenece a Minotauro Ilustrados y acredita también a Ismael Pinteño Visuara, mientras que la segunda es una edición conmemorativa de Penguin Clásicos.",
+      "texto": "La máscara de la muerte roja y otros relatos (Minotauro Ilustrados) comparte autoría y temática macabra, pero añade el componente visual de las ilustraciones de Ismael Pinteño Visuara. Cuentos góticos (Álbumes ilustrados) amplía la perspectiva mediante una selección de varios autores, frente a los trece relatos dedicados exclusivamente a Edgar Allan Poe de este volumen.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788414073575",
         "isbn-9788445023273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a43d6c7118c30df4",
+  "fuente_hash": "0244bb129548da1a",
   "origen": "chatgpt-web"
 }

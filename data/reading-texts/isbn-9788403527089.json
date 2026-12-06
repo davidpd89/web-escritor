@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Momentos dorados: Una guía para recuperar el control de nuestro cuerpo y mente (Inspiración), de Noelia Romero, se dirige a lectores interesados en el desarrollo personal y en trabajar aspectos relacionados con el cuerpo y la mente. Su planteamiento corresponde a una guía práctica, no a una novela de ficción ni a una lectura de romance.",
+      "texto": "Momentos dorados: Una guía para recuperar el control de nuestro cuerpo y mente se dirige a lectores adultos interesados en modificar sus hábitos cotidianos y atender su bienestar físico y mental. Aborda cuestiones como el descanso, la alimentación y la gestión de las obligaciones diarias; su contenido se orienta al desarrollo personal, no a la formación técnica en nutrición ni al entrenamiento deportivo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El libro reúne herramientas prácticas para incorporar cambios en la rutina diaria y prestar atención al bienestar personal. Incluye contenidos sobre hábitos de sueño y alimentación, además de pequeños rituales y ejercicios sencillos que ayudan a introducir pausas y organizar el día con mayor consciencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 336 páginas y está publicada por Aguilar. Es la opción física para consultar la guía en papel y conservarla junto a otros libros de desarrollo personal.",
+      "texto": "La tapa blanda reúne sus 336 páginas en una edición física que permite consultar los contenidos y volver a los ejercicios y propuestas durante la rutina diaria. Es el formato disponible de esta edición de Aguilar, pensado para quien prefiere trabajar con una guía en papel y conservarla para futuras consultas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito, de Liz Moody, comparte con Momentos dorados: Una guía para recuperar el control de nuestro cuerpo y mente el enfoque práctico sobre los cambios personales y el bienestar. La diferencia está en el planteamiento: el libro de Noelia Romero aborda especialmente los hábitos cotidianos, el sueño, la alimentación y las pausas conscientes.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798890981776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5651641712a227f0",
+  "fuente_hash": "1c1afeddc348c563",
   "origen": "chatgpt-web"
 }

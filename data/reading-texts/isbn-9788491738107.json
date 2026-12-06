@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "American Caper nº 01: 1 (Thriller) se orienta a lectores de narrativa juvenil que buscan historias vinculadas al misterio y al thriller. Su clasificación temática lo aleja de las preferencias centradas en la fantasía o en relatos sin componentes de intriga.",
+      "texto": "Encaja con lectores adultos interesados en el cómic criminal, las historias corales y los personajes de moral cuestionable. Se aleja de las investigaciones detectivescas centradas exclusivamente en resolver un delito.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un cómic de ficción criminal con una trama coral que reúne a personajes vinculados con la violencia, el dinero y la venganza. Las historias confluyen en una pequeña localidad de Wyoming, donde coinciden fugitivos, delincuentes y figuras aparentemente respetables. El volumen recopila las entregas 1 a 4.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "American Caper nº 01: 1 (Thriller) dispone de una edición en tapa dura de 144 páginas en castellano. Esta encuadernación permite conservar el ejemplar como parte de una colección física y utilizarlo como regalo, con una extensión contenida para su lectura en papel.",
+      "texto": "La edición en tapa dura reúne 144 páginas y favorece la conservación del cómic como volumen físico. Kindle permite acceder a la historia desde una pantalla, aunque una tableta ofrece más espacio que un móvil para apreciar las viñetas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor Eterno nº 03: 3 (Thriller) comparte con American Caper nº 01: 1 (Thriller) su orientación hacia el misterio y el público juvenil. Amor Eterno incorpora además el amor y la pareja entre sus temas, mientras que American Caper aparece asociado al thriller; sus equipos creativos también son diferentes.",
+      "texto": "Comparte la participación de David Lapham con Balas perdidas. Sunshine & Roses Parte 5: Falsos amigos, aunque presenta una historia con personajes propios. También admite comparación con Animales humanos nº 03 por su componente de thriller, frente al escenario rural de Wyoming que reúne a los personajes de American Caper nº 01: 1 (Thriller).",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388103483"
+        "isbn-9788410264731",
+        "isbn-9791388103537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b2bc1f85cc1479e",
+  "fuente_hash": "3a7610ee207f3363",
   "origen": "chatgpt-web"
 }

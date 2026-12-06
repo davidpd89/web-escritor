@@ -4,55 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta novela de Elísabet Benavent se dirige a lectores de narrativa contemporánea que buscan una obra extensa en castellano. Sus 696 páginas y su presentación en edición limitada con cantos tintados encajan menos con quienes prefieren libros breves o ediciones sin elementos decorativos.",
+      "texto": "Encaja con lectores de romance interesados en las aspiraciones profesionales, la independencia femenina y los conflictos sentimentales. Sus 696 páginas se alejan de lo que busca quien prefiere una historia romántica breve centrada exclusivamente en la pareja.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura romántica en la que la ambición profesional y la creación artística tienen un peso propio. El engaño funciona como motor del conflicto, mientras que la reivindicación de las mujeres como artistas amplía el alcance de la historia sentimental. El tono combina situaciones humorísticas con momentos emotivos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de El arte de engañar al karma se distingue por sus cantos tintados y su encuadernación en tapa dura. Penguin Bolsillo la publica el 19 de noviembre de 2026, con 696 páginas en castellano; el ISBN 9788466380836 permite identificar esta presentación concreta.",
+      "texto": "La edición limitada de Penguin Bolsillo presenta cantos tintados y encuadernación en tapa dura, dos características relevantes para quien busca un ejemplar de colección o de regalo. El volumen contiene 696 páginas en castellano y se publicó el 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
+        "formato_edicion",
         "numero_paginas",
         "idioma",
-        "isbn13",
-        "edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 696 páginas en una edición limitada con cantos tintados, una característica relevante para quien busca un ejemplar físico de regalo o colección. Kindle permite llevar la novela en un dispositivo de lectura o móvil, mientras que el audiolibro ofrece la posibilidad de escucharla sin depender del ejemplar impreso.",
+      "texto": "La tapa dura ofrece los cantos tintados de la edición limitada y está orientada a conservar el ejemplar físico. Kindle permite llevar las 696 páginas en un dispositivo electrónico sin cargar con el volumen. El audiolibro facilita avanzar en la historia durante desplazamientos o actividades cotidianas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos) comparte autoría con El arte de engañar al karma (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados): ambas son obras de Elísabet Benavent. La diferencia identificable está en la presentación editorial, pues la segunda declara expresamente tapa dura y cantos tintados, además de una extensión de 696 páginas.",
+      "texto": "Los abrazos lentos (edición especial firmada por la autora): Esbozos, reflexiones y vida (Campaña | Libros firmados) comparte la autoría de Elísabet Benavent y el interés por la experiencia emocional. Frente al carácter recopilatorio y reflexivo de ese volumen, esta novela desarrolla una trama romántica vinculada al arte y al engaño.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo",
-        "edicion",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466394758"
+        "isbn-9788466396974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cecaf9d463e8c9e",
+  "fuente_hash": "a4a06722ee2addfe",
   "origen": "chatgpt-web"
 }

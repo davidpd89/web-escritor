@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luz del despertar se dirige a lectores de ensayo interesados en los derechos humanos, Palestina y las posibilidades de acción ciudadana. No responde a la búsqueda de una novela de ficción ni de una exposición desligada de los debates políticos y sociales contemporáneos.",
+      "texto": "La luz del despertar se dirige a lectores adultos interesados en los derechos humanos, el conflicto palestino y la participación ciudadana. Su enfoque político y su defensa de la acción colectiva encajan menos con quien busca una exposición histórica desvinculada de los debates actuales.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,27 +13,39 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Francesca Albanese aborda la situación del pueblo palestino desde una perspectiva de derechos humanos y responsabilidad internacional. El ensayo relaciona la denuncia de las políticas de Israel con la participación democrática, la esperanza política y la emancipación colectiva, mediante referencias a experiencias históricas de resistencia.",
+      "texto": "Francesca Albanese examina los derechos humanos en Palestina desde una perspectiva política y social. La autora relaciona la defensa de las libertades democráticas con la participación ciudadana y la capacidad de transformar la sociedad mediante iniciativas colectivas.",
       "evidencias": [
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luz del despertar puede leerse en tapa blanda o en Kindle. La edición física de Galaxia Gutenberg reúne 256 páginas y permite consultar el ensayo en papel; Kindle ofrece una alternativa digital para llevar la lectura en un dispositivo compatible.",
+      "texto": "La luz del despertar puede leerse en tapa blanda o en Kindle. La edición física de Galaxia Gutenberg tiene 256 páginas y permite consultar el ensayo en papel; Kindle facilita llevar el texto en un lector electrónico o en el móvil sin transportar el volumen.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La luz del despertar comparte autora y preocupación por Palestina con Dentro del genocidio: Informes sobre la actuación del Estado de Israel en Palestina (GENERAL). Este último se presenta como una recopilación de informes, mientras que La luz del despertar desarrolla una reflexión sobre derechos humanos, esperanza política y movilización colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388244148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e4f35ef1e2db929",
+  "fuente_hash": "1a7e455224a87a42",
   "origen": "chatgpt-web"
 }

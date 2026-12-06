@@ -1,45 +1,47 @@
 {
   "id": "isbn-9791387741617",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Firstborn (Sin límites) se dirige a lectores de fantasía y ciencia ficción que buscan una obra de ficción extensa. Sus 432 páginas y su clasificación temática lo diferencian de las lecturas breves y de los libros de carácter práctico o documental.",
+      "texto": "Se dirige a lectores juveniles de fantasía romántica interesados en academias militares, enfrentamientos mágicos y relaciones sentimentales de desarrollo gradual. La violencia asociada a la formación militar y los dilemas familiares lo alejan de las historias románticas ligeras sin conflictos bélicos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía bélica y romance dentro de una sociedad que determina las obligaciones de sus habitantes según el orden de nacimiento. La investigación de unos secuestros enfrenta la lealtad familiar con el deber militar, mientras una alianza entre personajes enfrentados introduce la tensión sentimental.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Firstborn (Sin límites) es en tapa blanda y reúne 432 páginas en castellano. Permite leer la obra en papel y conservarla como volumen físico, aunque su extensión supone llevar un libro de varios cientos de páginas.",
+      "texto": "La edición de Alfaguara contiene 432 páginas en tapa blanda. Su encuadernación flexible permite manejar un volumen de esta extensión durante sesiones prolongadas de lectura y conservarlo como ejemplar físico para futuras consultas o relecturas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Firstborn (Sin límites) comparte su orientación hacia la fantasía con Aftermyth 1. Penelope y la prueba de los dioses, de Tracy Wolff. La obra de M.J. Hastings tiene 432 páginas y se publica en tapa blanda, mientras que el título de Tracy Wolff identifica una primera entrega y menciona una prueba relacionada con los dioses.",
+      "texto": "Comparte con Alas de escarcha y oro: El canto del cisne, de Marta Morillo, el conflicto entre las circunstancias personales y aquello que los personajes necesitan ocultar. La obra de M.J. Hastings desarrolla esa tensión mediante una guerra contra hechiceros, la disciplina militar y las dudas sobre la lealtad al propio país.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408324102"
+        "isbn-9791387949938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0f4461bafb278b8",
+  "fuente_hash": "9c3ff739897702ea",
   "origen": "chatgpt-web"
 }

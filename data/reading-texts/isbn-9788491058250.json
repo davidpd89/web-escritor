@@ -1,57 +1,63 @@
 {
   "id": "isbn-9788491058250",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David Copperfield está orientado a lectores de clásicos y narrativa de Charles Dickens que buscan una obra de gran extensión. Sus 1024 páginas encajan menos con quienes prefieren novelas cortas o lecturas que puedan terminarse en pocas sesiones.",
+      "texto": "Encaja con lectores de clásicos interesados en las novelas que recorren una trayectoria vital a través de numerosos personajes y relaciones personales. Sus 1024 páginas requieren una dedicación mayor que la de una lectura breve, especialmente para quien prefiere argumentos con pocos personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de inspiración autobiográfica que construye una trayectoria personal mediante encuentros con personajes de distinta condición. Las experiencias del protagonista permiten alternar episodios dramáticos y cómicos dentro de una misma historia. La ficción incorpora elementos de la experiencia vital de Charles Dickens.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de David Copperfield pertenece a las Ediciones Conmemorativas de Penguin Clásicos y se presenta en tapa dura. Publicada en castellano el 19 de noviembre de 2026, reúne 1024 páginas bajo el ISBN 9788491058250.",
+      "texto": "Penguin Clásicos presenta la obra en una edición especial conmemorativa, encuadernada en tapa dura y concebida para su conservación en una biblioteca personal. Reúne 1024 páginas en castellano y su fecha de publicación es el 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "formato_edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "isbn13",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible para esta edición conmemorativa de 1024 páginas. Por su volumen, resulta más cómoda para leer sobre una superficie de apoyo y está orientada a quienes desean conservar una edición física de una obra extensa.",
+      "texto": "La tapa dura favorece la conservación de un volumen de 1024 páginas destinado a una lectura prolongada o a sucesivas relecturas. Por su extensión, resulta más manejable para leer con un apoyo estable que para llevarlo habitualmente durante los desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) comparte con David Copperfield su condición de clásico presentado en una edición especial de tapa dura. La diferencia principal está en la autoría: Lev Tolstoi firma la primera obra y Charles Dickens la segunda.",
+      "texto": "Casa desolada (NARRATIVA) y Canción de Navidad (Austral Mínima) permiten continuar la lectura de Charles Dickens a través de otras obras del mismo autor. El rasgo diferencial de este volumen es su inspiración autobiográfica, desarrollada mediante una extensa trayectoria personal que combina episodios dramáticos y humorísticos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias",
-        "edicion"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058397"
+        "isbn-9788408292074",
+        "isbn-9791370313258",
+        "isbn-9788416995905",
+        "isbn-9791388398025"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4193bbb6517bddf1",
+  "fuente_hash": "e249850a3a721155",
   "origen": "chatgpt-web"
 }

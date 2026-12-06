@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ecosistema (Hispánica), de Nacho Carretero, encaja con lectores que buscan narrativa contemporánea. Su clasificación editorial lo sitúa en la ficción narrativa actual, no en el ensayo ni en géneros como la fantasía.",
+      "texto": "Se dirige a lectores de narrativa criminal interesados en las conexiones entre delincuencia, instituciones y poder económico. Su atención a las estructuras delictivas y sus consecuencias sociales se distancia de los misterios ligeros planteados como simples acertijos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una ficción criminal de enfoque social sustentada en una investigación previa. Los distintos personajes permiten examinar cómo se relacionan el narcotráfico, la corrupción institucional y el blanqueo de capitales dentro de una misma estructura delictiva.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 336 páginas de El ecosistema (Hispánica) en un ejemplar físico publicado por Alfaguara. Es el formato disponible para quien prefiere leer en papel y conservar el libro en su biblioteca.",
+      "texto": "La edición en tapa blanda ofrece las 336 páginas en un volumen de cubiertas flexibles. Kindle permite alternar sesiones de lectura en dispositivos compatibles y transportar el texto completo sin cargar con el ejemplar físico.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Fariña (Best Seller | Ficción), de Nacho Carretero, y género con 25 días hasta Navidad, de Per Jacobsen. Frente al planteamiento de thriller de adviento de este último, la novela de Nacho Carretero examina las conexiones sociales y económicas del crimen organizado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466392754",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9c34870bb5c3644",
+  "fuente_hash": "e3f819962633bf2e",
   "origen": "chatgpt-web"
 }

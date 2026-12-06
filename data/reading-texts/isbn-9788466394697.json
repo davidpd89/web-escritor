@@ -4,55 +4,62 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Stephen King se dirige a lectores de fantasía que buscan una lectura extensa en castellano. Sus 1512 páginas requieren más tiempo que una novela breve, por lo que encaja menos con quien prefiere historias de pocas sesiones.",
+      "texto": "Encaja con lectores adultos que buscan terror sobrenatural, amenazas recurrentes y personajes obligados a enfrentarse a experiencias traumáticas de su infancia. La investigación de unas muertes infantiles y el regreso a un pueblo marcado por el miedo vertebran la historia; no es una lectura de aventuras juvenil ni una novela de misterio sin elementos sobrenaturales.",
       "evidencias": [
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "It (edición especial · cantos tintados) (Campaña | Edición con cantos tintados) combina terror sobrenatural, misterio y recuerdos de infancia. Un grupo de antiguos amigos regresa a Derry para investigar una amenaza que vuelve de manera cíclica y cumplir una promesa que arrastran desde niños; el conflicto conecta sus experiencias pasadas con el peligro que vuelve a perseguirlos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por los cantos tintados y la encuadernación en tapa dura. Penguin Bolsillo la publica el 26 de noviembre de 2026, con 1512 páginas en castellano y el ISBN 9788466394697, que permite identificar esta presentación concreta.",
+      "texto": "Esta edición especial de Penguin Bolsillo presenta It en tapa dura y con cantos tintados, un rasgo que la distingue de una presentación convencional del mismo texto. El volumen contiene 1512 páginas y corresponde a una edición en castellano de la novela de Stephen King.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "isbn13",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación de esta edición de 1512 páginas, con cantos tintados como elemento distintivo. Su encuadernación resulta adecuada para conservar el volumen en una estantería o entregarlo como regalo, aunque la extensión puede hacer menos cómodo transportarlo a diario.",
+      "texto": "La tapa dura reúne las 1512 páginas de It en un único volumen de gran extensión. Es el formato físico de esta edición especial con cantos tintados, adecuado para quien prefiere consultar y leer la novela en papel; su volumen también implica manejar un ejemplar considerablemente extenso.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
+        "formato_edicion",
+        "titulo",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pistolero (edición cantos tintados) (La Torre Oscura 1) comparte con esta obra la autoría de Stephen King y una presentación con cantos tintados. Carrie (edición serie) también pertenece al mismo autor, pero plantea una historia centrada en una joven acosada en el instituto, mientras esta edición de It se distingue por sus 1512 páginas y su encuadernación en tapa dura.",
+      "texto": "Carrie (edición serie), también de Stephen King, comparte con It el terror y la presencia de personajes jóvenes enfrentados a experiencias extremas. La diferencia está en el planteamiento: Carrie se centra en una estudiante acosada por sus compañeras y en su relación con una madre fanática religiosa, mientras que It desarrolla una amenaza sobrenatural vinculada a Derry y a un grupo de antiguos amigos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466392259",
         "isbn-9788466396806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "268ef6202706a9b7",
+  "fuente_hash": "92216c615f031cbd",
   "origen": "chatgpt-web"
 }

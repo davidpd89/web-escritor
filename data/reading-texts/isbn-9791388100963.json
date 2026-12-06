@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los gatos del Louvre nº 01 se dirige a lectores de cómic que buscan una fábula fantástica protagonizada por animales y vinculada al mundo del arte. Su combinación de secretos, pinturas y elementos mágicos se distancia de las historias centradas en conflictos realistas o en la acción constante.",
+      "texto": "Los gatos del Louvre nº 01 se orienta a lectores de cómic interesados en la fantasía vinculada al arte y a los animales. La convivencia secreta de los gatos con los vigilantes nocturnos plantea una lectura distinta de un relato realista sobre mascotas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,28 +13,41 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra de Taiyo Matsumoto combina cómic, fantasía y misterio dentro del Museo del Louvre. Un gato blanco rompe las normas de su comunidad al atender las voces de las pinturas, lo que introduce un conflicto entre la vida oculta de los animales y los secretos del museo; el título lo identifica como el n.º 01.",
+      "texto": "Los gatos del Louvre nº 01 combina una fábula fantástica con el entorno artístico del Museo del Louvre. Un gatito blanco desobedece las reglas de su comunidad al seguir unas voces procedentes de las pinturas, lo que introduce el conflicto entre la vida oculta de los animales y su curiosidad.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Los gatos del Louvre nº 01 se presenta en tapa dura, con 240 páginas de cómic. Esta encuadernación permite conservar el volumen en una estantería y consultar de nuevo las secuencias gráficas, especialmente las relacionadas con las pinturas y los espacios del museo.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los gatos del Louvre nº 01 se presenta en tapa dura de tipo cartoné, sin sobrecubierta, bajo el sello Planeta Cómic. Esta encuadernación protege sus 240 páginas y permite conservar el cómic como volumen físico para posteriores lecturas.",
+      "modulo": "lecturas_afines",
+      "texto": "Los gatos del Louvre nº 01 comparte con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) la presencia de elementos sobrenaturales. Mientras el título de Sergio Sánchez Morán alude a la enseñanza de la magia, Taiyo Matsumoto vincula lo fantástico con las pinturas de un museo y la curiosidad de un gato.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38dd7f00dec31100",
+  "fuente_hash": "168d134780bac0f7",
   "origen": "chatgpt-web"
 }

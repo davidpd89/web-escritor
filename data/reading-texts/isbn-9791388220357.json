@@ -4,38 +4,64 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Biblia. Nuevo Testamento (Literatura ilustrada) se dirige a lectores interesados en los textos religiosos y su relación con el arte y el diseño. Su clasificación en religión y espiritualidad y su presentación como literatura ilustrada la alejan de quienes buscan una novela de ficción contemporánea.",
+      "texto": "La Biblia. Nuevo Testamento (Literatura ilustrada), de Carlota Santos, se dirige a lectores interesados en los textos del cristianismo y en su representación artística. Su combinación de contenido religioso e ilustraciones también permite acercarse a esta tradición desde una perspectiva visual; no es una novela de ficción ni un manual de historia general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Biblia. Nuevo Testamento (Literatura ilustrada), de Carlota Santos, organiza su contenido en cuatro partes: relatos evangélicos, crónicas de los primeros seguidores, correspondencia apostólica y un texto de carácter profético. La selección permite recorrer distintas formas de escritura religiosa y conocer la evolución de las primeras comunidades cristianas. Las imágenes de Carlota Santos acompañan esa estructura textual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Lunwerg Editores reúne 368 páginas en castellano y presenta el Nuevo Testamento en tapa dura. La propuesta editorial incorpora ilustraciones de Carlota Santos, con una composición visual que acompaña los textos religiosos y sus referencias simbólicas en un único volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Biblia. Nuevo Testamento (Literatura ilustrada) está disponible en tapa dura, con 368 páginas en castellano. Esta encuadernación permite conservar el volumen para consultas y relecturas, además de ofrecer una presentación física adecuada para regalar un libro de temática religiosa y artística.",
+      "texto": "La tapa dura es el formato disponible para La Biblia. Nuevo Testamento (Literatura ilustrada), de Carlota Santos. Sus 368 páginas reúnen los textos y las ilustraciones en un volumen físico, adecuado para consultar sus distintas partes y apreciar la composición gráfica sin depender de una pantalla.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Biblia. Nuevo Testamento (Literatura ilustrada) comparte el interés por la religión y el arte con ROMÁNICO LA PALABRA DE DIOS: El mensaje silencioso de los canteros medievales (Historia), de Mariano F. Urresti. El primero se centra en el Nuevo Testamento desde una propuesta ilustrada; el segundo aborda el mensaje de los canteros medievales.",
+      "texto": "«La Hora Suprema de Jesús en El Expolio: 159 (Lunaria)», de Antonio Hernández-Sonseca Pérez, permite establecer una comparación desde el interés por la tradición cristiana. La Biblia. Nuevo Testamento (Literatura ilustrada), de Carlota Santos, reúne textos religiosos acompañados de ilustraciones, mientras que el título de Antonio Hernández-Sonseca Pérez sitúa su atención en un episodio concreto relacionado con Jesús y su representación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370205515"
+        "isbn-9788419933430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f69d6d8f8309b736",
+  "fuente_hash": "6f755a0bced2fedd",
   "origen": "chatgpt-web"
 }

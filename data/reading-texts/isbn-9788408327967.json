@@ -4,53 +4,68 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zodiac Academy 2. Despiadados. Edición especial: Edición con cantos tintados (Ficción) se dirige a lectores de fantasía interesados en continuar una serie. El título lo identifica como el n.º 2, por lo que encaja menos con quienes buscan una primera entrega o una lectura breve: esta edición tiene 592 páginas.",
+      "texto": "Se dirige a lectores adultos de fantasía romántica que buscan magia elemental, rivalidades, venganza y relaciones enemies to lovers. Su componente de bully romance extremo y fantasía oscura puede alejar a quienes prefieren romances sin dinámicas de hostilidad o fantasía de tono más ligero.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Zodiac Academy 2. Despiadados. Edición especial: Edición con cantos tintados (Ficción) desarrolla un conflicto de venganza dentro de una academia fantástica, donde las protagonistas recurren a la estrategia para enfrentarse a cuatro herederos. La magia elemental, las criaturas sobrenaturales y el romance enemies to lovers conviven con elementos de fantasía oscura y dark academia; el título lo identifica como el n.º 2.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Crossbooks combina tapa dura y cantos tintados, elementos que la distinguen de la edición rústica del mismo título. Contiene 592 páginas en castellano y su publicación está fechada el 25 de noviembre de 2026. El título la identifica como el n.º 2 de Zodiac Academy.",
+      "texto": "Esta edición especial de Crossbooks, publicada el 25 de noviembre de 2026, ofrece 592 páginas en tapa dura y cantos tintados. El texto está en castellano y corresponde a la segunda entrega de Zodiac Academy, escrita por Caroline Peckham y Susanne Valenti.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura incorpora los cantos tintados de esta edición especial y reúne sus 592 páginas en un volumen rígido, apropiado para conservar en una colección. Kindle ofrece la alternativa digital para leer sin transportar el ejemplar físico. Ambas opciones corresponden a la obra de Caroline Peckham y Susanne Valenti.",
+      "texto": "La tapa dura de 592 páginas incorpora los cantos tintados de esta edición especial y ofrece un ejemplar físico para conservar. Kindle permite llevar la novela completa en formato digital, una alternativa para leerla en dispositivos electrónicos sin transportar el volumen impreso.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "formato_edicion",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Zodiac Academy 1. El despertar comparte autoras y serie con la edición especial de Despiadados, pero los títulos identifican entregas distintas. Ambas obras están firmadas por Caroline Peckham y Susanne Valenti. La primera corresponde al inicio de la serie, mientras que Despiadados se identifica como la segunda entrega y presenta una edición en tapa dura con cantos tintados.",
+      "texto": "Zodiac Academy 1. El despertar, de Caroline Peckham y Susanne Valenti, comparte universo, protagonistas y continuidad de saga, pero corresponde a la entrega anterior. Zodiac Academy 2. Despiadados: Edición rústica (Ficción), de las mismas autoras, presenta el mismo título y número de entrega en otro formato, frente a la tapa dura con cantos tintados de esta edición especial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "edicion",
-        "afines_catalogo"
+        "formato_edicion",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408324317"
+        "isbn-9788408324317",
+        "isbn-9788408327981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4155e50586680ac8",
+  "fuente_hash": "9460a5acae32a035",
   "origen": "chatgpt-web"
 }

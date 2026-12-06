@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una segunda vez: Autor de Martes con mi viejo profesor (Mitch Albom), de Mitch Albom, encaja con lectores de narrativa contemporánea que prefieren novelas en formato de extensión media. Sus 304 páginas permiten abordar una lectura más larga que la de un relato breve.",
+      "texto": "Se dirige a lectores interesados en las consecuencias de las decisiones personales, las segundas oportunidades y los límites de la existencia. Su elemento sobrenatural sirve para explorar cuestiones sentimentales y vitales, por lo que se aleja de la fantasía centrada en aventuras o sistemas de magia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de narrativa contemporánea con un componente sobrenatural que permite explorar el peso de las decisiones personales. La historia alterna el marco de un interrogatorio policial con los recuerdos recogidos en un diario. La posibilidad de repetir experiencias plantea un conflicto entre los deseos individuales, las relaciones sentimentales y los límites de la vida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una segunda vez: Autor de Martes con mi viejo profesor (Mitch Albom), de Mitch Albom, está disponible en tapa blanda y Kindle. La edición física reúne sus 304 páginas en papel; Kindle permite llevar el libro en un dispositivo electrónico y leerlo en pantalla.",
+      "texto": "La tapa blanda ofrece una edición física de 304 páginas para quienes prefieren leer en papel o conservar el ejemplar. Kindle permite acceder a la novela desde dispositivos compatibles, ajustar el tamaño de letra y continuar la lectura durante los desplazamientos sin transportar el volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño mentiroso: Autor de Martes con mi viejo profesor (EMBOLSILLO) comparte con esta novela la autoría de Mitch Albom y el interés por las consecuencias humanas de las decisiones. Mientras aquella obra aborda la esperanza y el perdón en un contexto histórico, esta explora el destino mediante la posibilidad sobrenatural de repetir experiencias.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388173110"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "269ff681ad136779",
+  "fuente_hash": "1500211d055f6025",
   "origen": "chatgpt-web"
 }

@@ -4,55 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El juego del alma está dirigido a lectores de misterio y thriller interesados en las novelas de Javier Castillo y en la Serie La chica de nieve. Con 536 páginas, encaja menos con quienes buscan una lectura breve o una historia ajena a la intriga.",
+      "texto": "Encaja con lectores de suspense criminal interesados en investigaciones periodísticas y secretos relacionados con instituciones religiosas. La violencia contra adolescentes y la presencia de rituales pueden resultar incómodas para quienes prefieren misterios de contenido menos perturbador.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un thriller de investigación periodística construido alrededor de casos cuya posible conexión constituye el centro del misterio. La interpretación de pruebas fotográficas y la exploración de secretos religiosos orientan una lectura en la que importa tanto identificar a los responsables como comprender sus motivaciones.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de El juego del alma se presenta con cantos tintados y encuadernación de bolsillo en tapa blanda. Penguin Bolsillo la publica en castellano el 19 de noviembre de 2026, con 536 páginas y el ISBN 9788466393867.",
+      "texto": "Esta edición limitada de Penguin Bolsillo combina el formato de bolsillo con un acabado de cantos tintados. Contiene 536 páginas en castellano, pertenece a la Serie La chica de nieve y está fechada el 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "isbn13",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo es el formato disponible para esta edición de 536 páginas. Permite transportar el libro sin la rigidez de una cubierta dura y conserva el acabado de cantos tintados que identifica esta versión limitada.",
+      "texto": "La tapa blanda de bolsillo facilita el transporte de una novela de 536 páginas para leer durante desplazamientos. Los cantos tintados añaden un acabado decorativo sin recurrir a una encuadernación de cubiertas rígidas.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "formato_edicion",
         "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El susurro del fuego comparte autor con El juego del alma y también se relaciona con una intriga criminal, pues plantea un crimen sin respuesta. El juego del alma se identifica además con la Serie La chica de nieve, una referencia que lo distingue dentro de las obras de Javier Castillo.",
+      "texto": "La grieta del silencio (edición limitada) (Campaña | Ahora por menos) comparte con esta novela la autoría de Javier Castillo y los misterios relacionados con menores. Mientras aquella gira alrededor de una desaparición silenciada durante décadas, esta vincula la investigación periodística con secretos religiosos y crímenes contra adolescentes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466390217"
+        "isbn-9788466388795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9195a9f46796100c",
+  "fuente_hash": "31108611ed05a6bf",
   "origen": "chatgpt-web"
 }

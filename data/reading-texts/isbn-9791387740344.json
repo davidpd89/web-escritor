@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rebels (Reservoir Gráfica) se dirige a quienes leen obras históricas y relatos biográficos relacionados con el siglo XX. Con 448 páginas, se sitúa en una extensión considerable y resulta menos afín a los lectores que prefieren novelas de fantasía o ciencia ficción.",
+      "texto": "Encaja con lectores de cómic histórico que buscan comprender los efectos de la represión política sobre la vida cotidiana y las relaciones familiares. La persecución de disidentes y la participación en movimientos de oposición la alejan de las historias gráficas de evasión.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda los gobiernos militares, la persecución ideológica y la resistencia política durante el periodo comprendido entre 1953 y 1987. Los recuerdos asociados a un regalo paterno permiten relacionar la historia familiar de la protagonista con su propia participación en movimientos antigubernamentales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rebels (Reservoir Gráfica) dispone de una edición en tapa blanda de 448 páginas, publicada en castellano por Reservoir Books. El formato de cubierta flexible permite manejar el volumen durante una lectura prolongada y guardarlo sin necesitar el espacio de una encuadernación rígida.",
+      "texto": "Sus 448 páginas se presentan en tapa blanda, un soporte que permite consultar directamente la secuencia de viñetas. La edición física facilita volver a escenas anteriores y establecer conexiones entre los recuerdos familiares y los acontecimientos políticos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rebels (Reservoir Gráfica) tiene una correspondencia directa en el catálogo con Rebeldes (Reservoir Gráfica), también de Keum Suk Gendry-Kim. Coinciden en su orientación histórica y biográfica, mientras que sus títulos utilizan denominaciones diferentes; ambos aparecen asociados a la misma autora.",
+      "texto": "Rebeldes (Reservoir Gráfica), de Keum Suk Gendry-Kim, presenta el mismo punto de partida histórico y familiar bajo un título diferente. Frente a El diario de Anne Frank (novela gráfica) (Best Seller | Ficción), esta obra centra su atención en la represión militar y los movimientos de oposición política.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387740320"
+        "isbn-9791387740320",
+        "isbn-9788466374217",
+        "isbn-9788466358460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5de9b8227918af2",
+  "fuente_hash": "0547ce4d4866e328",
   "origen": "chatgpt-web"
 }

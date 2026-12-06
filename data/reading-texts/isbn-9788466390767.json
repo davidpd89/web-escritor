@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minnesota (Best Seller | Ficción), de Jo Nesbo, se dirige a lectores de misterio y thriller que buscan una obra narrativa de este género. Por su clasificación y sus 376 páginas, encaja menos con quien prefiere libros prácticos de consulta o lecturas especialmente breves.",
+      "texto": "Encaja con lectores de novela negra interesados en investigadores moralmente ambiguos y crímenes conectados con el pasado. Resulta menos afín a quienes prefieren misterios ligeros, debido a la presencia de asesinatos, violencia criminal y conflictos personales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un thriller criminal que relaciona una investigación policial con la reconstrucción posterior de los hechos. La acción se sitúa en Mineápolis en 2016 y 2022, con especial atención a la implicación personal de quienes intentan esclarecer los asesinatos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Penguin Bolsillo reúne las 376 páginas de Minnesota (Best Seller | Ficción) en un formato transportable. Kindle permite continuar la lectura en el móvil y ajustar el tamaño de letra; el audiolibro ofrece la posibilidad de seguir la narración mediante escucha.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 376 páginas y permite retroceder para comprobar pistas o conexiones entre personajes. Kindle facilita la búsqueda de nombres y referencias, mientras que el audiolibro permite seguir la investigación mediante la escucha.",
       "evidencias": [
-        "titulo",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sin piedad (Harry Hole 14) comparte autor, Jo Nesbo, y una orientación hacia la narrativa criminal con Minnesota (Best Seller | Ficción). Sin piedad (Harry Hole 14) presenta a Oleg Fauke en la sección de Homicidios de Oslo, mientras que Minnesota (Best Seller | Ficción) figura como una obra de misterio y thriller sin esa identificación de serie en el título.",
+      "texto": "Comparte autor y temática policial con Sin piedad (Harry Hole 14), de Jo Nesbo. Mientras ese título sitúa su investigación en el entorno de la policía de Oslo, esta novela traslada el conflicto criminal a Mineápolis e incorpora la perspectiva de un escritor que investiga los hechos años después.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387740382"
@@ -38,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b62b29c67355fd89",
+  "fuente_hash": "76e700ff7c2dee60",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No descendáis (Reservoir Narrativa) se dirige a lectores interesados en la narrativa contemporánea y en obras de Raúl E. Asencio. Sus 272 páginas ofrecen una extensión mayor que la de una lectura breve; no encaja con quien busque ensayo o prefiera libros de pocas páginas.",
+      "texto": "No descendáis (Reservoir Narrativa), de Raúl E. Asencio, encaja con lectores adultos interesados en narraciones que mezclan ciencia, tecnología, mitología y cuestiones relacionadas con la muerte. Puede resultar menos adecuado para quien busque una historia realista de estructura convencional, porque incorpora organismos vinculados a la radiación, bots e identidades artificiales.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "No descendáis (Reservoir Narrativa), de Raúl E. Asencio, plantea una investigación literaria que conecta el subsuelo con las tecnologías contemporáneas. Las grabaciones, cartas y relatos relacionados con Ágata abren una trama donde conviven experimentos nucleares, mitologías del inframundo, inteligencia artificial y una creciente percepción paranoica de la realidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 272 páginas en una edición física de Reservoir Books. Es el formato para quien prefiere leer en papel y conservar el ejemplar; su extensión permite tener en cuenta que se trata de un volumen más largo que los libros breves de narrativa.",
+      "texto": "La tapa blanda es el formato disponible de No descendáis (Reservoir Narrativa), de Raúl E. Asencio. Sus 272 páginas permiten llevar la novela en un volumen físico de extensión contenida, adecuado para quien prefiere leer en papel y conservar el ejemplar.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No descendáis (Reservoir Narrativa), de Raúl E. Asencio, puede ponerse en relación con 1001 Maneras de matarte, de Lourdes Tello, por la presencia de la muerte como referencia temática. La diferencia está en que la novela de Asencio desarrolla también una investigación que enlaza ciencia, mitología y tecnología, mientras que el otro título se presenta desde su propio planteamiento temático.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34e67756ca5b3231",
+  "fuente_hash": "af0a5ace7f9b934f",
   "origen": "chatgpt-web"
 }

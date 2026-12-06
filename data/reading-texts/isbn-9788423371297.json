@@ -1,44 +1,48 @@
 {
   "id": "isbn-9788423371297",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las buenas intenciones (Crimen y misterio) se dirige a lectores interesados en el thriller, el crimen y los temas históricos. Su combinación de misterio e historia se aparta de las novelas que prescinden de la intriga y de las obras dedicadas exclusivamente a explicar acontecimientos históricos.",
+      "texto": "Se dirige a lectores adultos de novela criminal interesados en las conexiones entre delincuencia organizada, corrupción y secretos del pasado. Al cerrar una trilogía, encaja menos con quienes prefieren comenzar una serie por su primera entrega.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de suspense criminal construida alrededor de investigaciones y conflictos conectados con acontecimientos anteriores. La desaparición de menores, los intereses inmobiliarios y los secretos institucionales introducen una dimensión social y política en la trama de venganza que cierra la trilogía.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de Las buenas intenciones (Crimen y misterio), publicada por Booket, tiene 400 páginas en tapa blanda. Kindle permite leerla en formato digital desde un dispositivo compatible, mientras que el audiolibro sustituye la lectura visual por la escucha. El bolsillo conserva la opción de lectura en papel con un formato transportable.",
+      "texto": "La tapa blanda ofrece una edición de bolsillo de 400 páginas para quienes prefieren leer en papel. Kindle permite ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles. El audiolibro facilita seguir la trama durante desplazamientos o actividades que permiten escuchar.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las buenas intenciones (Crimen y misterio), de Víctor del Árbol, comparte el ámbito del crimen con Bajo tierra seca: Edición limitada a precio especial (Colección Especial), de César Pérez Gellida, y Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo. La obra de Víctor del Árbol incorpora además una clasificación histórica, mientras que los otros títulos se presentan mediante referencias al crimen y a sus respectivas colecciones editoriales.",
+      "texto": "25 días hasta Navidad comparte con Las buenas intenciones (Crimen y misterio) su pertenencia al thriller. El primero adopta un planteamiento vinculado al adviento, mientras que la novela de Víctor del Árbol desarrolla conflictos relacionados con la corrupción, la venganza y las investigaciones sobre delitos del pasado.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788423371259",
-        "isbn-9791387928285"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf07803e455d8c80",
+  "fuente_hash": "8d92d53b9fd03a21",
   "origen": "chatgpt-web"
 }

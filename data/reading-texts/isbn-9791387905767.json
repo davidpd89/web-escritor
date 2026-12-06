@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marcada por los dioses (Novela) se dirige a lectores de fantasía que buscan una historia con romance y aventuras. Su combinación de géneros encaja menos con quienes prefieren narrativa realista sin elementos fantásticos ni tramas románticas.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Marcada por los dioses (Novela) está disponible en tapa blanda, con una extensión de 512 páginas. Esta edición física permite conservar el volumen en la estantería y consultarlo sin dispositivos electrónicos; por su extensión, requiere más espacio que una lectura breve.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Marcada por los dioses (Novela) comparte el terreno fantástico con Alas de escarcha y oro: El canto del cisne, donde Eira oculta sus dones y debilidades. La obra de Ariadna Celdrán combina fantasía, romance y aventuras, mientras que la de Marta Morillo presenta expresamente el conflicto de una protagonista que esconde sus capacidades.",
+      "texto": "Marcada por los dioses (Novela) encaja con lectores de fantasía que buscan conflictos políticos, vínculos sobrenaturales y tensión romántica. Su argumento combina matrimonios de conveniencia, rituales sangrientos y amenazas divinas, por lo que se aleja de quienes prefieren una historia romántica sin guerra ni elementos fantásticos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía romántica articulada alrededor de un vínculo sobrenatural y un conflicto de poder. Vaelyra queda conectada con antiguos dioses tras la muerte de su marido durante un ritual, mientras Declan regresa del exilio y ambos investigan el origen de una unión que coincide con el despertar de una divinidad destructora.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece sus 512 páginas en una edición física para leer y conservar. Es el formato disponible para quienes prefieren el papel y una lectura continuada sin depender de una pantalla.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, comparte el espacio de la fantasía romántica en el catálogo. Marcada por los dioses (Novela), de Ariadna Celdrán, desarrolla su conflicto mediante un matrimonio político, una conexión sobrenatural y dioses antiguos; el otro título permite ampliar las lecturas dentro de la misma línea de fantasía romántica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387949938"
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac93ccadddd3461c",
+  "fuente_hash": "f8713953265f3e56",
   "origen": "chatgpt-web"
 }

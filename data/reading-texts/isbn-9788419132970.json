@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Negro casi blanco (VANDALIA), de José Mateos, se dirige a lectores de poesía en castellano que prefieren libros de extensión contenida. Sus 96 páginas lo diferencian de una novela larga y no encaja con quien busque una narración extensa de misterio o aventuras.",
+      "texto": "Encaja con lectores de poesía reflexiva interesados en la fragilidad humana, el paso del tiempo y la esperanza ante la adversidad. Su estructura poética y su atención a la experiencia interior lo alejan de las lecturas centradas en una trama de acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina poesía contemplativa y reflexión existencial mediante dos estructuras diferenciadas. En «Monásticas» adopta voces vinculadas a la vida religiosa, mientras que «Mujer en la azotea» desarrolla un poema extenso alrededor de la identidad, los recuerdos y el tiempo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Negro casi blanco (VANDALIA) se publica en tapa blanda, con 96 páginas en la edición de Fundación José Manuel Lara. Su extensión permite transportarlo con facilidad y volver a poemas concretos en papel, sin necesidad de un lector electrónico.",
+      "texto": "Con 96 páginas en tapa blanda, el poemario tiene una extensión que facilita alternar sesiones breves de lectura con la relectura de composiciones concretas. La encuadernación flexible favorece su manejo y transporte cotidiano.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Negro casi blanco (VANDALIA) comparte su ámbito poético con Antologia amorosa la voz a ti debida y razon de amor, de Pedro Salinas. El título de Pedro Salinas señala expresamente el amor como eje de su antología, mientras que Negro casi blanco (VANDALIA), de José Mateos, se presenta como un volumen de poesía de 96 páginas.",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con este volumen la expresión poética. Frente a la colección de composiciones anunciada en aquel título, José Mateos organiza su obra en dos partes que desarrollan la vulnerabilidad humana, la memoria y la esperanza.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466396288"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7a4b1c0a2f13d93",
+  "fuente_hash": "79876cec3d048af2",
   "origen": "chatgpt-web"
 }

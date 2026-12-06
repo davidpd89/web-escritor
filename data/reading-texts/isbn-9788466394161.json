@@ -1,46 +1,53 @@
 {
   "id": "isbn-9788466394161",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de romance y narrativa contemporánea interesados en las relaciones de pareja atravesadas por circunstancias difíciles. Un burka por amor (edición limitada): La emotiva historia de una española atrapada en Afganistán (Campaña | Ahora por menos) se aleja del romance centrado exclusivamente en el cortejo: su propio título sitúa el conflicto amoroso en una situación de encierro.",
+      "texto": "Encaja con lectores adultos interesados en historias personales vinculadas a la guerra, las restricciones sociales y la supervivencia familiar. Se aleja del romance ligero porque las consecuencias del matrimonio y las dificultades para abandonar el país ocupan un lugar central.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada pertenece al sello Penguin Bolsillo y se presenta como libro de bolsillo en castellano. Su identificación editorial es el ISBN 9788466394161, con publicación prevista para el 2027-02-04; estos datos permiten distinguirla de otras presentaciones de la obra de Reyes Monforte.",
+      "texto": "Esta edición limitada incorpora una versión que Reyes Monforte ha revisado y actualizado. Penguin Bolsillo la presenta en castellano, con 384 páginas y encuadernación de tapa blanda. Su publicación está fechada el 2027-02-04.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "editorial",
         "edicion",
+        "numero_paginas",
         "idioma",
-        "isbn13",
+        "formato_edicion",
         "fecha_publicacion"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda las consecuencias personales de la guerra y las restricciones impuestas por el régimen talibán desde la experiencia de una mujer española. La maternidad, la dependencia económica y las dificultades para salir de Afganistán articulan el conflicto. La historia incorpora también la búsqueda de ayuda a través de los medios de comunicación.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, en edición de bolsillo de Penguin Bolsillo. Sus 384 páginas permiten llevar la lectura en un volumen físico compacto, aunque su extensión exige más tiempo que una novela breve. Es una elección orientada a quien prefiere leer en papel y transportar el libro.",
+      "texto": "La edición de bolsillo en tapa blanda ofrece un volumen de 384 páginas que resulta manejable para leer fuera de casa. Su encuadernación flexible permite transportarlo en un bolso o una mochila sin el peso adicional de una cubierta rígida.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La infiel comparte con esta obra la autoría de Reyes Monforte y el interés por experiencias personales difíciles. Mientras La infiel presenta a una profesora marcada por una pérdida familiar y un embarazo temprano, Un burka por amor (edición limitada): La emotiva historia de una española atrapada en Afganistán (Campaña | Ahora por menos) sitúa su conflicto en Afganistán y dentro del romance.",
+      "texto": "La infiel, también de Reyes Monforte, comparte el interés por las dificultades personales de una protagonista y las circunstancias que rodean su maternidad. Mientras aquella presenta a una profesora marcada por la pérdida de su madre, esta novela sitúa el conflicto familiar en Afganistán, bajo las restricciones del régimen talibán.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466391566"
@@ -49,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de584be557b1121f",
+  "fuente_hash": "662d38c0c2508d6e",
   "origen": "chatgpt-web"
 }

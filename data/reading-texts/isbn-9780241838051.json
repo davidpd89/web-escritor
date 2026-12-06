@@ -1,40 +1,53 @@
 {
   "id": "isbn-9780241838051",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel Studios desde dentro se dirige a lectores adultos interesados en conocer la construcción visual y técnica del Universo Cinematográfico de Marvel. Sus explicaciones sobre escenarios, vehículos y tecnología, acompañadas de ilustraciones en sección, lo alejan de una narración convencional de aventuras.",
+      "texto": "Marvel Studios desde dentro está dirigido a lectores adultos interesados en conocer la construcción y el funcionamiento ficticio de escenarios, vehículos y tecnología del universo cinematográfico de Marvel. No responde a la búsqueda de una novela de superhéroes ni de una historia narrada mediante viñetas, pues su contenido se organiza alrededor de ilustraciones explicativas.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Marvel Studios desde dentro plantea una exploración ilustrada de los espacios y dispositivos del Universo Cinematográfico de Marvel. Liz Marsham aborda la organización interior de edificios, el diseño de vehículos y los mecanismos de distintas tecnologías mediante imágenes en sección, con un enfoque explicativo más que narrativo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Marvel Studios desde dentro examina la estructura interna de edificios, naves y dispositivos tecnológicos ficticios. Mediante ilustraciones en sección, Liz Marsham muestra la distribución de los espacios, el funcionamiento de los vehículos y detalles que permanecen ocultos en pantalla.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marvel Studios desde dentro está disponible en tapa dura, con 200 páginas dedicadas a explicaciones e ilustraciones de estructuras y mecanismos. Esta encuadernación permite consultar sus imágenes en papel y conservar el volumen para revisitar los detalles visuales.",
+      "texto": "Marvel Studios desde dentro está disponible en tapa dura, con 200 páginas dedicadas a ilustraciones técnicas y explicaciones del universo Marvel. La edición física permite consultar las imágenes en sección y volver a los detalles de cada escenario o vehículo, además de conservar el volumen como libro de referencia.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dungeons & Dragons. El libro de los dragones comparte con Marvel Studios desde dentro el interés por elementos de universos fantásticos, aunque se centra en dragones y no en tecnología y escenarios cinematográficos. JoJo’s Bizarre Adventure | Colección Mundo Manganime: XXX se relaciona con otra franquicia de ficción visual, mientras que el libro de Liz Marsham utiliza ilustraciones en sección para explicar estructuras y mecanismos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9780241838099",
+        "isbn-9791370483500"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc9b8f103fd2d6e0",
+  "fuente_hash": "c26bf65e2e8c5056",
   "origen": "chatgpt-web"
 }

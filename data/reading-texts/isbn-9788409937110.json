@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788409937110",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Arte del Balón: Enciclopedia práctica de las jugadas del fútbol. 240 técnicas explicadas e ilustradas se dirige a quienes quieren consultar recursos técnicos de fútbol. Su enfoque es práctico y deportivo, no una biografía de futbolistas ni una narración sobre partidos históricos.",
+      "texto": "Dirigido a lectores interesados en consultar y aprender jugadas y técnicas del fútbol mediante explicaciones e ilustraciones. Su contenido práctico lo distingue de los libros centrados en resultados históricos, biografías de futbolistas o relatos de competiciones.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El Arte del Balón: Enciclopedia práctica de las jugadas del fútbol. 240 técnicas explicadas e ilustradas reúne procedimientos relacionados con las jugadas futbolísticas. Su enfoque es técnico y visual: organiza 240 técnicas con explicaciones e ilustraciones, en lugar de centrarse en la historia del deporte.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,28 +20,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Arte del Balón: Enciclopedia práctica de las jugadas del fútbol. 240 técnicas explicadas e ilustradas está disponible en tapa blanda y contiene 380 páginas. El formato físico permite consultar las explicaciones y las ilustraciones de las técnicas mientras se estudian o practican las jugadas.",
+      "texto": "La tapa blanda ofrece 380 páginas para consultar las técnicas e ilustraciones en un ejemplar físico. La edición Kindle permite llevar el contenido en un dispositivo digital y acceder a las explicaciones sin transportar el libro impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Arte del Balón: Enciclopedia práctica de las jugadas del fútbol. 240 técnicas explicadas e ilustradas comparte temática deportiva con Kylian Mbappé: La biografía definitiva (Deportes). La diferencia está en el objeto de lectura: Joaquín Comeche López y Noah Comeche presentan 240 técnicas de fútbol, mientras que Julien Laurens centra su libro en la biografía de Kylian Mbappé.",
+      "texto": "Los récords del fútbol contados por los Futbolísimos comparte la temática futbolística, pero se ocupa de récords, mientras que El Arte del Balón: Enciclopedia práctica de las jugadas del fútbol. 240 técnicas explicadas e ilustradas explica técnicas de juego. El primero se centra en datos destacados del deporte y el segundo funciona como consulta práctica de jugadas.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448049669"
+        "isbn-9788410558762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34e785928fac42a0",
+  "fuente_hash": "e78ba469e70b30c0",
   "origen": "chatgpt-web"
 }

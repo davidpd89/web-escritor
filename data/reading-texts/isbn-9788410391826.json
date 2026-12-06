@@ -1,46 +1,50 @@
 {
   "id": "isbn-9788410391826",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Finding cinderella (Titania fresh), de Colleen Hoover, se dirige a quienes buscan una lectura de romance en castellano. Sus 192 páginas permiten abordar una novela de extensión contenida; encaja menos con lectores que prefieren fantasía o ciencia ficción.",
+      "texto": "Encaja con lectores de romance interesados en los encuentros inesperados, las primeras relaciones sentimentales y las expectativas sobre el amor. Su protagonista tiene dieciocho años y afronta conflictos afectivos propios de esa etapa, alejados de las historias centradas en matrimonios o relaciones consolidadas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Finding cinderella (Titania fresh) plantea una novela romántica breve que contrapone la idealización del enamoramiento con las dificultades de construir una relación. La incertidumbre sentimental y el contraste entre las expectativas de los cuentos de hadas y la experiencia personal sostienen el conflicto narrativo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Finding cinderella (Titania fresh) está disponible en tapa blanda, con 192 páginas en castellano. Es una opción física manejable para transportar y guardar en la estantería, sin necesidad de un dispositivo de lectura.",
+      "texto": "La tapa blanda contiene 192 páginas en castellano y presenta una novela romántica de extensión reducida. La combinación de una encuadernación flexible y un volumen breve facilita transportarla y completar la lectura en pocas sesiones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Finding cinderella (Titania fresh) comparte autoría y orientación romántica con Losing Hope: Buscando la redención (Titania fresh), también de Colleen Hoover. La diferencia está en la obra elegida: son títulos distintos de la misma autora, y Finding cinderella (Titania fresh) ofrece una extensión de 192 páginas.",
+      "texto": "Comparte autora y temática romántica con 9 de noviembre (Bestseller) y All your perfects (Titania fresh), ambas de Colleen Hoover. Frente a la relación entre un escritor y su musa de la primera y el encuentro sentimental ligado a un compromiso matrimonial de la segunda, esta novela aborda el enamoramiento desde la perspectiva de un protagonista de dieciocho años.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410391796",
-        "isbn-9781668270493"
+        "isbn-9788408328100",
+        "isbn-9788410391833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d64dce96a416f1de",
+  "fuente_hash": "3ecea80785f3c50a",
   "origen": "chatgpt-web"
 }

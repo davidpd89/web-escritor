@@ -4,52 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ande, ande, ande, la Mari Morena. Edición especial con cantos decorados (Colección Especial) se dirige a lectores de romance que buscan una edición física de presentación diferenciada. Su extensión de 544 páginas y sus cantos decorados la alejan de los formatos breves y de las ediciones de bolsillo convencionales.",
+      "texto": "Encaja con lectores adultos que buscan una historia romántica navideña protagonizada por personas con estilos de vida opuestos. Se aleja de las preferencias de quienes buscan romances adolescentes o conflictos ajenos a las relaciones familiares y sentimentales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela plantea un romance entre dos personas cuyas prioridades vitales son diferentes. El contraste entre las comodidades urbanas y la existencia rural proporciona el marco para explorar los cambios personales y los vínculos afectivos durante las fiestas navideñas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Ande, ande, ande, la Mari Morena. Edición especial con cantos decorados (Colección Especial) se distingue por los cantos decorados anunciados en su título. Booket la publica en tapa dura, en castellano y con 544 páginas, dentro de su Colección Especial.",
+      "texto": "Booket presenta una edición especial de 544 páginas encuadernada en tapa dura y con los cantos tintados. Su acabado exterior distingue esta presentación física de una edición convencional.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ande, ande, ande, la Mari Morena. Edición especial con cantos decorados (Colección Especial) está disponible en tapa dura y audiolibro. La primera opción conserva los cantos decorados y las 544 páginas impresas, mientras que el audiolibro permite seguir la obra mediante escucha sin manejar el volumen físico.",
+      "texto": "La tapa dura permite conservar la presentación especial con cantos decorados de esta novela de 544 páginas, también como regalo. El audiolibro ofrece una alternativa para seguir la historia durante desplazamientos o actividades que impiden leer en papel.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ande, ande, ande, la Mari Morena. Edición especial con cantos decorados (Colección Especial) comparte autoría y orientación romántica con Tampoco pido tanto: Edición limitada a precio especial (Colección Especial). Ambas pertenecen a ediciones especiales de Megan Maxwell, aunque una destaca los cantos decorados y la otra su carácter limitado. Todo bajo control, menos tú permite comparar otra obra de la misma autora sin esa distinción editorial en el título.",
+      "texto": "Una Navidad muy fun, fun, fun: Edición limitada a precio especial (Colección Especial) comparte autora y temática navideña. Tampoco pido tanto: Edición limitada a precio especial (Colección Especial) presenta una orientación erótica, frente al contraste de estilos de vida y las relaciones familiares que centran esta historia de Megan Maxwell.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408331599",
-        "isbn-9788467083378"
+        "isbn-9788408326489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "584b7898321bd2d7",
+  "fuente_hash": "428228973be24deb",
   "origen": "chatgpt-web"
 }

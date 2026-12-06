@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Alex stern (Saga completa) está dirigido a quienes buscan leer una saga de misterio y thriller en una edición conjunta. Sus 1500 páginas responden a una lectura prolongada, por lo que se aleja de quienes prefieren una sola novela breve o independiente.",
+      "texto": "Encaja con lectores adultos interesados en la fantasía oscura, los asesinatos sin resolver y los ambientes universitarios. La extensión del conjunto y la presencia de violencia lo alejan de quienes buscan una lectura breve o una fantasía de tono ligero.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una combinación de fantasía oscura y misterio criminal ambientada en un entorno universitario elitista. La protagonista afronta una nueva etapa vital marcada por un pasado violento y las incógnitas que rodean su acceso a la universidad. El estuche reúne la saga completa.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche Alex stern (Saga completa) se ofrece en tapa dura, con una extensión total de 1500 páginas en castellano. La presentación en estuche permite reunir la saga en una misma compra y conservarla como conjunto, especialmente para biblioteca personal o regalo.",
+      "texto": "El estuche en tapa dura suma 1500 páginas en castellano. La presentación conjunta y la encuadernación rígida favorecen su conservación en una biblioteca personal o su uso como regalo, frente a la comodidad que requiere una lectura durante desplazamientos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El eco de los muertos (Alex stern), de Leigh Bardugo, comparte con Estuche Alex stern (Saga completa) la autoría y la pertenencia al mismo universo narrativo. El primero se presenta como una novela individual de misterio, mientras que el estuche reúne la saga completa en tapa dura y alcanza las 1500 páginas.",
+      "texto": "El eco de los muertos (Alex stern) pertenece a la misma saga de Leigh Bardugo y constituye su conclusión. Estuche Alex stern (Saga completa) abarca el conjunto de la historia, mientras que el volumen independiente responde a las necesidades de quienes buscan exclusivamente el desenlace.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d96bc92768ac5b8",
+  "fuente_hash": "1fa716c2e6aefa65",
   "origen": "chatgpt-web"
 }

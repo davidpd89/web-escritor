@@ -1,38 +1,39 @@
 {
   "id": "isbn-9788466395632",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estación Damasco (Best Seller | Ficción), de David McCloskey, se sitúa en la ficción relacionada con el poder y la política. Sus 560 páginas corresponden a una obra narrativa, por lo que se diferencia de los ensayos dedicados a explicar sistemas políticos o acontecimientos históricos.",
+      "texto": "Encaja con lectores de novelas de espionaje interesados en operaciones encubiertas, conflictos internacionales y dilemas personales. La violencia política y el peligro constante de los protagonistas lo alejan de las historias de misterio de tono ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un thriller de espionaje que combina la actividad clandestina de los servicios de inteligencia con conflictos afectivos. La captación de informantes, la persecución política y las consecuencias de comprometer una operación determinan el desarrollo narrativo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estación Damasco (Best Seller | Ficción) se publica en una edición de bolsillo de Penguin Bolsillo con 560 páginas en tapa blanda. Kindle permite leer la obra en un dispositivo digital sin transportar el ejemplar físico y el audiolibro proporciona una modalidad de escucha para el mismo título.",
+      "texto": "La tapa blanda de bolsillo permite leer sus 560 páginas en papel y transportar el volumen durante los desplazamientos. Kindle evita cargar con un libro de esa extensión, mientras que el audiolibro permite seguir la trama durante actividades que no requieren atención visual.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estación Damasco (Best Seller | Ficción) comparte autor con Moscú X (Best Seller | Ficción) y El persa (Novela (Best Seller)), ambos de David McCloskey. Los tres son títulos de ficción, mientras que Estación Damasco (Best Seller | Ficción) aparece vinculada expresamente al poder y la política. Su edición de bolsillo tiene 560 páginas y permite distinguirla por sus características editoriales.",
+      "texto": "El persa (Novela (Best Seller)) y Moscú X (Best Seller | Ficción) comparten autoría y temática de espionaje internacional con esta novela. El primero aborda el enfrentamiento clandestino entre Irán e Israel, el segundo sitúa una operación de inteligencia en el Kremlin y esta obra concentra su conflicto en Siria.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387928612",
@@ -42,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21bdc1f0cfb24758",
+  "fuente_hash": "0e9f8f5c66bca237",
   "origen": "chatgpt-web"
 }

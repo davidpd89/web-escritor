@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788448049829",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemas y oraciones: Inspiraciones para navegar por la vida (Biografías y memorias) se dirige a lectores interesados en poesía, espiritualidad y textos vinculados a la experiencia personal. Por sus temas y su planteamiento, se diferencia de una novela de ficción o de un manual centrado en procedimientos prácticos.",
+      "texto": "Encaja con lectores interesados en la poesía introspectiva y las reflexiones sobre la espiritualidad. Su contenido se aleja de las memorias convencionales y de los manuales de autoayuda centrados en ejercicios prácticos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Matthew McConaughey combina composiciones poéticas y oraciones de carácter personal. La búsqueda de sentido, la confianza en el potencial humano y la relación entre razón y fe constituyen los principales asuntos de reflexión.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Poemas y oraciones: Inspiraciones para navegar por la vida (Biografías y memorias) se ofrece en tapa dura, con 208 páginas en la edición de Libros Cúpula. Este formato permite conservar el volumen y volver a consultar sus poemas y oraciones en papel, además de utilizarlo como libro de regalo.",
+      "texto": "La edición en tapa dura contiene 208 páginas en castellano. La encuadernación rígida favorece su conservación como libro de consulta personal, regalo o volumen destinado a lecturas intermitentes de poemas y oraciones.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poemas y oraciones: Inspiraciones para navegar por la vida (Biografías y memorias), de Matthew McConaughey, comparte el ámbito poético con Esas muchachas que escriben poemas, de Alba Donati, aunque este último pone el foco en mujeres que escriben poesía. También se aproxima a Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, por su relación con las experiencias vitales; este último se identifica expresamente con las vivencias del Camino de Santiago, mientras que el libro de Matthew McConaughey combina poemas y oraciones.",
+      "texto": "Comparte la vertiente poética con Poemario del amor mendigo, de Jesús Morán Cepedano. Mientras este último sitúa el amor en el centro de su título, Matthew McConaughey reúne reflexiones sobre la fe, los sueños y la búsqueda de sentido mediante poemas y oraciones.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426434272",
-        "isbn-9791388099496"
+        "isbn-9788497157049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eba433388c3e648c",
+  "fuente_hash": "7b0c60722991d224",
   "origen": "chatgpt-web"
 }

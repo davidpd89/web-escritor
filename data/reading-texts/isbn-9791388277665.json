@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La leyenda de las mujeres gato (Sin límites) se dirige a lectores de fantasía interesados en historias vinculadas con personajes femeninos. Sus 320 páginas plantean una lectura de extensión media; encaja menos con quienes buscan narrativa histórica o realista.",
+      "texto": "Está dirigida a lectores juveniles interesados en la fantasía de ambientación coreana, los desplazamientos temporales y las leyendas sobrenaturales. La presencia de chamanes, amenazas mágicas y conflictos familiares la distancia de las novelas juveniles estrictamente realistas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La fantasía se construye alrededor de una capacidad sobrenatural cuyo uso está limitado. La posibilidad de desplazarse por el tiempo condiciona las decisiones de la protagonista, que debe enfrentarse a una amenaza contra su familia con la ayuda de alguien ajeno a su realidad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La leyenda de las mujeres gato (Sin límites) se presenta en tapa blanda, con 320 páginas en castellano. Esta edición de Alfaguara permite leerla en papel y transportarla sin la rigidez de una cubierta dura.",
+      "texto": "La tapa blanda reúne las 320 páginas de esta novela de fantasía juvenil. Es un formato flexible para llevar en la mochila y distribuir la lectura entre ratos de ocio, desplazamientos y sesiones en casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La leyenda de las mujeres gato (Sin límites) comparte autora con Secreto de bruja 5 - El diario de los sueños (Jóvenes lectores), también de Patricia García-Rojo. La primera se sitúa en la fantasía vinculada a personajes femeninos, mientras que el título de la segunda señala una temática de brujería y su identificación como lectura juvenil.",
+      "texto": "Comparte con Secreto de bruja 5 - El diario de los sueños (Jóvenes lectores), de Patricia García-Rojo, la combinación de misterio y elementos mágicos. En esta novela, la ambientación coreana, los desplazamientos temporales y la protección de la familia definen el conflicto sobrenatural.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388277894"
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ff84a281c7459fd",
+  "fuente_hash": "9fa34eb50456bc7e",
   "origen": "chatgpt-web"
 }

@@ -4,53 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El escalón 33 (edición limitada) (Campaña | Ahora por menos) se dirige a lectores de novela histórica que prefieren la ficción situada en un marco relacionado con el pasado. Sus 496 páginas corresponden a una lectura de extensión considerable. Encaja menos con quienes buscan ensayo histórico documental o una narración breve.",
+      "texto": "Encaja con lectores adultos que disfrutan de las investigaciones criminales vinculadas al patrimonio histórico y los documentos antiguos. Resulta menos afín a quienes buscan una reconstrucción exclusivamente medieval, porque la acción comienza en Madrid en 2012.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el thriller de persecución con la resolución de un enigma histórico. Los conocimientos sobre manuscritos y fortificaciones medievales intervienen en una investigación amenazada por delincuentes relacionados con el tráfico de arte y por asesinos a sueldo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El escalón 33 (edición limitada) (Campaña | Ahora por menos) aparece como libro de bolsillo publicado por Penguin Bolsillo. Esta edición en castellano contiene 496 páginas y tiene fecha editorial del 2027-02-04. La denominación edición limitada forma parte del título y el formato de bolsillo identifica su presentación física.",
+      "texto": "Penguin Bolsillo presenta la novela de Luis Zueco en una edición limitada de tapa blanda perteneciente a la campaña Ahora por menos, con fecha de publicación del 2027-02-04. Sus 496 páginas reúnen una investigación que relaciona manuscritos antiguos, castillos medievales y delitos contra el patrimonio artístico. El formato de bolsillo está orientado a quienes prefieren una edición física más fácil de transportar que un volumen de mayor tamaño.",
       "evidencias": [
         "titulo",
         "editorial",
+        "autores",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de El escalón 33 (edición limitada) (Campaña | Ahora por menos) corresponde a un libro de bolsillo de 496 páginas, pensado para manejarse y transportarse en papel. Kindle permite llevarlo en un dispositivo compatible sin cargar con el volumen físico. El audiolibro facilita seguir la narración mediante escucha, por ejemplo durante desplazamientos.",
+      "texto": "La tapa blanda de bolsillo permite leer las 496 páginas en papel sin recurrir a una edición de gran formato. Kindle facilita continuar la investigación desde el móvil o un lector electrónico, mientras que el audiolibro permite seguirla durante desplazamientos o tareas cotidianas.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astur (Saga de la Reconquista) (Éxitos), de Isabel San Sebastián, comparte con El escalón 33 (edición limitada) (Campaña | Ahora por menos) su pertenencia a la novela histórica. La diferencia visible está en la identificación de Astur con una saga sobre la Reconquista, mientras que el libro de Luis Zueco se presenta como una edición limitada de bolsillo. Ave César (Narrativas Históricas), de Rex Warner, ofrece otra comparación dentro de la narrativa histórica, con una referencia romana explícita en su título.",
+      "texto": "La ciudad (edición limitada · Black Friday) (Trilogía Medieval 2) (Campaña | Black Friday) comparte autoría con esta novela de Luis Zueco y su conexión con el mundo medieval. La diferencia está en que la investigación del manuscrito comienza en 2012, mientras que el otro título se identifica como parte de una trilogía medieval.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401039539",
-        "isbn-9788435064125"
+        "isbn-9791388147616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d1c3ca6e2b87372",
+  "fuente_hash": "9a6f624f63848017",
   "origen": "chatgpt-web"
 }

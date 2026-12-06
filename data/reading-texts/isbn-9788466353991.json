@@ -4,46 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta edición de La verdad sobre el caso Harry Quebert (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) se dirige a lectores de misterio y thriller. Sus 800 páginas plantean una lectura extensa, menos ajustada a quien busca una novela breve.",
+      "texto": "Está dirigida a lectores que disfrutan reconstruyendo crímenes mediante testimonios, secretos y acontecimientos del pasado. Sus 800 páginas y la investigación desarrollada en distintas épocas la alejan de quienes buscan un misterio breve y lineal.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela policíaca que combina la investigación criminal con el propio proceso de escritura de un libro. La narración alterna acontecimientos de 1975, 1998 y 2008, de modo que comprender el pasado resulta fundamental para interpretar las pistas del presente.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Penguin Bolsillo se distingue por su tapa dura y sus cantos tintados. Publicada el 19 de noviembre de 2026, reúne 800 páginas en castellano y corresponde al ISBN 9788466353991.",
+      "texto": "Esta edición limitada de Penguin Bolsillo se distingue por la encuadernación en tapa dura y los cantos tintados. Contiene 800 páginas en castellano y su fecha de publicación es el 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "formato_edicion",
         "numero_paginas",
         "idioma",
-        "isbn13"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 800 páginas. Su encuadernación rígida permite conservar el volumen en una estantería y sus cantos tintados aportan un acabado visual específico, también relevante al elegirlo como regalo.",
+      "texto": "La tapa dura proporciona una encuadernación rígida para una novela de 800 páginas, adecuada para conservarla y releerla en casa. Los cantos tintados añaden un acabado decorativo que también puede interesar a quienes buscan una edición para regalar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La verdad sobre el caso Harry Quebert aparece también en Estuche Dicker, que reúne esa obra con El caso Alaska Sanders y El libro de los Baltimore. Ambas opciones comparten la autoría de Joël Dicker, pero se diferencian en el contenido y la presentación. La edición individual ofrece 800 páginas en tapa dura con cantos tintados, mientras que el estuche agrupa tres títulos.",
+      "texto": "Estuche Dicker (contiene: La verdad sobre el caso Harry Quebert | El caso Alaska Sanders | El libro de los Baltimore) (Best Seller | Ficción) reúne esta novela con otras obras de Joël Dicker. Frente al conjunto, la edición individual permite adquirir únicamente la investigación de Harry Quebert con cantos tintados.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466396714"
@@ -52,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f399648f319f65b1",
+  "fuente_hash": "777549d44c6dcbcd",
   "origen": "chatgpt-web"
 }

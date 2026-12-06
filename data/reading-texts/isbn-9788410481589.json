@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El corazón de La Tempestad (MORE ROMANCE), de Melania Bernal, se dirige a lectores interesados en el romance dentro de la novela histórica. Por su clasificación temática, encaja menos con quienes buscan fantasía o narrativa centrada exclusivamente en acontecimientos históricos.",
+      "texto": "Encaja con lectores adultos interesados en romances de ambientación histórica, aventuras marítimas y protagonistas enfrentados a secretos y traiciones. Puede interesar menos a quienes prefieren una novela histórica centrada en acontecimientos políticos o militares, sin una relación sentimental como eje de la trama.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El corazón de La Tempestad (MORE ROMANCE) combina una ambientación histórica con una relación marcada por la desconfianza y las identidades ocultas. La irrupción del capitán Frederick Tempest en una celebración familiar desencadena un secuestro que enfrenta a Evangeline con alguien cuyos antecedentes y motivaciones desconoce.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El corazón de La Tempestad (MORE ROMANCE) se publica en tapa blanda, con 352 páginas en castellano. Este formato permite llevar la novela en el bolso o la mochila y conservarla en una estantería sin el volumen habitual de una encuadernación rígida.",
+      "texto": "La tapa blanda contiene 352 páginas, una edición física que permite leer la historia sin depender de una pantalla y conservar el ejemplar. Es el formato disponible de El corazón de La Tempestad (MORE ROMANCE), publicado por Libros de Seda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo arruinar a un vizconde (Academia Miriñaque 1) (CLEAN ROMANCE), de Mimi Matthews, comparte con El corazón de La Tempestad (MORE ROMANCE) el interés por el romance. La carta perdida (Clean Romance), también de Mimi Matthews, ofrece otra referencia romántica; frente a ambas, la obra de Melania Bernal se identifica expresamente como novela histórica.",
+      "texto": "A bordo del Destino: 347 (HQN), de Maia Clark, comparte con El corazón de La Tempestad (MORE ROMANCE) una referencia marítima en el título. La comparación más clara con Astur (Saga de la Reconquista) (Éxitos), de Isabel San Sebastián, está en el componente histórico; aquí, sin embargo, el conflicto sentimental entre Evangeline y Frederick ocupa el centro de la trama.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410481329",
-        "isbn-9788410481442"
+        "isbn-9791370177010",
+        "isbn-9788401039539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "226bd67faaeb37cc",
+  "fuente_hash": "53963bf7c2f4de2e",
   "origen": "chatgpt-web"
 }

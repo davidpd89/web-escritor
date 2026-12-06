@@ -4,33 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rebeldes (Reservoir Gráfica) se orienta a lectores interesados en historia, biografías y memorias relacionadas con el siglo XX. Sus 448 páginas responden a una lectura extensa de carácter histórico, menos cercana a quienes buscan fantasía o aventuras de ficción.",
+      "texto": "Está dirigido a lectores de novela gráfica interesados en la memoria familiar, la historia política y los movimientos de resistencia. Su tratamiento de la persecución ideológica y la represión militar lo distancia de los cómics orientados al entretenimiento ligero.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la represión política en Corea del Sur entre 1953 y 1987 desde la experiencia de una familia. Unas zapatillas regaladas por el padre de la protagonista sirven de vínculo entre los recuerdos personales, la participación estudiantil en movimientos de oposición y la apertura del régimen militar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rebeldes (Reservoir Gráfica) está editado en tapa blanda y tiene 448 páginas en castellano. La edición de Reservoir Books ofrece un volumen de papel flexible para consultar o leer por partes, especialmente por su extensión.",
+      "texto": "La edición en tapa blanda reúne 448 páginas de narrativa gráfica. El soporte impreso permite apreciar la composición de las viñetas, detenerse en los detalles visuales y regresar a los episodios históricos durante la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rebeldes (Reservoir Gráfica) y Rebels (Reservoir Gráfica) comparten autoría de Keum Suk Gendry-Kim y una orientación hacia la historia y las memorias. Ambos figuran con 448 páginas en sus respectivas fichas, pero se distinguen por el título con el que aparecen identificados en el catálogo.",
+      "texto": "Rebels (Reservoir Gráfica), también de Keum Suk Gendry-Kim, comparte el episodio histórico de la rebelión de Yeo-Sun y la reconstrucción de la memoria paterna. Ambas fichas presentan títulos distintos para una historia familiar vinculada a los mismos acontecimientos políticos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387740344"
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4779635141d404cb",
+  "fuente_hash": "1d3471dae3183b74",
   "origen": "chatgpt-web"
 }

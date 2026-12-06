@@ -1,49 +1,51 @@
 {
   "id": "isbn-9786073879088",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan relatos sobre mujeres y una perspectiva vinculada al México Antiguo. Por su clasificación como narrativa contemporánea y relatos, encaja menos con quien prefiere una novela de fantasía o una historia centrada en un único protagonista.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de relatos centrados en mujeres célebres del México Antiguo, dentro del ámbito de la narrativa contemporánea. La autoría compartida por Blanca López de Mariscal, Denise Carpinteyro, Mónica Castellanos, Gabriela Riveros y Maria De Alva distingue el libro de una obra firmada por una sola persona.",
+      "texto": "Se dirige a lectores interesados en el protagonismo femenino en la historia del México Antiguo y en las obras de autoría colectiva. Su planteamiento narrativo responde a un interés por las figuras históricas femeninas antes que por una visión general de toda la historia mexicana.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El tema central es la presencia de mujeres célebres en el México Antiguo, abordada mediante relatos de autoría colectiva. La participación de Blanca López de Mariscal, Denise Carpinteyro, Mónica Castellanos, Gabriela Riveros y Maria De Alva sitúa la obra en un marco de creación literaria compartida con temática histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y releer sus 256 páginas en papel, mientras que Kindle facilita llevar el texto en un dispositivo móvil. El audiolibro ofrece una alternativa de escucha para quienes prefieren acceder a los relatos sin leer en pantalla o papel.",
+      "texto": "La tapa blanda reúne 256 páginas para quienes prefieren la lectura en papel y conservar el volumen. Kindle permite ajustar el tamaño del texto y consultar la obra desde dispositivos compatibles. El audiolibro ofrece una alternativa para conocer los relatos mediante la escucha durante desplazamientos o actividades cotidianas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por las mujeres con Lo mejor de las mujeres de Bruguera (Bruguera Clásica), aunque este último se vincula por su título a Bruguera y el libro de Blanca López de Mariscal, Denise Carpinteyro, Mónica Castellanos, Gabriela Riveros y Maria De Alva se centra en el México Antiguo. También puede compararse con Esas muchachas que escriben poemas por su atención a figuras femeninas, aunque allí el título apunta a la escritura poética.",
+      "texto": "Destierros / Exiles y El jardín de las obedientes / The Garden of the Obedient permiten continuar leyendo a Gabriela Riveros y Mónica Castellanos, respectivamente. Ambas escritoras participan en este volumen colectivo dedicado a mujeres del México Antiguo, mientras los otros títulos corresponden a obras de autoría individual.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402432216",
-        "isbn-9788426434272"
+        "isbn-9798890986542",
+        "isbn-9786073880374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4255da1684b04c57",
+  "fuente_hash": "bfb2e39e518ac986",
   "origen": "chatgpt-web"
 }

@@ -4,17 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El callejón Susto (Libros con elementos para jugar) se orienta a lectores infantiles que disfrutan de los libros físicos con componentes de juego. Su presentación en cartón y sus 26 páginas lo distinguen de las novelas extensas destinadas a lectores que buscan una narración continuada.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El callejón Susto (Libros con elementos para jugar) plantea una experiencia de lectura vinculada al juego con el propio libro. Su edición de cartón y sus 26 páginas permiten recorrerlo en sesiones breves, manipular el volumen y volver sobre sus páginas durante una lectura compartida.",
+      "texto": "El callejón Susto (Libros con elementos para jugar) está pensado para el público infantil que disfruta explorando libros mediante el juego. Su formato de cartón y sus 26 páginas lo alejan de las narraciones juveniles extensas y lo sitúan entre las propuestas de lectura y manipulación para los más pequeños.",
       "evidencias": [
         "titulo",
         "edicion",
@@ -23,19 +13,28 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El callejón Susto (Libros con elementos para jugar) se ofrece en formato físico de tapa dura, descrito por Timun Mas Infantil como libro de cartón. Sus 26 páginas concentran la experiencia en un objeto que puede sostenerse y manipularse directamente, una característica relevante para su uso como libro de juego.",
+      "modulo": "como_se_utiliza",
+      "texto": "El callejón Susto (Libros con elementos para jugar) combina la lectura infantil con una propuesta de juego, tal como indica el nombre de su colección. Sus 26 páginas de cartón permiten recorrer el libro físicamente y detenerse en sus elementos lúdicos durante una lectura compartida.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "El callejón Susto (Libros con elementos para jugar) se presenta como un libro de cartón de 26 páginas, incluido entre los formatos de tapa dura. Esta edición de Timun Mas Infantil mantiene el componente físico de la lectura y resulta adecuada para explorar sus páginas durante el juego.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El callejón Susto (Libros con elementos para jugar) comparte con ¿Da miedo o no da miedo? (Enciclomini) la autoría de Ingela P. Arrhenius y el interés por el miedo. El segundo explora cómo una misma situación puede asustar de manera diferente a cada persona, mientras que El callejón Susto se presenta como un libro de cartón con elementos para jugar.",
+      "texto": "¿Da miedo o no da miedo? (Enciclomini) comparte autoría y temática infantil con El callejón Susto (Libros con elementos para jugar). El primero aborda las distintas percepciones del miedo mediante ilustraciones, mientras que el segundo pertenece a una colección centrada en el juego y la manipulación de sus páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -49,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0180f7c1a371619",
+  "fuente_hash": "0a998d55fb64327a",
   "origen": "chatgpt-web"
 }
