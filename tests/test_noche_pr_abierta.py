@@ -27,7 +27,7 @@ class PrAbiertaNoEsPublicada(unittest.TestCase):
             ruta = Path(tmp, 'publisher-report.json')
             if informe is not None:
                 ruta.write_text(informe, encoding='utf-8')
-            with patch.object(noche, 'INFORME', ruta), patch.object(noche, 'leer', lambda: libro),                  patch.object(noche, 'escribir', lambda n, *_: guardado.update(n)),                  patch.object(noche, '_codigo', lambda: 'A'), patch.object(noche, '_fallo_anotado', lambda: (None, None)),                  redirect_stderr(io.StringIO()):
+            with patch.object(noche, 'INFORME', ruta), patch.object(noche, 'leer', lambda: libro),                  patch.object(noche, 'escribir', lambda n, *_: guardado.update(n)),                  patch.object(noche, '_fases_degradadas', lambda: []), patch.object(noche, '_codigo', lambda: 'A'), patch.object(noche, '_fallo_anotado', lambda: (None, None)),                  redirect_stderr(io.StringIO()):
                 noche._cerrar(T + timedelta(hours=4), 1, 1, SimpleNamespace(resultado=resultado))
         return guardado
 
