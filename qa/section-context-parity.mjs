@@ -21,6 +21,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { listarPublicado } from './arbol-publicado.mjs';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 
@@ -84,7 +85,7 @@ const server = http.createServer((req, res) => {
     return;
   }
   let file = clean === '' ? 'index.html' : clean;
-  let full = path.join(ROOT, file);
+  let full = publicFile(ROOT, '/' + file) || path.join(ROOT, '..');
   if (fs.existsSync(full) && fs.statSync(full).isDirectory()) full = path.join(full, 'index.html');
   if (!fs.existsSync(full) || !fs.statSync(full).isFile()) {
     res.writeHead(404); res.end('not found'); return;

@@ -28,6 +28,7 @@ import path from 'node:path';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
 import { trimWhiteTail } from './png-cola-blanca.mjs';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const BASELINE_DIR = path.join(ROOT, 'qa', 'visual-baselines');
@@ -118,7 +119,7 @@ const MIME = new Map([
 const server = createServer((req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   const clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
-  const file = path.join(ROOT, clean.endsWith('/') || clean === '' ? clean + 'index.html' : clean);
+  const file = publicFile(ROOT, '/' + clean);
   if (!fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); res.end(); return; }
   res.writeHead(200, { 'Content-Type': MIME.get(path.extname(file).toLowerCase()) || 'application/octet-stream' });
   res.end(fs.readFileSync(file));

@@ -3,6 +3,7 @@ import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const OUT = process.env.GLOBAL_QA_OUT || path.join(ROOT, 'artifacts', 'global-discoverability');
@@ -18,11 +19,7 @@ const MIME = new Map([
 ]);
 
 function resolvePath(pathname) {
-  const clean = decodeURIComponent(pathname.split('?')[0]).replace(/^\/+/, '');
-  if (!clean) return path.join(ROOT, 'index.html');
-  const candidate = pathname.endsWith('/') ? path.join(ROOT, clean, 'index.html') : path.join(ROOT, clean);
-  const normalized = path.resolve(candidate);
-  return normalized.startsWith(ROOT) ? normalized : null;
+  return publicFile(ROOT, pathname);
 }
 
 const page404 = fs.readFileSync(path.join(ROOT, '404.html'));

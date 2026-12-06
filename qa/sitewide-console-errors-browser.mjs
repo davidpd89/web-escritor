@@ -17,6 +17,7 @@ import { createServer } from 'node:http';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const DIST = process.env.SITEWIDE_DIST || path.join(ROOT, '.preview-dist-sitewide-qa');
@@ -62,8 +63,7 @@ const MIME = new Map([
 const server = createServer((req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   let clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
-  if (clean === '' || clean.endsWith('/')) clean += 'index.html';
-  const file = path.join(DIST, clean);
+  const file = publicFile(DIST, '/' + clean) || path.join(DIST, '..');
   if (!file.startsWith(DIST) || !fs.existsSync(file) || !fs.statSync(file).isFile()) {
     const notFound = path.join(DIST, '404.html');
     if (fs.existsSync(notFound)) {

@@ -21,7 +21,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="David Porto Díaz en la Feria del Libro de Madrid 2026 con Samuel entre mundos" />
-  <meta property="og:url" content="https://davidportodiaz.com/ferias.html" />
+  <meta property="og:url" content="https://davidportodiaz.com/ferias" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:site_name" content="David Porto Díaz" />
 
@@ -34,7 +34,7 @@
   <script type="speculationrules">
   {
     "prerender": [{
-      "urls": ["/eventos.html", "/cuaderno/feria-libro-madrid-2026-samuel-entre-mundos/"],
+      "urls": ["/eventos", "/cuaderno/feria-libro-madrid-2026-samuel-entre-mundos/"],
       "eagerness": "moderate"
     }]
   }
@@ -42,7 +42,7 @@
 
   <meta name="theme-color" content="#ffffff" />
   <link rel="preconnect" href="https://gc.zgo.at" /><link rel="preconnect" href="https://tracker.metricool.com" />
-  <link rel="canonical" href="https://davidportodiaz.com/ferias.html" />
+  <link rel="canonical" href="https://davidportodiaz.com/ferias" />
   <link rel="manifest" href="/manifest.json" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/assets/david-porto-favicon.png" />
@@ -73,9 +73,9 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "@id": "https://davidportodiaz.com/ferias.html",
+        "@id": "https://davidportodiaz.com/ferias",
         "name": "Ferias del libro — David Porto Díaz",
-        "url": "https://davidportodiaz.com/ferias.html",
+        "url": "https://davidportodiaz.com/ferias",
         "description": "Archivo documental de las ferias del libro en las que ha participado David Porto Díaz: Aranjuez y Madrid 2026.",
         "inLanguage": "es",
         "isPartOf": { "@id": "https://davidportodiaz.com/#website" },
@@ -85,18 +85,18 @@
           "@type": "BreadcrumbList",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://davidportodiaz.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Ferias del libro", "item": "https://davidportodiaz.com/ferias.html" }
+            { "@type": "ListItem", "position": 2, "name": "Ferias del libro", "item": "https://davidportodiaz.com/ferias" }
           ]
         }
       },
       {
         "@type": "Event",
-        "@id": "https://davidportodiaz.com/ferias.html#feria-libro-aranjuez-2026",
+        "@id": "https://davidportodiaz.com/ferias#feria-libro-aranjuez-2026",
         "name": "Feria del Libro de Aranjuez 2026 — Firma de Samuel entre mundos",
         "description": "David Porto Díaz firmó ejemplares de Samuel entre mundos en la Feria del Libro de Aranjuez 2026. Plaza de la Constitución, Aranjuez. Acceso libre y gratuito.",
         "startDate": "2026-05-23",
         "endDate": "2026-05-23",
-        "url": "https://davidportodiaz.com/ferias.html#feria-libro-aranjuez-2026",
+        "url": "https://davidportodiaz.com/ferias#feria-libro-aranjuez-2026",
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "isAccessibleForFree": true,
@@ -111,7 +111,7 @@
             "addressCountry": "ES"
           }
         },
-        "performer": { "@type": "Person", "@id": "https://davidportodiaz.com/#author", "name": "David Porto Díaz", "url": "https://davidportodiaz.com/autor.html" },
+        "performer": { "@type": "Person", "@id": "https://davidportodiaz.com/#author", "name": "David Porto Díaz", "url": "https://davidportodiaz.com/autor" },
         "organizer": { "@type": "Organization", "name": "Ayuntamiento de Aranjuez", "url": "https://www.aranjuez.es/eres-autor-libreria-o-editorial-inscribete-en-la-feria-del-libro-de-aranjuez-2026/" },
         "about": {
           "@type": "Book",
@@ -124,12 +124,12 @@
       },
       {
         "@type": "Event",
-        "@id": "https://davidportodiaz.com/ferias.html#feria-libro-madrid-2026",
+        "@id": "https://davidportodiaz.com/ferias#feria-libro-madrid-2026",
         "name": "Feria del Libro de Madrid 2026 — Firma de Samuel entre mundos",
         "description": "David Porto Díaz firmó ejemplares de Samuel entre mundos en la Feria del Libro de Madrid 2026 (Parque del Retiro, caseta 337) el 10 de junio de 19:00 a 20:00.",
         "startDate": "2026-06-10T19:00:00+02:00",
         "endDate": "2026-06-10T20:00:00+02:00",
-        "url": "https://davidportodiaz.com/ferias.html#feria-libro-madrid-2026",
+        "url": "https://davidportodiaz.com/ferias#feria-libro-madrid-2026",
         "eventStatus": "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "isAccessibleForFree": true,
@@ -143,7 +143,7 @@
             "addressCountry": "ES"
           }
         },
-        "performer": { "@type": "Person", "@id": "https://davidportodiaz.com/#author", "name": "David Porto Díaz", "url": "https://davidportodiaz.com/autor.html" },
+        "performer": { "@type": "Person", "@id": "https://davidportodiaz.com/#author", "name": "David Porto Díaz", "url": "https://davidportodiaz.com/autor" },
         "organizer": { "@type": "Organization", "name": "Feria del Libro de Madrid", "url": "https://www.ferialibromadrid.com" },
         "about": {
           "@type": "Book",
@@ -208,7 +208,7 @@
      `document.querySelector('.section-context')` guard makes it a no-op once this
      markup exists. Edit CONTEXTS in scripts/build-section-context-nav.py, not this
      output; regenerate with `python scripts/build-section-context-nav.py`. -->
-<nav class="section-context" aria-label="Navegación de Prensa y agenda" data-editorial-context-nav="prensa"><div class="section-context__inner"><a class="section-context__title" href="/prensa.html">Prensa y agenda</a><div class="section-context__links"><a href="/prensa.html">Prensa</a><a href="/eventos.html">Eventos</a><a href="/ferias.html" aria-current="page">Ferias</a><a href="/premios.html">Premios</a></div></div></nav>
+<nav class="section-context" aria-label="Navegación de Prensa y agenda" data-editorial-context-nav="prensa"><div class="section-context__inner"><a class="section-context__title" href="/prensa">Prensa y agenda</a><div class="section-context__links"><a href="/prensa">Prensa</a><a href="/eventos">Eventos</a><a href="/ferias" aria-current="page">Ferias</a><a href="/premios">Premios</a></div></div></nav>
 <!-- section-context:end -->
 
   <!-- site-shell:dialog:start (generated by scripts/build-site-shell.py -- do not edit by hand) -->
@@ -310,7 +310,7 @@
         <h1>Ferias del libro</h1>
         <p class="v1-masthead__lead">Registro de las ferias del libro en las que ha participado David Porto Díaz: fecha, lugar, datos de la firma y fotografías reales. Para próximas citas, consulta la agenda general.</p>
         <div class="v1-masthead__actions">
-          <a class="primary-action" href="/eventos.html">Ver agenda completa</a>
+          <a class="primary-action" href="/eventos">Ver agenda completa</a>
           <a class="text-action" href="#feria-libro-aranjuez-2026">Aranjuez 2026</a>
           <a class="text-action" href="#feria-libro-madrid-2026">Madrid 2026</a>
         </div>
@@ -425,7 +425,7 @@
       <div>
         <h2 id="fairs-agenda-title">Las ferias quedan aquí. Las próximas fechas, en la agenda.</h2>
         <p>Esta página conserva el registro documental de ferias del libro ya celebradas. Presentaciones, clubes de lectura, firmas y futuras convocatorias se publican en la agenda general del autor.</p>
-        <a class="primary-action" href="/eventos.html">Ver agenda completa</a>
+        <a class="primary-action" href="/eventos">Ver agenda completa</a>
       </div>
     </section>
   </main>

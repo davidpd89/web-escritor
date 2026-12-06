@@ -3,6 +3,7 @@ import { chromium } from 'playwright';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { resolve, extname, sep } from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg', '.ico': 'image/x-icon' };
@@ -11,8 +12,7 @@ export async function check(run, options = {}) {
   const server = createServer(async (req, res) => {
     try {
       let rel = decodeURIComponent(new URL(req.url, 'http://localhost').pathname).slice(1);
-      if (!rel || rel.endsWith('/')) rel += 'index.html';
-      const file = resolve(ROOT, rel);
+      const file = publicFile(ROOT, '/' + rel) || ROOT;
       if (!file.startsWith(ROOT + sep)) { res.writeHead(403).end(); return; }
       const bytes = await readFile(file);
       res.writeHead(200, { 'Content-Type': MIME[extname(file)] || 'application/octet-stream' });
