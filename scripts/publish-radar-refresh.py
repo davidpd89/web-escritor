@@ -71,14 +71,13 @@ def fresh_branch(prefix, cwd=None):
     return name
 
 WORKFLOWS = (
-    'required-merge-gate.yml', 'public-artifact-contract.yml',
+    'required-merge-gate.yml',
     'sitewide-reflow-qa.yml', 'pa11y-baseline.yml', 'lighthouse-ci.yml',
     'visual-regression-qa.yml', 'pro-resources-qa.yml',
     'convocatorias-browser-qa.yml', 'content-index-check.yml', 'broken-links.yml',
 )
 REQUIRED_JOBS = {
     'required-merge-gate.yml': 'Required merge gate',
-    'public-artifact-contract.yml': 'public-artifact-contract',
     'sitewide-reflow-qa.yml': 'reflow-sitewide',
     'pa11y-baseline.yml': 'pa11y-baseline',
     'lighthouse-ci.yml': 'lighthouse',

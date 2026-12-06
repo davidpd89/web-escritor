@@ -156,7 +156,7 @@ jobs:
             if f.name != 'deploy-pages.yml' and re.search(r'build-public-dist\.py[^\n]*--check-contents',
                                                           f.read_text(encoding='utf-8')):
                 lectores.setdefault(f.name, '--check-contents')
-        self.assertIn('public-artifact-contract.yml', lectores)
+        self.assertIn('required-merge-gate.yml', lectores)
         for wf, lector in lectores.items():
             y = (ROOT / '.github/workflows' / wf).read_text(encoding='utf-8')
             m = re.search(r"uses: \./\.github/actions/materializar\n\s+with:\n(?:\s+#[^\n]*\n)*\s+pagefind:([^\n]+)", y)

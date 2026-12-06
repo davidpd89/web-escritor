@@ -47,9 +47,6 @@ jobs:
       - name: Check RSS is generated from current articles
         if: matrix.grupo == 'general'
         run: python scripts/build-feed.py --check
-      - name: Check sitemap is generated from canonical indexable HTML
-        if: matrix.grupo == 'general'
-        run: python scripts/build-sitemap.py --check
       - name: Check scheduled-event calendars match eventos.html
         if: matrix.grupo == 'general'
         run: python scripts/build-event-calendars.py --check
@@ -59,26 +56,32 @@ jobs:
       - name: Check the prev/next page order is up to date
         if: matrix.grupo == 'general'
         run: python scripts/build-page-order.py --check
-      - name: Check visible and structured breadcrumb parity
-        if: matrix.grupo == 'general'
-        run: python scripts/check-breadcrumb-parity.py
       - name: Test breadcrumb parity semantics
         if: matrix.grupo == 'general'
         run: python tests/test-breadcrumb-parity.py
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          # --check-contents exige pagefind-ui.js y el --check del índice compara pagefind/ (ya no versionado).
+          pagefind: ${{ matrix.grupo == 'general' }}
+
+      # Tras materializar: comprueban el árbol con lo generado en disco, igual que la puerta, que en PR ya no los
+      # repite (required-merge-gate.yml, `if: github.event_name != 'pull_request'`).
       - name: Check site shell is generated from navigation contract
         if: matrix.grupo == 'general'
         run: python scripts/build-site-shell.py --check
       - name: Check public HTML safety invariants
         if: matrix.grupo == 'paginas'
         run: python scripts/check-public-html-safety.py
+      - name: Check sitemap is generated from canonical indexable HTML
+        if: matrix.grupo == 'general'
+        run: python scripts/build-sitemap.py --check
+      - name: Check visible and structured breadcrumb parity
+        if: matrix.grupo == 'general'
+        run: python scripts/check-breadcrumb-parity.py
       - name: Check .assetsignore still matches the public-dist exclude list
         if: matrix.grupo == 'general'
         run: python scripts/build-public-dist.py --check-assetsignore
-      - name: Materializar generados
-        uses: ./.github/actions/materializar
-        with:
-          # --check-contents exige pagefind-ui.js y el --check del índice compara pagefind/ (ya no versionado).
-          pagefind: ${{ matrix.grupo == 'general' }}
 
       # 06/12: internal-graph, local-assets, heading-structure y social-cards recorrían cada uno las ~18.700 páginas
       # con su propio HTMLParser (~2 min por paso). Se tokeniza una vez, en paralelo, y cada check reproduce los
