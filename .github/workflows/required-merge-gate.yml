@@ -37,7 +37,7 @@ jobs:
             /scripts/
             /tests/test_requirements_lock.py
 
-      # Un lock desfasado (Dependabot toca requirements*.txt, no el lock) tumbaba los contratos tras ~25 min de runners
+      # Un lock desfasado (antes Dependabot tocaba el manifiesto y no el lock; desde CI-025 son pares .in/.txt) tumbaba los contratos tras ~25 min de runners
       # (#1882, CI-021). Aquí falla en segundos y sin esos jobs; el segador no lo relanza: mira solo el paso de abajo.
       - name: Check lockfile consistency
         run: python3 tests/test_requirements_lock.py
@@ -93,8 +93,8 @@ jobs:
 
       - name: Install shared Python dependencies
         run: |
-          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
-          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
+          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); requirements.txt se compila de requirements.in (test_requirements_lock).
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
 
       # Antes de los contratos: tres leen pagefind/ del disco (presupuesto por página, sumideros del bundle,
       # corrupción). Mientras el resto siga versionado solo construye Pagefind (caché propia).
@@ -138,8 +138,8 @@ jobs:
 
       - name: Install shared Python dependencies
         run: |
-          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
-          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
+          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); requirements.txt se compila de requirements.in (test_requirements_lock).
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
 
       # Antes de los contratos: tres leen pagefind/ del disco (presupuesto por página, sumideros del bundle,
       # corrupción). Mientras el resto siga versionado solo construye Pagefind (caché propia).
@@ -183,8 +183,8 @@ jobs:
 
       - name: Install shared Python dependencies
         run: |
-          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
-          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
+          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); requirements.txt se compila de requirements.in (test_requirements_lock).
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
 
       # Antes de los contratos: tres leen pagefind/ del disco (presupuesto por página, sumideros del bundle,
       # corrupción). Mientras el resto siga versionado solo construye Pagefind (caché propia).
@@ -259,8 +259,8 @@ jobs:
       # Required merge gate and GitHub itself would not enforce the red test.
       - name: Install shared Python dependencies
         run: |
-          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); el lock sigue a requirements.txt (test_requirements_lock).
-          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.lock
+          # Ruedas con hash y sin setup.py (Sonar S8541/S8544); requirements.txt se compila de requirements.in (test_requirements_lock).
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
 
       # Contratos Node (test-seo-discoverability-smoke) y test-staging-publication-gate construyen el dist real, que
       # exige pagefind/pagefind-ui.js: Pagefind ya no se versiona.

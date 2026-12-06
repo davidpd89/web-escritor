@@ -458,7 +458,7 @@ def node_modules_listos(root=None):
 
 
 def ci_python():
-    """Python con solo scripts/requirements.txt, como los contratos Python de la puerta obligatoria (cacheado por hash del fichero).
+    """Python con solo scripts/requirements.txt (lock universal con hashes), como los contratos Python de la puerta obligatoria (cacheado por hash del fichero).
 
     Sin esto, un test que importa un paquete instalado aquí pero no en el runner (PyYAML, 2026-11-09) pasa la puerta
     local y cae en el CI."""
@@ -474,7 +474,7 @@ def ci_python():
         print(f'Creando el entorno del CI ({venv.name})…', flush=True)
         shutil.rmtree(venv, ignore_errors=True)
         subprocess.run([sys.executable, '-m', 'venv', str(venv)], check=True)
-        subprocess.run([str(exe), '-m', 'pip', 'install', '-q', '-r', str(reqs)], check=True)
+        subprocess.run([str(exe), '-m', 'pip', 'install', '-q', '--require-hashes', '-r', str(reqs)], check=True)
         listo.write_text(digest, encoding='utf-8')
     return exe.as_posix()
 
@@ -503,7 +503,7 @@ def materializar(root):
 
 
 # Cambian el comportamiento de todo el CI: con ellos no hay impacto acotado posible.
-GLOBAL = re.compile(r'(\.github/|package(-lock)?\.json$|scripts/requirements[\w.-]*\.txt$|scripts/local-ci\.py$)')
+GLOBAL = re.compile(r'(\.github/|package(-lock)?\.json$|scripts/requirements[\w.-]*\.(in|txt)$|scripts/local-ci\.py$)')
 PY_TEST = re.compile(r'tests/test[_-][\w.-]+\.py')
 NODE_TEST = re.compile(r'(?:tests|qa)/[\w./-]+\.mjs')
 CODE = ('.py', '.mjs', '.js')
