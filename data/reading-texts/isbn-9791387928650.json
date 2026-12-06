@@ -1,42 +1,53 @@
 {
   "id": "isbn-9791387928650",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las nueve vidas del gato del escritor (Salamandra Narrativa), de Kentaro Utsugi, se dirige a lectores interesados en el misterio y en temas relacionados con el bienestar y la familia. Por su clasificación temática, encaja menos con quienes buscan exclusivamente historia o narrativa romántica.",
+      "texto": "Se dirige a lectores adultos interesados en la fantasía que incorpora librerías, escritores y protagonistas animales. La convivencia entre gatos con vidas anteriores vinculadas a escritores y los problemas de los personajes humanos articula una lectura que también aborda las aspiraciones literarias; no es una historia centrada exclusivamente en aventuras fantásticas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía con elementos de misterio alrededor de una librería habitada por gatos con pasados extraordinarios. La trama alterna el descubrimiento de los secretos del establecimiento con la relación entre Kinnosuke y una joven que quiere convertirse en escritora, cuyo futuro queda amenazado.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Salamandra reúne 240 páginas en castellano. Es una opción física para leer y conservar en la biblioteca, con una extensión concreta que permite valorar el tiempo de lectura antes de elegirla.",
+      "texto": "La tapa blanda reúne sus 240 páginas en una edición física de Salamandra. Es el único formato disponible para Las nueve vidas del gato del escritor (Salamandra Narrativa), de Kentaro Utsugi, en castellano; su extensión permite tener la novela completa en un volumen manejable.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito, de Liz Moody, Las nueve vidas del gato del escritor (Salamandra Narrativa) comparte el interés por el bienestar. La diferencia está en que el libro de Kentaro Utsugi también se clasifica como misterio, mientras que el de Liz Moody plantea cambios personales desde la ciencia.",
+      "texto": "«*** the legend OF zelda perfect edition Box (Sin derecho a devolu», de Akira Himekawa, comparte la presencia de la fantasía y de un universo reconocible, aunque parte de una franquicia de videojuegos adaptada al manga. Las nueve vidas del gato del escritor (Salamandra Narrativa), de Kentaro Utsugi, se centra en cambio en gatos vinculados a escritores y en los secretos de una librería.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798890981776"
+        "isbn-9788467980028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c0079a9680a1027",
+  "fuente_hash": "61fd558c63d5e657",
   "origen": "chatgpt-web"
 }

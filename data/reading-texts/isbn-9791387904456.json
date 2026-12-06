@@ -1,45 +1,57 @@
 {
   "id": "isbn-9791387904456",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Michael Pollan se dirige a lectores interesados en comprender la conciencia desde la filosofía, la psicología y la divulgación científica. Su enfoque temático se distancia de los manuales centrados en técnicas de productividad, organización personal o aprendizaje.",
+      "texto": "Se dirige a lectores adultos interesados en la conciencia, la filosofía de la mente y las preguntas sobre cómo experimentamos la realidad. También puede interesar a quienes siguen los avances de la neurociencia; encaja menos con quien busca un manual práctico de psicología o una introducción científica centrada exclusivamente en el funcionamiento del cerebro.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Debate está disponible en tapa blanda, con 352 páginas en castellano. Este formato permite leer el estudio sobre la conciencia en papel, señalar pasajes y volver a las cuestiones filosóficas y psicológicas durante distintas sesiones de lectura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la relación entre la actividad cerebral y la experiencia subjetiva desde perspectivas científicas y filosóficas. Michael Pollan aborda las investigaciones sobre las bases neuronales, las propuestas del panpsiquismo y los límites de la observación objetiva, incorporando encuentros con filósofos, novelistas y monjes budistas.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El perfecto cerebro imperfecto / The Perfect Imperfect Brain, de Eduardo Calixto, comparte el interés por la mente, aunque sitúa el cerebro en el centro de su planteamiento. El efecto ritual: El poder transformador de nuestros hábitos cotidianos (Divulgación), de Michael Norton, aborda los hábitos y sus efectos, mientras Michael Pollan centra su libro en la conciencia desde una perspectiva filosófica, psicológica y científica.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne 352 páginas en una edición física de Debate, manejable para leer y consultar sus planteamientos. Es el formato disponible de Aparece un mundo, de Michael Pollan, publicado en castellano.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde) comparte el interés por estudiar la experiencia humana desde las ciencias cognitivas. El yo digital: En qué nos estamos convirtiendo en la era del algoritmo aborda la identidad en el entorno tecnológico, mientras que Aparece un mundo, de Michael Pollan, examina la conciencia desde perspectivas científicas y filosóficas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788449346163",
-        "isbn-9786073880107"
+        "isbn-9788417951726",
+        "isbn-9788425454851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8cbca09c47cde79",
+  "fuente_hash": "157ec351de4b42be",
   "origen": "chatgpt-web"
 }

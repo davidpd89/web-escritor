@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas de las cosas que vibran (ESPASAesPOESÍA) se dirige a lectores que buscan libros vinculados a la poesía y a la Edad Media. Iván Vergara firma esta edición de 120 páginas, clasificada en la temática histórica de la Edad Media; no es una elección orientada a quienes buscan narrativa contemporánea o novelas extensas.",
+      "texto": "Atlas de las cosas que vibran (ESPASAesPOESÍA), de Iván Vergara, se dirige a lectores adultos interesados en la poesía contemporánea en castellano. Sus 120 páginas ofrecen una extensión contenida para este género, distinta de la lectura de una novela larga o de un manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer Atlas de las cosas que vibran (ESPASAesPOESÍA) en una edición física de 120 páginas. Es la opción para quien prefiere tener el libro en papel y manejar un volumen de extensión contenida.",
+      "texto": "Atlas de las cosas que vibran (ESPASAesPOESÍA) se publica en tapa blanda, con 120 páginas en castellano. Su extensión permite llevar el volumen en papel y volver a consultar sus textos sin manejar un libro especialmente voluminoso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "12 sones para 12 poetas, de Anthony Geist y Paco Díez, comparte con Atlas de las cosas que vibran (ESPASAesPOESÍA), de Iván Vergara, su vinculación con la poesía. El primero anuncia en su título una estructura basada en sones y poetas, mientras que el segundo se presenta como un atlas poético. Son obras de distinta autoría y con planteamientos expresados de manera diferente en sus títulos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc7757bd2b8852cd",
+  "fuente_hash": "3cbda2b86b3bf19b",
   "origen": "chatgpt-web"
 }

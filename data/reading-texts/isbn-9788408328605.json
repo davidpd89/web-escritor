@@ -1,55 +1,68 @@
 {
   "id": "isbn-9788408328605",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jerusalén, primera entrega de Caballo de Troya, se dirige a lectores interesados en narrativa contemporánea y cuestiones religiosas o espirituales. Sus 624 páginas y su presentación ilustrada la alejan de quienes buscan lecturas breves o manuales prácticos de bienestar.",
+      "texto": "Encaja con lectores adultos interesados en la ciencia ficción vinculada a cuestiones religiosas, los proyectos militares y los secretos institucionales. También se dirige a quienes siguen la obra de J. J. Benítez; no corresponde al perfil de quien busca una novela de ciencia ficción centrada exclusivamente en tecnología o exploración espacial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Jerusalén. Caballo de Troya 1 combina ficción sobre Jesús de Nazaret con referencias a proyectos espaciales y militares reservados. La trama parte de documentación presentada como confidencial y desarrolla una operación cuyo contenido permanece oculto.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Editorial Planeta es su presentación especial ilustrada, con ilustraciones de Raúl Allén anunciadas en el título. Se publica en tapa dura, en castellano, con 624 páginas y fecha del 25 de noviembre de 2026. El título identifica Jerusalén como Caballo de Troya 1, y su ISBN es 9788408328605.",
+      "texto": "Esta edición especial incorpora diez ilustraciones inéditas a todo color realizadas por Raúl Allén. Editorial Planeta publica el volumen en tapa dura, con 624 páginas y en castellano, dentro de la Biblioteca J. J. Benítez.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "idioma",
-        "numero_paginas",
         "fecha_publicacion",
-        "isbn13"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Editorial Planeta ofrece un volumen físico de 624 páginas y una edición identificada como especial ilustrada, apropiada para conservar o regalar. Kindle permite leerlo en formato electrónico sin cargar con ese volumen. El audiolibro ofrece la alternativa de escucharlo durante desplazamientos u otras actividades.",
+      "texto": "La tapa dura reúne las 624 páginas y las diez ilustraciones a color de Raúl Allén en un volumen físico. Kindle permite acceder a la lectura en dispositivos electrónicos, mientras que el audiolibro ofrece la posibilidad de seguir la obra escuchándola. Los tres formatos figuran entre las opciones de esta edición.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche El Alquimista (Edición especial con cantos tintados) (Biblioteca Paulo Coelho) comparte con Jerusalén el carácter de edición especial, aunque destaca los cantos tintados frente a las ilustraciones de Raúl Allén. Alquimia de las nueve dimensiones: Cómo despertar el espectro completo de tu consciencia, de Barbara Hand Clow, se centra en la consciencia, mientras que Jerusalén pertenece a la narrativa contemporánea y aborda cuestiones religiosas y espirituales.",
+      "texto": "Están aquí: ¿Qué ocultan los militares sobre los ovnis? comparte autor y aborda asuntos militares reservados, con los ovnis como tema central. Jerusalén. Caballo de Troya 1 incorpora además referencias a Jesús de Nazaret y una operación espacial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408328063",
-        "isbn-9798888505335"
+        "isbn-9788408326618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2368dc5d89378bc3",
+  "fuente_hash": "12f699f7f9563758",
   "origen": "chatgpt-web"
 }

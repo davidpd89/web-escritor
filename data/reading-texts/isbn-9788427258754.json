@@ -4,41 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La correspondencia privada: Un libro de Rojo, blanco y sangre azul, de Casey McQuiston, encaja con lectores que buscan romance y narrativa contemporánea. Sus 296 páginas y su clasificación como ficción crossover sitúan la obra en un territorio narrativo distinto del ensayo, la fantasía o los libros prácticos.",
+      "texto": "Está dirigido principalmente a lectores que conocen Rojo, blanco y sangre azul y quieren seguir la evolución sentimental de sus protagonistas. Su estructura de correspondencia personal encaja menos con quienes prefieren una novela romántica convencional o buscan una historia centrada en el primer enamoramiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 296 páginas de La correspondencia privada: Un libro de Rojo, blanco y sangre azul, de Casey McQuiston, en una edición física de mayor consistencia que una cubierta flexible. Es el formato disponible y permite conservar el ejemplar en papel o incorporarlo a una colección.",
+      "modulo": "encaje_documentado",
+      "texto": "Es una continuación romántica de estructura epistolar que abarca veinte años de relación entre Alex y Henry. Las cartas, postales y anotaciones personales permiten seguir los cambios en su intimidad, sus conversaciones sobre el futuro y sus expectativas familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Molino reúne la correspondencia ficticia de los protagonistas en 296 páginas y presenta una encuadernación en tapa dura. Los cantos decorados y las guardas con motivos florales distinguen físicamente este volumen destinado a continuar la historia de Rojo, blanco y sangre azul.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura permite conservar los elementos decorativos de esta edición de 296 páginas, especialmente los cantos y las guardas florales. Su presentación física tiene utilidad tanto para el regalo como para completar una colección de libros relacionados con Rojo, blanco y sangre azul.",
+      "evidencias": [
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La correspondencia privada: Un libro de Rojo, blanco y sangre azul, de Casey McQuiston, comparte el romance como eje de lectura con Amor en pole position (Dirty Air 3), de Lauren Asher. La diferencia está en el contexto: este último sitúa su historia amorosa en el mundo de la Fórmula 1, mientras que el título de Casey McQuiston se identifica con Rojo, blanco y sangre azul. Ambos permiten comparar distintas propuestas dentro de la narrativa romántica.",
+      "texto": "The Pairing (Menú para dos) Spanish Edition: Algunas cosas saben mejor juntas comparte la autoría de Casey McQuiston. También existe una afinidad formal con 31 días para enamorarte: Cada día, una carta (Destino Juvenil), cuyo título anuncia una estructura diaria de correspondencia, frente a los veinte años de relación que recorre este libro.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055674"
+        "isbn-9786073847872",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72148ae3bb846cd1",
+  "fuente_hash": "cd3f7586185e316e",
   "origen": "chatgpt-web"
 }

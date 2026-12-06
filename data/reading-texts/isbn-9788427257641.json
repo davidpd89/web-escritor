@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil), de Hugo Covelo, se dirige a lectores que buscan fantasía juvenil. Sus 592 páginas configuran una lectura extensa; no encaja con quien prefiera ensayos, obras de no ficción o novelas de misterio y thriller.",
+      "texto": "El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil), de Hugo Covelo, encaja con lectores de fantasía juvenil interesados en mundos con varios reinos, personajes de distintos orígenes y conflictos políticos. Su planteamiento coral y sus intrigas entre alianzas, rivalidades y secretos se alejan de las historias centradas en un único protagonista o en conflictos cotidianos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil) desarrolla una fantasía coral en un mundo dividido en reinos, donde varias historias personales convergen alrededor de una amenaza común. La trama combina una acusación criminal, una misión real, la búsqueda de un futuro fuera de las fronteras y la persecución de un arma de gran poder.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 592 páginas de El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil), en una edición física de Molino. Es el formato disponible para quien prefiere leer en papel y conservar el volumen de fantasía juvenil en su biblioteca.",
+      "texto": "La tapa blanda reúne sus 592 páginas en un volumen físico de extensión considerable, pensado para seguir una historia coral con varios personajes y líneas argumentales. Es el formato disponible para quienes prefieren leer en papel y conservar el ejemplar en su biblioteca.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El traidor de almas (Canción de almas perdidas 1) (Ficción juvenil) comparte con A la hora de la rata (Valparaíso de Narrativa), de Nelson Loranca, la amplitud de un planteamiento que reúne distintas historias y horizontes. Se diferencia en su estructura: la obra de Hugo Covelo presenta una trama fantástica coral conectada por un conflicto entre reinos, mientras que la de Nelson Loranca reúne quince relatos de distintas épocas y mitologías.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388356384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f83ad293c3a8657",
+  "fuente_hash": "7be7a4f1be123327",
   "origen": "chatgpt-web"
 }

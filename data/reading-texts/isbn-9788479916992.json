@@ -1,19 +1,18 @@
 {
   "id": "isbn-9788479916992",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asistentes de inteligencia artificial generativa en la universidad: diseño de experiencias educativas para activar el razonamiento se dirige a lectores interesados en la enseñanza universitaria y el uso educativo de la inteligencia artificial. Sus 180 páginas se sitúan entre el ensayo y la divulgación científica, por lo que su enfoque se aleja de la ficción y del entretenimiento narrativo.",
+      "texto": "Se dirige a docentes universitarios y lectores adultos interesados en aplicar asistentes de inteligencia artificial generativa a la enseñanza. Su enfoque en el diseño educativo y el razonamiento lo aleja de las novelas sobre inteligencia artificial y de las lecturas recreativas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro examina cómo integrar asistentes de inteligencia artificial generativa en el diseño de experiencias de aprendizaje universitario. Su planteamiento vincula el uso de estas herramientas con la activación del razonamiento del alumnado, situando la planificación de las actividades educativas en el centro del análisis.",
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra de formación centrada en el uso educativo de asistentes de inteligencia artificial generativa en la universidad. Su planteamiento vincula el diseño de experiencias de aprendizaje con la activación del razonamiento, desde una perspectiva académica y aplicada.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -21,29 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 180 páginas de Asistentes de inteligencia artificial generativa en la universidad: diseño de experiencias educativas para activar el razonamiento en un volumen físico. Este formato permite subrayar, añadir notas y consultar apartados durante el trabajo académico o la preparación de actividades docentes.",
+      "texto": "La edición en tapa blanda contiene 180 páginas en castellano y está publicada por Editorial Universitas, S.l. El formato permite manejar el volumen durante la preparación de actividades docentes y consultar sus contenidos en papel.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Asistentes de inteligencia artificial generativa en la universidad: diseño de experiencias educativas para activar el razonamiento y Colonialismo digital: Por una crítica hacker-fanoniana comparten el interés por las implicaciones de la tecnología digital. El primero aborda el diseño educativo universitario, mientras que la obra de Deivison Faustino y Walter Lippold plantea una crítica del colonialismo digital.",
+      "texto": "1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad) comparte el interés por la planificación educativa, pero se ocupa de la programación didáctica. (FCOI05) Gestión y apoyo a la transformación digital en la empresa aborda la digitalización empresarial, mientras que esta obra sitúa la inteligencia artificial generativa en la enseñanza universitaria.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399306408"
+        "isbn-9791388334696",
+        "isbn-9788428378673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2eb737b047b4f668",
+  "fuente_hash": "05b60bdcfcdc97b8",
   "origen": "chatgpt-web"
 }

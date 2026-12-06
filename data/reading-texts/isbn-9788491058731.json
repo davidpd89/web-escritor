@@ -1,46 +1,64 @@
 {
   "id": "isbn-9788491058731",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los hermanos Karamázov (Penguin Clásicos | Vintage), de Fiódor M. Dostoievski, se orienta a lectores de clásicos interesados en los conflictos familiares. Sus 1112 páginas suponen una lectura extensa, alejada de quienes prefieren novelas breves o libros prácticos sobre crianza.",
+      "texto": "Encaja con lectores de novelas psicológicas interesados en las rivalidades familiares, la responsabilidad moral y las diferencias de pensamiento entre personajes. Sus 1112 páginas y la presencia de violencia dentro de la familia lo alejan de quienes buscan una lectura breve o un drama familiar ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los hermanos Karamázov (Penguin Clásicos | Vintage) se publica en tapa blanda, en una edición de bolsillo de Penguin Clásicos. Sus 1112 páginas forman un volumen considerable incluso en este formato, por lo que resulta más cómodo reservarle sesiones de lectura que transportarlo continuamente. Es una edición física en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un drama familiar con componentes psicológicos y judiciales. El enfrentamiento entre un padre y sus cuatro hijos permite explorar posiciones contrapuestas ante la religión, el materialismo y la violencia, mientras el asesinato introduce un conflicto de responsabilidad penal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta versión de Penguin Clásicos utiliza la traducción al castellano de José Laín Entralgo. La colección Vintage reúne las 1112 páginas de la novela en un volumen de bolsillo, una presentación distinta de las ediciones especiales en tapa dura.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece una encuadernación flexible para una novela de 1112 páginas. Aunque pertenece al formato de bolsillo, su extensión hace que resulte más práctica para sesiones de lectura con apoyo sobre una mesa o un atril que para sostenerla durante largos desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los hermanos Karamázov (Penguin Clásicos | Vintage) puede compararse con Los hermanos Karamázov (edición especial en tapa dura), también de Fiódor M. Dostoievski. Comparten obra y autor, pero la primera es una edición de bolsillo de 1112 páginas y la segunda se distingue por su tapa dura. El cocodrilo (Austral Esenciales), del mismo escritor, ofrece otra obra de su bibliografía en una colección diferente.",
+      "texto": "Los hermanos Karamázov (edición especial en tapa dura) contiene la misma novela, con una encuadernación diferente a la presentación de bolsillo. Cuentos de Fiódor Dostoievski (Austral Cuentos) permite acercarse al mismo autor mediante piezas narrativas más breves, frente al desarrollo prolongado del conflicto familiar de este volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "edicion",
         "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408331629",
+        "isbn-9788408320449",
         "isbn-9788491056287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9edaabcb53efe4ea",
+  "fuente_hash": "f7a15fb6ca558592",
   "origen": "chatgpt-web"
 }

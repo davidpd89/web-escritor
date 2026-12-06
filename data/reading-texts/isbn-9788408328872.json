@@ -1,37 +1,63 @@
 {
   "id": "isbn-9788408328872",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Premio Planeta 2026: La hora antes del alba + La añoranza (Autores Españoles e Iberoamericanos) reúne dos obras para lectores interesados en narrativa contemporánea, historia y relaciones familiares. Sus 824 páginas corresponden a un conjunto de lectura extensa, menos orientado a quienes buscan un único volumen breve.",
+      "texto": "Estuche Premio Planeta 2026: La hora antes del alba + La añoranza (Autores Españoles e Iberoamericanos), de Isabel Allende y Sergio Hernández, se dirige a lectores adultos interesados en historias de amor y relaciones familiares atravesadas por acontecimientos políticos e históricos. Sus dos novelas abordan la represión, la memoria y las consecuencias de la guerra; no es una novela única, sino un conjunto de dos obras independientes.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche reúne dos novelas históricas con perspectivas y protagonistas diferentes. La hora antes del alba, de Isabel Allende, aborda la vida de Alba bajo una dictadura y la ruptura de un legado de violencia familiar; La añoranza, de Sergio Hernández, sigue a Julia desde 1959 hasta la Transición, entre el amor, el exilio y los secretos relacionados con la guerra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Editorial Planeta reúne en un solo estuche La hora antes del alba, de Isabel Allende, y La añoranza, de Sergio Hernández. La primera figura como novela ganadora y la segunda como finalista del Premio Planeta 2026; el conjunto suma 824 páginas en castellano y se presenta en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche se ofrece en tapa blanda y reúne La hora antes del alba y La añoranza, con 824 páginas en total. Su presentación conjunta permite conservar ambas obras en papel o entregarlas como un mismo regalo, sin necesidad de adquirirlas por separado.",
+      "texto": "El estuche está disponible en tapa blanda y contiene las dos novelas en un mismo conjunto de 824 páginas. Este formato permite conservar ambos títulos juntos y alternar entre sus historias en papel; también reúne las obras de Isabel Allende y Sergio Hernández en un único ejemplar de compra.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Premio Planeta 2026: La hora antes del alba + La añoranza (Autores Españoles e Iberoamericanos) agrupa los títulos que también figuran individualmente como La hora antes del alba, de Isabel Allende, y La añoranza, de Sergio Hernández. La diferencia para el lector es la presentación conjunta de ambas obras en un estuche de 824 páginas, frente a las referencias individuales del catálogo.",
+      "texto": "«La Hora Antes del Alba. Premio Planeta 2026 (Autores Españoles E Iberoamericanos)», de Isabel Allende, permite comparar directamente una de las novelas incluidas en el estuche. La obra individual se centra en la historia de Alba, mientras que Estuche Premio Planeta 2026: La hora antes del alba + La añoranza (Autores Españoles e Iberoamericanos) añade la novela de Sergio Hernández, con otra protagonista y un contexto relacionado con la posguerra y el exilio.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9786073953238",
         "isbn-9788408328858",
         "isbn-9788408328834"
       ]
@@ -39,6 +65,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e829ddb70d57dd21",
+  "fuente_hash": "6f479288276d6845",
   "origen": "chatgpt-web"
 }

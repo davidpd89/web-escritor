@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caminando con la muerte 4 (Seinen) se dirige a lectores de manga que buscan historias de terror, fantasía y misterio. Su clasificación como seinen y su combinación de géneros la sitúan en el terreno de la narrativa gráfica de suspense, no en el de la lectura práctica o romántica.",
+      "texto": "Caminando con la muerte 4 (Seinen) está dirigido a lectores adultos interesados en el terror, los asesinatos y el misterio en formato manga. La presencia de muertes violentas y una protagonista amenazada lo aleja de quienes buscan historias ligeras o lecturas infantiles.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Caminando con la muerte 4 (Seinen) combina terror y misterio mediante dos investigaciones relacionadas con Tokiko: las muertes de la familia Kurosu y una serie de asesinatos. La protagonista, señalada por su posible relación con ambos casos, afronta una amenaza directa en el desenlace de la historia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne sus 224 páginas en un volumen físico. Es la opción para quien prefiere leer manga en papel y conservar el ejemplar en su colección, sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda contiene 224 páginas y presenta el desenlace de la historia de Tokiko en un tomo físico. Es el formato disponible para completar la lectura de esta serie de terror y conservar el volumen junto a las entregas anteriores.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "formato_edicion",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tomogui: que comience la caza 1 (Seinen) comparte el formato de manga seinen y el componente oscuro, pero centra su planteamiento en la venganza contra una profesora. Coraline ofrece otra aproximación a lo inquietante: parte de una puerta hacia una versión alternativa del hogar, con un componente fantástico distinto del terror y el misterio que identifican a Caminando con la muerte 4 (Seinen).",
+      "texto": "Caminando con la muerte 3 (Seinen), de ryoko, comparte protagonista, serie y enfoque de terror con esta cuarta entrega. La diferencia es su posición: el título actual lo identifica como el tomo 4 y la entrega final, mientras que el otro corresponde al tomo 3 de la misma historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387962272",
-        "lib-0001"
+        "isbn-9788410305823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f50aaee231434d10",
+  "fuente_hash": "1a6faf597e178ad6",
   "origen": "chatgpt-web"
 }

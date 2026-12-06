@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9791388290640",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Navigatio Vitae, de Manuel Bellido, se dirige a lectores de poesía en castellano que buscan una obra de extensión breve. Sus 110 páginas permiten abordar el libro en sesiones cortas; no responde a quien busca una novela de narrativa continua.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Navigatio Vitae se publica en tapa blanda, con 110 páginas y edición de Platero CoolBooks. Es un volumen físico de extensión reducida que puede transportarse y consultarse sin necesidad de un dispositivo electrónico.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Personal comparte autor con Navigatio Vitae: ambos son títulos de Manuel Bellido. La diferencia comprobable está en la identificación editorial de Navigatio Vitae como poesía y en sus 110 páginas, mientras que Personal permite continuar con otra obra del mismo escritor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290626"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "eea2732c214d20ed",
+  "origen": "chatgpt-web"
+}

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por un beso (Bridgerton 7) Edición Especial (Titania época) se dirige a lectores de novela histórica interesados en los títulos de Julia Quinn y en la colección Titania época. Su clasificación histórica lo distancia de quienes buscan específicamente misterio contemporáneo o ensayo documental.",
+      "texto": "Por un beso (Bridgerton 7) Edición Especial (Titania época) encaja con lectores de romance histórico interesados en las relaciones sentimentales dentro de la sociedad aristocrática y las historias de la familia Bridgerton. No se dirige a quienes buscan fantasía, suspense o una novela histórica centrada en acontecimientos políticos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,10 +12,20 @@
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La edición especial de Titania se publica en tapa dura, en castellano y con 352 páginas. El título identifica el libro como Bridgerton 7 y lo vincula a la colección Titania época, rasgos que permiten distinguir esta presentación de otras ediciones.",
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta combina romance de época y observación de las convenciones sociales de 1821. La presentación en sociedad de Hyacinth Bridgerton y las observaciones de lady Whistledown sitúan el relato en un entorno donde la reputación y las expectativas sociales forman parte del contexto narrativo.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición especial de Titania época presenta Por un beso (Bridgerton 7) Edición Especial (Titania época) en tapa dura, con 352 páginas y texto en castellano. Pertenece al catálogo de Titania y lleva la identificación editorial de esta edición especial.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
@@ -25,31 +35,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para Por un beso (Bridgerton 7) Edición Especial (Titania época), con 352 páginas en castellano. Su encuadernación rígida favorece conservar el volumen en una colección física y entregarlo como regalo, frente a la lectura en pantalla o mediante escucha.",
+      "texto": "La tapa dura ofrece un volumen físico de 352 páginas, adecuado para conservar en una colección de novelas de Julia Quinn. Es el formato disponible de esta edición de Titania, con encuadernación rígida y lectura en papel.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por un beso (Bridgerton 7) Edición Especial (Titania época) puede compararse con Corazón de una bridgerton (Titania época) y Primero llegó el escándalo (Titania época). Los tres títulos pertenecen a Julia Quinn y comparten la identificación Titania época, por lo que permiten seguir distintas obras de la misma autora. Por un beso se distingue por presentarse expresamente como edición especial y llevar la referencia Bridgerton 7.",
+      "texto": "Corazón de una bridgerton comparte con Por un beso (Bridgerton 7) Edición Especial (Titania época) la autoría de Julia Quinn y su vinculación con la familia Bridgerton. El vizconde que me amó (Bridgerton 2) (Titania época) permite comparar otro romance de la misma serie, identificado en su título como el segundo volumen, frente al séptimo que ocupa esta novela.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410391710",
         "isbn-9788410391772",
-        "isbn-9788410391758"
+        "isbn-9788410391642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86f60bd86ce5af35",
+  "fuente_hash": "1addfb1996d2184f",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sherlock está dirigido a lectores de relatos criminales, enigmas detectivescos y homenajes a Sherlock Holmes. Sus diez historias independientes responden mejor a quien busca una antología de misterio que a quien prefiere seguir una única investigación durante toda una novela.",
+      "texto": "Sherlock se dirige a lectores de relatos detectivescos que prefieren resolver distintos enigmas en lugar de seguir una única investigación extensa. Sus historias recuperan a Sherlock Holmes mediante crímenes y misterios escritos por autores actuales; encaja menos con quien busca una novela de argumento continuo.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,54 +13,50 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura se organiza alrededor de diez misterios escritos por distintos autores del thriller contemporáneo. Los relatos recuperan a Sherlock Holmes como figura central del homenaje y plantean situaciones relacionadas con crímenes y enigmas. Una introducción de Stephen Fry precede al conjunto.",
+      "texto": "Se trata de una antología de misterio construida alrededor de Sherlock Holmes, con diez relatos inéditos de diferentes escritores. Cada contribución plantea una aproximación al detective y a los enigmas criminales, por lo que la lectura se organiza en historias independientes y no en una sola trama prolongada.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Temas de Hoy publica Sherlock en castellano, en una edición de tapa dura sin sobrecubierta, con encuadernación cartoné. El volumen tiene 416 páginas y corresponde al ISBN 9791388279379. Su publicación está fechada el 11 de noviembre de 2026.",
+      "texto": "La edición de Temas de Hoy presenta Sherlock en castellano, con 416 páginas y encuadernación cartoné sin sobrecubierta. Publicada el 11 de noviembre de 2026, incorpora una introducción de Stephen Fry y relatos de diez autores, entre ellos Anthony Horowitz, Kate Mosse y Joe Hill.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
+        "fecha_publicacion",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta los 416 páginas de Sherlock en un volumen cartoné, apropiado para conservar juntos los diez relatos o regalar la antología. Kindle permite leer las historias por separado desde el móvil o un lector electrónico, sin llevar el ejemplar físico. Ambas opciones mantienen el carácter de colección de relatos.",
+      "texto": "La tapa dura reúne las 416 páginas de Sherlock en un volumen físico de cartoné, adecuado para conservar los relatos juntos o regalar el libro. Kindle permite llevar la misma obra en un dispositivo de lectura o en el móvil, sin transportar el ejemplar encuadernado.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Merry Murdle, de G. T. Karber, también gira alrededor de asesinatos y una investigación, pero sigue al Detective Lógico durante unas fiestas, mientras Sherlock reúne diez relatos de diferentes autores. Rey Dolor: 53 (Noches Negras), de Joe Hill, comparte uno de los autores de la antología, aunque su título no plantea la misma vinculación explícita con Sherlock Holmes.",
+      "texto": "Sherlock comparte con Merry Murdle el interés por los crímenes y los enigmas detectivescos. La diferencia está en la estructura: Sherlock reúne diez relatos inéditos de distintos autores, mientras Merry Murdle plantea una investigación desencadenada por varios asesinatos durante las fiestas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387690595",
         "isbn-9791388279324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42b58820d5cd28e5",
+  "fuente_hash": "fa65a2a3e036192b",
   "origen": "chatgpt-web"
 }

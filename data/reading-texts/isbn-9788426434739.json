@@ -1,42 +1,56 @@
 {
   "id": "isbn-9788426434739",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fragilidad (Narrativa), de Charlotte Casiraghi, encaja con lectores interesados en la filosofía y en cuestiones relacionadas con la condición humana. No se orienta a quien busca una novela de aventuras, fantasía o una narración de ficción como eje de lectura.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 360 páginas de La fragilidad (Narrativa), de Charlotte Casiraghi, en un ejemplar físico. Es la alternativa para quien prefiere pasar las páginas en papel y guardar el libro en su biblioteca.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La fragilidad (Narrativa), de Charlotte Casiraghi, puede compararse con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, por su proximidad al pensamiento filosófico. El primero se centra en la fragilidad; el segundo plantea la sabiduría como herramienta para afrontar tiempos de cambio.",
+      "texto": "La fragilidad (Narrativa) se dirige a lectores adultos interesados en la filosofía, la literatura y la reflexión sobre las experiencias que transforman a las personas. También aborda la relación entre el sufrimiento, la creación artística y la capacidad de reconstruir la propia vida; no es una novela de ficción ni un tratado filosófico especializado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Charlotte Casiraghi examina la fragilidad humana como punto de partida para reflexionar sobre el pensamiento, el arte y la reinvención personal. Combina experiencias propias con las trayectorias y obras de escritores como Francis Scott Fitzgerald, Maya Angelou y Marguerite Duras, junto a otras figuras de la literatura y la filosofía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 360 páginas de La fragilidad (Narrativa) en una edición impresa de Lumen. Este formato permite consultar y releer sus reflexiones sobre la fragilidad, así como los pasajes dedicados a escritores y pensadores que aparecen a lo largo del ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el terreno del ensayo filosófico, mientras que La fragilidad (Narrativa) aborda la vulnerabilidad desde las experiencias personales y la creación literaria. Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), de María Belmonte, permite establecer otra comparación desde las trayectorias de personas y sus formas de relacionarse con el mundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423440887"
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a3c8b6080ef4008",
+  "fuente_hash": "ab71d8e9e49e6405",
   "origen": "chatgpt-web"
 }

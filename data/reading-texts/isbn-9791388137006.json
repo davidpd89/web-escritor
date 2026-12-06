@@ -1,55 +1,68 @@
 {
   "id": "isbn-9791388137006",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tor está dirigido a lectores adultos interesados en el crimen real, el periodismo narrativo y la investigación de muertes vinculadas a conflictos locales. Su reconstrucción de hechos violentos y testimonios no corresponde a quien busque un misterio de ficción sin referencias a víctimas reales.",
+      "texto": "Tor está dirigido a lectores adultos interesados en investigaciones de crímenes reales y conflictos entre comunidades pequeñas. Carles Porta reconstruye una disputa por la propiedad de una montaña y tres muertes; no responde al planteamiento de un misterio enteramente ficticio.",
       "evidencias": [
         "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Tor es periodismo narrativo sobre un caso real de violencia y enfrentamientos vecinales en el Pirineo. La investigación de Carles Porta se prolongó durante años y aborda testimonios, secretos y dificultades para reconstruir los hechos, con el tratamiento propio del true crime.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Reservoir Books publica Tor en castellano por primera vez, en una edición de tapa blanda con solapas de 408 páginas, fechada el 15 de octubre de 2026. Esta versión está revisada e incorpora imágenes y comentarios que amplían la reconstrucción periodística de Carles Porta.",
+      "texto": "Reservoir Books publica Tor por primera vez en castellano en una versión revisada que incorpora imágenes y comentarios. Esta edición de Carles Porta tiene 408 páginas, se presenta en tapa blanda con solapas y lleva fecha de publicación del 15 de octubre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "edicion",
-        "numero_paginas",
         "fecha_publicacion",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Tor investiga un conflicto por la propiedad de una montaña del Pirineo relacionado con trece vecinos y tres muertes. Carles Porta aborda los hechos desde el periodismo narrativo, mediante una investigación prolongada que examina la violencia, el miedo y los silencios de la comunidad.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tor puede leerse en tapa blanda o en Kindle, con una edición impresa de 408 páginas y solapas. El papel permite consultar físicamente el relato y sus materiales añadidos, mientras Kindle facilita llevar la investigación en un lector electrónico o en el móvil.",
+      "texto": "Tor puede leerse en tapa blanda o en Kindle. La edición física de 408 páginas incorpora solapas y permite consultar el volumen en papel; Kindle facilita llevar la investigación de Carles Porta en un lector electrónico o en el móvil sin transportar el libro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tor y 1001 Maneras de matarte, de Lourdes Tello, se sitúan en el ámbito de las lecturas sobre muertes y crímenes, aunque Carles Porta reconstruye hechos reales mediante periodismo narrativo. Frente a 25 días hasta Navidad, de Per Jacobsen, presentado como thriller de adviento, Tor se centra en una investigación prolongada sobre una comunidad del Pirineo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a6a3ac605760999",
+  "fuente_hash": "70feb943e01881b5",
   "origen": "chatgpt-web"
 }

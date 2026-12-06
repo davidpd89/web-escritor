@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788445023259",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El árbol de la buena muerte y otros cuentos (Minotauro Esenciales) se orienta a lectores de relatos y textos vinculados al ensayo. Su extensión de 136 páginas permite abordar una recopilación breve, distinta de una novela larga de argumento continuo.",
+      "texto": "El árbol de la buena muerte y otros cuentos (Minotauro Esenciales) se orienta a quienes prefieren colecciones de relatos y tienen interés por la ciencia ficción. Su estructura de cuentos lo diferencia de una novela con una única trama extensa; la edición reúne 136 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El árbol de la buena muerte y otros cuentos (Minotauro Esenciales) está disponible en tapa blanda y Kindle. La edición física de Minotauro reúne 136 páginas para leer y conservar en papel; Kindle permite acceder al mismo título desde un dispositivo electrónico, incluido el móvil.",
+      "texto": "La tapa blanda reúne los cuentos de H.G. Oesterheld en 136 páginas y permite conservarlos juntos en un volumen físico. La versión Kindle ofrece el mismo título en formato digital, apropiado para leer desde un dispositivo compatible sin transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El árbol de la buena muerte y otros cuentos (Minotauro Esenciales) y El genio griego: Ilíada o el poema de la fuerza y otros textos (Contemporánea | Narrativa) comparten la presencia de varios textos en sus títulos. H.G. Oesterheld aparece asociado a cuentos y relatos, mientras que la obra de Simone Weil se identifica con la Ilíada y la reflexión sobre la fuerza.",
+      "texto": "El Eternauta nº 02 edición limitada con bolsa (Novela gráfica) comparte autoría con El árbol de la buena muerte y otros cuentos (Minotauro Esenciales): H.G. Oesterheld. La diferencia principal está en el formato narrativo, pues el primero se presenta como novela gráfica y el segundo reúne cuentos. Colecciones de cuentos, de Leopoldo Lugones, ofrece otra comparación por su estructura de relatos, aunque corresponde a un autor distinto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466394604"
+        "isbn-9791388545962",
+        "isbn-9791399067347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e2872e090c7bf50",
+  "fuente_hash": "b0df1338d11aacd4",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ecosistema (Hispánica), de Nacho Carretero, encaja con lectores que buscan narrativa contemporánea. Su clasificación editorial lo sitúa en la ficción narrativa actual, no en el ensayo ni en géneros como la fantasía.",
+      "texto": "El ecosistema (Hispánica) se orienta a lectores adultos de narrativa contemporánea interesados en obras de Nacho Carretero. Su edición de 336 páginas permite abordar una lectura de cierta extensión. Quienes busquen específicamente una trama detectivesca o de suspense deben distinguir esa expectativa de la identificación editorial de la obra como narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 336 páginas de El ecosistema (Hispánica) en un ejemplar físico publicado por Alfaguara. Es el formato disponible para quien prefiere leer en papel y conservar el libro en su biblioteca.",
+      "texto": "El ecosistema (Hispánica) se publica en tapa blanda, con 336 páginas, bajo el sello Alfaguara. Este formato permite conservar y consultar un ejemplar físico, mientras que Kindle facilita llevar la obra en un lector electrónico o en el móvil. La elección depende de si se prefiere leer una novela de esta extensión en papel o en pantalla.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "edicion",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, se presenta como un thriller de adviento, mientras que El ecosistema (Hispánica), de Nacho Carretero, figura como narrativa contemporánea. Ambos pueden interesar a quienes exploran la narrativa adulta, pero sus descripciones editoriales apuntan a enfoques distintos. El primero anuncia expresamente el suspense; el segundo se identifica por su adscripción a la narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9c34870bb5c3644",
+  "fuente_hash": "45fd257563e6d2af",
   "origen": "chatgpt-web"
 }

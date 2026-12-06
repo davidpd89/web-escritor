@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Powerless (edición especial Pae & Kai) (Saga Powerless 1) (Sin límites) se dirige a lectores de fantasía interesados en seguir una saga desde su primer título numerado. No responde a la búsqueda de una novela realista independiente ni de una lectura breve: esta edición tiene 600 páginas.",
+      "texto": "Encaja con lectores juveniles que buscan fantasía romántica, relaciones sentimentales y conflictos de poder en sociedades divididas. La protagonista debe ocultar su verdadera condición para sobrevivir en un reino que persigue a quienes carecen de poderes, por lo que la historia también aborda la desigualdad y la persecución social.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Powerless (edición especial Pae & Kai) (Saga Powerless 1) (Sin límites) combina fantasía de corte distópico y romance con una competición mortal. Paedyn Gray debe ocultar que carece de poderes en una sociedad que persigue a quienes nacen sin ellos, mientras su encuentro con uno de los príncipes la conduce a las Pruebas de la Purga; el título lo identifica como el n.º 1 de la saga.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial Pae & Kai de Alfaguara se publica el 26 de noviembre de 2026 en tapa dura y castellano. Reúne 600 páginas de Lauren Roberts y lleva el ISBN 9791388277115; el título la identifica como el n.º 1 de Saga Powerless.",
+      "texto": "Alfaguara presenta esta versión de Powerless con una cubierta ilustrada, guardas en color y una composición interior renovada. Añade una carta de Lauren Roberts, firmas de los dos protagonistas y un folleto con cinco ilustraciones; los cantos tintados incorporan un diseño que se completa al reunir los tres volúmenes de esta colección.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "fecha_publicacion",
         "edicion",
-        "idioma",
-        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
-        "isbn13"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible para las 600 páginas de esta edición especial Pae & Kai. Su encuadernación rígida resulta apropiada para conservar el volumen en una estantería o entregarlo como regalo, aunque ocupa más espacio que una edición de bolsillo.",
+      "texto": "La tapa dura reúne las 600 páginas de esta edición en un volumen físico. Es la presentación elegida para esta edición especial Pae & Kai, con guardas ilustradas y cantos tintados que forman parte de su diseño; el formato también permite conservar juntos los materiales adicionales incluidos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "formato_edicion",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Reckless (edición especial Pae & Kai) (Saga Powerless 2) (Sin límites) y Fearless (edición especial Pae & Kai) (Saga Powerless 3) (Sin límites) comparten autoría y línea editorial con este volumen. La diferencia está en la numeración: Powerless (edición especial Pae & Kai) (Saga Powerless 1) (Sin límites) se identifica como el n.º 1, frente al n.º 2 y al n.º 3 de los otros títulos.",
+      "texto": "Reckless (edición especial Pae & Kai) (Saga Powerless 2) (Sin límites) y Fearless (edición especial Pae & Kai) (Saga Powerless 3) (Sin límites), ambos de Lauren Roberts, comparten con esta novela la saga y las ediciones especiales Pae & Kai. La diferencia está en el número que identifica cada entrega: Powerless corresponde al primero, mientras que los otros títulos identifican el segundo y el tercer volumen.",
       "evidencias": [
         "titulo",
         "autores",
@@ -51,6 +58,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51b31ef57d5ce81f",
+  "fuente_hash": "4f77d6f1c6eb0681",
   "origen": "chatgpt-web"
 }

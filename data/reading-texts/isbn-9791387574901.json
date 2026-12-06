@@ -1,19 +1,10 @@
 {
   "id": "isbn-9791387574901",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragonborn. El amanecer de los dragones encaja con lectores de fantasía interesados en protagonistas jóvenes que descubren poderes y deben aprender a controlarlos. Alex Evans se enfrenta a una amenaza contra los humanos mientras entrena junto a otros niños dragones. Su conflicto sobrenatural y sus escenas de preparación para la batalla lo alejan de las historias cotidianas sin magia.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Dragonborn. El amanecer de los dragones propone una aventura fantástica centrada en la identidad, los poderes sobrenaturales y el conflicto entre dragones y humanos. Alex Evans empieza a expulsar fuego y debe entrenar con otros niños dragones en la isla de Skralla. La amenaza de Drak Midna convierte su aprendizaje personal en una preparación para la batalla.",
+      "texto": "Dragonborn. El amanecer de los dragones encaja con lectores infantiles que disfrutan de criaturas fantásticas, poderes y aventuras con otros niños. La protagonista debe comprender su naturaleza mientras se prepara para un enfrentamiento entre dragones y humanos. El peligro de una guerra puede resultar intenso para quienes prefieren conflictos cotidianos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,31 +13,40 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Dragonborn. El amanecer de los dragones se publica en castellano bajo el sello Duomo Ediciones, con encuadernación en tapa dura y una extensión de 368 páginas. Esta edición incorpora detalles dorados y cantos tintados, dos características de su presentación física. Su publicación editorial corresponde al 2026-06-01.",
+      "texto": "La edición en tapa dura de Dragonborn. El amanecer de los dragones incorpora detalles dorados y cantos tintados como elementos distintivos de su presentación. Duomo Ediciones publica este volumen de 368 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dragonborn. El amanecer de los dragones se ofrece en tapa dura y Kindle, con una extensión de 368 páginas. La tapa dura de Duomo Ediciones permite conservar los detalles dorados y los cantos tintados que forman parte de esta edición. Kindle mantiene la lectura en formato digital y evita transportar el volumen físico.",
+      "texto": "Dragonborn. El amanecer de los dragones puede leerse en tapa dura o en Kindle. La tapa dura reúne sus 368 páginas con detalles dorados y cantos tintados, características que también cuentan al regalarlo. Kindle permite llevar la historia en un lector electrónico o en un dispositivo compatible sin transportar el volumen físico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una lectura afín por sus elementos sobrenaturales es A bailar 6: Coppélia y el brujo, cuyo título vincula la danza con la magia. En cambio, la aventura de Struan Murray gira en torno al descubrimiento de los poderes de una niña dragón y la amenaza de una guerra contra los humanos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410558595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d16dd98f5dc3867",
+  "fuente_hash": "74849b5beb2b8ea3",
   "origen": "chatgpt-web"
 }

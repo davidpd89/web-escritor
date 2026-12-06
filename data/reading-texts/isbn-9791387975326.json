@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El dilema (Hispánica) se dirige a lectores adultos interesados en la narrativa contemporánea y en las novelas de Rodrigo Muñoz Avia. Sus 256 páginas corresponden a una obra narrativa, por lo que no responde a quien busca ensayo, poesía o una lectura de carácter divulgativo.",
+      "texto": "El dilema (Hispánica), de Rodrigo Muñoz Avia, se orienta a lectores adultos que buscan narrativa contemporánea en castellano. Con 256 páginas, encaja mejor con quienes prefieren una extensión moderada que con lectores interesados específicamente en sagas fantásticas o novelas históricas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas y ofrece un volumen físico de Alfaguara para leer en papel. Es la opción disponible para quien prefiere pasar las páginas y conservar el libro en su biblioteca.",
+      "texto": "La edición de El dilema (Hispánica) es de tapa blanda y contiene 256 páginas. Alfaguara la publica en castellano, en un volumen físico de extensión moderada que permite leer por sesiones y conservar el ejemplar en papel.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dilema (Hispánica) comparte autor con Cactus (Hispánica) y Psiquiatras, psicólogos y otros enfermos (Hispánica), ambos de Rodrigo Muñoz Avia. Los tres permiten continuar con la misma firma literaria; El dilema (Hispánica) se distingue por su título y su extensión documentada de 256 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788420402451",
+        "isbn-9788420476278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec2ded34d029f58c",
+  "fuente_hash": "9ab0263be9c2edc7",
   "origen": "chatgpt-web"
 }

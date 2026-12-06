@@ -1,10 +1,18 @@
 {
   "id": "isbn-9791387949617",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este pack de Patricia García-Rojo se dirige a jóvenes lectores que buscan misterios, aventuras y humor, con elementos de terror. Reúne dos casos detectivescos, uno relacionado con un tren y otro con una casa con ruedas. Por sus temas, se aleja de las lecturas centradas en el realismo cotidiano y sin enigmas.",
+      "texto": "Los cazamisterios - Pack con: El caso del tren de la bruja | El caso de la casa con ruedas: Secretos, risas y detectives... ¿te unes al club? (Jóvenes lectores) está dirigido a niños que disfrutan de los detectives, los enigmas y el humor. Sus referencias a brujas y casos misteriosos pueden atraer menos a quienes prefieren relatos cotidianos sin elementos de intriga.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Este pack reúne El caso del tren de la bruja y El caso de la casa con ruedas para leer dos aventuras detectivescas de Patricia García-Rojo. Puede utilizarse como lectura individual, abordando cada caso por separado, o compartirse para comentar las pistas y plantear hipótesis sobre los misterios que anuncian los títulos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +21,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Los cazamisterios - Pack con: El caso del tren de la bruja | El caso de la casa con ruedas: Secretos, risas y detectives... ¿te unes al club? (Jóvenes lectores) está disponible en tapa blanda. Sus 256 páginas reúnen los dos casos en un mismo pack, que puede guardarse junto al resto de libros de la colección.",
+      "texto": "El pack de Los cazamisterios se presenta en tapa blanda, con 256 páginas en castellano. Esta encuadernación permite manejar el volumen durante la lectura infantil y guardarlo junto a otros libros de la colección; reúne los dos casos anunciados en el título dentro de una misma compra.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los cazamisterios 12 - El caso de la misión en la Luna comparte con este pack la autoría de Patricia García-Rojo y los casos de los hermanos Misterio, aunque plantea una misión lunar en lugar de los dos escenarios del pack. Secreto de bruja 5 - El diario de los sueños (Jóvenes lectores) también pertenece a la obra de Patricia García-Rojo, pero su título se centra en las brujas y los sueños, no en casos detectivescos.",
+      "texto": "Los cazamisterios 11 - El caso de la fiesta de disfraces (Jóvenes lectores) y Los cazamisterios 12 - El caso de la misión en la Luna comparten colección y autoría con este pack de Patricia García-Rojo. La diferencia está en los casos anunciados: aquí aparecen un tren relacionado con una bruja y una casa con ruedas, mientras los otros títulos sitúan sus misterios en una fiesta y una misión lunar.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388277894",
+        "isbn-9791387949754",
         "isbn-9791387949778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f40011979c75177",
+  "fuente_hash": "5cd981bfa42346cd",
   "origen": "chatgpt-web"
 }

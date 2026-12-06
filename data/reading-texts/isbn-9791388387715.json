@@ -1,57 +1,53 @@
 {
   "id": "isbn-9791388387715",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luz en la oscuridad se dirige a lectores adultos interesados en la astrofísica, los agujeros negros y las preguntas filosóficas que plantea el conocimiento científico. No es una novela de aventuras espaciales: Heino Falcke examina un descubrimiento astronómico real y sus consecuencias para comprender el universo y la existencia humana.",
+      "texto": "La luz en la oscuridad se dirige a lectores adultos interesados en astronomía, agujeros negros y preguntas filosóficas sobre la existencia. Su combinación de investigación científica y reflexión sobre la fe se aparta de los manuales exclusivamente técnicos de astrofísica.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La luz en la oscuridad es una obra de divulgación científica que parte de la primera imagen de un agujero negro, publicada el 10 de abril de 2019. Heino Falcke relaciona ese logro astronómico con cuestiones sobre el espacio, el tiempo y el origen de la existencia. También aborda el diálogo entre ciencia, filosofía y fe, más allá de la explicación física del fenómeno.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Heino Falcke examina la obtención de la primera imagen de un agujero negro, presentada el 10 de abril de 2019, y sus consecuencias para comprender el espacio y el tiempo. Relaciona ese avance con la relatividad de Einstein y aborda los límites del conocimiento científico desde una perspectiva que incorpora metafísica y fe.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luz en la oscuridad se ofrece en tapa blanda y Kindle. La edición de Debate consta de 336 páginas y lleva solapas, un formato físico que permite conservar el libro y volver a sus explicaciones sobre astronomía. Kindle facilita consultar la obra en un lector electrónico o en el móvil sin transportar el ejemplar impreso.",
+      "texto": "La luz en la oscuridad puede leerse en tapa dura, tapa blanda o Kindle, con una extensión de 336 páginas. La tapa blanda con solapas corresponde a la edición descrita por Debate; la tapa dura ofrece otra presentación física y Kindle permite consultar el ensayo desde un lector electrónico o móvil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
         "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La luz en la oscuridad y El tercer cerebro está en los pies, de Neus Moya, comparten el interés por explicar cuestiones relacionadas con la ciencia y el conocimiento del mundo físico. Heino Falcke se ocupa de los agujeros negros y de sus implicaciones filosóficas; Neus Moya parte de las señales corporales que se perciben en los pies y en los primeros pasos del día.",
+      "texto": "La luz en la oscuridad y La luna: Una historia ilustrada (La guía visual definitiva), de DK, tratan objetos astronómicos y su relación con el conocimiento humano, pero Heino Falcke se concentra en los agujeros negros y sus implicaciones filosóficas. Atención y esfuerzo, de Daniel Kahneman, también aborda cuestiones científicas, aunque desde el estudio de los recursos mentales y no desde la astrofísica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425373893"
+        "isbn-9780241837597",
+        "isbn-9791388387524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aab21c01a1634640",
+  "fuente_hash": "bdd57ea128c8f6fc",
   "origen": "chatgpt-web"
 }

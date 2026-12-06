@@ -1,55 +1,56 @@
 {
   "id": "isbn-9791388147272",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) se dirige a lectores de ciencia ficción y aventuras. Por su clasificación temática, encaja menos con quienes buscan una obra centrada exclusivamente en la narrativa contemporánea o histórica.",
+      "texto": "Orientado a lectores adultos que buscan ciencia ficción con un componente destacado de aventura. La obra de Andy Weir se sitúa en un terreno distinto al de la fantasía y la narrativa realista, por lo que encaja menos con quienes prefieren historias ajenas a los escenarios científicos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) se distingue por sus cantos tintados y su encuadernación en tapa dura. Penguin Bolsillo la publica el 19 de noviembre de 2026, con 408 páginas en castellano y el ISBN 9791388147272.",
+      "texto": "Esta edición limitada de Penguin Bolsillo incorpora cantos tintados y encuadernación en tapa dura. Publicada el 19 de noviembre de 2026, contiene 408 páginas en castellano y se identifica por una presentación específica que la distingue de las ediciones convencionales de la obra.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
+        "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción recogida para El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) es la tapa dura, con cantos tintados. Sus 408 páginas forman un volumen físico pensado tanto para conservar en la estantería como para regalar; el acabado de los cantos es parte de esta edición.",
+      "texto": "La tapa dura permite conservar las 408 páginas de El marciano en un volumen rígido con cantos tintados. Esta presentación limitada da especial importancia al aspecto físico del ejemplar, tanto para colocarlo en una biblioteca como para regalarlo, además de ofrecer la lectura íntegra en papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) puede compararse con Proyecto Hail Mary (edición deluxe) (Nova): ambos pertenecen a la obra de Andy Weir. La diferencia documentada está en la presentación editorial, con cantos tintados y tapa dura en El marciano, frente a la denominación deluxe del otro título.",
+      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte autor, género de ciencia ficción y presentación limitada con cantos tintados. Proyecto Hail Mary (edición deluxe) (Nova) también pertenece a la obra de Andy Weir, pero se ofrece en una edición deluxe diferente de la presentación de El marciano.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "edicion",
-        "formatos_disponibles"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788410466876"
+        "isbn-9791388147470",
+        "isbn-9788410466876",
+        "isbn-9791388147494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4141d21c3d4d70f",
+  "fuente_hash": "3ef377da05f1eed2",
   "origen": "chatgpt-web"
 }

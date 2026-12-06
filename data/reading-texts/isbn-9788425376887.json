@@ -1,45 +1,54 @@
 {
   "id": "isbn-9788425376887",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guerra de las tres reinas (Novela histórica), de Hendrik Van Nievelt Pattillo, se dirige a lectores que buscan ficción situada en un contexto histórico. Su título sitúa el conflicto entre tres figuras reales como elemento central de la propuesta. Con 480 páginas, responde a una lectura de mayor extensión que una novela breve; no está orientada a quien busca un ensayo histórico.",
+      "texto": "La guerra de las tres reinas (Novela histórica), de Hendrik Van Nievelt Pattillo, está dirigida a lectores adultos interesados en la historia medieval, las disputas sucesorias y las luchas por el poder. Su planteamiento se aleja de quienes busquen una novela romántica o una aventura de fantasía, pues el conflicto nace de una crisis política situada en la Inglaterra medieval.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La guerra de las tres reinas (Novela histórica), de Hendrik Van Nievelt Pattillo, reconstruye una guerra por la sucesión al trono inglés tras la muerte de Enrique I. La disputa enfrenta las aspiraciones de Maud con el reinado de Esteban de Blois, mientras Matilde de Boulogne y Leonor de Aquitania intervienen en un escenario de alianzas cambiantes y ambiciones dinásticas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La guerra de las tres reinas (Novela histórica) está disponible en tapa blanda, con 480 páginas en castellano. La encuadernación flexible facilita llevar una novela extensa en el equipaje y leerla en distintos lugares. Grijalbo publica esta edición física de la obra de Hendrik Van Nievelt Pattillo.",
+      "texto": "La tapa blanda es el formato disponible de La guerra de las tres reinas (Novela histórica), de Hendrik Van Nievelt Pattillo. Sus 480 páginas componen un volumen extenso, adecuado para quien prefiere leer una reconstrucción histórica en papel y conservarla en su biblioteca.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astur (Saga de la Reconquista) (Éxitos), de Isabel San Sebastián, y La guerra de las tres reinas (Novela histórica), de Hendrik Van Nievelt Pattillo, comparten el terreno de la ficción histórica. Astur identifica expresamente la Reconquista y su pertenencia a una saga; La guerra de las tres reinas sitúa en el título un enfrentamiento entre tres reinas. La elección depende del contexto histórico que interese explorar.",
+      "texto": "Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica), de Santiago Posteguillo, comparte con La guerra de las tres reinas (Novela histórica), de Hendrik Van Nievelt Pattillo, su planteamiento de novela histórica. La obra de Hendrik Van Nievelt Pattillo se centra en la sucesión al trono de Inglaterra en 1135, mientras que Africanus se identifica como el primer volumen de una trilogía histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788401039539"
+        "isbn-9788466681902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6826526d61fb29b",
+  "fuente_hash": "8aa86b3cad297860",
   "origen": "chatgpt-web"
 }

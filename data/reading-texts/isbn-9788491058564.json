@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Humillados y ofendidos, de Fiodor M Dostoievski, se dirige a lectores interesados en los clásicos literarios. La edición de Penguin Clásicos contiene 512 páginas, por lo que supone una lectura extensa. Encaja menos con quienes buscan una novela contemporánea breve o prefieren terminar un libro en pocas sesiones.",
+      "texto": "Humillados y ofendidos se dirige a lectores adultos interesados en los clásicos, los conflictos familiares y las relaciones sentimentales atravesadas por el orgullo y la culpa. Su planteamiento se aleja de quienes buscan una trama de acción o una historia centrada exclusivamente en el romance.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Humillados y ofendidos desarrolla un conflicto familiar y sentimental desde la mirada de Iván Petróvich, un joven escritor que presencia la ruptura de una familia cercana. Las decisiones de Natascha y la aparición de Nelly abren distintas líneas de sufrimiento, abandono y responsabilidad entre los personajes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Humillados y ofendidos se ofrece en tapa dura, tapa blanda y Kindle. La edición de Penguin Clásicos en tapa blanda reúne 512 páginas; la tapa dura proporciona una encuadernación más rígida para conservar el ejemplar. Kindle permite leer la obra en pantalla y prescindir del peso de la edición impresa.",
+      "texto": "La tapa blanda ofrece una edición de 512 páginas para leer en papel y conservar junto a otros clásicos. La tapa dura aporta una encuadernación más rígida, mientras que Kindle permite consultar la novela en formato electrónico y llevarla en un dispositivo de lectura.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Humillados y ofendidos puede compararse con El doble porque ambas obras son de Fiodor M Dostoievski. La primera pertenece a la colección de clásicos de Penguin Clásicos y tiene 512 páginas en esta edición. El doble ofrece otro título del mismo autor, de modo que la relación comprobable entre ambos es literaria y de autoría, no de pertenencia a una misma serie.",
+      "texto": "El doble comparte con Humillados y ofendidos la autoría de Fiodor M Dostoievski y permite comparar dos obras del mismo escritor. Mientras que el título de la primera sitúa el punto de partida en la figura del doble, Humillados y ofendidos desarrolla una trama centrada en los vínculos familiares, el amor y el abandono.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -42,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94ab590f648abaca",
+  "fuente_hash": "3c55dedd9e5b28a3",
   "origen": "chatgpt-web"
 }

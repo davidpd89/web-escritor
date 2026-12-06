@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juez dredd: El Pozo está dirigido a quienes leen cómics y novelas gráficas en castellano, especialmente si buscan una obra firmada por Carlos Ezquerra, Colin MacNeil y Lee Sullivan. Sus 256 páginas lo sitúan en una extensión concreta para este tipo de lectura; no responde a la búsqueda de una novela convencional presentada únicamente como texto narrativo.",
+      "texto": "Juez dredd: El Pozo se dirige a lectores de cómic interesados en la ciencia ficción y el misterio. Sus 256 páginas corresponden a una obra gráfica de Carlos Ezquerra, Colin MacNeil y Lee Sullivan, por lo que no responde a quien busca una novela de ciencia ficción escrita únicamente en prosa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juez dredd: El Pozo se presenta en tapa dura, con 256 páginas y edición en castellano publicada por Albion. Esta encuadernación rígida permite conservar el volumen en una biblioteca de cómics y facilita su presentación como regalo físico. Es una edición destinada a la lectura en papel, con un formato que requiere espacio para transportarlo y guardarlo.",
+      "texto": "La edición de Albion se presenta en tapa dura y contiene 256 páginas, una opción física para conservar el cómic y volver a consultar sus ilustraciones. Este formato permite leer las páginas impresas sin depender de una pantalla y resulta apropiado para incorporarlo a una colección de cómics.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juez dredd: Turno de Servicio vol. 1 comparte personaje y la participación de Colin MacNeil con Juez dredd: El Pozo, aunque se presenta como otro volumen con título propio. Blade runner 2019 integral: 1 ofrece otra referencia de cómic vinculado a la ciencia ficción, pero pertenece a una obra diferente y cuenta con otros autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388441240",
+        "isbn-9788467986167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21d37f9a64fdb170",
+  "fuente_hash": "5a768390be033609",
   "origen": "chatgpt-web"
 }

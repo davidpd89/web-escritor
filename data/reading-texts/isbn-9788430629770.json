@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La formación de España: Una historia de pueblos, costumbres y leyes, de José María Pérez Zúñiga, está orientado a lectores interesados en historia, derecho y política. Sus 472 páginas se ajustan a una lectura extensa sobre estas materias, no a quien busque una novela de ficción o un libro introductorio muy breve.",
+      "texto": "Está dirigido a lectores adultos interesados en la formación histórica de España y en la evolución de sus instituciones, leyes y costumbres. Quien busque un manual exclusivamente jurídico o una narración centrada únicamente en acontecimientos militares encontrará un enfoque más amplio, que también aborda la organización social y política.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La formación de España: Una historia de pueblos, costumbres y leyes se ofrece en tapa blanda, en una edición de Taurus de 472 páginas. El papel permite consultar y volver a localizar pasajes durante el estudio de cuestiones históricas y jurídicas, aunque supone manejar un volumen extenso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La formación de España: Una historia de pueblos, costumbres y leyes estudia cómo se han configurado las instituciones y las identidades históricas del país a lo largo de más de dos milenios. José María Pérez Zúñiga relaciona la evolución política con las normas sobre propiedad, familia, impuestos y convivencia, desde los pueblos ibéricos hasta el Estado liberal y constitucional.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda contiene sus 472 páginas en un único volumen, con una edición adecuada para consultar y releer sus diferentes etapas históricas. Es la modalidad disponible para esta edición de Taurus y permite mantener el libro en papel durante la lectura y la consulta.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La formación de España: Una historia de pueblos, costumbres y leyes comparte el interés por la historia jurídica con El ocaso del Consejo Real de Castilla (1808-1834) (Derecho Histórico). José María Pérez Zúñiga aborda en su título pueblos, costumbres y leyes, mientras que la obra de José María Puyol Montero delimita su asunto a una institución y un periodo histórico concretos.",
+      "texto": "La formación histórica del proceso en la Iglesia: proceso, procedimientos y garantías jurídicas. Desde los inicios hasta la primera codificación canónica comparte con esta obra la perspectiva histórica aplicada al derecho. Proyecto de Ordenanzas de Buen Gobierno (Filipinas, 1838): 248 (Otros títulos) también aborda normas e instituciones en un contexto histórico, aunque su título delimita el estudio a unas ordenanzas concretas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434031616"
+        "isbn-9788431341794",
+        "isbn-9791388381478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1b38d9299ec1ee9",
+  "fuente_hash": "6704b734839ef30d",
   "origen": "chatgpt-web"
 }

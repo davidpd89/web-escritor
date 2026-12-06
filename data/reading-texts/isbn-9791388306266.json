@@ -1,50 +1,64 @@
 {
   "id": "isbn-9791388306266",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Retratos literarios, de Jesús Marchamalo, está dirigido a quienes quieren conocer a escritores a través de perfiles biográficos breves acompañados de grabados. No responde a la búsqueda de una novela de ficción con un argumento continuado: reúne vidas literarias distintas y permite acercarse a cada una por separado.",
+      "texto": "Retratos literarios se dirige a lectores adultos interesados en conocer la vida de escritores mediante textos biográficos e ilustraciones. Reúne perfiles de figuras literarias en lugar de desarrollar una historia de ficción continuada. Su estructura de retratos breves lo diferencia de una biografía extensa dedicada a una sola persona.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una lectura biográfica construida a partir de diez semblanzas de escritores y escritoras elaboradas durante una década. Jesús Marchamalo firma los textos y Antonio Santos aporta las ilustraciones, de modo que palabra e imagen se combinan para presentar distintas trayectorias personales. El interés recae en las personas retratadas y en cómo se cuentan sus vidas.",
-      "evidencias": [
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Nórdica Libros presenta Retratos literarios en castellano y tapa blanda, con 352 páginas. Incorpora un prólogo de Luis Landero y se identifica mediante el ISBN 9791388306266. Estos datos permiten reconocer el volumen que reúne las biografías ilustradas.",
+      "texto": "Nórdica Libros reúne en esta edición diez biografías literarias creadas por Jesús Marchamalo y Antonio Santos, con prólogo de Luis Landero. El volumen tiene 352 páginas, está publicado en castellano y se presenta en tapa blanda. La edición agrupa trabajos que habían formado parte de una serie de pequeños libros ilustrados.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Retratos literarios aborda las vidas de escritoras y escritores mediante una combinación de escritura biográfica e ilustración. Jesús Marchamalo aporta los textos y Antonio Santos las imágenes, con una selección de episodios y rasgos personales de cada figura. El enfoque privilegia los retratos individuales reunidos en un mismo volumen.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite hojear Retratos literarios y alternar entre los textos y los grabados de sus perfiles biográficos. Su cubierta flexible facilita manejar el volumen para consultar un retrato, cerrarlo y retomarlo en otro momento. La lectura en papel conserva la relación directa entre las palabras y las ilustraciones.",
+      "texto": "La obra se ofrece en tapa blanda, con 352 páginas que reúnen textos e ilustraciones. El papel permite consultar conjuntamente los retratos escritos por Jesús Marchamalo y los grabados de Antonio Santos. Esta presentación resulta adecuada para recorrer los perfiles por separado y volver a sus imágenes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, comparte con Retratos literarios el interés por las experiencias personales, pero se presenta como unas memorias frente a una colección de biografías de escritores. 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), de Dick Van Dyke, desplaza la atención hacia consejos vitales, mientras que Jesús Marchamalo retrata trayectorias literarias.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387852290",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db0b509a73c3c412",
+  "fuente_hash": "74b4f0c87872b0a7",
   "origen": "chatgpt-web"
 }

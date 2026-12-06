@@ -4,38 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los límites al Estado del bienestar: ¿Puede el estado del bienestar sobrevivir al siglo XXI? (Economía) se orienta a lectores interesados en la economía pública y la continuidad de los sistemas de bienestar. No se plantea como una novela ni como una guía práctica de ahorro doméstico, sino como una obra centrada en una cuestión económica y social.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Debate presenta el libro en tapa blanda, con 224 páginas de extensión. Esta edición permite leerlo y consultar sus argumentos en papel, además de transportarlo sin el volumen propio de una encuadernación rígida.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) comparte el interés por la organización económica y política, pero aborda el pensamiento anarcocapitalista en lugar de la supervivencia del Estado del bienestar. Cariño, ¿y este recibo? trata decisiones económicas de pareja, frente al alcance colectivo de la cuestión planteada por Marcos Eguiguren.",
+      "texto": "Está dirigido a lectores adultos interesados en economía política, políticas sociales y el futuro de los modelos de protección europeos. Su enfoque se aleja de una explicación introductoria de las prestaciones públicas y se centra en discutir la sostenibilidad del sistema y las alternativas para reorganizarlo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un ensayo de análisis económico y político sobre la continuidad del Estado del bienestar en Europa. Marcos Eguiguren cuestiona la viabilidad del modelo actual y examina posibles cambios en la relación entre instituciones públicas, ciudadanía y sociedad civil durante el siglo XXI.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece una edición física de 224 páginas, adecuada para una lectura continuada y la consulta de sus argumentos. Es el formato disponible en la edición de Debate, sin otras opciones de encuadernación o lectura digital indicadas para este libro.",
+      "evidencias": [
+        "formato_edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), de Miguel Anxo Bastos Boubeta, coincide en abordar la relación entre economía y organización política, pero desde el pensamiento anarcocapitalista. De la subvención a la elección: Una reforma económico-fiscal del mecenazgo en España, de Patricia Carrera Arocha y Roxana Nicula Tanase, concreta el debate en una propuesta de reforma fiscal, frente al análisis general del Estado del bienestar de Marcos Eguiguren.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388182457",
-        "isbn-9788402431332"
+        "isbn-9791399267693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "988091e6ff25bf25",
+  "fuente_hash": "3e099bdecd222c47",
   "origen": "chatgpt-web"
 }

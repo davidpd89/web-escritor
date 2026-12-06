@@ -1,10 +1,19 @@
 {
   "id": "isbn-9786076393048",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el debate sobre justicia social, poder y política desde una perspectiva crítica con el idealismo de determinadas propuestas sociales. El planteamiento de Thomas Sowell contrapone esas propuestas con los hechos, por lo que no responde a quien busque una narración de ficción.",
+      "texto": "Se dirige a lectores adultos interesados en la justicia social, las políticas públicas y el contraste entre ideales políticos y resultados. Su planteamiento ensayístico se aleja de la ficción y de las guías prácticas de intervención social.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Thomas Sowell examina las falacias asociadas a la justicia social y plantea una confrontación entre los objetivos de la agenda social y los hechos. El eje del ensayo es la distancia entre las intenciones de determinadas propuestas políticas y la realidad con la que se contrastan.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,31 +22,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 208 páginas en castellano y está publicada por Editorial Planeta. Su extensión permite abordar el ensayo en sesiones de lectura relativamente breves y conservar el ejemplar físico para consultar sus argumentos.",
+      "texto": "La edición disponible es de tapa blanda, con 208 páginas en castellano. El formato impreso permite consultar pasajes y volver a los argumentos durante la lectura, sin depender de un dispositivo electrónico.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), de Miguel Anxo Bastos Boubeta, comparte el interés por las ideas políticas, pero se centra en el anarcocapitalismo. Falacias de la Justicia Social: El Idealismo de la Agenda Social Frente a la Realidad de Los Hechos / Social Justice Fallacies, de Thomas Sowell, sitúa el debate en la justicia social y el contraste entre ideales y hechos.",
+      "texto": "Caciquismo, cuestión social y regeneracionismo: Escritos políticos y sociales, 1903-1926: 11 (Cuadernos Insulanos) comparte el interés por las cuestiones sociales y políticas, aunque reúne escritos situados en un periodo histórico concreto. Asalto evangélico. Una religión al servicio del poder: 6 (A fondo) aborda la relación entre religión y poder, mientras Thomas Sowell centra su ensayo en las falacias de la justicia social.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388182457"
+        "isbn-9788446059202",
+        "isbn-9791399234633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48a5c71c5fcb0275",
+  "fuente_hash": "2ca7f2bfad36d673",
   "origen": "chatgpt-web"
 }

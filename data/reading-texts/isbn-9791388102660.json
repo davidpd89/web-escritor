@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01 se dirige a lectores de cómic interesados en conocer los antecedentes de Gunslinger Spawn y su lugar dentro del Universo Spawn. Su atención a un personaje concreto encaja menos con quien busca una historia ajena a ese universo de ficción. El título lo identifica como el n.º 01.",
+      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01 se dirige a lectores de cómic interesados en los universos de fantasía y aventuras. Su eje es Gunslinger Spawn, una figura del Universo Spawn cuya historia ocupa el centro de esta obra; no es una novela de narrativa convencional.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,43 +13,55 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01 desarrolla la historia de Gunslinger Spawn dentro del Universo Spawn. El relato se centra en revelar los antecedentes de esta figura, con guion de Jimmy Palmiotti e ilustraciones de Patric Reynolds y Dudu Pansica. Su planteamiento corresponde a una narración gráfica centrada en el pasado de un personaje.",
+      "texto": "La obra desarrolla la historia de Gunslinger Spawn dentro del Universo Spawn mediante narrativa gráfica. Jimmy Palmiotti firma el volumen, que cuenta con ilustraciones de Patric Reynolds y Dudu Pansica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Spawn: Siniestros Relatos de Gunslinger nº 01 está publicada por Planeta Cómic en castellano y utiliza encuadernación cartoné sin sobrecubierta. Reúne 304 páginas en tapa dura y tiene como fecha editorial el 20 de enero de 2027. Su ISBN es 9791388102660, identificador que permite distinguirla de otras presentaciones comerciales.",
+      "texto": "Esta edición de Planeta Cómic reúne 304 páginas en tapa dura sin sobrecubierta, con encuadernación cartoné. Está publicada en castellano y corresponde a Spawn: Siniestros Relatos de Gunslinger nº 01.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion",
+        "idioma",
         "isbn13"
       ]
     },
     {
+      "modulo": "lecturas_afines",
+      "texto": "Conan: El cimmerio nº 12: La hora del dragón comparte espacio de lectura con la fantasía de aventuras, aunque su protagonista es Conan y no Gunslinger Spawn. Drifting dragons, vol. 21 ofrece otra alternativa para quien busca continuar explorando series de cómic, frente al universo de Spawn que centra este volumen.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388103773",
+        "isbn-9791388495137"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01 se comercializa en tapa dura, con cubiertas rígidas y sin sobrecubierta. Sus 304 páginas permiten leer la historia de Gunslinger Spawn en un volumen físico que protege las páginas durante el almacenamiento y facilita conservar la edición junto a otros cómics.",
+      "texto": "La edición disponible de Spawn: Siniestros Relatos de Gunslinger nº 01 es de tapa dura, con 304 páginas ilustradas. El cartoné proporciona una encuadernación rígida para consultar de nuevo las secuencias gráficas y conservar el volumen en una colección física.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "categorias",
+        "edicion",
         "sinopsis_editorial"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
-  "fuente_hash": "9a3accadb61ed2b4",
+  "fuente_hash": "d130f1b764a8ac9c",
   "origen": "chatgpt-web"
 }

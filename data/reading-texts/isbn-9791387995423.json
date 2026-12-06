@@ -4,41 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Two-fisted tales volumen 4 se dirige a lectores de cómic y novela gráfica que buscan una entrega identificada como volumen 4 y firmada por Varios autores. Su formato de historieta lo separa de quienes prefieren novelas exclusivamente en prosa, y el título lo identifica como el n.º 4.",
+      "texto": "Two-fisted tales volumen 4 se dirige a lectores adultos interesados en el cómic bélico, las aventuras y las historias con crítica antibelicista. Su tratamiento de los conflictos armados y su crudeza lo distinguen de los cómics de aventuras orientados principalmente al entretenimiento juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Two-fisted tales volumen 4 recoge historietas ambientadas en conflictos armados donde la aventura convive con una postura crítica ante la guerra. El volumen recupera una etapa de la publicación de EC caracterizada por representar los enfrentamientos bélicos con realismo y cuestionar sus consecuencias sociales.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Diabolo Ediciones presenta Two-fisted tales volumen 4 en tapa dura, con 216 páginas en castellano. Corresponde al cuarto y último volumen de la colección y reúne seis números de la publicación original, del 36 al 41.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Two-fisted tales volumen 4 cuenta con una edición en tapa dura de 216 páginas, publicada por Diabolo Ediciones. El volumen físico permite recorrer sus páginas ilustradas y conservar la entrega en una estantería, con una encuadernación rígida para sucesivas consultas.",
+      "texto": "La tapa dura reúne las 216 páginas de esta recopilación en un volumen físico, con una encuadernación pensada para conservarlo en una colección de cómics. Es el formato disponible de Two-fisted tales volumen 4, que cierra la colección.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 11/29 comparte con Two-fisted tales volumen 4 la autoría colectiva y el formato de cómic, pero presenta una recopilación orientada al terror. Eerie nº 21/27 también figura firmado por Varios autores y plantea un escenario apocalíptico, mientras que Two-fisted tales volumen 4 se identifica por su cuarta entrega sin concretar ese mismo tema.",
+      "texto": "Incredible science fiction. ED castellano comparte con Two-fisted tales volumen 4 la recuperación de historietas de EC y la autoría colectiva de Varios autores. La diferencia está en el contenido: esta recopilación se centra en relatos bélicos y de aventura, mientras que la otra reúne historietas de ciencia ficción.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406130",
-        "isbn-9788411406529"
+        "isbn-9791387995430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24369ee0e3b67684",
+  "fuente_hash": "f9fe081c49a69bd9",
   "origen": "chatgpt-web"
 }

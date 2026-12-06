@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791387641894",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aviarium (EL CHICO AMARILLO) se dirige a lectores que buscan cómic y novela gráfica. Sus 96 páginas lo sitúan entre las ediciones de extensión breve; encaja menos con quien busca una novela extensa en prosa o un ensayo.",
+      "texto": "Aviarium (EL CHICO AMARILLO) se orienta al público infantil interesado en libros de divulgación científica. Su clasificación combina contenidos infantiles y ciencia, de modo que se aparta de las novelas juveniles centradas en conflictos de ficción y de los manuales especializados para adultos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta Aviarium (EL CHICO AMARILLO) en una edición impresa de 96 páginas. Este formato permite conservar el volumen con una encuadernación rígida y tenerlo como ejemplar físico en la biblioteca.",
+      "texto": "Aviarium (EL CHICO AMARILLO) está disponible en tapa dura, con 96 páginas en castellano. La edición de Impedimenta reúne el contenido en un volumen de cubierta rígida que puede guardarse y consultarse repetidamente sin recurrir a una pantalla.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aviarium (EL CHICO AMARILLO) comparte su orientación infantil y divulgativa con Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros) y Atlas de la noche (¡incluye un póster que brilla en la oscuridad!): Explora las constelaciones y las historias de las estrellas (Cuentos que cuentan). Los títulos afines anuncian respectivamente contenidos sobre fauna y astronomía, mientras que Aviarium se presenta dentro de la divulgación científica infantil.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387664763",
+        "isbn-9788410318823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c619857c85b7b08a",
+  "fuente_hash": "f2e4b24bc4fbb24b",
   "origen": "chatgpt-web"
 }

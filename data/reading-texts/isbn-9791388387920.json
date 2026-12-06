@@ -4,38 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hiroshima (Historia) se dirige a lectores interesados en la historia del siglo XX y en las biografías y memorias. Sus 192 páginas ofrecen una extensión relativamente contenida para ese ámbito; no corresponde a quienes buscan ficción fantástica o un manual práctico.",
+      "texto": "Hiroshima encaja con lectores interesados en la historia contemporánea, los conflictos bélicos y las experiencias de la población civil durante una guerra. Su enfoque puede resultar menos adecuado para quien busque un análisis exclusivamente militar, diplomático o técnico del armamento nuclear.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Debate publicada el 25 de febrero de 2027 contiene 192 páginas en castellano y está encuadernada en tapa blanda. Reúne el trabajo periodístico de John Hersey, construido a partir de seis experiencias personales relacionadas con el ataque atómico de 1945.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Hiroshima aborda las consecuencias humanas de la bomba atómica a través de seis testimonios individuales. John Hersey reconstruye las experiencias de una oficinista, dos médicos, una viuda, un misionero y un pastor metodista, con atención a la vida de quienes sobrevivieron a la explosión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hiroshima (Historia) está disponible en tapa blanda y Kindle, con una edición impresa de 192 páginas. La tapa blanda permite conservar y consultar el ejemplar físico, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen.",
+      "texto": "La tapa blanda ofrece una edición física de 192 páginas, manejable para leer y conservar en papel. Kindle permite acceder al mismo libro desde un dispositivo electrónico y llevarlo sin ocupar espacio físico; son los dos formatos disponibles para esta edición.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hiroshima (Historia) puede compararse con Campo de concentración: 82 (Biblioteca del Exilio) por su relación con episodios históricos y experiencias humanas vinculadas a ellos. John Hersey aborda una obra situada en la historia del siglo XX, mientras que el título de Eduardo de Ontañón remite específicamente al internamiento en un campo de concentración.",
+      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, también aborda la historia mediante la revisión de acontecimientos y relatos históricos. La diferencia está en el enfoque: Hiroshima, de John Hersey, concentra la narración en seis experiencias personales vinculadas a un único acontecimiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410148659"
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a82e21b1bdb8709",
+  "fuente_hash": "8e2a5b99303a1f3b",
   "origen": "chatgpt-web"
 }

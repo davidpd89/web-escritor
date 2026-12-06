@@ -4,39 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Märchen Crown 1 (Shônen) se dirige a lectores de manga que buscan fantasía y aventuras narradas mediante viñetas. Por su combinación de géneros, encaja menos con quienes prefieren novelas de prosa o historias centradas en el romance.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Märchen Crown 1 (Shônen) reúne 236 páginas en castellano, publicadas por Distrito Manga. Es una opción física para leer y conservar el manga, con una encuadernación flexible que facilita transportarlo.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Märchen Crown 1 (Shônen) comparte con Astro Royale 1 (Shônen): Universo Manga el formato de manga shônen y su identificación como primer volumen. La diferencia está en la autoría: Aka Akasaka y Aoi Kujira firman el primero, mientras que Ken Wakui firma el segundo; Märchen Crown 1 (Shônen) figura además entre las obras de fantasía y aventuras.",
+      "texto": "Encaja con lectores juveniles que buscan manga de fantasía romántica, reinterpretaciones de cuentos clásicos y preguntas sobre el amor verdadero. La presencia de Rapunzel y de un mundo de príncipes y princesas marca una lectura fantástica; no corresponde a quien prefiera historias realistas o romances sin elementos de cuento.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía romántica que revisa los papeles tradicionales de los cuentos de hadas. La historia de Rapunzel y Mikel introduce cuestiones sobre la percepción de la realidad, la libertad y el significado del amor, con el lenguaje narrativo propio del manga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda contiene 236 páginas en una edición de Distrito Manga. Es un volumen físico de Märchen Crown 1 (Shônen), en castellano, para quien prefiera leer el manga en papel y conservarlo en su colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Castillos en el mar, volumen 2 (Hachette COMICS - JUVENIL - Romantasy) comparte el componente romántico y fantástico dirigido al público juvenil. Märchen Crown 1 (Shônen) se diferencia por recuperar personajes de los cuentos de hadas, especialmente Rapunzel, y plantear preguntas sobre el amor verdadero y la percepción de la realidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962845"
+        "isbn-9791388034633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08499d78b484b1de",
+  "fuente_hash": "a366724c43a05d9c",
   "origen": "chatgpt-web"
 }

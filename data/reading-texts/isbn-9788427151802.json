@@ -4,17 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida en los tiempos bíblicos (Fuera de colección) se dirige al público infantil interesado en conocer la vida de la época bíblica. Sus 32 páginas y su presentación como libro de cartón lo diferencian de las novelas juveniles extensas y de los relatos centrados en aventuras de ficción.",
+      "texto": "La vida en los tiempos bíblicos (Fuera de colección) se dirige al público infantil interesado en la historia y en los tiempos bíblicos. Sus 32 páginas y su edición de cartón lo distinguen de los estudios históricos extensos dirigidos a adultos.",
       "evidencias": [
         "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
         "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La vida en los tiempos bíblicos (Fuera de colección) puede utilizarse como lectura infantil para explorar y comentar aspectos de la época bíblica. Sus 32 páginas permiten dividir la consulta en sesiones cortas, y el soporte de cartón facilita pasar las páginas durante una lectura compartida.",
+      "texto": "Se utiliza como libro de consulta y lectura sobre la vida en los tiempos bíblicos, con un recorrido de 32 páginas. La edición de cartón permite manipularlo y volver a sus páginas durante la lectura compartida o individual.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -24,18 +25,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Mensajero se ofrece como libro de cartón, clasificado entre los formatos de tapa dura, y tiene 32 páginas. El soporte rígido facilita la manipulación física y la lectura compartida, especialmente cuando el libro pasa de unas manos a otras.",
+      "texto": "La vida en los tiempos bíblicos (Fuera de colección) está disponible en tapa dura, con una edición de cartón de 32 páginas. Este soporte físico permite pasar las páginas y consultar el contenido directamente, sin necesidad de una pantalla.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formato_edicion",
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antigua Roma (Civilizaciones antiguas para niños) comparte con La vida en los tiempos bíblicos (Fuera de colección) el interés por acercar la historia al público infantil. La primera obra se centra en la vida cotidiana de una civilización antigua, mientras que la segunda aborda el contexto histórico de los tiempos bíblicos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241839362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e81f0bd8a85f9f6f",
+  "fuente_hash": "8db475db78be3e39",
   "origen": "chatgpt-web"
 }
