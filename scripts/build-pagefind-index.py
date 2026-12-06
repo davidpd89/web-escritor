@@ -80,12 +80,10 @@ class RobotsMetaParser(HTMLParser):
 
 
 def git_tracked_html(root: Path) -> list[str]:
-    result = arbol_publicado.run(
-        ["git", "ls-files", "*.html"], cwd=root, capture_output=True, text=True, check=True
-    )
-    # Durante una fusión con conflictos ls-files repite cada ruta por etapa (1/2/3): sin set el índice
-    # duplicaba 344 páginas (2026-11-04, #1160 con 1722 entradas en vez de 1378).
-    return sorted({line.strip() for line in result.stdout.splitlines() if line.strip()})
+    # listar() lee con -z (sin la cita en octal de core.quotepath: una ruta con tilde salía como
+    # "recomendaciones/espa\303\261a/…" y no existía, CI-015) y ya quita repetidos: durante una fusión con
+    # conflictos ls-files repite cada ruta por etapa (#1160, 1722 entradas en vez de 1378).
+    return sorted(set(arbol_publicado.listar(root, "*.html")))
 
 
 def load_registry_by_source(root: Path) -> dict[str, dict]:

@@ -210,9 +210,7 @@ def scoped(changed, refs=referencias):
         tests |= {u for u in users if re.fullmatch(r'tests/test[_-][\w.-]+\.py', u)}
     commands = [(f'python -m py_compile {s}', {}, 'alcance') for s in sorted(scripts)]
     for t in sorted(tests):
-        name = Path(t).name
-        command = f'python -m unittest discover -s tests -p {name}' if name.startswith('test_') else f'python {t}'
-        commands.append((command, {}, 'alcance'))
+        commands.append((test_command(t), {}, 'alcance'))
     return commands
 
 
@@ -514,7 +512,8 @@ def test_command(path):
     name = Path(path).name
     if path.endswith('.mjs'):
         return f'node {path}'
-    return f'python -m unittest discover -s tests -p {name}' if name.startswith('test_') else f'python {path}'
+    # El envoltorio solo da 0 si pasó: `unittest discover` devuelve 5 también con setUpClass roto.
+    return f'python scripts/run-unittest-contract.py {path}' if name.startswith('test_') else f'python {path}'
 
 
 def impacto(changed, refs=referencias, workflow=None):
@@ -614,7 +613,7 @@ def main(argv=None):
             print(f'  {flow}: {command}')
         return 0
 
-    venv = ('python scripts/local-ci.py --unittest-shard', 'python -m unittest discover -s tests -p ')
+    venv = ('python scripts/local-ci.py --unittest-shard', 'python scripts/run-unittest-contract.py ')
     if any(command.startswith(venv) for command, *_ in items):
         py = ci_python()
         items = [(f'"{py}"' + c[len('python'):] if c.startswith(venv) else c, e, f) for c, e, f in items]

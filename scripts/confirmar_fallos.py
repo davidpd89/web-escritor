@@ -8,7 +8,7 @@ parar la carga sin reintento (caso 12 de la revisión GPT, 25/11). Ahora solo es
 sobre la misma revisión; lo que pasa a la segunda sale como INESTABLE (aviso de Actions) y no tumba el paso.
 
   python scripts/confirmar_fallos.py --modo script   LISTA   # python tests/test-x.py
-  python scripts/confirmar_fallos.py --modo unittest LISTA   # python -m unittest discover -s tests -p test_x.py
+  python scripts/confirmar_fallos.py --modo unittest LISTA   # python scripts/run-unittest-contract.py tests/test_x.py
   python scripts/confirmar_fallos.py --modo node     LISTA   # node tests/x.mjs
 
 LISTA es un fichero con un test por línea (el `$logs/failed` del paso). Sale 1 si alguno falla dos veces.
@@ -27,15 +27,16 @@ def orden(modo, fichero):
     if modo == 'script':
         return [sys.executable, fichero]
     if modo == 'unittest':
-        return [sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', Path(fichero).name]
+        return [sys.executable, 'scripts/run-unittest-contract.py', fichero]
     if modo == 'node':
         return ['node', fichero]
     raise ValueError(modo)
 
 
 def pasa(modo, rc):
-    # rc 5 = NO TESTS RAN (Python >= 3.12): contratos que se ejecutan al importar, igual que en la puerta.
-    return rc == 0 or (modo == 'unittest' and rc == 5)
+    # Solo rc 0. El rc 5 de unittest («NO TESTS RAN») también lo da un setUpClass roto (CPython #136442);
+    # run-unittest-contract.py ya distingue los contratos que comprueban al importarse y devuelve 0 o 1.
+    return rc == 0
 
 
 def matar_arbol(pid):

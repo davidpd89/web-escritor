@@ -95,8 +95,9 @@ def scope_routes(files: list[str], exists=os.path.exists) -> list[str]:
 
 
 def changed_files(base: str, head: str) -> list[str]:
-    out = subprocess.run(["git", "diff", "--name-only", base, head], capture_output=True, text=True, check=True).stdout
-    return [x for x in out.splitlines() if x.strip()]
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import git_cambios   # rutas sin citar y renombrados como dos rutas (CI-006)
+    return git_cambios.nombres(base, head)
 
 
 def main() -> int:

@@ -70,10 +70,12 @@ class ConfirmarFallosTest(unittest.TestCase):
         self.assertIn('INESTABLE: tests/test-red.py', salida)
 
     def test_modos_y_rc5(self):
+        # rc 5 («NO TESTS RAN») ya no vale: también lo da un setUpClass roto (CPython #136442). El envoltorio
+        # run-unittest-contract.py devuelve 0 para los contratos que comprueban al importarse.
         fallan, inestables, _, llamadas = self.correr('unittest', ['tests/test_x.py', 'tests/test_x.py', ''],
                                                       {'test_x.py': 5})
-        self.assertEqual((fallan, inestables), ([], ['tests/test_x.py']), 'rc 5 pasa y no se repite dos veces')
-        self.assertEqual(llamadas[0][1:], ['-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_x.py'])
+        self.assertEqual((fallan, inestables), (['tests/test_x.py'], []), 'rc 5 falla y no se repite dos veces')
+        self.assertEqual(llamadas[0][1:], ['scripts/run-unittest-contract.py', 'tests/test_x.py'])
         self.assertEqual(cf.orden('node', 'tests/a.mjs'), ['node', 'tests/a.mjs'])
         self.assertEqual(self.correr('script', ['tests/test-y.py'], {'test-y.py': 5})[0], ['tests/test-y.py'])
 
