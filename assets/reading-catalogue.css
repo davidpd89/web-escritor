@@ -278,6 +278,8 @@ html.v1 .catalogue-author-toc p{margin:0 0 .35rem;font-weight:600;}
 html.v1 .catalogue-author-toc ul{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;list-style:none;margin:0;padding:0;}
 html.v1 .catalogue-author-toc a{display:inline-flex;align-items:center;min-height:24px;}
 html.v1 .catalogue-author-start a,html.v1 .catalogue-author-works a{display:inline-block;min-height:24px;line-height:24px;}
+/* Un enlace inline-block/inline-flex mide lo que su palabra más larga: con texto al 200 % en 320 px un título de catálogo («…marcapáginas de regalo», Rowling, 06/12) desbordaba aunque la base parte con break-word. Topado al ancho del contenedor, break-word ya puede partirlo; en anchos normales no cambia nada. */
+html.v1 .reading-catalogue :is(li,p,dd,dt,strong,small,h2,h3,h4)>a{max-width:100%;}
 html.v1 .catalogue-author-start{padding-left:1.25rem;}
 html.v1 .catalogue-author-start li{margin:0 0 .9rem;}
 html.v1 .catalogue-author-start p{margin:.25rem 0 0;}
