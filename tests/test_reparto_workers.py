@@ -127,6 +127,8 @@ class Repartir(unittest.TestCase):
                 self.assertEqual(cfg['assets']['html_handling'], 'none')
                 # Cupo: sin 404-page el proxy fallido da 404 vacío; sin proxy cada /d/ ejecuta el script (1027 el 06/12).
                 self.assertEqual(cfg['assets']['not_found_handling'], '404-page')
+                # Sin el flag, una navegación a /d sin barra recibe la 404 en vez del 301 del script.
+                self.assertIn('assets_navigation_has_no_effect', cfg['compatibility_flags'])
                 self.assertEqual(cfg['assets']['binding'], 'ASSETS')
                 self.assertTrue((out / w / cfg['main']).is_file(), w)
                 self.assertFalse((out / w / 'dist' / cfg['main']).exists(), 'el script no se sirve como asset')

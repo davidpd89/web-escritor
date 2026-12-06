@@ -224,7 +224,12 @@ def planificar(rels, plan):
 # ---------------------------------------------------------------- repartir
 
 def wrangler_config(plan, worker):
-    cfg = {'name': worker, 'compatibility_date': plan['compatibility_date'], 'workers_dev': False,
+    # assets_navigation_has_no_effect: desde compatibility_date 2025-04-01, con not_found_handling las navegaciones
+    # del navegador (Sec-Fetch-Mode: navigate) sin asset no llaman al script y reciben la 404: /editoriales daría 404
+    # en vez de su 301 a /editoriales/. El flag devuelve esas rutas al script (Codex en #1903; docs de Cloudflare
+    # «Static Site Generation > navigation requests»). No cuesta cupo: solo llegan las rutas sin asset.
+    cfg = {'name': worker, 'compatibility_date': plan['compatibility_date'],
+           'compatibility_flags': ['assets_navigation_has_no_effect'], 'workers_dev': False,
            'preview_urls': False, 'main': SCRIPT,
            'assets': {'directory': './dist', 'binding': 'ASSETS', 'html_handling': 'none',
                       'not_found_handling': '404-page'}}
