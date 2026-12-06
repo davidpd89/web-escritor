@@ -42,16 +42,30 @@ def test_escribe_en_github_output(tmp_path, monkeypatch):
     salida = tmp_path / 'out'
     monkeypatch.setenv('GITHUB_OUTPUT', str(salida))
     monkeypatch.setattr(ci_relevante, 'relevante', lambda *a: (False, 'nada'))
-    assert ci_relevante.main(['a', 'b', 'x']) == 0
+    assert ci_relevante.main(['a', 'b', 'pa11y']) == 0
     assert salida.read_text(encoding='utf-8') == 'relevant=false\n'
     salida.write_text('', encoding='utf-8')
     assert ci_relevante.main(['a', 'b']) == 0          # argumentos incompletos: se audita
     assert salida.read_text(encoding='utf-8') == 'relevant=true\n'
 
 
+def test_el_patron_sale_del_plan_y_suite_desconocida_audita(tmp_path, monkeypatch):
+    import ci_plan
+    assert ci_relevante.patron_de('pa11y') == ci_plan.RELEVANT['pa11y'].pattern
+    vistos = []
+    monkeypatch.setattr(ci_relevante, 'relevante', lambda b, h, p: vistos.append(p) or (False, 'nada'))
+    salida = tmp_path / 'out'
+    monkeypatch.setenv('GITHUB_OUTPUT', str(salida))
+    ci_relevante.main(['a', 'b', 'visual'])
+    assert vistos == [ci_plan.RELEVANT['visual'].pattern]
+    salida.write_text('', encoding='utf-8')
+    ci_relevante.main(['a', 'b', 'no-existe'])
+    assert salida.read_text(encoding='utf-8') == 'relevant=true\n' and len(vistos) == 1
+
+
 def test_repo_real_sha_inexistente(tmp_path):
     subprocess.run(['git', 'init', '-q', str(tmp_path)], check=True)
-    r = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'ci_relevante.py'), '0' * 40, 'HEAD', 'x'],
+    r = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'ci_relevante.py'), '0' * 40, 'HEAD', 'pa11y'],
                        cwd=tmp_path, capture_output=True, text=True)
     assert r.returncode == 0 and r.stdout.startswith('relevant=true')
 

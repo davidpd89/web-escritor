@@ -70,8 +70,7 @@ jobs:
             exit 0
           fi
           # Falla abierto: si git no puede calcular el diff, se audita (scripts/ci_relevante.py).
-          python3 scripts/ci_relevante.py "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" \
-            '\.html$|^assets/.*\.(css|js|mjs)$|^data/(content-registry|navigation)\.json$|^scripts/build-[^/]*\.py$|^scripts/site_shell\.py$|^scripts/pa11y_urls\.py$|^scripts/ci_relevante\.py$|^\.pa11yci$|^sitemap\.xml$|^\.github/workflows/pa11y-baseline\.yml$'
+          python3 scripts/ci_relevante.py "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" pa11y
 
       - name: Content lane (solo contenido generado => muestra de páginas)
         id: lane

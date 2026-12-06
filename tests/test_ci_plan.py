@@ -75,10 +75,16 @@ class Plan(unittest.TestCase):
 
     def test_las_expresiones_coinciden_con_los_pasos_changes(self):
         # El paso `changes` sigue en cada workflow como segunda comprobación: si divergen, el plan arrancaría un
-        # runner que luego no mide nada (o saltaría una suite que el paso habría ejecutado).
+        # runner que luego no mide nada (o saltaría una suite que el paso habría ejecutado). Por eso el paso no lleva
+        # su copia de la regex: scripts/ci_relevante.py la lee de ci_plan.RELEVANT por nombre de suite (#1885).
         for suite, wf in (('pa11y', 'pa11y-baseline'), ('lighthouse', 'lighthouse-ci'), ('visual', 'visual-regression-qa')):
             text = (ROOT / f'.github/workflows/{wf}.yml').read_text(encoding='utf-8')
-            self.assertIn(f"grep -qE '{ci_plan.RELEVANT[suite].pattern}'", text, wf)
+            self.assertIn(f'.head.sha }}}}" {suite}\n', text, wf)
+            self.assertNotIn(ci_plan.RELEVANT[suite].pattern, text, wf)
+
+    def test_tocar_el_selector_de_los_workflows_audita_todo(self):
+        r = plan('pa11y', ['scripts/ci_relevante.py'])
+        self.assertTrue(r['run'] and r['force'])
 
 
 class Workflows(unittest.TestCase):

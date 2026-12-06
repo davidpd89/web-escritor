@@ -73,8 +73,7 @@ jobs:
             exit 0
           fi
           # Falla abierto: si git no puede calcular el diff, se audita (scripts/ci_relevante.py).
-          python3 scripts/ci_relevante.py "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" \
-            '\.html$|^assets/|^script\.js$|^qa/visual-regression-browser\.mjs$|^qa/visual-baselines/|^\.github/workflows/visual-regression-qa\.yml$'
+          python3 scripts/ci_relevante.py "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" visual
 
       - name: No visual-surface changes -- skipping comparison
         if: steps.changes.outputs.relevant != 'true'

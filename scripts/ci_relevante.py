@@ -4,12 +4,27 @@ Falla abierto: si git no puede calcular el diff (SHA base ausente en un clon sup
 la prueba corre. Antes era `git diff ... | grep -q`, y sin pipefail un diff fallido dejaba grep sin entrada:
 relevant=false y la prueba se saltaba en silencio (P0 del plan de CI por bloques, 06/12).
 
-Uso: python scripts/ci_relevante.py BASE HEAD PATRON_REGEX
+Uso: python scripts/ci_relevante.py BASE HEAD SUITE   (pa11y | lighthouse | visual)
+
+El patrón sale de ci_plan.RELEVANT, el mismo que usa el plan por job: antes cada workflow llevaba su copia de la
+regex y una divergencia arrancaba un runner que no medía nada o saltaba una suite que debía correr (Codex #1885).
 """
 import os
 import re
 import subprocess
 import sys
+from pathlib import Path
+
+
+def patron_de(suite):
+    """Regex de la suite según ci_plan; None si no se puede saber (y entonces se audita)."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import ci_plan
+        return ci_plan.RELEVANT[suite].pattern
+    except Exception as exc:  # noqa: BLE001 - cualquier fallo al cargar el plan = auditar
+        print(f'no se pudo leer el patrón de {suite!r}: {exc}', file=sys.stderr)
+        return None
 
 
 def relevante(base, head, patron, run=subprocess.run):
@@ -35,11 +50,14 @@ def relevante(base, head, patron, run=subprocess.run):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    patron = patron_de(argv[2]) if len(argv) == 3 else None
     if len(argv) != 3:
-        print('uso: ci_relevante.py BASE HEAD PATRON', file=sys.stderr)
+        print('uso: ci_relevante.py BASE HEAD SUITE', file=sys.stderr)
         es, motivo = True, 'argumentos incompletos'
+    elif patron is None:
+        es, motivo = True, f'suite sin patrón: {argv[2]!r}'
     else:
-        es, motivo = relevante(*argv)
+        es, motivo = relevante(argv[0], argv[1], patron)
     linea = f'relevant={"true" if es else "false"}'
     salida = os.environ.get('GITHUB_OUTPUT')
     if salida:
