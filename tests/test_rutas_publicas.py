@@ -3,7 +3,6 @@
 06/12/2026: Workers responde 307 de /autor.html a /autor; canónicas, og:url, JSON-LD y sitemap seguían en `.html`.
 """
 import re
-import subprocess
 import sys
 import tempfile
 import unittest
@@ -11,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import arbol_publicado  # noqa: E402
 import rutas_publicas as rp  # noqa: E402
 
 # Cualquier página X.html de la raíz o subcarpeta que no sea index.html: su URL pública es sin extensión.
@@ -48,10 +48,8 @@ class SinEnlacesHtmlTest(unittest.TestCase):
     """Ninguna página publicada versionada enlaza ni declara una URL `.html` de una página que exista sin ella."""
 
     def test_sin_urls_con_html(self):
-        ficheros = subprocess.run(['git', 'ls-files', '-z', '--', '*.html', '*.xml', '*.json', '*.js', '*.mjs'],
-                                  cwd=ROOT, capture_output=True, text=True, encoding='utf-8', check=True).stdout
         malas = []
-        for rel in filter(None, ficheros.split('\0')):
+        for rel in arbol_publicado.listar(ROOT, '*.html', '*.xml', '*.json', '*.js', '*.mjs'):
             if rel.startswith(EXCLUIDAS):
                 continue
             ruta = ROOT / rel

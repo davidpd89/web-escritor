@@ -3,6 +3,9 @@ import unittest
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública <-> fichero, como Workers)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -68,7 +71,7 @@ class DeepLinks(unittest.TestCase):
                         parsed = urlsplit(value)
                         self.assertEqual(parsed.scheme, 'https', f'{page}: {field} no usa HTTPS: {value}')
                         self.assertEqual(parsed.hostname, 'davidportodiaz.com', f'{page}: {field} apunta a otro dominio: {value}')
-                        self.assertEqual(parsed.path, '/' + page, f'{page}: {field} apunta a otra página: {value}')
+                        self.assertEqual(parsed.path, rutas_publicas.ruta_de_fichero(page), f'{page}: {field} apunta a otra página: {value}')
                         self.assertIn(unquote(parsed.fragment), document.ids,
                             f'{page}: {field} tiene un fragmento inexistente: {value}')
 

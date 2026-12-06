@@ -3,6 +3,9 @@ import unittest
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública <-> fichero, como Workers)
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://davidportodiaz.com/'
@@ -48,7 +51,7 @@ class TestIdentity(unittest.TestCase):
                     with self.subTest(event=event['@id']):
                         for field in ('@id', 'url'):
                             value = urlsplit(event[field])
-                            self.assertEqual(value.scheme + '://' + value.netloc + value.path, BASE + page)
+                            self.assertEqual(value.scheme + '://' + value.netloc + value.path, BASE + rutas_publicas.ruta_de_fichero(page).lstrip('/'))
                             self.assertTrue(value.fragment)
                             self.assertIn(value.fragment, document.ids)
                         self.assertEqual(event['@id'], event['url'])

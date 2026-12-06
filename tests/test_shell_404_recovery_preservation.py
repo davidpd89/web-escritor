@@ -4,6 +4,9 @@ import unittest
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública <-> fichero, como Workers)
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location('site_shell_recovery', ROOT / 'scripts/build-site-shell.py')
@@ -58,7 +61,7 @@ class RecoveryPreservation(unittest.TestCase):
             if parsed.scheme or parsed.netloc or not parsed.path.startswith('/'):
                 continue
             target = parsed.path.lstrip('/')
-            candidates = [ROOT / target / 'index.html', ROOT / target]
+            candidates = [ROOT / target / 'index.html', rutas_publicas.fichero_de_ruta(ROOT, parsed.path)]
             self.assertTrue(any(p.is_file() for p in candidates), f'404.html: destino de recuperación inexistente: {href}')
 
 

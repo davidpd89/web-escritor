@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 import json
 from pathlib import Path
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública <-> fichero, como Workers)
 
 ROOT = Path(__file__).resolve().parents[1]
 manifest_path = ROOT / 'pagefind/eligible-manifest.json'
@@ -28,11 +31,11 @@ for rel in manifest['pages']:
         if entry['status'] != 'public' or entry.get('searchIndex') is False:
             errors.append(f'Página no indexable presente: {rel}')
         url = entry['url']
-        expected = '/' + rel[:-10] if rel.endswith('index.html') else '/' + rel
+        expected = rutas_publicas.ruta_de_fichero(rel)
         if url != expected:
             errors.append(f'{rel}: resultado {expected} != ruta editorial {url}')
     else:
-        expected = '/' + rel[:-10] if rel.endswith('index.html') else '/' + rel
+        expected = rutas_publicas.ruta_de_fichero(rel)
         if not expected.startswith('/'):
             errors.append(f'Ruta inválida: {rel}')
 assert manifest['page_count'] == len(manifest['pages'])

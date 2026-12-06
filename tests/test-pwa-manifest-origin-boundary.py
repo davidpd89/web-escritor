@@ -1,6 +1,9 @@
 import json
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública <-> fichero, como Workers)
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://davidportodiaz.com'
@@ -18,9 +21,7 @@ for name, value in entries:
     assert url.scheme == 'https' and url.netloc == 'davidportodiaz.com', f'manifest.json {name}: origen inseguro: {value}'
     assert not url.username and not url.password and not url.fragment, f'manifest.json {name}: credenciales o fragmento inesperado: {value}'
     assert not url.query, f'manifest.json {name}: destino instalable con parámetros inesperados: {value}'
-    target = ROOT / url.path.lstrip('/')
-    if url.path == '/' or url.path.endswith('/'):
-        target = target / 'index.html'
+    target = rutas_publicas.fichero_de_ruta(ROOT, url.path)
     assert target.is_file(), f'manifest.json {name}: recurso inexistente: {value}'
 
 print(f'PASS: {len(entries)} destinos del manifiesto permanecen dentro del origen y existen')
