@@ -8,7 +8,9 @@ name: Nightly full audit
 #
 # Dos fases cortas en vez de un job que esperaba hasta 170 min ocupando un runner a la hora de la carga nocturna
 # (06/12): «lanzar» a las 02:23 UTC y termina; «comprobar» a las 05:53 UTC lee el resultado de cada ejecución lanzada
-# desde entonces y falla si alguna no acabó en success o no terminó. Ese rojo es el que ve scripts/night-autorepair.py.
+# desde las 02:00 UTC de esa madrugada y falla si alguna no acabó en success o no terminó. Ese rojo es el que ve
+# scripts/night-autorepair.py. Su reintento es un dispatch sin entradas: la fase por defecto, «completa», lanza y espera
+# el resultado (Codex #1886: con «lanzar» por defecto, el reintento salía verde sin comprobar nada y borraba el fallo).
 
 on:
   schedule:
@@ -17,10 +19,10 @@ on:
   workflow_dispatch:
     inputs:
       fase:
-        description: 'lanzar | comprobar'
+        description: 'completa (lanza y espera el resultado) | lanzar | comprobar'
         type: choice
-        options: [lanzar, comprobar]
-        default: lanzar
+        options: [completa, lanzar, comprobar]
+        default: completa
 
 permissions:
   actions: write
@@ -33,7 +35,6 @@ concurrency:
 env:
   GH_TOKEN: ${{ github.token }}
   GH_REPO: ${{ github.repository }}
-  VENTANA_MIN: '240'   # «comprobar» mira las ejecuciones por workflow_dispatch en main de las últimas 4 h
   WORKFLOWS: >-
     analytics-taxonomy-qa.yml
     cross-engine-smoke.yml
@@ -49,12 +50,16 @@ env:
 
 jobs:
   lanzar:
-    if: github.event.schedule == '23 2 * * *' || (github.event_name == 'workflow_dispatch' && inputs.fase == 'lanzar')
+    if: github.event.schedule == '23 2 * * *' || (github.event_name == 'workflow_dispatch' && inputs.fase != 'comprobar')
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    outputs:
+      desde: ${{ steps.lanzar.outputs.desde }}
     steps:
       - name: Lanzar la auditoría completa sobre main
+        id: lanzar
         run: |
+          echo "desde=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
           failed=0
           for wf in $WORKFLOWS; do
             if gh workflow run "$wf" --ref main; then
@@ -66,14 +71,40 @@ jobs:
           exit $failed
 
   comprobar:
-    if: github.event.schedule == '53 5 * * *' || (github.event_name == 'workflow_dispatch' && inputs.fase == 'comprobar')
+    needs: lanzar
+    if: >-
+      !cancelled() && (github.event.schedule == '53 5 * * *' ||
+      (github.event_name == 'workflow_dispatch' && inputs.fase != 'lanzar'))
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: ${{ inputs.fase == 'completa' && 200 || 10 }}
+    env:
+      DESDE: ${{ needs.lanzar.outputs.desde }}
+      ESPERAR_MIN: ${{ inputs.fase == 'completa' && '180' || '0' }}
     steps:
-      # El verde no es «se lanzó»: cada workflow debe tener una ejecución reciente terminada en success.
+      # El verde no es «se lanzó»: cada workflow debe tener una ejecución terminada en success desde el lanzamiento.
+      # Sin lanzamiento en este run (cron de las 05:53 o fase comprobar) el ancla son las 02:00 UTC de la madrugada,
+      # no «ahora menos N»: un comprobador que arrancaba tarde con la cola llena perdía los runs de las 02:23 (Codex #1886).
       - name: Comprobar el resultado de cada auditoría
         run: |
-          desde=$(date -u -d "-${VENTANA_MIN} minutes" +%Y-%m-%dT%H:%M:%SZ)
+          desde=$DESDE
+          if [ -z "$desde" ]; then
+            desde=$(date -u +%Y-%m-%dT02:00:00Z)
+            [ "$(date -u +%-H)" -lt 2 ] && desde=$(date -u -d yesterday +%Y-%m-%dT02:00:00Z)
+          fi
+          # Fase completa: espera hasta 180 min a que terminen; las otras fases consultan una sola vez.
+          limite=$(( $(date +%s) + ESPERAR_MIN * 60 ))
+          while :; do
+            pendientes=0
+            for wf in $WORKFLOWS; do
+              st=$(gh run list --workflow "$wf" --branch main --event workflow_dispatch --limit 10 --json createdAt,status \
+                     --jq "[.[] | select(.createdAt >= \"$desde\")] | first // empty | .status") || st=""
+              [ "$st" = "completed" ] || pendientes=$((pendientes + 1))
+            done
+            if [ "$pendientes" -eq 0 ] || [ "$(date +%s)" -ge "$limite" ]; then break; fi
+            echo "$pendientes auditoría(s) sin terminar; nueva consulta en 5 min"
+            sleep 300
+          done
+          echo "Ejecuciones desde $desde:" >> "$GITHUB_STEP_SUMMARY"
           failed=0
           for wf in $WORKFLOWS; do
             row=$(gh run list --workflow "$wf" --branch main --event workflow_dispatch --limit 10 \
