@@ -86,7 +86,7 @@ def solo_versiones(base: str | None, main: str | None, rama: str | None) -> str 
     """
     if base is None or main is None or rama is None or rama == base:
         return None
-    if VERSION.sub(r'?v=', base) != VERSION.sub(r'?v=', rama):
+    if VERSION.sub(r'\1?v=', base) != VERSION.sub(r'\1?v=', rama):
         return None
     nuevas = {a: v for a, v in VERSION.findall(rama)}
     return VERSION.sub(lambda m: f'{m.group(1)}?v={nuevas.get(m.group(1), m.group(2))}', main)
