@@ -107,6 +107,9 @@ jobs:
 
       - name: Run visual regression comparison
         if: steps.changes.outputs.relevant == 'true'
+        env:
+          # Rutas tocadas por una PR de páginas sueltas (scripts/ci_plan.py); vacío = todas.
+          PLAN_ROUTES: ${{ needs.plan.outputs.routes }}
         run: node qa/visual-regression-browser.mjs
 
       - name: Upload screenshots and diffs
