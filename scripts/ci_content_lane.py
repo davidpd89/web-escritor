@@ -85,6 +85,7 @@ CONTENT_GLOBS = (
     'recomendaciones/proximos-lanzamientos.ics',
     'recomendaciones/llms.txt',
     'recomendaciones/ofertas.json',
+    'recomendaciones/ofertas-estado.json',
     'editoriales/*/index.html',
     'editoriales-sitemap.xml',
     'editoriales/index.html',
