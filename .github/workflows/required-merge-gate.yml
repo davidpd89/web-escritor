@@ -36,11 +36,21 @@ jobs:
           sparse-checkout: |
             /scripts/
             /tests/test_requirements_lock.py
+            /.github/workflows/
 
       # Un lock desfasado (antes Dependabot tocaba el manifiesto y no el lock; desde CI-025 son pares .in/.txt) tumbaba los contratos tras ~25 min de runners
       # (#1882, CI-021). Aquí falla en segundos y sin esos jobs; el segador no lo relanza: mira solo el paso de abajo.
       - name: Check lockfile consistency
         run: python3 tests/test_requirements_lock.py
+
+      # GitHub solo aplica los filtros `paths` de ~65 workflows de QA a los 3.000 primeros ficheros del diff: en una PR
+      # más grande, un workflow cuyo único fichero queda detrás se saltaría sin dejar rojo (CI-031). Segundos.
+      - name: PR de más de 3.000 ficheros solo con contenido generado
+        if: github.event_name == 'pull_request'
+        env:
+          MERGE_SHA: ${{ github.sha }}
+          CHANGED_FILES: ${{ github.event.pull_request.changed_files }}
+        run: python3 scripts/check_limite_diff.py
 
       # Congelación de main: una PR ajena a la carga cae aquí mientras haya una carga de libros o un refresco del radar
       # en marcha; reading-catalogue-reaper.yml la relanza al acabar. Si no puede mirar, abre; exentas: automation/,
