@@ -121,13 +121,17 @@ def remoto_parcial() -> str | None:
     r = git('config', '--get-regexp', r'^remote\..*\.promisor$', check=False)
     for linea in r.stdout.splitlines():
         clave, _, valor = linea.partition(' ')
-        if valor.strip().lower() == 'true':
-            return clave[len('remote.'):-len('.promisor')]
+        nombre = clave[len('remote.'):-len('.promisor')]
+        if valor.strip().lower() == 'true' and re.fullmatch(r'\w[\w.-]*', nombre):
+            return nombre
     return None
 
 
 def blobs_del_rebase(onto: str) -> list[str]:
     """Blobs que el rebase puede leer: los de cada commit de la rama (antes y después) y los de `onto` en esas rutas."""
+    onto = git('rev-parse', '--verify', '--quiet', '--end-of-options', f'{onto}^{{commit}}', check=False).stdout.strip()
+    if not re.fullmatch(r'[0-9a-f]{40,64}', onto):
+        return []  # solo un commit resuelto llega a git como argumento, nunca texto de la línea de órdenes
     base = git('merge-base', onto, 'HEAD', check=False).stdout.strip()
     if not base:
         return []
