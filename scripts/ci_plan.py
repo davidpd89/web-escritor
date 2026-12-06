@@ -72,6 +72,23 @@ FULL_SHARDS = {'reflow': 4, 'pa11y': 4}
 PR_SHARDS = {'reflow': 2, 'pa11y': 4}
 DETAIL_BUDGET_MAIN, DETAIL_BUDGET_PR = 1000, 250
 
+# Suite `indices` (content-index-check.yml, 06/12/2026): 100 jobs medidos de 4,8 min de media, tres por PR aunque la
+# PR solo toque docs, tests o scripts de CI (23 de 35 PR fusionadas). Cada grupo de la matriz corre solo si algún
+# fichero cambiado puede afectar a sus chequeos; el resto se informa con el mismo nombre de check sin arrancar nada.
+# - `general` corre siempre: check-secrets recorre todo lo versionado (una clave en docs/ también cuenta).
+# - No publicado (nunca lo lee un chequeo de catálogo o páginas): .ci/, docs/, tests/, *.md de la raíz y .github/
+#   salvo el propio workflow y las acciones (materializar).
+# - scripts/*.py de primer nivel: solo cuenta si es alcanzable desde los pasos del grupo o la acción materializar
+#   (cierre por mención del nombre del módulo, sobreaproxima: ante la duda, relevante). Un script nuevo solo puede
+#   hacerse alcanzable cambiando otro alcanzable o el workflow, que ya cuentan.
+# - Cualquier otro fichero (HTML, data/, assets/, subcarpetas de scripts/, plantillas…): relevante para todos.
+INDICES_WF = '.github/workflows/content-index-check.yml'
+INDICES_ACCION = '.github/actions/materializar/action.yml'
+INDICES_SIEMPRE = ('general',)
+INDICES_NO_PUBLICADO = re.compile(
+    r'^\.ci/|^docs/|^tests/|^[^/]+\.md$|^\.github/(?!workflows/content-index-check\.yml$|actions/)')
+_GRUPO_PASO = re.compile(r"matrix\.grupo == '(\w+)'")
+
 
 def git(*args: str) -> str:
     return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True, check=True).stdout
@@ -91,12 +108,72 @@ def tracked(head: str):
     return exists
 
 
+def alcanzables(textos: list[str], scripts_dir: Path = HERE) -> set[str]:
+    """Nombres (stem) de scripts/*.py mencionados desde `textos` o, transitivamente, desde los scripts mencionados.
+
+    Por mención y no por import: cubre `import x`, `from x import`, `scripts/x.py` en un `run:` y los
+    `spec_from_file_location(..., 'x-y.py')`. Un nombre común que coincida de más solo hace relevante un script más.
+    """
+    nombres: dict[str, set[str]] = {}
+    for p in scripts_dir.glob('*.py'):
+        for v in {p.stem, p.stem.replace('-', '_'), p.stem.replace('_', '-')}:
+            nombres.setdefault(v, set()).add(p.stem)
+    if not nombres:
+        return set()
+    rx = re.compile(r'(?<![\w-])(' + '|'.join(sorted(map(re.escape, nombres), key=len, reverse=True)) + r')(?![\w-])')
+    vistos: set[str] = set()
+    pendientes = list(textos)
+    while pendientes:
+        for m in rx.finditer(pendientes.pop()):
+            for stem in nombres[m.group(1)] - vistos:
+                vistos.add(stem)
+                pendientes.append((scripts_dir / f'{stem}.py').read_text(encoding='utf-8', errors='replace'))
+    return vistos
+
+
+def textos_por_grupo(workflow: str, accion: str) -> dict[str, list[str]]:
+    """Reparte los pasos de content-index-check por grupo; los pasos sin grupo (preparación) van a todos."""
+    bloques = re.split(r'\n\s*- (?=name:|uses:)', workflow)
+    grupos = list(dict.fromkeys(m.group(1) for b in bloques for m in [_GRUPO_PASO.search(b)] if m))
+    textos = {g: [accion] for g in grupos}
+    for bloque in bloques:
+        m = _GRUPO_PASO.search(bloque)
+        for g in ([m.group(1)] if m else grupos):
+            textos[g].append(bloque)
+    return textos
+
+
+def plan_indices(files: list[str], workflow: str, accion: str, scripts_dir: Path = HERE) -> dict:
+    textos = textos_por_grupo(workflow, accion)
+    grupos, motivos = [], []
+    for g, ts in textos.items():
+        alc = None
+        hits = []
+        for f in files:
+            if INDICES_NO_PUBLICADO.search(f):
+                continue
+            if re.fullmatch(r'scripts/[^/]+\.py', f):
+                alc = alcanzables(ts, scripts_dir) if alc is None else alc
+                if Path(f).stem not in alc:
+                    continue
+            hits.append(f)
+        if g in INDICES_SIEMPRE or hits:
+            grupos.append(g)
+            motivos.append(f'{g}: ' + ('siempre' if not hits else ', '.join(hits[:3]) + (' …' if len(hits) > 3 else '')))
+        else:
+            motivos.append(f'{g}: nada que le afecte')
+    return {'grupos': grupos, 'omitidos': [g for g in textos if g not in grupos], 'reason': ' | '.join(motivos)}
+
+
 def plan(suite: str, event: str, base: str, head: str, ref: str, *,
-         files: list[str] | None = None, lane: str | None = None, exists=None) -> dict:
-    """Devuelve {'run': bool, 'shards': [...], 'lane': str, 'detail_budget': int, 'reason': str}."""
+         files: list[str] | None = None, lane: str | None = None, exists=None, leer=None) -> dict:
+    """Devuelve {'run': bool, 'shards': [...], 'lane': str, 'detail_budget': int, 'reason': str}.
+
+    Con suite `indices`, además `grupos` (los que corren) y `omitidos`; vacíos = la matriz completa por defecto.
+    """
     full = FULL_SHARDS.get(suite, 1)
     out = {'run': True, 'shards': list(range(full)), 'lane': 'full', 'detail_budget': DETAIL_BUDGET_MAIN, 'reason': '',
-           'force': False, 'routes': []}
+           'force': False, 'routes': [], 'grupos': [], 'omitidos': []}
     if event != 'pull_request' or not base:
         out['reason'] = f'evento {event or "desconocido"}: suite completa'
         return out
@@ -114,6 +191,14 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
         # force: los selectores de cada workflow (changes/sel) no conocen los ficheros del plan y saltarían la
         # auditoría; con force=true la corren igual (Codex, #1724).
         return {**out, 'force': True, 'reason': 'la PR cambia el propio plan: suite completa'}
+
+    if suite == 'indices':
+        leer = leer or (lambda path: git('show', f'{base}:{path}'))
+        try:
+            workflow, accion = leer(INDICES_WF), leer(INDICES_ACCION)
+        except (subprocess.CalledProcessError, OSError) as exc:
+            return {**out, 'reason': f'no se pudo leer {INDICES_WF} de la base ({exc}): todos los grupos'}
+        return {**out, **plan_indices(files, workflow, accion)}
 
     if suite == 'reflow':
         run, reason = reflow_selector.classify(files)
@@ -146,7 +231,7 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
 
 def main() -> int:
     suite = os.environ.get('SUITE', '')
-    if suite not in FULL_SHARDS and suite not in RELEVANT:
+    if suite not in FULL_SHARDS and suite not in RELEVANT and suite != 'indices':
         print(f'SUITE desconocida: {suite!r}', file=sys.stderr)
         return 2
     result = plan(suite, os.environ.get('EVENT_NAME', ''), os.environ.get('BASE_SHA', ''),
@@ -158,7 +243,9 @@ def main() -> int:
             fh.write(f"run={run}\nshards={json.dumps(result['shards'])}\ntotal={len(result['shards'])}\n"
                      f"lane={result['lane']}\ndetail_budget={result['detail_budget']}\n"
                      f"force={'true' if result.get('force') else 'false'}\n"
-                     f"routes={','.join(result.get('routes') or [])}\n")
+                     f"routes={','.join(result.get('routes') or [])}\n"
+                     f"grupos={json.dumps(result['grupos']) if result['grupos'] else ''}\n"
+                     f"omitidos={json.dumps(result['omitidos'])}\n")
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as fh:
             fh.write(f"### Plan de CI ({suite}): {'se ejecuta' if result['run'] else 'no aplica'}, "
