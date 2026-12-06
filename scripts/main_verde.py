@@ -14,6 +14,14 @@ fusión de código; aquí la carga:
      pasan (main se arregló con un commit que no relanzó el flujo, o fue inestable), sigue con un aviso.
 
 Falla abierto: sin el flujo, sin registros legibles o con gh caído, la carga sigue como antes.
+
+CI-026 (auditoría GPT, 06/12): «fallar abierto» dejaba empezar una carga de hasta 240 min sobre un main sin comprobar
+(main-contratos en curso, sin registros, gh caído o la última cancelada sin sustituta). Ahora, si a esta noche le queda
+otro reloj (RELOJ_CON_SIGUIENTE), la carga se DIFIERE: no consulta las fuentes, deja $RUNNER_TEMP/carga-diferida.json
+y el libro de la noche la apunta `aplazado` (no cuenta como fallida), así que el reloj siguiente vuelve a decidir con
+main ya comprobado. El job `contratos` tampoco espera los 45 min: espera ESPERA_CON_SIGUIENTE_MIN. Solo el último reloj,
+el respaldo y los despachos (cadena, reintento, manual) conservan la espera larga y el fallo abierto con aviso: si no,
+una noche con main-contratos colgado no cargaría nunca.
 """
 from __future__ import annotations
 
@@ -23,6 +31,7 @@ import os
 import subprocess
 import sys
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -33,6 +42,45 @@ FLUJO = 'main-contratos.yml'
 ACTIVOS = ('in_progress', 'queued', 'waiting', 'pending', 'requested')
 ESPERA_MIN = 45
 CADA_S = 60
+# Relojes (cron de reading-catalogue-sync.yml) tras los que esta noche queda otro -> hora UTC (h, m) de ese otro.
+# El último no difiere nunca. tests/test_main_verde.py comprueba que son todos los crons del workflow menos el último
+# y que cada valor es el cron siguiente.
+RELOJ_CON_SIGUIENTE = {'17 0 * * *': (1, 47), '47 1 * * *': (3, 17)}
+ESPERA_CON_SIGUIENTE_MIN = 15
+DIFERIDA = 'carga-diferida.json'     # en $RUNNER_TEMP; noche.py cerrar la apunta `aplazado`
+
+
+def queda_otro_reloj(entorno, ahora=None):
+    """True si esta ejecución es un cron con otro reloj detrás esta noche (EVENTO/RELOJ del workflow).
+
+    El cron con el que arrancó no basta: Actions arranca los schedule con retraso (horas, a veces; ver
+    workers/intake-dispatch.mjs), y un 00:17 que empieza a las 03:30 ya no tiene detrás el 03:17. Solo queda otro si
+    su hora UTC aún no ha pasado; si ya pasó, esta es la última oportunidad y falla abierto como antes.
+    """
+    if entorno.get('EVENTO') != 'schedule':
+        return False
+    siguiente = RELOJ_CON_SIGUIENTE.get(entorno.get('RELOJ', '').strip())
+    if siguiente is None:
+        return False
+    ahora = ahora or datetime.now(timezone.utc)
+    return (ahora.hour, ahora.minute) < siguiente
+
+
+def diferir(motivo, entorno, imprimir):
+    """Deja la marca para el libro y la salida `diferida=true` para el workflow. True si la carga queda diferida."""
+    if not entorno.get('RUNNER_TEMP'):
+        return False
+    try:
+        Path(entorno['RUNNER_TEMP'], DIFERIDA).write_text(json.dumps({'motivo': motivo}, ensure_ascii=False),
+                                                          encoding='utf-8')
+        if entorno.get('GITHUB_OUTPUT'):
+            with open(entorno['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
+                fh.write('diferida=true\n')
+    except OSError:
+        return False
+    imprimir(f'::notice title=Carga diferida::{motivo}: main no está comprobado y esta noche queda otro reloj, '
+             'que la carga con main ya comprobado. No cuenta como fallida.')
+    return True
 
 
 def _gh(*args):
@@ -84,8 +132,12 @@ def anotar(firmas, entorno):
         pass
 
 
+cancelada_sin_sustituta = [False]  # lo fija esperar(): la última ejecución acabó cancelada y nada la sustituyó
+
+
 def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=print, espera_min=ESPERA_MIN):
     """('en_curso' si se agota espera_min, o el estado final, run). None si no hay forma de saberlo."""
+    cancelada_sin_sustituta[0] = False
     limite = reloj() + espera_min * 60
     while True:
         try:
@@ -96,7 +148,8 @@ def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=
             return None
         if situacion != 'en_curso':
             ultima = max(runs, key=lambda r: r.get('createdAt') or '', default={})
-            if ultima.get('conclusion') == 'cancelled':  # nada la sustituyó: límite del job agotado o parada a mano
+            cancelada_sin_sustituta[0] = ultima.get('conclusion') == 'cancelled'
+            if cancelada_sin_sustituta[0]:  # nada la sustituyó: límite del job agotado o parada a mano
                 imprimir(f'::warning::{FLUJO} {ultima.get("databaseId")} acabó cancelada sin otra posterior: '
                          f'{str(ultima.get("headSha", ""))[:10]} está sin comprobar.')
             return situacion, run
@@ -108,7 +161,7 @@ def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=
 
 
 def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejecutar, dormir=time.sleep,
-              reloj=time.monotonic, imprimir=print, entorno=None, existe=None):
+              reloj=time.monotonic, imprimir=print, entorno=None, existe=None, ahora=None):
     """0 si la carga puede seguir; 1 si main falla de verdad en su HEAD (con la firma anotada)."""
     entorno = os.environ if entorno is None else entorno
     existe = existe or (lambda f: Path(f).is_file())
@@ -116,6 +169,13 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
     # hasta 45 min más a la carga. Con esa espera hecha, una sola consulta: si sigue en curso, la carga sigue.
     ya_esperado = entorno.get('MAIN_VERDE_YA_ESPERADO') == 'true'
     final = esperar(consulta, dormir, reloj, imprimir, espera_min=0 if ya_esperado else ESPERA_MIN)
+    sin_comprobar = ('sin estado legible de ' + FLUJO if final is None
+                     else f'{FLUJO} sigue en curso' if final[0] == 'en_curso'
+                     else f'{FLUJO} sin ejecuciones terminadas' if final[0] == 'desconocido'
+                     else f'la última {FLUJO} acabó cancelada sin otra posterior' if cancelada_sin_sustituta[0]
+                     else None)
+    if sin_comprobar and queda_otro_reloj(entorno, ahora) and diferir(sin_comprobar, entorno, imprimir):
+        return 0
     if final is None or final[0] == 'en_curso':
         return 0
     situacion, run = final
@@ -157,6 +217,7 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
 
 if __name__ == '__main__':
     if '--esperar' in sys.argv[1:]:  # job aparte: solo espera, no decide (reading-catalogue-sync.yml)
-        esperar()
+        # Con otro reloj detrás no se esperan 45 min: si main no se comprueba en ESPERA_CON_SIGUIENTE_MIN, intake difiere.
+        esperar(espera_min=ESPERA_CON_SIGUIENTE_MIN if queda_otro_reloj(os.environ) else ESPERA_MIN)
         sys.exit(0)
     sys.exit(comprobar())
