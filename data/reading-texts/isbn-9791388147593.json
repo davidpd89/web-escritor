@@ -4,47 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) se orienta a lectores de misterio, thriller y novela histórica. Sus 552 páginas y su presentación como libro de bolsillo lo alejan de quienes prefieren relatos breves o lecturas ajenas a esos géneros.",
+      "texto": "Encaja con lectores adultos de novela negra interesados en los asesinatos en serie, las investigaciones policiales y los secretos personales. La presencia de torturas y crímenes de extrema crueldad la aleja de las preferencias de quienes buscan misterios con poca violencia.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una investigación criminal contrarreloj en la que los asesinatos reproducen formas de violencia procedentes del pasado. El caso también tiene una dimensión personal para Ana Arén, cuyas propias incógnitas vitales terminan vinculadas a la resolución de los crímenes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) pertenece a Penguin Bolsillo y se identifica como edición limitada. Está prevista para febrero de 2027, con 552 páginas en castellano, encuadernación de bolsillo e ISBN 9791388147593.",
+      "texto": "La edición limitada de Penguin Bolsillo contiene 552 páginas en castellano y se presenta en formato de bolsillo. Recoge el cierre de la trilogía de Ana Arén, iniciada con No soy un monstruo y seguida por La química del odio.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) se ofrece en tapa blanda, concretamente en edición de bolsillo. Sus 552 páginas concentran una novela extensa en un formato pensado para llevar en papel, aunque conviene tener presente el grosor del volumen.",
+      "texto": "La tapa blanda de bolsillo permite incorporar el desenlace de la trilogía a una colección física. Sus 552 páginas ofrecen una extensión considerable para quienes prefieren repartir la investigación policial entre varias sesiones de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No decepciones a tu padre (edición limitada) (Campaña | Ahora por menos) se puede comparar con Delito: Edición limitada a precio especial (Colección Especial), también de Carme Chaparro. Comparten autoría y presentación como ediciones limitadas; el primero se identifica además con el misterio, el thriller y la novela histórica, y se publica en formato de bolsillo.",
+      "texto": "Delito: Edición limitada a precio especial (Colección Especial) comparte autoría con esta novela de Carme Chaparro y sitúa varias muertes en el centro de la historia. En Delito, las víctimas caen simultáneamente desde un hotel; en No decepciones a tu padre, los asesinatos reproducen torturas históricas y la investigación conecta con el pasado de Ana Arén.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467085235"
@@ -53,6 +54,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de84863d64f744ad",
+  "fuente_hash": "66b1ac01273e9265",
   "origen": "chatgpt-web"
 }

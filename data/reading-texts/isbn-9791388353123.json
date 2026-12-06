@@ -4,23 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rugido de la máquina está dirigido a lectores de poesía en castellano y a quienes buscan obras de Zheng Xiaoqiong. Su clasificación literaria lo diferencia de una novela narrativa o de un manual técnico, aunque el título haga referencia a una máquina.",
+      "texto": "El rugido de la máquina se dirige a lectores de poesía que buscan una obra de Zheng Xiaoqiong en castellano. Sus 180 páginas corresponden a una edición poética, por lo que no responde a quien busque una novela con una trama narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El rugido de la máquina se presenta en tapa blanda, con 180 páginas y edición en castellano de RIL Editores. El formato impreso permite marcar poemas o pasajes concretos y regresar a ellos sin depender de un dispositivo electrónico.",
+      "texto": "El rugido de la máquina está disponible en tapa blanda, con 180 páginas y edición de RIL Editores. Es una opción física que permite consultar y releer los poemas en papel, además de transportarlos en un solo volumen.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "categorias"
       ]
     }
   ],

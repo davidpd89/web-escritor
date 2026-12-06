@@ -4,44 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La magia de la música - Cenicienta está pensado para niños a partir de 4 años que disfruten de los cuentos de fantasía, la música y los libros interactivos. Encaja menos con quien busque una lectura exclusivamente textual, ya que escuchar melodías mediante botones y abrir un escenario desplegable forma parte de la experiencia.",
+      "texto": "La magia de la música - Cenicienta está dirigido a niños desde los 4 años que disfrutan de los cuentos tradicionales acompañados de música. Combina fantasía, baile y participación mediante botones sonoros; no está planteado como una narración extensa para lectores que buscan capítulos largos.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza pulsando los botones de las páginas para escuchar melodías de música clásica mientras se sigue la historia ilustrada. Entre los compositores presentes figuran Chaikovsky, Mozart y Saint-Saëns; al terminar el cuento, se puede abrir un escenario desplegable en 3D que añade una actividad visual a la lectura.",
+      "texto": "La lectura alterna el seguimiento del cuento de Cenicienta con la activación de botones que reproducen fragmentos de música clásica. Las melodías incluyen composiciones de Chaikovsky, Mozart y Saint-Saëns, y al terminar se puede abrir un escenario tridimensional desplegable para completar la experiencia visual.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Está recomendado a partir de 4 años y se presenta en tapa dura, con una extensión de 24 páginas. El volumen combina una adaptación del cuento de Cenicienta con ilustraciones, botones musicales y un escenario final desplegable en 3D, características que permiten alternar lectura, escucha y exploración visual.",
+      "texto": "La magia de la música - Cenicienta está indicado a partir de 4 años y tiene 24 páginas en tapa dura. El volumen reúne ilustraciones, botones musicales y un escenario desplegable en 3D, elementos que permiten combinar la lectura acompañada con la exploración física del libro.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
-        "edicion",
         "numero_paginas",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para La magia de la música - Cenicienta. Sus 24 páginas integran botones para reproducir melodías y un escenario desplegable en 3D, por lo que el ejemplar físico permite utilizar los mecanismos interactivos que acompañan el cuento.",
+      "texto": "La tapa dura permite utilizar los botones musicales y desplegar el escenario tridimensional integrado al final de La magia de la música - Cenicienta. Es una edición física de 24 páginas concebida para escuchar fragmentos musicales mientras se sigue el cuento ilustrado.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi mamá es... - Una unicornia solitaria comparte los elementos fantásticos de La magia de la música - Cenicienta, aunque presenta una búsqueda en un bosque encantado. El cuento de Charles Perrault incorpora botones musicales y un escenario desplegable, con el baile como parte central de la historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788448874575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d619f559b53fc44d",
+  "fuente_hash": "60669356877d4aad",
   "origen": "chatgpt-web"
 }

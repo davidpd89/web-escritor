@@ -1,56 +1,60 @@
 {
   "id": "isbn-9791388147470",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) se orienta a lectores de ciencia ficción, aventuras y misterio. Sus 384 páginas ofrecen una extensión intermedia; por sus géneros, encaja menos con quienes buscan exclusivamente narrativa realista o una lectura centrada en acontecimientos históricos.",
+      "texto": "Encaja con lectores de ciencia ficción que disfrutan de las intrigas criminales y los conflictos económicos en sociedades extraterrestres. Se aleja de las historias centradas exclusivamente en la exploración espacial, pues concede mayor protagonismo a la delincuencia y las disputas por el poder.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina ciencia ficción urbana con suspense criminal dentro de una colonia lunar. Las dificultades económicas de la protagonista condicionan sus decisiones, mientras que la disputa por el dominio de la ciudad introduce una dimensión política en el conflicto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Artemisa incorpora cantos tintados y encuadernación en tapa dura, dos rasgos que distinguen su presentación física. Penguin Bolsillo la publica el 19 de noviembre de 2026 en castellano, con 384 páginas y el ISBN 9791388147470.",
+      "texto": "Penguin Bolsillo presenta una edición limitada en tapa dura que incorpora cantos tintados como elemento distintivo del acabado exterior. El volumen reúne 384 páginas en castellano y su publicación corresponde al 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
-        "fecha_publicacion",
+        "formato_edicion",
         "numero_paginas",
         "idioma",
-        "isbn13"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 384 páginas de Artemisa en un volumen físico con cantos tintados, adecuado para una colección de ediciones especiales. Kindle ofrece el mismo título en formato digital para leerlo en un dispositivo compatible o en el móvil, sin transportar el libro impreso.",
+      "texto": "La tapa dura con cantos tintados responde a un uso de colección, regalo o conservación en la biblioteca personal. Kindle permite leer la novela en un dispositivo compatible sin transportar el volumen físico de 384 páginas.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte con Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) la autoría de Andy Weir y la presentación de edición limitada. Proyecto Hail Mary (edición deluxe) (Nova) también pertenece al mismo autor, pero se identifica como edición deluxe, frente a los cantos tintados y la tapa dura expresamente indicados para Artemisa.",
+      "texto": "El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte la autoría de Andy Weir y la combinación de ciencia ficción y suspense. En este caso, la tensión se articula alrededor de una conspiración criminal dentro de una sociedad lunar establecida.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "afines_catalogo",
-        "edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147272",
-        "isbn-9788410466876"
+        "isbn-9791388147272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d2ef791103f3ba7",
+  "fuente_hash": "2fddd844c7b5ab88",
   "origen": "chatgpt-web"
 }

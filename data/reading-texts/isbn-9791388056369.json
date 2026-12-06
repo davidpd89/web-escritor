@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierra (Libros del Asteroide) encaja con lectores que buscan narrativa contemporánea y están dispuestos a leer una novela de 464 páginas. No responde a la búsqueda de un ensayo o de una obra clasificada dentro del romance.",
+      "texto": "Encaja con lectores de novela histórica interesados en las relaciones familiares, la memoria colectiva y la identidad territorial. Se aleja de las preferencias de quienes buscan una historia sentimental centrada exclusivamente en una pareja.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela histórica de alcance familiar que atraviesa distintas épocas y territorios. La cartografía funciona como punto de partida para explorar las consecuencias de la ocupación, la pérdida y la conservación de la memoria.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tierra (Libros del Asteroide) ofrece dos opciones: tapa blanda, con sus 464 páginas en un volumen físico, y Kindle, para leer la obra en formato digital desde un dispositivo compatible. El papel permite conservar el ejemplar; Kindle facilita llevar la lectura sin transportar el libro.",
+      "texto": "La edición en tapa blanda reúne 464 páginas y permite conservar la novela en una biblioteca personal. Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra sin transportar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A bordo del Destino: 347 (HQN) el interés por los vínculos familiares y las relaciones personales. Mientras aquella obra parte de una expectativa amorosa, la novela de Maggie O'Farrell sitúa el conflicto familiar dentro de un proceso de transformación histórica y territorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc489b031a9d332a",
+  "fuente_hash": "363e60b3af66576b",
   "origen": "chatgpt-web"
 }

@@ -1,39 +1,52 @@
 {
   "id": "isbn-9788419461438",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casos clínicos internacionales en salud de la mujer se dirige a lectores interesados en la salud femenina desde una perspectiva clínica y científica. Su enfoque en casos clínicos lo diferencia de los libros de bienestar general y de las guías de hábitos cotidianos.",
+      "texto": "Dirigido a lectores adultos interesados en el estudio de casos clínicos relacionados con la salud de la mujer, especialmente en contextos sanitarios y formativos. Su orientación especializada lo diferencia de las lecturas divulgativas sobre bienestar o de las narraciones personales sobre experiencias médicas.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una publicación de carácter técnico centrada en casos clínicos de salud femenina desde una perspectiva internacional. Sus 160 páginas reúnen una obra de autoría colectiva, situada en el ámbito de los manuales y la formación sanitaria, con un enfoque distinto del ensayo divulgativo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Casos clínicos internacionales en salud de la mujer está disponible en tapa blanda, con 160 páginas en castellano. Esta edición permite consultar los casos clínicos en papel, localizar pasajes y volver a ellos durante el estudio o la lectura.",
+      "texto": "La edición en tapa blanda reúne las 160 páginas en un volumen físico que puede consultarse durante el estudio de casos clínicos. Este formato permite señalar pasajes, añadir notas y volver a apartados concretos durante una actividad formativa o profesional.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Calidad de vida y hábitos saludables de mujeres en la peri y posmenopausia en dos zonas básicas de salud de Tenerife. comparte con Casos clínicos internacionales en salud de la mujer el interés por la salud femenina. El primero delimita su asunto a los hábitos y la calidad de vida durante la peri y posmenopausia en Tenerife, mientras que el segundo reúne casos clínicos internacionales sobre salud de la mujer.",
+      "texto": "Comparte su orientación formativa con (FCOI05) Gestión y apoyo a la transformación digital en la empresa, de María José Rivas, aunque aquella obra se ocupa de procesos empresariales y esta de salud femenina. También se diferencia de 1706 Gestión de materiales, medios y recursos didácticos (Servicios Socioculturales y a la Comunidad), de Mónica Suárez Martínez y Mario Corrales Álvarez, centrada en recursos educativos.",
       "evidencias": [
         "titulo",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388485879"
+        "isbn-9791388334696",
+        "isbn-9788428378680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5735e8dea38ee20",
+  "fuente_hash": "71207e95688df742",
   "origen": "chatgpt-web"
 }

@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Murena nº 13 (BD - Autores Europeos), de Jean Dufaux, encaja con lectores interesados en las aventuras y la narrativa juvenil en formato cómic. Su orientación hacia la aventura lo distancia de quienes buscan ensayos o libros prácticos, mientras que el título lo identifica como el n.º 13.",
+      "texto": "Encaja con lectores de cómic histórico interesados en la política imperial romana y las luchas por ejercer influencia sobre sus gobernantes. Su atención a las conspiraciones y la manipulación lo distancia de las aventuras históricas centradas principalmente en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una intriga histórica en la que el espectáculo público funciona como instrumento de control político. La ambición de Tigelino y la influencia de la Hidra sobre el entorno imperial sitúan las relaciones de poder por encima del enfrentamiento militar.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Murena nº 13 (BD - Autores Europeos) se publica en tapa dura, con 64 páginas en castellano. La encuadernación rígida favorece su conservación en una colección física y permite consultar las páginas repetidamente sin utilizar una pantalla.",
+      "texto": "La tapa dura protege las 64 páginas de esta entrega y aporta rigidez al volumen durante la lectura. Es una encuadernación que facilita su conservación en una colección de cómics y resiste mejor la manipulación repetida de las cubiertas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El poder del fuego nº 06/06: 6 (Fantasía), de Robert Kirkman y Chris Samnee, comparte con Murena nº 13 (BD - Autores Europeos) la identificación numérica de sus entregas, aunque el primero señala expresamente la fantasía y el segundo se clasifica como aventura juvenil. El caballero de la capa negra, de Carlos J. Sánchez, ofrece otra referencia vinculada por su título a la figura del caballero, frente a la identificación de Murena como obra de autores europeos.",
+      "texto": "Antiguas Civilizaciones en Cómic: 2 (Mi Primer Cómic) comparte el acercamiento al pasado mediante la narrativa gráfica, pero abarca distintas civilizaciones antiguas. Jean Dufaux concentra el conflicto de su obra en la época romana, con especial atención a las conspiraciones políticas y la manipulación del emperador.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399254419",
-        "isbn-9791388103469"
+        "isbn-9788466242660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57289f666a2e34ab",
+  "fuente_hash": "0f820fa50ff4a876",
   "origen": "chatgpt-web"
 }

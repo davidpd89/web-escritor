@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de manga de aventuras y narrativa contemporánea que buscan una entrega identificada dentro de una serie. Wind Breaker 17 (Shônen), de Satoru Nii, tiene 192 páginas; no responde a la búsqueda de una novela convencional en prosa.",
+      "texto": "Encaja con lectores juveniles de manga interesados en los enfrentamientos entre grupos, la amistad y la responsabilidad hacia los compañeros. Resulta menos adecuado para quienes buscan una historia independiente o prefieren conflictos sin violencia física.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manga de acción colectiva en el que los refuerzos modifican el equilibrio de una batalla ya iniciada. El conflicto combina los enfrentamientos físicos con la presión que soporta Sakura al asumir la responsabilidad de proteger a sus compañeros.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Distrito Manga reúne las 192 páginas de Wind Breaker 17 (Shônen) en un volumen físico. Es una edición en castellano que permite leer y consultar las viñetas directamente sobre papel.",
+      "texto": "La edición en tapa blanda contiene 192 páginas y permite seguir las secuencias de combate directamente sobre el papel. Su extensión facilita incorporarla a una colección física de manga y recuperar escenas durante la relectura.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wind Breaker 16 (Shônen), de Satoru Nii, comparte serie y autoría con Wind Breaker 17 (Shônen), pero el título identifica este último como el n.º 17 frente al n.º 16 del anterior. Wind Breaker 1 (Distrito Manga), también de Satoru Nii, lleva el n.º 1 en el título y permite distinguir otra entrega de la misma serie.",
+      "texto": "La comparación más directa es con Wind Breaker 16 (Shônen), de Satoru Nii, donde el enfrentamiento amenaza la continuidad del grupo. En este volumen, la llegada de refuerzos y el conocimiento de las intenciones enemigas modifican las circunstancias de esa misma batalla.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419819635",
@@ -40,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cccae7d803e53204",
+  "fuente_hash": "715c24f35298b29e",
   "origen": "chatgpt-web"
 }

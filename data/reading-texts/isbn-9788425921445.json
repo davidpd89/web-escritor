@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788425921445",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La monarquía y Barcelona: Las visitas reales de Fernando VII a Alfonso XIII (Política y Sociedad en la Historia de España) se dirige a lectores interesados en historia política, monarquía y relaciones institucionales. Sus 408 páginas desarrollan un asunto histórico delimitado, distinto de una biografía contemporánea o una novela de ficción.",
+      "texto": "Dirigido a lectores adultos interesados en la historia de la monarquía y sus relaciones con Barcelona. Su atención a las visitas reales, desde Fernando VII hasta Alfonso XIII, lo aleja de las biografías centradas en un único monarca y de los manuales generales de historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la relación entre la monarquía y Barcelona mediante las visitas de distintos reyes, desde Fernando VII hasta Alfonso XIII. El enfoque combina historia y política, con una delimitación geográfica y monárquica concreta que permite estudiar las visitas reales como acontecimientos históricos.",
+      "evidencias": [
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 408 páginas de La monarquía y Barcelona: Las visitas reales de Fernando VII a Alfonso XIII (Política y Sociedad en la Historia de España). Esta edición del Centro de Estudios Politicos y Constitucionales permite consultar en papel el recorrido histórico que anuncia el título y volver a sus diferentes apartados.",
+      "texto": "La edición en tapa blanda reúne 408 páginas en castellano, publicadas por Centro de Estudios Politicos y Constitucionales. Este formato permite consultar y transportar un estudio histórico extenso sin recurrir a un volumen de cubierta rígida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La monarquía y Barcelona: Las visitas reales de Fernando VII a Alfonso XIII (Política y Sociedad en la Historia de España) y A la sombra del Estado comparten el interés por las estructuras y manifestaciones del poder. María Ángeles Pérez Samper estudia las visitas reales a Barcelona, mientras que Luis de la Corte Ibáñez aborda el espionaje, las operaciones encubiertas y otras formas de actuación clandestina.",
+      "texto": "Barcelona/Madrid. Un diálogo crítico entre dos ciudades (Historia de tres ciudades) comparte el interés por Barcelona, aunque plantea una comparación urbana. La monarquía y Barcelona: Las visitas reales de Fernando VII a Alfonso XIII (Política y Sociedad en la Historia de España) estudia la relación de la ciudad con la institución monárquica a través de las visitas reales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788434441057"
+        "isbn-9791370382124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28140aa2b42aeb6d",
+  "fuente_hash": "fc7dfc221b99e885",
   "origen": "chatgpt-web"
 }

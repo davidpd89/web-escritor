@@ -1,44 +1,67 @@
 {
   "id": "isbn-9788410387157",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mata (Poesía), de Eliana Hernández, se dirige a lectores que buscan poesía en castellano en lugar de narrativa extensa. Sus 96 páginas ofrecen una extensión relativamente breve; encaja menos con quien prefiere novelas construidas alrededor de una trama y personajes.",
+      "texto": "Se dirige a lectores adultos interesados en la poesía vinculada a la memoria histórica, la violencia y el territorio colombiano. Quienes busquen una narración de acontecimientos mediante personajes y una trama convencional encontrarán aquí una obra poética acompañada de ilustraciones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La mata aborda la memoria de la Masacre de El Salado, en Colombia, mediante poesía e ilustraciones. El libro relaciona la violencia sufrida en los Montes de María con la persistencia de la memoria y la resistencia, incorporando imágenes de María Isabel Rueda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Cuatro Lunas presenta La mata (Poesía), de Eliana Hernández, en tapa blanda y con 96 páginas. El volumen incorpora ilustraciones de María Isabel Rueda, que acompañan el desarrollo poético de la obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mata (Poesía) puede elegirse en tapa blanda para leer sus 96 páginas sobre papel y volver a pasajes concretos. El audiolibro ofrece una alternativa de escucha, sin necesidad de mantener la vista sobre el texto, especialmente útil durante desplazamientos o actividades cotidianas.",
+      "texto": "La tapa blanda ofrece un ejemplar físico de 96 páginas que reúne los poemas y las ilustraciones de María Isabel Rueda. El audiolibro permite acceder a La mata mediante escucha, en lugar de consultar directamente la edición impresa y sus elementos gráficos.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La mata (Poesía) puede compararse con Advenir, de Jose Eceolaza, y Antologia amorosa la voz a ti debida y razon de amor, de Pedro Salinas. El punto de encuentro es la lectura poética; el segundo título identifica expresamente una selección amorosa, mientras que La mata (Poesía) no delimita su asunto de esa manera en el título. Eliana Hernández firma una obra diferenciada de las de ambos autores.",
+      "texto": "12 sones para 12 poetas, de Anthony Geist, Paco Díez, permite comparar La mata (Poesía), de Eliana Hernández, con una obra que reúne a varios poetas, frente al trabajo individual de Hernández. (B)andadas, de David Rejas Plazas, ofrece otra referencia dentro de la poesía del catálogo, aunque su título y autoría plantean una propuesta diferente.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788410212749",
-        "isbn-9788466396288"
+        "isbn-9791388532122",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "932cb0f86f87a5c4",
+  "fuente_hash": "3157273219eb66a4",
   "origen": "chatgpt-web"
 }

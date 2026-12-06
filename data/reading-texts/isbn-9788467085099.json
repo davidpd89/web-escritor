@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noche eterna (Biblioteca Agatha Christie) está orientada a lectores de misterio y thriller que buscan una obra de Agatha Christie dentro de su colección bibliográfica. No responde a la búsqueda de narrativa contemporánea ajena al suspense o a los conflictos propios del género criminal.",
+      "texto": "Se dirige a lectores interesados en el suspense psicológico y en las consecuencias de la ambición dentro de una relación sentimental. Su planteamiento se distancia de las historias románticas centradas en la felicidad de la pareja, pues introduce el crimen y una amenaza vinculada al pasado de una propiedad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela aborda el misterio desde los deseos personales y las expectativas de prosperidad de sus personajes. El proyecto de construir una vivienda compartida adquiere una dimensión inquietante por la leyenda asociada al terreno, mientras el amor y la ambición forman parte del conflicto criminal.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Noche eterna (Biblioteca Agatha Christie) cuenta con una edición en tapa blanda de 256 páginas, publicada en castellano por Editorial Espasa. Es un volumen físico que permite leer y conservar la novela en papel, así como incorporarla a una colección de libros de Agatha Christie.",
+      "texto": "La edición en tapa blanda reúne 256 páginas en castellano, una extensión que permite distribuir la novela entre varias sesiones de lectura. El soporte impreso facilita volver a conversaciones y acontecimientos anteriores para reconsiderar las motivaciones de los personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Noche eterna (Biblioteca Agatha Christie) comparte autora y ámbito de misterio con El enigmático míster Quin, de Agatha Christie. La diferencia identificable está en la presentación: el segundo reúne doce relatos protagonizados por un mismo personaje, mientras que Noche eterna pertenece a la colección Biblioteca Agatha Christie.",
+      "texto": "Comparte autoría y temática criminal con El asesinato de Roger Ackroyd (Edición especial con cantos tintados). La diferencia está en el planteamiento: aquella edición presenta una investigación detectivesca con la solución reservada en un sobre, mientras esta novela desarrolla el suspense alrededor de la ambición y las relaciones sentimentales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408331520"
+        "isbn-9788467083934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ccbd30312cf0b90",
+  "fuente_hash": "508263e784f2e91c",
   "origen": "chatgpt-web"
 }

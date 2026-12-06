@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nostalgia del papel encaja con lectores interesados en la historia del periodismo, la política española y los cambios en los medios de comunicación. Su recorrido por las relaciones entre empresas informativas, gobiernos y libertad de expresión se aleja de los manuales prácticos de escritura periodística.",
+      "texto": "Nostalgia del papel se dirige a lectores adultos interesados en la historia del periodismo, la política española y la libertad de expresión. Su recorrido por los cambios tecnológicos y empresariales de los medios encaja menos con quien busca un manual práctico de comunicación digital o una introducción breve al periodismo.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Mercedes Cabrera estudia la evolución de los medios de comunicación en España desde la prensa impresa hasta las plataformas digitales. Examina cómo la propiedad empresarial, la regulación estatal y las relaciones con el poder político han condicionado la independencia periodística, así como los efectos de la desinformación sobre el debate democrático.",
+      "texto": "Mercedes Cabrera examina cómo han evolucionado las relaciones entre el poder político y los medios de comunicación en España desde comienzos del siglo XX. Analiza la influencia de propietarios, editores y gobiernos sobre la independencia periodística, desde la prensa impresa hasta las plataformas digitales. También aborda la desinformación y la pérdida de confianza pública en los medios.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -21,17 +22,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nostalgia del papel puede leerse en tapa blanda o en Kindle. La edición impresa reúne 528 páginas y facilita la consulta física de distintos periodos históricos; Kindle permite llevar esa lectura en un dispositivo electrónico y acceder a ella sin transportar el volumen.",
+      "texto": "La tapa blanda reúne las 528 páginas de Nostalgia del papel en un volumen físico que permite consultar distintos periodos históricos y volver sobre sus argumentos. La edición Kindle facilita llevar esa misma lectura en un dispositivo electrónico y alternar sesiones sin transportar el libro impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nostalgia del papel y Caciquismo, cuestión social y regeneracionismo: Escritos políticos y sociales, 1903-1926: 11 (Cuadernos Insulanos) comparten el interés por la política española, aunque el segundo reúne escritos de Pedro Pérez Díaz y el primero estudia la evolución de los medios. También puede compararse con Cuba no existe: Historia crítica de la Revolución (ENSAYO), de José Antonio García Simón, por su perspectiva histórica sobre cuestiones políticas, aunque este último se centra en Cuba.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399234633",
+        "isbn-9791399182019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57dec470a214ee65",
+  "fuente_hash": "9d8df50485863023",
   "origen": "chatgpt-web"
 }

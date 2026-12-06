@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Se saldrán con la suya? (SUMA) encaja con lectores que buscan una novela de misterio y thriller en lugar de una historia centrada en el romance o la fantasía. Shari Lapena firma esta obra de 360 páginas, cuya clasificación sitúa el misterio como principal referencia para elegirla.",
+      "texto": "Encaja con lectores adultos interesados en el suspense doméstico, las ambiciones económicas y los personajes dispuestos a delinquir para conservar sus privilegios. Se aleja de las historias centradas en resolver un crimen desde la perspectiva de un detective, pues el conflicto nace de quienes contemplan cometerlo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un thriller doméstico en el que la estabilidad económica de una pareja desencadena un conflicto criminal. La posibilidad de recibir una herencia convierte el apego a las posesiones materiales en una cuestión de límites morales y consecuencias personales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Se saldrán con la suya? (SUMA) puede leerse en tapa blanda o Kindle. La edición impresa reúne 360 páginas y permite leer sin pantalla, mientras que Kindle facilita llevar el texto completo en un lector electrónico o en el móvil. Ambas opciones corresponden a la novela de Shari Lapena.",
+      "texto": "Las 360 páginas de la edición en tapa blanda de Suma de Letras permiten distribuir la lectura en varias sesiones y conservar un ejemplar físico. La versión Kindle permite continuar la novela desde dispositivos compatibles y ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Se saldrán con la suya? (SUMA) puede compararse con Nadie lo vio venir por compartir autora, Shari Lapena. El primero pertenece al misterio y al thriller y tiene 360 páginas, mientras que el segundo aparece identificado como una obra de ficción. La comparación se basa en la autoría común y en la distinta clasificación de ambos títulos.",
+      "texto": "Comparte autora y género con Nadie lo vio venir (Best Seller | Ficción), también de Shari Lapena. Frente al planteamiento de suspense de ese título, esta novela sitúa expresamente el origen del conflicto en una herencia y en la necesidad de conservar el patrimonio familiar.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466392495"
@@ -39,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8798a445c8bbcf08",
+  "fuente_hash": "e1e52e64426a470b",
   "origen": "chatgpt-web"
 }

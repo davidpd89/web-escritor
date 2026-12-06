@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna en una noche de lluvia 9 (Yuri), de Kuzushiro, encaja con lectores que buscan manga de romance y relaciones afectivas. Su orientación hacia el amor y la pareja lo diferencia de quienes prefieren cómic de aventuras o narraciones ajenas al género romántico.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 144 páginas de La luna en una noche de lluvia 9 (Yuri), de Kuzushiro, en un volumen físico. Su extensión es más reducida que la de una novela de varios cientos de páginas, por lo que resulta un ejemplar manejable para leer en papel.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La luna en una noche de lluvia 9 (Yuri), de Kuzushiro, tiene una referencia directa en La luna en una noche de lluvia 1 (Yuri): Universo Manga, también de Kuzushiro. Ambos comparten título, autoría y presentación como manga yuri; la diferencia identificable es su numeración, n.º 9 frente a n.º 1.",
+      "texto": "La luna en una noche de lluvia 9 (Yuri) se dirige a lectores juveniles interesados en historias románticas en formato manga y en las relaciones entre personajes femeninos. La música y el piano tienen presencia en este tomo, especialmente durante el recital de Saki y el encuentro emocional con Kanon.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La luna en una noche de lluvia 9 (Yuri) desarrolla una historia romántica alrededor de los sentimientos de Saki y Kanon. El recital de piano de Saki sirve de marco para un acercamiento entre ambas, mientras Kanon recuerda su primer encuentro y busca expresar lo que ha significado para ella la actuación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 144 páginas en un volumen físico de manga. Es el formato disponible para leer esta novena entrega y conservarla junto a los demás tomos de la serie.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La luna en una noche de lluvia 1 (Yuri): Universo Manga, de Kuzushiro, comparte serie y autoría con este noveno tomo. La diferencia está en la entrega identificada por cada título: el primero corresponde al volumen 1 y el actual al volumen 9, centrado en el recital de piano de Saki y su encuentro con Kanon.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "870b5535c2be9706",
+  "fuente_hash": "0d2fef3c3d73385c",
   "origen": "chatgpt-web"
 }

@@ -4,37 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kiyoshi, el exorcista 3 (Shônen) encaja con lectores interesados en aventuras fantásticas contadas mediante manga. Quienes busquen narrativa realista o una novela sin ilustraciones encontrarán aquí un género y una forma de lectura diferentes.",
+      "texto": "Kiyoshi, el exorcista 3 (Shônen) encaja con lectores juveniles que disfrutan de la fantasía sobrenatural, el ocultismo y las historias de exorcistas. Combina situaciones humorísticas con enfrentamientos demoníacos y amenazas para los ciudadanos, por lo que se aleja de los mangas centrados exclusivamente en el romance o la vida cotidiana.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kiyoshi, el exorcista 3 (Shônen) combina fantasía sobrenatural, humor y batallas de exorcismo. Un club de ocultismo introduce un ritual de invocación real, mientras un misterioso adversario ataca Naraku y toma rehenes, ampliando el conflicto más allá de las actividades del club.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kiyoshi, el exorcista 3 (Shônen) está disponible en tapa blanda, con 192 páginas en castellano. Su extensión permite leerlo en papel y guardarlo junto a otros volúmenes de manga, sin necesidad de utilizar un lector electrónico.",
+      "texto": "La tapa blanda reúne sus 192 páginas en un tomo de Distrito Manga. Es la edición disponible para quienes siguen la colección en papel y quieren incorporar este tercer volumen a su estantería junto a las demás entregas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kiyoshi, el exorcista 4 (Shônen) comparte autor, Shoichi Usui, y denominación de serie con Kiyoshi, el exorcista 3 (Shônen). Los títulos los identifican respectivamente con los números 4 y 3, una diferencia relevante para quien quiera distinguir ambos volúmenes.",
+      "texto": "Kiyoshi, el exorcista 3 (Shônen) se compara directamente con Kiyoshi, el exorcista 2 (Shônen) y Kiyoshi, el exorcista 4 (Shônen), ambos de Shoichi Usui. Los tres pertenecen a la misma serie: el segundo tomo ofrece una referencia de una entrega anterior y el cuarto permite situar el tercero dentro de la continuidad de la colección.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387962678"
+        "isbn-9791387962678",
+        "isbn-9791387962166"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc71164efe331e90",
+  "fuente_hash": "2cf159fe09940336",
   "origen": "chatgpt-web"
 }

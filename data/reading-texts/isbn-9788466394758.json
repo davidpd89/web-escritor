@@ -4,53 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos) está orientado a lectores de novela romántica que buscan una obra extensa en edición de bolsillo. Sus 544 páginas y su enfoque romántico encajan menos con quienes prefieren relatos cortos o narraciones centradas en otros géneros.",
+      "texto": "Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos) se dirige a lectores de romance que buscan una novela extensa de Elísabet Benavent. Sus 544 páginas y su clasificación romántica la alejan de quienes prefieren relatos breves o lecturas centradas en otros géneros.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos) pertenece a Penguin Bolsillo y se identifica como edición limitada. Reúne 544 páginas en castellano, con publicación editorial fechada el 2027-02-04, y se presenta como libro de bolsillo.",
+      "texto": "Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos) se presenta como una edición limitada de Penguin Bolsillo en tapa blanda. El volumen contiene 544 páginas en castellano y pertenece a la colección de libros de bolsillo de la editorial.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es una edición de bolsillo en tapa blanda, con 544 páginas publicadas por Penguin Bolsillo. Permite llevar una novela romántica extensa en un formato de papel pensado para el transporte y la lectura cotidiana, sin recurrir a un dispositivo electrónico.",
+      "texto": "La tapa blanda es el formato disponible de Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos). La edición de Penguin Bolsillo permite leer sus 544 páginas en un volumen físico de bolsillo, una opción para quienes prefieren llevar una novela extensa en papel.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de engañar al karma (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte autoría con Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos): ambas son obras de Elísabet Benavent. La primera destaca los cantos tintados como rasgo de edición, mientras que la segunda se presenta en formato de bolsillo y dentro del romance.",
+      "texto": "Toda la verdad de mis mentiras (edición especial firmada por la autora) (Campaña | Libros firmados) comparte autoría con Cómo (no) escribí nuestra historia (edición limitada) (Campaña | Ahora por menos): ambas son obras de Elísabet Benavent. La diferencia identificable está en las ediciones: una se presenta firmada por la autora y la otra como edición limitada de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788466380836"
+        "isbn-9788466390392",
+        "isbn-9788466395014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eba921009cd3bfad",
+  "fuente_hash": "aeb14f245962b4c3",
   "origen": "chatgpt-web"
 }

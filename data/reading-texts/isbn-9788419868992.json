@@ -1,42 +1,49 @@
 {
   "id": "isbn-9788419868992",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El secreto de Destructor (Crónicas de Lilium 3) (Colección Salamandra Middle Grade) está orientado a lectores de fantasía interesados en historias de secretos. La pertenencia a una colección Middle Grade señala su enfoque hacia el público juvenil. Encaja menos con quienes prefieren narraciones realistas o libros de divulgación.",
+      "texto": "Encaja con lectores infantiles interesados en criaturas mágicas, aventuras de grupo y conflictos entre distintos gremios. Se aleja de las historias realistas y plantea dilemas sobre la convivencia con seres considerados peligrosos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee como una novela de fantasía perteneciente a una serie, cuyo título identifica este volumen como el n.º 3. La lectura permite plantear conversaciones sobre la cooperación, la protección de las criaturas y las consecuencias de juzgarlas por su apariencia.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El secreto de Destructor (Crónicas de Lilium 3) (Colección Salamandra Middle Grade) es en tapa blanda y tiene 288 páginas. Este formato permite transportar el volumen sin la rigidez de una cubierta dura, algo práctico para una lectura repartida entre casa y desplazamientos. Salamandra lo publica en castellano.",
+      "texto": "La edición en tapa blanda reúne 288 páginas en un volumen de cubierta flexible. Su encuadernación permite transportarlo en una mochila para alternar la lectura en casa con la lectura fuera de ella.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El secreto de Destructor (Crónicas de Lilium 3) (Colección Salamandra Middle Grade) puede compararse con Colegio de poderes secretos 8 - En busca de Trece (Jóvenes lectores), de César Mallorquí, por su relación con la fantasía juvenil y los secretos. Paula Gallego firma una obra vinculada a Crónicas de Lilium, mientras que el título de César Mallorquí remite a un colegio con poderes. Ambos títulos incluyen una numeración, pero pertenecen a series diferentes.",
+      "texto": "Comparte autora y género fantástico con Estuche saga Gaueko: El romantasy del que todo el mundo habla (#Fantasy). La diferencia está en el enfoque: el estuche reúne una saga de romantasy, mientras que este volumen pertenece a una colección infantil centrada en criaturas mágicas y gremios.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387741297"
+        "isbn-9791388002120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0657cb191450d50e",
+  "fuente_hash": "2866275c0fd6ecc0",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marea de sangre (#Thriller), de Noelia Belén Liotti, se dirige a lectores de misterio, thriller y narrativa contemporánea. Su orientación hacia el suspense lo diferencia de las lecturas que buscan exclusivamente historias románticas o relatos infantiles.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Marea de sangre (#Thriller) está disponible en tapa blanda, con 320 páginas en castellano. La edición de Stefano Books permite leer la obra en papel y llevarla fuera de casa sin necesitar un lector electrónico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Marea de sangre (#Thriller) puede compararse con Aguas turbulentas por su relación con el misterio y los conflictos oscuros. La novela de Noelia Belén Liotti se identifica expresamente como thriller, mientras que la de Rankin Ian sitúa en Edimburgo un conflicto entre acontecimientos del pasado y del presente.",
+      "texto": "Marea de sangre, de Noelia Belén Liotti, está dirigida a lectores adultos que buscan investigaciones criminales con conspiraciones políticas y conflictos medioambientales. La trama incorpora una relación sentimental entre sus protagonistas, pero el eje de la historia es la investigación de un crimen y la red de intereses que aparece detrás.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Marea de sangre combina investigación criminal, ecoterrorismo y corrupción política en una trama de suspense. Una periodista y un criminólogo que se conocieron durante la adolescencia vuelven a encontrarse por un caso que destapa secretos y amenazas. La relación entre ambos añade un conflicto sentimental a la investigación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 320 páginas de Marea de sangre en un volumen físico de encuadernación flexible. Es el formato disponible de Stefano Books para esta edición en castellano, pensado para seguir la investigación en papel.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, comparte con Marea de sangre el género del thriller, aunque su planteamiento se articula alrededor de un formato de adviento. Marea de sangre, de Noelia Belén Liotti, desarrolla una investigación criminal vinculada al ecoterrorismo y la corrupción política, con una trama sentimental entre sus protagonistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370310318"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2cf1799b2fe82aaf",
+  "fuente_hash": "5ec4d86083e8561e",
   "origen": "chatgpt-web"
 }

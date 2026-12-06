@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Robert Kirkman y Charlie Adlard se dirige a lectores de cómic y novela gráfica que buscan una entrega numerada dentro de una colección. El título la identifica como el volumen 08/08, por lo que se diferencia de una novela independiente en prosa o de una publicación sin numeración.",
+      "texto": "Encaja con lectores de cómic que buscan historias de zombis, supervivencia y descomposición social. Los ataques de muertos vivientes contra personas vivas lo alejan de las preferencias de quienes buscan aventuras sin violencia física.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de terror y supervivencia en una sociedad desmantelada por una epidemia de zombis. El conflicto abarca tanto la amenaza de los muertos vivientes como las responsabilidades que surgen al desaparecer las instituciones y los servicios cotidianos. La colección entra en su etapa final.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Planeta Cómic se presenta en tapa dura y reúne 672 páginas en castellano. La encuadernación rígida permite conservar y consultar este volumen extenso de cómic, aunque su número de páginas hace menos cómodo transportarlo que un libro breve de bolsillo.",
+      "texto": "La tapa dura reúne 672 páginas e incorpora material complementario, entre el que figuran bocetos, páginas inéditas en color y comentarios sobre las portadas. El formato Kindle permite transportar la obra sin cargar con el volumen físico y consultarla desde dispositivos compatibles.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La obra de Robert Kirkman y Charlie Adlard puede compararse con El poder del fuego nº 06/06: 6 (Fantasía), que también cuenta con Robert Kirkman entre sus autores. La primera pertenece al ámbito del cómic y la novela gráfica y lleva la numeración 08/08, mientras que la segunda está firmada junto a Chris Samnee y presenta una referencia explícita a la fantasía en su título.",
+      "texto": "Comparte autoría con Invencible nº 04/06: 4 (Superhéroes) y El poder del fuego nº 06/06: 6 (Fantasía). Las tres obras cuentan con Robert Kirkman, aunque sus propuestas se distinguen por el protagonismo de los superhéroes, la fantasía o, en este volumen, la supervivencia ante una epidemia de zombis.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388103469"
+        "isbn-9791388103469",
+        "isbn-9788410471665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee31b9191392b4fd",
+  "fuente_hash": "01b8e17e656068d7",
   "origen": "chatgpt-web"
 }

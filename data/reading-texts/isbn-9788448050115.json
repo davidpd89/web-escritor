@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joaquín Sabina. Perdonen la tristeza. Edición tapa blanda (Música), de Javier Menéndez Flores, está dirigido a quienes leen biografías de figuras musicales y libros relacionados con el arte. Sus 520 páginas corresponden a una obra extensa sobre Joaquín Sabina; no responde a la búsqueda de una novela de ficción ni de un manual para aprender música.",
+      "texto": "Está dirigido a seguidores de Joaquín Sabina y lectores interesados en conocer su trayectoria musical y literaria mediante una biografía autorizada. Su contenido se orienta al estudio del artista y su producción, más que a quienes buscan exclusivamente una recopilación de canciones.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Javier Menéndez Flores revisa la trayectoria artística de Joaquín Sabina con especial atención a su producción posterior a 19 días y 500 noches. Examina grabaciones, actuaciones, colaboraciones musicales y publicaciones literarias. Más de un tercio del volumen corresponde a material inédito.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Libros Cúpula tiene 520 páginas y permite leer la biografía de Joaquín Sabina en papel. La tapa dura ofrece una cubierta rígida para conservarla o regalarla, mientras que Kindle evita transportar un libro de esa extensión. El audiolibro permite seguir el contenido mediante escucha, sin necesidad de mantener la lectura visual.",
+      "texto": "La edición en tapa blanda tiene 520 páginas y permite consultar la trayectoria musical en papel. La tapa dura favorece la conservación y el regalo, mientras que Kindle evita transportar un volumen extenso. El audiolibro permite seguir el relato biográfico durante desplazamientos o actividades cotidianas.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La biografía de Joaquín Sabina escrita por Javier Menéndez Flores comparte autor y temática musical con David Summers: en persona, aunque cada libro se centra en un artista distinto. Desde que era un crío, de Locus, también pertenece al ámbito de las figuras musicales, pero cambia la autoría y el protagonista. La comparación permite distinguir dos biografías del mismo escritor de una obra firmada por otro autor.",
+      "texto": "Extremoduro: De Profundis: La historia autorizada (Biografías y Memorias) y David Summers: en persona comparten la autoría de Javier Menéndez Flores y el interés por las trayectorias musicales. El primero aborda la historia de una formación, el segundo se centra en David Summers y este volumen estudia la producción artística y literaria de Joaquín Sabina.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448049379",
-        "isbn-9791399084894"
+        "isbn-9788448045333",
+        "isbn-9788448049379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b436770a7d83702f",
+  "fuente_hash": "4ede7eed91a2cff5",
   "origen": "chatgpt-web"
 }

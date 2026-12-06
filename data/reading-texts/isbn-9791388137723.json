@@ -1,44 +1,53 @@
 {
   "id": "isbn-9791388137723",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi novio caballo (Reservoir Gráfica) se dirige a quienes buscan lecturas vinculadas con las biografías y las memorias. La obra de Xiomara Correa Docampo tiene 160 páginas y se presenta en castellano, por lo que se distingue de una novela de fantasía o de un manual práctico.",
+      "texto": "Mi novio caballo encaja con lectores adultos interesados en historias de amor que cuestionan las convenciones de pareja mediante situaciones insólitas. Combina humor y romanticismo con reflexiones sobre el deseo y la intimidad; su planteamiento también incorpora una dimensión trágica, alejada de la comedia romántica convencional.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela gráfica romántica que utiliza una relación entre especies distintas para examinar qué se considera una pareja normal. La historia combina situaciones humorísticas con cuestiones sobre el deseo, las diferencias y la aceptación social, y desarrolla el conflicto hasta incorporar consecuencias trágicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Mi novio caballo (Reservoir Gráfica), editada por Reservoir Books, ofrece sus 160 páginas en un ejemplar físico que puede guardarse o regalarse. Kindle permite llevar la obra en formato digital y acceder a ella desde un dispositivo compatible, sin depender del libro impreso.",
+      "texto": "La tapa blanda reúne sus 160 páginas en una edición física, adecuada para leer la novela gráfica pasando sus páginas y conservarla en papel. Kindle permite acceder a la misma obra en formato digital, una alternativa para llevarla en el móvil o leerla sin transportar el ejemplar.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al andar: Vivencias del Camino de Santiago comparte con Mi novio caballo (Reservoir Gráfica) el interés por las experiencias personales, aunque el título de Carlos Díaz Ballesta sitúa esas vivencias en el Camino de Santiago. Alfred y Emily (Narrativa), de Doris Lessing, ofrece otra referencia de lectura centrada en nombres personales, pero identificada expresamente como narrativa.",
+      "texto": "A Business Proposal nº 10 (Manhwa), de Haehwa, Perilla, Narak, comparte con Mi novio caballo el componente romántico y su presentación gráfica. La diferencia está en el planteamiento: Xiomara Correa Docampo construye una fábula sobre una relación entre especies distintas y las convenciones sociales, mientras que el otro título pertenece a una serie de manhwa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388099496",
-        "isbn-9788426438515"
+        "isbn-9791387918552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "805805d7269381ca",
+  "fuente_hash": "e39828fe298b412d",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El imperio de trigan Vol. 6 encaja con lectores de cómic y novela gráfica que buscan un volumen identificado expresamente con el número 6. La obra reúne 240 páginas y está firmada por Oliver Frey, Gerry Wood y Mike Butterworth. Su presentación como volumen numerado encaja menos con quien busca un título sin numeración dentro de una colección.",
+      "texto": "El imperio de trigan Vol. 6 encaja con lectores de cómic que buscan aventuras de ciencia ficción, investigaciones y conflictos alrededor de la actividad científica. Quienes quieran empezar una historia desde su primer volumen encontrarán aquí una entrega avanzada de la serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen desarrolla una investigación a partir de un desastre ocurrido en el laboratorio de un científico de Trigópolis. Janno, Keren y Roffa asumen la tarea de averiguar qué ha sucedido, dentro de una serie que se aproxima a la publicación de su desenlace original.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El imperio de trigan Vol. 6 tiene una edición en tapa dura de 240 páginas, publicada por Albion en castellano. El título lo identifica como el n.º 6, un detalle útil para ordenar los ejemplares de una colección en papel. La cubierta rígida proporciona una encuadernación apropiada para guardar el volumen en una estantería y consultarlo de nuevo.",
+      "texto": "La tapa dura presenta sus 240 páginas en un único volumen físico publicado por Albion. Es la opción disponible para leer esta entrega en papel y conservarla junto al resto de la colección.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblioteca marvel 144. los 4 fantasticos 20 comparte la aventura de ciencia ficción en formato de cómic, aunque se centra en otra serie de personajes. Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids) también combina aventura y ciencia ficción, con una orientación infantil más explícita.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370582135",
+        "isbn-9788427222823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df0bdc3ac56568a5",
+  "fuente_hash": "643380cc2dfd46eb",
   "origen": "chatgpt-web"
 }

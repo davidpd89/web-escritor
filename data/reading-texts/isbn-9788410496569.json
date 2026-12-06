@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788410496569",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teatro inédito (Literaturas), de Yasmina Reza, encaja con quienes buscan textos teatrales y se interesan por la escritura dramática. Por su naturaleza teatral, se distingue de una novela narrativa convencional y de los manuales prácticos de creación artística.",
+      "texto": "Se dirige a lectores de teatro interesados en los conflictos personales que se manifiestan mediante conversaciones, silencios y monólogos. Por su estructura dramática, se diferencia de las novelas que desarrollan la psicología de los personajes mediante una voz narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen reúne cinco piezas teatrales que exploran los conflictos humanos a través de la palabra. Las conversaciones, los monólogos y las pausas revelan disputas de poder, inseguridades personales y dificultades para comprender a los demás en situaciones cotidianas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Teatro inédito (Literaturas) se publica en tapa blanda, con 472 páginas en castellano. El volumen físico permite volver sobre escenas y diálogos durante la lectura o el estudio de los textos teatrales, sin necesidad de una pantalla.",
+      "texto": "La tapa blanda reúne 472 páginas de textos teatrales y permite marcar intervenciones o realizar anotaciones durante su lectura. Kindle ofrece la posibilidad de consultar las obras desde un dispositivo electrónico y localizar fragmentos concretos mediante búsquedas de texto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Teatro inédito (Literaturas) comparte autoría con Babilonia y Hammerklavier y Ninguna parte, obras también firmadas por Yasmina Reza. La diferencia está en la forma literaria: Teatro inédito (Literaturas) se presenta como una obra teatral, mientras que los otros títulos pertenecen al ámbito de la ficción.",
+      "texto": "Babilonia (Best Seller | Ficción) comparte con esta recopilación de Yasmina Reza el interés por situaciones sociales cotidianas. El alba, la tarde, o la noche (Crónica y Periodismo), también de la autora, se diferencia por combinar pensamiento filosófico y retrato político en lugar de desarrollar conflictos mediante textos dramáticos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466382328",
-        "isbn-9788466382298"
+        "isbn-9791387600679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca368e2f1b007eb2",
+  "fuente_hash": "3c2684eb7b75c2b1",
   "origen": "chatgpt-web"
 }

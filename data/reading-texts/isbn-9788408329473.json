@@ -1,43 +1,48 @@
 {
   "id": "isbn-9788408329473",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "España a mi manera: Comer, beber y cocinar (Grandes chefs) se dirige a lectores interesados en la cocina, la gastronomía y las actividades vinculadas al tiempo libre. Sus 396 páginas encajan con quien busca una obra extensa sobre estos asuntos, pero menos con quien prefiere novelas de ficción o relatos de aventuras.",
+      "texto": "Está dirigido a quienes desean preparar platos tradicionales españoles y conocer la interpretación personal que hace de ellos José Andrés. Su enfoque gastronómico y cultural resulta menos adecuado para quienes buscan un manual centrado exclusivamente en nutrición o dietas.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne recetas de tapas, sopas, guisos, verduras, carnes, mariscos y postres, además de propuestas relacionadas con vinos y cócteles. Las preparaciones se acompañan de recuerdos personales y experiencias gastronómicas que permiten conocer el contexto cultural de los platos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "España a mi manera: Comer, beber y cocinar (Grandes chefs) se publica en tapa dura, con 396 páginas en castellano. Esta edición de Planeta Gastro permite consultar el volumen físicamente y conservarlo como libro de referencia sobre cocina y gastronomía.",
+      "texto": "La edición en tapa dura contiene 396 páginas y está pensada para quienes prefieren consultar las recetas en un volumen físico. La cubierta rígida ofrece mayor protección durante las consultas repetidas y también facilita su conservación como libro de regalo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "España a mi manera: Comer, beber y cocinar (Grandes chefs) comparte el interés por la gastronomía con Angelita: Huerta, vinos, cocina y cócteles (GASTRONOMIA). José Andrés plantea en su título una aproximación a comer, beber y cocinar en España, mientras David Villalón y Mario Villalón destacan la huerta, los vinos y los cócteles. La diferencia principal está en los asuntos gastronómicos que anuncia cada obra.",
+      "texto": "Comparte el interés por los recetarios de grandes chefs con 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs), aunque adopta la perspectiva individual de José Andrés. Frente a 101 platos de pescado y marisco (SABORES), abarca una variedad mayor de preparaciones y bebidas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387934293"
+        "isbn-9788408327158",
+        "isbn-9788425342295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1aaf6752ab112237",
+  "fuente_hash": "bbe8e2faa2a169ce",
   "origen": "chatgpt-web"
 }

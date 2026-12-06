@@ -4,36 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rita y Sr. Oso - ¡Vamos a la nieve! (Pequeñas manitas): Libro con mecanismos para deslizar, girar y soñar (Libros de cartón con solapas) está pensado para pequeños lectores que disfrutan manipulando elementos mientras exploran un libro. Sus mecanismos y su extensión breve encajan menos con quienes buscan una narración larga sin componentes interactivos.",
+      "texto": "Está dirigido a niños pequeños que comienzan a explorar los libros mediante el tacto y la lectura acompañada desde los primeros meses. Sus rimas y mecanismos responden a una etapa anterior a la lectura autónoma de cuentos extensos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Kids presenta un libro de cartón de 10 páginas con esquinas redondeadas y elementos móviles adaptados a manos pequeñas. Las ilustraciones de Marta Cabrol acompañan un texto rimado en castellano que combina lectura y manipulación.",
+      "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro se utiliza moviendo sus mecanismos para deslizar y girar, además de explorar las solapas de cartón. Sus 10 páginas permiten combinar la observación de las escenas con la manipulación de los elementos móviles durante una lectura compartida.",
+      "texto": "El niño participa en el cuento desplazando y girando los mecanismos integrados en las páginas. Durante la lectura acompañada, el adulto puede leer las rimas y animarle a reconocer animales, objetos y acciones, mientras practica movimientos relacionados con la motricidad fina.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura corresponde a una edición de cartón de 10 páginas, concebida para utilizar físicamente sus mecanismos móviles. Este formato permite deslizar, girar y abrir las partes manipulables, de modo que la interacción con el objeto forma parte de la lectura.",
+      "texto": "El formato físico de cartón permite manipular directamente las piezas móviles que forman parte del cuento. Las 10 páginas resistentes y las esquinas redondeadas facilitan las sesiones breves de lectura compartida y la exploración repetida de las ilustraciones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte protagonistas, autoría y propuesta manipulativa con Rita y Sr. Oso 5 - ¡Vamos al mar! (Pequeñas manitas): Libro con mecanismos para deslizar, girar y soñar (Libros de cartón con solapas). La diferencia está en el entorno de exploración: el mar frente a la nieve, donde este cuento introduce además la alternancia entre el juego y el descanso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388094156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0678534d27c22390",
+  "fuente_hash": "f38e8c36daa0b906",
   "origen": "chatgpt-web"
 }

@@ -1,32 +1,37 @@
 {
   "id": "isbn-9791388019951",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El soñador de refugios se dirige a lectores interesados en la memoria familiar, los vínculos entre hermanos y las historias personales atravesadas por la pérdida. Sus 176 páginas desarrollan un relato relacionado con la recuperación de la memoria de un familiar; no es un manual de nutrición ni una guía de bienestar.",
+      "texto": "El soñador de refugios se dirige a lectores de memorias familiares y relatos personales sobre la pérdida, los vínculos entre hermanos y el recuerdo de quienes fallecieron durante la crisis del sida. Su contenido se aleja de la ficción romántica y de los manuales de salud, pues parte de una experiencia familiar real.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Anna Caballé reconstruye la memoria de su hermano Carlos, dedicado a la poesía y la música, y fallecido de sida en 1993. La obra aborda el duelo, las consecuencias de la droga entre los jóvenes de aquella época y la relación entre dos hermanos mediante una perspectiva personal que conecta sus voces a través del tiempo.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El soñador de refugios está disponible en tapa blanda y Kindle. La edición física reúne 176 páginas y permite conservar el libro en papel; Kindle facilita llevar la lectura en un dispositivo electrónico sin transportar el ejemplar.",
+      "texto": "El soñador de refugios puede leerse en tapa blanda o en Kindle. La edición física reúne 176 páginas y permite conservar el testimonio familiar en papel; Kindle ofrece la misma opción de lectura en un dispositivo electrónico, sin necesidad de transportar el ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e75a8cac8ea6cea",
+  "fuente_hash": "8a2e6a52aed9ddb1",
   "origen": "chatgpt-web"
 }

@@ -1,43 +1,52 @@
 {
   "id": "isbn-9788410318984",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un cuento dirigido a quienes buscan abordar la frustración mediante una historia, especialmente en contextos de lectura infantil acompañada. No responde al planteamiento de un tratado de psicología para adultos ni al de una guía extensa de ejercicios.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura contiene 48 páginas en castellano y permite manejar el cuento como un libro físico de lectura compartida. Su extensión facilita retomarlo en distintas sesiones y la encuadernación rígida resulta práctica para conservarlo entre lecturas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Duelo animal: Entre el dolor de la ausencia y el amor que permanece (Crecimiento personal), de David Gómez, también aborda la gestión de emociones difíciles. La diferencia está en el conflicto tratado: el libro de David Gómez se centra en el duelo por la pérdida de un animal, mientras el cuento de Aiora Larrañaga Zugarramurdi aborda la frustración y cómo gestionarla.",
+      "texto": "Un, dos, tres, ¡probamos otra vez!: Un cuento para entender y gestionar la frustración está dirigido a niños que empiezan a reconocer y expresar sus emociones, con acompañamiento de adultos. Trata situaciones habituales como equivocarse, perder o no conseguir algo, por lo que su contenido se diferencia del de los cuentos centrados principalmente en aventuras o fantasía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El libro permite trabajar la frustración mediante la lectura compartida y la conversación sobre situaciones cotidianas. Sus 48 páginas incorporan una guía para educadores y familias, con recursos para hablar de las emociones tanto en casa como en el colegio.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne sus 48 páginas en un álbum ilustrado con encuadernación rígida. Es el formato disponible para utilizar durante la lectura compartida, volver sobre sus páginas y conservarlo como material de consulta familiar o educativa.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años comparte el público infantil, pero aborda la exploración del mundo y el aprendizaje de conocimientos. Un, dos, tres, ¡probamos otra vez! se centra en reconocer la frustración y adquirir recursos para gestionar las emociones.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789507885365"
+        "isbn-9788353755235"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c60c3b9836d0e55",
+  "fuente_hash": "88661cdbabf2b75e",
   "origen": "chatgpt-web"
 }

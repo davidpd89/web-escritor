@@ -4,41 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La seducción (Reservoir Narrativa), de Sara Torres, se dirige a lectores de romance y narrativa contemporánea interesados también en el cómic y la novela gráfica. Su clasificación combina esos tres ámbitos, por lo que se aleja del perfil de quien busca exclusivamente fantasía, aventuras o narrativa histórica.",
+      "texto": "Encaja con lectores de narrativa contemporánea interesados en el deseo femenino, la intimidad y las relaciones afectivas complejas. Se aleja de las historias románticas centradas en el enamoramiento correspondido, pues concede mayor importancia a la distancia emocional y la fantasía sexual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 168 páginas de La seducción (Reservoir Narrativa), de Sara Torres, en una edición física de Reservoir Books. Kindle permite optar por la lectura digital; también figura la tapa blanda y el audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura centrada en la dimensión psicológica del deseo y la percepción de la intimidad. La fotografía y la diferencia de edad entre las protagonistas permiten explorar cómo la mirada y las expectativas condicionan las relaciones personales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El principal rasgo distintivo de esta edición especial de Reservoir Books es la incorporación de contenido inédito, además de su encuadernación en tapa dura. Publicada en castellano el 19 de noviembre de 2026, reúne 168 páginas en un volumen de extensión reducida. Frente a la oferta en tapa blanda, Kindle y audiolibro, esta presentación combina el interés por el material adicional con la conservación del ejemplar físico.",
+      "evidencias": [
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La seducción (Reservoir Narrativa), de Sara Torres, comparte el ámbito romántico con Amarte hasta perder el aliento 1 (Shôjo), de Keiko Iwashita, y La luna en una noche de lluvia 1 (Yuri): Universo Manga, de Kuzushiro. La diferencia está en su clasificación como narrativa contemporánea y cómic y novela gráfica, frente a las identificaciones shôjo y yuri de esos títulos.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne 168 páginas y contenido inédito, mientras que la tapa blanda resulta práctica para transportar el libro. Kindle permite leerlo desde dispositivos electrónicos y el audiolibro ofrece una alternativa para quienes prefieren escuchar la narración.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que hay (Best Seller | Ficción) comparte con esta novela la exploración del deseo y los vínculos entre mujeres. Ambas obras pertenecen a Sara Torres, aunque aquella aborda el duelo y las relaciones familiares desde la memoria, mientras que esta se centra en la seducción y la fantasía sexual.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962494",
-        "isbn-9791387962814"
+        "isbn-9788466382052",
+        "isbn-9788466379830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64383e083995c991",
+  "fuente_hash": "ca42f28867659196",
   "origen": "chatgpt-web"
 }

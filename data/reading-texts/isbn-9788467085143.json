@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tesoro del convento caído (Novela) encaja con lectores interesados en los clásicos y la narrativa contemporánea. Peridis firma una novela de 416 páginas, con una extensión considerable para quien busca una lectura larga; no está orientada a quienes prefieren libros breves.",
+      "texto": "Se dirige a lectores adultos interesados en la memoria personal, la vida rural durante la posguerra y la conservación del patrimonio. Encaja menos con quienes buscan una ficción completamente desligada de experiencias autobiográficas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura combina recuerdos autobiográficos, ficción y reflexión sobre la cooperación entre personas. La recuperación de monumentos y el desarrollo de las comunidades rurales forman parte de una trayectoria vital narrada con humor y elementos de fantasía.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El tesoro del convento caído (Novela) está disponible en tapa blanda, en una edición de bolsillo de 416 páginas. Este formato reúne una novela de extensión considerable en un volumen físico pensado para quien prefiere leer en papel y disponer de una edición manejable.",
+      "texto": "Las 416 páginas se presentan en una edición de bolsillo con tapa blanda. Este formato facilita llevar el ejemplar durante los desplazamientos y alternar la lectura en casa con sesiones fuera de ella.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tesoro del convento caído (Novela) comparte con 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) el interés por el aprendizaje a lo largo de la vida. Peridis aborda ese aprendizaje desde sus recuerdos personales y la participación en proyectos colectivos de recuperación patrimonial.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f5b70462ba4dc28",
+  "fuente_hash": "72dd6b9a3f6118d1",
   "origen": "chatgpt-web"
 }

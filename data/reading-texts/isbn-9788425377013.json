@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cenizas del mal (Novela de intriga), de Daldo Bonet, se dirige a lectores interesados en el misterio, el thriller y las novelas de intriga. Sus 464 páginas corresponden a una lectura de extensión considerable; no es una propuesta de fantasía, romance o divulgación práctica.",
+      "texto": "Encaja con lectores de intriga que disfrutan de las investigaciones periodísticas y los secretos ocultos durante décadas. Se aleja de quienes prefieren misterios ligeros, pues la búsqueda de respuestas pone en peligro al protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un thriller de investigación ambientado en Sitges, en 2014, con el periodismo como motor narrativo. La tensión nace del contraste entre la necesidad de esclarecer el pasado y las amenazas que surgen al cuestionar el silencio colectivo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las cenizas del mal (Novela de intriga), de Daldo Bonet, está disponible en tapa blanda y Kindle. La edición física reúne sus 464 páginas en papel, mientras que la digital permite leer la novela desde un dispositivo electrónico sin transportar el ejemplar.",
+      "texto": "La tapa blanda permite disponer de las 464 páginas en papel para una lectura prolongada. La versión Kindle facilita continuar la investigación desde el móvil o un lector electrónico sin transportar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y género con El caso de la desaparición en el Jardín del Mar: Un misterio en la Costa Brava (KING), de Daldo Bonet. Frente al misterio de una desaparición en la Costa Brava, esta novela sitúa en Sitges una investigación periodística relacionada con la muerte de un sacerdote.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2e26575990756b8",
+  "fuente_hash": "6f5fdf4f7f214fc4",
   "origen": "chatgpt-web"
 }

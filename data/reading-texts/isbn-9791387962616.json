@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El incidente Darwin 9 (Seinen), de Shun Umezawa, se dirige a lectores de ciencia ficción que prefieren seguir sus historias mediante el cómic. Su combinación de fantasía y ciencia ficción lo aleja de quienes buscan narrativa realista sin elementos especulativos.",
+      "texto": "Encaja con lectores de manga seinen interesados en la ciencia ficción y los dilemas sobre la naturaleza humana. El secuestro, el terrorismo y los enfrentamientos familiares lo alejan de las historias de aventuras ligeras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina ciencia ficción y acción dentro de una historia narrada en formato manga. La condición híbrida de Charlie introduce cuestiones sobre la identidad humana, mientras que el conflicto entre hermanos añade una dimensión personal al enfrentamiento.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El incidente Darwin 9 (Seinen) está disponible en tapa blanda, con 160 páginas en castellano. Este formato permite conservar el volumen en una colección física de cómics y consultarlo sin depender de dispositivos electrónicos.",
+      "texto": "La edición en tapa blanda reúne 160 páginas de manga en un volumen manejable. El formato físico permite conservar la composición de las viñetas y colocar este tomo junto a los anteriores de la colección.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El incidente Darwin 1 (Seinen): Universo Manga comparte autoría con El incidente Darwin 9 (Seinen), pues ambos son de Shun Umezawa. En cambio, 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), de Francisco Ibáñez, ofrece otra línea de cómic, identificada por su título con el humor, frente a la ciencia ficción del volumen de Shun Umezawa.",
+      "texto": "El incidente Darwin 1 (Seinen): Universo Manga comparte autoría y serie con este volumen, pero constituye el comienzo de la historia. Ambos pertenecen al manga de crítica social, mientras que esta novena entrega centra su conflicto en el secuestro y la confrontación familiar.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962791",
-        "isbn-9788402431790"
+        "isbn-9791387962791"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33e5766de6a6ea3e",
+  "fuente_hash": "db0f732769671737",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bones: ¿Cuál es tu razón para sobrevivir?: 1 (Matchstories Romántica Fantasy), de K. L. Speer, se orienta a lectores de fantasía con interés por el terror y la ciencia ficción. Sus 640 páginas suponen una lectura extensa y encajan menos con quienes prefieren novelas realistas o libros breves.",
+      "texto": "Encaja con lectores de fantasía romántica interesados en escenarios postapocalípticos, protagonistas marcadas por el cautiverio y conflictos de supervivencia. La violencia, la explotación de poderes sobrenaturales y las heridas emocionales lo alejan de las historias románticas ligeras.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía postapocalíptica, romance y reconstrucción emocional. La capacidad sobrenatural de curar heridas convierte a la protagonista en un recurso codiciado, mientras la rebelión y la posibilidad de establecer nuevos vínculos amplían el conflicto más allá de la supervivencia individual.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bones: ¿Cuál es tu razón para sobrevivir?: 1 (Matchstories Romántica Fantasy) se ofrece en tapa blanda y Kindle. La edición física reúne 640 páginas para leer y conservar en papel; Kindle permite transportar esa misma extensión en un dispositivo electrónico o consultarla desde el móvil.",
+      "texto": "La edición en tapa blanda contiene 640 páginas y permite conservar la novela en una biblioteca física. Kindle reduce el peso durante los desplazamientos y facilita la lectura de una obra extensa mediante el ajuste del tamaño de letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bones: ¿Cuál es tu razón para sobrevivir?: 1 (Matchstories Romántica Fantasy) comparte su orientación fantástica con Asistente del villano (edición especial limitada) (Faeris Editorial), de Hannah Nicole Maehrer. La obra de K. L. Speer incorpora también el terror y la ciencia ficción entre sus géneros, mientras que la de Hannah Nicole Maehrer se identifica por su edición especial limitada.",
+      "texto": "Tiene en común con Alas de escarcha y oro: El canto del cisne la presencia de protagonistas cuyos dones sobrenaturales condicionan su seguridad. La novela de K. L. Speer sitúa ese conflicto en una sociedad postapocalíptica donde las capacidades extraordinarias pueden convertirse en armas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388108112"
+        "isbn-9791387949938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e21ab6c96c0bfee9",
+  "fuente_hash": "02cb6ff79388b9cf",
   "origen": "chatgpt-web"
 }

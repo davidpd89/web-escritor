@@ -4,60 +4,64 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dominio (edición especial limitada en tapa dura con los cantos pintados): Cómo el cristianismo dio forma a Occidente (ATICO HISTORIA) está dirigido a lectores de historia, ensayo y religión interesados en la influencia cultural del cristianismo. Su planteamiento histórico se diferencia de una narración de ficción o de un manual práctico de creencias.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por la tapa dura y los cantos pintados anunciados en el título, además de su carácter especial limitado. Publicada por Atico de los Libros, reúne 624 páginas en castellano y tiene fecha editorial del 30 de noviembre de 2026. Su ISBN 9791387592981 identifica esta presentación específica.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro examina la relación entre el cristianismo y la formación histórica de Occidente. Tom Holland aborda esa cuestión en una obra clasificada como historia, ensayo y religión y espiritualidad. El enfoque anunciado sitúa la influencia de una tradición religiosa sobre una civilización como asunto central, más allá de la exposición de creencias aisladas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de Dominio, que cuenta con 624 páginas. Los cantos pintados aportan un rasgo físico diferenciador para quien quiera conservarla o regalarla, mientras que la encuadernación rígida facilita su colocación en una biblioteca. Su extensión también permite plantear una lectura repartida en varias sesiones.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Dominio puede compararse con Santas vivas: Del éxtasis al olvido (Historia), de Rebeca Sanmartín, por su relación con la historia religiosa. Tom Holland plantea una cuestión amplia, la influencia del cristianismo en Occidente, mientras que el título de Santas vivas delimita su atención a las santas y al tránsito del éxtasis al olvido. Ambos presentan escalas temáticas diferentes.",
+      "texto": "Dominio encaja con lectores interesados en la historia de Occidente, el cristianismo y la influencia de las religiones en la formación de las sociedades modernas. Su recorrido histórico y cultural puede resultar menos adecuado para quien busque un manual de doctrina religiosa o una exposición limitada a la historia de la Iglesia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición especial limitada de Atico de los Libros presenta tapa dura con cantos pintados y 624 páginas en castellano. Publicada el 30 de noviembre de 2026, reúne el recorrido histórico de Tom Holland sobre la influencia del cristianismo en Occidente en una edición física de presentación especial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Dominio examina cómo el cristianismo ha influido en la construcción cultural, política y social de Occidente. Tom Holland recorre un arco histórico que comienza en la Antigüedad e incluye la formación de la Iglesia, las transformaciones culturales, el feminismo y las crisis migratorias actuales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición disponible es una tapa dura especial limitada con cantos pintados y 624 páginas. Su encuadernación física permite conservar un volumen extenso para consulta y relectura, además de ofrecer una presentación diferenciada para regalar; no hay otros formatos disponibles para esta edición.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve historia de la alquimia: El arte que unió química, magia y espíritu, de Luis Enrique Íñigo Fernández, comparte el interés por la historia de las ideas y las tradiciones culturales vinculadas a la espiritualidad. Sin embargo, se concentra en la alquimia, mientras que Dominio, de Tom Holland, estudia la influencia del cristianismo en la formación histórica de Occidente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430629725"
+        "isbn-9791388032585",
+        "isbn-9791388395031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba330de7a5964afb",
+  "fuente_hash": "a2d2fccfbf738fb1",
   "origen": "chatgpt-web"
 }

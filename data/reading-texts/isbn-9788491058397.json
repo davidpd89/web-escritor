@@ -1,56 +1,62 @@
 {
   "id": "isbn-9788491058397",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos literarios interesados en una obra extensa de Lev Tolstoi. Sus 1024 páginas y su clasificación como narrativa e historia la sitúan lejos de los ensayos breves o los manuales prácticos; requiere tiempo para completar la lectura.",
+      "texto": "Encaja con lectores de clásicos interesados en las relaciones extramatrimoniales, las convenciones sociales y las consecuencias de las decisiones sentimentales. Se aleja de las preferencias de quien busca un romance ligero o una lectura breve, tanto por su dimensión trágica como por sus 1024 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La novela aborda el conflicto entre el deseo individual y las expectativas de la sociedad a través de una relación extramatrimonial. El componente sentimental sirve también para examinar las diferencias entre la felicidad privada y la posición social. Su planteamiento combina tragedia personal y observación de las relaciones humanas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) pertenece a la colección de ediciones conmemorativas de Penguin Clásicos. Esta presentación en tapa dura contiene 1024 páginas en castellano, se publica el 19 de noviembre de 2026 y tiene el ISBN 9788491058397.",
+      "texto": "Esta edición conmemorativa de Penguin Clásicos incorpora la traducción al castellano de Irene y Laura Andresco y presenta una encuadernación en tapa dura. El volumen tiene 1024 páginas y se publicó el 19 de noviembre de 2026, datos que permiten identificar esta versión frente a otras ediciones de la obra.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
         "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "formato_edicion",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 1024 páginas de Anna Karénina en un volumen físico de gran extensión. Esta encuadernación responde a una edición conmemorativa destinada a conservarse en una biblioteca o regalarse; por su tamaño, resulta menos manejable para llevarla diariamente.",
+      "texto": "La tapa dura proporciona una encuadernación adecuada para conservar las 1024 páginas de esta edición conmemorativa. Su extensión favorece una lectura repartida en varias sesiones, preferiblemente en casa o en lugares donde pueda apoyarse el volumen con comodidad.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "David Copperfield (edición especial en tapa dura) (Ediciones Conmemorativas), de Charles Dickens, comparte con Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) su condición de clásico y su presentación conmemorativa. La diferencia principal es la autoría: Lev Tolstoi firma Anna Karénina, mientras que Charles Dickens es el autor de David Copperfield.",
+      "texto": "1+1 Clásicos POP comparte con esta novela su vinculación con la literatura clásica. La diferencia editorial está en que ese título reúne la autoría de Varios autores, mientras que el volumen de Lev Tolstoi desarrolla una historia individual de adulterio y conflicto social a lo largo de 1024 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788491058250"
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb994a195ff76097",
+  "fuente_hash": "f902729cbb2bead9",
   "origen": "chatgpt-web"
 }

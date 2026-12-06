@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Munda encaja con lectores interesados en la experimentación literaria, la poesía y las novelas que reflexionan sobre su propia escritura. Quien busque una narración convencional y exclusivamente argumental encontrará una estructura que combina cartas, traducciones y procedimientos poéticos.",
+      "texto": "Munda se dirige a lectores adultos interesados en la literatura experimental y en los mecanismos de la escritura. Juan Cárdenas combina correspondencia, poesía y reflexión sobre la traducción en una obra que exige atención a sus cambios de forma; encaja menos con quien busca una narración lineal centrada en una sola trama.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Munda, de Juan Cárdenas, plantea una lectura híbrida entre novela epistolar, poesía y reflexión sobre la traducción. Su construcción procede de la reelaboración de otro texto del autor y convierte la revisión literaria en parte de la propia obra, con componentes autobiográficos e históricos.",
+      "texto": "Munda propone una novela epistolar que incorpora procedimientos poéticos, materiales autobiográficos y reflexiones sobre la traducción. Nace de la revisión de una obra anterior de Juan Cárdenas y convierte ese trabajo de reescritura en parte de su planteamiento literario. La lectura alterna registros y formas narrativas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,30 +23,43 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Periférica presenta Munda en castellano, con 224 páginas y encuadernación de tapa blanda. La obra nace de la transformación de El diablo de las provincias, mediante recortes y reorganización del texto, hasta adquirir una identidad literaria distinta de la novela de origen.",
+      "texto": "Esta edición de Munda está publicada por Editorial Periférica en castellano y tiene 224 páginas en tapa blanda. Se identifica con el ISBN 9788410171985 y corresponde a la publicación editorial de noviembre de 2026. Reúne en un volumen la novela epistolar y sus componentes poéticos y de reflexión literaria.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
         "idioma",
+        "isbn13",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Munda puede leerse en tapa blanda o en Kindle. La edición impresa de Editorial Periférica reúne sus 224 páginas en un volumen físico, mientras que Kindle permite consultar sus pasajes poéticos, cartas y reflexiones desde un lector electrónico o una aplicación compatible.",
+      "texto": "Munda puede leerse en tapa blanda o en Kindle. La edición impresa de 224 páginas permite consultar físicamente los pasajes de una obra que alterna poesía, correspondencia y reflexión sobre la escritura; Kindle facilita llevarla en el móvil o cambiar el tamaño de letra durante la lectura.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Munda puede compararse con 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.) por su relación con propuestas narrativas de estructura poco convencional. La diferencia documentada está en Munda: Juan Cárdenas articula una novela epistolar con poesía y traducciones, mientras que el otro título se presenta como una enciclopedia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412983401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5f4bae4b052f598",
+  "fuente_hash": "94639be869d0b671",
   "origen": "chatgpt-web"
 }

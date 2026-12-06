@@ -4,43 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ratonera (Biblioteca Agatha Christie) está dirigida a lectores interesados en la narrativa contemporánea y en la obra de Agatha Christie. Su edición de bolsillo de 144 páginas también permite tener en cuenta su extensión; no es una elección orientada a quien busque una novela extensa.",
+      "texto": "La ratonera (Biblioteca Agatha Christie) está dirigida a lectores que disfrutan de los misterios criminales, los espacios cerrados y los sospechosos entre los que hay que identificar al culpable. Su formato teatral puede resultar menos adecuado para quien busque una novela narrada en prosa o una historia de acción y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ratonera plantea un misterio de asesinato con estructura teatral: varios huéspedes quedan aislados en una pensión y todos pasan a ser sospechosos cuando aparece una víctima. La investigación avanza dentro de un grupo reducido, donde cada personaje puede ocultar información relevante.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece La ratonera (Biblioteca Agatha Christie) en un libro de bolsillo de 144 páginas, pensado para llevar en formato físico. Kindle proporciona la alternativa digital, sin necesidad de transportar el ejemplar impreso.",
+      "texto": "El libro de bolsillo en tapa blanda concentra sus 144 páginas en un ejemplar físico manejable. Kindle permite acceder a la misma obra en formato digital, una alternativa para quienes prefieren leer en pantalla y no guardar libros en papel.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "«El asesinato de Roger Ackroyd (Edición especial con cantos tintados)», de Agatha Christie, permite comparar dos títulos de la misma autora. Frente a la edición de bolsillo de La ratonera (Biblioteca Agatha Christie), el otro libro se presenta en una edición especial coleccionista con cantos tintados y la resolución del enigma en un sobre sellado. «El enigmático míster Quin» ofrece otra alternativa de la autora, esta vez con doce relatos.",
+      "texto": "El enigmático míster Quin, también de Agatha Christie, reúne doce relatos protagonizados por un personaje singular; La ratonera desarrolla, en cambio, un único misterio mediante una obra teatral. El misterio de las siete esferas comparte el entorno de una mansión y un grupo de personajes, pero parte de una broma entre amigos en lugar de un asesinato en una pensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083934",
-        "isbn-9788408331520"
+        "isbn-9788408331520",
+        "isbn-9788467085082",
+        "isbn-9788467065244"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf799dade6f5ec6b",
+  "fuente_hash": "497c12db493e1992",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pecado original de Takopi (pack 1-2) (Shônen) se dirige a lectores de manga que buscan narrativa contemporánea en viñetas. Su clasificación como cómic y novela gráfica lo aleja de quienes prefieren novelas tradicionales escritas únicamente en prosa.",
+      "texto": "El pecado original de Takopi (pack 1-2) (Shônen) se dirige a lectores juveniles interesados en el manga de ciencia ficción y en historias con conflictos emocionales difíciles. La convivencia de un extraterrestre ingenuo con una niña cuya vida atraviesa circunstancias muy duras introduce material sensible, por lo que requiere valorar la madurez del lector antes de elegirlo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El pecado original de Takopi (pack 1-2) (Shônen) combina ciencia ficción y drama mediante el encuentro entre un extraterrestre y una niña terrícola. La misión de Takopi de repartir felicidad choca con una realidad que no comprende, y la historia aborda las consecuencias de ese contraste. El propio volumen incluye una advertencia sobre su alto contenido sensible.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El pecado original de Takopi (pack 1-2) (Shônen) se presenta en tapa blanda y reúne 384 páginas. Este formato permite conservar el pack en papel y consultar sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda agrupa 384 páginas y los dos volúmenes de la serie en un único pack. Es una opción física para quienes prefieren tener ambas entregas reunidas en una sola compra y conservarlas juntas en la estantería.",
       "evidencias": [
-        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los pecados de la familia Ichinose 6 (Shônen) comparte con El pecado original de Takopi (pack 1-2) (Shônen) la autoría de Taizan 5 y su identificación como shônen. La diferencia visible está en la presentación: uno lleva el número 6 en el título, mientras el otro reúne un pack identificado como 1-2.",
+      "texto": "El pecado original de Takopi (pack 1-2) (Shônen) comparte autoría con Los pecados de la familia Ichinose 6 (Shônen), también de Taizan 5. Ambos permiten comparar distintas obras manga del mismo autor; este pack reúne los dos tomos de una historia de ciencia ficción protagonizada por un extraterrestre y una niña, con especial presencia de contenido sensible.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1612877dc934308c",
+  "fuente_hash": "991b73bddf3c0388",
   "origen": "chatgpt-web"
 }

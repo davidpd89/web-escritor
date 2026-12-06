@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Código fuente: Mis inicios (Best Seller | Ficción), de Bill Gates, pertenece al ámbito de las biografías y memorias. Se orienta a lectores interesados en relatos personales y trayectorias vitales, no a quienes buscan una novela fantástica o una historia romántica de ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Código fuente: Mis inicios (Best Seller | Ficción) tiene 368 páginas y ofrece tapa dura para conservar el ejemplar, además de tapa blanda, cuya edición de Penguin Bolsillo facilita transportarlo. Kindle permite leerlo en el móvil o en un lector electrónico; el audiolibro ofrece la alternativa de escucharlo sin seguir el texto impreso.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Código fuente: Mis inicios (Best Seller | Ficción) y Al andar: Vivencias del Camino de Santiago comparten el interés por las experiencias personales. Bill Gates presenta sus inicios desde el ámbito de las memorias, mientras que Carlos Díaz Ballesta delimita su obra a las vivencias relacionadas con el Camino de Santiago.",
+      "texto": "Encaja con lectores adultos interesados en las memorias personales, los comienzos profesionales y la relación entre formación, tecnología y trayectoria vital. No es la opción adecuada para quien busca un manual de programación o un análisis técnico de la industria del software, porque se centra en la experiencia personal de Bill Gates.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro reconstruye la infancia y los primeros proyectos de Bill Gates desde su propia perspectiva, con atención a su entorno familiar, sus amistades y su acercamiento a los ordenadores. También aborda sus dificultades de integración y el proceso personal que precedió al inicio de su trayectoria empresarial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura ofrece una presentación física para conservar el libro, mientras que la tapa blanda facilita llevarlo en la mochila o leerlo fuera de casa; ambas corresponden a una obra de 368 páginas. Kindle permite acceder al texto desde dispositivos electrónicos y el audiolibro ofrece la alternativa de escucharlo sin depender de la lectura en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo evitar un desastre climático: Las soluciones que ya tenemos y los avances que aún necesitamos (Best Seller | Ficción), de Bill Gates comparte autoría, pero se ocupa de las soluciones frente al cambio climático, mientras Código fuente: Mis inicios reconstruye una trayectoria personal. 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), de Dick Van Dyke también parte de una experiencia vital, aunque se orienta a la longevidad y la forma de afrontar la vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388099496"
+        "isbn-9788466358606",
+        "isbn-9791387852290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98c05fb7348d84df",
+  "fuente_hash": "7b3810e44a2f8a47",
   "origen": "chatgpt-web"
 }

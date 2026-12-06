@@ -4,52 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi nombre es Emilia del Valle se dirige a lectores interesados en la novela histórica, las aventuras y la narrativa contemporánea de Isabel Allende. Por su orientación narrativa, encaja menos con quienes buscan ensayos históricos o relatos centrados exclusivamente en el misterio.",
+      "texto": "Encaja con lectores de ficción histórica interesados en la independencia femenina, el periodismo y los conflictos políticos. Quienes busquen una historia exclusivamente romántica encontrarán también acontecimientos bélicos y una búsqueda de los orígenes familiares.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la novela histórica con la aventura y la búsqueda de identidad personal. La guerra civil chilena de 1891 proporciona el contexto desde el que se examinan las dificultades profesionales de una periodista y su voluntad de independencia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Mi nombre es Emilia del Valle incorpora cantos tintados y encuadernación en tapa dura. Penguin Bolsillo la publica en castellano el 19 de noviembre de 2026, con 368 páginas e ISBN 9788466393706, características que identifican esta presentación concreta.",
+      "texto": "Penguin Bolsillo presenta esta edición limitada en tapa dura y con cantos tintados. El volumen contiene 368 páginas en castellano y está fechado el 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "formato_edicion",
         "numero_paginas",
-        "isbn13",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta versión se ofrece en tapa dura, con 368 páginas y cantos tintados que forman parte de su presentación física. Es una opción para quien prefiere conservar el volumen en papel o regalar una edición diferenciada por su acabado exterior.",
+      "texto": "La tapa dura protege las 368 páginas mediante cubiertas rígidas y favorece la conservación del ejemplar. El acabado de los cantos tintados distingue este formato para quienes desean regalar el libro o incorporarlo a una colección personal.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de los espíritus comparte autoría con Mi nombre es Emilia del Valle y pertenece también al ámbito de la narrativa. La primera presenta una historia familiar, mientras que Mi nombre es Emilia del Valle se sitúa entre la novela histórica, la aventura y la narrativa contemporánea.",
+      "texto": "Hija de la fortuna (Best Seller | Ficción) pertenece a la misma saga familiar de Isabel Allende. Esta novela amplía ese universo mediante una protagonista dedicada al periodismo, cuya búsqueda de sus raíces coincide con la guerra civil chilena de 1891.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401042751"
+        "isbn-9788466360685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "941a59e751fdc7fb",
+  "fuente_hash": "b795af4ea79c548c",
   "origen": "chatgpt-web"
 }

@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La presencia de la filosofía (Serie ENDEBATE) está dirigida a lectores interesados en ensayos y cuestiones filosóficas. Su orientación hacia la reflexión teórica la diferencia de la narrativa de ficción y de los libros de consejos prácticos sobre bienestar.",
+      "texto": "Se dirige a lectores interesados en aplicar la reflexión filosófica a los problemas políticos, tecnológicos y culturales del presente. Su propósito crítico lo distancia de una introducción centrada exclusivamente en memorizar doctrinas o sistemas de pensamiento.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La presencia de la filosofía (Serie ENDEBATE) tiene una edición en tapa blanda de 136 páginas en castellano. Su extensión relativamente breve facilita llevarla y distribuir la lectura en varias sesiones, con posibilidad de volver a los pasajes anteriores. La publica Debate.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la utilidad contemporánea de la filosofía ante las transformaciones tecnológicas, la crisis climática y la incertidumbre política. Wolfram Eilenberger recurre a Sócrates, Foucault, Kant y Adorno para plantear el pensamiento crítico como herramienta de comprensión del presente.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 136 páginas, una extensión manejable para alternar la lectura con momentos de reflexión. El soporte físico permite subrayar argumentos y recuperar pasajes durante conversaciones sobre las cuestiones planteadas.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La presencia de la filosofía (Serie ENDEBATE) comparte interés filosófico con Arendt y la antropología de la condición plural en doble movimiento, de Javier Pons-Gallach. El título de Javier Pons-Gallach delimita su estudio a la condición plural, mientras que el de Wolfram Eilenberger plantea la presencia de la filosofía en términos más generales. Ambos se distinguen de Astrología, filosofía y magia: Un camino de práctica espiritual, de Soledad Davies, por el enfoque espiritual anunciado en este último.",
+      "texto": "Comparte el ámbito del ensayo filosófico con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera. El rasgo distintivo del libro de Wolfram Eilenberger es su atención a la función práctica del pensamiento crítico ante las crisis contemporáneas.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399308358",
-        "isbn-9788411214315"
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7f28fde085eccb8",
+  "fuente_hash": "9553fb072adcef66",
   "origen": "chatgpt-web"
 }

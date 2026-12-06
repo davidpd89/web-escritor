@@ -4,53 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una lectura orientada a quienes buscan romance y siguen los títulos de Maple Hills, de Hannah Grace. El título lo identifica como el n.º 2 de esa serie, por lo que encaja menos con quien busca una obra ajena a las relaciones románticas o prefiere evitar las series de libros.",
+      "texto": "Se dirige a lectores adultos de romance que disfrutan de los reencuentros sentimentales y las relaciones condicionadas por normas laborales. Encaja menos con quienes prefieren historias amorosas sin conflictos familiares o centradas en la rivalidad deportiva.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un romance de reencuentro ambientado en un campamento estival, donde la atracción entre los protagonistas puede comprometer su trabajo. El conflicto sentimental convive con distintas necesidades personales: alejarse de una situación familiar complicada y recuperar la sensación de pertenencia. Continúa la serie Maple Hills después de Romper el hielo.",
+      "evidencias": [
+        "categorias",
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Penguin Bolsillo corresponde a un volumen en castellano, de tapa blanda y formato de bolsillo. Reúne 400 páginas y se identifica mediante el ISBN 9788466394185. La denominación Maple Hills 2 aparece en el título y diferencia esta entrega de Hannah Grace de las demás obras de la serie.",
+      "texto": "La edición limitada de Penguin Bolsillo reúne la continuación de Maple Hills en un volumen de bolsillo de 400 páginas. Está publicada en castellano y encuadernada en tapa blanda. La fecha editorial es el 2027-02-04.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formato_edicion",
         "idioma",
-        "isbn13"
+        "formato_edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato recogido para esta edición de Saltan chispas · edición limitada (Maple Hills 2) (Campaña | Ahora por menos), con 400 páginas. Al tratarse de un libro de bolsillo, puede llevarse en papel para leer durante desplazamientos o descansos. También puede guardarse junto a otras entregas físicas de Maple Hills.",
+      "texto": "El formato de bolsillo en tapa blanda facilita llevar las 400 páginas de la novela durante las vacaciones o los desplazamientos cotidianos. La cubierta flexible favorece el transporte, aunque requiere más cuidado frente a dobleces que una encuadernación rígida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos) y En las nubes · edición limitada (Maple Hills 3) (Campaña | Ahora por menos), ambos de Hannah Grace, comparten autoría y serie con Saltan chispas · edición limitada (Maple Hills 2) (Campaña | Ahora por menos). Los títulos los identifican respectivamente como los números 1, 3 y 2, lo que permite diferenciarlos dentro de Maple Hills.",
+      "texto": "A mil por hora comparte autoría con esta novela y también sitúa una atracción previa en el centro del romance, pero incorpora el entorno de la competición automovilística en lugar del campamento. En las nubes · edición limitada (Maple Hills 3) (Campaña | Ahora por menos) continúa la misma serie y permite seguir su orden de publicación.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147555",
-        "isbn-9788413145761"
+        "isbn-9788466683449",
+        "isbn-9791388147555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f14a56307f4f3543",
+  "fuente_hash": "10c2ec9671c529cf",
   "origen": "chatgpt-web"
 }

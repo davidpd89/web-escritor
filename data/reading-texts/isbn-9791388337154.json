@@ -1,30 +1,51 @@
 {
   "id": "isbn-9791388337154",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Haz que duela menos (Contraluz), de Gia B., pertenece al romance y se dirige a lectores interesados en historias centradas en relaciones sentimentales. Sus 546 páginas corresponden a una lectura extensa dentro del género, alejada de los ensayos divulgativos y de los relatos breves.",
+      "texto": "Encaja con lectores adultos que buscan una historia romántica marcada por los sentimientos pendientes, las segundas oportunidades y las dificultades para iniciar una relación. También aborda el consumo de alcohol y los conflictos personales, por lo que se aleja del romance ligero centrado únicamente en el cortejo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Haz que duela menos (Contraluz) plantea una relación sentimental entre dos personas que vuelven a encontrarse después de dos años. La trama alterna sus perspectivas y combina el deseo de estar juntos con las responsabilidades familiares, los estudios de Medicina, el pasado personal y la lucha contra el consumo de alcohol.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Haz que duela menos (Contraluz) está disponible en tapa blanda y Kindle. La edición de Contraluz tiene 546 páginas, por lo que el formato digital permite transportar la lectura completa sin el peso del volumen físico; la tapa blanda ofrece una copia en papel para conservar o regalar.",
+      "texto": "La tapa blanda ofrece una edición física de 546 páginas, adecuada para quien prefiera leer el volumen en papel. Kindle permite llevar la misma historia en formato digital y leerla desde un dispositivo compatible sin transportar el ejemplar.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con «31 días para enamorarte: Cada día, una carta (Destino Juvenil)», de Sophie Jomain, el interés por el desarrollo de una relación sentimental. La diferencia está en el planteamiento: Haz que duela menos (Contraluz) sigue un reencuentro complicado por el pasado y los problemas personales, mientras que el otro título sitúa las cartas en el centro de su propuesta romántica.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ec1fb16f1183572",
+  "fuente_hash": "d5bee00ba06a8757",
   "origen": "chatgpt-web"
 }

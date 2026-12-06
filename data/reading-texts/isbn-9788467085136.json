@@ -4,53 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial) se dirige a lectores de misterio y thriller que también buscan narrativa contemporánea. Sus 288 páginas ofrecen una extensión menor que la de una novela de gran volumen; no responde a la búsqueda de ensayo o divulgación.",
+      "texto": "Se dirige a lectores adultos que buscan novelas detectivescas de Agatha Christie y disfrutan reconstruyendo un crimen a partir de pistas y sospechosos. La investigación de Miss Marple y el misterio planteado alrededor de una reunión en una casa inglesa definen su lectura; no es una novela centrada en acción o aventuras.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela desarrolla un misterio de habitación cerrada alrededor de un asesinato anunciado públicamente, con Miss Marple como investigadora. La reunión de vecinos y curiosos en el lugar señalado transforma una convocatoria aparentemente extravagante en un caso criminal que exige reconstruir lo sucedido.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket ofrece Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial) en una presentación de bolsillo con 288 páginas. La encuadernación es de tapa blanda, el idioma es castellano y su fecha de publicación figura como 2027-01-08; el título distingue esta versión mediante la indicación de edición limitada.",
+      "texto": "Esta edición limitada de Booket pertenece a la Colección Especial y presenta la novela en formato de bolsillo, con 288 páginas en castellano. Es una edición de tapa blanda identificada como Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial), de Agatha Christie.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo es la presentación disponible para esta obra de 288 páginas. Su extensión y su cubierta flexible permiten llevarla para leer durante desplazamientos, sin el peso añadido de una encuadernación rígida.",
+      "texto": "La tapa blanda reúne las 288 páginas en un volumen de bolsillo, una presentación física manejable para llevar y leer fuera de casa. Es el formato disponible para esta edición, por lo que la elección no plantea diferencias entre versiones digitales, audiolibro o tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparte con Se anuncia un asesinato: Edición limitada a precio especial (Colección Especial) la autoría de Agatha Christie y el ámbito detectivesco. El primero destaca por sus cantos tintados y un sobre sellado con la resolución del enigma; el segundo se presenta como edición limitada de bolsillo. El enigmático míster Quin, también de Agatha Christie, se diferencia por reunir doce relatos.",
+      "texto": "El misterio de las siete esferas (Biblioteca Agatha Christie) comparte autora y el componente detectivesco, aunque parte de una reunión de amigos en una mansión durante un fin de semana. El asesinato de Roger Ackroyd (Edición especial con cantos tintados) también pertenece a la narrativa de investigación criminal de Agatha Christie, pero se distingue por su edición coleccionista con cantos tintados y un sobre sellado para la resolución.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "edicion",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467083934",
-        "isbn-9788408331520"
+        "isbn-9788467085082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "977ee28ff8773760",
+  "fuente_hash": "42af13b5629b82b3",
   "origen": "chatgpt-web"
 }

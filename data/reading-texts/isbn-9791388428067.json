@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El traje gris (Salamandra Narrativa) está dirigido a lectores de narrativa contemporánea y misterio que prefieren novelas de extensión breve. Sus 160 páginas permiten abordar una historia en un volumen reducido; quienes busquen una novela extensa o una trama de fantasía encontrarán aquí una propuesta de otro género.",
+      "texto": "El traje gris (Salamandra Narrativa) se dirige a lectores interesados en el misterio psicológico y los conflictos íntimos dentro de una pareja. La trama gira alrededor de los celos, los secretos y las sospechas matrimoniales, por lo que se distancia de quienes buscan investigaciones policiales, acción criminal o grandes enigmas de carácter detectivesco.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un misterio psicológico que utiliza la intimidad matrimonial como escenario de un conflicto de secretos y apariencias. La aparición de cartas anónimas altera la relación entre Febo Germosino y Adele, mientras el deseo, los celos y las convenciones burguesas condicionan el desarrollo de la historia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra las 160 páginas de El traje gris (Salamandra Narrativa) en un volumen manejable. Es la edición disponible para quien quiere leer en papel, transportarlo con facilidad o incorporar un libro de extensión reducida a su biblioteca.",
+      "texto": "La tapa blanda reúne sus 160 páginas en un volumen físico de extensión contenida, adecuado para quienes prefieren leer en papel y conservar la edición. Es el formato disponible para esta novela de Andrea Camilleri.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aguas turbulentas, de Rankin Ian, comparte con El traje gris (Salamandra Narrativa) el terreno del misterio. La diferencia está en el escenario que presenta su descripción: Edimburgo, con un pasado siniestro y un presente oscuro. El traje gris se identifica, además, con la narrativa contemporánea, por lo que permite comparar dos aproximaciones distintas al género.",
+      "texto": "Conversaciones sobre la escritura: 10 (Tascabili), de Andrea Camilleri, Manuel Vázquez Montalbán, comparte la autoría de Andrea Camilleri con El traje gris (Salamandra Narrativa). La diferencia está en la propuesta: el primero recoge un diálogo sobre el oficio de escribir y sus personajes, mientras que El traje gris desarrolla una novela de misterio psicológico centrada en las sospechas dentro de un matrimonio.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370310318"
+        "isbn-9791387938802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f6913642d027eae",
+  "fuente_hash": "0fff27d462026144",
   "origen": "chatgpt-web"
 }

@@ -4,51 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último secreto: Edición limitada a precio especial (Colección Especial) se orienta a lectores de misterio y thriller interesados también en la novela histórica y los secretos. Por su extensión de 832 páginas, se aleja de la lectura breve y de quienes buscan una obra centrada en la fantasía o el romance.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta presentación de El último secreto se identifica como edición limitada a precio especial dentro de Colección Especial. Booket la publica en tapa dura, con 832 páginas en castellano y fecha editorial del 27 de enero de 2027; el título y la encuadernación permiten distinguirla de otras ediciones.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 832 páginas de El último secreto en un único volumen físico, aunque su extensión supone más peso al transportarlo. El audiolibro evita llevar ese volumen y permite seguir la narración mediante escucha, una opción distinta para desplazamientos o actividades cotidianas.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El último secreto y El divorcio comparten el interés por los secretos y los conflictos que generan tensión narrativa. Dan Brown combina misterio y novela histórica, mientras que la obra de Freida McFadden parte de una relación amorosa aparentemente perfecta; la diferencia está en el tipo de conflicto que sirve de punto de partida.",
+      "texto": "Está dirigido a lectores adultos que buscan suspense criminal, investigaciones basadas en símbolos y enigmas relacionados con la ciencia y la historia. Quienes prefieran una narración breve encontrarán una lectura extensa, con 832 páginas y una trama que combina investigación y elementos sobrenaturales.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el misterio criminal con cuestiones científicas sobre la conciencia humana y la interpretación de símbolos. La investigación se desarrolla en Praga y conecta conocimientos científicos, referencias a antiguas leyendas y un proyecto secreto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición limitada pertenece a la Colección Especial de Booket y presenta el texto en tapa dura. Reúne 832 páginas en castellano y corresponde a una edición especial a precio especial de la novela de Dan Brown.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne sus 832 páginas en un volumen físico, una opción para quien prefiere conservar el libro en papel y volver a consultarlo. El audiolibro permite seguir la misma obra escuchándola, sin depender de tener el volumen abierto durante la lectura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El código Da Vinci. Edición especial con cantos decorados (Colección Especial), de Dan Brown comparte autoría con esta novela y permite establecer una comparación directa entre sus obras de misterio. El último secreto desarrolla una investigación vinculada a la conciencia humana y los símbolos en Praga; el otro título identifica una edición especial con cantos decorados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388163531"
+        "isbn-9788408307938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa95f726296e7bdd",
+  "fuente_hash": "0c63cd1ccc69d2bb",
   "origen": "chatgpt-web"
 }

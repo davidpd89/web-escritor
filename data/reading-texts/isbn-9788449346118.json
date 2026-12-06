@@ -1,44 +1,44 @@
 {
   "id": "isbn-9788449346118",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de tener la razón (El arte de...) se dirige a lectores interesados en filosofía, psicología y desarrollo personal. Es una obra de Arthur Schopenhauer de 176 páginas, menos orientada a quienes buscan una novela de ficción que a quienes prefieren textos de reflexión.",
+      "texto": "El arte de tener la razón (El arte de...) está dirigido a lectores adultos interesados en la filosofía y en las cuestiones relacionadas con la argumentación. Su enfoque corresponde a una obra de pensamiento, no a una novela ni a una guía de actividades infantiles.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 176 páginas, apropiada para conservar en una biblioteca o regalar. Kindle permite consultar El arte de tener la razón (El arte de...) en un dispositivo electrónico sin transportar el volumen impreso.",
+      "texto": "La tapa dura presenta las 176 páginas de El arte de tener la razón (El arte de...) en una edición física de Ediciones Paidós, adecuada para conservar y consultar. Kindle permite leer el texto en formato digital y transportarlo sin añadir otro volumen a la biblioteca.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de tener la razón (El arte de...) y La cara B del amor: Más allá de las dificultades (Contextos) se relacionan por su interés en la psicología, aunque el primero se sitúa también en la filosofía y el segundo aborda las dificultades del amor. Arthur Schopenhauer firma una obra de 176 páginas centrada editorialmente en filosofía y desarrollo personal, frente al enfoque sobre las relaciones afectivas del libro de Gabriel Rolón.",
+      "texto": "El arte de tener razón: Ediciones icónicas (Penguin Clásicos | Vintage) es la comparación más directa con El arte de tener la razón (El arte de...), pues ambas obras llevan la firma de Arthur Schopenhauer y sus títulos tratan la misma cuestión. La diferencia comprobable está en la edición: la de Ediciones Paidós pertenece a la colección El arte de... y ofrece 176 páginas en tapa dura o Kindle.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788449346224"
+        "isbn-9788491057529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5b1faffa26b73fc",
+  "fuente_hash": "76fc2ebe293d7e73",
   "origen": "chatgpt-web"
 }

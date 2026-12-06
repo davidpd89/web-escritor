@@ -1,44 +1,45 @@
 {
   "id": "isbn-9788410318977",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Qué haces con una idea? (Libros ilustrados) se dirige a quienes buscan una lectura ilustrada relacionada con el desarrollo personal. La obra de Kobi Yamada tiene 48 páginas y está publicada por Penguin Kids; su planteamiento editorial se aleja del ensayo extenso y de los manuales de consulta especializados.",
+      "texto": "¿Qué haces con una idea? (Libros ilustrados) se dirige al público infantil y aborda las ideas desde una perspectiva de autoayuda. Por su planteamiento ilustrado y sus 48 páginas, se diferencia de los libros juveniles de narrativa extensa y de los manuales de desarrollo personal para adultos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Qué haces con una idea? (Libros ilustrados) está disponible en tapa dura y cuenta con 48 páginas. Esta encuadernación aporta rigidez al volumen y resulta adecuada para conservarlo, regalarlo o compartir su lectura en papel, especialmente por su presentación como libro ilustrado.",
+      "texto": "¿Qué haces con una idea? (Libros ilustrados) está disponible en tapa dura, con 48 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca infantil y manejarlo durante lecturas compartidas, sin necesidad de dividir la lectura en sesiones largas.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Qué haces con una idea? (Libros ilustrados), de Kobi Yamada, puede compararse con Amor, de Patri Psicóloga y Yolanda Cuevas, por su vinculación con el desarrollo personal y las relaciones. El primero plantea una pregunta sobre las ideas mediante un libro ilustrado; Amor propone prácticas semanales para cuidar la pareja, con un propósito más específico.",
+      "texto": "La valentía de soñar: Cree en ti para llegar más lejos (Álbumes ilustrados) comparte con ¿Qué haces con una idea? (Libros ilustrados) la autoría de Kobi Yamada y el formato de libro ilustrado. El primero plantea la confianza personal desde su propio título, mientras que el segundo centra su propuesta en las ideas y cuenta con 48 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425373602"
+        "isbn-9791388136467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6abc898eada0f46e",
+  "fuente_hash": "5e190d379ef231ea",
   "origen": "chatgpt-web"
 }

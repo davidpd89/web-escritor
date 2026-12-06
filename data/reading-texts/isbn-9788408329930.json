@@ -1,40 +1,49 @@
 {
   "id": "isbn-9788408329930",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en aventuras con elementos de terror y en historias relacionadas con videojuegos. La presencia de monstruos en el título marca una diferencia respecto a los libros de humor cotidiano o las narraciones sin amenazas fantásticas.",
+      "texto": "Encaja con lectores infantiles familiarizados con Roblox que disfrutan de las aventuras protagonizadas por grupos de amigos. Las pesadillas, los monstruos y los juguetes embrujados pueden resultar inquietantes para quienes prefieren historias alejadas del terror.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como una lectura narrativa ambientada en los universos de Roblox. Durante la lectura, los niños pueden identificar escenarios conocidos, comparar las amenazas de cada mundo y anticipar cómo podrían colaborar los protagonistas para superarlas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 256 páginas en un ejemplar físico que puede guardarse junto a otros libros basados en juegos. La edición Kindle ofrece el mismo título como lectura digital, adecuada para utilizar un dispositivo compatible sin transportar el volumen impreso.",
+      "texto": "La tapa blanda ofrece una novela de 256 páginas que permite distribuir la lectura en varias jornadas y alternar momentos de lectura autónoma y compartida. Kindle facilita continuar la historia en dispositivos compatibles sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Roblox Story 2 comparte elementos fantásticos con Anna Kadabra. Estuche Aventuras legendarias 1 y 2, de Pedro Mañas y David Sierra Listón, aunque el libro de Maeva Games Videos se clasifica como aventura y terror. La invasión de los monstruos centra su propuesta en amenazas vinculadas a un juego, mientras que el estuche reúne aventuras de Anna Kadabra.",
+      "texto": "Roblox Story. El desafío de los siete mundos: Narrativa (Libros basados en juegos) comparte la autoría de Maeva Games Videos y la ambientación inspirada en Roblox. Este volumen distingue su aventura por la presencia de monstruos, escenarios terroríficos y amenazas que afectan a distintos universos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408295518"
+        "isbn-9788408304098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f272a8307cb148bc",
+  "fuente_hash": "0cbe69f861e044be",
   "origen": "chatgpt-web"
 }

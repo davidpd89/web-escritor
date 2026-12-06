@@ -1,44 +1,53 @@
 {
   "id": "isbn-9791387928599",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hombre que fue casi nadie (Salamandra Black), de Victoria González Torralba, se sitúa entre la novela histórica y el misterio, con el siglo XX como referencia temática. Sus 272 páginas encajan con quienes buscan una extensión moderada y una combinación de historia e intriga, pero no con quienes prefieren relatos de fantasía o romance como eje principal.",
+      "texto": "El hombre que fue casi nadie (Salamandra Black) se dirige a lectores interesados en asesinatos enigmáticos, investigaciones privadas y conflictos sociales de trasfondo histórico. La trama combina un crimen con identidades encubiertas y tensiones propias de una sociedad marcada por la represión, por lo que se aleja de quienes buscan una novela histórica sin investigación criminal.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela negra de ambientación histórica, con un investigador privado ante un asesinato rodeado de identidades ocultas. La investigación de Laureano Castañeda transcurre en la Barcelona de los años cincuenta y conecta el crimen con las tensiones sociales de la posguerra, la represión franquista y el mundo editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El hombre que fue casi nadie (Salamandra Black) reúne 272 páginas y está publicada por Salamandra. Permite leer y consultar el texto en papel, mientras que Kindle ofrece una versión digital para llevarla en el móvil o en un lector electrónico sin ocupar espacio físico.",
+      "texto": "La tapa blanda contiene sus 272 páginas en una edición física para leer y conservar. Kindle ofrece una alternativa electrónica para llevar la investigación en el móvil o en un lector digital, sin transportar el ejemplar.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esperanza en París: 1 (El legado del tiempo), de Miguel Tarín, y El hombre que fue casi nadie (Salamandra Black), de Victoria González Torralba, se relacionan por su orientación histórica. La segunda obra incorpora además el misterio y el thriller entre sus temas, mientras que Esperanza en París: 1 (El legado del tiempo) se identifica por su pertenencia a El legado del tiempo.",
+      "texto": "CANARIAS TERRITORIO DEL MISTERIO: Fenómenos, biografías y escenarios para el misterio en Canarias, de José Gregorio González Gutiérrez, comparte el interés por los enigmas y los asuntos misteriosos. La diferencia está en el enfoque: El hombre que fue casi nadie (Salamandra Black), de Victoria González Torralba, desarrolla una investigación criminal ficticia en la Barcelona de posguerra, mientras que el otro título aborda fenómenos, biografías y escenarios vinculados al misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399311907"
+        "isbn-9788409952021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "304016c698320342",
+  "fuente_hash": "03eeb53bdadc0bfa",
   "origen": "chatgpt-web"
 }

@@ -1,32 +1,34 @@
 {
   "id": "isbn-9788408330462",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Club Cookies 1. Amigas para siempre encaja con lectores interesados en narrativa de temática familiar y en historias donde la amistad ocupa un lugar destacado desde el propio título. Sus 128 páginas ofrecen una lectura de extensión contenida; no está planteado como un ensayo ni como un libro de divulgación.",
+      "texto": "Club Cookies 1. Amigas para siempre está dirigido a lectores infantiles que buscan historias relacionadas con la amistad. El título lo identifica como el n.º 1 y el libro tiene 128 páginas. No corresponde a quienes buscan una lectura de no ficción sobre relaciones personales o psicología.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra las 128 páginas de Club Cookies 1. Amigas para siempre en una edición física ligera y manejable. Es el formato disponible para este libro, adecuado para transportarlo y guardarlo sin necesitar el espacio de una edición de mayor tamaño.",
+      "texto": "Club Cookies 1. Amigas para siempre está disponible en tapa blanda y consta de 128 páginas. La edición de Destino Infantil & Juvenil permite llevar el ejemplar en una mochila y conservarlo junto a otros libros de la colección. La cubierta flexible facilita su manejo durante las sesiones de lectura en papel.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Club Cookies 1. Amigas para siempre comparte colección, autoría y extensión con Club Cookies 2. Una fiesta muy dulce, de Véronique Delamarre, Pascale Perrier y Lorena Calderón. Los dos títulos tienen 128 páginas y temática familiar; el primero destaca la amistad en su título, mientras que el segundo introduce una fiesta como referencia central.",
+      "texto": "Club Cookies 2. Una fiesta muy dulce comparte colección y autoría con este volumen, firmado por Véronique Delamarre, Pascale Perrier y Lorena Calderón. Sus títulos diferencian el interés por la amistad del protagonismo de una celebración.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6c7f8cdd8b5e6d2",
+  "fuente_hash": "dceaaf368d288f14",
   "origen": "chatgpt-web"
 }

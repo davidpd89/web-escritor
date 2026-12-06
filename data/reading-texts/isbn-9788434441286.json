@@ -1,34 +1,38 @@
 {
   "id": "isbn-9788434441286",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un ensayo para lectores interesados en el escepticismo, la filosofía y el papel de la duda en las decisiones personales. Cómo ser un escéptico: El poder de la duda para una vida con sentido: lecciones de la filosofía de Cicerón (Ariel), de Massimo Pigliucci, se aleja de la ficción y de los manuales de soluciones inmediatas al plantear una reflexión filosófica.",
+      "texto": "Se dirige a lectores adultos interesados en aplicar la filosofía clásica a sus decisiones cotidianas y revisar sus propias convicciones. Su enfoque ético y reflexivo se aleja de los libros de desarrollo personal centrados en la productividad o la consecución de objetivos profesionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El libro utiliza el escepticismo filosófico para examinar las creencias personales y la manera de responder ante la incertidumbre. Traslada el pensamiento de Cicerón a cuestiones concretas: la amistad, la responsabilidad ciudadana, la justicia social y la aceptación de la muerte. También aborda la revisión de las propias convicciones a partir de las pruebas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 336 páginas y está publicada en castellano por Editorial Ariel. Este soporte permite subrayar argumentos, añadir notas y regresar a los pasajes sobre la duda y la filosofía de Cicerón sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 336 páginas en castellano. La combinación de cuestiones filosóficas y situaciones cotidianas permite distribuir la lectura en sesiones dedicadas a distintos problemas éticos, con la posibilidad de subrayar argumentos y recuperar pasajes para reflexionar sobre ellos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo ser un escéptico: El poder de la duda para una vida con sentido: lecciones de la filosofía de Cicerón (Ariel) comparte autor con Cómo ser un estoico: Edición limitada a precio especial (Colección Especial). Ambos títulos de Massimo Pigliucci se sitúan en el terreno filosófico, pero el primero toma como eje la duda y las lecciones de Cicerón, mientras el segundo se presenta desde el estoicismo.",
+      "texto": "Comparte con Cómo ser un estoico: Edición limitada a precio especial (Colección Especial) la aplicación de la filosofía antigua a problemas actuales y la autoría de Massimo Pigliucci. La diferencia reside en la corriente filosófica: el escepticismo examina la certeza de las creencias, mientras que el otro título aborda el estoicismo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "575e5faef68548f9",
+  "fuente_hash": "46083f1e4d2481ba",
   "origen": "chatgpt-web"
 }

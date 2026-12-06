@@ -1,51 +1,59 @@
 {
   "id": "isbn-9791387592370",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de clásicos juveniles que prefieren relatos de aventuras frente a la narrativa exclusivamente adulta. Su pertenencia a la literatura juvenil y clásica encaja menos con quienes buscan una novela de actualidad centrada en problemas contemporáneos.",
+      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía, los personajes extraordinarios y las aventuras con trasfondo moral. Su tratamiento del bien, la generosidad y el destino también permite acercarse a cuestiones que interesan a lectores juveniles; no está planteado como una novela romántica ni como una historia de aventuras realistas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Ático de los Libros combina tapa dura y cantos pintados, dos características señaladas expresamente en el título. Contiene 400 páginas en castellano y está fechada para el 30 de noviembre de 2026.",
+      "texto": "Esta edición limitada se distingue por combinar la tapa dura con cantos pintados, un acabado decorativo que diferencia el ejemplar de una encuadernación convencional. Reúne 400 páginas de la obra de George MacDonald en castellano y pertenece a la colección de Ático de los Libros.",
       "evidencias": [
         "titulo",
+        "autores",
+        "edicion",
         "editorial",
-        "formato_edicion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible de esta obra de 400 páginas. Los cantos pintados distinguen el ejemplar físico y hacen que esta edición tenga un componente material específico para regalar o conservar.",
+      "texto": "La tapa dura reúne las 400 páginas en un volumen físico y añade los cantos pintados propios de esta edición limitada. Es la opción disponible para quien quiera conservar el libro en papel o incorporarlo a una colección de literatura fantástica clásica.",
       "evidencias": [
         "titulo",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El caballero de la capa negra puede servir de comparación para quien busca otra lectura de aventuras. Más allá del viento del norte se distingue por su adscripción a los clásicos juveniles y por esta edición limitada con cantos pintados, mientras que el título de Carlos J. Sánchez plantea otra referencia narrativa desde su propio protagonista.",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte la combinación de fantasía, magia y aventuras dirigida a lectores infantiles. La diferencia está en su planteamiento: Abril Abremundos se presenta como una serie middle grade con humor y nuevas misiones, mientras que Más allá del viento del norte (edición limitada en tapa dura con cantos pintados) (Ático de los Libros) pertenece a la tradición clásica de la literatura fantástica de George MacDonald.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399254419"
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5d92957b6827fae",
+  "fuente_hash": "b13f4d95f30275b2",
   "origen": "chatgpt-web"
 }

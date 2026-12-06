@@ -4,38 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tú eres Elizabeth Bennet. Construye tu propio romance del universo Jane Austen (Ficción crossover), de Emma Campbell Webster, se dirige a lectores interesados en el romance, las aventuras y la novela histórica. Su planteamiento gira alrededor del universo de Jane Austen; quienes busquen fantasía o una historia centrada en otros géneros pueden encontrar aquí un enfoque distinto.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 256 páginas. Es un volumen físico de extensión contenida, pensado para quien prefiere leer en papel y conservar el libro en su biblioteca; no hay otra modalidad de edición entre los formatos disponibles.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Tú eres Elizabeth Bennet. Construye tu propio romance del universo Jane Austen (Ficción crossover), de Emma Campbell Webster, comparte con Bajo las cenizas de Pompeya (ESPASA NARRATIVA), de María Reig, el interés por escenarios históricos. La diferencia está en el punto de partida: el primero plantea un romance dentro del universo de Jane Austen, mientras que el segundo sitúa su referencia histórica en Pompeya.",
+      "texto": "Tú eres Elizabeth Bennet. Construye tu propio romance del universo Jane Austen (Ficción crossover), de Emma Campbell Webster, se dirige a lectores interesados en el romance de época, Jane Austen y los relatos con decisiones propias. Su propuesta también requiere disposición para participar en la construcción del destino de la protagonista, en vez de seguir una narración romántica convencional.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tú eres Elizabeth Bennet. Construye tu propio romance del universo Jane Austen (Ficción crossover) plantea una ficción interactiva ambientada en la regencia, donde las decisiones del lector determinan el rumbo sentimental y social de la protagonista. Entre las posibilidades están aceptar un matrimonio ventajoso o perseguir una carrera como autora, mientras se evitan compromisos inadecuados y escándalos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 256 páginas de Tú eres Elizabeth Bennet. Construye tu propio romance del universo Jane Austen (Ficción crossover), de Emma Campbell Webster, en una edición de Molino. Su formato físico permite conservar el libro y volver a consultar las distintas decisiones de esta ficción interactiva ambientada en la regencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aliada del villano (Romantasy), de Hannah Nicole Maehrer, comparte el componente romántico y humorístico, aunque lo sitúa en un mundo de fantasía y utiliza una dinámica de comedia romántica. Tú eres Elizabeth Bennet. Construye tu propio romance del universo Jane Austen (Ficción crossover), de Emma Campbell Webster, traslada el interés sentimental a la regencia y permite que el lector decida el destino de la protagonista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467084870"
+        "isbn-9791387739645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "550114ca53a4d4fe",
+  "fuente_hash": "dc9da32410c64295",
   "origen": "chatgpt-web"
 }

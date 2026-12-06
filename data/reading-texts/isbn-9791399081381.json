@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las pequeñas vampiras, de Maria Guasch, se orienta a lectores de misterio y narrativa contemporánea. Encaja menos con quienes buscan aventuras históricas o libros de divulgación, ya que su clasificación editorial sitúa la obra en la ficción contemporánea con elementos de misterio.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las pequeñas vampiras se edita en tapa dura y reúne 256 páginas en castellano. La publicación de Lava ofrece una encuadernación rígida para lectura en papel, conservación en estantería o regalo, con una extensión intermedia.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Las pequeñas vampiras puede compararse con Corazón de sílex, de Emilia Landaluce y Rosa Belmonte, por su relación con el misterio. Mientras Corazón de sílex parte de una joven que no recuerda la noche anterior, Las pequeñas vampiras se sitúa en la narrativa contemporánea y el misterio, bajo la autoría de Maria Guasch.",
+      "texto": "Las pequeñas vampiras está dirigido a lectores adultos interesados en el suspense psicológico, el gótico rural y las historias sobre la infancia atravesada por el rechazo social. La relación entre dos amigas, los rituales que construyen y el secreto que comparten vertebran una narración marcada por el miedo y la crueldad de una comunidad cerrada; no es una historia infantil de vampiros.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las pequeñas vampiras combina misterio psicológico y gótico rural mediante la historia de Emma y Natàlia, dos amigas unidas por la exclusión que sufren en su pueblo. La narración explora cómo construyen sus propias creencias y rituales alrededor de un estigma familiar, mientras un secreto compartido introduce otra dimensión en su relación y en el entorno que las rodea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne sus 256 páginas en una edición impresa de Lava, adecuada para quienes prefieren conservar el ejemplar físico. Kindle ofrece la alternativa digital para leer Las pequeñas vampiras en dispositivos electrónicos y llevar la novela sin depender del libro en papel.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, comparte con Las pequeñas vampiras su vinculación con el thriller. La diferencia está en el planteamiento: el primero se identifica como un thriller de adviento, mientras que Maria Guasch desarrolla una historia de gótico rural y suspense psicológico centrada en dos amigas, el rechazo social y un secreto compartido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467083330"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2fdccf2afa3fc6ce",
+  "fuente_hash": "d8bec67c5e8730a0",
   "origen": "chatgpt-web"
 }

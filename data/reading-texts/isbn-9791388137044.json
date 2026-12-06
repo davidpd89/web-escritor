@@ -4,27 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No hay descanso para la mente ni el cuerpo (Reservoir Narrativa) está dirigido a lectores interesados en la narrativa contemporánea y en la obra de Harriet Armstrong. Sus 256 páginas corresponden a una novela, por lo que no encaja con quien busca un ensayo o un libro de carácter informativo.",
+      "texto": "Está dirigida a lectores adultos interesados en las relaciones sentimentales desequilibradas, la obsesión amorosa y las dificultades para construir la propia identidad. Puede encajar menos con quienes buscan una historia romántica convencional o una relación sentimental idealizada, ya que el vínculo entre los protagonistas adquiere un carácter cada vez más opresivo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "No hay descanso para la mente ni el cuerpo (Reservoir Narrativa) plantea una historia de primer amor que evoluciona hacia una relación marcada por la dependencia emocional y la obsesión. La protagonista, universitaria y estudiante de psicología y antropología, intenta interpretar tanto su entorno como su vínculo con Luke, mientras la relación va afectando a su percepción de sí misma.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas y permite leer la obra en un volumen físico de Reservoir Books. Es el formato disponible para quien prefiere tener el libro en papel y conservarlo después de la lectura.",
+      "texto": "La tapa blanda reúne sus 256 páginas en una edición física de Reservoir Books, apropiada para la lectura en papel y para conservar el ejemplar. Es el formato disponible de No hay descanso para la mente ni el cuerpo (Reservoir Narrativa), de Harriet Armstrong.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, comparte una referencia al proceso de maduración personal. No hay descanso para la mente ni el cuerpo (Reservoir Narrativa), de Harriet Armstrong, concreta ese conflicto en la experiencia universitaria de una joven y en una relación sentimental que termina condicionando su identidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4554a88debf7149",
+  "fuente_hash": "0262a27b60b65fc1",
   "origen": "chatgpt-web"
 }

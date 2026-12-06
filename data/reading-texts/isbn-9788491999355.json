@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paralelo 53: Tras las huellas de los primeros europeos (Drakontos) se dirige a lectores interesados en la historia humana y la divulgación científica. Su asunto central, relacionado con los primeros europeos, lo diferencia de una novela histórica basada en personajes ficticios o de un libro dedicado a acontecimientos contemporáneos.",
+      "texto": "Se dirige a lectores interesados en la evolución humana y en cómo se construye el conocimiento sobre nuestros orígenes. Su perspectiva histórica y científica se distancia tanto de la ficción prehistórica como de los manuales centrados exclusivamente en procedimientos de investigación.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El eje del libro es la formación de la paleoantropología moderna y la revisión del papel europeo en la evolución humana. Examina cómo los descubrimientos, las interpretaciones equivocadas y las limitaciones técnicas modificaron las explicaciones científicas sobre nuestros antepasados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Paralelo 53: Tras las huellas de los primeros europeos (Drakontos) está editado en tapa dura y reúne 416 páginas. Esta edición en castellano de Editorial Crítica permite conservar el volumen en papel, señalar pasajes y consultarlos posteriormente sin recurrir a una pantalla.",
+      "texto": "Sus 416 páginas se presentan en tapa dura, con una encuadernación rígida adecuada para conservar el volumen y volver a consultar episodios concretos de la investigación científica. El formato también permite incorporarlo a una colección personal sobre evolución humana.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Paralelo 53: Tras las huellas de los primeros europeos (Drakontos) e Hijos de África son obras de José María Bermúdez de Castro vinculadas al estudio de la historia humana. La primera se centra en los primeros europeos, mientras que la segunda reúne las claves de la evolución humana. Comparten autor y ámbito científico, pero delimitan sus asuntos de manera distinta.",
+      "texto": "Hijos de África comparte autor y objeto de estudio con este libro: José María Bermúdez de Castro y la evolución humana. La diferencia reside en el enfoque, pues aquel sintetiza los fundamentos evolutivos y este reconstruye el proceso histórico mediante el que se alcanzaron determinadas conclusiones científicas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788484598251"
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c0bb4897ea63bd5",
+  "fuente_hash": "04c4d6d025e8436b",
   "origen": "chatgpt-web"
 }

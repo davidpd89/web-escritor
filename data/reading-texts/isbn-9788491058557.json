@@ -1,57 +1,63 @@
 {
   "id": "isbn-9788491058557",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos interesados en el poder y la política dentro de la narrativa de Charles Dickens. Por su clasificación temática y sus 432 páginas, se aleja de las lecturas breves y de los manuales prácticos sobre cuestiones políticas.",
+      "texto": "Está dirigida a lectores de clásicos literarios interesados en las consecuencias personales de las revoluciones políticas. Su combinación de relaciones amorosas, violencia y persecución se aparta de las novelas históricas centradas únicamente en reconstruir acontecimientos y fechas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica que examina las consecuencias humanas de la Revolución Francesa mediante destinos individuales. La acción entre Londres y París vincula las relaciones afectivas de los personajes con el espionaje, la agitación social y la amenaza de ejecución.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Historia de dos ciudades (edición especial en tapa dura) (Ediciones Conmemorativas) pertenece a Penguin Clásicos y se presenta en tapa dura. Reúne 432 páginas en castellano, con publicación editorial fechada el 19 de noviembre de 2026 y el ISBN 9788491058557.",
+      "texto": "Esta edición especial pertenece a Ediciones Conmemorativas de Penguin Clásicos y presenta la novela en tapa dura. Contiene 432 páginas en castellano, con fecha de publicación del 19 de noviembre de 2026, y ofrece una presentación física orientada a la conservación del ejemplar.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "formato_edicion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 432 páginas, adecuada para conservar en una biblioteca o entregar como regalo. Su encuadernación rígida favorece el uso continuado y la protección del volumen frente al desgaste habitual de una cubierta flexible.",
+      "texto": "La tapa dura proporciona una cubierta rígida para proteger un volumen de 432 páginas durante su conservación y relectura. Su presentación conmemorativa también responde a quienes buscan un ejemplar físico para regalar o incorporar a una colección de clásicos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "David Copperfield (edición especial en tapa dura) (Ediciones Conmemorativas) comparte con este libro la autoría de Charles Dickens y la presentación conmemorativa en tapa dura. Cuento de Navidad: 46 (Pequeños Placeres) también pertenece al mismo autor, pero se identifica con otra colección, mientras Historia de dos ciudades (edición especial en tapa dura) (Ediciones Conmemorativas) se vincula además con el poder y la política.",
+      "texto": "Canción de Navidad (Austral Mínima) y Casa desolada (NARRATIVA) permiten continuar la lectura de Charles Dickens desde otras obras de su producción literaria. El rasgo diferencial de esta novela es su marco revolucionario, con Londres y París como escenarios de los conflictos personales y políticos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias",
-        "edicion"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399221107",
-        "isbn-9788491058250"
+        "isbn-9788408292074",
+        "isbn-9791388398025",
+        "isbn-9791370313258",
+        "isbn-9788416995905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "278b09d25a9003c8",
+  "fuente_hash": "d74112456f97e48d",
   "origen": "chatgpt-web"
 }

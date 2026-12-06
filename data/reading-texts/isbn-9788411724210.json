@@ -1,39 +1,30 @@
 {
   "id": "isbn-9788411724210",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Artefactos mágicos: El catálogo secreto (MAGIA Y OCULTISMO) se dirige a lectores interesados en la magia, el ocultismo y su relación con la espiritualidad. Su enfoque temático se aleja de quienes buscan una novela de fantasía centrada en personajes y aventuras.",
+      "texto": "Artefactos mágicos: El catálogo secreto (MAGIA Y OCULTISMO) se dirige a quienes buscan lecturas sobre magia, ocultismo y espiritualidad desde una perspectiva de ensayo. Sus 64 páginas ofrecen una extensión breve; por su orientación temática, no responde a la búsqueda de una novela de aventuras con una trama de ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Artefactos mágicos: El catálogo secreto (MAGIA Y OCULTISMO) es en tapa dura y tiene 64 páginas. Este formato permite conservar el volumen en una estantería y consultarlo físicamente; su extensión facilita recorrerlo en sesiones breves.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Astrología, filosofía y magia: Un camino de práctica espiritual comparte con Artefactos mágicos: El catálogo secreto (MAGIA Y OCULTISMO) el interés por la magia y la espiritualidad. El primero plantea un camino de práctica espiritual, mientras que el segundo se presenta como un catálogo de artefactos mágicos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Artefactos mágicos: El catálogo secreto (MAGIA Y OCULTISMO) está disponible en tapa dura, con 64 páginas en castellano. Esta edición de Ediciones Obelisco S.l. reúne el contenido en un volumen físico de extensión breve, que puede consultarse por partes y conservarse en una estantería.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788411214315"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87321708b0921fd3",
+  "fuente_hash": "d6303666364fac6d",
   "origen": "chatgpt-web"
 }

@@ -1,21 +1,31 @@
 {
   "id": "isbn-9788466382298",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hammerklavier y Ninguna parte (Best Seller | Ficción) encaja con lectores de narrativa contemporánea que buscan ficción literaria de Yasmina Reza. No responde al perfil de quien busca una guía práctica, un manual temático o una historia de fantasía.",
+      "texto": "Hammerklavier y Ninguna parte (Best Seller | Ficción) encaja con lectores interesados en los recuerdos personales y la exploración de las relaciones familiares. Yasmina Reza aborda asuntos como la infancia, la amistad, el amor y el paso del tiempo; su planteamiento autobiográfico puede quedar lejos de quien busque una novela de ficción con una trama de acción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Hammerklavier y Ninguna parte (Best Seller | Ficción) aborda la memoria personal a través de experiencias familiares y cotidianas. Yasmina Reza reúne reflexiones sobre padres e hijos, infancia, música, desarraigo y conciencia del tiempo, con una mirada autobiográfica que combina observación, ironía y melancolía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la edición disponible de Hammerklavier y Ninguna parte (Best Seller | Ficción), en formato de bolsillo y con 168 páginas. Es una edición física de extensión contenida, pensada para quien prefiere leer en papel y llevar el libro consigo.",
+      "texto": "La tapa blanda reúne las 168 páginas de Hammerklavier y Ninguna parte (Best Seller | Ficción) en una edición de bolsillo de Penguin Bolsillo. Es el formato disponible para leerlo en papel y llevarlo cómodamente fuera de casa.",
       "evidencias": [
         "titulo",
+        "autores",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
@@ -23,11 +33,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Babilonia (Best Seller | Ficción), de Yasmina Reza, es la comparación más directa por compartir autora con Hammerklavier y Ninguna parte (Best Seller | Ficción). La diferencia está en los títulos y en que esta ficha sitúa la obra en narrativa contemporánea; ambas permiten explorar la bibliografía de la misma escritora.",
+      "texto": "Babilonia (Best Seller | Ficción) también pertenece a la obra de Yasmina Reza, pero parte de una cena entre vecinos. Hammerklavier y Ninguna parte (Best Seller | Ficción) se orienta hacia los recuerdos personales y las relaciones familiares, con un enfoque de inspiración autobiográfica en lugar de partir de ese encuentro social.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2b6743232c63952",
+  "fuente_hash": "7e38ce5089f21fd2",
   "origen": "chatgpt-web"
 }

@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la reflexión sobre la belleza cotidiana, las emociones y el carácter pasajero de las experiencias. Su estructura en cartas y su enfoque filosófico encajan menos con quienes buscan un ensayo histórico o una exposición académica organizada por argumentos.",
+      "texto": "Hanami se dirige a lectores adultos interesados en textos breves de reflexión personal sobre la belleza, los vínculos afectivos y los momentos cotidianos. Su estructura epistolar y su enfoque emocional encajan menos con quien busca una novela de trama continuada o un estudio académico sobre las tradiciones japonesas.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Hanami aborda la belleza como aquello que provoca una emoción y merece atención mientras permanece. Patricia Benito utiliza la tradición japonesa de contemplar los cerezos en flor como punto de partida y desarrolla sus reflexiones mediante cartas centradas en experiencias cotidianas, recuerdos y vínculos personales.",
+      "texto": "Hanami reflexiona sobre la belleza de las experiencias cotidianas y el carácter pasajero de aquello que produce emoción. Patricia Benito utiliza cartas y la tradición japonesa de contemplar los cerezos en flor para construir una mirada personal sobre los recuerdos, los afectos y la atención al presente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,17 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y conservar físicamente las 176 páginas de Hanami, mientras que Kindle facilita llevar el texto en un dispositivo de lectura o en el móvil. La extensión es la misma referencia editorial para valorar una lectura que puede retomarse entre cartas.",
+      "texto": "La tapa blanda de Hanami reúne 176 páginas en una edición física de Plaza & Janés, apropiada para conservar y releer sus cartas. Kindle ofrece una alternativa digital para consultar los textos desde el móvil o un lector electrónico sin llevar el ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hanami y Cada noche te escribo (Verso&Cuento) comparten la autoría de Patricia Benito y una relación con la escritura de carácter personal. Hanami se distingue por su organización en cartas y por utilizar la contemplación de los cerezos como punto de partida para reflexionar sobre la belleza y lo efímero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403527713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17960e7c7b7bc6d6",
+  "fuente_hash": "14e411a16be571bf",
   "origen": "chatgpt-web"
 }

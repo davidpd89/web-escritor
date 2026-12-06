@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Revista novela gráfica 3 se dirige a lectores de cómic y novela gráfica que prefieren obras de autoría colectiva. Sus 256 páginas en castellano permiten acercarse a una publicación de Varios autores; por su planteamiento editorial, no responde a quien busca una novela escrita por una sola persona.",
+      "texto": "Se dirige a lectores interesados en descubrir distintas propuestas de historieta en una misma publicación. Su selección reúne relatos de autores y autoras nacionales e internacionales, con variedad de estilos y tonos; no responde a una única historia continuada ni a un género narrativo concreto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una recopilación de historias independientes dibujadas, con diversidad de estilos y géneros narrativos. El volumen reúne trabajos del panorama nacional e internacional y ofrece una selección de autores y autoras de distintas procedencias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Revista novela gráfica 3 se presenta en tapa blanda, con 256 páginas en castellano. Es una edición física que puede guardarse junto a otros cómics y novelas gráficas, prestarse o regalarse sin depender de un dispositivo de lectura.",
+      "texto": "La tapa blanda reúne sus 256 páginas en un volumen físico flexible. Es el único formato disponible, por lo que esta edición permite consultar la recopilación en papel sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 11/29 y Eerie nº 21/27 comparten con Revista novela gráfica 3 la autoría de Varios autores y su vinculación con el cómic. Los dos primeros se presentan mediante referencias al terror y al Apocalipsis, mientras que Revista novela gráfica 3 se identifica por su formato de revista de novela gráfica, sin delimitar una temática concreta.",
+      "texto": "Creepy nº 11/29 también reúne historietas de varios autores, aunque su recopilación se vincula al terror. Revista novela gráfica 3 presenta una selección más amplia en cuanto a tonos y estilos, con historias del panorama nacional e internacional.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411406130",
-        "isbn-9788411406529"
+        "isbn-9788411406130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "760bd3af9eb34841",
+  "fuente_hash": "471e45efe8196a36",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prométeme que serás libre (Novela histórica) se dirige a lectores de aventuras ambientadas en contextos históricos que buscan una novela extensa. Sus 784 páginas pueden resultar menos adecuadas para quienes prefieren relatos breves o historias centradas en escenarios contemporáneos.",
+      "texto": "Encaja con lectores de novela histórica interesados en la libertad individual, la persecución religiosa y el comercio de libros. Sus 784 páginas y los conflictos relacionados con la violencia y el cautiverio lo alejan de las aventuras breves y desenfadadas.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Prométeme que serás libre (Novela histórica) ofrece tapa dura y Kindle para sus 784 páginas. La tapa dura permite conservar un volumen físico de Jorge Molist, mientras que Kindle evita transportar un libro de esa extensión y permite leerlo en un dispositivo compatible.",
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica de aventuras ambientada a finales del siglo XV. Los conflictos personales se desarrollan en escenarios marcados por la Inquisición, la navegación mediterránea y la búsqueda de independencia, con el oficio de librero como aspiración del protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura contiene 784 páginas y ofrece una cubierta rígida para conservar el ejemplar físico. La versión Kindle permite transportar la novela en un dispositivo electrónico sin cargar con el volumen impreso y ajustar el tamaño de la letra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Prométeme que serás libre (Novela histórica) puede compararse con Bajo las cenizas de Pompeya (ESPASA NARRATIVA) por su vinculación con la narrativa de ambientación histórica. La primera combina novela histórica y aventuras bajo la autoría de Jorge Molist; la segunda, escrita por María Reig, sitúa Pompeya en el centro de su título.",
+      "texto": "Daré el cielo por ti (Best Seller | Ficción), también de Jorge Molist, comparte el interés por los conflictos históricos. Aquella novela sitúa su intriga en la etapa final de la Orden del Temple, mientras que esta aborda la libertad personal y el mundo de los libros a finales del siglo XV.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466381529",
-        "isbn-9788467084870"
+        "isbn-9788466392846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db3fede7c49f696b",
+  "fuente_hash": "284dbabbc4a3d592",
   "origen": "chatgpt-web"
 }

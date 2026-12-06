@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No dejes que se quede (Lo más visto), de Nicola Sanders, encaja con lectores que buscan misterio y thriller en una novela de 344 páginas. No está dirigido a quien prefiera fantasía, ensayo o lecturas centradas en la no ficción.",
+      "texto": "No dejes que se quede (Lo más visto), de Nicola Sanders, está dirigido a lectores de thriller psicológico interesados en las tensiones familiares, la desconfianza y las amenazas que se ocultan tras una convivencia aparentemente normal. La historia se centra en los temores de una mujer ante la hija de su marido y en su preocupación por proteger a la pequeña de la familia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "No dejes que se quede (Lo más visto) plantea un conflicto de suspense psicológico dentro de una familia reconstituida. La protagonista desconfía de Chloe, la hija de su marido, porque su comportamiento cambia cuando están a solas y delante de su padre, mientras aumenta su preocupación por la seguridad de Evie.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 344 páginas de No dejes que se quede (Lo más visto) en una edición física de Montena. Es el formato indicado para quien prefiere leer novelas en papel y conservar el libro de Nicola Sanders en su biblioteca.",
+      "texto": "La tapa blanda ofrece sus 344 páginas en un volumen físico manejable para leer en casa o llevar fuera. Es la edición disponible para quienes prefieren el papel frente a la lectura en dispositivos electrónicos o la escucha de audiolibros.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No dejes que se quede (Lo más visto), de Nicola Sanders, comparte con 25 días hasta Navidad, de Per Jacobsen, el terreno del thriller. La diferencia está en el planteamiento: Nicola Sanders construye el suspense alrededor de la convivencia familiar y la protección de una niña, mientras que la propuesta de Per Jacobsen se presenta como un thriller de adviento.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e0de0f01f1c3582",
+  "fuente_hash": "ee32e5a766ce32ea",
   "origen": "chatgpt-web"
 }

@@ -1,42 +1,54 @@
 {
   "id": "isbn-9788415343806",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete se dirige a quienes buscan combinar una historia de Marvel con elementos físicos para jugar. Su propuesta de lectura y juego se aleja de los cómics extensos y de quienes prefieren únicamente texto narrativo.",
+      "texto": "Está dirigido a primeros lectores que reconocen a los personajes de Marvel y disfrutan combinando cuentos con juegos de imaginación. Sus 12 páginas y las figuritas permiten alternar la lectura con el juego, mientras que su propuesta infantil no está planteada como una lectura extensa para lectores autónomos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete se ofrece en una edición de cartón, identificada entre los formatos disponibles como tapa dura. Sus 12 páginas se acompañan de figuritas y un tapete, por lo que el conjunto permite alternar la lectura del cuento con el juego físico.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza alternando la lectura del cuento con partidas imaginadas mediante sus accesorios. Incluye 10 figuritas de personajes y un tapete desplegable donde los niños pueden organizar sus propias batallas después de leer la historia.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne las 12 páginas del cuento en un volumen físico que también forma parte de un conjunto de juego. La edición incorpora 10 figuritas y un tapete desplegable, por lo que permite pasar directamente de la lectura a representar escenas con los personajes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete comparte la autoría de Marvel con Spidey y su superequipo. Mi libro para llevar. La diferencia está en la propuesta: el primero reúne un cuento, figuritas y un tapete para combinar lectura y juego, mientras que el segundo se presenta como un libro para llevar.",
+      "texto": "Pequeña Biblioteca Disney. Iron Man construye un robot, de Marvel, comparte uno de los personajes de este libro, aunque presenta una propuesta centrada en Iron Man. Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete amplía el protagonismo al equipo de superhéroes y añade un espacio de juego con accesorios físicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410362604"
+        "isbn-9788410362574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "706241dac921d2f0",
+  "fuente_hash": "20345f22dfdd0eb4",
   "origen": "chatgpt-web"
 }

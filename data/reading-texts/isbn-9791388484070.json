@@ -4,42 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yon Vol. 1 se dirige a lectores que combinan el interés por la ciencia ficción con el misterio y la narrativa gráfica. Camille Broutin firma un volumen de 480 páginas, menos afín a quienes buscan una novela realista breve o una lectura centrada exclusivamente en el humor.",
+      "texto": "Yon Vol. 1 está dirigido a lectores juveniles interesados en los misterios, la ciencia ficción y los conflictos de convivencia escolar. Su escenario de internado y la amenaza asociada a un fenómeno desconocido lo alejan de quienes buscan una historia cotidiana sin tensión ni elementos inquietantes.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La historia combina el ambiente cerrado de un internado femenino con un misterio que altera la vida de sus estudiantes. Las relaciones entre grupos sociales condicionan la convivencia, mientras una alarma anuncia un fenómeno que introduce un conflicto de supervivencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yon Vol. 1 está disponible en tapa blanda y reúne 480 páginas en castellano. La edición de Moztros Producciones SL ofrece la lectura en un volumen físico que puede conservarse o prestarse, aunque su extensión supone transportar más páginas que en una obra breve.",
+      "texto": "La tapa blanda reúne sus 480 páginas en un solo volumen físico. Por su extensión, ofrece una lectura continuada en papel y permite conservar la primera entrega de la serie en la estantería.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yon Vol. 1 y El mundo perdido comparten su relación con la ciencia ficción y el misterio. Camille Broutin firma una obra de narrativa gráfica de 480 páginas, mientras Michael Crichton presenta una historia sobre dinosaurios y cadáveres encontrados en una isla de Costa Rica. La diferencia está en el formato gráfico del primero y el conflicto relacionado con dinosaurios del segundo.",
+      "texto": "Yon, de Camille Broutin, es la comparación directa porque comparte autoría y corresponde a la misma obra. Blade runner 2019 integral: 1 también utiliza un escenario de ciencia ficción, aunque cambia el entorno del internado por un futuro distópico de ciudades y colonias espaciales.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466392143"
+        "isbn-9791388484063",
+        "isbn-9788467986167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5d78f1a68ab73ca",
+  "fuente_hash": "7da777cebd273d1e",
   "origen": "chatgpt-web"
 }

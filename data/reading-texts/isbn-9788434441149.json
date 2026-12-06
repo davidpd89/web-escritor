@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788434441149",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El príncipe espía: Cosimo III en la España de la Regencia (Ariel) se orienta a lectores interesados en la historia y la novela histórica, especialmente en personajes y contextos políticos del pasado. Su temática lo separa de quienes buscan una narración contemporánea sin referencias históricas.",
+      "texto": "Está orientado a lectores de novela histórica que disfrutan de las intrigas monárquicas y los conflictos entre obligaciones políticas y convicciones personales. Encaja menos con quienes buscan una biografía estrictamente documental, pues reconstruye mediante la ficción un episodio histórico real.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela histórica con elementos de espionaje y aventura política, ambientada entre 1668 y 1669. La tensión narrativa surge del contraste entre la condición pública de peregrino del protagonista y las responsabilidades de su misión secreta.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El príncipe espía: Cosimo III en la España de la Regencia (Ariel) se presenta en tapa dura, con 336 páginas en castellano. La encuadernación rígida de esta edición de Editorial Ariel resulta apropiada para conservar el ejemplar en una biblioteca y protegerlo durante las consultas.",
+      "texto": "La edición en tapa dura contiene 336 páginas y ofrece una encuadernación rígida para conservar el volumen en una biblioteca personal. Es un formato pensado para la lectura en papel, con cubiertas resistentes ante sucesivas consultas y relecturas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El príncipe espía: Cosimo III en la España de la Regencia (Ariel), de Lorenzo De Medici, comparte su vinculación con la historia con Bajo las cenizas de Pompeya (ESPASA NARRATIVA), de María Reig. El primero sitúa su asunto en la España de la Regencia y alrededor de Cosimo III, mientras que el segundo remite a Pompeya. Son referencias históricas diferentes y también cuentan con autores distintos.",
+      "texto": "Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, comparte con esta obra la reconstrucción narrativa del pasado. La diferencia está en el periodo y el conflicto: la primera se adentra en la prehistoria, mientras Lorenzo De Medici sitúa la intriga en el entorno de la monarquía hispánica.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467084870"
+        "isbn-9788423370849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35010e72fa49a8ad",
+  "fuente_hash": "69f3eb896b8d6a81",
   "origen": "chatgpt-web"
 }

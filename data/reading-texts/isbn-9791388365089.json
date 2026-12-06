@@ -1,42 +1,55 @@
 {
   "id": "isbn-9791388365089",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A medio salto (Romántica), de Valera Gomalva, se dirige a quienes buscan una lectura centrada en el romance. Por su clasificación temática, encaja menos con lectores que prefieren la fantasía o la ciencia ficción como género principal.",
+      "texto": "A medio salto (Romántica), de Valera Gomalva, encaja con lectores juveniles que buscan romance relacionado con el deporte y las experiencias en el instituto. La historia combina una mudanza, una lesión y las relaciones con compañeros y rivales; su foco no está en la competición profesional ni en el deporte como contenido técnico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "A medio salto (Romántica), de Valera Gomalva, plantea un romance juvenil vinculado al vóley y a la recuperación de la confianza personal. La protagonista debe afrontar cambios en su entorno escolar mientras intenta recuperar su lugar en la cancha y gestionar la tensión que surge con dos personas de su entorno.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A medio salto (Romántica) está disponible en tapa blanda y Kindle. La edición física de Fandom Books tiene 272 páginas y permite conservar el ejemplar en papel; Kindle facilita llevar la lectura en el móvil sin transportar el volumen.",
+      "texto": "La tapa blanda reúne las 272 páginas de A medio salto (Romántica), de Valera Gomalva, en una edición física. Kindle permite leer el mismo título en formato digital desde dispositivos compatibles, una alternativa para llevarlo en el móvil sin transportar el ejemplar.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A medio salto (Romántica) y A mil por hora comparten su orientación hacia el romance. La novela de Hannah Grace presenta una relación entre un piloto de F1 y una mujer que no consigue dejar atrás su pasado, mientras que la obra de Valera Gomalva se identifica por su clasificación romántica, sin asociarse a ese conflicto concreto.",
+      "texto": "25 citas y un café (ACTUAL), de Laura Alonso, y 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, aparecen entre las lecturas afines a A medio salto (Romántica), de Valera Gomalva. Los tres títulos comparten una presentación vinculada al romance, pero cambian la autoría y el planteamiento que identifica cada obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466683449"
+        "isbn-9791399120578",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "421783a7ac5e8a92",
+  "fuente_hash": "f99de5c2e4f95929",
   "origen": "chatgpt-web"
 }

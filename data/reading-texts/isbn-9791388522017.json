@@ -4,37 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El diario íntimo del papa Francisco (Biografías y Memorias) se dirige a lectores interesados en testimonios personales vinculados con la religión y la espiritualidad. Su orientación biográfica lo distingue de los libros de ficción religiosa o de las novelas históricas.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El diario íntimo del papa Francisco (Biografías y Memorias) puede leerse en tapa dura o en Kindle. La edición física reúne 136 páginas y permite conservar el volumen en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El diario íntimo del papa Francisco (Biografías y Memorias) comparte el interés por las experiencias personales y la espiritualidad con Al andar: Vivencias del Camino de Santiago. La obra de Víctor Manuel Fernández se centra en una figura religiosa, mientras que la de Carlos Díaz Ballesta aborda vivencias relacionadas con el Camino de Santiago. Ambas pertenecen al ámbito biográfico, pero sus títulos apuntan a enfoques distintos: la intimidad de una figura religiosa frente a la experiencia del peregrinaje.",
+      "texto": "El diario íntimo del papa Francisco encaja con lectores interesados en la dimensión personal y espiritual de una figura religiosa. Se dirige a quienes buscan pensamientos, confidencias, reflexiones y oraciones, más que una narración histórica general o un tratado teológico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El diario íntimo del papa Francisco aborda su dimensión personal y espiritual a través de escritos privados. Víctor Manuel Fernández reúne pensamientos, confidencias, reflexiones y oraciones que permiten acercarse a la faceta más íntima del pontífice desde una perspectiva biográfica y espiritual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne las 136 páginas en un volumen físico de Debate, mientras que Kindle permite consultar el contenido en formato digital. La edición encuadernada conserva el libro como ejemplar físico; la versión digital facilita acceder a sus escritos desde un dispositivo compatible.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benedicto XVI. El Papa de la razón (vol. III): El pontificado, la renuncia y el retiro (2005-2022): 3 (Biblioteca Ratzinger), de Pablo Blanco Sarto, comparte el interés por la figura de un pontífice y su trayectoria religiosa. La diferencia es el enfoque: El diario íntimo del papa Francisco reúne escritos personales y oraciones, mientras que el otro título se centra en el pontificado, la renuncia y el retiro de Benedicto XVI.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388099496"
+        "isbn-9788428576116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdef0b2e7d387aec",
+  "fuente_hash": "f1e5233dd7cc9c36",
   "origen": "chatgpt-web"
 }

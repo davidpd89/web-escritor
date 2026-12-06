@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Costa amalfitana (VIAJES), de Natasha Penot, está dirigido a quienes buscan lecturas sobre destinos turísticos y viajes. Por su temática, encaja menos con lectores interesados en novelas de ficción o libros centrados en el desarrollo personal.",
+      "texto": "Costa amalfitana encaja con lectores interesados en los destinos italianos, sus localidades y su patrimonio visual. Se dirige a quienes buscan conocer una región a través de fotografías y referencias a sus paisajes y pueblos, no a quienes necesitan instrucciones prácticas de transporte, alojamiento o planificación de rutas.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Costa amalfitana (VIAJES) se presenta en tapa dura, con 290 páginas en castellano. La encuadernación rígida favorece su conservación en una estantería y su consulta sobre una mesa, aunque ocupa más espacio que una edición flexible de extensión semejante.",
+      "modulo": "encaje_documentado",
+      "texto": "Costa amalfitana ofrece una presentación gráfica de una región italiana mediante imágenes actuales y documentos fotográficos de archivo. El volumen incorpora una selección musical asociada al entorno que retrata, de modo que combina material visual y contenido musical en una misma publicación.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne sus 290 páginas en un volumen físico pensado para consultar fotografías y conservarlo como libro de referencia visual. También permite compartirlo o regalarlo en formato impreso, con una encuadernación rígida adecuada para un libro de gran componente gráfico.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Costa amalfitana (VIAJES) comparte su orientación viajera con Córcega de cerca 1 (Guías De cerca Lonely Planet). La obra de Natasha Penot se centra en la costa amalfitana, mientras que la de Claire Angot, Élodie Lecadieu y Clara Jaeger aborda Córcega y se identifica expresamente como guía de viaje. La elección depende del destino que interese conocer.",
+      "texto": "Japón (VIAJES), de Natasha Penot, comparte con Costa amalfitana la aproximación a un destino concreto mediante la mirada de la misma autora; cambia el escenario italiano por el japonés. Nueva York (VIAJES), también de Natasha Penot, amplía esa comparación a otro destino, mientras que este volumen concentra su atención en la costa del sur de Italia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408328056"
+        "isbn-9791387934149",
+        "isbn-9791387934132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d173b359f8254518",
+  "fuente_hash": "fe309a22f5774084",
   "origen": "chatgpt-web"
 }

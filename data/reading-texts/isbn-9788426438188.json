@@ -4,51 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colección Mafalda: 11 tomos en una lata (edición limitada) (Lumen Gráfica) se dirige a lectores interesados en el humor gráfico y en reunir varias entregas de Quino. Su presentación en 11 tomos la diferencia de un relato único y de una novela convencional, por lo que no responde a quien busca una narración continua en un solo volumen.",
+      "texto": "Encaja con lectores que disfrutan de las tiras cómicas, el humor crítico y los personajes que cuestionan las convenciones sociales. La colección reúne las historias de Mafalda y sus amigos, con una mirada sobre los prejuicios y los problemas del mundo; no es una novela narrativa convencional ni un ensayo desarrollado en capítulos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Colección Mafalda: 11 tomos en una lata (edición limitada) (Lumen Gráfica) reúne once volúmenes de tiras cómicas de Quino. Mafalda comparte protagonismo con Felipe, Susanita, Manolito, Miguelito y Libertad, y sus historias combinan humor con observaciones críticas sobre la sociedad, los prejuicios y las relaciones humanas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición limitada es la reunión de 11 tomos en una lata, tal como indica su título. Lumen la publica el 26 de noviembre de 2026 en castellano, con un total de 1056 páginas en tapa blanda y el ISBN 9788426438188.",
+      "texto": "La edición limitada de Lumen reúne los once tomos de la colección en una caja de lata presentada como conjunto de regalo. El contenido corresponde a las tiras cómicas de Mafalda y sus personajes habituales, mientras que la presentación permite mantener agrupados los once volúmenes en un mismo estuche.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "edicion",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La colección está disponible en tapa blanda, distribuida en 11 tomos que suman 1056 páginas. Esta organización permite manejar los tomos por separado durante la lectura, mientras que la lata forma parte de la presentación física de la edición limitada.",
+      "texto": "La tapa blanda corresponde a una colección de 1056 páginas distribuidas en once tomos, no a un único volumen de lectura continua. La caja de lata permite guardar el conjunto y mantener reunidas las distintas entregas; su formato físico también facilita consultar las tiras por separado.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
-        "edicion"
+        "formato_edicion",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lo mejor de Guille (Los amigos de Mafalda) (Lumen Gráfica) comparte con Colección Mafalda: 11 tomos en una lata (edición limitada) (Lumen Gráfica) la autoría de Quino y la vinculación con Mafalda. La diferencia editorial está en el alcance anunciado: uno se centra en Guille, mientras que el otro reúne una colección de 11 tomos.",
+      "texto": "Lo mejor de Guille (Los amigos de Mafalda) (Lumen Gráfica), también de Quino, permite comparar esta colección con una publicación centrada en el hermano pequeño de Mafalda. La vida según Mafalda (Lumen Gráfica), del mismo autor, mantiene como referencia al personaje principal, mientras que esta edición reúne once tomos de sus tiras cómicas en una caja de lata.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426434869"
+        "isbn-9788426434869",
+        "isbn-9788426428851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c93ee705f1d6b89",
+  "fuente_hash": "dc8ea303df4f1224",
   "origen": "chatgpt-web"
 }

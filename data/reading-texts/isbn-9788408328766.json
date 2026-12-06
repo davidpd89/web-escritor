@@ -1,32 +1,42 @@
 {
   "id": "isbn-9788408328766",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mis paraísos artificiales (Contemporánea), de Francisco Umbral, encaja con lectores que buscan narrativa contemporánea en castellano. Sus 240 páginas permiten abordar una obra de extensión intermedia; no corresponde a quienes buscan específicamente fantasía, manuales prácticos o ensayos de divulgación.",
+      "texto": "Mis paraísos artificiales (Contemporánea) se dirige a lectores interesados en la producción literaria de Francisco Umbral y en la narrativa contemporánea. Su orientación literaria responde a intereses distintos de los de quienes buscan manuales prácticos, textos técnicos o materiales de formación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 240 páginas de Mis paraísos artificiales (Contemporánea) en una edición de Austral Editorial. Este formato permite leer la obra en papel y guardarla en una biblioteca personal, con una encuadernación flexible frente a la rigidez de una tapa dura.",
+      "texto": "La edición de Austral Editorial presenta 240 páginas en tapa blanda. Su extensión facilita alternar la lectura en casa con desplazamientos cotidianos, mientras que el soporte físico permite señalar fragmentos y realizar anotaciones personales.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hijo de Greta Garbo (Contemporánea) comparte autoría con Mis paraísos artificiales (Contemporánea) y pertenece a la misma colección editorial. Francisco Umbral. Escribir lo vivido. Artículos periodísticos (1955-2007): 284 (Biblioteca Castro) permite abordar una faceta diferente del escritor mediante sus textos periodísticos, frente a la orientación narrativa de esta obra.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399023183",
+        "isbn-9788408121084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "753f329cf28711cf",
+  "fuente_hash": "6c0919adf8a18385",
   "origen": "chatgpt-web"
 }
