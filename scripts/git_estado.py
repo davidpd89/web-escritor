@@ -56,7 +56,8 @@ def comprobar_tamano(cwd, paths):
 def en_indice(cwd, *pathspec):
     """Rutas que el índice sigue (conflictos incluidos, sin repetir etapas). Pregunta al índice, no al árbol publicado:
     en mitad de un merge es lo único que sabe qué está en juego; materializar ahí sería lento y ajeno."""
-    out = subprocess.run(['git', 'ls-files', '-z', '--', *pathspec], cwd=cwd, capture_output=True, check=True).stdout
+    args = ['git', 'ls-files', '-z', '--', *pathspec]  # argv-acotado: prefijos fijos, no fichas
+    out = subprocess.run(args, cwd=cwd, capture_output=True, check=True).stdout
     return sorted(set(filter(None, out.decode('utf-8', 'surrogateescape').split('\0'))))
 
 
