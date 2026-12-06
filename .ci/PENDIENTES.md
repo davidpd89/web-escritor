@@ -406,3 +406,4 @@ Orden propuesto (ampliar el sistema actual ci_plan.py, no crear otro):
 - 06/12 tarde: #1893 (Géneros en barra JS + contrato espejo) abierta, regenerar-pr 47685202333 en curso; fusionar cuando esté CLEAN y luego update-branch de #1859.
 - CrUX OK y automático en gsc-sitemaps. Portada: plan conjunto con David, prototipo local antes de main; #1892 no se fusiona.
 - Alarma única 21:25 (la de 9:25 borrada).
+- 06/12 21:40: #1891 MERGED. #1893: parity bajó de 1949 a 3 páginas (magia-con-coste, politica-de-recomendaciones, portal-fantasy-espanol, HTML a mano) → arregladas en commit nuevo; esperar CI. Job recommendations dio «1 consultas sin paridad (de 452)»: comprobar si repite. Luego fusionar #1893 y update-branch #1859.
