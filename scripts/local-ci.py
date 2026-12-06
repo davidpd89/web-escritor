@@ -613,7 +613,8 @@ def main(argv=None):
             print(f'  {flow}: {command}')
         return 0
 
-    venv = ('python scripts/local-ci.py --unittest-shard', 'python scripts/run-unittest-contract.py ')
+    venv = ('python scripts/local-ci.py --unittest-shard', 'python -m unittest discover -s tests -p ',
+            'python scripts/run-unittest-contract.py ')
     if any(command.startswith(venv) for command, *_ in items):
         py = ci_python()
         items = [(f'"{py}"' + c[len('python'):] if c.startswith(venv) else c, e, f) for c, e, f in items]

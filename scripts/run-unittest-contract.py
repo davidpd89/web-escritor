@@ -8,6 +8,7 @@ Uso (siempre desde la raíz del repo): python scripts/run-unittest-contract.py t
 """
 from __future__ import annotations
 
+import ast
 import sys
 import unittest
 from pathlib import Path
@@ -22,7 +23,35 @@ def _es_contrato_al_importar(path: Path) -> bool:
         return False
     if Path(getattr(module, '__file__', '') or '').resolve() != path:
         return False
-    return not any(isinstance(v, type) and issubclass(v, unittest.TestCase) for v in vars(module).values())
+    if any(isinstance(v, type) and issubclass(v, unittest.TestCase) for v in vars(module).values()):
+        return False
+    return _comprueba_algo(ast.parse(path.read_text(encoding='utf-8')))
+
+
+def _es_main(nodo: ast.stmt) -> bool:
+    return isinstance(nodo, ast.If) and '__main__' in ast.unparse(nodo.test)
+
+
+def _comprueba_algo(arbol: ast.Module) -> bool:
+    """Un contrato al importar tiene alguna sentencia que ejecute algo; un módulo vacío o de solo imports no.
+
+    Las funciones `test_*` sueltas (estilo pytest) cuentan aquí mientras se pasan a pytest (CI-036).
+    """
+    for nodo in arbol.body:
+        if isinstance(nodo, (ast.Import, ast.ImportFrom, ast.ClassDef, ast.Pass)) or _es_main(nodo):
+            continue
+        if isinstance(nodo, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            if nodo.name.startswith('test'):
+                return True
+            continue
+        if isinstance(nodo, ast.Expr) and isinstance(nodo.value, ast.Constant):
+            continue   # docstring
+        if isinstance(nodo, ast.Expr) and ast.unparse(nodo.value).startswith('sys.path.'):
+            continue
+        if isinstance(nodo, (ast.Assign, ast.AnnAssign)) and not any(isinstance(n, ast.Call) for n in ast.walk(nodo)):
+            continue   # constantes
+        return True
+    return False
 
 
 def main(filename: str) -> int:

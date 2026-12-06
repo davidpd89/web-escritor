@@ -82,6 +82,8 @@ def scope_routes(files: list[str], exists=os.path.exists) -> list[str]:
     for f in files:
         f = f.replace("\\", "/")
         route = page_route(f)
+        if any(c.isspace() or c == "," for c in f):
+            return []   # QA_ONLY_ROUTES se parte por espacios y comas: esa página no se podría auditar sola
         if route is None:
             if any(fnmatch.fnmatchcase(f, p) for p in ALWAYS_RELEVANT) or not any(fnmatch.fnmatchcase(f, p) for p in SAFE_IGNORE):
                 return []

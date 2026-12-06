@@ -49,6 +49,10 @@ CASOS = {
             pass
         ''', 1),
     'test-con-guion.py': ('assert True\n', 1),   # discover no importa nombres no válidos: no cuenta
+    # Módulos que no comprueban nada: vacío, solo imports, solo constantes (CodeRabbit en #1895).
+    'test_vacio.py': ('', 1),
+    'test_solo_imports.py': ('import os\nimport sys\nsys.path.insert(0, ".")\n', 1),
+    'test_solo_constantes.py': ('"""doc"""\nX = 1\nif __name__ == "__main__":\n    print(X)\n', 1),
 }
 
 
