@@ -30,7 +30,7 @@ class ClasificarTest(unittest.TestCase):
         self.assertFalse(rr.generado('scripts/build-sitemap.py'))
 
 
-class RealGitConflictsTest(unittest.TestCase):
+class _RepoGit(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)
         self.root=Path(self.tmp.name)
@@ -47,6 +47,9 @@ class RealGitConflictsTest(unittest.TestCase):
         p=self.root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(value)
     def commit(self,label):
         self.git('add','-A');self.git('commit','-qm',label)
+
+
+class RealGitConflictsTest(_RepoGit):
     def test_main_deleted_an_old_generated_hash_changed_by_the_branch(self):
         self.git('switch','-qc','feature')
         self.write('pagefind/fragment/old.pf_fragment','feature')
@@ -101,3 +104,36 @@ class RealGitConflictsTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class SoloVersionesTest(_RepoGit):
+    """06/12 (#1844): subir ?v= en miles de páginas chocaba con el atlas que main reescribe; no es conflicto real."""
+    PAGINA = 'atlas-literario/index.html'
+
+    def pagina(self, cuerpo, version):
+        return f'<link href="/assets/reading-catalogue.css?v={version}"><main>{cuerpo}</main>\n'
+
+    def preparar(self, cuerpo_rama):
+        self.write(self.PAGINA, self.pagina('base', 36)); self.commit('atlas')
+        self.git('switch', '-qc', 'feature'); self.write(self.PAGINA, self.pagina(cuerpo_rama, 37))
+        self.write('scripts/source.py', 'feature'); self.commit('bump css')
+        self.git('switch', '-q', 'main'); self.write(self.PAGINA, self.pagina('main', 36)); self.commit('atlas bot')
+        self.git('switch', '-q', 'feature')
+
+    def test_branch_that_only_bumped_versions_takes_main_content_with_branch_versions(self):
+        self.preparar('base')
+        rr.rebasar('main')
+        self.assertEqual((self.root / self.PAGINA).read_text(), self.pagina('main', 37))
+        self.assertEqual((self.root / 'scripts/source.py').read_text(), 'feature')
+        self.assertEqual(self.git('status', '--porcelain'), '')
+
+    def test_branch_that_also_changed_content_still_needs_a_person(self):
+        self.preparar('feature')
+        with self.assertRaisesRegex(SystemExit, 'no son generados'):
+            rr.rebasar('main')
+
+    def test_solo_versiones_keeps_unrelated_assets_and_rejects_missing_sides(self):
+        base = 'a.css?v=1 b.js?v=4'
+        self.assertEqual(rr.solo_versiones(base, 'x a.css?v=1 b.js?v=5', 'a.css?v=2 b.js?v=4'), 'x a.css?v=2 b.js?v=4')
+        self.assertIsNone(rr.solo_versiones(base, None, 'a.css?v=2 b.js?v=4'))
+        self.assertIsNone(rr.solo_versiones(base, 'x', base))
