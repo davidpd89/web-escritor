@@ -70,7 +70,9 @@ try {
     selects: Object.fromEntries([...document.querySelectorAll('select[data-filter]')].map(s => [s.dataset.filter, [...s.options].map(o => o.value)])),
     facets: Object.fromEntries(['grupo', 'genero', 'edad', 'formato'].map(k => [k, [...document.querySelectorAll(`input[data-facet="${k}"]`)].map(b => b.value)])),
   }));
-  const ctx = { today };
+  // La fecha del último barrido de ofertas vive en ofertas-estado.json, no en cada ficha (#1873).
+  const estado = JSON.parse(await get('/recomendaciones/ofertas-estado.json'));
+  const ctx = { today, offersChecked: estado.comprobado };
 
   // Aplica el estado por la URL como un enlace compartido; el oyente propio va detrás del del motor (restore → apply),
   // así que al dispararse la página ya está filtrada. Luego se esperan los recuentos de facetas (rAF + tarea).
