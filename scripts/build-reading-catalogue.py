@@ -1514,7 +1514,7 @@ def facet_counts(data, books, anchor):
         if lower and anchor and lower > anchor:
             continue
         cats = categories(data, b, index)
-        keys = [('grupo', book_group(cats))] + [(c['tipo'], c['id']) for c in facet_categories(cats)]
+        keys = [('grupo', book_group(cats, b))] + [(c['tipo'], c['id']) for c in facet_categories(cats)]
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
@@ -1565,12 +1565,15 @@ def render_filters(data, type_options, counts=None):
 # Tipo de libro para el selector «Todos / Novela / Cocina…» junto al catálogo.
 # Orden = prioridad: gana el primer grupo que contenga alguna categoría del libro.
 BOOK_GROUPS = (
+    # Primero (05/12): un cómic de historia o una adaptación de novela es cómic para quien lo busca; antes caía en
+    # «Ensayo» (o en «Novela» si solo tenía el género) y no había forma de filtrarlo.
+    ('comic', 'Cómic y novela gráfica', {'comic-y-novela-grafica'}),
     ('cocina', 'Cocina y alimentación', {'cocina', 'nutricion-y-bienestar'}),
     ('crecimiento', 'Crecimiento personal', {'desarrollo-personal', 'familia-y-crianza', 'tema-ocio-y-tiempo-libre', 'psicologia', 'mindfulness', 'motivacion'}),
     ('poesia', 'Poesía', {'poesia'}),
     ('infantil', 'Infantil y juvenil', {'infantil', 'narrativa-juvenil', 'juvenil', 'fantasia-juvenil'}),
     ('viajes', 'Viajes', {'tema-viajes'}),
-    ('ensayo', 'Ensayo, historia y memorias', {'biografias-y-memorias', 'historia', 'ensayo', 'divulgacion-cientifica', 'psicologia', 'comic-y-novela-grafica', 'filosofia',
+    ('ensayo', 'Ensayo, historia y memorias', {'biografias-y-memorias', 'historia', 'ensayo', 'divulgacion-cientifica', 'psicologia', 'filosofia',
                                                'tema-cronica', 'tema-memoria', 'tema-religion-y-espiritualidad', 'tema-poder-y-politica', 'tema-economia-y-empresa',
                                                'tema-economia-politica-sociedad-y-actualidad'}),
     ('novela', 'Novela', {'fantasia', 'fantasia-juvenil', 'fantasia-oscura', 'romantasy', 'romance', 'portales', 'magia-con-coste', 'terror', 'mundos-paralelos', 'misterio', 'misterio-y-thriller', 'novela-historica', 'narrativa', 'aventuras', 'ciencia-ficcion', 'clasicos', 'humor', 'tema-amor-y-pareja'}),
@@ -1583,8 +1586,26 @@ WEAK_COOKING = 'nutricion-y-bienestar'
 OVER_WEAK_COOKING = ('novela', 'infantil', 'poesia')
 
 
-def book_group(cats):
+# Mangas y cómics a los que la fuente no dio la categoría (p. ej. «Star Wars Thrawn 01 (manga)» solo trae
+# ciencia ficción): el formato lo dice el título o la colección, pero solo como marca de formato: entre paréntesis
+# («(Manga Shonen)», «(Cómic infantil juvenil)»), tras un separador («1984. La novela gráfica», «Cómic 10») o como
+# «edición manga». La palabra suelta no basta: «El reino de Manga por Hombro» es infantil, y una novela ligera de
+# «Universo Planeta Manga» no es cómic (Codex, #1846).
+_FORMATO = r'(?:manga|c[oó]mics?|novela gr[aá]fica)'
+COMIC_TITLE = re.compile(rf'\([^()]*\b{_FORMATO}\b[^()]*\)|[:.\-–—]\s*(?:(?:la|el)\s+)?{_FORMATO}\b'
+                         rf'|\bedici[oó]n\s+{_FORMATO}\b|^\s*{_FORMATO}\b|^\s*planeta manga\b|\buniverso manga\b|\b{_FORMATO}\s+\d', re.I)
+NO_COMIC = re.compile(r'novela ligera|light novel|\(\s*novela\s*\)|\bmanga novela\b', re.I)
+
+
+def comic_por_formato(book):
+    texto = f"{book.get('titulo') or ''} ({book.get('coleccion') or ''})"
+    return bool(COMIC_TITLE.search(texto)) and not NO_COMIC.search(texto)
+
+
+def book_group(cats, book=None):
     ids = {c['id'] for c in cats}
+    if book and comic_por_formato(book):
+        return 'comic'
     if WEAK_COOKING in ids and 'cocina' not in ids:
         other = next((gid for gid, _label, members in BOOK_GROUPS if gid != 'cocina' and ids & members), None)
         if other in OVER_WEAK_COOKING:
@@ -1594,7 +1615,7 @@ def book_group(cats):
 
 
 def group_options(groups):
-    display_order = ('novela', 'poesia', 'infantil', 'cocina', 'crecimiento', 'ensayo', 'viajes')
+    display_order = ('novela', 'poesia', 'comic', 'infantil', 'cocina', 'crecimiento', 'ensayo', 'viajes')
     return sorted(((gid, label) for gid, label, _m in BOOK_GROUPS if gid in groups), key=lambda g: display_order.index(g[0]))
 
 
@@ -1651,7 +1672,7 @@ def hub_context(data, books):
     index = category_index(data)
     groups = {}
     for book in books:
-        group = book_group(categories(data, book, index))
+        group = book_group(categories(data, book, index), book)
         groups[group] = groups.get(group, 0) + 1
     return {'books': books, 'anchor': anchor, 'index': index, 'groups': groups,
             'page_count': max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)),
@@ -1676,7 +1697,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     canonical = SITE + catalogue_page_url(page_number)
     for i,b in enumerate(visible_books):
         cats = categories(data,b,index)
-        group = book_group(cats)
+        group = book_group(cats, b)
         formats = ' '.join(sorted(set([o['formato'] for o in purchase_formats(b)] + ([b['formato_edicion']] if b.get('formato_edicion') else []))))
         published = b.get('fecha_publicacion', '')
         year = '' if published or b.get('fecha_publicacion_parcial') else b.get('anio_publicacion', '')
@@ -2472,7 +2493,7 @@ def author_rows(authors, books, data, publishers, anchor):
         owners = sorted({groups_by_slug[b['editorial_catalogo_slug']] for b in bs if b.get('editorial_catalogo_slug') in groups_by_slug})
         extra = ([author_century(a)] if author_century(a) else []) + ['editorial-' + slugify(o) for o in owners]
         pairs += [('epoca' if v.startswith('siglo-') else 'editorial', v) for v in extra]
-        rows.append({'a': a, 'books': _newest_first(bs), 'groups': sorted({book_group(cats[b['id']]) for b in bs}), 'categories': facet_values + extra, 'pairs': pairs,
+        rows.append({'a': a, 'books': _newest_first(bs), 'groups': sorted({book_group(cats[b['id']], b) for b in bs}), 'categories': facet_values + extra, 'pairs': pairs,
                      'genres': [g for g, _ in genres], 'dates': dates, 'latest': latest[0] if latest else '', 'upcoming': [publication_bounds(b)[0] for b in coming],
                      'latest_label': publication_date_label(latest[1]) if latest else '', 'upcoming_label': publication_date_label(coming[0]) if coming else '',
                      'imprint': max(imprints.items(), key=lambda kv: (kv[1], kv[0]))[0] if imprints else '', 'owners': owners,
@@ -2662,7 +2683,7 @@ def render_publishers_index(catalogue_publishers, books, template, data=None):
         upcoming = sorted((b for b in bs if b.get('fecha_publicacion', '') > anchor), key=lambda b: b['fecha_publicacion'])
         latest = next((b for b in newest if b.get('fecha_publicacion', '') <= anchor), None)
         when = ('Próximo libro · ' + publication_date_label(upcoming[0])) if upcoming else ('Último libro · ' + publication_date_label(latest)) if latest and publication_date_label(latest) else ''
-        kinds = sorted({book_group(categories(data, b)) for b in bs}) if data else []
+        kinds = sorted({book_group(categories(data, b), b) for b in bs}) if data else []
         for kind in kinds:
             groups[kind] = groups.get(kind, 0) + 1
         owner_id = re.sub(r'\W+', '-', owner.casefold()).strip('-')
