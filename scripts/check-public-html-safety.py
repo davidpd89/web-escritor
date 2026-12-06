@@ -8,7 +8,7 @@ by template or section.
 from __future__ import annotations
 
 import sys
-from html.parser import HTMLParser
+from html_eventos import HTMLParser  # noqa: E402  (caché de eventos compartida por job)
 from pathlib import Path
 from urllib.parse import urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))

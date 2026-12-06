@@ -26,7 +26,7 @@ from __future__ import annotations
 
 import argparse
 import re
-from html.parser import HTMLParser
+from html_eventos import HTMLParser  # noqa: E402  (caché de eventos compartida por job)
 from pathlib import Path
 
 SKIP_PARTS = {
