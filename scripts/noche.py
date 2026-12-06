@@ -74,6 +74,7 @@ FALLO = 'carga-fallo.json'     # en $RUNNER_TEMP; lo escribe el publicador (publ
 # y el libro la apuntaba `publicado`: la noche daba por hecha la carga y nadie volvía a pedir las altas.
 # refresh-reading-catalogue.degrade deja aquí las fases caídas y `cerrar` apunta `degradado` con ellas en la firma.
 DEGRADADA = 'carga-degradada.json'
+DIFERIDA = 'carga-diferida.json'   # en $RUNNER_TEMP; la deja main_verde.diferir (CI-026)
 ESENCIALES = ('altas de Amazon', 'precios y portadas')  # sin ellas la noche no está hecha: se vuelve a cargar
 MAX_DEGRADADAS = 2           # cargas degradadas en lo esencial por noche: después se espera a mañana (y al reparador)
 
@@ -365,8 +366,11 @@ def _fases_degradadas():
 
 
 def _aplazada(informe=None):
-    """True si la carga salió bien pero dejó su PR de datos abierta o sin trasladar (refresh-reading-catalogue.chain_report).
+    """True si la carga salió bien pero dejó su PR de datos abierta o sin trasladar (refresh-reading-catalogue.chain_report),
+    o si main_verde la difirió por main sin comprobar (CI-026, $RUNNER_TEMP/carga-diferida.json).
     Sin informe legible, False: vale el resultado del paso."""
+    if os.environ.get('RUNNER_TEMP') and os.path.isfile(os.path.join(os.environ['RUNNER_TEMP'], DIFERIDA)):
+        return True
     try:
         datos = json.loads((informe or INFORME).read_text(encoding='utf-8'))
         return bool(datos.get('pr_abierta') or datos.get('traslado_aplazado'))
