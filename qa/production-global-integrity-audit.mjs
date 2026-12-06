@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
 import fs from 'node:fs';
+import { sinBloqueCloudflare } from './lib/robots-cloudflare.mjs';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
 import { childName, parseSitemap } from './sitemap-urls.mjs';
 
@@ -100,7 +101,8 @@ for(const [route,file] of [
 ]){
   const r=await get(route);
   assert.equal(r.status,200,route+' status');
-  assert.equal(norm(r.body),norm(expectedPublished(read(file),{html:/\.html$/.test(file)})),route+' differs from repository release');
+  const publicado=route==='/robots.txt'?sinBloqueCloudflare(r.body):r.body;  // Cloudflare antepone su bloque
+  assert.equal(norm(publicado),norm(expectedPublished(read(file),{html:/\.html$/.test(file)})),route+' differs from repository release');
 }
 
 const prodSitemap=await get('/sitemap.xml');

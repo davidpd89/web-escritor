@@ -19,6 +19,15 @@ spec.loader.exec_module(refresh)
 
 
 class IntakeFailure(unittest.TestCase):
+    def setUp(self):
+        # 06/12: `degrade` apunta la fase en $RUNNER_TEMP/carga-degradada.json; con el RUNNER_TEMP real de Actions
+        # el fichero quedaba para el resto del trozo y test_noche_pr_abierta leía «degradado» (main rojo 05/12).
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        entorno = patch.dict('os.environ', {'RUNNER_TEMP': tmp.name})
+        entorno.start()
+        self.addCleanup(entorno.stop)
+
     def run_refresh(self, intake, market_error=None, issue_error=None, price_status=None, assemble_error=None,
                     sinopsis_error=None, autores_error=None):
         config = {'autopublish': True, 'amazon_catalogo': {'enabled': True}}

@@ -65,8 +65,16 @@ class SubirVersionTest(unittest.TestCase):
             # Los fixtures de tests/ citan versiones fijas a propósito (#1789 reescribía este mismo test).
             self.assertEqual((raiz / 'tests/test_x.py').read_text(encoding='utf-8'), fixture)
 
-    def test_version_no_numerica_no_toca_nada(self):
-        self.assertIsNone(rp.subir_version('a.css', '2024-rc', root=Path('.'), chequeo=Path('no-existe')))
+    def test_version_sin_numero_final_para_con_motivo(self):
+        with self.assertRaisesRegex(SystemExit, 'sin número final'):
+            rp.subir_version('a.css', '2024-rc', root=Path('.'), chequeo=Path('no-existe'))
+
+    def test_siguiente_version_sube_el_numero_final(self):
+        """06/12 (#1859): `script.js?v=202610-launch-33` no convergía en 20 rondas."""
+        self.assertEqual(rp.siguiente_version('36'), '37')
+        self.assertEqual(rp.siguiente_version('202610-launch-33'), '202610-launch-34')
+        self.assertEqual(rp.siguiente_version('r09'), 'r10')
+        self.assertIsNone(rp.siguiente_version('2024-rc'))
 
 
 class RegenerarTest(unittest.TestCase):

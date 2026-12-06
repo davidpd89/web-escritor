@@ -55,12 +55,24 @@ def sustituir(texto, asset, version, nueva):
     return patron.sub(f'{asset}?v={nueva}', texto)
 
 
-def subir_version(asset, version, root=ROOT, chequeo=CHEQUEO):
-    """Sube la versión en los ficheros seguidos y en TRACKED_ASSETS. Devuelve la nueva o None si no es numérica."""
-    if not version.isdigit():
-        print(f'::warning::{asset}: versión «{version}» no numérica; súbela a mano')
+def siguiente_version(version):
+    """`36` → `37`; `202610-launch-33` → `202610-launch-34` (se sube el número final, conservando sus ceros)."""
+    m = re.fullmatch(r'(.*?)(\d+)', version)
+    if not m:
         return None
-    nueva = str(int(version) + 1)
+    numero = m.group(2)
+    return m.group(1) + str(int(numero) + 1).zfill(len(numero))
+
+
+def subir_version(asset, version, root=ROOT, chequeo=CHEQUEO):
+    """Sube la versión en los ficheros seguidos y en TRACKED_ASSETS. Devuelve la nueva.
+
+    06/12 (#1859): `script.js?v=202610-launch-33` no era «numérica», se avisaba y se devolvía None; el asset seguía
+    cambiado y regenerar() daba 20 rondas para acabar en «no convergen». Sin número final se para aquí, con el motivo.
+    """
+    nueva = siguiente_version(version)
+    if nueva is None:
+        raise SystemExit(f'{asset}: versión «{version}» sin número final que subir; ponle uno en TRACKED_ASSETS')
     # tests/ fuera: sus fixtures citan versiones fijas a propósito y subirlas rompe el test (04/12, #1789).
     salida = subprocess.run([GIT, 'grep', '-lzF', f'{asset}?v={version}', '--', '.', ':(exclude)tests/'], cwd=root, capture_output=True,
                             text=True, encoding='utf-8', check=False).stdout

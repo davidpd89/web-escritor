@@ -27,7 +27,8 @@ class PrAbiertaNoEsPublicada(unittest.TestCase):
             ruta = Path(tmp, 'publisher-report.json')
             if informe is not None:
                 ruta.write_text(informe, encoding='utf-8')
-            with patch.object(noche, 'INFORME', ruta), patch.object(noche, 'leer', lambda: libro),                  patch.object(noche, 'escribir', lambda n, *_: guardado.update(n)),                  patch.object(noche, '_codigo', lambda: 'A'), patch.object(noche, '_fallo_anotado', lambda: (None, None)),                  redirect_stderr(io.StringIO()):
+            # RUNNER_TEMP propio: el cierre lee las fases degradadas de ahí y no debe ver las de otro test (05/12).
+            with patch.dict('os.environ', {'RUNNER_TEMP': tmp}), patch.object(noche, 'INFORME', ruta), patch.object(noche, 'leer', lambda: libro),                  patch.object(noche, 'escribir', lambda n, *_: guardado.update(n)),                  patch.object(noche, '_codigo', lambda: 'A'), patch.object(noche, '_fallo_anotado', lambda: (None, None)),                  redirect_stderr(io.StringIO()):
                 noche._cerrar(T + timedelta(hours=4), 1, 1, SimpleNamespace(resultado=resultado))
         return guardado
 
