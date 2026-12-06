@@ -224,3 +224,113 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
 - Pendiente fusionar tras la carga: #1846, #1852, #1853, #1855, #1858.
 - #1859 SEO URLs sin .html (7 páginas raíz: canónicas/og:url/JSON-LD/sitemap/enlaces) + scripts/rutas_publicas.py
   como resolutor único + contrato tests/test_rutas_publicas.py. regenerar-pr 47596886261 lanzado. Fusionar tras CI.
+
+## 06/12 03:25 (vigilancia)
+- Carga 47587273380 en intake, normal. Vigilante biewpvfkx esperando.
+- Main rojo «Contratos en main»: contaminación de RUNNER_TEMP (degrade escribe carga-degradada.json) → PR #1861 (aislar en IntakeFailure y test_noche_pr_abierta). Verificado con fichero sucio: 19 passed.
+- regenerar-pr #1859 (47596886261) falló: `script.js?v=202610-launch-33` no numérica → 20 rondas sin converger. Arreglo en #1861 (siguiente_version sube número final). Relanzar `regenerar-pr -f pr=1859` DESPUÉS de fusionar #1861 (el workflow usa la copia de main).
+- #1860 (caché eventos en grupo paginas) abierta.
+- GPT autores en curso (b90e6qezj).
+
+## 06/12 03:50 (vigilancia)
+- #1862 nueva: enlaces inline-block del catálogo topados a max-width:100% (desborde Rowling 320px/200% en #1857). Reproducido y verificado con Playwright local (337→320). regenerar-pr lanzado. Tras fusionar: update-branch #1857.
+- #1859: DEFAULT_PATHS de check-ai-discoverability a /autor y /prensa + test (daba canonical mismatch). Sigue pendiente regenerar-pr tras #1861.
+- GPT autores (b90e6qezj) leída: P0 sobre «Varios autores/Disney» ya no se reproduce en main; 802 fichas = índice. Ideas P1 (selector de formato, estado de saga, próximos lanzamientos, Wikidata premios/seudónimos, medición de clics por sección) → backlog de la página de autores.
+
+## 06/12 02:40 UTC — fases de la carga y autores
+- Tiempos carga 05/12 (47453707305): portadas 20 min, precios 62 min (Creators 1,1 s: límite del servicio, se queda), sinopsis 17, autores 50 (182/801 por pausa fija 1 s).
+- PR #1863 perf/autores-sin-pausa-fija: sin pausa propia, 429+Retry-After también en fotos; ~1,3 s/autor. Puerta revisar-carga pendiente (ensayo dry_run cuando no haya carga). Fusionar tras la cola.
+- #1862 regenerada (47598548790 ok), local al día.
+- Trial O(N·K) en reading_intake_pipeline ~4 s/candidato: mejora futura (pocas altas).
+- 02:55 UTC vigilancia: 47587273380 en marcha (2h34m, paso «Discover, validate and publish»), sin fallos. 47595124502 en cola detrás. #1857 textos BLOCKED (espera a la carga, normal).
+- 03:55 UTC: carga abrió #1864; «Comprobaciones del artefacto» roja: check-wikidata-sameas Q44272 (Foucault) no verificado. Causa: Wikidata dejó solo la etiqueta «mul» y enrich-reading-authors no la pedía → «sin candidato» sobrescribió la verificación. Método en #1863: LANGUAGES con mul + QID verificado siempre entre candidatos y conservado si Wikidata no responde (30 tests; probado real → Q44272 escritor). Dato repuesto en automation/reading-datos-…47587273380 (031de1f) y en la rama de #1864 (926a5cc). Único autor rebajado. Ver cómo termina 47587273380; si falla, la 47595124502 en cola recoge el punto de control ya corregido.
+- 04:02 UTC: 47587273380 failure (required-merge-gate de la cabeza vieja; esperado). #1864 abierta con dato repuesto; en cola 47595124502 y 47606170235 (reintento automático).
+- 04:15 UTC: 47595124502/47606170235 fallaron por MI commit humano en la rama de #1864 (generated_by_bot). Reescrito con identidad bot (7f060cf) y relanzada carga 47606848843.
+- 04:55 UTC: carga 47606848843 en publish (esperando checks de #1864 en 7f060cf); solo check-links pendiente, nada rojo.
+- 05:40 UTC: carga 47606848843 FALLÓ: check-links (47606874095) cancelado a los 40 min en el selector (cat-file blob a blob en clon parcial). Arreglo #1866 (prefetch en lote, sin-congelar). Tras fusionarla: relanzar carga con --ref main.
+- 05:55 UTC: sin carga activa; #1866 con 23 pass, 3 pending, ningún rojo. Al acabar: fusionar y relanzar carga.
+- 06:0x UTC: #1866 MERGED; carga relanzada 47615968953 (--ref main).
+- 06:55 UTC: carga 47615968953 en publish; #1864 cerrada y sustituida por #1867 (19 pass, 13 pending, sin rojos).
+- 07:21 UTC: carga 47615968953 SUCCESS, #1867 MERGED. Carga libre: empiezo fusiones en serie.
+- 07:30 UTC: fusionadas #1866 #1861 #1855 #1853 #1852. #1863: arreglos CodeRabbit (827d3d2), respondido. #1858: byte 0x01 del heredoc → \1. #1860: import html_eventos antes de sys.path (3 scripts) + guardián test_html_eventos_importable. #1865 cerrada (cubierta por #1861). Regenerar lanzado: #1862, #1846, #1844 (atlas desactualizado), #1859 (nav de editoriales sin regenerar, 18601 hallazgos). #1857 textos: falla por overflow Rowling (lo arregla #1862) y lychee (ya aviso en main) → actualizar tras fusionar #1862.
+
+## 06/12 09:45 — orden de David (hoy: quitar cuellos de Actions; cada decisión con GPT)
+- [x] CrUX: clave nueva limitada a Chrome UX Report API → secreto `CRUX_API_KEY` (probada: OK con métricas).
+- [~] #1869 precarga de blobs en clon parcial (Sonar: onto/remoto validados, 10f43dd) → fusionar → regenerar #1859.
+- [ ] #1857 (DIRTY, datos bot) → regenerar-pr tras #1869; #1844 fusionar; #1733 regenerar.
+- [ ] GPT a) dejar de versionar HTML generado: decidir en 2 rondas y ejecutar por fases (artefacto único de build).
+- [ ] GPT b) «congelar lo viejo, entra lo nuevo»: build incremental/capas inmutables.
+- [ ] GPT c) Copilot gratis: qué da hoy y si apoya (revisión/agente).
+- [ ] GPT d) carga: latido + reanudación en vez de topes (q_rapido vacía, relanzar).
+- [ ] Portadas: confirmar que Telegram/RRSS no dependen del almacén 1 y que existe paso automático al 3.
+- [ ] Repo 4,6 GiB: leer filter-repo/analysis; plan por fases en .ci/.
+- [ ] Workers: reparto automático (umbral 16k ficheros; 17-38 días de margen).
+- [ ] Después: filtros, SEO, autores, orden móvil (#1769).
+
+### 06/12 tarde — estado
+- [~] Cola de fusión (en serie, carga libre): #1872 → #1844 → #1874 → #1733 → #1873 → #1859.
+- [~] #1873 (churn 70 %: ~10.500 → ≤80 fichas/día; builder ya no fija ?v= de la hoja de comunidad). Regeneración 47638896436.
+- [~] #1859 (URL sin .html en QA: public-path.mjs, findability samePublicRoute, lychee fallback). Regeneración 47639919371.
+- [~] #1874 método: regenerar-pr ejecuta builders secundarios (atlas, topics, feed…) + guardián de cobertura de build-*.py --check.
+- [~] #1733 atlas regenerado (85d149da833).
+- [x] Guardián general: tests/test_builders_versiones_vigentes.py en #1874 (scripts citan la ?v= vigente de TRACKED_ASSETS).
+- [x] Documentar Copilot CLI: .ci/copilot-apoyo-2026-12-06.md.
+- [-] DESCARTADO (06/12, coste/beneficio): B relacionados con histéresis (umbral 0,10) + portadas con URL estable por ISBN. Medido (carga 05/12, 400 fichas):
+  relacionados cambian en 7,5 % (solo ellos 1,75 %); resto real tras #1873 14 % (JSON-LD/precios/sinopsis).
+  Diseño: data/related-assignments.json; bonus +0,10 a los previos SOLO para elegir; orden mostrado por puntuación
+  cruda (si no, --check no es idempotente). Motivo del descarte: solo 1,75 % (~220 fichas/noche) cambia SOLO por
+  relacionados; exigía un estado nuevo que el builder lee y escribe (riesgo --check/FUENTES). Revisar si el repo
+  deja de versionar el HTML (entonces el churn no cuesta git). Portadas con URL estable: pendiente aparte.
+- [~] #1859: comprobadores href→fichero pasan por publicFile (findability-browser, contact-journey, analytics
+  allowlist, base de findability-inventory) — 01d161d8f04.
+- [~] #1872: public-artifact-contract sin needs: espera (corría durante la carga); gate-local lee los needs de la
+  puerta (un job nuevo no rompe test_gate_local) — 2c3b69fad0f.
+- [~] #1873: OFFERS_SWEEP se fija en validate() (render_hub directo salía sin barrido: hub ≠ generado) + Sonar sort.
+- [~] Repo 4 GB: ronda 1 GPT → A (HTML fuera de git) + diff de sitio + incremental + R2; filter-repo al final tras
+  7 cargas. Ronda 2 en curso (contexto: Pagefind ya fuera, churn medido, límites gratis R2/caché).
+
+## 06/12 tarde — encargos nuevos de David (cuando haya hueco tras la cola)
+- [ ] **Heredoc y barras invertidas (método, no aviso).** Que no vuelva a pasar: helper `scripts/aplicar_parche.py` (o
+  similar) que lea el texto nuevo de un fichero escrito con Write y lo aplique por bytes con LF; norma en AGENTS.md
+  «Python/código con `\` → Write/Edit, nunca heredoc ni sed». Comprobar si un hook de Claude puede avisar al detectar
+  `<<` con `\` en un comando Bash.
+- [ ] **Inventario de «empleados» gratuitos y su integración real.** Por cada uno: ¿corre solo en el flujo? ¿cuándo
+  aportó por última vez? Si no aporta, motivo y arreglo. Lista mínima: CodeQL (sale «no configurado»), Codex,
+  CodeRabbit, DeepSource, SonarCloud, Copilot CLI/Autofix, Dependabot, Gemini/Groq (.env.local), CrUX, GSC,
+  PageSpeed, healthchecks, ntfy, Workers AI, revisión-existente diaria, reparador App. Salida: tabla en .ci/ con
+  estado, evidencia (último run/comentario) y PR que lo engancha. Claude como jefe: lanza, lee y aplica.
+- [ ] **Auditoría de duplicidades en Actions** (Copilot CLI de solo lectura + Codex): workflows y jobs obligatorios que
+  repiten trabajo (builds, checkouts, materializar, QA de navegador solapados). Salida: lista de fusiones/recortes con
+  minutos ahorrados; aplicar en PR agrupadas sin perder cobertura.
+- [ ] **Peso del repo: assets de RRSS sin uso.** `assets/no usadas/` pesa 398 MB en main (347 ficheros: Alicia, etc.);
+  David ya borró 193 en local (sin commit en el checkout principal). PR que los quite del árbol (comprobar antes con
+  grep que nada los enlaza) + buscar otros vídeos/imágenes de RRSS sin referencias. Del historial solo saldrán con
+  filter-repo (fase 4-5 de `.ci/repo-tamano-plan-2026-12-06.md`, con aprobación de David).
+
+## Peticiones de David 06/12 14:30
+
+- [ ] **Fusionar en serie tarda 4-7 h (casi todo es esperar a Actions).** Hacer rondas con los empleados (GPT,
+  Codex, CodeRabbit y Copilot CLI) para agilizarlo: merge queue o lotes, CI por zona tocada, cachés y menos
+  update-branch. Medir los minutos antes y después.
+- [ ] **Portada por bloques y navegación (idea de David, hoja de GPT v0.7).** Hoja: https://docs.google.com/spreadsheets/d/1eevF4Nl0NgNj9j10vr-xsfJNrw05fUEDc2_X9UXOpUs
+  (privada; pedir a David que la exporte o la pegue).
+  Bloques grandes en la entrada:
+  1. David Porto Díaz escritor: obras y prensa.
+  2. Libros recomendados: catálogo, autores, editoriales y atlas.
+  3. Soy escritor y quiero mejorar: herramientas, concursos, enviar manuscrito y lectores beta.
+  4. Redes: Telegram y Discord.
+
+  Más:
+  - tour guiado con recuadros que se iluminan (siguiente o cerrar), como en automatizasinhumo;
+  - vídeoguías con voz por sección (máquina de vídeo de RRSS), también para YouTube y publicidad.
+
+  Condiciones: NO rehacer la web, mejorar lo que ya existe. Que los bloques sirvan también para congelar zonas, de
+  modo que la CI solo pruebe el bloque tocado (catálogo frente a autor) y Actions deje de ser el cuello de botella.
+  Investigarlo con GPT antes de tocar nada.
+- [ ] **Assets sin uso fuera del repo.** Borrar todo lo que David pasó al pendrive (assets/no usadas, etc.) y las
+  publicaciones puntuales de RRSS que la web no enlaza. Comprobarlo antes con grep. Para el historial, filter-repo
+  con su aprobación.
+- [ ] **README y documentación pública.** Valorar si explican de más cómo replicar la web. Pasar a privado o a local
+  lo que no aporte SEO ni haga falta para la CI (¿repo privado? Ojo: Actions gratis y Pages dependen de que el repo
+  sea público; medir el coste antes).
+- [ ] **Copilot:** confirmar en la facturación de GitHub que no cobra (plan gratuito; si se agota el cupo, se para).
