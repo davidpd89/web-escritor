@@ -113,10 +113,10 @@ def scenario(failure=None, skipped_job=False, plan_job=None, conflict=False, pr_
                 lag['left'] -= 1
                 return json.dumps({'jobs':[{'name':name,'status':'in_progress','conclusion':None,
                                            'html_url':'https://github.com/owner/repo/actions/runs/2/job/1'}
-                                          for name in module.REQUIRED_JOBS.values()]})
+                                          for name in module.required_contexts()]})
             jobs = [{'name':name,'status':'completed','conclusion':'skipped' if skipped_job else 'success',
                      'html_url':'https://github.com/owner/repo/actions/runs/2/job/1'}
-                    for name in module.REQUIRED_JOBS.values()]
+                    for name in module.required_contexts()]
             if plan_job:  # el plan de CI (#1724) decide saltar el job: cuenta como superado, igual que en el ruleset
                 jobs.insert(0, {'name':'plan / plan','status':'completed','conclusion':plan_job,
                                 'html_url':'https://github.com/owner/repo/actions/runs/2/job/0'})
@@ -160,7 +160,7 @@ def scenario(failure=None, skipped_job=False, plan_job=None, conflict=False, pr_
         assert '--match-head-commit' in merges[0] and 'expected-sha' in merges[0]
         assert '--admin' not in merges[0]
         # R4-9: el estado a mano solo va en las ejecuciones despachadas; las pull_request ya figuran en la PR.
-        assert len(successes) == len([w for w in module.REQUIRED_JOBS if w not in pr_runs]), successes
+        assert len(successes) == sum(len(c) for w, c in module.REQUIRED_JOBS.items() if w not in pr_runs), successes
         assert all('job/1' in str(call) for call in successes)
 
 scenario()

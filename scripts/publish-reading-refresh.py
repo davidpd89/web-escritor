@@ -234,7 +234,7 @@ UNRELATED_WORKFLOWS = ('pro-resources-qa.yml', 'convocatorias-browser-qa.yml')
 
 def own_contexts():
     """Estados que escribe el propio publicador: los únicos que dicen si un lote falló."""
-    return {*publication.REQUIRED_JOBS.values(), 'reading-catalogue-publication'}
+    return {*publication.required_contexts(), 'reading-catalogue-publication'}
 
 
 def failed_checks(repo, sha):

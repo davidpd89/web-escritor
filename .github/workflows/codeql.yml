@@ -43,12 +43,28 @@ jobs:
         with:
           languages: ${{ matrix.language }}
           queries: security-and-quality
+          # 06/12: ~550 alertas abiertas tapaban las útiles. Fuera: código que no se publica ni corre en la CI
+          # (lab, experimentos, research) y las reglas de estilo que ya vigila Ruff (F) en analisis-estatico.yml.
           config: |
             paths-ignore:
               - recomendaciones
               - pagefind
               - data
               - node_modules
+              - lab
+              - experimentos
+              - research
+            query-filters:
+              - exclude:
+                  id:
+                    - py/unused-import
+                    - py/import-and-import-from
+                    - py/repeated-import
+                    - py/unused-local-variable
+                    - py/unused-global-variable
+                    - py/multiple-definition
+                    - py/cyclic-import
+                    - js/automatic-semicolon-insertion
       - uses: github/codeql-action/analyze@v4
         with:
           category: /language:${{ matrix.language }}

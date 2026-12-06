@@ -231,8 +231,42 @@ def rederivar_catalogo(root: Path = ROOT) -> bool:
     return catalogue_store.save(path, data)
 
 
+# Builders de páginas versionadas que la CI comprueba con `--check` y la carga nocturna no ejecuta (06/12, #1733 y
+# #1873: el atlas se quedó con la navegación y el ?v= de main y la PR regenerada seguía roja en content-indexes).
+# Van antes de materializar: el shell, el sitemap y Pagefind indexan lo que escriben.
+# tests/test_rebase_regenerando.py exige que todo `build-*.py --check` de los workflows esté aquí, en materializar o
+# en SIN_REGENERAR con su motivo.
+SECUNDARIOS = (
+    ('build-atlas-pages.py', '--data', 'data/atlas/catalogue.json', '--root', '.'),
+    ('build-topic-collections.py', '--data', 'data/topic-collections.json', '--root', '.'),
+    ('build-feed.py',),
+    ('build-event-calendars.py',),
+    ('build-article-tools.py',),
+    ('build-tools-hub.py', 'data/tools-hub.json', 'herramientas/index.html'),
+    ('build-public-editorial-facts.py',),
+)
+SIN_REGENERAR = {
+    'build-radar-opportunities.py': 'depende del reloj (plazos abiertos/cerrados); lo refresca radar-clock-refresh.yml',
+    'build-public-dist.py': 'no escribe en el repo: comprueba el artefacto de despliegue',
+    'build-reading-pinterest-rss.py': 'depende de la fecha (--today); lo publica su propio workflow',
+    'build-image-format-ladder.py': 'el AVIF depende del encoder instalado (SHA-256 en el manifest); lo rehace su workflow',
+}
+# Cuentan las páginas ya construidas: van después de materializar.
+POSTERIORES = (
+    ('build-human-site-stats.py', '--root', '.', '--output', 'data/site-human-stats.generated.html',
+     '--json-output', 'data/site-human-stats.generated.json', '--inject-into', 'autor.html'),
+    ('build-surprise-content.py', 'data/surprise-content.json', 'assets/surprise-content.generated.js', '--root', '.'),
+)
+
+
 def regenerar() -> None:
+    for script, *args in SECUNDARIOS:
+        materializar._py(ROOT, script, *args)
     materializar.construir(ROOT)
+    for script, *args in POSTERIORES:
+        materializar._py(ROOT, script, *args)
+    for script, *args in SECUNDARIOS + POSTERIORES:
+        materializar._py(ROOT, script, *args, '--check')
     materializar.comprobar(ROOT)
 
 

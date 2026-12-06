@@ -44,7 +44,8 @@ def steps(path=WORKFLOW):
                  for job in CONTRATOS for s in jobs[job]['steps']
                  if s.get('name') in PARALLEL]
     # La puerta solo agrega resultados; las comprobaciones del artefacto van en su propio job.
-    return contratos + [s for job in ('required-merge-gate', 'comprobaciones') for s in jobs[job]['steps']
+    return contratos + [s for job in ('required-merge-gate', 'comprobaciones', 'public-artifact-contract')
+                        for s in jobs[job]['steps']
                         if 'run' in s and s.get('if') != 'always()'] + list(EXTRA)
 
 
@@ -59,6 +60,10 @@ def expand(text, values):
     return re.sub(r'\$\{\{(.*?)\}\}', sub, text)
 
 
+def _needs_puerta(path=WORKFLOW):
+    return yaml.safe_load(path.read_text(encoding='utf-8'))['jobs']['required-merge-gate']['needs']
+
+
 def local_values():
     head = git('rev-parse', 'HEAD')
     base = git('merge-base', 'origin/main', 'HEAD')
@@ -66,7 +71,8 @@ def local_values():
     return {'head.sha': head, 'base.sha': base, 'pull_request.title': title, 'pull_request.body': '',
             'needs.espera.result': 'success',
             # Los jobs paralelos de la puerta: en local sus pasos se ejecutan en serie y aquí se dan por buenos.
-            **{f'needs.{job}.result': 'success' for job in (*CONTRATOS, 'comprobaciones')},
+            # Salen de los needs de la puerta: un job nuevo no exige tocar esta lista (#1872).
+            **{f'needs.{job}.result': 'success' for job in _needs_puerta()},
             # En local no hay etiquetas de PR: las puertas que se saltan con una etiqueta se ejecutan enteras.
             'pull_request.labels': '',
             # En local no corre content-index-check: release-readiness no omite nada (sin --omitir-cubiertos).
