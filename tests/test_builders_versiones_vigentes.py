@@ -9,11 +9,13 @@ from __future__ import annotations
 
 import importlib.util
 import re
-import subprocess
+import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
 # Documentan incidentes con versiones viejas a propósito (docstrings y ejemplos de uso).
 EXENTOS = {'scripts/check-asset-versions.py', 'scripts/bump-asset-version.py'}
 
@@ -38,8 +40,7 @@ def desfases(textos: dict[str, str], tracked: dict[str, str]) -> list[str]:
 
 class BuildersVersionesVigentesTest(unittest.TestCase):
     def test_scripts_citan_la_version_vigente(self):
-        ficheros = subprocess.run(['git', 'ls-files', '-z', '--', 'scripts/*.py'], cwd=ROOT, capture_output=True,
-                                  text=True, check=True).stdout.split('\0')
+        ficheros = arbol_publicado.listar(ROOT, 'scripts/*.py')
         textos = {f: (ROOT / f).read_text(encoding='utf-8') for f in ficheros if f and f not in EXENTOS and (ROOT / f).is_file()}
         self.assertTrue(textos)
         errores = desfases(textos, _tracked_assets())
