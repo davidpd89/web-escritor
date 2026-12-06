@@ -328,6 +328,7 @@ jobs:
   # arranca ya, en paralelo a la espera de la carga, igual que lo hacía el workflow suelto.
   public-artifact-contract:
     name: public-artifact-contract
+    needs: espera
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

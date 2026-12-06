@@ -7,7 +7,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 JOBS = yaml.safe_load((ROOT / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8'))['jobs']
-TRABAJOS = ['contratos-1', 'contratos-2', 'contratos-3', 'comprobaciones']
+TRABAJOS = ['contratos-1', 'contratos-2', 'contratos-3', 'comprobaciones', 'public-artifact-contract']
 TOPE_RUNNER = 360  # minutos: máximo de un job en un runner de GitHub, aunque timeout-minutes declare más
 
 
@@ -44,9 +44,10 @@ class GateEsperaTests(unittest.TestCase):
         exige = [s for s in puerta['steps'] if s.get('env') == {
             'CONTRATOS_1': '${{ needs.contratos-1.result }}', 'CONTRATOS_2': '${{ needs.contratos-2.result }}',
             'CONTRATOS_3': '${{ needs.contratos-3.result }}',
-            'COMPROBACIONES': '${{ needs.comprobaciones.result }}'}]
+            'COMPROBACIONES': '${{ needs.comprobaciones.result }}',
+            'ARTEFACTO': '${{ needs.public-artifact-contract.result }}'}]
         self.assertEqual([s['run'].strip() for s in exige],
-                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success'])
+                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$ARTEFACTO" = success'])
         self.assertTrue(all('if' not in s for s in exige))
 
     def test_los_trozos_de_contratos_cubren_todos(self):
@@ -72,7 +73,9 @@ class GateEsperaTests(unittest.TestCase):
         self.assertLessEqual(puerta['timeout-minutes'], 10)
         nombres = [s.get('name') for s in JOBS['comprobaciones']['steps']]
         self.assertIn('Reject CI-skip markers', nombres)
-        self.assertIn('Build final public artifact', nombres)
+        # El artefacto público se construye una sola vez, en su propio job de la puerta (#1872).
+        self.assertNotIn('Build final public artifact', nombres)
+        self.assertIn('Build final public artifact', [s.get('name') for s in JOBS['public-artifact-contract']['steps']])
 
     def test_si_la_espera_no_acaba_bien_la_puerta_cae_antes_de_probar(self):
         pasos = [s for s in JOBS['required-merge-gate']['steps'] if 'run' in s]
