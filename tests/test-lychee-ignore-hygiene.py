@@ -13,7 +13,8 @@ again, so the file is where a dead link goes to hide. Four things are enforced:
    `.../100168-anything`. Domain-wide patterns (ending in `/.*`) are exempt by
    design: they exist precisely to cover a whole host;
 4. an anchored exception still matches a URL this repo actually publishes --
-   once the page that cited it is gone, the exception is just an unchecked hole.
+   once the page that cited it is gone, the exception is just an unchecked hole
+   (warning only, see main()).
 
 Scope note: this walks `git ls-files`, excluding scripts/ and tests/, because
 that is exactly what the workflow feeds lychee (`./**/*.html` on a clean
@@ -118,14 +119,15 @@ def main() -> int:
 
         exact.append((line_no, line))
 
+    # Rule 4 warns instead of failing (06/12, #1857): a stale exception silences a URL nobody publishes any more, so
+    # it hides nothing. Failing made every bot PR that dropped a link (night texts, catalogue load) red until someone
+    # pruned by hand; the radar refresh and anyone running --prune-unused clean them up.
     urls = public_urls()
-    for line_no, pattern in exact:
-        rx = re.compile(pattern)
-        if not any(rx.fullmatch(url) for url in urls):
-            errors.append(
-                f".lycheeignore:{line_no}: exact exception no longer matches any URL "
-                f"published in HTML: {pattern}"
-            )
+    stale = [(line_no, pattern) for line_no, pattern in exact
+             if not any(re.compile(pattern).fullmatch(url) for url in urls)]
+    for line_no, pattern in stale:
+        print(f"::warning file=.lycheeignore,line={line_no}::exact exception no longer matches any URL published "
+              f"in HTML (prune with: python tests/test-lychee-ignore-hygiene.py --prune-unused): {pattern}")
 
     if errors:
         print(f"FAIL lychee ignore hygiene: {len(errors)} issue(s)")
@@ -135,7 +137,7 @@ def main() -> int:
 
     print(
         f"PASS lychee ignore hygiene: {len(seen)} patterns, "
-        f"{len(exact)} exact exceptions all still referenced"
+        f"{len(exact) - len(stale)} exact exceptions still referenced, {len(stale)} stale (warned)"
     )
     return 0
 
