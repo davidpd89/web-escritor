@@ -196,5 +196,93 @@ class MainVerdeTest(unittest.TestCase):
         self.assertIn('GH_TOKEN', paso)
 
 
+class CargaDiferidaTest(unittest.TestCase):
+    """CI-026: con main sin comprobar y otro reloj detrás esta noche, la carga se difiere en vez de fallar abierta."""
+
+    def comprobar(self, lecturas, reloj_cron='17 0 * * *', evento='schedule', firmas=(), rc_test=1):
+        with tempfile.TemporaryDirectory() as tmp:
+            salida_gh = Path(tmp, 'out')
+            entorno = {'RUNNER_TEMP': tmp, 'GITHUB_OUTPUT': str(salida_gh), 'EVENTO': evento, 'RELOJ': reloj_cron,
+                       'MAIN_VERDE_YA_ESPERADO': 'true'}
+            salida = []
+            rc = mv.comprobar(lecturas, lambda _id: list(firmas), lambda cmd: (rc_test, 'traza'), lambda _s: None,
+                              lambda: 0, salida.append, entorno, existe=lambda f: True)
+            diferida = Path(tmp, mv.DIFERIDA).is_file()
+            out = salida_gh.read_text(encoding='utf-8') if salida_gh.exists() else ''
+            return rc, diferida, out, '\n'.join(salida)
+
+    def test_main_sin_comprobar_con_otro_reloj_difiere(self):
+        def caido():
+            raise RuntimeError('gh caído')
+        casos = {'en curso': lambda: [run(3, status='in_progress', conclusion='')],
+                 'gh caído': caido,
+                 'sin ejecuciones': lambda: [],
+                 'cancelada sin sustituta': lambda: [run(3, conclusion='cancelled'), run(2)]}
+        for nombre, lectura in casos.items():
+            with self.subTest(nombre):
+                rc, diferida, out, salida = self.comprobar(lectura)
+                self.assertEqual((rc, diferida), (0, True))
+                self.assertIn('diferida=true', out)
+                self.assertIn('Carga diferida', salida)
+
+    def test_verde_o_rojo_no_difieren(self):
+        rc, diferida, out, _ = self.comprobar(lambda: [run(3), run(2, conclusion='cancelled')])
+        self.assertEqual((rc, diferida, out), (0, False, ''))
+        rc, diferida, _, _ = self.comprobar(lambda: [run(3, conclusion='failure')], firmas=['tests/test_roto.py'])
+        self.assertEqual((rc, diferida), (1, False), 'main rojo sigue parando la carga')
+
+    def test_ultimo_reloj_respaldo_y_despachos_no_difieren(self):
+        en_curso = lambda: [run(3, status='in_progress', conclusion='')]  # noqa: E731
+        for reloj_cron, evento in (('17 3 * * *', 'schedule'), ('', 'workflow_dispatch'), ('17 0 * * *', 'push')):
+            with self.subTest(reloj_cron=reloj_cron, evento=evento):
+                rc, diferida, out, _ = self.comprobar(en_curso, reloj_cron, evento)
+                self.assertEqual((rc, diferida, out), (0, False, ''), 'sin otro reloj: falla abierto como antes')
+
+    def test_reloj_con_siguiente_son_todos_los_crons_menos_el_ultimo(self):
+        import yaml
+        wf = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8'))
+        crons = [c['cron'] for c in wf[True]['schedule']]
+        por_hora = sorted(crons, key=lambda c: (int(c.split()[1]), int(c.split()[0])))
+        self.assertEqual(sorted(mv.RELOJ_CON_SIGUIENTE), sorted(por_hora[:-1]))
+
+    def test_el_libro_apunta_aplazada_la_carga_diferida(self):
+        import os
+        with tempfile.TemporaryDirectory() as tmp:
+            viejo = os.environ.get('RUNNER_TEMP')
+            os.environ['RUNNER_TEMP'] = tmp
+            try:
+                informe = Path(tmp, 'no-hay.json')
+                self.assertFalse(noche._aplazada(informe))
+                Path(tmp, noche.DIFERIDA).write_text('{}', encoding='utf-8')
+                self.assertTrue(noche._aplazada(informe))
+            finally:
+                if viejo is None:
+                    os.environ.pop('RUNNER_TEMP')
+                else:
+                    os.environ['RUNNER_TEMP'] = viejo
+        self.assertEqual(noche.DIFERIDA, mv.DIFERIDA)
+
+    def test_aplazada_no_cuenta_como_fallida_y_el_siguiente_reloj_carga(self):
+        from datetime import datetime, timezone
+        now = datetime(2026, 12, 7, 0, 30, tzinfo=timezone.utc)
+        cargar, _, libro = noche.abrir(None, now, 10, 1, 'a' * 40, 'cron')
+        self.assertTrue(cargar)
+        libro = noche.cerrar(libro, now, 10, 1, 'aplazado')
+        cargar, porque = noche.decidir(libro, now.replace(hour=1, minute=50))
+        self.assertTrue(cargar, porque)
+        self.assertEqual(noche.resumen(libro, now)['fallidos'], 0)
+
+    def test_cableado_en_el_workflow(self):
+        sync = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
+        espera = sync.split('\n  contratos:\n', 1)[1].split('\n  intake:\n', 1)[0]
+        paso = sync.split('name: Main must pass its contracts', 1)[1].split('- name:', 1)[0]
+        carga = sync.split('name: Discover, validate and publish through protected main', 1)[1].split('- name:', 1)[0]
+        for bloque in (espera, paso):
+            self.assertIn('EVENTO: ${{ github.event_name }}', bloque)
+            self.assertIn('RELOJ: ${{ github.event.schedule }}', bloque)
+        self.assertIn('id: main', paso)
+        self.assertIn("steps.main.outputs.diferida != 'true'", carga)
+
+
 if __name__ == '__main__':
     unittest.main()
