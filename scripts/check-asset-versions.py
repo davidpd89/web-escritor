@@ -329,9 +329,45 @@ def check_hashes() -> list[str]:
     return errors
 
 
+def sync_refs() -> int:
+    """Lleva a la versión declarada en TRACKED_ASSETS toda referencia que ya lleva un ?v= distinto.
+
+    La subida de versión hecha desde un worktree ligero (sin recomendaciones/) deja atrás las páginas escritas a
+    mano de esa carpeta (06/12, PR #1859: tres páginas en v1-shell.js?v=37 con 38 declarado) y ningún builder las
+    reescribe; rebase-regenerando.py lo llama antes de comprobar. No toca referencias sin ?v= (eso pide una
+    persona) ni el lockfile de hashes: si el contenido cambió sin subir la versión, el check sigue fallando.
+    """
+    cambiadas = []
+
+    def nueva(m):
+        asset, _qs, version, quote = m.groups()
+        canonical = TRACKED_ASSETS[asset]
+        if not version or version == canonical:
+            return m.group(0)
+        inicio = m.group(0)[: m.start(2) - m.start(0)]
+        return f"{inicio}?v={canonical}{quote}"
+
+    for path in [*git_tracked_html(), *git_tracked_js()]:
+        try:
+            with path.open(encoding="utf-8", newline="") as fh:  # conserva los finales de línea
+                text = fh.read()
+        except (UnicodeDecodeError, FileNotFoundError):
+            continue
+        regex = REF_RE if path.suffix == ".html" else JS_REF_RE
+        nuevo = regex.sub(nueva, text)
+        if nuevo != text:
+            with path.open("w", encoding="utf-8", newline="") as fh:
+                fh.write(nuevo)
+            cambiadas.append(str(path.relative_to(ROOT)))
+    print(f"Versiones sincronizadas en {len(cambiadas)} fichero(s)" + (": " + ", ".join(cambiadas[:8]) if cambiadas else ""))
+    return 0
+
+
 def main() -> int:
     if "--update-hashes" in sys.argv:
         return update_hashes()
+    if "--sync-refs" in sys.argv:
+        return sync_refs()
 
     errors = []
     scanned = 0

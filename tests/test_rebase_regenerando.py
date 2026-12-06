@@ -215,4 +215,28 @@ class CoberturaBuildersTest(unittest.TestCase):
         self.assertLess(nombres.index('build-atlas-pages.py'), nombres.index('construir'))
         self.assertLess(nombres.index('construir'), nombres.index('build-human-site-stats.py'))
         self.assertEqual(nombres[-1], 'comprobar')
+        # Las versiones se sincronizan lo primero: Pagefind (en construir) indexa el HTML con sus ?v=.
+        self.assertEqual(llamadas[0], ('check-asset-versions.py', ('--sync-refs',)))
         self.assertIn(('build-atlas-pages.py', ('--data', 'data/atlas/catalogue.json', '--root', '.', '--check')), llamadas)
+
+    def test_sync_refs_lleva_al_declarado_sin_tocar_lo_demas(self):
+        spec = importlib.util.spec_from_file_location(
+            'cav', Path(__file__).resolve().parents[1] / 'scripts' / 'check-asset-versions.py')
+        cav = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cav)
+        v = cav.TRACKED_ASSETS['v1-shell.js']
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            vieja = root / 'vieja.html'
+            vieja.write_text('<script src="/assets/v1-shell.js?v=0viejo"></script>\r\n', encoding='utf-8', newline='')
+            sin = root / 'sin.html'
+            sin.write_text('<script src="/assets/v1-shell.js"></script>', encoding='utf-8')
+            js = root / 'x.js'
+            js.write_text('import("/assets/v1-shell.js?v=0viejo")', encoding='utf-8')
+            with patch.object(cav, 'ROOT', root), \
+                    patch.object(cav, 'git_tracked_html', lambda: iter([vieja, sin])), \
+                    patch.object(cav, 'git_tracked_js', lambda: iter([js])):
+                self.assertEqual(cav.sync_refs(), 0)
+            self.assertEqual(vieja.read_bytes(), f'<script src="/assets/v1-shell.js?v={v}"></script>\r\n'.encode())
+            self.assertEqual(sin.read_text(encoding='utf-8'), '<script src="/assets/v1-shell.js"></script>')
+            self.assertEqual(js.read_text(encoding='utf-8'), f'import("/assets/v1-shell.js?v={v}")')
