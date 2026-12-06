@@ -94,10 +94,40 @@ class RealGitConflictsTest(_RepoGit):
         rr.rebasar('main', frozenset({cat}))
         self.assertEqual((self.root / cat).read_text(), 'main')  # se rederiva después sobre la carga de main
         self.assertEqual(self.git('status', '--porcelain'), '')
+    def test_branch_already_containing_main_is_not_rebased(self):
+        self.git('switch','-qc','feature');self.write('scripts/source.py','feature');self.commit('f')
+        self.git('merge','-q','--no-edit','main');antes=self.git('rev-parse','HEAD')
+        self.assertEqual(rr.integrar('main'),'nada')
+        self.assertEqual(self.git('rev-parse','HEAD'),antes)
+    def test_branch_with_resolved_merge_is_merged_not_flattened(self):
+        """06/12 (#1873): el rebase aplanaba el «Merge origin/main» y volvía a chocar en lo ya resuelto."""
+        self.git('switch','-qc','feature');self.write('scripts/source.py','feature');self.commit('source feature')
+        self.git('switch','-q','main');self.write('scripts/source.py','main');self.commit('source main')
+        self.git('switch','-q','feature')
+        subprocess.run(['git','merge','-q','main'],cwd=self.root,capture_output=True)
+        self.write('scripts/source.py','resuelto');self.commit('merge main a mano')
+        self.write('pagefind/fragment/old.pf_fragment','feature');self.commit('generado en la rama')
+        self.git('switch','-q','main');self.write('pagefind/fragment/old.pf_fragment','main');self.commit('generado main')
+        self.git('switch','-q','feature')
+        self.assertEqual(rr.integrar('main'),'merge')
+        self.assertEqual((self.root/'scripts/source.py').read_text(),'resuelto')
+        self.assertEqual((self.root/'pagefind/fragment/old.pf_fragment').read_text(),'main')
+        self.assertEqual(self.git('status','--porcelain'),'')
+        self.assertEqual(self.git('merge-base','--is-ancestor','main','HEAD'),'')
+    def test_merge_with_real_source_conflict_aborts(self):
+        self.git('switch','-qc','feature');self.write('data/x.json','base');self.commit('x')
+        self.git('switch','-q','main');self.write('scripts/other.py','m');self.commit('m1')
+        self.git('switch','-q','feature');self.git('merge','-q','--no-edit','main')
+        self.write('scripts/source.py','feature');self.commit('source feature')
+        self.git('switch','-q','main');self.write('scripts/source.py','main');self.commit('source main')
+        self.git('switch','-q','feature');antes=self.git('rev-parse','HEAD')
+        with self.assertRaisesRegex(SystemExit,'no son generados'):rr.integrar('main')
+        self.assertEqual(self.git('rev-parse','HEAD'),antes)
+        self.assertEqual(self.git('status','--porcelain'),'')
     def test_many_generated_paths_are_staged_without_windows_argv_limit(self):
         def generated():
             for i in range(400):self.write('pagefind/fragment/'+str(i)+'-'+'x'*75+'.pf_fragment','generated')
-        with patch.object(rr,'rebasar'),patch.object(rr,'regenerar',side_effect=generated),patch.object(rr.sys,'argv',['rebase-regenerando','--sin-fetch','--onto','main']):
+        with patch.object(rr,'integrar'),patch.object(rr,'regenerar',side_effect=generated),patch.object(rr.sys,'argv',['rebase-regenerando','--sin-fetch','--onto','main']):
             self.assertEqual(rr.main(),0)
         self.assertEqual(len(self.git('ls-tree','-r','--name-only','HEAD','--','pagefind/fragment').splitlines()),401)
 

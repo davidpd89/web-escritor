@@ -92,11 +92,13 @@ def solo_versiones(base: str | None, main: str | None, rama: str | None) -> str 
     return VERSION.sub(lambda m: f'{m.group(1)}?v={nuevas.get(m.group(1), m.group(2))}', main)
 
 
-def resolver_versiones(rutas: list[str]) -> list[str]:
-    """Resuelve los conflictos de solo-versiones (los deja preparados) y devuelve los que quedan."""
+def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> list[str]:
+    """Resuelve los conflictos de solo-versiones (los deja preparados) y devuelve los que quedan.
+
+    `main_n`/`rama_n`: etapa del índice de cada lado (rebase: 2 main, 3 rama; merge: al revés)."""
     quedan = []
     for ruta in rutas:
-        texto = solo_versiones(etapa(ruta, 1), etapa(ruta, 2), etapa(ruta, 3))
+        texto = solo_versiones(etapa(ruta, 1), etapa(ruta, main_n), etapa(ruta, rama_n))
         if texto is None:
             quedan.append(ruta)
             continue
@@ -219,6 +221,59 @@ def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
                            capture_output=True, encoding='utf-8')
 
 
+def integrar(onto: str, derivados: frozenset[str] = frozenset()) -> str:
+    """Lleva `onto` a la rama por el camino que no repite conflictos ya resueltos; devuelve cuál tomó.
+
+    06/12 (#1873): una rama que ya traía «Merge origin/main» resuelto a mano se aplanaba en el rebase, que
+    reaplicaba commit a commit y volvía a chocar en lo que el merge había resuelto («Conflictos que no son
+    generados»). Con main ya dentro no hay nada que integrar; con merges en la rama se mezcla, no se rebasa.
+    """
+    if git('merge-base', '--is-ancestor', onto, 'HEAD', check=False).returncode == 0:
+        print(f'  la rama ya contiene {onto}: sin rebase')
+        return 'nada'
+    if git('rev-list', '--merges', '--count', f'{onto}..HEAD').stdout.strip() != '0':
+        mezclar(onto, derivados)
+        return 'merge'
+    rebasar(onto, derivados)
+    return 'rebase'
+
+
+def mezclar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
+    """Merge de `onto` con la misma política que `rebasar`: generado/derivado de main, versiones ?v= de la rama.
+
+    En un merge las etapas van al revés que en un rebase: 2 es la rama y 3 es main.
+    """
+    n = precargar(onto)
+    if n:
+        print(f'  {n} blob(s) precargados del clon parcial')
+    r = git('merge', '--no-edit', onto, check=False)
+    if r.returncode == 0:
+        return
+    conflictos = en_conflicto()
+    if not conflictos:
+        git('merge', '--abort', check=False)
+        sys.exit(f'El merge se paró sin conflictos:\n{r.stdout}{r.stderr}')
+    reales = resolver_versiones([p for p in conflictos if not generado(p) and not derivado(p, derivados)],
+                                main_n=3, rama_n=2)
+    if reales:
+        git('merge', '--abort', check=False)
+        sys.exit('Conflictos que no son generados (los resuelve una persona): ' + ', '.join(reales))
+    conflictos = en_conflicto()
+    if any(derivado(p, derivados) for p in conflictos if p.startswith(catalogue_store.SHARDS + '/')):
+        conflictos = sorted(set(conflictos) | {p for p in git('ls-files', '-z').stdout.split('\0')
+                                               if p.startswith(catalogue_store.SHARDS + '/')})
+    en_main = set(git('ls-tree', '-r', '--name-only', '-z', onto).stdout.split('\0'))
+    conservar = [p for p in conflictos if p in en_main]
+    borrados = [p for p in conflictos if p not in en_main]
+    if conservar:
+        git_paths(['restore', f'--source={onto}', '--staged', '--worktree'], conservar)
+    if borrados:
+        git_paths(['rm', '-f', '--ignore-unmatch'], borrados)
+    if conflictos:
+        print(f'  {len(conflictos)} generado(s)/derivado(s) en conflicto: versión de main, se regeneran al final')
+    git('-c', 'core.editor=true', 'commit', '--no-edit', '-q')
+
+
 def rederivar_catalogo(root: Path = ROOT) -> bool:
     """Vuelve a aplicar la clasificación (veredictos incluidos) al catálogo de la rama; True si cambió."""
     import json
@@ -281,8 +336,8 @@ def main() -> int:
         sys.exit('Hay cambios sin commit: confírmalos antes de rebasar.')
     if not a.sin_fetch:
         git('fetch', '-q', 'origin')
-    print(f'Rebase sobre {a.onto}')
-    rebasar(a.onto, frozenset(catalogue_store.PATHSPECS) if a.rederivar_catalogo else frozenset())
+    print(f'Integrar {a.onto}')
+    integrar(a.onto,frozenset(catalogue_store.PATHSPECS) if a.rederivar_catalogo else frozenset())
     if a.rederivar_catalogo:
         print('Catálogo rederivado' if rederivar_catalogo() else 'Catálogo ya derivado')
     print('Regenerando artefactos')
