@@ -183,3 +183,36 @@ class PrecargaClonParcialTest(unittest.TestCase):
         with patch.object(rr, 'ROOT', root):
             self.assertIsNone(rr.remoto_parcial())
             self.assertEqual(rr.precargar('main'), 0)
+
+
+class CoberturaBuildersTest(unittest.TestCase):
+    """Todo `build-*.py --check` de un workflow lo rehace la regeneración o declara por qué no (06/12, #1733/#1873)."""
+
+    def test_todo_check_de_workflow_se_regenera_o_se_justifica(self):
+        import re
+        root = Path(__file__).resolve().parents[1]
+        en_ci = set()
+        for wf in (root / '.github' / 'workflows').glob('*.yml'):
+            texto = wf.read_text(encoding='utf-8')
+            # Une las continuaciones de línea de los `run: |` para ver el --check aunque vaya en otra línea.
+            for bloque in re.split(r'\n(?=\s*(?:-|run:))', texto):
+                for script in re.findall(r'scripts/(build-[\w-]+\.py)', bloque):
+                    if re.search(r'--check(?![\w-])', bloque):
+                        en_ci.add(script)
+        cubiertos = {s for s, *_ in rr.SECUNDARIOS + rr.POSTERIORES}
+        cubiertos |= {s for s, *_ in rr.materializar.BUILDERS} | set(rr.materializar.CHECKS)
+        cubiertos |= set(rr.SIN_REGENERAR)
+        self.assertEqual(sorted(en_ci - cubiertos), [],
+                         'añadir a SECUNDARIOS/POSTERIORES de scripts/rebase-regenerando.py o a SIN_REGENERAR con motivo')
+
+    def test_regenerar_construye_comprueba_en_orden(self):
+        llamadas = []
+        with patch.object(rr.materializar, '_py', lambda root, s, *a: llamadas.append((s, a))), \
+                patch.object(rr.materializar, 'construir', lambda root: llamadas.append(('construir', ()))), \
+                patch.object(rr.materializar, 'comprobar', lambda root: llamadas.append(('comprobar', ()))):
+            rr.regenerar()
+        nombres = [s for s, _ in llamadas]
+        self.assertLess(nombres.index('build-atlas-pages.py'), nombres.index('construir'))
+        self.assertLess(nombres.index('construir'), nombres.index('build-human-site-stats.py'))
+        self.assertEqual(nombres[-1], 'comprobar')
+        self.assertIn(('build-atlas-pages.py', ('--data', 'data/atlas/catalogue.json', '--root', '.', '--check')), llamadas)
