@@ -13,6 +13,25 @@
     });
   }
 })();
+// Vigencia de los descuentos en todas las páginas que pintan precios (también /pagina/N/, sin motor de filtros).
+// «formato:%» o insignia sin fecha = reconfirmada en el último barrido; «formato:%:fecha» o data-offer-checked = su fecha.
+// La fecha del último barrido no va en cada ficha (reescribía miles de HTML al día): sale de ofertas-estado.json,
+// leído una vez por documento, así una pestaña o una copia vieja no hereda la fecha de un barrido posterior.
+// Las insignias están ocultas por CSS (sin mover nada) hasta que esto confirma que siguen vigentes.
+const readingOffers = (() => {
+  const MAX_DAYS = 3, listeners = [];
+  const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' });
+  // pending: el estado aún no ha llegado; mientras tanto no se recorta la página ni se borra el descuento pedido.
+  const api = { checked: null, pending: true };
+  api.current = own => { const d = own || api.checked; return /^\d{4}-\d{2}-\d{2}$/.test(d || '') && (Date.parse(madrid.format(new Date())) - Date.parse(d)) / 864e5 <= MAX_DAYS; };
+  api.prune = (scope = document) => { for (const badge of scope.querySelectorAll('.catalogue-format__off')) badge.classList.toggle('is-current', api.current(badge.dataset.offerChecked)); };
+  api.onChange = fn => listeners.push(fn);
+  const refresh = () => { api.prune(); for (const fn of listeners) fn(); };
+  api.prune();
+  fetch('/recomendaciones/ofertas-estado.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && /^\d{4}-\d{2}-\d{2}$/.test(p.comprobado || '')) { api.checked = p.comprobado; } }).catch(() => {}).finally(() => { api.pending = false; refresh(); });
+  window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
+  return api;
+})();
 (async () => {
   const root = document.querySelector('[data-reading-catalogue]');
   if (!root) return;
@@ -203,10 +222,7 @@
     return hash;
   }
   const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : f.value])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
-  // «formato:%:fecha»: sin reconfirmar en OFFER_MAX_DAYS, la oferta caduca.
-  const OFFER_MAX_DAYS = 3;
-  const offerCurrent = checked => /^\d{4}-\d{2}-\d{2}$/.test(checked || '') && (Date.parse(madridDate.format(new Date())) - Date.parse(checked)) / 864e5 <= OFFER_MAX_DAYS;
-  const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => offerCurrent(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
+  const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
   // Caché por versión de mercado (renderMarket la invalida): recalcular en cada clic disparaba el INP.
   let memo = new Map();
   const memoFor = card => { let m = memo.get(card); if (!m) memo.set(card, m = {}); return m; };
@@ -217,9 +233,8 @@
   const hasReleased = card => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= today());
   const hasUpcoming = card => card.dataset.dates === undefined ? !released(lowerOf(card)) : cardDates(card).some(d => d > today());
   const cardFormats = card => { const m = memoFor(card); return m.formats || (m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato)])); };
-  // Insignias de oferta sin reconfirmar: fuera en la página inicial y en las fichas que trae la hidratación.
-  const pruneOffers = (scope = root) => { for (const badge of scope.querySelectorAll('[data-offer-checked]')) if (!offerCurrent(badge.dataset.offerChecked)) badge.remove(); };
-  pruneOffers();
+  // Las fichas que trae la hidratación pasan también por la vigencia (readingOffers poda el documento inicial).
+  const pruneOffers = readingOffers.prune;
   const matchingOffers = (card, v) => [...offersFor(card.dataset.bookId).map(o => ({formato: o.formato, pct: discount(o)})), ...formatDiscounts(card)].filter(o => (!priceFormats(v).length || priceFormats(v).includes(o.formato)) && (!v.descuento || o.pct >= Number(v.descuento)));
   // Por defecto, solo publicados; los próximos se piden o se buscan.
   const released = (lower) => !lower || lower <= today();
@@ -274,7 +289,7 @@
     }
     // Umbral sin libros: desactivado.
     const best = Math.max(0, ...cards.map(card => Math.max(0, ...matchingOffers(card, {}).map(o => o.pct))));
-    for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = Number(o.value) > best;
+    for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = !readingOffers.pending && Number(o.value) > best;
     const valid = {offers: validOffer, ratings: validRating, sales_ranks: validRank};
     for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled && k === 'sales_ranks'; }
     for (const f of fields) if ((f.disabled || (f.tagName === 'SELECT' && f.selectedOptions[0]?.disabled)) && f.value) f.value = f.dataset.filter === 'orden' ? 'editorial' : '';
@@ -410,8 +425,11 @@
     root.dataset.facetsPending = 'true';
     requestAnimationFrame(() => setTimeout(() => { if (job === facetJob) { renderFacets(values()); delete root.dataset.facetsPending; } }, 0));
     const pages = Math.max(1, Math.ceil(visible / pageSize));
-    currentPage = Math.min(currentPage, pages);
-    const page = found.slice((currentPage - 1) * pageSize, currentPage * pageSize), shown = new Set(page);
+    // Con las ofertas sin confirmar los resultados son provisionales: se pinta la última página posible sin olvidar la pedida.
+    const held = !save && readingOffers.pending;
+    if (!held) currentPage = Math.min(currentPage, pages);
+    const shownPage = Math.min(currentPage, pages);
+    const page = found.slice((shownPage - 1) * pageSize, shownPage * pageSize), shown = new Set(page);
     // Mover todas las fichas en cada clic hacía que Clarity reserializara ~90.000 nodos: solo se mueven las de la página.
     page.forEach(materialize);
     if (grid && page.some((card, i) => grid.children[i] !== card)) grid.prepend(...page);
@@ -421,10 +439,10 @@
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos';
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
-      root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + currentPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
+      root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + shownPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       renderActive(v);
       if (save) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); }
-      else {
+      else if (!held) {
         // #pagina fuera de rango: se corrige sin historial ni hashchange.
         const hash = new URLSearchParams(location.hash.slice(1)), page = currentPage > 1 ? String(currentPage) : null;
         if (hash.get('pagina') !== page && (hash.has('pagina') || page)) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', location.pathname + location.search + (hash.size ? '#' + hash : '')); }
@@ -496,6 +514,8 @@
   }
   function renderPagination(pages) {
     if (!form) return;
+    // Página pintada (la pedida puede quedar fuera mientras las ofertas siguen sin confirmar).
+    const at = Math.min(currentPage, pages);
     let nav = root.querySelector('[data-catalogue-pagination]');
     if (!nav) {
       nav = document.createElement('nav'); nav.className = 'catalogue-pagination';
@@ -517,17 +537,17 @@
     const numbers = document.createElement('span'); numbers.className = 'catalogue-pagination__pages';
     let last = 0;
     for (let page = 1; page <= pages; page++) {
-      if (page !== 1 && page !== pages && Math.abs(page - currentPage) > 1) continue;
+      if (page !== 1 && page !== pages && Math.abs(page - at) > 1) continue;
       if (page - last > 1) { const gap = document.createElement('span'); gap.className = 'catalogue-pagination__gap'; gap.setAttribute('aria-hidden', 'true'); gap.textContent = '…'; numbers.append(gap); }
       const number = move(String(page), page, false); number.setAttribute('aria-label', 'Página ' + page);
-      if (page === currentPage) number.setAttribute('aria-current', 'page');
+      if (page === at) number.setAttribute('aria-current', 'page');
       numbers.append(number); last = page;
     }
-    const position = document.createElement('span'); position.className = 'catalogue-pagination__position'; position.textContent = 'Página ' + currentPage + ' de ' + pages;
+    const position = document.createElement('span'); position.className = 'catalogue-pagination__position'; position.textContent = 'Página ' + at + ' de ' + pages;
     // Caja «Ir a la página»: con cientos de páginas no se imprimen todos los números.
     const jump = document.createElement('form'); jump.className = 'catalogue-pagination__jump';
     const label = document.createElement('label'); label.textContent = 'Ir a la página ';
-    const input = document.createElement('input'); Object.assign(input, {type: 'number', min: 1, max: pages, value: currentPage, required: true});
+    const input = document.createElement('input'); Object.assign(input, {type: 'number', min: 1, max: pages, value: at, required: true});
     input.inputMode = 'numeric'; label.append(input);
     const go = document.createElement('button'); go.type = 'submit'; go.textContent = 'Ir';
     jump.append(label, ' ', go);
@@ -538,7 +558,7 @@
       const heading = root.querySelector('.catalogue-results-head h2');
       heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'});
     });
-    nav.append(move('← Anterior', currentPage - 1, currentPage === 1), numbers, move('Siguiente →', currentPage + 1, currentPage === pages), position, jump);
+    nav.append(move('← Anterior', at - 1, at === 1), numbers, move('Siguiente →', at + 1, at === pages), position, jump);
   }
   function setupQuiz() {
     if (!form || !cards.length) return;
@@ -626,7 +646,10 @@
     const ids = new Set([...root.querySelectorAll('[data-catalogue-book]')].map(el => el.dataset.bookId)), known = x => x && typeof x === 'object' && ids.has(x.libro_id);
     market = { offers: payload.offers.filter(known), ratings: payload.ratings.filter(known), sales_ranks: (Array.isArray(payload.sales_ranks) ? payload.sales_ranks : []).filter(known) };
   };
-  const refresh = () => { renderNovelty(); renderMarket(); if (ready) apply(false); };
+  // Listo para las pruebas cuando también se sabe si las ofertas siguen vigentes.
+  const markReady = () => { if (ready && !readingOffers.pending) root.dataset.catalogueReady = 'true'; };
+  const refresh = () => { pruneOffers(); renderNovelty(); renderMarket(); if (ready) apply(false); };
+  readingOffers.onChange(() => { renderMarket(); if (ready) { apply(false); markReady(); } });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
   if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => { /* The static catalogue stays available. */ }); refresh();
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
@@ -686,5 +709,5 @@
   // El test pudo abrirse antes de terminar la descarga: se pinta ahora.
   const quizBox = root.querySelector('.catalogue-quiz');
   if (quizBox?.open) quizBox.dispatchEvent(new Event('toggle'));
-  ready = true; root.dataset.catalogueReady = 'true';
+  ready = true; markReady();
 })();

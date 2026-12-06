@@ -109,6 +109,29 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         book['formatos_compra'] = [{k: v for k, v in option.items() if k != 'precio_referencia_centimos'} | {'precio_anterior_centimos': 2000}]
         self.assertEqual(builder.format_discounts(book), '')
 
+    def test_reconfirmed_offer_does_not_rewrite_html(self):
+        """Reconfirmar la misma oferta otro día no cambia la ficha: la fecha del barrido va en ofertas-estado.json."""
+        option = {'formato': 'tapa-blanda', 'url': 'https://www.amazon.es/dp/B000000001?tag=x', 'fuente_url': 'https://www.amazon.es/dp/B000000001',
+                  'fecha_verificacion': '2026-11-04', 'precio_centimos': 1329, 'precio_referencia_centimos': 1899}
+        late = {**option, 'formato': 'tapa-dura', 'url': 'https://www.amazon.es/dp/B000000002?tag=x', 'fuente_url': 'https://www.amazon.es/dp/B000000002'}
+        book = {'id': 'lib-1', 'slug': 'libro', 'titulo': 'Libro', 'autores': ['A'], 'portada_local': '/assets/reading-covers/x.webp',
+                'fecha_actualizacion': '2026-11-05', 'formatos_compra': [option, late]}
+        saved = builder.OFFERS_SWEEP
+        self.addCleanup(setattr, builder, 'OFFERS_SWEEP', saved)
+
+        def render(day, late_day):
+            book['formatos_compra'] = [{**option, 'fecha_verificacion': day}, {**late, 'fecha_verificacion': late_day}]
+            builder.OFFERS_SWEEP = builder.offers_sweep([book])
+            return builder.format_box(book, anchor=day), builder.format_discounts(book, day)
+
+        box, discounts = render('2026-11-04', '2026-11-03')
+        self.assertEqual(builder.OFFERS_SWEEP, '2026-11-04')
+        # La reconfirmada en el último barrido va sin fecha; la que se quedó atrás conserva la suya para caducar.
+        self.assertIn('<em class="catalogue-format__off">-30 %</em>', box)
+        self.assertIn('data-offer-checked="2026-11-03"', box)
+        self.assertEqual(discounts, 'tapa-blanda:30 tapa-dura:30:2026-11-03')
+        self.assertEqual(render('2026-11-05', '2026-11-03'), (box, discounts))
+
     def test_published_cards_show_every_current_discount(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         books = [b for b in data['libros'] if b['estado'] == 'publicado']

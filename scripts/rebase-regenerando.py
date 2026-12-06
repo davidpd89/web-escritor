@@ -20,15 +20,21 @@ Uso: python scripts/rebase-regenerando.py [--onto origin/main] [--sin-fetch] [--
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+# regenerar-pr.yml ejecuta este script desde la revisión de main (una rama antigua no tendría sus arreglos, #1859)
+# sobre el checkout de la rama: REBASE_REGENERANDO_RAIZ apunta a ese checkout.
+ROOT = Path(os.environ.get('REBASE_REGENERANDO_RAIZ') or Path(__file__).resolve().parents[1]).resolve()
 CATALOGO = 'data/reading-catalogue.json'
 
 sys.path.insert(0, str(ROOT / 'scripts'))
+# Primero los módulos que acompañan a este script (en Actions, los de main copiados junto a él): una rama antigua
+# no tiene, p. ej., git_estado.en_indice.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import git_estado  # noqa: E402
 import materializar_generados as materializar  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
@@ -92,11 +98,13 @@ def solo_versiones(base: str | None, main: str | None, rama: str | None) -> str 
     return VERSION.sub(lambda m: f'{m.group(1)}?v={nuevas.get(m.group(1), m.group(2))}', main)
 
 
-def resolver_versiones(rutas: list[str]) -> list[str]:
-    """Resuelve los conflictos de solo-versiones (los deja preparados) y devuelve los que quedan."""
+def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> list[str]:
+    """Resuelve los conflictos de solo-versiones (los deja preparados) y devuelve los que quedan.
+
+    `main_n`/`rama_n`: etapa del índice de cada lado (rebase: 2 main, 3 rama; merge: al revés)."""
     quedan = []
     for ruta in rutas:
-        texto = solo_versiones(etapa(ruta, 1), etapa(ruta, 2), etapa(ruta, 3))
+        texto = solo_versiones(etapa(ruta, 1), etapa(ruta, main_n), etapa(ruta, rama_n))
         if texto is None:
             quedan.append(ruta)
             continue
@@ -104,6 +112,38 @@ def resolver_versiones(rutas: list[str]) -> list[str]:
         git('add', '--', ruta)
         print(f'  {ruta}: solo versiones ?v= en la rama; contenido de main con esas versiones')
     return quedan
+
+
+FUERA_DE_VERSION = re.compile(
+    r'^- (?P<ruta>[^:\n]+): (?P<asset>[^?\s]+)\?v=(?P<vieja>\S+) \(expected \?v=(?P<nueva>[^)\s]+)\)', re.MULTILINE)
+
+
+def armonizar_versiones(root: Path = ROOT) -> list[str]:
+    """Pone en cada página la `?v=` que declara la rama y devuelve las rutas tocadas.
+
+    06/12 (#1859): la rama subió `v1-shell.js` a `?v=38`; main tocó a la vez tres páginas escritas a mano (no las
+    rehace ningún builder) y al integrar llegaron con `?v=37`. `check-asset-versions.py` las rechazaba y regenerar-pr
+    abortaba. Manda la versión que declara la rama: es la de los bytes del asset que se publican. La lista sale del
+    propio comprobador, así que cubre exactamente lo que exige.
+    """
+    r = subprocess.run([sys.executable, 'scripts/check-asset-versions.py'], cwd=root, capture_output=True,
+                       text=True, encoding='utf-8')
+    if r.returncode == 0:
+        return []
+    cambios: dict[str, set[tuple[str, str, str]]] = {}
+    for m in FUERA_DE_VERSION.finditer(r.stdout):
+        cambios.setdefault(m['ruta'].strip(), set()).add((m['asset'], m['vieja'], m['nueva']))
+    tocadas = []
+    for ruta, refs in cambios.items():
+        f = root / ruta
+        texto = f.read_text(encoding='utf-8')
+        nuevo = texto
+        for asset, vieja, nueva in refs:
+            nuevo = re.sub(re.escape(f'{asset}?v={vieja}') + r'(?![0-9A-Za-z._-])', f'{asset}?v={nueva}', nuevo)
+        if nuevo != texto:
+            f.write_text(nuevo, encoding='utf-8', newline='')
+            tocadas.append(ruta)
+    return tocadas
 
 
 def en_conflicto() -> list[str]:
@@ -219,6 +259,58 @@ def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
                            capture_output=True, encoding='utf-8')
 
 
+def integrar(onto: str, derivados: frozenset[str] = frozenset()) -> str:
+    """Lleva `onto` a la rama por el camino que no repite conflictos ya resueltos; devuelve cuál tomó.
+
+    06/12 (#1873): una rama que ya traía «Merge origin/main» resuelto a mano se aplanaba en el rebase, que
+    reaplicaba commit a commit y volvía a chocar en lo que el merge había resuelto («Conflictos que no son
+    generados»). Con main ya dentro no hay nada que integrar; con merges en la rama se mezcla, no se rebasa.
+    """
+    if git('merge-base', '--is-ancestor', onto, 'HEAD', check=False).returncode == 0:
+        print(f'  la rama ya contiene {onto}: sin rebase')
+        return 'nada'
+    if git('rev-list', '--merges', '--count', f'{onto}..HEAD').stdout.strip() != '0':
+        mezclar(onto, derivados)
+        return 'merge'
+    rebasar(onto, derivados)
+    return 'rebase'
+
+
+def mezclar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
+    """Merge de `onto` con la misma política que `rebasar`: generado/derivado de main, versiones ?v= de la rama.
+
+    En un merge las etapas van al revés que en un rebase: 2 es la rama y 3 es main.
+    """
+    n = precargar(onto)
+    if n:
+        print(f'  {n} blob(s) precargados del clon parcial')
+    r = git('merge', '--no-edit', onto, check=False)
+    if r.returncode == 0:
+        return
+    conflictos = en_conflicto()
+    if not conflictos:
+        git('merge', '--abort', check=False)
+        sys.exit(f'El merge se paró sin conflictos:\n{r.stdout}{r.stderr}')
+    reales = resolver_versiones([p for p in conflictos if not generado(p) and not derivado(p, derivados)],
+                                main_n=3, rama_n=2)
+    if reales:
+        git('merge', '--abort', check=False)
+        sys.exit('Conflictos que no son generados (los resuelve una persona): ' + ', '.join(reales))
+    conflictos = en_conflicto()
+    if any(derivado(p, derivados) for p in conflictos if p.startswith(catalogue_store.SHARDS + '/')):
+        conflictos = sorted(set(conflictos) | set(git_estado.en_indice(ROOT, catalogue_store.SHARDS + '/')))
+    en_main = set(git('ls-tree', '-r', '--name-only', '-z', onto).stdout.split('\0'))
+    conservar = [p for p in conflictos if p in en_main]
+    borrados = [p for p in conflictos if p not in en_main]
+    if conservar:
+        git_paths(['restore', f'--source={onto}', '--staged', '--worktree'], conservar)
+    if borrados:
+        git_paths(['rm', '-f', '--ignore-unmatch'], borrados)
+    if conflictos:
+        print(f'  {len(conflictos)} generado(s)/derivado(s) en conflicto: versión de main, se regeneran al final')
+    git('-c', 'core.editor=true', 'commit', '--no-edit', '-q')
+
+
 def rederivar_catalogo(root: Path = ROOT) -> bool:
     """Vuelve a aplicar la clasificación (veredictos incluidos) al catálogo de la rama; True si cambió."""
     import json
@@ -265,9 +357,22 @@ def regenerar() -> None:
     materializar.construir(ROOT)
     for script, *args in POSTERIORES:
         materializar._py(ROOT, script, *args)
+    # Los posteriores reescriben páginas ya indexadas (las estadísticas van dentro de autor.html) y necesitan el
+    # sitio ya montado, así que no pueden ir antes: se repite lo que indexa (shell, sitemap, Pagefind), que es
+    # idempotente. Sin esto, cada cambio de recuentos dejaba Pagefind desfasado y el --check abortaba (06/12, #1873).
+    for script, *args in materializar.INDEXAN:
+        materializar._py(ROOT, script, *args)
     for script, *args in SECUNDARIOS + POSTERIORES:
         materializar._py(ROOT, script, *args, '--check')
     materializar.comprobar(ROOT)
+
+
+def resolver_commit(ref: str) -> str:
+    """`--onto` del usuario a SHA completo: lo que llega a git después es siempre un commit, nunca una opción."""
+    sha = git('rev-parse', '--verify', '--quiet', '--end-of-options', f'{ref}^{{commit}}', check=False).stdout.strip()
+    if not re.fullmatch(r'[0-9a-f]{40,64}', sha):
+        sys.exit(f'--onto no es un commit: {ref!r}')
+    return sha
 
 
 def main() -> int:
@@ -281,10 +386,13 @@ def main() -> int:
         sys.exit('Hay cambios sin commit: confírmalos antes de rebasar.')
     if not a.sin_fetch:
         git('fetch', '-q', 'origin')
-    print(f'Rebase sobre {a.onto}')
-    rebasar(a.onto, frozenset(catalogue_store.PATHSPECS) if a.rederivar_catalogo else frozenset())
+    a.onto = resolver_commit(a.onto)
+    print(f'Integrar {a.onto}')
+    integrar(a.onto,frozenset(catalogue_store.PATHSPECS) if a.rederivar_catalogo else frozenset())
     if a.rederivar_catalogo:
         print('Catálogo rederivado' if rederivar_catalogo() else 'Catálogo ya derivado')
+    for ruta in armonizar_versiones():
+        print(f'  {ruta}: ?v= igualada a la versión que declara la rama')
     print('Regenerando artefactos')
     regenerar()
     cambios, sueltos = clasificar(git_estado.entradas(ROOT))
