@@ -51,6 +51,15 @@ class Pendientes(unittest.TestCase):
         self.assertFalse(enrich.unfinished({}, {'qid': 'Q1', 'ids': [], 'descripcion': D}, False, HOY))
 
 
+class EtiquetaMul(unittest.TestCase):
+    def test_autor_con_solo_etiqueta_mul_casa(self):
+        """06/12: Q44272 (Michel Foucault) solo tenía la etiqueta «mul» y salía «sin candidato»."""
+        self.assertIn('mul', enrich.LANGUAGES.split('|'))
+        ent = human('Q44272', 'x')
+        ent['labels'] = {'mul': {'value': 'Michel Foucault'}}
+        self.assertEqual(enrich.choose('Michel Foucault', {'Q44272': ent}), ('Q44272', 'escritor'))
+
+
 class Descripcion(unittest.TestCase):
     def test_spanish_short_description_only(self):
         casos = {'economista indio': 'economista indio', 'Escritora española': 'escritora española',
@@ -103,6 +112,37 @@ class Pasada(unittest.TestCase):
         self.assertEqual(nueva['wikidata_descripcion'], 'novelista chilena')
         self.assertEqual(stats['descripciones'], 1)
         self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['descripcion'], enrich.DESCRIPCION)
+
+    def test_busqueda_vacia_no_deshace_un_qid_verificado(self):
+        """06/12: Michel Foucault (Q44272) pasó a «sin candidato» y su ficha seguía enlazando el QID: sameAs rojo."""
+        informe = self.leer('reading-authors-wikidata.json')
+        informe['nueva'] = {'qid': 'Q7', 'motivo': 'escritor', 'ids': []}
+        (self.root / 'data/reading-authors-wikidata.json').write_text(json.dumps(informe), encoding='utf-8')
+        pedidos = []
+
+        def entities(ids):
+            pedidos.append(list(ids))
+            return {}  # Wikidata no responde
+
+        with patch.object(enrich, 'search', return_value=[]), patch.object(enrich, 'entities', side_effect=entities):
+            enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
+        self.assertEqual(pedidos, [['Q7']])  # el QID conocido se pide aunque la búsqueda no lo traiga
+        self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['qid'], 'Q7')
+
+        # Con respuesta, se revalida: sigue casado aunque la búsqueda no lo encuentre.
+        with patch.object(enrich, 'search', return_value=[]), \
+                patch.object(enrich, 'entities', return_value={'Q7': human('Q7', 'Eva Nueva')}):
+            enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
+        self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['motivo'], 'escritor')
+
+    def test_error_de_red_conserva_lo_verificado_y_quita_lo_nuevo(self):
+        """CodeRabbit (#1863): si `entities` agota los reintentos, el autor verificado no pierde su QID."""
+        informe = self.leer('reading-authors-wikidata.json')
+        informe['nueva'] = {'qid': 'Q7', 'motivo': 'escritor', 'ids': []}
+        (self.root / 'data/reading-authors-wikidata.json').write_text(json.dumps(informe), encoding='utf-8')
+        with patch.object(enrich, 'search', return_value=[]),                 patch.object(enrich, 'entities', side_effect=OSError('caída')):
+            enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
+        self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['qid'], 'Q7')
 
     def test_nothing_pending_writes_nothing(self):
         antes = (self.root / 'data/reading-authors.json').read_bytes()
@@ -198,6 +238,63 @@ class ContratoDeSalida(unittest.TestCase):
             self.assertGreater(set(escrito), set(autor), 'la pasada debería haber añadido campos')
             build.load_author_records(ruta)  # ValidationError si escribe un campo que el contrato no admite
 
+
+class Ritmo(unittest.TestCase):
+    """06/12: con 1 s fijo tras cada petición la carga miraba 182 de 801 autores por noche. El único freno es el
+    servicio (429 + Retry-After), también al bajar la foto."""
+
+    def test_sin_pausa_fija_por_defecto(self):
+        with patch.dict('os.environ', {}, clear=False):
+            import os
+            os.environ.pop('WIKIMEDIA_PAUSA', None)
+            spec2 = importlib.util.spec_from_file_location('enrich_ritmo', ROOT / 'scripts/enrich-reading-authors.py')
+            mod = importlib.util.module_from_spec(spec2)
+            spec2.loader.exec_module(mod)
+        self.assertEqual(mod.PAUSE, 0)
+
+    def test_429_con_retry_after_se_reintenta_al_bajar_la_foto(self):
+        import email.message
+        import io
+        import urllib.error
+        cabeceras = email.message.Message()
+        cabeceras['Retry-After'] = '7'
+        respuestas = [urllib.error.HTTPError('u', 429, 'Too Many Requests', cabeceras, io.BytesIO()),
+                      io.BytesIO(b'webp')]
+
+        def abrir(req, timeout):
+            r = respuestas.pop(0)
+            if isinstance(r, Exception):
+                raise r
+            return r
+
+        with patch.object(enrich.urllib.request, 'urlopen', side_effect=abrir),                 patch.object(enrich.time, 'sleep') as dormir:
+            self.assertEqual(enrich.get_bytes('https://upload.wikimedia.org/x.jpg'), b'webp')
+        dormir.assert_called_once_with(7)
+
+
+    def _http(self, code, retry_after=None):
+        import email.message
+        import io
+        import urllib.error
+        cabeceras = email.message.Message()
+        if retry_after:
+            cabeceras['Retry-After'] = retry_after
+        return urllib.error.HTTPError('u', code, 'x', cabeceras, io.BytesIO())
+
+    def test_404_no_se_reintenta(self):
+        with patch.object(enrich.urllib.request, 'urlopen', side_effect=[self._http(404)]) as abrir,                 patch.object(enrich.time, 'sleep') as dormir:
+            with self.assertRaises(Exception):
+                enrich.get_bytes('https://upload.wikimedia.org/x.jpg')
+        self.assertEqual(abrir.call_count, 1)
+        dormir.assert_not_called()
+
+    def test_retry_after_largo_aplaza_sin_adelantarse(self):
+        """Con Retry-After mayor que el tope no se vuelve a pedir antes de tiempo: el autor queda para otra pasada."""
+        with patch.object(enrich.urllib.request, 'urlopen', side_effect=[self._http(429, '180')]) as abrir,                 patch.object(enrich.time, 'sleep') as dormir:
+            with self.assertRaises(Exception):
+                enrich.get_bytes('https://upload.wikimedia.org/x.jpg')
+        self.assertEqual(abrir.call_count, 1)
+        dormir.assert_not_called()
 
 if __name__ == '__main__':
     unittest.main()

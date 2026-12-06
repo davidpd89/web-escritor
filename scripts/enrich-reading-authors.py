@@ -24,6 +24,7 @@ import datetime as dt
 import html
 import io
 import json
+import os
 import re
 import sys
 import time
@@ -45,7 +46,11 @@ WD = 'https://www.wikidata.org/w/api.php'
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
 UA = 'catalogo-lecturas-bot/1.0 (generador estatico; contacto en la web)'
 COLLECTIVE = {'Varios autores', 'Anónimo'}
-PAUSE = 1.0
+# Sin pausa propia entre peticiones (06/12): con 1 s fijo cada autor costaba ~16 s y la carga solo miraba 182 de 801
+# por noche. Wikimedia pide peticiones en serie, no un ritmo; el freno real es su 429 con Retry-After, que get_json y
+# get_bytes respetan. WIKIMEDIA_PAUSA permite poner una pausa opcional (0 = sin pausa).
+PAUSE = float(os.getenv('WIKIMEDIA_PAUSA', '0') or 0)
+MAX_RETRY_AFTER = 120  # s: un plazo mayor aplaza el autor en vez de esperar en la pasada
 # Oficios de escritura y libro ilustrado: deshacen empates entre homónimos.
 WRITING = {
     'Q36180', 'Q482980', 'Q6625963', 'Q49757', 'Q4853732', 'Q11774202', 'Q12144794', 'Q15949613', 'Q15980158',
@@ -69,25 +74,37 @@ def norm(text: str) -> str:
     return re.sub(r'[^a-z0-9]+', ' ', text).strip()
 
 
-def get_json(url: str, params: dict) -> dict:
-    query = urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': 2})
+def fetch(url: str, timeout: int, read):
+    """Una petición en serie con reintentos: ante red caída o 429 espera lo que pida el servidor (Retry-After) o un
+    plazo creciente. Es el único freno: sin él, una pasada sin pausa fija acabaría en errores por autor.
+    Un 4xx distinto de 408/429 es permanente y sale sin reintentar; un Retry-After mayor que MAX_RETRY_AFTER no se
+    adelanta: el error sube y el autor queda para la próxima pasada (CodeRabbit, #1863)."""
     for attempt in range(4):
         try:
-            req = urllib.request.Request(f'{url}?{query}', headers={'User-Agent': UA})
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                return json.load(resp)
-        except Exception as exc:  # red o 429: espera lo que pida el servidor (o creciente) y reintenta
-            if attempt == 3:
+            req = urllib.request.Request(url, headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return read(resp)
+        except Exception as exc:  # noqa: BLE001 - red, 5xx, 408 o 429: se reintenta
+            code = getattr(exc, 'code', None)
+            if attempt == 3 or (isinstance(code, int) and 400 <= code < 500 and code not in (408, 429)):
                 raise
             wait = getattr(exc, 'headers', None) and exc.headers.get('Retry-After')
-            time.sleep(min(int(wait), 120) if wait and str(wait).isdigit() else 10 * (attempt + 1))
-    return {}
+            if wait and str(wait).isdigit():
+                if int(wait) > MAX_RETRY_AFTER:
+                    raise
+                time.sleep(int(wait))
+            else:
+                time.sleep(10 * (attempt + 1))
+    return None
+
+
+def get_json(url: str, params: dict) -> dict:
+    query = urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': 2})
+    return fetch(f'{url}?{query}', 30, json.load) or {}
 
 
 def get_bytes(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={'User-Agent': UA})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return resp.read()
+    return fetch(url, 60, lambda resp: resp.read())
 
 
 def search(name: str) -> list[str]:
@@ -100,11 +117,16 @@ def search(name: str) -> list[str]:
     return ids
 
 
+# «mul» es la etiqueta común a todos los idiomas: Wikidata está quitando las etiquetas por idioma que la repiten
+# (06/12: Michel Foucault, Q44272, solo tenía «mul» y el nombre ya no casaba → «sin candidato»).
+LANGUAGES = 'mul|es|en|ca|gl|eu|fr|it|de|pt'
+
+
 def entities(ids: list[str]) -> dict:
     out = {}
     for i in range(0, len(ids), 50):
         data = get_json(WD, {'action': 'wbgetentities', 'ids': '|'.join(ids[i:i + 50]),
-                             'props': 'labels|aliases|descriptions|claims|sitelinks', 'languages': 'es|en|ca|gl|eu|fr|it|de|pt'})
+                             'props': 'labels|aliases|descriptions|claims|sitelinks', 'languages': LANGUAGES})
         out.update(data.get('entities', {}))
         time.sleep(PAUSE)
     return out
@@ -150,6 +172,10 @@ def is_human(entity: dict) -> bool:
 
 def writes(entity: dict) -> bool:
     return any(isinstance(v, dict) and v.get('id') in WRITING for v in values(entity, 'P106'))
+
+
+# Motivos con los que el QID cuenta como verificado (los mismos que acepta check-wikidata-sameas.py).
+VERIFICADO = frozenset({'escritor', 'escritor más conocido'})
 
 
 def choose(name: str, found: dict) -> tuple[str | None, str]:
@@ -346,8 +372,20 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             log(f'Autores: plazo agotado tras {n - 1}/{len(pending)}; el resto, en la próxima pasada')
             break
         stats['mirados'] += 1
+        previo, conocido = {}, None
         try:
-            found = entities(search(author['nombre']))
+            # Un QID ya verificado entra siempre entre los candidatos y se revalida con datos frescos: una búsqueda
+            # vacía o caída no deshace la verificación (06/12: Michel Foucault, Q44272, quedó «sin candidato» en el
+            # informe con la ficha aún enlazándolo, y check-wikidata-sameas tumbó la PR de la carga).
+            previo = report.get(author['slug']) or {}
+            conocido = previo.get('qid') if previo.get('motivo') in VERIFICADO else None
+            ids = search(author['nombre'])
+            if conocido and conocido not in ids:
+                ids.append(conocido)
+            found = entities(ids)
+            if conocido and conocido not in found:
+                log(f"Autores: {author['slug']} sin respuesta de Wikidata para {conocido}; se conserva lo verificado")
+                continue
             qid, why = choose(author['nombre'], found)
             report[author['slug']] = {'qid': qid, 'motivo': why, 'fecha': today.isoformat()}
             if not qid:
@@ -379,7 +417,12 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             if photos:
                 report[author['slug']]['fotos'] = PHOTO_SEARCH
         except Exception as exc:  # un autor raro no tumba la pasada; se reintenta en la siguiente
-            report.pop(author['slug'], None)
+            # Lo verificado se conserva (si no, el informe pierde el QID que la ficha sigue enlazando); lo nuevo se
+            # quita para reintentarlo (CodeRabbit, #1863).
+            if conocido:
+                report[author['slug']] = previo
+            else:
+                report.pop(author['slug'], None)
             log(f'  {author["slug"]}: error {type(exc).__name__}: {exc}')
         finally:  # también tras el `continue` de un autor sin casar: el punto de control nunca se salta
             if n % 25 == 0:
