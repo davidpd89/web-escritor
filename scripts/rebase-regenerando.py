@@ -116,8 +116,75 @@ def rebase_en_curso() -> bool:
     return (gitdir / 'rebase-merge').exists() or (gitdir / 'rebase-apply').exists()
 
 
+def remoto_parcial() -> str | None:
+    """El remoto del que un clon parcial (--filter=blob:none) descarga los blobs a demanda; None si el clon es completo."""
+    r = git('config', '--get-regexp', r'^remote\..*\.promisor$', check=False)
+    for linea in r.stdout.splitlines():
+        clave, _, valor = linea.partition(' ')
+        nombre = clave[len('remote.'):-len('.promisor')]
+        if valor.strip().lower() == 'true' and re.fullmatch(r'\w[\w.-]*', nombre):
+            return nombre
+    return None
+
+
+def blobs_del_rebase(onto: str) -> list[str]:
+    """Blobs que el rebase puede leer: los de cada commit de la rama (antes y después) y los de `onto` en esas rutas."""
+    onto = git('rev-parse', '--verify', '--quiet', '--end-of-options', f'{onto}^{{commit}}', check=False).stdout.strip()
+    if not re.fullmatch(r'[0-9a-f]{40,64}', onto):
+        return []  # solo un commit resuelto llega a git como argumento, nunca texto de la línea de órdenes
+    base = git('merge-base', onto, 'HEAD', check=False).stdout.strip()
+    if not base:
+        return []
+    oids, rutas = set(), set()
+    salida = git('log', '--format=', '--raw', '-z', '--no-renames', '--no-abbrev', f'{base}..HEAD').stdout
+    campos = salida.split('\0')
+    i = 0
+    while i < len(campos) - 1:
+        meta = campos[i].split()
+        if len(meta) >= 5 and meta[0].startswith(':'):
+            rutas.add(campos[i + 1])
+            oids.update(o for o in meta[2:4] if set(o) != {'0'})
+            i += 2
+        else:
+            i += 1
+    if rutas:
+        r = subprocess.run(['git', 'ls-tree', '-r', '-z', '--full-tree', onto], cwd=ROOT, capture_output=True,
+                           check=False)
+        for fila in r.stdout.decode('utf-8', 'replace').split('\0'):
+            meta, _, ruta = fila.partition('\t')
+            partes = meta.split()
+            if ruta in rutas and len(partes) == 3 and partes[1] == 'blob':
+                oids.add(partes[2])
+    return sorted(oids)
+
+
+def precargar(onto: str) -> int:
+    """En un clon parcial, descarga de una vez los blobs del rebase antes de empezarlo.
+
+    06/12 (#1859): la descarga diferida que hace git a mitad de rebase (un blob cada vez, negociando con los commits
+    nuevos que el propio rebase va creando) acababa en «upload-pack: not our ref» y regenerar-pr moría con
+    «El rebase falló sin conflicto». Pedidos todos juntos, sin negociación, ya están en local cuando el rebase los lee.
+    """
+    remoto = remoto_parcial()
+    if not remoto:
+        return 0
+    oids = blobs_del_rebase(onto)
+    if oids:
+        r = subprocess.run(['git', '-c', 'fetch.negotiationAlgorithm=noop', 'fetch', remoto, '--no-tags',
+                            '--no-write-fetch-head', '--recurse-submodules=no', '--filter=blob:none', '--stdin'],
+                           cwd=ROOT, input=''.join(o + '\n' for o in oids).encode('ascii'), capture_output=True,
+                           check=False)
+        if r.returncode != 0:
+            print('Aviso: la precarga de blobs falló; el rebase los pedirá uno a uno:\n'
+                  + r.stderr.decode('utf-8', 'replace')[-800:])
+    return len(oids)
+
+
 def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
     """`derivados`: ficheros de datos que esta rama declara derivados del código (se toman de main y se rederivan)."""
+    n = precargar(onto)
+    if n:
+        print(f'  {n} blob(s) precargados del clon parcial')
     r = git('rebase', onto, check=False)
     while r.returncode != 0:
         if not rebase_en_curso():

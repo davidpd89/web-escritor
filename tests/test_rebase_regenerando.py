@@ -137,3 +137,49 @@ class SoloVersionesTest(_RepoGit):
         self.assertEqual(rr.solo_versiones(base, 'x a.css?v=1 b.js?v=5', 'a.css?v=2 b.js?v=4'), 'x a.css?v=2 b.js?v=4')
         self.assertIsNone(rr.solo_versiones(base, None, 'a.css?v=2 b.js?v=4'))
         self.assertIsNone(rr.solo_versiones(base, 'x', base))
+
+
+class PrecargaClonParcialTest(unittest.TestCase):
+    """06/12 (#1859): el rebase de un clon parcial moría con «not our ref» al pedir blobs uno a uno a mitad de camino."""
+
+    def run_git(self, cwd, *args):
+        return subprocess.run(['git', *args], cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
+
+    def test_partial_clone_has_every_rebase_blob_before_rebasing(self):
+        tmp = tempfile.TemporaryDirectory(); self.addCleanup(tmp.cleanup)
+        server, clone = Path(tmp.name) / 'server', Path(tmp.name) / 'clone'
+        server.mkdir()
+        g = lambda *a: self.run_git(server, *a)
+        g('init', '-q', '-b', 'main'); g('config', 'user.name', 't'); g('config', 'user.email', 't@example.test')
+        g('config', 'uploadpack.allowFilter', 'true'); g('config', 'uploadpack.allowAnySHA1InWant', 'true')
+        (server / 'a.txt').write_text('base'); (server / 'otro.txt').write_text('sin tocar')
+        g('add', '-A'); g('commit', '-qm', 'base')
+        g('switch', '-qc', 'rama')
+        (server / 'a.txt').write_text('rama'); (server / 'b.txt').write_text('añadido y luego borrado')
+        g('add', '-A'); g('commit', '-qm', 'r1')
+        g('rm', '-q', 'b.txt'); g('commit', '-qm', 'r2')
+        g('switch', '-q', 'main'); (server / 'a.txt').write_text('main'); g('commit', '-qam', 'm1')
+        subprocess.run(['git', 'clone', '-q', '--filter=blob:none', '--no-checkout', '-b', 'rama',
+                        server.as_uri(), str(clone)], check=True, capture_output=True)
+        with patch.object(rr, 'ROOT', clone):
+            self.assertEqual(rr.remoto_parcial(), 'origin')
+            esperados = {self.run_git(server, 'rev-parse', ref) for ref in
+                         ('main~1:a.txt', 'rama:a.txt', 'rama~1:b.txt', 'main:a.txt')}
+            self.assertEqual(set(rr.blobs_del_rebase('origin/main')), esperados)
+            self.assertEqual(self.ausentes(clone, esperados), len(esperados))
+            self.assertEqual(rr.precargar('origin/main'), len(esperados))
+        self.assertEqual(self.ausentes(clone, esperados), 0)
+
+    def ausentes(self, clone, oids):
+        salida = subprocess.run(['git', 'cat-file', '--batch-check'], cwd=clone, capture_output=True, text=True,
+                                input=''.join(o + '\n' for o in oids),
+                                env={**__import__('os').environ, 'GIT_NO_LAZY_FETCH': '1'}).stdout
+        return salida.count('missing')
+
+    def test_full_clone_does_not_prefetch(self):
+        tmp = tempfile.TemporaryDirectory(); self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        self.run_git(root, 'init', '-q')
+        with patch.object(rr, 'ROOT', root):
+            self.assertIsNone(rr.remoto_parcial())
+            self.assertEqual(rr.precargar('main'), 0)
