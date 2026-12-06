@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387597511",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los cuatro evangelios: Con prólogo de Pablo d'Ors (VARIOS) se dirige a lectores interesados en los textos religiosos y la espiritualidad. Su contenido responde a la lectura de los evangelios, no a quien busca un manual de ejercicios de bienestar o desarrollo personal.",
+      "texto": "Los cuatro evangelios: Con prólogo de Pablo d'Ors (VARIOS) se dirige a lectores interesados en los textos evangélicos y la literatura religiosa cristiana. Su contenido y orientación espiritual se apartan de la narrativa de ficción y de las obras dedicadas a otras tradiciones religiosas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,41 +12,43 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Los cuatro evangelios: Con prólogo de Pablo d'Ors (VARIOS) incorpora un prólogo de Pablo d'Ors y está publicada por Errata naturae. Apareció el 2026-10-26, en castellano, con 304 páginas encuadernadas en tapa dura.",
+      "texto": "Esta edición de Los cuatro evangelios: Con prólogo de Pablo d'Ors (VARIOS) incorpora un prólogo de Pablo d'Ors, anunciado expresamente en el título. Errata naturae la publica en castellano, en tapa dura y con 304 páginas, con Eric Gill, Pablo d'Ors, C. Araujo y V.D. Báez entre los autores acreditados.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
         "idioma",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 304 páginas de Errata naturae. Resulta apropiada para conservar el volumen, consultarlo en diferentes momentos o regalar una edición física con el prólogo de Pablo d'Ors.",
+      "texto": "La edición de Errata naturae se ofrece en tapa dura y reúne 304 páginas en castellano. Este formato permite conservar los cuatro evangelios y su prólogo en un volumen físico de cubierta rígida, destinado tanto a la lectura seguida como a la consulta de los textos religiosos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astrología, filosofía y magia: Un camino de práctica espiritual, de Soledad Davies, comparte el interés por la espiritualidad, pero se orienta hacia la astrología, la filosofía y la magia. Los cuatro evangelios: Con prólogo de Pablo d'Ors (VARIOS) se centra, en cambio, en los textos evangélicos y añade un prólogo de Pablo d'Ors.",
+      "texto": "Los cuatro evangelios: Con prólogo de Pablo d'Ors (VARIOS) comparte el ámbito cristiano con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez, aunque este último título se centra en una cuestión teológica concreta. También se relaciona con 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana), de Cardenal Robert Sarah, que plantea una mirada hacia el futuro de la Iglesia.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411214315"
+        "isbn-9788413686349",
+        "isbn-9791387625535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08000a9aad11b9cd",
+  "fuente_hash": "a2872dd640ca7fb3",
   "origen": "chatgpt-web"
 }

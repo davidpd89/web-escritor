@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788448049157",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter: Artefactos del Mundo Mágico se dirige al público juvenil interesado en el diseño de objetos para el cine fantástico. Jody Revenson aborda el trabajo de creación de elementos reconocibles de Harry Potter y Animales fantásticos. Su enfoque documental se aleja de las novelas de aventuras y de quienes buscan una historia protagonizada por estos personajes.",
+      "texto": "Harry Potter: Artefactos del Mundo Mágico está dirigido a lectores interesados en los objetos mágicos y en cómo se crearon para el cine. Jody Revenson se centra en elementos de Harry Potter y Animales fantásticos, por lo que su contenido se aparta de la narración de nuevas aventuras de ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,31 +13,41 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Harry Potter: Artefactos del Mundo Mágico propone una lectura documental centrada en el diseño de objetos para producciones cinematográficas de fantasía. Jody Revenson explica la elaboración de piezas utilizadas en Harry Potter y Animales fantásticos, incluida la snitch dorada. Sus 240 páginas se dedican al universo material de estas películas, con un planteamiento de guía en lugar de una trama de ficción.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro estudia cómo se materializaron los objetos mágicos para el cine, entre ellos la snitch dorada. Su enfoque documental abarca el diseño y la elaboración de artefactos utilizados en las producciones cinematográficas de Harry Potter y Animales fantásticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Harry Potter: Artefactos del Mundo Mágico está disponible en tapa dura de tipo cartoné, con 240 páginas en castellano. Su encuadernación rígida permite conservar y consultar físicamente esta guía sobre los objetos cinematográficos de Harry Potter y Animales fantásticos. Es una edición que también puede entregarse como regalo a quienes coleccionan libros relacionados con estas películas.",
+      "texto": "Harry Potter: Artefactos del Mundo Mágico se ofrece en tapa dura, con 240 páginas en castellano y encuadernación de cartoné sin sobrecubierta. Es una edición física para consultar los contenidos sobre objetos cinematográficos y conservar el volumen en una colección dedicada al universo de Harry Potter.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
         "idioma",
+        "edicion",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Harry Potter: Artefactos del Mundo Mágico y Harry Potter. manualidades mágicas: 1 comparten el universo de Harry Potter y la participación de Jody Revenson. El primero estudia la creación de objetos para las películas, mientras que el segundo se presenta como un libro de manualidades, con una orientación distinta hacia la actividad creativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467944471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d5c630ee14ba083",
+  "fuente_hash": "7a183e7fed13ae85",
   "origen": "chatgpt-web"
 }

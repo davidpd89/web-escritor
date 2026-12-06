@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La llorería (Mapa de las lenguas) (Hispánica) se dirige a lectores adultos que buscan narrativa contemporánea de Martín Sivak. Sus 288 páginas ofrecen una novela en formato de libro físico, pero no está planteada como ensayo ni como obra de consulta.",
+      "texto": "Se dirige a lectores adultos interesados en historias sobre rupturas sentimentales, duelo, amistad y vínculos familiares. Puede encajar menos con quienes buscan una novela de acción o una trama centrada en una aventura de viaje, ya que el recorrido por América Latina forma parte de una exploración personal más amplia.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La llorería (Mapa de las lenguas) (Hispánica) combina el relato de una ruptura sentimental con una reflexión narrativa sobre la memoria y las pérdidas. El protagonista revisita un recorrido por América Latina junto a un documentalista, mientras afronta también la enfermedad y muerte de su madre y encuentra en la amistad y los vínculos familiares otras formas de apoyo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 288 páginas en un volumen físico publicado por Alfaguara. Es el formato disponible para quien prefiere leer en papel y guardar el libro en su biblioteca, con una extensión intermedia dentro de la narrativa contemporánea.",
+      "texto": "La tapa blanda ofrece sus 288 páginas en una edición física para leer y conservar. Kindle permite llevar La llorería (Mapa de las lenguas) (Hispánica) en un dispositivo electrónico, mientras que el audiolibro ofrece la alternativa de escuchar la obra en lugar de leerla.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, presenta desde su título una referencia al aprendizaje de la vida adulta. La llorería (Mapa de las lenguas) (Hispánica), de Martín Sivak, aborda ese territorio desde las pérdidas sentimentales y familiares, los recuerdos y la amistad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f85cfeca4a986f58",
+  "fuente_hash": "a29e3e92061722d3",
   "origen": "chatgpt-web"
 }

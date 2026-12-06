@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El enigmático míster Quin se dirige a lectores de misterio y novela negra que prefieren relatos independientes a una única trama extensa. Agatha Christie reúne doce historias con situaciones inquietantes, engaños y conflictos personales; su estructura no corresponde a una novela detectivesca de desarrollo continuo.",
+      "texto": "El enigmático míster Quin, de Agatha Christie, encaja con lectores de misterio que prefieren historias breves y conflictos relacionados con los secretos personales. Sus doce relatos presentan situaciones inquietantes, celos, culpa y engaños. Quien busque una única investigación desarrollada a lo largo de toda una novela encontrará aquí una estructura diferente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,42 +14,44 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El enigmático míster Quin reúne doce relatos de misterio protagonizados por situaciones que observa el señor Satterthwaite. Agatha Christie utiliza encuentros sociales y conflictos ligados a los celos, la culpa y el engaño para construir enigmas breves, en lugar de mantener una sola investigación a lo largo de todo el volumen.",
+      "texto": "El enigmático míster Quin reúne doce relatos de misterio vinculados por la presencia del señor Satterthwaite, un observador de la conducta humana. Las historias parten de encuentros y acontecimientos extraños en los que intervienen los celos, la culpa y el engaño. La lectura avanza mediante episodios diferenciados, en lugar de seguir una sola trama detectivesca continua.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El enigmático míster Quin está disponible en tapa blanda, en una edición rústica sin solapas de Booket. Sus 304 páginas reúnen doce relatos, de modo que el volumen físico permite alternar lecturas por historias y retomarlas sin tener que seguir una única trama extensa.",
+      "texto": "El enigmático míster Quin se ofrece en tapa blanda, con 304 páginas distribuidas en doce relatos. La encuadernación rústica sin solapas de Booket facilita transportar el volumen y leer una historia en cada sesión. La edición está publicada en castellano.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
         "editorial",
-        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigmático míster Quin y El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparten la autoría de Agatha Christie y el interés por los enigmas. El primero reúne doce relatos, mientras que el segundo desarrolla una investigación detectivesca en forma de novela. La edición especial de este último incorpora cantos tintados y una resolución presentada en un sobre sellado.",
+      "texto": "El enigmático míster Quin comparte autora y estructura de relatos con Los trabajos de Hércules: 12 relatos de Poirot (Biblioteca Agatha Christie). La diferencia principal está en sus personajes: el primero presenta al señor Satterthwaite y situaciones marcadas por los secretos humanos, mientras que el segundo reúne historias protagonizadas por Poirot. Frente a ambos, El asesinato de Roger Ackroyd (Edición especial con cantos tintados) desarrolla una investigación detectivesca en forma de novela.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788467083934"
+        "isbn-9788467083934",
+        "isbn-9788408325680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6178ad008e09ff0b",
+  "fuente_hash": "fcc25b859a076629",
   "origen": "chatgpt-web"
 }

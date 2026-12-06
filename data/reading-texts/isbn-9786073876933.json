@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Demasiado al norte (Premio Mauricio Achar), de Emiliano Pérez Grovas, se dirige a lectores que buscan narrativa contemporánea en español. Su clasificación lo diferencia de quienes prefieren ensayos o libros de desarrollo personal, pues pertenece al ámbito de la ficción narrativa.",
+      "texto": "Demasiado al norte (Premio Mauricio Achar) / Too Far North se encuadra en la narrativa contemporánea dirigida a lectores adultos. Sus 184 páginas permiten abordar una obra de extensión moderada; por su clasificación narrativa, no está planteada como manual práctico ni como libro de consulta temática.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra las 184 páginas de Demasiado al norte (Premio Mauricio Achar) en una edición física de Penguin Random House Grupo Editorial. Su extensión permite tener una novela en papel sin recurrir a un volumen especialmente largo.",
+      "texto": "La edición en tapa blanda contiene 184 páginas en castellano y permite leer la obra en un ejemplar físico de extensión moderada. La versión Kindle ofrece una alternativa digital para llevar Demasiado al norte (Premio Mauricio Achar) / Too Far North en el móvil o en un lector electrónico.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, comparte con esta obra su presencia entre las lecturas narrativas del catálogo, aunque su título apunta expresamente al aprendizaje personal. También figura 1001 Maneras de matarte, de Lourdes Tello, cuyo título introduce una referencia a la muerte. Demasiado al norte (Premio Mauricio Achar) / Too Far North se distingue de ambas por su autoría y sus 184 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118",
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e77b8b6ce4313c88",
+  "fuente_hash": "8103e8552a336b07",
   "origen": "chatgpt-web"
 }

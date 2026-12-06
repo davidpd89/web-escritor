@@ -4,39 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ofrenda (Ficción), de Aloma Martínez, se dirige a lectores que buscan fantasía, aventuras y relatos. Su combinación de géneros la sitúa en la ficción fantástica y aventurera, no en la narrativa centrada exclusivamente en temas realistas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 448 páginas de Ofrenda (Ficción), de Aloma Martínez, en un único volumen físico. Es la opción para quien prefiere leer en papel y conservar el ejemplar en su biblioteca.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Ofrenda (Ficción), de Aloma Martínez, comparte el terreno fantástico con La Guerra de la Reina Araña nº 04/06 Extinción: 4 (D&D Reinos Olvidados), de Lisa Smedman, R. A. Salvatore. La diferencia está en el planteamiento editorial: el primero se presenta como fantasía, aventuras y relatos, mientras que el segundo se identifica con el universo D&D Reinos Olvidados y un número concreto de una colección.",
+      "texto": "Ofrenda (Ficción) se dirige a lectores adultos que buscan fantasía mitológica con una trama romántica y conflictos relacionados con la venganza y los pactos. La historia combina criaturas inmortales, dioses y un príncipe enfermo; no corresponde a una novela romántica contemporánea ni a una narración histórica realista.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrenda (Ficción) plantea una fantasía de inspiración mitológica en la que una deuda personal se cruza con un pacto entre dos reinos. La relación entre Nym y Drayen se desarrolla mientras ambos afrontan una enfermedad de origen desconocido y las consecuencias de enfrentarse a los intereses de los dioses.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 448 páginas de Ofrenda (Ficción) en una edición impresa de Grijalbo. Su extensión corresponde a una novela de fantasía con desarrollo de personajes, conflictos entre reinos y una trama romántica que avanza junto a la amenaza que afecta al príncipe Drayen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obsidiana (Grijalbo Narrativa), de Aloma Martínez, comparte la autoría y el terreno de la fantasía de inspiración mitológica, mientras que Ofrenda (Ficción) desarrolla el conflicto alrededor de una dríade, un príncipe y un pacto entre reinos. A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, permite comparar otra propuesta de fantasía romántica, con una autoría y una historia diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445010884"
+        "isbn-9788466389686",
+        "isbn-9788425370281",
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38c134f25a7f99f5",
+  "fuente_hash": "7b65714f2a092b19",
   "origen": "chatgpt-web"
 }

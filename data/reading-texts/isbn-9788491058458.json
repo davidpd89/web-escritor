@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788491058458",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) se dirige a lectores de relatos de terror y misterio clásico. Sus 224 páginas permiten abordar una colección de extensión contenida, pero su orientación temática encaja menos con quienes evitan las historias inquietantes.",
+      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) está dirigido a lectores adultos que prefieren relatos de terror y misterio frente a novelas extensas. Su carácter de colección de cuentos lo diferencia de las narraciones que desarrollan una única historia a lo largo de todo el volumen.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,45 +13,49 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición conmemorativa de Cuentos de misterio y terror, de Edgar Allan Poe, utiliza una encuadernación en tapa dura. Penguin Clásicos la publica en castellano el 19 de noviembre de 2026, con 224 páginas y el ISBN 9788491058458.",
+      "texto": "Esta edición conmemorativa de Edgar Allan Poe pertenece a Penguin Clásicos y reúne 224 páginas en castellano. Se presenta en tapa dura, con fecha de publicación del 19 de noviembre de 2026 e ISBN 9788491058458. La combinación de sello, encuadernación y extensión permite distinguir este volumen de otras recopilaciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
         "editorial",
+        "edicion",
+        "numero_paginas",
         "idioma",
         "fecha_publicacion",
-        "numero_paginas",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta recopilación de 224 páginas de Edgar Allan Poe. Su extensión facilita manejar el volumen durante sesiones de lectura breves, mientras que la encuadernación rígida favorece su conservación y su presentación como regalo.",
+      "texto": "La tapa dura reúne los cuentos de Edgar Allan Poe en un volumen físico de 224 páginas. La estructura de relatos permite distribuir la lectura en sesiones independientes, mientras que la encuadernación rígida favorece su conservación y presentación como regalo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La máscara de la muerte roja y otros relatos (Minotauro Ilustrados) comparte con Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) la autoría de Edgar Allan Poe y el formato de recopilación de relatos. La diferencia está en la edición: la primera pertenece a Minotauro Ilustrados y acredita también a Ismael Pinteño Visuara, mientras que la segunda es una edición conmemorativa de Penguin Clásicos.",
+      "texto": "Cuentos de terror (Biblioteca Austral de Terror) comparte autor y orientación hacia el terror con esta recopilación de Edgar Allan Poe. Cuentos góticos (Álbumes ilustrados), en cambio, reúne a distintos autores, entre ellos Edgar Allan Poe, y se identifica como álbum ilustrado, frente a la edición conmemorativa en tapa dura de Penguin Clásicos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "editorial",
-        "edicion"
+        "edicion",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445023273"
+        "isbn-9788414073575",
+        "isbn-9788467083927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a43d6c7118c30df4",
+  "fuente_hash": "d2f3e5871de8c570",
   "origen": "chatgpt-web"
 }

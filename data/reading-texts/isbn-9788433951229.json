@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vals de Mefisto se dirige a lectores de narrativa contemporánea interesados en relatos donde lo cotidiano puede adquirir rasgos extraños. Sergio Pitol construye historias con cambios de escenario, recuerdos y situaciones que alteran la percepción de los personajes. Encaja menos con quienes prefieren una narración lineal de conflicto único y desarrollo previsible.",
+      "texto": "Vals de Mefisto se dirige a lectores adultos interesados en relatos donde lo cotidiano adquiere rasgos extraños y la narración cambia de dirección de manera inesperada. Sus cuatro historias incluyen situaciones perturbadoras y referencias a la locura; no siguen la estructura de una novela lineal.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Vals de Mefisto reúne cuatro relatos de narrativa contemporánea que alternan escenarios familiares con situaciones desconcertantes. Sergio Pitol enlaza anécdotas, recuerdos y episodios inesperados, con cambios de registro que modifican el sentido de lo narrado. La estructura se apoya en esas conexiones y desviaciones entre historias.",
+      "texto": "Sergio Pitol reúne cuatro relatos en los que situaciones familiares adquieren un carácter desconcertante. Las historias enlazan anécdotas, recuerdos y episodios insólitos, con cambios de registro que transforman escenas aparentemente cotidianas en experiencias perturbadoras.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Anagrama publica Vals de Mefisto en tapa blanda, con 144 páginas en castellano. Esta edición incorpora un prólogo de Enrique Vila-Matas y reúne cuatro relatos de Sergio Pitol, de modo que el lector encuentra tanto las narraciones como un texto introductorio firmado por otro escritor.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vals de Mefisto está disponible en tapa blanda y Kindle. La edición de papel reúne sus 144 páginas en un volumen flexible que puede transportarse para leer sus cuatro relatos por separado. Kindle ofrece el mismo tipo de lectura en formato digital, con acceso al libro desde un lector electrónico o dispositivo compatible.",
+      "texto": "La tapa blanda ofrece los cuatro relatos y el prólogo en un volumen físico de 144 páginas, manejable para leer cada historia por separado. Kindle reúne el contenido en formato digital y permite alternar las lecturas desde un móvil o lector electrónico sin llevar el ejemplar impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial",
@@ -35,7 +45,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mago de Viena y Vals de Mefisto comparten la autoría de Sergio Pitol y la presencia de un prólogo firmado por otro escritor. El mago de Viena incorpora uno de Daniel Saldaña París; Vals de Mefisto lleva uno de Enrique Vila-Matas y reúne cuatro relatos con escenarios cambiantes. La comparación permite distinguir ambos títulos por sus textos introductorios y el contenido descrito de Vals de Mefisto.",
+      "texto": "Domar a la divina garza comparte autor, Sergio Pitol, y una orientación narrativa que incorpora registros teatrales y grotescos, mientras Vals de Mefisto reúne cuatro relatos inquietantes. Diarios: 1968-1980 (Narrativas hispánicas) permite acercarse al mismo autor desde la escritura diarística, frente a la ficción breve de este volumen.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -43,15 +53,13 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433951113"
+        "isbn-9788433950925",
+        "isbn-9788433950987"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: cifras sin respaldo: 4",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "a86f230d26f6f7b1",
+  "fuente_hash": "5a47cc09a61ea9ba",
   "origen": "chatgpt-web"
 }

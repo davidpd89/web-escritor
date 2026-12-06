@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9791399291766",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Concepto equivocado se dirige a lectores adultos que buscan poesía en castellano. La obra de Alicia del Rosario tiene 64 páginas y pertenece al género poético, por lo que no corresponde a quien busca una novela de trama extensa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Concepto equivocado está editado en tapa blanda y consta de 64 páginas. La edición en castellano de Postdata Ediciones ofrece un volumen breve en papel, que puede guardarse y retomarse para releer sus textos.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Concepto equivocado puede compararse con (B)andadas y 12 sones para 12 poetas por su relación con la poesía. La obra de Alicia del Rosario se presenta como un título individual, mientras que 12 sones para 12 poetas anuncia en su propio nombre una estructura vinculada a distintos poetas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9791387753689"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "6c93d8fe589a347c",
+  "origen": "chatgpt-web"
+}

@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "One Piece Academia nº 07: 7 (Manga Shonen) se dirige a lectores de manga shonen interesados en una colección de entregas numeradas. El título lo identifica como el n.º 07, de modo que responde a la búsqueda de un volumen concreto más que a la de una lectura independiente.",
+      "texto": "One Piece Academia nº 07: 7 (Manga Shonen) está orientado a lectores juveniles que buscan manga con componentes de humor. La obra figura dentro del cómic y la novela gráfica y cuenta con 176 páginas. Su planteamiento se aleja de la narrativa en prosa y de las lecturas centradas en un tono serio.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "One Piece Academia nº 07: 7 (Manga Shonen) se presenta en tapa blanda, con 176 páginas en castellano. La encuadernación flexible facilita llevar el volumen y colocarlo junto a otras entregas de manga en una estantería.",
+      "texto": "One Piece Academia nº 07: 7 (Manga Shonen) dispone de una edición en tapa blanda de 176 páginas, publicada por Planeta Cómic en castellano. El formato impreso permite incorporarlo físicamente a una colección de manga. Su extensión corresponde a un tomo individual, pensado para leer y guardar junto a otras entregas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 114 (Manga Shonen), de Eiichiro Oda, comparte autoría y denominación de manga shonen con One Piece Academia nº 07: 7 (Manga Shonen). La diferencia identificable está en la colección y la numeración: el primero pertenece a One Piece y lleva el n.º 114, mientras que el segundo pertenece a One Piece Academia y lleva el n.º 07.",
+      "texto": "One Piece Academia nº 06: 6 (Manga Shonen) comparte colección, autor y orientación humorística con One Piece Academia nº 07: 7 (Manga Shonen), aunque el título señala una entrega diferente. One Piece Color Walk nº 04: 4 (Manga Artbooks) también está vinculado a Eiichiro Oda, pero se identifica como un libro de arte y no como otro tomo de Academia. La distinción principal está entre seguir la colección de manga y consultar un volumen artístico.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388102271"
+        "isbn-9791388101656",
+        "isbn-9788413412320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "672f0174ab6fbd06",
+  "fuente_hash": "cb41836d6218e687",
   "origen": "chatgpt-web"
 }

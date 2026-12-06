@@ -1,37 +1,49 @@
 {
   "id": "isbn-9791388307317",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Claves prácticas para el diseño de situaciones de aprendizaje en educación primaria: 370 (Graó Educación) se dirige a docentes y personas interesadas en planificar situaciones de aprendizaje para la etapa de primaria. Su objeto específico lo aleja de los libros dedicados a la enseñanza secundaria o de las lecturas generales sobre educación sin aplicación al diseño didáctico.",
+      "texto": "Está dirigido a docentes y profesionales de la educación primaria que trabajan en el diseño de situaciones de aprendizaje. Su orientación didáctica y profesional lo aleja de las lecturas infantiles y de quienes buscan una novela ambientada en un colegio.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda el diseño de situaciones de aprendizaje en educación primaria desde una perspectiva práctica. El título sitúa el trabajo de planificación didáctica en el centro y la edición de 264 páginas reúne las aportaciones de un equipo de autores, entre ellos Elena Martín Pastor, Maria José Hernández Serrano y Javier Bobo Pinilla.",
+      "modulo": "encaje_documentado",
+      "texto": "Claves prácticas para el diseño de situaciones de aprendizaje en educación primaria: 370 (Graó Educación) propone una lectura formativa centrada en la planificación educativa. El propio título delimita su aplicación a la etapa de primaria y presenta el diseño de situaciones de aprendizaje como tarea principal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Claves prácticas para el diseño de situaciones de aprendizaje en educación primaria: 370 (Graó Educación) se presenta en tapa blanda, con 264 páginas en castellano. El formato en papel permite señalar apartados y realizar anotaciones mientras se preparan situaciones de aprendizaje, además de mantener el volumen a mano para consultas docentes.",
+      "texto": "Se publica en tapa blanda, con 264 páginas en castellano, una presentación manejable para consultar durante la preparación de actividades docentes. La edición de Editorial Grao puede utilizarse como material físico de trabajo, con posibilidad de marcar apartados y volver a ellos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad), de Mónica Suárez Martínez y Mario Corrales Álvarez, también trata la planificación docente, pero se centra en los Grados A/B/C y no en educación primaria. Por su parte, 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, aborda recursos de convivencia mediante el juego, frente al diseño de situaciones de aprendizaje del libro de Elena Martín Pastor y sus coautores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399267525",
+        "isbn-9788428378673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1916978b5a173bd0",
+  "fuente_hash": "73bdabca0c90133b",
   "origen": "chatgpt-web"
 }

@@ -4,41 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wind Breaker 1 (Distrito Manga) encaja con lectores de cómic que buscan aventuras y narrativa contemporánea. Sus 192 páginas en tapa blanda ofrecen una lectura gráfica; se aleja de quienes prefieren ensayos históricos o novelas exclusivamente en prosa.",
+      "texto": "Wind Breaker 1 (Distrito Manga) se dirige a lectores juveniles interesados en el manga de acción, las bandas escolares y los protagonistas que buscan hacerse respetar. Su planteamiento gira alrededor de enfrentamientos físicos y rivalidades entre grupos, por lo que no corresponde a quien busque una historia centrada en el romance o en conflictos escolares cotidianos sin acción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Wind Breaker 1 (Distrito Manga) combina acción escolar y rivalidad entre bandas con un protagonista que quiere proteger a quienes le importan. La pertenencia al grupo y la conquista del respeto mediante enfrentamientos físicos articulan el conflicto que introduce la historia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Distrito Manga publica este primer volumen en una edición especial vinculada al anime, con una ilustración alternativa en la sobrecubierta y un póster incluido mientras queden existencias. El tomo contiene 192 páginas, está impreso en castellano y se presenta en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Wind Breaker 1 (Distrito Manga) está disponible en tapa blanda, con 192 páginas en castellano. Este formato permite leer las viñetas sobre papel y conservar el volumen junto a otras entregas de la serie, sin recurrir a una pantalla.",
+      "texto": "La tapa blanda reúne las 192 páginas de Wind Breaker 1 (Distrito Manga) en un tomo físico que incorpora la sobrecubierta reversible y el póster de regalo de esta edición especial. Es el formato disponible para quienes quieren conservar también sus materiales promocionales vinculados al anime.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wind Breaker 17 (Shônen) comparte autor y serie con Wind Breaker 1 (Distrito Manga), ambos de Satoru Nii. El título de este último lo identifica como el n.º 1, mientras que Wind Breaker 17 (Shônen) se identifica como el n.º 17; la diferencia principal para el lector es la entrega que elige.",
+      "texto": "Wind Breaker 16 (Shônen) y Wind Breaker 17 (Shônen), de Satoru Nii, continúan la misma serie que presenta Wind Breaker 1 (Distrito Manga). El primer tomo introduce al protagonista y el grupo escolar, mientras que el volumen 16 aborda el enfrentamiento contra antiguos alumnos y el 17 revela el verdadero objetivo de los acontecimientos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387962043",
         "isbn-9791387962623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01399b2c5aca9bdd",
+  "fuente_hash": "29740f5bcc28e717",
   "origen": "chatgpt-web"
 }

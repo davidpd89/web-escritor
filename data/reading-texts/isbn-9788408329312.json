@@ -1,39 +1,62 @@
 {
   "id": "isbn-9788408329312",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores desde los 5 años que practican con letras mayúsculas y buscan aventuras infantiles con humor y componentes de terror. La posibilidad de elegir la propia historia lo distingue de una narración de recorrido fijo; tampoco está orientado a quienes buscan lectura adulta.",
+      "texto": "Está pensado para niños a partir de 5 años que comienzan a leer y disfrutan de los enigmas, las investigaciones y los escenarios misteriosos. La letra mayúscula facilita el acercamiento inicial al texto; su planteamiento de lectura infantil no corresponde a quien busca una novela de misterio convencional.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 56 páginas y permite practicar la lectura en mayúsculas directamente sobre papel. Kindle traslada el libro al soporte digital y facilita llevarlo en un dispositivo compatible, mientras que la edición impresa permite pasar las páginas físicamente.",
+      "modulo": "esta_edicion",
+      "texto": "Esta decimotercera entrega de Los Detectives Zoopencos presenta el texto en letras mayúsculas, acompañado de rimas originales de Mar Benegas. La edición de Destino Infantil & Juvenil contiene 56 páginas en castellano y tapa blanda, con páginas desplegables para elegir entre dos finales.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura se completa con actividades sobre letras y palabras relacionadas con la historia. Las páginas desplegables ofrecen dos desenlaces posibles, mientras las pistas y los juegos convierten al lector en participante de la investigación.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece las 56 páginas en papel y permite manipular los desplegables para escoger el desenlace. Kindle proporciona una alternativa de lectura en pantalla, pero la edición física conserva el componente manipulativo de las páginas desplegables.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y aprendizaje lector con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas. La diferencia está en que este libro de Los Detectives Zoopencos utiliza letra mayúscula, se dirige a niños a partir de 5 años y permite elegir la propia historia, mientras que el otro pertenece a la serie Abril Abremundos.",
+      "texto": "Abril Abremundos 2 - El laberinto de las ilusiones (Montena), de Mar Benegas, comparte la presencia de una misión mágica y el público infantil. Se diferencia en que esta entrega de Los Detectives Zoopencos trabaja la lectura inicial con letras mayúsculas, rimas y actividades, mientras Abril Abremundos desarrolla una aventura middle grade.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387972936"
+        "isbn-9788410298163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15fab4e7bcfec49e",
+  "fuente_hash": "d28739edc16e7739",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wordle in crime: La palabra asesina del día se dirige a quienes disfrutan resolviendo crímenes mediante juegos de letras y deducción. Su planteamiento combina asesinatos, sospechosos y coartadas, por lo que se aleja de los pasatiempos centrados únicamente en encontrar palabras.",
+      "texto": "Wordle in crime: La palabra asesina del día está pensado para quienes disfrutan resolviendo acertijos de palabras y misterios criminales. Su mecánica de deducción mediante letras encaja menos con lectores que buscan una novela policiaca convencional, en la que la investigación avanza sin intervención del lector.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Wordle in crime: La palabra asesina del día combina pasatiempos lingüísticos e investigaciones criminales. El lector debe utilizar las letras para esclarecer asesinatos, enfrentarse a declaraciones sospechosas y examinar coartadas dudosas. La propuesta traslada la mecánica de Wordle al terreno de la deducción criminal.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
@@ -12,18 +21,10 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es un libro de entretenimiento interactivo que utiliza las letras como herramienta para investigar asesinatos. Cocoludic parte de la mecánica de Wordle y de los juegos de misterio para plantear casos con sospechosos y declaraciones contradictorias, en lugar de desarrollar una narración criminal convencional.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con encuadernación rústica con solapas y 256 páginas. Este formato permite consultar y resolver los juegos sobre papel, además de volver a páginas anteriores durante la investigación de cada caso.",
+      "texto": "Wordle in crime: La palabra asesina del día se publica en tapa blanda con solapas y tiene 256 páginas. Su formato impreso permite consultar las pistas y trabajar con las letras durante la resolución de los casos, sin depender de una pantalla.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
@@ -32,7 +33,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wordle in crime: La palabra asesina del día comparte con 100% Roblox. Pinta Píxeles: Libro para colorear (Libros basados en juegos) su relación con actividades inspiradas en juegos. La diferencia está en la tarea: Cocoludic propone investigar asesinatos mediante letras, mientras que el otro título se centra en colorear píxeles.",
+      "texto": "Wordle in crime: La palabra asesina del día y Bingo musical: Dale al play y que empiece la fiesta (Voces de hoy) comparten la autoría de Cocoludic y su planteamiento lúdico, pero uno gira alrededor de crímenes y letras y el otro de un bingo musical. Frente a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), incorpora una mecánica inspirada en Wordle y Murdle.",
       "evidencias": [
         "titulo",
         "autores",
@@ -40,12 +41,13 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408328384"
+        "isbn-9791388279478",
+        "isbn-9788419982919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fa2d96ba8aabd1a",
+  "fuente_hash": "bf8c8e0230de2ffd",
   "origen": "chatgpt-web"
 }

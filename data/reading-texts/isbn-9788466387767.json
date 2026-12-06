@@ -4,36 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Mijaíl Bulgákov se dirige a lectores de clásicos y narrativa contemporánea. Quien busque una lectura breve encontrará una extensión de 512 páginas, más propia de una novela para leer en varias sesiones.",
+      "texto": "Encaja con lectores adultos interesados en la fantasía literaria, la sátira y las novelas que mezclan elementos sobrenaturales con conflictos humanos y políticos. La historia combina la irrupción de Satán en Moscú con la situación de Margarita y su amante, el Maestro; no sigue la estructura habitual de una aventura fantástica juvenil.",
       "evidencias": [
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El maestro y Margarita (nueva traducción) (Edición conmemorativa) (Contemporánea | Narrativa) combina fantasía, humor y crítica política en una novela ambientada en Moscú. La aparición de Satán bajo la identidad de un profesor de ciencias ocultas desencadena sucesos extraordinarios, mientras Margarita busca la liberación de su amante, el Maestro, internado en un psiquiátrico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición conmemorativa de El maestro y Margarita (nueva traducción) (Edición conmemorativa) (Contemporánea | Narrativa) incorpora una nueva traducción y se publica en tapa dura. Penguin Bolsillo la presenta en castellano, con 512 páginas y fecha de publicación del 26 de noviembre de 2026.",
+      "texto": "La edición conmemorativa de Penguin Bolsillo presenta una nueva traducción al castellano de la obra de Mijaíl Bulgákov. Se publica en tapa dura y reúne 512 páginas; su principal rasgo editorial diferenciador es precisamente esta nueva versión del texto, identificada en el título de la edición.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar este volumen como ejemplar de biblioteca personal y consultarlo repetidamente sin depender de un dispositivo electrónico. Sus 512 páginas también hacen conveniente reservarle un espacio fijo de lectura, en lugar de llevarlo a diario en un bolsillo.",
+      "texto": "La tapa dura reúne las 512 páginas de esta nueva traducción en un volumen físico. Es la presentación de la edición conmemorativa de Penguin Bolsillo, destinada a quien prefiere leer la obra en papel y conservar el texto completo en un solo ejemplar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los huevos fatales (Contemporánea | Narrativa), también de Mijaíl Bulgákov, es la comparación más directa por compartir autor. Frente a ese otro título, El maestro y Margarita sitúa su conflicto en Moscú y combina la aparición de Satán, los acontecimientos extraordinarios y la relación entre Margarita y el Maestro, con una dimensión de crítica política.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466378185"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "308cd8a28db918c6",
+  "fuente_hash": "3458d0b1ca3d278d",
   "origen": "chatgpt-web"
 }

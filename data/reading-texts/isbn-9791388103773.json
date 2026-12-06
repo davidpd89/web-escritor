@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conan: El cimmerio nº 12: La hora del dragón se dirige a lectores de fantasía y aventuras interesados en las obras de Robert E. Howard. Por su orientación temática, encaja menos con quienes buscan narrativa contemporánea sin elementos fantásticos.",
+      "texto": "Conan: El cimmerio nº 12: La hora del dragón se dirige a lectores adultos interesados en la fantasía de aventuras presentada en formato de cómic. Sus 96 páginas ofrecen una extensión breve frente a las novelas largas del género. No responde a la búsqueda de una obra de fantasía escrita exclusivamente en prosa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Conan: El cimmerio nº 12: La hora del dragón se presenta en tapa dura, con 96 páginas en castellano. Es una opción física para conservar en la estantería, prestar o regalar, con una extensión que permite transportarla sin cargar con un volumen especialmente largo.",
+      "texto": "Conan: El cimmerio nº 12: La hora del dragón se publica en tapa dura, con 96 páginas en castellano. Esta edición de Planeta Cómic permite conservar el volumen como parte de una colección física. La encuadernación rígida y la extensión reducida lo diferencian de los tomos extensos en tapa blanda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de escarcha y oro: El canto del cisne comparte con Conan: El cimmerio nº 12: La hora del dragón el terreno de la fantasía, aunque el primero presenta a Eira y sus dones ocultos. La obra de Robert E. Howard se identifica además con las aventuras, mientras que la de Marta Morillo parte de un personaje que esconde sus capacidades.",
+      "texto": "Conan: El cimmerio nº 11: El dios en el sarcófago comparte con Conan: El cimmerio nº 12: La hora del dragón el personaje, la colección y la vinculación con Robert E. Howard, aunque presenta un título diferente y añade otros autores. Conan El Cimmerio nº 01/06: 1 (Conan Clásico) también remite al mismo personaje, pero pertenece a una línea identificada como Conan Clásico. La comparación permite distinguir entregas de una colección y ediciones de otra línea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +33,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387949938"
+        "isbn-9788445017159",
+        "isbn-9791388100147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3537834e15f3e613",
+  "fuente_hash": "f375898019d0bdff",
   "origen": "chatgpt-web"
 }

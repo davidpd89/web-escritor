@@ -1,43 +1,30 @@
 {
   "id": "isbn-9788426438515",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alfred y Emily (Narrativa), de Doris Lessing, encaja con lectores de narrativa contemporánea interesados también en las biografías, las memorias y el ensayo. Su clasificación literaria lo aleja de los manuales prácticos y de las obras centradas exclusivamente en la divulgación científica.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Alfred y Emily (Narrativa) se publica en tapa blanda y Kindle, con una extensión de 328 páginas. La edición física de Lumen permite leerlo y conservarlo en papel, mientras que Kindle facilita llevar la obra en un lector electrónico o en el móvil.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Alfred y Emily (Narrativa), de Doris Lessing, comparte el ámbito de la memoria y la escritura biográfica con El largo regreso de Josefina Carabias (Ensayo), de César Suárez. También puede compararse con Mujeres de París, mujeres de letras (Salamandra Narrativa), de Irène Némirovsky, por su relación con la narrativa y las figuras personales, aunque Alfred y Emily (Narrativa) se clasifica además entre las biografías y memorias.",
+      "texto": "Alfred y Emily (Narrativa), de Doris Lessing, se dirige a lectores de narrativa contemporánea interesados también en las biografías y las memorias. Su clasificación editorial lo aleja de las búsquedas centradas exclusivamente en fantasía o ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788426433282",
-        "isbn-9791387928636"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Alfred y Emily (Narrativa) puede leerse en tapa blanda o Kindle. La edición física de Lumen reúne 328 páginas y permite conservar el ejemplar en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen impreso.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc6d3b45e29c7847",
+  "fuente_hash": "9c6dea6d9876b4a5",
   "origen": "chatgpt-web"
 }

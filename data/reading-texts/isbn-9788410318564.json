@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rita y Sr. Oso - ¡Vamos a la nieve! (Pequeñas manitas): Libro con mecanismos para deslizar, girar y soñar (Libros de cartón con solapas) está pensado para pequeños lectores que disfrutan manipulando elementos mientras exploran un libro. Sus mecanismos y su extensión breve encajan menos con quienes buscan una narración larga sin componentes interactivos.",
+      "texto": "Es un libro infantil para quienes disfrutan manipulando páginas y explorando escenas mediante el juego. Su propuesta se centra en Rita y Sr. Oso y en una salida a la nieve, por lo que se aleja de las historias extensas destinadas a lectores autónomos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro se utiliza moviendo sus mecanismos para deslizar y girar, además de explorar las solapas de cartón. Sus 10 páginas permiten combinar la observación de las escenas con la manipulación de los elementos móviles durante una lectura compartida.",
+      "texto": "Se juega accionando los mecanismos del libro para deslizar y girar elementos relacionados con la aventura en la nieve. Las páginas de cartón permiten combinar la observación de las escenas con la manipulación directa, en lugar de limitar la actividad a escuchar o leer el texto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura corresponde a una edición de cartón de 10 páginas, concebida para utilizar físicamente sus mecanismos móviles. Este formato permite deslizar, girar y abrir las partes manipulables, de modo que la interacción con el objeto forma parte de la lectura.",
+      "texto": "La edición disponible es en tapa dura, con páginas de cartón y mecanismos integrados para manipular durante la lectura. Sus 10 páginas concentran la actividad en un volumen breve que puede utilizarse sobre una mesa o durante la lectura compartida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "formato_edicion"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rita y Sr. Oso 5 - ¡Vamos al mar! (Pequeñas manitas): Libro con mecanismos para deslizar, girar y soñar (Libros de cartón con solapas) comparte protagonistas y autora con la aventura en la nieve. La diferencia temática está en el entorno: una salida al mar frente a una actividad invernal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388094156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0678534d27c22390",
+  "fuente_hash": "85211e694d2d7d4f",
   "origen": "chatgpt-web"
 }

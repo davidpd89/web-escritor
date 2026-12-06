@@ -1,44 +1,42 @@
 {
   "id": "isbn-9798890989659",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Caballero del Alba (Novela Gráfica) / The Knight at Dawn (Graphic Novel) (Magic Tree House Novela Gráfica), de Mary Pope Osborne, está dirigido a lectores interesados en aventuras y fantasía contadas mediante novela gráfica. No responde al mismo tipo de lectura que un libro informativo o una novela desarrollada exclusivamente en prosa.",
+      "texto": "Pensado para lectores infantiles que prefieren las aventuras fantásticas en formato de novela gráfica, con una temática de caballeros. Quien busque un libro histórico de consulta o una narración exclusivamente en prosa encontrará aquí un planteamiento diferente.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 176 páginas de El Caballero del Alba (Novela Gráfica) / The Knight at Dawn (Graphic Novel) (Magic Tree House Novela Gráfica). Es el formato disponible para esta obra de Mary Pope Osborne y permite conservar el libro como ejemplar físico dentro de la colección.",
+      "texto": "La edición de Vintage Espanol se presenta en tapa blanda y tiene 176 páginas en castellano. Este formato permite conservar la novela gráfica en papel y consultar sus páginas sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica), de Mary Pope Osborne, comparte con El Caballero del Alba (Novela Gráfica) / The Knight at Dawn (Graphic Novel) (Magic Tree House Novela Gráfica) la autora, el formato gráfico y las aventuras fantásticas. Una Momia Al Amanecer (Novela Gráfica) / Mummies in the Morning Graphic Novel (Magic Tree House Novela Gráfica), de Mary Pope Osborne, amplía esa comparación con otra propuesta de aventuras de la misma autora.",
+      "texto": "Dinosaurios Al Atardecer (Novela Gráfica) / Dinosaurs Before Dark (Graphic Novel) (Magic Tree House Novela Gráfica) comparte autora y formato, pero sustituye la temática de caballeros por los dinosaurios. Piratas Después del Mediodía (Novela Gráfica) / Pirates Past Noon Graphic Novel mantiene la aventura gráfica de Mary Pope Osborne y cambia el escenario temático hacia los piratas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798890989642",
-        "isbn-9798890989666"
+        "isbn-9798890989697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53d592720f4c2269",
+  "fuente_hash": "2f7910ae2fc39ba4",
   "origen": "chatgpt-web"
 }

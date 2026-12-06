@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788449345937",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La economía del cuidado se dirige a lectores interesados en la relación entre economía, sostenibilidad y organización social. El planteamiento de Tim Jackson se centra en los cuidados y en una idea de prosperidad distinta del crecimiento económico, por lo que no responde a quien busca una novela o un manual práctico de finanzas personales.",
+      "texto": "La economía del cuidado se dirige a lectores adultos interesados en la economía ecológica, la sostenibilidad y la organización social de los cuidados. Su planteamiento sobre la prosperidad y el poscrecimiento encaja menos con quien busca un manual de finanzas personales o técnicas de gestión empresarial.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,43 +13,40 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es un ensayo de economía ecológica que examina el papel de los cuidados en la construcción de una sociedad sostenible. Tim Jackson cuestiona su posición marginal dentro del sistema económico y plantea reorganizar la idea de prosperidad alrededor de las necesidades humanas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Tim Jackson analiza la contradicción entre la importancia social del cuidado y su posición marginal dentro de la economía. La economía del cuidado plantea una revisión del concepto de prosperidad desde el poscrecimiento y la sostenibilidad, con atención al papel del trabajo de cuidar en un modelo económico más justo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La economía del cuidado está disponible en tapa blanda y Kindle. La edición física, publicada en rústica con solapas por Ediciones Paidós, reúne 416 páginas y permite consultar y señalar pasajes en papel; Kindle facilita llevar el texto en el móvil o en un lector electrónico.",
+      "texto": "La economía del cuidado cuenta con una edición de 416 páginas en tapa blanda con solapas, adecuada para consultar sus argumentos en papel y conservar anotaciones. La versión Kindle permite transportar el ensayo digitalmente y continuar la lectura desde un dispositivo compatible sin llevar el volumen físico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La economía del cuidado y Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) examinan ideas sobre la organización económica, pero el primero sitúa los cuidados y la sostenibilidad en el centro, mientras el segundo aborda las raíces del pensamiento anarcocapitalista. Cómo ganar una guerra comercial también trata cuestiones económicas, aunque se concentra en los conflictos del comercio internacional y no en el papel social de los cuidados.",
+      "texto": "La economía del cuidado y La batalla por la vivienda examinan problemas sociales desde una perspectiva económica. Tim Jackson estudia los cuidados, la sostenibilidad y el poscrecimiento, mientras que Michael Byrne se concentra en la crisis de la vivienda y su explicación desde la economía política.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388182457",
-        "isbn-9788423441051"
+        "isbn-9788449346187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c3327c466d73c4c",
+  "fuente_hash": "271bd9c7ea656d21",
   "origen": "chatgpt-web"
 }

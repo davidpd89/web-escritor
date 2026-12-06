@@ -4,39 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El círculo de los días (Best Seller | Ficción) se dirige a lectores de novela histórica que también buscan aventuras. Sus 768 páginas plantean una lectura extensa, menos ajustada a quien prefiere narrativa contemporánea breve.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 768 páginas de El círculo de los días (Best Seller | Ficción) en una edición de bolsillo de Penguin Bolsillo. Kindle permite llevar esa misma lectura en un dispositivo electrónico sin transportar el volumen físico.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El círculo de los días (Best Seller | Ficción) comparte la orientación histórica con Bajo las cenizas de Pompeya (ESPASA NARRATIVA), de María Reig. La diferencia de autoría permite distinguir ambas lecturas: Ken Follett firma la primera y María Reig la segunda.",
+      "texto": "El círculo de los días se dirige a lectores adultos interesados en la ficción histórica sobre sociedades antiguas, creencias y grandes construcciones colectivas. La trama reúne conflictos familiares, diferencias entre comunidades y tensiones por los recursos, con la construcción de Stonehenge como eje de la historia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El círculo de los días aborda la construcción de Stonehenge desde una trama de ficción histórica protagonizada por miembros de distintas comunidades. Ken Follett combina relaciones familiares, tensiones entre grupos y la ambición de levantar un monumento común en un contexto marcado por la escasez y los enfrentamientos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 768 páginas en una edición de bolsillo, pensada para quienes prefieren leer en papel y conservar el volumen completo. Kindle permite llevar la novela en un dispositivo electrónico y continuar la lectura sin transportar un libro de esta extensión.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los pilares de la Tierra (Saga Los pilares de la Tierra 1) (Best Seller) y Un mundo sin fin (Saga Los pilares de la Tierra 2) comparten con esta novela la autoría de Ken Follett. Los títulos de esas dos obras las identifican como entregas de una misma saga, mientras que El círculo de los días sitúa su conflicto histórico en torno a la construcción de Stonehenge.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467084870"
+        "isbn-9788466341783",
+        "isbn-9788401336560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a61a45a188e60ca6",
+  "fuente_hash": "4d8cfe09c0f42581",
   "origen": "chatgpt-web"
 }

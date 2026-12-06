@@ -1,46 +1,68 @@
 {
   "id": "isbn-9791388038495",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la espiritualidad, el desarrollo personal y las relaciones entre psicoterapia y creencias sobre vidas pasadas. Brian Weiss aborda estas cuestiones mediante la experiencia de una paciente sometida a hipnosis; no es una lectura centrada exclusivamente en tratamientos psicológicos convencionales.",
+      "texto": "Muchas vidas, muchos maestros (edición especial con cantos tintados) se dirige a lectores adultos interesados en la reencarnación y las interpretaciones espirituales de la experiencia humana. Brian Weiss relata un caso de hipnosis vinculado a supuestas vidas anteriores; no es una novela de ficción ni un manual clínico de psicoterapia.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El libro presenta un relato de carácter autobiográfico sobre la experiencia profesional de Brian Weiss con una paciente llamada Catherine. Las sesiones de hipnosis sirven de punto de partida para abordar recuerdos atribuidos a otras vidas y mensajes de entidades espirituales, dentro de una interpretación metafísica de la terapia.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Vergara publica Muchas vidas, muchos maestros (edición especial con cantos tintados) en tapa dura, con 224 páginas y cantos decorados. La edición en castellano apareció el 22 de octubre de 2026 y presenta el relato de Brian Weiss en un volumen físico de características especiales.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura es el formato disponible de Muchas vidas, muchos maestros (edición especial con cantos tintados). Sus 224 páginas reúnen el relato de Brian Weiss sobre hipnosis y reencarnación, mientras que los cantos tintados distinguen visualmente esta presentación para biblioteca o regalo.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Muchas vidas, muchos maestros (edición especial con cantos tintados) se distingue por sus cantos tintados y su encuadernación en tapa dura. Vergara la publicó el 22 de octubre de 2026, con 224 páginas en castellano, una presentación física diferenciada por el acabado de los bordes.",
+      "modulo": "lecturas_afines",
+      "texto": "Pack Brian Weiss (contiene: Muchas vidas, muchos maestros | Muchos cuerpos, una misma alma): Muchas Vidas, Muchos Maestros / Muchos Cuerpos, Una Misma ... Soul, Many Bodies (Best Seller | No Ficción) reúne obras de Brian Weiss, mientras que esta edición ofrece Muchas vidas, muchos maestros por separado. Acuario 2027: Tu Guía de Horóscopos y Rituales aborda prácticas astrológicas, frente al relato sobre hipnosis y reencarnación de Brian Weiss.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura con cantos tintados, en un volumen de 224 páginas. Su encuadernación y acabado decorativo permiten conservarlo como edición especial o entregarlo como regalo, mientras que la extensión facilita dividir la lectura en sesiones breves.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410381643",
+        "isbn-9798237693881"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "66be7f7f57dba9ed",
+  "fuente_hash": "6f22bbef0007f1b1",
   "origen": "chatgpt-web"
 }

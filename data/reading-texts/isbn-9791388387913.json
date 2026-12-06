@@ -1,43 +1,63 @@
 {
   "id": "isbn-9791388387913",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo sin nosotros (Sociedad), de Alan Weisman, se dirige a lectores interesados en la divulgación científica. Sus 448 páginas plantean una lectura de ciencia en formato extenso, distinta de una novela de ficción o de un manual breve de consulta.",
+      "texto": "Encaja con lectores interesados en ecología, medioambiente y las consecuencias de la actividad humana sobre el planeta. Quien busque una novela de catástrofes o un estudio centrado exclusivamente en la conservación de especies encontrará aquí un enfoque más amplio, que también examina infraestructuras, ciudades y objetos cotidianos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Debate incorpora un nuevo epílogo de Alan Weisman y reúne 448 páginas en castellano. Se publica en tapa blanda el 25 de febrero de 2027, una presentación física que permite conservar el libro como referencia para consultar sus distintos escenarios y explicaciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El mundo sin nosotros estudia cómo cambiarían los ecosistemas y las construcciones humanas tras la desaparición de nuestra especie. Alan Weisman examina la degradación de las infraestructuras, la recuperación de la vegetación y la fauna, la permanencia de determinados materiales y los rastros que dejaría la civilización.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mundo sin nosotros (Sociedad) está disponible en tapa blanda, en una edición de Debate de 448 páginas. Es una opción física para leer por sesiones, conservar en la estantería o regalar, con una cubierta flexible que facilita su transporte.",
+      "texto": "La edición disponible es en tapa blanda y contiene 448 páginas. Es un formato físico para quien prefiera leer en papel y conservar el volumen; no hay una edición Kindle o un audiolibro entre los formatos ofrecidos para este libro.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo sin nosotros (Sociedad), de Alan Weisman, comparte su enfoque de divulgación científica con 50 cosas que hay que saber sobre IA, de Keith Mansfield. Mientras el primero aborda cuestiones científicas relacionadas con el mundo, el segundo se centra en la inteligencia artificial y presenta sus contenidos como conocimientos esenciales sobre esa tecnología.",
+      "texto": "10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, comparte el interés por explicar fenómenos que afectan a la sociedad, aunque se centra en la interpretación de datos y números. El mundo sin nosotros, de Alan Weisman, desplaza la atención hacia los ecosistemas, las infraestructuras y las transformaciones ambientales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434441309"
+        "isbn-9788466368216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ddc442e9a12c4c2",
+  "fuente_hash": "e9c53098ec7a6859",
   "origen": "chatgpt-web"
 }

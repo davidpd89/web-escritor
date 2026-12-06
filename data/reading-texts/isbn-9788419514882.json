@@ -1,35 +1,54 @@
 {
   "id": "isbn-9788419514882",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Redes (edición Luna) (Invisible 2) encaja con lectores a partir de 12 años interesados en novelas juveniles sobre redes sociales, autoestima y comparación con otras personas. La presión de las imágenes de felicidad y los modelos de vida de los influencers ocupa un lugar central, por lo que se aleja de quienes buscan una historia desligada de estos conflictos.",
+      "texto": "Redes (edición Luna) (Invisible 2) se dirige a lectores juveniles interesados en la influencia de las redes sociales sobre la autoestima y la percepción de la felicidad. Su conflicto gira alrededor de la comparación con las vidas que muestran los influencers, por lo que se aleja de las historias centradas en aventuras o mundos imaginarios.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada para Redes (edición Luna) (Invisible 2) comienza a los 12 años. La historia aborda el malestar que provoca compararse con cuerpos, viajes y estilos de vida idealizados en las redes sociales, un contenido emocional que puede resultar cercano a adolescentes preocupados por su imagen y aceptación.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Eloy Moreno aborda en esta novela juvenil la relación entre las redes sociales y la insatisfacción personal. El conflicto nace de la distancia entre las experiencias cotidianas de la protagonista y los modelos de belleza, bienestar y éxito que observa diariamente en internet.",
+      "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Redes (edición Luna) (Invisible 2) se ofrece en tapa dura, con 288 páginas en castellano. La cubierta rígida favorece su conservación y lo convierte en una opción física para regalar, mientras que su extensión permite organizar la lectura en varias sesiones.",
+      "texto": "Redes (edición Luna) (Invisible 2) está disponible en tapa dura, con 288 páginas en castellano publicadas por Nube de Tinta. Esta encuadernación permite conservar el volumen en una biblioteca personal y resulta apropiada para quienes prefieren un ejemplar físico resistente a las relecturas.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Redes (edición Luna) (Invisible 2) e Invisible (edición Luna) comparten autor, Eloy Moreno, y una presentación editorial identificada como edición Luna. Redes (edición Luna) (Invisible 2) aborda la comparación social y la felicidad asociada a las redes, mientras que Invisible (edición Luna) parte del deseo de ser invisible. El título del primero lo identifica con el número 2, aunque esa numeración no determina por sí sola el orden necesario de lectura.",
+      "texto": "Invisible (edición Luna) comparte con Redes (edición Luna) (Invisible 2) la autoría de Eloy Moreno y una presentación editorial vinculada por sus títulos. Mientras Invisible (edición Luna) plantea el deseo de volverse invisible, Redes (edición Luna) (Invisible 2) aborda la comparación personal con las vidas mostradas en internet.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419514318"
@@ -38,6 +57,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2fc1b0419c51c54e",
+  "fuente_hash": "335414cb06e141c7",
   "origen": "chatgpt-web"
 }

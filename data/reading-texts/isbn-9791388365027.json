@@ -1,31 +1,53 @@
 {
   "id": "isbn-9791388365027",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reconexión se dirige a lectores de ciencia ficción juvenil interesados en distopías, traiciones y personajes enfrentados a situaciones extremas. Su conflicto gira alrededor de las consecuencias de un episodio violento y de una existencia inexplicable, por lo que se aleja de las historias infantiles de tono ligero.",
+      "texto": "Reconexión se dirige a lectores juveniles de ciencia ficción distópica interesados en personajes que afrontan traiciones, amenazas y situaciones extraordinarias. La historia recupera acontecimientos y protagonistas anteriores, por lo que encaja menos con quien prefiere una novela independiente que no requiera conocer conflictos previos.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reconexión plantea una continuación de ciencia ficción distópica centrada en las consecuencias de acontecimientos anteriores. Connor, Lev y Risa afrontan nuevas situaciones tras lo ocurrido en la Cosechadora Happy Jack, mientras la aparición de Cam introduce un misterio relacionado con su propia existencia.",
+      "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reconexión está disponible en tapa blanda y Kindle. La edición impresa de Fandom Books reúne 496 páginas en castellano y permite conservar el volumen en papel; Kindle ofrece la misma obra en formato digital para leerla en un dispositivo compatible sin transportar el libro físico.",
+      "texto": "La tapa blanda presenta las 496 páginas de Reconexión en una edición física de Fandom Books, adecuada para conservar junto a otros libros de la saga. Kindle permite leer esa extensión en un dispositivo electrónico o móvil y continuar la lectura sin llevar el volumen impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reconexión comparte con 1984 (Platino Clásicos Ilustrados) su pertenencia a la ciencia ficción distópica, pero desarrolla una historia juvenil con personajes y conflictos procedentes de una entrega anterior. Frente a 2037 Paraíso neuronal: 92 (Sueños de tinta), la diferencia documentada es que Reconexión continúa las consecuencias de lo ocurrido en la Cosechadora Happy Jack.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387952860",
+        "isbn-9788484655800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "537ac64fd022f4b7",
+  "fuente_hash": "311aa62b708771a7",
   "origen": "chatgpt-web"
 }

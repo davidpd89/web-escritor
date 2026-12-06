@@ -1,45 +1,52 @@
 {
   "id": "isbn-9788466394154",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Belmonte, matador de toros (Best Seller | Ficción) se dirige a lectores de aventuras y relatos interesados en una obra de Manuel Chaves Nogales. Sus 416 páginas en castellano ofrecen una extensión considerable; quien busque una lectura breve o centrada en el romance encontrará aquí una propuesta de otro género.",
+      "texto": "Juan Belmonte, matador de toros está dirigido a lectores adultos interesados en biografías, personajes históricos y la historia de la tauromaquia. Su protagonista es una figura real cuya trayectoria permite acercarse también a la época en la que alcanzó notoriedad; no es una novela de ficción con un torero como personaje.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Juan Belmonte, matador de toros aborda la trayectoria personal y pública de Juan Belmonte, desde sus comienzos humildes hasta su reconocimiento como figura destacada de su tiempo. Manuel Chaves Nogales construye el retrato de un hombre marcado por los contrastes entre la temeridad, la reflexión, la admiración pública y sus propios límites.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Penguin Bolsillo reúne las 416 páginas en una edición de bolsillo, pensada para transportar y leer fuera de casa. La tapa dura ofrece una encuadernación más rígida para conservar el ejemplar o regalarlo, mientras que Kindle permite llevar el texto en un dispositivo compatible sin cargar con el volumen físico.",
+      "texto": "Juan Belmonte, matador de toros está disponible en tapa dura, tapa blanda y Kindle, con 416 páginas. Las dos primeras opciones permiten elegir entre distintas presentaciones en papel; Kindle ofrece la lectura digital del mismo título para quien prefiera consultarlo desde un dispositivo.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A sangre y fuego y El maestro Juan Martínez que estaba allí (Best Seller | Ficción) comparten autoría con Juan Belmonte, matador de toros (Best Seller | Ficción): los tres son de Manuel Chaves Nogales. A sangre y fuego se presenta como testimonio literario de un enfrentamiento; Juan Belmonte, matador de toros (Best Seller | Ficción) figura entre aventuras y relatos, mientras que El maestro Juan Martínez que estaba allí (Best Seller | Ficción) se clasifica como relatos.",
+      "texto": "Juan Belmonte, matador de toros comparte con El maestro Juan Martínez que estaba allí (Best Seller | Ficción), de Manuel Chaves Nogales, el interés por reconstruir vidas reales a través de sus protagonistas. Ambos retratan experiencias personales en una época histórica concreta, pero el primero se centra en la trayectoria de un torero y el segundo en las dificultades de supervivencia de un artista ambulante y su compañera durante un conflicto político.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408331810",
         "isbn-9788466394147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed22bd142a7da186",
+  "fuente_hash": "d3a749aeca9146bd",
   "origen": "chatgpt-web"
 }

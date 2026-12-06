@@ -4,10 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La primera vez que le vi está dirigida a lectores adultos de misterio y thriller que buscan desapariciones, persecuciones y secretos familiares. Laura Dave sitúa el peligro en la vida de Hannah y Bailey tras el regreso inesperado de Owen, por lo que no responde a las expectativas de una novela familiar centrada únicamente en las relaciones cotidianas.",
+      "texto": "La primera vez que le vi se dirige a lectores adultos que buscan suspense relacionado con desapariciones, persecuciones y secretos familiares. Su argumento gira alrededor de una amenaza persistente y una huida, por lo que encaja menos con quienes prefieren conflictos cotidianos sin peligro físico.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -15,28 +14,41 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La primera vez que le vi desarrolla un thriller de persecución a partir de la reaparición de un hombre que llevaba cinco años desaparecido. Hannah y Bailey deben huir mientras intentan averiguar quién las amenaza y qué relación tiene el peligro presente con el pasado de Owen, de modo que el suspense avanza unido a la investigación familiar.",
+      "texto": "Es un thriller de persecución construido sobre el regreso inesperado de una persona desaparecida. La incertidumbre acerca de quién amenaza a las protagonistas y qué ocurrió en el pasado sostiene el conflicto, mientras la relación entre madrastra e hijastra aporta una dimensión familiar a la investigación.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La primera vez que le vi ofrece una edición en tapa blanda con solapas de 288 páginas, publicada por Roca Editorial, para quienes prefieren leer el thriller en papel. Kindle permite continuar la investigación y la huida de sus protagonistas desde el móvil o un lector electrónico, sin llevar el ejemplar físico.",
+      "texto": "La edición de La primera vez que le vi en tapa blanda con solapas contiene 288 páginas y permite conservarla en papel. La versión Kindle facilita llevar la novela en un lector electrónico o móvil sin transportar el volumen físico; ambas opciones corresponden a una misma historia de suspense.",
       "evidencias": [
         "titulo",
         "edicion",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La primera vez que le vi puede compararse con 1001 Maneras de matarte, de Lourdes Tello, dentro de las lecturas de suspense; la novela de Laura Dave concreta su conflicto en una desaparición, una reaparición y una persecución familiar. También se aproxima a 25 días hasta Navidad, de Per Jacobsen, por su planteamiento de thriller, aunque esta última obra se presenta como un thriller de adviento y La primera vez que le vi desarrolla una huida ligada a secretos del pasado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8666b2a9d2354702",
+  "fuente_hash": "3646f820e7606f08",
   "origen": "chatgpt-web"
 }

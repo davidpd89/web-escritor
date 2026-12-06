@@ -4,54 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos y terror que buscan una novela de Gastón Leroux en edición conmemorativa. Sus 400 páginas permiten una lectura de extensión media dentro de esos géneros. Resulta menos afín a quienes prefieren relatos breves o narraciones alejadas de los elementos de terror.",
+      "texto": "Está dirigido a lectores adultos interesados en los clásicos que combinan terror y misterio. La obra de Gastón Leroux se sitúa en ambos géneros, por lo que responde menos a quienes buscan una narración centrada en el romance o una lectura infantil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El fantasma de la ópera (edición especial en tapa dura) (Ediciones Conmemorativas) se distingue por su presentación especial dentro de la colección Ediciones Conmemorativas. Penguin Clásicos publica esta versión en castellano, con 400 páginas y encuadernación de tapa dura. Su fecha de publicación editorial es el 19 de noviembre de 2026.",
+      "texto": "Esta edición de Penguin Clásicos se presenta en tapa dura y pertenece a la colección Ediciones Conmemorativas. Publicada el 19 de noviembre de 2026, reúne 400 páginas en castellano y se distingue por su presentación especial dentro del catálogo de clásicos.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de esta edición conmemorativa de 400 páginas. La encuadernación rígida favorece su conservación y puede interesar a quienes reúnen clásicos en formato físico o buscan un ejemplar para regalar. Su extensión exige más tiempo de lectura que un cuento breve, aunque permite manejar la obra en un solo volumen.",
+      "texto": "La tapa dura es el formato disponible para esta edición especial de 400 páginas. Su encuadernación rígida resulta práctica para conservar el volumen, colocarlo en una biblioteca de clásicos o regalarlo como ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cosamala, de Alana S. Portero, comparte con El fantasma de la ópera (edición especial en tapa dura) (Ediciones Conmemorativas) una orientación hacia lo gótico y lo inquietante, pero parte de un crimen real de la guerra civil y de una historia de brujas. Cuento de Navidad: 46 (Pequeños Placeres), de Charles Dickens, ofrece otra referencia de autor clásico, aunque su título apunta a un relato navideño. La obra de Gastón Leroux se sitúa específicamente entre los clásicos y el terror.",
+      "texto": "Puede compararse con 25 días hasta Navidad, otra lectura vinculada al suspense, aunque esta última se presenta como un thriller de adviento y la obra de Gastón Leroux pertenece al terror clásico. Belle Morte 1 - Belle Morte (edición en español): Fantasía, romance y vampiros (Wattpad) comparte elementos oscuros, pero incorpora fantasía y romance.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788432251436",
-        "isbn-9791399221107"
+        "isbn-9788427055063",
+        "isbn-9788419085603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cda916408239b61b",
+  "fuente_hash": "9c7faae74734e334",
   "origen": "chatgpt-web"
 }

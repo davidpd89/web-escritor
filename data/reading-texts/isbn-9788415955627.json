@@ -1,45 +1,54 @@
 {
   "id": "isbn-9788415955627",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermoso veneno (DARK ROMANCE), de Rina Kent, se sitúa en el romance y se presenta expresamente como dark romance. Por esa orientación, se dirige a lectores interesados en la vertiente oscura del género romántico, más que a quienes buscan historias amorosas de tono ligero.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Hermoso veneno (DARK ROMANCE) está disponible en tapa blanda, con 540 páginas en castellano. La edición de Sombras ofrece una lectura extensa en papel, adecuada para conservar el volumen y retomarlo en distintas sesiones sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Kiss the villain (Villanos 1) y Villanos 2 - Hunt the villain, ambos de Rina Kent, permiten comparar Hermoso veneno (DARK ROMANCE) con otras obras de la misma autora. Comparten la orientación hacia el romance oscuro; Villanos 2 - Hunt the villain presenta específicamente un conflicto entre mafias rivales y una relación MM, mientras que Hermoso veneno (DARK ROMANCE) se identifica por su adscripción al género.",
+      "texto": "Hermoso veneno (DARK ROMANCE) está dirigido a lectores adultos interesados en el dark romance y en historias sentimentales atravesadas por el peligro y la manipulación. Su planteamiento incluye una sociedad secreta, un equipo universitario de hockey y una relación marcada por el enfrentamiento entre sus protagonistas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina romance oscuro, infiltración y secretos dentro del entorno del hockey universitario. La protagonista intenta averiguar quién mueve los hilos de una trama de venganza y utiliza su acercamiento a Kane Davenport para entrar en una sociedad secreta, pero la relación entre ambos adquiere un carácter peligroso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda contiene las 540 páginas de Hermoso veneno (DARK ROMANCE), de Rina Kent. Es la edición física disponible para quien quiera conservar el volumen completo en papel; su extensión permite identificarlo como una novela de formato largo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "God of Malice (Legado de Dioses 1): Un dark romance universitario (Lo más visto), de Rina Kent, comparte la autoría y el entorno universitario del dark romance con Hermoso veneno (DARK ROMANCE). God of fury (Legado de Dioses 5) (Lo más visto), también de Rina Kent, pertenece a otra entrega de su serie Legado de Dioses, mientras que Hermoso veneno presenta una trama propia alrededor del hockey y una sociedad secreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387972486",
-        "isbn-9791388222207"
+        "isbn-9791387724580",
+        "isbn-9791387924713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d04a760d88f3bafe",
+  "fuente_hash": "6c5ab3bd8f5f776a",
   "origen": "chatgpt-web"
 }

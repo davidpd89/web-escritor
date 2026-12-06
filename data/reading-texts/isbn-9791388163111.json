@@ -4,42 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de romance, novela histórica y narrativa contemporánea interesados en la serie de Emma M. Lion. El título lo identifica como el n.º 6, por lo que se orienta especialmente a quienes siguen esa numeración y menos a quienes buscan una novela presentada como independiente.",
+      "texto": "Los diarios de Emma M. Lion 6 (SUMA), de Beth Brower, está dirigido a lectores adultos interesados en el romance histórico y en protagonistas que buscan construir una vida independiente. La historia combina responsabilidades económicas, relaciones familiares y sentimientos; no se centra exclusivamente en el romance, sino también en las decisiones personales de Emma.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela sitúa a Emma en 1884, cuando alcanza la mayoría de edad y obtiene la propiedad legal de Lapis Lazuli House. La necesidad de conseguir ingresos la lleva a trabajar como secretaria personal, mientras su relación con Pierce introduce un conflicto sentimental relacionado con sus aspiraciones de independencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Suma de Letras reúne 296 páginas en tapa blanda y está publicada en castellano. El volumen físico permite conservarlo junto a otros títulos numerados de Los diarios de Emma M. Lion y leerlo sin dispositivos electrónicos.",
+      "texto": "La tapa blanda reúne sus 296 páginas en un volumen físico manejable para continuar la lectura de la serie. Es el formato disponible de esta edición de Suma de Letras, publicada en castellano.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "titulo"
+        "formato_edicion",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios de Emma M. Lion 5 y Los diarios de Emma M. Lion 7 (SUMA) comparten autora, Beth Brower, y pertenecen a la misma serie de romance y novela histórica. El volumen 6 ocupa por numeración el lugar intermedio entre ambos y cuenta con 296 páginas en esta edición de Suma de Letras.",
+      "texto": "Los diarios de Emma M. Lion 2: Una señorita muy poco victoriana (SUMA), de Beth Brower, pertenece a la misma serie y permite comparar una etapa anterior de la historia de Emma. Los diarios de Emma M. Lion 5, de Beth Brower, es otra entrega previa a esta sexta parte, que sitúa a la protagonista ante su independencia económica y el desarrollo de su relación con Pierce.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388163852",
+        "isbn-9791387845964",
         "isbn-9791388163258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c314e5daadf9986",
+  "fuente_hash": "d6b646b6bc59bf96",
   "origen": "chatgpt-web"
 }

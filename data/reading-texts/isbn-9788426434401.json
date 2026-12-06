@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todas las salidas te llevan a casa (Narrativa), de Naeem Murr, se dirige a lectores de narrativa contemporánea. Su extensión de 408 páginas corresponde a una novela de mayor recorrido, alejada de quienes buscan lecturas muy breves.",
+      "texto": "Todas las salidas te llevan a casa (Narrativa) se orienta a lectores adultos interesados en narrativa contemporánea. Sus 408 páginas corresponden a una novela de extensión considerable, por lo que se aleja de quienes buscan relatos breves, manuales prácticos o lecturas infantiles.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 408 páginas en una edición física publicada por Lumen. Es la alternativa disponible para quien prefiere pasar las páginas en papel y guardar el ejemplar en su biblioteca.",
+      "texto": "Todas las salidas te llevan a casa (Narrativa) está disponible en tapa blanda, con 408 páginas en castellano. Esta encuadernación facilita manejar el volumen durante la lectura y transportarlo, aunque exige reservar espacio para un libro físico de más de cuatrocientas páginas.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) puede compararse con Todas las salidas te llevan a casa (Narrativa) como otra propuesta de ficción narrativa. Son obras de distinta autoría: Andrea Menéndez Faya firma la primera y Naeem Murr la segunda; además, sus títulos apuntan a planteamientos diferentes, uno centrado en aprender a desenvolverse y otro en la idea del regreso a casa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb54edf59dc42046",
+  "fuente_hash": "fd50cf2b44c72fc6",
   "origen": "chatgpt-web"
 }

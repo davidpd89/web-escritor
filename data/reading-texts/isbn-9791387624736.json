@@ -4,28 +4,64 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos de Arsène Lupin: 16 (Clásicos) encaja con lectores interesados en la narrativa clásica y en reunir relatos de un mismo autor. Sus 896 páginas forman un volumen extenso, por lo que no responde a quien busca una lectura breve o una selección reducida de cuentos.",
+      "texto": "Cuentos completos de Arsène Lupin: 16 (Clásicos) está dirigido a lectores adultos interesados en los enigmas, los robos ingeniosos y los protagonistas que se mueven entre la delincuencia y la investigación. También reúne aventuras, humor y secretos familiares; no es una novela única, sino un volumen de relatos protagonizados por el mismo personaje.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cuentos completos de Arsène Lupin: 16 (Clásicos) reúne relatos de misterio y aventuras construidos alrededor de robos, identidades cambiantes y crímenes enigmáticos. Maurice Leblanc combina los desafíos a la policía con la astucia de un protagonista que también ejerce de investigador y justiciero, incorporando humor y giros narrativos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Punto de Vista Editores presenta en un único tomo ocho narraciones de Maurice Leblanc: cuatro recopilaciones protagonizadas por Arsène Lupin y otras cuatro historias independientes de esas colecciones. Mauro Armiño firma la traducción, las notas y el prólogo de este volumen de 896 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece los 896 páginas de Cuentos completos de Arsène Lupin: 16 (Clásicos) en una única edición física de Punto de Vista Editores. Es un volumen extenso que permite conservar reunido el conjunto de cuentos en papel, aunque su longitud hace que sea menos manejable que un libro breve. Es el formato disponible para esta edición.",
+      "texto": "La tapa blanda concentra las 896 páginas de Cuentos completos de Arsène Lupin: 16 (Clásicos) en un único volumen. Es un formato físico de lectura extensa, adecuado para quien quiera recorrer las distintas colecciones de relatos de Maurice Leblanc en una misma edición.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arsène Lupin, ladrón y caballero (Clásicos), de Maurice Leblanc, comparte protagonista y universo narrativo con este volumen. La diferencia es el alcance: Cuentos completos de Arsène Lupin: 16 (Clásicos) reúne cuatro colecciones de relatos y otras cuatro narraciones, mientras que el otro título presenta una edición independiente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412633603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd3c658b1a559768",
+  "fuente_hash": "783e779bab469f85",
   "origen": "chatgpt-web"
 }

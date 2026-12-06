@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las muñecas no arden en el hielo: 3 (Áncora & Delfín) se dirige a lectores de misterio y thriller, con interés por las historias relacionadas con mujeres. Sus 512 páginas corresponden a una lectura extensa, alejada de los relatos breves y de los libros prácticos.",
+      "texto": "Las muñecas no arden en el hielo: 3 (Áncora & Delfín) se dirige a lectores adultos de misterio y thriller. Sus 512 páginas corresponden a una novela extensa dentro del género, frente a quienes prefieren relatos breves o lecturas de humor. El título la identifica con el n.º 3.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Destino consta de 512 páginas en tapa blanda, para quienes prefieren leer un volumen físico y conservarlo después. Kindle permite llevar esa misma extensión en el móvil o en un lector electrónico, sin el peso del ejemplar en papel.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Las muñecas no arden en el hielo: 3 (Áncora & Delfín) y Las mujeres de New Jersey (THRILLER Y MISTERIO) coinciden en el ámbito del thriller y en la presencia de referencias femeninas en sus títulos. La primera es una obra de Jordi Llobregat publicada por Ediciones Destino; la segunda está firmada por Astrid Dahl y sitúa New Jersey en su título.",
+      "texto": "La edición en tapa blanda de Ediciones Destino contiene 512 páginas, una extensión considerable para transportar en papel. Kindle permite llevar la novela en formato digital y leerla desde un dispositivo compatible, sin cargar con el volumen físico. Las dos opciones ofrecen el título de Jordi Llobregat en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, comparte con Las muñecas no arden en el hielo: 3 (Áncora & Delfín) su vinculación con el thriller. El primero se presenta como un thriller de adviento, mientras que el libro de Jordi Llobregat se clasifica como misterio y cuenta con 512 páginas. Son obras de autores distintos y con planteamientos editoriales diferenciados.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387595715"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25b6eb614d3dc61e",
+  "fuente_hash": "5e515feb7df1a0c5",
   "origen": "chatgpt-web"
 }

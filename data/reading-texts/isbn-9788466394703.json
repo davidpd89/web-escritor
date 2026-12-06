@@ -1,43 +1,46 @@
 {
   "id": "isbn-9788466394703",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Neurociencia del cuerpo (Best Seller | Ficción), de Nazareth Castellanos, se dirige a lectores interesados en las relaciones entre el cuerpo, la psicología y el bienestar. Su orientación hacia el desarrollo personal y la filosofía lo distancia de los manuales dedicados exclusivamente a la alimentación o al ejercicio físico.",
+      "texto": "Encaja con lectores adultos interesados en la neurociencia, la psicología y la relación entre cuerpo y mente. Su enfoque científico y la conexión con la historia de la medicina lo alejan de quienes buscan una guía práctica de autoayuda o una explicación exclusivamente clínica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo diferentes procesos corporales intervienen en la actividad cerebral y en la experiencia psicológica. Aborda la influencia de la postura, los gestos faciales, la microbiota intestinal, el estómago, los latidos cardíacos y la respiración sobre la memoria, la atención y las emociones, combinando investigación científica e historia de la medicina oriental y occidental.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Neurociencia del cuerpo (Best Seller | Ficción) se presenta en edición de bolsillo de Penguin Bolsillo, con 256 páginas para leer y consultar en papel. El audiolibro permite escuchar el contenido sin llevar el ejemplar físico, por ejemplo durante desplazamientos o paseos.",
+      "texto": "La tapa blanda reúne sus 256 páginas en una edición de bolsillo, manejable para leer fuera de casa y consultar después. El audiolibro permite seguir los contenidos mediante escucha, sin depender de tener el ejemplar físico a mano.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El puente donde habitan las mariposas: Biosofía de la respiración (Best Seller | No Ficción), también de Nazareth Castellanos, comparte el interés por la psicología y el bienestar, pero delimita su tema a la respiración. Neurociencia del cuerpo (Best Seller | Ficción) presenta un enfoque más general sobre el cuerpo desde su propio título.",
+      "texto": "Comparte autora y campo de investigación con Un regalo de los dioses: Neurociencia de la lectura: 96 (Biblioteca de Ensayo / Serie menor), de Antonio Basanta, Nazareth Castellanos, que sitúa la neurociencia en relación con la lectura. También se relaciona con El cerebro en danza: 39 (ensayo), de Nazareth Castellanos, Joaquín de Luz; ambos títulos permiten acercarse a la actividad cerebral desde ámbitos distintos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466393317"
+        "isbn-9788418657887",
+        "isbn-9791388289088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55d786446808907e",
+  "fuente_hash": "58b68fee8bff6999",
   "origen": "chatgpt-web"
 }

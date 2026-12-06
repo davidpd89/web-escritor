@@ -1,36 +1,46 @@
 {
   "id": "isbn-9788427258242",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo decirte que te quiero: Porque el amor está en las pequeñas cosas (Serres), de Jess Bircham, está dirigido a quienes buscan una lectura sobre las formas cotidianas de expresar afecto. Sus temas se relacionan con el amor, la pareja y los vínculos familiares. No corresponde a quien busca un tratado especializado de psicología ni una novela romántica extensa.",
+      "texto": "Cómo decirte que te quiero: Porque el amor está en las pequeñas cosas (Serres) está dirigido al público infantil y aborda las distintas maneras de expresar cariño a las personas cercanas. Sus situaciones cotidianas y sus personajes animales lo sitúan en el terreno del álbum ilustrado familiar, no en el de las historias de aventuras o acción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Cómo decirte que te quiero: Porque el amor está en las pequeñas cosas (Serres) reúne 128 páginas en tapa dura, con ilustraciones de Jess Bircham protagonizadas por un grupo de animales. Las escenas muestran distintas formas de expresar afecto, compartir momentos y acompañar a otras personas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómo decirte que te quiero: Porque el amor está en las pequeñas cosas (Serres) se ofrece en tapa dura, con 128 páginas en castellano. Su extensión permite leerlo en sesiones relativamente cortas, mientras que la cubierta rígida favorece su conservación como libro de regalo. Molino publica esta edición de Jess Bircham.",
+      "texto": "La tapa dura reúne las 128 páginas en un volumen físico ilustrado. Este acabado permite conservar el libro para compartir sus escenas y volver a ellas en compañía, mientras las ilustraciones de animales acompañan el contenido sobre las relaciones afectivas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bienvenido, bebé: Un libro muy tierno para dar la bienvenida a un nuevo bebé y celebrar el amor que lo rodea: 15 (Álbumes ilustrados), de Jane Chapman, comparte con Cómo decirte que te quiero: Porque el amor está en las pequeñas cosas (Serres), de Jess Bircham, el interés por expresar afecto. El primero se centra en la llegada de un bebé y el entorno familiar; el segundo aborda los pequeños gestos con los que se comunica el amor.",
+      "texto": "Bienvenido, bebé: Un libro muy tierno para dar la bienvenida a un nuevo bebé y celebrar el amor que lo rodea: 15 (Álbumes ilustrados), de Jane Chapman, comparte el tratamiento del cariño y los vínculos familiares. La diferencia está en el destinatario de sus situaciones: aquel se centra en la llegada de un bebé, mientras que Cómo decirte que te quiero: Porque el amor está en las pequeñas cosas (Serres) aborda distintas formas cotidianas de expresar afecto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19117d2e7e1c83bb",
+  "fuente_hash": "3773b20502a02adf",
   "origen": "chatgpt-web"
 }

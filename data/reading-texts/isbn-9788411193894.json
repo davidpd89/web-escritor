@@ -1,32 +1,53 @@
 {
   "id": "isbn-9788411193894",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mentes diferentes se dirige a lectores interesados en la neurodivergencia, el autismo y el TDAH desde la experiencia personal y la divulgación psicológica. El enfoque testimonial y activista de Chloé Hayden lo diferencia de un manual clínico centrado exclusivamente en diagnóstico o tratamiento.",
+      "texto": "Mentes diferentes se dirige a lectores interesados en la neurodivergencia, especialmente en el autismo y el TDAH, desde una perspectiva personal y divulgativa. Su combinación de testimonio y activismo lo aleja de los manuales exclusivamente clínicos o de las obras centradas en técnicas de diagnóstico.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Chloé Hayden aborda el autismo, el TDAH y la valoración social de las distintas formas de funcionamiento mental. El libro combina experiencias personales, explicaciones divulgativas y una perspectiva activista que cuestiona la manera de interpretar la neurodivergencia.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Mentes diferentes se publica en tapa blanda, con encuadernación rústica con solapas y una extensión de 240 páginas. El formato físico permite consultar y releer sus contenidos sobre neurodivergencia, psicología y experiencia personal en un único volumen.",
+      "texto": "Mentes diferentes cuenta con una edición de tapa blanda, en rústica con solapas, de 240 páginas. El volumen permite alternar la lectura continuada con la consulta de sus reflexiones sobre autismo, TDAH y experiencia personal.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El valor de ser distinto: Lo que nadie te explicó sobre tener una mente que no se apaga comparte con Mentes diferentes el interés por las experiencias de quienes perciben o procesan el mundo de otra manera. Detrás del ruido: Todo lo que aprendí para rehacerme por completo y mantener la cordura (Colección Especial) también parte de lo personal, pero se centra en la reconstrucción individual, mientras Chloé Hayden incorpora divulgación sobre autismo y TDAH y activismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408302926",
+        "isbn-9788409897056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c09b359749774e6",
+  "fuente_hash": "6d8a5402f7dd1369",
   "origen": "chatgpt-web"
 }

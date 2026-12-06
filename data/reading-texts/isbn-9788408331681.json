@@ -4,54 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) encaja con lectores que buscan romance combinado con misterio, thriller y aventuras. Por esa mezcla de géneros, se aparta tanto del romance sin intriga como de la narrativa dedicada exclusivamente a la acción.",
+      "texto": "Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) encaja con lectores juveniles interesados en el romance oscuro, los secretos familiares y los misterios ambientados en universidades. La combinación de venganza, acoso y tensión sentimental puede no encajar con quienes buscan una historia romántica sin suspense ni conflictos amenazantes.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La historia combina el ambiente dark academia de una universidad escocesa con una investigación sobre una muerte y una relación sentimental marcada por la desconfianza. La protagonista debe decidir entre continuar con su búsqueda de justicia o dar espacio a sus sentimientos por alguien vinculado a su principal sospechoso.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial), de Autumn Woods, en una presentación de bolsillo con tapa blanda. Esta versión contiene 432 páginas, está fechada el 2027-01-08 y se identifica con el ISBN 9788408331681; el título señala su posición como n.º 1 de Universidad Sorrowsong.",
+      "texto": "Booket publica esta edición de Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) en formato de bolsillo y tapa blanda. El volumen contiene 432 páginas en castellano y forma parte de Colección Especial.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa blanda ofrece 432 páginas en formato de bolsillo para leer la historia en papel. Es una opción transportable para una novela que combina romance, aventuras y misterio, y permite conservar físicamente esta entrega de Universidad Sorrowsong.",
+      "texto": "La tapa blanda ofrece sus 432 páginas en una edición de bolsillo de Booket, pensada para leer la novela en papel. Es el único formato disponible en esta edición, sin alternativa Kindle o audiolibro en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Universidad Sorrowsong 2. Daybreak, también de Autumn Woods, se presenta como el desenlace de Nightshade y comparte su ambientación académica oscura. Fuera de pista (Corazones al límite 2) (Sin límites), de Sara Hernández, ofrece otra lectura vinculada al romance, pero pertenece a una serie distinta y no comparte la combinación de misterio y aventuras indicada para Nightshade.",
+      "texto": "Universidad Sorrowsong 2. Daybreak continúa la historia iniciada en Nightshade, por lo que permite seguir el mismo universo narrativo y la misma autoría. Belle Morte 1 - Belle Morte (edición en español): Fantasía, romance y vampiros (Wattpad) también combina romance y elementos oscuros, pero introduce la fantasía y los vampiros en lugar del entorno universitario y la investigación familiar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408324485",
-        "isbn-9791388277009"
+        "isbn-9788419085603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5710bfa83e9f9ae",
+  "fuente_hash": "a9d5bf9b5043c187",
   "origen": "chatgpt-web"
 }

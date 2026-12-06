@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La serpiente encaja con lectores interesados en relatos antibelicistas que examinan el temor, los abusos de poder y los conflictos morales dentro del ejército. Stig Dagerman presenta situaciones de crueldad y angustia entre personajes vinculados al ámbito militar, por lo que se aleja de las novelas de guerra centradas en batallas y estrategias de combate.",
+      "texto": "La serpiente se dirige a lectores adultos interesados en la literatura antibelicista, los dilemas morales y la psicología del miedo. Su escenario militar durante la Segunda Guerra Mundial permite tratar la autoridad, la violencia y la responsabilidad personal. No encaja con quien busque principalmente batallas, operaciones militares o una aventura bélica de acción continua.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Stig Dagerman sitúa La serpiente en una Suecia neutral durante la Segunda Guerra Mundial y utiliza el servicio militar para examinar el miedo y la responsabilidad individual. La narración presenta primero la relación entre una trabajadora de un campamento y un soldado cruel, y después las vivencias de Scriver y otros reclutas.",
+      "texto": "La serpiente es la primera novela de Stig Dagerman y utiliza el servicio militar en una Suecia neutral para estudiar el comportamiento humano bajo presión. La narración distingue una historia de atracción hacia un soldado cruel y otra centrada en Scriver y sus compañeros reclutas. El conflicto fundamental gira alrededor del miedo, la justicia social y la libertad de pensamiento.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,18 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La serpiente se ofrece en tapa blanda y Kindle, dos opciones para leer sus 296 páginas. La edición física de Nórdica Libros permite conservar y consultar el texto en papel; Kindle resulta más cómodo para transportarlo en el móvil o ajustar la presentación durante la lectura digital.",
+      "texto": "La serpiente puede leerse en tapa blanda o Kindle y tiene 296 páginas. La edición en papel de Nórdica Libros permite consultar y releer pasajes sin utilizar una pantalla, mientras que Kindle reúne la obra en un dispositivo portátil. Ambas opciones sirven para una lectura continuada de sus distintas partes narrativas.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Otoño alemán: 61 (NoFicción), de Stig Dagerman, es la comparación directa por autoría con La serpiente. La diferencia identificable está en el tipo de obra: el primero se presenta como no ficción, mientras La serpiente es una novela ambientada en un entorno militar. Esta última aborda el miedo y la responsabilidad individual mediante personajes y conflictos narrativos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410476714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09a23d7c93b71ab8",
+  "fuente_hash": "4287be5ef7e79a8a",
   "origen": "chatgpt-web"
 }

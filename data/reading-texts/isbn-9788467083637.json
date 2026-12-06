@@ -1,45 +1,50 @@
 {
   "id": "isbn-9788467083637",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo solo quería escribir algunos domingos se dirige a lectores interesados en los relatos personales, la escritura cotidiana y las experiencias de quien publica una newsletter. Su planteamiento autobiográfico y su atención a situaciones del día a día lo separan de una novela de ficción con una trama continuada.",
+      "texto": "Encaja con lectores adultos interesados en textos personales sobre situaciones cotidianas y en la escritura surgida de boletines enviados por correo electrónico. No responde al planteamiento de una novela de aventuras ni al de un ensayo académico, ya que el autor presenta una forma de comunicación directa y autobiográfica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Yo solo quería escribir algunos domingos está disponible en tapa dura y Kindle, con 240 páginas en su edición física. El volumen de Editorial Espasa utiliza encuadernación cartoné sin sobrecubierta, mientras que Kindle permite leer el texto digitalmente y llevarlo en un dispositivo compatible.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Yo solo quería escribir algunos domingos puede compararse con Textos recobrados 1956-1986 (Hispánica) por su relación con la escritura reunida en un volumen. Marco Junca parte de su experiencia con los correos dominicales y la vida cotidiana, mientras que el libro de Jorge Luis Borges identifica en su título un conjunto de textos asociado al periodo 1956-1986.",
+      "modulo": "encaje_documentado",
+      "texto": "Yo solo quería escribir algunos domingos parte de la experiencia de Marco Junca escribiendo correos personales que terminaron vinculados a una publicación periódica. Su planteamiento se apoya en una voz cercana, asuntos cotidianos y una reflexión sobre el propio acto de escribir, sin recurrir a un discurso académico.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura reúne 240 páginas en una encuadernación de cartoné, apropiada para conservar el volumen y regalarlo. Kindle permite acceder a los textos desde el móvil o un lector electrónico, una alternativa coherente con el origen del proyecto en comunicaciones digitales.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "12 sones para 12 poetas también se relaciona con la expresión literaria en formatos distintos de la novela convencional, aunque su título remite a la poesía y la música. Yo solo quería escribir algunos domingos se centra, en cambio, en textos personales surgidos de correos electrónicos y experiencias del día a día.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388364068",
-        "isbn-9791388364020"
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3db3d629694d29cb",
+  "fuente_hash": "f16d7943ff069d69",
   "origen": "chatgpt-web"
 }

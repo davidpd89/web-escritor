@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El canto invisible / The Invisible Song se dirige a lectores de narrativa contemporánea interesados en obras de este género. Su clasificación editorial la sitúa en la ficción contemporánea, en lugar de en el ensayo o la literatura de desarrollo personal.",
+      "texto": "El canto invisible / The Invisible Song se dirige a lectores adultos interesados en narrativa contemporánea en castellano. La obra de Claudia Piñeiro cuenta con 288 páginas y se aleja de quienes buscan específicamente un manual práctico o una lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta El canto invisible / The Invisible Song en un volumen de 288 páginas, publicado por Penguin Random House Grupo Editorial. Es una edición física en castellano para quienes prefieren la lectura en papel.",
+      "texto": "El canto invisible / The Invisible Song puede leerse en tapa blanda o Kindle, y también escucharse en audiolibro. La edición impresa de 288 páginas permite conservar un ejemplar físico; Kindle facilita llevar la lectura en el móvil y el audiolibro permite seguirla sin tener que mirar la pantalla.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El canto invisible (Hispánica) es la comparación más directa con El canto invisible / The Invisible Song: ambos títulos pertenecen a Claudia Piñeiro, aunque se presentan con denominaciones editoriales distintas. La muerte ajena (Hispánica) comparte autoría, pero se identifica como una obra diferente por su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975753",
+        "isbn-9788410299467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8af93c529b70b615",
+  "fuente_hash": "9869626c14b5e071",
   "origen": "chatgpt-web"
 }

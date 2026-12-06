@@ -1,20 +1,20 @@
 {
   "id": "isbn-9791388306280",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El corazón en llamas se dirige a lectores interesados en conocer la escritura y el pensamiento de María Zambrano a través de textos breves. Reúne materiales de distintas procedencias, por lo que no sigue el desarrollo continuo de una novela ni presenta una única obra completa de la autora.",
+      "texto": "El corazón en llamas se dirige a lectores adultos interesados en conocer el pensamiento y la escritura de María Zambrano mediante textos breves. Su combinación de cartas, artículos y poemas responde a una lectura fragmentaria, distinta de la que busca un tratado filosófico continuo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El corazón en llamas es una antología de escritos de María Zambrano que combina correspondencia, poesía y artículos con ilustraciones de Leticia Ruifernández. Mercedes Gómez-Blesa se encarga de seleccionar los fragmentos, cuyo conjunto permite acercarse al pensamiento y al lenguaje simbólico de la autora sin seguir una trama narrativa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El corazón en llamas explora el pensamiento y el universo simbólico de María Zambrano mediante escritos de distintas procedencias. Mercedes Gómez-Blesa selecciona los textos y Leticia Ruifernández aporta ilustraciones que acompañan cada pieza, vinculando la reflexión filosófica con la expresión literaria y visual.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,17 +23,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El corazón en llamas está disponible en tapa dura y tiene 120 páginas, una extensión que permite consultar sus fragmentos por separado. La edición física reúne los escritos seleccionados y las ilustraciones que acompañan cada texto, de modo que puede leerse de principio a fin o abrirse por piezas individuales.",
+      "texto": "La tapa dura reúne 120 páginas con fragmentos escritos e ilustraciones de Leticia Ruifernández. Este formato permite conservar juntos los textos y su acompañamiento visual en un volumen físico, tanto para consultas puntuales como para una lectura seguida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Libros (1930-1939)- edición revisada: Obras Completas María Zambrano, volumen I, de María Zambrano, comparte autoría con El corazón en llamas, pero se presenta como parte de unas obras completas y no como una selección ilustrada de fragmentos. Acontecimientos del pensar, de Cesar Gomez Algarra, ofrece otra referencia vinculada a la reflexión filosófica, frente a la combinación de cartas, artículos y poemas de María Zambrano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388019609",
+        "isbn-9791370331689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5cda09857451014",
+  "fuente_hash": "7fb28a355e626cfa",
   "origen": "chatgpt-web"
 }

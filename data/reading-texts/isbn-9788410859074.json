@@ -4,50 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes buscan una monografía jurídica centrada en la protección de las patentes dentro del ámbito español. Por su especialización en derecho, se aleja de las lecturas narrativas y de los textos de divulgación general.",
+      "texto": "La tutela de las patentes en España (Monografía) se dirige a lectores adultos interesados en el Derecho y en los mecanismos de protección de la propiedad industrial. Su enfoque jurídico y sistemático no corresponde a quien busca una introducción divulgativa o una lectura narrativa sobre inventos y tecnología.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La tutela de las patentes en España (Monografía), de Marta Cantos Pardo, examina cómo se articula la defensa de los derechos derivados de una patente. El estudio contempla tanto las vías de actuación fuera de los tribunales como los procedimientos administrativos y las distintas formas de intervención judicial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Aranzadi publica esta monografía de Marta Cantos Pardo el 28 de noviembre de 2026, en castellano y con encuadernación de tapa blanda. Sus 376 páginas reúnen el contenido en un volumen identificado por el ISBN 9788410859074.",
+      "texto": "Aranzadi publica esta monografía de Marta Cantos Pardo en castellano y en tapa blanda. La edición, fechada el 28 de noviembre de 2026, consta de 376 páginas y aborda específicamente la protección de las patentes en España.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "autores",
+        "editorial",
+        "edicion",
         "fecha_publicacion",
-        "idioma",
-        "formato_edicion",
         "numero_paginas",
-        "isbn13"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta monografía de 376 páginas. Permite consultar el contenido en papel y transportar el volumen entre distintos lugares de estudio o trabajo, aunque requiere espacio físico para guardarlo.",
+      "texto": "La tapa blanda reúne sus 376 páginas en un volumen físico destinado a la consulta y lectura de contenido jurídico. Es el formato disponible de esta monografía de Marta Cantos Pardo, publicada por Aranzadi.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blockchain: un desafío legal (Monografía) y La tutela de las patentes en España (Monografía) comparten el tratamiento jurídico especializado, aunque sus títulos delimitan objetos de estudio distintos. El primero se ocupa del desafío legal asociado a blockchain; el segundo se concentra en las patentes españolas.",
+      "texto": "Anuario de Derecho Administrativo Sancionador 2026 (Estudios y Comentarios), de Tomás Cano Campos, también aborda el Derecho desde una perspectiva de análisis jurídico. La diferencia está en el objeto: aquella obra estudia el ámbito sancionador administrativo, mientras que Marta Cantos Pardo se centra en los mecanismos de protección de las patentes en España.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370610265"
+        "isbn-9791370610562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2767101892a4abb2",
+  "fuente_hash": "9806281204aba91f",
   "origen": "chatgpt-web"
 }

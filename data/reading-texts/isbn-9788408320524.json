@@ -1,46 +1,57 @@
 {
   "id": "isbn-9788408320524",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido) está orientado a quienes buscan una primera aproximación a la música mediante un libro infantil sonoro. La combinación de melodías y 14 páginas responde a una experiencia breve de exploración musical, no a una lectura narrativa extensa.",
+      "texto": "Se dirige a pequeños desde 1 año interesados en explorar sonidos e imágenes mediante el juego. La combinación de piezas musicales y actividades de observación responde a una primera aproximación a la música clásica, no a la búsqueda de un cuento con argumento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición extendida de Timun Mas Infantil incorpora una página adicional, melodías de mayor duración y nuevas ilustraciones de Séverine Cordier. Sus 14 páginas de cartón incluyen 7 composiciones, volumen regulable con 2 modos de escucha, pilas AAA y una estructura más gruesa y resistente.",
+      "evidencias": [
         "edicion",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Cada doble página permite activar una melodía mediante un botón y observar la ilustración que la acompaña. Además de escuchar las 7 composiciones, los niños pueden buscar al ratoncito verde escondido en las páginas y utilizar los 2 modos de volumen según el entorno.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido) se ofrece en tapa dura, concretamente como libro de cartón de Timun Mas Infantil. Sus 14 páginas y las 7 melodías anunciadas en el título reúnen lectura y sonido en un objeto físico pensado para manipularse durante la actividad musical.",
+      "texto": "La tapa dura corresponde a un libro de cartón resistente de 14 páginas, con botones integrados para reproducir las melodías. El formato físico permite combinar la escucha con el juego de buscar al ratoncito verde, mientras que el volumen regulable facilita adaptar la actividad al lugar de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido) puede compararse con Mis melodías clásicas de Navidad. Con 7 melodías (Libros con sonido), también de Séverine Cordier. Ambos títulos anuncian 7 melodías, pero el primero se centra en los animales y el segundo en la música clásica navideña.",
+      "texto": "Mi primer Beethoven. Con 7 melodías (Libros con sonido) comparte autora y formato musical con este volumen. Ambos acercan la música clásica a la infancia, pero este último vincula las composiciones con figuras animales e incorpora la búsqueda de un ratón entre las ilustraciones.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408320517"
+        "isbn-9788408317654"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffe1a1840387333a",
+  "fuente_hash": "77dfc4cdec829de8",
   "origen": "chatgpt-web"
 }

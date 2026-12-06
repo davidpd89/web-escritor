@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roma soy yo (Serie Julio César 1): La verdadera historia de Julio César (Best Seller | Ficción) se dirige a lectores interesados en la figura de Julio César y en la ficción de ambientación romana. Por su enfoque narrativo y sus 752 páginas, se aleja de una biografía breve o de una introducción histórica de consulta rápida.",
+      "texto": "Roma soy yo (Serie Julio César 1): La verdadera historia de Julio César (Best Seller | Ficción), de Santiago Posteguillo, encaja con lectores adultos interesados en la Roma antigua, los conflictos políticos y la trayectoria de personajes históricos. Su planteamiento combina un proceso judicial, las disputas entre las élites y los primeros pasos públicos de Julio César; no se limita a una narración de batallas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Roma soy yo (Serie Julio César 1): La verdadera historia de Julio César (Best Seller | Ficción) reconstruye los primeros pasos políticos y judiciales de Julio César. La historia parte de su decisión de acusar al senador Dolabela en un proceso marcado por la corrupción y las presiones sobre el jurado, y aborda también su vida personal y los peligros de la Roma de la época.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda de Penguin Bolsillo reúne 752 páginas y facilita llevar el volumen en una bolsa. La tapa dura ofrece una encuadernación más rígida para conservarlo o regalarlo; Kindle permite leerlo en un dispositivo electrónico y el audiolibro, escucharlo sin manejar el volumen impreso.",
+      "texto": "La tapa dura ofrece un ejemplar de 752 páginas con mayor consistencia para conservarlo o regalarlo. La tapa blanda mantiene el contenido en una edición de bolsillo; Kindle permite leerlo en dispositivos electrónicos y el audiolibro ofrece la alternativa de escucharlo sin depender de la lectura en pantalla.",
       "evidencias": [
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Roma soy yo (Serie Julio César 1): La verdadera historia de Julio César (Best Seller | Ficción) comparte protagonista y autor con Maldita Roma (Serie Julio César 2): La conquista del poder de Julio César (Best Seller | Ficción). El título identifica al primero como el n.º 1 y al segundo como el n.º 2; uno se presenta como la historia de Julio César y el otro centra su título en la conquista del poder.",
+      "texto": "Roma soy yo (Serie Julio César 1): La verdadera historia de Julio César (Best Seller | Ficción), de Santiago Posteguillo, se relaciona directamente con Estuche Julio César (contiene: Roma soy yo | Maldita Roma | Los tres mundos) (Best Seller | Ficción), del mismo autor: el estuche reúne esta obra y otras dos entregas vinculadas a Julio César. Frente al volumen individual, ofrece los tres títulos en una misma presentación.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387871024"
+        "isbn-9791388147692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df2077b237d65826",
+  "fuente_hash": "3ab664341f7529d6",
   "origen": "chatgpt-web"
 }

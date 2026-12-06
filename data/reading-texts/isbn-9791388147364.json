@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Islas de la Ascuaoscura: Una novela del Cosmere (Best Seller | Ficción), de Brandon Sanderson, está dirigida a lectores de fantasía y aventuras interesados en el Cosmere. Su pertenencia a ese universo narrativo la aleja de las novelas realistas o de quienes buscan historias sin componentes fantásticos.",
+      "texto": "Encaja con lectores adultos de fantasía que buscan mundos imaginarios, criaturas extraordinarias y conflictos políticos ligados a la independencia de sus protagonistas. También aborda el choque entre tradición y modernización, por lo que su planteamiento va más allá de una aventura centrada únicamente en la exploración o el combate.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura fantástica dentro del Cosmere, con dos protagonistas cuyos conflictos terminan conectándose. La historia contrapone la supervivencia de una comunidad tradicional ante una amenaza exterior con la lucha por la libertad de una dragona atrapada en forma humana, en un contexto de negociaciones y tensiones políticas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Islas de la Ascuaoscura: Una novela del Cosmere (Best Seller | Ficción) tiene 560 páginas, disponibles en una edición de bolsillo en tapa blanda para leer en papel. La tapa dura ofrece una cubierta rígida para conservar o regalar el volumen; Kindle evita transportar su extensión física y el audiolibro permite seguir la narración mediante escucha.",
+      "texto": "La tapa dura ofrece una edición más resistente de sus 560 páginas, mientras que la tapa blanda permite manejar el volumen con mayor facilidad. Kindle facilita llevar la novela completa en un dispositivo y el audiolibro permite seguir la historia mediante escucha.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los fuegos de Diciembre, de Brandon Sanderson, comparte autor y pertenencia al Cosmere, pero se presenta expresamente como una novela independiente. Islas de la Ascuaoscura: Una novela del Cosmere (Best Seller | Ficción) se identifica también con ese universo y se encuadra en fantasía y aventuras, sin que su título establezca un lugar concreto dentro de una serie.",
+      "texto": "Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados), de Brandon Sanderson, comparte autor y universo narrativo con esta novela. Nacidos de la bruma (Trilogía Original Mistborn 1) (edición especial con cantos pintados): El Imperio Final (Campaña | Edición con cantos tintados), de Brandon Sanderson, también pertenece a su catálogo de fantasía, aunque se identifica como el comienzo de una trilogía en lugar de como una novela del Cosmere.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410466715"
+        "isbn-9788466397049",
+        "isbn-9788490708910",
+        "isbn-9791387652029",
+        "isbn-9788413149813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0bd99b2cedf69de",
+  "fuente_hash": "c5b0d2033fd3a6b3",
   "origen": "chatgpt-web"
 }
