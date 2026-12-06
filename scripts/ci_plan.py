@@ -64,6 +64,24 @@ RELEVANT = {
 # scripts/ci_relevante.py es el selector de los pasos `changes`: un fallo suyo saltaría las suites (Codex #1885).
 PLAN_FILES = ('scripts/ci_plan.py', '.github/workflows/ci-plan.yml', 'scripts/ci_relevante.py')
 
+# Rutas fijas que mide cada suite (06/12/2026). Si la PR solo toca páginas HTML sueltas (la misma condición que pa11y:
+# nada compartido, ninguna borrada, ≤40), Lighthouse (12 URL x 3 pasadas) y la regresión visual (8 rutas x 3 tamaños)
+# miden solo sus rutas que la PR toca; si no toca ninguna, no arrancan. Se leen de la base, como el resto del plan.
+SUITE_ROUTES = {
+    'lighthouse': 'lighthouserc.json',
+    'visual': 'qa/visual-regression-browser.mjs',
+}
+_VISUAL_ROUTES = re.compile(r'^const ROUTES = \[(.*?)\];', re.S | re.M)
+
+
+def suite_routes(suite: str, text: str) -> list[str]:
+    """Rutas fijas de la suite a partir de su configuración; [] si no se reconocen (= suite completa)."""
+    if suite == 'lighthouse':
+        urls = json.loads(text)['ci']['collect']['url']
+        return [u[len('http://localhost'):] or '/' for u in urls if u.startswith('http://localhost/')]
+    m = _VISUAL_ROUTES.search(text)
+    return re.findall(r"'([^']+)'", m.group(1)) if m else []
+
 # Shards de la auditoría completa. Cada run de reflow recorre un presupuesto fijo de fichas desde un cursor (#1715). En
 # una PR el presupuesto es menor (DETAIL_BUDGET_PR, ~1/60 del catálogo de 17.000 como la antigua franja K=60) y se
 # reparte en 4 shards: las fichas salen de la misma plantilla y medir muchas por PR costaba horas de runner. Las
@@ -269,6 +287,23 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
         scoped = reflow_selector.scope_routes(files, exists=exists or tracked(head))
         if scoped:
             return {**out, 'shards': [0], 'routes': scoped, 'reason': f'{len(scoped)} página(s) sueltas: 1 shard'}
+    if suite in SUITE_ROUTES and all(reflow_selector.page_route(f) for f in hits):
+        scoped = reflow_selector.scope_routes(files, exists=exists or tracked(head))
+        if scoped:
+            leer = leer or (lambda path: git('show', f'{base}:{path}'))
+            try:
+                propias = suite_routes(suite, leer(SUITE_ROUTES[suite]))
+            except (subprocess.CalledProcessError, OSError, ValueError, KeyError, TypeError) as exc:
+                return {**out, 'reason': f'no se pudieron leer las rutas de {suite} de la base ({exc}): suite completa'}
+            # scope_routes añade la portada como centinela; aquí solo cuenta si la PR la toca.
+            tocadas = {reflow_selector.page_route(f) for f in files}
+            mias = [r for r in propias if r in tocadas]
+            if propias and not mias:
+                return {**out, 'run': False, 'shards': [0],
+                        'reason': f'{len(tocadas)} página(s) sueltas, ninguna de las que mide {suite}'}
+            if mias:
+                return {**out, 'shards': [0], 'routes': mias,
+                        'reason': f'{len(mias)} de sus {len(propias)} ruta(s) tocadas: ' + ', '.join(mias)}
     return {**out, 'reason': 'cambios relevantes: ' + ', '.join(hits[:5]) + (' …' if len(hits) > 5 else '')}
 
 
