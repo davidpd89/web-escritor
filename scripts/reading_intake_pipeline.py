@@ -316,29 +316,93 @@ def amazon_cover_bytes(raw):
     return cover_bytes(raw, amazon=True)
 
 
+def author_record(name, key, authors_books, today):
+    """Ficha bibliográfica de un autor a partir de sus libros publicados (descripción y fuentes del catálogo)."""
+    titles = '; '.join(b['titulo'] for b in authors_books[:4])
+    return {'slug': key, 'nombre': name, 'tipo': 'bibliografico',
+            'descripcion': f'Libros de {name} incluidos en este catálogo: {titles}. Consulta sus ediciones, fechas de publicación y fichas editoriales en los enlaces de cada libro.',
+            'fuentes': [{'titulo': b['titulo'] + ' · ficha editorial', 'url': b['fuente_bibliografica_url']} for b in authors_books[:8]],
+            'fecha_verificacion': today}
+
+
+def books_by_author(catalogue):
+    """Índice nombre → libros publicados, en el orden del catálogo: una pasada en vez de una por autor."""
+    index = {}
+    for book in catalogue['libros']:
+        if book['estado'] == 'publicado':
+            for name in book['autores']:
+                index.setdefault(name, []).append(book)
+    return index
+
+
+def _new_author_slug(name, used):
+    key = slug(name)
+    if key in used or key == 'pagina':  # «pagina» está reservado para la paginación del índice
+        key += '-' + hashlib.sha256(name.encode()).hexdigest()[:8]
+    return key
+
+
 def update_authors(payload, catalogue, new_books, today):
     known = {a['nombre']: a for a in payload['autores']}
     used = {a['slug'] for a in payload['autores']}
+    index = books_by_author(catalogue)
     for book in new_books:
         for name in book['autores']:
             if name in known and known[name].get('tipo') != 'bibliografico':
                 continue  # Manual biography and birth date are pinned.
-            authors_books = [b for b in catalogue['libros'] if name in b['autores'] and b['estado'] == 'publicado']
             old = known.get(name)
-            key = old['slug'] if old else slug(name)
-            if key in used and not old:
-                key += '-' + hashlib.sha256(name.encode()).hexdigest()[:8]
-            titles = '; '.join(b['titulo'] for b in authors_books[:4])
-            record = {'slug': key, 'nombre': name, 'tipo': 'bibliografico',
-                      'descripcion': f'Libros de {name} incluidos en este catálogo: {titles}. Consulta sus ediciones, fechas de publicación y fichas editoriales en los enlaces de cada libro.',
-                      'fuentes': [{'titulo': b['titulo'] + ' · ficha editorial', 'url': b['fuente_bibliografica_url']} for b in authors_books[:8]],
-                      'fecha_verificacion': today}
+            key = old['slug'] if old else _new_author_slug(name, used)
+            record = author_record(name, key, index.get(name, []), today)
             if old:
                 old.update(record)
             else:
                 payload['autores'].append(record)
             known[name] = old if old else record
             used.add(key)
+
+
+# Firmas que no son personas: sin ficha de autor aunque firmen muchos libros (departamentos, sellos, colecciones).
+COLLECTIVE_AUTHORS = frozenset({'Varios autores', 'Anónimo', 'Anonimo', 'VV.AA.', 'VV. AA.', 'AA.VV.', 'Autores varios'})
+NOT_A_PERSON = re.compile(r'\b(departamento|editorial|ediciones|coleccionables|equipo|grupo|instituto|asociaci[oó]n|'
+                          r'fundaci[oó]n|universidad|ministerio|consejo|comit[eé]|redacci[oó]n|colectivo|lefebvre|'
+                          r'wolters|kluwer|aranzadi|iberley|studios?|entertainment|publishing|press|comics|magazine|s\.\s?[al](?=\.?\s*$)|ltd|inc|gmbh)\b', re.I)
+MIN_BOOKS_NEW_AUTHOR = 2
+
+
+def alta_autores(payload, catalogue, today, minimo=MIN_BOOKS_NEW_AUTHOR):
+    """Mantiene las fichas bibliográficas con el catálogo: da de alta a los autores con `minimo` libros publicados
+    y pone al día la descripción y las fuentes de los ya dados de alta cuando cambian sus libros.
+
+    05/12: desde el 06/11 las altas llegan por catalogo_amazon, que no crea autores (solo los anota), y la ingesta
+    editorial que llamaba a `update_authors` ya no corre: 15.288 de 17.288 libros publicados no tenían ningún autor
+    con ficha (García Lorca, Dickens, Quino…). Las fichas manuales (sin `tipo` bibliográfico) no se tocan; un
+    nombre que solo difiere en tildes o mayúsculas de una ficha existente tampoco se duplica."""
+    index = books_by_author(catalogue)
+    known = {a['nombre']: a for a in payload['autores']}
+    folded = {normalize_text(n) for n in known}
+    used = {a['slug'] for a in payload['autores']}
+    stats = {'altas': 0, 'actualizados': 0}
+    for name, books in index.items():
+        old = known.get(name)
+        if old is not None:
+            if old.get('tipo') != 'bibliografico':
+                continue
+            record = author_record(name, old['slug'], books, today)
+            if (record['descripcion'], record['fuentes']) != (old['descripcion'], old['fuentes']):
+                old.update(record)
+                stats['actualizados'] += 1
+            continue
+        key = normalize_text(name)
+        if (len(books) < minimo or name in COLLECTIVE_AUTHORS or NOT_A_PERSON.search(name) or not slug(name)
+                or key in folded):
+            continue
+        record = author_record(name, _new_author_slug(name, used), books, today)
+        payload['autores'].append(record)
+        known[name] = record
+        folded.add(key)
+        used.add(record['slug'])
+        stats['altas'] += 1
+    return stats
 
 
 def fill_full_synopses(catalogue, providers, http, max_books=6):

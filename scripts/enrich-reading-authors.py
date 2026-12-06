@@ -36,6 +36,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_author_links as third_party_links  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
+import reading_catalogue_store as catalogue_store  # noqa: E402
+from reading_author_wikipedia import WikipediaSummaries, fill_bios_by_qid  # noqa: E402
 
 AUTHORS = ROOT / 'data/reading-authors.json'
 REPORT = ROOT / 'data/reading-authors-wikidata.json'
@@ -106,6 +108,29 @@ def entities(ids: list[str]) -> dict:
         out.update(data.get('entities', {}))
         time.sleep(PAUSE)
     return out
+
+
+def eswiki_titles(qids: list[str]) -> dict:
+    """Título del artículo de es.wikipedia enlazado desde cada elemento (sitelink eswiki)."""
+    out = {}
+    for i in range(0, len(qids), 50):
+        data = get_json(WD, {'action': 'wbgetentities', 'ids': '|'.join(qids[i:i + 50]), 'props': 'sitelinks',
+                             'sitefilter': 'eswiki'})
+        for qid, entity in data.get('entities', {}).items():
+            title = ((entity.get('sitelinks') or {}).get('eswiki') or {}).get('title')
+            if title:
+                out[qid] = title
+        time.sleep(PAUSE)
+    return out
+
+
+def altas(payload: dict, root: Path, today: dt.date) -> dict:
+    """Autores nuevos y fichas bibliográficas al día con el catálogo publicado (reading_intake_pipeline.alta_autores)."""
+    from reading_intake_pipeline import alta_autores
+    path = root / 'data/reading-catalogue.json'
+    if not catalogue_store.exists(path):
+        return {'altas': 0, 'actualizados': 0}
+    return alta_autores(payload, catalogue_store.load(path), today.isoformat())
 
 
 def values(entity: dict, prop: str) -> list:
@@ -290,7 +315,7 @@ def save(payload: dict, report: dict, root: Path) -> None:
 
 
 def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = frozenset(), photos: bool | None = None,
-        stop=lambda: False, today: dt.date | None = None, log=print) -> dict:
+        stop=lambda: False, today: dt.date | None = None, log=print, new_authors: bool = True) -> dict:
     """Una pasada de enriquecimiento. `stop()` se consulta antes de cada autor (plazo de la carga): lo hecho queda
     guardado y lo que falta se retoma la noche siguiente. Devuelve las cifras de la pasada."""
     today = today or dt.date.today()
@@ -299,13 +324,23 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.is_file() else {}
     if photos is None:
         photos = cover_store.store_dir() is not None
+    nuevas = altas(payload, root, today) if new_authors and not only else {'altas': 0, 'actualizados': 0}
     pending = [a for a in payload['autores'] if a['nombre'] not in COLLECTIVE
                and (a['slug'] in only if only else unfinished(a, report.get(a['slug']), photos, today))]
     # Con plazo, primero lo que más se ve: autores nuevos, luego fotos pendientes y al final las rebúsquedas.
     pending.sort(key=lambda a: 0 if a['slug'] not in report else 1 if report[a['slug']].get('qid') else 2)
     if limit:
         pending = pending[:limit]
-    stats = {'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0}
+    stats = {**nuevas, 'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0}
+    # Biografías por identidad Wikidata, antes del bucle: con cientos de altas el bucle agota el plazo de la noche y
+    # las dejaría sin turno (también las de autores casados en pasadas anteriores, que el bucle ya no mira).
+    bios = WikipediaSummaries(budget=10 ** 6)
+    intentos_antes = [(k, r.get('biografia')) for k, r in report.items()]
+    try:
+        stats['biografias'] = 0 if only else fill_bios_by_qid(payload, eswiki_titles, bios, report, today.isoformat(), stop=stop)
+    except Exception as exc:  # Wikipedia caída no tumba la pasada: lo casado y las fotos se guardan igual
+        stats['biografias'] = 0
+        log(f'Biografías: error {type(exc).__name__}: {exc}')
     for n, author in enumerate(pending, 1):
         if stop():
             log(f'Autores: plazo agotado tras {n - 1}/{len(pending)}; el resto, en la próxima pasada')
@@ -350,7 +385,9 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             if n % 25 == 0:
                 save(payload, report, root)
                 log(f'{n}/{len(pending)} {stats}')
-    if stats['mirados']:
+    # Los intentos de biografía sin artículo no piden nada a Wikipedia pero sí fechan el informe: también se guardan.
+    intentos = intentos_antes != [(k, r.get('biografia')) for k, r in report.items()]
+    if stats['mirados'] or stats['altas'] or stats['actualizados'] or bios.requests or intentos:
         save(payload, report, root)
     return stats
 
