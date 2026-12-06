@@ -53,6 +53,13 @@ def comprobar_tamano(cwd, paths):
         raise FicheroDemasiadoGrande('ficheros por encima de 80 MiB, el push fallaría: ' + ', '.join(grandes))
 
 
+def en_indice(cwd, *pathspec):
+    """Rutas que el índice sigue (conflictos incluidos, sin repetir etapas). Pregunta al índice, no al árbol publicado:
+    en mitad de un merge es lo único que sabe qué está en juego; materializar ahí sería lento y ajeno."""
+    out = subprocess.run(['git', 'ls-files', '-z', '--', *pathspec], cwd=cwd, capture_output=True, check=True).stdout
+    return sorted(set(filter(None, out.decode('utf-8', 'surrogateescape').split('\0'))))
+
+
 def preparar(cwd, paths, env=None):
     """`git add -A` de `paths` sin fallar por una ruta cuyo borrado ya está en el índice.
 

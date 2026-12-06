@@ -295,8 +295,7 @@ def mezclar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
         sys.exit('Conflictos que no son generados (los resuelve una persona): ' + ', '.join(reales))
     conflictos = en_conflicto()
     if any(derivado(p, derivados) for p in conflictos if p.startswith(catalogue_store.SHARDS + '/')):
-        conflictos = sorted(set(conflictos) | {p for p in git('ls-files', '-z').stdout.split('\0')
-                                               if p.startswith(catalogue_store.SHARDS + '/')})
+        conflictos = sorted(set(conflictos) | set(git_estado.en_indice(ROOT, catalogue_store.SHARDS + '/')))
     en_main = set(git('ls-tree', '-r', '--name-only', '-z', onto).stdout.split('\0'))
     conservar = [p for p in conflictos if p in en_main]
     borrados = [p for p in conflictos if p not in en_main]
