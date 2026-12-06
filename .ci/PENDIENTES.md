@@ -334,3 +334,19 @@ Después: más fuentes/registros (decir a David dónde registrarse), estrellas G
   lo que no aporte SEO ni haga falta para la CI (¿repo privado? Ojo: Actions gratis y Pages dependen de que el repo
   sea público; medir el coste antes).
 - [ ] **Copilot:** confirmar en la facturación de GitHub que no cobra (plan gratuito; si se agota el cupo, se para).
+
+## CI por bloques (GPT 06/12 15:20, respuesta en la conversación de Actions)
+
+Ya hechos: concurrency con cancel-in-progress en todas las PR, gate sin sondeo, ruleset no strict.
+Orden propuesto (ampliar el sistema actual ci_plan.py, no crear otro):
+- [ ] P0 fiabilidad: en Pa11y, Lighthouse y Visual, si `git diff` falla el selector da relevant=false y salta la
+  prueba. Si no se puede calcular, debe dar relevant=true.
+- [ ] Ampliar ci_plan.py con blocks/routes y sus contratos (tests/test_ci_plan.py 137-144,
+  test_content_index_grupos.py, test-ci-content-lane.py). Primero el clasificador; las omisiones, en otra PR.
+- [ ] Pa11y solo en las páginas locales tocadas (15-40 min por PR).
+- [ ] Reflow por bloques (3-10 min).
+- [ ] Content indexes selectivo y conservador (10-20 min).
+- [ ] CodeQL: matriz por lenguaje cambiado; los tres lenguajes en el cron semanal (5-20 min).
+- [ ] CSP por dependencias reales; Lighthouse y Visual por URL o bloque afectados.
+- [ ] weekly-full-audit.yml 42-69: bucle que espera hasta 170 min ocupando un runner cada noche.
+- [ ] Medir los tiempos activos antes y después (objetivo: 6 PR en menos de 1,5 h, aún no garantizado).
