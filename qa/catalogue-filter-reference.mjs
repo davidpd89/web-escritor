@@ -9,7 +9,7 @@
 //              group, formatPrices, formatDiscounts }] en el orden del DOM al hidratar (el orden original).
 //   consulta: { q, estado, orden, paginas, novedad, desde, hasta, valoracion, precio_min, precio_max, precio_formato,
 //               descuento, formato: [], grupo: [], genero: [], edad: [] }
-//   ctx: { today: 'AAAA-MM-DD', offersFor(id) → [{formato, pct}], ratingFor(id) → nota|null, rankFor(id) → puesto|null }
+//   ctx: { today: 'AAAA-MM-DD', offersChecked: 'AAAA-MM-DD' (último barrido), offersFor(id) → [{formato, pct}], ratingFor(id) → nota|null, rankFor(id) → puesto|null }
 //        Sin mercado (la QA lo vacía), los tres devuelven vacío.
 
 export const FACETS = ['grupo', 'genero', 'edad', 'formato'];
@@ -31,7 +31,8 @@ export function filtrar(libros, consulta, ctx = {}) {
   const rankFor = ctx.rankFor || (() => null);
   const ageDays = s => isDay(s) ? (Date.parse(today + 'T00:00:00Z') - Date.parse(s + 'T00:00:00Z')) / 86400000 : NaN;
   const isNew = (s, window) => { const days = ageDays(s); return window === 'proximamente' ? days < 0 : days >= 0 && (window === '15' ? days < 15 : days <= Number(window)); };
-  const offerCurrent = checked => isDay(checked) && (Date.parse(today) - Date.parse(checked)) / 864e5 <= OFFER_MAX_DAYS;
+  // «formato:%» sin fecha = reconfirmada en el último barrido (ctx.offersChecked, de ofertas-estado.json).
+  const offerCurrent = own => { const checked = own || ctx.offersChecked; return isDay(checked) && (Date.parse(today) - Date.parse(checked)) / 864e5 <= OFFER_MAX_DAYS; };
   const formatDiscounts = b => (b.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => offerCurrent(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
   const cats = b => b.categories.split(' ');
   const formatsOf = b => new Set([...(b.formats || '').split(' '), ...offersFor(b.bookId).map(o => o.formato)]);
