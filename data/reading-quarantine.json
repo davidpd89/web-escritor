@@ -1,4 +1,78 @@
 {
-  "libros": [],
+  "libros": [
+    {
+      "categorias": [
+        "comic-y-novela-grafica",
+        "fantasia",
+        "juvenil",
+        "misterio-y-thriller"
+      ],
+      "causa": "contrato de datos test_no_meta_description_or_card_opens_with_a_shouted_tagline: AssertionError: <re.Match object; span=(N, N), match='¡DOSTOYEVSKI MUEVE FICHA!",
+      "desde": "2026-12-06",
+      "fuente": "https://www.amazon.es/dp/8467984678",
+      "intentos": 1,
+      "isbn": "9788467984675",
+      "libro": {
+        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788467984675&tag=davidporto-21",
+        "anio_publicacion": 2026,
+        "autores": [
+          "Kafka Asagiri",
+          "Sango Harukawa"
+        ],
+        "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+        "descripcion_breve": "Bungou stray dogs 10 (Nuevo pvp), de Kafka Asagiri, Sango Harukawa. Edición de Norma Editorial en castellano, en tapa blanda. Consta de 196 páginas. La editorial la incluye en cómic y novela gráfica. Publicación editorial: 2026-11-17.",
+        "descripcion_original_confirmada": true,
+        "edicion": "Tapa blanda · Norma Editorial",
+        "editorial": "Norma Editorial",
+        "editorial_catalogo_slug": "norma-editorial",
+        "estado": "publicado",
+        "fecha_actualizacion": "2026-11-28",
+        "fecha_publicacion": "2026-11-17",
+        "fecha_verificacion": "2026-11-19",
+        "formato_edicion": "tapa-blanda",
+        "formatos_amazon_buscados": "2026-11-27",
+        "formatos_compra": [
+          {
+            "fecha_verificacion": "2026-12-06",
+            "formato": "tapa-blanda",
+            "fuente_url": "https://www.amazon.es/dp/8467984678",
+            "precio_centimos": 950,
+            "precio_referencia_centimos": 1000,
+            "url": "https://www.amazon.es/dp/8467984678?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+          }
+        ],
+        "fuente_bibliografica_url": "https://www.amazon.es/dp/8467984678",
+        "fuente_publicacion_url": "https://www.amazon.es/dp/8467984678",
+        "id": "isbn-9788467984675",
+        "idioma": "es",
+        "isbn13": "9788467984675",
+        "numero_paginas": 196,
+        "portada_alto": 500,
+        "portada_ancho": 357,
+        "portada_edicion_verificada": true,
+        "portada_fecha_revision": "2026-11-25",
+        "portada_fuente_url": "https://m.media-amazon.com/images/I/51Us-xYADlL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9788467984675.webp",
+        "portada_sustituida": true,
+        "portadas_amazon_buscadas": "2026-11-25",
+        "precios_amazon_revision": "2026-12-06",
+        "resenas": [
+          {
+            "fecha_verificacion": "2026-11-19",
+            "titulo": "Buscar reseñas en Goodreads",
+            "url": "https://www.goodreads.com/search?q=9788467984675"
+          }
+        ],
+        "sinopsis_breve": "¡DOSTOYEVSKI MUEVE FICHA!ras la batalla contra Guild parece que la paz ha retornado a las calles deokohama, lo cual propicia un mortal aburrimiento entre…",
+        "sinopsis_completa": "¡DOSTOYEVSKI MUEVE FICHA!ras la batalla contra Guild parece que la paz ha retornado a las calles deokohama, lo cual propicia un mortal aburrimiento entre los miembrose la agencia. Por suerte para ellos, los delincuentes de poca monta que seabían mantenido a la sombra durante el reinado de Guild no tardan enalir de sus escondrijos. A su vez, Atsushi se verá envuelto en un caso personalue evocará recuerdos de su pasado en el orfanato y Kunikida deberáemostrar la integridad de sus ideales. No obstante, los delincuentes deercera no son los únicos que se están movilizando",
+        "sinopsis_fuente_url": "https://www.todostuslibros.com/libros/bungou-stray-dogs-10-nuevo-pvp_978-84-679-8467-5",
+        "sinopsis_tipo": "extracto_editorial",
+        "slug": "bungou-stray-dogs-10-nuevo-pvp-9788467984675",
+        "titulo": "Bungou stray dogs 10 (Nuevo pvp)"
+      },
+      "motivo": "isbn-9788467984675: contrato de datos test_no_meta_description_or_card_opens_with_a_shouted_tagline: AssertionError: <re.Match object; span=(0, 29), match='¡DOSTOYEVSKI MUEVE FICHA!ras '> is not None : ('isbn-9788467984675', '¡DOSTOYEVSKI MUEVE FICHA!ras la batalla contra Guild parece que la paz ha retorn')",
+      "ultimo_intento": "2026-12-06"
+    }
+  ],
   "schema_version": 1
 }
