@@ -48,6 +48,7 @@ COLLECTIVE = {'Varios autores', 'Anónimo'}
 # por noche. Wikimedia pide peticiones en serie, no un ritmo; el freno real es su 429 con Retry-After, que get_json y
 # get_bytes respetan. WIKIMEDIA_PAUSA permite poner una pausa opcional (0 = sin pausa).
 PAUSE = float(os.getenv('WIKIMEDIA_PAUSA', '0') or 0)
+MAX_RETRY_AFTER = 120  # s: un plazo mayor aplaza el autor en vez de esperar en la pasada
 # Oficios de escritura y libro ilustrado: deshacen empates entre homónimos.
 WRITING = {
     'Q36180', 'Q482980', 'Q6625963', 'Q49757', 'Q4853732', 'Q11774202', 'Q12144794', 'Q15949613', 'Q15980158',
@@ -73,17 +74,25 @@ def norm(text: str) -> str:
 
 def fetch(url: str, timeout: int, read):
     """Una petición en serie con reintentos: ante red caída o 429 espera lo que pida el servidor (Retry-After) o un
-    plazo creciente. Es el único freno: sin él, una pasada sin pausa fija acabaría en errores por autor."""
+    plazo creciente. Es el único freno: sin él, una pasada sin pausa fija acabaría en errores por autor.
+    Un 4xx distinto de 408/429 es permanente y sale sin reintentar; un Retry-After mayor que MAX_RETRY_AFTER no se
+    adelanta: el error sube y el autor queda para la próxima pasada (CodeRabbit, #1863)."""
     for attempt in range(4):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return read(resp)
-        except Exception as exc:  # noqa: BLE001 - red o 429: se reintenta igual
-            if attempt == 3:
+        except Exception as exc:  # noqa: BLE001 - red, 5xx, 408 o 429: se reintenta
+            code = getattr(exc, 'code', None)
+            if attempt == 3 or (isinstance(code, int) and 400 <= code < 500 and code not in (408, 429)):
                 raise
             wait = getattr(exc, 'headers', None) and exc.headers.get('Retry-After')
-            time.sleep(min(int(wait), 120) if wait and str(wait).isdigit() else 10 * (attempt + 1))
+            if wait and str(wait).isdigit():
+                if int(wait) > MAX_RETRY_AFTER:
+                    raise
+                time.sleep(int(wait))
+            else:
+                time.sleep(10 * (attempt + 1))
     return None
 
 
@@ -328,6 +337,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             log(f'Autores: plazo agotado tras {n - 1}/{len(pending)}; el resto, en la próxima pasada')
             break
         stats['mirados'] += 1
+        previo, conocido = {}, None
         try:
             # Un QID ya verificado entra siempre entre los candidatos y se revalida con datos frescos: una búsqueda
             # vacía o caída no deshace la verificación (06/12: Michel Foucault, Q44272, quedó «sin candidato» en el
@@ -372,7 +382,12 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             if photos:
                 report[author['slug']]['fotos'] = PHOTO_SEARCH
         except Exception as exc:  # un autor raro no tumba la pasada; se reintenta en la siguiente
-            report.pop(author['slug'], None)
+            # Lo verificado se conserva (si no, el informe pierde el QID que la ficha sigue enlazando); lo nuevo se
+            # quita para reintentarlo (CodeRabbit, #1863).
+            if conocido:
+                report[author['slug']] = previo
+            else:
+                report.pop(author['slug'], None)
             log(f'  {author["slug"]}: error {type(exc).__name__}: {exc}')
         finally:  # también tras el `continue` de un autor sin casar: el punto de control nunca se salta
             if n % 25 == 0:

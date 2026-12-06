@@ -135,6 +135,15 @@ class Pasada(unittest.TestCase):
             enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
         self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['motivo'], 'escritor')
 
+    def test_error_de_red_conserva_lo_verificado_y_quita_lo_nuevo(self):
+        """CodeRabbit (#1863): si `entities` agota los reintentos, el autor verificado no pierde su QID."""
+        informe = self.leer('reading-authors-wikidata.json')
+        informe['nueva'] = {'qid': 'Q7', 'motivo': 'escritor', 'ids': []}
+        (self.root / 'data/reading-authors-wikidata.json').write_text(json.dumps(informe), encoding='utf-8')
+        with patch.object(enrich, 'search', return_value=[]),                 patch.object(enrich, 'entities', side_effect=OSError('caída')):
+            enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
+        self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['qid'], 'Q7')
+
     def test_nothing_pending_writes_nothing(self):
         antes = (self.root / 'data/reading-authors.json').read_bytes()
         with patch.object(enrich, 'search') as search:
@@ -262,6 +271,30 @@ class Ritmo(unittest.TestCase):
             self.assertEqual(enrich.get_bytes('https://upload.wikimedia.org/x.jpg'), b'webp')
         dormir.assert_called_once_with(7)
 
+
+    def _http(self, code, retry_after=None):
+        import email.message
+        import io
+        import urllib.error
+        cabeceras = email.message.Message()
+        if retry_after:
+            cabeceras['Retry-After'] = retry_after
+        return urllib.error.HTTPError('u', code, 'x', cabeceras, io.BytesIO())
+
+    def test_404_no_se_reintenta(self):
+        with patch.object(enrich.urllib.request, 'urlopen', side_effect=[self._http(404)]) as abrir,                 patch.object(enrich.time, 'sleep') as dormir:
+            with self.assertRaises(Exception):
+                enrich.get_bytes('https://upload.wikimedia.org/x.jpg')
+        self.assertEqual(abrir.call_count, 1)
+        dormir.assert_not_called()
+
+    def test_retry_after_largo_aplaza_sin_adelantarse(self):
+        """Con Retry-After mayor que el tope no se vuelve a pedir antes de tiempo: el autor queda para otra pasada."""
+        with patch.object(enrich.urllib.request, 'urlopen', side_effect=[self._http(429, '180')]) as abrir,                 patch.object(enrich.time, 'sleep') as dormir:
+            with self.assertRaises(Exception):
+                enrich.get_bytes('https://upload.wikimedia.org/x.jpg')
+        self.assertEqual(abrir.call_count, 1)
+        dormir.assert_not_called()
 
 if __name__ == '__main__':
     unittest.main()
