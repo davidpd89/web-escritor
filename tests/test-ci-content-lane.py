@@ -14,8 +14,8 @@ lane = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(lane)
 
 EXCLUDED = (
-    "analytics-taxonomy-qa", "cross-engine-smoke", "csp-public-shell-qa", "navigation-roundtrip-audit",
-    "public-time-semantics-qa", "runtime-scoping-qa", "sitewide-console-errors-qa", "small-ui-audit",
+    "carcasa-publica-qa", "cross-engine-smoke", "navigation-roundtrip-audit",
+    "public-time-semantics-qa", "sitewide-console-errors-qa", "small-ui-audit",
 )
 fallos = 0
 
@@ -146,7 +146,9 @@ for name in EXCLUDED:
     if "paths-ignore:" in block:
         lista = re.findall(r"^      - '([^'!][^']*)'", block, re.M)
     else:
-        lista = re.findall(r"^      - '!([^']*)'", block, re.M)
+        # Forma `paths:` con negaciones: las primeras son CONTENT_GLOBS; después pueden venir exclusiones
+        # propias del workflow (p. ej. .github/**, docs/**), que no forman parte del contrato.
+        lista = re.findall(r"^      - '!([^']*)'", block, re.M)[: len(lane.CONTENT_GLOBS)]
     if lista != list(lane.CONTENT_GLOBS):
         falla(f"{name}: la exclusión no coincide con CONTENT_GLOBS")
     if f"{name}.yml" not in weekly:

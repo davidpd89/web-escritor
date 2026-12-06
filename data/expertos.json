@@ -43,7 +43,7 @@
       "id": "ciberseguridad",
       "nombre": "Ciberseguridad",
       "mision": "Vulnerabilidades en el código y cabeceras de seguridad en producción.",
-      "workflows": ["codeql", "csp-public-shell-qa", "live-security-headers-audit", "assistant-hardening-qa", "runtime-scoping-qa"],
+      "workflows": ["codeql", "carcasa-publica-qa", "live-security-headers-audit", "assistant-hardening-qa"],
       "descartados": [
         {"herramienta": "Semgrep", "motivo": "CodeQL y SonarCloud ya cubren JavaScript y Python; se revisa si aparecen fallos que no ven."}
       ]
@@ -137,7 +137,7 @@
       "id": "analitica",
       "nombre": "Analítica y privacidad",
       "mision": "Medir sin romper el consentimiento ni enviar datos a quien no toca.",
-      "workflows": ["analytics-hostname-allowlist-qa", "analytics-taxonomy-qa", "consent-banner-visual-viewport-qa", "newsletter-consent-qa", "privacy-legal-browser-qa", "third-party-integrations-qa"],
+      "workflows": ["analytics-hostname-allowlist-qa", "carcasa-publica-qa", "consent-banner-visual-viewport-qa", "newsletter-consent-qa", "privacy-legal-browser-qa", "third-party-integrations-qa"],
       "cubiertos": [
         {"herramienta": "GDPR Site Auditor", "motivo": "privacy-legal-browser-qa ya comprueba consentimiento, cookies y textos legales."},
         {"herramienta": "Klaro", "motivo": "El sitio ya tiene su propio banner de consentimiento, probado en CI."}
