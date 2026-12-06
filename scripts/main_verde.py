@@ -31,6 +31,7 @@ import os
 import subprocess
 import sys
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -41,16 +42,28 @@ FLUJO = 'main-contratos.yml'
 ACTIVOS = ('in_progress', 'queued', 'waiting', 'pending', 'requested')
 ESPERA_MIN = 45
 CADA_S = 60
-# Relojes (cron de reading-catalogue-sync.yml) tras los que esta noche queda otro: el último no difiere nunca.
-# tests/test_main_verde.py comprueba que son todos los crons del workflow menos el último.
-RELOJ_CON_SIGUIENTE = ('17 0 * * *', '47 1 * * *')
+# Relojes (cron de reading-catalogue-sync.yml) tras los que esta noche queda otro -> hora UTC (h, m) de ese otro.
+# El último no difiere nunca. tests/test_main_verde.py comprueba que son todos los crons del workflow menos el último
+# y que cada valor es el cron siguiente.
+RELOJ_CON_SIGUIENTE = {'17 0 * * *': (1, 47), '47 1 * * *': (3, 17)}
 ESPERA_CON_SIGUIENTE_MIN = 15
 DIFERIDA = 'carga-diferida.json'     # en $RUNNER_TEMP; noche.py cerrar la apunta `aplazado`
 
 
-def queda_otro_reloj(entorno):
-    """True si esta ejecución es un cron con otro reloj detrás esta noche (EVENTO/RELOJ del workflow)."""
-    return entorno.get('EVENTO') == 'schedule' and entorno.get('RELOJ', '').strip() in RELOJ_CON_SIGUIENTE
+def queda_otro_reloj(entorno, ahora=None):
+    """True si esta ejecución es un cron con otro reloj detrás esta noche (EVENTO/RELOJ del workflow).
+
+    El cron con el que arrancó no basta: Actions arranca los schedule con retraso (horas, a veces; ver
+    workers/intake-dispatch.mjs), y un 00:17 que empieza a las 03:30 ya no tiene detrás el 03:17. Solo queda otro si
+    su hora UTC aún no ha pasado; si ya pasó, esta es la última oportunidad y falla abierto como antes.
+    """
+    if entorno.get('EVENTO') != 'schedule':
+        return False
+    siguiente = RELOJ_CON_SIGUIENTE.get(entorno.get('RELOJ', '').strip())
+    if siguiente is None:
+        return False
+    ahora = ahora or datetime.now(timezone.utc)
+    return (ahora.hour, ahora.minute) < siguiente
 
 
 def diferir(motivo, entorno, imprimir):
@@ -148,7 +161,7 @@ def esperar(consulta=gh_runs, dormir=time.sleep, reloj=time.monotonic, imprimir=
 
 
 def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejecutar, dormir=time.sleep,
-              reloj=time.monotonic, imprimir=print, entorno=None, existe=None):
+              reloj=time.monotonic, imprimir=print, entorno=None, existe=None, ahora=None):
     """0 si la carga puede seguir; 1 si main falla de verdad en su HEAD (con la firma anotada)."""
     entorno = os.environ if entorno is None else entorno
     existe = existe or (lambda f: Path(f).is_file())
@@ -161,7 +174,7 @@ def comprobar(consulta=gh_runs, firmas=gh_firmas, ejecutar=confirmar_fallos.ejec
                      else f'{FLUJO} sin ejecuciones terminadas' if final[0] == 'desconocido'
                      else f'la última {FLUJO} acabó cancelada sin otra posterior' if cancelada_sin_sustituta[0]
                      else None)
-    if sin_comprobar and queda_otro_reloj(entorno) and diferir(sin_comprobar, entorno, imprimir):
+    if sin_comprobar and queda_otro_reloj(entorno, ahora) and diferir(sin_comprobar, entorno, imprimir):
         return 0
     if final is None or final[0] == 'en_curso':
         return 0

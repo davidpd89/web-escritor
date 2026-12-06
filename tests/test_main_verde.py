@@ -7,6 +7,7 @@ import json
 import sys
 import tempfile
 import unittest
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -199,14 +200,15 @@ class MainVerdeTest(unittest.TestCase):
 class CargaDiferidaTest(unittest.TestCase):
     """CI-026: con main sin comprobar y otro reloj detrás esta noche, la carga se difiere en vez de fallar abierta."""
 
-    def comprobar(self, lecturas, reloj_cron='17 0 * * *', evento='schedule', firmas=(), rc_test=1):
+    def comprobar(self, lecturas, reloj_cron='17 0 * * *', evento='schedule', firmas=(), rc_test=1,
+                  ahora=datetime(2026, 12, 7, 0, 40, tzinfo=timezone.utc)):
         with tempfile.TemporaryDirectory() as tmp:
             salida_gh = Path(tmp, 'out')
             entorno = {'RUNNER_TEMP': tmp, 'GITHUB_OUTPUT': str(salida_gh), 'EVENTO': evento, 'RELOJ': reloj_cron,
                        'MAIN_VERDE_YA_ESPERADO': 'true'}
             salida = []
             rc = mv.comprobar(lecturas, lambda _id: list(firmas), lambda cmd: (rc_test, 'traza'), lambda _s: None,
-                              lambda: 0, salida.append, entorno, existe=lambda f: True)
+                              lambda: 0, salida.append, entorno, existe=lambda f: True, ahora=ahora)
             diferida = Path(tmp, mv.DIFERIDA).is_file()
             out = salida_gh.read_text(encoding='utf-8') if salida_gh.exists() else ''
             return rc, diferida, out, '\n'.join(salida)
@@ -238,12 +240,29 @@ class CargaDiferidaTest(unittest.TestCase):
                 rc, diferida, out, _ = self.comprobar(en_curso, reloj_cron, evento)
                 self.assertEqual((rc, diferida, out), (0, False, ''), 'sin otro reloj: falla abierto como antes')
 
+    def test_reloj_retrasado_mas_alla_del_siguiente_no_difiere(self):
+        # Codex P2 en #1900: un 00:17 que arranca tarde (pasadas las 03:17) es ya la última oportunidad.
+        en_curso = lambda: [run(3, status='in_progress', conclusion='')]  # noqa: E731
+        casos = (('17 0 * * *', datetime(2026, 12, 7, 1, 46, tzinfo=timezone.utc), True),
+                 ('17 0 * * *', datetime(2026, 12, 7, 1, 47, tzinfo=timezone.utc), False),
+                 ('17 0 * * *', datetime(2026, 12, 7, 3, 30, tzinfo=timezone.utc), False),
+                 ('47 1 * * *', datetime(2026, 12, 7, 3, 16, tzinfo=timezone.utc), True),
+                 ('47 1 * * *', datetime(2026, 12, 7, 3, 17, tzinfo=timezone.utc), False),
+                 ('47 1 * * *', datetime(2026, 12, 7, 8, 28, tzinfo=timezone.utc), False))
+        for reloj_cron, ahora, difiere in casos:
+            with self.subTest(reloj_cron=reloj_cron, ahora=ahora.time()):
+                rc, diferida, _, _ = self.comprobar(en_curso, reloj_cron, ahora=ahora)
+                self.assertEqual((rc, diferida), (0, difiere))
+
     def test_reloj_con_siguiente_son_todos_los_crons_menos_el_ultimo(self):
         import yaml
         wf = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8'))
         crons = [c['cron'] for c in wf[True]['schedule']]
         por_hora = sorted(crons, key=lambda c: (int(c.split()[1]), int(c.split()[0])))
         self.assertEqual(sorted(mv.RELOJ_CON_SIGUIENTE), sorted(por_hora[:-1]))
+        for actual, siguiente in zip(por_hora, por_hora[1:]):
+            minuto, hora = siguiente.split()[:2]
+            self.assertEqual(mv.RELOJ_CON_SIGUIENTE[actual], (int(hora), int(minuto)))
 
     def test_el_libro_apunta_aplazada_la_carga_diferida(self):
         import os
