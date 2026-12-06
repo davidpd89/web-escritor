@@ -51,6 +51,15 @@ class Pendientes(unittest.TestCase):
         self.assertFalse(enrich.unfinished({}, {'qid': 'Q1', 'ids': [], 'descripcion': D}, False, HOY))
 
 
+class EtiquetaMul(unittest.TestCase):
+    def test_autor_con_solo_etiqueta_mul_casa(self):
+        """06/12: Q44272 (Michel Foucault) solo tenía la etiqueta «mul» y salía «sin candidato»."""
+        self.assertIn('mul', enrich.LANGUAGES.split('|'))
+        ent = human('Q44272', 'x')
+        ent['labels'] = {'mul': {'value': 'Michel Foucault'}}
+        self.assertEqual(enrich.choose('Michel Foucault', {'Q44272': ent}), ('Q44272', 'escritor'))
+
+
 class Descripcion(unittest.TestCase):
     def test_spanish_short_description_only(self):
         casos = {'economista indio': 'economista indio', 'Escritora española': 'escritora española',

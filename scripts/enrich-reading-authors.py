@@ -106,11 +106,16 @@ def search(name: str) -> list[str]:
     return ids
 
 
+# «mul» es la etiqueta común a todos los idiomas: Wikidata está quitando las etiquetas por idioma que la repiten
+# (06/12: Michel Foucault, Q44272, solo tenía «mul» y el nombre ya no casaba → «sin candidato»).
+LANGUAGES = 'mul|es|en|ca|gl|eu|fr|it|de|pt'
+
+
 def entities(ids: list[str]) -> dict:
     out = {}
     for i in range(0, len(ids), 50):
         data = get_json(WD, {'action': 'wbgetentities', 'ids': '|'.join(ids[i:i + 50]),
-                             'props': 'labels|aliases|descriptions|claims|sitelinks', 'languages': 'es|en|ca|gl|eu|fr|it|de|pt'})
+                             'props': 'labels|aliases|descriptions|claims|sitelinks', 'languages': LANGUAGES})
         out.update(data.get('entities', {}))
         time.sleep(PAUSE)
     return out
