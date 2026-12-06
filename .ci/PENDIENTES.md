@@ -407,3 +407,9 @@ Orden propuesto (ampliar el sistema actual ci_plan.py, no crear otro):
 - CrUX OK y automático en gsc-sitemaps. Portada: plan conjunto con David, prototipo local antes de main; #1892 no se fusiona.
 - Alarma única 21:25 (la de 9:25 borrada).
 - 06/12 21:40: #1891 MERGED. #1893: parity bajó de 1949 a 3 páginas (magia-con-coste, politica-de-recomendaciones, portal-fantasy-espanol, HTML a mano) → arregladas en commit nuevo; esperar CI. Job recommendations dio «1 consultas sin paridad (de 452)»: comprobar si repite. Luego fusionar #1893 y update-branch #1859.
+
+## PRIORITARIO 06/12 noche
+- Auditoría GPT de Actions/CI/PR: .ci/auditoria-actions/auditoria-gpt-2026-12-06.md. Revisar punto a punto (P0 CI-020, CI-006/015, CI-007; P1 CI-021/004, 022, 018, 016, 017, 019; método CI-023..030; CI-034, CI-035): verificar, preguntar a GPT lo que falte, implementar por método con test, marcar aquí cada punto.
+- Cupo Workers: correos del 75 % y el 90 % de 100.000 peticiones diarias (06/12). Medir qué script/ruta lo gasta (GraphQL), reducir (assets estáticos no cuentan; revisar run_worker_first, Pages Functions, bots, CI que pega a producción) y avisar al 80 % por ntfy.
+- CodeRabbit: en OSS es gratis pero con límite por hora; la #1891 se quedó sin revisar por ese límite. Pedir @coderabbitai review más tarde o espaciar las PR.
+- Alarmas: 2:35 y 7:45 del 07/12 (trabajo autónomo).
