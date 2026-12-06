@@ -95,7 +95,7 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
     """Devuelve {'run': bool, 'shards': [...], 'lane': str, 'detail_budget': int, 'reason': str}."""
     full = FULL_SHARDS.get(suite, 1)
     out = {'run': True, 'shards': list(range(full)), 'lane': 'full', 'detail_budget': DETAIL_BUDGET_MAIN, 'reason': '',
-           'force': False}
+           'force': False, 'routes': []}
     if event != 'pull_request' or not base:
         out['reason'] = f'evento {event or "desconocido"}: suite completa'
         return out
@@ -134,6 +134,12 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
     if suite == 'pa11y' and lane == 'content':
         # La muestra de la vía de contenido la audita entera un shard.
         return {**out, 'shards': [0], 'reason': 'vía de contenido: 1 shard'}
+    if suite == 'pa11y' and all(reflow_selector.page_route(f) for f in hits):
+        # Solo páginas HTML sueltas (≤40, ninguna borrada, nada compartido: CSS, JS, datos, generadores, .pa11yci):
+        # se auditan esas páginas y la portada en un shard, en vez de la muestra del sitemap en 4 (15-40 min por PR).
+        scoped = reflow_selector.scope_routes(files, exists=exists or tracked(head))
+        if scoped:
+            return {**out, 'shards': [0], 'routes': scoped, 'reason': f'{len(scoped)} página(s) sueltas: 1 shard'}
     return {**out, 'reason': 'cambios relevantes: ' + ', '.join(hits[:5]) + (' …' if len(hits) > 5 else '')}
 
 
@@ -150,7 +156,8 @@ def main() -> int:
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
             fh.write(f"run={run}\nshards={json.dumps(result['shards'])}\ntotal={len(result['shards'])}\n"
                      f"lane={result['lane']}\ndetail_budget={result['detail_budget']}\n"
-                     f"force={'true' if result.get('force') else 'false'}\n")
+                     f"force={'true' if result.get('force') else 'false'}\n"
+                     f"routes={','.join(result.get('routes') or [])}\n")
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as fh:
             fh.write(f"### Plan de CI ({suite}): {'se ejecuta' if result['run'] else 'no aplica'}, "

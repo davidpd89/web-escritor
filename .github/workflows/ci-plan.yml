@@ -33,6 +33,9 @@ on:
         value: ${{ jobs.plan.outputs.detail_budget }}
       force:
         value: ${{ jobs.plan.outputs.force }}
+      routes:
+        description: 'rutas sueltas a auditar, separadas por comas (vacío = la selección de siempre)'
+        value: ${{ jobs.plan.outputs.routes }}
 
 permissions:
   contents: read
@@ -48,6 +51,7 @@ jobs:
       lane: ${{ steps.plan.outputs.lane }}
       detail_budget: ${{ steps.plan.outputs.detail_budget }}
       force: ${{ steps.plan.outputs.force }}
+      routes: ${{ steps.plan.outputs.routes }}
     steps:
       - name: Checkout (solo scripts, sin blobs)
         uses: actions/checkout@v7
