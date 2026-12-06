@@ -199,5 +199,38 @@ class ContratoDeSalida(unittest.TestCase):
             build.load_author_records(ruta)  # ValidationError si escribe un campo que el contrato no admite
 
 
+class Ritmo(unittest.TestCase):
+    """06/12: con 1 s fijo tras cada petición la carga miraba 182 de 801 autores por noche. El único freno es el
+    servicio (429 + Retry-After), también al bajar la foto."""
+
+    def test_sin_pausa_fija_por_defecto(self):
+        with patch.dict('os.environ', {}, clear=False):
+            import os
+            os.environ.pop('WIKIMEDIA_PAUSA', None)
+            spec2 = importlib.util.spec_from_file_location('enrich_ritmo', ROOT / 'scripts/enrich-reading-authors.py')
+            mod = importlib.util.module_from_spec(spec2)
+            spec2.loader.exec_module(mod)
+        self.assertEqual(mod.PAUSE, 0)
+
+    def test_429_con_retry_after_se_reintenta_al_bajar_la_foto(self):
+        import email.message
+        import io
+        import urllib.error
+        cabeceras = email.message.Message()
+        cabeceras['Retry-After'] = '7'
+        respuestas = [urllib.error.HTTPError('u', 429, 'Too Many Requests', cabeceras, io.BytesIO()),
+                      io.BytesIO(b'webp')]
+
+        def abrir(req, timeout):
+            r = respuestas.pop(0)
+            if isinstance(r, Exception):
+                raise r
+            return r
+
+        with patch.object(enrich.urllib.request, 'urlopen', side_effect=abrir),                 patch.object(enrich.time, 'sleep') as dormir:
+            self.assertEqual(enrich.get_bytes('https://upload.wikimedia.org/x.jpg'), b'webp')
+        dormir.assert_called_once_with(7)
+
+
 if __name__ == '__main__':
     unittest.main()

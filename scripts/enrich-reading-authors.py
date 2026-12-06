@@ -24,6 +24,7 @@ import datetime as dt
 import html
 import io
 import json
+import os
 import re
 import sys
 import time
@@ -43,7 +44,10 @@ WD = 'https://www.wikidata.org/w/api.php'
 COMMONS = 'https://commons.wikimedia.org/w/api.php'
 UA = 'catalogo-lecturas-bot/1.0 (generador estatico; contacto en la web)'
 COLLECTIVE = {'Varios autores', 'Anónimo'}
-PAUSE = 1.0
+# Sin pausa propia entre peticiones (06/12): con 1 s fijo cada autor costaba ~16 s y la carga solo miraba 182 de 801
+# por noche. Wikimedia pide peticiones en serie, no un ritmo; el freno real es su 429 con Retry-After, que get_json y
+# get_bytes respetan. WIKIMEDIA_PAUSA permite poner una pausa opcional (0 = sin pausa).
+PAUSE = float(os.getenv('WIKIMEDIA_PAUSA', '0') or 0)
 # Oficios de escritura y libro ilustrado: deshacen empates entre homónimos.
 WRITING = {
     'Q36180', 'Q482980', 'Q6625963', 'Q49757', 'Q4853732', 'Q11774202', 'Q12144794', 'Q15949613', 'Q15980158',
@@ -67,25 +71,29 @@ def norm(text: str) -> str:
     return re.sub(r'[^a-z0-9]+', ' ', text).strip()
 
 
-def get_json(url: str, params: dict) -> dict:
-    query = urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': 2})
+def fetch(url: str, timeout: int, read):
+    """Una petición en serie con reintentos: ante red caída o 429 espera lo que pida el servidor (Retry-After) o un
+    plazo creciente. Es el único freno: sin él, una pasada sin pausa fija acabaría en errores por autor."""
     for attempt in range(4):
         try:
-            req = urllib.request.Request(f'{url}?{query}', headers={'User-Agent': UA})
-            with urllib.request.urlopen(req, timeout=30) as resp:
-                return json.load(resp)
-        except Exception as exc:  # red o 429: espera lo que pida el servidor (o creciente) y reintenta
+            req = urllib.request.Request(url, headers={'User-Agent': UA})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return read(resp)
+        except Exception as exc:  # noqa: BLE001 - red o 429: se reintenta igual
             if attempt == 3:
                 raise
             wait = getattr(exc, 'headers', None) and exc.headers.get('Retry-After')
             time.sleep(min(int(wait), 120) if wait and str(wait).isdigit() else 10 * (attempt + 1))
-    return {}
+    return None
+
+
+def get_json(url: str, params: dict) -> dict:
+    query = urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': 2})
+    return fetch(f'{url}?{query}', 30, json.load) or {}
 
 
 def get_bytes(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={'User-Agent': UA})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return resp.read()
+    return fetch(url, 60, lambda resp: resp.read())
 
 
 def search(name: str) -> list[str]:
