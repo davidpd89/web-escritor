@@ -36,12 +36,10 @@ env:
   GH_TOKEN: ${{ github.token }}
   GH_REPO: ${{ github.repository }}
   WORKFLOWS: >-
-    analytics-taxonomy-qa.yml
+    carcasa-publica-qa.yml
     cross-engine-smoke.yml
-    csp-public-shell-qa.yml
     navigation-roundtrip-audit.yml
     public-time-semantics-qa.yml
-    runtime-scoping-qa.yml
     sitewide-console-errors-qa.yml
     small-ui-audit.yml
     lighthouse-ci.yml

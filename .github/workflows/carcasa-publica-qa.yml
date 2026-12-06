@@ -1,0 +1,153 @@
+name: QA de la carcasa pública
+
+# Une Analytics taxonomy QA, CSP public shell QA y Runtime scoping QA (antes, tres jobs en cada PR con su
+# npm ci y su Playwright cada uno): mismas comprobaciones en un job, y solo si cambia lo que se publica.
+on:
+  pull_request:
+    paths:
+      - '**'
+      # Vía rápida: un PR solo de contenido generado (scripts/ci_content_lane.py CONTENT_GLOBS) no lo dispara;
+      # lo cubre weekly-full-audit.yml.
+      - '!assets/page-order.generated.js'
+      - '!assets/reading-market.json'
+      - '!assets/reading-covers/isbn-*.webp'
+      - '!assets/reading-audio/*.mp3'
+      - '!assets/pinterest/feeds/*.xml'
+      - '!data/reading-catalogue.json'
+      - '!data/reading-catalogue/*.json'
+      - '!data/reading-catalogue/libros/*.json'
+      - '!data/reading-authors.json'
+      - '!data/reading-publishers.json'
+      - '!data/reading-intake-state.json'
+      - '!data/reading-covers-store.json'
+      - '!data/reading-author-links.json'
+      - '!data/reading-authors-wikidata.json'
+      - '!data/reading-amazon-audit.json'
+      - '!data/reading-classification-gpt.json'
+      - '!data/reading-classification-verdicts.json'
+      - '!data/reading-pinterest-state.json'
+      - '!data/reading-quarantine.json'
+      - '!data/reading-texts/*.json'
+      - '!data/reading-author-texts/*.json'
+      - '!data/reading-publisher-texts/*.json'
+      - '!data/content-registry.json'
+      - '!recomendaciones/index.html'
+      - '!recomendaciones/autores/index.html'
+      - '!recomendaciones/editoriales/index.html'
+      - '!recomendaciones/libros/*/index.html'
+      - '!recomendaciones/pagina/*/index.html'
+      - '!recomendaciones/autores/*/index.html'
+      - '!recomendaciones/autores/pagina/*/index.html'
+      - '!recomendaciones/editoriales/*/index.html'
+      - '!recomendaciones/editoriales/*/pagina/*/index.html'
+      - '!recomendaciones/generos/index.html'
+      - '!recomendaciones/generos/*/index.html'
+      - '!recomendaciones/generos/*/feed.xml'
+      - '!recomendaciones/novedades.xml'
+      - '!recomendaciones/proximos-lanzamientos.ics'
+      - '!recomendaciones/llms.txt'
+      - '!recomendaciones/ofertas.json'
+      - '!recomendaciones/ofertas-estado.json'
+      - '!editoriales/*/index.html'
+      - '!editoriales-sitemap.xml'
+      - '!editoriales/index.html'
+      - '!editoriales/editoriales-data.json'
+      - '!metodologia-editorial/index.html'
+      - '!mapa-del-sitio/index.html'
+      - '!sitemap.xml'
+      - '!sitemap-*.xml'
+      - '!pagefind/**'
+      # Lo que no se publica: estas comprobaciones leen el árbol servido (HTML, assets, data), no la CI.
+      - '!.github/**'
+      - '!.ci/**'
+      - '!docs/**'
+      - '!scripts/**'
+      - '!tests/**'
+      # ...salvo sus propias herramientas.
+      - '.github/workflows/carcasa-publica-qa.yml'
+      - 'scripts/arbol_publicado.py'
+      - 'scripts/build-site-shell.py'
+      - 'scripts/check-analytics-taxonomy.py'
+      - 'scripts/check-runtime-scoping.py'
+      - 'tests/test-check-runtime-scoping.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  carcasa:
+    name: Carcasa pública (analítica, CSP, alcance del runtime)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Cache Playwright browsers
+        id: playwright-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium (with OS deps)
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: bash scripts/ci/playwright-install-deps.sh full chromium
+
+      - name: Install Playwright OS deps only (browser cached)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: bash scripts/ci/playwright-install-deps.sh deps chromium
+
+      # Cada comprobación corre aunque falle la anterior (!cancelled()): un fallo no tapa los demás.
+      - name: Check analytics event taxonomy contract
+        if: ${{ !cancelled() }}
+        run: python scripts/check-analytics-taxonomy.py --check
+
+      - name: Run analytics taxonomy browser QA
+        if: ${{ !cancelled() }}
+        run: node qa/analytics-taxonomy-browser.mjs
+
+      - name: Check public shell is generated from navigation contract
+        if: ${{ !cancelled() }}
+        run: python3 scripts/build-site-shell.py --check
+
+      - name: Run CSP browser QA
+        if: ${{ !cancelled() }}
+        run: node qa/csp-public-shell-browser.mjs
+
+      - name: Check static runtime scoping contract
+        if: ${{ !cancelled() }}
+        run: python scripts/check-runtime-scoping.py
+
+      - name: Test static runtime checker
+        if: ${{ !cancelled() }}
+        run: python tests/test-check-runtime-scoping.py
+
+      - name: Run runtime scoping browser QA
+        if: ${{ !cancelled() }}
+        run: node qa/runtime-scoping-browser.mjs
