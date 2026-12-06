@@ -101,8 +101,10 @@ jobs:
       - name: Decide this shard's work
         id: scope
         if: steps.changes.outputs.relevant == 'true'
+        env:
+          PLAN_ROUTES: ${{ needs.plan.outputs.routes }}
         run: |
-          if [ "${{ steps.lane.outputs.lane }}" = "content" ] && [ "${{ matrix.shard }}" != "0" ]; then
+          if { [ "${{ steps.lane.outputs.lane }}" = "content" ] || [ -n "$PLAN_ROUTES" ]; } && [ "${{ matrix.shard }}" != "0" ]; then
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "run=true" >> "$GITHUB_OUTPUT"
@@ -146,12 +148,18 @@ jobs:
         if: steps.scope.outputs.run == 'true'
         id: pa11y
         shell: bash
+        env:
+          PLAN_ROUTES: ${{ needs.plan.outputs.routes }}
         run: |
           set +e
           if [ "${{ steps.lane.outputs.lane }}" = "content" ]; then
             # Solo contenido generado: mismas reglas, sobre los índices y las páginas cambiadas más pesadas.
             ROUTES='${{ steps.lane.outputs.routes }}' python3 -c "import json, os; c = json.load(open('.pa11yci')); c['urls'] = ['http://127.0.0.1:4173' + r for r in os.environ['ROUTES'].split(',') if r]; json.dump(c, open('/tmp/pa11y-content.json', 'w'))"
             npx --no-install pa11y-ci --config /tmp/pa11y-content.json 2>&1 | tee pa11y-baseline.txt
+          elif [ -n "$PLAN_ROUTES" ]; then
+            # Solo páginas HTML sueltas (scripts/ci_plan.py): esas páginas y la portada, sin la muestra del sitemap.
+            ROUTES="$PLAN_ROUTES" python3 -c "import json, os; c = json.load(open('.pa11yci')); c['urls'] = ['http://127.0.0.1:4173' + r for r in os.environ['ROUTES'].split(',') if r]; json.dump(c, open('/tmp/pa11y-scoped.json', 'w'))"
+            npx --no-install pa11y-ci --config /tmp/pa11y-scoped.json 2>&1 | tee pa11y-baseline.txt
           else
             # Páginas sueltas siempre y una muestra rotatoria de cada familia de plantilla (scripts/pa11y_urls.py),
             # repartidas en 4 shards a 4 páginas a la vez (los vCPU del runner).

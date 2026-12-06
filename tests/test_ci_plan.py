@@ -53,6 +53,22 @@ class Plan(unittest.TestCase):
         r = plan('reflow', ['sobre-mi/index.html'], exists=lambda f: False)
         self.assertEqual(r['shards'], [0, 1])
 
+    def test_pa11y_paginas_sueltas_solo_esas_rutas(self):
+        r = plan('pa11y', ['sobre-mi/index.html'])
+        self.assertEqual((r['shards'], r['routes']), ([0], ['/', '/sobre-mi/']))
+        for extra in ('assets/css/site.css', 'scripts/build-reading-list.py', '.pa11yci'):
+            self.assertEqual(plan('pa11y', ['sobre-mi/index.html', extra])['routes'], [], extra)
+        self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], exists=lambda f: False)['routes'], [])
+        self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], lane='content')['routes'], [])
+
+    def test_routes_por_env_y_no_interpoladas(self):
+        wf = yaml.safe_load((ROOT / '.github/workflows/ci-plan.yml').read_text(encoding='utf-8'))
+        self.assertIn('routes', wf[True]['workflow_call']['outputs'])
+        self.assertIn('routes', wf['jobs']['plan']['outputs'])
+        pa = (ROOT / '.github/workflows/pa11y-baseline.yml').read_text(encoding='utf-8')
+        self.assertIn('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}', pa)
+        self.assertEqual(pa.count('needs.plan.outputs.routes'), pa.count('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}'))
+
     def test_relevancia_por_suite_igual_que_los_pasos_changes(self):
         self.assertTrue(plan('lighthouse', ['manifest.json'])['run'])
         self.assertFalse(plan('pa11y', ['manifest.json'])['run'])
@@ -141,7 +157,7 @@ class Workflows(unittest.TestCase):
         self.assertEqual((checkout['filter'], checkout['sparse-checkout'], checkout['fetch-depth']), ('blob:none', 'scripts', 0))
         self.assertIn('git archive "${BASE_SHA:-origin/main}" scripts', pasos[1]['run'])
         salidas = set(plan_wf[True]['workflow_call']['outputs'])  # yaml lee la clave `on` como True
-        self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget', 'force'})
+        self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget', 'force', 'routes'})
 
 
 if __name__ == '__main__':
