@@ -78,7 +78,8 @@
         let retry = false;
         try { retry = sessionStorage.getItem('catalogue-reload') !== target; sessionStorage.setItem('catalogue-reload', target); } catch { /* sin almacenamiento: no se recarga */ }
         // Tras recargar sigue la descarga sin esperar otro gesto: el lector ya había empezado a filtrar.
-        if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch { /* opcional */ } location.reload(); return false; }
+        // Lo marcado antes de recargar viaja en el hash: sin él, el primer filtro se perdía y había que repetirlo.
+        if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch { /* opcional */ } if (!location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } location.reload(); return false; }
         throw new Error('Catalogue changed');
       }
       try { sessionStorage.removeItem('catalogue-reload'); } catch { /* opcional */ }
@@ -129,6 +130,19 @@
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
   const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
   const FACETS = [...KNOWN_FACETS.filter(k => pageFacets.has(k) || !boxes.length), ...[...pageFacets].filter(k => !KNOWN_FACETS.includes(k))];
+  // Formulario enviado sin JS o antes de cargar (?q=el+camino&…): se pasa al hash, que es lo que leen la hidratación y
+  // restore. Antes la página recargaba con ?q= y no buscaba nada.
+  if (form && location.search) {
+    const query = new URLSearchParams(location.search), names = new Set([...fields.map(f => f.dataset.filter), ...FACETS]);
+    if ([...query.keys()].some(k => names.has(k))) {
+      const keep = new URLSearchParams(), hash = new URLSearchParams();
+      for (const [k, value] of query) {
+        if (!names.has(k)) keep.append(k, value);
+        else if (value && !(k === 'orden' && value === 'editorial')) hash.append(k, value);
+      }
+      history.replaceState(null, '', location.pathname + (keep.size ? '?' + keep : '') + (hash.size ? '#' + hash : location.hash));
+    }
+  }
   const FIXED_ORDER = ['grupo', 'edad', 'formato'];
   const pick = x => Array.isArray(x) ? x : x ? [x] : [];
   let market = { offers: [], ratings: [], sales_ranks: [] };
@@ -181,6 +195,12 @@
         label.classList.toggle('catalogue-novelty', fresh || upcoming);
       } else { if (label.textContent !== text) label.textContent = text; if (label.hidden !== !text) label.hidden = !text; }
     }
+  }
+  // Estado de los filtros en forma de hash (#q=…&grupo=novela): lo comparten apply, la recarga por versión y ?q=.
+  function stateHash(v) {
+    const hash = new URLSearchParams(Object.entries(v).filter(([k, value]) => !FACETS.includes(k) && value && !(k === 'orden' && value === 'editorial')));
+    for (const k of FACETS) for (const x of v[k]) hash.append(k, x);
+    return hash;
   }
   const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : f.value])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
   // «formato:%:fecha»: sin reconfirmar en OFFER_MAX_DAYS, la oferta caduca.
@@ -403,7 +423,7 @@
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + currentPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       renderActive(v);
-      if (save) { const hash = new URLSearchParams(Object.entries(v).filter(([k, value]) => !FACETS.includes(k) && value && !(k === 'orden' && value === 'editorial'))); for (const k of FACETS) for (const x of v[k]) hash.append(k, x); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); }
+      if (save) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); }
       else {
         // #pagina fuera de rango: se corrige sin historial ni hashchange.
         const hash = new URLSearchParams(location.hash.slice(1)), page = currentPage > 1 ? String(currentPage) : null;
@@ -614,6 +634,8 @@
   if (!hydrated) {
     // Controles usables desde el principio: lo que el lector marque mientras carga se aplica al terminar.
     enableControls(true);
+    // Enter en el buscador mientras se descarga el catálogo: sin esto el formulario se enviaba y la página recargaba.
+    form?.addEventListener('submit', event => { event.preventDefault(); touched = true; });
     root.addEventListener('input', () => { touched = true; }, true);
     root.addEventListener('change', () => { touched = true; }, true);
     let resume = false;

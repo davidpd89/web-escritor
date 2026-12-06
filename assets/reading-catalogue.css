@@ -19,6 +19,7 @@ html.v1 .catalogue-filter-grid{display:grid;grid-template-columns:repeat(3,minma
 html.v1 .catalogue-filter-grid label,html.v1 .catalogue-results-head label{display:grid;gap:.45rem;min-width:0;color:var(--catalogue-deep);font:600 .78rem/1.5 var(--font-ui);letter-spacing:.01em;}
 html.v1 .catalogue-search{grid-column:1/-1;}
 html.v1 .reading-catalogue :is(input,select){box-sizing:border-box;width:100%;min-width:0;max-width:100%;min-height:44px;padding:.65rem .75rem;border:1px solid var(--catalogue-rule);border-radius:0;color:var(--catalogue-ink);background:#fff;font:400 1rem/1.4 var(--font-ui);}
+html.v1 .reading-catalogue .catalogue-search input[type="search"]{padding-left:2.5rem;background:#fff url("/assets/icono-lupa.svg") no-repeat .8rem 50%/1.1rem;}
 html.v1 .reading-catalogue :is(input,select):disabled{background:#f2f3f3;color:#67635e;cursor:not-allowed;}
 html.v1 .catalogue-filter-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem;}
 html.v1 .reading-catalogue button,html.v1 .catalogue-buy-link{display:inline-flex;justify-content:center;align-items:center;gap:1rem;min-height:44px;max-width:100%;padding:.75rem 1.1rem;border:1px solid var(--catalogue-blue);border-radius:0;background:var(--catalogue-blue);color:#fff;font:700 .78rem/1.4 var(--font-ui);letter-spacing:.035em;text-transform:uppercase;text-decoration:none;white-space:normal;overflow-wrap:anywhere;cursor:pointer;}
