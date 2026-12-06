@@ -96,7 +96,7 @@ try {
     const hubHtml = await fs.readFile('recomendaciones/index.html', 'utf8');
     // Las reconfirmadas en el último barrido van sin fecha: la pone ofertas-estado.json.
     const sweep = JSON.parse(await fs.readFile('recomendaciones/ofertas-estado.json', 'utf8')).comprobado;
-    const checkedDates = [sweep, ...[...hubHtml.matchAll(/data-offer-checked="(\d{4}-\d{2}-\d{2})"/g)].map(match => match[1])].filter(Boolean).sort();
+    const checkedDates = [sweep, ...[...hubHtml.matchAll(/data-offer-checked="(\d{4}-\d{2}-\d{2})"/g)].map(match => match[1])].filter(Boolean).sort((a, b) => a.localeCompare(b));
     assert.ok(checkedDates.length > 0, 'no static offer check dates available');
     const marketClock = new Date(checkedDates.at(-1) + 'T12:00:00Z');
     await page.clock.install({ time: marketClock });
