@@ -109,6 +109,29 @@ class Repartir(unittest.TestCase):
             resumen = json.loads((out / 'reparto.json').read_text(encoding='utf-8'))
             self.assertEqual(resumen['rutas'], {'h.example.com/recomendaciones/libros/a*': 'frag-01'})
 
+    def test_canonical_html_urls_are_served_without_redirect(self):
+        # 05/12: auto-trailing-slash respondía 307 /x.html -> /x y las canónicas del sitio son /x.html y /d/.
+        plan = dict(BASE, fragmentos=[{'worker': 'frag-01', 'prefijos': ['recomendaciones/libros/a']}])
+        with tempfile.TemporaryDirectory() as tmp:
+            dist, out = Path(tmp) / 'dist', Path(tmp) / 'out'
+            for rel in sitio(['ana']):
+                (dist / rel).parent.mkdir(parents=True, exist_ok=True)
+                (dist / rel).write_text(rel, encoding='utf-8')
+            (dist / '_redirects').write_text('/viejo /nuevo 301\n', encoding='utf-8')  # el del repo no se sube
+            _, errores, _ = rw.repartir(dist, out, plan)
+            self.assertEqual(errores, [])
+            for w in ('core', 'frag-01'):
+                cfg = json.loads((out / w / 'wrangler.jsonc').read_text(encoding='utf-8'))
+                self.assertEqual(cfg['assets']['html_handling'], 'none')
+                self.assertEqual(cfg['assets']['binding'], 'ASSETS')
+                self.assertTrue((out / w / cfg['main']).is_file(), w)
+                self.assertFalse((out / w / 'dist' / cfg['main']).exists(), 'el script no se sirve como asset')
+                reglas = (out / w / 'dist/_redirects').read_text(encoding='utf-8').splitlines()
+                self.assertEqual(reglas, ['/ /index.html 200', '/*/ /:splat/index.html 200'])
+            js = (out / 'core' / rw.SCRIPT).read_text(encoding='utf-8')
+            self.assertIn('301', js)
+            self.assertIn("'/404.html'", js)
+
 
     def test_fragment_without_files_still_gets_its_404(self):
         plan = dict(BASE, fragmentos=[{'worker': 'frag-01', 'prefijos': ['recomendaciones/libros/q']}])
