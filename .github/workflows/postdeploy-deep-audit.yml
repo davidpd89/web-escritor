@@ -10,6 +10,8 @@ on:
       - 'tests/test-event-calendars.py'
       - 'qa/adaptive-formats-production.mjs'
       - 'qa/production-global-integrity-audit.mjs'
+      - 'qa/lib/real-404.mjs'
+      - 'tests/test-real-404.mjs'
       - 'qa/production-semantic-parity.mjs'
       - 'qa/production-cross-engine-smoke.mjs'
       - 'qa/production-rotating-cross-engine.mjs'
@@ -57,6 +59,8 @@ on:
       - 'tests/test-site-civil-clock.mjs'
       - 'qa/adaptive-formats-production.mjs'
       - 'qa/production-global-integrity-audit.mjs'
+      - 'qa/lib/real-404.mjs'
+      - 'tests/test-real-404.mjs'
       - 'qa/production-semantic-parity.mjs'
       - 'qa/production-cross-engine-smoke.mjs'
       - 'qa/production-rotating-cross-engine.mjs'
@@ -208,6 +212,7 @@ jobs:
           node --check qa/production-late-widget-audit.mjs
           node --check qa/production-script-failure-resilience.mjs
           node tests/test-production-fetch.mjs
+          node tests/test-real-404.mjs
 
       # En pull_request estos contratos y release-readiness ya corren en content-index-check y en la puerta
       # obligatoria (43 de los 44 min del job en la run 47514572956). Aquí solo en push/dispatch; en la PR
