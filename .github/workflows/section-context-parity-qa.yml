@@ -35,9 +35,18 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  # CI-035: si las páginas de la PR solo suben el ?v= de un asset compartido, este workflow no tiene nada propio que
+  # mirar (scripts/ci_cache_bust.py decide con los paths de abajo). Fuera de una PR no corre y todo sigue igual.
+  puerta:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/ci-plan.yml
+    with:
+      suite: cache-bust
   # Fragmentos según las páginas del commit (scripts/reparto_fragmentos.py): con un número fijo, el catálogo, que crece
   # cada noche, acababa llevando cada fragmento al corte (02/12: parity cancelado a los 15 min con 4.662 páginas).
   plan:
+    needs: puerta
+    if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     outputs:
@@ -55,6 +64,7 @@ jobs:
   parity:
     name: parity ${{ matrix.shard }}/${{ needs.plan.outputs.total }}
     needs: plan
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
     runs-on: ubuntu-24.04
     # Corte contra cuelgues, no presupuesto: cada fragmento apunta a ~6 min (scripts/reparto_fragmentos.py).
     timeout-minutes: 20

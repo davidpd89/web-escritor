@@ -1,7 +1,8 @@
 name: CI plan
 
 # Job ligero que decide, antes de arrancar los runners pesados, si una suite de navegador corre y con cuántos shards
-# (scripts/ci_plan.py). Lo llaman sitewide-reflow-qa, pa11y-baseline, lighthouse-ci y visual-regression-qa:
+# (scripts/ci_plan.py). Lo llaman sitewide-reflow-qa, pa11y-baseline, lighthouse-ci y visual-regression-qa, y como
+# `puerta` (suite cache-bust, CI-035) las QA opcionales que filtran por páginas:
 #
 #   plan:
 #     uses: ./.github/workflows/ci-plan.yml
@@ -17,7 +18,7 @@ on:
   workflow_call:
     inputs:
       suite:
-        description: reflow | pa11y | lighthouse | visual
+        description: reflow | pa11y | lighthouse | visual | indices | cache-bust
         required: true
         type: string
     outputs:
@@ -76,6 +77,8 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
           HEAD_REF: ${{ github.head_ref || github.ref_name }}
+          # El workflow que llama (en uno reutilizable, github.* es el del llamante): cache-bust lee sus paths.
+          WORKFLOW_REF: ${{ github.workflow_ref }}
         # La copia de la rama base: una PR no puede cambiar las reglas que deciden cómo se la audita. Si la base aún
         # no tiene el plan, o no conoce la suite (rc 2: la PR que la estrena), suite completa con los shards de
         # siempre (el job pesado usa sus valores por defecto).
