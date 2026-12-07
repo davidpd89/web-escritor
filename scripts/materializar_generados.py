@@ -87,7 +87,10 @@ def construir(root: Path = ROOT, antes_de_indexar=None) -> None:
 
 
 def _git(root: Path, *args: str) -> str:
-    return subprocess.run(['git', *args], cwd=root, capture_output=True, text=True, encoding='utf-8').stdout
+    # check=True: si git falla, la huella saldría de un conjunto vacío (siempre la misma) y lo generado se daría
+    # por al día sin estarlo. Mejor fallar que adivinar, como `versionado`.
+    return subprocess.run(['git', *args], cwd=root, capture_output=True, text=True, encoding='utf-8',
+                          check=True).stdout
 
 
 def huella(root: Path = ROOT) -> str:
