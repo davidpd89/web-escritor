@@ -121,6 +121,14 @@
       "invariante": "Títulos con inicial caída (dERMATOLOGÍA) cuentan como gritos para el contrato y el normalizador.",
       "control": ["tests/test_reading_editorial_shouting.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "carga-diurna-por-cron-retrasado",
+      "clase": "carga",
+      "invariante": "Ningún reloj (cron, respaldo, autorreparación) ni despacho tardío empieza una carga de día: el 07/12 un cron retrasado 7 h congeló todas las PR (run 47801334437, #1925).",
+      "control": ["scripts/noche.py", "tests/test_noche_pr_abierta.py"],
+      "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
