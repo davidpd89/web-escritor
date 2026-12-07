@@ -898,7 +898,18 @@ def reviewed(book: dict) -> bool:
     return book.get('id') in _published_verdicts()
 
 
-def load_verdicts(path: Path = VERDICTS_FILE) -> dict:
+def usar_veredictos(path: Path) -> None:
+    """Lee los veredictos de `path` (el árbol de datos que se está derivando) y no del que acompaña al código.
+    regenerar-pr.yml corre las herramientas de main desde una copia que solo lleva scripts/: sin esto
+    VERDICTS_FILE apuntaba a un data/ inexistente, repair_classification derivaba sin veredictos y la PR de textos
+    de 06/12 (#1902) dejó 6379 libros con géneros distintos a su veredicto."""
+    global VERDICTS_FILE
+    VERDICTS_FILE = Path(path)
+    _published_verdicts.cache_clear()
+
+
+def load_verdicts(path: Path | None = None) -> dict:
+    path = VERDICTS_FILE if path is None else path
     try:
         data = json.loads(path.read_text(encoding='utf-8'))
     except (OSError, ValueError):

@@ -284,7 +284,13 @@ def rederivar_catalogo(root: Path = ROOT) -> bool:
     import json
     from datetime import date
     from reading_ratings_refresh import write_changed
+    import reading_taxonomy
     from reading_taxonomy import repair_classification
+    # Los veredictos son datos de la rama, no del árbol donde vive el código (en Actions, una copia solo con scripts/).
+    verdicts = root / 'data/reading-classification-verdicts.json'
+    reading_taxonomy.usar_veredictos(verdicts)
+    if verdicts.exists() and not reading_taxonomy.load_verdicts():
+        raise RuntimeError(f'{verdicts} existe pero no se lee: no se rederiva el catálogo sin veredictos')
     path = root / CATALOGO
     data = catalogue_store.load(path)
     repair_classification(data, today=date.today().isoformat())

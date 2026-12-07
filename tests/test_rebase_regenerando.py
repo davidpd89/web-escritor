@@ -303,6 +303,31 @@ class HerramientaDeMainTest(unittest.TestCase):
         fuente = (Path(__file__).resolve().parents[1] / 'scripts' / 'rebase-regenerando.py').read_text(encoding='utf-8')
         self.assertIn('sys.path.insert(0, str(Path(__file__).resolve().parent))', fuente)
 
+    def test_rederivar_usa_los_veredictos_de_la_rama_con_la_herramienta_copiada(self):
+        """#1902 (06/12): regenerar-pr.yml corre scripts/ copiado a RUNNER_TEMP, sin data/. VERDICTS_FILE apuntaba allí,
+        repair_classification derivaba sin veredictos y 6379 libros quedaron con otros géneros que su veredicto."""
+        import os
+        import shutil
+        import sys
+        origen = Path(__file__).resolve().parents[1] / 'scripts'
+        with tempfile.TemporaryDirectory() as tmp:
+            herramientas, rama = Path(tmp) / 'herramientas' / 'scripts', Path(tmp) / 'rama'
+            shutil.copytree(origen, herramientas, ignore=shutil.ignore_patterns('__pycache__'))
+            (rama / 'data').mkdir(parents=True)
+            (rama / 'data' / 'reading-classification-verdicts.json').write_text(
+                '{"isbn-1": {"gen": ["romance"], "pub": "a"}}', encoding='utf-8')
+            codigo = ('import importlib.util, sys; s = importlib.util.spec_from_file_location("rr", sys.argv[1]); '
+                      'm = importlib.util.module_from_spec(s); s.loader.exec_module(m); '
+                      'import reading_taxonomy as t; '
+                      'm.catalogue_store.load = lambda p: {}; m.catalogue_store.save = lambda p, d: False; '
+                      't.repair_classification = lambda d, today=None: None; '
+                      'm.rederivar_catalogo(m.ROOT); print(sorted(t.load_verdicts()), sorted(t._published_verdicts()))')
+            r = subprocess.run([sys.executable, '-c', codigo, str(herramientas / 'rebase-regenerando.py')],
+                               env={**os.environ, 'REBASE_REGENERANDO_RAIZ': str(rama), 'GITHUB_WORKSPACE': str(rama)},
+                               capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertEqual(r.stdout.strip(), "['isbn-1'] ['isbn-1']")
+
     def test_copied_tool_imports_its_own_modules_over_the_branch(self):
         """Copia de main en RUNNER_TEMP sobre una rama cuyo git_estado no tiene en_indice: gana la copia."""
         import os
