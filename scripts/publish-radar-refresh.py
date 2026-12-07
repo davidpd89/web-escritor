@@ -253,8 +253,20 @@ def _comprobacion_escritura(args):
 YA_APLICADA = '<escritura ya aplicada en GitHub>'
 
 
+def _con_app(args) -> bool:
+    """Órdenes que crean una PR o un commit en su rama: con GITHUB_TOKEN, GitHub no lanza la CI `pull_request`.
+
+    `pr create` abierta con GITHUB_TOKEN no dispara nada (R4-9); `update-branch` con GITHUB_TOKEN deja el merge
+    commit de la REFRESH con todas sus comprobaciones en `action_required` (#1915, 07/12): la PR espera a que alguien
+    las apruebe a mano y la carga sale por plazo. Cualquier escritura nueva que mueva la cabeza de una PR va aquí.
+    """
+    if tuple(args[:2]) == ('pr', 'create'):
+        return True
+    return args[:1] == ('api',) and any(re.fullmatch(r'repos/[^/]+/[^/]+/pulls/\d+/update-branch', a) for a in args[1:])
+
+
 def gh(*args: str):
-    env = app_env() if tuple(args[:2]) == ('pr', 'create') else None
+    env = app_env() if _con_app(args) else None
     comprobacion = None if _retryable(args) else _comprobacion_escritura(args)
     efecto = comprobacion[1] if comprobacion else None  # None: no hay efecto que comprobar
     for attempt in range(1, GH_ATTEMPTS + 1):
