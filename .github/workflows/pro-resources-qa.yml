@@ -168,6 +168,9 @@ jobs:
         run: npm ci --ignore-scripts
       - name: Use lockfile-pinned Lighthouse CI
         run: echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
+      # /editoriales/ es generado: tras el corte (ADR 0002) no viene en el checkout.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
       - name: Collect Lighthouse reports
         run: lhci collect --config=./lighthouserc-pro-resources.json
       - name: Assert Lighthouse budgets

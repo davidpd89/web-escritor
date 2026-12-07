@@ -166,6 +166,9 @@ jobs:
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: bash scripts/ci/playwright-install-deps.sh deps chromium
 
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
       - name: Shell, Explore, map, 404 and no-JS browser QA
         shell: bash
         env:
@@ -174,9 +177,6 @@ jobs:
           set -o pipefail
           mkdir -p artifacts/global-discoverability
           node qa/global-discoverability-browser.mjs 2>&1 | tee artifacts/global-discoverability/browser.log
-
-      - name: Materializar generados
-        uses: ./.github/actions/materializar
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
 
