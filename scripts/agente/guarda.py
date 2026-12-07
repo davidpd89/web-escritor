@@ -113,11 +113,7 @@ def motivo(orden, cfg, consultar_carga=carga_en_curso):
             n = numero_pr(p)
             if n is not None and n in set(cfg.get('no_fusionar', [])):
                 return f'#{n} está en config/agente.json «no_fusionar» (decisión de David): no se fusiona.'
-            rc, salida = consultar_carga()
-            if rc in (1, 2):
-                return ('Carga en curso o no comprobable: no fusionar (lección fusionar-durante-carga). Para que '
-                        'entre sola al acabar: `gh pr edit N --add-label congelada-con-auto-merge` en una PR '
-                        'congelada (descongelar activa su auto-merge).\n' + salida)
+            # La carga ya no frena fusiones: lo generado no va en git (#1934, lección fusionar-durante-carga).
     return None
 
 

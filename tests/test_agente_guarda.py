@@ -58,11 +58,9 @@ assert not bloquea('grep -rn "skip ci" tests'), 'buscar el marcador no es usarlo
 # Fusiones
 assert bloquea('gh pr merge 1892 --squash'), 'lista no_fusionar'
 assert bloquea('gh pr merge https://github.com/o/r/pull/1892 --squash')
-assert bloquea('gh pr merge 1920 --squash', carga=en_curso)
-assert bloquea('gh pr merge 1920 --squash', carga=sin_mirar), 'sin poder mirar = tratar como en curso'
+assert not bloquea('gh pr merge 1920 --squash', carga=en_curso), 'la carga ya no frena fusiones (#1934)'
+assert not bloquea('gh pr merge 1920 --squash', carga=sin_mirar)
 assert not bloquea('gh pr merge 1920 --squash --delete-branch', carga=libre)
-assert not bloquea('gh pr merge 1920', carga=lambda: (None, '')), 'sin el script no se bloquea'
-assert 'reading-catalogue-sync' in bloquea('gh pr merge 1920', carga=en_curso), 'el motivo enseña la carga'
 
 # Stash: la pila es común a todos los worktrees (07/12: un stash al final de una cadena escondió el trabajo)
 assert bloquea('python x.py; git stash -q 2>/dev/null; true')
