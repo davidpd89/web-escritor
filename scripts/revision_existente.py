@@ -67,7 +67,8 @@ def grupos():
     rastreados = [p for p in git('ls-files', '-z', '--', 'scripts', '.github/workflows').split('\0')
                   if p and p.endswith(EXT) and p not in vistos and '/templates/' not in p]
     cambios = {}
-    for linea in git('log', '--since=90.days', '--name-only', '--format=', '--', 'scripts', '.github/workflows').splitlines():
+    for linea in filter(None, git('log', '-z', '--no-renames', '--since=90.days', '--name-only', '--format=', '--',
+                                  'scripts', '.github/workflows').split('\0')):
         cambios[linea] = cambios.get(linea, 0) + 1
     rastreados.sort(key=lambda p: (-cambios.get(p, 0), p))
     paquete, total = [], 0

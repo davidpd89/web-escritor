@@ -35,6 +35,10 @@ import sys
 import warnings
 from pathlib import Path
 
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+import git_estado  # noqa: E402  (CI-027: rutas de git leídas con -z)
+
 HERE = Path(__file__).resolve().parent
 ROOT = Path(os.environ.get('LANE_ROOT') or HERE.parent)
 
@@ -48,30 +52,32 @@ def _load(name: str, filename: str):
 
 reflow_selector = _load('ci_select_reflow', 'ci-select-reflow.py')
 content_lane = _load('ci_content_lane', 'ci_content_lane.py')
+cache_bust = _load('ci_cache_bust', 'ci_cache_bust.py')
 
 # Mismas expresiones que los pasos `changes` de cada workflow (que siguen ahí como segunda comprobación).
 RELEVANT = {
     'pa11y': re.compile(r'\.html$|^assets/.*\.(css|js|mjs)$|^data/(content-registry|navigation)\.json$'
                         r'|^scripts/build-[^/]*\.py$|^scripts/site_shell\.py$|^scripts/pa11y_urls\.py$|^\.pa11yci$'
-                        r'|^sitemap\.xml$|^\.github/workflows/pa11y-baseline\.yml$'),
+                        r'|^sitemap\.xml$|^\.github/workflows/pa11y-baseline\.yml$|^package(?:-lock)?\.json$'),
     'lighthouse': re.compile(r'\.(html|css|js)$|^assets/|^manifest\.json$|^service-worker\.js$|^lighthouserc\.json$'
-                             r'|^\.github/workflows/lighthouse-ci\.yml$'),
+                             r'|^\.github/workflows/lighthouse-ci\.yml$|^package(?:-lock)?\.json$'),
     'visual': re.compile(r'\.html$|^assets/|^script\.js$|^qa/visual-regression-browser\.mjs$|^qa/visual-baselines/'
-                         r'|^\.github/workflows/visual-regression-qa\.yml$'),
+                         r'|^qa/visual-regression-routes\.json$|^\.github/workflows/visual-regression-qa\.yml$|^package(?:-lock)?\.json$'),
 }
+# package.json / package-lock.json fijan las versiones de pa11y, Lighthouse y Playwright: cambiarlas cambia la
+# medida aunque no se toque ninguna página (CI-007 de la auditoría de Actions, 06/12).
 # Archivos del propio plan: tocarlos ejecuta todas las suites (el cambio se prueba con la copia de la base, pero así
 # la PR que modifica el plan no se queda sin medir nada).
 # scripts/ci_relevante.py es el selector de los pasos `changes`: un fallo suyo saltaría las suites (Codex #1885).
-PLAN_FILES = ('scripts/ci_plan.py', '.github/workflows/ci-plan.yml', 'scripts/ci_relevante.py')
+PLAN_FILES = ('scripts/ci_plan.py', '.github/workflows/ci-plan.yml', 'scripts/ci_relevante.py', 'scripts/ci_cache_bust.py')
 
 # Rutas fijas que mide cada suite (06/12/2026). Si la PR solo toca páginas HTML sueltas (la misma condición que pa11y:
 # nada compartido, ninguna borrada, ≤40), Lighthouse (12 URL x 3 pasadas) y la regresión visual (8 rutas x 3 tamaños)
 # miden solo sus rutas que la PR toca; si no toca ninguna, no arrancan. Se leen de la base, como el resto del plan.
 SUITE_ROUTES = {
     'lighthouse': 'lighthouserc.json',
-    'visual': 'qa/visual-regression-browser.mjs',
+    'visual': 'qa/visual-regression-routes.json',
 }
-_VISUAL_ROUTES = re.compile(r'^const ROUTES = \[(.*?)\];', re.S | re.M)
 
 
 def suite_routes(suite: str, text: str) -> list[str]:
@@ -79,8 +85,11 @@ def suite_routes(suite: str, text: str) -> list[str]:
     if suite == 'lighthouse':
         urls = json.loads(text)['ci']['collect']['url']
         return [u[len('http://localhost'):] or '/' for u in urls if u.startswith('http://localhost/')]
-    m = _VISUAL_ROUTES.search(text)
-    return re.findall(r"'([^']+)'", m.group(1)) if m else []
+    # Manifiesto único (CI-032): uno ilegible o raro lanza ValueError y el plan corre la suite completa.
+    rutas = [r['route'] for r in json.loads(text)['routes']]
+    if not rutas or len(set(rutas)) != len(rutas) or not all(isinstance(r, str) and r.startswith('/') for r in rutas):
+        raise ValueError(f'manifiesto visual inválido: {rutas!r}')
+    return rutas
 
 # Shards de la auditoría completa. Cada run de reflow recorre un presupuesto fijo de fichas desde un cursor (#1715). En
 # una PR el presupuesto es menor (DETAIL_BUDGET_PR, ~1/60 del catálogo de 17.000 como la antigua franja K=60) y se
@@ -116,14 +125,15 @@ def git(*args: str) -> str:
 
 
 def changed_files(base: str, head: str) -> list[str]:
-    return [f for f in git('diff', '--name-only', base, head or 'HEAD').splitlines() if f.strip()]
+    # -z y --no-renames (CI-027): una página publicada renombrada a docs/ trae sus dos extremos, no solo docs/.
+    return git_estado.nombres(ROOT, 'diff', '--name-only', base, head or 'HEAD')
 
 
 def tracked(head: str):
     """exists() para scope_routes sin blobs ni ficheros en disco: el plan solo tiene `scripts/` descargado."""
     def exists(path: str) -> bool:
         try:
-            return bool(git('ls-tree', '--name-only', head or 'HEAD', '--', path).strip())
+            return bool(git_estado.nombres(ROOT, 'ls-tree', '--name-only', head or 'HEAD', '--', path))
         except subprocess.CalledProcessError:
             return False
     return exists
@@ -253,6 +263,9 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
         # auditoría; con force=true la corren igual (Codex, #1724).
         return {**out, 'force': True, 'reason': 'la PR cambia el propio plan: suite completa'}
 
+    if suite == 'cache-bust':
+        return {**out, **plan_cache_bust(base, head, leer=leer)}
+
     if suite == 'indices':
         leer = leer or (lambda path: git('show', f'{base}:{path}'))
         try:
@@ -307,9 +320,56 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
     return {**out, 'reason': 'cambios relevantes: ' + ', '.join(hits[:5]) + (' …' if len(hits) > 5 else '')}
 
 
+def workflow_de(ref: str) -> str | None:
+    """`github.workflow_ref` (owner/repo/.github/workflows/x.yml@refs/...) → .github/workflows/x.yml."""
+    m = re.search(r'(\.github/workflows/[^@/]+\.ya?ml)@', ref or '')
+    return m.group(1) if m else None
+
+
+def plan_cache_bust(base: str, head: str, *, workflow: str | None = None, leer=None, estados=None, diff=None,
+                    manifiesto=None) -> dict:
+    """CI-035: si las páginas de la PR solo cambian el `?v=` de un asset, ¿se habría disparado el workflow sin ellas?
+
+    Puerta de los workflows opcionales que filtran por `paths` con rutas de páginas: con un bump de versión de un
+    JS/CSS compartido arrancaban ~60 a la vez por 234 páginas que no cambiaban. Ante cualquier duda (diff ilegible,
+    manifiesto que no cuadra, `paths` que no se sabe leer), corre.
+    """
+    workflow = workflow or workflow_de(os.environ.get('WORKFLOW_REF', ''))
+    if not workflow:
+        return {'reason': 'sin WORKFLOW_REF: corre'}
+    rango = f'{base}...{head or "HEAD"}'  # como el filtro `paths` de GitHub: desde la base común
+    try:
+        if estados is None:
+            estados = cache_bust.estados_git(ROOT, rango)
+        n_html = sum(cache_bust.es_html(f) for f in estados)
+        if not n_html:
+            return {'reason': 'la PR no cambia páginas: corre como siempre'}
+        if n_html > cache_bust.MAX_HTML:
+            # Traer los blobs de una regeneración completa en cada workflow costaría más que lo que ahorra.
+            return {'reason': f'{n_html} páginas (> {cache_bust.MAX_HTML}): corre sin clasificar'}
+        if diff is None:
+            diff = git('diff', '--no-renames', '--no-color', '--no-ext-diff', '-U0', rango, '--', '*.html', '*.htm')
+        if manifiesto is None:
+            manifiesto = json.loads(git('show', f'{head or "HEAD"}:{cache_bust.MANIFIESTO}'))
+        clase = cache_bust.clasificar(estados, diff, manifiesto)
+        if not clase:
+            return {'reason': 'las páginas cambian algo más que el ?v= de un asset: corre'}
+        leer = leer or (lambda path: git('show', f'{base}:{path}'))
+        filtro = cache_bust.filtro_pull_request(leer(workflow))
+    except (subprocess.CalledProcessError, OSError, ValueError) as exc:
+        return {'reason': f'no se pudo clasificar ({exc}): corre'}
+    resto = cache_bust.efectivos(estados, clase)
+    assets = ', '.join(f'{a} {v[0]}→{v[1]}' for a, v in sorted(clase['assets'].items()))
+    paginas = len(clase['paginas'])
+    if cache_bust.dispara(filtro, resto):
+        return {'reason': f'{paginas} página(s) solo con ?v= ({assets}), pero el resto del diff toca {workflow}: corre'}
+    return {'run': False, 'shards': [0],
+            'reason': f'{paginas} página(s) solo con ?v= ({assets}) y nada más de lo que mide {workflow}: no corre'}
+
+
 def main() -> int:
     suite = os.environ.get('SUITE', '')
-    if suite not in FULL_SHARDS and suite not in RELEVANT and suite != 'indices':
+    if suite not in FULL_SHARDS and suite not in RELEVANT and suite not in ('indices', 'cache-bust'):
         print(f'SUITE desconocida: {suite!r}', file=sys.stderr)
         return 2
     result = plan(suite, os.environ.get('EVENT_NAME', ''), os.environ.get('BASE_SHA', ''),

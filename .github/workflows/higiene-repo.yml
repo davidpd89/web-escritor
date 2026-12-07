@@ -10,7 +10,8 @@ on:
       - ".github/workflows/**"
       - ".github/actions/**"
       - "package-lock.json"
-      - "requirements*.txt"
+      - "scripts/requirements*.in"
+      - "scripts/requirements*.txt"
   workflow_dispatch:
     inputs:
       historico:

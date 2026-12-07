@@ -13,7 +13,7 @@ import ci_relevante  # noqa: E402
 
 def falso(returncode=0, salida=b'', err=b''):
     def run(args, **_):
-        assert args[:3] == ['git', 'diff', '--name-only']
+        assert args[:4] == ['git', 'diff', '--no-renames', '--name-only']   # CI-027: un renombrado trae los dos extremos
         return SimpleNamespace(returncode=returncode, stdout=salida, stderr=err)
     return run
 

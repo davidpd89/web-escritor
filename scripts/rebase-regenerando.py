@@ -115,7 +115,7 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
 
 
 def en_conflicto() -> list[str]:
-    return [l for l in git('diff', '--name-only', '--diff-filter=U').stdout.splitlines() if l]
+    return git_estado.nombres(ROOT, 'diff', '--name-only', '--diff-filter=U')
 
 
 def rebase_en_curso() -> bool:

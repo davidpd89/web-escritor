@@ -133,11 +133,7 @@ def list_html_files(root: Path) -> list[Path]:
     repo's other check-*.py scripts already use for non-production content.
     """
     try:
-        result = arbol_publicado.run(
-            ["git", "ls-files", "*.html"],
-            cwd=root, capture_output=True, text=True, check=True,
-        )
-        return [root / line for line in result.stdout.splitlines() if line]
+        return [root / rel for rel in arbol_publicado.listar(root, "*.html")]
     except (OSError, subprocess.CalledProcessError):
         return [
             p for p in root.rglob("*.html")

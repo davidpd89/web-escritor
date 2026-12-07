@@ -43,6 +43,9 @@ ALCANCE = [
     ([], []),
     (["archivo-desconocido.bin", "libros/x/index.html"], []),
     (["libros/borrada/index.html"], None),  # no existe => todo
+    (["españa.html"], ["/", "/españa.html"]),  # tilde sin espacios: alcance concreto
+    (["españa con espacio.html"], []),  # QA_ONLY_ROUTES se parte por espacios => todo
+    (["a,b.html"], []),  # ... y por comas
 ]
 for files, esperado in ALCANCE:
     got = sel.scope_routes(files, exists=lambda f: "borrada" not in f)

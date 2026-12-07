@@ -26,11 +26,7 @@ ASIN_RE = re.compile(r"/(?:[^/]+/)?(?:dp|gp/product)/([A-Z0-9]{10})(?:/|$)", re.
 
 def html_paths(root: Path) -> list[Path]:
     try:
-        result = arbol_publicado.run(
-            ["git", "ls-files", "*.html"], cwd=root, check=True,
-            capture_output=True, text=True,
-        )
-        paths = [root / rel for rel in result.stdout.splitlines()]
+        paths = [root / rel for rel in arbol_publicado.listar(root, "*.html")]
     except (OSError, subprocess.CalledProcessError):
         paths = list(root.rglob("*.html"))
     return sorted(p for p in paths if p.is_file()

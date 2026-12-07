@@ -34,6 +34,8 @@ PREGUNTAN_AL_INDICE = {
     'tests/test_source_control_bytes.py',
     # Comprueban qué deja en el índice de un repo temporal la bisección (rutas fantasma) y git_estado (quitar/preparar).
     'tests/test_biseccion_carga.py', 'tests/test_carga_r22_latentes.py',
+    # El lector único de rutas (CI-027) lee con -z las rutas raras de un repo temporal.
+    'tests/test_git_rutas_nul.py',
     # El catálogo troceado: si git aún sigue el JSON único (borrado pendiente) y si la cuarentena lo sacó del índice.
     'scripts/reading_catalogue_store.py', 'tests/test_reading_quarantine_rutas.py',
 }
@@ -91,6 +93,13 @@ class Repo(unittest.TestCase):
         self.assertEqual(r.returncode, 0)
         self.assertIsInstance(arbol_publicado.check_output(['git', 'ls-files'], cwd=self.dir), bytes)
         self.assertIn('"recomendaciones/a\\303\\261o.html"', r.stdout)   # citado como git
+
+    def test_listar_no_cita_las_rutas_con_tilde(self):
+        """CI-015: pagefind y check-editorial-facts leían líneas citadas en octal; listar() da la ruta real."""
+        rutas = arbol_publicado.listar(self.dir, '*.html')
+        self.assertIn('recomendaciones/año.html', rutas)
+        self.assertTrue((self.dir / 'recomendaciones/año.html').exists())
+        self.assertFalse(any(r.startswith('"') for r in rutas))
 
     def test_otras_preguntas_van_a_git_tal_cual(self):
         self.assertEqual(arbol_publicado.check_output(['git', 'ls-files', '--others'], cwd=self.dir),
