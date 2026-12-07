@@ -23,7 +23,7 @@ concurrency:
 jobs:
   territories-qa:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -38,6 +38,10 @@ jobs:
         uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+
+      # La cobertura lee sitemap.xml: tras el corte (ADR 0002) no viene en el checkout.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
 
       - name: Check the 5 stable Explorar territories contract
         run: python scripts/check-navigation-coverage.py

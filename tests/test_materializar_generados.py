@@ -254,6 +254,32 @@ jobs:
                         sin_pagefind.append(f"{f.name}:{job.split(':')[0]} -> {script}")
         self.assertEqual(sin_pagefind, [])
 
+    def test_lector_de_generados_va_despues_de_materializar(self):
+        """07/12, corte: Professional resources QA leía editoriales-data.json y explore-territories el sitemap antes de
+        materializar (o sin hacerlo). Clase: un paso que ejecuta un script que lee del disco el sitemap o las editoriales
+        generadas va, en su job, detrás de la acción materializar. Fuera: los que construyen lo que leen (build-*), los
+        que materializan solos (arbol_publicado) y los que leen producción por HTTP."""
+        import re
+        lee = re.compile(r'sitemap_urls|SITEMAP_PATH|editoriales/editoriales-data\.json')
+        por_http = {'tests/test-staging-smoke.mjs', 'scripts/gsc_sitemaps.py', 'scripts/gsc_rendimiento.py'}
+        fuera = []
+        for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
+            for job in re.split(r'\n  (?=[A-Za-z0-9_-]+:\n)', f.read_text(encoding='utf-8'))[1:]:
+                mats = [i for i in (job.find('uses: ./.github/actions/materializar'),
+                                    job.find('uses: ./.github/actions/construir-como-despliegue')) if i >= 0]
+                mat = min(mats) if mats else -1
+                for m in re.finditer(r"\b(?:node|python3?)\s+((?:qa|tests|scripts)/[\w./-]+\.(?:mjs|js|py))", job):
+                    script = m.group(1)
+                    path = ROOT / script
+                    if script in por_http or Path(script).name.startswith('build-') or not path.is_file():
+                        continue
+                    texto = path.read_text(encoding='utf-8', errors='replace')
+                    if 'arbol_publicado' in texto or 'editorials_root' in texto or not lee.search(texto):
+                        continue
+                    if mat < 0 or mat > m.start():
+                        fuera.append(f"{f.name}:{job.split(':')[0]} -> {script}")
+        self.assertEqual(sorted(set(fuera)), [])
+
 
 class AsegurarAntesDeLaSuite(unittest.TestCase):
     """Paso 3: la suite lee lo generado del árbol; tras el corte se materializa una vez, no test a test."""
