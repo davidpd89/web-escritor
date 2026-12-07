@@ -25,6 +25,7 @@ import datetime
 import json
 import os
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
@@ -113,11 +114,27 @@ def confirmar(modo, ficheros, ejecutar=ejecutar, imprimir=print, timeouts=None):
     return fallan, inestables
 
 
+def ruta_permitida(ruta):
+    """La ruta resuelta si cae en el repo o en el temporal del runner; si no, None (Sonar: path traversal).
+
+    run-python-contracts.sh pasa la lista y los logs bajo RUNNER_TEMP/TMPDIR; nada legítimo vive fuera.
+    """
+    real = os.path.realpath(ruta)
+    bases = {os.path.realpath(os.getcwd()), os.path.realpath(tempfile.gettempdir())}
+    if os.environ.get('RUNNER_TEMP'):
+        bases.add(os.path.realpath(os.environ['RUNNER_TEMP']))
+    for base in bases:
+        if real == base or real.startswith(base.rstrip(os.sep) + os.sep):
+            return Path(real)
+    return None
+
+
 def primera_salida(logs, f, lineas=40):
-    if not logs:
+    base = ruta_permitida(logs) if logs else None
+    if base is None:
         return ''
     try:
-        texto = (Path(logs) / f'{Path(f).name}.log').read_text(encoding='utf-8', errors='replace')
+        texto = (base / f'{Path(f).name}.log').read_text(encoding='utf-8', errors='replace')
     except OSError:
         return ''
     return '\n'.join(texto.splitlines()[-lineas:])
@@ -154,10 +171,14 @@ def main(argv=None):
     ap.add_argument('--logs', help='directorio con <fichero>.log de la primera pasada (para el resumen)')
     ap.add_argument('lista', type=Path)
     args = ap.parse_args(argv)
-    if not args.lista.exists():
+    lista = ruta_permitida(args.lista)
+    if lista is None:
+        print(f'::error::lista fuera del repo y del temporal: {args.lista}')
+        return 2
+    if not lista.exists():
         return 0
     timeouts = []
-    fallan, inestables = confirmar(args.modo, args.lista.read_text(encoding='utf-8').splitlines(), ejecutar=ejecutar, timeouts=timeouts)
+    fallan, inestables = confirmar(args.modo, lista.read_text(encoding='utf-8').splitlines(), ejecutar=ejecutar, timeouts=timeouts)
     flaky_ok, flaky_rojo = clasificar(inestables, leer_permitidos(), datetime.date.today(), flaky_bloquea())
     for f in flaky_rojo:
         print(f'::error title=Contrato inestable en una PR::{f} falló y pasó al repetirlo; '
