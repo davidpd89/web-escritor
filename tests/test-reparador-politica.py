@@ -27,7 +27,7 @@ assert revisar({'scripts/viejo.py': (BASE, None)}, 4) == []
 
 # Rutas protegidas, aunque el contenido sea inocuo.
 for path in ('.github/workflows/x.yml', 'AGENTS.md', 'CLAUDE.md', '.claude/settings.json', 'package.json',
-             'scripts/requirements.txt', 'scripts/requirements-reading-audio.txt', 'scripts/reparador_politica.py',
+             'scripts/requirements.txt', 'scripts/requirements.in', 'scripts/requirements-reading-audio.txt', 'scripts/reparador_politica.py',
              'tests/test-reparador-politica.py', 'sub/package-lock.json'):
     motivos = revisar({path: ('a', 'b')}, 2)
     assert motivos == [f'{path}: ruta protegida'], (path, motivos)

@@ -35,7 +35,7 @@ def main():
     git('fetch', '-q', 'origin', 'main')
     merge = git('merge', '--no-edit', '--no-ff', 'origin/main', check=False)
     if merge.returncode:
-        conflicts = nul('diff', '--name-only', '-z', '--diff-filter=U')
+        conflicts = nul('diff', '--no-renames', '--name-only', '-z', '--diff-filter=U')
         if not conflicts or git('rev-parse', '-q', '--verify', 'MERGE_HEAD', check=False).returncode:
             # Git se negó antes de fusionar (p. ej. un fichero sin seguimiento ocupa una ruta nueva de main): no hay
             # conflictos que resolver y seguir dejaría la rama sin main dentro, como si hubiera ido bien (#1312).

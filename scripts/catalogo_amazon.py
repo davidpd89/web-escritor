@@ -1682,6 +1682,12 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     # Microcorrección: formatos y precio para libros ya publicados que no tenían enlace directo. Cada uno se
     # valida solo; si no pasa, vuelve a como estaba (nunca tumba el lote).
     linked, links = 0, read_json(enlaces_path(day), {})
+    # Relaciones por libro una sola vez: filtrarlas dentro del bucle era libros enlazados × relaciones (crece con
+    # el catálogo). El bucle no añade ni quita relaciones, así que el índice sigue valiendo.
+    rels_by_book = {}
+    if links:
+        for r in catalogue['libro_categorias']:
+            rels_by_book.setdefault(r['libro_id'], []).append(r)
     for book in catalogue['libros']:
         items = links.get(book.get('isbn13')) if links and not book.get('formatos_compra') else None
         if not items:
@@ -1693,7 +1699,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
                 continue
             price_book(book, offers, day)
             builder.validate({'schema_version': 1, 'categorias': catalogue['categorias'], 'libros': [book],
-                              'libro_categorias': [r for r in catalogue['libro_categorias'] if r['libro_id'] == book['id']]}, root)
+                              'libro_categorias': rels_by_book.get(book['id'], [])}, root)
             linked += 1
         except Exception as exc:  # noqa: BLE001
             book.clear()

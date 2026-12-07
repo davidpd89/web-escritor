@@ -122,7 +122,7 @@ def base_catalogue(sha):
     raw = _git('show', f'{sha}:{CATALOGUE}')
     if raw is not None:
         return {'libros': _books(raw)}
-    names = (_git('ls-tree', '--name-only', f'{sha}', f'{SHARDS}/') or '').split()
+    names = [n for n in (_git('ls-tree', '-z', '--name-only', f'{sha}', f'{SHARDS}/') or '').split('\0') if n]
     if not names:
         return None
     books = []

@@ -16,7 +16,7 @@ if not defined AUTOREPAIR_FRESCO (
   "%DIR%\lanzador-main.cmd" %*
 )
 rem Se copian el script y todos los modulos locales que importa (tests/test_night_autorepair.py lo exige).
-for %%M in (night-autorepair estado_local ci_checks turno_issues gh_listas) do (
+for %%M in (night-autorepair estado_local ci_checks turno_issues git_estado gh_listas) do (
   git -C "%AUTOREPAIR_REPO%" show refs/remotes/origin/main:scripts/%%M.py > "%DIR%\%%M.py" || exit /b 1
 )
 rem Pulso (scripts/pulso.py): avisa de procesos parados o sin avanzar. Va antes y encadenado con &&: si falta o

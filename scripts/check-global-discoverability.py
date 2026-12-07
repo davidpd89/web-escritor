@@ -61,11 +61,12 @@ EXPECTED_EXPLORE_TERRITORY_IDS = [
 ]
 REQUIRED_WORK_IDS = ("work-manecillas", "work-samuel")
 LEGAL_PUBLIC_NOINDEX = {"/privacidad.html", "/aviso-legal.html"}
+# Fichas del catálogo que el mapa del sitio no lista una a una: libros y autores (no sus páginas de listado).
+CATALOGUE_ITEM = re.compile(r"/recomendaciones/(?:libros/[^/]+|autores/(?!pagina/)[^/]+)/")
 
 
 def tracked_files() -> list[str]:
-    output = arbol_publicado.check_output(["git", "ls-files"], cwd=ROOT, text=True)
-    return [line.strip() for line in output.splitlines() if line.strip()]
+    return arbol_publicado.listar(ROOT)
 
 
 def read(path: str) -> str:
@@ -223,7 +224,9 @@ def main() -> int:
     main_match = re.search(r"<main\b[\s\S]*?</main>", map_html, re.I)
     map_hrefs = {normalize_local_href(href) for href in hrefs_in(main_match.group(0) if main_match else "")}
     map_hrefs.discard(None)
-    required_map = sitemap | LEGAL_PUBLIC_NOINDEX
+    # Fichas de libro y de autor: por las páginas del catálogo y de autores (que sí están en el sitemap y, por
+    # tanto, se exigen aquí). Libro a libro el mapa llegó a 4 MB y pa11y lo agotaba (carga del 07/12).
+    required_map = {route for route in sitemap | LEGAL_PUBLIC_NOINDEX if not CATALOGUE_ITEM.fullmatch(route)}
     missing_map = sorted(required_map - map_hrefs)
     if missing_map:
         errors.append("site map missing public human routes: " + ", ".join(missing_map))

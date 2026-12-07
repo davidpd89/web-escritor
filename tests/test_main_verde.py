@@ -264,6 +264,13 @@ class CargaDiferidaTest(unittest.TestCase):
             minuto, hora = siguiente.split()[:2]
             self.assertEqual(mv.RELOJ_CON_SIGUIENTE[actual], (int(hora), int(minuto)))
 
+    def test_salida_ilegible_no_deja_marca_de_aplazada(self):
+        # CodeRabbit en #1900: si falla la salida tras escribir la marca, la carga sigue y no puede quedar «aplazada».
+        with tempfile.TemporaryDirectory() as tmp:
+            entorno = {'RUNNER_TEMP': tmp, 'GITHUB_OUTPUT': tmp}  # un directorio: open() da OSError
+            self.assertFalse(mv.diferir('prueba', entorno, lambda _s: None))
+            self.assertFalse(Path(tmp, mv.DIFERIDA).exists())
+
     def test_el_libro_apunta_aplazada_la_carga_diferida(self):
         import os
         with tempfile.TemporaryDirectory() as tmp:

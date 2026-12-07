@@ -10,6 +10,7 @@ import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado e
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 # The (?<![A-Za-z0-9_-]) guard makes "sk-" match only at a token boundary. Without
 # it the pattern fired inside ordinary words and URLs: a Codrops link containing
@@ -25,8 +26,10 @@ patterns = [
 ]
 
 def git_tracked_files():
-    p = arbol_publicado.run(['git', 'ls-files'], capture_output=True, text=True)
-    return p.stdout.splitlines()
+    try:
+        return arbol_publicado.listar(Path('.'))
+    except (OSError, subprocess.CalledProcessError):
+        return []
 
 def scan_file(path):
     try:

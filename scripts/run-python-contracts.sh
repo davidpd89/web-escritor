@@ -3,7 +3,7 @@
 #
 #   bash scripts/run-python-contracts.sh guion      # tests/test-*.py, un proceso por fichero
 #   bash scripts/run-python-contracts.sh guion 1/2  # solo la mitad 1 de 2 de los guiones
-#   bash scripts/run-python-contracts.sh subrayado  # tests/test_*.py vía unittest discover (rc 5 = sin tests, vale)
+#   bash scripts/run-python-contracts.sh subrayado  # tests/test_*.py vía unittest discover (solo rc 0)
 #   bash scripts/run-python-contracts.sh todos 2/3  # los dos juntos, trozo 2 de 3 (la puerta: 3 runners equilibrados)
 #
 # Lo usan la puerta de las PR (required-merge-gate.yml) y main tras cada fusión (main-contratos.yml): las dos corren
@@ -50,6 +50,11 @@ if [[ -n "${HTML_EVENTOS_DIR:-}" ]]; then
   python scripts/html_eventos.py --calentar -j 4 || echo "::warning::html_eventos: sin caché previa; cada test tokeniza"
 fi
 
+# Plazo por contrato (CI-024, 06/12): antes solo lo tenía el reintento (confirmar_fallos.py) y un contrato colgado en el
+# primer intento se comía el job hasta su timeout-minutes. 900 s = 3 veces la mediana del más lento (299 s,
+# scripts/contratos_lentos.py). GNU timeout señala al grupo entero (también a los nietos); rc 124 = fallo, se repite.
+plazo="${CONTRATO_TIMEOUT_S:-900}"
+
 # Los más lentos van primero (tests/contratos-lentos.txt, de la línea «Contratos más lentos»): en orden alfabético
 # uno de 15 min podía empezar el último y alargar la puerta; así el total se acerca a max(el más lento, suma/4).
 ordenados() {
@@ -70,14 +75,14 @@ case "$modo" in
   *) echo "modo desconocido: $modo" >&2; exit 2 ;;
 esac
 
-# Cada fichero según su forma: test-*.py es un guion (python f); test_*.py va por unittest discover (rc 5 = sin
-# tests, vale). Los fallos se apuntan por forma, porque confirmar_fallos.py los repite con la misma orden.
+# Cada fichero según su forma: test-*.py es un guion (python f); test_*.py va por run-unittest-contract.py, que
+# solo da 0 si pasó (un setUpClass roto ya no sale verde con el rc 5 de unittest, CPython #136442). Los fallos se apuntan por forma, porque confirmar_fallos.py los repite con la misma orden.
 correr() {
   local f="$1" t=$SECONDS rc=0
   case "${f##*/}" in
-    test-*) env CONTRATO_ACTUAL="$f" python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed-script" ;;
-    *) env CONTRATO_ACTUAL="$f" python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?
-       [[ "$rc" -eq 0 || "$rc" -eq 5 ]] || echo "$f" >> "$logs/failed-unittest" ;;
+    test-*) env CONTRATO_ACTUAL="$f" timeout -k 30 "$plazo" python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed-script" ;;
+    *) env CONTRATO_ACTUAL="$f" timeout -k 30 "$plazo" python scripts/run-unittest-contract.py "$f" > "$logs/${f##*/}.log" 2>&1 || rc=$?
+       [[ "$rc" -eq 0 ]] || echo "$f" >> "$logs/failed-unittest" ;;
   esac
   echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"
 }
@@ -111,11 +116,12 @@ if [[ -s "$logs/tiempos" ]]; then
 fi
 
 # Solo es FALLA (fallo determinista: la carga para sin reintentar la puerta) lo que falla dos veces seguidas sobre
-# la misma revisión; lo que pasa a la segunda sale como INESTABLE y no tumba el paso (scripts/confirmar_fallos.py).
+# la misma revisión; lo que pasa a la segunda sale como INESTABLE, que en una PR de código es rojo salvo que esté
+# en tests/flaky-permitidos.json con caducidad vigente (CI-028; scripts/confirmar_fallos.py).
 rc_final=0
 for tipo in script unittest; do
   [[ -s "$logs/failed-$tipo" ]] || continue
-  python scripts/confirmar_fallos.py --modo "$tipo" "$logs/failed-$tipo" || rc_final=1
+  python scripts/confirmar_fallos.py --modo "$tipo" --logs "$logs" "$logs/failed-$tipo" || rc_final=1
 done
 [[ "$rc_final" -eq 0 ]] || exit 1
 echo "$(find "$logs" -maxdepth 1 -name '*.log' | wc -l) ficheros de contratos ($modo, trozo $trozo) OK"

@@ -40,8 +40,7 @@ VERSION_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 
 
 def tracked_files() -> list[Path]:
-    out = arbol_publicado.run(["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True)
-    return [ROOT / line for line in out.stdout.splitlines() if line]
+    return [ROOT / rel for rel in arbol_publicado.listar(ROOT)]
 
 
 def declared_version(asset: str) -> str | None:

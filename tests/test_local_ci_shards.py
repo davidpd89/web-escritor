@@ -47,7 +47,7 @@ class ScopedTest(unittest.TestCase):
         items = self.ci.scoped({'scripts/rebase-regenerando.py'}, refs=lambda s: refs[s])
         self.assertEqual([c for c, *_ in items], [
             'python -m py_compile scripts/rebase-regenerando.py',
-            'python -m unittest discover -s tests -p test_rebase_regenerando.py'])
+            'python scripts/run-unittest-contract.py tests/test_rebase_regenerando.py'])
 
     def test_script_usado_por_un_workflow_va_por_la_via_completa(self):
         refs = {'build-sitemap': {'.github/workflows/content-index-check.yml', 'tests/test_sitemap.py'}}
@@ -272,7 +272,7 @@ class PuertaPorImpacto(unittest.TestCase):
 
     def test_un_modulo_arrastra_sus_tests_y_los_de_quien_lo_importa(self):
         cmds = [c for c, _, _ in self.impacto(['scripts/modulo.py'])]
-        self.assertIn('python -m unittest discover -s tests -p test_modulo.py', cmds)
+        self.assertIn('python scripts/run-unittest-contract.py tests/test_modulo.py', cmds)
         self.assertIn('python tests/test-lector.py', cmds)  # en la forma del workflow
         self.assertNotIn('node qa/otra-cosa.mjs', cmds)
 

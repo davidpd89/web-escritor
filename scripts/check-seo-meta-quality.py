@@ -115,10 +115,7 @@ def tracked_html(root: Path) -> list[Path]:
     git is unavailable, so the checker still works outside a clone.
     """
     try:
-        listed = arbol_publicado.run(
-            ["git", "ls-files", "*.html"],
-            cwd=root, capture_output=True, text=True, check=True,
-        ).stdout.splitlines()
+        listed = arbol_publicado.listar(root, "*.html")
     except (OSError, subprocess.CalledProcessError):
         return list(root.rglob("*.html"))
     return [root / rel for rel in listed if rel and (root / rel).is_file()]

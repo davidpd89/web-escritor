@@ -1,7 +1,5 @@
 """Reparto del sitio en Workers Static Assets: cada URL la atiende un Worker que tiene su fichero."""
 import json
-import shutil
-import subprocess
 import sys
 import tempfile
 import unittest
@@ -111,12 +109,13 @@ class Repartir(unittest.TestCase):
             resumen = json.loads((out / 'reparto.json').read_text(encoding='utf-8'))
             self.assertEqual(resumen['rutas'], {'h.example.com/recomendaciones/libros/a*': 'frag-01'})
 
-    def test_canonical_html_urls_are_served_without_redirect(self):
-        # 05/12: auto-trailing-slash respondía 307 /x.html -> /x y las canónicas del sitio son /x.html y /d/.
+    def test_workers_have_no_script_so_they_cannot_spend_quota(self):
+        """Protocolo de cupo (a): un Worker con `main` gasta invocaciones (100.000/día en el plan Free, después 1027 en
+        todo el host: 06/12 y 07/12). Solo assets = cero invocaciones por diseño."""
         plan = dict(BASE, fragmentos=[{'worker': 'frag-01', 'prefijos': ['recomendaciones/libros/a']}])
         with tempfile.TemporaryDirectory() as tmp:
             dist, out = Path(tmp) / 'dist', Path(tmp) / 'out'
-            for rel in sitio(['ana']):
+            for rel in sitio(['ana'], extra=['autor.html', 'prensa.html', 'lab/x/v.html']):
                 (dist / rel).parent.mkdir(parents=True, exist_ok=True)
                 (dist / rel).write_text(rel, encoding='utf-8')
             (dist / '_redirects').write_text('/viejo /nuevo 301\n', encoding='utf-8')  # el del repo no se sube
@@ -124,43 +123,35 @@ class Repartir(unittest.TestCase):
             self.assertEqual(errores, [])
             for w in ('core', 'frag-01'):
                 cfg = json.loads((out / w / 'wrangler.jsonc').read_text(encoding='utf-8'))
-                self.assertEqual(cfg['assets']['html_handling'], 'none')
-                self.assertEqual(cfg['assets']['binding'], 'ASSETS')
-                self.assertTrue((out / w / cfg['main']).is_file(), w)
-                self.assertFalse((out / w / 'dist' / cfg['main']).exists(), 'el script no se sirve como asset')
-                reglas = (out / w / 'dist/_redirects').read_text(encoding='utf-8').splitlines()
-                # 06/12: un proxy `/*/` con destino inexistente daba 404 vacío (sin noindex) y no invocaba el script.
-                self.assertEqual(reglas, ['/ /index.html 200'])
-            js = (out / 'core' / rw.SCRIPT).read_text(encoding='utf-8')
-            self.assertIn('301', js)
-            self.assertIn("'/404.html'", js)
+                self.assertNotIn('main', cfg, f'{w}: un script vuelve a gastar cupo de Workers')
+                self.assertNotIn('binding', cfg['assets'])
+                self.assertEqual(cfg['assets']['html_handling'], 'auto-trailing-slash')
+                self.assertEqual(cfg['assets']['not_found_handling'], '404-page')
+                self.assertEqual([f.name for f in (out / w).iterdir() if f.suffix in ('.js', '.mjs', '.ts')], [])
+            reglas = [r for r in (out / 'core/dist/_redirects').read_text(encoding='utf-8').splitlines()
+                      if r and not r.startswith('#')]
+            self.assertEqual(sorted(reglas), sorted([
+                '/autor.html /autor 200', '/autor /autor.html 301',
+                '/prensa.html /prensa 200', '/prensa /prensa.html 301',
+                '/404.html /404 200', '/404 /404.html 301',
+                '/lab/x/v.html /lab/x/v 200', '/lab/x/v /lab/x/v.html 301']))
+            frag = (out / 'frag-01/dist/_redirects').read_text(encoding='utf-8')
+            self.assertNotIn('/viejo', frag)
 
-    @unittest.skipUnless(shutil.which('node'), 'sin node')
-    def test_respaldo_sirve_indice_redirige_y_da_la_pagina_404(self):
-        """Ejecuta el script real con un ASSETS falso: cada clase de URL que llega al script."""
-        assets = {'/404.html': 'pagina-404 noindex', '/d/index.html': 'indice-d', '/x.html': 'x'}
-        prueba = rw.RESPALDO_JS.replace('export default', 'const w =') + '''
-const assets = ''' + json.dumps(assets) + ''';
-const env = { ASSETS: { fetch: async (u, init) => { const p = new URL(u instanceof Request ? u.url : u).pathname;
-  return p in assets ? new Response(assets[p], { status: 200 }) : new Response(null, { status: 404 }); } } };
-const out = {};
-for (const ruta of ['/d/', '/nada/', '/d', '/x', '/nada', '/nada.css']) {
-  const r = await w.fetch(new Request('https://h.example' + ruta + '?q=1'), env);
-  out[ruta] = [r.status, r.headers.get('location'), await r.text()];
-}
-console.log(JSON.stringify(out));
-'''
+    def test_html_next_to_a_directory_leaves_the_bare_path_to_the_directory(self):
+        # x.html y x/index.html: /x debe ir a /x/ (auto-trailing-slash), no a /x.html.
+        reglas = rw.reglas_redirects(['x.html'], ['x.html', 'x/index.html'])
+        self.assertEqual(reglas, ['/x.html /x 200'])
+
+    def test_too_many_rules_is_an_error_not_a_silent_truncation(self):
+        plan = dict(BASE, maximo_ficheros=5000, umbral_ficheros=5000)
         with tempfile.TemporaryDirectory() as tmp:
-            f = Path(tmp) / 'p.mjs'
-            f.write_text(prueba, encoding='utf-8')
-            out = json.loads(subprocess.run(['node', str(f)], capture_output=True, text=True, check=True, timeout=60).stdout)
-        self.assertEqual(out['/d/'], [200, None, 'indice-d'])
-        self.assertEqual(out['/nada/'], [404, None, 'pagina-404 noindex'])
-        self.assertEqual(out['/d'], [301, 'https://h.example/d/?q=1', ''])
-        self.assertEqual(out['/x'], [301, 'https://h.example/x.html?q=1', ''])
-        for ruta in ('/nada', '/nada.css'):
-            self.assertEqual(out[ruta], [404, None, 'pagina-404 noindex'], ruta)
-
+            dist, out = Path(tmp) / 'dist', Path(tmp) / 'out'
+            for rel in sitio([], extra=[f'p{i}.html' for i in range(rw.MAX_REGLAS_ESTATICAS // 2 + 1)]):
+                (dist / rel).parent.mkdir(parents=True, exist_ok=True)
+                (dist / rel).write_text(rel, encoding='utf-8')
+            _, errores, _ = rw.repartir(dist, out, plan)
+            self.assertTrue(any('_redirects' in e for e in errores), errores)
 
     def test_fragment_without_files_still_gets_its_404(self):
         plan = dict(BASE, fragmentos=[{'worker': 'frag-01', 'prefijos': ['recomendaciones/libros/q']}])
