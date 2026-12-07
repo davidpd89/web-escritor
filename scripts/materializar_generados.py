@@ -62,6 +62,12 @@ def generado(path: str) -> bool:
     return any(fnmatch.fnmatch(path, patron) for patron in GENERADOS)
 
 
+def entrada(path: str) -> bool:
+    """Ruta que alimenta (o es) lo generado: si cambia, los artefactos que publica la carga ya no la reflejan."""
+    return generado(path) or any(fnmatch.fnmatch(path, patron) or fnmatch.fnmatch(path, patron.replace('**/', ''))
+                                 for patron in FUENTES)
+
+
 def _py(root: Path, script: str, *args: str) -> None:
     print('  ' + ' '.join((script, *args)), flush=True)
     subprocess.run([sys.executable, 'scripts/' + script, *args], cwd=root, check=True)
