@@ -60,7 +60,9 @@ try {
   await page.goto(base + '/mapa-del-sitio/');
   const accordion = page.locator('details.directory-reading-books').first();
   assert.equal(await accordion.getAttribute('open'), null);
-  assert.equal(await accordion.locator('a').count(), books.length);
+  // Libro a libro no: las fichas se alcanzan por las páginas del catálogo (el mapa pesaba 4 MB, 07/12).
+  assert.equal(await page.locator('main a[href^="/recomendaciones/libros/"]').count(), 0);
+  assert(await page.locator('main a[href="/recomendaciones/"]').count());
   await accordion.locator('summary').focus(); await page.keyboard.press('Enter');
   assert(await accordion.locator('a').first().isVisible());
   for (const publisher of new Set(imported.filter(b => b.editorial_slug).map(b => b.editorial_slug))) {
