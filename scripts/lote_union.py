@@ -53,8 +53,8 @@ def perdidas(anadidas_por_pr, ficheros_lote):
 
 
 DATO_GIT = re.compile(r'[A-Za-z0-9_+][A-Za-z0-9_+:/.~^@{}=-]*')
-ORDENES = {'fetch', 'show', 'merge-base', 'diff'}
-OPCIONES = {'-q', '--name-only'}
+ORDENES = {'fetch', 'show', 'merge-base', 'diff', 'for-each-ref'}
+OPCIONES = {'-q', '--name-only', '--format=%(refname:short)'}
 
 
 def _git(orden, *datos, opciones=(), rutas=()):
@@ -90,6 +90,19 @@ def ref_git(valor):
     return valor
 
 
+def ref_conocida(valor, listar=None):
+    """La ref del repositorio que coincide con `valor`, tomada de la lista de git (HEAD o for-each-ref).
+
+    A git solo llega un valor salido de git, nunca el texto de la línea de órdenes: el análisis de flujo de Sonar
+    (S8705) no da por buena una validación con expresión regular."""
+    refs = ['HEAD', *(listar() if listar else _git('for-each-ref', opciones=('--format=%(refname:short)',))
+                      .splitlines())]
+    for ref in refs:
+        if ref == valor:
+            return ref
+    raise SystemExit(f'ref desconocida en este repositorio: {valor!r}')
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('prs', nargs='+', type=int)
@@ -97,6 +110,7 @@ def main(argv=None):
     p.add_argument('--main', default='origin/main', type=ref_git)
     a = p.parse_args(argv)
     _git('fetch', 'origin', *[f'+refs/pull/{n}/head:refs/remotes/origin/pr/{n}' for n in a.prs], opciones=('-q',))
+    a.lote, a.main = ref_conocida(a.lote), ref_conocida(a.main)
     por_pr, ficheros = {}, set()
     for n in a.prs:
         ref = f'origin/pr/{n}'

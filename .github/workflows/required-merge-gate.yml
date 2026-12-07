@@ -12,7 +12,6 @@ on:
 permissions:
   contents: read
   actions: read
-  checks: read
 
 concurrency:
   # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
@@ -407,6 +406,9 @@ jobs:
     needs: espera
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: read
+      checks: read
     steps:
       - name: Checkout del script
         if: github.event_name == 'pull_request'
