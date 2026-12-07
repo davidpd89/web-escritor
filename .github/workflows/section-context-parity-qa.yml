@@ -56,7 +56,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           filter: blob:none
-          sparse-checkout: scripts/reparto_fragmentos.py
+          sparse-checkout: |
+            scripts/reparto_fragmentos.py
+            scripts/git_estado.py
           sparse-checkout-cone-mode: false
       - id: reparto
         run: python3 scripts/reparto_fragmentos.py parity >> "$GITHUB_OUTPUT"

@@ -2,7 +2,7 @@
 """CI-035 (auditoría 06/12): reconocer una PR cuyos cambios HTML son solo el `?v=N` de un asset compartido.
 
 #1893 (Géneros en la barra de sección) cambió 2 assets y, por el cache-busting, 235 páginas: 234 solo pasaban de
-`v1-shell.js?v=36` a `?v=37`. Cada carpeta de páginas tiene su QA con filtro `paths`, así que la PR arrancó 62
+el `?v=N` de `v1-shell.js` a `N+1`. Cada carpeta de páginas tiene su QA con filtro `paths`, así que la PR arrancó 62
 workflows en cuatro segundos (48 en cola). Ninguna de esas páginas cambió su contenido: lo que cambió es el asset, y
 el asset ya lo mide la QA común (navigation-menus-qa, section-context-parity-qa, los contratos de versiones) y
 cualquier workflow que lo declare en sus `paths`.

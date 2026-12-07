@@ -21,3 +21,6 @@ brotli==1.2.1
 PyYAML==6.0.4
 # Hypothesis: tests de propiedades de la carga nocturna (tests/test_propiedades_noche.py, ronda 4 GPT 25/11).
 hypothesis==6.170.27
+# pytest: contratos estilo pytest (tmp_path, monkeypatch) que scripts/run-unittest-contract.py manda a
+# pytest (CI-036). CI-025 lo perdió al regenerar el .txt desde este .in.
+pytest==9.0.3

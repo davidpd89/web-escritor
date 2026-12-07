@@ -42,7 +42,9 @@ class RequirementsLockTest(unittest.TestCase):
                 self.assertTrue(directas, f'{entrada.name} sin dependencias fijadas')
                 for nombre, version in directas.items():
                     self.assertEqual(fijas.get(nombre), version, f'{nombre}: regenera {lock.name} ({comando})')
-                bloques = lock_texto.split('==')[1:]
+                # Un bloque por requisito (línea que empieza por nombre==): un marcador como
+                # «; sys_platform == 'win32'» (colorama, que pide pytest en Windows) también lleva «==».
+                bloques = re.split(r'(?m)^(?=[A-Za-z0-9_.-]+==)', lock_texto)[1:]
                 self.assertTrue(bloques and all('--hash=sha256:' in b for b in bloques), f'{lock.name} sin hashes')
 
     @unittest.skipUnless(GITHUB.is_dir(), 'checkout parcial de la puerta: solo scripts/')
