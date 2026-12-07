@@ -63,6 +63,11 @@ class LoteUnion(unittest.TestCase):
             with self.assertRaises(lu.argparse.ArgumentTypeError, msg=ref):
                 lu.ref_git(ref)
 
+    def test_git_rejects_arguments_outside_the_closed_alphabet(self):
+        for arg in ('a b', 'x;rm', '$(id)', 'a\nb', ''):
+            with self.assertRaises(ValueError):
+                lu._git('show', arg)
+
 
 if __name__ == '__main__':
     unittest.main()

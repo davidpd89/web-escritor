@@ -52,7 +52,15 @@ def perdidas(anadidas_por_pr, ficheros_lote):
     return salida
 
 
+ARG_GIT = re.compile(r'[A-Za-z0-9_+:/.~^@{}=-]+')
+
+
 def _git(*args):
+    """git con argumentos de un alfabeto cerrado (refs, rutas de requirements, opciones fijas): nada de espacios ni
+    metacaracteres, por si una ref o un fichero llegan de fuera (Sonar: inyección de argumentos)."""
+    malos = [a for a in args if not ARG_GIT.fullmatch(a)]
+    if malos:
+        raise ValueError(f'argumento de git no válido: {malos!r}')
     return subprocess.run(['git', *args], check=True, capture_output=True, text=True, encoding='utf-8').stdout
 
 
