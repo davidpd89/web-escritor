@@ -24,7 +24,7 @@ from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageOps
 from reading_editorial_sources import CachedHTTP, SourceError, penguin_edition, product_links, publisher_author_bio
-from reading_intake_core import affiliate_destination, clean_author, clean_title, split_authors, normalize_text, publisher_slug, tidy_prose
+from reading_intake_core import affiliate_destination, canonical_authors, clean_author, clean_title, split_authors, normalize_text, publisher_slug, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
 from reading_intake_publishers import resolve_publishers
 import sinopsis_google_books
@@ -827,7 +827,7 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                     raise SourceError('Estuche o pack: requiere relación de obras comprobada')
                 if why := non_reading_reason(record['titulo'], record.get('nodos') or ()):
                     raise SourceError('No es un libro de lectura: ' + why)
-                record['autores'] = split_authors(record['autores'])
+                record['autores'] = canonical_authors(split_authors(record['autores']), author_index(a['nombre'] for a in authors['autores']))
                 # Misma norma que la vía de Amazon: las fichas CEGAL llegan en mayúsculas («DESTAPE GAY, EL»).
                 record['titulo'] = tidy_title(record['titulo'], proper)
                 work = work_key(record['titulo'], record['autores'])

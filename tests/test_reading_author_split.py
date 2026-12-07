@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 sys.path.insert(0, str(ROOT / "tests"))
 from contrato_libros import incumplen  # noqa: E402
-from reading_intake_core import split_authors  # noqa: E402
+from reading_intake_core import author_index, canonical_authors, split_authors  # noqa: E402
 
 
 class AuthorSplitTest(unittest.TestCase):
@@ -56,8 +56,19 @@ class AuthorSplitTest(unittest.TestCase):
     def test_published_catalogue_has_one_person_per_author(self):
         # Mismo criterio que `scripts/normalize-reading-authors.py --check`, pero nombrando los libros.
         libros = catalogue_store.load(ROOT / "data/reading-catalogue.json")["libros"]
-        incumplen("una persona por autor", {b["id"]: f'{b["autores"]} -> {split_authors(b["autores"])}'
-                                            for b in libros if split_authors(b["autores"]) != b["autores"]})
+        # Y con la grafía de su ficha de autor (canonical_authors): si no, el libro no la enlaza.
+        fijo = {b["id"]: canonical_authors(split_authors(b["autores"])) for b in libros}
+        incumplen("una persona por autor", {b["id"]: f'{b["autores"]} -> {fijo[b["id"]]}'
+                                            for b in libros if fijo[b["id"]] != b["autores"]})
+
+    def test_canonical_authors(self):
+        index = author_index(["H. P. Lovecraft", "CLAMP", "Ana Pérez", "Ana Perez"])
+        self.assertEqual(canonical_authors(["H.P. Lovecraft", "Clamp", "Otra Firma"], index),
+                         ["H. P. Lovecraft", "CLAMP", "Otra Firma"])
+        # Dos fichas con la misma clave: no se elige.
+        self.assertEqual(canonical_authors(["ANA PEREZ"], index), ["ANA PEREZ"])
+        # Dos grafías de la misma ficha en un libro: una sola firma.
+        self.assertEqual(canonical_authors(["Clamp", "CLAMP"], index), ["CLAMP"])
 
     def test_retired_profiles_point_to_existing_heirs(self):
         # El control de enlaces acepta la baja de una ficha solo si sus herederas existen.
