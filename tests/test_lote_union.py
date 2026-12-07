@@ -56,6 +56,13 @@ class LoteUnion(unittest.TestCase):
         for f in ('scripts/requirements_check.py', 'docs/package.json.md'):
             self.assertFalse(lu.ES_DEPENDENCIAS.search(f), f)
 
+    def test_refs_reject_options_and_ranges(self):
+        for ref in ('HEAD', 'origin/main', 'origin/lote/ci-auditoria-2026-12-07', 'HEAD~1', 'main@{1}'):
+            self.assertEqual(lu.ref_git(ref), ref)
+        for ref in ('--upload-pack=x', '-n', 'a..b', 'a b', '', 'x;rm'):
+            with self.assertRaises(lu.argparse.ArgumentTypeError, msg=ref):
+                lu.ref_git(ref)
+
 
 if __name__ == '__main__':
     unittest.main()

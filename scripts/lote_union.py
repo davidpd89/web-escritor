@@ -63,11 +63,21 @@ def _mostrar(ref, fichero):
         return ''
 
 
+REF_VALIDA = re.compile(r'[A-Za-z0-9_][A-Za-z0-9_./~^@{}-]*')
+
+
+def ref_git(valor):
+    """Una referencia de git sin opciones colgadas: nada que empiece por guion ni caracteres ajenos a una rama."""
+    if not REF_VALIDA.fullmatch(valor) or '..' in valor:
+        raise argparse.ArgumentTypeError(f'referencia de git no válida: {valor!r}')
+    return valor
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('prs', nargs='+', type=int)
-    p.add_argument('--lote', default='HEAD')
-    p.add_argument('--main', default='origin/main')
+    p.add_argument('--lote', default='HEAD', type=ref_git)
+    p.add_argument('--main', default='origin/main', type=ref_git)
     a = p.parse_args(argv)
     _git('fetch', '-q', 'origin', *[f'+refs/pull/{n}/head:refs/remotes/origin/pr/{n}' for n in a.prs])
     por_pr, ficheros = {}, set()

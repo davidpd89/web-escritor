@@ -9,7 +9,6 @@ no una memoria. ADR: docs/decisiones/0001-metodo-de-trabajo.md.
     python scripts/agente/inicio.py --sin-red  # sin consultar GitHub (tests)
 """
 import json
-import re
 import subprocess
 import sys
 from pathlib import Path
@@ -26,8 +25,10 @@ def titulo(md):
 
 
 def estado_adr(md):
-    m = re.search(r'^Estado:\s*(.+)$', md.read_text(encoding='utf-8'), re.M)
-    return m.group(1).strip() if m else '?'
+    for linea in md.read_text(encoding='utf-8').splitlines():
+        if linea.startswith('Estado:'):
+            return linea[len('Estado:'):].strip() or '?'
+    return '?'
 
 
 def decisiones():
