@@ -15,7 +15,7 @@ en repos personales (ADR `docs/decisiones/0001-metodo-de-trabajo.md`).
 3. **Dependencias por unión.** `scripts/requirements.txt`, `package.json` y los `.lock` del lote deben contener
    todo lo que añade cada PR original. Si una regeneró el lock, regenerarlo otra vez en el lote con la unión
    (lote del 04/12: se perdió una dependencia). Comprobar con
-   `git diff origin/main -- scripts/requirements.txt package.json` frente a la suma de los diffs de cada PR.
+   `python scripts/lote_union.py <PR> <PR> ...` desde la rama del lote (código 1 = falta algo).
 4. **Tests de lo tocado** en local; la CI completa en Actions sobre la PR del lote, abierta sin borrador.
 5. **Fusionar** solo con todo verde (UNSTABLE no vale) y sin carga en curso (`python scripts/carga_en_curso.py`,
    código 0). El hook `scripts/agente/guarda.py` lo impide si hay carga.

@@ -65,12 +65,18 @@
       "estado": "automatica"
     },
     {
+      "id": "stash-compartido",
+      "clase": "entorno",
+      "invariante": "Nunca git stash: la pila es común a todos los worktrees y sesiones, y un stash al final de una cadena esconde el trabajo sin avisar (07/12).",
+      "control": ["scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "lote-pierde-dependencia",
       "clase": "integración",
       "invariante": "Al juntar PR en un lote, una que regenera requirements no pierde lo que otra añadió (lote del 04/12).",
-      "control": [".claude/skills/integrar-lote/SKILL.md"],
-      "nota": "Falta control automático: comparar requirements del lote con la unión de las PR originales.",
-      "estado": "revision-manual"
+      "control": ["scripts/lote_union.py", "tests/test_lote_union.py", ".claude/skills/integrar-lote/SKILL.md"],
+      "estado": "automatica"
     },
     {
       "id": "listas-a-mano-vs-ruleset",

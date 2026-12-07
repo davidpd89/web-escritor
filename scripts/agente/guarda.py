@@ -105,6 +105,10 @@ def motivo(orden, cfg, consultar_carga=carga_en_curso):
                 (MARCADORES.search(orden) or MARCADORES.search(texto_de_ficheros(p))):
             return ('Marcador de salto de CI en el mensaje o cuerpo: la PR queda sin checks '
                     '(lección marcadores-skip-ci). Quítalo.')
+        if es(p, 'git', 'stash') and (len(p) < 3 or p[2] in ('push', 'save', '-q', '--quiet', '-u', '-k', '-m')):
+            return ('git stash prohibido (lección stash-compartido): la pila es común a todos los worktrees y '
+                    'sesiones, y un stash suelto al final de una cadena esconde el trabajo sin avisar. '
+                    'Usa un commit en la rama o un worktree aparte; list/show/pop/apply siguen permitidos.')
         if es(p, 'gh', 'pr', 'merge'):
             n = numero_pr(p)
             if n is not None and n in set(cfg.get('no_fusionar', [])):

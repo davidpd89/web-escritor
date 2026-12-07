@@ -64,6 +64,13 @@ assert not bloquea('gh pr merge 1920 --squash --delete-branch', carga=libre)
 assert not bloquea('gh pr merge 1920', carga=lambda: (None, '')), 'sin el script no se bloquea'
 assert 'reading-catalogue-sync' in bloquea('gh pr merge 1920', carga=en_curso), 'el motivo enseña la carga'
 
+# Stash: la pila es común a todos los worktrees (07/12: un stash al final de una cadena escondió el trabajo)
+assert bloquea('python x.py; git stash -q 2>/dev/null; true')
+assert bloquea('git stash')
+assert bloquea('git stash push -m wip')
+for orden in ('git stash list', 'git stash pop', 'git stash show -p stash@{0}', 'git stash apply'):
+    assert not bloquea(orden), orden
+
 # Lo corriente pasa
 for orden in ('git status', 'python tests/test_agente_guarda.py', 'gh pr list', 'Get-ChildItem', ''):
     assert not bloquea(orden), orden
