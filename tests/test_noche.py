@@ -139,6 +139,12 @@ class HilosRevisionTest(unittest.TestCase):
     """Revisión de #1385: casos en los que el libro perdía una carga o autorizaba un reintento de más."""
     T = datetime(2026, 11, 16, 1, 0, tzinfo=UTC)
 
+    def setUp(self):
+        # Varios casos llaman a main() con el reloj real: aquí se prueba la noche (el día, en test_noche_pr_abierta).
+        parche = unittest.mock.patch.object(noche, 'de_dia', return_value=False)
+        parche.start()
+        self.addCleanup(parche.stop)
+
     def test_cierre_tras_medianoche_de_madrid_se_guarda_en_su_noche(self):
         abre = datetime(2026, 11, 15, 22, 50, tzinfo=UTC)  # 23:50 Madrid
         libro = ida_y_vuelta(noche.abrir(None, abre, 1, 1, 's', 'manual')[2])
