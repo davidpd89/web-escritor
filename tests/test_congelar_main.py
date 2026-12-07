@@ -557,5 +557,29 @@ class RelanzarEsperas(unittest.TestCase):
         self.assertIn('TOKEN_RELANZAR', paso['env'])
 
 
+class SinCiPorBorrador(unittest.TestCase):
+    """La carga pasa cada noche las PR a borrador y el segador las devuelve con el token de la App, que sí dispara
+    workflows: escuchar ready_for_review/converted_to_draft relanzaría la batería completa de todas las PR
+    congeladas sin ningún cambio (CI-029 de la auditoría 06/12, descartado por eso)."""
+
+    def test_ningun_workflow_escucha_el_paso_a_borrador(self):
+        import yaml
+        prohibidos = {'ready_for_review', 'converted_to_draft'}
+        malos = []
+        for wf in sorted((ROOT / '.github/workflows').glob('*.y*ml')):
+            datos = yaml.safe_load(wf.read_text(encoding='utf-8')) or {}
+            on = datos.get(True, datos.get('on'))
+            if not isinstance(on, dict):
+                continue
+            for evento in ('pull_request', 'pull_request_target'):
+                filtro = on.get(evento)
+                tipos = filtro.get('types') if isinstance(filtro, dict) else None
+                if isinstance(tipos, str):
+                    tipos = [tipos]
+                if prohibidos & set(tipos or ()):
+                    malos.append(f'{wf.name}:{evento}')
+        self.assertEqual(malos, [])
+
+
 if __name__ == '__main__':
     unittest.main()

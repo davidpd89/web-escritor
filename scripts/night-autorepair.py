@@ -38,10 +38,11 @@ from __future__ import annotations
 import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, time, types
 from pathlib import Path
 
-import yaml  # PyYAML, declarado en scripts/requirements.txt (antes un except lo tragaba y la CI no lo tenía)
+import yaml  # PyYAML, declarado en scripts/requirements.in (antes un except lo tragaba y la CI no lo tenía)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import estado_local  # noqa: E402
+import git_estado  # noqa: E402
 import ci_checks  # noqa: E402
 import gh_listas  # noqa: E402
 import turno_issues  # noqa: E402
@@ -388,11 +389,12 @@ def codigo_nuevo_en_main(sha, base=MAIN_REF, repo=None) -> list[str] | None:
     if remota:
         sh(['git', 'fetch', '-q', 'origin', f'+refs/heads/{remota}:refs/remotes/origin/{remota}'], cwd=repo, timeout=300)
         sh(['git', 'fetch', '-q', 'origin', sha], cwd=repo, timeout=300)   # un SHA de rama de datos puede no estar
-    r = sh(['git', 'diff', '--name-only', f'{sha}...{base}', '--', *CODIGO_CI], cwd=repo, timeout=300)
+    r = sh(['git', 'diff', '-z', '--no-renames', '--name-only', f'{sha}...{base}', '--', *CODIGO_CI], cwd=repo,
+           timeout=300)
     if r.returncode != 0:
         log(f"no pude comparar {sha[:9]} con {base}; se relanza")
         return None
-    return [f for f in (r.stdout or '').splitlines() if f.strip()]
+    return git_estado.partir(r.stdout or '')
 
 
 # Sin «.» en la clase: «[\w.-]+\.yml» retrocedía de forma superlineal (Sonar #1339).
@@ -612,7 +614,7 @@ def paso_de_prueba(wt, fichero) -> str:
 def pasos_de_la_puerta(wt, registro='', pasos_ci=None):
     """Los pasos que fallaron en la CI (por metadatos si los hay) más las pruebas de tests/ que el arreglo crea o cambia."""
     pasos = list(pasos_ci) if pasos_ci is not None else pasos_fallidos(registro)
-    cambiados = sh(['git', 'diff', '--cached', '--name-only'], cwd=wt).stdout.split()
+    cambiados = git_estado.partir(sh(['git', 'diff', '-z', '--no-renames', '--cached', '--name-only'], cwd=wt).stdout or '')
     pasos += [paso_de_prueba(wt, f) for f in cambiados
               if re.fullmatch(r'tests/test[-_][\w.-]*\.py', f) and (wt / f).exists()]
     return list(dict.fromkeys(pasos))

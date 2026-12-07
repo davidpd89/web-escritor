@@ -17,6 +17,11 @@ import fnmatch
 import os
 import subprocess
 import sys
+from pathlib import Path
+
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+import git_estado  # noqa: E402  (CI-027: rutas de git leídas con -z)
 
 # Generadores y shell compartido: se mantienen como relevantes (igual que el
 # filtro paths historico de push) aunque su salida ya viaje en el diff.
@@ -82,6 +87,8 @@ def scope_routes(files: list[str], exists=os.path.exists) -> list[str]:
     for f in files:
         f = f.replace("\\", "/")
         route = page_route(f)
+        if any(c.isspace() or c == "," for c in f):
+            return []   # QA_ONLY_ROUTES se parte por espacios y comas: esa página no se podría auditar sola
         if route is None:
             if any(fnmatch.fnmatchcase(f, p) for p in ALWAYS_RELEVANT) or not any(fnmatch.fnmatchcase(f, p) for p in SAFE_IGNORE):
                 return []
@@ -95,8 +102,7 @@ def scope_routes(files: list[str], exists=os.path.exists) -> list[str]:
 
 
 def changed_files(base: str, head: str) -> list[str]:
-    out = subprocess.run(["git", "diff", "--name-only", base, head], capture_output=True, text=True, check=True).stdout
-    return [x for x in out.splitlines() if x.strip()]
+    return git_estado.nombres(None, "diff", "--name-only", base, head)
 
 
 def main() -> int:

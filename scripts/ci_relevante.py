@@ -36,7 +36,7 @@ def relevante(base, head, patron, run=subprocess.run):
     except re.error as exc:
         return True, f'regex inválida: {exc}'
     try:
-        r = run(['git', 'diff', '--name-only', '-z', base, head], capture_output=True, timeout=300)
+        r = run(['git', 'diff', '--no-renames', '--name-only', '-z', base, head], capture_output=True, timeout=300)
     except (OSError, subprocess.SubprocessError) as exc:
         return True, f'git diff no se pudo ejecutar: {exc}'
     if r.returncode != 0:

@@ -82,14 +82,14 @@ if got != esperado:
 muchas = [f"recomendaciones/libros/l{i}/index.html" for i in range(40)]
 if len(lane.sample_routes(muchas, size=lambda f: 1)) != 40 + len(lane.HUBS):
     falla("se auditan todas las páginas cambiadas, sin muestreo")
-real_git, real_routes = lane.git, lane.sample_routes
-lane.git = lambda *args: "\n".join(f"recomendaciones/libros/l{i}/index.html" for i in range(lane.MAX_PAGES + 1))
+real_changed, real_routes = lane.cambiados, lane.sample_routes
+lane.cambiados = lambda *span: [f"recomendaciones/libros/l{i}/index.html" for i in range(lane.MAX_PAGES + 1)]
 lane.sample_routes = lambda files: [*lane.HUBS, *files[:lane.MAX_PAGES]]
 try:
     if lane.decide("pull_request", "a", "b", "x")[0] != "content":
         falla("más de MAX_PAGES páginas de contenido van por la vía de contenido, con muestra")
 finally:
-    lane.git, lane.sample_routes = real_git, real_routes
+    lane.cambiados, lane.sample_routes = real_changed, real_routes
 # Muestra: tope MAX_PAGES, todos los tipos presentes y la más pesada de cada tipo dentro.
 mezcla = {f"recomendaciones/libros/l{i}/index.html": 100 + i for i in range(150)}
 mezcla.update({f"recomendaciones/autores/a{i}/index.html": i for i in range(80)})

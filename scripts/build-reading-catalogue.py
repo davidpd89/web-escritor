@@ -608,18 +608,26 @@ def meta_synopsis(b):
 _SHARED_META = {}
 
 
+def visible_meta(text):
+    """La descripción tal como sale en la página: hasta 160 caracteres, cortada en palabra con «…»."""
+    return text if len(text) <= 160 else text[:157].rsplit(' ', 1)[0].rstrip('.,;:') + '…'
+
+
 def book_meta_description(data, b):
     """Descripción meta única: si otra ficha publicada comparte el texto editorial
-    (sagas con la misma contracubierta) en los 160 caracteres visibles, se antepone el título."""
+    (sagas con la misma contracubierta) en lo que se ve de la meta, se antepone el título.
+
+    Se compara la meta visible (visible_meta), no un prefijo fijo: el 07/12/2026 dos tomos de una saga diferían
+    entre el corte en palabra y el carácter 157, salieron iguales y tumbaron la PR de datos entera (#1926)."""
     books = published_books(data)
     key = cached(data, 'published_key', lambda: tuple(x['id'] for x in books))
     if _SHARED_META.get('key') != key:
         seen = {}
         for x in books:
-            seen.setdefault(meta_synopsis(x)[:157], set()).add(x['id'])
+            seen.setdefault(visible_meta(meta_synopsis(x)), set()).add(x['id'])
         _SHARED_META.update(key=key, shared={text for text, ids in seen.items() if len(ids) > 1})
     text = meta_synopsis(b)
-    return b['titulo'] + ': ' + text if text[:157] in _SHARED_META['shared'] else text
+    return b['titulo'] + ': ' + text if visible_meta(text) in _SHARED_META['shared'] else text
 TEXTS_DIR = 'data/reading-texts'
 OWN_TEXTS = {}
 # Títulos visibles de cada módulo de orientación (scripts/reading-texts.py decide cuáles admite cada familia).
@@ -1953,7 +1961,7 @@ def render_detail_page(template,main,canonical,title,description,schema,b=None):
     page=template.replace('{{catalogue}}','')
     page=re.sub(r'<main\b[\s\S]*?</main>',lambda _:main,page,count=1)
     page=re.sub(r'<title>.*?</title>',lambda _:'<title>'+esc(title)+'</title>',page,count=1)
-    description=description if len(description)<=160 else description[:157].rsplit(' ',1)[0].rstrip('.,;:')+'…'
+    description=visible_meta(description)
     values={'description':description,'og:title':title,'og:description':description,'og:url':canonical,'twitter:title':title,'twitter:description':description}
     if b:
         values.update({'og:image':SITE+b['portada_local'],'og:image:alt':'Portada de '+b['titulo'],'og:image:width':b['portada_ancho'],'og:image:height':b['portada_alto'],'twitter:image':SITE+b['portada_local'],'twitter:image:alt':'Portada de '+b['titulo']})

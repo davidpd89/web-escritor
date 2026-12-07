@@ -25,6 +25,30 @@ def rutas(cwd, *pathspec, untracked='all'):
     return [path for _, path in entradas(cwd, *pathspec, untracked=untracked)]
 
 
+# Subórdenes que detectan renombrados: con ellos `--name-only` da solo el destino, y una página publicada movida a
+# docs/ parecería un cambio de solo documentación (CI-027).
+CON_RENOMBRADOS = frozenset({'diff', 'log', 'show', 'diff-tree', 'whatchanged'})
+
+
+def partir(salida):
+    """Rutas de una salida `-z` de git (bytes o str). Un nombre que no es UTF-8 vuelve intacto (surrogateescape)."""
+    if isinstance(salida, bytes):
+        salida = salida.decode('utf-8', 'surrogateescape')
+    return [p for p in salida.split('\0') if p]
+
+
+def nombres(cwd, sub, *args, check=True, timeout=None, env=None):
+    """Lector único de listas de rutas de git (CI-027): `git <sub> -z [--no-renames] *args` partido por NUL.
+
+    Sin `-z`, git entrecomilla y escapa las rutas con tildes, espacios, tabuladores o saltos de línea, y `splitlines()`
+    las parte o las deja con comillas; sin `--no-renames`, un renombrado solo enseña el destino. Con check=False
+    devuelve None si git falla (en vez de CalledProcessError). Para el árbol publicado: arbol_publicado.listar()."""
+    extra = ['-z', *(['--no-renames'] if sub in CON_RENOMBRADOS else [])]
+    r = subprocess.run(['git', sub, *extra, *args], cwd=cwd, capture_output=True, check=check, timeout=timeout,
+                       env=env)
+    return partir(r.stdout) if r.returncode == 0 else None
+
+
 FICHERO_MAXIMO = 80 * 1024 * 1024   # GitHub rechaza el push con un fichero de 100 MB: margen para la noche
 FICHERO_AVISO = 50 * 1024 * 1024     # a partir de aquí GitHub avisa en el push: hora de trocear
 

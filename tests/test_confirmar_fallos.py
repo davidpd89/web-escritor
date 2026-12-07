@@ -70,12 +70,97 @@ class ConfirmarFallosTest(unittest.TestCase):
         self.assertIn('INESTABLE: tests/test-red.py', salida)
 
     def test_modos_y_rc5(self):
+        # rc 5 («NO TESTS RAN») ya no vale: también lo da un setUpClass roto (CPython #136442). El envoltorio
+        # run-unittest-contract.py devuelve 0 para los contratos que comprueban al importarse.
         fallan, inestables, _, llamadas = self.correr('unittest', ['tests/test_x.py', 'tests/test_x.py', ''],
                                                       {'test_x.py': 5})
-        self.assertEqual((fallan, inestables), ([], ['tests/test_x.py']), 'rc 5 pasa y no se repite dos veces')
-        self.assertEqual(llamadas[0][1:], ['-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_x.py'])
+        self.assertEqual((fallan, inestables), (['tests/test_x.py'], []), 'rc 5 falla y no se repite dos veces')
+        self.assertEqual(llamadas[0][1:], ['scripts/run-unittest-contract.py', 'tests/test_x.py'])
         self.assertEqual(cf.orden('node', 'tests/a.mjs'), ['node', 'tests/a.mjs'])
         self.assertEqual(self.correr('script', ['tests/test-y.py'], {'test-y.py': 5})[0], ['tests/test-y.py'])
+
+    def test_flaky_bloquea_solo_en_pr_de_codigo(self):
+        """CI-028: en una PR de código un fallo que pasa al repetir es rojo; en la carga, main o manual, aviso."""
+        self.assertTrue(cf.flaky_bloquea({'GITHUB_EVENT_NAME': 'pull_request', 'GITHUB_HEAD_REF': 'fix/x'}))
+        self.assertTrue(cf.flaky_bloquea({'GITHUB_EVENT_NAME': 'merge_group'}))
+        self.assertFalse(cf.flaky_bloquea({'GITHUB_EVENT_NAME': 'pull_request',
+                                           'GITHUB_HEAD_REF': 'automation/reading-catalogue-2026-12-07'}))
+        for evento in ('push', 'schedule', 'workflow_dispatch', 'workflow_run', ''):
+            self.assertFalse(cf.flaky_bloquea({'GITHUB_EVENT_NAME': evento}), evento)
+        self.assertTrue(cf.flaky_bloquea({'FLAKY_BLOQUEA': '1'}))
+        self.assertFalse(cf.flaky_bloquea({'FLAKY_BLOQUEA': '0', 'GITHUB_EVENT_NAME': 'pull_request'}))
+
+    def test_lista_permitida_con_caducidad(self):
+        import datetime
+        import json
+        import tempfile
+        hoy = datetime.date(2026, 12, 7)
+        entradas = [
+            {'test': 'tests/test-a.py', 'motivo': 'carrera de puertos', 'issue': '#1', 'caduca': '2026-12-31'},
+            {'test': 'tests/test-b.py', 'motivo': 'vieja', 'issue': '#2', 'caduca': '2026-12-01'},
+            {'test': 'tests/test-c.py', 'motivo': 'sin issue', 'issue': '', 'caduca': '2027-01-01'},
+            {'test': 'tests/test-d.py', 'motivo': 'fecha rota', 'issue': '#4', 'caduca': 'pronto'},
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            ruta = Path(tmp) / 'p.json'
+            ruta.write_text(json.dumps(entradas), encoding='utf-8')
+            permitidos = cf.leer_permitidos(ruta)
+            ruta.write_text('{roto', encoding='utf-8')
+            self.assertEqual(cf.leer_permitidos(ruta), [], 'ilegible no permite nada')
+        self.assertEqual([e['test'] for e in permitidos], ['tests/test-a.py', 'tests/test-b.py', 'tests/test-d.py'])
+        inestables = ['tests/test-a.py', 'tests/test-b.py', 'tests/test-c.py', 'tests/test-d.py', 'tests/test-e.py']
+        ok, rojo = cf.clasificar(inestables, permitidos, hoy, True)
+        self.assertEqual(ok, ['tests/test-a.py'])
+        self.assertEqual(rojo, inestables[1:], 'caducada, incompleta, fecha rota o ausente: rojo')
+        self.assertEqual(cf.clasificar(inestables, permitidos, hoy, False), (inestables, []))
+        self.assertEqual(cf.clasificar(inestables, permitidos, datetime.date(2026, 12, 31), True)[0], ['tests/test-a.py'])
+
+    def test_main_pr_flaky_rojo_sin_falla_determinista(self):
+        """El flaky de una PR sale rojo pero sin `FALLA:` (la carga lo leería como determinista y no reintentaría)."""
+        import contextlib
+        import io
+        import os
+        import tempfile
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as tmp:
+            lista, resumen = Path(tmp) / 'failed', Path(tmp) / 'summary.md'
+            lista.write_text('tests/test-a.py\n', encoding='utf-8')
+            (Path(tmp) / 'test-a.py.log').write_text('AssertionError: carrera\n', encoding='utf-8')
+            fuera = io.StringIO()
+            entorno = {'GITHUB_EVENT_NAME': 'pull_request', 'GITHUB_HEAD_REF': 'fix/x', 'GITHUB_SHA': 'abcdef1234567',
+                       'GITHUB_STEP_SUMMARY': str(resumen)}
+            with patch.dict(os.environ, entorno), patch.object(cf, 'ejecutar', lambda cmd: (0, 'ok')), \
+                    patch.object(cf, 'leer_permitidos', lambda: []), contextlib.redirect_stdout(fuera):
+                rc = cf.main(['--modo', 'script', '--logs', tmp, str(lista)])
+            self.assertEqual(rc, 1)
+            self.assertIn('FLAKY: tests/test-a.py', fuera.getvalue())
+            self.assertEqual(determinista(fuera.getvalue()), [])
+            texto = resumen.read_text(encoding='utf-8')
+            self.assertIn('| FLAKY bloqueante | `tests/test-a.py` |', texto)
+            self.assertIn('AssertionError: carrera', texto)
+            self.assertIn('abcdef123456', texto)
+            with patch.dict(os.environ, {**entorno, 'GITHUB_HEAD_REF': 'automation/reading-catalogue-x'}), \
+                    patch.object(cf, 'ejecutar', lambda cmd: (0, 'ok')), contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(cf.main(['--modo', 'script', str(lista)]), 0, 'la carga sigue sin bloquearse')
+
+    def test_timeout_separado_de_falla(self):
+        timeouts = []
+        fallan, _ = cf.confirmar('script', ['tests/test-t.py', 'tests/test-f.py'],
+                                 lambda cmd: (124 if cmd[-1].endswith('test-t.py') else 1, ''), lambda *_: None,
+                                 timeouts=timeouts)
+        self.assertEqual((fallan, timeouts), (['tests/test-t.py', 'tests/test-f.py'], ['tests/test-t.py']))
+        texto = cf.resumen('script', fallan, timeouts, [], [], entorno={})
+        self.assertIn('| TIMEOUT | `tests/test-t.py` |', texto)
+        self.assertIn('| FALLA | `tests/test-f.py` |', texto)
+        self.assertEqual(cf.resumen('script', [], [], [], [], entorno={}), '')
+
+    def test_lista_permitida_del_repo_es_valida(self):
+        import json
+        datos = json.loads((ROOT / 'tests/flaky-permitidos.json').read_text(encoding='utf-8'))
+        self.assertIsInstance(datos, list)
+        self.assertEqual(cf.leer_permitidos(), datos, 'toda entrada lleva test, motivo, issue y caduca')
+        for e in datos:
+            self.assertTrue((ROOT / e['test']).exists(), f'entrada muerta: {e["test"]}')
 
     def test_sin_lista_sale_bien(self):
         self.assertEqual(cf.main(['--modo', 'node', str(ROOT / 'no-existe.txt')]), 0)

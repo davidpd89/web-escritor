@@ -1,5 +1,6 @@
 """Contratos sin red (tests/sin_red/sitecustomize.py): fuera de la máquina se corta y se anota; el bucle local no."""
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -71,7 +72,8 @@ class ContratosSinRedTest(unittest.TestCase):
         texto = (ROOT / 'scripts' / 'run-python-contracts.sh').read_text(encoding='utf-8')
         self.assertIn('tests/sin_red', texto)
         self.assertIn('CONTRATOS_SIN_RED="${CONTRATOS_SIN_RED:-1}"', texto)
-        self.assertEqual(texto.count('CONTRATO_ACTUAL="$f" python'), 2)
+        # Las dos formas (guion y subrayado) lanzan python con CONTRATO_ACTUAL, con o sin supervisor (timeout) delante.
+        self.assertEqual(len(re.findall(r'CONTRATO_ACTUAL="\$f" [^\n]*\bpython\b', texto)), 2)
 
 
 if __name__ == '__main__':

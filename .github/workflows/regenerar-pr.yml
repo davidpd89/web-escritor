@@ -63,6 +63,9 @@ jobs:
           mkdir -p "$RUNNER_TEMP/herramientas"
           set -o pipefail
           git archive "$GITHUB_SHA" scripts | tar -x -C "$RUNNER_TEMP/herramientas"
+          # Y con los datos de la rama: los módulos calculan data/ desde __file__, y en la copia leían vacío o los de
+          # main (la PR de textos #1902 se rederivó sin sus 9104 veredictos nuevos, 06/12).
+          python3 "$RUNNER_TEMP/herramientas/scripts/ci/arbol_de_la_rama.py" "$RUNNER_TEMP/herramientas" "$GITHUB_WORKSPACE"
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -71,9 +74,9 @@ jobs:
           node-version: '22'
       - name: Dependencias de los builders y de Pagefind
         run: |
-          # Solo ruedas con hash y sin scripts de npm (Sonar S8541/S6505/S8544): requirements.lock sale de
-          # requirements.txt con `uv pip compile --generate-hashes` (tests/test_requirements_lock.py los mantiene a la par).
-          python -m pip install --only-binary :all: --require-hashes --requirement "$RUNNER_TEMP/herramientas/scripts/requirements.lock"
+          # Solo ruedas con hash y sin scripts de npm (Sonar S8541/S6505/S8544): requirements.txt sale de
+          # requirements.in con `uv pip compile --universal --generate-hashes` (tests/test_requirements_lock.py los mantiene a la par).
+          python -m pip install --only-binary :all: --require-hashes --requirement "$RUNNER_TEMP/herramientas/scripts/requirements.txt"
           npm ci --ignore-scripts
       - name: Subir versión de assets cambiados
         run: |

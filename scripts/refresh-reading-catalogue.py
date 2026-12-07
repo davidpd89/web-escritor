@@ -1045,7 +1045,7 @@ def paginas_nuevas():
     dirs = list(materializar.RUTAS_NUEVAS)
     sueltas = subprocess.run(['git', 'ls-files', '-z', '--others', '--exclude-standard', '--', *dirs],  # argv-acotado
                             cwd=ROOT, capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
-    altas = subprocess.run(['git', 'diff', '--name-only', '-z', '--diff-filter=A', 'HEAD', '--', *dirs],  # argv-acotado
+    altas = subprocess.run(['git', 'diff', '--no-renames', '--name-only', '-z', '--diff-filter=A', 'HEAD', '--', *dirs],  # argv-acotado
                            cwd=ROOT, capture_output=True, text=True, check=True, encoding='utf-8').stdout.split('\0')
     return sorted({r for r in sueltas + altas if r.endswith('.html')})
 
