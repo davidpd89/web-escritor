@@ -4,41 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gabinete del Dr. Leng (Inspector Pendergast 21) (Best Seller | Ficción), de Douglas Preston y Lincoln Child, se dirige a lectores de misterio y thriller que buscan una novela extensa. Con 432 páginas y una referencia a Inspector Pendergast en el título, se aleja de las lecturas breves y de los relatos ajenos al suspense.",
+      "texto": "El gabinete del Dr. Leng (Inspector Pendergast 21) (Best Seller | Ficción) encaja con lectores adultos de misterio criminal que buscan investigaciones relacionadas con asesinatos y enigmas extraordinarios. Combina una trama policial con elementos científicos y viajes temporales; no sigue el planteamiento de un thriller realista centrado exclusivamente en una investigación contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El gabinete del Dr. Leng (Inspector Pendergast 21) plantea un thriller criminal que cruza dos épocas de Nueva York. La investigación conecta a Pendergast con Constance Greene y con un antepasado criminal del agente del FBI, mientras una fórmula relacionada con la vida eterna introduce el componente científico y extraordinario de la trama.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Penguin Bolsillo permite leer las 432 páginas de El gabinete del Dr. Leng (Inspector Pendergast 21) (Best Seller | Ficción) en un volumen de bolsillo, apropiado para llevar en el bolso o la mochila. Kindle evita transportar el ejemplar físico y facilita continuar la lectura desde el móvil o un lector electrónico compatible.",
+      "texto": "La tapa blanda reúne las 432 páginas en formato de libro de bolsillo, mientras que Kindle ofrece la novela en versión digital. El ejemplar físico permite conservar el volumen completo en papel; la edición digital facilita llevar la lectura en un dispositivo compatible.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La montaña muerta (Nora Kelly 4) (Best Seller | Ficción) y Tierra baldía (Nora Kelly 5) (Éxitos) comparten autoría con El gabinete del Dr. Leng (Inspector Pendergast 21) (Best Seller | Ficción): las tres obras son de Douglas Preston y Lincoln Child. La diferencia identificable está en las series que nombran sus títulos: Nora Kelly frente a Inspector Pendergast.",
+      "texto": "La montaña muerta (Nora Kelly 4) (Best Seller | Ficción), de Douglas Preston, Lincoln Child, comparte autores con El gabinete del Dr. Leng (Inspector Pendergast 21) (Best Seller | Ficción) y pertenece a otra serie de los mismos escritores. La diferencia está en los protagonistas: el primero lleva la investigación hacia Nora Kelly, mientras que este volumen sigue a Pendergast y Constance Greene.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466392761",
-        "isbn-9788401038006"
+        "isbn-9788466392761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "deeac2dc637f0e37",
+  "fuente_hash": "fbed9c19bcaba2f7",
   "origen": "chatgpt-web"
 }

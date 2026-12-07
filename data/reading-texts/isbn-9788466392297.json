@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos (edición especial en tapa dura) está dirigido a lectores adultos interesados en la narrativa breve y la literatura del siglo XX. Sus relatos trabajan con laberintos, bibliotecas, identidades y situaciones intelectuales, por lo que encaja menos con quien busque una única historia lineal y prolongada.",
+      "texto": "Cuentos completos (edición especial en tapa dura) se dirige a lectores adultos interesados en la narrativa breve de Jorge Luis Borges y en los relatos de imaginación literaria. Sus espejos, laberintos y bibliotecas forman parte de un universo narrativo que encaja menos con quienes buscan una única trama extensa y continuada.",
       "evidencias": [
         "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,40 +15,53 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cuentos completos (edición especial en tapa dura) reúne la narrativa breve de Jorge Luis Borges en un solo volumen. Los relatos recurren a espejos, bibliotecas, máscaras y laberintos para construir situaciones literarias diferentes, con piezas como El Aleph y El Sur dentro del conjunto.",
+      "texto": "La obra reúne relatos de Jorge Luis Borges que combinan elementos fantásticos con referencias literarias y culturales. Entre sus motivos recurrentes aparecen los laberintos, los espejos y las bibliotecas, junto a figuras como los gauchos. Se trata de una recopilación de cuentos, no de una novela con un argumento único.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Cuentos completos (edición especial en tapa dura) reúne 560 páginas en un volumen de cubierta rígida publicado por Penguin Bolsillo. Su carácter especial reside en la presentación en tapa dura y en la recopilación conjunta de los cuentos de Jorge Luis Borges, en castellano.",
+      "texto": "Esta edición especial de Penguin Bolsillo presenta en tapa dura los cuentos de Jorge Luis Borges reunidos en un volumen de 560 páginas. Incluye títulos como El Aleph, Funes el memorioso y El Sur, dentro de una recopilación que abarca su producción cuentística.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos completos (edición especial en tapa dura) se ofrece en tapa dura, con 560 páginas que reúnen los relatos de Jorge Luis Borges. La cubierta rígida resulta práctica para conservar el volumen y consultarlo repetidamente, mientras que su extensión permite alternar cuentos sin seguir una novela continua.",
+      "texto": "La tapa dura es el formato de esta edición de 560 páginas, que concentra los cuentos de Jorge Luis Borges en un único volumen físico. Su encuadernación rígida resulta práctica para conservar la recopilación, consultar relatos concretos y volver a ellos en distintas sesiones de lectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ficciones (Hispánica) y El Aleph (Hispánica), ambos de Jorge Luis Borges, comparten autoría con Cuentos completos (edición especial en tapa dura). La diferencia es el alcance: esta edición reúne todos los cuentos del autor, incluidos textos vinculados a esos títulos, en un solo volumen de 560 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387846107",
+        "isbn-9791387846114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9850670757986132",
+  "fuente_hash": "4dc85e7b94475d42",
   "origen": "chatgpt-web"
 }

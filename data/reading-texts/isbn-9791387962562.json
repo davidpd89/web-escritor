@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pink & Habanero 3 (Shôjo) se dirige a quienes leen manga romántico con elementos de humor y relaciones de pareja. La obra de Mika Satonaka pertenece al cómic y la narrativa contemporánea, por lo que se aleja de los ensayos y de las novelas históricas. El título lo identifica como el n.º 3.",
+      "texto": "Encaja con lectores juveniles que disfrutan del manga romántico, las relaciones entre compañeros de clase y los malentendidos sentimentales. Se aleja de los romances centrados en conflictos adultos y desarrolla su componente humorístico mediante situaciones escolares y laborales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es el tercer tomo de un manga romántico juvenil con elementos de comedia. El contraste entre la conducta de un compañero de clase en su trabajo y su comportamiento cotidiano sirve para desarrollar la tensión sentimental entre los personajes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pink & Habanero 3 (Shôjo) está editado en tapa blanda, con 172 páginas en castellano. Este formato permite guardar el volumen junto a otros tomos de manga y transportarlo como libro físico. La edición corresponde a Distrito Manga.",
+      "texto": "La edición en tapa blanda contiene 172 páginas de manga en un volumen de cubierta flexible. El formato impreso permite seguir la distribución de las viñetas y conservar el tomo junto a los demás volúmenes de la serie.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pink & Habanero 3 (Shôjo) comparte el romance y la identificación shôjo con Amarte hasta perder el aliento 1 (Shôjo), de Keiko Iwashita. Son obras de autoría diferente: Mika Satonaka firma la primera y Keiko Iwashita la segunda. Sus títulos identifican entregas distintas dentro de sus respectivas obras.",
+      "texto": "Pink & Habanero 1 (Shôjo) y Pink & Habanero 2 (Shôjo) pertenecen a la misma serie de Mika Satonaka. Los títulos identifican los volúmenes anteriores, mientras que este tercer tomo continúa la relación sentimental e incorpora situaciones derivadas del trabajo compartido en una cafetería.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962494"
+        "isbn-9791387962180",
+        "isbn-9791387962197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "793c0b94a9365869",
+  "fuente_hash": "6a3636dc460c4e3e",
   "origen": "chatgpt-web"
 }

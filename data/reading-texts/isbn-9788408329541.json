@@ -1,30 +1,53 @@
 {
   "id": "isbn-9788408329541",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a niños a partir de 5 años que están aprendiendo a leer con letra ligada y disfrutan de las aventuras con humor y elementos de terror. Su propuesta de elegir la propia historia se aleja de los libros de lectura lineal y de los textos pensados para lectores adultos.",
+      "texto": "Está dirigido a niños a partir de 5 años que empiezan a leer y disfrutan de los misterios, los animales y las historias con elementos mágicos. La letra ligada y los textos rimados acompañan ese aprendizaje; no es una edición pensada para lectores que buscan una narración extensa o una novela juvenil.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar físicamente las 72 páginas y seguir la letra ligada sobre papel durante el aprendizaje lector. La versión Kindle ofrece el mismo título en formato digital para leerlo en un dispositivo compatible, sin necesidad de transportar el ejemplar impreso.",
+      "modulo": "esta_edicion",
+      "texto": "Esta tercera entrega de la colección presenta el aprendizaje en letra ligada, con rimas originales de Mar Benegas y 72 páginas. La edición de Destino Infantil & Juvenil es en castellano y tapa blanda, con páginas desplegables que permiten escoger entre dos desenlaces.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La propuesta alterna pequeños retos de lectura con actividades para reconocer letras y formar palabras. El lector puede intervenir en el desarrollo de la historia mediante dos desenlaces alternativos y después practicar con ejercicios vinculados a lo que acaba de leer.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 72 páginas en una edición física con desplegables, adecuada para manipular las páginas y escoger el desenlace. Kindle permite leerlo en pantalla, aunque la edición impresa es la que ofrece la experiencia física de sus páginas desplegables.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y aprendizaje lector con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas. La diferencia está en que este libro utiliza letra ligada, propone elegir la propia historia y se dirige a niños a partir de 5 años, mientras que el otro pertenece a la serie Abril Abremundos.",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte el componente mágico y la presencia de aventuras. Se diferencia en que esta propuesta se centra en aprender a leer mediante letra ligada, rimas y actividades, mientras Abril Abremundos presenta una historia de aventuras middle grade.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +57,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cac6f4a8329d927d",
+  "fuente_hash": "479e1535af8b5aab",
   "origen": "chatgpt-web"
 }

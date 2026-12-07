@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de fantasía que también buscan narrativa contemporánea, las dos vertientes con las que se clasifica la obra de John Connolly. Encaja menos con quienes prefieren exclusivamente literatura realista y evitan los elementos fantásticos.",
+      "texto": "La tierra de las cosas perdidas: Ilustraciones de Riki Blanco (MAXI) encaja con lectores adultos de fantasía interesados en los cuentos de hadas, el folclore y las historias familiares atravesadas por circunstancias difíciles. El punto de partida incluye el coma de una niña de ocho años y la incertidumbre de su madre, por lo que no es una aventura infantil convencional.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina fantasía y elementos del folclore con una situación familiar marcada por la enfermedad de una hija. El territorio fantástico incorpora figuras como brujas, dríades, gigantes y mandrágoras, además de referencias a los recuerdos de infancia y a los relatos tradicionales.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de La tierra de las cosas perdidas: Ilustraciones de Riki Blanco (MAXI) pertenece al sello Maxi-tusquets y se presenta como libro de bolsillo. Reúne 416 páginas en castellano, con publicación editorial fechada el 2027-01-13; el propio título identifica las ilustraciones de Riki Blanco.",
+      "texto": "Esta edición de Maxi-tusquets incorpora ilustraciones de Riki Blanco y presenta la novela en formato de bolsillo, con 416 páginas en castellano. Corresponde a una nueva aventura vinculada a El libro de las cosas perdidas, escrita por John Connolly.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 416 páginas de esta edición en un volumen de bolsillo, apropiado para transportar y conservar en papel. Kindle permite leer la obra en un dispositivo electrónico y ajustar la visualización del texto sin cargar con el ejemplar físico.",
+      "texto": "El libro de bolsillo reúne las 416 páginas en una edición física de tapa blanda, más manejable para transportar y leer fuera de casa. Kindle ofrece una alternativa digital para llevar la novela en un dispositivo y continuar la lectura sin transportar el volumen.",
       "evidencias": [
         "edicion",
         "numero_paginas",
@@ -33,21 +45,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mágico refugio de gatos de Agnes Aubert (Umbriel narrativa) permite establecer una comparación por su componente mágico, mientras que La tierra de las cosas perdidas: Ilustraciones de Riki Blanco (MAXI) se presenta además como narrativa contemporánea. El trono de las pesadillas (Umbriel narrativa) ofrece otra referencia fantástica, con una autoría distinta de la de John Connolly.",
+      "texto": "*** the legend OF zelda perfect edition Box (Sin derecho a devolu, de Akira Himekawa, comparte con La tierra de las cosas perdidas: Ilustraciones de Riki Blanco (MAXI) la presencia de mundos fantásticos y elementos de aventura. La diferencia está en el formato: John Connolly desarrolla una novela fantástica con ilustraciones, mientras que Akira Himekawa adapta al manga una franquicia de videojuegos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387749316",
-        "isbn-9791387749255"
+        "isbn-9788467980028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a6941c93ad3446f",
+  "fuente_hash": "3ae6b3983b3823e6",
   "origen": "chatgpt-web"
 }

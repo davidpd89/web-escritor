@@ -4,54 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos y terror que buscan una novela de Gastón Leroux en edición conmemorativa. Sus 400 páginas permiten una lectura de extensión media dentro de esos géneros. Resulta menos afín a quienes prefieren relatos breves o narraciones alejadas de los elementos de terror.",
+      "texto": "Encaja con lectores de terror gótico que disfrutan de los misterios en espacios cerrados, las identidades ocultas y las relaciones marcadas por la obsesión. Se distancia de lo que busca quien prefiere una historia romántica sin amenazas, venganzas ni situaciones inquietantes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El terror nace de la incertidumbre sobre la naturaleza y las intenciones de una figura enmascarada. Los espacios ocultos del teatro refuerzan el misterio, mientras que el rechazo y la obsesión introducen un conflicto psicológico. La dimensión romántica convive con la amenaza en lugar de sustituirla.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El fantasma de la ópera (edición especial en tapa dura) (Ediciones Conmemorativas) se distingue por su presentación especial dentro de la colección Ediciones Conmemorativas. Penguin Clásicos publica esta versión en castellano, con 400 páginas y encuadernación de tapa dura. Su fecha de publicación editorial es el 19 de noviembre de 2026.",
+      "texto": "La edición conmemorativa de Penguin Clásicos se distingue por sus acabados dorados, la encuadernación en tapa dura y una nueva traducción de Ignacio Vidal-Folch. Publicada el 19 de noviembre de 2026, contiene 400 páginas en castellano y combina cambios en la presentación física y en la traducción del texto.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
+        "titulo",
+        "sinopsis_editorial",
+        "formato_edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de esta edición conmemorativa de 400 páginas. La encuadernación rígida favorece su conservación y puede interesar a quienes reúnen clásicos en formato físico o buscan un ejemplar para regalar. Su extensión exige más tiempo de lectura que un cuento breve, aunque permite manejar la obra en un solo volumen.",
+      "texto": "La tapa dura permite conservar los acabados dorados que distinguen esta edición conmemorativa y ofrece una presentación orientada al regalo o a la colección. Sus 400 páginas permiten distribuir la lectura en varias sesiones sin manejar un volumen de extensión excesiva.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cosamala, de Alana S. Portero, comparte con El fantasma de la ópera (edición especial en tapa dura) (Ediciones Conmemorativas) una orientación hacia lo gótico y lo inquietante, pero parte de un crimen real de la guerra civil y de una historia de brujas. Cuento de Navidad: 46 (Pequeños Placeres), de Charles Dickens, ofrece otra referencia de autor clásico, aunque su título apunta a un relato navideño. La obra de Gastón Leroux se sitúa específicamente entre los clásicos y el terror.",
+      "texto": "Belle Morte 1 - Belle Morte (edición en español): Fantasía, romance y vampiros (Wattpad) comparte la combinación de elementos románticos e inquietantes, aunque incorpora una temática vampírica. La novela de Gastón Leroux centra su misterio en una identidad enmascarada, cuya naturaleza humana o sobrenatural constituye parte del conflicto.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432251436",
-        "isbn-9791399221107"
+        "isbn-9788419085603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cda916408239b61b",
+  "fuente_hash": "cf3fdec0aa9758b7",
   "origen": "chatgpt-web"
 }

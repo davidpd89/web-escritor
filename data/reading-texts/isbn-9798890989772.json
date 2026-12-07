@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798890989772",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Más Gallina / Fight or Flight (Diario del Wimpy Kid) encaja con lectores interesados en el humor y las historias relacionadas con el entorno familiar. Su clasificación temática y sus 224 páginas lo distinguen de un ensayo especializado en crianza o de una novela histórica extensa.",
+      "texto": "El Más Gallina / Fight or Flight (Diario del Wimpy Kid) se orienta a lectores infantiles y juveniles que buscan historias de humor relacionadas con el entorno familiar. Sus 224 páginas lo sitúan por encima de un cuento corto en extensión; encaja menos con quienes prefieren una novela adulta de tono serio.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,32 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Más Gallina / Fight or Flight (Diario del Wimpy Kid) se publica en tapa dura, con 224 páginas en castellano. La edición de Molino ofrece una cubierta rígida que protege el volumen durante el uso frecuente y permite conservarlo en una colección de libros físicos.",
+      "texto": "El Más Gallina / Fight or Flight (Diario del Wimpy Kid) se presenta en tapa dura, con 224 páginas en castellano. Esta encuadernación proporciona una cubierta rígida para conservar el libro y soportar su manejo durante sucesivas lecturas, aunque ocupa más que una edición equivalente de cubierta flexible.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Más Gallina / Fight or Flight (Diario del Wimpy Kid) comparte autor, Jeff Kinney, con Diario de Greg 21 - Montando un pollo y Diario de Rowley: Historias Supergeniales de Miedo 2 / Rowley Jeffersons Awesome Friendly Spooky Stories 2 (Diario de Rowley / Rowley Jefferson's Journal). El primero sitúa parte de su conflicto en el instituto y el segundo anuncia historias de miedo, mientras que El Más Gallina / Fight or Flight (Diario del Wimpy Kid) se clasifica dentro del humor y el ámbito familiar.",
+      "texto": "El Más Gallina / Fight or Flight (Diario del Wimpy Kid) puede compararse con Diario de Greg 21 - Montando un pollo, también de Jeff Kinney, por su vinculación con el humor juvenil. Diario de Greg 21 - Montando un pollo sitúa parte de su conflicto en los pasillos del instituto, mientras que El Más Gallina / Fight or Flight (Diario del Wimpy Kid) se presenta dentro de Diario del Wimpy Kid y cuenta con 224 páginas en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798890989802",
         "isbn-9788427255951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bec1a5815e9363f",
+  "fuente_hash": "03d4caedfa7798d8",
   "origen": "chatgpt-web"
 }

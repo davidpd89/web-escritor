@@ -1,43 +1,50 @@
 {
   "id": "isbn-9791387904258",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cerebro del padre: Cómo la paternidad moldea la cabeza y la vida de los hombres (Psicología), de Darby Saxbe, se dirige a lectores interesados en la paternidad desde la psicología y la divulgación científica. Su enfoque combina familia, crianza y ensayo, por lo que se aparta de las novelas familiares de ficción.",
+      "texto": "Está dirigido a lectores adultos interesados en psicología, crianza y los cambios que experimentan los hombres al convertirse en padres. También aborda la depresión posparto masculina y la relación entre el cuidado y el desarrollo infantil, por lo que su enfoque se aleja de quienes buscan una guía general de crianza centrada exclusivamente en la experiencia materna.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo la paternidad afecta al cerebro, las hormonas, el cuerpo y el sentido de propósito de los hombres. Darby Saxbe aborda también la depresión posparto masculina, el cuidado de los hijos, la resiliencia infantil y los estereotipos sobre la capacidad de los padres para cuidar, desde una perspectiva basada en más de veinte años de investigación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cerebro del padre: Cómo la paternidad moldea la cabeza y la vida de los hombres (Psicología) cuenta con una edición en tapa blanda de Debate. Sus 336 páginas permiten organizar la lectura en varias sesiones y mantener el volumen físico para volver a consultar los temas de paternidad y crianza.",
+      "texto": "La tapa blanda reúne sus 336 páginas en un volumen físico de Debate. Es la edición disponible para quienes prefieren leer en papel y conservar el libro como material de consulta sobre psicología y paternidad.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cerebro del padre: Cómo la paternidad moldea la cabeza y la vida de los hombres (Psicología) comparte el interés por la psicología familiar con Cuando zarpa el amor (vamos y hundimos el barco): Cómo nos enamoramos y por qué nos desenamoramos (Kailas Psicología), de Ramón Nogueras Pérez. Darby Saxbe aborda la paternidad y sus cambios, mientras que el otro título se centra en las relaciones amorosas.",
+      "texto": "Convertirse en padre: 02, de Patricia Catalá Mesón, Cecilia Peñacoba Puente y María P. Huertas-Vieco, comparte el interés por la transición a la paternidad. El libro de Darby Saxbe centra su planteamiento en los cambios cerebrales, corporales y psicológicos de los hombres, mientras que el título de la otra obra sitúa el foco en el proceso de convertirse en padre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387534370"
+        "isbn-9791370550288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdbbc5f6237c8c88",
+  "fuente_hash": "68ade402fd8e966a",
   "origen": "chatgpt-web"
 }

@@ -1,32 +1,51 @@
 {
   "id": "isbn-9788402431967",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ansiedad. ¿Cómo se sale de aquí? está orientado a lectores adultos interesados en las experiencias personales de salud mental contadas mediante ilustraciones y humor. Gemma Correll relata su convivencia con la ansiedad y los ataques de pánico; quien busque exclusivamente un manual clínico encontrará aquí un enfoque autobiográfico y gráfico.",
+      "texto": "Se dirige a lectores adultos interesados en la ansiedad, las experiencias personales de salud mental y la narración mediante ilustraciones. No responde al formato de un manual clínico: Gemma Correll utiliza recuerdos propios, situaciones cotidianas y humor para tratar el tema.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas ofrece las 448 páginas de Ansiedad. ¿Cómo se sale de aquí? en una edición física que permite recorrer sus ilustraciones sobre papel. Kindle facilita llevar el libro en un dispositivo electrónico, aunque la lectura de las imágenes dependerá del tamaño de su pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La ansiedad se aborda desde la experiencia personal de Gemma Correll, que sufrió una crisis de pánico en 2018 y necesitó atención hospitalaria. Las ilustraciones y el humor sirven para representar tanto los episodios más difíciles como las pequeñas situaciones diarias relacionadas con este problema.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda con solapas presenta las 448 páginas en un volumen impreso, apropiado para observar las ilustraciones directamente sobre papel. Kindle ofrece una alternativa digital para leerlo en dispositivos compatibles, con la visualización de los dibujos condicionada por la pantalla utilizada.",
+      "evidencias": [
         "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detrás del ruido: Todo lo que aprendí para rehacerme por completo y mantener la cordura (Colección Especial) y Ansiedad. ¿Cómo se sale de aquí? tratan experiencias vinculadas a la salud mental. Ángel Martín plantea un recorrido de reconstrucción personal, mientras que Gemma Correll representa su convivencia con la ansiedad mediante ilustraciones, recuerdos y humor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408302926"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "490e09cae6095473",
+  "fuente_hash": "cc4fc0bad75822a5",
   "origen": "chatgpt-web"
 }

@@ -4,63 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este estuche de Brandon Sanderson está dirigido a lectores de fantasía y aventuras que quieren reunir las cuatro obras de Wax & Wayne en una sola compra. Con 1952 páginas en conjunto, encaja menos con quien busca una novela breve, un volumen independiente o una lectura alejada de los elementos fantásticos.",
+      "texto": "Encaja con lectores de fantasía épica interesados en sistemas de magia vinculados a los metales, investigaciones criminales y conspiraciones políticas. Su extensión y la continuidad entre novelas se alejan de quienes buscan una aventura fantástica breve y autoconclusiva.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Estuche Wax & Wayne reúne cuatro títulos de Brandon Sanderson: Aleación de ley, Sombras de identidad, Brazales de Duelo y El metal perdido. La propuesta se sitúa entre la fantasía, las aventuras y la ciencia ficción, con el duelo también presente en su clasificación temática. Es una lectura extensa distribuida entre varias obras.",
+      "texto": "La segunda era de Mistborn combina fantasía épica e investigación criminal en una sociedad que se aproxima a la modernidad. Los poderes asociados a los metales intervienen en conflictos relacionados con la justicia, las instituciones políticas y las creencias religiosas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada especial reúne cuatro obras en un estuche de tapa dura con cantos tintados. Penguin Bolsillo fija su publicación en castellano para el 19 de noviembre de 2026; el conjunto suma 1952 páginas y se identifica mediante el ISBN 9791388147012.",
+      "texto": "El estuche de Penguin Bolsillo reúne Aleación de ley, Sombras de identidad, Brazales de Duelo y El metal perdido, correspondientes a la segunda era de Mistborn. La edición limitada incorpora cantos tintados, encuadernación en tapa dura y un total de 1952 páginas en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato de este estuche Wax & Wayne es la tapa dura, con cantos tintados y 1952 páginas repartidas entre las obras incluidas. Su principal utilidad es reunir los cuatro títulos en una misma presentación física, tanto para conservarlos juntos como para regalarlos. Por volumen total, está más orientado a una biblioteca doméstica que al transporte cotidiano.",
+      "texto": "La tapa dura en estuche permite conservar la segunda era de Mistborn como una colección uniforme o entregarla como regalo. Aunque el conjunto suma 1952 páginas, su distribución en varios libros permite manejar cada novela por separado durante la lectura.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El estuche Wax & Wayne puede compararse con Los fuegos de Diciembre, de Brandon Sanderson, porque ambas propuestas pertenecen al Cosmere y comparten autor. La diferencia está en su estructura: el estuche reúne cuatro obras, mientras que Los fuegos de Diciembre es una novela independiente. Para quien busca varias lecturas del mismo autor en una sola compra, el estuche ofrece Aleación de ley, Sombras de identidad, Brazales de Duelo y El metal perdido.",
+      "texto": "Comparte autoría y universo fantástico con Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados). Frente a la estructura de antología de relatos y novelas cortas de ese volumen, el estuche desarrolla una etapa completa de Mistborn mediante novelas conectadas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410466715"
+        "isbn-9788466397049",
+        "isbn-9788490708910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6e8c2c1c6236132",
+  "fuente_hash": "abddd96fee52a62c",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La promesa de Gideon se dirige a lectores desde los 16 años que buscan romance juvenil con conflictos familiares difíciles. La situación de Helen, marcada por un hogar inseguro y la necesidad de resistir, la aleja de las historias románticas centradas únicamente en encuentros sentimentales ligeros.",
+      "texto": "La promesa de Gideon se dirige a lectores a partir de 16 años interesados en romances juveniles con conflictos familiares y experiencias de vulnerabilidad. La historia aborda la inseguridad dentro del hogar y las consecuencias de crecer bajo esas condiciones, por lo que encaja menos con quienes buscan relaciones sentimentales de tono ligero.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,7 +14,7 @@
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La promesa de Gideon está recomendada a partir de los 16 años y aborda experiencias de inseguridad dentro del hogar. Helen ha crecido bajo condiciones que la obligan a obedecer y ocultar lo que siente, por lo que el sufrimiento familiar y la supervivencia emocional son aspectos relevantes para lectores sensibles a estas situaciones.",
+      "texto": "La promesa de Gideon tiene una edad recomendada a partir de 16 años y aborda situaciones de inseguridad familiar. La experiencia de Helen incluye obediencia forzada, silencio y dificultades para confiar en que su situación mejore; estos temas pueden resultar delicados para lectores sensibles a los entornos domésticos hostiles.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -23,7 +23,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La promesa de Gideon plantea un romance juvenil atravesado por la vulnerabilidad y las consecuencias de crecer en un entorno familiar hostil. Helen afronta una vida condicionada por el miedo y la obediencia, mientras Gideon espera alcanzar la mayoría de edad; ambos parten de circunstancias personales que influyen en el conflicto.",
+      "texto": "La promesa de Gideon plantea un romance juvenil vinculado a la supervivencia emocional y las promesas personales. Helen arrastra las consecuencias de una infancia marcada por la inseguridad, mientras Gideon espera alcanzar la mayoría de edad; el contraste entre sus circunstancias sostiene el planteamiento de la historia.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -32,19 +32,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La promesa de Gideon se publica en tapa blanda, con encuadernación rústica y solapas. Esta edición de Esencia contiene 384 páginas en castellano y ofrece un volumen físico de extensión intermedia para leer y conservar sin el peso habitual de una edición extensa en tapa dura.",
+      "texto": "La promesa de Gideon está disponible en tapa blanda, concretamente en una edición rústica con solapas publicada por Esencia. Sus 384 páginas constituyen un volumen de extensión media que puede transportarse sin la rigidez de una encuadernación cartoné y conservarse con las solapas integradas en la cubierta.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "edicion",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, comparte con La promesa de Gideon el ámbito del romance juvenil, aunque su título plantea una estructura vinculada a cartas. La promesa de Gideon se distingue por el peso de la inseguridad familiar y la supervivencia emocional en el conflicto de Helen.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5844c7e89b08210",
+  "fuente_hash": "8143ae0af57e5593",
   "origen": "chatgpt-web"
 }

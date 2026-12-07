@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cocodrilo (Austral Esenciales) se dirige a lectores interesados en los clásicos literarios y en la narrativa de Fiódor M. Dostoievski. Con 112 páginas, ofrece una extensión menor que la habitual en las novelas largas y se aleja de los libros de divulgación o consulta práctica.",
+      "texto": "Se dirige a lectores que disfrutan del humor absurdo y de los clásicos que cuestionan el funcionamiento de la sociedad. Su planteamiento se aparta de la narrativa realista y de las historias de supervivencia que buscan reproducir situaciones verosímiles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una sátira que utiliza un acontecimiento imposible para examinar la burocracia. La insólita comodidad del funcionario dentro del animal y la negativa de su propietario a liberarlo convierten una situación de peligro en un conflicto de naturaleza cómica.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El cocodrilo (Austral Esenciales) reúne 112 páginas en castellano bajo el sello Austral Editorial. Su extensión facilita transportarlo para leer fuera de casa y conservarlo como ejemplar físico dentro de una colección de clásicos.",
+      "texto": "Sus 112 páginas en tapa blanda ofrecen una edición manejable para leer durante desplazamientos o en sesiones breves. La extensión permite abordar este clásico satírico sin dedicarle el tiempo que requiere una novela extensa.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cocodrilo (Austral Esenciales) comparte autor con Los hermanos Karamázov (Penguin Clásicos | Vintage) y Memorias del subsuelo (edición de lujo ilustrada) (Pensamiento). La diferencia comprobable está en la presentación editorial: El cocodrilo (Austral Esenciales) ofrece 112 páginas en tapa blanda, mientras que Memorias del subsuelo (edición de lujo ilustrada) (Pensamiento) se identifica como una edición ilustrada de lujo.",
+      "texto": "Los hermanos Karamázov (edición especial en tapa dura) comparte autoría con El cocodrilo (Austral Esenciales), pero presenta un conflicto centrado en una familia. Cuentos de Fiódor Dostoievski (Austral Cuentos) ofrece una recopilación frente a la situación absurda que vertebra esta obra.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491058731",
-        "isbn-9788430628742",
+        "isbn-9788408320449",
         "isbn-9788491056287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "383afa9e2fdff499",
+  "fuente_hash": "6cce74ea61bbe132",
   "origen": "chatgpt-web"
 }

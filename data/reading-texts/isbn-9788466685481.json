@@ -4,19 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando vi a la muerte prestar su sombrero se dirige a lectores de narrativa contemporánea interesados en la obra de Rodrigo Unda. Sus 256 páginas delimitan la extensión de esta edición. No responde a la búsqueda de un manual práctico o de un libro de historia, pues se presenta como narrativa.",
+      "texto": "Encaja con lectores adultos interesados en la fantasía de componente existencial y en historias que exploran las emociones humanas desde perspectivas sobrenaturales. La presencia de la muerte, la pérdida y la culpa ocupa un lugar central, por lo que no se dirige a quien busca una aventura fantástica de acción o una trama centrada en el combate.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cuando vi a la muerte prestar su sombrero (Ediciones B), de Rodrigo Unda, plantea una fantasía protagonizada por una Parca que empieza a experimentar sentimientos humanos. Sus encuentros con distintas personas sitúan el conflicto en torno al cuidado de las almas, el dolor ajeno y la búsqueda de otra manera de afrontar la muerte. La obra tiene 256 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuando vi a la muerte prestar su sombrero ofrece 256 páginas en su edición de tapa blanda, adecuada para llevar el ejemplar impreso. La tapa dura proporciona una encuadernación rígida para conservarlo o regalarlo. Kindle permite leerlo en el móvil o en un dispositivo electrónico, mientras que el audiolibro ofrece la posibilidad de escucharlo sin seguir el texto en pantalla.",
+      "texto": "La tapa blanda ofrece una edición física de 256 páginas para leer y conservar; la tapa dura proporciona una presentación más consistente para regalar. Kindle permite llevar la obra en un dispositivo electrónico, mientras que el audiolibro permite escucharla sin depender de la lectura en pantalla o en papel.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "edicion"
@@ -24,22 +32,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando vi a la muerte prestar su sombrero / When I Saw Death Lend Its Hat comparte título principal y autor, Rodrigo Unda, con Cuando vi a la muerte prestar su sombrero. El primero incorpora una denominación en inglés, mientras que la edición de Ediciones B figura en castellano. Donde el agua no muerde / Where the Water Doesn't Bite permite comparar otra obra del mismo autor, con un título distinto.",
+      "texto": "Donde el agua no muerde / Where the Water Doesn't Bite, también de Rodrigo Unda, permite establecer una comparación entre dos títulos del mismo autor. Cuando vi a la muerte prestar su sombrero (Ediciones B) se distingue por su planteamiento fantástico alrededor de una Parca y las emociones humanas; el otro título presenta una denominación bilingüe, aunque aquí el contraste temático no puede precisarse.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073879613",
         "isbn-9786073878760"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e119ac7433c78ad",
+  "fuente_hash": "4846cf6a2f444dd9",
   "origen": "chatgpt-web"
 }

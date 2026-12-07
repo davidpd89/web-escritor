@@ -1,39 +1,42 @@
 {
   "id": "isbn-9791387901998",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stitch. Mi libro para llevar (Disney. Lilo & Stitch), de Disney, está dirigido a quienes buscan un libro breve de aventuras relacionado con Stitch. Sus 10 páginas y su edición en cartón lo sitúan entre las publicaciones de poca extensión; no responde a la búsqueda de una novela larga sobre el personaje.",
+      "texto": "Está dirigido a niños a partir de 3 años que disfrutan de las aventuras entre amigos y los pequeños misterios. Sus 10 páginas encajan menos con quienes buscan historias extensas o conflictos más elaborados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "A partir de 3 años, el cuento puede utilizarse para practicar la escucha, la anticipación y la comprensión mediante preguntas sencillas. Un adulto puede leer en voz alta y preguntar qué creen los niños que han encontrado los protagonistas durante la acampada o cómo resolverían el misterio del monstruo. Las 10 páginas de cartón permiten que los pequeños participen pasando las hojas y vuelvan a contar la aventura con sus propias palabras. Su formato está pensado para compartir estos momentos de lectura también fuera de casa.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Stitch en tapa dura utiliza cartón y contiene 10 páginas. Su extensión permite llevar el volumen para lecturas breves, mientras que el soporte físico facilita pasar las páginas sin utilizar dispositivos electrónicos. Libros Disney publica esta edición en castellano.",
+      "texto": "La edición en tapa dura, con páginas de cartón, facilita la manipulación durante las primeras lecturas. Sus 10 páginas permiten llevar el cuento fuera de casa y compartirlo en sesiones breves.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Stitch comparte protagonista y autoría con Agente Stitch 5. Los roedores de Roswell, de Disney, donde el personaje y sus amigos afrontan un misterio intergaláctico. La diferencia está en el formato: el libro para llevar contiene 10 páginas en cartón, mientras que la otra obra plantea una misión relacionada con la protección de la Tierra.",
+      "texto": "Agente Stitch 5. Los roedores de Roswell comparte protagonista, autoría y el planteamiento de un misterio. Mientras aquel presenta una investigación intergaláctica, este cuento traslada la aventura a una acampada en la selva tropical.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387901943"
@@ -42,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aeed203b23adf635",
+  "fuente_hash": "84f02b67ee70c6e0",
   "origen": "chatgpt-web"
 }

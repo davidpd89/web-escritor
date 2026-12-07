@@ -1,50 +1,58 @@
 {
   "id": "isbn-9791388306266",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Retratos literarios, de Jesús Marchamalo, está dirigido a quienes quieren conocer a escritores a través de perfiles biográficos breves acompañados de grabados. No responde a la búsqueda de una novela de ficción con un argumento continuado: reúne vidas literarias distintas y permite acercarse a cada una por separado.",
+      "texto": "Encaja con lectores interesados en conocer la trayectoria personal de escritores mediante biografías breves acompañadas de ilustraciones. Su estructura de retratos independientes responde mejor a ese interés que a la búsqueda de una biografía extensa dedicada a una sola figura literaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una lectura biográfica construida a partir de diez semblanzas de escritores y escritoras elaboradas durante una década. Jesús Marchamalo firma los textos y Antonio Santos aporta las ilustraciones, de modo que palabra e imagen se combinan para presentar distintas trayectorias personales. El interés recae en las personas retratadas y en cómo se cuentan sus vidas.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Nórdica Libros presenta Retratos literarios en castellano y tapa blanda, con 352 páginas. Incorpora un prólogo de Luis Landero y se identifica mediante el ISBN 9791388306266. Estos datos permiten reconocer el volumen que reúne las biografías ilustradas.",
+      "texto": "La edición de Nórdica Libros reúne en 352 páginas diez biografías literarias escritas por Jesús Marchamalo e ilustradas por Antonio Santos. Publicada en septiembre de 2026, incorpora un prólogo de Luis Landero y presenta conjuntamente unos retratos concebidos originalmente como pequeños libros.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "idioma",
         "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13"
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra aborda la dimensión humana de distintas figuras de la literatura mediante retratos biográficos condensados. Combina la escritura de Jesús Marchamalo con los grabados de Antonio Santos, de manera que la aproximación a cada escritor tiene un componente textual y otro visual.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite hojear Retratos literarios y alternar entre los textos y los grabados de sus perfiles biográficos. Su cubierta flexible facilita manejar el volumen para consultar un retrato, cerrarlo y retomarlo en otro momento. La lectura en papel conserva la relación directa entre las palabras y las ilustraciones.",
+      "texto": "La edición en tapa blanda permite consultar por separado las distintas biografías reunidas en sus 352 páginas. El formato impreso facilita alternar la lectura de los textos con la observación de los grabados que acompañan cada retrato.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 200 de psa el interés por retratar vidas reales desde una perspectiva personal. Mientras Jesús Marchamalo reúne semblanzas de diferentes escritores, Javier Marquina centra su relato en la enfermedad de su padre y en el deterioro que experimenta durante años.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db0b509a73c3c412",
+  "fuente_hash": "74b4f0c87872b0a7",
   "origen": "chatgpt-web"
 }

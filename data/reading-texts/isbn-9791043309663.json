@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sintonía del corazón a medianoche, 9 se orienta a lectores de narrativa juvenil y cómic que buscan una obra de ambientación contemporánea. Su clasificación se distancia de la fantasía épica y de la narrativa dirigida específicamente al público adulto.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sintonía del corazón a medianoche, 9 tiene una edición en tapa dura de 192 páginas, publicada por Pika Ediciones. La encuadernación rígida ofrece mayor protección al volumen durante su conservación y facilita mantenerlo junto a otros libros de una colección.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Sintonía del corazón a medianoche, 9 comparte el ámbito del cómic con Blue Lock nº 33 (Manga Shonen), de Yusuke Nomura y Muneyuki Kaneshiro. La obra de Masakuni Igarashi se clasifica también como narrativa juvenil contemporánea, mientras que Blue Lock nº 33 (Manga Shonen) se identifica expresamente como manga shonen.",
+      "texto": "Sintonía del corazón a medianoche, 9 está dirigido a lectores juveniles interesados en el romance, los sentimientos adolescentes y las relaciones dentro de un grupo de amigos. Su conflicto gira alrededor de la amistad y de los sentimientos que surgen durante una representación teatral.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen utiliza una representación teatral organizada por el club de radioaficionados para desarrollar un conflicto sentimental. Shinobu interpreta el papel protagonista y sus sentimientos hacia Yamabuki crecen mientras se acerca una escena decisiva, que enfrenta los vínculos de amistad con las emociones personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura contiene las 192 páginas de esta entrega de Sintonía del corazón a medianoche, 9. Es el formato disponible para leer el cómic en papel y conservarlo junto a otros volúmenes de la serie.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sintonía del corazón a medianoche, 8 es la comparación directa: comparte autoría, personajes y continuidad de la misma serie. A Business Proposal nº 08: 8 (Manhwa) también aborda relaciones sentimentales en formato de cómic, pero pertenece a otra obra y cuenta con una autoría diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388101991"
+        "isbn-9791043309656",
+        "isbn-9791387781552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d77855bf14468d6",
+  "fuente_hash": "be1684e44403e14b",
   "origen": "chatgpt-web"
 }

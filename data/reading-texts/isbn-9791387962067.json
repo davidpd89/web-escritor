@@ -4,39 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para Dafne 3 (Distrito Manhwa) encaja con lectores que buscan romance en formato de cómic y novela gráfica. Su planteamiento editorial se sitúa en el género romántico, por lo que no responde a quien busque principalmente terror, suspense o fantasía.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 288 páginas en un volumen físico. Es la alternativa disponible para quien prefiere leer cómic en papel, pasar sus páginas y conservar el ejemplar, en lugar de recurrir a una lectura digital.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Para Dafne 2 es la comparación más directa: comparte a Dafne como referencia y está firmado por KKAM, 3_jokseom; su descripción menciona una cicatriz provocada por la flecha de Eros. Amarte hasta perder el aliento 1 (Shôjo), de Keiko Iwashita, permite ampliar la comparación dentro del romance en manga, aunque cambia la autoría y la identificación editorial de la obra.",
+      "texto": "Para Dafne 3 (Distrito Manhwa) se dirige a lectores interesados en romances marcados por el conflicto sentimental, el rechazo y los sentimientos persistentes. La relación entre Dafne y Febo ocupa el centro de la historia, con una tensión afectiva que contrasta con las lecturas románticas de tono ligero.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Para Dafne 3 (Distrito Manhwa) plantea un conflicto romántico entre dos personajes incapaces de romper sus vínculos emocionales. Dafne pone a prueba los sentimientos de Febo y le exige que demuestre su compromiso, mientras ambos afrontan la posibilidad de no compartir una existencia eterna.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 288 páginas en un volumen físico de manhwa. Su extensión permite seguir esta tercera entrega de Para Dafne en el formato impreso disponible, con la historia de Dafne y Febo como eje narrativo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Para Dafne 2, de KKAM, 3_jokseom, comparte personajes, autoría y continuidad narrativa con Para Dafne 3 (Distrito Manhwa). Este tercer tomo retoma el conflicto sentimental entre Dafne y Febo, mientras que el volumen anterior constituye la entrega identificada con el número 2.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387962050",
-        "isbn-9791387962494"
+        "isbn-9791387962050"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63d45ad2553be304",
+  "fuente_hash": "6ae68c39e3240ab5",
   "origen": "chatgpt-web"
 }

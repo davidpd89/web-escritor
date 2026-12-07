@@ -1,47 +1,67 @@
 {
   "id": "isbn-9791388441295",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los pecados de mis hermanas, de J. V. Gachs, encaja con lectores interesados en relatos de terror escritos en castellano. Sus 184 páginas ofrecen una extensión contenida dentro del género, por lo que se aleja de las preferencias de quien busca una novela larga o una lectura ajena al terror.",
+      "texto": "Los pecados de mis hermanas encaja con lectores adultos interesados en el terror y las historias de venganza protagonizadas por mujeres. Sus trece relatos incluyen violencia, duelo, creencias religiosas y elementos sobrenaturales; no está orientado a quienes buscan una lectura juvenil o un terror sin temas perturbadores.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra reúne trece relatos de terror con protagonistas femeninas y conflictos relacionados con la ira, el duelo y la venganza. Sus historias incorporan criaturas sobrenaturales, pactos, posesiones, intervenciones del más allá y sacrificios, con escenarios que van de un pueblo aislado a conventos y burdeles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Stoker reúne los trece relatos de Los pecados de mis hermanas en un volumen de 184 páginas. Está publicada en castellano y presenta el texto de J. V. Gachs acompañado de un prólogo de Elaine Vilar Madruga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los pecados de mis hermanas está disponible en tapa blanda, con una extensión de 184 páginas. Esta edición de Stoker permite leer los relatos en papel y transportar el volumen sin recurrir a un dispositivo electrónico.",
+      "texto": "La tapa blanda concentra los trece relatos en un volumen de 184 páginas, un formato manejable para alternar historias y retomar la lectura en distintos momentos. Es la edición disponible en este catálogo para quien quiera leer Los pecados de mis hermanas en papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los pecados de mis hermanas comparte el género de terror con Cuentos de Terror / Horror Stories, de H P Lovecraft, y Después de medianoche, de Daphne Du Maurier. Los tres títulos se relacionan con relatos de terror, pero el libro de J. V. Gachs ofrece 184 páginas en castellano y se distingue por su autoría frente a las otras dos obras.",
+      "texto": "Los pecados de mis hermanas comparte con ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) la aproximación a territorios de terror y oscuridad, aunque el primero concentra sus trece historias en la ira y la venganza femeninas. También puede compararse con Anatomía del miedo, de Rubin Editorial, por su relación con el terror, frente a la estructura de relatos de J. V. Gachs.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073878524"
+        "isbn-9786316730589",
+        "isbn-9788412604238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67c05c7422b621c0",
+  "fuente_hash": "1ee8deced433e268",
   "origen": "chatgpt-web"
 }

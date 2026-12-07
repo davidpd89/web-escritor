@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cruz torcida se dirige a lectores interesados en la ficción histórica sobre el ascenso del nazismo y sus efectos en la vida familiar y sentimental. La persecución racial, la pérdida de derechos y la presión política forman parte del conflicto, por lo que se aleja de las historias románticas desligadas de su contexto histórico.",
+      "texto": "La cruz torcida, de Sally Carson, se dirige a lectores adultos interesados en novelas históricas sobre el ascenso del nazismo y sus efectos en la vida cotidiana. El conflicto combina persecución racial, desempleo y una relación amorosa amenazada por la discriminación. No responde a las expectativas de quien busca una historia romántica desligada de la violencia política.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sally Carson retrata la transformación de una familia alemana entre la Nochebuena de 1932 y el verano de 1933. La incorporación de varios jóvenes al movimiento nazi y la discriminación sufrida por Moritz Weissmann muestran cómo las decisiones políticas alteran el empleo, las relaciones afectivas y la convivencia cotidiana.",
+      "texto": "La cruz torcida presenta una ficción histórica centrada en una familia alemana durante la consolidación del nazismo. Su acción transcurre entre la Nochebuena de 1932 y el verano de 1933, cuando las decisiones políticas alteran las relaciones familiares y laborales. La historia aborda también el coste personal de oponerse a la discriminación racial.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La cruz torcida está disponible en Tapa blanda y Kindle. La edición física de Editorial Periférica consta de 352 páginas y permite conservar la novela en papel; Kindle facilita leerla en el móvil o en un lector electrónico durante los desplazamientos, sin transportar el ejemplar impreso.",
+      "texto": "La cruz torcida está disponible en tapa blanda y Kindle. La edición física de Editorial Periférica reúne 352 páginas y permite consultar pasajes en papel durante la lectura de esta novela histórica. Kindle ofrece una alternativa digital para llevar el texto en el móvil o en un lector electrónico.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cruz torcida puede compararse con 1960-1975 herri bat berriz zutitzen por su vinculación con periodos históricos identificados en los títulos. La novela de Sally Carson aborda el ascenso del nazismo mediante una familia alemana, mientras que el título de Aristi Pako señala otro marco temporal. La primera desarrolla una trama de ficción con conflictos políticos y sentimentales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413606392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "918f4c2fd07d0339",
+  "fuente_hash": "3657ea14ddbd6c76",
   "origen": "chatgpt-web"
 }

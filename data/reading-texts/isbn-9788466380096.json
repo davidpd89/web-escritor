@@ -3,65 +3,64 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una comedia romántica adulta construida alrededor de un acuerdo entre Zac Anderson y Grace Harris que los lleva a recorrer la Ruta 66. La oposición entre sus ideas sobre el amor sostiene la relación y plantea la posibilidad de que ambos cambien de opinión. El título lo identifica como el n.º 2 de Quererte.",
+      "modulo": "para_quien",
+      "texto": "Dirigida a lectores adultos que buscan comedias románticas con protagonistas de caracteres opuestos y relaciones que evolucionan durante un viaje. Su conflicto sentimental y profesional encaja menos con quien prefiere historias de acción sin una relación amorosa central.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina romance contemporáneo, convivencia forzada y diferencias de carácter. Zac Anderson y Grace Harris pactan compartir un trayecto por carretera a cambio de ayuda profesional, de modo que el acercamiento sentimental queda ligado a un acuerdo que beneficia a ambos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta presentación de Quizá sí quiero (edición limitada · Verano) (Quererte 2) lleva en el título la identificación «edición limitada · Verano» y utiliza el formato bolsillo flexibook. Es una edición en castellano de Penguin Bolsillo, publicada en tapa blanda y con 464 páginas.",
+      "texto": "Quizá sí quiero (edición limitada · Verano) (Quererte 2) se publica en Penguin Bolsillo como edición limitada de bolsillo flexibook. Esta versión en castellano, fechada el 2026-06-04, reúne 464 páginas en tapa blanda y se identifica mediante el ISBN 9788466380096.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
         "formato_edicion",
         "idioma",
-        "numero_paginas"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para Quizá sí quiero (edición limitada · Verano) (Quererte 2), el formato disponible es tapa blanda, concretamente una edición de bolsillo flexibook. Sus 464 páginas permiten tener la novela completa en un ejemplar físico de bolsillo, una presentación práctica para llevar en el bolso o la mochila.",
+      "texto": "La tapa blanda es el formato disponible de esta edición de 464 páginas, pensada para manejarse como libro de bolsillo durante los desplazamientos. El acabado flexibook permite elegir una presentación física flexible para leer y conservar, sin cambiar el contenido de la novela.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los finales perfectos no existen, también de Violeta Reed, parte de la desconfianza de Ben Sharp hacia los finales felices y las comedias románticas. Quizá sí quiero (edición limitada · Verano) (Quererte 2) comparte ese escepticismo a través de Zac Anderson, pero desarrolla el conflicto mediante un acuerdo con Grace Harris y un recorrido por carretera.",
+      "texto": "Los finales perfectos no existen comparte con esta novela la autoría de Violeta Reed y el escepticismo masculino ante los desenlaces románticos; aquí ese conflicto se desarrolla durante un recorrido por carretera. Yo también no es te quiero (Quererte 1) (edición especial limitada) (Ficción) pertenece al mismo universo editorial identificado como Quererte, aunque esta entrega centra su historia en Zac Anderson y Grace Harris.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425371745"
-      ]
-    },
-    {
-      "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos de novela romántica que buscan conflictos entre personajes con expectativas sentimentales opuestas. No responde a quien prefiera una historia centrada en el misterio: el eje es la relación entre un médico que rechaza enamorarse y una editora que desea vivir su propia historia de amor.",
-      "evidencias": [
-        "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "isbn-9788425371745",
+        "isbn-9788425361401"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: muletilla: un viaje por",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "396d1b3c703b7452",
+  "fuente_hash": "cccf4686c17d6de4",
   "origen": "chatgpt-web"
 }

@@ -1,43 +1,48 @@
 {
   "id": "isbn-9788491999423",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a quienes desean estudiar los cuentos de hadas desde una perspectiva psicoanalítica, con interés por la psicología y el ensayo. Psicoanálisis de los cuentos de hadas (Ares y Mares), de Bruno Bettelheim, no se plantea como una recopilación de relatos infantiles, sino como una lectura centrada en su interpretación psicológica.",
+      "texto": "Está dirigido a adultos interesados en la psicología infantil, la educación y el significado emocional de los relatos tradicionales. Aunque analiza historias conocidas por los niños, su propósito es interpretar sus efectos psicológicos, no ofrecer una recopilación de cuentos para leer durante la infancia.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la relación entre los cuentos tradicionales y la maduración psicológica infantil desde una perspectiva psicoanalítica. Bruno Bettelheim estudia relatos como Caperucita Roja, Cenicienta y Blancanieves para explicar cómo la identificación con sus personajes permite explorar conflictos internos y comprender valores como la justicia o la valentía.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Psicoanálisis de los cuentos de hadas (Ares y Mares) reúne 440 páginas en castellano. Por su extensión y su carácter ensayístico, el volumen permite una lectura por sesiones, con la posibilidad de marcar pasajes y recuperar interpretaciones durante la consulta.",
+      "texto": "La edición en tapa blanda reúne 440 páginas en castellano. Su extensión y el análisis de diferentes cuentos permiten alternar la lectura continuada con consultas sobre relatos concretos, además de incorporar anotaciones relacionadas con su interpretación psicológica.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Psicoanálisis de los cuentos de hadas (Ares y Mares) y El efecto ritual: El poder transformador de nuestros hábitos cotidianos (Divulgación) comparten el interés por la psicología. Bruno Bettelheim se ocupa de la interpretación psicoanalítica de los cuentos tradicionales, mientras Michael Norton dirige la atención hacia los rituales y los hábitos de la vida cotidiana.",
+      "texto": "Comparte con Adolescencia: Comprender los cambios físicos, emocionales, cerebrales y sociales en la etapa más intensa y transformadora de su vida (Prácticos) el interés por el desarrollo emocional de los menores. Bruno Bettelheim centra su estudio en los relatos infantiles y su significado psicológico, mientras que el otro libro examina las transformaciones propias de la adolescencia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788449346163"
+        "isbn-9788408324980"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "554c83519ada81ba",
+  "fuente_hash": "3d88b2ba9b90b80e",
   "origen": "chatgpt-web"
 }

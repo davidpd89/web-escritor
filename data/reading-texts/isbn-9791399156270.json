@@ -1,43 +1,57 @@
 {
   "id": "isbn-9791399156270",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gary en tu bolsillo: Cuentos y diarios de Gary Fisher: 1 (Teorías del caos) se dirige a quienes alternan cuentos, escritura diarística, poesía y ensayo. Sus 362 páginas y la combinación de formas literarias lo distinguen de una novela construida alrededor de una única trama continua.",
+      "texto": "Se dirige a lectores adultos interesados en los relatos breves, la escritura autobiográfica y las experiencias vinculadas a la identidad racial y sexual. El erotismo explícito y la presencia de la enfermedad y la muerte lo alejan de quienes buscan una lectura ligera.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura fragmentaria que combina ficción breve con escritura personal y poesía. Los recuerdos de infancia, la exploración sexual y la conciencia de la mortalidad permiten relacionar la creación literaria con las experiencias vitales de Gary Fisher.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El volumen de Kaótica Libros reúne en 362 páginas la totalidad de los cuentos del autor y una selección de escritos personales y poéticos. Incluye un prólogo de Don Belton y un epílogo biográfico firmado por Eve Kosofsky Sedgwick.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gary en tu bolsillo: Cuentos y diarios de Gary Fisher: 1 (Teorías del caos) se presenta en tapa blanda y reúne 362 páginas en castellano. El volumen físico permite volver a los cuentos y las entradas de diario, señalar fragmentos y consultar distintas partes sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 362 páginas que pueden leerse de manera discontinua gracias a la combinación de cuentos, diarios y poemas. El soporte impreso permite señalar pasajes y alternar la lectura literaria con la consulta de los textos biográficos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gary en tu bolsillo: Cuentos y diarios de Gary Fisher: 1 (Teorías del caos) comparte la presencia de poesía con poemas de amor (Los Tres Mundos), de rupi kaur. La diferencia está en la variedad de formas anunciadas: Gary Fisher reúne cuentos y diarios, mientras que el título de rupi kaur se centra en poemas amorosos. También se relaciona con La falacia del escritor: Anatomía de una fe sin milagros: 7 (im-verso), de Víctor Morata Cortado, por su clasificación entre poesía y ensayo.",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte con este volumen la estructura de recopilación de narrativa breve. Frente a la temática amorosa y navideña de aquella obra, los cuentos y diarios de Gary Fisher abordan la sexualidad, la discriminación racial y la experiencia de la enfermedad.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432251627",
-        "isbn-9791399257625"
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df17f12797b6f9f2",
+  "fuente_hash": "bba466f989fa9753",
   "origen": "chatgpt-web"
 }

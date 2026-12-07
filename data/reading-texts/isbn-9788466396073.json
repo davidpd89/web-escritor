@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casa de tierra y sangre (Ciudad Medialuna 1) (Best Seller | Ficción) se dirige a lectores de fantasía que buscan una novela extensa. Sus 816 páginas requieren más tiempo de lectura que una obra breve, por lo que encaja menos con quien prefiere historias cortas. El título la identifica como el n.º 1 de Ciudad Medialuna.",
+      "texto": "Casa de tierra y sangre (Ciudad Medialuna 1), de Sarah J. Maas, está dirigida a lectores adultos interesados en fantasía con investigación criminal y una trama romántica. Combina la búsqueda de un asesino con conflictos de poder, criaturas sobrenaturales y personajes enfrentados a situaciones de pérdida y falta de libertad; no se limita a la fantasía de aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Casa de tierra y sangre (Ciudad Medialuna 1) combina una investigación por varios asesinatos con una alianza entre dos personajes que persiguen objetivos propios. Bryce quiere esclarecer la muerte de sus amigos, mientras Hunt busca recuperar su libertad; la investigación acaba revelando una amenaza que afecta a todo lo que ambos intentan proteger.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Casa de tierra y sangre (Ciudad Medialuna 1) (Best Seller | Ficción) reúne 816 páginas en una edición de bolsillo de Penguin Bolsillo. Kindle permite llevar esa extensión en un lector electrónico o en el móvil, sin cargar con el volumen físico. La elección depende de si se prefiere conservar el libro en papel o leerlo en pantalla.",
+      "texto": "La tapa blanda presenta las 816 páginas de Casa de tierra y sangre (Ciudad Medialuna 1) en formato de bolsillo, una edición física de gran extensión. Kindle permite leer el mismo título en dispositivos electrónicos, sin transportar un volumen de tantas páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casa de cielo y aliento (Ciudad Medialuna 2) comparte autora y denominación de saga con Casa de tierra y sangre (Ciudad Medialuna 1) (Best Seller | Ficción). El título del primero lo identifica como el n.º 2, mientras que el segundo lleva el n.º 1. Ambos pertenecen a la obra de Sarah J. Maas, pero ocupan posiciones distintas dentro de Ciudad Medialuna.",
+      "texto": "Casa de cielo y aliento (Ciudad Medialuna 2) y Casa de llama y sombra (Ciudad Medialuna 3), también de Sarah J. Maas, comparten el universo de Ciudad Medialuna. Casa de tierra y sangre (Ciudad Medialuna 1) se identifica como el primer título, mientras que los otros dos corresponden a entregas posteriores de la misma serie.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466396080"
+        "isbn-9788466396080",
+        "isbn-9788466396097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d5d3c35d0bbdc9e",
+  "fuente_hash": "aca86abf2ccabd47",
   "origen": "chatgpt-web"
 }

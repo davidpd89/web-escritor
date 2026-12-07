@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vino y pan: 48 (Narrativa), de Ignazio Silone, se dirige a lectores de narrativa contemporánea que buscan una obra en castellano de extensión considerable. Sus 400 páginas requieren una lectura más prolongada que la de un volumen breve. Por su clasificación editorial, no está orientado a quienes buscan específicamente cómic o novela gráfica.",
+      "texto": "Vino y pan: 48 (Narrativa) encaja con lectores adultos que buscan narrativa literaria en castellano y prefieren una obra de cierta extensión. Sus 400 páginas y su clasificación como narrativa contemporánea lo separan de los manuales prácticos y de las lecturas breves.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
+        "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vino y pan: 48 (Narrativa) se publica en tapa blanda, con 400 páginas en castellano y edición de Altamarea Ediciones. La encuadernación flexible permite manejar el libro durante sesiones largas de lectura y transportarlo sin la rigidez de una cubierta dura. Su extensión es un factor práctico para quien desea llevarlo habitualmente en el bolso o la mochila.",
+      "texto": "Vino y pan: 48 (Narrativa) puede leerse en tapa blanda o en Kindle. La edición impresa reúne sus 400 páginas en un volumen físico, mientras que Kindle permite llevar la obra en un lector electrónico o dispositivo compatible sin transportar el libro.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vino y pan: 48 (Narrativa) y 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) comparten su orientación hacia la narrativa. La obra de Ignazio Silone tiene 400 páginas, mientras que el título de Andrea Menéndez Faya plantea desde su propio encabezamiento el aprendizaje y la autonomía de sus protagonistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3435b7dbac865444",
+  "fuente_hash": "b5ecd26af02d7598",
   "origen": "chatgpt-web"
 }

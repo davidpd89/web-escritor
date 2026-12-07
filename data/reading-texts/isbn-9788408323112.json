@@ -1,46 +1,56 @@
 {
   "id": "isbn-9788408323112",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido) está pensado para acercar a los lectores a la temática animal mediante un libro de formato breve. Sus 10 páginas lo diferencian de los cuentos ilustrados más extensos y de las obras de consulta sobre animales.",
+      "texto": "Está dirigido a bebés que empiezan a reconocer animales de compañía y a relacionar imágenes con sonidos. Sus botones adaptados a manos pequeñas permiten participar en el juego, mientras que quienes buscan un cuento con argumento encontrarán aquí una actividad de identificación y escucha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Timun Mas Infantil reúne 10 páginas de cartón con una silueta que reproduce la forma de un gato. Incorpora 9 imágenes y 9 sonidos de animales de compañía, botones de pulsación y funcionamiento mediante pilas AAA.",
+      "evidencias": [
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El juego consiste en observar las imágenes, pulsar los botones y reconocer qué animal produce cada sonido. Las páginas permiten alternar la escucha con preguntas sobre los animales de compañía, y el cierre está dedicado a los maullidos de los gatitos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura presenta 10 páginas en formato de libro de cartón, una combinación propia de los libros infantiles para manipular físicamente. Es la opción disponible para quien busca un ejemplar en papel, en lugar de una lectura digital.",
+      "texto": "La tapa dura se presenta como un libro de cartón de 10 páginas, pensado para manipularlo durante las primeras actividades de reconocimiento. Su estructura incorpora botones sonoros y una forma de gato, por lo que la interacción depende del propio ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales, de Susaeta Ediciones, también gira alrededor del mundo animal, pero lo hace mediante seis cuentos ilustrados. ¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido), de Caroline Dall'Ava, se centra en los sonidos y presenta una edición de 10 páginas en formato de cartón.",
+      "texto": "100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años comparte el propósito de estimular la curiosidad infantil. La diferencia está en el aprendizaje: las preguntas y respuestas sobre el entorno frente al reconocimiento de animales domésticos mediante estímulos visuales y sonoros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370341589"
+        "isbn-9788353755235"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16bd4bc6e5555249",
+  "fuente_hash": "637690fab759eb7c",
   "origen": "chatgpt-web"
 }

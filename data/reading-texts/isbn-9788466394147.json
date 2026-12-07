@@ -1,45 +1,54 @@
 {
   "id": "isbn-9788466394147",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El maestro Juan Martínez que estaba allí (Best Seller | Ficción) encaja con lectores que buscan relatos de Manuel Chaves Nogales en castellano. Con 352 páginas, tiene una extensión intermedia y se aleja de las lecturas orientadas específicamente a la fantasía o al romance, géneros distintos del que identifica esta edición.",
+      "texto": "El maestro Juan Martínez que estaba allí (Best Seller | Ficción) está dirigido a lectores adultos interesados en relatos históricos sobre personas atrapadas en grandes acontecimientos políticos. Encaja con quienes prefieren conocer la revolución y la guerra civil rusas desde las dificultades cotidianas de sus protagonistas, no desde una exposición centrada en teorías políticas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El maestro Juan Martínez que estaba allí aborda la supervivencia durante la revolución y la guerra civil rusas desde la experiencia de un artista ambulante y su compañera. Manuel Chaves Nogales construye el relato a partir del testimonio de Juan Martínez y presta atención a cuestiones concretas como conseguir comida, trabajo y una salida en medio de los cambios políticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para leer El maestro Juan Martínez que estaba allí (Best Seller | Ficción) en papel y transportarlo habitualmente, la tapa blanda de Penguin Bolsillo ofrece sus 352 páginas en formato de bolsillo. La tapa dura aporta una cubierta rígida para guardarlo o regalarlo; Kindle permite consultar la obra desde un lector electrónico o una aplicación compatible.",
+      "texto": "El maestro Juan Martínez que estaba allí está disponible en tapa dura, tapa blanda y Kindle, con 352 páginas. Las ediciones físicas permiten leerlo en papel y escoger entre dos presentaciones; Kindle ofrece una alternativa digital para llevar el relato en un dispositivo.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El maestro Juan Martínez que estaba allí (Best Seller | Ficción) comparte autor con A sangre y fuego y Juan Belmonte, matador de toros (Best Seller | Ficción), ambos de Manuel Chaves Nogales. A sangre y fuego se identifica por su tratamiento testimonial de un enfrentamiento; Juan Belmonte, matador de toros (Best Seller | Ficción) combina aventuras y relatos, frente a la clasificación exclusivamente de relatos de esta obra.",
+      "texto": "El maestro Juan Martínez que estaba allí comparte con Juan Belmonte, matador de toros (Best Seller | Ficción), de Manuel Chaves Nogales, el interés por personajes reales y sus trayectorias personales. La diferencia está en el contexto: uno reconstruye la experiencia de un artista durante la revolución y la guerra civil rusas; el otro sigue la vida de una figura destacada de la tauromaquia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408331810",
-        "isbn-9788466394154"
+        "isbn-9788466394154",
+        "isbn-9781291817645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b19b505a9d70d1b",
+  "fuente_hash": "5b6b45fa5243f625",
   "origen": "chatgpt-web"
 }

@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viento del Este (Faeris Editorial), de Alexandria Warwick, encaja con lectores que buscan fantasía con elementos románticos y presencia del terror. Sus 504 páginas ofrecen una lectura extensa dentro de la romantasy, menos ajustada a quienes prefieren historias breves o alejadas de lo fantástico.",
+      "texto": "El viento del Este (Faeris Editorial) se dirige a lectores adultos que buscan fantasía romántica con mitología, personajes sobrenaturales y una relación marcada por la desconfianza. La trama incorpora cautiverio, torturas, venganza y un torneo mortal, por lo que no se limita a una historia romántica de ambientación fantástica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El viento del Este (Faeris Editorial) combina elementos de cuento de hadas y mitología con una trama de fantasía romántica y competición mortal. La relación entre Min y Euros se desarrolla a partir de un pacto interesado: ella busca recuperar su libertad y él persigue vengarse de sus antiguos enemigos, mientras ambos afrontan la desconfianza y una atracción creciente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viento del Este (Faeris Editorial) se publica en tapa blanda y Kindle. La edición en papel de 504 páginas permite conservar el volumen en la estantería, mientras que Kindle facilita leer una obra de esta extensión en el móvil o en un lector electrónico compatible.",
+      "texto": "La tapa blanda concentra sus 504 páginas en un volumen de Faeris, adecuado para quien prefiere leer la historia completa en papel. Kindle ofrece una alternativa digital para llevar la misma novela en el móvil o un lector electrónico; ambos formatos corresponden a El viento del Este (Faeris Editorial), de Alexandria Warwick.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viento del Este (Faeris Editorial) puede compararse con El hechizo más oscuro (Faeris Editorial) por su vinculación editorial con Faeris y su presentación dentro de la ficción fantástica. La obra de Alexandria Warwick reúne fantasía, romance y terror, mientras que el título de Wanda Hellmund destaca el componente mágico. Son libros de autoras diferentes.",
+      "texto": "A siete años de ti (Chi) (Titania fresh), de Ashley Poston, permite establecer una comparación desde la vertiente romántica, aunque El viento del Este (Faeris Editorial) incorpora además dioses, mitología, venganza y competición mortal. La novela de Alexandria Warwick se identifica como autoconclusiva y sitúa su relación amorosa dentro de un conflicto fantástico.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388108419"
+        "isbn-9789566402756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e6610c5868e3349",
+  "fuente_hash": "6836aa433ea326e8",
   "origen": "chatgpt-web"
 }

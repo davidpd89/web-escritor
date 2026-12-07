@@ -1,10 +1,20 @@
 {
   "id": "isbn-9788470577253",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contemplativos bailando con Dios se dirige a lectores interesados en la reflexión filosófica y espiritual sobre la vida cotidiana. Su atención al silencio, la contemplación y la presencia de Dios lo aleja de los ensayos centrados exclusivamente en cuestiones materiales o políticas.",
+      "texto": "Contemplativos bailando con Dios se dirige a lectores interesados en integrar la espiritualidad cristiana en sus actividades habituales. Eduardo Camino aborda la atención, el silencio y la búsqueda de sentido en el trabajo, la familia y las relaciones personales. No está planteado como un tratado histórico sobre las órdenes contemplativas ni como una guía de meditación desligada de la fe.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra de espiritualidad cristiana que examina la contemplación dentro de las circunstancias ordinarias. Plantea cómo reconocer la dimensión religiosa del trabajo, el descanso, la amistad y las experiencias difíciles sin abandonar esas responsabilidades. El enfoque relaciona la atención consciente a lo cotidiano con la búsqueda de Dios.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,38 +22,33 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra examina cómo integrar la contemplación religiosa en actividades habituales como el trabajo, las relaciones personales y el descanso. Eduardo Camino aborda la atención, el silencio y la búsqueda de sentido desde una perspectiva que vincula la experiencia cotidiana con la presencia de Dios.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 186 páginas de Contemplativos bailando con Dios en un volumen físico manejable para leer y consultar. La edición Kindle permite llevar el texto en un lector electrónico o en el móvil, sin necesidad de transportar el ejemplar impreso.",
+      "texto": "Contemplativos bailando con Dios está disponible en tapa blanda y Kindle, con una edición impresa de 186 páginas publicada por Ediciones Cristiandad. El papel permite subrayar reflexiones sobre la contemplación y conservarlas para posteriores consultas. Kindle facilita continuar la lectura en un dispositivo electrónico o desde el móvil, sin transportar el ejemplar físico.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, comparte con Contemplativos bailando con Dios el interés por orientar la experiencia personal. El primero plantea la sabiduría ante los cambios, mientras Eduardo Camino centra su reflexión en la contemplación y la relación con Dios dentro de las actividades ordinarias.",
+      "texto": "Contemplativos bailando con Dios puede compararse con A propósito de la palabra: Comentario a los evangelios dominicales (Ciclos A, B y C) (Fuera de Colección), de Francisco García Martínez, por su orientación hacia la vida cristiana. Eduardo Camino se concentra en encontrar espacios de contemplación en las actividades diarias, mientras que el libro de Francisco García Martínez organiza su enfoque alrededor de los evangelios dominicales.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423440887"
+        "isbn-9788428844307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7360d034e225b7b9",
+  "fuente_hash": "acfa40837980e98e",
   "origen": "chatgpt-web"
 }

@@ -4,49 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Franco: Una historia alternativa: 135 (Alamut Serie Fantástica) encaja con lectores de ciencia ficción interesados en planteamientos de historia alternativa. Por su clasificación y su título, se distancia de una biografía histórica convencional o de un estudio documental sobre Franco.",
+      "texto": "Se dirige a lectores adultos interesados en la ciencia ficción que modifica acontecimientos históricos y explora versiones alternativas del pasado. La referencia a Franco sitúa su temática en la historia política, por lo que resulta menos afín a quien busque ciencia ficción centrada exclusivamente en tecnología o exploración espacial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Franco: Una historia alternativa: 135 (Alamut Serie Fantástica) plantea desde su título una aproximación alternativa a una figura histórica. Su clasificación como ciencia ficción sitúa esa propuesta en el terreno especulativo, con una autoría colectiva y una extensión de 448 páginas.",
+      "texto": "Propone una aproximación de ciencia ficción a la historia alternativa vinculada a Franco. La combinación de su título y su clasificación editorial apunta a una lectura especulativa sobre el pasado, en lugar de una biografía histórica convencional. La presencia de varios autores diferencia además su planteamiento de una novela atribuida a una sola firma.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Franco: Una historia alternativa: 135 (Alamut Serie Fantástica) se ofrece en tapa dura, con 448 páginas en castellano. La cubierta rígida facilita su conservación como volumen de colección, especialmente para quien reúne publicaciones de Alamut y prefiere leer en papel.",
+      "texto": "La tapa dura permite conservar este volumen de 448 páginas como parte de una biblioteca de ciencia ficción e historia alternativa. La encuadernación rígida resulta práctica para mantener un ejemplar de consulta o releer textos concretos, especialmente en una obra firmada por numerosos autores.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Señores del Olimpo y Franco: Una historia alternativa: 135 (Alamut Serie Fantástica) comparten la participación de Javier Negrete y la reinterpretación de referentes conocidos. La primera transforma la mitología griega en una historia de aventuras y conflictos, mientras que la segunda se presenta como ciencia ficción de historia alternativa con varios autores.",
+      "texto": "ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) comparte con Franco: Una historia alternativa: 135 (Alamut Serie Fantástica) la participación de varios autores, entre ellos Santiago Eximeno, pero presenta un escenario de infierno arrasado en lugar de una historia alternativa sobre Franco. Señores del Olimpo, de Javier Negrete, también comparte una firma, aunque reinterpreta la mitología griega mediante conflictos entre dioses, monstruos y humanos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788412604238",
         "isbn-9788445019672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56289d43f305c820",
+  "fuente_hash": "2a88771d453d6307",
   "origen": "chatgpt-web"
 }

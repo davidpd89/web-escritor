@@ -1,35 +1,39 @@
 {
   "id": "isbn-9788449346224",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cara B del amor: Más allá de las dificultades (Contextos) se dirige a lectores interesados en las relaciones de pareja desde la psicología y el desarrollo personal. Por su enfoque temático, se aleja de quienes buscan una novela romántica o una historia de ficción.",
+      "texto": "Se dirige a lectores adultos interesados en comprender las contradicciones de las relaciones afectivas y sus consecuencias emocionales. Su enfoque psicológico lo distingue tanto de las novelas románticas como de los manuales centrados en técnicas para encontrar pareja.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Gabriel Rolón examina el amor desde una perspectiva psicoanalítica que cuestiona su idealización. Aborda la infidelidad, los celos, la sexualidad y los vínculos familiares para explorar cómo determinadas creencias sobre las relaciones pueden generar sufrimiento.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La cara B del amor: Más allá de las dificultades (Contextos) está disponible en tapa blanda, con 296 páginas en castellano. Esta edición de Ediciones Paidós permite consultar y releer pasajes en papel, además de incorporar anotaciones durante la lectura.",
+      "texto": "La edición en tapa blanda consta de 296 páginas. El soporte físico permite alternar la lectura continuada con la consulta posterior de reflexiones sobre los conflictos afectivos, además de incorporar anotaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cara B del amor: Más allá de las dificultades (Contextos) y El duelo: Cuando el dolor se hace carne (Ciencias Humanas y Sociales) comparten autor, Gabriel Rolón. El primero aborda las dificultades amorosas desde la psicología, mientras que el segundo se centra en el duelo y el dolor. Ambos tratan experiencias personales, aunque desde asuntos diferentes.",
+      "texto": "Comparte autor y perspectiva psicológica con El duelo: Cuando el dolor se hace carne (Ciencias Humanas y Sociales). Mientras aquel ensayo se ocupa del duelo y el sufrimiento, Gabriel Rolón amplía aquí la reflexión hacia el deseo, las contradicciones amorosas y las dificultades de los vínculos afectivos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408331544"
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4fefdd7b2f86787",
+  "fuente_hash": "bb3cda9e60ff6047",
   "origen": "chatgpt-web"
 }

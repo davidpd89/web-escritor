@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412908572",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kenji mizoguchi el pesaroso rocío de la existencia se orienta a lectores interesados en el arte y el diseño que buscan una obra de gran extensión sobre una figura concreta. Con 1244 páginas, exige una lectura prolongada y no responde a la búsqueda de una introducción breve o un manual práctico de técnicas artísticas.",
+      "texto": "Kenji mizoguchi el pesaroso rocío de la existencia se dirige a lectores adultos interesados en estudios artísticos y ensayos de largo recorrido. Con 1244 páginas y una clasificación vinculada al arte, se aleja de los manuales introductorios breves y de las obras de ficción.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,32 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kenji mizoguchi el pesaroso rocío de la existencia está editado en tapa blanda por Providence Ediciones y contiene 1244 páginas en castellano. Su extensión hace más cómodo consultarlo sobre una mesa o leerlo en casa que transportarlo a diario; el formato físico permite volver a distintos pasajes durante una lectura prolongada.",
+      "texto": "Kenji mizoguchi el pesaroso rocío de la existencia se publica en tapa blanda y cuenta con 1244 páginas. Su extensión favorece la consulta pausada en un espacio de lectura estable; el formato físico permite marcar pasajes y volver a distintas partes del estudio.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kenji mizoguchi: El pesaroso rocío de la existencia vol 2: Segunda plenitud, de Fernando Usón Forniés, comparte autoría y asunto con Kenji mizoguchi el pesaroso rocío de la existencia, pero su título lo identifica como volumen 2. All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial, de Daniel Sedcontra, también aborda una manifestación cultural, aunque se centra en la música industrial en lugar de la figura de Kenji mizoguchi.",
+      "texto": "Kenji mizoguchi el pesaroso rocío de la existencia puede compararse con Kenji mizoguchi: El pesaroso rocío de la existencia vol 2: Segunda plenitud, también de Fernando Usón Forniés. Ambos comparten el tema identificado en sus títulos y la autoría, pero el segundo se presenta expresamente como volumen 2, mientras que el primero tiene 1244 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412908565",
-        "isbn-9788410045538"
+        "isbn-9788412908565"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7c4cbc31723fa5b",
+  "fuente_hash": "2e2382c4d649e28a",
   "origen": "chatgpt-web"
 }

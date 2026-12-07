@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wild Side: Lado salvaje: Rose Hill 3 (Contraluz), de Elsie Silver, se dirige a lectores de romance que buscan una novela de extensión considerable. Sus 440 páginas y su clasificación editorial la distinguen de las lecturas breves y de los libros centrados en géneros ajenos al romance.",
+      "texto": "Encaja con lectores adultos que buscan romance contemporáneo centrado en una relación entre dos personas enfrentadas, con convivencia obligada y vínculos familiares. La historia combina el conflicto sentimental con la responsabilidad de proteger a un menor; no está planteada como una novela juvenil.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Wild Side: Lado salvaje: Rose Hill 3 (Contraluz) plantea un romance construido alrededor de un matrimonio por necesidad y una convivencia que modifica la relación entre sus protagonistas. El conflicto también afecta a la tutela de un sobrino, mientras el pasado y las ausencias de uno de ellos condicionan la convivencia.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Wild Side: Lado salvaje: Rose Hill 3 (Contraluz) está disponible en tapa blanda y Kindle. La edición física reúne sus 440 páginas en un volumen que puede conservarse o regalarse; Kindle permite llevar la misma obra en un lector electrónico o dispositivo compatible sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda reúne sus 440 páginas en una edición física de Contraluz, adecuada para quien prefiere leer en papel y conservar el ejemplar. Kindle permite acceder a la misma obra en formato digital, sin depender del volumen físico.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a ganar (Phoebe) y Ganar a toda costa (Phoebe) comparten con Wild Side: Lado salvaje: Rose Hill 3 (Contraluz) la autoría de Elsie Silver. La comparación permite reconocer la misma autora, aunque los títulos identifican líneas editoriales distintas: Rose Hill frente a los libros titulados Phoebe.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387787837",
+        "isbn-9791387787806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8aa534c0e9a0663",
+  "fuente_hash": "59854f261c841e0e",
   "origen": "chatgpt-web"
 }

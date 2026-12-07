@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mejor parte (SUMA), de Evann Normandin, se dirige a quienes buscan romance con elementos de ciencia ficción y narrativa contemporánea. No responde a la búsqueda de una novela exclusivamente realista ni de ciencia ficción desligada de las relaciones sentimentales.",
+      "texto": "Está dirigido a lectores adultos que buscan historias románticas con elementos especulativos y conflictos relacionados con la memoria y la identidad. Su planteamiento se aleja del romance cotidiano: la relación entre los protagonistas queda condicionada por una intervención que modifica sus recuerdos y por las consecuencias emocionales de empezar de nuevo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La mejor parte propone una historia romántica con un elemento especulativo: un tratamiento permite eliminar recuerdos y modifica la relación entre sus protagonistas. El conflicto combina el amor, las consecuencias de las decisiones personales y la posibilidad de recuperar una conexión afectiva sin conservar los recuerdos de la relación anterior.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mejor parte (SUMA) está disponible en tapa blanda, con 344 páginas en castellano. Esta edición de Suma de Letras permite leerla en papel y mantener el volumen en una biblioteca personal, con una extensión que conviene considerar antes de llevarla de viaje.",
+      "texto": "La tapa blanda reúne las 344 páginas de La mejor parte en una edición física de Suma de Letras. Es el formato disponible para leer la historia completa en papel y conservar una novela que combina romance y ciencia ficción.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La mejor parte (SUMA) comparte el componente de ciencia ficción con Aunque se acabe el mundo, de Clara Duarte, donde una cúpula altera la situación de la humanidad. La obra de Evann Normandin incorpora también romance y narrativa contemporánea, mientras que la de Clara Duarte plantea una transformación colectiva como punto de partida.",
+      "texto": "Aunque se acabe el mundo comparte el componente especulativo y presenta una alteración extraordinaria de la vida humana mediante una cúpula que transforma a parte de la humanidad. La mejor parte se centra en la memoria y en una relación amorosa, mientras que el otro título plantea un escenario de transformación colectiva a escala mundial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427255968"
@@ -38,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5100cdbf574ce04e",
+  "fuente_hash": "3ee271995e91a490",
   "origen": "chatgpt-web"
 }

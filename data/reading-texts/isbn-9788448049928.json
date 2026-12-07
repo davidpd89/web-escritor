@@ -4,49 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "I Love Cake se dirige a quienes buscan preparar tartas y pasteles mediante recetas de cocina. Su contenido se centra en la repostería, por lo que no responde a quien necesita un recetario general de platos salados o técnicas de cocina cotidiana.",
+      "texto": "I Love Cake está dirigido a personas interesadas en preparar tartas y pasteles mediante recetas de repostería. Su contenido se concentra en elaboraciones dulces y en las preferencias culinarias de Trish Deseine, por lo que no responde a la búsqueda de un recetario general de platos salados o comidas cotidianas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "I Love Cake reúne recetas de tartas y pasteles seleccionadas por Trish Deseine a partir de sus preferencias e inspiraciones acumuladas durante años. Sus 320 páginas están dedicadas a la repostería, con preparaciones en las que aparecen ingredientes y elaboraciones como la mantequilla y la chantilly.",
+      "texto": "I Love Cake reúne recetas de tartas y pasteles seleccionadas por Trish Deseine a partir de sus gustos y experiencias gastronómicas. Entre las preparaciones descritas aparecen ingredientes y técnicas asociados a la repostería, como la mantequilla y la nata montada. Sus 320 páginas permiten utilizarlo como recetario de consulta para elaborar dulces.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "I Love Cake está disponible en tapa dura, con encuadernación en cartoné y sin sobrecubierta. Sus 320 páginas pueden consultarse en papel mientras se prepara una receta, y la cubierta rígida facilita conservar el volumen para futuras consultas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "I Love Cake y 20 minutos ¡y listo! comparten el interés por cocinar mediante recetas, pero el primero se concentra en tartas y pasteles, mientras que el segundo plantea preparaciones para personas con poco tiempo. También puede compararse con Al micro y listo, que aborda la cocina desde el uso del microondas en lugar de centrarse en la repostería.",
+      "modulo": "que_formato_elegir",
+      "texto": "I Love Cake se presenta en tapa dura, con una encuadernación de cartoné sin sobrecubierta. Sus 320 páginas forman un volumen físico que puede mantenerse en la cocina para consultar recetas durante la preparación de tartas y pasteles. La cubierta rígida también permite colocarlo de forma estable en una estantería.",
       "evidencias": [
         "titulo",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "I Love Cake y 20 minutos ¡y listo! son libros de cocina, pero responden a necesidades diferentes. Trish Deseine reúne preparaciones de tartas y pasteles, mientras que Jamie Oliver presenta una propuesta organizada alrededor de recetas que pueden prepararse en 20 minutos. El primero se concentra en la repostería y el segundo destaca el tiempo de elaboración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425374074",
-        "isbn-9788467084757"
+        "isbn-9788425374074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5eea98c91d15411",
+  "fuente_hash": "f0cde9ff7bedffba",
   "origen": "chatgpt-web"
 }

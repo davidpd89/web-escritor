@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tía Harry y la señora Klein se orienta a lectores de narrativa contemporánea interesados en la amistad entre mujeres y las diferencias raciales y sociales. Su planteamiento sobre dos viudas de entornos distintos encaja menos con quien busca una historia centrada en la acción, la aventura o el romance como conflicto principal.",
+      "texto": "Encaja con lectores adultos interesados en novelas sobre amistad, diferencias sociales y relaciones entre mujeres. La historia de dos viudas que mantienen un vínculo por encima de las divisiones raciales y de clase se aleja de las tramas centradas en la aventura o la acción.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La tía Harry y la señora Klein propone una lectura de narrativa contemporánea construida alrededor de la relación entre dos mujeres viudas. La amistad funciona como eje para abordar las barreras de raza y clase social, de modo que el interés principal recae en los vínculos personales y las diferencias entre sus circunstancias.",
+      "texto": "La tía Harry y la señora Klein es una novela literaria sobre la relación entre dos mujeres viudas. Su conflicto se articula alrededor de una amistad que atraviesa barreras raciales y económicas, con las diferencias de clase como parte de su planteamiento narrativo.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 240 páginas de La tía Harry y la señora Klein en una edición rústica con solapas, para quienes prefieren leer y conservar el ejemplar físico. Kindle permite llevar la novela en el móvil o lector electrónico y continuar la lectura sin transportar el libro en papel.",
+      "texto": "La edición física se presenta en tapa blanda con solapas y tiene 240 páginas, una extensión que permite transportarla sin recurrir a un volumen rígido. Kindle ofrece la lectura digital para quienes prefieren utilizar el móvil o un lector electrónico.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tía Harry y la señora Klein y 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) sitúan a mujeres en el centro de sus planteamientos. La novela de Henry Van Dyke aborda una amistad entre viudas separadas por barreras sociales, mientras que el título de Andrea Menéndez Faya destaca el aprendizaje autónomo. Son obras de distinta autoría y con focos narrativos diferentes.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a3cc1a51bfe05dd",
+  "fuente_hash": "c14b855f388ede86",
   "origen": "chatgpt-web"
 }

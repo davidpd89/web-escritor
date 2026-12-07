@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eyeshield 21 nº 12/13 (Manga Shonen) se dirige a lectores que buscan manga shonen y cómic japonés. Sus 424 páginas forman una edición recopilatoria en tapa blanda, por lo que encaja con quienes prefieren leer manga en papel frente a la narrativa en prosa.",
+      "texto": "Se orienta a lectores juveniles que disfrutan del manga deportivo, las rivalidades entre equipos y las remontadas difíciles. Tiene menos afinidad con quienes prefieren historias ajenas a la competición, porque la tensión narrativa depende de las jugadas y del resultado de un partido.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manga deportivo construido alrededor de la resolución de un encuentro decisivo. La diferencia en el marcador, la innovación técnica y la reacción colectiva del equipo determinan el desarrollo del conflicto. El título lo identifica como el n.º 12 de una colección de 13.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 424 páginas en un único volumen físico. Permite incorporar el libro a una colección de manga y leerlo en papel; es el único formato disponible para esta edición.",
+      "texto": "La tapa blanda permite conservar las 424 páginas en un volumen físico de encuadernación flexible. Kindle evita transportar ese tomo durante los desplazamientos y permite leer las secuencias deportivas en una pantalla compatible.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) comparte el medio narrativo de las viñetas, pero parte de una obra literaria previa. Eyeshield 21 nº 12/13 (Manga Shonen), firmado por Riichiro Inagaki y Yusuke Murata, centra su desarrollo en la competición deportiva y la estrategia de equipo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66e8ceb7e8e3ae2d",
+  "fuente_hash": "be479015649628d7",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9786287832510",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La calma del volcán / The Calm of the Volcano, de Viña Machado, se dirige a lectores interesados en el desarrollo personal y en libros relacionados con el crecimiento individual. Su clasificación permite situarlo dentro de este ámbito, frente a quienes buscan principalmente narrativa de ficción.",
+      "texto": "La calma del volcán / The Calm of the Volcano se dirige a lectores de poesía que buscan un libro breve en castellano. Sus 112 páginas y su clasificación poética lo distinguen de una novela extensa o de un manual práctico de autoayuda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 112 páginas publicada por Grijalbo. Es el formato disponible para quien prefiere leer en papel y conservar un ejemplar de La calma del volcán / The Calm of the Volcano en su biblioteca.",
+      "texto": "La calma del volcán / The Calm of the Volcano está disponible en tapa blanda, con 112 páginas publicadas por Grijalbo. Es una edición física de extensión reducida que permite consultar distintos pasajes y llevar el volumen en el bolso sin cargar con un libro de muchas páginas.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La calma del volcán / The Calm of the Volcano comparte el ámbito poético con (B)andadas, de David Rejas Plazas, aunque cada obra tiene una autoría distinta. También puede compararse con 12 sones para 12 poetas, de Anthony Geist y Paco Díez, cuyo título señala una organización en torno a doce poetas, frente al volumen de 112 páginas firmado por Viña Machado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff165a5a495396a8",
+  "fuente_hash": "d0cada47e9b13951",
   "origen": "chatgpt-web"
 }

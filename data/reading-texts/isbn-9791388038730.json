@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El experto eres tú, de Mark Beyebach, está dirigido a lectores interesados en el desarrollo personal y en contenidos relacionados con el crecimiento individual. Sus 288 páginas permiten abordar el libro en un volumen relativamente breve; no encaja con quien busque narrativa de ficción, romance o misterio.",
+      "texto": "El experto eres tú (Vergara), de Mark Beyebach, se dirige a lectores adultos interesados en la autoayuda y el desarrollo personal desde una perspectiva relacionada con la psicología. Sus 288 páginas encajan menos con quienes buscan una novela de ficción o un manual académico especializado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece El experto eres tú, de Mark Beyebach, en una edición física de 288 páginas. Es el formato disponible para quien prefiere leer en papel, transportarlo y conservarlo en su biblioteca, en lugar de utilizar un dispositivo electrónico.",
+      "texto": "El experto eres tú (Vergara) está disponible en tapa blanda, con 288 páginas en castellano publicadas por Vergara. El formato físico permite marcar pasajes y volver a consultarlos sin depender de un dispositivo electrónico. Es una opción de lectura en papel para quien prefiera conservar el volumen en su biblioteca.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abraza a la niña que fuiste: Sana las heridas del pasado y reconecta con tu interior (Best Seller | No Ficción), de Marta Segrelles, aborda el desarrollo personal desde las experiencias del pasado. El experto eres tú (Vergara), de Mark Beyebach, pertenece también al ámbito de la autoayuda, aunque su título plantea un enfoque centrado en el propio lector. La diferencia identificable está en el tema explícito de las heridas pasadas frente a esa apelación a la experiencia personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466396417"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40aa7242d599ed93",
+  "fuente_hash": "be2f6998318f36f2",
   "origen": "chatgpt-web"
 }

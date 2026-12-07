@@ -1,45 +1,54 @@
 {
   "id": "isbn-9788408331582",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el estoicismo y la filosofía tratados desde el ensayo. Quienes buscan una novela de ficción o una historia protagonizada por personajes encontrarán aquí una propuesta de orientación filosófica, firmada por Massimo Pigliucci.",
+      "texto": "Cómo ser un estoico: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos interesados en la filosofía práctica y en aplicar el pensamiento estoico a situaciones cotidianas. Aborda cuestiones como el estrés, las responsabilidades familiares y los conflictos emocionales, por lo que no es un manual de autoayuda basado exclusivamente en técnicas de productividad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de Cómo ser un estoico pertenece a Colección Especial de Booket y se identifica como edición limitada a precio especial. Se publica en libro de bolsillo, con 256 páginas y el ISBN 9788408331582. Su fecha editorial es 2027-01-08.",
+      "texto": "Booket publica Cómo ser un estoico: Edición limitada a precio especial (Colección Especial) como libro de bolsillo de tapa blanda. Esta edición en castellano reúne 256 páginas y pertenece a Colección Especial.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Massimo Pigliucci explica los principios del estoicismo a través de un diálogo con Epicteto y los relaciona con problemas habituales de la vida moderna. El libro incorpora recomendaciones prácticas, actividades para reflexionar y ejercicios de meditación que permiten trabajar esta filosofía en situaciones cotidianas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción disponible y corresponde a un libro de bolsillo de 256 páginas. Su extensión facilita llevarlo para leer por sesiones y volver a consultar sus contenidos filosóficos en papel, sin necesidad de manejar un volumen especialmente extenso.",
+      "texto": "La tapa blanda reúne sus 256 páginas en una edición de bolsillo de Booket, manejable para la lectura y consulta en papel. Es el formato disponible para esta edición, sin alternativa Kindle o audiolibro en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cómo ser un escéptico: El poder de la duda para una vida con sentido: lecciones de la filosofía de Cicerón (Ariel) comparte autor con Cómo ser un estoico: Edición limitada a precio especial (Colección Especial). Ambos se ocupan de cuestiones filosóficas, pero el primero se centra en el escepticismo y la duda, mientras que el segundo aborda el estoicismo.",
+      "texto": "Cómo ser un escéptico: El poder de la duda para una vida con sentido: lecciones de la filosofía de Cicerón (Ariel), de Massimo Pigliucci, comparte autoría y el propósito de trasladar la filosofía antigua a la vida cotidiana. La diferencia está en el enfoque: Cómo ser un estoico: Edición limitada a precio especial (Colección Especial) trabaja el estoicismo, mientras que el otro título aborda el escepticismo y el pensamiento de Cicerón.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -49,6 +58,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5599cdcc999c6d25",
+  "fuente_hash": "09b481074cdbbd89",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars: Historias de la Estrella de la Muerte se dirige a lectores de cómic interesados en el lado más oscuro del universo de Star Wars. Sus historias incorporan presencias sobrenaturales, amenazas y restos de una estación espacial destruida. No corresponde a una novela convencional en prosa ni a una guía técnica sobre naves espaciales.",
+      "texto": "Star Wars: Historias de la Estrella de la Muerte se orienta a lectores juveniles de cómic que buscan ciencia ficción con elementos de terror. Las apariciones espectrales, las criaturas alienígenas y los objetos peligrosos pueden alejar a quienes prefieren aventuras espaciales sin componentes inquietantes.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Star Wars: Historias de la Estrella de la Muerte es un cómic de Cavan Scott centrado en los elementos inquietantes que rodean a la estación espacial destruida. Su planteamiento incorpora criaturas alienígenas, naves fantasma, artefactos peligrosos y espíritus vengativos. La historia de la estación y las amenazas que permanecen entre sus restos proporcionan el marco de estas narraciones.",
+      "texto": "Star Wars: Historias de la Estrella de la Muerte combina el relato gráfico de ciencia ficción con el terror ambientado en una estación espacial destruida. Cavan Scott utiliza los restos de la Estrella de la Muerte como escenario para amenazas sobrenaturales y peligros vinculados a su pasado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,19 +23,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Star Wars: Historias de la Estrella de la Muerte puede adquirirse en tapa dura o Kindle. La edición física de Planeta Cómic tiene 104 páginas y encuadernación en cartoné sin sobrecubierta, que permite conservar las páginas ilustradas en un volumen rígido. Kindle ofrece una alternativa digital para leer el cómic desde un dispositivo compatible.",
+      "texto": "La edición en tapa dura de Star Wars: Historias de la Estrella de la Muerte contiene 104 páginas y utiliza una encuadernación en cartoné, apropiada para conservar el volumen físicamente. Kindle ofrece una alternativa digital para leerlo sin transportar el libro impreso, teniendo en cuenta que se trata de un cómic.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars: Historias de la Estrella de la Muerte puede compararse con In Utero: Una novela gráfica de ciencia ficción y horror sobre monstruos, amistad y supervivencia. Ambos combinan ciencia ficción, terror y narrativa gráfica, pero Cavan Scott sitúa las amenazas en una estación espacial destruida, mientras que la obra de Chris Grooch incorpora la amistad y la supervivencia entre sus temas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418266379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6221b00d07a520c9",
+  "fuente_hash": "5bd61b0893e410ae",
   "origen": "chatgpt-web"
 }

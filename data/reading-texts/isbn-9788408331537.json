@@ -1,43 +1,47 @@
 {
   "id": "isbn-9788408331537",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tyler. Piezas rotas: 6 (Novela), de Alina Not, se dirige a lectores de romance y relatos centrados en las relaciones de pareja. El título lo identifica como el n.º 6, un dato relevante para quien sigue entregas numeradas; su enfoque romántico lo aleja de quienes buscan una lectura centrada en la investigación histórica.",
+      "texto": "Encaja con lectores juveniles interesados en relaciones sentimentales condicionadas por heridas emocionales y dificultades personales. Quienes buscan una historia romántica centrada en el cortejo despreocupado encontrarán aquí conflictos de amistad, responsabilidad y dependencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto romántico parte de dos personajes que intentan recuperar el control de sus respectivas vidas. La relación entre Tyler Sparks y Sue Morrison introduce una tensión entre la necesidad de recibir ayuda y el deseo de evitar nuevas complicaciones sentimentales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tyler. Piezas rotas: 6 (Novela) cuenta con una edición de bolsillo en tapa blanda publicada por Booket. Sus 624 páginas suponen una extensión considerable para un volumen de cubierta flexible, que puede llevarse fuera de casa y retomarse en distintas sesiones sin utilizar un lector electrónico.",
+      "texto": "Las 624 páginas se presentan en una edición de bolsillo con encuadernación en tapa blanda. Su extensión permite distribuir la lectura en varias sesiones, mientras que el formato de bolsillo facilita llevar el volumen fuera de casa.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
         "numero_paginas",
+        "edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor en pole position (Dirty Air 3), de Lauren Asher, comparte con Tyler. Piezas rotas: 6 (Novela) su orientación hacia las historias románticas. La obra de Lauren Asher sitúa la relación en el mundo de la Fórmula 1, mientras que la de Alina Not se identifica por su título como el n.º 6 y se clasifica dentro del romance y las relaciones de pareja.",
+      "texto": "Cómo llamarte amor 1. A gritos: Edición limitada a precio especial (Colección Especial) comparte autoría con esta novela de Alina Not. Ambas obras se distinguen por la numeración de sus títulos: una se identifica con el número 1 y la otra con el 6.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788427055674"
+        "isbn-9788408327004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00bfe48c7810dd7a",
+  "fuente_hash": "f86a32ab4153fd8a",
   "origen": "chatgpt-web"
 }

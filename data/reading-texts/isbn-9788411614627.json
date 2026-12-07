@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Naruto Jump Remix nº 17/24 (Manga Shonen) está dirigido a lectores de manga shonen y de cómic japonés. Sus 552 páginas corresponden a una edición recopilatoria en tapa blanda; no es una novela de narrativa convencional.",
+      "texto": "Se orienta al público juvenil que disfruta del manga de fantasía con organizaciones criminales y conflictos entre dirigentes. Encaja menos con quienes buscan una historia independiente, pues el título lo identifica como el n.º 17/24.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de manga fantástico centrada en las decisiones colectivas ante una amenaza criminal. El conflicto combina la respuesta estratégica de los dirigentes con las consecuencias personales que afronta Naruto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 552 páginas en un solo volumen. Es una opción física para conservar en la colección y leer sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 552 páginas de manga en un volumen físico. Su extensión favorece la lectura repartida en varias sesiones y permite incorporar el ejemplar a una colección de la serie.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Naruto Jump Remix nº 16/24 (Manga Shonen) comparte serie y autoría con este volumen de Masashi Kishimoto. Aquel aborda la devastación de Konoha y la reacción emocional del protagonista, mientras este desplaza el conflicto hacia la respuesta organizada contra Akatsuki.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411614610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "799b3ab4370253f0",
+  "fuente_hash": "40a8950cd5710a19",
   "origen": "chatgpt-web"
 }

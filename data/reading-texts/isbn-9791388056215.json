@@ -1,40 +1,45 @@
 {
   "id": "isbn-9791388056215",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Qué hacemos con los domingos por la tarde: Apuntes sobre la vida adulta (LIBROS DEL ASTEROIDE): 376 se dirige a quienes leen relatos y narrativa contemporánea sobre la vida adulta. Por su planteamiento, se aleja de las lecturas centradas en la fantasía o la aventura y se sitúa en un terreno más cotidiano.",
+      "texto": "Dirigido a lectores adultos interesados en reflexionar sobre la vida cotidiana y las distintas etapas de la madurez. Por su planteamiento de apuntes sobre la vida adulta, se aleja de los manuales prácticos y de las narraciones infantiles.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Qué hacemos con los domingos por la tarde: Apuntes sobre la vida adulta (LIBROS DEL ASTEROIDE): 376 está disponible en tapa blanda. Sus 208 páginas permiten llevar el volumen en el bolso o la mochila, y la encuadernación flexible facilita transportarlo durante los desplazamientos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El eje temático es la experiencia de hacerse adulto, abordada mediante apuntes y observaciones. La referencia a los domingos por la tarde sitúa esa reflexión en un momento reconocible de la semana, mientras que el subtítulo delimita el asunto general de la obra.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 208 páginas en un volumen físico que puede consultarse y retomarse por fragmentos. La edición Kindle permite llevar el texto en un lector electrónico o en el móvil, sin depender del ejemplar impreso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Qué hacemos con los domingos por la tarde: Apuntes sobre la vida adulta (LIBROS DEL ASTEROIDE): 376 comparte con Ficciones (Hispánica) su relación con la narrativa breve. La diferencia está en la orientación contemporánea y adulta del libro de Ignacio Peyró frente a la propuesta literaria de Jorge Luis Borges.",
+      "texto": "Puede compararse con 100 aforismos de liderazgo y management humanista por su vinculación con la reflexión sobre cuestiones humanas, aunque este último se centra en el liderazgo y la gestión. También comparte con (Prosa) Primeras prosas un planteamiento asociado a textos en prosa, pero Ignacio Peyró delimita su asunto a la vida adulta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387846107"
+        "isbn-9791388406195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0851e8ce5a415436",
+  "fuente_hash": "8e72b9f76909dce0",
   "origen": "chatgpt-web"
 }

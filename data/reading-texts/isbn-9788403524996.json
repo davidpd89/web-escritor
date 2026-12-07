@@ -1,42 +1,53 @@
 {
   "id": "isbn-9788403524996",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fuego y raíz: Cancionero (Primera persona), de Gata Cattana, se dirige a quienes buscan textos vinculados a la poesía, el ensayo y la expresión artística. Su identificación como cancionero lo diferencia de una novela convencional; encaja menos con lectores que esperan una trama narrativa continua.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Fuego y raíz: Cancionero (Primera persona) está disponible en tapa dura, con 208 páginas en castellano. La encuadernación rígida resulta práctica para conservar el volumen y regalar una edición física, además de facilitar su consulta repetida como cancionero.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Fuego y raíz: Cancionero (Primera persona) comparte el ámbito poético con Poeta en Nueva York (edición especial con cantos tintados) (Literatura ilustrada). La obra de Gata Cattana se identifica como cancionero y también pertenece al ensayo y al arte, mientras que la de Federico García Lorca y Ricardo Cavolo destaca por su presentación ilustrada. Son aproximaciones distintas a la relación entre palabra y expresión artística.",
+      "texto": "Encaja con lectores adultos interesados en la poesía vinculada a la música urbana, las letras de canciones y la expresión cultural y política. También tiene cabida entre quienes conocen la música de Gata Cattana y quienes quieren acercarse a su escritura, pero no es una novela ni un poemario de creación independiente de las canciones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fuego y raíz: Cancionero reúne la escritura musical de Gata Cattana en un volumen que permite leer sus composiciones fuera de su interpretación sonora. El contenido incorpora manuscritos, fotografías y materiales de archivo, con referencias que conectan la música urbana, la tradición cultural y la expresión política.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne sus 208 páginas en una edición física pensada para conservar y consultar junto con sus materiales gráficos. Kindle permite acceder a las letras desde dispositivos electrónicos, aunque el papel ofrece una experiencia distinta para apreciar fotografías y documentos del archivo.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cancionero popular: Obra musical, de Federico García Lorca, comparte con Fuego y raíz: Cancionero el formato de recopilación de composiciones musicales en un libro. La diferencia está en sus autores y en los materiales que acompañan las letras: el volumen de Gata Cattana incorpora manuscritos, fotografías y documentos de su archivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388220272"
+        "isbn-9791387766283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "622cda5061000ede",
+  "fuente_hash": "32b4d0ad43f3cf26",
   "origen": "chatgpt-web"
 }

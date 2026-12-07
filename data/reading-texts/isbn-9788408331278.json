@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El caos de Beca 4. ¿Y ahora qué hago? se dirige a lectores de 9 a 12 años interesados en historias escolares, amistades, primeros noviazgos y misterios cotidianos. Su combinación de conflictos personales y preguntas sin resolver encaja menos con quienes buscan aventuras alejadas del entorno escolar.",
+      "texto": "El caos de Beca 4. ¿Y ahora qué hago?, de Raquel Díaz Reguera, está dirigido a lectores de 9 a 12 años interesados en el humor, la amistad y los primeros noviazgos. La protagonista tiene doce años y afronta situaciones relacionadas con sus amigos, su relación sentimental y varios secretos. No responde a una lectura centrada en aventuras fantásticas o conflictos adultos.",
       "evidencias": [
         "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,33 +15,40 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "El caos de Beca 4. ¿Y ahora qué hago?, de Raquel Díaz Reguera, está dirigido a lectores de 9 a 12 años y tiene 224 páginas. La edición de Destino Infantil & Juvenil está encuadernada en tapa dura de cartoné, sin sobrecubierta, y escrita en castellano.",
+      "texto": "La edad recomendada abarca de los 9 a los 12 años, una franja cercana a la edad de la protagonista. El volumen contiene 224 páginas en castellano y presenta una encuadernación en tapa dura, con una extensión que permite repartir la lectura en varias sesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
         "numero_paginas",
-        "editorial",
+        "idioma",
         "edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El caos de Beca 4. ¿Y ahora qué hago? está disponible en tapa dura, con 224 páginas y encuadernación de cartoné sin sobrecubierta. Es una presentación física que permite conservar el ejemplar en una estantería, prestarlo o regalarlo sin depender de un dispositivo de lectura.",
+      "texto": "La tapa dura sin sobrecubierta ofrece una cubierta rígida que protege las páginas durante el manejo habitual del libro. Esta presentación resulta práctica para conservar el volumen en una colección, prestarlo o entregarlo como regalo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte protagonista y autora con El caos de Beca 3. Vale, este no era el plan, de Raquel Díaz Reguera. Mientras Estuche El caos de Beca 1-2 reúne las primeras entregas de la colección, el volumen actual aborda los primeros pasos de Beca en su noviazgo con Nico y las incógnitas que surgen entre sus amigos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408326342",
+        "isbn-9788408327264"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "200938ce6d2555f4",
+  "fuente_hash": "21943590b8ff19d6",
   "origen": "chatgpt-web"
 }

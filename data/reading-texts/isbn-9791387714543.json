@@ -1,43 +1,48 @@
 {
   "id": "isbn-9791387714543",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caza en el KGB (Istoría), de Jon Ander Franco, se dirige a lectores de novela histórica. Su orientación hacia el pasado y la referencia al KGB lo separan de quienes buscan una historia ambientada exclusivamente en un entorno contemporáneo cotidiano.",
+      "texto": "Encaja con lectores adultos de ficción histórica interesados en el espionaje internacional, las infiltraciones y las conspiraciones políticas. Su conflicto gira alrededor de la rivalidad entre servicios de inteligencia durante la Guerra Fría, por lo que se aleja de las novelas históricas centradas en la vida doméstica o las relaciones sentimentales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina novela histórica y thriller de espionaje mediante una investigación sobre filtraciones dentro del KGB. La búsqueda de un infiltrado enfrenta a los protagonistas con intereses contrapuestos de distintas agencias de inteligencia. El contexto incorpora la crisis de los misiles de Cuba, la guerra de Vietnam y documentación desclasificada relacionada con Kennedy.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caza en el KGB (Istoría) se publica en tapa dura, con 464 páginas en castellano. La encuadernación rígida protege el volumen durante su conservación y resulta adecuada para quien prefiere una edición física de una novela extensa.",
+      "texto": "La edición en tapa dura contiene 464 páginas en castellano. La encuadernación rígida protege un volumen de esta extensión durante las sesiones de lectura y las consultas posteriores, especialmente cuando se quieren recuperar detalles de la investigación o conexiones entre personajes y acontecimientos históricos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caza en el KGB (Istoría) comparte la orientación histórica con Ave César (Narrativas Históricas), de Rex Warner, y Astur (Saga de la Reconquista) (Éxitos), de Isabel San Sebastián. El libro de Jon Ander Franco remite al KGB, mientras que los otros títulos apuntan respectivamente a César y a la Reconquista. Son referencias históricas diferentes dentro de un mismo interés lector por el pasado.",
+      "texto": "Comparte con Asesinatos en el Harem Imperial 04 el interés por los crímenes vinculados a entornos de poder. Mientras ese título sitúa los asesinatos en un harén imperial, Caza en el KGB (Istoría) desarrolla su investigación entre organismos de inteligencia, intereses políticos y acontecimientos de la Guerra Fría.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788401039539",
-        "isbn-9788435064125"
+        "isbn-9791388487347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a326f47c96c53860",
+  "fuente_hash": "2b9f267ea1c4767d",
   "origen": "chatgpt-web"
 }

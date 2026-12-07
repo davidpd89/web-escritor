@@ -1,43 +1,53 @@
 {
   "id": "isbn-9788466393898",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nunca digas nunca (Best Seller | Ficción) se dirige a quienes leen narrativa contemporánea centrada en la familia y las relaciones familiares. Por su enfoque narrativo, no responde a la búsqueda de una guía práctica de crianza, aunque comparta ese ámbito temático.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 256 páginas de Nunca digas nunca (Best Seller | Ficción) en una edición de bolsillo, pensada para transportar y guardar con facilidad. Kindle permite leer la obra en un dispositivo electrónico sin llevar el ejemplar físico.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Los Whittier (Best Seller | Ficción) comparte con Nunca digas nunca (Best Seller | Ficción) la autoría de Danielle Steel. Un baile en Versalles, también de Danielle Steel, sitúa su historia en una gala del verano de 1959, mientras que Nunca digas nunca (Best Seller | Ficción) se presenta como narrativa contemporánea vinculada a la familia.",
+      "texto": "Nunca digas nunca encaja con lectores adultos interesados en relaciones de pareja, rupturas matrimoniales y nuevos comienzos. Su protagonista es una mujer que afronta el final de un matrimonio de veinticinco años y la pérdida de su trabajo; no se dirige al público juvenil ni plantea una historia romántica centrada en adolescentes.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nunca digas nunca desarrolla una historia de reconstrucción personal a partir de una crisis matrimonial y laboral. Oona Kelly Webster afronta la separación de su marido y la desaparición de su puesto como editora, mientras encuentra en Francia nuevas relaciones y una forma diferente de organizar su vida.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda presenta sus 256 páginas en una edición física de bolsillo, mientras que Kindle permite leer la novela en dispositivos electrónicos. Son dos alternativas para elegir entre el ejemplar impreso y la lectura digital de Nunca digas nunca.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El color de la esperanza, de Danielle Steel, comparte con Nunca digas nunca el interés por los nuevos comienzos y las transformaciones personales. En Nunca digas nunca, Oona reconstruye su vida tras una ruptura matrimonial y la pérdida de su empleo; El color de la esperanza sitúa su historia en el País Vasco francés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466389716",
-        "isbn-9788401037894"
+        "isbn-9788401040368"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4601fa3cf5b3e26b",
+  "fuente_hash": "cb3723d9fb2b665e",
   "origen": "chatgpt-web"
 }

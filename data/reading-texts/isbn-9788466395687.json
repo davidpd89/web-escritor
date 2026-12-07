@@ -1,43 +1,50 @@
 {
   "id": "isbn-9788466395687",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) se orienta a lectores interesados en la fantasía, las criaturas imaginarias y el universo de Harry Potter. Su planteamiento como libro de biblioteca y sus 160 páginas lo distinguen de una novela extensa; encaja menos con quien busca una historia realista sobre animales.",
+      "texto": "Está dirigido a lectores infantiles y juveniles interesados en las criaturas mágicas y sus características. Su planteamiento de compendio encaja menos con quienes buscan una aventura protagonizada por personajes que evolucionan a lo largo de una trama.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Penguin Bolsillo publica este compendio en castellano, con 160 páginas y encuadernación de bolsillo. La versión actualizada incorpora un prólogo de Newt Scamander y añade seis criaturas al repertorio de animales mágicos.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Penguin Bolsillo reúne las 160 páginas de Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) en una edición de bolsillo que puede guardarse en una estantería junto a otros libros de la colección. Kindle permite consultarlo en pantalla y el audiolibro ofrece la posibilidad de escucharlo sin depender de la edición impresa.",
+      "texto": "La tapa blanda de 160 páginas facilita consultar las características de las criaturas y volver a entradas concretas. Kindle permite llevar el compendio en un dispositivo electrónico, mientras que el audiolibro ofrece una alternativa para conocer los animales mediante la escucha.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte con Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) la autoría de J.K. Rowling y su pertenencia a la biblioteca de Hogwarts. El primero se presenta como una colección de cuentos y el segundo centra su título en las criaturas fantásticas. Estuche Biblioteca de Hogwarts: contiene: Animales fantásticos | Los cuentos de Beedle el bardo | Quidditch a través de los tiempos (Harry Potter) reúne ambos títulos con otro volumen de la misma biblioteca.",
+      "texto": "Comparte el universo mágico y la autoría de J.K. Rowling con Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas. Frente a la lectura narrativa de ese conjunto, este volumen funciona como un repertorio de criaturas, sus hábitos y sus hábitats.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395724",
-        "isbn-9788466395694"
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5054ee0d843780e4",
+  "fuente_hash": "a1398951fca47a07",
   "origen": "chatgpt-web"
 }

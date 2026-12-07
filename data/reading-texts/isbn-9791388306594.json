@@ -4,29 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Manifiesto comunista. Ed. Especial (Ilustrados) encaja con lectores interesados en el pensamiento político y la filosofía, incluidos quienes se acercan a estos asuntos desde las publicaciones ilustradas. Karl Marx y Friedrich Engels firman esta obra de 136 páginas, menos orientada a quienes buscan una historia de ficción juvenil convencional.",
+      "texto": "El Manifiesto comunista. Ed. Especial (Ilustrados) encaja con lectores interesados en filosofía, pensamiento político y ediciones ilustradas de textos clásicos. Su clasificación también abarca el ámbito juvenil y el cómic, pero no corresponde a quien busque una novela de ficción centrada en personajes y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Manifiesto comunista. Ed. Especial (Ilustrados) tiene una edición en tapa blanda de 136 páginas, publicada por Nórdica Libros. El soporte físico permite conservar y consultar el texto de Karl Marx y Friedrich Engels; la denominación de la edición la identifica como especial e ilustrada, con publicación prevista para el 16 de noviembre de 2026.",
+      "texto": "El Manifiesto comunista. Ed. Especial (Ilustrados) se presenta en tapa blanda, con 136 páginas en castellano. La edición de Nórdica Libros permite tener el texto en papel y consultar sus páginas sin depender de un dispositivo electrónico; su extensión también facilita transportarlo para leer o estudiar fuera de casa.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "autores",
-        "fecha_publicacion"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Manifiesto comunista. Ed. Especial (Ilustrados) puede compararse con El papel de la violencia en la historia: Texto esencial de Engels sobre violencia, Bismarck y lucha de clases en la Alemania del siglo XIX (No ficción). Ambas obras incluyen la autoría de Friedrich Engels y cuestiones políticas; la primera está firmada también por Karl Marx, mientras que la segunda se concentra en la violencia y la lucha de clases en un contexto histórico concreto.",
+      "texto": "El manifiesto comunista ilustrado: La serie completa en cuatro capítulos, junto con el texto original comparte autoría con El Manifiesto comunista. Ed. Especial (Ilustrados), pues ambos corresponden a Karl Marx y Friedrich Engels; el primero anuncia expresamente cuatro capítulos y el texto original. El papel de la violencia en la historia: Texto esencial de Engels sobre violencia, Bismarck y lucha de clases en la Alemania del siglo XIX (No ficción) se diferencia por centrarse en la violencia y la lucha de clases desde una obra de Friedrich Engels.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,12 +32,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9781926958408",
         "isbn-9791388115479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14f681f7cc494400",
+  "fuente_hash": "b4f3bf077b3133c5",
   "origen": "chatgpt-web"
 }

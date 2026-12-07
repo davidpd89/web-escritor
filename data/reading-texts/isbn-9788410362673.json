@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel. ¿Dónde está Doctor Doom? (Varios) está dirigido al público infantil interesado en los personajes de Marvel. Por su orientación infantil y su título centrado en Doctor Doom, se distancia de las lecturas para adultos que buscan una narración extensa sobre el personaje.",
+      "texto": "Está recomendado a partir de 5 años para niños que disfrutan buscando personajes y detalles en ilustraciones con múltiples escenarios. Los lectores que prefieren cuentos narrativos en lugar de actividades de observación encontrarán una propuesta diferente, centrada en localizar figuras y comprobar después las soluciones.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como un juego de observación: el lector recorre trece escenarios y busca a Doctor Doom y a los Vengadores entre sus elementos. Al terminar, puede consultar las soluciones y localizar otros personajes incluidos al final del volumen.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marvel. ¿Dónde está Doctor Doom? (Varios) está disponible en tapa dura, con 48 páginas en castellano. Su encuadernación rígida permite conservar el volumen para posteriores consultas y facilita su presentación como regalo físico relacionado con Marvel.",
+      "texto": "La tapa dura reúne sus 48 páginas en un volumen físico pensado para recorrer repetidamente sus escenarios de búsqueda. Esta edición incluye trece localizaciones y una sección final con respuestas y personajes adicionales que prolongan la actividad.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Vengadores. ¿Dónde están los Vengadores? (¿Dónde está?), de Marvel, comparte el planteamiento de localizar personajes mediante la observación de ilustraciones. Este volumen amplía la búsqueda a trece escenarios relacionados con Doctor Doom y el Multiverso, mientras que el otro título se centra en encontrar a distintos integrantes del equipo.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418610752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "795eb25e2ab3bbbd",
+  "fuente_hash": "ed2cec7863300483",
   "origen": "chatgpt-web"
 }

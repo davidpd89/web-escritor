@@ -1,42 +1,50 @@
 {
   "id": "isbn-9788432251627",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "poemas de amor (Los Tres Mundos) se dirige a lectores interesados en poesía sobre el amor y las relaciones de pareja. Por su género y temática, se aparta de quienes buscan una novela de trama continuada o un ensayo centrado en el análisis de un asunto.",
+      "texto": "Está dirigido a lectores de poesía centrada en los sentimientos amorosos, las contradicciones afectivas y la aceptación personal. También encaja con quienes desean reunir textos de distintas publicaciones de rupi kaur, frente a quienes buscan una novela romántica con argumento continuado.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética centrada en los vínculos amorosos, sus contradicciones y la relación afectiva con uno mismo. El volumen recupera composiciones de cuatro publicaciones anteriores de rupi kaur y las agrupa bajo una temática común. La recopilación incorpora también un texto introductorio e ilustraciones inéditas.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "poemas de amor (Los Tres Mundos) está disponible en tapa dura, con 144 páginas en castellano publicadas por Seix Barral. El formato físico permite conservar el volumen en una biblioteca personal, consultarlo por páginas y entregarlo como regalo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa dura reúne 144 páginas de poesía acompañada de ilustraciones. Su presentación física permite alternar la lectura continuada con la consulta ocasional de poemas y conservar el conjunto como volumen de regalo o biblioteca personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Antologia amorosa la voz a ti debida y razon de amor, de Pedro Salinas, por la presencia del amor y la poesía en ambos títulos. poemas de amor (Los Tres Mundos) es una obra de rupi kaur, mientras que la otra reúne una antología amorosa atribuida a Pedro Salinas.",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el formato de recopilación poética y permite abordar la lectura por composiciones independientes. La diferencia está en el criterio de selección de rupi kaur, que reúne textos de publicaciones anteriores alrededor del amor y la aceptación personal.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466396288"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "660f90c7da29bdf5",
+  "fuente_hash": "e822784c0a1276b1",
   "origen": "chatgpt-web"
 }

@@ -4,43 +4,66 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El subastador (Terror), de Joan Samson, se orienta a lectores de narrativa contemporánea que buscan obras del género de terror. Sus 320 páginas corresponden a una lectura de extensión media, menos adecuada para quien prefiere poesía, ensayo o relatos muy breves.",
+      "texto": "Encaja con lectores adultos de terror interesados en comunidades aisladas, amenazas progresivas y personajes que ven desaparecer su libertad y sus propiedades. No está orientado a quien busca una historia de misterio sin peligro físico ni elementos de terror.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El subastador propone un terror de progresión lenta, construido alrededor de la transformación de un pueblo rural bajo la influencia de un recién llegado. La pérdida de autonomía de sus habitantes y el peligro que alcanza a sus vidas desplazan el conflicto desde las donaciones iniciales hacia una amenaza colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de bolsillo de Booket, publicada el 25 de noviembre de 2026, contiene 320 páginas en castellano. Incluye un prólogo de Grady Hendrix y recupera una novela de Joan Samson publicada originalmente en la década de los setenta.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El subastador (Terror) se ofrece en tapa blanda, concretamente en una edición de bolsillo de Booket. Sus 320 páginas quedan reunidas en un formato físico pensado para llevar la novela y leerla en papel, tanto en casa como fuera de ella.",
+      "texto": "El libro se presenta en tapa blanda, en una edición de bolsillo de 320 páginas. Es una opción física para quien prefiere leer en papel y disponer de un ejemplar compacto, sin alternativas digitales entre los formatos de esta edición.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El subastador (Terror) se puede comparar con Cosamala, de Alana S. Portero, por su relación con la narrativa de terror y los elementos góticos. Cosamala incorpora un crimen real de la guerra civil y una historia de brujas, mientras que El subastador (Terror), de Joan Samson, se presenta como narrativa contemporánea de terror en una edición de bolsillo de 320 páginas.",
+      "texto": "Ahí fuera gritando (Terror), de Jordan Peele, comparte con El subastador la pertenencia al terror, aunque sus planteamientos narrativos son distintos. 25 días hasta Navidad, de Per Jacobsen, se presenta como thriller y ofrece una aproximación diferente al suspense, frente al conflicto colectivo que desarrolla Joan Samson en su novela.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
-        "edicion",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432251436"
+        "isbn-9788427055063",
+        "isbn-9788445018347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19205935b67a5bae",
+  "fuente_hash": "b62bfeaa24014258",
   "origen": "chatgpt-web"
 }

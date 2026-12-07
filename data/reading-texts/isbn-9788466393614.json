@@ -4,43 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter Envío especial - Correo por Lechuza (estuche con la SAGA COMPLETA) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]) se dirige a lectores de fantasía que quieren reunir la saga completa de J.K. Rowling. Su presentación en estuche responde a una compra de colección, no a la búsqueda de una única novela independiente.",
+      "texto": "Está dirigido a lectores juveniles que buscan fantasía y aventuras desarrolladas a lo largo de una saga completa. No encaja tanto con quien prefiere historias independientes o busca una única novela en lugar de una colección de siete títulos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La colección sigue la trayectoria de Harry Potter a través de siete novelas de fantasía y aventuras. Reúne desde su primera historia hasta el desenlace de la saga, con todos los títulos agrupados en una misma edición de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "edicion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Harry Potter se distingue por el estuche Envío especial - Correo por Lechuza, que reúne la saga completa con portadas ilustradas por Jonny Duddle. Penguin Bolsillo la presenta en castellano, en formato de bolsillo y tapa blanda, con publicación fechada el 26 de noviembre de 2026.",
+      "texto": "Esta edición de Penguin Bolsillo reúne los siete títulos de Harry Potter en un estuche con forma de baúl. Los libros son de tapa blanda y llevan las portadas ilustradas por Jonny Duddle; el conjunto permite conservar la colección completa en una sola presentación.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
         "formato_edicion",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Harry Potter y el misterio del príncipe (Harry Potter edición con ilustraciones de Xavier Bonet 6), centrado en el sexto curso del protagonista, este estuche reúne la saga completa y utiliza portadas de Jonny Duddle. Estuche Biblioteca de Hogwarts: contiene: Animales fantásticos | Los cuentos de Beedle el bardo | Quidditch a través de los tiempos (Harry Potter) también agrupa libros de J.K. Rowling, pero sus títulos corresponden a obras complementarias del universo de Harry Potter.",
+      "texto": "Biblioteca Hogwarts (Un libro de la biblioteca de Hogwarts): (edición estuche con: Animales fantásticos y dónde encontrarlos | El Quidditch a través ... cuentos de Beedle el bardo) (Harry Potter) amplía el universo de J.K. Rowling con obras vinculadas a ese mundo, mientras este estuche reúne las siete novelas principales. Harry Potter (estuche Envío especial - Correo por Lechuza) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]): Contiene las tres primeras novelas comparte presentación y autoría, pero recoge únicamente los primeros títulos de la saga.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466395724",
-        "isbn-9788419275851",
-        "isbn-9788466395694"
+        "isbn-9788418796395",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "508b9ed4570b3c43",
+  "fuente_hash": "909aa87ba396da00",
   "origen": "chatgpt-web"
 }

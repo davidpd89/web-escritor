@@ -4,42 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nunca estuviste solo (Best Seller | Ficción), de Albert Espinosa, se orienta a lectores de narrativa contemporánea que prefieren una extensión de 248 páginas. Su clasificación la distingue de la fantasía y el terror, por lo que responde a una búsqueda diferente de la de quienes priorizan esos géneros.",
+      "texto": "Encaja con lectores adultos interesados en thrillers con elementos sobrenaturales, investigaciones y preguntas sobre la vida y la muerte. Quien busque un misterio puramente realista o una historia de suspense sin poderes extrasensoriales encontrará una propuesta con un componente fantástico relevante.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nunca estuviste solo plantea un thriller emocional en torno a Guido, un joven con capacidades extrasensoriales que intenta resolver un misterio relacionado con el médico que le ayudó durante su infancia. La historia incorpora cuestiones sobre la muerte, la verdad y la mentira, además de referencias a la vida contemporánea y las redes sociales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Penguin Bolsillo permite llevar las 248 páginas de Nunca estuviste solo (Best Seller | Ficción) en un volumen de bolsillo. Kindle evita transportar el libro físico y facilita la lectura en dispositivos compatibles; el audiolibro ofrece la alternativa de escucharlo durante desplazamientos o actividades que no permiten leer en pantalla.",
+      "texto": "La tapa blanda ofrece sus 248 páginas en una edición de bolsillo, manejable para leer fuera de casa. Kindle permite llevar el libro en el móvil o un lector electrónico, mientras que el audiolibro ofrece la posibilidad de seguir la historia escuchándola.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "numero_paginas",
+        "formato_edicion",
+        "edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nunca estuviste solo (Best Seller | Ficción) puede compararse con El universo amarillo (edición limitada): La luz siempre vuelve si esperas lo suficiente (Campaña | Libros firmados) y Escamas doradas: La fuerza más grande del universo (Lumen Ilustrados), también de Albert Espinosa. La diferencia identificable está en las ediciones: el primero figura como edición limitada, el segundo pertenece a una colección ilustrada y Nunca estuviste solo (Best Seller | Ficción) es narrativa contemporánea de bolsillo.",
+      "texto": "Cree en los sueños y ellos te crearán (edición especial firmada por el autor) comparte con Nunca estuviste solo la autoría de Albert Espinosa. También aparece El universo amarillo (edición limitada): La luz siempre vuelve si esperas lo suficiente, del mismo escritor; la diferencia es que Nunca estuviste solo presenta expresamente una trama de investigación con elementos extrasensoriales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "edicion",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466382359",
-        "isbn-9788426434555"
+        "isbn-9788466390378",
+        "isbn-9788466382359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6e528beba6a5590",
+  "fuente_hash": "de60ba4485f67283",
   "origen": "chatgpt-web"
 }

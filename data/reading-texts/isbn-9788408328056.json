@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores que preparan una visita a Córcega y buscan una guía de viajes para consultar durante la planificación o el recorrido. Córcega de cerca 1 (Guías De cerca Lonely Planet), de Claire Angot, Élodie Lecadieu y Clara Jaeger, responde a un interés práctico por el destino y no a la búsqueda de una novela ambientada en él.",
+      "texto": "Está pensada para viajeros que preparan una estancia breve en Córcega y quieren combinar naturaleza, pueblos y actividades junto al mar. Su planteamiento de bolsillo responde a escapadas cortas más que a quienes necesitan una guía regional exhaustiva para organizar estancias prolongadas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una guía turística de consulta práctica que organiza las visitas mediante itinerarios, recorridos a pie y mapas. Combina información sobre paisajes naturales y localidades con indicaciones de transporte, establecimientos comerciales y restaurantes. Su estructura permite seleccionar actividades según el tiempo disponible en el destino.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Córcega de cerca 1 (Guías De cerca Lonely Planet) contiene 224 páginas en castellano. El formato físico permite consultar la guía durante un desplazamiento, señalar páginas de interés y llevar las referencias del destino sin necesidad de acceder a una pantalla.",
+      "texto": "La edición de bolsillo en tapa blanda tiene 224 páginas en castellano y contenido a todo color. Está concebida para llevarla durante las excursiones, consultar los mapas sobre el terreno y recuperar indicaciones de transporte o propuestas de visitas sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Córcega de cerca 1 (Guías De cerca Lonely Planet) puede compararse con Costa amalfitana (VIAJES), ya que ambas obras se centran en destinos de viaje. La primera, firmada por Claire Angot, Élodie Lecadieu y Clara Jaeger, trata sobre Córcega, mientras que Natasha Penot dedica la segunda a la costa amalfitana; la elección depende del lugar que se quiera conocer.",
+      "texto": "Comparte con Budapest (GUIARAMA COMPACT) el planteamiento de guía turística compacta con información práctica para organizar visitas. La diferencia está en el destino y las actividades: Córcega combina calas, montañas y pueblos, mientras que Budapest (GUIARAMA COMPACT) se concentra en una capital urbana.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387934156"
+        "isbn-9791387915032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fb97b4fa4aec9c0",
+  "fuente_hash": "04a40aefd5a22b72",
   "origen": "chatgpt-web"
 }

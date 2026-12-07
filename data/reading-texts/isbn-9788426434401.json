@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todas las salidas te llevan a casa (Narrativa), de Naeem Murr, se dirige a lectores de narrativa contemporánea. Su extensión de 408 páginas corresponde a una novela de mayor recorrido, alejada de quienes buscan lecturas muy breves.",
+      "texto": "Se dirige a lectores interesados en las contradicciones de las relaciones adultas, la identidad personal y el sentido de pertenencia. Su conflicto gira alrededor de los secretos íntimos y las decisiones afectivas, más que de una aventura externa o una relación romántica convencional.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de narrativa contemporánea centrada en la intimidad y las identidades que una persona construye ante los demás. La vida adulta del protagonista en Chicago se relaciona con experiencias sentimentales de su pasado en Gaza, explorando el vínculo entre la memoria y las decisiones presentes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 408 páginas en una edición física publicada por Lumen. Es la alternativa disponible para quien prefiere pasar las páginas en papel y guardar el ejemplar en su biblioteca.",
+      "texto": "La edición en tapa blanda presenta 408 páginas con una encuadernación flexible. Es un formato físico que permite marcar pasajes y distribuir la lectura de la novela en distintas sesiones.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) permite establecer una comparación temática alrededor del aprendizaje personal que anuncia su título. Esta novela aborda esa cuestión desde los conflictos afectivos de un hombre adulto y su dificultad para construir un hogar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb54edf59dc42046",
+  "fuente_hash": "6cfb6b2f56685296",
   "origen": "chatgpt-web"
 }

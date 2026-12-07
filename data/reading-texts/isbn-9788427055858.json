@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hoy no es mi día (Matchstories) está dirigido a lectores de romance que prefieren una novela de extensión intermedia. Sus 336 páginas ofrecen una lectura más larga que un relato breve; encaja menos con quien busca principalmente ensayo, divulgación o fantasía.",
+      "texto": "Encaja con lectores de romance que disfrutan de los enfrentamientos cotidianos entre personajes de temperamentos opuestos. El escenario laboral, las dificultades de convivencia y el humor derivado de sus diferencias lo alejan de las historias románticas de ambientación histórica o fantástica.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una comedia romántica de convivencia laboral basada en el contraste de personalidades. La antipatía de Mar hacia Alex y la obligación de compartir jornada en un bar establecen un conflicto sentimental ligado a situaciones ordinarias del trabajo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hoy no es mi día (Matchstories) se publica en tapa blanda, con 336 páginas en castellano. Este formato permite leer la novela en papel, transportarla y conservarla después de terminarla, sin depender de una aplicación de lectura.",
+      "texto": "La edición en tapa blanda contiene 336 páginas en castellano. Su extensión permite distribuir la lectura de la historia romántica entre varias sesiones, mientras que el formato físico facilita llevar el ejemplar fuera de casa o prestarlo a otros lectores.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hoy no es mi día (Matchstories) comparte el género romántico con A medio salto (Romántica), de Valera Gomalva. La primera es una novela de Lucía Carballido publicada por Ediciones Martínez Roca, mientras que la segunda se presenta expresamente como romántica desde su título.",
+      "texto": "Comparte el género romántico con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. Frente a la estructura de relatos independientes con temática navideña, Lucía Carballido desarrolla una historia centrada en la convivencia laboral de sus protagonistas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "editorial",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388365089"
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "003d46f2d7c34c32",
+  "fuente_hash": "868b68926334a252",
   "origen": "chatgpt-web"
 }

@@ -4,30 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juez dredd: El Pozo está dirigido a quienes leen cómics y novelas gráficas en castellano, especialmente si buscan una obra firmada por Carlos Ezquerra, Colin MacNeil y Lee Sullivan. Sus 256 páginas lo sitúan en una extensión concreta para este tipo de lectura; no responde a la búsqueda de una novela convencional presentada únicamente como texto narrativo.",
+      "texto": "Juez dredd: El Pozo encaja con lectores adultos interesados en el cómic policiaco de ciencia ficción, los conflictos institucionales y los escenarios urbanos degradados. No se centra únicamente en perseguir delincuentes: también plantea el problema de transformar una comisaría marcada por la corrupción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La historia combina investigación criminal y reforma policial en un escenario de ciencia ficción. El asesinato de una responsable policial precede al encargo de reorganizar una comisaría donde la corrupción forma parte de su funcionamiento, con el Juez Dredd al frente de la intervención.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juez dredd: El Pozo se presenta en tapa dura, con 256 páginas y edición en castellano publicada por Albion. Esta encuadernación rígida permite conservar el volumen en una biblioteca de cómics y facilita su presentación como regalo físico. Es una edición destinada a la lectura en papel, con un formato que requiere espacio para transportarlo y guardarlo.",
+      "texto": "La tapa dura reúne sus 256 páginas en un volumen físico de Albion, en castellano. Es el formato disponible para conservar el cómic en papel y consultar sus páginas sin depender de una pantalla.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juez dredd: Turno de Servicio vol. 1 comparte el universo de Juez Dredd y permite comparar otras historias protagonizadas por el mismo personaje. Blade runner 2019 integral: 1 también recurre a un futuro distópico, aunque desplaza el foco hacia Los Ángeles y las colonias del mundo exterior.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388441240",
+        "isbn-9788467986167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21d37f9a64fdb170",
+  "fuente_hash": "419a26d18573a530",
   "origen": "chatgpt-web"
 }

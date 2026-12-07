@@ -1,44 +1,48 @@
 {
   "id": "isbn-9788410391802",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una magia tan familiar (Titania fresh) encaja con lectores interesados en la fantasía y las historias relacionadas con la familia. Sus 384 páginas ofrecen una novela de mayor extensión, por lo que se diferencia de los libros breves y de quienes buscan relatos alejados de estos dos temas.",
+      "texto": "Encaja con lectores de fantasía romántica interesados en la brujería, las rivalidades amorosas y las segundas oportunidades. Quienes prefieran historias centradas exclusivamente en aventuras mágicas encontrarán aquí un componente sentimental ligado a las obligaciones familiares.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una magia tan familiar (Titania fresh) combina comedia romántica y fantasía mediante un conflicto que enfrenta las responsabilidades familiares con los deseos personales. La búsqueda de ingredientes para reparar una poción establece un objetivo concreto, mientras la colaboración entre antiguos rivales desarrolla la tensión sentimental.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 384 páginas en un volumen físico de Titania, con cubierta flexible y un formato manejable para leer fuera de casa. Es la opción disponible para quien prefiere el papel y quiere conservar una novela de cierta extensión.",
+      "texto": "La edición en tapa blanda reúne 384 páginas de fantasía romántica en castellano. Su encuadernación flexible facilita llevar el libro durante los desplazamientos y distribuir la lectura en varias sesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casi familia / Almost Family, de Ana Romero, comparte con Una magia tan familiar (Titania fresh) la referencia familiar desde sus propios títulos. La diferencia está en el componente fantástico, presente en la propuesta de Natasha Ngan, frente a una obra de Ana Romero cuyo título pone el acento en los vínculos familiares.",
+      "texto": "Comparte la temática de la brujería con 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn), de Sophie Escabasse; ambas obras se diferencian en el tratamiento narrativo, pues Natasha Ngan combina la magia familiar con las rivalidades amorosas y las segundas oportunidades, mientras Sophie Escabasse utiliza el formato de cómic.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073875011"
+        "isbn-9788468382968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be7ae3b3f5c30ccd",
+  "fuente_hash": "8f2c9a393a132fdd",
   "origen": "chatgpt-web"
 }

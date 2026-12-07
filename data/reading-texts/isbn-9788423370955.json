@@ -4,41 +4,65 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de ensayo, memorias e historia interesados en textos relacionados con el siglo XX. Un infarto de miocardio: Sergi Pàmies (Destino Clásicos), de Josep Pla, tiene 128 páginas y se aleja de las expectativas de quien busca una novela de aventuras o una ficción de misterio.",
+      "texto": "Un infarto de miocardio: Sergi Pàmies (Destino Clásicos) encaja con lectores adultos interesados en la escritura autobiográfica y los testimonios personales de Josep Pla. También puede interesar a quienes buscan textos sobre enfermedad, vulnerabilidad y convalecencia; no es un manual médico ni un estudio clínico sobre cardiología.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Destino Clásicos recupera el relato autobiográfico de Josep Pla sobre el infarto sufrido en 1972 y añade como apéndice tres artículos anteriores sobre su experiencia con el tifus. El volumen incorpora un prólogo de Sergi Pàmies y reúne el material en 128 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda la enfermedad desde la experiencia personal y la escritura autobiográfica de Josep Pla. El texto principal relata las horas posteriores a un infarto y la convalecencia en una clínica de Barcelona, mientras que el apéndice recupera tres artículos sobre el tifus que contrajo años antes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 128 páginas en castellano, una extensión que facilita llevar el volumen en el bolso o la mochila. Su presentación física permite consultar y releer pasajes sin depender de un dispositivo electrónico. Está publicada por Ediciones Destino.",
+      "texto": "La tapa blanda reúne 128 páginas en un volumen físico de extensión reducida, adecuado para quien quiera leer el testimonio autobiográfico y los tres artículos complementarios en papel. Es el formato disponible de esta edición de Destino Clásicos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un señor de Barcelona (Contemporánea) comparte autor con Un infarto de miocardio: Sergi Pàmies (Destino Clásicos): ambos son de Josep Pla, aunque pertenecen a colecciones editoriales distintas. Lectora amiga: Primeras crónicas (1926-1927): 29 (Biblioteca Elena Fortún), de Elena Fortún, ofrece otra referencia vinculada a la escritura del siglo XX, pero centrada expresamente en crónicas de un periodo concreto.",
+      "texto": "Un señor de Barcelona (Contemporánea), de Josep Pla, comparte la vertiente biográfica de esta obra, aunque aborda una trayectoria personal vinculada también a la historia de Cataluña. Gaudí, Maillol, Dalí (Contemporánea), del mismo autor, ofrece otro acercamiento a figuras y experiencias desde la escritura de Pla, frente al testimonio personal sobre la enfermedad que centra Un infarto de miocardio: Sergi Pàmies (Destino Clásicos).",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423371037",
-        "isbn-9791388381416"
+        "isbn-9788423366132",
+        "isbn-9788423371037"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3963f230b4a7566",
+  "fuente_hash": "7240d58345459222",
   "origen": "chatgpt-web"
 }

@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de misterio y thriller contemporáneo interesados en historias aparentemente independientes que terminan relacionadas. La estructura anunciada en el título, con tres historias y dos ciudades, lo diferencia de las novelas centradas en una única trama lineal sin conexiones por resolver.",
+      "texto": "Encaja con lectores de thriller policial que disfrutan estableciendo conexiones entre investigaciones aparentemente independientes. La combinación de desapariciones, muertes y pesquisas simultáneas se aleja del misterio ligero centrado en resolver un único enigma.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un thriller coral en el que la tensión depende de relacionar sucesos inicialmente separados. Las investigaciones repartidas entre Barcelona y Vizcaya permiten seguir distintas líneas de pesquisa mientras sus conexiones adquieren importancia para la resolución del misterio.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Las sombras que nos acompañan reúne 416 páginas en un volumen físico publicado por Temas de Hoy. El papel permite retroceder entre las tres historias anunciadas en el título para revisar sus conexiones durante la lectura.",
+      "texto": "La edición en tapa blanda reúne 416 páginas en castellano. Su extensión y la coexistencia de varias investigaciones permiten plantear una lectura repartida en sesiones, con la posibilidad de volver físicamente a pasajes anteriores para contrastar pistas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las sombras que nos acompañan y Aguas turbulentas comparten el misterio narrativo y la relación entre diferentes acontecimientos. Cesc Cornet plantea tres historias situadas en dos ciudades, mientras que Rankin Ian vincula un pasado siniestro con el presente de Edimburgo. Corazón de sílex también parte de una incógnita, pero su conflicto inicial se concentra en una joven que ha perdido el recuerdo de la noche anterior.",
+      "texto": "25 días hasta Navidad comparte el género del thriller, aunque incorpora el adviento como elemento diferenciador de su planteamiento. La novela de Cesc Cornet organiza el suspense alrededor de investigaciones policiales simultáneas desarrolladas entre Barcelona y Vizcaya.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370310318",
-        "isbn-9788467083330"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb6b5e2b6f8155d2",
+  "fuente_hash": "d539f77cec284c4d",
   "origen": "chatgpt-web"
 }

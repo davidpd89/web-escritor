@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La bestia del rey 14 (Shôjo) se dirige a lectores de manga que combinan fantasía, aventuras y romance. El título lo identifica como el n.º 14, de modo que no es la opción más directa para quien busca una historia independiente o prefiere el romance contemporáneo sin elementos fantásticos.",
+      "texto": "La bestia del rey 14 (Shôjo) se dirige a lectores juveniles interesados en el manga de fantasía, las intrigas de poder y las relaciones románticas. Su conflicto incluye amenazas entre reinos, reformas políticas y una decisión personal relacionada con la venganza, por lo que combina elementos fantásticos con tensiones políticas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La bestia del rey 14 (Shôjo) combina fantasía de ambientación monárquica con un conflicto sobre lealtad, venganza y perdón. La tensión política surge de la oposición de las naciones vecinas a las reformas favorables a los semihumanos, mientras Rangetsu debe decidir si incorpora a Kyôko al ejército.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La bestia del rey 14 (Shôjo) cuenta con una edición en tapa blanda de 168 páginas, publicada en castellano por Distrito Manga. Su extensión y cubierta flexible facilitan llevar el volumen y guardarlo junto a otras entregas de la colección.",
+      "texto": "La tapa blanda contiene 168 páginas en un volumen físico de manga. Su extensión permite seguir este decimocuarto tomo en una edición manejable, publicada por Distrito Manga en castellano.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La bestia del rey 13 (Shôjo) es el referente más cercano a La bestia del rey 14 (Shôjo): ambos llevan la firma de Rei Tôma, aunque el título identifica números distintos. Alas de escarcha y oro: El canto del cisne también plantea fantasía con personajes que ocultan aspectos de sí mismos, pero pertenece a otra obra y está escrita por Marta Morillo.",
+      "texto": "La bestia del rey 14 (Shôjo) continúa la misma serie y la historia de Rangetsu que La bestia del rey 13 (Shôjo), de Rei Tôma. El tomo anterior presenta su regreso al palacio como primer oficial semihumano del ejército; el decimocuarto desarrolla las tensiones políticas y su decisión sobre Kyôko.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387962036",
-        "isbn-9791387949938"
+        "isbn-9791387962036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3602da34692d6092",
+  "fuente_hash": "bc3371fa9b2394b3",
   "origen": "chatgpt-web"
 }

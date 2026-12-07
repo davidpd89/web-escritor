@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las muñecas no arden en el hielo: 3 (Áncora & Delfín) se dirige a lectores de misterio y thriller, con interés por las historias relacionadas con mujeres. Sus 512 páginas corresponden a una lectura extensa, alejada de los relatos breves y de los libros prácticos.",
+      "texto": "Encaja con lectores de novela negra que disfrutan reconstruyendo crímenes antiguos y relacionando pistas con conflictos personales de los investigadores. Los asesinatos rituales y la violencia contra las víctimas lo alejan del misterio ligero.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina una investigación criminal retrospectiva con un misterio familiar todavía abierto. La reconstrucción de los asesinatos de 2006 obliga a relacionar pruebas físicas, grabaciones antiguas y acontecimientos que comprometen la trayectoria profesional de la investigadora.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Destino consta de 512 páginas en tapa blanda, para quienes prefieren leer un volumen físico y conservarlo después. Kindle permite llevar esa misma extensión en el móvil o en un lector electrónico, sin el peso del ejemplar en papel.",
+      "texto": "La tapa blanda contiene 512 páginas y permite consultar físicamente pasajes anteriores durante la reconstrucción del caso. Kindle reduce el peso que supone transportar una novela de esta extensión y facilita la búsqueda de nombres o pistas.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las muñecas no arden en el hielo: 3 (Áncora & Delfín) y Las mujeres de New Jersey (THRILLER Y MISTERIO) coinciden en el ámbito del thriller y en la presencia de referencias femeninas en sus títulos. La primera es una obra de Jordi Llobregat publicada por Ediciones Destino; la segunda está firmada por Astrid Dahl y sitúa New Jersey en su título.",
+      "texto": "25 días hasta Navidad comparte el terreno del thriller y la vinculación del misterio con las fechas navideñas. La novela de Jordi Llobregat utiliza ese periodo para reconstruir una investigación policial del pasado, mientras que el otro título se presenta como un thriller de adviento.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "editorial",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387595715"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25b6eb614d3dc61e",
+  "fuente_hash": "8d719e5be04729a2",
   "origen": "chatgpt-web"
 }

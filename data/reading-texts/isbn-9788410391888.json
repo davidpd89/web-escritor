@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clásico moderno (Titania fresh) se encuadra en el romance y está dirigido a lectores que buscan novelas de este género. Su clasificación editorial permite situarlo entre las lecturas románticas, no entre los ensayos o las obras de narrativa histórica.",
+      "texto": "Clásico moderno (Titania fresh) encaja con lectores adultos que buscan una novela romántica de Emily Henry. Su extensión de 432 páginas permite distinguirla de los relatos breves; no responde a quien prefiera una obra de historia o un ensayo político.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 432 páginas de Clásico moderno (Titania fresh) en una edición física de Titania. Es la opción disponible para quien prefiere leer en papel y conservar el libro en su biblioteca.",
+      "texto": "Clásico moderno (Titania fresh) se publica en tapa blanda, con 432 páginas en castellano. La edición de Titania reúne la novela en un volumen físico que puede transportarse y prestarse, una opción para quienes prefieren leer en papel.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una historia divertida (Books4pocket narrativa) es la comparación más directa con Clásico moderno (Titania fresh) porque ambas obras pertenecen a Emily Henry. En cambio, 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, anuncia relatos ambientados en Navidad, frente al volumen de 432 páginas de Clásico moderno (Titania fresh), clasificado como romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388001253",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df8adadb84a9b622",
+  "fuente_hash": "be2318948c88bdcf",
   "origen": "chatgpt-web"
 }

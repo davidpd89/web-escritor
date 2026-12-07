@@ -4,38 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lector Omnisciente nº 07: 3 (Manhwa) se dirige a quienes leen manhwa y narrativa gráfica contemporánea. Su presentación como cómic lo diferencia de una novela convencional en prosa, por lo que no responde a la búsqueda de una lectura exclusivamente textual.",
+      "texto": "Encaja con lectores juveniles de fantasía apocalíptica que disfrutan de las disputas por el poder y las decisiones estratégicas. Resulta menos afín a quienes buscan aventuras independientes o conflictos cotidianos, pues el protagonista debe intervenir en una guerra cuyo desenlace conoce de antemano.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Este manhwa plantea un conflicto de fantasía en el que conocer el futuro condiciona las decisiones del protagonista. La disputa por el Trono Absoluto convierte ese conocimiento en una ventaja estratégica y en una responsabilidad ante las consecuencias de permanecer al margen. La acción transcurre en una Seúl transformada por la guerra.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lector Omnisciente nº 07: 3 (Manhwa) está disponible en tapa blanda, con 280 páginas en castellano. Es una opción física para conservar el volumen en una colección de cómics o leerlo en papel, con una cubierta flexible en lugar de rígida.",
+      "texto": "La edición física en tapa blanda contiene 280 páginas en castellano. Su encuadernación flexible permite manejar el volumen durante la lectura de las viñetas y conservarlo junto a las demás entregas del manhwa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lector Omnisciente nº 07: 3 (Manhwa) puede compararse con After God 8 (Shônen) por su pertenencia a la narrativa gráfica de origen asiático. El primero se presenta como manhwa de Sleepy-C, mientras que el segundo se identifica como shônen de Sumi Eno; son obras de distinta autoría y denominación editorial.",
+      "texto": "Lector omnisciente nº 06: 6 (Manhwa) y Lector omnisciente nº 05: 5 (Manhwa) pertenecen a la misma colección y comparten la autoría de Sleepy-C. Sus títulos identifican entregas anteriores, mientras que este volumen centra su conflicto en la disputa por el Trono Absoluto y la posibilidad de alterar un desenlace catastrófico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962647"
+        "isbn-9791388101694",
+        "isbn-9791388100024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0da3824eeff7357",
+  "fuente_hash": "e8894bcdeb7e98a7",
   "origen": "chatgpt-web"
 }

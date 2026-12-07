@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Íntimo, de Isabel Díaz Ayuso, se dirige a lectores de biografías y memorias interesados en figuras vinculadas al poder y la política. Por su enfoque temático y sus 520 páginas, queda alejado de quienes buscan ficción narrativa o una introducción breve a asuntos políticos.",
+      "texto": "Se dirige a lectores adultos interesados en la trayectoria personal y política de Isabel Díaz Ayuso, así como en sus experiencias familiares, profesionales e institucionales. También aborda acontecimientos políticos y sociales de su etapa pública, por lo que no se limita a unas memorias centradas exclusivamente en la infancia o la vida privada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro combina recuerdos biográficos con reflexiones sobre la formación de una identidad política y su ejercicio público. Isabel Díaz Ayuso aborda su infancia, su entorno familiar, los estudios, las campañas electorales, la gestión de la COVID y sus aficiones, acompañando el recorrido con fotografías e imágenes. También dedica espacio a personas y episodios relevantes de su trayectoria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Íntimo cuenta con una edición en tapa dura de 520 páginas, publicada en castellano por Editorial Planeta. Es un volumen extenso para leer y consultar en formato físico, con una encuadernación rígida apropiada para guardarlo en una biblioteca o entregarlo como regalo.",
+      "texto": "La tapa dura reúne sus 520 páginas en un volumen físico para conservar y consultar sus recuerdos y fotografías. Kindle ofrece la alternativa digital para leer el mismo libro en dispositivos electrónicos, incluido el móvil, sin depender de un ejemplar impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Íntimo, de Isabel Díaz Ayuso, puede compararse con Antes de irme (Espasa Actualidad), de Miguel Ángel Revilla, por su vinculación con figuras públicas y el ámbito político. Otra referencia es Andrés Manuel. Una biografía en 50 episodios / Andrés Manuel: A Biography in 50 Episodes, de Andrew Paxman, que anuncia expresamente una estructura biográfica por episodios. Íntimo se presenta, en cambio, dentro de las memorias y la política.",
+      "texto": "Antes de irme (Espasa Actualidad), de Miguel Ángel Revilla, comparte el enfoque de memorias personales vinculadas a la trayectoria de un político español. La diferencia está en sus protagonistas: Íntimo recoge la vida y las experiencias de Isabel Díaz Ayuso, mientras el libro de Revilla presenta su propio recorrido personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073873154",
         "isbn-9788467085044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b82ce469e47d53a",
+  "fuente_hash": "58aff4ea91eb0802",
   "origen": "chatgpt-web"
 }

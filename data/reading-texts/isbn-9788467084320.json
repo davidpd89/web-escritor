@@ -4,17 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Catulo / Marcial se dirige a lectores interesados en la poesía latina, el erotismo y la sátira de las costumbres. Ernesto Cardenal presenta versiones de poetas de la antigua Roma con una expresión contemporánea. Encaja menos con quien busque una novela histórica con personajes y acontecimientos desarrollados mediante una narración continua.",
+      "texto": "Encaja con lectores de poesía clásica interesados en sus reinterpretaciones contemporáneas. Resulta menos adecuado para quienes buscan una historia con argumento continuo o prefieren evitar contenidos eróticos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Catulo / Marcial propone una lectura poética de textos procedentes de la antigua Roma mediante versiones realizadas por Ernesto Cardenal. El volumen trata el erotismo, la sátira y los comportamientos sociales desde una expresión cercana al lector contemporáneo. Su contenido se organiza alrededor de la poesía latina reinterpretada, no de una narración histórica.",
+      "texto": "Catulo / Marcial propone una lectura poética basada en las versiones de Ernesto Cardenal de textos latinos. El tratamiento del deseo, la sátira y las costumbres sociales permite acercarse a preocupaciones humanas de la antigüedad desde una sensibilidad contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -24,32 +22,43 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Espasa presenta Catulo / Marcial, de Ernesto Cardenal, en rústica con solapas y con una extensión de 128 páginas. La edición está en castellano, corresponde al ISBN 9788467084320 y tiene fecha editorial del 18 de noviembre de 2026.",
+      "texto": "Editorial Espasa reúne en 128 páginas las versiones poéticas realizadas por Ernesto Cardenal. La presentación en rústica con solapas contiene en castellano textos procedentes de ambos poetas latinos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
+        "edicion",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Catulo / Marcial se publica en tapa blanda, con una encuadernación rústica con solapas y 128 páginas. Su extensión permite llevar el volumen en papel y volver a poemas concretos durante distintas sesiones de lectura, sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda con solapas permite disponer de un ejemplar manejable de 128 páginas. Su extensión facilita alternar sesiones breves de lectura poética con la relectura de textos concretos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
         "categorias"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte con Catulo / Marcial la lectura en verso. La diferencia está en la autoría y el origen de los textos: Manuel Vivanco figura como autor del primero, mientras que Ernesto Cardenal reúne versiones de poesía latina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eee5ddbd8d31612",
+  "fuente_hash": "c4a15e481294e21c",
   "origen": "chatgpt-web"
 }

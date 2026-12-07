@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El desbarrancadero (Ed. 25 Aniversario) / The Abyss (25th Anniversary Edition), de Fernando Vallejo, está dirigido a lectores interesados en la narrativa contemporánea. Su edición conmemorativa identifica una publicación vinculada al 25 aniversario; no responde a quien busca un ensayo o un libro de desarrollo personal.",
+      "texto": "El desbarrancadero (Ed. 25 Aniversario) / The Abyss (25th Anniversary Edition) se dirige a lectores adultos de narrativa contemporánea interesados en la obra de Fernando Vallejo. Sus 168 páginas ofrecen una extensión relativamente breve; no responde a la búsqueda de una novela histórica ni de una lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta una edición física de 168 páginas publicada por Alfaguara. Es el formato disponible para quien prefiere un ejemplar encuadernado en lugar de una edición de tapa blanda.",
+      "texto": "La tapa dura reúne las 168 páginas de esta edición de aniversario en un volumen físico adecuado para conservar o regalar. Kindle permite llevar el texto en un lector electrónico o móvil, mientras que el audiolibro ofrece la alternativa de escucharlo sin depender de la lectura en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las bolas de Cavendish (Alfaguara) comparte con El desbarrancadero (Ed. 25 Aniversario) / The Abyss (25th Anniversary Edition) la autoría de Fernando Vallejo. La diferencia identificable está en la edición: el segundo título se presenta como una publicación de aniversario en tapa dura y con 168 páginas. La coincidencia de autor permite relacionarlos sin atribuirles argumentos o conflictos idénticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "edicion",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788420430645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9fcfad95a644a94",
+  "fuente_hash": "36574daf89a37273",
   "origen": "chatgpt-web"
 }

@@ -4,59 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes leen ensayos de historia y quieren conocer la invención de los libros en el mundo antiguo. Por su enfoque histórico y divulgativo, se aleja de la ficción y de las lecturas centradas en una trama narrativa.",
+      "texto": "Se dirige a lectores interesados en la historia cultural, las bibliotecas y la transmisión del conocimiento escrito. Encaja menos con quienes buscan una novela de ficción o un manual dedicado a las técnicas actuales de escritura y edición.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de El infinito en un junco (edición limitada · cantos tintados): La invención de los libros en el mundo antiguo (Campaña | Edición con cantos tintados) incorpora cantos tintados y encuadernación en tapa dura. Penguin Bolsillo la publica en castellano, con 600 páginas y fecha de publicación del 19 de noviembre de 2026.",
+      "texto": "La edición limitada de Penguin Bolsillo presenta el ensayo en tapa dura y con cantos tintados. Consta de 600 páginas en castellano y su publicación corresponde al 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
-        "idioma",
+        "formato_edicion",
         "numero_paginas",
+        "idioma",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la invención de los libros en el mundo antiguo desde una perspectiva histórica. El trabajo de Irene Vallejo se sitúa entre el ensayo y la divulgación, con el libro y su origen como asuntos centrales, en lugar de plantear una historia de ficción.",
+      "texto": "Examina el origen material de los libros y los mecanismos que han permitido conservar y difundir la palabra escrita. Su enfoque relaciona la fabricación del papiro, el trabajo de los copistas, las bibliotecas y la destrucción de textos a través de diferentes épocas históricas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 600 páginas de esta edición limitada en un volumen físico con cantos tintados. Es una opción para conservar en una biblioteca, consultar en papel o regalar por sus características materiales.",
+      "texto": "La tapa dura ofrece una estructura rígida para conservar un ensayo de 600 páginas destinado a una lectura extensa. Los cantos tintados aportan un elemento decorativo a quienes buscan un ejemplar para su biblioteca personal o para regalar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manifiesto por la lectura / Manifesto for Reading comparte con El infinito en un junco el interés por los libros y la autoría de Irene Vallejo. El primero se centra en la lectura, mientras que el segundo aborda la invención de los libros en el mundo antiguo desde una perspectiva histórica.",
+      "texto": "El infinito en un junco: La invención de los libros en el mundo antiguo: 105 (Biblioteca de Ensayo / Serie mayor) corresponde al mismo ensayo de Irene Vallejo. La diferencia identificable de esta edición limitada reside en su presentación en tapa dura con cantos tintados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
+        "titulo",
+        "formato_edicion",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9786073878470"
+        "isbn-9788417860790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cd1d667dcf8dbb1",
+  "fuente_hash": "a442b1c12bd32d17",
   "origen": "chatgpt-web"
 }

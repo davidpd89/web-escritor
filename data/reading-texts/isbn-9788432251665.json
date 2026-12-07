@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los ojos del Prado (Biblioteca Breve) se orienta a lectores que combinan el interés por la fantasía y las aventuras con la narrativa contemporánea. Sus 320 páginas ofrecen una extensión intermedia; por género, se distancia de quienes buscan exclusivamente realismo cotidiano o novela policial.",
+      "texto": "Encaja con lectores interesados en la historia española, la pintura y las vidas vinculadas al patrimonio artístico. Se aparta de las preferencias de quienes buscan una reconstrucción exclusivamente documental, puesto que incorpora personajes inventados y recursos del realismo mágico.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela histórica coral con un narrador singular: el Museo del Prado. Su perspectiva permite conectar acontecimientos políticos, experiencias individuales y episodios relacionados con la conservación de las obras de arte a lo largo de dos siglos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los ojos del Prado (Biblioteca Breve) puede leerse en tapa blanda o en Kindle. La edición física de Seix Barral tiene 320 páginas y permite conservar el volumen en papel; Kindle ofrece la misma obra en un dispositivo de lectura o en el móvil, sin transportar el ejemplar impreso.",
+      "texto": "La edición en tapa blanda reúne 320 páginas y permite marcar pasajes relacionados con acontecimientos históricos o figuras artísticas. Kindle facilita la consulta de nombres y referencias durante la lectura, especialmente al avanzar entre distintas épocas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los ojos del Prado (Biblioteca Breve) y El mágico refugio de gatos de Agnes Aubert (Umbriel narrativa), de Heather Fawcett, comparten el terreno de la ficción fantástica. La obra de Alejandro Molina Bravo incorpora también aventuras y narrativa contemporánea, mientras que el título de Heather Fawcett identifica un refugio de gatos como elemento central.",
+      "texto": "A bordo del Destino: 347 (HQN) comparte el interés narrativo por las experiencias personales vinculadas a lugares concretos. Mientras ese título plantea una historia marcada por los sentimientos amorosos de su protagonista, Alejandro Molina Bravo reúne destinos individuales alrededor de una institución artística y su memoria histórica.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387749316"
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "faaf7e906c309331",
+  "fuente_hash": "18d63acbfa971737",
   "origen": "chatgpt-web"
 }

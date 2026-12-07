@@ -4,47 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la inteligencia artificial desde sus protagonistas, sus empresas y sus implicaciones científicas y económicas. Encaja menos con quienes buscan exclusivamente instrucciones técnicas para programar sistemas de inteligencia artificial.",
+      "texto": "Está dirigido a lectores adultos interesados en las biografías de figuras tecnológicas, la inteligencia artificial y el desarrollo científico. También aborda cuestiones empresariales y el futuro de la investigación, por lo que puede quedarse lejos de quien busque un manual práctico de programación o una introducción técnica a la IA.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro se centra en Demis Hassabis, DeepMind y la investigación orientada hacia la superinteligencia. Sebastian Mallaby aborda esta materia desde un marco que reúne biografía, divulgación científica y dimensión empresarial, en vez de presentarla como un manual técnico.",
+      "texto": "Sebastian Mallaby examina la trayectoria de Demis Hassabis y el desarrollo de DeepMind para abordar la búsqueda de la inteligencia artificial general. El libro combina el retrato personal con los debates científicos, empresariales y humanos que rodean una tecnología capaz de transformar la comprensión del mundo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para sus 576 páginas, una extensión considerable dentro de la divulgación científica. Permite leer en papel un volumen dedicado a la trayectoria de DeepMind y a la búsqueda de la superinteligencia, aunque requiere más espacio para transportarlo que un libro breve.",
+      "texto": "Con 576 páginas, la tapa blanda permite consultar y releer una obra extensa en papel. Kindle facilita llevarla en un dispositivo electrónico, una alternativa práctica para avanzar en una lectura de esta longitud.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gestión de proyectos de inteligencia artificial comparte el campo tecnológico, pero se orienta desde su título a la organización de proyectos, mientras que La máquina infinita se centra en Demis Hassabis y DeepMind. La era de la extracción: Cómo las plataformas tecnológicas conquistaron la economía y amenazan nuestro futuro (Shackleton Books) permite otra comparación por la relación entre tecnología y economía, aunque plantea una crítica a las plataformas en lugar de una trayectoria biográfica.",
+      "texto": "Los innovadores: Los genios que inventaron el futuro, de Walter Isaacson, comparte el interés por las personas que impulsan el desarrollo tecnológico. Steve Jobs, también de Walter Isaacson, permite establecer otra comparación biográfica con una figura empresarial del sector; aquí el centro es Demis Hassabis y la investigación en inteligencia artificial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426742827",
-        "isbn-9788413619460"
+        "isbn-9788466359917",
+        "isbn-9788499897318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e36fc8c5bac13527",
+  "fuente_hash": "ec30f64a691db18c",
   "origen": "chatgpt-web"
 }

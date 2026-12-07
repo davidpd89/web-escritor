@@ -4,46 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta novela de Liz Tomforde se dirige a lectores de romance interesados en las relaciones de pareja y el humor. Sus 464 páginas y su pertenencia a Windy City la sitúan lejos de quien busca una obra de ensayo o una historia ajena a las relaciones sentimentales.",
+      "texto": "Encaja con lectores adultos que buscan romance contemporáneo, convivencia forzada y relaciones que comienzan mediante un acuerdo fingido. Quienes prefieran historias centradas en la competición deportiva o en el baloncesto antes que en los vínculos sentimentales encontrarán aquí el romance como eje principal.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela desarrolla un romance de pareja fingida entre Ryan Shay, capitán de un equipo de la NBA de Chicago, e Indy Ivers, que pasa a compartir apartamento con él. El conflicto combina convivencia, desconfianza sentimental, presión profesional y un acuerdo que afecta también a sus respectivas relaciones personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial de Jugando fuerte (edición especial) (Windy City 2) (Lo más visto) se publica en tapa dura bajo el sello Montena. El título la identifica como el n.º 2 de Windy City, y esta presentación en castellano cuenta con 464 páginas, fecha editorial del 26 de noviembre de 2026 e ISBN 9791388417764.",
+      "texto": "La edición especial de Montena se presenta en tapa dura y reúne 464 páginas de Jugando fuerte (edición especial) (Windy City 2) (Lo más visto). Está publicada en castellano y corresponde al segundo volumen identificado en el título como parte de Windy City.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "formato_edicion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "isbn13"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de esta edición especial de 464 páginas, pensada para conservar el volumen físico de Windy City. Su encuadernación favorece el uso como regalo o como parte de una colección, aunque ocupa más espacio que una edición de bolsillo durante los desplazamientos.",
+      "texto": "La tapa dura ofrece un ejemplar físico de 464 páginas, adecuado para quien prefiera conservar el libro en papel y consultar sus escenas mediante lectura tradicional. Es el formato disponible para esta edición de Montena.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rozando el cielo (edición especial) (Windy City 1) y Perdiendo el control (edición especial) (Windy City 3) comparten autoría de Liz Tomforde y su vinculación al romance deportivo. Sus títulos los identifican como los números 1 y 3 de Windy City, respectivamente, mientras que Jugando fuerte (edición especial) (Windy City 2) (Lo más visto) ocupa la posición indicada como n.º 2.",
+      "texto": "Rozando el cielo (edición especial) (Windy City 1), de Liz Tomforde, comparte autora y serie con Jugando fuerte (edición especial) (Windy City 2) (Lo más visto), pero el título lo identifica como el primer volumen. Perdiendo el control (edición especial) (Windy City 3), también de Liz Tomforde, continúa la numeración de Windy City y permite comparar otras entregas de la misma serie.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388222856",
@@ -53,6 +62,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22d0a0d3ec1e9482",
+  "fuente_hash": "f0af7b9d2408390c",
   "origen": "chatgpt-web"
 }

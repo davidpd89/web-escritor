@@ -1,53 +1,61 @@
 {
   "id": "isbn-9788423371266",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en el misterio y el thriller con referencias al siglo XX y la historia. Su combinación temática encaja menos con quienes buscan exclusivamente divulgación histórica sin elementos de intriga.",
+      "texto": "Está dirigida a lectores adultos que buscan thrillers criminales ambientados en la España de principios del siglo XX, con personajes enfrentados a la violencia, la persecución y sus propios intereses. La relación entre Sebastián Costa y Antonia Monterroso añade una dimensión de deseo y desconfianza; no es una novela histórica centrada en la reconstrucción política o institucional.",
       "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina una huida criminal con una relación marcada por la ambición y la desconfianza, en un contexto de hambre, violencia y epidemia en la España de principios del siglo XX. El desplazamiento de los protagonistas por distintas ciudades y las consecuencias de sus delitos sostienen un conflicto de persecución y supervivencia.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Nada bueno germina: Edición limitada a precio especial (Colección Especial) aparece en el catálogo de Booket como libro de bolsillo. La edición en castellano consta de 528 páginas, lleva el ISBN 9788423371266 y tiene fecha de publicación editorial del 2027-01-08.",
+      "texto": "Esta edición limitada de Booket pertenece a la Colección Especial y reúne 528 páginas en formato de bolsillo. Está publicada en castellano y presenta el título Nada bueno germina, de César Pérez Gellida, en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 528 páginas en un volumen de bolsillo; Kindle facilita llevar esa extensión en un lector electrónico o móvil. El audiolibro ofrece la posibilidad de seguir la obra mediante escucha, sin necesidad de sostener el ejemplar físico.",
+      "texto": "La tapa blanda concentra sus 528 páginas en un volumen físico de bolsillo, pensado para leer una novela extensa fuera de casa o conservarla en papel. Kindle permite llevar la obra en un dispositivo y el audiolibro ofrece la alternativa de escucharla en lugar de leerla.",
       "evidencias": [
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo tierra seca: Edición limitada a precio especial (Colección Especial) comparte con Nada bueno germina: Edición limitada a precio especial (Colección Especial) la firma de César Pérez Gellida y la identificación editorial como edición limitada. Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo, permite otra comparación desde el ámbito criminal, frente a la combinación de misterio, historia y siglo XX de la obra de César Pérez Gellida.",
+      "texto": "Bajo tierra seca: Edición limitada a precio especial (Colección Especial), también de César Pérez Gellida, comparte personaje y contexto histórico a través de Antonia Monterroso y la España rural de principios del siglo XX. La diferencia está en el planteamiento: Nada bueno germina sigue la huida y alianza de Antonia con Sebastián Costa, mientras Bajo tierra seca construye una investigación alrededor de la desaparición de Antonia y un incendio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423371259",
-        "isbn-9791387928285"
+        "isbn-9788423371259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a7fe296ccbce925",
+  "fuente_hash": "06c9708ec6d05022",
   "origen": "chatgpt-web"
 }
