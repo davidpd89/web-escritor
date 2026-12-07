@@ -348,6 +348,7 @@ class HerramientasSobreElArbolDeLaRamaTest(unittest.TestCase):
             (rama / 'README.md').write_text('rama', encoding='utf-8')
             (rama / 'data' / 'reading-classification-verdicts.json').write_text(
                 json.dumps({'isbn-solo-en-la-rama': {'gen': ['romance'], 'pub': 'a'}}), encoding='utf-8')
+            hechos: list = []  # skipTest lanza; CodeQL no lo sabe
             try:
                 hechos = arbol_de_la_rama.enlazar(copia, rama)
             except OSError as exc:  # Windows sin modo desarrollador no crea enlaces; en Actions (Linux) sí corre.
