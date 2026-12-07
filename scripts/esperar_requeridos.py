@@ -18,6 +18,14 @@ import time
 REPO = 'davidpd89/web-escritor'
 
 
+def numero_pr(pr) -> str:
+    """El número como texto, solo si es un entero positivo: nada más llega a gh."""
+    n = int(pr)
+    if n <= 0:
+        raise ValueError(f'número de PR no válido: {pr!r}')
+    return str(n)
+
+
 def gh(*args: str) -> str:
     return subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', check=True).stdout
 
@@ -45,7 +53,7 @@ def estado(pr: int, requeridos: set[str]) -> tuple[list[str], list[str]]:
 
 def _checks(pr: int) -> str:
     # gh pr checks sale con código 8 mientras hay pendientes y 1 con rojos: no es un error de la llamada.
-    r = subprocess.run(['gh', 'pr', 'checks', str(pr), '-R', REPO, '--json', 'name,bucket'],
+    r = subprocess.run(['gh', 'pr', 'checks', numero_pr(pr), '-R', REPO, '--json', 'name,bucket'],
                        capture_output=True, text=True, encoding='utf-8')
     return r.stdout or '[]'
 
@@ -69,7 +77,7 @@ def main(argv=None) -> int:
         if not pendientes:
             print(f'#{a.pr}: los {len(requeridos)} obligatorios en verde', flush=True)
             if a.fusionar:
-                subprocess.run(['gh', 'pr', 'merge', str(a.pr), '-R', REPO, '--squash'], check=True)
+                subprocess.run(['gh', 'pr', 'merge', numero_pr(a.pr), '-R', REPO, '--squash'], check=True)
             return 0
         if time.monotonic() > fin:
             print(f'#{a.pr}: sin terminar en {a.plazo:.0f} min: {", ".join(pendientes)}', flush=True)
