@@ -300,6 +300,11 @@ class HerramientaDeMainTest(unittest.TestCase):
         self.assertIn('python "$RUNNER_TEMP/herramientas/scripts/rebase-regenerando.py"', wf)
         self.assertNotIn('python scripts/rebase-regenerando.py', wf)
         self.assertIn('REBASE_REGENERANDO_RAIZ="$GITHUB_WORKSPACE"', wf)
+        # La copia ve los datos de la rama antes de que corra ningún script de ella (#1902, veredictos).
+        enlace = 'scripts/ci/arbol_de_la_rama.py" "$RUNNER_TEMP/herramientas" "$GITHUB_WORKSPACE"'
+        self.assertIn(enlace, wf)
+        self.assertLess(wf.index('tar -x -C "$RUNNER_TEMP/herramientas"'), wf.index(enlace))
+        self.assertLess(wf.index(enlace), wf.index('herramientas/scripts/regenerar_pr.py'))
         fuente = (Path(__file__).resolve().parents[1] / 'scripts' / 'rebase-regenerando.py').read_text(encoding='utf-8')
         self.assertIn('sys.path.insert(0, str(Path(__file__).resolve().parent))', fuente)
 
@@ -322,3 +327,49 @@ class HerramientaDeMainTest(unittest.TestCase):
                                capture_output=True, text=True, check=True)
             self.assertEqual(r.stdout.split(), ['True', 'True'])
 
+
+
+class HerramientasSobreElArbolDeLaRamaTest(unittest.TestCase):
+    """#1902 (06/12): la copia de main leía los veredictos de su propio árbol, no los 9104 nuevos de la rama."""
+
+    def test_la_copia_lee_los_datos_de_la_rama(self):
+        import json
+        import shutil
+        import sys
+        origen = Path(__file__).resolve().parents[1] / 'scripts'
+        sys.path.insert(0, str(origen / 'ci'))
+        import arbol_de_la_rama
+        with tempfile.TemporaryDirectory() as tmp:
+            copia, rama = Path(tmp) / 'herramientas', Path(tmp) / 'rama'
+            shutil.copytree(origen, copia / 'scripts', ignore=shutil.ignore_patterns('__pycache__'))
+            (rama / 'data').mkdir(parents=True)
+            (rama / 'scripts').mkdir()
+            (rama / '.git').mkdir()
+            (rama / 'README.md').write_text('rama', encoding='utf-8')
+            (rama / 'data' / 'reading-classification-verdicts.json').write_text(
+                json.dumps({'isbn-solo-en-la-rama': {'gen': ['romance'], 'pub': 'a'}}), encoding='utf-8')
+            try:
+                hechos = arbol_de_la_rama.enlazar(copia, rama)
+            except OSError as exc:  # Windows sin modo desarrollador no crea enlaces; en Actions (Linux) sí corre.
+                self.skipTest(f'sin enlaces simbólicos: {exc}')
+            self.assertEqual(hechos, ['README.md', 'data'])
+            self.assertEqual(arbol_de_la_rama.enlazar(copia, rama), hechos)  # idempotente
+            codigo = ('import sys; sys.path.insert(0, sys.argv[1]); import reading_taxonomy as t; '
+                      'print(sorted(t.load_verdicts()))')
+            r = subprocess.run([sys.executable, '-c', codigo, str(copia / 'scripts')],
+                               capture_output=True, text=True, check=True)
+            self.assertEqual(r.stdout.strip(), "['isbn-solo-en-la-rama']")
+
+    def test_no_pisa_una_entrada_ajena(self):
+        import sys
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts' / 'ci'))
+        import arbol_de_la_rama
+        with tempfile.TemporaryDirectory() as tmp:
+            copia, rama = Path(tmp) / 'herramientas', Path(tmp) / 'rama'
+            (copia / 'scripts').mkdir(parents=True)
+            (copia / 'data').mkdir()
+            (rama / 'data').mkdir(parents=True)
+            with self.assertRaises(SystemExit):
+                arbol_de_la_rama.enlazar(copia, rama)
+            with self.assertRaises(SystemExit):
+                arbol_de_la_rama.enlazar(Path(tmp) / 'sin-scripts', rama)
