@@ -13,6 +13,10 @@ un `workflow_dispatch` a mano sobre esa rama (ensayo dry_run) se respeta.
 alojado corta un job a las 6 h, así que un job en curso con más de ZOMBI_HORAS ya no corre: su run se fuerza a cerrar,
 sea de la rama que sea (main incluido: no hay nada vivo que proteger).
 
+06/12 (CI-024): un gh caído o colgado no es «lista vacía». Si la lista de PR abiertas salía vacía por error y la de
+cerradas no, toda rama con una PR cerrada antigua parecía huérfana y se cancelaban runs de PR vivas. Ahora cualquier
+fallo de lectura aborta sin cancelar nada (rc 2) y una cancelación rechazada se cuenta (rc 1).
+
 Uso: python scripts/cancelar_obsoletos.py [--aplicar]   (sin --aplicar solo lista)
 """
 import json
@@ -28,9 +32,25 @@ REPO = 'davidpd89/web-escritor'
 ESTADOS = ('queued', 'in_progress', 'waiting', 'pending')
 
 
+GH_TIMEOUT = 120  # s por llamada
+
+
+class GhError(RuntimeError):
+    """gh falló, no respondió o devolvió algo que no es JSON: nunca se trata como lista vacía."""
+
+
 def gh(*args):
-    salida = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', check=False).stdout
-    return json.loads(salida or 'null') or []
+    try:
+        r = subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', check=False,
+                           timeout=GH_TIMEOUT)
+    except (subprocess.TimeoutExpired, OSError) as err:
+        raise GhError(f'gh {" ".join(args[:3])}: {err}') from err
+    if r.returncode:
+        raise GhError(f'gh {" ".join(args[:3])}: rc {r.returncode}: {r.stderr.strip()[:200]}')
+    try:
+        return json.loads(r.stdout or 'null') or []
+    except ValueError as err:
+        raise GhError(f'gh {" ".join(args[:3])}: respuesta no JSON') from err
 
 
 def superados(cabezas, runs):
@@ -95,6 +115,28 @@ def orden_cancelar(run):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    try:
+        viejos = a_cancelar()
+    except (GhError, gh_listas.Truncada) as err:
+        print(f'sin cancelar nada: no se pudo leer el estado ({err})', file=sys.stderr)
+        return 2
+    fallidas = 0
+    for r in viejos:
+        print(f"  {r['databaseId']} {r['headBranch'][:40]} {r['workflowName'][:40]}")
+        if '--aplicar' in argv:
+            try:
+                hecho = subprocess.run(orden_cancelar(r), capture_output=True, text=True, check=False,
+                                       timeout=GH_TIMEOUT)
+                ok = hecho.returncode == 0 or 'completed' in (hecho.stderr or '').lower()  # ya había terminado
+            except subprocess.TimeoutExpired:
+                ok = False
+            if not ok:
+                fallidas += 1
+                print(f"    NO cancelado {r['databaseId']}", file=sys.stderr)
+    return 1 if fallidas else 0
+
+
+def a_cancelar():
     cabezas = {p['headRefName']: p['headRefOid'] for p in gh_listas.lista(
         gh, 'pr', 'list', '-R', REPO, '--state', 'open', '--json', 'headRefName,headRefOid', tope=500)}
     # Las cerradas más recientes bastan: una rama con runs vivos se cerró hace poco (ventana a propósito).
@@ -110,12 +152,7 @@ def main(argv=None):
     muertos = [r for r in zombis(runs, _jobs) if r not in viejos and r not in sueltos]
     print(f'{len(runs)} activos, {len(viejos)} de commits superados, {len(sueltos)} de PR cerradas, '
           f'{len(muertos)} zombis')
-    viejos += sueltos + muertos
-    for r in viejos:
-        print(f"  {r['databaseId']} {r['headBranch'][:40]} {r['workflowName'][:40]}")
-        if '--aplicar' in argv:
-            subprocess.run(orden_cancelar(r), capture_output=True, check=False)
-    return 0
+    return viejos + sueltos + muertos
 
 
 if __name__ == '__main__':
