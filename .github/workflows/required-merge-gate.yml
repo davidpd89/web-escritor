@@ -27,6 +27,11 @@ jobs:
     # Ya no espera: con carga en marcha falla en segundos y el segador la relanza al acabar (antes ocupaba un runner
     # hasta 330 min por PR y con 15 PR abiertas dejaba 5 huecos de Actions para todo lo demás).
     timeout-minutes: 15
+    # pull-requests: read para listar los ficheros de la PR (congelar_main.toca_la_carga).
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -55,7 +60,7 @@ jobs:
 
       # Congelación de main: una PR ajena a la carga cae aquí mientras haya una carga de libros o un refresco del radar
       # en marcha; reading-catalogue-reaper.yml la relanza al acabar. Si no puede mirar, abre; exentas: automation/,
-      # revision/ y la etiqueta sin-congelar.
+      # revision/, la etiqueta sin-congelar y las PR que no tocan entradas de la carga (materializar_generados.entrada).
       - name: Esperar a que acabe la carga
         if: github.event_name == 'pull_request'
         env:
@@ -63,6 +68,7 @@ jobs:
           GH_REPO: ${{ github.repository }}
           HEAD_REF: ${{ github.event.pull_request.head.ref }}
           ETIQUETAS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
         run: python3 scripts/congelar_main.py
 
   # Los contratos Python en jobs propios y en paralelo (04/12): en serie dentro de la puerta sumaban 38 + 51 min y,

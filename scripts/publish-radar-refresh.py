@@ -7,7 +7,6 @@ Explicit workflow_dispatch is supported by that token and needs no PAT.
 from __future__ import annotations
 
 import argparse
-import fnmatch
 import json
 import os
 import re
@@ -428,8 +427,7 @@ CARGA = ('reading-catalogue-sync.yml',)
 
 def entrada_de_builders(path):
     """Ruta que alimenta (o es) lo generado: si main la cambió, los artefactos de la PR ya no la reflejan."""
-    return materializar.generado(path) or any(fnmatch.fnmatch(path, patron) or fnmatch.fnmatch(path, patron.replace('**/', ''))
-                                              for patron in materializar.FUENTES)
+    return materializar.entrada(path)
 
 
 def main_cambio_entradas(repo, sha, hasta='main'):

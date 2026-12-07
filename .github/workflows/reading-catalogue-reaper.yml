@@ -122,6 +122,8 @@ jobs:
           sparse-checkout: |
             scripts/congelar_main.py
             scripts/gh_listas.py
+            scripts/git_estado.py
+            scripts/materializar_generados.py
             scripts/app_token.mjs
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v7
