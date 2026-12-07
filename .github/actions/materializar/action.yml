@@ -22,12 +22,13 @@ runs:
     - id: estado
       shell: bash
       run: python3 scripts/materializar_generados.py --versionado
-    # Los builders dependen del día de Madrid (novedades, próximos lanzamientos, ofertas): la caché es de un día. Con
-    # CATALOGO_HOY (el despliegue fija el día) manda ese, como en la cadena.
-    - id: dia
+    # Clave = huella de materializar_generados.py: día de Madrid (o CATALOGO_HOY) + fuentes versionadas según git.
+    # 07/12: con hashFiles('**/*.html', …) la clave dependía de lo que hubiera en el árbol (node_modules, pasos previos)
+    # y un mismo SHA dio tres claves: cada job fallaba la caché y reconstruía (87 min de runner por PR).
+    - id: huella
       if: steps.estado.outputs.versionado != 'true'
       shell: bash
-      run: python3 -c "import sys; sys.path.insert(0, 'scripts'); import site_clock; print('dia=' + site_clock.site_today().isoformat())" >> "$GITHUB_OUTPUT"
+      run: python3 scripts/materializar_generados.py --huella
     - id: restore
       if: steps.estado.outputs.versionado != 'true'
       uses: actions/cache/restore@v5
@@ -41,7 +42,8 @@ runs:
           assets/page-order.generated.js
           pagefind
           data/content-registry.json
-        key: generados-v2-${{ steps.dia.outputs.dia }}-${{ hashFiles('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py', 'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/reading_author_links.py', 'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py', 'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py', 'scripts/reading_taxonomy.py', 'scripts/reading_titles.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py', 'scripts/templates/**', '**/*.html.tmpl', '**/*.html') }}
+          .local/materializado.huella
+        key: generados-v3-${{ steps.huella.outputs.huella }}
     # --asegurar no hace nada mientras lo generado esté versionado (el checkout ya lo trae) y, tras el corte,
     # construye con la cadena única. Solo se guarda caché si de verdad construyó.
     - id: build
@@ -63,21 +65,23 @@ runs:
           assets/page-order.generated.js
           pagefind
           data/content-registry.json
+          .local/materializado.huella
         key: ${{ steps.restore.outputs.cache-primary-key }}
+    # Solo mientras lo generado esté versionado: tras el corte la cadena ya deja pagefind/ (va en la caché de arriba).
     # Pagefind fuera de git (primer paso del corte): el índice depende del HTML versionado, no del código, así que
     # una PR que no cambia HTML acierta con la caché que deja main (main-contratos.yml).
     - id: pagefind-restore
-      if: inputs.pagefind == 'true'
+      if: inputs.pagefind == 'true' && steps.estado.outputs.versionado == 'true'
       uses: actions/cache/restore@v5
       with:
         path: pagefind
         key: pagefind-v1-${{ hashFiles('**/*.html', 'data/content-registry.json', 'scripts/build-pagefind-index.py', 'package-lock.json') }}
-    - if: inputs.pagefind == 'true' && steps.pagefind-restore.outputs.cache-hit != 'true'
+    - if: inputs.pagefind == 'true' && steps.estado.outputs.versionado == 'true' && steps.pagefind-restore.outputs.cache-hit != 'true'
       shell: bash
       run: |
         [ -x node_modules/.bin/pagefind ] || npm ci --ignore-scripts --no-audit --no-fund
         python3 scripts/build-pagefind-index.py
-    - if: inputs.pagefind == 'true' && steps.pagefind-restore.outputs.cache-hit != 'true'
+    - if: inputs.pagefind == 'true' && steps.estado.outputs.versionado == 'true' && steps.pagefind-restore.outputs.cache-hit != 'true'
       uses: actions/cache/save@v5
       with:
         path: pagefind

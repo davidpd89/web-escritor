@@ -163,11 +163,15 @@ jobs:
         self.assertIn("        if: steps.sel.outputs.run == 'true'\n        uses: " + ACCION, qa)
         self.assertNotIn(ACCION, nuevo.split('  otro:')[1])
 
-    def test_la_clave_de_cache_son_las_fuentes(self):
-        import re
+    def test_la_clave_de_cache_es_la_huella_y_viaja_la_marca(self):
+        """07/12: hashFiles('**/*.html', ...) dio tres claves para un mismo SHA (dependía del árbol: node_modules, pasos
+        previos) y cada job reconstruía. La clave es la huella de git (día + FUENTES versionadas), igual en todo job,
+        y la marca .local/ va en la caché para que un asegurar() posterior (arbol_publicado) no reconstruya."""
         texto = (ROOT / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
-        clave = re.search(r"hashFiles\((.*?)\) \}\}", texto).group(1)
-        self.assertEqual(tuple(re.findall(r"'([^']+)'", clave)), mat.FUENTES)
+        self.assertIn('key: generados-v3-${{ steps.huella.outputs.huella }}', texto)
+        self.assertIn('python3 scripts/materializar_generados.py --huella', texto)
+        self.assertEqual(texto.count('          ' + mat.HUELLA.as_posix() + chr(10)), 2)  # restore y save
+        self.assertNotIn("hashFiles('data/**'", texto)
 
     def test_fuentes_son_el_cierre_de_imports_de_los_builders(self):
         import ast

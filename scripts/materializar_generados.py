@@ -200,6 +200,15 @@ def main(argv: list[str]) -> int:
         print(f"versionado={'true' if v else 'false'}")
         _a_github_output('versionado', v)
         return 0
+    if '--huella' in argv:
+        # Clave de la caché de la acción materializar: la misma huella que usa asegurar(), estable entre jobs.
+        h = huella()
+        print(f'huella={h}')
+        salida = os.environ.get('GITHUB_OUTPUT')
+        if salida:
+            with open(salida, 'a', encoding='utf-8') as f:
+                f.write(f'huella={h}' + chr(10))
+        return 0
     if '--asegurar' in argv:
         _a_github_output('construido', asegurar())   # la acción solo guarda caché si de verdad construyó
         return 0
