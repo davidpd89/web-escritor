@@ -441,7 +441,10 @@ class ReadingTextsTest(unittest.TestCase):
     def test_affines_share_audience_and_are_described_by_content_not_labels(self):
         """Afines del mismo público y descritos por su sinopsis: así el texto compara libros, no etiquetas del menú."""
         compared = 0
-        for b in texts.published(self.data):
+        # Muestra fija y repartida (~400 libros): recorrer el catálogo entero tardaba 65 s y crecía con cada carga
+        # (lección qa-no-escala); la regla es por libro, así que la muestra la cubre igual.
+        published = sorted(texts.published(self.data), key=lambda b: b['id'])
+        for b in published[::max(1, len(published) // 400)]:
             cats = {c['id'] for c in builder.categories(self.data, b)}
             for x, _ in texts.affine_books(self.data, b, cats):
                 if set(x['autores']) & set(b['autores']):

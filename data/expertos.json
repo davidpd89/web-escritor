@@ -243,7 +243,7 @@
       "id": "gestion-pr",
       "nombre": "Gestión de PR y mejoras",
       "mision": "Ordenar las PR y los turnos de mejora para que no se pisen.",
-      "workflows": ["mejoras-web-grupo", "mejoras-web-preview", "qa-gpt-grupo", "regenerar-pr"],
+      "workflows": ["mejoras-web-grupo", "mejoras-web-preview", "qa-gpt-grupo", "regenerar-pr", "metodo-semanal"],
       "descartados": [
         {"herramienta": "Danger JS", "motivo": "Las normas de PR ya las aplican el Required merge gate y la skill de revisión de carga."}
       ],

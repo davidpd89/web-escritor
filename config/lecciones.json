@@ -1,0 +1,140 @@
+{
+  "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
+  "lecciones": [
+    {
+      "id": "fusionar-durante-carga",
+      "clase": "integración",
+      "invariante": "La carga no exige que main esté quieto: lo generado no va en git (#1934), la PR de datos solo toca data/ y un avance de main no la deja desfasada; fusionar no espera a la carga.",
+      "control": ["scripts/materializar_generados.py", "tests/test_publicar_limite_job.py"],
+      "adr": "docs/decisiones/0002-html-generado-fuera-de-git.md",
+      "estado": "automatica"
+    },
+    {
+      "id": "pr-borrador",
+      "clase": "integración",
+      "invariante": "Las PR del agente se abren sin --draft: un borrador no se fusiona y el bot repite el fallo (#1617).",
+      "control": ["scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+      "estado": "automatica"
+    },
+    {
+      "id": "borrador-congelado",
+      "clase": "integración",
+      "invariante": "Nunca gh pr ready a mano: el borrador puede estar congelado por la carga.",
+      "control": ["scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+      "estado": "automatica"
+    },
+    {
+      "id": "canario-bloquea-prs",
+      "clase": "CI",
+      "invariante": "No se lanza reading-catalogue-sync con dry_run: 75 min que tumban «Espera a la carga» en todas las PR.",
+      "control": ["scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+      "estado": "automatica"
+    },
+    {
+      "id": "marcadores-skip-ci",
+      "clase": "CI",
+      "invariante": "Ni commits ni cuerpos de PR llevan marcadores de salto de CI (dos PR sin CI el 04/12).",
+      "control": ["scripts/check-no-skip-ci-markers.py", "tests/test-no-skip-ci-markers.py", "scripts/agente/guarda.py"],
+      "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+      "estado": "automatica"
+    },
+    {
+      "id": "no-fusionar-decision-david",
+      "clase": "integración",
+      "invariante": "Las PR que David vetó no se fusionan aunque estén verdes.",
+      "control": ["config/agente.json", "scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+      "estado": "automatica"
+    },
+    {
+      "id": "instrucciones-obsoletas",
+      "clase": "método",
+      "invariante": "Las skills e instrucciones no mandan hacer algo ya descartado (local-ci.py, ensayo dry_run, PR en borrador).",
+      "control": ["tests/test_lecciones.py"],
+      "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+      "estado": "automatica"
+    },
+    {
+      "id": "requirements-lock",
+      "clase": "dependencias",
+      "invariante": "scripts/requirements.lock corresponde a scripts/requirements.txt.",
+      "control": ["tests/test_requirements_lock.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "stash-compartido",
+      "clase": "entorno",
+      "invariante": "Nunca git stash: la pila es común a todos los worktrees y sesiones, y un stash al final de una cadena esconde el trabajo sin avisar (07/12).",
+      "control": ["scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "lote-pierde-dependencia",
+      "clase": "integración",
+      "invariante": "Al juntar PR en un lote, una que regenera requirements no pierde lo que otra añadió (lote del 04/12).",
+      "control": ["scripts/lote_union.py", "tests/test_lote_union.py", ".claude/skills/integrar-lote/SKILL.md"],
+      "estado": "automatica"
+    },
+    {
+      "id": "listas-a-mano-vs-ruleset",
+      "clase": "CI",
+      "invariante": "Ninguna lista de checks obligatorios se mantiene a mano: se lee del ruleset de GitHub.",
+      "control": ["scripts/publish-radar-refresh.py",
+        "tests/test_radar_required_jobs_ruleset.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "contrato-fuera-de-puerta",
+      "clase": "datos",
+      "invariante": "Toda comprobación por libro corre en la puerta de datos y nombra ids, para apartar libros sin tumbar el lote.",
+      "control": ["tests/test_check_reading_data_cobertura.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "paginas-que-crecen",
+      "clase": "escala",
+      "invariante": "Ninguna página enlaza libro a libro: los listados paginan y un test vigila que no crecen con el catálogo.",
+      "control": ["tests/test-reading-catalogue.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "workers-sin-cupo",
+      "clase": "despliegue",
+      "invariante": "La web en Workers no depende de cupo de ejecución: assets sin script.",
+      "control": ["tests/test_reparto_workers.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "generado-sin-materializar",
+      "clase": "despliegue",
+      "invariante": "Ningún workflow sirve o empaqueta el sitio sin materializar antes lo generado (preparación del corte del HTML fuera de git).",
+      "control": ["tests/test_corte_generados.py", "tests/test_materializar_generados.py"],
+      "adr": "docs/decisiones/0002-html-generado-fuera-de-git.md",
+      "estado": "automatica"
+    },
+    {
+      "id": "gritos-titulos",
+      "clase": "datos",
+      "invariante": "Títulos con inicial caída (dERMATOLOGÍA) cuentan como gritos para el contrato y el normalizador.",
+      "control": ["tests/test_reading_editorial_shouting.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "carga-diurna-por-cron-retrasado",
+      "clase": "carga",
+      "invariante": "Ningún reloj (cron, respaldo, autorreparación) ni despacho tardío empieza una carga de día: el 07/12 un cron retrasado 7 h congeló todas las PR (run 47801334437, #1925).",
+      "control": ["scripts/noche.py", "tests/test_noche_pr_abierta.py"],
+      "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+      "estado": "automatica"
+    }
+  ],
+  "prohibido_en_instrucciones": [
+    {"texto": "local-ci.py", "motivo": "abandonado el 14/11: local solo lo tocado, la CI completa en Actions"},
+    {"texto": "dry_run=true", "motivo": "el ensayo de la carga bloquea todas las PR 75 min (05/12)"},
+    {"texto": "gh pr ready", "motivo": "prohibido: borradores congelados por la carga"},
+    {"texto": "--draft", "motivo": "las PR del agente se abren sin borrador"}
+  ]
+}
