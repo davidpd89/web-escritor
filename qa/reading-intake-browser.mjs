@@ -34,7 +34,9 @@ try {
   const sample = imported.filter((_, i) => i % Math.ceil(imported.length / 12 || 1) === 0);
   for (const b of sample) {
     await page.goto(base + '/recomendaciones/libros/' + b.slug + '/');
-    assert.equal(await page.locator('main h1').innerText(), b.titulo);
+    // El H1 es el título limpio (display_title): un prefijo no vacío del original, sin el paréntesis de colección.
+    const h1 = await page.locator('main h1').innerText();
+    assert.ok(h1 && b.titulo.startsWith(h1), `${b.slug}: «${h1}» no es prefijo de «${b.titulo}»`);
     await page.locator('.catalogue-book-cover').evaluate(img => img.decode());
     // The main button names the edition it sells: «Comprar en Amazon · Tapa dura».
     const search = page.locator('a.catalogue-buy-link');
