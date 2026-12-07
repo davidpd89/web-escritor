@@ -12,6 +12,7 @@ on:
 permissions:
   contents: read
   actions: read
+  checks: read
 
 concurrency:
   # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
@@ -398,12 +399,35 @@ jobs:
           python scripts/stamp-release-identity.py --out .preview-dist --sha "$SHA"
           python scripts/stamp-release-identity.py --check --out .preview-dist --sha "$SHA"
 
+  # SonarCloud no es obligatorio en el ruleset (dejaría colgada una PR en la que no analiza): con Sonar en rojo la PR
+  # quedaba UNSTABLE y se podía fusionar, también con auto-merge (#1920 y #1924, 07/12). Este job mira el check del
+  # commit exacto, en paralelo con los contratos; sin respuesta en 10 min pasa con aviso (ADR 0001).
+  sonar:
+    name: SonarCloud sin suspender
+    needs: espera
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout del script
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /scripts/sonar_puerta.py
+      - name: Exigir que SonarCloud no suspenda el commit
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: python3 scripts/sonar_puerta.py "$SHA"
+
   # Solo agrega, y con `always()`: con `!cancelled()`, cancelar a mano la puerta del commit vigente dejaba este job
   # saltado y GitHub da por aprobado un obligatorio saltado (PR fusionable sin contratos). Sin checkout y con test
   # de cada resultado, en un run cancelado sale rojo en segundos; el runner que ocupa es despreciable.
   required-merge-gate:
     name: Required merge gate
-    needs: [espera, contratos-1, contratos-2, contratos-3, comprobaciones, public-artifact-contract]
+    needs: [espera, contratos-1, contratos-2, contratos-3, comprobaciones, public-artifact-contract, sonar]
     if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -421,4 +445,5 @@ jobs:
           CONTRATOS_3: ${{ needs.contratos-3.result }}
           COMPROBACIONES: ${{ needs.comprobaciones.result }}
           ARTEFACTO: ${{ needs.public-artifact-contract.result }}
-        run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$ARTEFACTO" = success
+          SONAR: ${{ needs.sonar.result }}
+        run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$ARTEFACTO" = success && test "$SONAR" = success

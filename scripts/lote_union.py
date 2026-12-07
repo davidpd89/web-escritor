@@ -52,16 +52,25 @@ def perdidas(anadidas_por_pr, ficheros_lote):
     return salida
 
 
-ARG_GIT = re.compile(r'[A-Za-z0-9_+:/.~^@{}=-]+')
+DATO_GIT = re.compile(r'[A-Za-z0-9_+][A-Za-z0-9_+:/.~^@{}=-]*')
+ORDENES = {'fetch', 'show', 'merge-base', 'diff'}
+OPCIONES = {'-q', '--name-only'}
 
 
-def _git(*args):
-    """git con argumentos de un alfabeto cerrado (refs, rutas de requirements, opciones fijas): nada de espacios ni
-    metacaracteres, por si una ref o un fichero llegan de fuera (Sonar: inyección de argumentos)."""
-    malos = [a for a in args if not ARG_GIT.fullmatch(a)]
+def _git(orden, *datos, opciones=(), rutas=()):
+    """git con orden y opciones de una lista cerrada y datos (refs, rutas) que no pueden empezar por guion.
+
+    Los datos van tras `--end-of-options` y las rutas tras `--`: aunque una ref o un fichero lleguen de fuera, git
+    nunca los lee como opción (Sonar S8705: inyección de argumentos)."""
+    if orden not in ORDENES or not set(opciones) <= OPCIONES:
+        raise ValueError(f'orden u opción de git no permitida: {orden!r} {opciones!r}')
+    malos = [d for d in (*datos, *rutas) if not DATO_GIT.fullmatch(d) or d.startswith('-')]
     if malos:
         raise ValueError(f'argumento de git no válido: {malos!r}')
-    return subprocess.run(['git', *args], check=True, capture_output=True, text=True, encoding='utf-8').stdout
+    comando = ['git', orden, *opciones, '--end-of-options', *datos]
+    if rutas:
+        comando += ['--', *rutas]
+    return subprocess.run(comando, check=True, capture_output=True, text=True, encoding='utf-8').stdout
 
 
 def _mostrar(ref, fichero):
@@ -87,13 +96,14 @@ def main(argv=None):
     p.add_argument('--lote', default='HEAD', type=ref_git)
     p.add_argument('--main', default='origin/main', type=ref_git)
     a = p.parse_args(argv)
-    _git('fetch', '-q', 'origin', *[f'+refs/pull/{n}/head:refs/remotes/origin/pr/{n}' for n in a.prs])
+    _git('fetch', 'origin', *[f'+refs/pull/{n}/head:refs/remotes/origin/pr/{n}' for n in a.prs], opciones=('-q',))
     por_pr, ficheros = {}, set()
     for n in a.prs:
         ref = f'origin/pr/{n}'
         base = _git('merge-base', a.main, ref).strip()
-        tocados = [f for f in _git('diff', '--name-only', base, ref).splitlines() if ES_DEPENDENCIAS.search(f)]
-        por_pr[n] = {f: anadidas(_git('diff', base, ref, '--', f)) for f in tocados}
+        nombres = _git('diff', base, ref, opciones=('--name-only',)).splitlines()
+        tocados = [f for f in nombres if ES_DEPENDENCIAS.search(f)]
+        por_pr[n] = {f: anadidas(_git('diff', base, ref, rutas=(f,))) for f in tocados}
         por_pr[n] = {f: ls for f, ls in por_pr[n].items() if ls}
         ficheros.update(por_pr[n])
     faltan = perdidas(por_pr, {f: _mostrar(a.lote, f) for f in ficheros})

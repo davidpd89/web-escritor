@@ -65,8 +65,11 @@ de cada sesión las enseña hasta que tengan control.
   - listas a mano de lo que da la API.
 - No hay puerta de CI que exija ADR al tocar workflows: obligaría a escribir ADR triviales. Lo cubre la skill
   cambio-arquitectura. Si se repite un cambio de arquitectura sin ADR, se registra la lección y se reconsidera.
-- Merge queue: la nativa de GitHub es solo para organizaciones y el traslado se descartó el 03/12. Mergify se evalúa
-  aparte. Hoy los lotes siguen la skill integrar-lote.
+- Merge queue: la nativa de GitHub es solo para organizaciones y el traslado se descartó el 03/12. Mergify se evaluó el
+  07/12 y se descarta por ahora: su cola en serie repetiría ~30 jobs por PR y duplica la congelación. La fusión
+  automática es el auto-merge nativo (congelar_main lo guarda y lo restaura con `congelada-con-auto-merge`), y la
+  puerta exige SonarCloud sin suspender (`scripts/sonar_puerta.py`) para que el auto-merge no fusione PR UNSTABLE.
+  Los lotes siguen la skill integrar-lote.
 - Métricas (tasa de fallo de cambio, tiempo con main rojo, reintentos, minutos): siguen en
   `scripts/consumo_actions.py` y se ampliarán ahí, sin servicio nuevo.
 
