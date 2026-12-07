@@ -1,0 +1,18 @@
+{
+  "_comentario": "Fuente única de la regresión visual (CI-032, 06/12/2026): la leen qa/visual-regression-browser.mjs y scripts/ci_plan.py. Cada ruta x viewport tiene su baseline qa/visual-baselines/<id>__<viewport>.png (tests/test_visual_regression_routes.py). soft: se captura y compara pero no bloquea (ruido de motor documentado en el .mjs).",
+  "viewports": [
+    {"name": "mobile", "width": 390, "height": 844},
+    {"name": "tablet", "width": 834, "height": 1194},
+    {"name": "desktop", "width": 1440, "height": 900}
+  ],
+  "routes": [
+    {"id": "home", "route": "/"},
+    {"id": "las-manecillas-del-recuerdo", "route": "/las-manecillas-del-recuerdo/"},
+    {"id": "libros-samuel-entre-mundos", "route": "/libros/samuel-entre-mundos/", "soft": true},
+    {"id": "cuaderno", "route": "/cuaderno/"},
+    {"id": "recomendaciones", "route": "/recomendaciones/", "soft": true},
+    {"id": "herramientas", "route": "/herramientas/", "soft": true},
+    {"id": "asistente", "route": "/asistente/"},
+    {"id": "aviso-legal-html", "route": "/aviso-legal.html", "soft": true}
+  ]
+}

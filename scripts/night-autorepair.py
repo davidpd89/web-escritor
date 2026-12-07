@@ -38,7 +38,7 @@ from __future__ import annotations
 import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, time, types
 from pathlib import Path
 
-import yaml  # PyYAML, declarado en scripts/requirements.txt (antes un except lo tragaba y la CI no lo tenía)
+import yaml  # PyYAML, declarado en scripts/requirements.in (antes un except lo tragaba y la CI no lo tenía)
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import estado_local  # noqa: E402

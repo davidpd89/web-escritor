@@ -74,9 +74,9 @@ jobs:
           node-version: '22'
       - name: Dependencias de los builders y de Pagefind
         run: |
-          # Solo ruedas con hash y sin scripts de npm (Sonar S8541/S6505/S8544): requirements.lock sale de
-          # requirements.txt con `uv pip compile --generate-hashes` (tests/test_requirements_lock.py los mantiene a la par).
-          python -m pip install --only-binary :all: --require-hashes --requirement "$RUNNER_TEMP/herramientas/scripts/requirements.lock"
+          # Solo ruedas con hash y sin scripts de npm (Sonar S8541/S6505/S8544): requirements.txt sale de
+          # requirements.in con `uv pip compile --universal --generate-hashes` (tests/test_requirements_lock.py los mantiene a la par).
+          python -m pip install --only-binary :all: --require-hashes --requirement "$RUNNER_TEMP/herramientas/scripts/requirements.txt"
           npm ci --ignore-scripts
       - name: Subir versión de assets cambiados
         run: |

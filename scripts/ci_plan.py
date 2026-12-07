@@ -62,7 +62,7 @@ RELEVANT = {
     'lighthouse': re.compile(r'\.(html|css|js)$|^assets/|^manifest\.json$|^service-worker\.js$|^lighthouserc\.json$'
                              r'|^\.github/workflows/lighthouse-ci\.yml$|^package(?:-lock)?\.json$'),
     'visual': re.compile(r'\.html$|^assets/|^script\.js$|^qa/visual-regression-browser\.mjs$|^qa/visual-baselines/'
-                         r'|^\.github/workflows/visual-regression-qa\.yml$|^package(?:-lock)?\.json$'),
+                         r'|^qa/visual-regression-routes\.json$|^\.github/workflows/visual-regression-qa\.yml$|^package(?:-lock)?\.json$'),
 }
 # package.json / package-lock.json fijan las versiones de pa11y, Lighthouse y Playwright: cambiarlas cambia la
 # medida aunque no se toque ninguna página (CI-007 de la auditoría de Actions, 06/12).
@@ -76,9 +76,8 @@ PLAN_FILES = ('scripts/ci_plan.py', '.github/workflows/ci-plan.yml', 'scripts/ci
 # miden solo sus rutas que la PR toca; si no toca ninguna, no arrancan. Se leen de la base, como el resto del plan.
 SUITE_ROUTES = {
     'lighthouse': 'lighthouserc.json',
-    'visual': 'qa/visual-regression-browser.mjs',
+    'visual': 'qa/visual-regression-routes.json',
 }
-_VISUAL_ROUTES = re.compile(r'^const ROUTES = \[(.*?)\];', re.S | re.M)
 
 
 def suite_routes(suite: str, text: str) -> list[str]:
@@ -86,8 +85,11 @@ def suite_routes(suite: str, text: str) -> list[str]:
     if suite == 'lighthouse':
         urls = json.loads(text)['ci']['collect']['url']
         return [u[len('http://localhost'):] or '/' for u in urls if u.startswith('http://localhost/')]
-    m = _VISUAL_ROUTES.search(text)
-    return re.findall(r"'([^']+)'", m.group(1)) if m else []
+    # Manifiesto único (CI-032): uno ilegible o raro lanza ValueError y el plan corre la suite completa.
+    rutas = [r['route'] for r in json.loads(text)['routes']]
+    if not rutas or len(set(rutas)) != len(rutas) or not all(isinstance(r, str) and r.startswith('/') for r in rutas):
+        raise ValueError(f'manifiesto visual inválido: {rutas!r}')
+    return rutas
 
 # Shards de la auditoría completa. Cada run de reflow recorre un presupuesto fijo de fichas desde un cursor (#1715). En
 # una PR el presupuesto es menor (DETAIL_BUDGET_PR, ~1/60 del catálogo de 17.000 como la antigua franja K=60) y se
