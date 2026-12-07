@@ -40,7 +40,7 @@ import git_estado  # noqa: E402
 import materializar_generados as materializar  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
-generado = materializar.generado
+generado = materializar.regenerable
 
 
 def derivado(ruta: str, derivados) -> bool:

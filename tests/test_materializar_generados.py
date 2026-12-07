@@ -27,12 +27,30 @@ class UnaSolaCadena(unittest.TestCase):
     def test_el_codigo_de_recomendaciones_no_es_generado(self):
         self.assertFalse(mat.generado('recomendaciones/reading-catalogue.js'))
         self.assertTrue(mat.generado('recomendaciones/libro/x/index.html'))
-        self.assertTrue(mat.generado('data/content-registry.json'))
+        # El registro y el mapa los reescribe un builder pero llevan contenido a mano: siguen en git y solo se
+        # resuelven solos en un conflicto (regenerable), no se ignoran.
+        self.assertFalse(mat.generado('data/content-registry.json'))
+        self.assertTrue(mat.regenerable('data/content-registry.json'))
+        for pagina in mat.A_MANO:
+            self.assertFalse(mat.generado(pagina), pagina)
         # Todo lo versionado en carpetas generadas sale de un builder: ninguno queda fuera de la regeneración.
         versionado = subprocess.run(['git', 'ls-files', 'recomendaciones', 'editoriales', 'mapa-del-sitio', 'pagefind'],
                                     cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
-        self.assertEqual([p for p in versionado if not mat.generado(p)], [])
-        self.assertIs(_load('rr', 'rebase-regenerando.py').generado, mat.generado)
+        # Tras el corte (ADR 0002) lo generado no está en git: lo que queda en esas carpetas es código o a mano.
+        self.assertEqual([p for p in versionado if mat.generado(p)], [])
+        self.assertIs(_load('rr', 'rebase-regenerando.py').generado, mat.regenerable)
+
+    def test_gitignore_cubre_lo_generado_y_no_lo_escrito_a_mano(self):
+        import subprocess
+        muestras = ['recomendaciones/libros/x/index.html', 'recomendaciones/index.html', 'editoriales/x/index.html',
+                    'editoriales-sitemap.xml', 'sitemap-libros-a.xml', 'assets/page-order.generated.js',
+                    'recomendaciones/ofertas.json', 'recomendaciones/feed.xml', 'pagefind/pagefind.js']
+        for m in muestras:
+            self.assertTrue(mat.generado(m), m)
+        r = subprocess.run(['git', 'check-ignore', '--no-index', *muestras, *mat.A_MANO], cwd=ROOT,
+                           capture_output=True, text=True)
+        self.assertEqual(sorted(r.stdout.split()), sorted(muestras))
+        self.assertFalse(mat.versionado(ROOT))
 
     def test_los_indexadores_van_despues_de_crear_rutas(self):
         nombres = [b[0] for b in mat.BUILDERS]
@@ -88,13 +106,34 @@ class AccionMaterializar(unittest.TestCase):
         self.assertIn(ACCION, (ROOT / comun[2:] / 'action.yml').read_text(encoding='utf-8'))
         self.assertIn('materializar_generados.py --asegurar', flujo.split('git worktree add')[1].split('build-public-dist')[0])
 
-    def test_versionado_la_accion_no_guarda_cache(self):
-        import os, sys, tempfile
+    def test_asegurar_construye_solo_si_cambia_la_huella(self):
+        """Sin construir de verdad (la cadena son minutos): versionado no hace nada; la huella decide el resto."""
+        import tempfile
+        from unittest import mock
         with tempfile.TemporaryDirectory() as tmp:
-            salida = Path(tmp, 'out')
-            subprocess.run([sys.executable, str(ROOT / 'scripts/materializar_generados.py'), '--asegurar'], cwd=ROOT,
-                           check=True, env={**os.environ, 'GITHUB_OUTPUT': str(salida)}, capture_output=True)
-            self.assertEqual(salida.read_text(encoding='utf-8').strip(), 'construido=false')
+            root = Path(tmp)
+            construidos = []
+            with mock.patch.object(mat, 'construir', lambda r, *a, **k: construidos.append(r)), \
+                    mock.patch.object(mat, 'huella', lambda r=None: 'h1'):
+                with mock.patch.object(mat, 'versionado', lambda r=None: True):
+                    self.assertFalse(mat.asegurar(root))      # antes del corte: el checkout ya lo trae
+                with mock.patch.object(mat, 'versionado', lambda r=None: False):
+                    self.assertTrue(mat.asegurar(root))       # tras el corte, sin marca: construye
+                    (root / mat.TESTIGO).parent.mkdir(parents=True, exist_ok=True)
+                    (root / mat.TESTIGO).write_text('x', encoding='utf-8')
+                    self.assertFalse(mat.asegurar(root))      # misma huella: no repite
+                    with mock.patch.object(mat, 'huella', lambda r=None: 'h2'):
+                        self.assertTrue(mat.asegurar(root))   # cambió una fuente o el día de Madrid
+            self.assertEqual(len(construidos), 2)
+
+    def test_la_huella_cambia_con_el_dia_de_madrid(self):
+        import os
+        from unittest import mock
+        with mock.patch.dict(os.environ, {'CATALOGO_HOY': '2026-12-07'}):
+            a = mat.huella(ROOT)
+        with mock.patch.dict(os.environ, {'CATALOGO_HOY': '2026-12-08'}):
+            b = mat.huella(ROOT)
+        self.assertNotEqual(a, b)
 
     def test_adoptar_inserta_antes_del_primer_lector_y_hereda_la_condicion(self):
         import importlib.util

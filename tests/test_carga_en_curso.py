@@ -40,7 +40,7 @@ class CargaEnCursoTest(unittest.TestCase):
         self.assertIn('radar-clock-refresh.yml', r[0])
 
     def test_vigila_los_mismos_flujos_que_la_espera_de_la_puerta(self):
-        self.assertEqual(carga.FLUJOS, carga.congelar_main.FLUJOS)
+        self.assertEqual(carga.FLUJOS, ('reading-catalogue-sync.yml', 'radar-clock-refresh.yml'))
         self.assertIn('radar-clock-refresh.yml', carga.FLUJOS)
 
 

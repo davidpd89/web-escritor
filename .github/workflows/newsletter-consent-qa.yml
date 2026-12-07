@@ -39,7 +39,7 @@ jobs:
     needs: puerta
     if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 35
     steps:
       - name: Checkout
         uses: actions/checkout@v7

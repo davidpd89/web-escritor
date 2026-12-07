@@ -24,8 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # Salidas de los builders. Los datos (data/**, assets/reading-covers/**) NO están aquí: un conflicto en ellos es real.
 GENERADOS = (
     'pagefind/*', 'recomendaciones/*.html', 'editoriales/*.html', 'editoriales-sitemap.xml', 'sitemap*.xml',
-    'mapa-del-sitio/index.html', 'assets/page-order.generated.js',
-    'data/content-registry.json', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt',
+    'assets/page-order.generated.js', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt',
     'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
 )
 # Hasta aquí se crean rutas nuevas; los siguientes leen `git ls-files` y necesitan verlas registradas.
@@ -58,8 +57,26 @@ TESTIGO = 'assets/page-order.generated.js'   # si está versionado, lo generado 
 HUELLA = Path('.local') / 'materializado.huella'
 
 
+# Páginas escritas a mano dentro de carpetas generadas: son fuente y se versionan (.gitignore las niega con `!`).
+# Una página nueva a mano en recomendaciones/ o editoriales/ va aquí y en .gitignore; si no, `git add` la rechaza.
+A_MANO = (
+    'recomendaciones/magia-con-coste/index.html', 'recomendaciones/politica-de-recomendaciones/index.html',
+    'recomendaciones/portal-fantasy-espanol/index.html',
+)
+# Versionados pero reescritos en parte por los builders sobre lo escrito a mano: el catálogo rehace las entradas
+# reading-* del registro (atlas y soporte añaden las suyas) y el bloque de fichas del mapa del sitio. Se versionan,
+# pero un conflicto en ellos se resuelve con main y se regenera.
+REGENERADOS_VERSIONADOS = ('data/content-registry.json', 'mapa-del-sitio/index.html')
+
+
 def generado(path: str) -> bool:
-    return any(fnmatch.fnmatch(path, patron) for patron in GENERADOS)
+    """Salida de un builder que no se versiona (.gitignore dice lo mismo)."""
+    return path not in A_MANO and any(fnmatch.fnmatch(path, patron) for patron in GENERADOS)
+
+
+def regenerable(path: str) -> bool:
+    """Un conflicto aquí se resuelve con la versión de main y se reconstruye, no lo mira una persona."""
+    return generado(path) or path in REGENERADOS_VERSIONADOS
 
 
 def entrada(path: str) -> bool:
@@ -100,11 +117,15 @@ def _git(root: Path, *args: str) -> str:
 
 
 def huella(root: Path = ROOT) -> str:
-    """Hash de las fuentes versionadas (ruta + contenido). Lo generado no entra aunque viva en data/."""
+    """Hash del día de Madrid y de las fuentes versionadas (ruta + contenido). Lo generado no entra aunque viva en data/.
+
+    El día entra porque los builders lo leen (novedades, próximos lanzamientos): lo de ayer no está al día hoy.
+    """
     import hashlib
-    h = hashlib.sha256()
+    import site_clock
+    h = hashlib.sha256(site_clock.site_today().isoformat().encode() + b'\0')
     for path in sorted(p for p in _git(root, 'ls-files', '-z', '--', *(':(glob)' + f for f in FUENTES)).split('\0')
-                       if p and not generado(p)):
+                       if p and not regenerable(p)):
         h.update(path.encode() + b'\0' + (root / path).read_bytes() + b'\0')
     return h.hexdigest()
 

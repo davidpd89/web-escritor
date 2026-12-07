@@ -35,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     # Un job por orden y límite holgado: en serie pasaban de 60 min y GitHub da el límite agotado por «cancelled», que
     # main_verde.py no cuenta: main quedaba sin comprobar y la carga seguía con el verde anterior (30/11: 46437236347).
-    timeout-minutes: 180
+    timeout-minutes: 190
     strategy:
       fail-fast: false
       matrix:

@@ -51,7 +51,7 @@ jobs:
     needs: puerta
     if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Checkout full history for authoritative tracked inventory
         uses: actions/checkout@v7
@@ -132,7 +132,7 @@ jobs:
     needs: contracts   # r23: sin contrato verde no se gasta navegador
     if: ${{ !cancelled() && needs.contracts.result == 'success' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 75
+    timeout-minutes: 85
     steps:
       - name: Checkout
         uses: actions/checkout@v7

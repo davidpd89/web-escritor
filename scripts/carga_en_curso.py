@@ -3,8 +3,8 @@
 
 Cada avance de main mientras la PR de datos está en CI repite su ciclo (~75 min) y la ingesta sale con código 75.
 23/11: #1535 y #1537 se fusionaron durante la carga y fueron tres cargas seguidas sin entrar un libro. Fusionar
-con una carga activa casi nunca compensa: se encola hasta que acabe. Desde el 24/11 lo hace cumplir el check de PR
-«Espera a la carga» (.github/workflows/required-merge-gate.yml, scripts/congelar_main.py), que espera en la PR.
+con una carga activa casi nunca compensa: se encola hasta que acabe. Desde el corte de HTML (ADR 0002, 07/12) la PR
+de datos no lleva páginas generadas y no hay check que congele main: esto es informativo (lo usa cola_fusiones.py).
 
     python scripts/carga_en_curso.py     # código 0 = libre, 1 = carga en curso (dice por qué), 2 = no se pudo mirar
 """
@@ -15,13 +15,12 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import gh_listas  # noqa: E402
-import congelar_main  # noqa: E402
 
 WORKFLOW = 'reading-catalogue-sync.yml'
 # 04/12: solo miraba la carga. La cola fusionó #1737 y #1766 durante la CI del radar (run 47272756287), el radar cayó
 # en StaleMerge, nunca entró y la carga de esa noche falló entera por «radar public output is stale». Los flujos que
-# escriben en main salen de un único sitio, el mismo que usa el check «Espera a la carga».
-FLUJOS = congelar_main.FLUJOS
+# escriben en main salen de un único sitio (también los usa cola_fusiones.py).
+FLUJOS = ('reading-catalogue-sync.yml', 'radar-clock-refresh.yml')
 PREFIJO = 'automation/reading-catalogue-'
 ENSAYO = 'Ensayo sin publicar'  # run-name de un dry_run: no escribe en main, no hay que esperarlo
 TEXTOS = 'automation/reading-catalogue-textos-'  # la PR de textos propios es de otro flujo, no es una carga
@@ -37,8 +36,7 @@ def motivos(ejecuciones, prs):
                for e in ejecuciones if e.get('status') != 'completed'
                and not (e.get('flujo', WORKFLOW) == WORKFLOW and e.get('displayTitle') == ENSAYO)]
     # 07/12: la carga 47834119154 falló a las 15:15 y su PR #1926 quedó abierta y roja; nadie la mueve ya, pero
-    # contaba como carga y frenó las fusiones casi dos horas. La puerta («Espera a la carga») solo mira ejecuciones;
-    # aquí una PR de datos cuenta mientras su ejecución (el número al final de la rama) no haya terminado.
+    # contaba como carga y frenó las fusiones casi dos horas. Aquí una PR de datos cuenta mientras su ejecución (el número al final de la rama) no haya terminado.
     terminadas = {str(e['databaseId']) for e in ejecuciones if e.get('status') == 'completed'}
     razones += [f"PR #{p['number']} de datos abierta ({p['headRefName']})" for p in prs
                 if p['headRefName'].startswith(PREFIJO) and not p['headRefName'].startswith(TEXTOS)
