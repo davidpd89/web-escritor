@@ -11,6 +11,34 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - #1714 (este informe) se sube solo al cerrar sesión.
 - Antes de fusionar: `python scripts/carga_en_curso.py` (rc 1 = esperar). update-branch de una PR a la vez.
 
+## Encargo de la noche 07→08/12 (David, autónomo hasta que se levante; no parar mientras corre una CI)
+
+Mientras una CI corre: preparar la siguiente PR en otro worktree y probarla en local, investigar con GPT (Edge 9263,
+solo pestañas propias y cerrarlas), medir. Alarmas 01:45 y 06:50 (Madrid).
+1. [~] Cuellos de botella de Actions y despliegues: cuestionar normas, duplicidades, bucles, tests innecesarios.
+   Objetivo: un cambio = minutos, no horas. Primero el corte (#1934); después R8, el selector, un único QA de
+   navegador, construir una vez y compartir el artefacto, y `cola_fusiones` sin la espera a la carga.
+   - #1934 corte: Pagefind en la cadena (npm ci si falta) y clave de cache = huella de git (antes 3 claves por
+     SHA y 87 min de runner por PR en materializar). CI en curso; fusionar al verde (carga 47879550868 terminó OK).
+   - Rama `feat/cola-sin-espera-carga` (249d833, apilada sobre el corte): la cola deja de esperar la ventana de
+     carga (hasta 6 h). Abrir la PR contra main en cuanto entre #1934.
+2. [~] Todas las PR pendientes subidas y funcionando. Fusionadas: #1925, #1920, #1914, #1923, #1902, #1931.
+   Quedan #1924 y #1859 (en borrador: sacarlas y auto-merge tras el corte).
+3. [ ] Esta lista entera, de forma autónoma.
+4. [~] Vigilar la carga nocturna (run 47879550868 terminó en success; #1933 fusionada; cron 00:17 UTC) y arreglar sus fallos.
+5. [ ] SEO del catálogo: el mejor posicionamiento e información de cada libro, para que quien busque un libro (en
+   Google o en IA) acabe recomendado por la web. Luego lo mismo con los autores.
+   Plan GPT (scratchpad gpt_seo_resp.md): título limpio en title/h1/JSON-LD; calidad A/B/C con noindex en C;
+   libros parecidos con motivos; enlazado interno autor/género/sello; work_id que agrupe ediciones; meta
+   descripciones propias; sitemaps por calidad; JSON-LD con @id estable.
+6. [ ] Textos más rápidos: GPT se atasca; probar Meta (con sesión en el puerto de Vinted) y Gemini como alternativa o en paralelo.
+7. [ ] Fotos de autores que faltan: solo fuentes legítimas (Wikidata/Commons, Creators API dentro de sus términos,
+   prensa de las editoriales). Decírselo a David en el informe.
+8. [ ] Diseño de la nueva página de inicio: buscar ideas y hacer un diseño para que David lo pruebe (#1892 no se fusiona).
+9. [ ] Revisión de diseño y UX de la web; batería de filtros (¿funcionan, buena UX, falta algo?); botones e
+   información al día; géneros sin bugs; precios y formatos al día.
+Todo apoyado en GPT (High, con búsqueda web), consumiendo poco y adoptando lo que ya existe.
+
 ## P0 — Método de trabajo (pedido por David 07/12)
 
 - [~] #1924 método que se cumple solo (ADR 0001): `config/lecciones.json` + `tests/test_lecciones.py`, hooks
