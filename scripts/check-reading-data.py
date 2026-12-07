@@ -11,9 +11,12 @@ valida cada libro al construir; esto cubre lo que se ve entre páginas.
     python scripts/check-reading-data.py --fallos f.json   # además deja los fallos en JSON (la carga aparta sus libros)
     python scripts/check-reading-data.py --solo a.B.c,tests/test-x.py --fallos f.json   # solo esos contratos
     python scripts/check-reading-data.py --amplia --fallos f.json   # los tests de código que leen datos reales
+                                                                    # y las comprobaciones del artefacto
 """
+import importlib.util
 import json
 import os
+import shlex
 import subprocess
 import tempfile
 import sys
@@ -105,6 +108,47 @@ def amplia(root=ROOT):
     enteros = {n for n in contracts() if '.' not in n}
     return sorted(f.stem for f in (root / 'tests').glob('test_*.py')
                   if f.stem not in enteros and any(r in f.read_text(encoding='utf-8', errors='ignore') for r in AMPLIA_RASTROS))
+
+
+# 07/12: la PR de datos #1926 cayó en «Comprobaciones del artefacto» (release-readiness) por una meta description
+# repetida entre dos fichas nuevas (check-seo-meta-quality.py); ese check no corría en la carga y se perdió el lote
+# en vez de apartar los dos libros. La pasada amplia corre también los comprobadores en script de esa lista (una
+# sola fuente: scripts/release-readiness.py, también los que se añadan); sus fallos citan la ruta de la ficha (slug
+# e ISBN) y la cuarentena aparta esos libros. Los de tests/ ya entran por SCRIPT_RASTROS y los de node no leen
+# catálogo propio.
+ARTEFACTO_PREFIJO = 'scripts/'
+ARTEFACTO_TEXTO = 20000  # caracteres de salida que se guardan: los fallos de un comprobador sitewide son muchas líneas
+
+
+def comprobaciones_del_artefacto(root=None):
+    """Comandos `scripts/x.py [args]` de release-readiness que son Python (el id con que --solo los repite)."""
+    root = root or ROOT  # en ejecución: los tests cambian ROOT
+    spec = importlib.util.spec_from_file_location('release_readiness', root / 'scripts' / 'release-readiness.py')
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    out = []
+    for _, cmd in mod.CHECKS:
+        args = shlex.split(cmd)
+        if args[:1] == ['python'] and len(args) > 1 and args[1].startswith(ARTEFACTO_PREFIJO):
+            out.append(' '.join(args[1:]))
+    return list(dict.fromkeys(out))
+
+
+def run_artefacto(names, root=None, workers=4):
+    """Corre esos comprobadores; [{test, tipo, texto}] de los que fallan. El texto lleva la salida entera (hasta
+    ARTEFACTO_TEXTO): cada libro se atribuye por su propia línea (reading_quarantine.split_flagged)."""
+    root = root or ROOT
+    def one(name):
+        try:
+            done = subprocess.run([sys.executable, *shlex.split(name)], cwd=root, capture_output=True, text=True,
+                                  encoding='utf-8', errors='replace', timeout=SCRIPT_LIMITE, env=entorno_de_prueba())
+        except subprocess.TimeoutExpired:
+            return {'test': name, 'tipo': TIEMPO, 'texto': f'sin terminar en {SCRIPT_LIMITE} s'}
+        if done.returncode == 0:
+            return None
+        return {'test': name, 'tipo': FALLO, 'texto': (done.stdout + done.stderr)[-ARTEFACTO_TEXTO:]}
+    with ThreadPoolExecutor(workers) as pool:
+        return [f for f in pool.map(one, names) if f]
 
 
 def contracts():
@@ -248,13 +292,16 @@ def run_group(out, names):
 
 def elegidos(argv):
     """`--solo a,b` limita la pasada a esos contratos (ids de unittest o tests/test-x.py): la carga, tras apartar
-    libros, solo repite lo que falló antes de la pasada completa final."""
+    libros, solo repite lo que falló antes de la pasada completa final. Devuelve (unittest, scripts de tests/,
+    comprobadores del artefacto); None en scripts = todos los que lean el catálogo."""
     if '--amplia' in argv:
-        return amplia(), []
+        return amplia(), [], comprobaciones_del_artefacto()
     if '--solo' not in argv:
-        return contracts(), None
+        return contracts(), None, []
     names = [n for n in argv[argv.index('--solo') + 1].split(',') if n]
-    return [n for n in names if not n.startswith('tests/')], [n[len('tests/'):] for n in names if n.startswith('tests/')]
+    return ([n for n in names if not n.startswith(('tests/', ARTEFACTO_PREFIJO))],
+            [n[len('tests/'):] for n in names if n.startswith('tests/')],
+            [n for n in names if n.startswith(ARTEFACTO_PREFIJO)])
 
 
 def main(argv=None):
@@ -262,7 +309,7 @@ def main(argv=None):
     sys.path.insert(0, str(ROOT / 'tests'))
     if argv[:1] == ['--grupo']:
         return run_group(argv[1], argv[2:])
-    units, scripts_solo = elegidos(argv)
+    units, scripts_solo, artefacto = elegidos(argv)
     start = time.monotonic()
     corridos, unit_fallos = run_units(units) if units else (0, [])
     for f in unit_fallos:
@@ -275,10 +322,17 @@ def main(argv=None):
         marca = 'TIEMPO' if f.get('tipo') == TIEMPO else 'FALLA'
         eco(f"{marca} {f['test']}:\n{f['texto']}")
     print(f'datos del catálogo: {len(scripts_solo if scripts_solo is not None else script_contracts())} contratos en script en {time.monotonic() - start:.0f}s')
+    start = time.monotonic()
+    comprobados = run_artefacto(artefacto) if artefacto else []
+    for f in comprobados:
+        eco(f"{'TIEMPO' if f.get('tipo') == TIEMPO else 'FALLA'} {f['test']}:\n{f['texto'][-3000:]}")
+    if artefacto:
+        print(f'artefacto: {len(artefacto)} comprobaciones en {time.monotonic() - start:.0f}s')
+    todos = unit_fallos + scripts + comprobados
     if '--fallos' in argv:
         path = Path(argv[argv.index('--fallos') + 1])
-        path.write_text(json.dumps(unit_fallos + scripts, ensure_ascii=False, indent=1), encoding='utf-8')
-    return 0 if not unit_fallos and not scripts else 1
+        path.write_text(json.dumps(todos, ensure_ascii=False, indent=1), encoding='utf-8')
+    return 0 if not todos else 1
 
 if __name__ == '__main__':
     raise SystemExit(main())

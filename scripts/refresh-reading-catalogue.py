@@ -1036,6 +1036,18 @@ def code_contract_failures(only=None):
     return data_contract_failures(*(['--solo', ','.join(only)] if only else ['--amplia']))
 
 
+# Comprobadores del artefacto (release-readiness) que la pasada amplia corre desde el 07/12: su id es su comando
+# (`scripts/x.py ...`). Recorren el sitio entero: si fallan sin nombrar un libro no es un dato de esta noche y no
+# se bisecan (cada sonda reconstruiría las páginas); se avisa y la QA de la PR decide, como el código de main.
+ARTEFACTO_PREFIJO = 'scripts/'
+
+
+def sin_libro_del_artefacto(unattributed):
+    """(fallos del artefacto sin libro, el resto)."""
+    suyos = [f for f in unattributed if f['test'].startswith(ARTEFACTO_PREFIJO)]
+    return suyos, [f for f in unattributed if not f['test'].startswith(ARTEFACTO_PREFIJO)]
+
+
 RESERVA_PUBLICAR = 75 * 60  # lo que necesitan la PR, su CI y la publicación tras abrirla
 
 
@@ -1297,6 +1309,12 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
         if not failures:
             break
         named, unattributed = reading_quarantine.split_flagged(failures, catalogue_store.load(ROOT / reading_quarantine.CATALOGUE))
+        del_artefacto, unattributed = sin_libro_del_artefacto(unattributed)
+        if del_artefacto:
+            print('::warning::Comprobaciones del artefacto que fallan sin nombrar libros (las decide la QA de la PR): '
+                  + '; '.join(f['test'] for f in del_artefacto)[:600], flush=True)
+            if not named and not unattributed:
+                break
         if not named:
             # Sin libro nombrado: se busca por bisección entre los libros de esta noche el que lo provoca.
             named = bisect_unattributed(unattributed)

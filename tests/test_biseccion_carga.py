@@ -247,7 +247,7 @@ class FixturesYCargaTest(unittest.TestCase):
 
 
 class AssembleTest(unittest.TestCase):
-    def run_assemble(self, datos, codigo, bisect):
+    def run_assemble(self, datos, codigo, bisect, libros=()):
         """datos/codigo: listas de rondas de fallos de cada pasada; bisect: {id: motivo} o {}."""
         calls = {'codigo': [], 'flagged': [], 'published': []}
         datos, codigo = list(datos), list(codigo)
@@ -263,7 +263,7 @@ class AssembleTest(unittest.TestCase):
             for owner, name, value in [
                     (refresh, 'ROOT', Path(tmp)), (refresh, 'command', lambda *a: None), (refresh, 'push', lambda *a, **k: None),
                     (refresh, 'bot_identity', lambda: None), (refresh, 'read_json', lambda p: {'rss_enabled': False, 'libros': []}),
-                    (refresh.catalogue_store, 'load', lambda p: {'libros': []}),
+                    (refresh.catalogue_store, 'load', lambda p: {'libros': list(libros)}),
                     (refresh, 'quarantine_summary', lambda *a: ''), (refresh, 'quarantine_alert', lambda *a: None),
                     (refresh, 'data_contract_failures', lambda *a: datos.pop(0) if datos else []),
                     (refresh, 'code_contract_failures', code), (refresh, 'bisect_unattributed', lambda u: dict(bisect.pop(0) if isinstance(bisect, list) else bisect)),
@@ -305,6 +305,28 @@ class AssembleTest(unittest.TestCase):
     def test_un_contrato_de_datos_sin_libro_se_atribuye_por_biseccion(self):
         calls = self.run_assemble([self.SIN_LIBRO], [], {'isbn-2': 'bisección'})
         self.assertEqual(calls['flagged'][-1], {'isbn-2': 'bisección'})
+        self.assertEqual(len(calls['published']), 1)
+
+    # 07/12 (#1926): comprobadores del artefacto (release-readiness) en la pasada amplia; su id es su comando.
+    SEO = [{'test': 'scripts/check-seo-meta-quality.py', 'tipo': 'fallo', 'texto': (
+        "FAIL — 2 SEO meta quality issue(s):\n"
+        "- Duplicate <meta name='description'> across indexable pages: 'Magic...' in "
+        "['recomendaciones/libros/magic-1-9791388493003/index.html', 'recomendaciones/libros/magic-2-9791388493010/index.html']\n"
+        "- Duplicate <title> across indexable pages: 'Atlas' in ['atlas/a/index.html', 'atlas/b/index.html']")}]
+
+    def test_el_artefacto_que_cita_la_ficha_aparta_sus_libros_y_publica(self):
+        libros = [{'id': 'isbn-9791388493003', 'slug': 'magic-1-9791388493003', 'isbn13': '9791388493003'},
+                  {'id': 'isbn-9791388493010', 'slug': 'magic-2-9791388493010', 'isbn13': '9791388493010'}]
+        calls = self.run_assemble([], [self.SEO], {}, libros=libros)
+        self.assertEqual(set(calls['flagged'][-1]), {'isbn-9791388493003', 'isbn-9791388493010'})
+        self.assertIn('magic-1', calls['flagged'][-1]['isbn-9791388493003'])
+        self.assertEqual(calls['codigo'][1], ['scripts/check-seo-meta-quality.py'])
+        self.assertEqual(len(calls['published']), 1)
+
+    def test_el_artefacto_sin_libro_no_se_biseca_ni_para_la_carga(self):
+        # bisect = [] vacía: si se llamara a la bisección, pop() fallaría
+        calls = self.run_assemble([], [self.SEO], [])
+        self.assertEqual(calls['flagged'], [{}])
         self.assertEqual(len(calls['published']), 1)
 
     def test_un_contrato_de_datos_sin_libro_ni_culpable_sigue_parando(self):
