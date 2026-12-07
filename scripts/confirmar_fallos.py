@@ -24,12 +24,15 @@ import argparse
 import datetime
 import json
 import os
-import signal
-import subprocess
 import sys
 from pathlib import Path
 
-TIEMPO_S = 900  # un fichero colgado no se come el job: cuenta como fallo repetido
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'ci'))
+import proceso  # noqa: E402
+
+# Un fichero colgado no se come el job: cuenta como fallo repetido. 3 veces la mediana del más lento (299 s, 06/12,
+# scripts/contratos_lentos.py); el mismo plazo tiene el primer intento en run-*-contracts.sh (CONTRATO_TIMEOUT_S).
+TIEMPO_S = 900
 ROOT = Path(__file__).resolve().parents[1]
 PERMITIDOS = ROOT / 'tests' / 'flaky-permitidos.json'
 CAMPOS = ('test', 'motivo', 'issue', 'caduca')
@@ -82,34 +85,13 @@ def pasa(modo, rc):
     return rc == 0
 
 
-def matar_arbol(pid):
-    """El proceso y sus descendientes (servidores, navegadores que lanzó el contrato), como night-autorepair.py."""
-    if os.name == 'nt':
-        taskkill = str(Path(os.environ.get('SystemRoot', r'C:\Windows')) / 'System32' / 'taskkill.exe')
-        subprocess.run([taskkill, '/T', '/F', '/PID', str(pid)], capture_output=True, check=False)
-    else:
-        try:
-            os.killpg(pid, signal.SIGKILL)
-        except OSError:
-            pass   # el grupo ya terminó
+matar_arbol = proceso.matar_arbol
 
 
 def ejecutar(cmd):
-    # subprocess.run(timeout=) mata solo al hijo directo: un contrato colgado dejaba vivos a sus nietos (un servidor
-    # en un puerto, un navegador) para los contratos siguientes del mismo job (R3-10 GPT, 25/11). En su propio
-    # grupo de procesos, al vencer el plazo cae el árbol entero.
-    p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, text=True,
-                         encoding='utf-8', errors='replace', start_new_session=os.name != 'nt')
-    try:
-        salida, _ = p.communicate(timeout=TIEMPO_S)
-        return p.returncode, salida
-    except subprocess.TimeoutExpired as exc:
-        matar_arbol(p.pid)
-        try:
-            resto, _ = p.communicate(timeout=30)
-        except subprocess.TimeoutExpired:
-            resto = ''   # un nieto fuera del grupo sigue con la tubería: se abandona, no se espera
-        return 124, f'sin terminar en {TIEMPO_S}s\n{resto or exc.output or ""}'
+    """Supervisor común (scripts/ci/proceso.py): en su propio grupo de procesos, al vencer el plazo cae el árbol
+    entero, no solo el hijo directo (R3-10 GPT, 25/11)."""
+    return proceso.ejecutar(cmd, TIEMPO_S)
 
 
 def confirmar(modo, ficheros, ejecutar=ejecutar, imprimir=print, timeouts=None):

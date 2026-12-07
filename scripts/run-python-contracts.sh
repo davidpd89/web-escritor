@@ -50,6 +50,11 @@ if [[ -n "${HTML_EVENTOS_DIR:-}" ]]; then
   python scripts/html_eventos.py --calentar -j 4 || echo "::warning::html_eventos: sin caché previa; cada test tokeniza"
 fi
 
+# Plazo por contrato (CI-024, 06/12): antes solo lo tenía el reintento (confirmar_fallos.py) y un contrato colgado en el
+# primer intento se comía el job hasta su timeout-minutes. 900 s = 3 veces la mediana del más lento (299 s,
+# scripts/contratos_lentos.py). GNU timeout señala al grupo entero (también a los nietos); rc 124 = fallo, se repite.
+plazo="${CONTRATO_TIMEOUT_S:-900}"
+
 # Los más lentos van primero (tests/contratos-lentos.txt, de la línea «Contratos más lentos»): en orden alfabético
 # uno de 15 min podía empezar el último y alargar la puerta; así el total se acerca a max(el más lento, suma/4).
 ordenados() {
@@ -75,8 +80,8 @@ esac
 correr() {
   local f="$1" t=$SECONDS rc=0
   case "${f##*/}" in
-    test-*) env CONTRATO_ACTUAL="$f" python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed-script" ;;
-    *) env CONTRATO_ACTUAL="$f" python scripts/run-unittest-contract.py "$f" > "$logs/${f##*/}.log" 2>&1 || rc=$?
+    test-*) env CONTRATO_ACTUAL="$f" timeout -k 30 "$plazo" python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed-script" ;;
+    *) env CONTRATO_ACTUAL="$f" timeout -k 30 "$plazo" python scripts/run-unittest-contract.py "$f" > "$logs/${f##*/}.log" 2>&1 || rc=$?
        [[ "$rc" -eq 0 ]] || echo "$f" >> "$logs/failed-unittest" ;;
   esac
   echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"
