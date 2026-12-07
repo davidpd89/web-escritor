@@ -1,4 +1,5 @@
 import importlib.util
+import json
 import unittest
 import subprocess
 import tempfile
@@ -178,6 +179,54 @@ class SoloVersionesTest(_RepoGit):
         self.assertEqual(rr.solo_versiones(base, 'x a.css?v=1 b.js?v=5', 'a.css?v=2 b.js?v=4'), 'x a.css?v=2 b.js?v=4')
         self.assertIsNone(rr.solo_versiones(base, None, 'a.css?v=2 b.js?v=4'))
         self.assertIsNone(rr.solo_versiones(base, 'x', base))
+
+
+class CachePorClaveTest(_RepoGit):
+    """07/12 (#1902): la caché de enlaces de autor cambió en main (carga) y en la rama de textos; no es conflicto real."""
+    CACHE = 'data/reading-author-links.json'
+
+    @staticmethod
+    def js(d):
+        return json.dumps(d, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
+
+    def preparar(self):
+        base = {'https://a': {'estado': 200, 'fecha': '2026-11-01'}, 'https://b': {'estado': 404, 'fecha': '2026-11-01'}}
+        self.write(self.CACHE, self.js(base)); self.commit('cache')
+        self.git('switch', '-qc', 'feature')
+        rama = dict(base, **{'https://a': {'estado': 403, 'fecha': '2026-12-06'}, 'https://r': {'estado': 200, 'fecha': '2026-12-06'}})
+        self.write(self.CACHE, self.js(rama)); self.write('scripts/source.py', 'feature'); self.commit('textos')
+        self.git('switch', '-q', 'main')
+        main = dict(base, **{'https://a': {'estado': 200, 'fecha': '2026-12-07'}, 'https://m': {'estado': 200, 'fecha': '2026-12-07'}})
+        self.write(self.CACHE, self.js(main)); self.commit('carga')
+        self.git('switch', '-q', 'feature')
+
+    def esperado(self):
+        return {'https://a': {'estado': 200, 'fecha': '2026-12-07'}, 'https://b': {'estado': 404, 'fecha': '2026-11-01'},
+                'https://m': {'estado': 200, 'fecha': '2026-12-07'}, 'https://r': {'estado': 200, 'fecha': '2026-12-06'}}
+
+    def test_el_rebase_une_la_cache_y_gana_la_fecha_mas_reciente(self):
+        self.preparar()
+        rr.rebasar('main')
+        self.assertEqual(json.loads((self.root / self.CACHE).read_text()), self.esperado())
+        self.assertEqual(self.git('status', '--porcelain'), '')
+
+    def test_el_merge_tambien(self):
+        self.preparar()
+        self.git('switch', '-qc', 'lado', 'main~1'); self.write('otro.txt', 'x'); self.commit('lado')
+        self.git('switch', '-q', 'feature')
+        self.git('merge', '-q', '--no-ff', '-m', 'merge previo', 'lado')  # rama con merges: integrar() mezcla
+        self.assertEqual(rr.integrar('main'), 'merge')
+        self.assertEqual(json.loads((self.root / self.CACHE).read_text()), self.esperado())
+
+    def test_borrados_de_un_lado_y_lados_que_no_son_objetos(self):
+        b = self.js({'x': 1, 'y': 2}); m = self.js({'x': 1, 'y': 2, 'z': 3}); r = self.js({'y': 2})
+        self.assertEqual(json.loads(rr.unir_cache(b, m, r)), {'y': 2, 'z': 3})
+        self.assertIsNone(rr.unir_cache(b, '[1]', r))
+        self.assertIsNone(rr.unir_cache(b, None, r))
+        self.assertIsNone(rr.unir_cache(b, 'no json', r))
+
+    def test_otro_json_en_conflicto_sigue_siendo_de_una_persona(self):
+        self.assertNotIn('data/reading-catalogue.json', rr.CACHES_POR_CLAVE)
 
 
 class PrecargaClonParcialTest(unittest.TestCase):
