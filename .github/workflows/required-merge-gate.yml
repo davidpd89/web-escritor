@@ -371,15 +371,16 @@ jobs:
       - name: Run public-artifact boundary regression tests
         run: python tests/test-public-artifact-contract.py
 
-      - name: Run staging/publication boundary regression tests
-        run: python tests/test-staging-publication-gate.py
-
       - name: Verify generated staging publication policy
         if: github.event_name != 'pull_request'  # content-index-check (obligatorio) ya lo ejecuta igual en la PR
         run: python scripts/build-public-dist.py --check-assetsignore
 
       - name: Build final public artifact
         run: python scripts/build-public-dist.py --out .preview-dist
+
+      # Sobre el artefacto recién construido: antes se construía otro dist temporal igual dentro del test (CI-016).
+      - name: Run staging/publication boundary regression tests
+        run: python tests/test-staging-publication-gate.py --dist .preview-dist
 
       - name: Re-check final public artifact contents
         run: python scripts/build-public-dist.py --check-contents --out .preview-dist
