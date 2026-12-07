@@ -201,7 +201,6 @@ def git_tracked_files() -> set[str]:
     so this still works in odd environments/CI without git in PATH.
     """
     try:
-        # listar() lee con -z: sin la cita en octal de core.quotepath para rutas con tilde (CI-015).
         return set(arbol_publicado.listar(ROOT))
     except (OSError, subprocess.CalledProcessError):
         return set()

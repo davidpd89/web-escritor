@@ -595,7 +595,7 @@ def main(argv=None):
     subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], cwd=ROOT)
     base = git('merge-base', 'HEAD', 'origin/main')
     CONTEXTO.update(contexto_pr(base))
-    changed = set(git('diff', '--name-only', base).splitlines())
+    changed = set(git_estado.nombres(ROOT, 'diff', '--name-only', base))
     changed |= set(git_estado.rutas(ROOT))
     items = None if args.all else scoped(changed)
     if items is not None:

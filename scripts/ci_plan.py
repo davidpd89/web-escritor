@@ -35,6 +35,10 @@ import sys
 import warnings
 from pathlib import Path
 
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+import git_estado  # noqa: E402  (CI-027: rutas de git leídas con -z)
+
 HERE = Path(__file__).resolve().parent
 ROOT = Path(os.environ.get('LANE_ROOT') or HERE.parent)
 
@@ -119,16 +123,15 @@ def git(*args: str) -> str:
 
 
 def changed_files(base: str, head: str) -> list[str]:
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
-    import git_cambios   # rutas sin citar y renombrados como dos rutas (CI-006)
-    return git_cambios.nombres(base, head or 'HEAD', cwd=ROOT)
+    # -z y --no-renames (CI-027): una página publicada renombrada a docs/ trae sus dos extremos, no solo docs/.
+    return git_estado.nombres(ROOT, 'diff', '--name-only', base, head or 'HEAD')
 
 
 def tracked(head: str):
     """exists() para scope_routes sin blobs ni ficheros en disco: el plan solo tiene `scripts/` descargado."""
     def exists(path: str) -> bool:
         try:
-            return bool(git('ls-tree', '--name-only', head or 'HEAD', '--', path).strip())
+            return bool(git_estado.nombres(ROOT, 'ls-tree', '--name-only', head or 'HEAD', '--', path))
         except subprocess.CalledProcessError:
             return False
     return exists

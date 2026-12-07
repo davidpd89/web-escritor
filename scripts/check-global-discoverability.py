@@ -64,8 +64,7 @@ LEGAL_PUBLIC_NOINDEX = {"/privacidad.html", "/aviso-legal.html"}
 
 
 def tracked_files() -> list[str]:
-    output = arbol_publicado.check_output(["git", "ls-files"], cwd=ROOT, text=True)
-    return [line.strip() for line in output.splitlines() if line.strip()]
+    return arbol_publicado.listar(ROOT)
 
 
 def read(path: str) -> str:

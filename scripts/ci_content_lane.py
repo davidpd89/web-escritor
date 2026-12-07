@@ -29,6 +29,10 @@ import subprocess
 import sys
 from pathlib import Path
 
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+import git_estado  # noqa: E402  (CI-027: rutas de git leídas con -z)
+
 ROOT = Path(os.environ.get('LANE_ROOT') or Path(__file__).resolve().parents[1])
 _spec = importlib.util.spec_from_file_location('reading_publication_policy',
                                                Path(__file__).resolve().parent / 'publish-reading-refresh.py')
@@ -104,10 +108,9 @@ def git(*args: str) -> str:
     return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True, check=True).stdout  # skipcq: BAN-B607 - git del PATH del runner
 
 
-def changed_files(*span: str) -> list[str]:
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
-    import git_cambios   # rutas sin citar y renombrados como dos rutas (CI-006)
-    return git_cambios.nombres(*span, cwd=ROOT)
+def cambiados(*span: str) -> list[str]:
+    """Rutas del diff con -z y --no-renames (CI-027): un renombrado trae origen y destino."""
+    return git_estado.nombres(ROOT, 'diff', '--name-only', *span)
 
 
 def is_content(files: list[str]) -> bool:
@@ -172,7 +175,7 @@ def decide(event: str, base: str, head: str, ref: str) -> tuple[str, list[str], 
         span = diff_range(event, base, head, ref)
         if span is None:
             return 'full', [], f'evento {event or "desconocido"}: auditoría completa'
-        files = changed_files(*span)
+        files = cambiados(*span)
     except subprocess.CalledProcessError as exc:
         return 'full', [], f'no se pudo calcular el diff ({exc.returncode}): auditoría completa'
     if not is_content(files):
