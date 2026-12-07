@@ -37,16 +37,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # CI-035: si las páginas de la PR solo suben el ?v= de un asset compartido, este workflow no tiene nada propio que
-  # mirar (scripts/ci_cache_bust.py decide con los paths de abajo). Fuera de una PR no corre y todo sigue igual.
-  puerta:
-    if: github.event_name == 'pull_request'
-    uses: ./.github/workflows/ci-plan.yml
-    with:
-      suite: cache-bust
   browser-qa:
-    needs: puerta
-    if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
