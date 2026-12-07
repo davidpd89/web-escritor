@@ -52,7 +52,7 @@ def assets_cambiados(mod):
 def sustituir(texto, asset, version, nueva):
     """`<asset>?v=N` → `<asset>?v=N+1` sin tocar otro asset con el mismo final ni `?v=N0`."""
     patron = re.compile(r'(?<![\w.-])' + re.escape(f'{asset}?v={version}') + r'(?![\w.-])')
-    return patron.sub(f'{asset}?v={nueva}', texto)
+    return patron.sub(lambda _m: f'{asset}?v={nueva}', texto)
 
 
 def siguiente_version(version):

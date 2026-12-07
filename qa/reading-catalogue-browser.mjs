@@ -94,7 +94,9 @@ try {
     let served = 0;
     await page.route('**/assets/reading-market.json', route => route.fulfill({ status: 404, body: '' }));
     const hubHtml = await fs.readFile('recomendaciones/index.html', 'utf8');
-    const checkedDates = [...hubHtml.matchAll(/data-offer-checked="(\d{4}-\d{2}-\d{2})"/g)].map(match => match[1]).sort();
+    // Las reconfirmadas en el último barrido van sin fecha: la pone ofertas-estado.json.
+    const sweep = JSON.parse(await fs.readFile('recomendaciones/ofertas-estado.json', 'utf8')).comprobado;
+    const checkedDates = [sweep, ...[...hubHtml.matchAll(/data-offer-checked="(\d{4}-\d{2}-\d{2})"/g)].map(match => match[1])].filter(Boolean).sort((a, b) => a.localeCompare(b));
     assert.ok(checkedDates.length > 0, 'no static offer check dates available');
     const marketClock = new Date(checkedDates.at(-1) + 'T12:00:00Z');
     await page.clock.install({ time: marketClock });
@@ -111,10 +113,11 @@ try {
     // Discount filter over the whole catalogue: 5/10/25/50 % must match the red badges Amazon confirmed (static data only).
     const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid' }).format(marketClock);
     // Las fichas hidratadas se rellenan al mostrarse: el descuento confirmado se lee de data-format-discounts («formato:%:fecha»).
-    const best = await page.locator('[data-catalogue-book]').evaluateAll((cards, today) => cards.map(card => Math.max(0, ...(card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), madrid);
-    const badges = await page.locator('[data-catalogue-book] [data-offer-checked]').count();
+    const best = await page.locator('[data-catalogue-book]').evaluateAll((cards, [today, sweep]) => cards.map(card => Math.max(0, ...(card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d || sweep)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), [madrid, sweep]);
+    await page.waitForFunction(() => document.querySelector('.catalogue-format__off.is-current'), null, { polling: 250 });
+    const badges = await page.locator('[data-catalogue-book] .catalogue-format__off.is-current').count();
     assert.ok(badges > 0, 'no discount badges rendered');
-    for (const checked of await page.locator('[data-offer-checked]').evaluateAll(els => els.map(e => e.dataset.offerChecked))) assert.ok((Date.parse(madrid) - Date.parse(checked)) / 864e5 <= 3, `expired badge ${checked}`);
+    for (const checked of await page.locator('.catalogue-format__off.is-current').evaluateAll((els, s) => els.map(e => e.dataset.offerChecked || s), sweep)) assert.ok((Date.parse(madrid) - Date.parse(checked)) / 864e5 <= 3, `expired badge ${checked}`);
     await page.locator('[data-filter="estado"]').evaluate(el => { el.value = 'todos'; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); });
     for (const threshold of [5, 10, 25, 50]) {
       await page.locator('[data-filter="descuento"]').evaluate((el, v) => { el.value = v; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); }, String(threshold));

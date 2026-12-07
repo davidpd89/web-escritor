@@ -295,7 +295,7 @@ def tracked_html(root: Path) -> list[Path]:
 def set_editorial_context_attr(html_tag: str, key: str) -> str:
     replacement = f'data-editorial-context="{key}"'
     if EDITORIAL_CONTEXT_ATTR_RE.search(html_tag):
-        return EDITORIAL_CONTEXT_ATTR_RE.sub(f" {replacement}", html_tag, count=1)
+        return EDITORIAL_CONTEXT_ATTR_RE.sub(lambda _m: f" {replacement}", html_tag, count=1)
     return html_tag[:-1] + f' {replacement}>' if html_tag.endswith(">") else html_tag
 
 

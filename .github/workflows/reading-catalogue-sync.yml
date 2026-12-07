@@ -101,6 +101,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
+          # CI-026: con otro reloj detrás esta noche la espera es corta; intake difiere si main sigue sin comprobar.
+          EVENTO: ${{ github.event_name }}
+          RELOJ: ${{ github.event.schedule }}
         run: python3 scripts/main_verde.py --esperar
   intake:
     needs: [clock, contratos]
@@ -176,6 +179,7 @@ jobs:
           python -m pip install --requirement scripts/requirements-reading-audio.txt
           npm ci --ignore-scripts
       - name: Main must pass its contracts
+        id: main
         # La PR de datos corre todos los contratos: con main en rojo caería en la puerta tras ~2 h de carga. Espera a
         # main-contratos.yml si está en curso y, si está rojo y sus fallos se repiten sobre este HEAD, para aquí con la
         # firma anotada en el libro de la noche (scripts/main_verde.py). Falla abierto.
@@ -185,6 +189,10 @@ jobs:
           GH_REPO: ${{ github.repository }}
           # El job `contratos` ya esperó (r29): aquí una sola consulta, sin restar otros 45 min a la carga.
           MAIN_VERDE_YA_ESPERADO: ${{ needs.contratos.result == 'success' || needs.contratos.result == 'failure' }}
+          # CI-026: main sin comprobar y otro reloj detrás: diferida=true, la carga no consulta las fuentes y el libro
+          # la apunta `aplazado` (scripts/main_verde.py).
+          EVENTO: ${{ github.event_name }}
+          RELOJ: ${{ github.event.schedule }}
         run: python scripts/main_verde.py
       - name: Restore public editorial response cache
         if: inputs.dry_run || steps.libro.outputs.cargar == 'true'
@@ -234,7 +242,7 @@ jobs:
           echo "GIT_SSH_COMMAND=ssh -i $HOME/.ssh/covers_store -o IdentitiesOnly=yes" >> "$GITHUB_ENV"
       - name: Discover, validate and publish through protected main
         id: carga
-        if: inputs.dry_run || steps.libro.outputs.cargar == 'true'
+        if: inputs.dry_run || (steps.libro.outputs.cargar == 'true' && steps.main.outputs.diferida != 'true')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}

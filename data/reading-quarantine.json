@@ -1,4 +1,67 @@
 {
-  "libros": [],
+  "libros": [
+    {
+      "categorias": [
+        "poesia"
+      ],
+      "causa": "contrato de datos test_published_commercial_cards_have_real_copy (book='isbn-<isbn>'): AssertionError: N not greater than or equal to N : isbn-<isbn>: título va",
+      "desde": "2026-12-07",
+      "fuente": "https://www.amazon.es/dp/1329655435",
+      "huella": "82043cb713672fd8f082ccf85282c0f2cb23b5372156ffb9160ceb4f9c13fa62",
+      "intentos": 1,
+      "isbn": "9781329655430",
+      "libro": {
+        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9781329655430&tag=davidporto-21",
+        "anio_publicacion": 2015,
+        "autores": [
+          "a"
+        ],
+        "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+        "descripcion_breve": "a, de a. Edición de Lulu Press en castellano, en tapa blanda. Consta de 102 páginas. La editorial la incluye en poesía. Publicación editorial: 29 de octubre de 2015.",
+        "descripcion_original_confirmada": true,
+        "edicion": "Tapa blanda · Lulu Press",
+        "editorial": "Lulu Press",
+        "estado": "publicado",
+        "fecha_actualizacion": "2026-12-07",
+        "fecha_publicacion": "2015-10-29",
+        "fecha_verificacion": "2026-12-07",
+        "formato_edicion": "tapa-blanda",
+        "formatos_compra": [
+          {
+            "fecha_verificacion": "2026-12-07",
+            "formato": "tapa-blanda",
+            "fuente_url": "https://www.amazon.es/dp/1329655435",
+            "precio_centimos": 1011,
+            "url": "https://www.amazon.es/dp/1329655435?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+          }
+        ],
+        "fuente_bibliografica_url": "https://www.amazon.es/dp/1329655435",
+        "fuente_publicacion_url": "https://www.amazon.es/dp/1329655435",
+        "id": "isbn-9781329655430",
+        "idioma": "es",
+        "isbn13": "9781329655430",
+        "numero_paginas": 102,
+        "portada_alto": 500,
+        "portada_ancho": 333,
+        "portada_edicion_verificada": true,
+        "portada_fecha_revision": "2026-12-07",
+        "portada_fuente_url": "https://m.media-amazon.com/images/I/51UlzbkRXXL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9781329655430.webp",
+        "portada_sustituida": true,
+        "precios_amazon_revision": "2026-12-07",
+        "resenas": [
+          {
+            "fecha_verificacion": "2026-12-07",
+            "titulo": "Buscar reseñas en Goodreads",
+            "url": "https://www.goodreads.com/search?q=9781329655430"
+          }
+        ],
+        "slug": "a-9781329655430",
+        "titulo": "a"
+      },
+      "motivo": "isbn-9781329655430: contrato de datos test_published_commercial_cards_have_real_copy (book='isbn-9781329655430'): AssertionError: 1 not greater than or equal to 2 : isbn-9781329655430: título vacío o ilegible",
+      "ultimo_intento": "2026-12-07"
+    }
+  ],
   "schema_version": 1
 }

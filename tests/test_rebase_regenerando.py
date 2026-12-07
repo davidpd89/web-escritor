@@ -11,6 +11,17 @@ rr = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(rr)
 
 
+class ResolverCommitTest(unittest.TestCase):
+    def test_onto_con_forma_de_opcion_se_rechaza(self):
+        for malo in ('--upload-pack=touch x', '-h', 'no-existe-esta-rama'):
+            with self.subTest(malo=malo), self.assertRaises(SystemExit):
+                rr.resolver_commit(malo)
+
+    def test_onto_valido_sale_como_sha_completo(self):
+        sha = rr.resolver_commit('HEAD')
+        self.assertRegex(sha, r'^[0-9a-f]{40,64}$')
+
+
 class ClasificarTest(unittest.TestCase):
     def test_nuevo_no_generado_no_se_versiona(self):
         cambios, sueltos = rr.clasificar([
@@ -94,10 +105,40 @@ class RealGitConflictsTest(_RepoGit):
         rr.rebasar('main', frozenset({cat}))
         self.assertEqual((self.root / cat).read_text(), 'main')  # se rederiva después sobre la carga de main
         self.assertEqual(self.git('status', '--porcelain'), '')
+    def test_branch_already_containing_main_is_not_rebased(self):
+        self.git('switch','-qc','feature');self.write('scripts/source.py','feature');self.commit('f')
+        self.git('merge','-q','--no-edit','main');antes=self.git('rev-parse','HEAD')
+        self.assertEqual(rr.integrar('main'),'nada')
+        self.assertEqual(self.git('rev-parse','HEAD'),antes)
+    def test_branch_with_resolved_merge_is_merged_not_flattened(self):
+        """06/12 (#1873): el rebase aplanaba el «Merge origin/main» y volvía a chocar en lo ya resuelto."""
+        self.git('switch','-qc','feature');self.write('scripts/source.py','feature');self.commit('source feature')
+        self.git('switch','-q','main');self.write('scripts/source.py','main');self.commit('source main')
+        self.git('switch','-q','feature')
+        subprocess.run(['git','merge','-q','main'],cwd=self.root,capture_output=True)
+        self.write('scripts/source.py','resuelto');self.commit('merge main a mano')
+        self.write('pagefind/fragment/old.pf_fragment','feature');self.commit('generado en la rama')
+        self.git('switch','-q','main');self.write('pagefind/fragment/old.pf_fragment','main');self.commit('generado main')
+        self.git('switch','-q','feature')
+        self.assertEqual(rr.integrar('main'),'merge')
+        self.assertEqual((self.root/'scripts/source.py').read_text(),'resuelto')
+        self.assertEqual((self.root/'pagefind/fragment/old.pf_fragment').read_text(),'main')
+        self.assertEqual(self.git('status','--porcelain'),'')
+        self.assertEqual(self.git('merge-base','--is-ancestor','main','HEAD'),'')
+    def test_merge_with_real_source_conflict_aborts(self):
+        self.git('switch','-qc','feature');self.write('data/x.json','base');self.commit('x')
+        self.git('switch','-q','main');self.write('scripts/other.py','m');self.commit('m1')
+        self.git('switch','-q','feature');self.git('merge','-q','--no-edit','main')
+        self.write('scripts/source.py','feature');self.commit('source feature')
+        self.git('switch','-q','main');self.write('scripts/source.py','main');self.commit('source main')
+        self.git('switch','-q','feature');antes=self.git('rev-parse','HEAD')
+        with self.assertRaisesRegex(SystemExit,'no son generados'):rr.integrar('main')
+        self.assertEqual(self.git('rev-parse','HEAD'),antes)
+        self.assertEqual(self.git('status','--porcelain'),'')
     def test_many_generated_paths_are_staged_without_windows_argv_limit(self):
         def generated():
             for i in range(400):self.write('pagefind/fragment/'+str(i)+'-'+'x'*75+'.pf_fragment','generated')
-        with patch.object(rr,'rebasar'),patch.object(rr,'regenerar',side_effect=generated),patch.object(rr.sys,'argv',['rebase-regenerando','--sin-fetch','--onto','main']):
+        with patch.object(rr,'integrar'),patch.object(rr,'regenerar',side_effect=generated),patch.object(rr.sys,'argv',['rebase-regenerando','--sin-fetch','--onto','main']):
             self.assertEqual(rr.main(),0)
         self.assertEqual(len(self.git('ls-tree','-r','--name-only','HEAD','--','pagefind/fragment').splitlines()),401)
 
@@ -214,5 +255,70 @@ class CoberturaBuildersTest(unittest.TestCase):
         nombres = [s for s, _ in llamadas]
         self.assertLess(nombres.index('build-atlas-pages.py'), nombres.index('construir'))
         self.assertLess(nombres.index('construir'), nombres.index('build-human-site-stats.py'))
+        # Lo que indexa va después del último posterior que reescribe páginas (autor.html): si no, Pagefind desfasado.
+        ultimo_posterior = max(nombres.index(s) for s, *_ in rr.POSTERIORES)
+        for script, *_ in rr.materializar.INDEXAN:
+            self.assertIn(script, nombres[ultimo_posterior:], script)
         self.assertEqual(nombres[-1], 'comprobar')
+        # Las versiones se sincronizan lo primero: Pagefind (en construir) indexa el HTML con sus ?v=.
+        self.assertEqual(llamadas[0], ('check-asset-versions.py', ('--sync-refs',)))
         self.assertIn(('build-atlas-pages.py', ('--data', 'data/atlas/catalogue.json', '--root', '.', '--check')), llamadas)
+
+    def test_sync_refs_lleva_al_declarado_sin_tocar_lo_demas(self):
+        spec = importlib.util.spec_from_file_location(
+            'cav', Path(__file__).resolve().parents[1] / 'scripts' / 'check-asset-versions.py')
+        cav = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cav)
+        v = cav.TRACKED_ASSETS['v1-shell.js']
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            vieja = root / 'vieja.html'
+            vieja.write_text('<script src="/assets/v1-shell.js?v=0viejo"></script>\r\n', encoding='utf-8', newline='')
+            sin = root / 'sin.html'
+            sin.write_text('<script src="/assets/v1-shell.js"></script>', encoding='utf-8')
+            js = root / 'x.js'
+            js.write_text('import("/assets/v1-shell.js?v=0viejo")', encoding='utf-8')
+            with patch.object(cav, 'ROOT', root), \
+                    patch.object(cav, 'git_tracked_html', lambda: iter([vieja, sin])), \
+                    patch.object(cav, 'git_tracked_js', lambda: iter([js])):
+                self.assertEqual(cav.sync_refs(), 0)
+            self.assertEqual(vieja.read_bytes(), f'<script src="/assets/v1-shell.js?v={v}"></script>\r\n'.encode())
+            self.assertEqual(sin.read_text(encoding='utf-8'), '<script src="/assets/v1-shell.js"></script>')
+            self.assertEqual(js.read_text(encoding='utf-8'), f'import("/assets/v1-shell.js?v={v}")')
+
+
+class HerramientaDeMainTest(unittest.TestCase):
+    """#1859: regenerar-pr ejecuta la herramienta de main, con sus módulos, sobre la rama."""
+
+    def test_workflow_runs_main_revision_of_the_tool(self):
+        """#1859: con el script de la rama, una PR antigua seguía sin los arreglos de la herramienta."""
+        wf = (Path(__file__).resolve().parents[1] / '.github' / 'workflows' / 'regenerar-pr.yml').read_text(
+            encoding='utf-8')
+        # Con todos sus módulos (scripts/ entero de main): uno de la rama antigua no tenía git_estado.en_indice y una
+        # lista a mano se quedaba corta, el cierre de imports ya pasa por reading_taxonomy, reading_titles... (#1873).
+        self.assertIn('git archive "$GITHUB_SHA" scripts | tar -x -C "$RUNNER_TEMP/herramientas"', wf)
+        self.assertIn('python "$RUNNER_TEMP/herramientas/scripts/rebase-regenerando.py"', wf)
+        self.assertNotIn('python scripts/rebase-regenerando.py', wf)
+        self.assertIn('REBASE_REGENERANDO_RAIZ="$GITHUB_WORKSPACE"', wf)
+        fuente = (Path(__file__).resolve().parents[1] / 'scripts' / 'rebase-regenerando.py').read_text(encoding='utf-8')
+        self.assertIn('sys.path.insert(0, str(Path(__file__).resolve().parent))', fuente)
+
+    def test_copied_tool_imports_its_own_modules_over_the_branch(self):
+        """Copia de main en RUNNER_TEMP sobre una rama cuyo git_estado no tiene en_indice: gana la copia."""
+        import os
+        import shutil
+        import sys
+        origen = Path(__file__).resolve().parents[1] / 'scripts'
+        with tempfile.TemporaryDirectory() as tmp:
+            herramientas, rama = Path(tmp) / 'herramientas' / 'scripts', Path(tmp) / 'rama'
+            shutil.copytree(origen, herramientas, ignore=shutil.ignore_patterns('__pycache__'))
+            (rama / 'scripts').mkdir(parents=True)
+            (rama / 'scripts' / 'git_estado.py').write_text('VIEJO = True\n', encoding='utf-8')
+            codigo = ('import importlib.util, sys; s = importlib.util.spec_from_file_location("rr", sys.argv[1]); '
+                      'm = importlib.util.module_from_spec(s); s.loader.exec_module(m); '
+                      'print(hasattr(m.git_estado, "en_indice"), m.catalogue_store.allowed_roots()[-1] == m.ROOT.__fspath__())')
+            r = subprocess.run([sys.executable, '-c', codigo, str(herramientas / 'rebase-regenerando.py')],
+                               env={**os.environ, 'REBASE_REGENERANDO_RAIZ': str(rama), 'GITHUB_WORKSPACE': str(rama)},
+                               capture_output=True, text=True, check=True)
+            self.assertEqual(r.stdout.split(), ['True', 'True'])
+

@@ -150,6 +150,20 @@ function landmarkRenamed(href,beforeHtml,afterHtml){
   return `landmark <main> renombrado: #${id} -> #${now}`;
 }
 
+// #1919: the site map no longer lists every book and author (4 MB with 19k
+// fichas, pa11y timed out); it links the paginated catalogue and author
+// listings instead, which reach every ficha. Narrow on purpose: only the map,
+// only book/author fichas, and only if the ficha still exists — a ficha that
+// was deleted still fails here.
+const MAP_PAGE='mapa-del-sitio/index.html';
+function mapListingCovered(page,href){
+  if(page!==MAP_PAGE)return null;
+  const url=href.split('#')[0];
+  if(!/^\/recomendaciones\/(?:libros|autores)\/[^/]+\/$/.test(url))return null;
+  if(!fs.existsSync(`${url.replace(/^\//,'')}index.html`))return null;
+  return 'ficha accesible desde los listados paginados que enlaza el mapa (mapa acotado, #1919)';
+}
+
 // An unresolvable BASE_SHA would make every page look new and pass the gate
 // in vacuum, so the ref is verified before anything else.
 try{execFileSync('git',['rev-parse','--verify',`${BASE}^{commit}`],{stdio:'ignore'});}
@@ -168,7 +182,7 @@ for(const p of paths){
   const beforeHtml=baseText(p),afterHtml=fs.readFileSync(p,'utf8');
   const before=inventory(beforeHtml),after=inventory(afterHtml);
   const removed=before.hrefs.filter(x=>!after.hrefs.includes(x)),added=after.hrefs.filter(x=>!before.hrefs.includes(x));
-  const removedJustification=Object.fromEntries(removed.map(h=>[h,samePublicRoute(h,after.hrefs)||brokenInBaseline(h)||landmarkRenamed(h,beforeHtml,afterHtml)||deprecatedDestination(h)||knownEditorialMigration(h)||retiredAuthorProfile(h)]));
+    const removedJustification=Object.fromEntries(removed.map(h=>[h,samePublicRoute(h,after.hrefs)||brokenInBaseline(h)||landmarkRenamed(h,beforeHtml,afterHtml)||deprecatedDestination(h)||knownEditorialMigration(h)||retiredAuthorProfile(h)||mapListingCovered(p,h)]));
   const unjustified=removed.filter(h=>!removedJustification[h]);
   assert.deepEqual(unjustified,[],`${p}: destinos eliminados sin preservar: ${unjustified.join(', ')}`);
   report.pages[p]={before,after,addedDestinations:added,removedDestinations:removed,removedJustification,metadataChanges:{title:before.title===after.title?null:[before.title,after.title],description:before.description===after.description?null:[before.description,after.description],robots:before.robots===after.robots?null:[before.robots,after.robots],canonical:before.canonical===after.canonical?null:[before.canonical,after.canonical]}};

@@ -51,6 +51,16 @@ const ROUTES = [
   '/aviso-legal',
 ];
 
+// PLAN_ROUTES (scripts/ci_plan.py): en una PR que solo toca páginas sueltas, las rutas de ROUTES que toca. Vacío, o
+// al escribir baselines, todas. Una ruta que no esté en ROUTES no se mide (no tiene baseline).
+function routesToRun() {
+  const wanted = (process.env.PLAN_ROUTES || '').split(',').map((r) => r.trim()).filter(Boolean);
+  if (UPDATE_BASELINE || wanted.length === 0) return ROUTES;
+  const picked = ROUTES.filter((r) => wanted.includes(r));
+  console.log(`visual-regression: ${picked.length} de ${ROUTES.length} ruta(s) acotadas por el plan: ${picked.join(', ')}`);
+  return picked.length ? picked : ROUTES;
+}
+
 const VIEWPORTS = [
   { name: 'mobile', width: 390, height: 844 },
   { name: 'tablet', width: 834, height: 1194 },
@@ -218,7 +228,7 @@ async function main() {
   });
   const results = [];
   try {
-    for (const routePath of ROUTES) {
+    for (const routePath of routesToRun()) {
       for (const viewport of VIEWPORTS) {
         const fileName = slugFor(routePath, viewport.name);
         const baselinePath = path.join(BASELINE_DIR, fileName);

@@ -3,7 +3,7 @@
 Pages admite 1 GB y la carga frena a 850 MB (scripts/presupuesto_sitio.py): con ~55 KB por libro caben ~15.000.
 Workers Static Assets sirve ficheros sin límite de peticiones ni de tamaño total, pero cada Worker admite 20.000
 ficheros (plan Free). El sitio se reparte entre varios Workers de assets (servir un asset no cuenta como invocación,
-comprobado con GraphQL el 27/11; el script de respaldo solo corre si no hay asset, ver RESPALDO_JS) bajo el mismo host:
+comprobado con GraphQL el 27/11; desde el 07/12 los Workers no llevan script, ver SIN SCRIPT) bajo el mismo host:
 
 - el «núcleo» tiene el dominio propio (Custom Domain) y recibe todo lo que no reclama una ruta;
 - cada «fragmento» recibe por ruta de zona `host/<prefijo>*` las URL que empiezan por sus prefijos
@@ -12,7 +12,7 @@ comprobado con GraphQL el 27/11; el script de respaldo solo corre si no hay asse
 El plan (config/workers-reparto.json) está versionado: el despliegue no replanifica, así las rutas no bailan cada
 noche. Avisa al pasar de `umbral_ficheros` en un Worker; al pasar de `maximo_ficheros` replanifica ese despliegue en
 memoria (y avisa para versionar el plan con `planificar --escribir`), así crecer nunca para la publicación. Un fichero va a todo Worker que atiende alguna de sus URL (`d/index.html` también
-se sirve como `d/` y `d`; `x.html` como `x`), así ningún listado queda en un Worker que no recibe su URL.
+se sirve como `d/` y `d` (307 a `d/`); `x.html` como `x` (301 a `x.html`)), así ningún listado queda en un Worker que no recibe su URL.
 
     python scripts/reparto_workers.py planificar --dist .preview-dist [--escribir]
     python scripts/reparto_workers.py repartir --dist .preview-dist --out $RUNNER_TEMP/workers
@@ -39,38 +39,34 @@ WRANGLER = 'wrangler@4.169.0'
 MAX_BYTES_FICHERO = 25 * 1024 * 1024  # límite de Workers Static Assets por fichero
 NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler los interpreta, no los sirve
 
-# html_handling «auto-trailing-slash» (el modo por defecto) responde 307 /x.html -> /x, y todas las canónicas,
-# sitemaps y enlaces del sitio usan /x.html y /d/: producción redirigía su propia URL canónica (postdeploy-deep-audit
-# rojo desde el 05/12). Con «none» se sirve el fichero tal cual; `_redirects` solo hace proxy de / a /index.html y el
-# script corre cuando ningún asset coincide: /d/ sirve su index.html, 301 de /d a /d/ y de /x a /x.html (el contrato
-# de producción exige la barra y conservar la query) y, si no, la página 404 (con su noindex).
-# No hay proxy `/*/ -> /:splat/index.html`: con el destino inexistente, el proxy respondía un 404 VACÍO sin invocar el
-# script (auditoría posdespliegue roja el 06/12: /editoriales/x/ sin noindex). Probado con wrangler dev el 06/12.
-SCRIPT = 'respaldo.mjs'
-REDIRECTS = '/ /index.html 200\n'
-RESPALDO_JS = '''// Generado por scripts/reparto_workers.py: solo corre cuando ninguna ruta de assets coincide.
-export default {
-  async fetch(request, env) {
-    const url = new URL(request.url);
-    const ruta = url.pathname;
-    const ultimo = ruta.split('/').pop();
-    if (ruta.endsWith('/')) {
-      const indice = await env.ASSETS.fetch(new Request(new URL(ruta + 'index.html', url), request));
-      if (indice.status !== 404) return indice;
-    } else if (!/[.][A-Za-z0-9]+$/.test(ultimo)) {
-      for (const [destino, fichero] of [[ruta + '/', ruta + '/index.html'], [ruta + '.html', ruta + '.html']]) {
-        const prueba = await env.ASSETS.fetch(new URL(fichero, url), { method: 'HEAD' });
-        if (prueba.ok) {
-          url.pathname = destino;
-          return Response.redirect(url.toString(), 301);
-        }
-      }
-    }
-    const nf = await env.ASSETS.fetch(new URL('/404.html', url));
-    return new Response(request.method === 'HEAD' ? null : nf.body, { status: 404, headers: nf.headers });
-  }
-};
-'''
+# SIN SCRIPT (07/12): un Worker con script gasta cupo en cada petición que llega al script (100.000 al día en el plan
+# Free; después error 1027 en todo el host: 06/12 con 146.091 invocaciones y 07/12 camino de agotarlo a las 11:30 UTC
+# por bots que piden /d sin barra). Un Worker solo de assets no tiene script: servir assets es gratis e ilimitado y no
+# puede dar 1027 por diseño. Todo lo que hacía el script lo hace ahora la plataforma:
+# - html_handling «auto-trailing-slash»: /d/ sirve d/index.html, /d -> 307 /d/ (conserva la query) y /d/index.html -> 307 /d/.
+# - not_found_handling «404-page»: lo inexistente da la página 404 (con su noindex) y estado 404.
+# - `_redirects` (se aplica antes que los assets): las canónicas del sitio son /x.html, que auto-trailing-slash mandaría
+#   a /x con 307 (postdeploy-deep-audit rojo el 05/12). Por cada x.html que no es índice: `/x.html /x 200` (proxy: la
+#   canónica responde 200 sin redirigir) y `/x /x.html 301` (la forma sin extensión vuelve a la canónica, sin bucle).
+# Probado con wrangler dev el 07/12 (matriz en docs/workers-cupo-protocolo.md). tests/test_reparto_workers.py falla si
+# un wrangler.jsonc vuelve a llevar `main`.
+MAX_REGLAS_ESTATICAS = 2000  # límite de `_redirects` de Workers Static Assets
+CABECERA_REDIRECTS = '# Generado por scripts/reparto_workers.py: canonicas /x.html sin 307 y /x -> /x.html.\n'
+
+
+def reglas_redirects(rels, todos):
+    """Reglas `_redirects` del Worker: proxy 200 de cada /x.html y 301 de /x a /x.html. Si existe x/index.html (en
+    cualquier Worker) /x pertenece al directorio y se deja a auto-trailing-slash."""
+    todos = set(todos)
+    reglas = []
+    for rel in rels:
+        if not rel.endswith('.html') or rel == 'index.html' or rel.endswith('/index.html'):
+            continue
+        x = rel[:-len('.html')]
+        reglas.append(f'/{x}.html /{x} 200')
+        if f'{x}/index.html' not in todos:
+            reglas.append(f'/{x} /{x}.html 301')
+    return reglas
 
 
 def leer_plan(path=PLAN):
@@ -220,10 +216,11 @@ def planificar(rels, plan):
 # ---------------------------------------------------------------- repartir
 
 def wrangler_config(plan, worker):
+    # Sin `main`: Worker solo de assets, cero invocaciones (ver SIN SCRIPT arriba).
     cfg = {'name': worker, 'compatibility_date': plan['compatibility_date'], 'workers_dev': False,
-           'preview_urls': False, 'main': SCRIPT,
-           'assets': {'directory': './dist', 'binding': 'ASSETS', 'html_handling': 'none',
-                      'not_found_handling': 'none'}}
+           'preview_urls': False,
+           'assets': {'directory': './dist', 'html_handling': 'auto-trailing-slash',
+                      'not_found_handling': '404-page'}}
     if worker == plan['nucleo']:
         cfg['routes'] = [{'pattern': plan['host'], 'custom_domain': True}]
     return cfg
@@ -265,6 +262,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
         return asignacion, errores, avisos
     if out.exists():
         shutil.rmtree(out)
+    todos = {r for rs in asignacion.values() for r in rs}
     for w, rels in asignacion.items():
         destino = out / w / 'dist'
         for rel in rels:
@@ -281,8 +279,10 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
         if cabeceras.strip():
             destino.mkdir(parents=True, exist_ok=True)
             (destino / '_headers').write_text(cabeceras.lstrip('\n'), encoding='utf-8')
-        (destino / '_redirects').write_text(REDIRECTS, encoding='utf-8')
-        (out / w / SCRIPT).write_text(RESPALDO_JS, encoding='utf-8')
+        reglas = reglas_redirects(rels, todos)
+        if len(reglas) > MAX_REGLAS_ESTATICAS:
+            return asignacion, [f'{w}: {len(reglas)} reglas en _redirects (máximo {MAX_REGLAS_ESTATICAS})'], avisos
+        (destino / '_redirects').write_text(CABECERA_REDIRECTS + ''.join(r + '\n' for r in reglas), encoding='utf-8')
         (out / w / 'wrangler.jsonc').write_text(json.dumps(wrangler_config(plan, w), indent=2), encoding='utf-8')
     rutas = {f'{plan["host"]}/{p}*': f['worker'] for f in plan.get('fragmentos', []) for p in f['prefijos']}
     resumen = {'host': plan['host'], 'zona': plan['zona'], 'nucleo': plan['nucleo'],

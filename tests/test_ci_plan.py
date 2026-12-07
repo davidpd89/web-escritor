@@ -61,6 +61,36 @@ class Plan(unittest.TestCase):
         self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], exists=lambda f: False)['routes'], [])
         self.assertEqual(plan('pa11y', ['sobre-mi/index.html'], lane='content')['routes'], [])
 
+    def test_lighthouse_y_visual_solo_sus_rutas_tocadas(self):
+        leer = lambda path: (ROOT / path).read_text(encoding='utf-8')  # noqa: E731
+
+        def p(suite, files, **kw):
+            return ci_plan.plan(suite, 'pull_request', 'base', 'head', 'rama', files=files, lane='full',
+                                exists=kw.get('exists', lambda f: True), leer=leer)
+        r = p('lighthouse', ['autor.html', 'sobre-mi/index.html'])
+        self.assertEqual((r['run'], r['shards'], r['routes']), (True, [0], ['/autor.html']))
+        r = p('visual', ['cuaderno/index.html', 'index.html'])
+        self.assertEqual((r['run'], r['routes']), (True, ['/', '/cuaderno/']))
+        for suite in ('lighthouse', 'visual'):
+            r = p(suite, ['sobre-mi/index.html'])
+            self.assertEqual((r['run'], r['routes']), (False, []), suite)  # la portada centinela no cuenta
+            for extra in ('assets/css/site.css', 'scripts/build-reading-list.py'):
+                r = p(suite, ['sobre-mi/index.html', extra])
+                self.assertEqual((r['run'], r['routes']), (True, []), (suite, extra))
+            r = p(suite, ['sobre-mi/index.html'], exists=lambda f: False)  # borrada: completa
+            self.assertEqual((r['run'], r['routes']), (True, []), suite)
+        # Sin poder leer la configuración de la base: suite completa.
+        r = plan('lighthouse', ['autor.html'])
+        self.assertEqual((r['run'], r['routes']), (True, []))
+
+    def test_rutas_de_suite_se_leen_de_la_config_real(self):
+        lh = ci_plan.suite_routes('lighthouse', (ROOT / 'lighthouserc.json').read_text(encoding='utf-8'))
+        self.assertIn('/autor.html', lh)
+        self.assertIn('/', lh)
+        vis = ci_plan.suite_routes('visual', (ROOT / 'qa/visual-regression-browser.mjs').read_text(encoding='utf-8'))
+        self.assertIn('/cuaderno/', vis)
+        self.assertGreaterEqual(len(vis), 5)
+
     def test_routes_por_env_y_no_interpoladas(self):
         wf = yaml.safe_load((ROOT / '.github/workflows/ci-plan.yml').read_text(encoding='utf-8'))
         self.assertIn('routes', wf[True]['workflow_call']['outputs'])
@@ -68,6 +98,11 @@ class Plan(unittest.TestCase):
         pa = (ROOT / '.github/workflows/pa11y-baseline.yml').read_text(encoding='utf-8')
         self.assertIn('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}', pa)
         self.assertEqual(pa.count('needs.plan.outputs.routes'), pa.count('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}'))
+        for wf in ('lighthouse-ci', 'visual-regression-qa'):
+            txt = (ROOT / f'.github/workflows/{wf}.yml').read_text(encoding='utf-8')
+            self.assertIn('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}', txt, wf)
+            self.assertEqual(txt.count('needs.plan.outputs.routes'),
+                             txt.count('PLAN_ROUTES: ${{ needs.plan.outputs.routes }}'), wf)
 
     def test_relevancia_por_suite_igual_que_los_pasos_changes(self):
         self.assertTrue(plan('lighthouse', ['manifest.json'])['run'])
@@ -101,6 +136,62 @@ class Plan(unittest.TestCase):
     def test_tocar_el_selector_de_los_workflows_audita_todo(self):
         r = plan('pa11y', ['scripts/ci_relevante.py'])
         self.assertTrue(r['run'] and r['force'])
+
+
+def indices(files, event='pull_request'):
+    leer = lambda path: (ROOT / path).read_text(encoding='utf-8')  # noqa: E731
+    return ci_plan.plan('indices', event, 'base', 'head', 'rama', files=files, lane='full', leer=leer)
+
+
+class Indices(unittest.TestCase):
+    """content-index-check: cada grupo de la matriz solo corre si la PR cambia algo que lean sus chequeos."""
+
+    def test_docs_tests_y_ci_solo_general(self):
+        for files in (['docs/x.md'], ['tests/test_x.py', '.ci/informe.md'], ['README.md'],
+                      ['.github/workflows/pa11y-baseline.yml'], ['scripts/fichero_que_nadie_usa_xyz.py']):
+            r = indices(files)
+            self.assertEqual((r['grupos'], sorted(r['omitidos'])), (['general'], ['catalogo', 'paginas']), files)
+
+    def test_un_script_alcanzable_corre_su_grupo(self):
+        self.assertIn('catalogo', indices(['scripts/build-reading-catalogue.py'])['grupos'])
+        self.assertIn('paginas', indices(['scripts/check-copy-tildes.py'])['grupos'])
+
+    def test_lo_publicado_y_el_propio_workflow_corren_todo(self):
+        for f in ('index.html', 'data/content-registry.json', 'assets/css/site.css', 'scripts/brevo/x.py',
+                  'scripts/requirements.txt', '.github/workflows/content-index-check.yml',
+                  '.github/actions/materializar/action.yml'):
+            r = indices([f])
+            self.assertEqual((sorted(r['grupos']), r['omitidos']), (['catalogo', 'general', 'paginas'], []), f)
+
+    def test_plan_tocado_o_fuera_de_pr_matriz_por_defecto(self):
+        for r in (indices(['scripts/ci_plan.py']), indices(['docs/x.md'], event='push')):
+            self.assertEqual((r['run'], r['grupos'], r['omitidos']), (True, [], []))
+
+    def test_base_ilegible_matriz_por_defecto(self):
+        def falla(path):
+            raise OSError('sin base')
+        r = ci_plan.plan('indices', 'pull_request', 'b', 'h', 'r', files=['docs/x.md'], lane='full', leer=falla)
+        self.assertEqual((r['grupos'], r['omitidos']), ([], []))
+
+    def test_alcanzables_sigue_menciones_con_guion_o_guion_bajo(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d)
+            (p / 'build-a.py').write_text('"""No usa suelto.py."""\nimport b_mod  # ni comentado_x\n',
+                                          encoding='utf-8')
+            (p / 'b_mod.py').write_text("load('c-x.py')\n", encoding='utf-8')
+            (p / 'c_x.py').write_text('', encoding='utf-8')
+            (p / 'suelto.py').write_text('', encoding='utf-8')
+            (p / 'comentado_x.py').write_text('', encoding='utf-8')
+            (p / 'build-ab.py').write_text('', encoding='utf-8')
+            (p / 'gen-1.py').write_text('', encoding='utf-8')
+            yaml_txt = '# suelto.py no\nrun: python scripts/build-a.py --check'
+            self.assertEqual(ci_plan.alcanzables([yaml_txt], p), {'build-a', 'b_mod', 'c_x'})
+            # Un glob (clave de caché de materializar) alcanza todo lo que encaja.
+            self.assertEqual(ci_plan.alcanzables(["hashFiles('scripts/gen-*.py')"], p), {'gen-1'})
+            # Python roto: se lee entero, ante la duda relevante.
+            (p / 'b_mod.py').write_text("def (:\n# suelto.py\n", encoding='utf-8')
+            self.assertIn('suelto', ci_plan.alcanzables([yaml_txt], p))
 
 
 class Workflows(unittest.TestCase):
@@ -163,7 +254,10 @@ class Workflows(unittest.TestCase):
         self.assertEqual((checkout['filter'], checkout['sparse-checkout'], checkout['fetch-depth']), ('blob:none', 'scripts', 0))
         self.assertIn('git archive "${BASE_SHA:-origin/main}" scripts', pasos[1]['run'])
         salidas = set(plan_wf[True]['workflow_call']['outputs'])  # yaml lee la clave `on` como True
-        self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget', 'force', 'routes'})
+        self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget', 'force', 'routes', 'grupos',
+                                   'omitidos'})
+        # La PR que estrena una suite se planifica con la base, que aún no la conoce (rc 2): suite completa, no rojo.
+        self.assertIn('[ "$rc" -eq 2 ] || exit "$rc"', pasos[1]['run'])
 
 
 if __name__ == '__main__':

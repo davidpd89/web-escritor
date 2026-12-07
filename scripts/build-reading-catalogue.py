@@ -88,6 +88,10 @@ def facet_categories(cats):
 PRICE_FIELDS = {'precio_centimos', 'precio_referencia_centimos'}
 # Una oferta solo se muestra si Amazon la confirmó hace como mucho estos días; después desaparece sola.
 OFFER_MAX_DAYS = 3
+# Día del último barrido de precios (máxima fecha_verificacion con precio). Las ofertas reconfirmadas ese día
+# no llevan fecha en el HTML: el navegador la lee de ofertas-estado.json, así reconfirmar no reescribe fichas.
+OFFERS_SWEEP = ''
+OFFERS_STATE_PATH = 'recomendaciones/ofertas-estado.json'
 BOOK_FIELDS = set("id slug titulo autores descripcion_breve estado portada_local portada_fuente_url portada_edicion_verificada autorizacion_o_base_uso portada_fecha_revision portada_ancho portada_alto fuente_bibliografica_url fecha_verificacion descripcion_original_confirmada url_amazon_afiliada isbn13 edicion editorial fecha_publicacion anio_publicacion numero_paginas fuente_publicacion_url idioma edad_recomendada fuente_edad_url avisos_contenido lectura_personal_confirmada evidencia_lectura autoria_propia resenas fragmento_url fecha_actualizacion editorial_catalogo_slug pvp_centimos pvp_fecha_verificacion audio_descripcion audio_voz formatos_compra fragmento_texto fragmento_uso_autorizado fragmento_base_uso audio_fragmento".split())
 FORMATS = {"tapa-blanda": "Tapa blanda", "tapa-dura": "Tapa dura", "ebook": "Kindle", "audiolibro": "Audiolibro"}
 BOOK_FIELDS.update({'editorial_slug', 'formato_edicion', 'amazon_busqueda_isbn', 'fecha_publicacion_parcial', 'precios_amazon_revision', 'formatos_amazon_buscados', 'formatos_pagina_buscados', 'portadas_amazon_buscadas', 'portada_sustituida'})
@@ -405,7 +409,12 @@ def validate(data, root, actual):
     for b in books:
         if b["estado"] != "borrador":
             require(b["id"] in with_active, f"{b['id']}: sin categoría activa", libro=b['id'])
-    return [b for b in books if b["estado"] == "publicado"]
+    published = [b for b in books if b["estado"] == "publicado"]
+    # Toda forma de pintar pasa por aquí (render_outputs, tests que llaman a render_hub/render_book): fijar el
+    # barrido solo en render_outputs dejaba al resto pintando sin él y el hub no casaba con el generado (#1873).
+    global OFFERS_SWEEP  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
+    OFFERS_SWEEP = offers_sweep(published)
+    return published
 
 
 def url(b):
@@ -1310,8 +1319,8 @@ def format_box(b, compact=False, anchor=None):
         if o:
             price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver precio'
             found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
-            # Porcentaje rojo junto al precio; el navegador lo quita si la comprobación caduca (data-offer-checked).
-            badge = f' <em class="catalogue-format__off" data-offer-checked="{esc(o["fecha_verificacion"])}">-{found[1]} %</em>' if found else ''
+            # Porcentaje rojo junto al precio; el navegador lo muestra solo si la comprobación sigue vigente.
+            badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
             said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
             cells.append(f'<li><a class="catalogue-format{" is-primary" if f == main else ""}" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} en Amazon (otra pestaña)</span></a></li>')
         elif (search := amazon_format_search(b, f)):
@@ -1495,12 +1504,23 @@ def age_order(c):
     return (2, ages[0], ages[-1] if len(ages) > 1 else 99)
 
 
+def offer_checked_attr(o):
+    """Fecha propia solo si la oferta no se reconfirmó en el último barrido; si no, la pone ofertas-estado.json."""
+    return '' if o['fecha_verificacion'] == OFFERS_SWEEP else f' data-offer-checked="{esc(o["fecha_verificacion"])}"'
+
+
+def offers_sweep(books):
+    """Último barrido: la fecha más reciente de una oferta con precio de Amazon."""
+    return max((o['fecha_verificacion'] for b in books for o in amazon_prices(b) if o.get('fecha_verificacion')), default='')
+
+
 def format_discounts(b, anchor=None):
-    """«formato:%:fecha» del descuento sobre el precio de referencia de Amazon; el navegador lo retira al caducar."""
+    """«formato:%» (reconfirmada en el último barrido) o «formato:%:fecha» del descuento sobre el precio de referencia de Amazon; el navegador lo retira al caducar."""
     out = []
     for o in amazon_prices(b):
         if found := price_discount(b, o, anchor):
-            out.append(f"{o['formato']}:{found[1]}:{o['fecha_verificacion']}")
+            checked = '' if o['fecha_verificacion'] == OFFERS_SWEEP else ':' + o['fecha_verificacion']
+            out.append(f"{o['formato']}:{found[1]}{checked}")
     return ' '.join(out)
 
 
@@ -2989,33 +3009,37 @@ def merge_registry(previous, generated):
 
 
 def render_map(original, books, authors=(), publishers=(), author_pages=1, genres=()):  # skipcq: PY-R1000
+    """Bloque del catálogo en el mapa del sitio: listados paginados, editoriales y géneros.
+
+    Ni libro a libro ni autor a autor: con 19 217 fichas el mapa pesaba 4 MB y pa11y lo agotaba en la carga del
+    07/12. Cada ficha y cada autor se alcanzan por las páginas del catálogo y de autores, que el mapa enlaza todas;
+    así el mapa crece con el número de páginas (1/CATALOGUE_PAGE_SIZE), no con el de libros.
+    `authors` queda en la firma por compatibilidad con los llamadores."""
+    del authors
     start, end = '<!-- reading-catalogue-map:start -->', '<!-- reading-catalogue-map:end -->'
     original = re.sub(re.escape(start) + r'[\s\S]*?' + re.escape(end) + r'\n?', '', original)
     if not books:
         return original
-    links = ''.join(f'<li><a href="{url(b)}">{esc(b["titulo"])} — {esc(", ".join(b["autores"]))}</a></li>' for b in books)
     continuation_links = ''.join(f'<li><a href="{catalogue_page_url(n)}">Catálogo: página {n}</a></li>' for n in range(2, math.ceil(len(books) / CATALOGUE_PAGE_SIZE) + 1))
-    author_links = ''.join(f'<li><a href="{author_url(a)}">{esc(a["nombre"])}</a></li>' for a in authors if any(a['nombre'] in b['autores'] for b in books))
-    block = start + '<section class="directory-section"><h2>Libros recomendados</h2><p><a href="/recomendaciones/">Explorar el catálogo de lectura</a> · <a href="/recomendaciones/autores/">Autores</a> · <a href="/recomendaciones/editoriales/">Editoriales del catálogo</a> · <a href="' + PHOTO_CREDITS_URL + '">Créditos de las fotos de autores</a></p><details class="directory-reading-books"><summary>Ver las fichas de lectura</summary><ul class="directory-list">' + links + '</ul></details></section>' + end + '\n'
-    if author_links:
-        block = block.replace('</section>', '<details class="directory-reading-books"><summary>Ver autores del catálogo</summary><ul class="directory-list">' + author_links + '</ul></details></section>')
     continuation_links += ''.join(f'<li><a href="{authors_page_url(n)}">Autores: página {n}</a></li>' for n in range(2, author_pages + 1))
     continuation_links += ''.join(f'<li><a href="{publisher_page_url(p, n)}">{esc(p["nombre"])}: página {n}</a></li>' for p in publishers for n in range(2, publisher_page_count(p, books) + 1))
+    block = start + '<section class="directory-section"><h2>Libros recomendados</h2><p><a href="/recomendaciones/">Explorar el catálogo de lectura</a> · <a href="/recomendaciones/autores/">Autores</a> · <a href="/recomendaciones/editoriales/">Editoriales del catálogo</a> · <a href="' + PHOTO_CREDITS_URL + '">Créditos de las fotos de autores</a></p>'
     if continuation_links:
-        block = block.replace('<details', '<ul class="directory-list">' + continuation_links + '</ul><details', 1)
+        block += '<details class="directory-reading-books"><summary>Ver todas las páginas del catálogo</summary><ul class="directory-list">' + continuation_links + '</ul></details>'
     publisher_links = ''.join(f'<li><a href="{publisher_url(p)}">{esc(p["nombre"])}</a></li>' for p in publishers if any(b.get('editorial_catalogo_slug') == p['slug'] for b in books))
     if publisher_links:
-        block = block.replace('</section>', '<details class="directory-reading-books"><summary>Ver editoriales del catálogo</summary><ul class="directory-list">' + publisher_links + '</ul></details></section>')
+        block += '<details class="directory-reading-books"><summary>Ver editoriales del catálogo</summary><ul class="directory-list">' + publisher_links + '</ul></details>'
     if genres:
         genre_links = '<li><a href="' + GENRES_BASE + '">Libros por género</a></li>' + ''.join(f'<li><a href="{genre_url(c)}">Libros de {esc(_genre_label(c))}</a></li>' for c in genres)
-        block = block.replace('</section>', '<details class="directory-reading-books"><summary>Ver géneros del catálogo</summary><ul class="directory-list">' + genre_links + '</ul></details></section>')
+        block += '<details class="directory-reading-books"><summary>Ver géneros del catálogo</summary><ul class="directory-list">' + genre_links + '</ul></details>'
+    block += '</section>' + end + '\n'
     require('</main>' in original, 'Mapa del sitio sin main')
     return original.replace('</main>', block + '</main>', 1)
 
 
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
-    books = validate(data, root)
+    books = validate(data, root)  # fija OFFERS_SWEEP
     OWN_TEXTS.clear()
     OWN_TEXTS.update(load_own_texts(root))
     AUTHOR_TEXTS.clear()
@@ -3062,6 +3086,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         outputs[GENRES_BASE.lstrip('/') + 'index.html'] = render_genres_index(hubs, books, template)
     outputs[ICS_PATH] = render_release_ics(books)
     outputs[DEALS_PATH] = render_deals(books)
+    outputs[OFFERS_STATE_PATH] = json.dumps({'schema_version': 1, 'comprobado': OFFERS_SWEEP}) + '\n'
     outputs[LLMS_PATH] = render_llms_index(data, books, active_authors, active_publishers)
     existing = root / 'recomendaciones/libros'
     orphans = [p for p in existing.glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]

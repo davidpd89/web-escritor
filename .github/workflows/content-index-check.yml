@@ -17,14 +17,37 @@ jobs:
   # Los chequeos recorren el sitio entero y en serie sumaban ~30 min (run 46842065447: el catálogo 7,5 min, cada
   # chequeo de páginas 1,5-2 min). Van en tres grupos paralelos por tiempo medido; cada paso declara su grupo y
   # tests/test_content_index_grupos.py exige que todo chequeo esté en exactamente uno de los grupos de la matriz.
+  # 06/12: el plan (scripts/ci_plan.py, suite indices) decide qué grupos tienen algo que comprobar en una PR; los
+  # demás salen como `omitido` con el mismo nombre de check (obligatorio en el ruleset) sin checkout ni Python.
+  # Plan caído o sin salida: la matriz completa.
+  plan:
+    uses: ./.github/workflows/ci-plan.yml
+    with:
+      suite: indices
+
+  omitido:
+    name: content-indexes (${{ matrix.grupo }})
+    needs: plan
+    if: ${{ !cancelled() && needs.plan.outputs.omitidos != '' && needs.plan.outputs.omitidos != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    strategy:
+      matrix:
+        grupo: ${{ fromJSON(needs.plan.outputs.omitidos) }}
+    steps:
+      - name: Nada que comprobar en este grupo
+        run: echo "La PR no cambia nada que lean los chequeos de ${{ matrix.grupo }} (plan de CI, suite indices)."
+
   grupo:
     name: content-indexes (${{ matrix.grupo }})
+    needs: plan
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        grupo: [catalogo, paginas, general]
+        grupo: ${{ fromJSON(needs.plan.outputs.grupos || '["catalogo", "paginas", "general"]') }}
     steps:
       - uses: actions/checkout@v7
         with:

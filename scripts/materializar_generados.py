@@ -26,7 +26,7 @@ GENERADOS = (
     'pagefind/*', 'recomendaciones/*.html', 'editoriales/*.html', 'editoriales-sitemap.xml', 'sitemap*.xml',
     'mapa-del-sitio/index.html', 'assets/page-order.generated.js',
     'data/content-registry.json', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt',
-    'recomendaciones/ofertas.json', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
+    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
 )
 # Hasta aquí se crean rutas nuevas; los siguientes leen `git ls-files` y necesitan verlas registradas.
 CREAN_RUTAS = (
@@ -87,7 +87,10 @@ def construir(root: Path = ROOT, antes_de_indexar=None) -> None:
 
 
 def _git(root: Path, *args: str) -> str:
-    return subprocess.run(['git', *args], cwd=root, capture_output=True, text=True, encoding='utf-8').stdout
+    # check=True: si git falla, la huella saldría de un conjunto vacío (siempre la misma) y lo generado se daría
+    # por al día sin estarlo. Mejor fallar que adivinar, como `versionado`.
+    return subprocess.run(['git', *args], cwd=root, capture_output=True, text=True, encoding='utf-8',
+                          check=True).stdout
 
 
 def huella(root: Path = ROOT) -> str:
@@ -100,6 +103,20 @@ def huella(root: Path = ROOT) -> str:
     return h.hexdigest()
 
 
+def versionado(root: Path = ROOT) -> bool:
+    """¿Sigue lo generado en git (antes del corte)? Si git no responde, lanza: mejor fallar que adivinar."""
+    salida = subprocess.run(['git', 'ls-files', '--', TESTIGO], cwd=root, capture_output=True, text=True,
+                            encoding='utf-8', check=True).stdout
+    return bool(salida.strip())
+
+
+def _a_github_output(clave: str, valor: bool) -> None:
+    salida = os.environ.get('GITHUB_OUTPUT')
+    if salida:
+        with open(salida, 'a', encoding='utf-8') as f:
+            f.write(f"{clave}={'true' if valor else 'false'}" + chr(10))
+
+
 def asegurar(root: Path = ROOT) -> bool:
     """Deja lo generado al día antes de una suite que lo lee; devuelve si construyó.
 
@@ -107,7 +124,7 @@ def asegurar(root: Path = ROOT) -> bool:
     construye solo si cambiaron las fuentes desde la última vez (huella en .local/), así los tests no tienen que
     construir cada uno en un directorio temporal: se materializa una vez, igual que en CI con la acción.
     """
-    if _git(root, 'ls-files', '--', TESTIGO).strip():
+    if versionado(root):
         return False
     actual, marca = huella(root), root / HUELLA
     if (root / TESTIGO).exists() and marca.exists() and marca.read_text(encoding='utf-8') == actual:
@@ -127,12 +144,15 @@ def comprobar(root: Path = ROOT, assets: bool = True) -> None:
 
 
 def main(argv: list[str]) -> int:
+    if '--versionado' in argv:
+        # La acción materializar no restaura la caché si el checkout ya trae lo generado (CI-017: ocho restauraciones
+        # inútiles, ~97 s de runner por PR en #1881).
+        v = versionado()
+        print(f"versionado={'true' if v else 'false'}")
+        _a_github_output('versionado', v)
+        return 0
     if '--asegurar' in argv:
-        construido = asegurar()
-        salida = os.environ.get('GITHUB_OUTPUT')
-        if salida:  # la acción materializar solo guarda caché si de verdad construyó
-            with open(salida, 'a', encoding='utf-8') as f:
-                f.write(f"construido={'true' if construido else 'false'}" + chr(10))
+        _a_github_output('construido', asegurar())   # la acción solo guarda caché si de verdad construyó
         return 0
     if '--check' not in argv:
         construir()
