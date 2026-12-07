@@ -284,7 +284,9 @@ def rederivar_catalogo(root: Path = ROOT) -> bool:
     import json
     from datetime import date
     from reading_ratings_refresh import write_changed
-    from reading_taxonomy import repair_classification
+    from reading_taxonomy import repair_classification, use_verdicts_file
+    # Los veredictos de la rama, no los del árbol de este script (el de main en Actions): la PR de textos los añade.
+    use_verdicts_file(root / 'data' / 'reading-classification-verdicts.json')
     path = root / CATALOGO
     data = catalogue_store.load(path)
     repair_classification(data, today=date.today().isoformat())

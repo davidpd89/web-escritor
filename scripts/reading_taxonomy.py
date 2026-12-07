@@ -898,7 +898,19 @@ def reviewed(book: dict) -> bool:
     return book.get('id') in _published_verdicts()
 
 
-def load_verdicts(path: Path = VERDICTS_FILE) -> dict:
+def use_verdicts_file(path: Path) -> None:
+    """Apunta los veredictos a otro árbol (el de la rama de una PR) y olvida los ya leídos.
+
+    VERDICTS_FILE sale de la ubicación de este módulo: si es el de main copiado a otro directorio (regenerar-pr.yml
+    ejecuta las herramientas de main sobre el checkout de la rama), sus veredictos son los de main y una PR que
+    añade veredictos se rederivaba sin ellos."""
+    global VERDICTS_FILE
+    VERDICTS_FILE = Path(path)
+    _published_verdicts.cache_clear()
+
+
+def load_verdicts(path: Path | None = None) -> dict:
+    path = VERDICTS_FILE if path is None else path
     try:
         data = json.loads(path.read_text(encoding='utf-8'))
     except (OSError, ValueError):

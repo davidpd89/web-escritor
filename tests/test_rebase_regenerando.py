@@ -322,3 +322,31 @@ class HerramientaDeMainTest(unittest.TestCase):
                                capture_output=True, text=True, check=True)
             self.assertEqual(r.stdout.split(), ['True', 'True'])
 
+
+class RederivarConVeredictosDeLaRamaTest(unittest.TestCase):
+    """regenerar-pr.yml corre las herramientas de main sobre la rama: los veredictos son los de la rama (06/12, #1902)."""
+
+    def test_el_catalogo_se_rederiva_con_los_veredictos_de_la_rama_no_con_los_de_las_herramientas(self):
+        import json
+        import sys
+        sys.path.insert(0, str(rr.ROOT / 'scripts'))
+        import reading_taxonomy as tax
+        vistos = []
+        guardado = tax.VERDICTS_FILE
+        libro = {'id': 'isbn-nuevo-de-la-rama'}
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                raiz = Path(tmp)
+                (raiz / 'data').mkdir()
+                (raiz / 'data' / 'reading-classification-verdicts.json').write_text(
+                    json.dumps({libro['id']: {'gen': ['romance'], 'pub': 'a'}}), encoding='utf-8')
+                catalogo = {'libros': [], 'categorias': [], 'libro_categorias': []}
+                espia = lambda *a, **k: vistos.append((set(tax.load_verdicts()), tax.reviewed(libro)))  # noqa: E731
+                with patch.object(rr.catalogue_store, 'load', return_value=catalogo), \
+                        patch.object(rr.catalogue_store, 'save', return_value=False), \
+                        patch.object(tax, 'repair_classification', side_effect=espia):
+                    rr.rederivar_catalogo(raiz)
+        finally:
+            tax.use_verdicts_file(guardado)
+        self.assertEqual(vistos, [({libro['id']}, True)])
+
