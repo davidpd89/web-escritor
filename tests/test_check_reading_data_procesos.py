@@ -133,11 +133,12 @@ class ProcesosTest(unittest.TestCase):
         self.assertEqual(fallos, [{'test': 'test_colgado', 'tipo': 'tiempo', 'texto': 'sin terminar en 3 s'}])
 
     def test_solo_separa_unittest_de_scripts_y_sin_solo_va_todo(self):
-        self.assertEqual(puerta.elegidos(['--solo', 'a.B.test_c,tests/test-x.py', '--fallos', 'f']),
-                         (['a.B.test_c'], ['test-x.py']))
-        todos, scripts = puerta.elegidos(['--fallos', 'f'])
+        self.assertEqual(puerta.elegidos(['--solo', 'a.B.test_c,tests/test-x.py,scripts/check-x.py --check', '--fallos', 'f']),
+                         (['a.B.test_c'], ['test-x.py'], ['scripts/check-x.py --check']))
+        todos, scripts, artefacto = puerta.elegidos(['--fallos', 'f'])
         self.assertEqual(todos, puerta.contracts())
         self.assertIsNone(scripts)
+        self.assertEqual(artefacto, [], 'el artefacto solo va en la pasada amplia')
 
     def test_main_deja_el_json_de_fallos_que_lee_la_carga(self):
         out = self.root / 'f.json'
@@ -146,6 +147,52 @@ class ProcesosTest(unittest.TestCase):
         self.assertEqual(code, 1)
         fallos = json.loads(out.read_text(encoding='utf-8'))
         self.assertEqual(sum(1 for f in fallos if f.get('libros')), 1)
+
+
+SEO_MAL = '''print("FAIL — 1 SEO meta quality issue(s):")
+print("- Duplicate description in ['recomendaciones/libros/a-9780000000001/index.html']")
+raise SystemExit(1)
+'''
+READINESS = '''CHECKS = [
+    ("bien", "python scripts/check-bien.py --check"),
+    ("seo", "python scripts/check-seo.py"),
+    ("test en script", "python tests/test-x.py"),
+    ("node", "node qa/x.mjs"),
+]
+'''
+
+
+class ArtefactoTest(unittest.TestCase):
+    """07/12: #1926 cayó en «Comprobaciones del artefacto» por una meta description repetida entre dos fichas nuevas;
+    ese comprobador no corría en la carga y se perdió el lote. La pasada amplia corre los de release-readiness."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        (self.root / 'scripts').mkdir()
+        (self.root / 'scripts/release-readiness.py').write_text(READINESS, encoding='utf-8')
+        (self.root / 'scripts/check-bien.py').write_text('import sys; assert sys.argv[1:] == ["--check"]', encoding='utf-8')
+        (self.root / 'scripts/check-seo.py').write_text(SEO_MAL, encoding='utf-8')
+
+    def test_la_lista_sale_de_release_readiness_y_solo_son_scripts(self):
+        self.assertEqual(puerta.comprobaciones_del_artefacto(self.root), ['scripts/check-bien.py --check', 'scripts/check-seo.py'])
+        reales = puerta.comprobaciones_del_artefacto()
+        self.assertIn('scripts/check-seo-meta-quality.py', reales)
+        self.assertTrue(all(r.startswith('scripts/') for r in reales), reales)
+
+    def test_corre_con_sus_argumentos_y_guarda_la_salida_que_cita_la_ficha(self):
+        fallos = puerta.run_artefacto(puerta.comprobaciones_del_artefacto(self.root), root=self.root)
+        self.assertEqual([(f['test'], f['tipo']) for f in fallos], [('scripts/check-seo.py', 'fallo')])
+        self.assertIn('a-9780000000001', fallos[0]['texto'])
+
+    def test_va_en_la_amplia_y_se_repite_con_solo(self):
+        with unittest.mock.patch.object(puerta, 'ROOT', self.root), unittest.mock.patch.object(puerta, 'amplia', lambda: []):
+            self.assertEqual(puerta.elegidos(['--amplia'])[2], ['scripts/check-bien.py --check', 'scripts/check-seo.py'])
+            out = self.root / 'f.json'
+            code = puerta.main(['--solo', 'scripts/check-seo.py', '--fallos', str(out)])
+        self.assertEqual(code, 1)
+        self.assertEqual([f['test'] for f in json.loads(out.read_text(encoding='utf-8'))], ['scripts/check-seo.py'])
 
 
 if __name__ == '__main__':

@@ -1,46 +1,53 @@
 {
   "id": "isbn-9791387928285",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo, se sitúa entre el misterio y la historia, por lo que encaja con lectores interesados en ambos campos. Sus 336 páginas ofrecen una extensión intermedia; no es la elección más ajustada para quien busque una guía práctica o un libro de desarrollo personal.",
+      "texto": "Encaja con lectores adultos de novela negra interesados en investigaciones criminales, corrupción y relaciones de poder. La trama combina un asesinato, el robo de un cuadro y las conexiones entre distintos grupos de influencia; no se plantea como un misterio juvenil ni como una historia de detectives centrada únicamente en resolver un enigma aislado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela negra de investigación periodística y policial ambientada en Segovia. Jean Ezequiel investiga la muerte de un conocido ladrón y un robo de arte junto a Teresa Trajano y Rodolfa Vals, mientras aparecen conexiones entre las mafias internacionales, los intereses económicos y el futuro de una comunidad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Criminales sin sombra (Salamandra Black) está disponible en tapa blanda, con una edición de Salamandra de 336 páginas en castellano. Es una opción de lectura en papel con cubierta flexible, frente a la encuadernación rígida de una tapa dura; su extensión permite valorar el tamaño del volumen antes de elegirlo.",
+      "texto": "La tapa blanda concentra sus 336 páginas en un volumen físico de Salamandra. Es el único formato disponible de Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo, publicado en castellano; su extensión permite seguir la investigación completa en una sola edición.",
       "evidencias": [
         "titulo",
+        "autores",
         "edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo, se aproxima por el misterio a El cuerpo equivocado (Novela de intriga), de Jorge Ortega, aunque este último se presenta expresamente como novela. También comparte el interés histórico con El baile de las que sobran (Novela histórica), de Fermina Cañaveras; la diferencia está en el peso del misterio frente al enfoque de novela histórica.",
+      "texto": "«1001 Maneras de matarte», de Lourdes Tello, comparte la presencia del crimen desde su propio título, aunque los datos del catálogo no permiten establecer una trama común más concreta. Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo, desarrolla una investigación sobre un asesinato y un robo de arte, con corrupción y redes de poder en Segovia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467083910",
-        "isbn-9788425377105"
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18e5f29db3741373",
+  "fuente_hash": "df52ff6621bb7629",
   "origen": "chatgpt-web"
 }

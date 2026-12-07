@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Islotes (GROU) se sitúa entre las biografías, las memorias y el ensayo, por lo que encaja con lectores interesados en esos tipos de escritura. No responde a la búsqueda de una novela de ficción ni de un manual técnico; José Luis Marín Aznárez firma una obra de 192 páginas.",
+      "texto": "Se dirige a lectores interesados en los testimonios personales sobre la enfermedad crónica y sus consecuencias emocionales. Su perspectiva autobiográfica encaja menos con quienes buscan instrucciones clínicas para gestionar la diabetes o controlar la glucosa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La enfermedad crónica sirve de punto de partida para examinar la identidad, la vergüenza y la relación con el propio cuerpo. José Luis Marín Aznárez incorpora experiencias familiares y de psicoterapia para reflexionar sobre el miedo a morir y la necesidad de control.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Islotes (GROU) se presenta en tapa blanda y tiene 192 páginas. Este formato permite llevar el volumen en el bolso o la mochila y consultar pasajes en papel, sin depender de un dispositivo de lectura.",
+      "texto": "Sus 192 páginas en tapa blanda ofrecen una extensión manejable para distribuir la lectura en sesiones breves. El formato físico permite anotar reflexiones personales junto a los pasajes dedicados a la enfermedad y la identidad.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Islotes (GROU) puede compararse con Andrés Manuel. Una biografía en 50 episodios / Andrés Manuel: A Biography in 50 Episodes por su relación con la escritura biográfica, aunque este último anuncia una vida organizada en episodios. Alfred y Emily (Narrativa) ofrece otra referencia vinculada a la narración de vidas, mientras que Islotes (GROU) está clasificado también como ensayo.",
+      "texto": "Comparte con Antoni Gaudí (Contemporánea | Ensayo) el interés por una trayectoria vital como materia de reflexión. Gijs van Hensbergen dedica su obra a una figura concreta, mientras que José Luis Marín Aznárez examina su propia experiencia con la enfermedad y sus repercusiones emocionales.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426438515",
-        "isbn-9786073873154"
+        "isbn-9788466388306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32d6c50dbd3d7a02",
+  "fuente_hash": "eb1f806c7586acff",
   "origen": "chatgpt-web"
 }

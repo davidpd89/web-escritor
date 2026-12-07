@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Leyenda del Samurái: el libro del viento, de Jiro Taniguchi, encaja con lectores de cómic histórico interesados en los samuráis y los enfrentamientos políticos del Japón del período Edo. Su trama gira alrededor de un espadachín y unos documentos robados cuya recuperación podría impedir una guerra civil; no está planteada como una historia contemporánea.",
+      "texto": "La Leyenda del Samurái: el libro del viento se dirige a lectores de cómic histórico interesados en espadachines, intrigas políticas y conflictos militares. Su trama transcurre en el Japón del período Edo y gira alrededor de unos documentos robados. No plantea una aventura contemporánea ni una historia desligada de las disputas de poder.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La Leyenda del Samurái: el libro del viento es un cómic de ambientación histórica construido alrededor de una misión de recuperación y una amenaza política. Jubei Yagyu debe encontrar las Crónicas Secretas Yagyu, mientras el enfrentamiento entre el Shogun y el antiguo Emperador pone en riesgo la estabilidad de Japón. La lealtad a los Tokugawa condiciona su cometido.",
+      "texto": "La Leyenda del Samurái: el libro del viento propone una aventura histórica articulada alrededor de una misión de recuperación. Jubei Yagyu debe encontrar las Crónicas Secretas Yagyu para impedir que el enfrentamiento entre el Shogun y el antiguo Emperador desemboque en una guerra civil. El trasfondo político determina la urgencia de la misión.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -23,19 +22,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Leyenda del Samurái: el libro del viento se ofrece en tapa blanda, con 232 páginas en castellano. La edición de Planeta Cómic es rústica sin solapas y con sobrecubierta, por lo que reúne la lectura y su presentación física en un único volumen. Es la opción indicada para quien quiera conservar este cómic en papel.",
+      "texto": "La Leyenda del Samurái: el libro del viento está disponible en tapa blanda, con 232 páginas. La edición de Planeta Cómic se presenta en rústica sin solapas y con sobrecubierta, para una lectura y conservación en papel. Es el formato indicado para quien prefiera consultar físicamente las páginas de esta obra gráfica.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
         "editorial",
-        "idioma"
+        "edicion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Leyenda del Samurái: el libro del viento puede compararse con Héroe Fugitivo nº 17 por su presencia de enfrentamientos militares y estrategias de combate. La obra de Jiro Taniguchi sitúa su conflicto en el Japón del período Edo y lo vincula a unos documentos secretos; el título de Yusei Matsui destaca las tácticas de huida frente a un ejército superior.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388103599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f55717269f6e2a2",
+  "fuente_hash": "e47a9fbbb16d0b5f",
   "origen": "chatgpt-web"
 }

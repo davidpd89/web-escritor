@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La era de la farfolla (Serie ENDEBATE) se dirige a lectores que buscan un ensayo de Daniel Gascón en lugar de una obra narrativa. Su clasificación como ensayo lo diferencia de las novelas de ficción y de los libros organizados como manuales de ejercicios.",
+      "texto": "La era de la farfolla (Serie ENDEBATE) se dirige a lectores adultos interesados en el ensayo de Daniel Gascón. Sus 136 páginas presentan una extensión relativamente breve dentro de la no ficción; no responde a la búsqueda de una novela con personajes y una trama narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La era de la farfolla (Serie ENDEBATE) cuenta con una edición en tapa blanda de 136 páginas, publicada por Debate. Su extensión permite distribuir la lectura del ensayo en pocas sesiones y conservar un ejemplar físico para futuras consultas.",
+      "texto": "La era de la farfolla (Serie ENDEBATE) está disponible en tapa blanda, con 136 páginas en castellano. La edición de Debate reúne el texto en un volumen físico de extensión breve, que puede transportarse sin el peso de una obra ensayística de mayor tamaño.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La era de la farfolla (Serie ENDEBATE) puede compararse con Los nuevos Bartleby: Crónica de un cansancio colectivo por la presencia de Daniel Gascón en ambas autorías. La diferencia bibliográfica está en la firma compartida con Herman Melville del segundo título, mientras que el primero aparece atribuido únicamente a Daniel Gascón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399075762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2fe56878daebeb8",
+  "fuente_hash": "28175ea46c02f0cb",
   "origen": "chatgpt-web"
 }

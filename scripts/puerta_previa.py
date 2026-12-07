@@ -1,0 +1,258 @@
+#!/usr/bin/env python3
+"""Puerta previa local: corre, antes del push, los contratos que la PR puede romper.
+
+Por qué (07/12/2026): en una semana la puerta obligatoria de las PR dio 231 verdes, 142 rojas y 316 cancelaciones.
+Gran parte de los rojos eran contratos que nadie corrió en local porque la norma era «solo lo tocado»: un workflow
+nuevo sin departamento en data/expertos.json (test_empleados_registro) o un test que pasaba como script y fallaba en
+pytest (#1924). Cada uno costaba una vuelta de CI de ~30 min. Los revisores (CodeRabbit, Sonar, DeepSource) leen el
+diff, pero no ejecutan los contratos.
+
+Qué elige, a partir del diff con origin/main (más lo no confirmado):
+  1. los contratos tocados (tests/test-*.py, tests/test_*.py);
+  2. los contratos que nombran un fichero tocado: su ruta, su nombre o, si es un módulo Python, su nombre de módulo;
+  3. una vuelta más: los contratos que importan un script de scripts/ que a su vez nombra lo tocado. Así un workflow
+     nuevo alcanza a test_empleados_registro a través de empleados_latido.py, que recorre .github/workflows;
+  4. si cambia un workflow, también los contratos que recorren la carpeta de workflows.
+
+Corre cada uno igual que scripts/run-python-contracts.sh (guion con python, subrayado con
+run-unittest-contract.py, que usa pytest para los de estilo pytest), sin red y en paralelo.
+
+  python scripts/puerta_previa.py             # elegir y correr
+  python scripts/puerta_previa.py --lista     # solo decir qué correría y por qué
+  python scripts/puerta_previa.py --instalar  # gancho pre-push en este clon (todos sus worktrees)
+"""
+from __future__ import annotations
+
+import argparse
+import concurrent.futures as cf
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RAIZ / 'scripts'))
+import git_estado  # noqa: E402  lector único de rutas de git (CI-027)
+
+
+def raiz_actual() -> Path:
+    """La raíz del worktree desde el que se lanza (el gancho y las pruebas corren en otros worktrees)."""
+    r = subprocess.run(['git', 'rev-parse', '--show-toplevel'], capture_output=True, text=True, check=False)
+    return Path(r.stdout.strip()) if r.returncode == 0 and r.stdout.strip() else RAIZ
+PATRON_CONTRATO = re.compile(r'^tests/test[-_][^/]*\.py$')
+# Un contrato que recorre la carpeta de workflows la nombra así: '.github/workflows' o ROOT / '.github' / 'workflows'.
+RECORRE_WORKFLOWS = re.compile(r"\.github/workflows|['\"]workflows['\"]")
+# Un fichero nuevo en scripts/ o tests/ lo ven los contratos que recorren la carpeta entera (registros, imports).
+RECORRE_CARPETA = {c: re.compile(rf"['\"/]{c}['\"]?\s*\)?\s*\.(?:r?glob|iterdir|walk)\(|{c}/\*|{c}/\*\*")
+                   for c in ('scripts', 'tests')}
+PIDE_RECOMENDACIONES = re.compile(r'No such file or directory: .{0,200}recomendaciones')
+PLAZO_S =int(os.environ.get('CONTRATO_TIMEOUT_S', '900'))
+GANCHO = """#!/bin/sh
+# Instalado por scripts/puerta_previa.py --instalar: corre la puerta previa del worktree que hace push.
+# Las ramas que aún no tienen el script pasan sin más.
+raiz=$(git rev-parse --show-toplevel) || exit 0
+[ -f "$raiz/scripts/puerta_previa.py" ] || exit 0
+cd "$raiz" && exec python scripts/puerta_previa.py --desde-gancho
+"""
+
+
+def git(*args: str, cwd: Path = RAIZ) -> str:
+    return subprocess.run(['git', *args], cwd=cwd, capture_output=True, text=True, encoding='utf-8',
+                          errors='replace', check=True).stdout
+
+
+def sin_seguir(cwd: Path) -> list[str]:
+    """Ficheros nuevos aún sin añadir (estado `??` de git status -z; ni ls-files a pelo ni rutas entrecomilladas)."""
+    return [ruta for estado, ruta in git_estado.entradas(cwd) if estado == '??']
+
+
+def tocados(base: str = 'origin/main', cwd: Path = RAIZ) -> tuple[list[str], list[str]]:
+    """(cambiados, añadidos) respecto a la base común con `base`, confirmados o no (los nuevos sin añadir incluidos)."""
+    desde = git('merge-base', 'HEAD', base, cwd=cwd).strip()
+    rutas = set(git_estado.nombres(cwd, 'diff', '--name-only', desde))
+    sueltos = set(sin_seguir(cwd))
+    nuevos = set(git_estado.nombres(cwd, 'diff', '--name-only', '--diff-filter=A', desde)) | sueltos
+    return sorted(r for r in rutas | sueltos if r), sorted(r for r in nuevos if r)
+
+
+def claves(ruta: str) -> list[str]:
+    """Cómo puede nombrar un contrato a este fichero: ruta, nombre y, en módulos Python, nombre de módulo."""
+    p = Path(ruta)
+    if p.suffix != '.py':
+        return [ruta, p.name]
+    # Un módulo se nombra por su ruta de import. En un paquete (scripts/agente/guarda.py) el nombre suelto
+    # («guarda», «inicio») es una palabra corriente y elegía cientos de contratos sin relación.
+    partes = p.with_suffix('').parts
+    if partes[0] in ('scripts', 'tests'):
+        partes = partes[1:]
+    salida = [ruta, '.'.join(partes)]
+    if len(partes) > 1:
+        salida.append(f'from {".".join(partes[:-1])} import {partes[-1]}')
+    elif len(p.stem) >= 4:
+        salida.append(p.stem)
+    return salida
+
+
+def _nombra(texto: str, clave: str) -> bool:
+    if '/' in clave or ' ' in clave:
+        return clave in texto
+    return re.search(rf'(?<![\w-]){re.escape(clave)}(?![\w-])', texto) is not None
+
+
+def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) -> dict[str, str]:
+    """{contrato: motivo} de los contratos que pueden romperse con estos cambios (`nuevos`: los ficheros añadidos)."""
+    nuevos_en = sorted({n.split('/', 1)[0] for n in nuevos} & set(RECORRE_CARPETA))
+    contratos = {f'tests/{f.name}': f.read_text(encoding='utf-8', errors='replace')
+                 for f in sorted((raiz / 'tests').glob('test[-_]*.py'))}
+    scripts = {f'scripts/{f.name}': f.read_text(encoding='utf-8', errors='replace')
+               for f in sorted((raiz / 'scripts').glob('*.py'))}
+    elegidos: dict[str, str] = {}
+    for r in rutas:
+        if PATRON_CONTRATO.match(r) and r in contratos:
+            elegidos.setdefault(r, 'tocado')
+
+    buscadas: dict[str, str] = {}          # clave -> fichero tocado del que sale
+    for r in rutas:
+        if PATRON_CONTRATO.match(r):
+            continue
+        for c in claves(r):
+            buscadas.setdefault(c, r)
+    cambia_workflow = any(r.startswith('.github/workflows/') for r in rutas)
+
+    # Vuelta indirecta: scripts que nombran lo tocado (o recorren los workflows) y que los contratos importan.
+    intermedios: dict[str, str] = {}
+    for ruta_s, texto in scripts.items():
+        if ruta_s in rutas:
+            continue
+        origen = next((o for c, o in buscadas.items() if _nombra(texto, c)), None)
+        if origen is None and cambia_workflow and RECORRE_WORKFLOWS.search(texto):
+            origen = '.github/workflows/'
+        if origen is not None and len(Path(ruta_s).stem) >= 4:
+            intermedios[Path(ruta_s).stem] = f'{ruta_s} (que nombra {origen})'
+
+    for ruta_t, texto in contratos.items():
+        if ruta_t in elegidos:
+            continue
+        motivo = next((f'nombra {o}' for c, o in buscadas.items() if _nombra(texto, c)), None)
+        if motivo is None and cambia_workflow and RECORRE_WORKFLOWS.search(texto):
+            motivo = 'recorre los workflows'
+        if motivo is None:
+            motivo = next((f'recorre {c}/ y hay ficheros nuevos' for c in nuevos_en
+                           if RECORRE_CARPETA[c].search(texto)), None)
+        if motivo is None:
+            motivo = next((f'importa {m}' for s, m in intermedios.items() if _nombra(texto, s)), None)
+        if motivo:
+            elegidos[ruta_t] = motivo
+    return dict(sorted(elegidos.items()))
+
+
+def arbol_de_prueba(raiz: Path, destino: Path) -> Path:
+    """Copia de trabajo temporal como la de la CI (todo menos recomendaciones/ y pagefind/) con los cambios sin
+    confirmar del worktree. Los worktrees ligeros no traen data/ ni assets/, y muchos contratos los leen."""
+    git('worktree', 'add', '--no-checkout', '--detach', str(destino), 'HEAD', cwd=raiz)
+    git('sparse-checkout', 'set', '--no-cone', '/*', '!/recomendaciones/', '!/pagefind/', '!/assets/no usadas/',
+        cwd=destino)
+    git('checkout', cwd=destino)
+    for args in (('diff', '--cached', '--binary', 'HEAD'), ('diff', '--binary')):
+        parche = subprocess.run(['git', *args], cwd=raiz, capture_output=True, check=True).stdout
+        if parche:
+            subprocess.run(['git', 'apply', '--whitespace=nowarn'], cwd=destino, input=parche, check=True)
+    for nuevo in sin_seguir(raiz):
+        if nuevo:
+            (destino / nuevo).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(raiz / nuevo, destino / nuevo)
+    return destino
+
+
+def correr_uno(contrato: str, raiz: Path, temporal: Path) -> tuple[str, int, float, str]:
+    entorno = dict(os.environ, CONTRATO_ACTUAL=contrato, CONTRATOS_SIN_RED=os.environ.get('CONTRATOS_SIN_RED', '1'))
+    entorno['PYTHONPATH'] = os.pathsep.join(p for p in (str(raiz / 'tests' / 'sin_red'), entorno.get('PYTHONPATH')) if p)
+    # Un basetemp por contrato: en paralelo compartirían el de pytest, y en Windows el de por defecto da PermissionError.
+    base = temporal / Path(contrato).stem
+    # pytest parte PYTEST_ADDOPTS como un shell: con barras invertidas la ruta acababa dentro del repo.
+    entorno['PYTEST_ADDOPTS'] = f'--basetemp={base.as_posix()}'
+    orden = ([sys.executable, contrato] if Path(contrato).name.startswith('test-')
+             else [sys.executable, 'scripts/run-unittest-contract.py', contrato])
+    t = time.monotonic()
+    try:
+        r = subprocess.run(orden, cwd=raiz, env=entorno, capture_output=True, text=True, encoding='utf-8',
+                           errors='replace', timeout=PLAZO_S, check=False)
+        rc, salida = r.returncode, r.stdout + r.stderr
+    except subprocess.TimeoutExpired:
+        rc, salida = 124, f'sin terminar en {PLAZO_S} s'
+    return contrato, rc, time.monotonic() - t, salida
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split('\n', 1)[0])
+    ap.add_argument('--base', default='origin/main')
+    ap.add_argument('--lista', action='store_true', help='solo mostrar qué correría y por qué')
+    ap.add_argument('--instalar', action='store_true', help='instalar el gancho pre-push en este clon')
+    ap.add_argument('--desde-gancho', action='store_true', help=argparse.SUPPRESS)
+    ap.add_argument('-j', type=int, default=os.cpu_count() or 4)
+    a = ap.parse_args(argv)
+    for flujo in (sys.stdout, sys.stderr):      # la consola de Windows no es UTF-8 y la salida de los tests sí
+        flujo.reconfigure(encoding='utf-8', errors='replace')
+
+    if a.instalar:
+        ganchos = Path(git('rev-parse', '--path-format=absolute', '--git-common-dir').strip()) / 'hooks'
+        ganchos.mkdir(exist_ok=True)
+        destino = ganchos / 'pre-push'
+        if destino.exists() and 'puerta_previa.py' not in destino.read_text(encoding='utf-8', errors='replace'):
+            print(f'ya hay un pre-push que no es este: {destino}; no lo piso', file=sys.stderr)
+            return 1
+        destino.write_text(GANCHO, encoding='utf-8', newline='\n')
+        destino.chmod(0o755)
+        print(f'gancho instalado: {destino}')
+        return 0
+
+    raiz = raiz_actual()
+    rutas, nuevos = tocados(a.base, raiz)
+    elegidos = elegir(rutas, raiz, tuple(nuevos))
+    print(f'puerta previa: {len(rutas)} ficheros cambiados, {len(elegidos)} contratos afectados')
+    for c, motivo in elegidos.items():
+        print(f'  {c}  ({motivo})')
+    if a.lista or not elegidos:
+        return 0
+
+    fallos, sin_recomendaciones = [], []
+    with tempfile.TemporaryDirectory(prefix='puerta-previa-', ignore_cleanup_errors=True) as tmp:
+        (Path(tmp) / 'pytest').mkdir()
+        arbol = raiz
+        if not (raiz / 'data').is_dir() or not (raiz / 'assets').is_dir():
+            t = time.monotonic()
+            # Fuera del temporal, como un checkout normal: hay contratos que comprueban que el repo no está en TEMP.
+            comun = Path(git('rev-parse', '--path-format=absolute', '--git-common-dir', cwd=raiz).strip())
+            arbol = arbol_de_prueba(raiz, comun.parent / '.worktrees' / f'puerta-previa-{os.getpid()}')
+            print(f'worktree ligero: árbol de prueba con data/ y assets/ montado en {time.monotonic() - t:.0f} s')
+        try:
+            with cf.ThreadPoolExecutor(max_workers=max(1, a.j)) as pool:
+                for contrato, rc, segundos, salida in pool.map(
+                        lambda c: correr_uno(c, arbol, Path(tmp) / 'pytest'), elegidos):
+                    print(f'{"ok " if rc == 0 else "FALLA"} {segundos:5.0f} s  {contrato}')
+                    if rc and arbol != raiz and PIDE_RECOMENDACIONES.search(salida):
+                        sin_recomendaciones.append(contrato)
+                    elif rc:
+                        fallos.append((contrato, salida))
+        finally:
+            if arbol != raiz:
+                git('worktree', 'remove', '--force', str(arbol), cwd=raiz)
+    for contrato, salida in fallos:
+        print(f'\n===== {contrato} =====\n{salida[-4000:]}')
+    if sin_recomendaciones:
+        print(f'\naviso: {len(sin_recomendaciones)} contrato(s) leen recomendaciones/ (~1 GB, fuera del árbol de '
+              f'prueba); los comprobará la CI: {", ".join(sin_recomendaciones)}')
+    if fallos:
+        print(f'\npuerta previa: {len(fallos)} contrato(s) fallan; arréglalos antes del push '
+              '(la CI los correrá igual y la vuelta cuesta ~30 min).', file=sys.stderr)
+        return 1
+    print('puerta previa: todo en verde')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

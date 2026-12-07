@@ -4,37 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wind Breaker 16 (Shônen), de Satoru Nii, encaja con lectores de manga juvenil interesados en enfrentamientos entre bandas, rivalidades y alianzas durante una batalla. La historia presupone familiaridad con personajes y conflictos anteriores, por lo que resulta menos apropiada para quien busque una trama independiente.",
+      "texto": "Wind Breaker 16 (Shônen) encaja con lectores juveniles de manga que siguen enfrentamientos entre bandas y rivalidades escolares. La historia presupone conocer a los grupos y personajes implicados en una batalla anterior, de modo que no funciona como una presentación independiente del conflicto.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El título identifica Wind Breaker 16 (Shônen) como el n.º 16, y su argumento continúa un enfrentamiento que amenaza la continuidad de una banda. Los antiguos adversarios intervienen como aliados y la acción se reparte entre varios combates, con lealtades personales y disputas pendientes como motores del conflicto.",
+      "texto": "Wind Breaker 16 (Shônen) continúa una confrontación entre la banda protagonista y antiguos alumnos del Fûrin, con su continuidad en juego. La intervención de la Shishitôren modifica el equilibrio de fuerzas, mientras Tsubakino y Kaji afrontan combates individuales. El volumen se centra en la acción colectiva, las alianzas y los enfrentamientos personales.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Wind Breaker 16 (Shônen) está disponible en tapa blanda con sobrecubierta, en una edición de 192 páginas publicada por Distrito Manga. Es un volumen físico de manga juvenil que puede guardarse junto a otros tomos de la colección y leerse directamente en papel.",
+      "texto": "Wind Breaker 16 (Shônen) está disponible en tapa blanda con sobrecubierta y contiene 192 páginas en castellano. Esta edición física permite conservar el volumen junto a otras entregas de la colección y seguir las escenas de combate en páginas impresas, sin depender de una pantalla.",
       "evidencias": [
         "titulo",
         "edicion",
-        "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Wind Breaker 1 (Distrito Manga) y Wind Breaker 17 (Shônen), ambos de Satoru Nii, pertenecen a la misma serie que Wind Breaker 16 (Shônen). El título del primero lo identifica como el n.º 1 y el del segundo como el n.º 17; el volumen 16 se ocupa específicamente de la batalla contra los antiguos alumnos del Fûrin y de la intervención de la Shishitôren.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419819635",
+        "isbn-9791387962623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95a867c76db2a2ba",
+  "fuente_hash": "a596874aa124ee29",
   "origen": "chatgpt-web"
 }

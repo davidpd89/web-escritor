@@ -1,10 +1,20 @@
 {
   "id": "isbn-9788449344626",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Duelo se orienta a lectores interesados en comprender la pérdida desde la filosofía y el estudio de las emociones. Michael Cholbi examina cómo esta experiencia afecta a la identidad y a la reconstrucción personal, por lo que su planteamiento se aleja de una narración autobiográfica de aventuras o de una guía centrada en ejercicios cotidianos.",
+      "texto": "Duelo se dirige a lectores adultos interesados en comprender la pérdida desde la filosofía y la reflexión sobre las emociones. Michael Cholbi examina cómo el duelo afecta a la identidad y a la reconstrucción personal; su planteamiento se aleja de los manuales centrados en ejercicios prácticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda el duelo como una experiencia que modifica la manera de entenderse a uno mismo tras una pérdida. Michael Cholbi utiliza la filosofía de las emociones para explorar la relación entre dolor, identidad y crecimiento personal, con un enfoque reflexivo más que instrumental.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,35 +24,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Duelo está disponible en tapa blanda y Kindle, con una extensión de 288 páginas. La edición física de Ediciones Paidós incorpora solapas y permite consultar o señalar pasajes durante la lectura del ensayo filosófico. Kindle facilita llevar el texto en el móvil y retomar sus reflexiones sin cargar con el ejemplar impreso.",
+      "texto": "La tapa blanda reúne las 288 páginas de Duelo en una edición rústica con solapas, adecuada para consultar y releer sus reflexiones en papel. Kindle permite llevar el ensayo en un dispositivo de lectura o en el móvil, sin depender del ejemplar físico.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "sinopsis_editorial"
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Duelo y Cómo me gustaría contarte tratan las consecuencias de perder a alguien cercano, aunque Michael Cholbi desarrolla una reflexión filosófica y Ángel Gómez Merino relata su experiencia personal. Frente a ambos, De la discusión a la conexión, de Gabrielle Rifkind, aborda la gestión de conflictos y las relaciones cotidianas. La diferencia está entre comprender una pérdida, contarla desde la memoria y trabajar los desacuerdos interpersonales.",
+      "texto": "Duelo y Cómo me gustaría contarte comparten el interés por experiencias personales que afectan a la vida emocional. El libro de Michael Cholbi estudia la pérdida desde la filosofía, mientras que el de Ángel Gómez Merino parte de una trayectoria personal marcada por las expectativas ajenas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788403526723",
-        "isbn-9788408328773"
+        "isbn-9788403526723"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21f0cafe394d575a",
+  "fuente_hash": "c82efaaead45d7b4",
   "origen": "chatgpt-web"
 }

@@ -69,7 +69,6 @@ def local_values():
     base = git('merge-base', 'origin/main', 'HEAD')
     title = git('log', '-1', '--format=%s')
     return {'head.sha': head, 'base.sha': base, 'pull_request.title': title, 'pull_request.body': '',
-            'needs.espera.result': 'success',
             # Los jobs paralelos de la puerta: en local sus pasos se ejecutan en serie y aquí se dan por buenos.
             # Salen de los needs de la puerta: un job nuevo no exige tocar esta lista (#1872).
             **{f'needs.{job}.result': 'success' for job in _needs_puerta()},

@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos del mundo para ir a dormir (Recopilatorio de cuentos) está orientado al público infantil y a quienes buscan relatos para compartir antes de acostarse. Sus 248 páginas reúnen cuentos en lugar de una única narración continuada, por lo que responde a una forma de lectura distinta de la novela.",
+      "texto": "Está pensado para compartir cuentos con niños desde 1 año, especialmente mediante la lectura en voz alta antes de dormir. Sus relatos proceden de diferentes tradiciones culturales y permiten acercar a los pequeños a historias de distintos lugares; no es una propuesta de actividades ni un libro de aprendizaje estructurado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuentos del mundo para ir a dormir (Recopilatorio de cuentos) se presenta en tapa dura, con 248 páginas en castellano. Esta encuadernación permite mantener el volumen en una biblioteca infantil y utilizarlo en sesiones de lectura compartida, con el libro físico entre quienes escuchan y leen.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Cuentos del mundo para ir a dormir (Recopilatorio de cuentos) y El león y Ellen: Ocho nuevas historias contadas por el león de Ellen (Libros para rumiar) comparten la estructura de varios relatos, aunque el segundo identifica un narrador concreto. Frente a Descubro y aprendo. El mundo, también de YOYO, el primero propone cuentos para la hora de dormir y el otro se orienta a explorar el mundo.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Yoyo reúne 248 páginas ilustradas con relatos tradicionales de diferentes procedencias. Incluye historias como El traje nuevo del emperador, Alí Babá y los cuarenta ladrones, El trueno y el relámpago y El pájaro arcoíris, con textos preparados para compartir mediante la lectura en voz alta.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne sus 248 páginas en un volumen físico que facilita conservar la recopilación para sucesivas sesiones de lectura familiar. Sus ilustraciones y relatos permiten compartir el contenido en voz alta, especialmente en el momento de acostarse.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buenas noches pequeña Oveja (Libro dudú), de YOYO, comparte la asociación con el momento de acostarse y la lectura infantil. La diferencia está en el contenido: Cuentos del mundo para ir a dormir (Recopilatorio de cuentos) reúne relatos de distintas tradiciones culturales, mientras el título de la oveja se centra en un personaje concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408313762",
-        "isbn-9788412872781"
+        "isbn-9788408280286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1907c5e072c1c5d5",
+  "fuente_hash": "d1b01cf37eb77f28",
   "origen": "chatgpt-web"
 }

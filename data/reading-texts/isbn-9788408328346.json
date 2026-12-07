@@ -4,54 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores de novela histórica y aventuras que buscan una obra extensa de Paloma Sánchez-Garnica. Sus 640 páginas se ajustan a una lectura prolongada, mientras que quienes prefieren novelas cortas o historias alejadas del contexto histórico encontrarán un planteamiento distinto al que buscan.",
+      "texto": "Encaja con lectores de novela histórica interesados en las consecuencias personales de la persecución política, el desarraigo familiar y las relaciones amorosas durante periodos de violencia. Se distancia del romance ligero, ya que la supervivencia condiciona las decisiones de los protagonistas.",
       "evidencias": [
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La narración combina el conflicto histórico con el drama familiar y sentimental. La llegada de Adolf Hitler al poder proporciona el marco político en el que las obligaciones familiares, las convicciones personales y la necesidad de sobrevivir entran en conflicto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Booket se distingue por sus cantos decorados y su presentación de bolsillo, ambas características recogidas en el título. La ficha editorial la identifica como tapa dura, con 640 páginas en castellano y fecha de publicación del 18 de noviembre de 2026.",
+      "texto": "Booket presenta esta edición de bolsillo con encuadernación en tapa dura y cantos decorados. Sus 640 páginas en castellano reúnen una novela extensa en un formato que combina la presentación de bolsillo con una cubierta rígida.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura de Booket, con 640 páginas y cantos decorados. Su acabado físico puede interesar para conservarla en una colección o regalarla, aunque la extensión supone un volumen considerable para transportarlo durante la lectura.",
+      "texto": "La tapa dura proporciona una cubierta rígida para proteger un volumen de 640 páginas durante una lectura prolongada. La presentación de bolsillo y los cantos decorados añaden interés para quienes buscan conservar la novela en su biblioteca o regalarla.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Trilogía Berlín: Incluye Últimos días en Berlín + Victoria + La sospecha de Sofía (Novela) reúne esta obra con otros títulos de Paloma Sánchez-Garnica, mientras que la edición individual contiene únicamente Últimos días en Berlín. Bajo las cenizas de Pompeya (ESPASA NARRATIVA) comparte el marco de la novela histórica, pero remite a un escenario distinto.",
+      "texto": "Estuche Trilogía Berlín: Incluye Últimos días en Berlín + Victoria + La sospecha de Sofía (Novela) reúne esta misma obra junto con otras novelas de Paloma Sánchez-Garnica. La diferencia reside en el alcance de la compra: el estuche agrupa varias lecturas de la autora, mientras esta edición ofrece un único volumen con cantos decorados.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408327509",
-        "isbn-9788467084870"
+        "isbn-9788408319757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c16ebaa53c57a62",
+  "fuente_hash": "23f4377da4585875",
   "origen": "chatgpt-web"
 }

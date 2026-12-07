@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788445023921",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragón: el mito alrededor del mundo (Minotauro Ilustrados) encaja con lectores interesados en la fantasía y en las figuras míticas de los dragones. Sus 104 páginas ofrecen una extensión delimitada para quienes prefieren libros breves; no responde, en cambio, al perfil de quien busca una novela extensa.",
+      "texto": "Está orientado a lectores interesados en las criaturas mitológicas, sus representaciones artísticas y las tradiciones culturales que las rodean. No responde a la búsqueda de una novela fantástica protagonizada por dragones, pues su contenido se organiza alrededor de estas figuras legendarias y su representación visual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la presencia del dragón en diferentes tradiciones mitológicas mediante un enfoque gráfico. Relaciona las leyendas asociadas a estas criaturas con su significado simbólico y utiliza las ilustraciones para representar distintas figuras del imaginario cultural.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para Dragón: el mito alrededor del mundo (Minotauro Ilustrados). Sus 104 páginas forman un volumen físico de extensión breve, adecuado para quien prefiere leer en papel y conservar el libro en su biblioteca.",
+      "texto": "La edición en tapa dura y gran formato favorece la observación de las ilustraciones y la consulta de las 104 páginas sobre una superficie estable. Sus cubiertas rígidas aportan protección al volumen cuando se conserva como libro ilustrado de consulta o se adquiere para regalar.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de Lovecraft (Minotauro Ilustrados) comparte la pertenencia a una colección dedicada a obras ilustradas sobre universos imaginarios. La diferencia reside en el objeto de estudio: José Luis Flores y Carlos Herrera abordan criaturas procedentes de tradiciones mitológicas diversas, mientras el atlas se centra en un universo literario concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445022863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4a6d37ab6cadb60",
+  "fuente_hash": "80695f057fb94144",
   "origen": "chatgpt-web"
 }

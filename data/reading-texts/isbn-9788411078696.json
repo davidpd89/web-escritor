@@ -1,41 +1,49 @@
 {
   "id": "isbn-9788411078696",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viaje del profesor Caritat o Las desventuras de la Razón: Una comedia filosófica (Andanzas) se orienta a lectores interesados en la narrativa contemporánea con humor y cuestiones políticas. Su planteamiento filosófico y su relación con el poder encajan menos con quienes buscan exclusivamente romance o aventuras sin reflexión política.",
+      "texto": "Se dirige a lectores interesados en la filosofía política que prefieren explorar las ideas mediante personajes y situaciones ficticias. Encaja menos con quienes buscan un tratado filosófico sistemático o una novela de aventuras donde predomine la acción sobre el debate intelectual.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Steven Lukes examina las condiciones que permitirían construir una sociedad libre y justa mediante una comedia filosófica. La persecución política y la búsqueda de alternativas sociales sirven para confrontar las aspiraciones ilustradas del protagonista con distintos problemas de convivencia.",
+      "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viaje del profesor Caritat o Las desventuras de la Razón: Una comedia filosófica (Andanzas) cuenta con una edición en tapa blanda de 320 páginas. El volumen permite leer y retomar sus cuestiones filosóficas y políticas en papel, sin utilizar un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 320 páginas e incorpora nuevos textos del autor. El formato físico permite señalar los pasajes de contenido filosófico y volver sobre ellos sin perder el hilo de la narración.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viaje del profesor Caritat o Las desventuras de la Razón: Una comedia filosófica (Andanzas) puede compararse con La máquina del tiempo: Ediciones icónicas (Penguin Clásicos) por su relación con la ficción especulativa. Steven Lukes incorpora humor y cuestiones políticas a una comedia filosófica, mientras que el título de H.G. Wells sitúa el desplazamiento temporal en el centro de su propuesta.",
+      "texto": "El viaje del profesor Caritat o Las desventuras de la Razón: Una comedia filosófica (Andanzas) puede compararse formalmente con LIBRES!!!: Cabaret anarcosicalíptico: 20 (El teatro moderno) por sus respectivos planteamientos de comedia y cabaret. Steven Lukes desarrolla sus cuestiones filosóficas mediante una novela, frente al formato teatral identificado en el título de Esther F Carrodeguas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491052395"
+        "isbn-9788419877895"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03d15d478566a99f",
+  "fuente_hash": "b386d5c15317b1cf",
   "origen": "chatgpt-web"
 }

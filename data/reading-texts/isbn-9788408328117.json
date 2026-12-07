@@ -1,42 +1,58 @@
 {
   "id": "isbn-9788408328117",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de ilustración científica - Nueva edición con láminas (Ilustrados) se dirige a lectores interesados en representar visualmente la naturaleza y en la relación entre arte y ciencia. Su carácter de manual con láminas lo diferencia de una lectura narrativa y lo sitúa más cerca de la consulta y el trabajo gráfico.",
+      "texto": "Está dirigido tanto a profesionales de la ilustración científica como a aficionados que desean aprender sus fundamentos mediante ejercicios. Su orientación técnica lo distancia de los libros de arte destinados exclusivamente a la contemplación de imágenes.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina formación artística y metodología científica mediante ejercicios, procedimientos de documentación y técnicas de representación. Los ejemplos abarcan desde organismos vivos hasta fenómenos astronómicos y estructuras microscópicas, con especial atención a la precisión de las imágenes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Geoplaneta presenta este manual en castellano, con 400 páginas encuadernadas en tapa dura. El volumen reúne más de 300 ilustraciones y añade cuatro láminas con trabajos firmados por Cajal, Haeckel, Audubon y Maria Sibylla Merian.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manual de ilustración científica - Nueva edición con láminas (Ilustrados) se presenta en tapa dura, con 400 páginas y láminas anunciadas en el título. Esta edición física de Geoplaneta permite mantener reunido el material gráfico y consultarlo durante el trabajo de ilustración.",
+      "texto": "La tapa dura resulta adecuada para consultar repetidamente un manual de 400 páginas durante las sesiones de dibujo. Las ilustraciones y las láminas encartadas aportan material visual que puede examinarse mientras se practican los procedimientos descritos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de ilustración científica - Nueva edición con láminas (Ilustrados) comparte con Dibujos para colorear, ¡qué misterio! Naturaleza (Hachette HEROES - DISNEY - Arteterapia) el interés por las imágenes y la naturaleza. El primero se presenta como manual de ilustración científica con láminas, mientras que el segundo propone una actividad de coloreado vinculada a la naturaleza.",
+      "texto": "Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía) comparte con este manual la autoría colectiva y el interés por el arte. La diferencia está en el propósito: aquel reúne ensayos de reflexión estética, mientras este proporciona formación práctica para representar contenidos científicos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388034497"
+        "isbn-9788425454257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fafa5f5145b1db26",
+  "fuente_hash": "b0bc4d8973a7b8fb",
   "origen": "chatgpt-web"
 }

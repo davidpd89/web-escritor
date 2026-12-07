@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo perdido se dirige a lectores adultos de ciencia ficción, aventuras y suspense que buscan una amenaza ligada a la experimentación científica. Los dinosaurios y una expedición peligrosa articulan el conflicto; no sigue el planteamiento de una fantasía centrada en la magia ni de una narración cotidiana sin peligro físico.",
+      "texto": "El mundo perdido está dirigido a lectores adultos de ciencia ficción y aventuras con expediciones peligrosas y criaturas prehistóricas. La violencia impredecible de los dinosaurios y la amenaza que representan para los expedicionarios lo alejan de una lectura centrada exclusivamente en la divulgación paleontológica.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,27 +14,41 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El mundo perdido combina ciencia ficción y thriller de supervivencia mediante una expedición a una isla vinculada a la cría artificial de dinosaurios. La intervención humana sobre estos animales desencadena riesgos que superan el ámbito de la investigación. La narración enfrenta el conocimiento científico con sus consecuencias y con una amenaza física creciente.",
+      "texto": "Michael Crichton combina una expedición científica con una amenaza derivada de la manipulación de seres vivos. La investigación de Richard Levine conduce a una isla utilizada para criar dinosaurios, donde los intereses empresariales y la ausencia de controles han generado un peligro que supera los límites del lugar.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mundo perdido puede leerse en tapa dura o Kindle. La edición física de Penguin Bolsillo reúne 480 páginas y permite conservar el volumen en una biblioteca; Kindle facilita llevar esa misma lectura en un dispositivo sin cargar con el libro. La elección depende de si se prefiere el ejemplar impreso o la lectura digital.",
+      "texto": "La edición de El mundo perdido publicada por Penguin Bolsillo tiene 480 páginas en tapa dura, una opción física para conservar el volumen y releerlo. Kindle ofrece una alternativa digital para llevar la novela en el móvil o en un lector electrónico, sin el peso del libro encuadernado.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Parque Jurásico: Contiene: Parque jurásico | El mundo perdido (Best Seller | Ficción) reúne dos novelas de Michael Crichton, entre ellas El mundo perdido. La diferencia reside en que la edición individual permite leer por separado la historia de la expedición científica y las consecuencias de la manipulación de los dinosaurios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466392150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df9b921b3a4b2053",
+  "fuente_hash": "1482b2d54dea17b2",
   "origen": "chatgpt-web"
 }

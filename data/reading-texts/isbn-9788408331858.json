@@ -1,42 +1,49 @@
 {
   "id": "isbn-9788408331858",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los amores paralelos (Novela), de Mayte Uceda, encaja con lectores interesados en las relaciones familiares, la historia y la narrativa ambientada en el siglo XX. Sus 544 páginas la alejan de las lecturas cortas y de quienes buscan principalmente fantasía o ciencia ficción.",
+      "texto": "Encaja con lectores adultos que buscan historias sentimentales condicionadas por las diferencias sociales y los enfrentamientos políticos. Se distancia del romance centrado exclusivamente en la pareja, pues las decisiones amorosas también afectan a los vínculos familiares y al destino de las hermanas protagonistas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la novela histórica con el conflicto sentimental y familiar en la Asturias de los años treinta. Las relaciones amorosas de las protagonistas están condicionadas por las diferencias de clase y las posiciones políticas, mientras la revolución transforma su convivencia familiar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los amores paralelos (Novela) ofrece tapa dura para conservar el ejemplar o regalarlo, y tapa blanda para transportar una lectura de 544 páginas con menos rigidez. Kindle permite llevar el texto en un lector electrónico o móvil, mientras que el audiolibro ofrece la posibilidad de escucharlo sin mantener el libro abierto.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar el ejemplar o regalarlo. La edición de bolsillo en tapa blanda reúne 544 páginas en un formato más fácil de transportar. Kindle permite adaptar el tamaño del texto, mientras que el audiolibro facilita continuar la historia sin necesidad de leer en pantalla o papel.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los amores paralelos (Novela) comparte el terreno de la narrativa con Corazón de oro: Edición limitada a precio especial (Colección Especial), de Luz Gabás. La obra de Mayte Uceda se vincula expresamente con la familia y el siglo XX, mientras que la de Luz Gabás se distingue en este catálogo por presentarse como una edición limitada de colección.",
+      "texto": "Antes de ser tuya: Novela romántica histórica en Escocia comparte con Los amores paralelos (Novela) la combinación de romance y ambientación histórica. La diferencia geográfica resulta significativa: frente al escenario escocés del primero, la novela de Mayte Uceda sitúa los conflictos sentimentales en la Asturias de los años treinta.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408328353"
+        "isbn-9791399339819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b5d3edf689850cc",
+  "fuente_hash": "f11a2bf4d18bee56",
   "origen": "chatgpt-web"
 }

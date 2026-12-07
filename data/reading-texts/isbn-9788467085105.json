@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie), de Lucy Foley, encaja con lectores de misterio y narrativa contemporánea. Por su orientación hacia el crimen, se distancia de las lecturas que buscan exclusivamente historias cotidianas sin investigación ni intriga.",
+      "texto": "Encaja con lectores de novelas policiacas que disfrutan examinando las coartadas y los secretos de un grupo reducido de sospechosos. El aislamiento provocado por una tormenta y la investigación de Miss Marple sitúan el interés en la deducción, más que en la persecución criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un misterio de recinto cerrado ambientado en 1950, con un hotel de montaña convertido en escenario de una investigación criminal. La muerte de un pasajero durante un trayecto en teleférico introduce un enigma que obliga a examinar las relaciones y los intereses de los huéspedes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie) ofrece tapa blanda y Kindle para sus 416 páginas. La primera permite leerlo y conservarlo en papel; Kindle facilita llevar la novela en un lector electrónico o en el móvil sin cargar con el volumen físico.",
+      "texto": "La tapa blanda contiene 416 páginas y permite consultar pasajes anteriores mientras se reconstruyen las pistas del asesinato. La edición Kindle facilita transportar la novela completa en un dispositivo electrónico y ajustar el tamaño de la letra durante sesiones prolongadas de lectura.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen en el Gran Hotel Alpine. Un nuevo caso de Miss Marple (Biblioteca Agatha Christie) puede compararse con Asesinato antes de Navidad, de Katherine Black, por su relación con el crimen y el misterio. Lucy Foley sitúa su propuesta en un hotel y la vincula a Miss Marple, mientras que Katherine Black presenta a May Morrigan ante una Navidad que esperaba tranquila.",
+      "texto": "Comparte con 25 días hasta Navidad el planteamiento de suspense vinculado a una ambientación invernal o festiva. Mientras Per Jacobsen utiliza el concepto del thriller de adviento, Lucy Foley recupera una detective clásica y concentra el misterio en un establecimiento aislado por la nieve.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370310264"
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bc5bd5121ae850c",
+  "fuente_hash": "ec1d098157be1135",
   "origen": "chatgpt-web"
 }

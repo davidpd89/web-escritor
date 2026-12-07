@@ -1,45 +1,52 @@
 {
   "id": "isbn-9788466395700",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, está orientado a lectores interesados en el deporte del universo de Harry Potter. Su temática deportiva y fantástica lo diferencia de las novelas de aventuras que se centran en las peripecias de sus protagonistas.",
+      "texto": "Encaja con lectores infantiles y juveniles que sienten curiosidad por los deportes imaginarios y la cultura del mundo mágico. Está menos orientado a quienes buscan una novela de aventuras, pues su contenido gira alrededor de la historia y las peculiaridades del quidditch.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Penguin Bolsillo presenta 144 páginas en castellano y formato de bolsillo. El contenido reproduce un libro ficticio de la biblioteca de Hogwarts, dedicado a los orígenes y las particularidades del quidditch.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts) (Harry Potter) tiene 144 páginas y se publica en tapa blanda. Esta edición de bolsillo de Penguin Bolsillo ocupa menos espacio que un volumen de gran formato y permite incorporarlo a una colección física de Harry Potter.",
+      "texto": "La tapa blanda de 144 páginas permite llevar este volumen de consulta en una mochila. Su extensión y temática facilitan alternar la lectura continuada con consultas puntuales sobre los elementos del deporte mágico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Quidditch a través de los tiempos (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte autoría y universo con Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter). Mientras el primero gira en torno al deporte, el segundo se ocupa de las criaturas fantásticas; ambos figuran en Estuche Biblioteca de Hogwarts: contiene: Animales fantásticos | Los cuentos de Beedle el bardo | Quidditch a través de los tiempos (Harry Potter).",
+      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte con este volumen la autoría de J.K. Rowling y el planteamiento de libro perteneciente al mundo mágico. La diferencia está en su objeto de estudio: las criaturas fantásticas frente a la historia y las peculiaridades de un deporte imaginario.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466395687",
-        "isbn-9788466395724",
-        "isbn-9788466395694"
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ccf685225db6c21",
+  "fuente_hash": "7c18c187effc628e",
   "origen": "chatgpt-web"
 }

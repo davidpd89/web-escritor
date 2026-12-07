@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pueblo / The People se dirige a lectores interesados en historia, poder político y biografías vinculadas a figuras públicas. La autoría de Andrés Manuel López Obrador sitúa el libro en ese ámbito, con una extensión de 744 páginas. No está orientado a quien busca una novela de ficción o una lectura breve.",
+      "texto": "Pueblo / The People se dirige a lectores adultos interesados en política, historia y textos vinculados al poder. Sus 744 páginas y su clasificación como obra de no ficción lo alejan de quienes buscan una novela o una introducción breve a estos asuntos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Pueblo / The People contiene 744 páginas, por lo que supone un volumen físico extenso. Kindle permite consultar y leer el contenido en un dispositivo electrónico sin transportar ese ejemplar. El audiolibro ofrece una alternativa de escucha para quienes prefieren seguir una obra larga sin leerla en papel o pantalla.",
+      "texto": "La tapa blanda de Pueblo / The People permite subrayar y consultar sus 744 páginas durante la lectura. Kindle facilita el acceso al texto desde dispositivos electrónicos sin cargar con el volumen impreso. El audiolibro permite distribuir la escucha en distintas sesiones durante los desplazamientos o las actividades cotidianas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -23,7 +23,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pueblo / The People puede compararse con Antes de irme (Espasa Actualidad), de Miguel Ángel Revilla, por su relación con las figuras públicas y la actualidad política. La diferencia está en la autoría: Pueblo / The People está firmado por Andrés Manuel López Obrador y se clasifica dentro de la historia, las biografías y memorias y el poder político. Antes de irme (Espasa Actualidad) es una obra de Miguel Ángel Revilla, por lo que permite contrastar libros firmados por distintas figuras públicas.",
+      "texto": "Pueblo / The People comparte el interés por la política y la historia con Cuba no existe: Historia crítica de la Revolución (ENSAYO), aunque esta última delimita su asunto a la Revolución cubana. El laberinto de los extraviados: Occidente y sus adversarios (No Ficción - Sociedad y política) aborda cuestiones internacionales, frente al enfoque sobre el pueblo y el poder asociado al título de Andrés Manuel López Obrador.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +31,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467085044"
+        "isbn-9791399182019",
+        "isbn-9791387739584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7bddb643db4b265",
+  "fuente_hash": "63c22082126e761a",
   "origen": "chatgpt-web"
 }

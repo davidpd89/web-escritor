@@ -24,9 +24,17 @@ def https(v,label):
 def load(path):return json.loads((ROOT/path).read_text(encoding="utf-8"))
 def editorials_builder():
     p=ROOT/"scripts/build-editoriales.py";spec=importlib.util.spec_from_file_location("editorials_builder",p);m=importlib.util.module_from_spec(spec);assert spec.loader;spec.loader.exec_module(m);return m
+def editorials_root():
+    """Árbol con editoriales/ publicado. Tras el corte (ADR 0002) no viene en el checkout: si falta, se construye
+    en un temporal (solo build-editoriales, segundos) en vez de exigir la cadena entera a cada llamador."""
+    if (ROOT/"editoriales/editoriales-data.json").exists():return ROOT
+    import subprocess,tempfile
+    out=Path(tempfile.mkdtemp(prefix="editoriales-"))
+    subprocess.run([sys.executable,str(ROOT/"scripts/build-editoriales.py"),"--data",str(ROOT/"data/editoriales.json"),"--output",str(out)],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
+    return out
 def check_editorials():
-    b=editorials_builder();real_today=b.site_today()
-    src=load(Path("data/editoriales.json"));pub=load(Path("editoriales/editoriales-data.json"))
+    b=editorials_builder();real_today=b.site_today();pub_root=editorials_root()
+    src=load(Path("data/editoriales.json"));pub=json.loads((pub_root/"editoriales/editoriales-data.json").read_text(encoding="utf-8"))
     items=src.get("publishers");public=pub.get("publishers")
     if not isinstance(items,list) or not isinstance(public,list):fail("editoriales: publishers[] missing")
     seen=set()
@@ -45,7 +53,7 @@ def check_editorials():
     published=[i for i in items if i.get("publish",True)]
     expected={i["slug"] for i in published}
     if {i.get("slug") for i in public}!=expected:fail("editoriales source/public mismatch")
-    details={p.parent.name for p in (ROOT/"editoriales").glob("*/index.html")}
+    details={p.parent.name for p in (pub_root/"editoriales").glob("*/index.html")}
     if details!=expected:fail(f"editoriales detail coverage mismatch data={sorted(expected)} details={sorted(details)}")
 
     # No date-dependent warnings (17/11/2026): the old >90-day "needs review"
@@ -54,7 +62,7 @@ def check_editorials():
     # carry them at all; tests/test-editoriales-builder-parity-v1.py proves the
     # output is identical across build dates.
     for rel in ["editoriales/index.html",*[f"editoriales/{i['slug']}/index.html" for i in published]]:
-        html=(ROOT/rel).read_text(encoding="utf-8")
+        html=(pub_root/rel).read_text(encoding="utf-8")
         if "Verificación antigua:" in html or "Revisión recomendada:" in html:
             fail(f"{rel}: date-dependent freshness warning is back")
 def normalized_title(value):

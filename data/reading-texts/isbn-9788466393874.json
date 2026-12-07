@@ -1,42 +1,50 @@
 {
   "id": "isbn-9788466393874",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Familia rica, familia lista: Aumenta el coeficiente financiero de tu familia y toma el control de tu futuro (Best Seller | No Ficción) se dirige a lectores interesados en la educación financiera dentro del entorno familiar. Su temática económica se aparta de los libros centrados exclusivamente en relaciones personales o ficción narrativa.",
+      "texto": "Está dirigido a lectores interesados en mejorar sus conocimientos financieros y compartirlos con su familia. Su orientación hacia la gestión del dinero y el crecimiento de los ingresos encaja menos con quienes buscan formación sobre economía académica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura práctica sobre educación financiera aplicada al entorno familiar. Robert T. Kiyosaki traslada sus planteamientos sobre administración del dinero y generación de ingresos a un contexto de aprendizaje compartido entre familiares.",
+      "evidencias": [
+        "sinopsis_editorial",
         "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Bolsillo tiene 232 páginas en tapa blanda, adecuada para llevar el libro y volver a consultar sus apartados. Kindle permite leerlo desde el móvil sin transportar el volumen físico, mientras que el audiolibro ofrece una alternativa de escucha durante desplazamientos o actividades cotidianas.",
+      "texto": "Las 232 páginas de la edición de bolsillo en tapa blanda permiten subrayar conceptos y consultar pasajes durante conversaciones familiares sobre dinero. Kindle facilita la lectura desde dispositivos electrónicos y el audiolibro permite escuchar el contenido durante los desplazamientos.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Familia rica, familia lista: Aumenta el coeficiente financiero de tu familia y toma el control de tu futuro (Best Seller | No Ficción) comparte el interés por las finanzas con Cómo generar ingresos con las opciones: Así transformé la bola de nieve en avalancha (EMPRESA). Robert T. Kiyosaki sitúa el aprendizaje económico en la familia, mientras que Renato Antinori trata la generación de ingresos mediante opciones.",
+      "texto": "Comparte autoría y temática financiera con Padre rico, padre pobre para jóvenes (edición especial limitada Verano) (Campaña | Ahora por menos). La diferencia reside en el destinatario: aquella obra se orienta al público joven, mientras que esta plantea el aprendizaje económico como una actividad familiar.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411724357"
+        "isbn-9788466376266",
+        "isbn-9788466381031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce457d5b1df78465",
+  "fuente_hash": "01e5709feeaad7e1",
   "origen": "chatgpt-web"
 }

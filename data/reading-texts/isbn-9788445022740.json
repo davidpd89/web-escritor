@@ -4,51 +4,65 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "HDS nº 02/03 El hambre de los dioses (Cantos tintados): 2 (Fantasía) se orienta a lectores de fantasía y aventuras que buscan una novela extensa. Sus 648 páginas y su identificación como segunda entrega la alejan de las lecturas breves y de quienes prefieren comenzar por un volumen inicial.",
+      "texto": "El hambre de los dioses encaja con lectores adultos de fantasía épica interesados en mitología, criaturas sobrenaturales, magia y conflictos de venganza. La historia combina una amenaza divina con búsquedas personales y juramentos de sangre; no está planteada como una fantasía infantil ni como una novela independiente de lectura aislada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La segunda entrega de Hermanos de Sangre desarrolla varios conflictos paralelos ante la liberación de Lik-Rifa, una diosa dragona que pretende iniciar una nueva era de conquista. La búsqueda de un hijo desaparecido, el rescate de un prisionero y la venganza de Varg convergen en una trama que incorpora magia prohibida y dioses antiguos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Minotauro publica esta edición en castellano, con encuadernación en tapa dura y una extensión de 648 páginas. El título incluye la referencia Cantos tintados y la identifica como la entrega n.º 02/03; su fecha editorial es el 25 de noviembre de 2026.",
+      "texto": "La edición especial de El hambre de los dioses incorpora material introductorio escrito por John Gwynne y elementos decorativos propios: guardas personalizadas y cortes del papel tintados. Minotauro publica esta entrega en tapa dura, con 648 páginas, dentro de la trilogía Hermanos de Sangre.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción disponible para esta novela de John Gwynne, con 648 páginas reunidas en un volumen físico. Su encuadernación rígida resulta adecuada para conservar una obra extensa en la estantería, aunque implica manejar un libro de considerable tamaño durante la lectura.",
+      "texto": "La tapa dura reúne las 648 páginas de la novela en una edición con guardas personalizadas y cantos tintados. Es el formato disponible para quien quiera conservar esta entrega de Hermanos de Sangre en papel y mantener juntos sus elementos de edición especial.",
       "evidencias": [
-        "autores",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de escarcha y oro: El canto del cisne comparte con la obra de John Gwynne el terreno de la fantasía, pero presenta a Eira, un personaje que oculta sus dones. Anatema (edición limitada) (El Bosque Voraz 1) permite comparar entregas numeradas: su título señala el inicio de una serie, mientras que HDS nº 02/03 El hambre de los dioses (Cantos tintados): 2 (Fantasía) se identifica como segunda entrega.",
+      "texto": "La furia de los dioses (Hermanos de sangre, 3) (Literatura fantástica), también de John Gwynne, continúa la misma saga y permite seguir el desarrollo de su mundo fantástico. Los fieles y los caídos nº 01/04 Maldad: 1 (Fantasía), del mismo autor, ofrece otra entrada a su narrativa fantástica, aunque pertenece a una saga diferente de Hermanos de Sangre.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387949938"
+        "isbn-9788445022184",
+        "isbn-9788445021965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17819cfc624f93f8",
+  "fuente_hash": "48dc3e1ff908b7b5",
   "origen": "chatgpt-web"
 }

@@ -4,51 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este estuche de Gabriel García Márquez se dirige a lectores de narrativa contemporánea interesados en reunir varias obras del mismo escritor. Sus 1384 páginas y la presencia de distintos títulos lo hacen menos apropiado para quien busca una sola novela corta o una lectura exclusivamente ensayística.",
+      "texto": "Está dirigido a lectores adultos interesados en la narrativa de Gabriel García Márquez, especialmente en las historias de amor, las sagas familiares y los conflictos humanos. No es una colección centrada en un único argumento, pues reúne distintas obras con personajes, situaciones y recorridos narrativos independientes.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La propuesta combina narrativa contemporánea, relatos y obras vinculadas al amor y las relaciones personales. El estuche reúne Cien años de soledad, El amor en los tiempos del cólera, Crónica de una muerte anunciada y el título identificado como El ... agosto nos vemos, todos bajo la autoría de Gabriel García Márquez.",
+      "texto": "Este estuche reúne distintas formas de narrativa contemporánea, desde una historia de amor que se prolonga durante décadas hasta los conflictos de una familia y la investigación de un asesinato. Las obras presentan personajes condicionados por el paso del tiempo, las relaciones personales y las circunstancias de su entorno.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Penguin Bolsillo reúne 1384 páginas distribuidas entre las obras incluidas en el estuche. Esta presentación permite conservar los títulos juntos y leerlos por separado, una opción más manejable que transportar toda la colección durante los desplazamientos.",
+      "texto": "La tapa blanda concentra 1384 páginas de narrativa de Gabriel García Márquez en una colección de varios títulos. Es una edición en papel pensada para quien quiere mantener reunidas estas obras y avanzar por ellas en distintos momentos de lectura.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entre cachacos: 1954-1955 / Among the Cachacos: 1954-1955: 2 (OBRA PERIODÍSTICA) comparte con este estuche la autoría de Gabriel García Márquez, pero pertenece a su obra periodística. Notas de prensa / Press Releases: 5 (OBRA PERIODÍSTICA) también recoge esa vertiente del escritor, frente a la selección de narrativa contemporánea y relatos reunida en el estuche.",
+      "texto": "Todos los cuentos (Random House), de Gabriel García Márquez comparte autoría, pero reúne relatos en lugar de las distintas novelas y obras incluidas en este estuche. El amor en los tiempos del cólera (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) desarrolla una de las historias amorosas que también forma parte de esta colección, aunque aquí se presenta acompañada de otras obras del autor.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789588894164",
-        "isbn-9789588894256"
+        "isbn-9788439748540",
+        "isbn-9788466395878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c57536d3cb2f63a",
+  "fuente_hash": "6f92a4eee4134a6d",
   "origen": "chatgpt-web"
 }

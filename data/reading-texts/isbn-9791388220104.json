@@ -1,46 +1,44 @@
 {
   "id": "isbn-9791388220104",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas de la mitología ilustrado se orienta a lectores interesados en la mitología grecorromana, el arte y las conexiones entre los relatos antiguos y la cultura popular. Su enfoque divulgativo, con ilustraciones y referencias culturales, encaja menos con quien busca una novela de ficción o un estudio exclusivamente académico.",
+      "texto": "Atlas de la mitología ilustrado se dirige a lectores interesados en conocer la mitología grecorromana mediante imágenes, relatos y conexiones culturales. Su enfoque divulgativo encaja menos con quienes buscan un estudio exclusivamente académico o una obra centrada en prácticas religiosas contemporáneas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Atlas de la mitología ilustrado propone una aproximación divulgativa a los personajes y relatos de la tradición grecorromana. Aude Goeminne y Anne-Laure Varoutsikos combinan narraciones accesibles con referencias artísticas y culturales, dentro de un volumen ilustrado de 160 páginas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Atlas de la mitología ilustrado aborda los personajes y relatos de la tradición grecorromana desde una perspectiva cultural y visual. Aude Goeminne y Anne-Laure Varoutsikos relacionan esas historias con manifestaciones artísticas y referencias de la cultura popular, mediante explicaciones accesibles.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atlas de la mitología ilustrado se publica en tapa dura de cartoné, con 160 páginas en castellano. El volumen físico reúne ilustraciones y contenidos sobre mitología grecorromana, por lo que permite consultar las referencias artísticas y culturales y regresar a distintos personajes sin seguir necesariamente una lectura lineal.",
+      "texto": "Atlas de la mitología ilustrado está disponible en tapa dura, con 160 páginas y encuadernación en cartoné. Esta edición permite consultar físicamente sus contenidos ilustrados y conservar el volumen en una biblioteca dedicada a mitología, arte o cultura.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "idioma",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas de la Biblia ilustrado comparte con Atlas de la mitología ilustrado la participación de Anne-Laure Varoutsikos y el planteamiento de atlas ilustrado para explorar la cultura. La diferencia está en el ámbito anunciado por cada título: uno se ocupa de la Biblia y el otro desarrolla la mitología grecorromana mediante personajes, relatos y referencias al arte.",
+      "texto": "Atlas de la mitología ilustrado y Atlas de la Biblia ilustrado pertenecen a una propuesta de atlas que relaciona relatos tradicionales con la cultura mediante ilustraciones. El primero, de Aude Goeminne y Anne-Laure Varoutsikos, se ocupa de la mitología grecorromana; el segundo, de Sophie Caux-Lourié y Anne-Laure Varoutsikos, aborda el ámbito bíblico.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388220111"
@@ -49,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90b9b055cd3dedd5",
+  "fuente_hash": "7c902910467e4400",
   "origen": "chatgpt-web"
 }

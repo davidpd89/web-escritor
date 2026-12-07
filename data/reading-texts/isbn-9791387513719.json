@@ -4,38 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Innovación al estilo Microsoft (Liderazgo y gestión) está orientado a lectores interesados en innovación, dirección de equipos y gestión empresarial. Su enfoque económico y organizativo queda lejos de quienes buscan una novela o una guía de bienestar personal.",
+      "texto": "Se dirige a lectores adultos interesados en innovación empresarial, liderazgo y transformación de organizaciones, especialmente a quienes trabajan en gestión o quieren comprender cómo se desarrollan nuevas iniciativas dentro de una compañía. No es una novela sobre tecnología ni un manual centrado exclusivamente en herramientas informáticas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de gestión empresarial basada en experiencias reales de innovación y en las decisiones que acompañan sus resultados. Dean Carignan y Joann Garbin examinan casos relacionados con Xbox, Windows Mobile y Bing, combinando entrevistas con estrategias aplicables a organizaciones y equipos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Conecta ofrece Innovación al estilo Microsoft (Liderazgo y gestión) en tapa blanda, con 248 páginas en castellano. El ejemplar en papel permite subrayar conceptos de liderazgo y consultar apartados durante el trabajo o el estudio.",
+      "texto": "La tapa blanda concentra sus 248 páginas en una edición física manejable para consultar y releer sus planteamientos de gestión. Es el formato disponible en esta edición de Conecta, por lo que no hay una alternativa Kindle, de tapa dura o audiolibro entre las opciones indicadas.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formato_edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes de liderar: Una mirada interior a un oficio, de Miguel Reinoso, también aborda el liderazgo, pero desde una perspectiva centrada en el propio oficio de dirigir. Innovación al estilo Microsoft, de Dean Carignan y Joann Garbin, vincula esa materia con la innovación y una empresa tecnológica concreta.",
+      "texto": "(ADGD352PO) Transformación digital de la empresa, de María José Rivas, comparte el interés por los cambios tecnológicos dentro de las organizaciones, aunque se centra en la transformación digital y no en los casos de innovación de Microsoft. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, también de María José Rivas, aborda la gestión de personas y las metodologías de trabajo, frente al análisis de estrategias de innovación empresarial de Dean Carignan y Joann Garbin.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409921980"
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30e0ef30319d0cfa",
+  "fuente_hash": "bc48e8f498471173",
   "origen": "chatgpt-web"
 }

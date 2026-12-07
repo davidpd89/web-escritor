@@ -1,42 +1,48 @@
 {
   "id": "isbn-9791387934200",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Símbolos mágicos: 300 símbolos para descubrir, comprender y vivir la magia (Mistica), de Federica Vanini, se dirige a lectores interesados en la simbología mágica y su interpretación. Por su planteamiento temático, se distingue de una novela de fantasía centrada en personajes y conflictos ficticios.",
+      "texto": "Está dirigido a lectores interesados en el simbolismo esotérico, las tradiciones mágicas y la interpretación cultural de amuletos y talismanes. Su orientación práctica hacia los rituales lo diferencia de los estudios dedicados exclusivamente a la historia de las creencias.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne 300 símbolos ilustrados distribuidos en diez grupos temáticos para explicar su procedencia y significado. El contenido relaciona las interpretaciones históricas y mitológicas con los usos rituales atribuidos a diferentes elementos de la tradición esotérica. Su estructura combina consulta visual y explicación conceptual.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Símbolos mágicos: 300 símbolos para descubrir, comprender y vivir la magia (Mistica) reúne 334 páginas en castellano. Su encuadernación rígida favorece la consulta repetida y la conservación de un volumen dedicado a numerosos símbolos, aunque resulta menos flexible para transportarlo que una edición de bolsillo.",
+      "texto": "La edición de Cinco Tintas contiene 334 páginas en tapa dura, con ilustraciones dedicadas a 300 símbolos. La encuadernación rígida protege el volumen durante las consultas repetidas, especialmente cuando se utiliza para localizar figuras concretas o comparar sus interpretaciones.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Símbolos mágicos: 300 símbolos para descubrir, comprender y vivir la magia (Mistica) y Gatos cuquis para colorear: Colorea un universo de magia felina (Anti-stress coloring) comparten referencias a la magia. El primero se centra en comprender símbolos, mientras que el segundo propone colorear motivos felinos. Ambos se diferencian de 100% Roblox. Pinta Píxeles: Libro para colorear (Libros basados en juegos), cuya actividad gira alrededor de los píxeles.",
+      "texto": "Comparte con Atlas de la mitología ilustrado el acercamiento visual a las tradiciones culturales y mitológicas. La diferencia está en la organización del contenido: Federica Vanini dedica su guía a interpretar símbolos esotéricos y explicar sus aplicaciones rituales, frente al planteamiento mitológico del atlas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408328803",
-        "isbn-9788408328384"
+        "isbn-9791388220104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4748ccc977a1c944",
+  "fuente_hash": "5801e9eda70fc646",
   "origen": "chatgpt-web"
 }

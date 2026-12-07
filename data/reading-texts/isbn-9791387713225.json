@@ -1,31 +1,69 @@
 {
   "id": "isbn-9791387713225",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La caza sutil (caja baja) está dirigida a lectores interesados en el ensayo y en la obra de Julio Ramón Ribeyro. Quien busque una novela de ficción, una historia romántica o una guía práctica encontrará aquí un libro de naturaleza ensayística.",
+      "texto": "La caza sutil (caja baja) se dirige a lectores adultos interesados en la crítica literaria, los libros y la reflexión sobre la lectura. Su contenido gira alrededor de los textos, los autores y el trabajo de interpretación literaria, por lo que se aleja de la narrativa de ficción.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de La Caja Books reúne en un solo volumen la labor crítica de Julio Ramón Ribeyro desarrollada a lo largo de cuarenta años. Sus 440 páginas recuperan íntegramente la obra publicada inicialmente en 1976 y continuada hasta 1994, en una edición española en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda la lectura y la crítica literaria desde el trabajo de Julio Ramón Ribeyro como lector y escritor. Reúne artículos, conferencias, prólogos y otros textos dedicados a los libros, con una perspectiva que se aparta del tratado filológico y de la crítica académica convencional.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 440 páginas de La caza sutil (caja baja) en una edición física publicada por La Caja Books. Su extensión permite disponer de un volumen de ensayo en papel para leerlo y conservarlo; es el formato disponible en esta ficha.",
+      "texto": "La tapa blanda concentra los 440 páginas de La caza sutil (caja baja) en un volumen físico de La Caja Books. Es el formato de esta edición en castellano, que reúne los ensayos de Julio Ramón Ribeyro en un único libro.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 aforismos de liderazgo y management humanista, de Xavier Marcet, comparte con La caza sutil el planteamiento de reunir textos breves de reflexión. La diferencia está en el asunto tratado: Julio Ramón Ribeyro se ocupa de los libros y la crítica literaria, mientras que el título de Xavier Marcet sitúa sus reflexiones en el liderazgo y el management.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388406195"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: más de cuatro frases",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "e72f5eaa82a9ae95",
+  "fuente_hash": "fae4f4d04e4e54e1",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mirror Game nº 02 se dirige a lectores de cómic interesados en los misterios de identidad, las investigaciones y las amenazas psicológicas. Su componente terrorífico y la búsqueda de recuerdos perdidos lo alejan de las historias humorísticas o de aventuras ligeras.",
+      "texto": "Mirror Game nº 02 se dirige a lectores de cómic interesados en investigaciones, recuerdos perdidos y amenazas de carácter psicológico. La presencia de un antagonista asociado a espectáculos terroríficos lo distancia de las historias de misterio ligeras y de las lecturas infantiles.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un cómic de misterio con elementos de terror y magia, centrado en dos investigaciones relacionadas con K. Seo Jinwoo intenta reconstruir su pasado mientras Cha Jihyeon busca desenmascarar al responsable de los acontecimientos; el título lo identifica como el n.º 02.",
+      "texto": "Este cómic de misterio combina la reconstrucción de una identidad con la persecución de un antagonista. Seo Jinwoo busca respuestas sobre su pasado mediante las pistas de K, mientras Cha Jihyeon intenta identificarlo. La magia aparece vinculada a la investigación y el título señala el número 02.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,18 +22,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mirror Game nº 02 está disponible en tapa blanda, en una edición rústica con solapas de Planeta Cómic. Sus 192 páginas permiten leer el volumen en papel y conservarlo junto a otros títulos de la colección, sin recurrir a un dispositivo electrónico.",
+      "texto": "Mirror Game nº 02 tiene una edición en tapa blanda de 192 páginas, publicada por Planeta Cómic. La rústica con solapas ofrece una presentación flexible para leer el cómic en papel y guardarlo junto a otros volúmenes de la serie.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "American Caper nº 01: 1 (Thriller) comparte con Mirror Game nº 02 el suspense dentro del formato de cómic, aunque sus autores son distintos. Animales humanos nº 03 también plantea una situación amenazante, pero traslada el thriller a una granja, frente a la investigación de recuerdos y pistas que desarrolla Sunny.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491738107",
+        "isbn-9791388103537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba7c18664b383679",
+  "fuente_hash": "c5867bc17654df47",
   "origen": "chatgpt-web"
 }

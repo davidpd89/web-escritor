@@ -7,7 +7,6 @@ Explicit workflow_dispatch is supported by that token and needs no PAT.
 from __future__ import annotations
 
 import argparse
-import fnmatch
 import json
 import os
 import re
@@ -428,8 +427,7 @@ CARGA = ('reading-catalogue-sync.yml',)
 
 def entrada_de_builders(path):
     """Ruta que alimenta (o es) lo generado: si main la cambió, los artefactos de la PR ya no la reflejan."""
-    return materializar.generado(path) or any(fnmatch.fnmatch(path, patron) or fnmatch.fnmatch(path, patron.replace('**/', ''))
-                                              for patron in materializar.FUENTES)
+    return materializar.entrada(path)
 
 
 def main_cambio_entradas(repo, sha, hasta='main'):
@@ -438,7 +436,12 @@ def main_cambio_entradas(repo, sha, hasta='main'):
     main no exige ramas al día (strict desactivado: reiniciaba la CI de todas las PR abiertas), así que GitHub
     fusiona sin conflicto artefactos construidos con datos viejos (#1312, CodeRabbit). Solo cuentan las entradas
     de los builders: una instantánea de redes que entra a diario no obliga a regenerar.
+
+    Tras el corte (ADR 0002) la PR no lleva nada generado: no hay artefactos que se queden viejos y nunca hay
+    StaleMerge por entradas (el despliegue reconstruye desde main).
     """
+    if not materializar.versionado():
+        return []
     data = comparar(repo, sha, hasta)
     if not data.get('ahead_by'):
         return []
@@ -471,6 +474,9 @@ def recortar_al_job(deadline, entorno=None):
 
 
 def esperar_escritores(ceder_a, deadline, poll=60):
+    # Tras el corte (ADR 0002) la PR no lleva páginas generadas: fusionar en mitad de la carga ya no le repite nada.
+    if not materializar.versionado():
+        return
     propio = os.environ.get('GITHUB_RUN_ID', '')
     while True:
         activos = [f"{wf}#{item['databaseId']}" for wf in ceder_a

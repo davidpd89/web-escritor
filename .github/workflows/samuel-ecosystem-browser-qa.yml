@@ -44,7 +44,7 @@ jobs:
     needs: puerta
     if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 45
     env:
       QA_ORIGIN: http://127.0.0.1:4173
       QA_OUT: qa-artifacts/samuel-ecosystem

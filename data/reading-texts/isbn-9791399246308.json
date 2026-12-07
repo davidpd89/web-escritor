@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399246308",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fábrica de Absoluto encaja con lectores interesados en la sátira de las creencias colectivas y las consecuencias sociales de la tecnología. Aunque aborda cuestiones filosóficas y políticas, su planteamiento parte de una invención ficticia, por lo que se aleja de quienes buscan un ensayo argumentativo sin elementos narrativos.",
+      "texto": "La fábrica de Absoluto encaja con lectores adultos interesados en la ciencia ficción satírica y las consecuencias políticas y religiosas de la tecnología. Su conflicto gira alrededor del fanatismo colectivo y las guerras ideológicas, por lo que se aleja de las aventuras espaciales centradas en la exploración.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,8 +12,8 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La fábrica de Absoluto explora cómo una innovación energética puede desencadenar transformaciones religiosas, ideológicas y políticas. Karel Capek utiliza una situación ficticia y satírica para cuestionar el fanatismo, la propagación de las creencias y la capacidad humana para controlar las consecuencias de sus inventos.",
+      "modulo": "encaje_documentado",
+      "texto": "La fábrica de Absoluto plantea una sátira de ciencia ficción sobre una máquina energética que provoca una transformación espiritual de alcance mundial. Karel Capek utiliza el humor y los enfrentamientos religiosos para examinar cómo una invención altera la política, las creencias y la convivencia social.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,31 +23,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de La fábrica de Absoluto contiene 272 páginas y permite seguir en papel el desarrollo de su conflicto tecnológico y religioso. La edición Kindle ofrece una alternativa digital para leer la obra en desplazamientos o desde un dispositivo electrónico, sin llevar el volumen físico.",
+      "texto": "La fábrica de Absoluto puede leerse en tapa blanda o en Kindle. La edición física de Editorial Rosamerón tiene 272 páginas y permite conservar el libro en papel; Kindle facilita llevar la misma lectura en un dispositivo electrónico sin transportar el volumen.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La fábrica de Absoluto y Antes de perder el juicio tratan la influencia de las creencias y las ideologías en la sociedad, pero el primero utiliza una ficción satírica y el segundo desarrolla un ensayo filosófico. Manifiesto contra la intolerancia comparte la preocupación por el extremismo, aunque se centra específicamente en la persistencia del fascismo.",
+      "texto": "La fábrica de Absoluto y Diario de un alien pringado: Atrapado en las redes (Montena) permiten relacionar la ciencia ficción con la presencia de la tecnología. Karel Capek aborda sus consecuencias religiosas y políticas mediante la sátira, mientras que el título de María Menéndez-Ponte alude a las redes y adopta la perspectiva de un alien.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388387302",
-        "isbn-9791388139055"
+        "isbn-9791387972110"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "269203fd4ba9e5fb",
+  "fuente_hash": "84797aa4762d4044",
   "origen": "chatgpt-web"
 }

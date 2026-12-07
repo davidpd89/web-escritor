@@ -4,40 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "España y la creación de Estados Unidos: Más de 250 años de historia compartida (Espasa Historia de España) está dirigido a lectores interesados en la historia compartida de ambos países. Sus 304 páginas desarrollan un asunto histórico concreto, por lo que encaja menos con quien busca ficción o una panorámica de historia universal.",
+      "texto": "Está dirigido a lectores adultos interesados en la historia de España, la formación de Estados Unidos y las relaciones históricas entre ambos países. No responde a quien busca una historia general de Estados Unidos desvinculada de la aportación española.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Editorial Espasa, publicada el 25 de noviembre de 2026, presenta 304 páginas en tapa blanda y en castellano. José Luis López-Linares parte de su documental We the Hispanos para desarrollar el recorrido histórico sobre la presencia española en la formación de Estados Unidos.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra examina la contribución española a la formación de Estados Unidos, desde las expediciones anteriores a su independencia hasta el apoyo a la guerra. También aborda la permanencia de esa herencia en la cultura, la lengua y las tradiciones del país.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "España y la creación de Estados Unidos: Más de 250 años de historia compartida (Espasa Historia de España) se publica en tapa blanda. La edición de Editorial Espasa contiene 304 páginas en castellano y permite leer y consultar el contenido histórico directamente en papel.",
+      "texto": "La tapa blanda reúne las 304 páginas en un volumen físico para quien prefiere la lectura en papel. Es el formato disponible de esta edición de Editorial Espasa, publicada en castellano el 25 de noviembre de 2026.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "edicion",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agustín penón y Federico García Lorca, de Juan Carlos García de Polavieja, comparte con España y la creación de Estados Unidos: Más de 250 años de historia compartida (Espasa Historia de España) el interés por investigar el pasado. El primero se concentra en la vida y la muerte de Federico García Lorca; el libro de José Luis López-Linares examina las relaciones históricas entre España y Estados Unidos.",
+      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, comparte el interés por revisar episodios históricos de un país, aunque se centra en México. «Engañadores, fieles y prudentes»:: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), de Álvaro Adot Lerga y Óscar Villarroel González, aborda otro periodo y se concentra en la actividad diplomática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418567933"
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21f4ac378591162a",
+  "fuente_hash": "797a3e3282e15a1d",
   "origen": "chatgpt-web"
 }

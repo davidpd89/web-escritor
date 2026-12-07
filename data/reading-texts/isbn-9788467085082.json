@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio de las siete esferas (Biblioteca Agatha Christie) encaja con lectores interesados en el misterio y la narrativa detectivesca de Agatha Christie. Su clasificación como misterio y thriller lo distancia de quienes buscan principalmente fantasía o libros de desarrollo personal.",
+      "texto": "Está orientado a lectores que disfrutan interpretando objetos cotidianos y comportamientos aparentemente inocentes como posibles pistas criminales. Aunque el conflicto comienza con una broma entre amigos, su transformación en tragedia lo aleja de una lectura centrada exclusivamente en el humor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El misterio nace de una alteración aparentemente pequeña dentro de una reunión social: la desaparición de un despertador. La ambientación en una mansión de la campiña inglesa y las circunstancias de la broma convierten los objetos y las acciones de los invitados en elementos centrales del enigma.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El misterio de las siete esferas (Biblioteca Agatha Christie) está disponible en tapa blanda y audiolibro. La edición impresa de Editorial Espasa tiene 288 páginas y permite consultar o releer pasajes; el audiolibro ofrece una alternativa para seguir la historia mediante la escucha.",
+      "texto": "La tapa blanda ofrece 288 páginas y permite retroceder para comprobar detalles relacionados con los despertadores y los acontecimientos de la reunión. El audiolibro permite seguir la narración durante desplazamientos o tareas domésticas, sin necesidad de mantener la atención sobre un soporte impreso.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El misterio de las siete esferas (Biblioteca Agatha Christie) y El asesinato de Roger Ackroyd (Edición especial con cantos tintados) pertenecen al misterio de Agatha Christie. El segundo se distingue por su edición coleccionista con cantos tintados y un sobre sellado que contiene la resolución del enigma. El enigmático míster Quin, también de Agatha Christie, reúne doce relatos en lugar de presentarse como una novela.",
+      "texto": "Comparte con El enigmático míster Quin la autoría de Agatha Christie y el interés por las situaciones misteriosas. Se diferencian en la estructura narrativa: aquel volumen contiene doce relatos, mientras esta novela desarrolla un conflicto que comienza durante una reunión de amigos en una mansión.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467083934",
         "isbn-9788408331520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13f0101af4816380",
+  "fuente_hash": "78a53e5d0a9d147c",
   "origen": "chatgpt-web"
 }

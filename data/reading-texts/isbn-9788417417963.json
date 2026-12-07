@@ -4,27 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mala baba (Caballo de Troya) encaja con lectores que buscan narrativa contemporánea y prefieren la ficción a los ensayos. Sus 232 páginas permiten identificar la extensión de esta edición antes de elegirla.",
+      "texto": "Encaja con lectores adultos interesados en historias de amistad, desencanto generacional y relaciones que atraviesan momentos de ruptura. El macrofestival, la música punk y las experiencias de cuatro antiguos amigos sirven para abordar los sueños frustrados y las diferencias entre sus vidas; no es una novela centrada en la música como tema aislado.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una historia de amistad deteriorada en el ambiente de un macrofestival musical. Silva, Mateo, Alba y Jaime se reencuentran alrededor de un grupo punk que marcó su juventud, mientras las condiciones del festival y sus propias frustraciones ponen a prueba la posibilidad de recuperar el vínculo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 232 páginas de Mala baba (Caballo de Troya) en un volumen físico de Caballo de Troya. Es una edición para quien prefiere leer en papel, guardar el ejemplar en su biblioteca o llevarlo consigo durante la lectura.",
+      "texto": "La tapa blanda contiene sus 232 páginas en una edición física de Caballo de Troya. Es el único formato disponible de Mala baba (Caballo de Troya), de Anxo Rojo, publicado en castellano; permite reunir en un solo volumen la historia del grupo de amigos y su reencuentro en el festival.",
       "evidencias": [
         "titulo",
         "autores",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1001 Maneras de matarte, de Lourdes Tello, comparte la presencia del crimen desde su propio título, aunque su planteamiento concreto no permite establecer más coincidencias. Mala baba (Caballo de Troya), de Anxo Rojo, se centra en la amistad deteriorada, el desencanto generacional y el reencuentro de antiguos amigos en un macrofestival musical.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3b265bf89a98ffc",
+  "fuente_hash": "41719e85a63fbdae",
   "origen": "chatgpt-web"
 }

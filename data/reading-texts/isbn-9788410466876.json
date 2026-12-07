@@ -4,41 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Proyecto Hail Mary (edición deluxe) (Nova) encaja con lectores de ciencia ficción que también buscan elementos de misterio. La obra de Andy Weir combina ambas clasificaciones, de modo que se aleja de las lecturas centradas exclusivamente en conflictos realistas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Proyecto Hail Mary (edición deluxe) (Nova) cuenta con una edición en tapa dura de 544 páginas, publicada por Nova. Su encuadernación rígida resulta apropiada para conservar el volumen en una biblioteca personal o regalar una edición física de extensión considerable.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) y El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparten autor, Andy Weir, con Proyecto Hail Mary (edición deluxe) (Nova). Las dos primeras destacan los cantos tintados en sus títulos, mientras que esta edición se presenta como deluxe y combina ciencia ficción y misterio.",
+      "texto": "Proyecto Hail Mary (edición deluxe) (Nova) encaja con lectores adultos interesados en la exploración espacial, las misiones científicas y los problemas de supervivencia fuera de la Tierra. Su planteamiento se dirige a quienes buscan ciencia ficción centrada en un astronauta aislado y una amenaza que afecta a toda la humanidad, más que a quienes prefieren una historia romántica o costumbrista.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Proyecto Hail Mary (edición deluxe) (Nova) combina ciencia ficción espacial y supervivencia alrededor de una misión de alcance planetario. La narración parte de un astronauta que despierta lejos de la Tierra sin recordar su identidad ni el objetivo de su viaje, y desarrolla el conflicto a partir de esa situación.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne sus 544 páginas en una edición deluxe de Nova, con una encuadernación pensada para conservar un volumen extenso. Es la opción disponible para quien prefiere leer en papel y guardar la edición en su biblioteca.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Proyecto Hail Mary (edición deluxe) (Nova) comparte autor con El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados), ambos de Andy Weir. Los dos títulos aparecen vinculados a una ciencia ficción construida alrededor del suspense; aquí el punto de partida es una misión espacial en solitario que debe evitar una amenaza para la humanidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388147470",
-        "isbn-9791388147272"
+        "isbn-9791388147272",
+        "isbn-9791388147494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "701a6ce3376d3320",
+  "fuente_hash": "99588535ba52b886",
   "origen": "chatgpt-web"
 }

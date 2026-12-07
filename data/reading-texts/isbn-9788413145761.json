@@ -4,52 +4,62 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos) encaja con lectores que buscan una novela centrada en el romance. El título la vincula a Maple Hills y la identifica como el n.º 1. Por género y extensión, sus 464 páginas se alejan de la lectura breve y de las historias centradas principalmente en la intriga histórica.",
+      "texto": "Está orientado a lectores adultos de romance deportivo que disfrutan de las relaciones nacidas de la rivalidad y la convivencia obligada. Encaja menos con quienes buscan una novela exclusivamente deportiva, pues la evolución sentimental de los protagonistas ocupa el centro del conflicto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un romance universitario en el que la rivalidad inicial surge por la necesidad de utilizar las mismas instalaciones deportivas. El patinaje artístico y el hockey aportan objetivos profesionales distintos que condicionan la relación. El título lo identifica como el n.º 1 de Maple Hills.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La presentación de Penguin Bolsillo corresponde a una edición limitada en castellano y formato de bolsillo. Se identifica mediante el ISBN 9788413145761 y la fecha editorial 2027-02-04. El título incorpora Maple Hills 1, una referencia útil para distinguir esta entrega de las demás obras de Hannah Grace.",
+      "texto": "La edición limitada de Penguin Bolsillo presenta el volumen identificado como el n.º 1 de Maple Hills en formato de bolsillo. Contiene 464 páginas en castellano y tiene encuadernación de tapa blanda. Su fecha de publicación es el 2027-02-04.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
+        "numero_paginas",
         "idioma",
-        "isbn13",
+        "formato_edicion",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para esta edición de Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos), el formato disponible es tapa blanda. Sus 464 páginas se presentan en un libro de bolsillo, pensado para la lectura física y más manejable por tamaño que una edición de gran formato. También permite conservar en papel esta entrega identificada como Maple Hills 1.",
+      "texto": "La tapa blanda de bolsillo facilita transportar las 464 páginas del romance universitario durante los desplazamientos. Es una presentación física que permite señalar pasajes y conservar el volumen junto a otras entregas de Maple Hills.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Saltan chispas · edición limitada (Maple Hills 2) (Campaña | Ahora por menos) y En las nubes · edición limitada (Maple Hills 3) (Campaña | Ahora por menos) comparten autora, Hannah Grace, y la referencia Maple Hills. Sus títulos señalan entregas distintas: Romper el hielo · edición limitada (Maple Hills 1) (Campaña | Ahora por menos) se identifica como el n.º 1, mientras las otras llevan los números posteriores.",
+      "texto": "Saltan chispas · edición limitada (Maple Hills 2) (Campaña | Ahora por menos) continúa la serie de Hannah Grace, pero sustituye la rivalidad deportiva por un reencuentro sentimental en un campamento. Cuando caiga la nieve (Best Seller | Ficción) comparte la dinámica de acercamiento entre rivales, trasladada en este caso a una comedia romántica navideña.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147555",
+        "isbn-9791387871970",
+        "isbn-9791388147234",
         "isbn-9788466394185"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a24cc1c785f8f35",
+  "fuente_hash": "8db7071d2ddc435b",
   "origen": "chatgpt-web"
 }

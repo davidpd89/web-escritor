@@ -134,6 +134,11 @@ jobs:
         if: steps.changes.outputs.relevant == 'true'
         run: echo "$PWD/node_modules/.bin" >> "$GITHUB_PATH"
 
+      # lighthouserc.json mide /recomendaciones/…: tras el corte (ADR 0002) no viene en el checkout.
+      - name: Materializar generados
+        if: steps.changes.outputs.relevant == 'true'
+        uses: ./.github/actions/materializar
+
       # collect y assert van separados a proposito: con `lhci autorun`, un fallo
       # de assertions terminaba el proceso antes de los pasos siguientes.
       # PLAN_ROUTES: si la PR solo toca páginas sueltas, el plan pasa las de lighthouserc.json que toca (una URL

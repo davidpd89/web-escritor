@@ -1,44 +1,46 @@
 {
   "id": "isbn-9788411078672",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inverness, California (Andanzas), de Francisco Serrano, se dirige a lectores interesados en el misterio, la historia y la narrativa contemporánea vinculada al siglo XX. Su combinación temática queda lejos de los manuales prácticos y de las lecturas centradas exclusivamente en la fantasía.",
+      "texto": "Encaja con lectores interesados en la cultura cinematográfica, las figuras olvidadas y las narraciones que cuestionan la fiabilidad de los recuerdos. Se distancia de quienes buscan una biografía documental o un misterio construido alrededor de certezas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura adopta la forma de una reconstrucción biográfica dentro de una novela. La investigación sobre un cineasta desaparecido permite examinar cómo se construyen las leyendas artísticas y hasta qué punto pueden distinguirse de los acontecimientos reales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Inverness, California (Andanzas) se presenta en tapa blanda, con 352 páginas en castellano publicadas por Tusquets Editores. Esta edición permite leer la obra en papel, conservarla en la biblioteca y consultar sus páginas sin dispositivos electrónicos.",
+      "texto": "La tapa blanda contiene 352 páginas y permite alternar la lectura doméstica con los desplazamientos. Su encuadernación flexible facilita manejar el volumen durante sesiones de lectura fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo tierra seca: Edición limitada a precio especial (Colección Especial), de César Pérez Gellida, constituye otra referencia para comparar con el misterio de Inverness, California (Andanzas), aunque su título remite a un escenario distinto. Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo, apunta por su título hacia la criminalidad, mientras que Francisco Serrano combina misterio, narrativa contemporánea e historia del siglo XX.",
+      "texto": "El corazón revolucionario del mundo: XXI Premio Tusquets Editores de Novela 2025 (MAXI) comparte la autoría de Francisco Serrano. Dentro de la producción del escritor, esta novela ofrece una aproximación específica a la cultura cinematográfica y a la construcción de identidades artísticas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423371259",
-        "isbn-9791387928285"
+        "isbn-9788411078344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9196d5e70d3a811f",
+  "fuente_hash": "f94a6b8ec478de40",
   "origen": "chatgpt-web"
 }

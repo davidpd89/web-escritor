@@ -4,47 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de fantasía juvenil que buscan una historia con componente romántico y elementos de romantasy. Por su combinación de géneros, encaja menos con quienes prefieren narrativa realista o romances sin ambientación fantástica.",
+      "texto": "Está orientado al público juvenil que busca ficción fantástica con una dimensión romántica y vínculos con una saga. Su combinación de fantasía y romance lo aleja de las novelas realistas y de las historias sentimentales sin elementos fantásticos.",
       "evidencias": [
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Planeta se presenta en tapa dura y anuncia cantos tintados como característica distintiva. Reúne 476 páginas en castellano y tiene prevista su publicación para el 2026-12-03.",
+      "texto": "Esta edición de lujo de Las Cadenas del Rey. Edición de Lujo Con Cantos Tintados / The King's Chains. Deluxe Edition with Sprayed Edges: 2 (Saga Rey) se distingue por sus cantos tintados y su encuadernación en tapa dura. Editorial Planeta la publica en castellano, con 476 páginas y una presentación que incorpora un acabado decorativo en los bordes del papel.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "numero_paginas",
+        "edicion",
         "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 476 páginas, con cantos tintados como rasgo distintivo. Es una opción física para conservar en la estantería o regalar, frente a la lectura digital o la escucha.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Asistente del villano (edición especial limitada) (Faeris Editorial) permite comparar dos propuestas de fantasía vinculadas al romance. La diferencia visible está en el planteamiento editorial: Las Cadenas del Rey se presenta como edición de lujo con cantos tintados, mientras que el título de Hannah Nicole Maehrer se identifica como edición especial limitada.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece las 476 páginas en un volumen físico con cantos tintados, una característica relevante para quien busca una edición de colección o para regalar. El audiolibro permite seguir la misma obra mediante escucha, sin necesidad de transportar el ejemplar ni mantener la atención sobre el texto impreso.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de escarcha y oro: El canto del cisne, de Marta Morillo, comparte el componente fantástico, con una protagonista que oculta sus dones y debilidades. La novela de Karine Bernal Lobo combina fantasía y romance dentro de una saga juvenil, con una edición física que incorpora cantos tintados.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388108112"
+        "isbn-9791387949938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52be1c149bb75431",
+  "fuente_hash": "b3a3fb260fb6c381",
   "origen": "chatgpt-web"
 }

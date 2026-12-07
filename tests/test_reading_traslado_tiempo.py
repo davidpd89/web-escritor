@@ -94,7 +94,9 @@ def falso_gh(main_files, llamadas, run_list=None, cancel=None):
 class CiSoltaEnCuantoMainCambia(unittest.TestCase):
     def publicar(self, gh, workflows, timeout):
         reloj = {'t': 0.0}
-        with patch.object(publication, 'gh', gh),              patch.object(publication.time, 'sleep', lambda s: reloj.__setitem__('t', reloj['t'] + s)),              patch.object(publication.time, 'monotonic', lambda: reloj['t']),              patch.dict(publication.os.environ, {'PUBLICAR_HASTA': ''}),              patch.object(publication, 'report_job', lambda *a, **k: None):
+        # Camino previo al corte (ADR 0002): con lo generado fuera de git, main_cambio_entradas devuelve [].
+        with patch.object(publication.materializar, 'versionado', lambda *a: True), \
+             patch.object(publication, 'gh', gh),              patch.object(publication.time, 'sleep', lambda s: reloj.__setitem__('t', reloj['t'] + s)),              patch.object(publication.time, 'monotonic', lambda: reloj['t']),              patch.dict(publication.os.environ, {'PUBLICAR_HASTA': ''}),              patch.object(publication, 'report_job', lambda *a, **k: None):
             try:
                 publication.publish_generated('automation/x', lambda p: True, workflows, pr_wait=0, timeout=timeout)
             finally:

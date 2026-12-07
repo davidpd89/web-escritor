@@ -20,6 +20,7 @@ Uso: python scripts/rebase-regenerando.py [--onto origin/main] [--sin-fetch] [--
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import subprocess
@@ -39,7 +40,7 @@ import git_estado  # noqa: E402
 import materializar_generados as materializar  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
-generado = materializar.generado
+generado = materializar.regenerable
 
 
 def derivado(ruta: str, derivados) -> bool:
@@ -98,19 +99,59 @@ def solo_versiones(base: str | None, main: str | None, rama: str | None) -> str 
     return VERSION.sub(lambda m: f'{m.group(1)}?v={nuevas.get(m.group(1), m.group(2))}', main)
 
 
+# Cachés JSON {clave: entrada} que la carga y las PR de textos rellenan a la vez. 07/12 (#1902): la caché de
+# enlaces de autor cambió en main (carga #1915) y en la rama de textos, y regenerar-pr abortaba con «Conflictos
+# que no son generados». Cada lado añade o renueva URL distintas: se unen por clave y, si los dos tocan la misma,
+# gana la `fecha` más reciente (la comprobación más nueva).
+CACHES_POR_CLAVE = frozenset({'data/reading-author-links.json'})
+
+
+def unir_cache(base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Fusión a tres bandas por clave de una caché; None si alguno de los lados no es un objeto JSON."""
+    try:
+        b, m, r = (json.loads(x) if x is not None else {} for x in (base, main, rama))
+    except ValueError:
+        return None
+    if not all(isinstance(x, dict) for x in (b, m, r)) or main is None or rama is None:
+        return None
+    out = {}
+    for k in set(m) | set(r):
+        if k not in r:
+            if k in b and b[k] == m[k]:
+                continue  # la rama la quitó
+            out[k] = m[k]
+        elif k not in m:
+            if k in b and b[k] == r[k]:
+                continue  # main la quitó
+            out[k] = r[k]
+        elif m[k] == r[k] or r[k] == b.get(k):
+            out[k] = m[k]
+        elif m[k] == b.get(k):
+            out[k] = r[k]
+        else:
+            fm = str(m[k].get('fecha', '')) if isinstance(m[k], dict) else ''
+            fr = str(r[k].get('fecha', '')) if isinstance(r[k], dict) else ''
+            out[k] = r[k] if fr > fm else m[k]
+    return json.dumps(out, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
+
+
 def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> list[str]:
     """Resuelve los conflictos de solo-versiones (los deja preparados) y devuelve los que quedan.
 
     `main_n`/`rama_n`: etapa del índice de cada lado (rebase: 2 main, 3 rama; merge: al revés)."""
     quedan = []
     for ruta in rutas:
-        texto = solo_versiones(etapa(ruta, 1), etapa(ruta, main_n), etapa(ruta, rama_n))
-        if texto is None:
+        lados = etapa(ruta, 1), etapa(ruta, main_n), etapa(ruta, rama_n)
+        if ruta in CACHES_POR_CLAVE and (texto := unir_cache(*lados)) is not None:
+            como = 'caché unida por clave (la fecha más reciente si chocan)'
+        elif (texto := solo_versiones(*lados)) is not None:
+            como = 'solo versiones ?v= en la rama; contenido de main con esas versiones'
+        else:
             quedan.append(ruta)
             continue
         (ROOT / ruta).write_text(texto, encoding='utf-8', newline='')
         git('add', '--', ruta)
-        print(f'  {ruta}: solo versiones ?v= en la rama; contenido de main con esas versiones')
+        print(f'  {ruta}: {como}')
     return quedan
 
 

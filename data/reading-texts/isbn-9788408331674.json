@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La locura más ardiente: 2 (Novela), de Danielle Lori, se dirige a lectores de romance contemporáneo con elementos de humor. Por su orientación romántica, se aleja de las historias centradas exclusivamente en la aventura o la fantasía.",
+      "texto": "Se dirige a lectores de romance oscuro interesados en relaciones sentimentales marcadas por la corrupción y la vulnerabilidad emocional. Se aleja de las historias románticas ligeras al incorporar ataques de pánico y conductas de control.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina tensión romántica y conflicto psicológico dentro de un entorno corrupto. La atracción entre Gianna y Allister enfrenta dos formas distintas de gestionar la vulnerabilidad: ocultarla mediante las apariencias o recurrir al control.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La locura más ardiente: 2 (Novela) está disponible en tapa blanda y Kindle. La edición de bolsillo de Booket reúne sus 416 páginas en un volumen físico; Kindle permite llevar el texto en un dispositivo de lectura o en el móvil.",
+      "texto": "La edición de bolsillo en tapa blanda reúne 416 páginas en un volumen físico pensado para el transporte. El formato Kindle permite leer la novela en dispositivos compatibles sin cargar con el libro.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La locura más ardiente: 2 (Novela) comparte el ámbito del romance con Mensajes en tazas de café (Ficción), de María Martínez, aunque son obras de distintas autoras. También puede compararse con En mi Era Pistacho: Juliette's version, de Emily Collins, por su presencia en una selección de lecturas afines; la obra de Danielle Lori incorpora además el humor entre sus temas identificados.",
+      "texto": "9 de noviembre (Bestseller), de Colleen Hoover, comparte el protagonismo de una relación sentimental. Mientras aquella novela vincula el amor con la creación literaria, Danielle Lori sitúa el conflicto romántico en un entorno de corrupción y necesidad de control.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410648777",
-        "isbn-9788408326519"
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d64ab3cc7812758",
+  "fuente_hash": "82e9e2ec41073009",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kiyoshi, el exorcista 4 (Shônen) se orienta a lectores de manga que siguen historias de fantasía y aventuras. El título lo identifica como el n.º 4, por lo que resulta más pertinente para quienes buscan esa entrega que para quienes desean empezar por un primer volumen o leer romance contemporáneo.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Kiyoshi, el exorcista 4 (Shônen) contiene 192 páginas en castellano y pertenece al catálogo de Distrito Manga. Su encuadernación flexible facilita llevar el volumen fuera de casa y conservarlo en papel junto a otras entregas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Kiyoshi, el exorcista 4 (Shônen) tiene su comparación más directa en Kiyoshi, el exorcista 3 (Shônen), también de Shoichi Usui. Ambos comparten autoría y denominación, pero sus títulos identifican los números 4 y 3 respectivamente; frente a Astro Royale 1 (Shônen): Universo Manga, de Ken Wakui, la diferencia principal es la obra y el número de entrega indicado.",
+      "texto": "Está dirigido a lectores juveniles que buscan manga de fantasía con humor, exorcismos y enfrentamientos contra amenazas sobrenaturales. La presencia de Black Parade y el conflicto en Naraku sitúan esta entrega en una línea de acción fantástica; no está planteada como una historia romántica o una narración realista.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Esta cuarta entrega plantea un nuevo conflicto alrededor de Kiyoshi y su capacidad para enfrentarse a una amenaza sobrenatural. Black Parade está a punto de provocar el caos en Naraku, de modo que el eje de la historia es la preparación del protagonista ante ese peligro. La propuesta combina fantasía, humor y enfrentamientos propios del manga de exorcistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne 192 páginas en una edición física de Distrito Manga, adecuada para quien sigue la colección tomo a tomo en papel. Es el formato disponible de Kiyoshi, el exorcista 4 (Shônen), publicado en castellano; el título lo identifica como el n.º 4 de la serie.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kiyoshi, el exorcista 3 (Shônen), de Shoichi Usui, es la referencia más directa para comparar esta entrega: comparte protagonista, autoría y serie, y presenta también enfrentamientos relacionados con el exorcismo. Kiyoshi, el exorcista 4 (Shônen) continúa esa línea con la amenaza de Black Parade y el conflicto que se aproxima en Naraku.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962173",
-        "isbn-9791387962845"
+        "isbn-9791387962173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6abef2960980dc0",
+  "fuente_hash": "a8e3e524fe470338",
   "origen": "chatgpt-web"
 }

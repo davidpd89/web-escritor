@@ -1,10 +1,10 @@
 {
   "id": "isbn-9780241837702",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Biblia: Una enciclopedia ilustrada está dirigida a lectores adultos interesados en estudiar los textos bíblicos desde una perspectiva religiosa, histórica y visual. Su organización mediante mapas, cronologías y referencias la diferencia de una novela de temática espiritual o de una lectura exclusivamente narrativa.",
+      "texto": "La Biblia: Una enciclopedia ilustrada se dirige a lectores adultos que buscan contextualizar los textos bíblicos mediante imágenes, mapas y explicaciones históricas. Su estructura de consulta y su atención a los acontecimientos religiosos la distinguen de una novela y de una lectura exclusivamente devocional.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -13,47 +13,41 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La Biblia: Una enciclopedia ilustrada ofrece una aproximación visual e histórica a los relatos bíblicos, desde el Génesis hasta el Apocalipsis. Sus 512 páginas combinan mapas, imágenes de piezas arqueológicas, cronologías y explicaciones sobre personajes y lugares, con citas y referencias que permiten localizar episodios concretos en los textos religiosos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "DK organiza el contenido bíblico desde el Génesis hasta el Apocalipsis, relacionando personajes y acontecimientos con sus contextos geográficos e históricos. La obra incorpora materiales arqueológicos, cronologías, citas y referencias a pasajes concretos para facilitar la consulta de los textos religiosos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Biblia: Una enciclopedia ilustrada se presenta en tapa dura, con 512 páginas en castellano publicadas por DK. El volumen físico reúne mapas, imágenes de objetos históricos, cronologías y paneles explicativos, recursos que permiten alternar entre la lectura continuada y la consulta de pasajes concretos.",
+      "texto": "La Biblia: Una enciclopedia ilustrada se presenta en tapa dura, con 512 páginas dedicadas a contenidos históricos y religiosos acompañados de recursos visuales. El volumen físico permite alternar entre mapas, cronologías, ilustraciones y referencias bíblicas durante la consulta.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "edicion",
-        "editorial",
-        "idioma",
+        "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Biblia: Una enciclopedia ilustrada y Antigua Roma (Civilizaciones antiguas para niños) comparten la autoría de DK y el interés por el pasado, pero la primera aborda los textos bíblicos para adultos y la segunda presenta una civilización al público infantil. La luna: Una historia ilustrada (La guía visual definitiva) también utiliza una perspectiva histórica y cultural, aunque su objeto de estudio es el satélite terrestre y no la tradición bíblica.",
+      "texto": "Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual) comparte con La Biblia: Una enciclopedia ilustrada la autoría de DK y el planteamiento enciclopédico ilustrado, aunque se ocupa de una civilización histórica en lugar de los textos bíblicos. Mitos y leyendas (Mundo 3D): Héroes, dioses y monstruos como nunca antes los habías visto (Enciclopedia visual juvenil) aborda relatos mitológicos y se identifica expresamente como una obra juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780241839362",
-        "isbn-9780241837597"
+        "isbn-9780241839355",
+        "isbn-9780241837610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d72abb38c314ed68",
+  "fuente_hash": "37d9e699378ca1d5",
   "origen": "chatgpt-web"
 }

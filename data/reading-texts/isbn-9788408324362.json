@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guinness World Records 2027 está dirigido a lectores de 9 a 12 años interesados en récords relacionados con el deporte, la naturaleza, la ciencia y la cultura. Su contenido reúne datos y logros de ámbitos diversos, por lo que se aleja de quienes buscan una novela con personajes y una trama continuada.",
+      "texto": "Guinness World Records 2027 está dirigido a lectores de 9 a 12 años interesados en datos curiosos, marcas extraordinarias y conocimientos sobre distintos ámbitos. Su contenido abarca naturaleza, ciencia, deporte y cultura, por lo que se diferencia de los libros centrados en una historia con personajes y argumento.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,23 +14,34 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Guinness World Records 2027 es una edición de Planeta Junior publicada en 2026, con 256 páginas en castellano y encuadernación de tapa dura en cartoné. Reúne récords de distintas disciplinas, desde fenómenos naturales y avances científicos hasta marcas deportivas y acontecimientos culturales.",
+      "texto": "Guinness World Records 2027 es una edición de Planeta Junior publicada en 2026, con encuadernación rígida sin sobrecubierta. Sus 256 páginas en castellano recopilan récords relacionados con fenómenos naturales, avances científicos, deporte y manifestaciones culturales.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Guinness World Records 2027 está orientado a lectores de 9 a 12 años y tiene 256 páginas. Su formato es de tapa dura sin sobrecubierta, con contenidos sobre naturaleza, deporte, ciencia y otros campos que pueden consultarse por temas en lugar de seguir una narración lineal.",
+      "texto": "La edad recomendada para Guinness World Records 2027 es de 9 a 12 años. Sus 256 páginas están encuadernadas en cartoné, una presentación rígida adecuada para consultar repetidamente los apartados dedicados a logros humanos, fenómenos naturales y curiosidades culturales.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Guinness World Records 2027 está disponible en tapa dura, con 256 páginas y cubierta rígida sin sobrecubierta. Esta presentación permite tener el volumen en una estantería y consultarlo por temas, además de ofrecer un objeto físico resistente para compartir o regalar.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "edicion",
         "categorias",
@@ -38,19 +49,8 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Guinness World Records 2027 se comercializa en tapa dura, con 256 páginas y encuadernación en cartoné sin sobrecubierta. Este formato permite conservar el volumen para consultas repetidas y utilizarlo como libro físico de referencia sobre récords de diferentes ámbitos.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Guinness World Records 2027 y Guinness World Records 2027. Fútbol comparten autoría y el tratamiento de marcas y logros destacados. El primero abarca naturaleza, ciencia, deporte y cultura, mientras que el segundo concentra su contenido en el fútbol masculino y femenino, con una selección específica de información sobre ese deporte.",
+      "texto": "Guinness World Records 2027. Fútbol comparte autoría y temática de récords con Guinness World Records 2027, pero concentra sus contenidos en el fútbol masculino y femenino. La edición general amplía el recorrido a la naturaleza, la ciencia, las hazañas deportivas y la cultura, sin limitarse a una disciplina.",
       "evidencias": [
         "titulo",
         "autores",
@@ -58,12 +58,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408324379"
+        "isbn-9788408324379",
+        "isbn-9788408324409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37a71b161220281d",
+  "fuente_hash": "88dfc1d230785c45",
   "origen": "chatgpt-web"
 }

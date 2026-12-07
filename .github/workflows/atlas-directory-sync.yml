@@ -50,6 +50,12 @@ jobs:
         run: |
           python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
           npm ci --ignore-scripts
+      # Los contratos y los --check del publicador leen sitemap y páginas generadas: tras el corte (ADR 0002) no vienen
+      # en el checkout. Lo construido queda en .gitignore, así que la PR sigue llevando solo datos y páginas del Atlas.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
       - name: Test the feed and catalogue contracts before network access
         run: |
           python tests/test-atlas-wikidata-feed.py

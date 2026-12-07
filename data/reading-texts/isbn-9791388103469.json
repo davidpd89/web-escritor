@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El poder del fuego nº 06/06: 6 (Fantasía) se dirige a lectores de fantasía juvenil y aventuras que buscan una obra de Robert Kirkman y Chris Samnee. Encaja menos con quienes prefieren narrativa realista o historias ajenas a la fantasía. El título lo identifica como el n.º 6 de 6.",
+      "texto": "Se dirige a lectores juveniles que disfrutan de los cómics de fantasía donde los poderes extraordinarios tienen una dimensión familiar. Al tratarse del desenlace de la colección, encaja menos con quienes buscan iniciarse en una historia sin recorrido previo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una aventura fantástica de cierre de saga que plantea la transmisión de una habilidad extraordinaria. El conflicto gira alrededor de la posibilidad de enseñar a otros el dominio del fuego, una cuestión de la que depende la supervivencia del mundo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El poder del fuego nº 06/06: 6 (Fantasía) se publica en tapa dura, con 216 páginas en castellano. Esta edición de Planeta Cómic permite conservar el volumen en formato físico y consultarlo sin depender de dispositivos electrónicos.",
+      "texto": "La tapa dura contiene 216 páginas y ofrece una encuadernación rígida para conservar el volumen que cierra la colección. La edición Kindle permite completar la lectura en un dispositivo compatible sin añadir otro tomo físico a la estantería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El poder del fuego nº 06/06: 6 (Fantasía) comparte autoría con El caballero de la capa negra en el sentido de que ambas obras tienen autores identificados, aunque son distintos. Robert Kirkman y Chris Samnee firman El poder del fuego, mientras Carlos J. Sánchez firma El caballero de la capa negra. El primero se encuadra en fantasía y aventuras juveniles y tiene 216 páginas.",
+      "texto": "Invencible nº 04/06: 4 (Superhéroes) comparte la autoría de Robert Kirkman y presenta personajes con poderes extraordinarios desde el género superheroico. En cambio, este volumen de fantasía centra su conflicto en el dominio del fuego, los vínculos familiares y la posibilidad de transmitir esa habilidad para salvar el mundo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399254419"
+        "isbn-9788410471665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c61aab9d0a7132ee",
+  "fuente_hash": "1e3c854ac9da3204",
   "origen": "chatgpt-web"
 }

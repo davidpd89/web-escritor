@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX se dirige a lectores interesados en la expansión empresarial y las estrategias de crecimiento. Por su enfoque económico, no responde a quien busca una novela de ficción ni una introducción general a las finanzas personales.",
+      "texto": "El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX se dirige a lectores adultos interesados en la gestión empresarial, el crecimiento de compañías y los modelos de negocio. Su planteamiento corresponde al ámbito económico y empresarial, no a quienes buscan una narración de ficción o una biografía personal.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El libro plantea el hipercrecimiento empresarial a partir de las experiencias asociadas a Tesla y SpaceX. Su enfoque se sitúa en la transformación de empresas y en las fórmulas de crecimiento, dentro del ámbito de la economía y la gestión empresarial.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,30 +21,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Reverté Management (rem) está encuadernada en tapa dura y reúne 416 páginas. Es una presentación pensada para conservar el volumen en una biblioteca y volver a consultar sus contenidos sobre crecimiento empresarial.",
+      "texto": "La tapa dura contiene 416 páginas en un volumen encuadernado para conservar y consultar en papel. Es el formato disponible de esta edición de Reverté Management (rem), destinada a la lectura física y la consulta posterior.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes de liderar: Una mirada interior a un oficio comparte el interés por la gestión, pero sitúa el foco en el ejercicio del liderazgo, mientras que El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX aborda el crecimiento empresarial. Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS) se aproxima desde la marca y adopta una forma de novela-ensayo.",
+      "texto": "(ADGD352PO) Transformación digital de la empresa comparte el interés por los cambios que afectan a las organizaciones. La diferencia está en el enfoque: El Algoritmo: La fórmula de hipercrecimiento que transformó Tesla y SpaceX pone el foco en el crecimiento empresarial, mientras que el otro título se centra expresamente en la transformación digital.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788409921980",
-        "isbn-9791399168648"
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "610c9438152a2d5b",
+  "fuente_hash": "fa214eecf949316a",
   "origen": "chatgpt-web"
 }

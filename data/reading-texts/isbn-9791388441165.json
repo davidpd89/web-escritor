@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de cómic y novela gráfica que buscan continuar con «Las crónicas de nyur nyur». El título lo identifica como el vol. 2 y acredita la participación de Pau Castanyer y Pau Arévalo; no es una novela convencional en prosa ni un ensayo.",
+      "texto": "Encaja con lectores juveniles que buscan fantasía y aventuras en formato de cómic, con personajes jóvenes y relaciones familiares. La presencia de amenazas contra la humanidad, tragedias y situaciones de peligro la diferencia de las historias infantiles centradas únicamente en situaciones cotidianas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una aventura fantástica en formato de novela gráfica, con varios personajes y un destino que los reúne en Utopía. El relato incorpora el reencuentro familiar, las decisiones del Rey Cubeta y situaciones de peligro que afectan a sus protagonistas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 184 páginas en una edición física publicada por Plan B Publicaciones, S.l. Es una presentación que permite conservar el volumen junto a otros ejemplares de la colección y volver a consultar sus páginas en papel. Es el formato disponible de esta edición.",
+      "texto": "La tapa dura contiene 184 páginas en una edición física encuadernada de forma rígida. Es el único formato disponible de este volumen, de modo que la lectura se realiza en papel y no mediante una edición Kindle o un audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids) comparte el formato de novela gráfica y su orientación fantástica. Las crónicas de nyur nyur vol. 2 desarrolla una historia propia con personajes que afrontan peligros y conflictos familiares, mientras que el otro título pertenece a la obra de Tui T. Sutherland.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e6c49a50aa353cb",
+  "fuente_hash": "f7cc7045910b7ef1",
   "origen": "chatgpt-web"
 }

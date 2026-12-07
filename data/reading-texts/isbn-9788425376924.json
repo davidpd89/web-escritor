@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable (Ocio, entretenimiento y viajes), de Joseángel Murcia, está orientado a lectores que disfrutan resolviendo misterios mediante pistas. Su planteamiento de investigación y descarte de ciudades encaja menos con quienes prefieren una lectura sin participación en la resolución del caso.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable (Ocio, entretenimiento y viajes) se presenta en tapa blanda, con 240 páginas editadas por Grijalbo. El soporte físico permite consultar pistas y retroceder entre páginas mientras se descartan ciudades y se intenta identificar al culpable.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes) es una lectura afín a ¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable (Ocio, entretenimiento y viajes), ya que ambos son de Joseángel Murcia y giran alrededor de un asesinato. El segundo incorpora expresamente el rastreo de pistas y el descarte de ciudades, mientras que el primero identifica su caso mediante un muñeco de nieve.",
+      "texto": "¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable está dirigido a lectores que disfrutan de los acertijos, la geografía y los enigmas detectivescos. Requiere comparar pistas, reconstruir itinerarios y deducir lugares; no es una novela policíaca para seguir una investigación de forma pasiva.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un juego de investigación basado en la deducción geográfica y la reconstrucción de viajes. El lector trabaja con nueve carpetas desordenadas para relacionar rutas como la Ruta 66, el Camino de Santiago y el Transiberiano con fechas, ciudades, hoteles y una identidad oculta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 240 páginas de este libro de Grijalbo en un volumen para consultar y resolver los enigmas en papel. Su formato permite volver a las nueve carpetas, comparar las pistas y revisar las deducciones durante la investigación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El asesinato del muñeco de nieve (Ocio, entretenimiento y viajes), de Joseángel Murcia, comparte autoría y el planteamiento de resolver un crimen mediante pistas. La diferencia está en el escenario: ¿Dónde está el asesino?: Rastrea pistas, descarta ciudades y caza al culpable utiliza rutas internacionales y deducciones geográficas, mientras que el otro libro sitúa el caso en un hotel aislado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425376900"
@@ -37,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6603c72875fde590",
+  "fuente_hash": "002a3ab752638b21",
   "origen": "chatgpt-web"
 }

@@ -4,54 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierra (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) encaja con lectores interesados en el misterio y la narrativa contemporánea. Su clasificación la aleja de quienes prefieren libros de fantasía o ciencia ficción, mientras que sus 544 páginas plantean una lectura de cierta extensión.",
+      "texto": "Encaja con lectores de misterio interesados en descubrir verdades incómodas y cuestionar sus propias certezas durante la lectura. Su planteamiento deliberadamente enigmático se aleja de quienes prefieren conocer de antemano el conflicto central de una novela.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de misterio con un componente reflexivo, donde la búsqueda de respuestas tiene consecuencias sobre la percepción de la realidad. La incertidumbre forma parte del planteamiento narrativo y convierte el descubrimiento progresivo de la información en un elemento central.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados y la tapa dura identifican esta edición limitada de Tierra (edición limitada cantos tintados) (Campaña | Edición con cantos tintados). Penguin Bolsillo publica el volumen de Eloy Moreno el 19 de noviembre de 2026, con 544 páginas en castellano y el ISBN 9791388147623.",
+      "texto": "La edición limitada de Penguin Bolsillo distingue el volumen mediante la encuadernación en tapa dura y el acabado de los cantos tintados. Publicada el 19 de noviembre de 2026, contiene 544 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "formato_edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tierra (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) figura en tapa dura, con una extensión de 544 páginas. Es una presentación física para lectura en papel, conservación o regalo, y los cantos tintados aportan una diferencia visible respecto a una encuadernación convencional.",
+      "texto": "La tapa dura con cantos tintados ofrece una presentación física orientada a la conservación y al regalo. Por sus 544 páginas y su encuadernación rígida, resulta más apropiada para disponer de un ejemplar de biblioteca personal que para priorizar la ligereza durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tierra (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) comparte autor con Invisible (edición Luna) y Redes (edición Luna) (Invisible 2), también de Eloy Moreno. Tierra se clasifica como misterio y narrativa contemporánea; las referencias de los otros títulos apuntan, respectivamente, al deseo de invisibilidad y a la relación entre felicidad y aprobación en redes sociales.",
+      "texto": "Comparte con El viaje, también de Eloy Moreno, una presentación que preserva deliberadamente el descubrimiento de la historia. En este volumen, el misterio se vincula expresamente con la búsqueda de verdades difíciles de aceptar y con preguntas que invitan a reconsiderar la realidad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419514318",
-        "isbn-9788419514882"
+        "isbn-9788466685382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aee61e309b7062f8",
+  "fuente_hash": "b6f1f4d177042b91",
   "origen": "chatgpt-web"
 }

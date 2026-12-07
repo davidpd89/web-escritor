@@ -1,40 +1,53 @@
 {
   "id": "isbn-9788419819994",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blood Bank 2 (Distrito Manhwa) se dirige a lectores interesados en el terror y en las obras identificadas como manhwa. Su clasificación temática lo aleja de quienes prefieren historias sin componentes de terror o buscan lecturas de carácter humorístico.",
+      "texto": "Blood Bank 2 (Distrito Manhwa) encaja con lectores interesados en la fantasía romántica, las relaciones sentimentales entre personajes masculinos y los mundos dominados por criaturas sobrenaturales. Su trama incorpora amenazas, secretos familiares y conflictos sobre los orígenes, por lo que se aleja de un romance centrado únicamente en la vida cotidiana.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra combina romance y fantasía vampírica en una sociedad donde los vampiros ocupan una posición dominante. La relación entre Shell y One se desarrolla entre amenazas externas, tensiones familiares y preguntas sobre el pasado de uno de ellos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Blood Bank 2 (Distrito Manhwa) se publica en tapa blanda, con una extensión de 432 páginas. Esta edición permite conservar la obra en papel y leerla sin pantalla, aunque requiere transportar un volumen de cierta extensión.",
+      "texto": "La tapa blanda concentra sus 432 páginas en una edición física de Distrito Manga. Es la opción disponible para quien prefiere leer el manhwa en papel y conservar el volumen completo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 días hasta Navidad y Blood Bank 2 (Distrito Manhwa) permiten comparar dos orientaciones narrativas: el primero se presenta como thriller de adviento y el segundo está clasificado como terror. También cambia la autoría, con Per Jacobsen frente a Silb, y Blood Bank 2 (Distrito Manhwa) se identifica expresamente como manhwa.",
+      "texto": "Castillos en el mar, volumen 2 (Hachette COMICS - JUVENIL - Romantasy), de Wendy Martin, comparte la vertiente romántica fantástica que caracteriza a Blood Bank 2 (Distrito Manhwa), de Silb. La diferencia está en el planteamiento: Blood Bank incorpora vampiros, jerarquías sobrenaturales y secretos familiares como parte central de su conflicto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427055063"
+        "isbn-9791388034633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3af951b318782590",
+  "fuente_hash": "8594f47f89243135",
   "origen": "chatgpt-web"
 }

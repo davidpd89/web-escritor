@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Babilonia (Best Seller | Ficción), de Yasmina Reza, se dirige a lectores que buscan narrativa contemporánea en una novela de extensión contenida. Sus 216 páginas permiten una lectura más breve que la de novelas extensas; encaja menos con quien busca específicamente fantasía o ficción histórica.",
+      "texto": "Babilonia (Best Seller | Ficción), de Yasmina Reza, está dirigida a lectores adultos interesados en las relaciones humanas, los conflictos cotidianos y las situaciones que alteran la convivencia. La historia combina una cena entre vecinos con un suceso criminal y presta atención a la soledad, los vínculos personales y las reacciones ante una situación límite.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Babilonia (Best Seller | Ficción) convierte un incidente criminal entre vecinos en el punto de partida para explorar las relaciones personales. La protagonista, Elisabeth, recibe la petición de ayuda de Jean-Lino después de una cena y queda implicada en una situación marcada por el desconcierto, el miedo y una lealtad inesperada. El relato incorpora ironía al abordar la fragilidad de los vínculos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 216 páginas de Babilonia (Best Seller | Ficción), de Yasmina Reza, en un libro de bolsillo. Es la opción física para quien prefiere leer en papel, conservar el ejemplar o transportarlo sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne las 216 páginas de Babilonia (Best Seller | Ficción) en un libro de bolsillo de extensión reducida. Es la opción disponible para quienes prefieren una edición física ligera y fácil de transportar, adecuada para leer fuera de casa sin cargar con un volumen extenso.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hammerklavier y Ninguna parte (Best Seller | Ficción), de Yasmina Reza, es el título más cercano para comparar con Babilonia (Best Seller | Ficción). Ambos comparten autora y pertenecen a la narrativa contemporánea del catálogo. La comparación permite acercarse a dos títulos distintos de Yasmina Reza sin atribuirles una temática o un tono que sus títulos no permiten establecer.",
+      "texto": "Babilonia (Best Seller | Ficción), de Yasmina Reza, comparte autoría con Hammerklavier y Ninguna parte (Best Seller | Ficción), también de Yasmina Reza. Ambas propuestas se sitúan en el terreno de las relaciones humanas, aunque Babilonia desarrolla una situación criminal entre vecinos, mientras que el otro volumen reúne textos descritos como una faceta más íntima de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a70a5dfb1d109d09",
+  "fuente_hash": "15979257ad553525",
   "origen": "chatgpt-web"
 }

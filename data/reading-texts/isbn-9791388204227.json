@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El eco de los muertos (Alex stern) se dirige a lectores de misterio y thriller que buscan una novela extensa. Sus 512 páginas y su vinculación con Alex stern lo sitúan lejos de las lecturas breves o de quienes prefieren historias familiares sin elementos de intriga.",
+      "texto": "Se dirige a lectores adultos de fantasía oscura que disfrutan de las investigaciones sobrenaturales y las sociedades secretas. Al cerrar una saga, encaja menos con quienes buscan una novela independiente o prefieren evitar las amenazas demoníacas.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía oscura e investigación sobrenatural dentro de un ambiente universitario. El conflicto enfrenta a los protagonistas con amenazas demoníacas y secretos institucionales, mientras la magia condiciona sus posibilidades de actuación. Constituye el cierre de la saga iniciada con La Novena Casa.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El eco de los muertos (Alex stern) se presenta en tapa dura, con 512 páginas en castellano y edición de Hidra Adulto. Su encuadernación rígida favorece la conservación en una biblioteca y el regalo, aunque implica manejar un volumen considerable durante la lectura.",
+      "texto": "La edición en tapa dura reúne 512 páginas en castellano. La encuadernación rígida protege mejor el volumen durante las relecturas y facilita su conservación como parte de una colección, aunque resulta menos cómoda para el transporte frecuente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Alex stern (Saga completa) comparte con El eco de los muertos (Alex stern) la autoría de Leigh Bardugo y la vinculación con Alex stern. La diferencia está en la presentación: El eco de los muertos (Alex stern) es un volumen individual de 512 páginas, mientras que el estuche se identifica como la saga completa.",
+      "texto": "Estuche Alex stern (Saga completa) reúne la historia de Leigh Bardugo vinculada a la magia oscura y los misterios universitarios. El eco de los muertos (Alex stern) corresponde únicamente al desenlace, por lo que la diferencia entre ambas opciones reside en el tramo de la historia que abarcan.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388204234"
@@ -39,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2712031aa4261dd",
+  "fuente_hash": "97f864f72800ecfa",
   "origen": "chatgpt-web"
 }

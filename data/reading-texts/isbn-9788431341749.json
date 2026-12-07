@@ -1,42 +1,47 @@
 {
   "id": "isbn-9788431341749",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trabajo gris. Por qué el trabajo ha perdido sentido y cómo devolverle el color (Nuestro Tiempo) se dirige a lectores interesados en el sentido del trabajo y su relación con la vida cotidiana. Por su planteamiento económico y sus 105 páginas, encaja menos con quien busque una narración de aventuras o una guía técnica de empleo.",
+      "texto": "Se dirige a lectores adultos interesados en el significado del trabajo y su relación con la vida personal y profesional. Su planteamiento filosófico y ensayístico se distancia de los manuales de búsqueda de empleo y de las guías técnicas de gestión empresarial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Plantea por qué el trabajo puede perder sentido y cómo recuperar una relación significativa con la actividad laboral. El enfoque combina la reflexión filosófica con cuestiones económicas y profesionales, tomando el sentido del trabajo como problema central.",
+      "evidencias": [
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trabajo gris. Por qué el trabajo ha perdido sentido y cómo devolverle el color (Nuestro Tiempo) se presenta en tapa blanda, con 105 páginas en castellano. Su extensión permite leerlo en papel sin manejar un volumen grande y volver a los apartados relacionados con el sentido del trabajo.",
+      "texto": "La edición en tapa blanda reúne 105 páginas y permite abordar la reflexión sobre el sentido del trabajo en un volumen breve. Su encuadernación facilita transportarlo y volver a los pasajes dedicados a la experiencia laboral.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trabajo gris. Por qué el trabajo ha perdido sentido y cómo devolverle el color (Nuestro Tiempo) puede compararse con American Caper nº 01: 1 (Thriller), de Dan Houser, Lazlow, David Lapham y Brent Anderson, por su presencia entre lecturas dirigidas a públicos juveniles. La diferencia está en el enfoque: Ana Marta González González aborda el sentido del trabajo, mientras American Caper nº 01: 1 (Thriller) se identifica como thriller.",
+      "texto": "El alfabeto infinito: Las leyes del conocimiento (Ensayo y Pensamiento) comparte el enfoque ensayístico, aunque trata las leyes del conocimiento en lugar del sentido del trabajo. Trabajo gris. Por qué el trabajo ha perdido sentido y cómo devolverle el color (Nuestro Tiempo) concentra la reflexión en la actividad laboral y en la recuperación de su significado.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788491738107"
+        "isbn-9791388092701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f6cb450e4dd48ed",
+  "fuente_hash": "933c4cee53f74c6b",
   "origen": "chatgpt-web"
 }

@@ -1,44 +1,49 @@
 {
   "id": "isbn-9788423371303",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infamia (Crimen y misterio), de Ledicia Costas, se orienta a quienes leen misterio con componentes históricos y referencias al siglo XX. Su combinación temática se aparta de las lecturas centradas únicamente en la fantasía o en aventuras infantiles.",
+      "texto": "Encaja con lectores de thriller psicológico interesados en desapariciones antiguas y comunidades marcadas por secretos compartidos. Las posibles muertes, el odio y los conflictos personales lo alejan de los misterios concebidos como simples juegos de deducción sin consecuencias emocionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el misterio criminal con la exploración psicológica de una comunidad rural gallega. La formación jurídica de Emma Cruz aporta una perspectiva profesional al conflicto, mientras la desaparición de las hermanas Giraud permite examinar la relación entre los acontecimientos del pasado y la conducta presente de los habitantes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Infamia (Crimen y misterio) se presenta en tapa blanda, en una edición de bolsillo de 288 páginas publicada por Booket. Su tamaño editorial y extensión permiten transportarlo en papel y guardarlo sin el espacio que suele exigir una edición de mayor formato.",
+      "texto": "La edición de bolsillo de Booket reúne 288 páginas en tapa blanda, un formato pensado para transportar el volumen durante desplazamientos. El soporte físico permite recuperar detalles anteriores sobre la desaparición y las relaciones entre los habitantes conforme avanza el misterio.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Infamia (Crimen y misterio) y Criminales sin sombra (Salamandra Black), de Juan Carlos Galindo, se relacionan por su orientación hacia el crimen. La obra de Ledicia Costas incorpora además historia y siglo XX, mientras que la de Juan Carlos Galindo se presenta desde su título como una lectura sobre criminales. También comparte autoría con Brujas y dragones 2: La bruja mala del oeste, aunque esta última se orienta hacia las brujas y los dragones.",
+      "texto": "Comparte autoría con Zodiakids 3. El Gran Torneo de Zooikos, pero ambos títulos pertenecen a vertientes diferentes de la producción de Ledicia Costas. La serie Zodiakids se dirige al público infantil, mientras esta novela aborda una desaparición sin resolver mediante el suspense psicológico y los conflictos propios de una comunidad adulta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387501877",
-        "isbn-9791387928285"
+        "isbn-9788408331162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5588b36223bc51a",
+  "fuente_hash": "d65be4f2cdeb1e06",
   "origen": "chatgpt-web"
 }

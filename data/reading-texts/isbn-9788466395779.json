@@ -4,42 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Penitencia (Best Seller | Ficción), de Pablo Rivero, se orienta a lectores de misterio, thriller y terror dentro de la narrativa contemporánea. Sus 344 páginas corresponden a una novela de extensión intermedia; por su clasificación temática, queda fuera de las preferencias de quienes buscan exclusivamente romance o humor.",
+      "texto": "Penitencia (Best Seller | Ficción), de Pablo Rivero, encaja con lectores adultos que buscan misterio psicológico, secretos ocultos y personajes cuya identidad plantea conflictos. Su ambientación en un bosque y la presencia de sucesos escabrosos la alejan de quienes prefieren una lectura ligera o historias sin tensión.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Penitencia (Best Seller | Ficción) desarrolla un thriller psicológico centrado en la relación entre identidad personal y personaje interpretado. La trama combina el aislamiento en un entorno rural, los secretos del pasado y unos acontecimientos que alteran la tranquilidad del protagonista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penitencia (Best Seller | Ficción) se ofrece en tapa blanda y Kindle. La edición de bolsillo de Penguin Bolsillo tiene 344 páginas y permite conservar el libro físicamente; Kindle facilita leerlo en el móvil o en un dispositivo electrónico y ajustar la visualización del texto.",
+      "texto": "La tapa blanda reúne sus 344 páginas en una edición de bolsillo de Penguin Bolsillo, manejable para llevar y leer fuera de casa. Kindle permite acceder al libro desde el móvil o un lector electrónico, sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "numero_paginas",
+        "formato_edicion",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La estudiante de intercambio (SUMA) comparte autor, Pablo Rivero, con Penitencia (Best Seller | Ficción), por lo que permite explorar otra obra del mismo escritor. Carrie (edición serie), de Stephen King, ofrece una comparación desde el terror, aunque su conflicto identificado se centra en una estudiante acosada y su convivencia con una madre de fuertes creencias religiosas, frente a la clasificación más amplia de misterio y thriller de Penitencia (Best Seller | Ficción).",
+      "texto": "La canguro (edición limitada) (Campaña | Ahora por menos), de Pablo Rivero, comparte la transformación de situaciones cotidianas en escenarios de amenaza. Penitencia (Best Seller | Ficción) desplaza esa tensión hacia el aislamiento en un bosque y los conflictos de identidad de un actor, mientras que La canguro parte de un entorno doméstico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387512613",
-        "isbn-9788466396806"
+        "isbn-9788466391184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bea956f4c14511f0",
+  "fuente_hash": "d0abe3e4595abdaf",
   "origen": "chatgpt-web"
 }

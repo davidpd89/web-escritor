@@ -4,41 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeñas almas (CLASICOS), de Matilde Serao, encaja con lectores que buscan relatos y narrativa de carácter clásico. Por su clasificación como colección de relatos, se aleja de quienes prefieren una única trama extensa o un libro práctico centrado en instrucciones.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros de Seda publica Pequeñas almas (CLASICOS) en tapa blanda, con 304 páginas en castellano. El volumen permite conservar los relatos reunidos en una edición física y alternar su lectura con otros libros sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Pequeñas almas (CLASICOS), de Matilde Serao, puede compararse con Después de medianoche. Trece historias para no dormir: Prólogo de Stephen King (Espasa Narrativa), de Daphne Du Maurier, por su vinculación con el relato. La diferencia está en el enfoque: Pequeñas almas (CLASICOS) se presenta como narrativa clásica, mientras que el título de Daphne Du Maurier anuncia trece historias orientadas a provocar inquietud.",
+      "texto": "Pequeñas almas (CLASICOS), de Matilde Serao, encaja con lectores adultos interesados en relatos literarios sobre la infancia, la desigualdad y las condiciones de vida del pasado. No es una colección infantil por el mero hecho de tener niños como protagonistas: aborda la pobreza y el sufrimiento desde una perspectiva literaria y social.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pequeñas almas (CLASICOS), de Matilde Serao, reúne diez piezas narrativas centradas en las experiencias de la infancia en la Italia decimonónica. A través de situaciones cotidianas y destinos marcados por la precariedad, aborda la desigualdad social y la capacidad de los personajes infantiles para conservar sus ganas de vivir.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda concentra sus 304 páginas en un volumen físico que permite leer los diez relatos de forma independiente o seguida. Es el formato disponible de Pequeñas almas (CLASICOS), de Matilde Serao, publicado por Libros de Seda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeñas almas (CLASICOS), de Matilde Serao, puede ponerse en relación con Amok, de Stefan Zweig, por su pertenencia al ámbito de la narrativa literaria en formato breve. La diferencia está en la estructura: el primero reúne diez historias sobre la infancia y la pobreza, mientras que Amok presenta una obra individual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467084429"
+        "isbn-9781021186362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5848a9800707bd89",
+  "fuente_hash": "e73fccfbffcd0c99",
   "origen": "chatgpt-web"
 }

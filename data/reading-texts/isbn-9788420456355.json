@@ -1,43 +1,53 @@
 {
   "id": "isbn-9788420456355",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por la senda de Guermantes (Literaturas) se orienta a lectores de clásicos y narrativa contemporánea interesados en la literatura de Marcel Proust. Sus 744 páginas requieren tiempo y continuidad, por lo que se aleja de quien busque una lectura breve; también figura vinculada a temas de familia y crianza.",
+      "texto": "Se dirige a lectores adultos interesados en la narrativa de Marcel Proust, la observación de las relaciones sociales y los relatos sobre memoria y pérdida. Su desarrollo combina la vida aristocrática, las relaciones personales y la experiencia familiar, por lo que se aleja de la novela de acción o de una trama centrada en acontecimientos rápidos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela explora cómo cambian las relaciones personales cuando se alcanza aquello que durante años se había idealizado. Marcel Proust combina las costumbres de la aristocracia, los vínculos afectivos y el deterioro de la salud de un familiar para construir un relato sobre las expectativas, el paso del tiempo y la pérdida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Por la senda de Guermantes (Literaturas) puede leerse en tapa blanda o Kindle. La edición impresa reúne 744 páginas y permite conservar el volumen en papel; Kindle facilita llevar esa misma obra en un lector electrónico o en el móvil sin cargar con un libro de semejante extensión.",
+      "texto": "La tapa blanda ofrece una edición física de 744 páginas, adecuada para quien prefiere leer una obra extensa en papel. Kindle permite llevar el mismo título en un dispositivo electrónico, una alternativa para consultar el texto sin transportar el volumen impreso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Celestino antes del alba (Andanzas) y Por la senda de Guermantes (Literaturas) comparten su presencia entre las lecturas de narrativa, pero corresponden a autores distintos: Reinaldo Arenas y Marcel Proust. Por la senda de Guermantes (Literaturas) se vincula además con los clásicos y los temas familiares, mientras que Celestino antes del alba (Andanzas) se presenta como otra obra de autoría individual.",
+      "texto": "Por el camino de Swann (En busca del tiempo perdido 1): En busca del tiempo perdido / In Search of Lost Time (Literaturas) comparte autor y ciclo narrativo con Por la senda de Guermantes (Literaturas). El primero corresponde al volumen inicial y este último al tercero, por lo que ambos permiten seguir distintas etapas de la misma obra de Marcel Proust.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411078535"
+        "isbn-9788466360999",
+        "isbn-9788420479224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "483964fce56247ee",
+  "fuente_hash": "2f995c5f9c1ae7b7",
   "origen": "chatgpt-web"
 }

@@ -4,50 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Osito Tito: Diversión En La Granja se dirige al público infantil interesado en los animales, la naturaleza y las aventuras. Sus 8 páginas en cartón plantean una lectura breve, menos adecuada para quien busca una historia extensa o una novela juvenil.",
+      "texto": "Está pensado para lectores infantiles que se acercan a los libros mediante personajes reconocibles y temas cotidianos, en este caso la granja. Sus 8 páginas de cartón responden mejor a sesiones breves de lectura compartida que a quienes buscan cuentos extensos con abundante texto.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El libro se utiliza pasando sus 8 páginas de cartón para explorar una propuesta infantil ambientada en la granja. Su extensión permite recorrerlo de principio a fin en una sesión breve y volver a sus páginas durante la lectura compartida.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Osito Tito: Diversión En La Granja está disponible en tapa dura, con una edición de cartón de 8 páginas. Este formato permite manipular las páginas durante la lectura infantil y conservar el volumen para volver a utilizarlo.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "edicion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Se puede utilizar para una lectura compartida en la que el adulto y el niño observen las páginas y hablen de la granja a partir del título y las imágenes. El formato de cartón y sus 8 páginas permiten recorrer el libro en poco tiempo y repetir la actividad durante distintas sesiones.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición física es un libro de cartón de 8 páginas, presentado como tapa dura y pensado para manipularse durante lecturas infantiles breves. Su tamaño de contenido facilita repasarlo entero en una sesión y volver a las páginas anteriores sin recurrir a una pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Osito Tito: Diversión En La Granja y Osito Tito. Calendario de Adviento comparten el personaje de Benji Davies, pero el primero se centra en la granja y el segundo en el calendario de Adviento. Ambos pertenecen al ámbito infantil y presentan temas diferentes dentro de las obras protagonizadas por Osito Tito.",
+      "texto": "El gran libro de los colores de Osito Tito comparte personaje y autor, Benji Davies, pero orienta su título hacia el aprendizaje de los colores, mientras que Osito Tito: Diversión En La Granja se centra en un entorno rural. Osito Tito. Mi primer libro de memoria. Estaciones también pertenece al universo del personaje, aunque propone un tema relacionado con las estaciones y la memoria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408318125"
+        "isbn-9788408318163",
+        "isbn-9788408303893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff1f3988f974519f",
+  "fuente_hash": "060117d0582068da",
   "origen": "chatgpt-web"
 }

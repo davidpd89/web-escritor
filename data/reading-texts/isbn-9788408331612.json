@@ -4,42 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a quienes buscan narrativa contemporánea de Cristina Campos centrada en mujeres y relaciones matrimoniales. Por su temática, puede encajar menos con lectores interesados principalmente en aventuras, fantasía o tramas de investigación.",
+      "texto": "Historias de mujeres casadas: Edición limitada a precio especial (Colección Especial) está dirigida a lectores adultos interesados en las relaciones de pareja, el matrimonio y los conflictos sentimentales cotidianos. La historia presta atención al deseo, los secretos conyugales y la amistad entre mujeres, en lugar de centrarse en la intriga criminal o la acción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela aborda la vida sentimental de tres mujeres casadas que trabajan juntas y mantienen una amistad estrecha. A través de Gabriela, Silvia y Cósima, plantea conflictos relacionados con el deseo fuera del matrimonio, la intimidad de pareja y los secretos que se mantienen dentro de las relaciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Booket se presenta en formato de bolsillo, con 464 páginas y el ISBN 9788408331612. Forma parte de Colección Especial y está identificada como edición limitada a precio especial. La fecha de publicación indicada es 2027-01-08.",
+      "texto": "Esta edición de Historias de mujeres casadas: Edición limitada a precio especial (Colección Especial) pertenece al catálogo de Booket. Se presenta como libro de bolsillo con tapa blanda y reúne 464 páginas en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es tapa blanda, concretamente una edición de bolsillo de Booket. Las 464 páginas permiten conservar la novela en un único volumen de papel, con dimensiones de bolsillo para facilitar su transporte frente a ediciones de mayor tamaño.",
+      "texto": "La tapa blanda reúne las 464 páginas en un libro de bolsillo de Booket. Es el formato disponible para esta edición, por lo que la lectura se realiza en papel y no hay una alternativa Kindle o audiolibro en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hombres en terapia comparte autoría con Historias de mujeres casadas, pues ambas obras son de Cristina Campos. La primera sitúa en su presentación a una profesional que escucha a sus pacientes, mientras que la segunda se identifica por su temática matrimonial y su enfoque en las mujeres dentro de la narrativa contemporánea.",
+      "texto": "Hombres en terapia, de Cristina Campos, comparte la autoría y el interés por las relaciones personales, aunque se aproxima a ellas desde la experiencia de pacientes que acuden a terapia. Historias de mujeres casadas: Edición limitada a precio especial (Colección Especial) centra el conflicto en el matrimonio, el deseo y los secretos compartidos entre tres amigas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -49,6 +57,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a46140904297beb",
+  "fuente_hash": "bc4f4c0e633893d6",
   "origen": "chatgpt-web"
 }

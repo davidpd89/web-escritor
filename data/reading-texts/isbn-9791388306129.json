@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mary (Nórdica Clásicos) se dirige a lectores interesados en personajes femeninos que cuestionan las expectativas sociales y buscan autonomía intelectual. Su conflicto interior y la situación de las mujeres ocupan el centro de la obra, por lo que se aleja de las historias centradas en la aventura o la acción.",
+      "texto": "Mary (Nórdica Clásicos) se dirige a lectores adultos interesados en personajes femeninos que cuestionan las expectativas sociales y buscan autonomía intelectual. La novela de Mary Wollstonecraft explora la insatisfacción personal y los límites impuestos a las mujeres, por lo que se aparta de las historias centradas en la acción o la aventura.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mary Wollstonecraft plantea una ficción con componentes autobiográficos sobre la identidad femenina y las limitaciones impuestas por el entorno. La protagonista permite examinar la distancia entre las aspiraciones personales y los papeles que la sociedad reserva a las mujeres, desde una perspectiva vinculada a la experiencia de la autora.",
+      "texto": "Mary (Nórdica Clásicos) es una ficción de carácter autobiográfico sobre la identidad femenina y las restricciones sociales. Mary Wollstonecraft construye una protagonista intelectual cuya percepción de sí misma entra en conflicto con los modelos de mujer de su entorno; la dimensión psicológica y la experiencia interior sostienen el planteamiento narrativo.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mary (Nórdica Clásicos) está disponible en tapa blanda y Kindle, dos opciones para leer sus 140 páginas en castellano. La edición de Nórdica Libros permite conservar el volumen físico, mientras que Kindle facilita llevar el texto en un dispositivo compatible sin transportar el libro.",
+      "texto": "Mary (Nórdica Clásicos) puede leerse en tapa blanda o en Kindle. La edición física de Nórdica Libros reúne 140 páginas en castellano y permite conservar el volumen en papel; Kindle ofrece la misma obra en un dispositivo electrónico, con acceso desde el móvil.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) comparte con Mary (Nórdica Clásicos) una referencia explícita a las mujeres y a la construcción de su propio camino. La diferencia está en el planteamiento documentado de Mary Wollstonecraft: una ficción de dimensión autobiográfica que examina la alienación femenina, frente al énfasis del otro título en aprender a desenvolverse por cuenta propia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f42d682f9fa9e91f",
+  "fuente_hash": "58cba38d4e1d097c",
   "origen": "chatgpt-web"
 }

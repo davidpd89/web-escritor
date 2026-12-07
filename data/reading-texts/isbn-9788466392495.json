@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nadie lo vio venir (Best Seller | Ficción) se orienta a lectores que buscan misterio y thriller. Con 360 páginas, tiene una extensión más contenida que las novelas de gran volumen. Encaja menos con quienes prefieren fantasía o historias centradas principalmente en el romance.",
+      "texto": "Nadie lo vio venir, de Shari Lapena, encaja con lectores adultos que buscan un thriller criminal centrado en una desaparición y las sospechas dentro de un entorno residencial. La investigación implica a la pareja de la desaparecida, sus amistades, vecinos y familiares; no es una historia de misterio basada principalmente en elementos sobrenaturales o fantásticos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nadie lo vio venir construye su misterio alrededor de la desaparición de Bryden, una madre que no regresa a recoger a su hija de la guardería. Su marido encuentra sus pertenencias en casa, pero no consigue localizarla, mientras la investigación convierte a las personas de su entorno en posibles fuentes de información y sospecha.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nadie lo vio venir (Best Seller | Ficción) puede leerse en tapa blanda o Kindle y también escucharse como audiolibro. La edición física de Penguin Bolsillo contiene 360 páginas y utiliza formato de bolsillo. Kindle permite leer sin transportar el ejemplar, mientras que el audiolibro ofrece una alternativa para quienes prefieren escuchar la narración.",
+      "texto": "La tapa blanda reúne las 360 páginas de Nadie lo vio venir en una edición de bolsillo, manejable para la lectura en papel. Kindle permite llevar la novela en el móvil o un lector electrónico, mientras que el audiolibro ofrece una alternativa para escuchar la investigación y sus revelaciones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Se saldrán con la suya? (SUMA) y Nadie lo vio venir (Best Seller | Ficción) comparten autora, Shari Lapena. Nadie lo vio venir pertenece al misterio y thriller y tiene 360 páginas. La diferencia editorial es que la primera obra lleva SUMA en el título, mientras que la segunda está publicada por Penguin Bolsillo.",
+      "texto": "¿Se saldrán con la suya? (SUMA), de Shari Lapena, comparte con Nadie lo vio venir la autoría y el género del thriller. En este último, el conflicto parte de la desaparición de una madre y de las sospechas que surgen en su edificio, mientras que el otro título figura también dentro de la producción de suspense de la misma autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388163197"
@@ -39,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32d614f7ffe3c88f",
+  "fuente_hash": "56035593e228578a",
   "origen": "chatgpt-web"
 }

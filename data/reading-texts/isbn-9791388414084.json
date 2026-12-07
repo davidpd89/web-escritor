@@ -1,43 +1,39 @@
 {
   "id": "isbn-9791388414084",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Devocionario se dirige a quienes buscan oraciones para incorporar a distintos momentos del día y se interesan por las tradiciones espirituales. Su contenido combina plegarias de diversas procedencias con escritos de Inma Grass; no responde al planteamiento de una novela ni al de un estudio histórico de los textos religiosos.",
+      "texto": "Devocionario se dirige a lectores adultos interesados en la oración, las prácticas espirituales y los textos de contemplación cotidiana. Su organización por momentos del día y su selección de plegarias lo alejan de una novela con argumento continuo o de un estudio histórico de las religiones.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 200 páginas de Devocionario en un volumen físico que puede mantenerse a mano para consultar las oraciones a lo largo del día. Kindle permite acceder a esos textos desde un lector electrónico o un móvil, sin transportar el ejemplar impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Devocionario propone una lectura espiritual que puede repartirse entre el despertar y las últimas horas de la jornada. Inma Grass adapta el modelo medieval de los Libros de Horas al presente, combinando plegarias de diferentes corrientes espirituales con escritos propios.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Atlas de la Biblia ilustrado y Devocionario se aproximan a la tradición religiosa desde propuestas diferentes: el primero presenta contenidos culturales mediante un atlas ilustrado y el segundo organiza oraciones para su lectura cotidiana. Atlas de la mitología ilustrado también aborda tradiciones culturales mediante imágenes, mientras que Devocionario se centra en la práctica espiritual y los textos de oración.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Ediciones Luciérnaga consta de 200 páginas en tapa dura de cartoné, un formato físico para conservar y consultar sus oraciones a distintas horas. Kindle permite acceder a los textos desde un dispositivo electrónico o el móvil, sin necesidad de llevar el libro impreso durante la jornada.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388220111",
-        "isbn-9791388220104"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71fbe3482e70e10b",
+  "fuente_hash": "3573727d93f75c03",
   "origen": "chatgpt-web"
 }

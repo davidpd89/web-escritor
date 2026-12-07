@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La leyenda de las flores de nieve nº 01/05: 1 (Manga Seinen) se dirige a lectores de manga interesados en la narrativa contemporánea y el cómic. Su planteamiento editorial encaja menos con quienes buscan una novela convencional presentada exclusivamente en prosa.",
+      "texto": "Encaja con lectores de manga interesados en las jerarquías imperiales, las profecías y los conflictos derivados del poder. El matrimonio impuesto a una niña de 11 años y su posterior confinamiento lo alejan de las historias sentimentales de tono ligero.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,31 +12,38 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La leyenda de las flores de nieve nº 01/05: 1 (Manga Seinen) cuenta con una edición en tapa blanda de 168 páginas, publicada en castellano. Su encuadernación flexible facilita llevar el volumen en una mochila o guardarlo junto a otros mangas de la colección.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una fantasía de corte imperial en la que las profecías condicionan las decisiones políticas y la libertad individual. El conflicto de Rinsetsu nace de la autoridad que ejercen sobre ella el gobierno y el emperador, tanto fuera de la capital como dentro del palacio.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda presenta 168 páginas en castellano. Su encuadernación flexible facilita la lectura durante desplazamientos y permite incorporar el ejemplar a una colección de manga sin recurrir a cubiertas rígidas.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amarte hasta perder el aliento 1 (Shôjo) y La leyenda de las flores de nieve nº 01/05: 1 (Manga Seinen) comparten el formato narrativo del manga. Sus títulos identifican públicos editoriales distintos, shôjo y seinen, y sus respectivas autorías corresponden a Keiko Iwashita y a Kazuno Seta y Kikune Tsuzuki.",
+      "texto": "Comparte con After God 8 (Shônen) el manga como medio narrativo y la presencia de una capital vinculada al peligro. La diferencia está en el enfoque: La leyenda de las flores de nieve nº 01/05: 1 (Manga Seinen) sitúa el conflicto en las decisiones imperiales que restringen la libertad de una niña.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387962494"
+        "isbn-9791387962647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0b4cc668174685f",
+  "fuente_hash": "349e29400fbd531c",
   "origen": "chatgpt-web"
 }

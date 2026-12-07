@@ -97,7 +97,7 @@ class ReconciliacionPorCron(unittest.TestCase):
 
     def test_el_cron_coteja_y_recoge(self):
         wf = (ROOT / '.github/workflows/reading-catalogue-reaper.yml').read_text(encoding='utf-8')
-        bloque = wf[wf.index('  reconciliar:'):wf.index('  descongelar:')]
+        bloque = wf[wf.index('  reconciliar:'):]
         self.assertIn("github.event_name != 'workflow_run'", bloque)
         self.assertIn('python scripts/noche.py abiertas', bloque)
         self.assertIn('/attempts/$intento', bloque)

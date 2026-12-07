@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La montaña muerta (Nora Kelly 4) (Best Seller | Ficción), de Douglas Preston y Lincoln Child, se dirige a lectores de misterio y thriller que buscan una novela vinculada a una serie. El título la identifica como el n.º 4 de Nora Kelly; su orientación hacia la intriga la aleja de las historias centradas principalmente en el romance.",
+      "texto": "Encaja con lectores de misterio que disfrutan reconstruyendo sucesos antiguos a partir de nuevos hallazgos. La presencia de cadáveres, muertes en circunstancias inquietantes y amenazas durante la investigación lo aleja de las historias detectivescas ligeras.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un misterio de investigación criminal inspirado en un suceso real, con una expedición de montaña como origen del conflicto. La tensión combina la reconstrucción de acontecimientos pasados con el peligro que supone esclarecerlos en el presente.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La montaña muerta (Nora Kelly 4) (Best Seller | Ficción) puede leerse en tapa blanda o Kindle. La edición de bolsillo contiene 384 páginas y permite conservar la novela junto a otros volúmenes de la serie, mientras que Kindle facilita llevarla en un lector electrónico o en el móvil sin cargar con el ejemplar físico.",
+      "texto": "La edición en tapa blanda reúne sus 384 páginas en formato de bolsillo, adecuado para quienes prefieren leer en papel fuera de casa. Kindle permite continuar la investigación desde un dispositivo electrónico sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La montaña muerta (Nora Kelly 4) (Best Seller | Ficción) comparte autoría y referencia de serie con Tierra baldía (Nora Kelly 5) (Éxitos), de Douglas Preston y Lincoln Child. Los títulos identifican respectivamente los números 4 y 5 de Nora Kelly, una diferencia relevante para situar ambos libros dentro de la misma colección. También comparten autores con El gabinete del Dr. Leng (Inspector Pendergast 21) (Best Seller | Ficción), cuyo título remite a otra serie.",
+      "texto": "El gabinete del Dr. Leng (Inspector Pendergast 21) (Best Seller | Ficción) comparte autores y el interés por investigaciones criminales en circunstancias extraordinarias. Allí el conflicto gira alrededor de un asesino en serie, mientras que aquí nace de una expedición de montaña cuyas muertes permanecen sin esclarecer.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466389006",
-        "isbn-9788401038006"
+        "isbn-9788466389006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e70cac4c6ff6ec63",
+  "fuente_hash": "7b253e4831380dbd",
   "origen": "chatgpt-web"
 }

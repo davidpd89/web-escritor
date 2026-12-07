@@ -1,31 +1,52 @@
 {
   "id": "isbn-9788410481602",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cecilia (Clásicos), de Frances Burney, está dirigida a lectores interesados en la literatura clásica. Sus 865 páginas corresponden a una obra de gran extensión, por lo que no encaja tanto con quien busca una lectura breve o prefiere centrarse en narrativa contemporánea.",
+      "texto": "Cecilia encaja con lectores de novela clásica interesados en los conflictos familiares, las convenciones matrimoniales y las diferencias de posición social. Su extensión de 865 páginas y el peso de la crítica social y la moralidad la sitúan lejos de quienes buscan una lectura breve o una trama de acción rápida.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela enfrenta la fortuna de Cecilia Beverley con el orgullo aristocrático de la familia Delvile. La condición impuesta para conservar su herencia provoca un conflicto matrimonial en torno al apellido, mientras la presión familiar pone en cuestión las convenciones sociales y la autoridad patriarcal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cecilia (Clásicos) se encuentra disponible en tapa blanda. La edición de Libros de Seda contiene 865 páginas en un volumen físico de gran extensión, adecuado para quien prefiere leer en papel y conservar una obra clásica en su biblioteca.",
+      "texto": "La tapa blanda contiene sus 865 páginas en un solo volumen, con una extensión considerable para una novela clásica de lectura prolongada. Es el formato disponible de Cecilia, de Frances Burney, publicado por Libros de Seda.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
+        "autores",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cecilia puede ponerse en relación con 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), por la atención que ambos títulos prestan a la posición y autonomía de las mujeres. Frances Burney aborda estas cuestiones mediante una heredera enfrentada a las condiciones de su matrimonio, mientras que el otro título las plantea desde la experiencia de varias mujeres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0deb58338d7628d6",
+  "fuente_hash": "2d79ab51ecc5b21a",
   "origen": "chatgpt-web"
 }

@@ -4,38 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta edición de La Sombra del Viento se orienta a lectores de narrativa contemporánea interesados en una presentación ilustrada e interactiva. Sus 608 páginas requieren una lectura de cierta extensión y un formato físico que permita explorar los elementos añadidos. No responde a la búsqueda de una edición breve o exclusivamente textual.",
+      "texto": "Encaja con lectores adultos que disfrutan de los misterios literarios, las historias sentimentales trágicas y las ambientaciones históricas. Sus 608 páginas y la combinación de varias tramas se alejan de quienes buscan una intriga breve y lineal.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina una investigación literaria con conflictos sentimentales y secretos del pasado. La Barcelona de 1945 constituye el punto de partida de una intriga que conecta diferentes historias personales mediante el hallazgo de un libro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La Sombra del Viento (edición interactiva) se distingue por incorporar elementos interactivos e ilustraciones de Pedro Oyarbide. La obra de Carlos Ruiz Zafón aparece dentro de la colección Autores Españoles e Iberoamericanos, identificada en el título con el número 1. Editorial Planeta publica esta presentación en castellano el 18 de noviembre de 2026.",
+      "texto": "La edición interactiva incorpora pop-ups, elementos desplegables y un diseño realizado por Pedro Oyarbide. Editorial Planeta presenta estos recursos en un volumen de 608 páginas en tapa dura que conmemora el 25.º aniversario de la novela.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición interactiva de La Sombra del Viento se presenta en tapa dura y reúne 608 páginas. El soporte físico permite recorrer sus ilustraciones y elementos interactivos directamente en el ejemplar, sin depender de una pantalla. Por su encuadernación rígida y extensión, está concebida para conservarse y consultarse en papel.",
+      "texto": "La tapa dura permite disfrutar de los elementos desplegables y las ilustraciones de esta edición de 608 páginas. Su presentación física está orientada tanto a la lectura en casa como a la conservación del ejemplar y al regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Sombra del Viento (edición con cantos tintados): 1 (Autores Españoles e Iberoamericanos) contiene la misma novela de Carlos Ruiz Zafón con otro acabado exterior. La edición interactiva se distingue por incorporar desplegables y recursos visuales que forman parte de la experiencia física de lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408318323",
+        "isbn-9788408163350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5d0055240e4d9b6",
+  "fuente_hash": "97fe3d7e026bbe57",
   "origen": "chatgpt-web"
 }

@@ -1,43 +1,54 @@
 {
   "id": "isbn-9788491058687",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la religión, la espiritualidad y los textos de San Agustin. Por su temática y sus 128 páginas, responde a una búsqueda distinta de la narrativa de aventuras o de los manuales de desarrollo personal.",
+      "texto": "Está dirigido a lectores adultos interesados en el pensamiento cristiano, la reflexión sobre la fe y las cuestiones filosóficas relacionadas con la conducta humana. Su planteamiento se aleja de la narrativa de ficción y de los manuales religiosos de carácter práctico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Confesiones de un pecador: Ediciones icónicas (Penguin Clásicos | Vintage) aborda el pecado, la redención y la transformación personal desde el pensamiento de San Agustin. El texto relaciona la experiencia religiosa con cuestiones teológicas, psicológicas y filosóficas que han influido en la tradición intelectual occidental.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa blanda reúne las 128 páginas en un libro de bolsillo de Penguin Clásicos. Su tamaño editorial facilita llevarlo en el bolso o la mochila y permite consultar pasajes sin depender de un dispositivo electrónico.",
+      "texto": "El libro de bolsillo reúne sus 128 páginas en un volumen físico de Penguin Clásicos. Su extensión permite llevar una edición compacta, adecuada para quien prefiera consultar o leer el texto en papel sin transportar un libro voluminoso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al andar: Vivencias del Camino de Santiago comparte el ámbito espiritual, pero plantea las vivencias de un camino concreto frente al enfoque religioso de Confesiones de un pecador: Ediciones icónicas (Penguin Clásicos | Vintage). Apuntes Sobre el Dharma: Fundamentos y práctica de un camino de liberación aborda también la espiritualidad, aunque desde los fundamentos y la práctica del Dharma.",
+      "texto": "«Confesiones», de San Agustin, es la comparación más directa por compartir autor y tradición de escritura confesional. Confesiones de un pecador: Ediciones icónicas (Penguin Clásicos | Vintage) presenta una edición de bolsillo de 128 páginas, mientras que el otro título permite ampliar la comparación dentro de la misma obra de San Agustin.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388099496",
-        "isbn-9791399210088"
+        "isbn-9791399300925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0eb30aa59dfa4a27",
+  "fuente_hash": "0529e5b7574a3f61",
   "origen": "chatgpt-web"
 }

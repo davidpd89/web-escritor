@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788467084702",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas de las cosas que vibran (ESPASAesPOESÍA) se dirige a lectores que buscan libros vinculados a la poesía y a la Edad Media. Iván Vergara firma esta edición de 120 páginas, clasificada en la temática histórica de la Edad Media; no es una elección orientada a quienes buscan narrativa contemporánea o novelas extensas.",
+      "texto": "Se dirige a lectores interesados en la poesía experimental y las relaciones entre naturaleza, materia y conciencia. Su escritura fragmentaria y simbólica se distancia de quienes buscan poemas sentimentales de expresión directa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética que desplaza la experiencia humana del centro de la composición. Los minerales, los organismos y los fenómenos físicos participan en una exploración del lenguaje organizada mediante círculos, navegaciones y metabolismos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer Atlas de las cosas que vibran (ESPASAesPOESÍA) en una edición física de 120 páginas. Es la opción para quien prefiere tener el libro en papel y manejar un volumen de extensión contenida.",
+      "texto": "Sus 120 páginas en tapa blanda permiten llevar el poemario durante los desplazamientos. El formato físico también facilita volver sobre determinados poemas y realizar anotaciones durante la lectura.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yeguas Cyberpunk cavalgando salvajemente: Diez años del ciclo Nuevas Miradas: 7 (Saltamontes) comparte la participación de Iván Vergara, aunque presenta una autoría colectiva. En este poemario de autor único, la exploración verbal gira alrededor de la materia y sus conexiones.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399228403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc7757bd2b8852cd",
+  "fuente_hash": "885e64d2df0d2bd1",
   "origen": "chatgpt-web"
 }

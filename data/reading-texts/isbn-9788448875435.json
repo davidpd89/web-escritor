@@ -4,50 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ovejita va al espacio (La ovejita que vino a cenar. Libro de cartón con mecanismos) (Pequeñas manitas) está dirigido al público infantil interesado en las aventuras espaciales y los libros manipulativos. Sus 10 páginas y su construcción en cartón responden a una lectura breve con participación física; no está planteado como una novela de ciencia ficción extensa.",
+      "texto": "Está dirigido a niños pequeños que sienten curiosidad por los animales, los cohetes y el espacio. Sus mecanismos manipulables favorecen la participación durante la lectura acompañada, frente a los cuentos destinados a lectores autónomos que buscan historias más extensas.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Beascoa combina páginas de cartón con pestañas y mecanismos que el niño puede accionar. Sus 10 páginas están concebidas para facilitar la manipulación infantil y acompañar la historia mediante ilustraciones.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Este libro combina la lectura con la manipulación de mecanismos integrados en sus páginas de cartón. El título identifica una aventura espacial de la ovejita y la edición pertenece a la colección Pequeñas manitas. Sus 10 páginas permiten recorrer el contenido en una sesión breve, alternando la observación con el uso de los elementos móviles.",
+      "texto": "El niño participa en la historia manipulando las pestañas y los mecanismos incorporados al libro. Un adulto puede acompañar la lectura y utilizar las ilustraciones para conversar sobre el telescopio, los cohetes y la Luna mientras el pequeño explora las páginas.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con páginas de cartón y mecanismos pensados para manipularse durante la lectura. Sus 10 páginas forman un volumen físico breve, apropiado para compartir y explorar los elementos móviles. El formato conserva la interacción manual que identifica a esta entrega de La ovejita que vino a cenar.",
+      "texto": "La tapa dura corresponde a una edición infantil de cartón con mecanismos integrados. Sus 10 páginas permiten realizar sesiones breves de lectura compartida, en las que la manipulación física forma parte de la experiencia.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic) comparte con este libro la autoría de Steve Smallman y el protagonismo de animales, pero se presenta como cómic en lugar de libro de cartón con mecanismos. Buenas noches, robot también introduce una referencia al despegue, mientras que La ovejita va al espacio se distingue por su personaje y su formato manipulativo.",
+      "texto": "Comparte autor y planteamiento interactivo con La ovejita y la casa encantada (La ovejita que vino a cenar. Libro de cartón con mecanismos) (Pequeñas manitas). Ambos emplean mecanismos infantiles, pero cambian el escenario de la aventura: la exploración espacial frente a una casa encantada.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
         "titulo",
-        "edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448875381",
-        "isbn-9788491459354"
+        "isbn-9788448873059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36356c1551004d9c",
+  "fuente_hash": "f02d5cbc3acf22fd",
   "origen": "chatgpt-web"
 }

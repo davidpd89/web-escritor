@@ -4,41 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de los días (Narrativa histórica), de Francesca Kay, se dirige a lectores que buscan novela histórica. Su clasificación lo distingue de las obras centradas en escenarios contemporáneos sin componente histórico, y sus 320 páginas permiten prever la extensión de la lectura.",
+      "texto": "El libro de los días, de Francesca Kay, se dirige a lectores adultos interesados en novelas históricas sobre religión, matrimonio y transformaciones sociales. La historia sigue a una mujer sometida a las decisiones de su marido mientras las reformas religiosas alteran las costumbres de su comunidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica ambientada en la Inglaterra de 1546, durante los cambios religiosos posteriores al reinado de Enrique VIII. La construcción de una capilla funeraria y la vida matrimonial de Alice forman el conflicto doméstico, mientras las transformaciones del culto y las prohibiciones religiosas modifican el escenario político y social.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de los días (Narrativa histórica) se publica en tapa blanda, con 320 páginas en castellano. La edición de Libros de Seda reúne la obra en un volumen de papel que puede llevarse durante los desplazamientos y guardarse en una biblioteca doméstica.",
+      "texto": "La tapa blanda reúne las 320 páginas de El libro de los días en un volumen físico manejable para la lectura continuada. Es el formato disponible de esta edición de Libros de Seda, con encuadernación flexible y contenido íntegro en papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de los días (Narrativa histórica) comparte el ámbito de la novela histórica con Ave César (Narrativas Históricas). Francesca Kay firma el primero, mientras que Rex Warner es el autor del segundo, cuyo título remite expresamente a César. Ambos se presentan como narrativa histórica, aunque pertenecen a autores distintos.",
+      "texto": "El libro de los días comparte con A orillas del mar. Premio Nobel de Literatura 2021 (Contemporánea | Narrativa) su pertenencia a la narrativa literaria, aunque se diferencia por su ambientación histórica en la Inglaterra de 1546. Frente a Acaso haya esquinas sin embustes (Amarante narrativa), de Juan Manuel Del Valle Pascual, presenta un conflicto centrado en la vida matrimonial y las transformaciones religiosas de una época concreta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788435064125"
+        "isbn-9788466379892",
+        "isbn-9788412421040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7719bd824456d62f",
+  "fuente_hash": "539e8224e91798b9",
   "origen": "chatgpt-web"
 }

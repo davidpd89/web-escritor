@@ -1,43 +1,29 @@
 {
   "id": "isbn-9788467083910",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El baile de las que sobran (Novela histórica) encaja con lectores interesados en ficción histórica, relatos ambientados en el siglo XX y elementos de misterio. No responde a la búsqueda de un ensayo exclusivamente documental, pues su clasificación principal incluye la novela histórica y el thriller.",
+      "texto": "El baile de las que sobran (Novela histórica) se dirige a quienes buscan ficción vinculada con la historia. Sus 512 páginas plantean una lectura extensa, menos adecuada para quien prefiera novelas breves o relatos contemporáneos desligados de una ambientación histórica.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El baile de las que sobran (Novela histórica) tiene una edición de bolsillo en tapa blanda de 512 páginas. El formato de Booket permite transportar una novela extensa con una cubierta flexible, tanto para leer durante desplazamientos como para guardarla en una estantería.",
+      "texto": "La tapa blanda de Booket reúne las 512 páginas en una edición de bolsillo, apropiada para llevar en el bolso o la mochila. Kindle permite leerla en un dispositivo compatible sin transportar el volumen físico, mientras que el audiolibro ofrece la alternativa de escucharla durante desplazamientos u otras actividades.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El baile de las que sobran (Novela histórica) comparte el terreno de la narrativa histórica con Bajo las cenizas de Pompeya (ESPASA NARRATIVA). La obra de Fermina Cañaveras se relaciona con el siglo XX y el misterio, mientras que el título de María Reig remite a Pompeya. Son dos referencias históricas distintas dentro de la ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788467084870"
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56fb0764a550c165",
+  "fuente_hash": "a97d77127fdee8b7",
   "origen": "chatgpt-web"
 }

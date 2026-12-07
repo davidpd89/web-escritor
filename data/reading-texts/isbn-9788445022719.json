@@ -4,55 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro encaja con lectores de fantasía interesados en la obra de Tolkien y en ediciones con cantos decorados. Sus 448 páginas y su presentación en tapa blanda lo alejan de quienes buscan una lectura breve o una edición sin acabados ornamentales.",
+      "texto": "Encaja con lectores jóvenes y adultos que disfrutan de las expediciones fantásticas, los mapas misteriosos y las criaturas legendarias. Se aleja de las preferencias de quienes buscan historias realistas o conflictos centrados en las relaciones sentimentales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura fantástica de búsqueda y transformación personal. El contraste entre la comodidad doméstica de Bilbo Bolsón y los peligros de una expedición permite explorar el descubrimiento de capacidades propias a través de situaciones desconocidas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La característica distintiva de Hobbit, el. Edición especial con cantos decorados es el acabado decorativo de los cantos, combinado con una encuadernación en tapa blanda. Booket publica esta edición de 448 páginas en castellano, identificada mediante el ISBN 9788445022719.",
+      "texto": "Booket publica esta edición especial en castellano, con 448 páginas y encuadernación en tapa blanda. Los cantos decorados constituyen su principal elemento distintivo y añaden un acabado ornamental al volumen.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 448 páginas, con cantos decorados como rasgo de presentación. Permite leer el libro en papel y conservar una edición con un acabado visual particular, sin recurrir a una encuadernación rígida.",
+      "texto": "La tapa blanda permite disponer de las 448 páginas en un volumen flexible para la lectura habitual. Los cantos decorados aportan un componente ornamental que también puede interesar a quienes buscan una edición física para regalar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al despertar, rompe el cascarón (Runas), de Becky Chambers, ofrece otra referencia de ficción especulativa, mientras que el libro de Tolkien se identifica expresamente con la fantasía. Aftermyth 1. Penelope y la prueba de los dioses, de Tracy Wolff, plantea desde su título una prueba relacionada con los dioses, frente al rasgo editorial que distingue esta edición de Hobbit: sus cantos decorados.",
+      "texto": "Frente a El hobbit. Edición ilustrada por el autor (cantos tintados) (Biblioteca J. R. R. Tolkien), esta versión ofrece la misma aventura en tapa blanda con cantos decorados; la otra incorpora ilustraciones del escritor",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "formato_edicion",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408324102",
-        "isbn-9791370093488"
+        "isbn-9788445017210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a45e02ae851359dd",
+  "fuente_hash": "03d979d02680a29d",
   "origen": "chatgpt-web"
 }

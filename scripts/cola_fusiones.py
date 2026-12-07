@@ -32,7 +32,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gh_listas  # noqa: E402
-import congelar_main  # noqa: E402
+import carga_en_curso  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = 'davidpd89/web-escritor'
@@ -107,11 +107,11 @@ def estado_pr(numero):
 def cargas_vivas():
     try:
         # Todas: con el --limit por defecto (20) una cola larga contaba de menos; Truncada -> None (no se sabe).
-        # Todo flujo que escribe en main (carga y radar, congelar_main.FLUJOS): fusionar durante la CI del radar lo
+        # Todo flujo que escribe en main (carga y radar, carga_en_curso.FLUJOS): fusionar durante la CI del radar lo
         # tumbaba en StaleMerge y la carga de la noche fallaba por radar caducado (04/12, run 47272756287).
         return sum(len(gh_listas.lista(lambda *a: gh(*a).stdout, 'run', 'list', '--workflow', flujo, '--status', s,
                                        '--json', 'databaseId', tope=100))
-                   for flujo in congelar_main.FLUJOS for s in ('in_progress', 'queued'))
+                   for flujo in carga_en_curso.FLUJOS for s in ('in_progress', 'queued'))
     except (RuntimeError, ValueError):
         return None
 
