@@ -123,6 +123,8 @@ jobs:
       - name: Install OS dependencies for cached browser
         if: steps.browsers.outputs.cache-hit == 'true'
         run: bash scripts/ci/playwright-install-deps.sh deps chromium
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
       - name: Follow links and exercise real document history
         run: node qa/reading-navigation-roundtrips.mjs
       - name: Publish diagnostic summary
