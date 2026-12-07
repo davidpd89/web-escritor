@@ -18,7 +18,7 @@ La lista actual cubre únicamente la cubierta de *Las manecillas del recuerdo* e
 
 ## Dependencia Python reproducible
 
-Pillow es la única dependencia Python no estándar que necesita este pipeline. Su autoridad es `scripts/requirements.txt`, actualmente fijada a `Pillow==13.0.0` para Python 3.12.
+Pillow es la única dependencia Python no estándar que necesita este pipeline. Su autoridad es `scripts/requirements.in` (compilado con hashes en `scripts/requirements.txt`), actualmente fijada a `Pillow==13.0.0` para Python 3.12.
 
 Tanto la batería global `Tool engine tests` como `Image format ladder QA` instalan ese mismo fichero. No hay un `pip install pillow` flotante ni versiones distintas por workflow. El manifest declara además `encoder.pillow_version`; builder y checker fallan si el entorno no coincide con la versión fijada.
 
@@ -53,7 +53,7 @@ Las dimensiones siguen comprobándose como una condición secundaria de equivale
 Ejemplo:
 
 ```bash
-python -m pip install --requirement scripts/requirements.txt
+python -m pip install --require-hashes --requirement scripts/requirements.txt
 python scripts/build-image-format-ladder.py
 python scripts/build-image-format-ladder.py --check
 ```

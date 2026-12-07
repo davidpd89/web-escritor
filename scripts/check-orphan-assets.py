@@ -91,12 +91,10 @@ def git_tracked_files() -> list[Path] | None:
     dist output) without needing to keep SKIP_PARTS in sync with .gitignore
     by hand. Falls back to a filesystem walk if git isn't available."""
     try:
-        out = arbol_publicado.run(
-            ["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True
-        ).stdout
+        listed = arbol_publicado.listar(ROOT)
     except (OSError, subprocess.CalledProcessError):
         return None
-    return [ROOT / line for line in out.splitlines() if line.strip()]
+    return [ROOT / rel for rel in listed]
 
 
 def all_tracked_or_walk() -> list[Path]:

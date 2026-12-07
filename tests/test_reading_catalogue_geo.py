@@ -92,5 +92,28 @@ class CatalogueGEO(unittest.TestCase):
             builder.OWN_TEXTS.update(saved)
 
 
+class BookMetaUnique(unittest.TestCase):
+    """Sin datos reales: solo fichas sintéticas."""
+
+    def test_book_meta_is_unique_when_synopses_differ_only_past_the_visible_cut(self):
+        # 07/12/2026 (#1926): dos tomos de una saga compartían la contracubierta hasta el corte en palabra y diferían
+        # justo antes del carácter 157; la meta visible salió igual y la PR de datos entera quedó roja.
+        comun = 'Únete a los mensajeros y reparte paquetes mágicos por todo el mundo. Si recibir un paquete ya ' \
+                'emociona, imagina entregarlo al otro lado del mundo'
+        self.assertLess(len(comun), 157)
+        a = {'id': 'saga-1', 'titulo': 'Saga 1: el primero', 'estado': 'publicado',
+             'sinopsis_completa': comun + ' maravillada y lejana.'}
+        b = {'id': 'saga-2', 'titulo': 'Saga 2: el segundo', 'estado': 'publicado',
+             'sinopsis_completa': comun + ' maravillosa y peligrosa.'}
+        c = {'id': 'otro', 'titulo': 'Otro', 'estado': 'publicado', 'sinopsis_completa': 'Un libro distinto.'}
+        data = {'libros': [a, b, c]}
+        self.assertNotEqual(builder.meta_synopsis(a)[:157], builder.meta_synopsis(b)[:157])
+        self.assertEqual(builder.visible_meta(builder.meta_synopsis(a)), builder.visible_meta(builder.meta_synopsis(b)))
+        metas = [builder.visible_meta(builder.book_meta_description(data, x)) for x in (a, b, c)]
+        self.assertEqual(len(set(metas)), 3, metas)
+        self.assertTrue(metas[0].startswith('Saga 1'), metas)
+        self.assertEqual(metas[2], 'Un libro distinto.')
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -103,6 +103,11 @@
    "paso": "Ciclo diario completado"
   },
   {
+   "nombre": "cupo workers",
+   "cupo_workers": 100000,
+   "umbral": 0.8
+  },
+  {
    "nombre": "smoke producción",
    "workflow": "production-smoke-monitor.yml",
    "max_horas": 13

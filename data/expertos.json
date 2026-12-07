@@ -226,7 +226,7 @@
       "id": "automatizacion",
       "nombre": "Automatización y publicación",
       "mision": "Desplegar la web y publicar en los canales sin intervención.",
-      "workflows": ["deploy-pages", "radar-clock-refresh", "radar-source-monitor", "reading-telegram-publish", "reading-telegram-preview", "reading-pinterest-rss-qa"],
+      "workflows": ["deploy-pages", "indexnow-after-deploy", "radar-clock-refresh", "radar-source-monitor", "reading-telegram-publish", "reading-telegram-preview", "reading-pinterest-rss-qa"],
       "descartados": [
         {"herramienta": "Release Please y Changesets", "motivo": "Sirven para versionar paquetes; la web se publica en continuo, sin versiones."},
         {"herramienta": "Mermaid CLI", "motivo": "GitHub ya pinta los diagramas Mermaid de los documentos."},

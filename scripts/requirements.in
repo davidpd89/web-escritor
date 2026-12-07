@@ -1,0 +1,26 @@
+# Dependencias Python no estandar usadas por scripts/tests del repositorio.
+# Mantener versiones exactas: los workflows que ejecutan la bateria Python
+# y el pipeline de imagenes consumen este mismo fichero para evitar entornos
+# CI divergentes. Pillow 13.0.0 (corrige las alertas de seguridad de 12.x; 06/12) es la version validada para AVIF/WebP en
+# Python 3.12 (L.1, 2026-08-23).
+Pillow==13.0.0
+# icalendar: parser RFC 5545 independiente del generador propio (JS en
+# evento-escritor-core.js, Python en build-radar-opportunities.py). Usado
+# solo por tests/test-ics-roundtrip-independent-parser.py para comprobar que
+# los .ics generados de verdad se abren con un parser ajeno, no solo que
+# cumplen la forma esperada por sus propias aserciones estructurales.
+icalendar==7.3.2
+# Telegram reading worker, also imported by the repository unittest suite.
+requests==2.34.2
+tzdata==2026.6
+# fontTools + brotli: lectura del subconjunto WOFF2 de la fuente decorativa del
+# catálogo en tests/test_reading_catalogue_font_subset.py (cobertura de glifos).
+fonttools==4.69.1
+brotli==1.2.1
+# PyYAML: scripts/night-autorepair.py lee los workflows para repetir los pasos fallidos.
+PyYAML==6.0.4
+# Hypothesis: tests de propiedades de la carga nocturna (tests/test_propiedades_noche.py, ronda 4 GPT 25/11).
+hypothesis==6.170.27
+# pytest: contratos estilo pytest (tmp_path, monkeypatch) que scripts/run-unittest-contract.py manda a
+# pytest (CI-036). CI-025 lo perdió al regenerar el .txt desde este .in.
+pytest==9.0.3

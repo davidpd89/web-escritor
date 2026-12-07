@@ -63,7 +63,7 @@ class LibroDeLaNoche(RuleBasedStateMachine):
         antes = noche.resumen(self.libro, self.now)
         cargar, porque, libro = noche.abrir(self.libro, self.now, self.run, 1, 'sha', motivo, codigo)
         assert isinstance(porque, str) and porque
-        if motivo != 'manual' and noche.repetiria(antes['ultimo'], codigo) and antes['ultimo'][1] == 'fallido':
+        if motivo != 'manual' and noche.repetiria(antes['ultimo_juzgable'], codigo):
             assert not cargar, f'{motivo} repite con el mismo código un fallo determinista: {porque}'
         if motivo == 'manual':
             assert cargar, 'una carga manual carga siempre'
@@ -157,6 +157,26 @@ class LibroDeLaNoche(RuleBasedStateMachine):
 
 TestLibroDeLaNoche = LibroDeLaNoche.TestCase
 TestLibroDeLaNoche.settings = settings(FIJO, max_examples=300, stateful_step_count=40)
+
+
+class CorteNoTapaFallo(unittest.TestCase):
+    def test_runner_muerto_con_otro_codigo_no_tapa_el_fallo_determinista(self):
+        # 07/12/2026: hypothesis 6.170.27 (la del lock de CI; la 6.156 local no lo encontraba) dejó rojas todas las PR.
+        # El corte de A se cerraba después del fallo de B y lo tapaba: B se reintentaba con el mismo código.
+        s = LibroDeLaNoche()
+        s.abrir(codigo='A', motivo='cron')
+        s.cerrar(codigo='A', determinista=False, resultado='success')
+        s.abrir(codigo='A', motivo='cron')
+        s.muere_el_runner()
+        for _ in range(3):
+            s.segador_de_huerfanas(cual=0)
+        s.abrir(codigo='A', motivo='cron')
+        s.cerrar(codigo='B', determinista=True, resultado='failure')
+        s.abrir(codigo='A', motivo='cron')
+        s.muere_el_runner()
+        cargar, porque, _ = noche.abrir(s.libro, s.now, 999, 1, 'sha', 'cron', 'B')
+        self.assertFalse(cargar, porque)
+        self.assertIn('mismo código', porque)
 
 
 FECHAS = st.one_of(

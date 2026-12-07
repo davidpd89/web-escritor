@@ -275,10 +275,7 @@ def public_registry_sources(root: Path) -> tuple[str, ...]:
 
 
 def git_tracked_files(root: Path = ROOT) -> list[str]:
-    result = arbol_publicado.run(
-        ["git", "ls-files"], cwd=root, capture_output=True, text=True, check=True
-    )
-    return [line.strip() for line in result.stdout.splitlines() if line.strip()]
+    return arbol_publicado.listar(root)
 
 
 def forbidden_reason(rel_path: str) -> str | None:

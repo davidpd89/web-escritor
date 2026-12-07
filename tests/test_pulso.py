@@ -6,6 +6,7 @@ Casos reales del 18/11-03/12: el auditor de Amazon sin correr 15 días (checkout
 import datetime as dt
 
 import importlib.util
+import io
 import json
 import os
 import tempfile
@@ -234,12 +235,76 @@ class Comprobar(unittest.TestCase):
         nombres = [c['nombre'] for c in config['comprobaciones']]
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
-            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow')), 1, c)
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'cupo_workers')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
             if 'ruta' in c:
                 self.assertNotIn('\\', c['ruta'], 'rutas con / (un heredoc se comió las barras invertidas)')
+
+class CupoWorkers(unittest.TestCase):
+    C = {'nombre': 'cupo', 'cupo_workers': 100000, 'umbral': 0.8}
+
+    def test_avisa_al_pasar_el_umbral_y_nombra_el_que_mas_gasta(self):
+        # 06/12: 146.091 invocaciones, producción en 1027 y nadie avisó.
+        bien, texto = pulso.chequear_cupo_workers(self.C, T, lambda dia: {'dp-frag-a': 68619, 'dp-frag-b': 66202,
+                                                                         'dp-nucleo': 10647})
+        self.assertFalse(bien)
+        self.assertIn('dp-frag-a (68619)', texto)
+        bien, _ = pulso.chequear_cupo_workers(self.C, T, lambda dia: {'dp-nucleo': 79999})
+        self.assertTrue(bien)
+
+    def test_mide_el_dia_utc_y_sin_medida_no_avisa(self):
+        dias = []
+        pulso.chequear_cupo_workers(self.C, dt.datetime(2026, 12, 7, 0, 30, tzinfo=dt.timezone(dt.timedelta(hours=1))),
+                                    lambda dia: dias.append(dia) or {})
+        self.assertEqual(dias, ['2026-12-06'])
+
+        def caida(_):
+            raise RuntimeError('sin token')
+        self.assertIsNone(pulso.chequear_cupo_workers(self.C, T, caida)[0])
+
+    def test_graphql_suma_por_script_y_los_errores_no_son_cupo(self):
+        class Resp(io.BytesIO):
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+        filas = [{'sum': {'requests': 5}, 'dimensions': {'scriptName': 'a'}},
+                 {'sum': {'requests': 7}, 'dimensions': {'scriptName': 'a'}}]
+        ok = json.dumps({'data': {'viewer': {'accounts': [{'w': filas}]}}}).encode()
+        self.assertEqual(pulso.invocaciones_workers('2026-12-06', 't', 'c', lambda *a, **k: Resp(ok)), {'a': 12})
+        mal = json.dumps({'data': None, 'errors': [{'message': 'not authorized'}]}).encode()
+        with self.assertRaises(RuntimeError):
+            pulso.invocaciones_workers('2026-12-06', 't', 'c', lambda *a, **k: Resp(mal))
+        with self.assertRaises(RuntimeError):
+            pulso.invocaciones_workers('2026-12-06', '', 'c')
+
+    def test_env_local_del_repo_de_autorreparacion(self):
+        # El autorreparador nocturno copia pulso.py fuera del repo: el .env.local está en AUTOREPAIR_REPO.
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / '.env.local').write_text('OTRA=1\nCLAVE_PRUEBA_PULSO="abc"\n', encoding='utf-8')
+            with unittest.mock.patch.dict(os.environ, {'AUTOREPAIR_REPO': tmp, 'CLAVE_PRUEBA_PULSO': ''}), \
+                    unittest.mock.patch.object(pulso, 'ROOT', Path(tmp) / 'no-existe'):
+                self.assertEqual(pulso._env_local('CLAVE_PRUEBA_PULSO'), 'abc')
+                self.assertEqual(pulso._env_local('FALTA'), '')
+
+    def test_token_de_wrangler_caducado_se_refresca(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            toml = Path(tmp) / 'default.toml'
+            toml.write_text('oauth_token = "viejo"\nexpiration_time = "2020-01-01T00:00:00Z"\n', encoding='utf-8')
+            llamadas = []
+
+            def refrescar():
+                llamadas.append(1)
+                toml.write_text('oauth_token = "nuevo"\nexpiration_time = "2999-01-01T00:00:00Z"\n', encoding='utf-8')
+            with unittest.mock.patch.dict(os.environ, {'CLOUDFLARE_ANALYTICS_TOKEN': ''}), \
+                    unittest.mock.patch.object(pulso, '_env_local', lambda k: ''):
+                self.assertEqual(pulso.token_cloudflare(toml, refrescar), 'nuevo')
+                self.assertEqual(pulso.token_cloudflare(toml, refrescar), 'nuevo')
+            self.assertEqual(len(llamadas), 1)
+
 
 class Main(unittest.TestCase):
     def test_avisa_por_ntfy_una_vez_y_guarda_el_estado(self):

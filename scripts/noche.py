@@ -109,6 +109,9 @@ def resumen(libro: dict | None, now: datetime) -> dict:
     return {
         'pendientes': [i for i, e in estados if e == 'pendiente'],
         'ultimo': cerrados[-1] if cerrados else None,
+        # Para juzgar el código: un corte (runner muerto) no dice nada de él y no tapa el fallo determinista anterior.
+        # 07/12: hypothesis 6.170 halló «fallo determinista con B, la carga con A muere, abre B: se reintenta».
+        'ultimo_juzgable': next((par for par in reversed(cerrados) if par[0].get('clase') != 'corte'), None),
         'fallidos': sum(e == 'fallido' for _, e in estados),
         'cortes': sum(e == 'fallido' and i.get('clase') == 'corte' for i, e in estados),
         'degradadas': sum(e == 'degradado' and incompleta(i) for i, e in estados),
@@ -169,9 +172,9 @@ def decidir(libro: dict | None, now: datetime, codigo: str | None = None) -> tup
         return False, f"{r['degradadas']} cargas degradadas en lo esencial esta noche: no se insiste hasta mañana"
     if r['ultimo'] and r['ultimo'][1] in ('publicado', 'degradado'):
         return False, f"la última carga de esta noche ({r['ultimo'][0].get('run')}) terminó {r['ultimo'][1]}"
-    firma = repetiria(r['ultimo'], codigo)
+    firma = repetiria(r['ultimo_juzgable'], codigo)
     if firma:
-        return False, (f"la última carga ({r['ultimo'][0].get('run')}) cayó en {firma} con este mismo código: "
+        return False, (f"la última carga ({r['ultimo_juzgable'][0].get('run')}) cayó en {firma} con este mismo código: "
                        'repetirla daría el mismo fallo; se carga cuando entre un arreglo en main')
     if r['ultimo']:
         return True, f"la última carga de esta noche ({r['ultimo'][0].get('run')}) terminó {r['ultimo'][1]}: se reintenta"
@@ -228,7 +231,7 @@ def abrir(libro, now, run, intento, sha, motivo, codigo=None):
     pendientes = [i for i in noche['intentos'] if i.get('resultado') == 'pendiente']
     if motivo == 'manual':
         cargar, porque = True, 'carga manual'
-    elif (firma := repetiria(resumen(noche, now)['ultimo'], codigo)):
+    elif (firma := repetiria(resumen(noche, now)['ultimo_juzgable'], codigo)):
         # Antes que la cadena o un despacho desalojado: con el mismo código, cualquiera de ellos repetiría el fallo.
         cargar, porque = False, (f'la última carga cayó en {firma} con este mismo código: repetirla daría el mismo '
                                  'fallo; se carga cuando entre un arreglo en main')
@@ -444,7 +447,7 @@ def _abrir(now, run, intento, args) -> int:
             cargar, porque, noche = decision['r']
     except Exception as exc:  # noqa: BLE001
         _resumen_job(f'Libro de la noche sin guardar ({type(exc).__name__}): la carga sigue.')
-    repite = not cargar and repetiria(resumen(noche, now)['ultimo'], codigo) is not None
+    repite = not cargar and repetiria(resumen(noche, now)['ultimo_juzgable'], codigo) is not None
     if not legible and not cargar:  # sin libro no se sabe si otro ya la cargó: se carga
         cargar, porque, repite = True, 'libro ilegible: se carga', False
     print(f"cargar={'true' if cargar else 'false'}")
