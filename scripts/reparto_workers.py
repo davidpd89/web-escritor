@@ -46,6 +46,8 @@ NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler
 # de producción exige la barra y conservar la query) y, si no, la página 404 (con su noindex).
 # No hay proxy `/*/ -> /:splat/index.html`: con el destino inexistente, el proxy respondía un 404 VACÍO sin invocar el
 # script (auditoría posdespliegue roja el 06/12: /editoriales/x/ sin noindex). Probado con wrangler dev el 06/12.
+# Excepción (07/12): los fragmentos sin /x.html usan «auto-trailing-slash» (ver `html_handling`); probado con wrangler
+# dev: /d/ 200 sin script, /d 307 a /d/?q, /d/index.html 307 a /d/, /nada/ al script y 404 con noindex.
 SCRIPT = 'respaldo.mjs'
 REDIRECTS = '/ /index.html 200\n'
 RESPALDO_JS = '''// Generado por scripts/reparto_workers.py: solo corre cuando ninguna ruta de assets coincide.
@@ -219,10 +221,21 @@ def planificar(rels, plan):
 
 # ---------------------------------------------------------------- repartir
 
-def wrangler_config(plan, worker):
+def html_handling(plan, worker, rels):
+    """«none» salvo en un fragmento cuyas páginas son todas `d/index.html`: ahí «auto-trailing-slash» sirve /d/ como
+    asset sin invocar el script (cupo diario de 100k invocaciones al 145 % el 06/12: con «none» cada /d/ era una
+    invocación) y, sin /x.html, no hay canónica que redirigir. /d da 307 a /d/ con la query (lo hace la capa de assets);
+    lo inexistente sigue llegando al script y da la 404 con noindex."""
+    if worker == plan['nucleo']:
+        return 'none'
+    html = [r for r in rels if r.endswith('.html')]
+    return 'auto-trailing-slash' if all(r == 'index.html' or r.endswith('/index.html') for r in html) else 'none'
+
+
+def wrangler_config(plan, worker, rels=()):
     cfg = {'name': worker, 'compatibility_date': plan['compatibility_date'], 'workers_dev': False,
            'preview_urls': False, 'main': SCRIPT,
-           'assets': {'directory': './dist', 'binding': 'ASSETS', 'html_handling': 'none',
+           'assets': {'directory': './dist', 'binding': 'ASSETS', 'html_handling': html_handling(plan, worker, rels),
                       'not_found_handling': 'none'}}
     if worker == plan['nucleo']:
         cfg['routes'] = [{'pattern': plan['host'], 'custom_domain': True}]
@@ -283,7 +296,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
             (destino / '_headers').write_text(cabeceras.lstrip('\n'), encoding='utf-8')
         (destino / '_redirects').write_text(REDIRECTS, encoding='utf-8')
         (out / w / SCRIPT).write_text(RESPALDO_JS, encoding='utf-8')
-        (out / w / 'wrangler.jsonc').write_text(json.dumps(wrangler_config(plan, w), indent=2), encoding='utf-8')
+        (out / w / 'wrangler.jsonc').write_text(json.dumps(wrangler_config(plan, w, rels), indent=2), encoding='utf-8')
     rutas = {f'{plan["host"]}/{p}*': f['worker'] for f in plan.get('fragmentos', []) for p in f['prefijos']}
     resumen = {'host': plan['host'], 'zona': plan['zona'], 'nucleo': plan['nucleo'],
                'prefijo_worker': plan['prefijo_worker'],

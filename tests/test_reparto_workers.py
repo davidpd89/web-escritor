@@ -124,7 +124,8 @@ class Repartir(unittest.TestCase):
             self.assertEqual(errores, [])
             for w in ('core', 'frag-01'):
                 cfg = json.loads((out / w / 'wrangler.jsonc').read_text(encoding='utf-8'))
-                self.assertEqual(cfg['assets']['html_handling'], 'none')
+                # 07/12: el fragmento solo tiene d/index.html → sus /d/ no invocan el script (cupo diario).
+                self.assertEqual(cfg['assets']['html_handling'], 'none' if w == 'core' else 'auto-trailing-slash')
                 self.assertEqual(cfg['assets']['binding'], 'ASSETS')
                 self.assertTrue((out / w / cfg['main']).is_file(), w)
                 self.assertFalse((out / w / 'dist' / cfg['main']).exists(), 'el script no se sirve como asset')
@@ -134,6 +135,17 @@ class Repartir(unittest.TestCase):
             js = (out / 'core' / rw.SCRIPT).read_text(encoding='utf-8')
             self.assertIn('301', js)
             self.assertIn("'/404.html'", js)
+
+    def test_html_handling_se_decide_por_los_ficheros_del_worker(self):
+        plan = dict(BASE, fragmentos=[{'worker': 'frag-01', 'prefijos': ['recomendaciones/libros/a']}])
+        casos = {
+            ('core', ('index.html', 'a/index.html')): 'none',  # el núcleo tiene canónicas /x.html
+            ('frag-01', ('libros/a/index.html', 'index.html')): 'auto-trailing-slash',
+            ('frag-01', ('pagefind/fragment/es_0.pf_fragment',)): 'auto-trailing-slash',  # sin páginas
+            ('frag-01', ('libros/a/index.html', 'libros/a.html')): 'none',  # una /x.html canónica: se mantiene
+        }
+        for (w, rels), esperado in casos.items():
+            self.assertEqual(rw.html_handling(plan, w, rels), esperado, (w, rels))
 
     @unittest.skipUnless(shutil.which('node'), 'sin node')
     def test_respaldo_sirve_indice_redirige_y_da_la_pagina_404(self):
