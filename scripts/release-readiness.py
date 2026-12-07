@@ -142,7 +142,10 @@ def route_to_repo_path(route: str) -> Path:
 def route_in_sitemap(route: str, sitemap_urls: set[str]) -> bool:
     if route == "/":
         return f"{SITE}/" in sitemap_urls or SITE in sitemap_urls
-    return f"{SITE}{route}" in sitemap_urls
+    # La lista nombra ficheros (`/eventos.html`) y el sitemap publica la URL canónica (`/eventos`):
+    # se compara la forma pública que da el resolutor único, sin aceptar a mano cada variante.
+    publica = rutas_publicas.ruta_de_fichero(route) if route.endswith(".html") else route
+    return f"{SITE}{publica}" in sitemap_urls or f"{SITE}{route}" in sitemap_urls
 
 
 # Workflow que corre en todas las PR sin filtro de rutas y es check obligatorio (content-indexes en el ruleset).
