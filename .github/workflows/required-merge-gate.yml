@@ -37,6 +37,7 @@ jobs:
             /scripts/
             /tests/test_requirements_lock.py
             /.github/workflows/
+            /.github/dependabot.yml
 
       # Un lock desfasado (antes Dependabot tocaba el manifiesto y no el lock; desde CI-025 son pares .in/.txt) tumbaba los contratos tras ~25 min de runners
       # (#1882, CI-021). Aquí falla en segundos y sin esos jobs; el segador no lo relanza: mira solo el paso de abajo.
