@@ -95,6 +95,7 @@ jobs:
       # 2 retries here lose no coverage. tests/test-link-check-budget.py.
       # 26/11 (carga 45868423421): sin HTML nuevo, cambiado ni borrado no hay enlace que pueda haberse roto; antes
       # se revisaba la web entera (9.482 páginas), el job agotaba sus 40 min y la carga salía roja.
+      # 06/12 (#1859): las URL públicas van sin .html (/autor sirve autor.html, como Workers).
       - name: Check links with Lychee
         id: lychee
         if: steps.scope.outputs.skip != 'true'
@@ -113,6 +114,7 @@ jobs:
             --accept '200..=299,429'
             --root-dir "$(pwd)"
             --index-files 'index.html,.'
+            --fallback-extensions html
             --cache-exclude-status '429,500..=599'
             --max-retries 2
             --retry-wait-time 4

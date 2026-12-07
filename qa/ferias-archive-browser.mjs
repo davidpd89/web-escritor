@@ -61,11 +61,11 @@ for (const viewport of viewports) {
     aranjuez: Boolean(document.querySelector('#feria-libro-aranjuez-2026')),
     madrid: Boolean(document.querySelector('#feria-libro-madrid-2026')),
     aliases: Boolean(document.querySelector('#aranjuez')) && Boolean(document.querySelector('#madrid')),
-    agenda: [...document.querySelectorAll('a[href="/eventos.html"]')].some((a) => a.textContent.includes('Ver agenda completa')),
+    agenda: [...document.querySelectorAll('a[href="/eventos"]')].some((a) => a.textContent.includes('Ver agenda completa')),
     images: [...document.images].map((img) => ({ complete: img.complete, nw: img.naturalWidth, src: img.getAttribute('src') })),
   }));
   check(state.scrollWidth <= state.clientWidth + 1, `${viewport.name}: horizontal overflow ${state.scrollWidth}/${state.clientWidth}`);
-  check(state.canonical === 'https://davidportodiaz.com/ferias.html', `${viewport.name}: canonical drift`);
+  check(state.canonical === 'https://davidportodiaz.com/ferias', `${viewport.name}: canonical drift`);
   check(state.aranjuez && state.madrid && state.aliases, `${viewport.name}: archive anchors missing`);
   check(state.agenda, `${viewport.name}: agenda exit missing`);
   check(state.images.every((img) => img.complete && img.nw > 0), `${viewport.name}: one or more local images failed to load`);
@@ -170,14 +170,14 @@ for (const event of events) {
 {
   const context = await contextFor(390, 900, { javaScriptEnabled: false });
   const page = await context.newPage();
-  const response = await page.goto(`${BASE}/ferias.html#feria-libro-madrid-2026`, { waitUntil: 'load' });
+  const response = await page.goto(`${BASE}/ferias#feria-libro-madrid-2026`, { waitUntil: 'load' });
   check(response?.ok(), 'no-JS: HTTP failure');
   const state = await page.evaluate(() => ({
     text: document.querySelector('main')?.innerText || '',
     sw: document.documentElement.scrollWidth,
     cw: document.documentElement.clientWidth,
     chronicle: Boolean(document.querySelector('a[href="/cuaderno/feria-libro-madrid-2026-samuel-entre-mundos/"]')),
-    agenda: Boolean(document.querySelector('a[href="/eventos.html"]')),
+    agenda: Boolean(document.querySelector('a[href="/eventos"]')),
   }));
   check(state.text.includes('Feria del Libro de Aranjuez 2026') && state.text.includes('Feria del Libro de Madrid 2026'), 'no-JS: archive content missing');
   check(state.chronicle && state.agenda, 'no-JS: essential navigation missing');

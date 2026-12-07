@@ -2,6 +2,9 @@
 import json
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública <-> fichero, como Workers)
 
 ROOT = Path(__file__).resolve().parents[1]
 manifest = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))
@@ -20,9 +23,7 @@ def verify(label, value):
     path = unquote(u.path)
     if not path.startswith(scope):
         errors.append(f'{label}: fuera del scope: {value}')
-    dest = ROOT / path.lstrip('/')
-    if path == '/' or path.endswith('/'):
-        dest /= 'index.html'
+    dest = rutas_publicas.fichero_de_ruta(ROOT, path)
     if not dest.is_file():
         errors.append(f'{label}: fichero inexistente: {value}')
     if path not in public:

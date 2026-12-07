@@ -10,7 +10,7 @@ import {
 assert.equal(ASSISTANT_WIDGET_HINT_KEY, "davidporto-assistant-widget-hint-v2");
 assert.equal(normalizeWidgetPath("//libros///samuel-entre-mundos/?x=1"), "/libros/samuel-entre-mundos/");
 assert.equal(shouldMountAssistantWidget("/"), true);
-assert.equal(shouldMountAssistantWidget("/autor.html"), true);
+assert.equal(shouldMountAssistantWidget("/autor"), true);
 assert.equal(shouldMountAssistantWidget("/asistente/"), false);
 assert.equal(shouldMountAssistantWidget("/asistente/embed.html"), false);
 assert.match(assistantContextStarters("/las-manecillas-del-recuerdo/")[0], /manecillas/i);

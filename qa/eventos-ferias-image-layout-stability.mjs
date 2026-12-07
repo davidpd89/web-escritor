@@ -4,7 +4,7 @@ import {chromium} from 'playwright';
 const BASE=process.env.QA_ORIGIN||'http://127.0.0.1:4173';
 const browser=await chromium.launch({headless:true,...(process.env.QA_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.QA_CHROMIUM_EXECUTABLE_PATH}:{})});
 try {
-  for(const route of ['/eventos.html','/ferias.html']) {
+  for(const route of ['/eventos','/ferias']) {
     for(const width of [390,1440]) {
       const context=await browser.newContext({viewport:{width,height:900},reducedMotion:'reduce'});
       const page=await context.newPage();

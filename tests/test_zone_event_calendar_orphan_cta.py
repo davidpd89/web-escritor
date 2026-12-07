@@ -8,7 +8,7 @@ spec = importlib.util.spec_from_file_location('zone_event_links', ROOT / 'script
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)
 
-event = {'@type': 'Event', '@id': 'https://davidportodiaz.com/eventos.html#lectura-confirmada',
+event = {'@type': 'Event', '@id': 'https://davidportodiaz.com/eventos#lectura-confirmada',
          'name': 'Lectura verificada', 'startDate': '2027-05-05', 'endDate': '2027-05-05',
          'eventStatus': mod.EVENT_SCHEDULED}
 block = json.dumps({'@graph': [event]})

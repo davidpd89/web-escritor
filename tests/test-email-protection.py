@@ -40,7 +40,7 @@ class EmailProtectionAuditTests(unittest.TestCase):
 
     def test_interaction_trigger_without_address_is_safe(self):
         text = (
-            '<a href="/prensa.html#contacto" data-email-reveal '
+            '<a href="/prensa#contacto" data-email-reveal '
             'data-email-subject="Entrevista">Mostrar correo</a>'
         )
         self.assertEqual(email_audit.inspect_text(text), set())

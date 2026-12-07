@@ -4,7 +4,7 @@ import { chromium } from 'playwright';
 const BASE = process.env.IDENTITY_BASE_URL || process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 const browser = await chromium.launch();
 try {
-  for (const [route, expected] of [['/autor.html', 'David Porto Díaz'], ['/prensa.html', 'prensa']]) {
+  for (const [route, expected] of [['/autor', 'David Porto Díaz'], ['/prensa', 'prensa']]) {
     const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } });
     try {
       const page = await context.newPage();

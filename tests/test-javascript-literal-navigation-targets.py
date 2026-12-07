@@ -2,6 +2,7 @@
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+import rutas_publicas  # noqa: E402  (URL pública → fichero, como Workers)
 import re
 import subprocess
 from pathlib import Path
@@ -29,11 +30,9 @@ for name in names:
             if not path:
                 continue
             checked += 1
-            dest = ROOT / path.lstrip('/')
-            if path == '/' or path.endswith('/'):
-                dest = dest / 'index.html'
-            elif not dest.is_file() and not Path(path).suffix:
-                dest = dest / 'index.html'
+            dest = rutas_publicas.fichero_de_ruta(ROOT, path)
+            if not dest.is_file() and not path.endswith('/') and not Path(path).suffix:
+                dest = ROOT / path.lstrip('/') / 'index.html'
             if not dest.is_file():
                 errors.append(f'{name}: {value}')
 assert checked > 0, 'No se inspeccionó ninguna navegación JS'

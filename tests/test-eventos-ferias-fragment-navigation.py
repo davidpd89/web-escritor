@@ -53,7 +53,7 @@ def test_aranjuez_documentation_link():
 
     link = matches[0]
     parsed = urlsplit(link['href'])
-    assert parsed.path == '/ferias.html', (
+    assert parsed.path == '/ferias', (
         f"eventos.html:{link['line']}: destino incorrecto: {link['href']}"
     )
     assert parsed.fragment, (

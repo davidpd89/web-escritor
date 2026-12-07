@@ -20,7 +20,7 @@ contract = {
     'cuaderno/index.html': '/cuaderno/',
     'editoriales/index.html': '/editoriales/',
     'herramientas/index.html': '/herramientas/',
-    'eventos.html': '/eventos.html',
+    'eventos.html': '/eventos',
 }
 for source, route in contract.items():
     assert (ROOT / source).is_file(), source

@@ -3,6 +3,7 @@ import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 
 // Regresión del audit de Pagefind en producción: durante un deploy, Pages puede servir
 // pagefind.js de una versión y trozos del índice de otra (o un 503), y la búsqueda falla con
@@ -21,8 +22,7 @@ async function run(corruptions) {
       res.writeHead(200, { 'content-type': 'application/octet-stream' });
       return res.end(Buffer.from('not gzip at all, rotated index'));
     }
-    if (path.endsWith('/')) path += 'index.html';
-    const file = normalize(join(root, path));
+    const file = publicFile(root, path) || join(root, '..');
     if (!file.startsWith(root)) { res.writeHead(403); return res.end(); }
     try {
       const body = await readFile(file);

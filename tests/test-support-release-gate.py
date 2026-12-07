@@ -159,7 +159,7 @@ def release_errors(root: Path) -> list[str]:
         errors.append("No cargar SDK de pago externo en V1")
     if any(secret in html for secret in ("sk_live_", "sk_test_", "hosted_button_id=")):
         errors.append("Marcador de credenciales/SDK prohibido en HTML")
-    if "href=\"/privacidad.html\"" not in html or "href=\"/aviso-legal.html\"" not in html:
+    if "href=\"/privacidad\"" not in html or "href=\"/aviso-legal\"" not in html:
         errors.append("Enlaces de privacidad y aviso legal ausentes")
     return errors
 
@@ -171,7 +171,7 @@ VALID_HTML = """<!doctype html><html lang="es"><head>
 <h1>Apoya el proyecto</h1>
 <a class="support-method" href="https://www.paypal.com/ncp/payment/ABC123"
  target="_blank" rel="noopener noreferrer">PayPal</a>
-<a href="/privacidad.html">Privacidad</a><a href="/aviso-legal.html">Aviso legal</a>
+<a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a>
 </body></html>"""
 
 

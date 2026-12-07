@@ -3,11 +3,12 @@ import { chromium } from 'playwright';
 import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 const root = process.cwd();
 const server = createServer((req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
-    let file = path.resolve(root, '.' + pathname);
+    let file = publicFile(root, pathname) || path.resolve(root, '..');
     if (file !== root && !file.startsWith(root + path.sep)) { res.writeHead(403); res.end(); return; }
     if (fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
     res.setHeader('Content-Type', file.endsWith('.css') ? 'text/css' : file.endsWith('.woff2') ? 'font/woff2' : 'text/html');

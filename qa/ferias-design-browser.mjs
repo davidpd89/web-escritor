@@ -88,10 +88,10 @@ try{
       assert.equal(await page.locator('html').getAttribute('data-editorial-context'),'prensa',`${name}: contexto de Prensa/agenda perdido`);
       assert.equal(await page.locator('main#contenido').getAttribute('data-family'),'identity',`${name}: familia identity alterada`);
       assert.ok((await page.locator('main#contenido').getAttribute('class')||'').split(/\s+/).includes('fairs-page'),`${name}: owner .fairs-page perdido`);
-      assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/ferias.html',`${name}: canonical alterado`);
+      assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/ferias',`${name}: canonical alterado`);
       assert.equal(await page.locator('h1').count(),1,`${name}: H1 no único`);
       assert.equal((await page.locator('h1').textContent()).trim(),'Ferias del libro',`${name}: H1 alterado`);
-      assert.equal(await page.locator('.section-context [aria-current="page"]').getAttribute('href'),'/ferias.html',`${name}: navegación contextual no marca Ferias`);
+      assert.equal(await page.locator('.section-context [aria-current="page"]').getAttribute('href'),'/ferias',`${name}: navegación contextual no marca Ferias`);
 
       assert.equal(await page.locator('.fairs-index li').count(),2,`${name}: índice debe conservar dos ferias`);
       assert.deepEqual(await page.locator('.fairs-index a').evaluateAll(a=>a.map(x=>x.getAttribute('href'))),['#feria-libro-aranjuez-2026','#feria-libro-madrid-2026'],`${name}: índice alterado`);
@@ -109,7 +109,7 @@ try{
         const docs=[...document.querySelectorAll('script[type="application/ld+json"]')].map(s=>JSON.parse(s.textContent));
         return docs.flatMap(d=>d['@graph']||[d]).map(n=>({type:n['@type'],id:n['@id']||null,startDate:n.startDate||null,url:n.url||null}));
       });
-      assert.ok(schema.some(n=>n.type==='WebPage'&&n.url==='https://davidportodiaz.com/ferias.html'),`${name}: WebPage schema ausente`);
+      assert.ok(schema.some(n=>n.type==='WebPage'&&n.url==='https://davidportodiaz.com/ferias'),`${name}: WebPage schema ausente`);
       const events=schema.filter(n=>n.type==='Event');assert.equal(events.length,2,`${name}: deben existir dos Event JSON-LD`);
       assert.ok(events.some(n=>n.id?.endsWith('#feria-libro-aranjuez-2026')&&n.startDate==='2026-05-23'),`${name}: Event Aranjuez alterado`);
       assert.ok(events.some(n=>n.id?.endsWith('#feria-libro-madrid-2026')&&n.startDate==='2026-06-10T19:00:00+02:00'),`${name}: Event Madrid alterado`);
@@ -153,7 +153,7 @@ try{
     }catch(error){failures.push({viewport:'target-madrid-1440',width:1440,height:1000,error:error instanceof Error?error.message:String(error)});}finally{await c.close();}
   }
 
-  for(const route of ['/prensa.html','/eventos.html','/premios.html']){
+  for(const route of ['/prensa','/eventos','/premios']){
     const c=await context(browser,{width:1440,height:1000});const page=await c.newPage();
     try{
       const r=await page.goto(ORIGIN+route,{waitUntil:'load'});assert.ok(r?.ok(),`${route}: aislamiento no carga`);await noOverflow(page,`${route} isolation`);
@@ -165,7 +165,7 @@ try{
   {
     const c=await context(browser,{width:390,height:900},false);const page=await c.newPage();
     try{
-      const r=await page.goto(`${ORIGIN}/ferias.html`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Ferias no carga');
+      const r=await page.goto(`${ORIGIN}/ferias`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Ferias no carga');
       assert.equal(await page.locator('.fair-record').count(),2,'no-js: registros incompletos');assert.equal(await page.locator('.fair-media figure').count(),8,'no-js: galería incompleta');
       await loadImages(page);await page.evaluate(()=>window.scrollTo(0,0));
       await noOverflow(page,'no-js 390');await page.screenshot({path:path.join(OUT,'ferias-no-js-390.png'),fullPage:true});
@@ -185,6 +185,6 @@ try{
   }
 }finally{await browser.close();}
 
-fs.writeFileSync(path.join(OUT,'ferias-design-report.json'),JSON.stringify({route:'/ferias.html',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
+fs.writeFileSync(path.join(OUT,'ferias-design-report.json'),JSON.stringify({route:'/ferias',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
 assert.deepEqual(failures,[],`Ferias visual-system contract failures:\n${JSON.stringify(failures,null,2)}`);
 console.log(`Ferias visual-system contract: PASS (${viewports.length} viewports + target + 3 isolation controls + no-JS + WCAG stress)`);

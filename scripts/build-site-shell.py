@@ -240,7 +240,7 @@ def email_reveal_link(
     label: str,
     *,
     css_class: str = "footer-email",
-    href: str = "/prensa.html#contacto",
+    href: str = "/prensa#contacto",
     subject: str | None = None,
     label_after: str | None = None,
     prefix_html: str = "",
@@ -549,7 +549,7 @@ def render_header(nav: dict, by_id: dict[str, Entry], current_path: str) -> str:
         '      <a class="header-social" href="/redes-sociales/" aria-label="RRSS: redes sociales" title="Redes sociales">RRSS</a>\n'
         # Same mail chooser as the footer «@ Escríbeme» (email-reveal.js +
         # v1-shell.js); without JS it stays a link to the press contact section.
-        '      <a class="header-contact" href="/prensa.html#contacto" data-email-reveal data-email-keep-markup aria-label="Contactar" title="Contactar">\n'
+        '      <a class="header-contact" href="/prensa#contacto" data-email-reveal data-email-keep-markup aria-label="Contactar" title="Contactar">\n'
         '        ' + _ICON_4 + '\n'
         '      </a>\n'
         f"{SUPPORT_LINK if support_active() else ''}"
@@ -652,7 +652,7 @@ def render_explore_utilities(nav: dict, by_id: dict[str, Entry]) -> str:
     <640px) y el comentario de esa hoja dice que «el menú es dueño de la
     navegación global»: sin esta fila, en un teléfono no había forma de llegar
     a Redes sociales ni a Contacto desde ningún menú, solo bajando al pie."""
-    contact = '<a href="/prensa.html#contacto">Contacto</a>'
+    contact = '<a href="/prensa#contacto">Contacto</a>'
     links: list[str] = []
     for item_id in nav.get("exploreUtilities", []):
         if item_id == "support-project" and not support_active():
@@ -726,7 +726,7 @@ def render_explore(nav: dict, by_id: dict[str, Entry], current_path: str, allow_
         '        <input class="form-input" id="nl-email-explore" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="Tu email" aria-describedby="nl-status-explore">\n'
         '        <button class="form-submit" type="submit">Recibir novedades</button>\n'
         '      </div>\n'
-        '      <p class="form-help">Al enviar tu email, aceptas la <a href="/privacidad.html">política de privacidad</a>.</p>\n'
+        '      <p class="form-help">Al enviar tu email, aceptas la <a href="/privacidad">política de privacidad</a>.</p>\n'
         '      <p id="nl-status-explore" class="form-status" role="status" aria-live="polite"></p>\n'
         '    </form>\n'
     ) if allow_newsletter else ''

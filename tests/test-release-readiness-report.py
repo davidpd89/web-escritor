@@ -45,3 +45,11 @@ assert CERT in text and "NO certifica" not in text
 assert "No sustituye la ejecución completa de los gates requeridos de CI" in text
 
 print("PASS release readiness report truth")
+
+# El sitemap publica la URL canónica sin `.html` (Workers responde 307 en la otra): la lista de rutas
+# nombra ficheros y debe casar con su forma pública, no exigir que el sitemap apunte a la redirección.
+SITE = module.SITE
+assert module.route_in_sitemap("/eventos.html", {f"{SITE}/eventos"})
+assert module.route_in_sitemap("/eventos.html", {f"{SITE}/eventos.html"})
+assert module.route_in_sitemap("/cuaderno/", {f"{SITE}/cuaderno/"})
+assert not module.route_in_sitemap("/eventos.html", {f"{SITE}/prensa"})

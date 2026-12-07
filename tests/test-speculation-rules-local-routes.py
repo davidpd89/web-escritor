@@ -2,6 +2,7 @@
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+import rutas_publicas  # noqa: E402  (URL pública → fichero, como Workers)
 import json
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
@@ -48,9 +49,7 @@ for name in names:
                         errors.append(f'{name}: destino no local {ref}')
                         continue
                     path = unquote(u.path)
-                    dest = ROOT / path.lstrip('/')
-                    if path.endswith('/'):
-                        dest /= 'index.html'
+                    dest = rutas_publicas.fichero_de_ruta(ROOT, path)
                     if not dest.is_file():
                         errors.append(f'{name}: destino ausente {ref}')
 assert checked > 0, 'Ninguna URL speculationrules examinada'

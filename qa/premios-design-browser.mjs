@@ -49,15 +49,15 @@ try{
   for(const [name,width,height] of viewports){
     const c=await context(browser,{width,height});const p=await c.newPage();
     try{
-      const r=await p.goto(`${ORIGIN}/premios.html`,{waitUntil:'networkidle',timeout:20000});assert.ok(r?.ok(),`${name}: Premios no carga`);
+      const r=await p.goto(`${ORIGIN}/premios`,{waitUntil:'networkidle',timeout:20000});assert.ok(r?.ok(),`${name}: Premios no carga`);
       await p.evaluate(()=>document.fonts?.ready);await p.waitForTimeout(100);
       assert.equal(await p.locator('html').getAttribute('data-editorial-context'),'autor',`${name}: contexto de identidad perdido`);
       assert.equal(await p.locator('main#contenido').getAttribute('data-family'),'identity',`${name}: familia identity alterada`);
       assert.equal(await p.locator('main#contenido').getAttribute('data-page'),'awards',`${name}: scope estático awards perdido`);
-      assert.equal(await p.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/premios.html',`${name}: canonical alterado`);
+      assert.equal(await p.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/premios',`${name}: canonical alterado`);
       assert.equal(await p.locator('h1').count(),1,`${name}: H1 no único`);
       assert.equal((await p.locator('h1').textContent()).trim(),'Premios y reconocimientos',`${name}: H1 alterado`);
-      assert.equal(await p.locator('.section-context [aria-current="page"]').getAttribute('href'),'/premios.html',`${name}: navegación contextual no marca Premios`);
+      assert.equal(await p.locator('.section-context [aria-current="page"]').getAttribute('href'),'/premios',`${name}: navegación contextual no marca Premios`);
       assert.equal(await p.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue('--awards-blue').trim()),'#1d4f96',`${name}: token azul documental perdido`);
 
       const records=p.locator('#reconocimientos [data-award-record]');
@@ -127,7 +127,7 @@ try{
     }catch(error){failures.push({viewport:name,width,height,error:error instanceof Error?error.message:String(error)});}finally{await c.close();}
   }
 
-  for(const route of ['/autor.html','/eventos.html','/prensa.html']){
+  for(const route of ['/autor','/eventos','/prensa']){
     const c=await context(browser,{width:1440,height:1000});const p=await c.newPage();
     try{
       const r=await p.goto(ORIGIN+route,{waitUntil:'networkidle'});assert.ok(r?.ok(),`${route}: control de aislamiento no carga`);
@@ -143,7 +143,7 @@ try{
   {
     const c=await context(browser,{width:390,height:900},false);const p=await c.newPage();
     try{
-      const r=await p.goto(`${ORIGIN}/premios.html`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Premios no carga');
+      const r=await p.goto(`${ORIGIN}/premios`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Premios no carga');
       assert.equal(await p.locator('#reconocimientos [data-award-record]').count(),3,'no-js: reconocimientos ausentes');
       assert.equal(await p.locator('#colaboraciones .awards-ledger > li').count(),3,'no-js: trayectoria ausente');
       assert.equal(await p.locator('#recepcion .awards-ledger > li').count(),1,'no-js: recepción ausente');
@@ -154,7 +154,7 @@ try{
   {
     const c=await context(browser,{width:390,height:900});const p=await c.newPage();
     try{
-      await p.goto(`${ORIGIN}/premios.html`,{waitUntil:'networkidle'});
+      await p.goto(`${ORIGIN}/premios`,{waitUntil:'networkidle'});
       await inspectorStyles(c,p,'*{line-height:1.5!important;letter-spacing:.12em!important;word-spacing:.16em!important}p{margin-bottom:2em!important}');
       await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));await noOverflow(p,'text spacing');
       await p.evaluate(()=>document.documentElement.style.zoom='2');await noOverflow(p,'zoom 200%');
@@ -163,6 +163,6 @@ try{
   }
 }finally{await browser.close();}
 
-fs.writeFileSync(path.join(OUT,'premios-design-report.json'),JSON.stringify({route:'/premios.html',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
+fs.writeFileSync(path.join(OUT,'premios-design-report.json'),JSON.stringify({route:'/premios',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
 assert.deepEqual(failures,[],`Premios visual-system failures:\n${JSON.stringify(failures,null,2)}`);
 console.log(`Premios visual system: PASS (${viewports.length} viewports + 3 isolation controls + no-JS + WCAG stress)`);

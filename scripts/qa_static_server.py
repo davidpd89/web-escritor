@@ -31,6 +31,7 @@ from urllib.parse import unquote, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_cover_store as cover_store  # noqa: E402
+import rutas_publicas  # noqa: E402
 
 # La caché sobrevive entre runs con .github/actions/portadas-qa (QA_COVERS_CACHE): las portadas son de solo añadir y
 # con nombre versionado, así que una copia vieja nunca es incorrecta y cada run solo baja las que faltan.
@@ -135,7 +136,16 @@ class Handler(SimpleHTTPRequestHandler):
         except Exception as error:  # una portada que no baja es un 404, como antes
             self.log_message('almacén: %s (%s)', path, error)
             found = None
-        return str(found) if found else super().translate_path(path)
+        if found:
+            return str(found)
+        local = super().translate_path(path)
+        if not Path(local).exists():
+            # URL pública sin `.html` (`/autor` → `autor.html`), como la sirve Workers: mismo resolutor que los
+            # verificadores, para que la QA local no dé 404 en rutas que en producción existen.
+            limpio = rutas_publicas.fichero_de_ruta(Path(self.directory), unquote(urlsplit(path).path))
+            if limpio.is_file():
+                return str(limpio)
+        return local
 
     def end_headers(self):
         self.send_header('X-Content-Type-Options', 'nosniff')

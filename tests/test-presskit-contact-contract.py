@@ -25,7 +25,7 @@ class PressContactContract(unittest.TestCase):
         book = load('press-kit/las-manecillas-del-recuerdo.json')
         readme = builder.make_readme(book, author, {'assets': []}).decode('utf-8')
         self.assertIn(author['contact']['contactPage'], readme)
-        self.assertIn('https://davidportodiaz.com/prensa.html', readme)
+        self.assertIn('https://davidportodiaz.com/prensa', readme)
         self.assertNotIn('Contacto de prensa: \n', readme)
         self.assertNotIn('Página de prensa: \n', readme)
 

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const manifest = JSON.parse(readFileSync(join(ROOT, 'manifest.json'), 'utf8'));
@@ -10,7 +11,7 @@ const expectedUrls = [
   '/las-manecillas-del-recuerdo/',
   '/libros/',
   '/cuaderno/',
-  '/prensa.html'
+  '/prensa'
 ];
 
 assert(Array.isArray(manifest.shortcuts), 'manifest.shortcuts must be an array');
@@ -29,10 +30,7 @@ for (const shortcut of manifest.shortcuts) {
   assert(shortcut.url.startsWith('/'), `Shortcut must be same-origin/root-relative: ${shortcut.url}`);
   assert(!shortcut.url.startsWith('//'), `Shortcut must not be protocol-relative: ${shortcut.url}`);
 
-  const relative = shortcut.url.replace(/^\//, '');
-  const target = shortcut.url.endsWith('/')
-    ? join(ROOT, relative, 'index.html')
-    : join(ROOT, relative);
+  const target = publicFile(ROOT, shortcut.url);
   assert(existsSync(target), `Shortcut target missing from repository: ${shortcut.url}`);
 }
 

@@ -84,13 +84,13 @@ for (const [file, suffix] of [
 ]) {
   const html = read(...file.split('/'));
   assert.doesNotMatch(html, new RegExp(`id="nl-gdpr-${suffix}"`), `${file} must not render a consent checkbox`);
-  assert.match(html, /Al enviar tu email, aceptas la <a href="\/privacidad\.html">pol[ií]tica de privacidad<\/a>/,
+  assert.match(html, /Al enviar tu email, aceptas la <a href="\/privacidad(?:\.html)?">pol[ií]tica de privacidad<\/a>/,
     `${file} must keep the plain privacy-policy note`);
 }
 
 assert.doesNotMatch(builderSource, /nl-gdpr-explore/,
   'shell builder must not generate an Explore consent checkbox');
-assert.match(builderSource, /Al enviar tu email, aceptas la <a href="\/privacidad\.html">pol[ií]tica de privacidad<\/a>/,
+assert.match(builderSource, /Al enviar tu email, aceptas la <a href="\/privacidad(?:\.html)?">pol[ií]tica de privacidad<\/a>/,
   'shell builder must generate the Explore privacy-policy note');
 assert.match(builderSource, /newsletter-general\.js/,
   'shell builder must load the shared general newsletter runtime');
@@ -101,7 +101,7 @@ assert.match(builderSource, /subscribe\.davidpd89\.workers\.dev/,
 
 assert.doesNotMatch(popupSource, /nl-popup-gdpr/,
   'newsletter popup must not render a consent checkbox');
-assert.match(popupSource, /Al enviar tu email, aceptas la <a href="\/privacidad\.html">pol[ií]tica de privacidad<\/a>/,
+assert.match(popupSource, /Al enviar tu email, aceptas la <a href="\/privacidad(?:\.html)?">pol[ií]tica de privacidad<\/a>/,
   'newsletter popup must keep the plain privacy-policy note');
 assert.doesNotMatch(popupSource, /if \(!gdprEl\.checked\)/,
   'newsletter popup must not block submission on a checkbox that no longer exists');

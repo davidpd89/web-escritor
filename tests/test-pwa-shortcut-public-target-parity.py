@@ -4,6 +4,9 @@ import unittest
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
 from pathlib import Path
 from urllib.parse import urlsplit
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública <-> fichero, como Workers)
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://davidportodiaz.com'
@@ -37,8 +40,7 @@ class PWAShortcutParity(unittest.TestCase):
             self.assertTrue(parsed.path.startswith('/'), f'manifest.json: ruta no absoluta {url}')
             self.assertFalse(parsed.query or parsed.fragment, f'manifest.json: acceso no canónico {url}')
             urls.append(url)
-            relative = parsed.path.lstrip('/')
-            file = ROOT / (relative + 'index.html' if relative.endswith('/') else relative)
+            file = rutas_publicas.fichero_de_ruta(ROOT, parsed.path)
             self.assertTrue(file.is_file(), f'manifest.json: destino inexistente {url} ({file})')
             parser = MetadataParser()
             parser.feed(file.read_text(encoding='utf-8'))

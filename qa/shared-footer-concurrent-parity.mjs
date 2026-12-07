@@ -21,7 +21,7 @@ try {
         };
       });
       assert.ok(data.exists && data.text > 50, `${route}: pie editorial ausente o vacío`);
-      for (const href of ['/autor.html', '/prensa.html', '/privacidad.html', '/aviso-legal.html']) {
+      for (const href of ['/autor', '/prensa', '/privacidad', '/aviso-legal']) {
         assert.ok(data.links.some(a => a.href === href && a.label), `${route}: falta enlace informativo ${href}`);
       }
       return { route, destinations: data.links.filter(a => a.href?.startsWith('/')).map(a => a.href).sort() };
@@ -41,7 +41,7 @@ try {
   const feed = await context.request.get(BASE + '/cuaderno/feed.xml');
   assert.equal(feed.status(), 200, 'RSS del Cuaderno inaccesible');
   assert.ok((await feed.text()).trim().length > 100, 'RSS del Cuaderno vacío');
-  for (const href of ['/autor.html', '/prensa.html', '/privacidad.html', '/aviso-legal.html']) {
+  for (const href of ['/autor', '/prensa', '/privacidad', '/aviso-legal']) {
     const response = await context.request.get(BASE + href);
     assert.equal(response.status(), 200, `${href}: destino informativo inaccesible`);
     assert.ok((await response.text()).length > 100, `${href}: respuesta vacía`);

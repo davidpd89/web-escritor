@@ -64,8 +64,8 @@ ASSET_EXTENSIONS = {
 
 ORPHAN_OK_PATHS = {
     "/",
-    "/privacidad.html",
-    "/aviso-legal.html",
+    "/privacidad",
+    "/aviso-legal",
     "/offline.html",
     "/samuel-entre-mundos.html",
     "/sitemap.xml",

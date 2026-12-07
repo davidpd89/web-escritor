@@ -4,6 +4,7 @@ import { mkdirSync, readFileSync, statSync, existsSync } from 'node:fs';
 import { extname, join, normalize, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const OUT = join(ROOT, 'artifacts', 'pwa-offline');
@@ -47,10 +48,7 @@ function shellFromSource(source) {
 }
 
 function repoPath(urlPath) {
-  const clean = decodeURIComponent(urlPath.split('?')[0]).replace(/^\/+/, '');
-  if (!clean) return join(ROOT, 'index.html');
-  if (clean.endsWith('/')) return join(ROOT, clean, 'index.html');
-  return join(ROOT, clean);
+  return publicFile(ROOT, urlPath) || join(ROOT, '..', '.fuera-del-sitio');
 }
 
 function fileInfo(urlPath) {

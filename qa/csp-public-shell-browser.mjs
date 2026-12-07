@@ -14,6 +14,7 @@ import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const MIME = new Map([
@@ -26,11 +27,7 @@ const MIME = new Map([
 ]);
 
 function resolvePath(pathname) {
-  const clean = decodeURIComponent(pathname.split('?')[0]).replace(/^\/+/, '');
-  if (!clean) return path.join(ROOT, 'index.html');
-  const candidate = pathname.endsWith('/') ? path.join(ROOT, clean, 'index.html') : path.join(ROOT, clean);
-  const normalized = path.resolve(candidate);
-  return normalized.startsWith(ROOT) ? normalized : null;
+  return publicFile(ROOT, pathname);
 }
 
 const page404 = fs.readFileSync(path.join(ROOT, '404.html'));
@@ -53,11 +50,11 @@ const ORIGIN = `http://127.0.0.1:${server.address().port}`;
 // inline) + al menos una herramienta de manuscrito con su CSP propio mas
 // estricto, para confirmar que este test tambien la deja intacta.
 const PAGES = [
-  '/', '/autor.html', '/las-manecillas-del-recuerdo/', '/herramientas/',
-  '/herramientas/legibilidad/', '/eventos.html', '/ferias.html',
-  '/libros/samuel-entre-mundos/', '/premios.html', '/prensa.html',
+  '/', '/autor', '/las-manecillas-del-recuerdo/', '/herramientas/',
+  '/herramientas/legibilidad/', '/eventos', '/ferias',
+  '/libros/samuel-entre-mundos/', '/premios', '/prensa',
   '/universo/noveris/', '/cuaderno/', '/recomendaciones/',
-  '/mapa-del-sitio/', '/privacidad.html',
+  '/mapa-del-sitio/', '/privacidad',
 ];
 
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
