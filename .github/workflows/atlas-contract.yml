@@ -34,7 +34,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install the Draft 2020-12 reference validator
-        run: python -m pip install 'jsonschema==4.26.0'
+        run: "python -m pip install --only-binary :all: 'jsonschema==4.26.0'"
       - name: Verify syntax
         run: python -m compileall -q scripts/atlas_contract_check.py tests/test_atlas_contract_check.py tests/test_atlas_contract_schema.py
       - name: Run schema and gate tests — no network, no secrets

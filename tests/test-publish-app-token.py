@@ -43,6 +43,12 @@ def run_gh(args, environ, token_rc=0):
 # Con App: `pr create` va con su token; el token no se pide para nada más.
 assert run_gh(('pr', 'create', '--head', 'automation/x-1'), APP) == [('node', None), (('pr', 'create'), 'tok-app')]
 assert run_gh(('pr', 'merge', '7'), APP) == [(('pr', 'merge'), None)]
+# update-branch también mueve la cabeza de la PR: con GITHUB_TOKEN su CI quedaba en action_required (#1915).
+UPD = ('api', '--method', 'PUT', 'repos/o/r/pulls/7/update-branch', '-f', 'expected_head_sha=abc')
+FOTO = (('api', 'repos/o/r/pulls/7'), None)  # foto previa de la PR para comprobar el efecto si hay un 5xx
+assert run_gh(UPD, APP) == [('node', None), FOTO, (('api', '--method'), 'tok-app')]
+assert run_gh(UPD, {}) == [FOTO, (('api', '--method'), None)]
+assert run_gh(('api', 'repos/o/r/pulls/7'), APP) == [FOTO]  # una lectura sigue con el token por defecto
 # Sin App configurada: ni se intenta, entorno por defecto.
 assert run_gh(('pr', 'create', '--head', 'automation/x-1'), {}) == [(('pr', 'create'), None)]
 # node no está o se cuelga: tampoco tumba la carga.

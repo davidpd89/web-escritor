@@ -99,7 +99,7 @@ def restaurar():
         print('Estado: sin rama ' + BRANCH + ', se empieza de cero', flush=True)
         return 0
     red('fetch', '--quiet', '--no-tags', 'origin', f'+refs/heads/{BRANCH}:refs/remotes/origin/{BRANCH}')
-    names = git('ls-tree', '-r', '--name-only', head).stdout.decode().splitlines()
+    names = [n for n in git('ls-tree', '-z', '-r', '--name-only', head).stdout.decode('utf-8').split('\0') if n]
     for name in names:
         target = WORK / name
         target.parent.mkdir(parents=True, exist_ok=True)

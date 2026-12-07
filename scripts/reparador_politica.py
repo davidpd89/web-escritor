@@ -45,7 +45,7 @@ ATRIBUTOS_OS = {'system', 'popen', 'environ', 'getenv', 'putenv', 'environb', 'g
 def protegida(path):
     p = PurePosixPath(path)
     return (path.startswith(PROTEGIDAS_PREFIJO) or p.name in PROTEGIDAS_NOMBRE or path in PROPIA
-            or p.name.startswith('requirements') and p.suffix == '.txt')
+            or p.name.startswith('requirements') and p.suffix in ('.in', '.txt'))
 
 
 def usos(source):

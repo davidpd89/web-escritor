@@ -77,6 +77,8 @@ def diferir(motivo, entorno, imprimir):
             with open(entorno['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
                 fh.write('diferida=true\n')
     except OSError:
+        # Sin la salida, el workflow sigue con la carga: una marca a medias la anotaría como aplazada (CodeRabbit #1900).
+        Path(entorno['RUNNER_TEMP'], DIFERIDA).unlink(missing_ok=True)
         return False
     imprimir(f'::notice title=Carga diferida::{motivo}: main no está comprobado y esta noche queda otro reloj, '
              'que la carga con main ya comprobado. No cuenta como fallida.')

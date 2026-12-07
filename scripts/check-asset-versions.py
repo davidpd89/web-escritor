@@ -230,19 +230,13 @@ JS_REF_RE = re.compile(r'(?:href\s*=\s*|import\(|from\s+)["\']\.?/?assets/(' + '
 
 
 def git_tracked_html():
-    result = arbol_publicado.run(["git", "ls-files", "*.html"], cwd=ROOT, capture_output=True, text=True, check=True)
-    for line in result.stdout.splitlines():
-        line = line.strip()
-        if line:
-            yield ROOT / line
+    for rel in arbol_publicado.listar(ROOT, "*.html"):
+        yield ROOT / rel
 
 
 def git_tracked_js():
-    result = arbol_publicado.run(["git", "ls-files", "*.js"], cwd=ROOT, capture_output=True, text=True, check=True)
-    for line in result.stdout.splitlines():
-        line = line.strip()
-        if line:
-            yield ROOT / line
+    for rel in arbol_publicado.listar(ROOT, "*.js"):
+        yield ROOT / rel
 
 
 def sha256_of(path: Path) -> str:

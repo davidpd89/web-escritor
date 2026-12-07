@@ -1,0 +1,33 @@
+{
+  "continue-on-error": [
+    {"clave": "analisis-estatico.yml|python|Ruff", "motivo": "informativo hasta dejar el repo limpio; el resumen lista los hallazgos", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "analisis-estatico.yml|python|Pyright", "motivo": "informativo hasta dejar el repo limpio; el resumen lista los hallazgos", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "analisis-estatico.yml|knip|Knip", "motivo": "informativo hasta dejar el repo limpio; el resumen lista los hallazgos", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "broken-links.yml|check-links|Check links with Lychee", "motivo": "hosts externos caídos no son de la PR; el informe se sube y los nuevos se avisan aparte", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "calidad-html-css.yml|html-css|Elegir la muestra de fichas", "motivo": "sin muestra se valida solo lo fijo; no debe tumbar el job", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "calidad-html-css.yml|html-css|HTML-validate", "motivo": "informativo hasta dejar el HTML limpio", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "calidad-html-css.yml|html-css|Stylelint", "motivo": "informativo hasta dejar el CSS limpio", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "catalogo-duplicados.yml|duplicados|Instalar RapidFuzz", "motivo": "auditoría informativa; sin la librería se salta", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "catalogo-duplicados.yml|duplicados|Buscar duplicados", "motivo": "auditoría informativa de duplicados; publica informe, no bloquea", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "deploy-pages.yml|build|Configure Pages", "motivo": "Pages es respaldo cuando Workers es primario", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "deploy-pages.yml|build|Deploy split artifact to Cloudflare Workers mirror", "motivo": "espejo en staging; Pages sigue publicando", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "deploy-pages.yml|build|Smoke test Workers mirror (non-blocking while staging)", "motivo": "espejo en staging", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "deploy-pages.yml|deploy|Deploy to GitHub Pages", "motivo": "respaldo con Workers primario; falla si el artefacto pasa de 1 GB", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "duplicados-codigo.yml|jscpd|jscpd", "motivo": "informativo; el informe guía refactors", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "empleados-expertos.yml|experto|SiteOne Crawler (MIT)", "motivo": "rastreo informativo de producción", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "findability-browser-qa.yml|findability-qa|Upload Lighthouse reports to temporary storage", "motivo": "subida a almacenamiento externo; el resultado no depende de ella", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "higiene-repo.yml|workflows|actionlint", "motivo": "informativo hasta quedar limpio", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "higiene-repo.yml|workflows|zizmor", "motivo": "informativo hasta quedar limpio", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "higiene-repo.yml|secretos|gitleaks", "motivo": "informativo hasta quedar limpio (histórico)", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "higiene-repo.yml|dependencias|OSV-Scanner", "motivo": "informativo; Dependabot abre las PR", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "higiene-repo.yml|scorecard|Scorecard", "motivo": "informativo", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "identity-public-browser-qa.yml|identity-public|CLS trace (diagnostico, no bloquea)", "motivo": "solo diagnóstico; el umbral lo mide otro paso", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "lighthouse-ci.yml|lighthouse|Upload reports to temporary public storage", "motivo": "subida a almacenamiento externo; las aserciones van antes", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "ortografia.yml|cspell|cspell", "motivo": "informativo hasta completar el diccionario", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "reading-catalogue-sync.yml|contratos", "motivo": "solo espera a la puerta; intake decide con su resultado", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "reading-catalogue-sync.yml|intake|Open the cover store (READING_COVERS_STORE=true, or a dry run with almacen_portadas)", "motivo": "sin almacén la carga sigue con portadas por URL", "responsable": "davidpd89", "revisa": "2027-03-07"}
+  ],
+  "cancela-en-workflow_run": [
+    {"clave": "live-production-pwa-qa.yml", "motivo": "QA corta tras cada despliegue: solo importa el último (03/12)", "responsable": "davidpd89", "revisa": "2027-03-07"}
+  ]
+}

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
 import fs from 'node:fs';
 import { sinBloqueCloudflare } from './lib/robots-cloudflare.mjs';
+import { comprobar404 } from './lib/real-404.mjs';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
 import { childName, parseSitemap } from './sitemap-urls.mjs';
 
@@ -121,14 +122,17 @@ for(const x of entries.filter(x=>x.status==='public'&&x.sitemap)){
   assert.ok(prodLocs.includes(new URL(x.url,ORIGIN).href),'production sitemap missing '+x.url);
 }
 
+const infra=[];
 for(const badRoute of ['/__qa-global-missing__','/editoriales/__qa-global-missing__/','/convocatorias-escritores/__qa-global-missing__/']){
-  const r=await get(badRoute);
-  assert.equal(r.status,404,badRoute+' must be a real 404');
-  const robotsTag=r.body.match(/<meta\b[^>]*name=["']robots["'][^>]*>/i)?.[0]||'';
-  const robotsContent=robotsTag.match(/content=["']([^"']*)/i)?.[1].toLowerCase().split(',').map(x=>x.trim())||[];
-  assert.ok(robotsContent.includes('noindex'),badRoute+' 404 must declare noindex');
-  assert.equal(robotsContent.includes('index'),false,badRoute+' 404 must not declare index');
+  const c=comprobar404(badRoute,await get(badRoute));
+  if(c.infra) infra.push(c.infra);
+  if(c.error) failures.push(c.error);
 }
+for(const x of infra) console.log('::error::'+x);
 
 assert.deepEqual(failures,[],failures.slice(0,40).join('\n'));
+if(infra.length){
+  console.error('INFRA: la plataforma no sirvió las rutas 404 (cupo o límite de Cloudflare); no es un fallo de la web');
+  process.exit(75);
+}
 console.log('PASS global production integrity: '+pages.length+' public HTML routes + sitemap + real 404 semantics');

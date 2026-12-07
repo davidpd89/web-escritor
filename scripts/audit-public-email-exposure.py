@@ -87,16 +87,9 @@ def _tracked_files(root: Path) -> list[str] | None:
     import subprocess
 
     try:
-        out = arbol_publicado.run(
-            ["git", "ls-files"],
-            cwd=root,
-            capture_output=True,
-            text=True,
-            check=True,
-        )
+        return arbol_publicado.listar(root)
     except (OSError, subprocess.CalledProcessError):
         return None
-    return [line for line in out.stdout.splitlines() if line]
 
 
 def iter_public_files(root: Path):

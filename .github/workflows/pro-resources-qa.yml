@@ -65,7 +65,16 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  # CI-035: si las páginas de la PR solo suben el ?v= de un asset compartido, este workflow no tiene nada propio que
+  # mirar (scripts/ci_cache_bust.py decide con los paths de abajo). Fuera de una PR no corre y todo sigue igual.
+  puerta:
+    if: github.event_name == 'pull_request'
+    uses: ./.github/workflows/ci-plan.yml
+    with:
+      suite: cache-bust
   data-and-browser:
+    needs: puerta
+    if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -139,6 +148,7 @@ jobs:
         with: {name: pro-resources-browser-qa, path: 'qa-artifacts/browser/', if-no-files-found: error, retention-days: 14}
   lighthouse:
     needs: data-and-browser   # r23: sin datos y navegador verdes no se gasta Lighthouse
+    if: ${{ !cancelled() && needs.data-and-browser.result == 'success' }}
     # «lighthouse» a secas es un check obligatorio del ruleset (lighthouse-ci.yml): nombre propio (r23, 02/12)
     name: lighthouse-pro-resources
     runs-on: ubuntu-24.04

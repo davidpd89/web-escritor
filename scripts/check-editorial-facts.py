@@ -201,10 +201,7 @@ def git_tracked_files() -> set[str]:
     so this still works in odd environments/CI without git in PATH.
     """
     try:
-        out = arbol_publicado.run(
-            ["git", "ls-files"], cwd=ROOT, capture_output=True, text=True, check=True
-        ).stdout
-        return {line.strip() for line in out.splitlines() if line.strip()}
+        return set(arbol_publicado.listar(ROOT))
     except (OSError, subprocess.CalledProcessError):
         return set()
 

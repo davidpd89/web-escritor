@@ -75,6 +75,8 @@ WORKFLOWS = (
     'sitewide-reflow-qa.yml', 'pa11y-baseline.yml', 'lighthouse-ci.yml',
     'visual-regression-qa.yml', 'pro-resources-qa.yml',
     'convocatorias-browser-qa.yml', 'content-index-check.yml', 'broken-links.yml',
+    # Obligatorio en el ruleset (04/12) y solo escucha pull_request: una PR abierta con GITHUB_TOKEN no lo lanza.
+    'pr-marcadores.yml',
 )
 # Workflow -> contextos obligatorios del ruleset que publica (nombres de job). Un workflow puede dar varios: la puerta
 # lleva también public-artifact-contract, que antes era un workflow suelto que repetía el mismo build (06/12).
@@ -85,13 +87,43 @@ REQUIRED_JOBS = {
     'lighthouse-ci.yml': ('lighthouse',),
     'visual-regression-qa.yml': ('Compare against committed baselines',),
     # Obligatorio en el ruleset: release-readiness de la puerta omite lo que este ya comprueba.
-    'content-index-check.yml': ('content-indexes',),
+    # #1890 partió el job en tres grupos de matriz: cada uno es un contexto propio del ruleset.
+    'content-index-check.yml': ('content-indexes (catalogo)', 'content-indexes (paginas)',
+                                'content-indexes (general)'),
+    'pr-marcadores.yml': ('Marcadores de salto de CI',),
 }
 
 
 def required_contexts():
     """Todos los contextos obligatorios, sin el workflow que los publica."""
     return {context for contexts in REQUIRED_JOBS.values() for context in contexts}
+
+
+def contextos_ruleset(repo):
+    """Contextos obligatorios del ruleset vigente de main (misma lectura que bypass_usado.py)."""
+    reglas = json.loads(gh('api', f'repos/{repo}/rules/branches/main', '--paginate', '--slurp'))
+    planas = [r for pagina in reglas for r in pagina] if reglas and isinstance(reglas[0], list) else reglas or []
+    return {c['context'] for r in planas if r.get('type') == 'required_status_checks'
+            for c in r.get('parameters', {}).get('required_status_checks', [])}
+
+
+def comprobar_ruleset(repo, workflows):
+    """Falla en el acto si el ruleset pide un contexto que ningún workflow despachado publica.
+
+    REQUIRED_JOBS es una lista a mano: cuando #1890 partió content-indexes en tres grupos y el ruleset ganó
+    «Marcadores de salto de CI», las PR generadas (#1914) quedaron BLOCKED hasta agotar el plazo sin decir por qué.
+    Si el ruleset no se puede leer (permiso, red) se sigue: la fusión final lo vuelve a exigir.
+    """
+    try:
+        pedidos = contextos_ruleset(repo)
+    except Exception as error:  # noqa: BLE001 — solo diagnóstico; nunca tumba la publicación por leer el ruleset
+        print(f'No se pudo leer el ruleset ({error}); se sigue con REQUIRED_JOBS', flush=True)
+        return
+    cubiertos = {context for workflow in workflows for context in REQUIRED_JOBS.get(workflow, ())}
+    faltan = sorted(pedidos - cubiertos)
+    if faltan:
+        raise RuntimeError('El ruleset de main pide contextos que esta publicación no produce: '
+                           f'{", ".join(faltan)}. Añadirlos a REQUIRED_JOBS/WORKFLOWS de publish-radar-refresh.py')
 
 
 def saltado_por_plan(jobs, job):
@@ -253,8 +285,20 @@ def _comprobacion_escritura(args):
 YA_APLICADA = '<escritura ya aplicada en GitHub>'
 
 
+def _con_app(args) -> bool:
+    """Órdenes que crean una PR o un commit en su rama: con GITHUB_TOKEN, GitHub no lanza la CI `pull_request`.
+
+    `pr create` abierta con GITHUB_TOKEN no dispara nada (R4-9); `update-branch` con GITHUB_TOKEN deja el merge
+    commit de la REFRESH con todas sus comprobaciones en `action_required` (#1915, 07/12): la PR espera a que alguien
+    las apruebe a mano y la carga sale por plazo. Cualquier escritura nueva que mueva la cabeza de una PR va aquí.
+    """
+    if tuple(args[:2]) == ('pr', 'create'):
+        return True
+    return args[:1] == ('api',) and any(re.fullmatch(r'repos/[^/]+/[^/]+/pulls/\d+/update-branch', a) for a in args[1:])
+
+
 def gh(*args: str):
-    env = app_env() if tuple(args[:2]) == ('pr', 'create') else None
+    env = app_env() if _con_app(args) else None
     comprobacion = None if _retryable(args) else _comprobacion_escritura(args)
     efecto = comprobacion[1] if comprobacion else None  # None: no hay efecto que comprobar
     for attempt in range(1, GH_ATTEMPTS + 1):
@@ -630,6 +674,7 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
     if pr['baseRefName'] != 'main' or pr['state'] != 'OPEN':
         raise ValueError('Expected an open PR targeting main')
     sha = pr['headRefOid']
+    comprobar_ruleset(repo, workflows)
     paths = ficheros_pr(repo, pr)
     if not paths or any(not allowed_path(item['filename']) or (item.get('previous_filename') and not allowed_path(item['previous_filename'])) for item in paths):
         raise ValueError('PR contains a path outside the generated-artifact policy')

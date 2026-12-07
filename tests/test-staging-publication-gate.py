@@ -31,9 +31,14 @@ También confirma, contra el repositorio real (sin escribir nada), que
 
 Uso:
   python tests/test-staging-publication-gate.py
+  python tests/test-staging-publication-gate.py --dist .preview-dist   # caso 7 sobre un dist ya construido
+
+Con --dist el caso 7 comprueba ese árbol en vez de construir otro temporal: la puerta construye el artefacto
+final una vez y lo reutiliza (CI-016 de la auditoría de Actions, ~59 s por PR). Sin argumento, igual que antes.
 """
 from __future__ import annotations
 
+import argparse
 import importlib.util
 import io
 import json
@@ -53,6 +58,10 @@ sys.modules[_spec.name] = bpd
 _spec.loader.exec_module(bpd)
 
 failures: list[str] = []
+
+_args = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+_args.add_argument("--dist", type=Path, help="dist real ya construido (por defecto se construye uno temporal)")
+ARGS = _args.parse_args()
 
 
 def check(condition: bool, label: str, detail: str = "") -> None:
@@ -149,13 +158,23 @@ with tempfile.TemporaryDirectory() as tmp:
 real_prefixes = bpd.gated_prefixes_from_registry(ROOT)
 check("donde-empieza-la-jaula/" in real_prefixes, "6. el registry REAL del repo ya declara donde-empieza-la-jaula/ como gated", str(real_prefixes))
 
-# 7. Construir el dist REAL a un directorio temporal (nunca en el repo) y
-# confirmar que la ruta gated queda fuera y el gate estricto pasa.
-with tempfile.TemporaryDirectory() as tmp:
-    real_out = Path(tmp) / "real-dist"
-    bpd.build(real_out, ROOT)
+# 7. Construir el dist REAL a un directorio temporal (nunca en el repo) -- o tomar el que ya construyó la puerta
+# con --dist -- y confirmar que la ruta gated queda fuera y el gate estricto pasa.
+def check_real_dist(real_out: Path) -> None:
+    if not (real_out / "index.html").is_file():
+        check(False, "7. el dist REAL existe", f"{real_out} no tiene index.html")
+        return
     check(not (real_out / "donde-empieza-la-jaula").exists(), "7a. el dist REAL no contiene donde-empieza-la-jaula/")
     check(bpd.check_contents(real_out, ROOT) == 0, "7b. check_contents() pasa sobre el dist REAL")
+
+
+if ARGS.dist is not None:
+    check_real_dist(ARGS.dist.resolve())
+else:
+    with tempfile.TemporaryDirectory() as tmp:
+        real_out = Path(tmp) / "real-dist"
+        bpd.build(real_out, ROOT)
+        check_real_dist(real_out)
 
 print("tests/test-staging-publication-gate: " + ("OK" if not failures else f"{len(failures)} FALLO(S)"))
 raise SystemExit(1 if failures else 0)

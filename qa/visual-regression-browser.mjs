@@ -40,16 +40,12 @@ const UPDATE_BASELINE = process.argv.includes('--update-baseline');
 // editorial/cuaderno, recommendations, tools, assistant) -- reusing that
 // list keeps "representative route" a single decision made once, not two
 // diverging opinions about which pages matter.
-const ROUTES = [
-  '/',
-  '/las-manecillas-del-recuerdo/',
-  '/libros/samuel-entre-mundos/',
-  '/cuaderno/',
-  '/recomendaciones/',
-  '/herramientas/',
-  '/asistente/',
-  '/aviso-legal',
-];
+// Rutas, viewports e ids de baseline: qa/visual-regression-routes.json, el mismo fichero que lee scripts/ci_plan.py
+// (CI-032, 06/12/2026). Antes el plan sacaba ROUTES de aquí con una regex que solo veía comillas simples: una ruta
+// con comillas dobles se medía en main pero el plan no la veía y daba por cubierta una lista parcial.
+const MANIFEST = JSON.parse(fs.readFileSync(new URL('visual-regression-routes.json', import.meta.url), 'utf8'));
+const ROUTES = MANIFEST.routes.map((r) => r.route);
+const ROUTE_IDS = new Map(MANIFEST.routes.map((r) => [r.route, r.id]));
 
 // PLAN_ROUTES (scripts/ci_plan.py): en una PR que solo toca páginas sueltas, las rutas de ROUTES que toca. Vacío, o
 // al escribir baselines, todas. Una ruta que no esté en ROUTES no se mide (no tiene baseline).
@@ -61,11 +57,7 @@ function routesToRun() {
   return picked.length ? picked : ROUTES;
 }
 
-const VIEWPORTS = [
-  { name: 'mobile', width: 390, height: 844 },
-  { name: 'tablet', width: 834, height: 1194 },
-  { name: 'desktop', width: 1440, height: 900 },
-];
+const VIEWPORTS = MANIFEST.viewports;
 
 // Per-pixel color-difference sensitivity (pixelmatch's own `threshold`) and
 // the share of the page allowed to differ before a route fails. Both are
@@ -107,16 +99,10 @@ const MAX_DIFF_RATIO = 0.01;
 // .ci/visual-regression artifact for manual review) but don't fail the
 // check on their own -- soft-gating known engine/timing noise beats hiding
 // it or loosening MAX_DIFF_RATIO for every route.
-const SOFT_GATED_ROUTES = new Set([
-  '/aviso-legal',
-  '/recomendaciones/',
-  '/herramientas/',
-  '/libros/samuel-entre-mundos/',
-]);
+const SOFT_GATED_ROUTES = new Set(MANIFEST.routes.filter((r) => r.soft).map((r) => r.route));
 
 function slugFor(routePath, viewportName) {
-  const slug = routePath === '/' ? 'home' : routePath.replace(/^\/|\/$/g, '').replace(/[^a-z0-9-]+/gi, '-');
-  return `${slug}__${viewportName}.png`;
+  return `${ROUTE_IDS.get(routePath)}__${viewportName}.png`;
 }
 
 const MIME = new Map([

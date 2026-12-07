@@ -345,7 +345,7 @@ def corregir(nar, numero: int, e: dict, hilos: list[dict], ahora: dt.datetime) -
         if res is None or res[0] == 'nofix':
             return False
         _, resumen, agente, trailer, _puerta = res
-        if not nar.sh(['git', 'diff', '--cached', '--name-only'], cwd=wt).stdout.strip():
+        if not nar.sh(['git', 'diff', '-z', '--no-renames', '--cached', '--name-only'], cwd=wt).stdout.strip('\0 \n'):
             # El agente juzga que los avisos no aplican: no se resuelven solos (los avisos de los bots bloquean).
             nar.log(f"issue #{numero}: {agente} no cambió nada por los hilos: {resumen[:300]!r}")
             return False

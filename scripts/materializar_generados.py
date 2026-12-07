@@ -105,7 +105,7 @@ def huella(root: Path = ROOT) -> str:
 
 def versionado(root: Path = ROOT) -> bool:
     """¿Sigue lo generado en git (antes del corte)? Si git no responde, lanza: mejor fallar que adivinar."""
-    salida = subprocess.run(['git', 'ls-files', '--', TESTIGO], cwd=root, capture_output=True, text=True,
+    salida = subprocess.run(['git', 'ls-files', '-z', '--', TESTIGO], cwd=root, capture_output=True, text=True,
                             encoding='utf-8', check=True).stdout
     return bool(salida.strip())
 

@@ -1,5 +1,6 @@
 """Plan de CI por job (scripts/ci_plan.py): las suites de navegador se deciden antes de arrancar runners."""
 import importlib.util
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -87,9 +88,18 @@ class Plan(unittest.TestCase):
         lh = ci_plan.suite_routes('lighthouse', (ROOT / 'lighthouserc.json').read_text(encoding='utf-8'))
         self.assertIn('/autor.html', lh)
         self.assertIn('/', lh)
-        vis = ci_plan.suite_routes('visual', (ROOT / 'qa/visual-regression-browser.mjs').read_text(encoding='utf-8'))
+        manifiesto = (ROOT / 'qa/visual-regression-routes.json').read_text(encoding='utf-8')
+        vis = ci_plan.suite_routes('visual', manifiesto)
+        self.assertEqual(vis, [r['route'] for r in json.loads(manifiesto)['routes']])
         self.assertIn('/cuaderno/', vis)
-        self.assertGreaterEqual(len(vis), 5)
+
+    def test_manifiesto_visual_raro_es_suite_completa(self):
+        for malo in ('{', '{"routes": []}', '{"routes": [{"route": "/a/"}, {"route": "/a/"}]}',
+                     '{"routes": [{"route": "a"}]}', '{"routes": [{"id": "x"}]}'):
+            with self.subTest(malo):
+                r = ci_plan.plan('visual', 'pull_request', 'base', 'head', 'rama', files=['cuaderno/index.html'],
+                                 lane='full', exists=lambda f: True, leer=lambda _p, m=malo: m)
+                self.assertEqual((r['run'], r['routes']), (True, []))
 
     def test_routes_por_env_y_no_interpoladas(self):
         wf = yaml.safe_load((ROOT / '.github/workflows/ci-plan.yml').read_text(encoding='utf-8'))
@@ -110,6 +120,17 @@ class Plan(unittest.TestCase):
         self.assertTrue(plan('pa11y', ['.pa11yci'])['run'])
         self.assertTrue(plan('visual', ['qa/visual-baselines/x.png'])['run'])
         self.assertFalse(plan('lighthouse', ['qa/visual-baselines/x.png'])['run'])
+
+    def test_dependencias_de_node_disparan_las_suites_de_navegador(self):
+        """CI-007: package(-lock).json fija pa11y, Lighthouse y Playwright; cambiarlo cambia la medida."""
+        for suite in ('pa11y', 'lighthouse', 'visual'):
+            for fichero in ('package.json', 'package-lock.json'):
+                with self.subTest(suite=suite, fichero=fichero):
+                    self.assertTrue(plan(suite, [fichero])['run'])
+        self.assertFalse(plan('pa11y', ['docs/package.json'])['run'])
+        wf = (ROOT / '.github/workflows/pa11y-baseline.yml').read_text(encoding='utf-8')
+        self.assertIn("- 'package.json'", wf)
+        self.assertIn("- 'package-lock.json'", wf)
 
     def test_diff_imposible_es_suite_completa(self):
         import subprocess

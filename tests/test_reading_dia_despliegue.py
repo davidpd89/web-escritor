@@ -134,6 +134,15 @@ class DespliegueTest(unittest.TestCase):
         self.assertIn("+0200 ]; then propio='5 22 * * *'; else propio='5 23 * * *'", paso['run'])
         self.assertNotIn('date +%H', paso['run'])
 
+    def test_un_disparo_descartado_no_acaba_en_success(self):
+        # Los workflow_run con conclusion == 'success' (QA en vivo, auditoría) se disparaban sin despliegue (07/12).
+        dia = self.wf['jobs']['dia']
+        self.assertEqual(dia['permissions'], {'actions': 'write'})
+        cancela = dia['steps'][1]
+        self.assertEqual(cancela['if'], "steps.dia.outputs.seguir == 'false'")
+        self.assertIn('gh run cancel "$GITHUB_RUN_ID"', cancela['run'])
+        self.assertIn('sleep', cancela['run'])
+
     def test_un_disparo_descartado_no_cancela_un_despliegue_por_push(self):
         # Concurrencia de workflow (02/12, sin pilas de runs en cola), pero el cambio de día va en su propio grupo:
         # un disparo programado que se descarta no puede sustituir a un despliegue por push pendiente.

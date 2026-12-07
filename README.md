@@ -17,7 +17,7 @@ CI usa Node 22 y Python 3.12. Mantener un entorno Python propio del repositorio.
 
 ```sh
 npm ci
-python -m pip install --requirement scripts/requirements.txt
+python -m pip install --require-hashes --requirement scripts/requirements.txt
 python scripts/release-readiness.py --output .ci/release-readiness-local.md
 python scripts/build-site-shell.py --check
 python scripts/build-sitemap.py --check
