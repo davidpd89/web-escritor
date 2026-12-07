@@ -53,6 +53,47 @@ jobs:
           CHANGED_FILES: ${{ github.event.pull_request.changed_files }}
         run: python3 scripts/check_limite_diff.py
 
+  # Construir una vez (08/12): los cinco jobs de abajo materializaban a la vez tras `previa`; en una PR que toca fuentes
+  # (data/**, build-*.py) todos fallaban la caché en el mismo minuto y construían cada uno (~6 min x 5, PR #1936). Este
+  # job deja la caché `generados-v3-<huella>` y los cinco la restauran con su mismo paso Materializar (acierto).
+  construir:
+    name: Construir generados
+    needs: previa
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install shared Python dependencies
+        run: |
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
+
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
   # Los contratos Python en jobs propios y en paralelo (04/12): en serie dentro de la puerta sumaban 38 + 51 min y,
   # con los ~25 del resto, la puerta tardaba ~115 min (run 47311448638). Así tarda lo que el más lento.
   # Dos jobs y no una matriz: GitHub agrega a veces como `success` una matriz con una entrada cancelada por falta de
@@ -63,7 +104,7 @@ jobs:
   # Tres jobs sueltos y no una matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
   contratos-1:
     name: Contratos Python (1/3)
-    needs: previa
+    needs: [previa, construir]
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -107,7 +148,7 @@ jobs:
 
   contratos-2:
     name: Contratos Python (2/3)
-    needs: previa
+    needs: [previa, construir]
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -151,7 +192,7 @@ jobs:
 
   contratos-3:
     name: Contratos Python (3/3)
-    needs: previa
+    needs: [previa, construir]
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -197,7 +238,7 @@ jobs:
   # contratos, la duración era contratos + resto (51 + 25 min) y no el más lento de los tres (revisión GPT 04/12).
   comprobaciones:
     name: Comprobaciones del artefacto
-    needs: previa
+    needs: [previa, construir]
     runs-on: ubuntu-latest
     # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
     timeout-minutes: 190
@@ -335,7 +376,7 @@ jobs:
   # arranca tras las comprobaciones previas, en paralelo a los contratos.
   public-artifact-contract:
     name: public-artifact-contract
-    needs: previa
+    needs: [previa, construir]
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -399,7 +440,7 @@ jobs:
   # de cada resultado, en un run cancelado sale rojo en segundos; el runner que ocupa es despreciable.
   required-merge-gate:
     name: Required merge gate
-    needs: [previa, contratos-1, contratos-2, contratos-3, comprobaciones, public-artifact-contract]
+    needs: [previa, construir, contratos-1, contratos-2, contratos-3, comprobaciones, public-artifact-contract]
     if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -407,7 +448,8 @@ jobs:
       - name: Exigir que las comprobaciones previas pasaran
         env:
           PREVIA: ${{ needs.previa.result }}
-        run: test "$PREVIA" = success
+          CONSTRUIR: ${{ needs.construir.result }}
+        run: test "$PREVIA" = success && test "$CONSTRUIR" = success
 
       # Saltados (previa fallida) o cancelados no pueden dar la puerta por buena.
       - name: Exigir que contratos y comprobaciones pasaran
