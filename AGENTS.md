@@ -11,6 +11,13 @@
   herramienta de edición del agente, o un script que lea el texto de un fichero ya escrito. En Claude Code lo
   bloquea un hook de usuario (`~/.claude/hooks/heredoc_barras.py`).
 
+## Método
+
+- Decisiones de arquitectura en `docs/decisiones/` (ADR); lecciones con su control en `config/lecciones.json`.
+  Ante un fallo: skill `causa-raiz`; ante un cambio de arquitectura: `cambio-arquitectura`; lotes: `integrar-lote`.
+- En Claude Code, `.claude/settings.json` carga el estado al empezar (`scripts/agente/inicio.py`) y bloquea las
+  órdenes con lección registrada (`scripts/agente/guarda.py`). PR vetadas: `config/agente.json`.
+
 ## Review guidelines
 
 - Cambios en la carga nocturna de libros (`scripts/refresh-reading-catalogue.py`, `scripts/reading_*`,
