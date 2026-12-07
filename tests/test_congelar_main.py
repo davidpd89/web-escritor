@@ -130,6 +130,11 @@ class GhFalso:
     def __call__(self, *args):
         import json
         self.llamadas.append(args)
+        if args[0] == 'api' and args[-3].endswith('/files'):
+            numero = int(args[-3].split('/')[-2])
+            if numero in self.rompe:
+                raise subprocess.CalledProcessError(1, 'gh')
+            return '\n'.join(self.prs[numero].get('files', ['data/reading-catalogue.json']))
         if args[:2] == ('pr', 'list'):
             return json.dumps(list(self.prs.values()))
         if args[0] == 'label':
@@ -579,6 +584,57 @@ class SinCiPorBorrador(unittest.TestCase):
                 if prohibidos & set(tipos or ()):
                     malos.append(f'{wf.name}:{evento}')
         self.assertEqual(malos, [])
+
+
+class SoloLasQueTocanLaCarga(unittest.TestCase):
+    """07/12: congelar todas las PR paró 3 h el flujo. Solo esperan las que cambian entradas de los builders; el
+    publicador solo invalida la PR de datos por esas (StaleMerge) y el ruleset no exige rama al día."""
+
+    PRS = [
+        {'number': 1, 'headRefName': 'fix/datos', 'isDraft': False, 'files': ['README.md', 'data/x.json']},
+        {'number': 2, 'headRefName': 'fix/qa', 'isDraft': False, 'files': ['qa/a.mjs', 'tests/test_a.py']},
+        {'number': 3, 'headRefName': 'fix/builder', 'isDraft': False, 'files': ['scripts/build-reading.py']},
+        {'number': 4, 'headRefName': 'fix/plantilla', 'isDraft': False, 'files': ['recomendaciones/index.html']},
+        {'number': 5, 'headRefName': 'fix/enorme', 'isDraft': False, 'files': [f'qa/{i}.js' for i in range(3000)]},
+        {'number': 6, 'headRefName': 'fix/vacia', 'isDraft': False, 'files': []},
+        {'number': 7, 'headRefName': 'fix/rota', 'isDraft': False, 'files': ['qa/a.mjs']},
+    ]
+
+    def test_toca_la_carga(self):
+        gh = GhFalso(self.PRS, rompe={7})
+        self.assertEqual({n: c.toca_la_carga(n, gh) for n in range(1, 8)},
+                         {1: True, 2: False, 3: True, 4: True, 5: True, 6: True, 7: True},
+                         'solo la de QA queda libre; ante la duda (3.000, vacía, error de gh) espera')
+        self.assertTrue(c.toca_la_carga('', gh), 'sin número de PR (workflow_dispatch) espera')
+
+    def test_la_espera_deja_pasar_la_que_no_toca_la_carga(self):
+        gh = GhFalso(self.PRS, rompe={7})
+        en_carga = consulta_de({'reading-catalogue-sync.yml': 'in_progress'})
+        salida = []
+        self.assertEqual(c.esperar('fix/qa', '', en_carga, lambda s: None, lambda: 0, 0, 10, salida.append,
+                                   numero='2', gh=gh), 0)
+        self.assertIn('no toca entradas de la carga', '\n'.join(salida))
+        for numero in ('1', '3', '7', ''):
+            self.assertEqual(c.esperar('fix/x', '', en_carga, lambda s: None, lambda: 0, 0, 10, lambda *_: None,
+                                       numero=numero, gh=gh), 1, numero)
+
+    def test_congelar_salta_las_que_no_tocan_la_carga(self):
+        gh = GhFalso(self.PRS, rompe={7})
+        self.assertEqual(c.congelar(gh, imprimir=lambda *_: None), [1, 3, 4, 5, 6])
+        self.assertEqual(gh.estado()[2], (False, False))
+
+    def test_el_matcher_es_el_del_publicador(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('prr', ROOT / 'scripts' / 'publish-radar-refresh.py')
+        prr = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(prr)
+        for ruta in ('data/x.json', 'qa/a.mjs', 'scripts/build-reading.py', 'index.html', 'docs/a.md'):
+            self.assertEqual(prr.entrada_de_builders(ruta), prr.materializar.entrada(ruta), ruta)
+
+    def test_la_puerta_pasa_el_numero_y_puede_leer_la_pr(self):
+        texto = (ROOT / '.github' / 'workflows' / 'required-merge-gate.yml').read_text(encoding='utf-8')
+        self.assertIn('PR_NUMBER: ${{ github.event.pull_request.number }}', texto)
+        self.assertIn('pull-requests: read', texto)
 
 
 if __name__ == '__main__':

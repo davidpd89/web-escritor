@@ -58,6 +58,8 @@ JOB_ESPERA = 'Espera a la carga'
 # El job de espera también comprueba el lock (CI-021): solo una caída en ESTE paso es congelación y se relanza.
 PASO_ESPERA = 'Esperar a que acabe la carga'
 MAX_INTENTOS = 20  # GitHub admite 50 reintentos por run; más de 20 noches seguidas cayendo es otra cosa
+# GitHub no lista más ficheros de una PR: con 3.000 no se sabe si alguno de detrás es entrada de la carga.
+MAX_FICHEROS = 3000
 
 
 def _gh(*args):
@@ -92,11 +94,32 @@ def exenta(head_ref, etiquetas):
     return head_ref.startswith(EXENTAS) or ETIQUETA in [e.strip() for e in etiquetas.split(',')]
 
 
+def toca_la_carga(numero, gh=_gh):
+    """True si la PR cambia alguna entrada de los builders (materializar_generados.entrada) o no se puede saber.
+
+    07/12: congelar todas las PR durante la carga paró 3 h el flujo. El publicador solo invalida la PR de datos si
+    main cambió entradas de los builders (StaleMerge, publish-radar-refresh.main_cambio_entradas) y el ruleset no
+    exige rama al día: una PR que no toca ninguna puede fusionarse en plena carga sin dañarla. Ante la duda (sin
+    número, error de gh, 3.000 ficheros o más) se trata como si la tocara."""
+    if not str(numero or '').strip().isdigit():
+        return True
+    try:
+        import materializar_generados as materializar
+        ficheros = [f for f in gh('api', '--paginate', f'repos/{{owner}}/{{repo}}/pulls/{int(numero)}/files',
+                                  '--jq', '.[].filename').splitlines() if f.strip()]
+    except (subprocess.SubprocessError, OSError, ValueError, ImportError):
+        return True
+    return not ficheros or len(ficheros) >= MAX_FICHEROS or any(materializar.entrada(f) for f in ficheros)
+
+
 def esperar(head_ref='', etiquetas='', consulta=gh_runs, dormir=time.sleep, ahora=time.monotonic,
-            tope_s=TOPE_MIN * 60, cada_s=CADA_S, imprimir=print):
-    """0 = se puede fusionar (libre, exenta o no se pudo mirar); 1 = carga en marcha pasado el tope (la relanza el segador)."""
+            tope_s=TOPE_MIN * 60, cada_s=CADA_S, imprimir=print, numero='', gh=_gh):
+    """0 = se puede fusionar (libre, exenta, ajena a la carga o no se pudo mirar); 1 = carga en marcha pasado el tope (la relanza el segador)."""
     if exenta(head_ref, etiquetas):
         imprimir(f'Exenta de la congelación ({head_ref or "sin rama"}; etiquetas: {etiquetas or "ninguna"}).')
+        return 0
+    if numero and not toca_la_carga(numero, gh):
+        imprimir(f'PR #{numero}: no toca entradas de la carga (datos, builders, plantillas, HTML); no espera.')
         return 0
     inicio = ahora()
     avisadas = None
@@ -153,6 +176,8 @@ def congelar(gh=_gh, imprimir=print):
             imprimir(f'::warning::No se pudo asegurar la etiqueta {nombre} ({type(exc).__name__}).')
     for pr in prs:
         if pr.get('isDraft') or exenta(pr.get('headRefName', ''), ','.join(_nombres(pr))):
+            continue
+        if not toca_la_carga(pr.get('number'), gh):
             continue
         if _congelar_una(gh, pr, pr.get('autoMergeRequest'), imprimir):
             hechas.append(pr['number'])
@@ -315,7 +340,7 @@ def main(argv=None):
     if accion == ['descongelar']:
         descongelar(relanzar=_gh_relanzar)
         return 0
-    return esperar(os.environ.get('HEAD_REF', ''), os.environ.get('ETIQUETAS', ''))
+    return esperar(os.environ.get('HEAD_REF', ''), os.environ.get('ETIQUETAS', ''), numero=os.environ.get('PR_NUMBER', ''))
 
 
 if __name__ == '__main__':
