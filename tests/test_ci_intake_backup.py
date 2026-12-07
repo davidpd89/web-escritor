@@ -23,7 +23,9 @@ spec.loader.exec_module(backup)
 class JuezTest(unittest.TestCase):
     def juez(self, libro):
         out = io.StringIO()
+        # Con el reloj real: de día el juez no carga nunca (test aparte en test_noche_pr_abierta); aquí, la noche.
         with unittest.mock.patch.object(noche, 'leer', return_value=libro), redirect_stdout(out), \
+                unittest.mock.patch.object(noche, 'de_dia', return_value=False), \
                 unittest.mock.patch.dict('os.environ', {'GITHUB_STEP_SUMMARY': ''}):
             self.assertEqual(noche.main(['juez']), 0)
         return out.getvalue().strip()

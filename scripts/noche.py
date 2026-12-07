@@ -58,6 +58,13 @@ from zoneinfo import ZoneInfo
 MADRID = ZoneInfo('Europe/Madrid')
 FICHERO = 'noche.json'
 HORA_FIN = 6                 # la noche de carga acaba a las 06:00 de Madrid (después Actions es del código)
+# De HORA_FIN a HORA_INICIO es de día: ningún reloj empieza una carga (07/12: el cron de las 03:17 UTC salió con 7 h
+# de retraso, a las 10:33, y una carga de día congeló todas las PR hasta la tarde). Lo aplazado entra la noche
+# siguiente. La carga manual sí carga a cualquier hora: es una decisión expresa.
+HORA_INICIO = 22
+# Un despacho de la cadena o del reintento se pidió de noche; si la cola de Actions lo retrasa, aún carga este margen
+# pasado HORA_FIN. Más tarde sería otra carga de día por la puerta de atrás.
+MARGEN_DESPACHO_H = 1
 MAX_FALLIDOS = 3             # cargas fallidas por noche: con 3, ni relojes ni reintentos vuelven a cargar
 # Un `corte` (runner muerto sin cerrar: caída o cola de GitHub) no es un fallo del código: no gasta los 3 de arriba
 # sino un cupo propio, para que una caída de GitHub de madrugada no agote la noche (r31, 02/12; patrón de Airflow:
@@ -134,10 +141,19 @@ def repetiria(ultimo: tuple | None, codigo: str | None) -> str | None:
     return None
 
 
+def de_dia(now: datetime, margen_h: int = 0) -> bool:
+    """Fuera de la ventana de carga: de HORA_FIN (+ margen) a HORA_INICIO, en hora de Madrid."""
+    return HORA_FIN + margen_h <= now.astimezone(MADRID).hour < HORA_INICIO
+
+
 def decidir(libro: dict | None, now: datetime, codigo: str | None = None) -> tuple[bool, str]:
     """¿Carga un reloj (cron o respaldo)? Solo lo evidente: una carga en curso o pendiente no cuenta aquí, la
     resuelve el job intake con el turno cogido (`abrir`). Con `codigo` (la huella del código que correría) tampoco
-    carga si la última cayó en un fallo determinista con ese mismo código."""
+    carga si la última cayó en un fallo determinista con ese mismo código. De día nunca: un reloj retrasado no
+    empieza una carga que congele las PR."""
+    if de_dia(now):
+        return False, (f'de día ({now.astimezone(MADRID):%H:%M} en Madrid; la noche acaba a las {HORA_FIN:02d}:00): '
+                       'un reloj retrasado no empieza una carga, lo aplazado entra la noche siguiente')
     r = resumen(libro, now)
     tope = agotada(r)
     if tope:
@@ -216,6 +232,9 @@ def abrir(libro, now, run, intento, sha, motivo, codigo=None):
         # Antes que la cadena o un despacho desalojado: con el mismo código, cualquiera de ellos repetiría el fallo.
         cargar, porque = False, (f'la última carga cayó en {firma} con este mismo código: repetirla daría el mismo '
                                  'fallo; se carga cuando entre un arreglo en main')
+    elif (motivo in DESPACHADOS or pendientes) and de_dia(now, MARGEN_DESPACHO_H):
+        cargar, porque = False, (f"despacho {pendientes[0].get('motivo') if pendientes else motivo} que arrancó de día "
+                                 f'({now.astimezone(MADRID):%H:%M} en Madrid): lo aplazado entra la noche siguiente')
     elif motivo in DESPACHADOS:
         cargar, porque = (True, f'carga {motivo}') if pendientes else (
             False, f'{motivo} sin despacho pendiente: ya la cargó quien tuvo el turno antes')
