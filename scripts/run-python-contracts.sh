@@ -111,11 +111,12 @@ if [[ -s "$logs/tiempos" ]]; then
 fi
 
 # Solo es FALLA (fallo determinista: la carga para sin reintentar la puerta) lo que falla dos veces seguidas sobre
-# la misma revisión; lo que pasa a la segunda sale como INESTABLE y no tumba el paso (scripts/confirmar_fallos.py).
+# la misma revisión; lo que pasa a la segunda sale como INESTABLE, que en una PR de código es rojo salvo que esté
+# en tests/flaky-permitidos.json con caducidad vigente (CI-028; scripts/confirmar_fallos.py).
 rc_final=0
 for tipo in script unittest; do
   [[ -s "$logs/failed-$tipo" ]] || continue
-  python scripts/confirmar_fallos.py --modo "$tipo" "$logs/failed-$tipo" || rc_final=1
+  python scripts/confirmar_fallos.py --modo "$tipo" --logs "$logs" "$logs/failed-$tipo" || rc_final=1
 done
 [[ "$rc_final" -eq 0 ]] || exit 1
 echo "$(find "$logs" -maxdepth 1 -name '*.log' | wc -l) ficheros de contratos ($modo, trozo $trozo) OK"
