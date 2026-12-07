@@ -30,7 +30,8 @@ def sin_materializar(raiz: Path = RAIZ) -> list[str]:
     return malos
 
 
-def test_detector(tmp: Path) -> None:
+def test_detector(tmp_path: Path) -> None:
+    tmp = tmp_path
     wfs = tmp / '.github' / 'workflows'
     wfs.mkdir(parents=True)
     (wfs / 'malo.yml').write_text('steps:\n  - run: python scripts/qa_static_server.py --port 4173\n', encoding='utf-8')
@@ -41,11 +42,15 @@ def test_detector(tmp: Path) -> None:
     assert sin_materializar(tmp) == ['malo.yml'], sin_materializar(tmp)
 
 
+def test_workflows_materializan() -> None:
+    malos = sin_materializar()
+    assert not malos, ('Estos workflows sirven o empaquetan el sitio sin materializar lo generado; tras el corte '
+                       f'quedarían sin fichas (ADR 0002): {malos}')
+
+
 if __name__ == '__main__':
     import tempfile
     with tempfile.TemporaryDirectory() as d:
         test_detector(Path(d))
-    malos = sin_materializar()
-    assert not malos, ('Estos workflows sirven o empaquetan el sitio sin materializar lo generado; tras el corte '
-                       f'quedarían sin fichas (ADR 0002): {malos}')
+    test_workflows_materializan()
     print('ok test_corte_generados')
