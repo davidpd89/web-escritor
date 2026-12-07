@@ -32,6 +32,26 @@ class Resumir(unittest.TestCase):
         self.assertEqual(ca.minutos(None, '2026-12-02T10:00:00Z'), 0.0)
         self.assertEqual(ca.minutos('2026-12-02T11:00:00Z', '2026-12-02T10:00:00Z'), 0.0)
 
+    def test_metodo_counts_red_prs_retries_and_red_main_time(self):
+        def r(i, nombre, rama, fin, conclusion, evento='pull_request', intento=1):
+            d = run(i, nombre, evento, fin, fin, fin, conclusion)
+            d.update(head_branch=rama, run_attempt=intento)
+            return d
+        runs = [
+            r(1, ca.PUERTA, 'a', '2026-12-02T10:00:00Z', 'failure'),
+            r(2, ca.PUERTA, 'a', '2026-12-02T11:00:00Z', 'success', intento=2),
+            r(3, ca.PUERTA, 'b', '2026-12-02T10:00:00Z', 'success'),
+            r(4, ca.CONTRATOS_MAIN, 'main', '2026-12-02T10:00:00Z', 'failure', 'push'),
+            r(5, ca.CONTRATOS_MAIN, 'main', '2026-12-02T10:30:00Z', 'failure', 'push'),
+            r(6, ca.CONTRATOS_MAIN, 'main', '2026-12-02T12:00:00Z', 'success', 'push'),
+            r(7, ca.CONTRATOS_MAIN, 'main', '2026-12-02T13:00:00Z', 'failure', 'push'),
+        ]
+        m = ca.metodo(runs, ahora=dt.datetime(2026, 12, 2, 14, tzinfo=dt.timezone.utc))
+        self.assertEqual((m['ramas_pr'], m['ramas_rojas'], m['relanzados']), (2, 1, 1))
+        self.assertEqual(round(m['main_rojo_min']), 120 + 60)
+        self.assertTrue(m['main_rojo_ahora'])
+        self.assertIn('1/2 (50 %)', ca.markdown_metodo(m))
+
     def test_markdown_has_totals(self):
         filas = ca.resumir([run(1, 'A', 'push', '2026-12-02T10:00:00Z', '2026-12-02T10:00:00Z',
                                 '2026-12-02T10:10:00Z')])

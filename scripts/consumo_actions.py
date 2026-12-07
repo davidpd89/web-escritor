@@ -108,6 +108,47 @@ def resumir(runs, jobs=None):
             for (w, ev), v in sorted(g.items(), key=lambda kv: -(kv[1]['jobs'] or kv[1]['reloj']))]
 
 
+PUERTA = 'Required merge gate'
+CONTRATOS_MAIN = 'Contratos en main tras fusionar'
+
+
+def metodo(runs, ahora=None):
+    """Métricas del método (ADR 0001) con los mismos runs, sin llamadas extra:
+    - ramas de PR con la puerta en rojo alguna vez / ramas con puerta (incluye los rojos de «Espera a la carga»:
+      son PR abiertas o actualizadas durante la carga, otra causa propia evitable);
+    - runs relanzados (`run_attempt` > 1): cada uno es trabajo repetido;
+    - minutos con main rojo: desde un «Contratos en main» fallido hasta el siguiente verde (o `ahora`)."""
+    ahora = ahora or dt.datetime.now(dt.timezone.utc)
+    hechos = [r for r in runs if r.get('status') == 'completed']
+    puerta = [r for r in hechos if r.get('name') == PUERTA and r.get('event') == 'pull_request']
+    ramas = {r.get('head_branch') for r in puerta}
+    rojas = {r.get('head_branch') for r in puerta if r.get('conclusion') == 'failure'}
+    relanzados = sum(1 for r in hechos if (r.get('run_attempt') or 1) > 1)
+    main = sorted((r for r in hechos if r.get('name') == CONTRATOS_MAIN and r.get('head_branch') == 'main'
+                   and r.get('conclusion') in ('success', 'failure')), key=lambda r: r.get('updated_at') or '')
+    rojo, desde = 0.0, None
+    for r in main:
+        fin = _fecha(r.get('updated_at'))
+        if r['conclusion'] == 'failure' and desde is None:
+            desde = fin
+        elif r['conclusion'] == 'success' and desde is not None:
+            rojo += (fin - desde).total_seconds() / 60
+            desde = None
+    if desde is not None:
+        rojo += max(0.0, (ahora - desde).total_seconds() / 60)
+    return {'ramas_pr': len(ramas), 'ramas_rojas': len(rojas), 'relanzados': relanzados, 'main_rojo_min': rojo,
+            'main_rojo_ahora': desde is not None}
+
+
+def markdown_metodo(m):
+    pct = 100 * m['ramas_rojas'] / m['ramas_pr'] if m['ramas_pr'] else 0.0
+    return ('\n### Método (ADR 0001)\n\n'
+            f'- PR con la puerta en rojo alguna vez: {m["ramas_rojas"]}/{m["ramas_pr"]} ({pct:.0f} %)\n'
+            f'- Runs relanzados: {m["relanzados"]}\n'
+            f'- Main en rojo: {m["main_rojo_min"] / 60:.1f} h' + (' (sigue rojo)' if m['main_rojo_ahora'] else '')
+            + '\n')
+
+
 def markdown(filas, dias, con_jobs):
     tot = lambda k: sum(f[k] for f in filas)  # noqa: E731
     cab = f'## Consumo de Actions, últimos {dias} días\n\n'
@@ -135,7 +176,7 @@ def main(argv=None):
     detalle = {i: js for i, js in detalle.items() if js is not None}
     jobs = {i: sum(minutos(j.get('started_at'), j.get('completed_at')) for j in js) for i, js in detalle.items()}
     filas = resumir(runs, jobs if a.jobs else None)
-    texto = markdown(filas, a.dias, a.jobs)
+    texto = markdown(filas, a.dias, a.jobs) + markdown_metodo(metodo(runs))
     if a.jobs:
         texto += ('\n### Por job (top 30)\n\n| job | ejecuciones | min de runner | cola media (min) |\n'
                   '|---|---|---|---|\n')
