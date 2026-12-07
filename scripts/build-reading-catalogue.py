@@ -219,6 +219,24 @@ def _huella_portada(file: Path):
     return resultado
 
 
+def directorio_editoriales(root):
+    """Slugs con ficha /editoriales/<slug>/: build-editoriales.py hace una por cada registro del directorio.
+
+    Se mira la fuente (data/editoriales.json) y no la página: las páginas de editoriales son generadas (no se
+    versionan) y este builder corre antes que el de editoriales. Sin directorio en `root` (la carga valida en una
+    carpeta temporal con las páginas simuladas) queda vacío y se mira la página.
+    """
+    fuente = Path(root) / 'data' / 'editoriales.json'
+    if not fuente.is_file():
+        return frozenset()
+    return frozenset(p['slug'] for p in json.loads(fuente.read_text(encoding='utf-8'))['publishers']
+                     if p.get('publish') is True)
+
+
+def editorial_publicada(root, slug, directorio):
+    return slug in directorio or (Path(root) / 'editoriales' / slug / 'index.html').is_file()
+
+
 @con_libro
 def validate(data, root, actual):
     raiz = Path(root).resolve()
@@ -226,6 +244,7 @@ def validate(data, root, actual):
     require(set(data) == {"schema_version", "categorias", "libros", "libro_categorias"}, "Campos raíz desconocidos o ausentes")
     cats, books, relations = data["categorias"], data["libros"], data["libro_categorias"]
     require(all(isinstance(items, list) for items in (cats, books, relations)), "Las entidades deben ser listas")
+    directorio = directorio_editoriales(root)
     ids, slugs = set(), set()
     for c in cats:
         require(isinstance(c, dict) and set(c) == {"id", "slug", "nombre", "tipo", "descripcion", "orden", "activa"}, "Categoría: columnas inválidas")
@@ -269,7 +288,7 @@ def validate(data, root, actual):
             require(valid_isbn(b["isbn13"]), f"{name}: ISBN inválido")
             unico(isbn_owner, b['isbn13'], name, 'ISBN duplicado')
         if b.get('editorial_slug'):
-            require(SLUG.fullmatch(b['editorial_slug']) and (root / 'editoriales' / b['editorial_slug'] / 'index.html').is_file(), f'{name}: editorial inexistente')
+            require(SLUG.fullmatch(b['editorial_slug']) and editorial_publicada(root, b['editorial_slug'], directorio), f'{name}: editorial inexistente')
         if b.get('editorial_catalogo_slug'):
             require(not b.get('editorial_slug') and b.get('editorial'), f'{name}: la editorial del catálogo excluye la del directorio')
             require(b['editorial_catalogo_slug'] in {p['slug'] for p in publisher_records(root)}, f'{name}: sello del catálogo inexistente')

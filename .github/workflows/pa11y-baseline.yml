@@ -42,7 +42,7 @@ jobs:
     runs-on: ubuntu-24.04
     # El sitemap completo (~1140 URL) tardaba 33 min en un solo job y con 5.160 URL (14/11) cada uno de los 4 shards
     # agotaba los 30 min. La vía completa audita las páginas sueltas y una muestra rotatoria de cada plantilla.
-    timeout-minutes: 30
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:

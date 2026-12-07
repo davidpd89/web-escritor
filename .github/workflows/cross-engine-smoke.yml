@@ -84,7 +84,7 @@ jobs:
     needs: puerta
     if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -108,11 +108,11 @@ jobs:
         with:
           browsers: chromium firefox webkit
 
-      - name: Run cross-engine smoke (Chromium + Firefox + WebKit)
-        run: node qa/cross-engine-smoke.mjs
-
       - name: Materializar generados
         uses: ./.github/actions/materializar
+
+      - name: Run cross-engine smoke (Chromium + Firefox + WebKit)
+        run: node qa/cross-engine-smoke.mjs
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
 

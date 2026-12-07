@@ -27,12 +27,30 @@ class UnaSolaCadena(unittest.TestCase):
     def test_el_codigo_de_recomendaciones_no_es_generado(self):
         self.assertFalse(mat.generado('recomendaciones/reading-catalogue.js'))
         self.assertTrue(mat.generado('recomendaciones/libro/x/index.html'))
-        self.assertTrue(mat.generado('data/content-registry.json'))
+        # El registro y el mapa los reescribe un builder pero llevan contenido a mano: siguen en git y solo se
+        # resuelven solos en un conflicto (regenerable), no se ignoran.
+        self.assertFalse(mat.generado('data/content-registry.json'))
+        self.assertTrue(mat.regenerable('data/content-registry.json'))
+        for pagina in mat.A_MANO:
+            self.assertFalse(mat.generado(pagina), pagina)
         # Todo lo versionado en carpetas generadas sale de un builder: ninguno queda fuera de la regeneración.
         versionado = subprocess.run(['git', 'ls-files', 'recomendaciones', 'editoriales', 'mapa-del-sitio', 'pagefind'],
                                     cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
-        self.assertEqual([p for p in versionado if not mat.generado(p)], [])
-        self.assertIs(_load('rr', 'rebase-regenerando.py').generado, mat.generado)
+        # Tras el corte (ADR 0002) lo generado no está en git: lo que queda en esas carpetas es código o a mano.
+        self.assertEqual([p for p in versionado if mat.generado(p)], [])
+        self.assertIs(_load('rr', 'rebase-regenerando.py').generado, mat.regenerable)
+
+    def test_gitignore_cubre_lo_generado_y_no_lo_escrito_a_mano(self):
+        import subprocess
+        muestras = ['recomendaciones/libros/x/index.html', 'recomendaciones/index.html', 'editoriales/x/index.html',
+                    'editoriales-sitemap.xml', 'sitemap-libros-a.xml', 'assets/page-order.generated.js',
+                    'recomendaciones/ofertas.json', 'recomendaciones/feed.xml', 'pagefind/pagefind.js']
+        for m in muestras:
+            self.assertTrue(mat.generado(m), m)
+        r = subprocess.run(['git', 'check-ignore', '--no-index', *muestras, *mat.A_MANO], cwd=ROOT,
+                           capture_output=True, text=True)
+        self.assertEqual(sorted(r.stdout.split()), sorted(muestras))
+        self.assertFalse(mat.versionado(ROOT))
 
     def test_los_indexadores_van_despues_de_crear_rutas(self):
         nombres = [b[0] for b in mat.BUILDERS]
@@ -88,13 +106,34 @@ class AccionMaterializar(unittest.TestCase):
         self.assertIn(ACCION, (ROOT / comun[2:] / 'action.yml').read_text(encoding='utf-8'))
         self.assertIn('materializar_generados.py --asegurar', flujo.split('git worktree add')[1].split('build-public-dist')[0])
 
-    def test_versionado_la_accion_no_guarda_cache(self):
-        import os, sys, tempfile
+    def test_asegurar_construye_solo_si_cambia_la_huella(self):
+        """Sin construir de verdad (la cadena son minutos): versionado no hace nada; la huella decide el resto."""
+        import tempfile
+        from unittest import mock
         with tempfile.TemporaryDirectory() as tmp:
-            salida = Path(tmp, 'out')
-            subprocess.run([sys.executable, str(ROOT / 'scripts/materializar_generados.py'), '--asegurar'], cwd=ROOT,
-                           check=True, env={**os.environ, 'GITHUB_OUTPUT': str(salida)}, capture_output=True)
-            self.assertEqual(salida.read_text(encoding='utf-8').strip(), 'construido=false')
+            root = Path(tmp)
+            construidos = []
+            with mock.patch.object(mat, 'construir', lambda r, *a, **k: construidos.append(r)), \
+                    mock.patch.object(mat, 'huella', lambda r=None: 'h1'):
+                with mock.patch.object(mat, 'versionado', lambda r=None: True):
+                    self.assertFalse(mat.asegurar(root))      # antes del corte: el checkout ya lo trae
+                with mock.patch.object(mat, 'versionado', lambda r=None: False):
+                    self.assertTrue(mat.asegurar(root))       # tras el corte, sin marca: construye
+                    (root / mat.TESTIGO).parent.mkdir(parents=True, exist_ok=True)
+                    (root / mat.TESTIGO).write_text('x', encoding='utf-8')
+                    self.assertFalse(mat.asegurar(root))      # misma huella: no repite
+                    with mock.patch.object(mat, 'huella', lambda r=None: 'h2'):
+                        self.assertTrue(mat.asegurar(root))   # cambió una fuente o el día de Madrid
+            self.assertEqual(len(construidos), 2)
+
+    def test_la_huella_cambia_con_el_dia_de_madrid(self):
+        import os
+        from unittest import mock
+        with mock.patch.dict(os.environ, {'CATALOGO_HOY': '2026-12-07'}):
+            a = mat.huella(ROOT)
+        with mock.patch.dict(os.environ, {'CATALOGO_HOY': '2026-12-08'}):
+            b = mat.huella(ROOT)
+        self.assertNotEqual(a, b)
 
     def test_adoptar_inserta_antes_del_primer_lector_y_hereda_la_condicion(self):
         import importlib.util
@@ -124,11 +163,15 @@ jobs:
         self.assertIn("        if: steps.sel.outputs.run == 'true'\n        uses: " + ACCION, qa)
         self.assertNotIn(ACCION, nuevo.split('  otro:')[1])
 
-    def test_la_clave_de_cache_son_las_fuentes(self):
-        import re
+    def test_la_clave_de_cache_es_la_huella_y_viaja_la_marca(self):
+        """07/12: hashFiles('**/*.html', ...) dio tres claves para un mismo SHA (dependía del árbol: node_modules, pasos
+        previos) y cada job reconstruía. La clave es la huella de git (día + FUENTES versionadas), igual en todo job,
+        y la marca .local/ va en la caché para que un asegurar() posterior (arbol_publicado) no reconstruya."""
         texto = (ROOT / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
-        clave = re.search(r"hashFiles\((.*?)\) \}\}", texto).group(1)
-        self.assertEqual(tuple(re.findall(r"'([^']+)'", clave)), mat.FUENTES)
+        self.assertIn('key: generados-v3-${{ steps.huella.outputs.huella }}', texto)
+        self.assertIn('python3 scripts/materializar_generados.py --huella', texto)
+        self.assertEqual(texto.count('          ' + mat.HUELLA.as_posix() + chr(10)), 2)  # restore y save
+        self.assertNotIn("hashFiles('data/**'", texto)
 
     def test_fuentes_son_el_cierre_de_imports_de_los_builders(self):
         import ast
@@ -214,6 +257,76 @@ jobs:
                     if path.is_file() and re.search(r'pagefind(?:\\?/|\.js)', path.read_text(encoding='utf-8', errors='replace')):
                         sin_pagefind.append(f"{f.name}:{job.split(':')[0]} -> {script}")
         self.assertEqual(sin_pagefind, [])
+
+    def test_lector_de_generados_va_despues_de_materializar(self):
+        """07/12, corte: Professional resources QA leía editoriales-data.json y explore-territories el sitemap antes de
+        materializar (o sin hacerlo). Clase: un paso que ejecuta un script que lee del disco el sitemap o las editoriales
+        generadas va, en su job, detrás de la acción materializar. Fuera: los que construyen lo que leen (build-*), los
+        que materializan solos (arbol_publicado) y los que leen producción por HTTP."""
+        import re
+        lee = re.compile(r'sitemap_urls|SITEMAP_PATH|editoriales/editoriales-data\.json')
+        por_http = {'tests/test-staging-smoke.mjs', 'scripts/gsc_sitemaps.py', 'scripts/gsc_rendimiento.py'}
+        fuera = []
+        for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
+            for job in re.split(r'\n  (?=[A-Za-z0-9_-]+:\n)', f.read_text(encoding='utf-8'))[1:]:
+                mats = [i for i in (job.find('uses: ./.github/actions/materializar'),
+                                    job.find('uses: ./.github/actions/construir-como-despliegue')) if i >= 0]
+                mat = min(mats) if mats else -1
+                for m in re.finditer(r"\b(?:node|python3?)\s+((?:qa|tests|scripts)/[\w./-]+\.(?:mjs|js|py))", job):
+                    script = m.group(1)
+                    path = ROOT / script
+                    if script in por_http or Path(script).name.startswith('build-') or not path.is_file():
+                        continue
+                    texto = path.read_text(encoding='utf-8', errors='replace')
+                    if 'arbol_publicado' in texto or 'editorials_root' in texto or not lee.search(texto):
+                        continue
+                    if mat < 0 or mat > m.start():
+                        fuera.append(f"{f.name}:{job.split(':')[0]} -> {script}")
+        self.assertEqual(sorted(set(fuera)), [])
+
+    def test_check_de_constructor_de_generados_va_despues_de_materializar(self):
+        """07/12, corte: Ferias corría build-sitemap.py --check sin materializar y la carcasa build-site-shell --check.
+        Clase: el --check de un constructor de la cadena compara con su salida en disco, que tras el corte no viene en
+        el checkout: va detrás de materializar en su job (o no va)."""
+        import re
+        constructores = sorted({paso[0] for paso in (*mat.CREAN_RUTAS, *mat.INDEXAN)})
+        pat = re.compile(r"scripts/(" + '|'.join(map(re.escape, constructores)) + r")[^\n]*--check")
+        fuera = []
+        for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
+            for job in re.split(r'\n  (?=[A-Za-z0-9_-]+:\n)', f.read_text(encoding='utf-8'))[1:]:
+                mats = [i for i in (job.find('uses: ./.github/actions/materializar'),
+                                    job.find('uses: ./.github/actions/construir-como-despliegue')) if i >= 0]
+                mat_i = min(mats) if mats else -1
+                fuera += [f"{f.name}:{job.split(':')[0]} -> {m.group(1)}" for m in pat.finditer(job)
+                          if mat_i < 0 or mat_i > m.start()]
+        self.assertEqual(sorted(set(fuera)), [])
+
+
+class DependenciasDeLaCadena(unittest.TestCase):
+    def test_sin_binario_de_pagefind_la_cadena_hace_npm_ci(self):
+        """07/12, corte: check-links y check-asset-versions materializan vía arbol_publicado sin npm ci y Pagefind
+        caía con «npx canceled due to missing packages». Clase: la cadena instala lo que necesita (como Pillow)."""
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'package-lock.json').write_text('{}', encoding='utf-8')
+            with mock.patch.object(mat.subprocess, 'run') as run:
+                mat.asegurar_dependencias(root)
+            npm = [c for c in run.call_args_list if 'ci' in c.args[0] and c.args[0][0].startswith('npm')]
+            self.assertEqual(len(npm), 1)
+            self.assertIn('--ignore-scripts', npm[0].args[0])
+
+    def test_con_binario_no_reinstala(self):
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'package-lock.json').write_text('{}', encoding='utf-8')
+            b = root / 'node_modules' / '.bin'
+            b.mkdir(parents=True)
+            (b / ('pagefind.cmd' if mat.os.name == 'nt' else 'pagefind')).write_text('', encoding='utf-8')
+            with mock.patch.object(mat.subprocess, 'run') as run:
+                mat.asegurar_dependencias(root)
+            self.assertFalse([c for c in run.call_args_list if c.args[0][0].startswith('npm')])
 
 
 class AsegurarAntesDeLaSuite(unittest.TestCase):

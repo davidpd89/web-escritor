@@ -85,3 +85,22 @@ qa-artifacts/
 # Fase 5, primer paso: el índice de Pagefind no se versiona. Lo construyen el deploy (construir-como-despliegue) y la
 # acción .github/actions/materializar con `pagefind: 'true'` (con su propia caché) en los jobs que lo leen.
 /pagefind/
+
+# Corte del HTML generado (ADR 0002): fichas, editoriales, sitemaps y orden de páginas salen de la cadena única
+# (scripts/materializar_generados.py). Los construyen el deploy, la acción .github/actions/materializar en CI y
+# `python scripts/materializar_generados.py --asegurar` en local. Las tres páginas escritas a mano se versionan.
+/recomendaciones/**/*.html
+!/recomendaciones/magia-con-coste/index.html
+!/recomendaciones/politica-de-recomendaciones/index.html
+!/recomendaciones/portal-fantasy-espanol/index.html
+/editoriales/**/*.html
+/editoriales-sitemap.xml
+/sitemap*.xml
+/assets/page-order.generated.js
+/editoriales/editoriales-data.json
+/recomendaciones/llms.txt
+/recomendaciones/ofertas.json
+/recomendaciones/ofertas-estado.json
+/recomendaciones/proximos-lanzamientos.ics
+/recomendaciones/**/*.xml
+/.local/materializado.huella

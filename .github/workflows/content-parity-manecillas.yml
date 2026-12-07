@@ -34,7 +34,7 @@ jobs:
     needs: puerta
     if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 22
     env:
       QA_ORIGIN: http://127.0.0.1:4173
       QA_OUT: qa-artifacts/content-parity-manecillas

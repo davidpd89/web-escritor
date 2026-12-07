@@ -1,4 +1,4 @@
-"""La espera a la carga no come el plazo de la puerta y la puerta nunca queda saltada (= aprobada)."""
+"""La puerta nunca queda saltada (= aprobada) y sus comprobaciones previas fallan antes de los contratos."""
 import importlib.util
 import unittest
 from pathlib import Path
@@ -23,23 +23,25 @@ class GateEsperaTests(unittest.TestCase):
         for nombre, job in JOBS.items():
             self.assertLessEqual(job['timeout-minutes'], TOPE_RUNNER, nombre)
 
-    def test_la_espera_va_aparte_y_le_cabe_su_tope(self):
-        congelar = _modulo('congelar_main', 'scripts/congelar_main.py')
-        self.assertTrue(any('congelar_main.py' in s.get('run', '') for s in JOBS['espera']['steps']))
-        self.assertFalse(any('congelar_main.py' in s.get('run', '') for s in JOBS['required-merge-gate']['steps']))
-        self.assertGreater(JOBS['espera']['timeout-minutes'], congelar.TOPE_MIN)
+    def test_no_queda_congelacion_de_main(self):
+        """Desde el corte (ADR 0002) ninguna PR espera a la carga: la PR de datos ya no lleva HTML generado."""
+        self.assertNotIn('espera', JOBS)
+        self.assertFalse((ROOT / 'scripts/congelar_main.py').exists())
+        for wf in (ROOT / '.github/workflows').glob('*.yml'):
+            self.assertNotIn('congelar_main', wf.read_text(encoding='utf-8'), wf.name)
 
     def test_la_puerta_no_puede_quedar_saltada(self):
-        self.assertNotIn('if', JOBS['espera'])
+        self.assertNotIn('if', JOBS['previa'])
         puerta = JOBS['required-merge-gate']
-        self.assertEqual(puerta['needs'], ['espera', *TRABAJOS])
+        self.assertEqual(puerta['needs'], ['previa', *TRABAJOS])
         # always() y no !cancelled(): con una dependencia cancelada el agregador quedaba saltado y GitHub da por
         # aprobado un check obligatorio saltado; los pasos test rechazan cancelled y skipped.
         self.assertEqual(puerta['if'], '${{ always() }}')
-        # Todo corre tras la espera, y la puerta exige cada resultado: saltados o cancelados = roja.
+        # Todo corre tras la previa, y la puerta exige cada resultado: saltados o cancelados = roja.
         # Jobs sueltos, sin matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
         for job in TRABAJOS:
-            self.assertEqual(JOBS[job]['needs'], 'espera')
+            self.assertEqual(JOBS[job]['needs'], 'previa')
+            self.assertNotIn('if', JOBS[job])
             self.assertNotIn('strategy', JOBS[job])
         exige = [s for s in puerta['steps'] if s.get('env') == {
             'CONTRATOS_1': '${{ needs.contratos-1.result }}', 'CONTRATOS_2': '${{ needs.contratos-2.result }}',
@@ -77,11 +79,11 @@ class GateEsperaTests(unittest.TestCase):
         self.assertNotIn('Build final public artifact', nombres)
         self.assertIn('Build final public artifact', [s.get('name') for s in JOBS['public-artifact-contract']['steps']])
 
-    def test_si_la_espera_no_acaba_bien_la_puerta_cae_antes_de_probar(self):
+    def test_si_la_previa_no_acaba_bien_la_puerta_cae(self):
         pasos = [s for s in JOBS['required-merge-gate']['steps'] if 'run' in s]
-        self.assertEqual(pasos[0]['env'], {'ESPERA': '${{ needs.espera.result }}'})
+        self.assertEqual(pasos[0]['env'], {'PREVIA': '${{ needs.previa.result }}'})
         self.assertNotIn('if', pasos[0])
-        self.assertEqual(pasos[0]['run'].strip(), 'test "$ESPERA" = success')
+        self.assertEqual(pasos[0]['run'].strip(), 'test "$PREVIA" = success')
 
     def test_gate_local_conoce_todas_las_expresiones(self):
         local = _modulo('gate_local', 'scripts/gate-local.py')
@@ -90,7 +92,7 @@ class GateEsperaTests(unittest.TestCase):
         for paso in local.steps():
             for texto in [paso['run'], *map(str, (paso.get('env') or {}).values())]:
                 local.expand(texto, valores)
-        self.assertEqual(valores['needs.espera.result'], 'success')
+        self.assertEqual(valores['needs.previa.result'], 'success')
 
     def test_gate_local_da_a_cada_paso_su_propio_log(self):
         """Los trozos se llaman igual en el workflow: en local cada una escribe su log (Codex, #1801)."""

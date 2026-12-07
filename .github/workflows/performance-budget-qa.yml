@@ -21,7 +21,7 @@ concurrency:
 jobs:
   performance-budget:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -39,6 +39,10 @@ jobs:
 
       - name: Run performance budget unit tests
         run: python tests/test-performance-budgets.py
+
+      # Mide lo publicado: tras el corte (ADR 0002) el HTML generado no viene en el checkout.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
 
       - name: Measure and check deterministic artifact budgets
         run: python scripts/check-performance-budgets.py --check --json reports/performance-budget.json

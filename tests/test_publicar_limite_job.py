@@ -35,13 +35,23 @@ class LimiteDelJob(unittest.TestCase):
         self.assertLess(recortado - time.monotonic(), 301)
 
     def test_esperar_escritores_suelta_al_llegar_al_limite(self):
-        original = publication.gh
+        original, versionado = publication.gh, publication.materializar.versionado
         publication.gh = lambda *a: '[{"databaseId": 1}]'
+        publication.materializar.versionado = lambda *a: True  # camino previo al corte (ADR 0002)
         try:
             with self.assertRaises(TimeoutError):
                 publication.esperar_escritores(('reading-catalogue-sync.yml',), 0, poll=0)
         finally:
-            publication.gh = original
+            publication.gh, publication.materializar.versionado = original, versionado
+
+    def test_tras_el_corte_no_espera_a_la_carga(self):
+        original, versionado = publication.gh, publication.materializar.versionado
+        publication.gh = lambda *a: '[{"databaseId": 1}]'
+        publication.materializar.versionado = lambda *a: False
+        try:
+            publication.esperar_escritores(('reading-catalogue-sync.yml',), 0, poll=0)
+        finally:
+            publication.gh, publication.materializar.versionado = original, versionado
 
 
 class WorkflowsQuePublican(unittest.TestCase):

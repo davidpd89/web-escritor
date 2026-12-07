@@ -19,19 +19,14 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  # La espera va en un job propio: dentro de la puerta, 301 min de carga más ~60 de pruebas pasaban de los 360 min que
-  # dura como mucho un job en un runner de GitHub (#1620, run 46205615492) y la PR salía roja sin ningún fallo.
-  espera:
-    name: Espera a la carga
+  # Comprobaciones de segundos antes de gastar ~25 min de contratos. Ya no hay «Espera a la carga»: desde el corte
+  # (ADR 0002) la PR de datos no lleva HTML generado y la carga no choca con las PR de producto.
+  previa:
+    name: Comprobaciones previas
     runs-on: ubuntu-latest
-    # Ya no espera: con carga en marcha falla en segundos y el segador la relanza al acabar (antes ocupaba un runner
-    # hasta 330 min por PR y con 15 PR abiertas dejaba 5 huecos de Actions para todo lo demás).
-    timeout-minutes: 15
-    # pull-requests: read para listar los ficheros de la PR (congelar_main.toca_la_carga).
+    timeout-minutes: 10
     permissions:
       contents: read
-      actions: read
-      pull-requests: read
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -58,19 +53,6 @@ jobs:
           CHANGED_FILES: ${{ github.event.pull_request.changed_files }}
         run: python3 scripts/check_limite_diff.py
 
-      # Congelación de main: una PR ajena a la carga cae aquí mientras haya una carga de libros o un refresco del radar
-      # en marcha; reading-catalogue-reaper.yml la relanza al acabar. Si no puede mirar, abre; exentas: automation/,
-      # revision/, la etiqueta sin-congelar y las PR que no tocan entradas de la carga (materializar_generados.entrada).
-      - name: Esperar a que acabe la carga
-        if: github.event_name == 'pull_request'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          HEAD_REF: ${{ github.event.pull_request.head.ref }}
-          ETIQUETAS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-        run: python3 scripts/congelar_main.py
-
   # Los contratos Python en jobs propios y en paralelo (04/12): en serie dentro de la puerta sumaban 38 + 51 min y,
   # con los ~25 del resto, la puerta tardaba ~115 min (run 47311448638). Así tarda lo que el más lento.
   # Dos jobs y no una matriz: GitHub agrega a veces como `success` una matriz con una entrada cancelada por falta de
@@ -81,10 +63,9 @@ jobs:
   # Tres jobs sueltos y no una matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
   contratos-1:
     name: Contratos Python (1/3)
-    needs: espera
-    if: needs.espera.result == 'success'
+    needs: previa
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 130
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -126,10 +107,9 @@ jobs:
 
   contratos-2:
     name: Contratos Python (2/3)
-    needs: espera
-    if: needs.espera.result == 'success'
+    needs: previa
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 130
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -171,10 +151,9 @@ jobs:
 
   contratos-3:
     name: Contratos Python (3/3)
-    needs: espera
-    if: needs.espera.result == 'success'
+    needs: previa
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 130
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -218,11 +197,10 @@ jobs:
   # contratos, la duración era contratos + resto (51 + 25 min) y no el más lento de los tres (revisión GPT 04/12).
   comprobaciones:
     name: Comprobaciones del artefacto
-    needs: espera
-    if: needs.espera.result == 'success'
+    needs: previa
     runs-on: ubuntu-latest
     # 30 se quedaba corto con cargas de ~170 libros: dos cancelaciones seguidas el 06/11.
-    timeout-minutes: 180
+    timeout-minutes: 190
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -354,12 +332,12 @@ jobs:
 
   # Contrato del artefacto público: antes era un workflow propio que repetía estos pasos con su propio checkout y
   # Pagefind (2-10 min de runner por PR). Mismo nombre de job = mismo check obligatorio del ruleset. Sin `needs`:
-  # arranca ya, en paralelo a la espera de la carga, igual que lo hacía el workflow suelto.
+  # arranca tras las comprobaciones previas, en paralelo a los contratos.
   public-artifact-contract:
     name: public-artifact-contract
-    needs: espera
+    needs: previa
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -421,17 +399,17 @@ jobs:
   # de cada resultado, en un run cancelado sale rojo en segundos; el runner que ocupa es despreciable.
   required-merge-gate:
     name: Required merge gate
-    needs: [espera, contratos-1, contratos-2, contratos-3, comprobaciones, public-artifact-contract]
+    needs: [previa, contratos-1, contratos-2, contratos-3, comprobaciones, public-artifact-contract]
     if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Exigir que la espera acabara bien
+      - name: Exigir que las comprobaciones previas pasaran
         env:
-          ESPERA: ${{ needs.espera.result }}
-        run: test "$ESPERA" = success
+          PREVIA: ${{ needs.previa.result }}
+        run: test "$PREVIA" = success
 
-      # Saltados (espera fallida) o cancelados no pueden dar la puerta por buena.
+      # Saltados (previa fallida) o cancelados no pueden dar la puerta por buena.
       - name: Exigir que contratos y comprobaciones pasaran
         env:
           CONTRATOS_1: ${{ needs.contratos-1.result }}

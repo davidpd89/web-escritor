@@ -34,7 +34,7 @@ jobs:
     needs: puerta
     if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -61,6 +61,10 @@ jobs:
           if [ -z "$BASE_SHA" ]; then BASE_SHA="$(git rev-parse origin/implementacion-web-2026)"; fi
           BASE_SHA="$BASE_SHA" node qa/findability-inventory.mjs
 
+      # Sitemap y cobertura leen lo publicado: tras el corte (ADR 0002) no viene en el checkout.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
       - name: Repository integrity checks
         run: |
           python3 scripts/build-sitemap.py --check
@@ -85,9 +89,6 @@ jobs:
       - name: Install Playwright OS deps only (browser cached)
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: bash scripts/ci/playwright-install-deps.sh deps chromium
-
-      - name: Materializar generados
-        uses: ./.github/actions/materializar
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
 

@@ -43,7 +43,7 @@ def main():
                 git('merge', '--abort')
             raise SystemExit('La fusión con origin/main falló sin conflictos que resolver:\n'
                              + (merge.stderr or merge.stdout).strip())
-        manual = [f for f in conflicts if not materializar.generado(f)]
+        manual = [f for f in conflicts if not materializar.regenerable(f)]
         if manual:
             git('merge', '--abort')
             raise SystemExit('Conflictos en ficheros no generados, resuélvelos a mano: ' + ', '.join(manual))

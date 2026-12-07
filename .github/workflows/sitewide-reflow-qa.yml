@@ -74,7 +74,7 @@ jobs:
     if: ${{ !cancelled() && needs.plan.outputs.run != 'false' && needs.rotation.result == 'success' }}
     runs-on: ubuntu-24.04
     # Auditoria completa: 38-45 min por shard el 06/11; 45 cancelaba shards sanos. El paso ya admitia 70.
-    timeout-minutes: 75
+    timeout-minutes: 85
     strategy:
       fail-fast: false
       matrix:

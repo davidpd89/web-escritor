@@ -14,6 +14,9 @@ ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('publish', ROOT / 'scripts/publish-radar-refresh.py')
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
+# Escenarios de antes del corte (ADR 0002): lo generado versionado. Tras el corte main_cambio_entradas y
+# esperar_escritores no hacen nada (sin HTML en la PR de datos no hay StaleMerge).
+module.materializar.versionado = lambda *a, **k: True
 
 
 def scenario(main_files, conflict=False, workflows=('qa.yml',), cancel_race=False, traidos=()):

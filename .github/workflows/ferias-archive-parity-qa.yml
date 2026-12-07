@@ -46,14 +46,11 @@ jobs:
       - name: Static archive parity contract
         run: python tests/test-ferias-parity.py
 
-      - name: Generated sitemap parity
-        run: python scripts/build-sitemap.py --check
-
   browser-qa:
     needs: contract   # r23: sin contrato verde no se gasta navegador
     if: ${{ !cancelled() && needs.contract.result == 'success' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 35
     steps:
       - name: Checkout
         uses: actions/checkout@v7

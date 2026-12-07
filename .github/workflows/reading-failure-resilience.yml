@@ -47,7 +47,7 @@ jobs:
     if: ${{ !cancelled() && needs.puerta.outputs.run != 'false' }}
     name: Catalogue controlled failures (advisory)
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
         with:

@@ -10,6 +10,9 @@ ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('publish', ROOT/'scripts/publish-radar-refresh.py')
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
+# Escenarios de antes del corte (ADR 0002): lo generado versionado. Tras el corte main_cambio_entradas y
+# esperar_escritores no hacen nada (sin HTML en la PR de datos no hay StaleMerge).
+module.materializar.versionado = lambda *a, **k: True
 workflow = (ROOT/'.github/workflows/radar-clock-refresh.yml').read_text(encoding='utf-8')
 assert 'actions: write' in workflow
 assert 'python scripts/publish-radar-refresh.py --branch "$branch"' in workflow
@@ -201,4 +204,25 @@ def sin_fin():
         module.esperar_escritores((), deadline=0)
     assert not calls
 sin_fin()
+
+
+def tras_el_corte():
+    """Sin lo generado en git (ADR 0002) ni se cede a otros escritores ni se aborta por entradas cambiadas."""
+    calls = []
+
+    def gh(*args):
+        calls.append(args)
+        return '[]'
+
+    module.materializar.versionado = lambda *a, **k: False
+    try:
+        with patch.object(module, 'gh', gh):
+            module.esperar_escritores(module.CARGA, deadline=0)
+            assert module.main_cambio_entradas('owner/repo', 'a' * 40) == []
+        assert not calls, calls
+    finally:
+        module.materializar.versionado = lambda *a, **k: True
+
+
+tras_el_corte()
 print('PASS radar publication: all real workflows required, exact SHA, failed CI never merges/deploys')

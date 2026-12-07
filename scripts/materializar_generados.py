@@ -24,8 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # Salidas de los builders. Los datos (data/**, assets/reading-covers/**) NO están aquí: un conflicto en ellos es real.
 GENERADOS = (
     'pagefind/*', 'recomendaciones/*.html', 'editoriales/*.html', 'editoriales-sitemap.xml', 'sitemap*.xml',
-    'mapa-del-sitio/index.html', 'assets/page-order.generated.js',
-    'data/content-registry.json', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt',
+    'assets/page-order.generated.js', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt',
     'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
 )
 # Hasta aquí se crean rutas nuevas; los siguientes leen `git ls-files` y necesitan verlas registradas.
@@ -58,8 +57,26 @@ TESTIGO = 'assets/page-order.generated.js'   # si está versionado, lo generado 
 HUELLA = Path('.local') / 'materializado.huella'
 
 
+# Páginas escritas a mano dentro de carpetas generadas: son fuente y se versionan (.gitignore las niega con `!`).
+# Una página nueva a mano en recomendaciones/ o editoriales/ va aquí y en .gitignore; si no, `git add` la rechaza.
+A_MANO = (
+    'recomendaciones/magia-con-coste/index.html', 'recomendaciones/politica-de-recomendaciones/index.html',
+    'recomendaciones/portal-fantasy-espanol/index.html',
+)
+# Versionados pero reescritos en parte por los builders sobre lo escrito a mano: el catálogo rehace las entradas
+# reading-* del registro (atlas y soporte añaden las suyas) y el bloque de fichas del mapa del sitio. Se versionan,
+# pero un conflicto en ellos se resuelve con main y se regenera.
+REGENERADOS_VERSIONADOS = ('data/content-registry.json', 'mapa-del-sitio/index.html')
+
+
 def generado(path: str) -> bool:
-    return any(fnmatch.fnmatch(path, patron) for patron in GENERADOS)
+    """Salida de un builder que no se versiona (.gitignore dice lo mismo)."""
+    return path not in A_MANO and any(fnmatch.fnmatch(path, patron) for patron in GENERADOS)
+
+
+def regenerable(path: str) -> bool:
+    """Un conflicto aquí se resuelve con la versión de main y se reconstruye, no lo mira una persona."""
+    return generado(path) or path in REGENERADOS_VERSIONADOS
 
 
 def entrada(path: str) -> bool:
@@ -84,7 +101,29 @@ def registrar_rutas_nuevas(root: Path = ROOT) -> list[str]:
     return nuevas
 
 
+def asegurar_dependencias(root: Path = ROOT) -> None:
+    """La cadena importa Pillow (build-reading-catalogue.py). Tras el corte, cualquier job que lea el árbol publicado
+    construye, también los que no instalan requirements: se instala aquí, en un solo sitio, con los mismos hashes que el
+    despliegue. PIP_BREAK_SYSTEM_PACKAGES: el python3 del sistema del runner es «externally managed» (PEP 668)."""
+    try:
+        import PIL  # noqa: F401
+    except ImportError:
+        print('  pip install scripts/requirements.txt (falta Pillow)', flush=True)
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '--quiet', '--only-binary', ':all:', '--require-hashes',
+                        '--requirement', 'scripts/requirements.txt'], cwd=root, check=True,
+                       env={**os.environ, 'PIP_BREAK_SYSTEM_PACKAGES': '1'})
+    # La cadena termina en build-pagefind-index.py, que usa el binario de npm (npx --no-install). 07/12: check-links y
+    # check-asset-versions se materializan solos vía arbol_publicado sin npm ci y caían en Pagefind. Mismo criterio que
+    # Pillow: lo instala la cadena, no cada job.
+    binario = root / 'node_modules' / '.bin' / ('pagefind.cmd' if os.name == 'nt' else 'pagefind')
+    if not binario.exists() and (root / 'package-lock.json').exists():
+        print('  npm ci (falta el binario de Pagefind)', flush=True)
+        subprocess.run(['npm.cmd' if os.name == 'nt' else 'npm', 'ci', '--ignore-scripts', '--no-audit', '--no-fund'],
+                       cwd=root, check=True)
+
+
 def construir(root: Path = ROOT, antes_de_indexar=None) -> None:
+    asegurar_dependencias(root)
     for script, *args in CREAN_RUTAS:
         _py(root, script, *args)
     (antes_de_indexar or registrar_rutas_nuevas)(root)
@@ -100,11 +139,15 @@ def _git(root: Path, *args: str) -> str:
 
 
 def huella(root: Path = ROOT) -> str:
-    """Hash de las fuentes versionadas (ruta + contenido). Lo generado no entra aunque viva en data/."""
+    """Hash del día de Madrid y de las fuentes versionadas (ruta + contenido). Lo generado no entra aunque viva en data/.
+
+    El día entra porque los builders lo leen (novedades, próximos lanzamientos): lo de ayer no está al día hoy.
+    """
     import hashlib
-    h = hashlib.sha256()
+    import site_clock
+    h = hashlib.sha256(site_clock.site_today().isoformat().encode() + b'\0')
     for path in sorted(p for p in _git(root, 'ls-files', '-z', '--', *(':(glob)' + f for f in FUENTES)).split('\0')
-                       if p and not generado(p)):
+                       if p and not regenerable(p)):
         h.update(path.encode() + b'\0' + (root / path).read_bytes() + b'\0')
     return h.hexdigest()
 
@@ -156,6 +199,15 @@ def main(argv: list[str]) -> int:
         v = versionado()
         print(f"versionado={'true' if v else 'false'}")
         _a_github_output('versionado', v)
+        return 0
+    if '--huella' in argv:
+        # Clave de la caché de la acción materializar: la misma huella que usa asegurar(), estable entre jobs.
+        h = huella()
+        print(f'huella={h}')
+        salida = os.environ.get('GITHUB_OUTPUT')
+        if salida:
+            with open(salida, 'a', encoding='utf-8') as f:
+                f.write(f'huella={h}' + chr(10))
         return 0
     if '--asegurar' in argv:
         _a_github_output('construido', asegurar())   # la acción solo guarda caché si de verdad construyó
