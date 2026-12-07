@@ -16,7 +16,7 @@ No se trasladan: motores y modelos de apuestas, Betfair, claves de cuotas, banco
 
 - `scripts/reading_telegram.py`: adaptación del catálogo, vista previa, envío y ciclo continuo.
 - `data/reading-telegram.example.json`: dos destinos ficticios; el modo demo bloquea envíos reales.
-- `scripts/requirements-telegram.txt`: dependencias exactas para el proceso separado.
+- `scripts/requirements-telegram.in`: dependencias directas del proceso separado; `scripts/requirements-telegram.txt` es su lock con hashes (`uv pip compile`, no se edita a mano).
 - `tests/test_reading_telegram.py`: pruebas offline con unittest, como el resto del proyecto.
 - `Reading Telegram preview`: workflow manual/de PR, sin secretos ni publicaciones.
 

@@ -19,6 +19,11 @@ from __future__ import annotations
 import argparse
 import subprocess
 import sys
+from pathlib import Path
+
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+import git_estado  # noqa: E402  (CI-027: rutas de git leídas con -z)
 
 RECHAZO = ('refusing to allow a github app to create or update workflow', 'without `workflows` permission',
            'refusing to allow an oauth app to create or update workflow')
@@ -35,7 +40,7 @@ def rechazo_por_workflow(salida: str) -> bool:
 
 
 def toca_workflows(cwd) -> bool:
-    cambios = _git(cwd, 'diff', '--name-only', 'HEAD~1', 'HEAD').stdout.split()
+    cambios = git_estado.nombres(cwd, 'diff', '--name-only', 'HEAD~1', 'HEAD', check=False) or []
     return any(p.startswith('.github/workflows/') for p in cambios)
 
 

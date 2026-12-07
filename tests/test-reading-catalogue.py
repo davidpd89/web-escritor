@@ -110,10 +110,14 @@ with tempfile.TemporaryDirectory() as tmp:
     assert 'halloween' not in hub, 'temporada: regla propia, ni etiqueta ni filtro (David, 08/11)'
     assert len(m.registry_entries([b])) == 1
     human_map = m.render_map('<main><a href="/cuaderno/">Cuaderno</a></main>', [b])
-    assert m.url(b) in human_map and m.render_map(human_map, [b]) == human_map
+    # El mapa enlaza los listados, no libro a libro (4 MB y pa11y agotado el 07/12): crece por páginas.
+    assert m.url(b) not in human_map and 'href="/recomendaciones/"' in human_map
+    assert m.render_map(human_map, [b]) == human_map
     real_authors = m.author_records(ROOT)
-    real_map = m.render_map('<main></main>', m.validate(original, ROOT), real_authors)
-    assert '/recomendaciones/autores/neil-gaiman/' in real_map
+    real_books = m.validate(original, ROOT)
+    real_map = m.render_map('<main></main>', real_books, real_authors)
+    assert '/recomendaciones/autores/neil-gaiman/' not in real_map and 'href="/recomendaciones/autores/"' in real_map
+    assert len(real_map) < 200_000 + 100 * len(real_books), 'el mapa no puede crecer libro a libro'
     assert m.render_map(real_map, m.validate(original, ROOT), real_authors) == real_map
     sitemap_spec = importlib.util.spec_from_file_location('reading_sitemap', ROOT / 'scripts/build-sitemap.py')
     sitemap = importlib.util.module_from_spec(sitemap_spec)

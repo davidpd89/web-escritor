@@ -26,6 +26,13 @@ FILES = ('semillas.json', 'pendientes.json', 'sellos.json', 'rendimiento-sellos.
          'altas-por-dia.json')
 # Escritos por otros procesos en la misma rama: guardar() los conserva tal como están en el remoto.
 AJENOS = ('noche.json',)
+# Commit de la rama del que sale el estado local (restaurar o el último guardar). No viaja a la rama.
+BASE = '.base-estado'
+FOTOS = 'revision/foto-*.json'
+
+
+class EstadoDesfasado(RuntimeError):
+    """Otro proceso cambió ficheros de estado en la rama desde que se restauró: guardar los pisaría."""
 
 
 def git(*args, env=None, data=None, check=True):
@@ -57,22 +64,52 @@ def remote_head():
     return out[0] if out else None
 
 
+def gestionado(name):
+    """Fichero que pertenece al estado de la ingesta (lo sube guardar), frente a crudos y el libro de la noche."""
+    return name in FILES or Path(name).match(FOTOS)
+
+
+def locales():
+    """Ficheros de estado presentes en WORK, como nombres relativos con barra."""
+    if not WORK.exists():
+        return []
+    return [p.relative_to(WORK).as_posix() for p in WORK.rglob('*')
+            if p.is_file() and gestionado(p.relative_to(WORK).as_posix())]
+
+
+def _fijar_base(commit):
+    WORK.mkdir(parents=True, exist_ok=True)
+    (WORK / BASE).write_text(commit or '', encoding='ascii')
+
+
+def _base():
+    """Commit del que sale el estado local; None si se partió de cero (sin rama o sin restaurar)."""
+    marca = WORK / BASE
+    return (marca.read_text(encoding='ascii').strip() or None) if marca.exists() else None
+
+
 def restaurar():
     """Trae el último estado. Sin rama (primera vez) no hay nada que traer y la ingesta empieza de cero."""
     head = remote_head()
     if not head:
+        # Tampoco lo de un intento anterior en el mismo runner: partir de cero es partir de cero.
+        for name in locales():
+            (WORK / name).unlink(missing_ok=True)
+        _fijar_base(None)
         print('Estado: sin rama ' + BRANCH + ', se empieza de cero', flush=True)
         return 0
     red('fetch', '--quiet', '--no-tags', 'origin', f'+refs/heads/{BRANCH}:refs/remotes/origin/{BRANCH}')
-    names = git('ls-tree', '-r', '--name-only', head).stdout.decode().splitlines()
+    names = [n for n in git('ls-tree', '-z', '-r', '--name-only', head).stdout.decode('utf-8').split('\0') if n]
     for name in names:
         target = WORK / name
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(git('show', f'{head}:{name}').stdout)
     # Un fichero de estado que el remoto ya no tiene no puede sobrevivir en local de un intento anterior del mismo
     # runner (segundo ciclo tras el código 75; git clean no toca .local): guardar() lo resucitaría (R3-07 de GPT).
-    for name in set(FILES) - set(names):
+    # Vale para todo lo gestionado, fotos de revisión incluidas (#1369); crudos y demás ficheros locales, intactos.
+    for name in set(locales()) - set(names):
         (WORK / name).unlink(missing_ok=True)
+    _fijar_base(head)
     print(f'Estado restaurado de {BRANCH}@{head[:12]}: {len(names)} ficheros', flush=True)
     return len(names)
 
@@ -87,19 +124,42 @@ def leer(name):
     return shown.stdout if shown.returncode == 0 else None
 
 
-def _commit(entries, message, keep_parent, rehacer=None):
+def _desfase(base, parent):
+    """Ficheros de estado que cambiaron en la rama entre `base` (de donde salió el estado local) y `parent`."""
+    if not parent or parent == base:
+        return []
+    if base:
+        diff = git('diff-tree', '-r', '--name-only', '-z', '--no-renames', base, parent, check=False)
+        if diff.returncode != 0:  # la base no se puede comparar: no se sabe qué hay encima, no se pisa
+            return [f'(base {base[:12]} ilegible)']
+        nombres = diff.stdout
+    else:
+        nombres = git('ls-tree', '-r', '--name-only', '-z', parent).stdout
+    return [n for n in nombres.decode('utf-8', 'surrogateescape').split('\0') if n and gestionado(n)]
+
+
+def _commit(entries, message, keep_parent, rehacer=None, base=False):
     """Commit encima de la cabeza de la rama con `entries` (nombre -> bytes). Con `keep_parent` se parte del árbol
     anterior y solo se sustituyen esos nombres; sin él, el árbol es exactamente `entries` más los ficheros AJENOS
     del anterior (los escribe otro proceso y no se pueden perder). Reintenta si otro movió la rama.
 
     `rehacer` (nombre -> función(bytes|None) -> bytes) recalcula ese fichero sobre su contenido en la cabeza de cada
     intento: sin él, un reintento volvía a subir bytes calculados sobre una lectura vieja y pisaba lo que el otro
-    proceso acababa de escribir (caso 13 de la revisión GPT, 25/11: el segador y el abrir de la siguiente carga)."""
+    proceso acababa de escribir (caso 13 de la revisión GPT, 25/11: el segador y el abrir de la siguiente carga).
+
+    `base` (commit restaurado, o None si se partió de cero) ata el árbol completo al estado del que salió: si la rama
+    avanzó con cambios en ficheros de estado, subirlo encima los borraría aunque el push sea fast-forward (#1369).
+    Entonces se detiene sin publicar. Los cambios en AJENOS no cuentan: se conservan del remoto."""
     rehacer = rehacer or {}
     for attempt in range(RED_INTENTOS):
         parent = remote_head()
         if parent:
             red('fetch', '--quiet', '--no-tags', 'origin', f'+refs/heads/{BRANCH}:refs/remotes/origin/{BRANCH}')
+        if base is not False:
+            pisados = _desfase(base, parent)
+            if pisados:
+                raise EstadoDesfasado(f'{BRANCH} avanzó desde {(base or "cero")[:12]} con cambios en '
+                                      f'{", ".join(sorted(pisados))}: no se publica un estado viejo encima')
         with tempfile.TemporaryDirectory() as tmp:
             env = {'GIT_INDEX_FILE': str(Path(tmp) / 'index')}
             if parent and keep_parent:
@@ -119,6 +179,8 @@ def _commit(entries, message, keep_parent, rehacer=None):
             tree = git('write-tree', env=env).stdout.decode().strip()
         if parent and git('rev-parse', parent + '^{tree}').stdout.decode().strip() == tree:
             print('Estado sin cambios', flush=True)
+            if base is not False:
+                _fijar_base(parent)
             return parent
         identity = {'GIT_AUTHOR_NAME': 'github-actions[bot]', 'GIT_COMMITTER_NAME': 'github-actions[bot]',
                     'GIT_AUTHOR_EMAIL': '41898282+github-actions[bot]@users.noreply.github.com',
@@ -127,6 +189,8 @@ def _commit(entries, message, keep_parent, rehacer=None):
                      env=identity).stdout.decode().strip()
         if git('push', '--quiet', 'origin', f'{commit}:refs/heads/{BRANCH}', check=False).returncode == 0:
             print(f'Estado guardado en {BRANCH}@{commit[:12]}', flush=True)
+            if base is not False:
+                _fijar_base(commit)  # el siguiente guardar sale de aquí
             return commit
         # Rechazado porque otro movió la rama, o un error de red: se rehace sobre la cabeza nueva, con espera (un
         # corte de unos segundos ya no gasta todos los intentos seguidos).
@@ -149,13 +213,14 @@ def latest_photo():
 
 def guardar(message):
     """Commit con los ficheros de estado encima del último de la rama; si otro lo movió entretanto, reintenta.
-    Los ficheros AJENOS (el libro de la noche) se toman del remoto, nunca de la copia local restaurada."""
+    Los ficheros AJENOS (el libro de la noche) se toman del remoto, nunca de la copia local restaurada. Si otro proceso
+    cambió el estado en la rama desde el restaurar, lanza EstadoDesfasado en vez de pisarlo."""
     paths = [WORK / name for name in FILES if (WORK / name).exists()] + latest_photo()
     if not paths:
         print('Estado: nada que guardar', flush=True)
         return None
     return _commit({path.relative_to(WORK).as_posix(): path.read_bytes() for path in paths}, message,
-                   keep_parent=False)
+                   keep_parent=False, base=_base())
 
 
 def main(argv=None):

@@ -646,7 +646,7 @@ class CambiosDel15Nov(unittest.TestCase):
     def test_pyyaml_declarado_en_requirements(self):
         # 15/11: la CI no tenía PyYAML y un except lo tragaba; en local pasaba 62/62.
         req = (Path(__file__).resolve().parents[1] / 'scripts' / 'requirements.txt').read_text(encoding='utf-8')
-        self.assertRegex(req, r'(?m)^PyYAML==')
+        self.assertRegex(req, r'(?im)^pyyaml==')  # uv pip compile lo escribe en minúsculas
 
     def test_orden_segura(self):
         raiz = Path(__file__).resolve().parents[1]

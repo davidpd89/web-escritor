@@ -210,9 +210,7 @@ def scoped(changed, refs=referencias):
         tests |= {u for u in users if re.fullmatch(r'tests/test[_-][\w.-]+\.py', u)}
     commands = [(f'python -m py_compile {s}', {}, 'alcance') for s in sorted(scripts)]
     for t in sorted(tests):
-        name = Path(t).name
-        command = f'python -m unittest discover -s tests -p {name}' if name.startswith('test_') else f'python {t}'
-        commands.append((command, {}, 'alcance'))
+        commands.append((test_command(t), {}, 'alcance'))
     return commands
 
 
@@ -458,7 +456,7 @@ def node_modules_listos(root=None):
 
 
 def ci_python():
-    """Python con solo scripts/requirements.txt, como los contratos Python de la puerta obligatoria (cacheado por hash del fichero).
+    """Python con solo scripts/requirements.txt (lock universal con hashes), como los contratos Python de la puerta obligatoria (cacheado por hash del fichero).
 
     Sin esto, un test que importa un paquete instalado aquí pero no en el runner (PyYAML, 2026-11-09) pasa la puerta
     local y cae en el CI."""
@@ -474,7 +472,7 @@ def ci_python():
         print(f'Creando el entorno del CI ({venv.name})…', flush=True)
         shutil.rmtree(venv, ignore_errors=True)
         subprocess.run([sys.executable, '-m', 'venv', str(venv)], check=True)
-        subprocess.run([str(exe), '-m', 'pip', 'install', '-q', '-r', str(reqs)], check=True)
+        subprocess.run([str(exe), '-m', 'pip', 'install', '-q', '--require-hashes', '-r', str(reqs)], check=True)
         listo.write_text(digest, encoding='utf-8')
     return exe.as_posix()
 
@@ -503,7 +501,7 @@ def materializar(root):
 
 
 # Cambian el comportamiento de todo el CI: con ellos no hay impacto acotado posible.
-GLOBAL = re.compile(r'(\.github/|package(-lock)?\.json$|scripts/requirements[\w.-]*\.txt$|scripts/local-ci\.py$)')
+GLOBAL = re.compile(r'(\.github/|package(-lock)?\.json$|scripts/requirements[\w.-]*\.(in|txt)$|scripts/local-ci\.py$)')
 PY_TEST = re.compile(r'tests/test[_-][\w.-]+\.py')
 NODE_TEST = re.compile(r'(?:tests|qa)/[\w./-]+\.mjs')
 CODE = ('.py', '.mjs', '.js')
@@ -514,7 +512,8 @@ def test_command(path):
     name = Path(path).name
     if path.endswith('.mjs'):
         return f'node {path}'
-    return f'python -m unittest discover -s tests -p {name}' if name.startswith('test_') else f'python {path}'
+    # El envoltorio solo da 0 si pasó: `unittest discover` devuelve 5 también con setUpClass roto.
+    return f'python scripts/run-unittest-contract.py {path}' if name.startswith('test_') else f'python {path}'
 
 
 def impacto(changed, refs=referencias, workflow=None):
@@ -596,7 +595,7 @@ def main(argv=None):
     subprocess.run(['git', 'fetch', '-q', 'origin', 'main'], cwd=ROOT)
     base = git('merge-base', 'HEAD', 'origin/main')
     CONTEXTO.update(contexto_pr(base))
-    changed = set(git('diff', '--name-only', base).splitlines())
+    changed = set(git_estado.nombres(ROOT, 'diff', '--name-only', base))
     changed |= set(git_estado.rutas(ROOT))
     items = None if args.all else scoped(changed)
     if items is not None:
@@ -614,7 +613,8 @@ def main(argv=None):
             print(f'  {flow}: {command}')
         return 0
 
-    venv = ('python scripts/local-ci.py --unittest-shard', 'python -m unittest discover -s tests -p ')
+    venv = ('python scripts/local-ci.py --unittest-shard', 'python -m unittest discover -s tests -p ',
+            'python scripts/run-unittest-contract.py ')
     if any(command.startswith(venv) for command, *_ in items):
         py = ci_python()
         items = [(f'"{py}"' + c[len('python'):] if c.startswith(venv) else c, e, f) for c, e, f in items]

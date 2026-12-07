@@ -10,6 +10,9 @@ no el código de salida:
 - `local`: JSON de `estado_local` (publicaciones locales) en marcha demasiado tiempo, fallido o viejo.
 - `workflow`: workflow de Actions sin un run con éxito en `max_horas` (o, con `desde_hora`, sin éxito hoy en Madrid
   pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
+- `cupo_workers`: invocaciones de Workers de hoy (UTC, GraphQL) por encima de `umbral` × `cupo_workers`. Al pasar el
+  cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
+  cayó así sin aviso. Credenciales: CLOUDFLARE_ANALYTICS_TOKEN o la sesión OAuth de wrangler (`wrangler login`).
 
 Avisa por ntfy solo al cambiar de estado (bien → mal, mal → bien) y repite cada `RECORDATORIO_H` mientras siga mal,
 para no acostumbrar a ignorarlo. Si existe `HEALTHCHECKS_PULSO_URL` hace ping al acabar: es el aviso externo de que el
@@ -195,6 +198,90 @@ def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
     return True, f'éxito hace {horas(f, t):.0f} h'
 
 
+GRAPHQL_CF = 'https://api.cloudflare.com/client/v4/graphql'
+Q_INVOCACIONES = ('query($a:String!,$d:Date!){viewer{accounts(filter:{accountTag:$a}){'
+                  'w:workersInvocationsAdaptive(limit:1000,filter:{date:$d}){sum{requests} dimensions{scriptName}}}}}')
+WRANGLER_TOML = Path(os.environ.get('APPDATA') or Path.home()) / 'xdg.config/.wrangler/config/default.toml'
+
+
+def _env_local(clave):
+    """Valor de `clave` en el entorno o en .env.local del repo; vacío si no está.
+
+    night-autorepair.cmd copia pulso.py fuera del repo: ROOT no es el repo y el .env.local está en AUTOREPAIR_REPO."""
+    if os.environ.get(clave):
+        return os.environ[clave]
+    repos = [ROOT] + ([Path(os.environ['AUTOREPAIR_REPO'])] if os.environ.get('AUTOREPAIR_REPO') else [])
+    for repo in repos:
+        try:
+            lineas = (repo / '.env.local').read_text(encoding='utf-8').splitlines()
+        except OSError:
+            continue
+        for linea in lineas:
+            k, _, v = linea.partition('=')
+            if k.strip() == clave:
+                return v.strip().strip('"\'')
+    return ''
+
+
+def token_cloudflare(toml=None, refrescar=None):
+    """Token para GraphQL: CLOUDFLARE_ANALYTICS_TOKEN o el OAuth de wrangler (refrescado si caducó); vacío si no hay."""
+    if _env_local('CLOUDFLARE_ANALYTICS_TOKEN'):
+        return _env_local('CLOUDFLARE_ANALYTICS_TOKEN')
+    toml = toml or WRANGLER_TOML
+
+    def leer():
+        try:
+            texto = toml.read_text(encoding='utf-8')
+        except OSError:
+            return '', None
+        tok = re.search(r'^oauth_token = "([^"]+)"', texto, re.M)
+        cad = re.search(r'^expiration_time = "([^"]+)"', texto, re.M)
+        return (tok.group(1) if tok else ''), (_fecha(cad.group(1)) if cad else None)
+    tok, caduca = leer()
+    if tok and (caduca is None or caduca - ahora() < dt.timedelta(minutes=5)):
+        # wrangler renueva el token con su refresh_token al usarse; whoami es lo más barato que lo hace.
+        (refrescar or (lambda: subprocess.run('npx --yes wrangler whoami', shell=True, capture_output=True,
+                                              timeout=180, check=False)))()
+        tok, _ = leer()
+    return tok
+
+
+def invocaciones_workers(dia, token=None, cuenta=None, abrir=urllib.request.urlopen):
+    """{script: invocaciones} del día UTC `dia` (AAAA-MM-DD); RuntimeError si no se puede medir."""
+    token = token if token is not None else token_cloudflare()
+    cuenta = cuenta or _env_local('CLOUDFLARE_ACCOUNT_ID')
+    if not token or not cuenta:
+        raise RuntimeError('sin token de Cloudflare o sin CLOUDFLARE_ACCOUNT_ID')
+    cuerpo = json.dumps({'query': Q_INVOCACIONES, 'variables': {'a': cuenta, 'd': dia}}).encode()
+    req = urllib.request.Request(GRAPHQL_CF, data=cuerpo, headers={
+        'Authorization': f'Bearer {token}', 'Content-Type': 'application/json', 'User-Agent': 'pulso'})
+    try:
+        with abrir(req, timeout=60) as r:  # skipcq: BAN-B310 (URL https fija de Cloudflare)
+            datos = json.load(r)
+    except (OSError, ValueError) as e:
+        raise RuntimeError(f'GraphQL de Cloudflare: {e}') from e
+    if datos.get('errors') or not (datos.get('data') or {}).get('viewer'):
+        raise RuntimeError(f"GraphQL de Cloudflare: {[e.get('message') for e in datos.get('errors') or []]}")
+    por = {}
+    for cuenta_ in datos['data']['viewer']['accounts']:
+        for fila in cuenta_['w']:
+            k = fila['dimensions']['scriptName']
+            por[k] = por.get(k, 0) + fila['sum']['requests']
+    return por
+
+
+def chequear_cupo_workers(c, t, medir=None):
+    """Invocaciones de Workers de hoy frente al cupo diario: (bien, texto); None si no se puede medir."""
+    try:
+        por = (medir or invocaciones_workers)(t.astimezone(dt.timezone.utc).strftime('%Y-%m-%d'))
+    except RuntimeError as e:  # sin credenciales o API caída no es el cupo agotado
+        return None, str(e)
+    total, cupo = sum(por.values()), c['cupo_workers']
+    mayor = max(por.items(), key=lambda kv: kv[1], default=('-', 0))
+    texto = f'{total} de {cupo} invocaciones hoy (UTC, {100 * total / cupo:.0f} %); la que más: {mayor[0]} ({mayor[1]})'
+    return total < c.get('umbral', 0.8) * cupo, texto
+
+
 # --- Avisos -------------------------------------------------------------------------------------------------------
 
 def tema_ntfy():
@@ -252,7 +339,7 @@ def decidir_avisos(resultados, estado, t):
     return caidos, recuperados, nuevo
 
 
-def comprobar(config, estado, t, tarea=None, exito=None, locales=None):
+def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None):
     """Ejecuta una comprobación de la configuración y devuelve (bien, texto)."""
     tarea, exito = tarea or tarea_info, exito or ultimo_exito  # se resuelven al llamar: los tests los sustituyen
     resultados, logs = {}, estado.get('_logs', {})
@@ -268,6 +355,8 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None):
                 resultados[n] = chequear_local(c, t, locales)
             elif 'workflow' in c:
                 resultados[n] = chequear_workflow(c, t, exito)
+            elif 'cupo_workers' in c:
+                resultados[n] = chequear_cupo_workers(c, t, cupo)
         except Exception as e:  # una comprobación rota se avisa como tal, no tumba las demás
             resultados[n] = (False, f'la comprobación falló: {type(e).__name__}: {e}')
     return resultados, logs

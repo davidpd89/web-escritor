@@ -9,6 +9,7 @@ con una carga activa casi nunca compensa: se encola hasta que acabe. Desde el 24
     python scripts/carga_en_curso.py     # código 0 = libre, 1 = carga en curso (dice por qué), 2 = no se pudo mirar
 """
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -35,9 +36,20 @@ def motivos(ejecuciones, prs):
     razones = [f"{e.get('flujo', WORKFLOW)} {e['databaseId']} {e['status']} (desde {e['createdAt']})"
                for e in ejecuciones if e.get('status') != 'completed'
                and not (e.get('flujo', WORKFLOW) == WORKFLOW and e.get('displayTitle') == ENSAYO)]
+    # 07/12: la carga 47834119154 falló a las 15:15 y su PR #1926 quedó abierta y roja; nadie la mueve ya, pero
+    # contaba como carga y frenó las fusiones casi dos horas. La puerta («Espera a la carga») solo mira ejecuciones;
+    # aquí una PR de datos cuenta mientras su ejecución (el número al final de la rama) no haya terminado.
+    terminadas = {str(e['databaseId']) for e in ejecuciones if e.get('status') == 'completed'}
     razones += [f"PR #{p['number']} de datos abierta ({p['headRefName']})" for p in prs
-                if p['headRefName'].startswith(PREFIJO) and not p['headRefName'].startswith(TEXTOS)]
+                if p['headRefName'].startswith(PREFIJO) and not p['headRefName'].startswith(TEXTOS)
+                and run_de_rama(p['headRefName']) not in terminadas]
     return razones
+
+
+def run_de_rama(rama):
+    """El número de la ejecución que abrió la PR de datos (…-2026-12-07-47834119154), o None si no lo lleva."""
+    m = re.search(r'-(\d{8,})(?:-r\d+)?$', rama)
+    return m.group(1) if m else None
 
 
 def main():

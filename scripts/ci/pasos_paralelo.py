@@ -10,12 +10,15 @@ carga recibe la lista completa de una vez) y los más lentos.
     python scripts/ci/pasos_paralelo.py --jobs 3 'cmd 1' 'cmd 2' ...
 
 Los comandos son fijos del workflow y se ejecutan con bash -c, igual que antes.
+
+06/12 (CI-024): cada comando tiene plazo (--plazo, PASO_TIMEOUT_S; 1200 s por defecto: los 22 en serie tardaban
+17 min en total). Al vencer cae su árbol entero (scripts/ci/proceso.py), cuenta como fallido con rc 124 y los demás
+siguen; antes uno colgado se comía el job entero (55 min) y no se veía qué paso era.
 """
 from __future__ import annotations
 
 import argparse
 import os
-import subprocess
 import sys
 import tempfile
 import threading
@@ -23,14 +26,20 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import proceso  # noqa: E402
+
 _lock = threading.Lock()
+PLAZO_S = 1200
 
 
-def ejecutar(cmd: str, carpeta: Path, indice: int) -> tuple[str, int, float]:
+def ejecutar(cmd: str, carpeta: Path, indice: int, plazo: float = PLAZO_S) -> tuple[str, int, float]:
     log = carpeta / f'{indice:02d}.log'
     inicio = time.monotonic()
-    with log.open('wb') as salida:
-        rc = subprocess.run(['bash', '-c', cmd], stdout=salida, stderr=subprocess.STDOUT, check=False).returncode  # noqa: S603  # nosec B603  # skipcq: BAN-B607 - bash del runner, comandos fijos del workflow
+    with log.open('w', encoding='utf-8') as salida:
+        rc, aviso = proceso.ejecutar(['bash', '-c', cmd], plazo, salida=salida)  # skipcq: BAN-B607 - bash del runner
+        if rc == proceso.VENCIDO:
+            salida.write(f'\n::error::{aviso.splitlines()[0]}: {cmd}\n')
     dur = time.monotonic() - inicio
     texto = log.read_text(encoding='utf-8', errors='replace')
     with _lock:  # un grupo entero cada vez: los logs no se mezclan
@@ -46,10 +55,12 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--jobs', type=int, default=int(os.environ.get('PASOS_JOBS') or 3),
                     help='comandos a la vez (1 = en serie)')
+    ap.add_argument('--plazo', type=float, default=float(os.environ.get('PASO_TIMEOUT_S') or PLAZO_S),
+                    help='segundos por comando; al vencer cae su árbol y cuenta como fallido (rc 124)')
     ap.add_argument('comandos', nargs='+')
     args = ap.parse_args(argv)
     with tempfile.TemporaryDirectory(prefix='pasos-') as tmp, ThreadPoolExecutor(max_workers=max(1, args.jobs)) as pool:
-        futuros = [pool.submit(ejecutar, cmd, Path(tmp), i) for i, cmd in enumerate(args.comandos)]
+        futuros = [pool.submit(ejecutar, cmd, Path(tmp), i, args.plazo) for i, cmd in enumerate(args.comandos)]
         resultados = [f.result() for f in futuros]
     fallos = [cmd for cmd, rc, _ in resultados if rc != 0]
     print('Más lentos: ' + '; '.join(f'{d:.0f} s {c}' for c, _, d in sorted(resultados, key=lambda r: -r[2])[:5]))

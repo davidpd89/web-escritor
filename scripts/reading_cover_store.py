@@ -378,9 +378,10 @@ def _commit_registered(git, directory: Path, root: Path, message: str) -> None:
 
 def _push_once(git) -> int | None:
     """Un intento de subida. Devuelve los ficheros publicados (0 si no había nada) o None si el push fue rechazado."""
+    import git_estado  # rutas con -z: la regla común de lectura de rutas (CI-027)
     if git('ls-remote', '--exit-code', '--heads', 'origin', 'main', check=False).returncode == 2:
         # origin aún sin rama main (almacén nuevo): se publica tal cual
-        pending = [line for line in git('ls-tree', '-r', '--name-only', 'HEAD').stdout.splitlines() if line.strip()]
+        pending = git_estado.partir(git('ls-tree', '-z', '-r', '--name-only', 'HEAD').stdout)
     else:
         git('fetch', '--quiet', 'origin', 'main')
         if git('rev-list', '--count', 'origin/main..HEAD').stdout.strip() == '0':
@@ -388,7 +389,7 @@ def _push_once(git) -> int | None:
         if git('rebase', '--quiet', 'origin/main', check=False).returncode:
             git('rebase', '--abort', check=False)
             raise RuntimeError('Almacén de portadas: el rebase sobre origin/main choca; no se sube nada')
-        pending = [line for line in git('diff', '--name-only', 'origin/main', 'HEAD').stdout.splitlines() if line.strip()]
+        pending = git_estado.partir(git('diff', '-z', '--no-renames', '--name-only', 'origin/main', 'HEAD').stdout)
     return None if git('push', '--quiet', 'origin', 'HEAD:main', check=False).returncode else len(pending)
 
 
