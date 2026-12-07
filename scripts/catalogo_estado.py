@@ -151,10 +151,20 @@ def _commit(entries, message, keep_parent, rehacer=None, base=False):
     avanzó con cambios en ficheros de estado, subirlo encima los borraría aunque el push sea fast-forward (#1369).
     Entonces se detiene sin publicar. Los cambios en AJENOS no cuentan: se conservan del remoto."""
     rehacer = rehacer or {}
+    intentados = []  # commits de esta llamada cuyo push no confirmó: el remoto pudo aceptarlos igualmente
     for attempt in range(RED_INTENTOS):
         parent = remote_head()
         if parent:
             red('fetch', '--quiet', '--no-tags', 'origin', f'+refs/heads/{BRANCH}:refs/remotes/origin/{BRANCH}')
+        # Un push aceptado cuya respuesta se perdió (corte tras escribir la rama) devuelve error: el commit ya está en
+        # la rama y no es de otro proceso. Se da por guardado en vez de tomarlo por un desfase ajeno.
+        publicado = next((c for c in intentados if parent and git(
+            'merge-base', '--is-ancestor', c, parent, check=False).returncode == 0), None)
+        if publicado:
+            print(f'Estado guardado en {BRANCH}@{publicado[:12]} (el push entró aunque no confirmó)', flush=True)
+            if base is not False:
+                _fijar_base(publicado)
+            return publicado
         if base is not False:
             pisados = _desfase(base, parent)
             if pisados:
@@ -187,6 +197,7 @@ def _commit(entries, message, keep_parent, rehacer=None, base=False):
                     'GIT_COMMITTER_EMAIL': '41898282+github-actions[bot]@users.noreply.github.com'}
         commit = git('commit-tree', tree, *(['-p', parent] if parent else []), '-m', message,
                      env=identity).stdout.decode().strip()
+        intentados.append(commit)
         if git('push', '--quiet', 'origin', f'{commit}:refs/heads/{BRANCH}', check=False).returncode == 0:
             print(f'Estado guardado en {BRANCH}@{commit[:12]}', flush=True)
             if base is not False:

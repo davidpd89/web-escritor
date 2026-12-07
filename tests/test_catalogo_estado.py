@@ -96,6 +96,39 @@ class EstadoTest(unittest.TestCase):
             estado.guardar('a sobre lo de b')
             self.assertEqual(estado.leer('semillas.json'), b'{"cola": [2]}')
 
+    def test_push_aceptado_sin_confirmar_no_se_toma_por_desfase(self):
+        """Codex en #1921: el remoto acepta el push pero la conexión cae antes del acuse y git devuelve error. El
+        reintento ve la rama en el commit propio: es lo guardado, no un cambio de otro. Uno ajeno sí se rechaza."""
+        a, b = self.repos
+        real = estado.git
+        with self.use(a):
+            (a / '.local/catalogo').mkdir(parents=True)
+            (a / '.local/catalogo/semillas.json').write_text('{"cola": [1, 2]}', encoding='utf-8')
+            estado.guardar('inicial')
+            estado.restaurar()
+            (a / '.local/catalogo/semillas.json').write_text('{"cola": [2]}', encoding='utf-8')
+            cortes = [1]
+
+            def git(*args, **kw):
+                proc = real(*args, **kw)
+                if args[0] == 'push' and cortes[0]:
+                    cortes[0] -= 1
+                    return subprocess.CompletedProcess(proc.args, 128, b'', b'fatal: the remote end hung up')
+                return proc
+            with patch.object(estado, 'git', side_effect=git), patch.object(estado.time, 'sleep'):
+                guardado = estado.guardar('a consume 1')
+            self.assertEqual(cortes, [0])
+            self.assertEqual(run('rev-parse', 'refs/heads/catalogo-estado', cwd=self.remote), guardado)
+            self.assertEqual((a / '.local/catalogo/.base-estado').read_text(encoding='ascii'), guardado)
+        with self.use(b):
+            estado.restaurar()
+            (b / '.local/catalogo/semillas.json').write_text('{"cola": []}', encoding='utf-8')
+            estado.guardar('b consume 2')
+        with self.use(a):
+            (a / '.local/catalogo/sellos.json').write_text('{"a": 1}', encoding='utf-8')
+            with self.assertRaises(estado.EstadoDesfasado):
+                estado.guardar('a sobre lo suyo, pero b avanzó')
+
     def test_guardar_sin_restaurar_no_pisa_una_rama_con_estado(self):
         """#1369: quien parte de cero (sin restaurar) tampoco borra el estado que ya hay en la rama."""
         a, b = self.repos
