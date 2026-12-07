@@ -53,7 +53,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install shared Python dependencies
-        run: python -m pip install --require-hashes --requirement scripts/requirements.txt
+        run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
 
       - name: Run image format ladder mutation/unit tests
         run: python tests/test-check-image-format-ladder.py

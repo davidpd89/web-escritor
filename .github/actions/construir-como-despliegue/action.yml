@@ -21,7 +21,7 @@ runs:
     # La cadena (build-reading-catalogue.py) importa Pillow: en un runner limpio no está.
     - name: Dependencias Python
       shell: bash
-      run: python -m pip install --require-hashes --requirement scripts/requirements.txt
+      run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
     - name: Materializar generados
       uses: ./.github/actions/materializar
     # Pagefind (último eslabón) va con `npx --no-install pagefind`: Node y el node_modules del lockfile.

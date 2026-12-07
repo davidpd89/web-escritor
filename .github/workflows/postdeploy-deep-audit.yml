@@ -156,7 +156,7 @@ jobs:
           node-version: '22'
 
       - name: Install shared Python dependencies
-        run: python -m pip install --require-hashes --requirement scripts/requirements.txt
+        run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
 
       # pagefind/ salió de git en #1778: sin él build-public-dist falla y el smoke SEO tumba release-readiness.
       - name: Materializar generados y Pagefind
