@@ -21,3 +21,6 @@ brotli==1.2.1
 PyYAML==6.0.4
 # Hypothesis: tests de propiedades de la carga nocturna (tests/test_propiedades_noche.py, ronda 4 GPT 25/11).
 hypothesis==6.170.27
+# pytest: contratos tests/test_*.py con funciones sueltas y fixtures (tmp_path, monkeypatch); run-unittest-contract.py
+# los delega aquí; antes no los ejecutaba ningún job (CI-036, 06/12).
+pytest==9.0.3

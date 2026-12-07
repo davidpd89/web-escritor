@@ -92,6 +92,13 @@ class Repo(unittest.TestCase):
         self.assertIsInstance(arbol_publicado.check_output(['git', 'ls-files'], cwd=self.dir), bytes)
         self.assertIn('"recomendaciones/a\\303\\261o.html"', r.stdout)   # citado como git
 
+    def test_listar_no_cita_las_rutas_con_tilde(self):
+        """CI-015: pagefind y check-editorial-facts leían líneas citadas en octal; listar() da la ruta real."""
+        rutas = arbol_publicado.listar(self.dir, '*.html')
+        self.assertIn('recomendaciones/año.html', rutas)
+        self.assertTrue((self.dir / 'recomendaciones/año.html').exists())
+        self.assertFalse(any(r.startswith('"') for r in rutas))
+
     def test_otras_preguntas_van_a_git_tal_cual(self):
         self.assertEqual(arbol_publicado.check_output(['git', 'ls-files', '--others'], cwd=self.dir),
                          subprocess.check_output(['git', 'ls-files', '--others'], cwd=self.dir))

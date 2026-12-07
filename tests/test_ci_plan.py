@@ -111,6 +111,17 @@ class Plan(unittest.TestCase):
         self.assertTrue(plan('visual', ['qa/visual-baselines/x.png'])['run'])
         self.assertFalse(plan('lighthouse', ['qa/visual-baselines/x.png'])['run'])
 
+    def test_dependencias_de_node_disparan_las_suites_de_navegador(self):
+        """CI-007: package(-lock).json fija pa11y, Lighthouse y Playwright; cambiarlo cambia la medida."""
+        for suite in ('pa11y', 'lighthouse', 'visual'):
+            for fichero in ('package.json', 'package-lock.json'):
+                with self.subTest(suite=suite, fichero=fichero):
+                    self.assertTrue(plan(suite, [fichero])['run'])
+        self.assertFalse(plan('pa11y', ['docs/package.json'])['run'])
+        wf = (ROOT / '.github/workflows/pa11y-baseline.yml').read_text(encoding='utf-8')
+        self.assertIn("- 'package.json'", wf)
+        self.assertIn("- 'package-lock.json'", wf)
+
     def test_diff_imposible_es_suite_completa(self):
         import subprocess
 

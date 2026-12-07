@@ -53,12 +53,14 @@ content_lane = _load('ci_content_lane', 'ci_content_lane.py')
 RELEVANT = {
     'pa11y': re.compile(r'\.html$|^assets/.*\.(css|js|mjs)$|^data/(content-registry|navigation)\.json$'
                         r'|^scripts/build-[^/]*\.py$|^scripts/site_shell\.py$|^scripts/pa11y_urls\.py$|^\.pa11yci$'
-                        r'|^sitemap\.xml$|^\.github/workflows/pa11y-baseline\.yml$'),
+                        r'|^sitemap\.xml$|^\.github/workflows/pa11y-baseline\.yml$|^package(?:-lock)?\.json$'),
     'lighthouse': re.compile(r'\.(html|css|js)$|^assets/|^manifest\.json$|^service-worker\.js$|^lighthouserc\.json$'
-                             r'|^\.github/workflows/lighthouse-ci\.yml$'),
+                             r'|^\.github/workflows/lighthouse-ci\.yml$|^package(?:-lock)?\.json$'),
     'visual': re.compile(r'\.html$|^assets/|^script\.js$|^qa/visual-regression-browser\.mjs$|^qa/visual-baselines/'
-                         r'|^\.github/workflows/visual-regression-qa\.yml$'),
+                         r'|^\.github/workflows/visual-regression-qa\.yml$|^package(?:-lock)?\.json$'),
 }
+# package.json / package-lock.json fijan las versiones de pa11y, Lighthouse y Playwright: cambiarlas cambia la
+# medida aunque no se toque ninguna página (CI-007 de la auditoría de Actions, 06/12).
 # Archivos del propio plan: tocarlos ejecuta todas las suites (el cambio se prueba con la copia de la base, pero así
 # la PR que modifica el plan no se queda sin medir nada).
 # scripts/ci_relevante.py es el selector de los pasos `changes`: un fallo suyo saltaría las suites (Codex #1885).
@@ -116,7 +118,9 @@ def git(*args: str) -> str:
 
 
 def changed_files(base: str, head: str) -> list[str]:
-    return [f for f in git('diff', '--name-only', base, head or 'HEAD').splitlines() if f.strip()]
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import git_cambios   # rutas sin citar y renombrados como dos rutas (CI-006)
+    return git_cambios.nombres(base, head or 'HEAD', cwd=ROOT)
 
 
 def tracked(head: str):

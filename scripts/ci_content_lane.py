@@ -104,6 +104,12 @@ def git(*args: str) -> str:
     return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True, check=True).stdout  # skipcq: BAN-B607 - git del PATH del runner
 
 
+def changed_files(*span: str) -> list[str]:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import git_cambios   # rutas sin citar y renombrados como dos rutas (CI-006)
+    return git_cambios.nombres(*span, cwd=ROOT)
+
+
 def is_content(files: list[str]) -> bool:
     files = [f.replace('\\', '/') for f in files]
     # pagefind/*.js sale del binario fijado de pagefind; cambiarlo exige tocar scripts/ (vía completa).
@@ -166,7 +172,7 @@ def decide(event: str, base: str, head: str, ref: str) -> tuple[str, list[str], 
         span = diff_range(event, base, head, ref)
         if span is None:
             return 'full', [], f'evento {event or "desconocido"}: auditoría completa'
-        files = [f for f in git('diff', '--name-only', *span).splitlines() if f.strip()]
+        files = changed_files(*span)
     except subprocess.CalledProcessError as exc:
         return 'full', [], f'no se pudo calcular el diff ({exc.returncode}): auditoría completa'
     if not is_content(files):

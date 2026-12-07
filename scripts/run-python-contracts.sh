@@ -3,7 +3,7 @@
 #
 #   bash scripts/run-python-contracts.sh guion      # tests/test-*.py, un proceso por fichero
 #   bash scripts/run-python-contracts.sh guion 1/2  # solo la mitad 1 de 2 de los guiones
-#   bash scripts/run-python-contracts.sh subrayado  # tests/test_*.py vía unittest discover (rc 5 = sin tests, vale)
+#   bash scripts/run-python-contracts.sh subrayado  # tests/test_*.py vía unittest discover (solo rc 0)
 #   bash scripts/run-python-contracts.sh todos 2/3  # los dos juntos, trozo 2 de 3 (la puerta: 3 runners equilibrados)
 #
 # Lo usan la puerta de las PR (required-merge-gate.yml) y main tras cada fusión (main-contratos.yml): las dos corren
@@ -70,14 +70,14 @@ case "$modo" in
   *) echo "modo desconocido: $modo" >&2; exit 2 ;;
 esac
 
-# Cada fichero según su forma: test-*.py es un guion (python f); test_*.py va por unittest discover (rc 5 = sin
-# tests, vale). Los fallos se apuntan por forma, porque confirmar_fallos.py los repite con la misma orden.
+# Cada fichero según su forma: test-*.py es un guion (python f); test_*.py va por run-unittest-contract.py, que
+# solo da 0 si pasó (un setUpClass roto ya no sale verde con el rc 5 de unittest, CPython #136442). Los fallos se apuntan por forma, porque confirmar_fallos.py los repite con la misma orden.
 correr() {
   local f="$1" t=$SECONDS rc=0
   case "${f##*/}" in
     test-*) env CONTRATO_ACTUAL="$f" python "$f" > "$logs/${f##*/}.log" 2>&1 || echo "$f" >> "$logs/failed-script" ;;
-    *) env CONTRATO_ACTUAL="$f" python -m unittest discover -s tests -p "${f##*/}" > "$logs/${f##*/}.log" 2>&1 || rc=$?
-       [[ "$rc" -eq 0 || "$rc" -eq 5 ]] || echo "$f" >> "$logs/failed-unittest" ;;
+    *) env CONTRATO_ACTUAL="$f" python scripts/run-unittest-contract.py "$f" > "$logs/${f##*/}.log" 2>&1 || rc=$?
+       [[ "$rc" -eq 0 ]] || echo "$f" >> "$logs/failed-unittest" ;;
   esac
   echo "$((SECONDS - t)) s $f" >> "$logs/tiempos"
 }

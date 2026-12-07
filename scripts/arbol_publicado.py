@@ -89,7 +89,7 @@ def listar(root: Path, *patrones: str) -> list[str]:
     salida = subprocess.run(['git', 'ls-files', '-z', '--', *patrones], cwd=root, capture_output=True, check=True)   # argv-acotado: patrones, no rutas
     versionado = {p for p in salida.stdout.decode('utf-8').split('\0') if p}
     extra = {p for p in generados_en_disco(root) if not patrones or any(_coincide(p, x) for x in patrones)}
-    return sorted(versionado | extra, key=lambda p: p.encode('utf-8'))
+    return sorted(versionado | extra, key=lambda p: p.encode('utf-8', 'surrogateescape'))
 
 
 def _entender(args) -> tuple[list[str], bool, list[str]] | None:
