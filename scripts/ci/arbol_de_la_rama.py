@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import os
 import sys
+import tempfile
 from pathlib import Path
 
 PROPIAS = frozenset({'scripts', '.git'})
@@ -43,11 +44,26 @@ def enlazar(copia: Path, rama: Path) -> list[str]:
     return hechos
 
 
+def _bajo(arg: str, raices, propia_vale: bool) -> Path | None:
+    """`arg` resuelto si cae dentro de alguna raíz (o es ella, con `propia_vale`); si no, None (SonarCloud S8707)."""
+    ruta = Path(arg).resolve()
+    for r in (Path(x).resolve() for x in raices if x):
+        if ruta.is_relative_to(r) and (propia_vale or ruta != r):
+            return ruta
+    return None
+
+
 def main(argv: list[str]) -> int:
     if len(argv) != 2:
         print(__doc__.strip().splitlines()[-1], file=sys.stderr)
         return 2
-    hechos = enlazar(Path(argv[0]), Path(argv[1]))
+    temporales = (os.environ.get('RUNNER_TEMP'), tempfile.gettempdir())
+    copia = _bajo(argv[0], temporales, propia_vale=False)  # se escriben enlaces: solo en un temporal
+    rama = _bajo(argv[1], (os.environ.get('GITHUB_WORKSPACE'), os.getcwd(), *temporales), propia_vale=True)
+    if copia is None or rama is None:
+        print(f'::error::copia fuera del temporal o rama fuera del workspace: {argv!r}', file=sys.stderr)
+        return 2
+    hechos = enlazar(copia, rama)
     print(f'herramientas sobre el árbol de la rama: {len(hechos)} entradas enlazadas')
     return 0
 

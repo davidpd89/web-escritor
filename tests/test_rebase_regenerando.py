@@ -374,3 +374,12 @@ class HerramientasSobreElArbolDeLaRamaTest(unittest.TestCase):
                 arbol_de_la_rama.enlazar(copia, rama)
             with self.assertRaises(SystemExit):
                 arbol_de_la_rama.enlazar(Path(tmp) / 'sin-scripts', rama)
+
+    def test_main_rechaza_copia_fuera_del_temporal(self):
+        import sys
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts' / 'ci'))
+        import arbol_de_la_rama
+        fuera = Path(__file__).resolve().parents[1]  # el repo no es temporal: ahí no se escriben enlaces
+        with patch.dict('os.environ', {'RUNNER_TEMP': ''}):
+            self.assertEqual(arbol_de_la_rama.main([str(fuera), str(fuera)]), 2)
+            self.assertEqual(arbol_de_la_rama.main([tempfile.gettempdir(), str(fuera)]), 2)  # la raíz misma no
