@@ -76,9 +76,6 @@ jobs:
       - name: Test scheduled-event calendar generation
         if: matrix.grupo == 'general'
         run: python tests/test-event-calendars.py
-      - name: Check the prev/next page order is up to date
-        if: matrix.grupo == 'general'
-        run: python scripts/build-page-order.py --check
       - name: Test breadcrumb parity semantics
         if: matrix.grupo == 'general'
         run: python tests/test-breadcrumb-parity.py
@@ -90,6 +87,9 @@ jobs:
 
       # Tras materializar: comprueban el árbol con lo generado en disco, igual que la puerta, que en PR ya no los
       # repite (required-merge-gate.yml, `if: github.event_name != 'pull_request'`).
+      - name: Check the prev/next page order is up to date
+        if: matrix.grupo == 'general'
+        run: python scripts/build-page-order.py --check
       - name: Check site shell is generated from navigation contract
         if: matrix.grupo == 'general'
         run: python scripts/build-site-shell.py --check

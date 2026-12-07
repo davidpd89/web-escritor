@@ -280,6 +280,23 @@ jobs:
                         fuera.append(f"{f.name}:{job.split(':')[0]} -> {script}")
         self.assertEqual(sorted(set(fuera)), [])
 
+    def test_check_de_constructor_de_generados_va_despues_de_materializar(self):
+        """07/12, corte: Ferias corría build-sitemap.py --check sin materializar y la carcasa build-site-shell --check.
+        Clase: el --check de un constructor de la cadena compara con su salida en disco, que tras el corte no viene en
+        el checkout: va detrás de materializar en su job (o no va)."""
+        import re
+        constructores = sorted({paso[0] for paso in (*mat.CREAN_RUTAS, *mat.INDEXAN)})
+        pat = re.compile(r"scripts/(" + '|'.join(map(re.escape, constructores)) + r")[^\n]*--check")
+        fuera = []
+        for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
+            for job in re.split(r'\n  (?=[A-Za-z0-9_-]+:\n)', f.read_text(encoding='utf-8'))[1:]:
+                mats = [i for i in (job.find('uses: ./.github/actions/materializar'),
+                                    job.find('uses: ./.github/actions/construir-como-despliegue')) if i >= 0]
+                mat_i = min(mats) if mats else -1
+                fuera += [f"{f.name}:{job.split(':')[0]} -> {m.group(1)}" for m in pat.finditer(job)
+                          if mat_i < 0 or mat_i > m.start()]
+        self.assertEqual(sorted(set(fuera)), [])
+
 
 class AsegurarAntesDeLaSuite(unittest.TestCase):
     """Paso 3: la suite lee lo generado del árbol; tras el corte se materializa una vez, no test a test."""
