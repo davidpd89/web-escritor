@@ -40,3 +40,28 @@ subir bugs a la web.
   pendiente de que el segador la devuelva.
 - R8, modo sombra, R4, R2, R7 y R9: en `.ci/PENDIENTES.md`, sección P0.
 - Medir otra vez el 14/12 con `consumo_actions.py --dias 7`. Objetivo: menos del 20 % de puertas rojas.
+
+## Revisión (tarde 07/12): quitar el bloqueo en vez de rodearlo
+David pidió cuestionar las reglas propias que bloquean. Se consultó a GPT con referencias de repos de sitios
+estáticos grandes con datos diarios (respuesta en el scratchpad de la sesión). Conclusión: ninguno versiona el HTML
+generado ni congela main; construyen en CI y despliegan el artefacto. Lo que bloqueaba (congelar main durante la
+carga, «Espera a la carga», StaleMerge por entradas) existía solo porque la PR de datos llevaba HTML.
+
+Decisión: hacer el corte ya (ADR 0002 sin condición previa, commit en #1924) y, en la misma PR (rama
+`feat/corte-html`):
+- `git rm --cached` de 23 174 generados más `.gitignore`. Siguen versionadas las 3 páginas `A_MANO`,
+  `data/content-registry.json` y `mapa-del-sitio/index.html`.
+- Fuera `congelar_main.py`, sus pasos en la carga y en el reaper, y el job «Espera a la carga». La puerta queda con
+  «Comprobaciones previas».
+- `publish-radar-refresh`: sin espera a la carga ni StaleMerge por entradas tras el corte.
+- Caché de la acción `materializar`: clave `generados-v2-<día Madrid>-<fuentes>`, y la huella local también lleva
+  el día.
+- +10 min de timeout en los 46 jobs que materializan.
+
+Verificaciones locales:
+- 145 tests de lo tocado: 1 fallo, un test que daba por hecho el HTML versionado; reescrito, y pasa.
+- Reconstrucción byte a byte idéntica a lo versionado (prueba anterior del corte).
+- La puerta previa completa sigue corriendo cuando se escribe esto.
+
+Riesgo: el primer build en frío de cada día cuesta ~4-8 min por job. Pendiente: construir una vez y compartir el
+artefacto.

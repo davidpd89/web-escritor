@@ -29,8 +29,8 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - [~] Reglas de CI que bloquean (veredicto GPT 07/12, R1-R9; detalle en `.ci/sesion-2026-12-07-reglas-ci.md`):
   - [~] R3 puerta previa local, #1931 con auto-merge. Tras fusionar: `python scripts/puerta_previa.py --instalar` en
     cada worktree de trabajo.
-  - [x] R1 aparcar desde la puerta: descartado. Necesita escribir en `pull_request` (barrera de seguridad) y la espera
-    ya falla en segundos y se relanza sola.
+  - [x] R1 resuelto de raíz (07/12, David: «cuestionar el pasado»): no se aparca, se quita lo que obligaba a aparcar.
+    La PR del corte (rama `feat/corte-html`) elimina la congelación de main y el job «Espera a la carga».
   - [ ] R8 rojos heredados: main-contratos publica un JSON de fallos por SHA y la puerta compara base y candidato
     por firma de fallo (un rojo que ya está en main = aviso, no bloqueo).
   - [ ] Modo sombra del selector en la CI: plan de puerta_previa frente a fallos reales, solo como aviso, durante
@@ -70,11 +70,18 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 Decisiones delegadas por David (07/12): HTML fuera de git, carga nocturna y CI las decido yo tras varias
 rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reversibilidad, prueba), y las aplico.
 
-- [ ] HTML generado fuera de git: decidido en ADR 0002 (#1924). La cadena ya existe (TESTIGO, materializar
-  --asegurar, arbol_publicado, deploy desde fuentes; QA materializa, `tests/test_corte_generados.py`).
-  Condición: #1920, #1859, #1902 fusionadas + 5 cargas verdes seguidas. Corte = una PR fuera de carga con
-  `git rm -r --cached` de GENERADOS + `.gitignore`; observar 7 noches (rutas, sitemap, Pinterest RSS, Telegram,
-  radar). filter-repo solo después, en copia y con decisión aparte.
+- [~] HTML generado fuera de git (ADR 0002, condición previa retirada el 07/12). PR del corte desde la rama
+  `feat/corte-html`, que hace cuatro cosas:
+  - `git rm --cached` de ~23 000 generados y `.gitignore` (A_MANO y el registro/mapa siguen en git);
+  - fuera la congelación de main y «Espera a la carga»;
+  - caché de materializar con el día de Madrid;
+  - +10 min en los jobs que materializan.
+  Fusionar solo fuera de una carga. Después:
+  - devolver a lista las PR con la etiqueta `congelada-por-carga` (#1924, #1859; #1892 y #1563 no se tocan);
+  - observar 7 noches: rutas, sitemap, RSS de Pinterest, Telegram, radar.
+  filter-repo solo después, en una copia y con decisión aparte.
+- [ ] Construir una vez por PR y compartir el artefacto entre jobs (hoy cada job con caché fría reconstruye).
+- [ ] `cola_fusiones.py` aún espera a la carga: tras el corte ya no hace falta; quitarlo si el corte se asienta.
 - [ ] Build incremental / capas inmutables («congelar lo viejo, entra lo nuevo»).
 
 ## Carga y robustez
