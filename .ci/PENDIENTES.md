@@ -9,7 +9,8 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 
 - Prohibidas: no fusionar #1892 (portada, espera a David), #1563, #1744, #1784, #1823, #1880.
 - #1714 (este informe) se sube solo al cerrar sesión.
-- Antes de fusionar: `python scripts/carga_en_curso.py` (rc 1 = esperar). update-branch de una PR a la vez.
+- Fusionar no espera a la carga (#1934): auto-merge siempre y `python scripts/esperar_requeridos.py <PR>` (#1935).
+  update-branch de una PR a la vez.
 
 ## Encargo de la noche 07→08/12 (David, autónomo hasta que se levante; no parar mientras corre una CI)
 
@@ -18,12 +19,13 @@ solo pestañas propias y cerrarlas), medir. Alarmas 01:45 y 06:50 (Madrid).
 1. [~] Cuellos de botella de Actions y despliegues: cuestionar normas, duplicidades, bucles, tests innecesarios.
    Objetivo: un cambio = minutos, no horas. Primero el corte (#1934); después R8, el selector, un único QA de
    navegador, construir una vez y compartir el artefacto, y `cola_fusiones` sin la espera a la carga.
-   - #1934 corte: Pagefind en la cadena (npm ci si falta) y clave de cache = huella de git (antes 3 claves por
-     SHA y 87 min de runner por PR en materializar). CI en curso; fusionar al verde (carga 47879550868 terminó OK).
-   - Rama `feat/cola-sin-espera-carga` (249d833, apilada sobre el corte): la cola deja de esperar la ventana de
-     carga (hasta 6 h). Abrir la PR contra main en cuanto entre #1934.
-2. [~] Todas las PR pendientes subidas y funcionando. Fusionadas: #1925, #1920, #1914, #1923, #1902, #1931.
-   Quedan #1924 y #1859 (en borrador: sacarlas y auto-merge tras el corte).
+   - #1934 corte FUSIONADO (2c5bb13): lo generado fuera de git, sin congelación ni espera a la carga.
+   - [~] #1935: cola sin espera a la carga, `esperar_requeridos.py`, puerta previa a 5 min. Auto-merge.
+   - [ ] Siguiente: construir una vez por PR y compartir el artefacto entre jobs; un único QA de navegador.
+2. [~] PR pendientes. Fusionadas: #1925, #1920, #1914, #1923, #1902, #1931, #1934. #1859 cerrada → #1936 (SEO sin
+   .html, con ?v= de páginas a mano y QA de navegación materializando). #1924 (ADR método, lecciones y guarda
+   al día con el corte). Las tres con auto-merge. #1928 (paquete-19) verde: pendiente de que David diga si se
+   fusiona (misma serie que #1880/#1823, vetadas).
 3. [ ] Esta lista entera, de forma autónoma.
 4. [~] Vigilar la carga nocturna (run 47879550868 terminó en success; #1933 fusionada; cron 00:17 UTC) y arreglar sus fallos.
 5. [ ] SEO del catálogo: el mejor posicionamiento e información de cada libro, para que quien busque un libro (en
@@ -109,7 +111,9 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   - observar 7 noches: rutas, sitemap, RSS de Pinterest, Telegram, radar.
   filter-repo solo después, en una copia y con decisión aparte.
 - [ ] Construir una vez por PR y compartir el artefacto entre jobs (hoy cada job con caché fría reconstruye).
-- [ ] `cola_fusiones.py` aún espera a la carga: tras el corte ya no hace falta; quitarlo si el corte se asienta.
+- [~] `cola_fusiones.py` sin espera a la carga: en #1935. Luego limpiar código muerto previo al corte
+  (congelar_main, carga_en_curso en inicio.py, etiqueta congelada-con-auto-merge).
+- [ ] Paridad de filtros en páginas profundas: fallo intermitente visto el 07/12; reproducir y cubrir la clase.
 - [ ] Build incremental / capas inmutables («congelar lo viejo, entra lo nuevo»).
 
 ## Carga y robustez
