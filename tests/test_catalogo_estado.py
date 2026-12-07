@@ -50,6 +50,65 @@ class EstadoTest(unittest.TestCase):
             estado.guardar('dos')
         self.assertNotIn(sobrante, run('ls-tree', '--name-only', 'refs/heads/catalogo-estado', cwd=self.remote))
 
+    def test_restaurar_borra_la_foto_de_revision_que_el_remoto_ya_no_tiene(self):
+        """#1369: la foto de revisión también es estado gestionado; una sobrante de un intento anterior la tomaría
+        guardar() como la última y catalogo_amazon como la anterior. Los crudos no son estado: se quedan."""
+        a = self.repos[0]
+        with self.use(a):
+            work = a / '.local/catalogo'
+            (work / 'revision').mkdir(parents=True)
+            (work / 'semillas.json').write_text('{"cola": []}', encoding='utf-8')
+            (work / 'revision/foto-2026-11-05.json').write_text('{}', encoding='utf-8')
+            estado.guardar('uno')
+            (work / 'revision/foto-2026-11-09.json').write_text('{"viejo": true}', encoding='utf-8')
+            (work / 'raw').mkdir()
+            (work / 'raw/2026-11-09.jsonl').write_text('crudo', encoding='utf-8')
+            estado.restaurar()
+            self.assertFalse((work / 'revision/foto-2026-11-09.json').exists(), 'la foto sobrante sobrevivió')
+            self.assertTrue((work / 'revision/foto-2026-11-05.json').exists())
+            self.assertTrue((work / 'raw/2026-11-09.jsonl').exists(), 'los crudos locales no se tocan')
+            estado.guardar('dos')
+        self.assertIn('foto-2026-11-05.json', run('ls-tree', '-r', '--name-only', 'refs/heads/catalogo-estado',
+                                                  cwd=self.remote))
+
+    def test_guardar_no_pisa_el_estado_que_otro_publico_desde_el_restaurar(self):
+        """#1369: A y B restauran lo mismo y B guarda primero. El árbol de A encima de B sería fast-forward pero
+        borraría el avance de B: A se detiene sin publicar. Si el estado lo comparte, A puede volver a restaurar."""
+        a, b = self.repos
+        with self.use(a):
+            (a / '.local/catalogo').mkdir(parents=True)
+            (a / '.local/catalogo/semillas.json').write_text('{"cola": [1, 2]}', encoding='utf-8')
+            estado.guardar('inicial')
+            estado.restaurar()
+        with self.use(b):
+            estado.restaurar()
+            (b / '.local/catalogo/semillas.json').write_text('{"cola": [2]}', encoding='utf-8')
+            de_b = estado.guardar('b consume 1')
+        with self.use(a):
+            (a / '.local/catalogo/sellos.json').write_text('{"a": 1}', encoding='utf-8')
+            with self.assertRaises(estado.EstadoDesfasado):
+                estado.guardar('a con estado viejo')
+        self.assertEqual(run('rev-parse', 'refs/heads/catalogo-estado', cwd=self.remote), de_b, 'A no publicó')
+        with self.use(a):
+            estado.restaurar()
+            self.assertEqual((a / '.local/catalogo/semillas.json').read_text(encoding='utf-8'), '{"cola": [2]}')
+            (a / '.local/catalogo/sellos.json').write_text('{"a": 1}', encoding='utf-8')
+            estado.guardar('a sobre lo de b')
+            self.assertEqual(estado.leer('semillas.json'), b'{"cola": [2]}')
+
+    def test_guardar_sin_restaurar_no_pisa_una_rama_con_estado(self):
+        """#1369: quien parte de cero (sin restaurar) tampoco borra el estado que ya hay en la rama."""
+        a, b = self.repos
+        with self.use(a):
+            (a / '.local/catalogo').mkdir(parents=True)
+            (a / '.local/catalogo/semillas.json').write_text('{"cola": [1]}', encoding='utf-8')
+            estado.guardar('a')
+        with self.use(b):
+            (b / '.local/catalogo').mkdir(parents=True)
+            (b / '.local/catalogo/sellos.json').write_text('{}', encoding='utf-8')
+            with self.assertRaises(estado.EstadoDesfasado):
+                estado.guardar('b sin restaurar')
+
     def test_first_run_starts_empty_and_saves_then_restores_elsewhere(self):
         a, b = self.repos[0], self.repos[1]
         with self.use(a):
