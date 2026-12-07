@@ -87,6 +87,9 @@ jobs:
             !/assets/no usadas/
       - uses: actions/setup-python@v7
         with: {python-version: '3.13'}
+      # La paridad fuente/salida lee lo publicado: tras el corte (ADR 0002) no viene en el checkout.
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
       - name: Validate publisher source
         run: python3 scripts/build-editoriales.py --data data/editoriales.json --output . --check
       - name: Validate opportunity source
@@ -125,8 +128,6 @@ jobs:
       - name: Install Playwright OS deps only (browser cached)
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: bash scripts/ci/playwright-install-deps.sh deps chromium
-      - name: Materializar generados
-        uses: ./.github/actions/materializar
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
 
