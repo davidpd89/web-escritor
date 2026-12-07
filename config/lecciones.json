@@ -82,9 +82,9 @@
       "id": "listas-a-mano-vs-ruleset",
       "clase": "CI",
       "invariante": "Ninguna lista de checks obligatorios se mantiene a mano: se lee del ruleset de GitHub.",
-      "control": ["scripts/publish-radar-refresh.py"],
-      "nota": "El test tests/test_radar_required_jobs_ruleset.py llega con #1923; al fusionarla, pasar a automatica.",
-      "estado": "revision-manual"
+      "control": ["scripts/publish-radar-refresh.py",
+        "tests/test_radar_required_jobs_ruleset.py"],
+      "estado": "automatica"
     },
     {
       "id": "contrato-fuera-de-puerta",
