@@ -107,13 +107,19 @@ def asegurar_dependencias(root: Path = ROOT) -> None:
     despliegue. PIP_BREAK_SYSTEM_PACKAGES: el python3 del sistema del runner es «externally managed» (PEP 668)."""
     try:
         import PIL  # noqa: F401
-        return
     except ImportError:
-        pass
-    print('  pip install scripts/requirements.txt (falta Pillow)', flush=True)
-    subprocess.run([sys.executable, '-m', 'pip', 'install', '--quiet', '--only-binary', ':all:', '--require-hashes',
-                    '--requirement', 'scripts/requirements.txt'], cwd=root, check=True,
-                   env={**os.environ, 'PIP_BREAK_SYSTEM_PACKAGES': '1'})
+        print('  pip install scripts/requirements.txt (falta Pillow)', flush=True)
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '--quiet', '--only-binary', ':all:', '--require-hashes',
+                        '--requirement', 'scripts/requirements.txt'], cwd=root, check=True,
+                       env={**os.environ, 'PIP_BREAK_SYSTEM_PACKAGES': '1'})
+    # La cadena termina en build-pagefind-index.py, que usa el binario de npm (npx --no-install). 07/12: check-links y
+    # check-asset-versions se materializan solos vía arbol_publicado sin npm ci y caían en Pagefind. Mismo criterio que
+    # Pillow: lo instala la cadena, no cada job.
+    binario = root / 'node_modules' / '.bin' / ('pagefind.cmd' if os.name == 'nt' else 'pagefind')
+    if not binario.exists() and (root / 'package-lock.json').exists():
+        print('  npm ci (falta el binario de Pagefind)', flush=True)
+        subprocess.run(['npm.cmd' if os.name == 'nt' else 'npm', 'ci', '--ignore-scripts', '--no-audit', '--no-fund'],
+                       cwd=root, check=True)
 
 
 def construir(root: Path = ROOT, antes_de_indexar=None) -> None:

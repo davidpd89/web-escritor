@@ -298,6 +298,33 @@ jobs:
         self.assertEqual(sorted(set(fuera)), [])
 
 
+class DependenciasDeLaCadena(unittest.TestCase):
+    def test_sin_binario_de_pagefind_la_cadena_hace_npm_ci(self):
+        """07/12, corte: check-links y check-asset-versions materializan vía arbol_publicado sin npm ci y Pagefind
+        caía con «npx canceled due to missing packages». Clase: la cadena instala lo que necesita (como Pillow)."""
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'package-lock.json').write_text('{}', encoding='utf-8')
+            with mock.patch.object(mat.subprocess, 'run') as run:
+                mat.asegurar_dependencias(root)
+            npm = [c for c in run.call_args_list if 'ci' in c.args[0] and c.args[0][0].startswith('npm')]
+            self.assertEqual(len(npm), 1)
+            self.assertIn('--ignore-scripts', npm[0].args[0])
+
+    def test_con_binario_no_reinstala(self):
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'package-lock.json').write_text('{}', encoding='utf-8')
+            b = root / 'node_modules' / '.bin'
+            b.mkdir(parents=True)
+            (b / ('pagefind.cmd' if mat.os.name == 'nt' else 'pagefind')).write_text('', encoding='utf-8')
+            with mock.patch.object(mat.subprocess, 'run') as run:
+                mat.asegurar_dependencias(root)
+            self.assertFalse([c for c in run.call_args_list if c.args[0][0].startswith('npm')])
+
+
 class AsegurarAntesDeLaSuite(unittest.TestCase):
     """Paso 3: la suite lee lo generado del árbol; tras el corte se materializa una vez, no test a test."""
 
