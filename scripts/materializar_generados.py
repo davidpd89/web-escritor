@@ -101,7 +101,23 @@ def registrar_rutas_nuevas(root: Path = ROOT) -> list[str]:
     return nuevas
 
 
+def asegurar_dependencias(root: Path = ROOT) -> None:
+    """La cadena importa Pillow (build-reading-catalogue.py). Tras el corte, cualquier job que lea el árbol publicado
+    construye, también los que no instalan requirements: se instala aquí, en un solo sitio, con los mismos hashes que el
+    despliegue. PIP_BREAK_SYSTEM_PACKAGES: el python3 del sistema del runner es «externally managed» (PEP 668)."""
+    try:
+        import PIL  # noqa: F401
+        return
+    except ImportError:
+        pass
+    print('  pip install scripts/requirements.txt (falta Pillow)', flush=True)
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '--quiet', '--only-binary', ':all:', '--require-hashes',
+                    '--requirement', 'scripts/requirements.txt'], cwd=root, check=True,
+                   env={**os.environ, 'PIP_BREAK_SYSTEM_PACKAGES': '1'})
+
+
 def construir(root: Path = ROOT, antes_de_indexar=None) -> None:
+    asegurar_dependencias(root)
     for script, *args in CREAN_RUTAS:
         _py(root, script, *args)
     (antes_de_indexar or registrar_rutas_nuevas)(root)
