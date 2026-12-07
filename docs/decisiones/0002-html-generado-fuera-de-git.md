@@ -68,11 +68,18 @@ Alternativa 4, por fases. Cada fase es una PR reversible:
    - Despliegue desde las fuentes.
    - Interruptor `TESTIGO`.
    - QA materializa (control: `tests/test_corte_generados.py`).
-2. **Condición para cortar:**
-   - las PR prioritarias (#1920, #1859, #1902) fusionadas;
-   - 5 cargas nocturnas seguidas en verde sin intervención.
-3. **Corte**, en una sola PR fuera de una carga:
-   - `git rm -r --cached` de `GENERADOS`, testigo incluido, y esas rutas a `.gitignore`;
+2. **Sin condición previa** (revisado el 07/12). La espera a «5 cargas verdes» era una regla propia que bloqueaba
+   lo mismo que el corte arregla: congelar main durante la carga, «Espera a la carga» y los StaleMerge existen solo
+   porque la PR de datos lleva HTML. Repos de referencia con el mismo patrón (build en deploy) no versionan lo
+   generado ni congelan main. Se corta ya; la vuelta atrás es revertir una PR.
+3. **Corte**, en una sola PR fusionada fuera de una carga:
+   - `git rm -r --cached` de `GENERADOS` (unos 23 000 ficheros, testigo incluido) y esas rutas a `.gitignore`. Las
+     tres páginas de `recomendaciones/` escritas a mano (`A_MANO`) siguen en git; `data/content-registry.json` y
+     `mapa-del-sitio/index.html` también (contenido a mano que un builder reescribe: `REGENERADOS_VERSIONADOS`);
+   - fuera la congelación de main (`congelar_main.py`, sus pasos en la carga y en el reaper) y el job «Espera a la
+     carga» de la puerta: tras el corte no protegen nada;
+   - la caché de la acción `materializar` lleva el día de Madrid en la clave (los builders lo leen), y los jobs que
+     materializan tienen +10 min de margen para la caché fría;
    - la CI de esa PR ya corre en modo «tras el corte»;
    - `asegurar`, `materializar` y `arbol_publicado` construyen lo generado.
 4. **Observación**, 7 noches:
