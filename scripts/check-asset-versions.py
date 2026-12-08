@@ -187,7 +187,7 @@ TRACKED_ASSETS = {
     "v1-editorial-interior-v4.js": "15",
     "reading-list.css": "2",
     "reading-catalogue.css": "46",
-    "reading-catalogue.js": "57",
+    "reading-catalogue.js": "58",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "2",
     "v1-samuel.css": "2",
