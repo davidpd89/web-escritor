@@ -50,7 +50,12 @@ RECORRE_WORKFLOWS = re.compile(r"\.github/workflows|['\"]workflows['\"]")
 RECORRE_CARPETA = {c: re.compile(rf"['\"/]{c}['\"]?\s*\)?\s*\.(?:r?glob|iterdir|walk)\(|{c}/\*|{c}/\*\*")
                    for c in ('scripts', 'tests')}
 PIDE_RECOMENDACIONES = re.compile(r'No such file or directory: .{0,200}recomendaciones')
-PLAZO_S =int(os.environ.get('CONTRATO_TIMEOUT_S', '900'))
+# Tras el corte (ADR 0002) lo generado local (recomendaciones/, editoriales/, pagefind/) puede ir por detrás de
+# main: un contrato que falla sobre ello avisa y lo decide la CI, que materializa lo de main (07/12: Pagefind
+# desfasado tumbó la puerta dos veces sin relación con el cambio).
+LEE_GENERADO = re.compile(r'recomendaciones/|editoriales/|pagefind', re.I)
+# La puerta da respuesta rápida; un contrato lento lo corre igual la CI. 900 s por contrato la hacía de >10 min.
+PLAZO_S = int(os.environ.get('CONTRATO_TIMEOUT_S', '300'))
 GANCHO = """#!/bin/sh
 # Instalado por scripts/puerta_previa.py --instalar: corre la puerta previa del worktree que hace push.
 # Las ramas que aún no tienen el script pasan sin más.
@@ -175,6 +180,10 @@ def correr_uno(contrato: str, raiz: Path, temporal: Path) -> tuple[str, int, flo
     base = temporal / Path(contrato).stem
     # pytest parte PYTEST_ADDOPTS como un shell: con barras invertidas la ruta acababa dentro del repo.
     entorno['PYTEST_ADDOPTS'] = f'--basetemp={base.as_posix()}'
+    # La CI corre en Linux (UTF-8); en Windows un print de «→» con la salida capturada daba UnicodeEncodeError
+    # cp1252 y un rojo local que la CI nunca ve (test_regenerar_pr, 07/12).
+    entorno['PYTHONUTF8'] = '1'
+    entorno['PYTHONIOENCODING'] = 'utf-8'
     orden = ([sys.executable, contrato] if Path(contrato).name.startswith('test-')
              else [sys.executable, 'scripts/run-unittest-contract.py', contrato])
     t = time.monotonic()
@@ -219,7 +228,7 @@ def main(argv: list[str] | None = None) -> int:
     if a.lista or not elegidos:
         return 0
 
-    fallos, sin_recomendaciones = [], []
+    fallos, sin_recomendaciones, lentos = [], [], []
     with tempfile.TemporaryDirectory(prefix='puerta-previa-', ignore_cleanup_errors=True) as tmp:
         (Path(tmp) / 'pytest').mkdir()
         arbol = raiz
@@ -234,7 +243,10 @@ def main(argv: list[str] | None = None) -> int:
                 for contrato, rc, segundos, salida in pool.map(
                         lambda c: correr_uno(c, arbol, Path(tmp) / 'pytest'), elegidos):
                     print(f'{"ok " if rc == 0 else "FALLA"} {segundos:5.0f} s  {contrato}')
-                    if rc and arbol != raiz and PIDE_RECOMENDACIONES.search(salida):
+                    if rc == 124:
+                        lentos.append(contrato)
+                    elif rc and (arbol != raiz and PIDE_RECOMENDACIONES.search(salida)
+                                 or LEE_GENERADO.search(salida)):
                         sin_recomendaciones.append(contrato)
                     elif rc:
                         fallos.append((contrato, salida))
@@ -244,8 +256,11 @@ def main(argv: list[str] | None = None) -> int:
     for contrato, salida in fallos:
         print(f'\n===== {contrato} =====\n{salida[-4000:]}')
     if sin_recomendaciones:
-        print(f'\naviso: {len(sin_recomendaciones)} contrato(s) leen recomendaciones/ (~1 GB, fuera del árbol de '
-              f'prueba); los comprobará la CI: {", ".join(sin_recomendaciones)}')
+        print(f'\naviso: {len(sin_recomendaciones)} contrato(s) leen lo generado, que en local puede ir por detrás '
+              f'de main; los comprobará la CI: {", ".join(sin_recomendaciones)}')
+    if lentos:
+        print(f'\naviso: {len(lentos)} contrato(s) sin terminar en {PLAZO_S} s; los comprobará la CI: '
+              f'{", ".join(lentos)}')
     if fallos:
         print(f'\npuerta previa: {len(fallos)} contrato(s) fallan; arréglalos antes del push '
               '(la CI los correrá igual y la vuelta cuesta ~30 min).', file=sys.stderr)

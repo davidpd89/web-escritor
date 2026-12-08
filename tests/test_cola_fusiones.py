@@ -1,14 +1,11 @@
-"""Contrato de la cola de fusiones: main no se mueve durante la carga nocturna de libros.
+"""Contrato de la cola de fusiones: en serie, sin rama vieja, y sin esperar a la carga nocturna.
 
-18/11: la cola local fusionó #1433 con el lote 2 en curso (tope de espera que acababa fusionando) y el publicador
-tuvo que cerrar su PR y repetir la CI. Aquí se fija la regla y que toda puesta al día y toda fusión pasan por ella.
+07/12: tras el corte del HTML (ADR 0002) la PR de la carga no cae en StaleMerge porque main avance; la espera a la
+ventana de carga (regla de 18/11) se quitó. Si vuelve, la carga ha vuelto a depender de main quieto: revisar el corte.
 """
-import ast
 import datetime as dt
 import importlib.util
 from pathlib import Path
-
-import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location('cola_fusiones', ROOT / 'scripts/cola_fusiones.py')
@@ -21,41 +18,16 @@ def a(hhmm):
     return dt.datetime(2026, 11, 18, h, m, tzinfo=dt.timezone.utc)
 
 
-def test_ventana_de_carga_bloquea_aunque_no_haya_carga():
-    for hora in ('00:00', '00:17', '03:17', '05:29'):
-        assert not cola.main_puede_moverse(a(hora), 0), hora
+def test_la_cola_no_espera_a_la_carga():
+    texto = (ROOT / 'scripts/cola_fusiones.py').read_text(encoding='utf-8')
+    for freno in ('esperar_main_libre', 'carga_en_curso', 'VENTANA_CARGA', 'main_puede_moverse'):
+        assert freno not in texto, f'{freno}: la cola vuelve a esperar a la carga (quitado el 07/12 con el corte)'
 
 
-def test_carga_viva_bloquea_de_dia_y_sin_tope():
-    for vivas in (1, 2):
-        assert not cola.main_puede_moverse(a('09:00'), vivas)
-    assert not cola.main_puede_moverse(a('09:00'), None), 'si gh falla no se sabe si hay carga: no se mueve main'
-    assert cola.main_puede_moverse(a('05:30'), 0)
-    assert cola.main_puede_moverse(a('23:59'), 0)
-
-
-def test_crons_de_la_carga_caen_en_la_ventana():
-    wf = yaml.safe_load((ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8'))
-    disparos = (wf.get('on') or wf.get(True))['schedule']
-    inicio, fin = cola.VENTANA_CARGA
-    for d in disparos:
-        minuto, hora = d['cron'].split()[:2]
-        t = dt.time(int(hora), int(minuto))
-        assert inicio <= t < fin, f'cron {d["cron"]} fuera de VENTANA_CARGA: amplía la ventana o mueve el cron'
-
-
-def test_toda_puesta_al_dia_y_fusion_espera_a_main_libre():
-    arbol = ast.parse((ROOT / 'scripts/cola_fusiones.py').read_text(encoding='utf-8'))
-    for f in (n for n in ast.walk(arbol) if isinstance(n, ast.FunctionDef)):
-        espera = None
-        for nodo in sorted((n for n in ast.walk(f) if isinstance(n, ast.Call)), key=lambda n: (n.lineno, n.col_offset)):
-            nombre = getattr(nodo.func, 'id', getattr(nodo.func, 'attr', ''))
-            if nombre == 'esperar_main_libre':
-                espera = nodo.lineno
-            args = [x.value for x in nodo.args if isinstance(x, ast.Constant)]
-            if nombre == 'gh' and ('merge' in args or 'update-branch' in args):
-                assert espera is not None, f'{f.name}:{nodo.lineno} mueve main sin esperar_main_libre antes'
-                espera = None  # cada movimiento necesita su propia espera (la carga puede empezar entre medias)
+def test_el_corte_sigue_vigente():
+    """La premisa de no esperar: lo generado fuera de git, así que main no cambia entradas de la PR de la carga."""
+    radar = (ROOT / 'scripts/publish-radar-refresh.py').read_text(encoding='utf-8')
+    assert 'if not materializar.versionado():\n        return []' in radar
 
 
 def test_estado_checks_requerido_ausente_es_pendiente():
@@ -112,7 +84,6 @@ def entorno(monkeypatch, tmp_path):
     def montar(falso):
         monkeypatch.setattr(cola, 'gh', falso)
         monkeypatch.setattr(cola, 'estado_pr', lambda n: falso.checks)
-        monkeypatch.setattr(cola, 'esperar_main_libre', lambda que, plazo=None: None)
         monkeypatch.setattr(cola.time, 'sleep', lambda s: None)
         monkeypatch.setattr(cola, 'LOG', tmp_path / 'cola.log')
         monkeypatch.setattr(cola, 'ROJAS', tmp_path / 'rojas.txt')
@@ -177,14 +148,6 @@ def test_diferida_conserva_la_pr_en_cola_y_sale_con_codigo_propio(monkeypatch, t
     monkeypatch.setattr(cola, 'procesar', diferir)
     assert cola.bucle() == cola.DIFERIDA != 0
     assert lista.read_text(encoding='utf-8').split() == ['7', '8']
-
-
-def test_espera_de_main_libre_tiene_plazo(monkeypatch, tmp_path):
-    monkeypatch.setattr(cola, 'cargas_vivas', lambda: 1)
-    monkeypatch.setattr(cola, 'LOG', tmp_path / 'cola.log')
-    monkeypatch.setattr(cola.time, 'sleep', lambda s: None)
-    with pytest.raises(cola.Diferida, match='no quedó libre'):
-        cola.esperar_main_libre('fusiono #7', plazo=0)
 
 
 def test_gh_colgado_no_espera_para_siempre(monkeypatch):

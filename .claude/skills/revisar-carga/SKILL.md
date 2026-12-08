@@ -1,12 +1,12 @@
 ---
 name: revisar-carga
-description: "Usar antes de abrir o fusionar cualquier PR que toque la carga nocturna de libros (scripts/refresh-reading-catalogue.py, reading_*, materializar, git_estado, check-reading-data, workflows reading-*, tests/test_reading_*). Revisión de código, CI local y ensayo dry_run."
+description: "Usar antes de abrir o fusionar cualquier PR que toque la carga nocturna de libros (scripts/refresh-reading-catalogue.py, reading_*, materializar, git_estado, check-reading-data, workflows reading-*, tests/test_reading_*). Revisión de código, contratos, tests de lo tocado y CI en Actions."
 ---
 
 # Revisar un cambio de la carga nocturna
 
 La carga es: API → transformar → subir. Cada cambio pasa estas cuatro puertas, en orden. No se abre la PR
-si falla una; no se fusiona sin el ensayo.
+si falla una de las tres primeras; no se fusiona sin la CI verde.
 
 1. **Revisión de código.** `/code-review high` sobre la rama (o pedir a Codex `@codex review` en la PR).
    En la PR revisan además, gratis y sin hacer commits, CodeRabbit (`@coderabbitai review`) y Codex.
@@ -19,14 +19,15 @@ si falla una; no se fusiona sin el ensayo.
    y dejar en `<ruta.json>` una lista vacía (`[]`). Toda comprobación que corra en la CI de la PR sobre datos de
    libros debe existir también como contrato `tests/test_*_smoke.py` que **nombre los ids** de los libros que
    fallan, para que `assemble` los aparte en vez de tumbar el lote (un `test_market_*.py` no lo sustituye).
-3. **CI local.** `python scripts/local-ci.py --baseline`. Solo cuentan los fallos nuevos frente a main.
-4. **Ensayo real.** Tras subir la rama:
-   `gh workflow run reading-catalogue-sync.yml --ref <rama> -f dry_run=true`
-   y comprobar que el run termina en verde con el resumen de libros esperado. Un run lanzado no es un
-   run aprobado.
+3. **Pruebas locales dirigidas.** Solo los tests de lo tocado (`python tests/test_<lo_tocado>.py`). La CI completa
+   corre en Actions sobre la PR: esperar a que termine en verde (UNSTABLE no vale). Un run lanzado no es un run
+   aprobado.
+4. **Prueba real.** La prueba de la carga es la siguiente carga de verdad tras fusionar: revisar su run y su PR de
+   datos. No se lanzan ensayos de la carga: bloquean «Espera a la carga» en todas las PR durante ~75 min (05/12;
+   lo impide `scripts/agente/guarda.py`).
 
-Al fusionar: no durante una ingesta activa (`gh run list -w reading-catalogue-sync.yml -s in_progress`);
-update-branch de una PR cada vez.
+Al fusionar: no durante una carga (`python scripts/carga_en_curso.py`, código 0 = libre); update-branch de una PR
+cada vez.
 
 ## Al revisar, buscar sobre todo
 

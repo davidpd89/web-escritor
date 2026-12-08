@@ -1,7 +1,7 @@
 """Cola de fusiones en serie (sustituye a los `.ci/cola.sh` + `.ci/cola_estado.py` locales, que no estaban versionados).
 
 Lee la primera PR de `.ci/cola.txt`, la pone al día con main (una PR cada vez: update-branch en serie), espera a que
-los checks requeridos del ruleset estén presentes y terminados, espera a que main pueda moverse, fusiona y la quita
+los checks requeridos del ruleset estén presentes y terminados, fusiona y la quita
 de la lista. Si una PR no sale en verde o no se puede fusionar, pasa a `.ci/cola-rojas.txt` y sigue. Log en
 `.ci/cola.log`.
 
@@ -9,11 +9,11 @@ de la lista. Si una PR no sale en verde o no se puede fusionar, pasa a `.ci/cola
   python scripts/cola_fusiones.py --estado N # imprime pendiente / verde / roja <detalle> para la PR N
   echo N >> .ci/cola.txt                     # añadir una PR
 
-Regla de main quieto (18/11): la carga nocturna de libros publica con una PR que repite su CI (~75 min) si main
-avanza; y cada puesta al día lanza ~50 jobs que dejan la carga sin runner. La cola antigua esperaba con tope (200 min)
-y al agotarlo FUSIONABA: #1433 entró en main a las 04:05Z con el lote 2 en curso y costó una hora más; de madrugada
-dejó el `intake` 15 min en cola. Aquí `main_puede_moverse` decide las dos cosas (poner al día y fusionar), sin tope:
-nunca en la ventana de carga ni con una carga en curso o en cola. Contrato: tests/test_cola_fusiones.py.
+Sin espera a la carga (07/12, tras el corte del HTML, ADR 0002): la regla de «main quieto» de 18/11 existía porque
+cada avance de main con entradas de lo generado tumbaba la PR de la carga en StaleMerge y repetía su CI (~75 min).
+Con lo generado fuera de git, `main_cambio_entradas` ya no devuelve nada y la PR de la carga solo toca data/: con
+strict=false se fusiona aunque main avance. Esperar a la ventana de carga (hasta 6 h) era freno sin riesgo detrás.
+Una PR que sí choque con data/ queda DIRTY y la cola la difiere (abajo), igual que cualquier otra.
 
 Sin rama vieja (CI-023, 06/12): el ruleset no exige rama al día (strict=false), así que la cola es quien lo
 garantiza. Tras update-branch se vuelve a leer cabeza, main y mergeStateStatus; solo se fusiona si la PR está CLEAN,
@@ -30,35 +30,17 @@ import sys
 import time
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import gh_listas  # noqa: E402
-import carga_en_curso  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = 'davidpd89/web-escritor'
-CARGA = 'reading-catalogue-sync.yml'
-# Cron de la carga 00:17 UTC con respaldos 01:47 y 03:17; encadena lotes hasta ~05:30.
-VENTANA_CARGA = (dt.time(0, 0), dt.time(5, 30))
 LISTA, ROJAS, LOG = ROOT / '.ci/cola.txt', ROOT / '.ci/cola-rojas.txt', ROOT / '.ci/cola.log'
 VALIDOS = ('SUCCESS', 'SKIPPED', 'NEUTRAL')
 GH_TIMEOUT = 120            # s por llamada a gh: un gh colgado no deja la cola esperando para siempre
-PLAZO_MAIN_LIBRE = 6 * 3600  # s; vencido -> DIFERIDA (no un while True sin fin)
 DIFERIDA = 3                # código de salida: la primera PR sigue en la cola, reanudar más tarde
 
 
 class Diferida(Exception):
     """La PR no se puede fusionar con seguridad ahora; se conserva en la cola."""
-
-
-def main_puede_moverse(ahora_utc, cargas_vivas):
-    """True si se puede poner al día o fusionar una PR: fuera de la ventana de carga y sin carga en curso/cola.
-
-    `cargas_vivas` es None si no se pudo consultar (gh caído): entonces no se mueve nada.
-    """
-    inicio, fin = VENTANA_CARGA
-    if inicio <= ahora_utc.time() < fin:
-        return False
-    return cargas_vivas == 0
 
 
 def estado_checks(rollup, requeridos):
@@ -104,31 +86,9 @@ def estado_pr(numero):
     return estado_checks(rollup, requeridos())
 
 
-def cargas_vivas():
-    try:
-        # Todas: con el --limit por defecto (20) una cola larga contaba de menos; Truncada -> None (no se sabe).
-        # Todo flujo que escribe en main (carga y radar, carga_en_curso.FLUJOS): fusionar durante la CI del radar lo
-        # tumbaba en StaleMerge y la carga de la noche fallaba por radar caducado (04/12, run 47272756287).
-        return sum(len(gh_listas.lista(lambda *a: gh(*a).stdout, 'run', 'list', '--workflow', flujo, '--status', s,
-                                       '--json', 'databaseId', tope=100))
-                   for flujo in carga_en_curso.FLUJOS for s in ('in_progress', 'queued'))
-    except (RuntimeError, ValueError):
-        return None
-
-
 def say(msg):
     with LOG.open('a', encoding='utf-8') as f:
         f.write(f'{dt.datetime.now(dt.timezone.utc):%Y-%m-%dT%H:%M:%SZ} {msg}\n')
-
-
-def esperar_main_libre(que, plazo=None):
-    plazo = PLAZO_MAIN_LIBRE if plazo is None else plazo
-    limite = time.monotonic() + plazo
-    while not main_puede_moverse(dt.datetime.now(dt.timezone.utc), cargas_vivas()):
-        if time.monotonic() >= limite:
-            raise Diferida(f'main no quedó libre en {plazo // 60} min: no {que}')
-        say(f'ventana/carga activa: no {que}')
-        time.sleep(300)
 
 
 def foto(numero):
@@ -170,7 +130,6 @@ def apartar(numero, motivo):
 
 def procesar(numero):
     """'fusionada' o 'apartada' (roja: sale de la cola). Lanza Diferida si no es seguro seguir (se conserva)."""
-    esperar_main_libre(f'pongo al día #{numero}')
     puesta = gh('pr', 'update-branch', str(numero), check=False)
     validada = foto(numero)
     if puesta.returncode:
@@ -199,7 +158,6 @@ def procesar(numero):
     if e != 'verde':
         apartar(numero, f'no está en verde ({e})')
         return 'apartada'
-    esperar_main_libre(f'fusiono #{numero}')
     motivo = 'sin leer'
     for _ in range(10):
         motivo = motivo_para_no_fusionar(validada, foto(numero))
