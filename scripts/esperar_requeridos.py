@@ -1,0 +1,89 @@
+"""Espera solo a los checks obligatorios del ruleset de main y nada más.
+
+07/12: #1934 tardó horas porque se esperaba a toda la CI, también a los checks no obligatorios, y cada vigilante se
+montaba a mano (uno dio FIN con 0 checks). Este script lee del ruleset qué es obligatorio y sale:
+
+  0  todos los obligatorios en verde (fusionar ya; lo no obligatorio se arregla después en main)
+  1  un obligatorio en rojo (lo nombra: arreglar la clase de fallo, no esperar al resto)
+  2  sin respuesta en --plazo minutos
+
+Uso: python scripts/esperar_requeridos.py 1935 [--plazo 90] [--fusionar]
+"""
+import argparse
+import json
+import subprocess
+import sys
+import time
+
+REPO = 'davidpd89/web-escritor'
+
+
+def numero_pr(pr) -> str:
+    """El número como texto, solo si es un entero positivo: nada más llega a gh."""
+    n = int(pr)
+    if n <= 0:
+        raise ValueError(f'número de PR no válido: {pr!r}')
+    return str(n)
+
+
+def gh(*args: str) -> str:
+    return subprocess.run(['gh', *args], capture_output=True, text=True, encoding='utf-8', check=True).stdout
+
+
+def obligatorios(rama: str = 'main') -> set[str]:
+    reglas = json.loads(gh('api', f'repos/{REPO}/rules/branches/{rama}'))
+    return {c['context'] for r in reglas if r.get('type') == 'required_status_checks'
+            for c in r['parameters']['required_status_checks']}
+
+
+def estado(pr: int, requeridos: set[str]) -> tuple[list[str], list[str]]:
+    """(rojos, pendientes) entre los obligatorios. Un obligatorio que aún no aparece cuenta como pendiente."""
+    checks = json.loads(_checks(pr))
+    vistos: dict[str, str] = {}
+    for c in checks:
+        if c['name'] in requeridos:
+            # Un check relanzado aparece dos veces: manda el peor que siga vivo o el último verde.
+            previo = vistos.get(c['name'])
+            if previo != 'pass' or c['bucket'] == 'pass':
+                vistos[c['name']] = c['bucket']
+    rojos = sorted(n for n, b in vistos.items() if b in ('fail', 'cancel'))
+    pendientes = sorted(n for n in requeridos if vistos.get(n) not in ('pass', 'skipping', 'fail', 'cancel'))
+    return rojos, pendientes
+
+
+def _checks(pr: int) -> str:
+    # gh pr checks sale con código 8 mientras hay pendientes y 1 con rojos: no es un error de la llamada.
+    r = subprocess.run(['gh', 'pr', 'checks', numero_pr(pr), '-R', REPO, '--json', 'name,bucket'],
+                       capture_output=True, text=True, encoding='utf-8')
+    return r.stdout or '[]'
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument('pr', type=int)
+    ap.add_argument('--plazo', type=float, default=120, help='minutos')
+    ap.add_argument('--cada', type=float, default=60, help='segundos entre consultas')
+    ap.add_argument('--fusionar', action='store_true', help='squash en cuanto lo obligatorio esté verde')
+    a = ap.parse_args(argv)
+    for flujo in (sys.stdout, sys.stderr):
+        flujo.reconfigure(encoding='utf-8', errors='replace')
+    requeridos = obligatorios()
+    fin = time.monotonic() + a.plazo * 60
+    while True:
+        rojos, pendientes = estado(a.pr, requeridos)
+        if rojos:
+            print(f'#{a.pr}: obligatorio en rojo: {", ".join(rojos)}', flush=True)
+            return 1
+        if not pendientes:
+            print(f'#{a.pr}: los {len(requeridos)} obligatorios en verde', flush=True)
+            if a.fusionar:
+                subprocess.run(['gh', 'pr', 'merge', numero_pr(a.pr), '-R', REPO, '--squash'], check=True)
+            return 0
+        if time.monotonic() > fin:
+            print(f'#{a.pr}: sin terminar en {a.plazo:.0f} min: {", ".join(pendientes)}', flush=True)
+            return 2
+        time.sleep(a.cada)
+
+
+if __name__ == '__main__':
+    sys.exit(main())

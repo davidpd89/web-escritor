@@ -124,6 +124,9 @@ def main(argv=None):
     # El workflow ejecuta la copia de main sobre la rama de la PR, que puede no tener este script (Codex #1768).
     ap.add_argument('--raiz', type=Path, default=ROOT, help='checkout donde subir versiones')
     raiz = ap.parse_args(argv).raiz.resolve()
+    # «→» en la consola cp1252 de Windows con la salida redirigida: UnicodeEncodeError (puerta previa 07/12).
+    for flujo in (sys.stdout, sys.stderr):
+        flujo.reconfigure(encoding='utf-8', errors='replace')
     if not regenerar(raiz):
         print('Ningún asset versionado cambió sin subir versión')
         return 0
