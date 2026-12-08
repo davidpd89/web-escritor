@@ -26,8 +26,7 @@ si falla una de las tres primeras; no se fusiona sin la CI verde.
    datos. No se lanzan ensayos de la carga: bloquean «Espera a la carga» en todas las PR durante ~75 min (05/12;
    lo impide `scripts/agente/guarda.py`).
 
-Al fusionar: no durante una carga (`python scripts/carga_en_curso.py`, código 0 = libre); update-branch de una PR
-cada vez.
+Al fusionar: una carga en curso no frena (#1934); update-branch de una PR cada vez.
 
 ## Al revisar, buscar sobre todo
 

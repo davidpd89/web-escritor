@@ -16,13 +16,10 @@ g = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(g)
 
 CFG = {'no_fusionar': [1892]}
-libre = lambda: (0, '')  # noqa: E731
-en_curso = lambda: (1, 'Carga en curso: reading-catalogue-sync.yml 1 in_progress')  # noqa: E731
-sin_mirar = lambda: (2, 'no se pudo consultar')  # noqa: E731
 
 
-def bloquea(orden, carga=libre, cfg=CFG):
-    return g.motivo(orden, cfg, consultar_carga=carga)
+def bloquea(orden, cfg=CFG):
+    return g.motivo(orden, cfg)
 
 
 # Borradores
@@ -58,9 +55,8 @@ assert not bloquea('grep -rn "skip ci" tests'), 'buscar el marcador no es usarlo
 # Fusiones
 assert bloquea('gh pr merge 1892 --squash'), 'lista no_fusionar'
 assert bloquea('gh pr merge https://github.com/o/r/pull/1892 --squash')
-assert not bloquea('gh pr merge 1920 --squash', carga=en_curso), 'la carga ya no frena fusiones (#1934)'
-assert not bloquea('gh pr merge 1920 --squash', carga=sin_mirar)
-assert not bloquea('gh pr merge 1920 --squash --delete-branch', carga=libre)
+assert not bloquea('gh pr merge 1920 --squash'), 'la carga ya no frena fusiones (#1934)'
+assert not bloquea('gh pr merge 1920 --squash --delete-branch')
 
 # Stash: la pila es común a todos los worktrees (07/12: un stash al final de una cadena escondió el trabajo)
 assert bloquea('python x.py; git stash -q 2>/dev/null; true')

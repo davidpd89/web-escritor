@@ -53,8 +53,8 @@ def perdidas(anadidas_por_pr, ficheros_lote):
 
 
 DATO_GIT = re.compile(r'[A-Za-z0-9_+][A-Za-z0-9_+:/.~^@{}=-]*')
-ORDENES = {'fetch', 'show', 'merge-base', 'diff', 'for-each-ref'}
-OPCIONES = {'-q', '--name-only', '--format=%(refname:short)'}
+ORDENES = {'fetch', 'show', 'merge-base', 'diff', 'for-each-ref', 'grep'}
+OPCIONES = {'-q', '--name-only', '--format=%(refname:short)', '-l', '-F'}
 
 
 def _git(orden, *datos, opciones=(), rutas=()):
@@ -103,6 +103,40 @@ def ref_conocida(valor, listar=None):
     raise SystemExit(f'ref desconocida en este repositorio: {valor!r}')
 
 
+def versiones_desfasadas(declaradas, regex, paginas):
+    """{asset: versión} declaradas, REF_RE y {ruta: html} -> [(ruta, asset, versión, esperada)] con ?v= distinto.
+
+    Lote del 08/12 (#1942): una PR subió reading-catalogue.css a 47 sobre una base vieja y otra página escrita a
+    mano siguió en 46; git no lo ve como conflicto y content-indexes lo cazó tras 30 min de CI."""
+    salida = []
+    for ruta, texto in sorted(paginas.items()):
+        for m in regex.finditer(texto):
+            asset, version = m.group(1), m.group(3)
+            if version and version != declaradas.get(asset, version):
+                salida.append((ruta, asset, version, declaradas[asset]))
+    return salida
+
+
+def declaradas_en(texto):
+    """TRACKED_ASSETS de un check-asset-versions.py leído de una ref (literal, sin ejecutarlo)."""
+    import ast
+    for nodo in ast.parse(texto).body:
+        objetivo = nodo.target if isinstance(nodo, ast.AnnAssign) else (nodo.targets[0] if isinstance(nodo, ast.Assign) else None)
+        if isinstance(objetivo, ast.Name) and objetivo.id == 'TRACKED_ASSETS':
+            return ast.literal_eval(nodo.value)
+    return {}
+
+
+def _check_versiones():
+    import importlib.util
+    from pathlib import Path
+    ruta = Path(__file__).resolve().parent / 'check-asset-versions.py'
+    spec = importlib.util.spec_from_file_location('check_asset_versions', ruta)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.TRACKED_ASSETS, mod.REF_RE
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument('prs', nargs='+', type=int)
@@ -125,7 +159,19 @@ def main(argv=None):
         print(f'#{pr} {fichero}: falta «{linea}» en el lote')
     if not faltan:
         print(f'ok: el lote conserva las dependencias de {len(a.prs)} PR')
-    return 1 if faltan else 0
+    # Versiones de assets en el HTML que está en git (páginas a mano): se leen de la ref, sin materializar.
+    _, regex = _check_versiones()
+    declaradas = declaradas_en(_mostrar(a.lote, 'scripts/check-asset-versions.py') or 'x = 0')
+    try:
+        con_version = _git('grep', 'v=', a.lote, opciones=('-l', '-F')).splitlines()
+    except subprocess.CalledProcessError:  # git grep sale con 1 si no hay coincidencias
+        con_version = []
+    rutas = [r.split(':', 1)[1] for r in con_version if r.endswith('.html')]
+    paginas = {r: _mostrar(a.lote, r) for r in rutas}
+    viejas = versiones_desfasadas(declaradas, regex, paginas)
+    for ruta, asset, version, esperada in viejas:
+        print(f'{ruta}: {asset}?v={version} (declarada {esperada}); python scripts/check-asset-versions.py --sync-refs')
+    return 1 if faltan or viejas else 0
 
 
 if __name__ == '__main__':

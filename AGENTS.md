@@ -34,7 +34,7 @@
 
 - Fusionar no espera a la carga. Desde el corte del HTML (#1934, ADR 0002) lo generado no va en git y la PR de
   datos solo toca `data/`: un avance de main ya no la deja desfasada (`main_cambio_entradas` devuelve `[]`). La
-  regla anterior (`carga_en_curso.py` antes de cada fusión, 23/11) frenaba todas las PR sin evitar nada.
+  regla anterior (mirar si había carga antes de cada fusión, 23/11; el script se quitó el 08/12) frenaba todas las PR sin evitar nada.
 - Fusionar en cuanto lo obligatorio del ruleset esté verde: `python scripts/esperar_requeridos.py <PR> --fusionar`.
   Un check no obligatorio en rojo se arregla después en main, sin retener la PR (07/12: #1934 esperó horas a ellos).
 - Ante el primer rojo, buscar la clase entera antes de subir: el mismo patrón en todos los workflows y tests, con

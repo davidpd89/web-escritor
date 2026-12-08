@@ -56,6 +56,22 @@ class LoteUnion(unittest.TestCase):
         for f in ('scripts/requirements_check.py', 'docs/package.json.md'):
             self.assertFalse(lu.ES_DEPENDENCIAS.search(f), f)
 
+    def test_stale_asset_version_in_committed_page(self):
+        declaradas, regex = lu._check_versiones()
+        css = 'reading-catalogue.css'
+        actual = declaradas[css]
+        vieja = str(int(actual) - 1)
+        paginas = {'atlas-literario/index.html': f'<link rel="stylesheet" href="/assets/{css}?v={vieja}">',
+                   'ok/index.html': f'<link rel="stylesheet" href="/assets/{css}?v={actual}">',
+                   'sin/index.html': f'<link rel="stylesheet" href="/assets/{css}">'}
+        self.assertEqual(lu.versiones_desfasadas(declaradas, regex, paginas),
+                         [('atlas-literario/index.html', css, vieja, actual)])
+
+    def test_declared_versions_read_from_ref_text(self):
+        texto = (Path(__file__).resolve().parents[1] / 'scripts' / 'check-asset-versions.py').read_text(encoding='utf-8')
+        self.assertEqual(lu.declaradas_en(texto), lu._check_versiones()[0])
+        self.assertEqual(lu.declaradas_en('x = 0'), {})
+
     def test_refs_reject_options_and_ranges(self):
         for ref in ('HEAD', 'origin/main', 'origin/lote/ci-auditoria-2026-12-07', 'HEAD~1', 'main@{1}'):
             self.assertEqual(lu.ref_git(ref), ref)

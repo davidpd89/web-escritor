@@ -135,6 +135,7 @@
     {"texto": "local-ci.py", "motivo": "abandonado el 14/11: local solo lo tocado, la CI completa en Actions"},
     {"texto": "dry_run=true", "motivo": "el ensayo de la carga bloquea todas las PR 75 min (05/12)"},
     {"texto": "gh pr ready", "motivo": "prohibido: borradores congelados por la carga"},
-    {"texto": "--draft", "motivo": "las PR del agente se abren sin borrador"}
+    {"texto": "--draft", "motivo": "las PR del agente se abren sin borrador"},
+    {"texto": "carga_en_curso.py", "motivo": "la carga ya no frena fusiones (#1934); el script se quitó el 08/12"}
   ]
 }

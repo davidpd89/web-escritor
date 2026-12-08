@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
 """Hook SessionStart de Claude Code: lo que el agente debe saber antes de tocar nada, sin tener que acordarse.
 
-Imprime (Claude Code lo añade al contexto): estado de la carga, decisiones vigentes (ADR), lecciones que aún no
+Imprime (Claude Code lo añade al contexto): decisiones vigentes (ADR), lecciones que aún no
 tienen control automático, los primeros pendientes y las skills del repo. Corto a propósito: es un índice,
 no una memoria. ADR: docs/decisiones/0001-metodo-de-trabajo.md.
 
     python scripts/agente/inicio.py            # lo mismo que ve el agente al empezar
-    python scripts/agente/inicio.py --sin-red  # sin consultar GitHub (tests)
 """
 import json
-import subprocess
 import sys
 from pathlib import Path
 
@@ -60,25 +58,11 @@ def skills():
     return sorted(f'/{d.name}' for d in carpeta.iterdir() if (d / 'SKILL.md').exists()) if carpeta.is_dir() else []
 
 
-def carga():
-    script = RAIZ / 'scripts' / 'carga_en_curso.py'
-    if not script.exists():
-        return 'sin scripts/carga_en_curso.py en este checkout'
-    try:
-        r = subprocess.run([sys.executable, str(script)], capture_output=True, text=True, encoding='utf-8',
-                           timeout=45, cwd=RAIZ)
-    except (subprocess.SubprocessError, OSError):
-        return 'no se pudo consultar (tratar como en curso)'
-    return {0: 'libre: se puede fusionar'}.get(r.returncode, (r.stdout + r.stderr).strip() or 'en curso')
-
-
-def informe(red=True):
+def informe():
     partes = ['## Método (docs/decisiones/0001-metodo-de-trabajo.md)',
               'Antes de arreglar: skill /causa-raiz. Antes de cambiar arquitectura: /cambio-arquitectura (rondas GPT + ADR).',
               'Para juntar PR: /integrar-lote. Una lección solo está cerrada si un control automático la detecta '
               '(config/lecciones.json); guarda.py bloquea las órdenes ya registradas.']
-    if red:
-        partes += ['', '## Carga', carga()]
     for cabecera, filas in (('Decisiones (ADR)', decisiones()), ('Lecciones sin control automático', lecciones_manuales()),
                             ('Pendientes abiertos', pendientes()), ('Skills del repo', [', '.join(skills())])):
         if filas and any(filas):
@@ -88,4 +72,4 @@ def informe(red=True):
 
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
-    print(informe(red='--sin-red' not in sys.argv))
+    print(informe())
