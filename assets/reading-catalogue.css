@@ -85,7 +85,7 @@ html.v1 .catalogue-end{display:flex;flex-wrap:wrap;justify-content:space-between
 html.v1 .catalogue-end a{color:var(--catalogue-blue);}
 html.v1 .catalogue-author-page section{padding-block:2rem;}
 html.v1 .catalogue-author-page h2{color:var(--catalogue-blue);font:400 clamp(1.8rem,3vw,3rem)/1.15 var(--font-display);overflow-wrap:anywhere;}
-html.v1 .catalogue-author-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1.25rem;list-style:none;padding:0;}
+html.v1 .catalogue-author-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:1.25rem;list-style:none;padding:0;}
 html.v1 .catalogue-author-books li{display:flex;flex-direction:column;gap:.5rem;padding:1rem;border:1px solid var(--catalogue-rule);border-top:2px solid var(--catalogue-blue);}
 html.v1 .catalogue-author-books a{max-width:100%;overflow-wrap:anywhere;color:var(--catalogue-blue);}
 html.v1 .catalogue-author-books li>a:not(.catalogue-buy-link){font-family:var(--font-display);font-weight:400;line-height:1.2;}
@@ -323,7 +323,7 @@ html.v1 #genre-recent,html.v1 #genre-upcoming{scroll-margin-top:100px;}
 html.v1 [aria-labelledby="genres-list"] li[data-genero]{border-top:4px solid var(--genre-accent);border-radius:8px;}
 html.v1 [aria-labelledby="genres-list"] li[data-genero] > a > span{display:block;background:var(--genre-bg);color:var(--genre-ink);padding:.5rem;border-radius:6px;font-weight:700;}
 html.v1 .genre-stats strong{font-size:1.2rem;color:#1e293b;font-variant-numeric:tabular-nums;}
-html.v1 .genre-upcoming{display:block;width:fit-content;margin-top:.35rem;padding:.15rem .45rem;background:#dbeafe;color:#1e40af;border-radius:5px;font-size:.75rem;font-weight:600;}
+html.v1 .genre-upcoming{display:block;width:fit-content;max-width:100%;margin-top:.35rem;padding:.15rem .45rem;background:#dbeafe;color:#1e40af;border-radius:5px;font-size:.75rem;font-weight:600;}
 html.v1 .author-book-count{margin:.3rem 0;color:#475569;font-size:.8125rem;}
 html.v1 .author-book-count strong{color:#1e293b;font-size:1.25rem;font-variant-numeric:tabular-nums;}
 html.v1 .catalogue-card[data-genero] .catalogue-author-photo--initials{background:var(--genre-bg);color:var(--genre-ink);border:2px solid var(--genre-accent);}
