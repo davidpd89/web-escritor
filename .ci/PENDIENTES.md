@@ -29,7 +29,12 @@ Meta: al levantarse, todo hecho, la web 100 % funcionando y nada pendiente. Si s
 8. [~] Menús guía siempre + botón «?»: #1987.
 9. [~] Textos: bucles Meta y Perplexity (9265), Gemini (429, espera cupo), GPT y Groq x2 activos.
 10. [~] Diseño: familias de color y botón Telegram redondo; repo público de referencia pendiente.
-11. [ ] ¿Nos recomiendan las IA? (llms.txt, datos estructurados).
+11. [~] ¿Nos recomiendan las IA? Medido con Perplexity: 0/3 preguntas genéricas de lector nos citan; sí al nombrar el
+    dominio. Causa probable: el robots.txt GESTIONADO de Cloudflare tapa el del repo; bloquea GPTBot, ClaudeBot,
+    CCBot, Google-Extended, Amazonbot, meta-externalagent… y declara Content-Signal search=yes,ai-train=no (sin
+    ai-input). Buscadores IA (OAI-SearchBot, ChatGPT-User, PerplexityBot) pasan por `*`. DECISIÓN DE DAVID: añadir
+    ai-input=yes y si se permite ai-train (no se ha tocado). Backlog: recomendaciones/llms.txt pesa 12,8 MB y crece →
+    índice breve + un llms.txt por género. llms.txt raíz (6 KB) correcto.
 12. [x] Bots sin duplicar libros: #1985 fusionada.
 13. [~] Botón redondo de Telegram con icono: #1987.
 
