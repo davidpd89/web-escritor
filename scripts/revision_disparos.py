@@ -23,7 +23,8 @@ import gh_listas  # noqa: E402
 REPO = 'davidpd89/web-escritor'  # la tarea corre desde una copia fuera del repo: gh no lo deduce del cwd
 PREFIX = 'revision/'
 BASE = PREFIX + 'base-'
-ORDENES = ('@codex review', '@coderabbitai review')
+# `full review`: con `review` CodeRabbit contesta que no re-revisa commits ya vistos (los vio al saltarse la PR del bot).
+ORDENES = ('@codex review', '@coderabbitai full review')
 
 
 def gh(*args):

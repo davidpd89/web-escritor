@@ -19,5 +19,5 @@ $triggers = @((New-ScheduledTaskTrigger -Daily -At '06:10'), (New-ScheduledTaskT
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 5)
 Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $triggers -Settings $settings -Force `
-    -Description 'Pide @codex review y @coderabbitai review en las PR revision/*. Ver scripts/revision_disparos.py' | Out-Null
+    -Description 'Pide @codex review y @coderabbitai full review en las PR revision/*. Ver scripts/revision_disparos.py' | Out-Null
 Write-Output "Tarea $taskName registrada (06:10 y 12:10, recupera si el equipo estaba apagado). Log: $log"

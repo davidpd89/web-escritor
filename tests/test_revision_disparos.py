@@ -22,7 +22,7 @@ class PendientesTest(unittest.TestCase):
 
     def test_ya_pedida_por_la_persona_no_se_repite(self):
         prs = [pr(2, 'revision/paquete-2-2026-12-08', ('david', '@codex review\n'))]
-        self.assertEqual(rd.pendientes(prs, 'david'), [(2, '@coderabbitai review')])
+        self.assertEqual(rd.pendientes(prs, 'david'), [(2, '@coderabbitai full review')])
 
     def test_solo_cabezas_de_revision(self):
         prs = [pr(3, 'revision/base-paquete-3-2026-12-08'), pr(4, 'feat/otra')]
