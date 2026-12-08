@@ -93,7 +93,7 @@ Todo apoyado en GPT (High, con búsqueda web), consumiendo poco y adoptando lo q
 - [ ] Un único workflow de QA de navegador con `plan` y los contextos obligatorios como jobs (saltados = verdes).
 - [ ] Build único compartido entre jobs (artifact); consolidar las PR nocturnas de datos.
 - [ ] Merge Queue: solo en organización (decidido no trasladar); los lotes `lote/*` hacen ese papel.
-- [ ] Backlog menor: `sync_refs`/REF_RE no ven `/script.js?v=` raíz (universo/noveris, redes-sociales).
+- [x] Backlog menor: `sync_refs`/REF_RE ven ya `/script.js?v=` raíz (rama fix/versiones-assets-raiz, 08/12; lote #1942).
 
 ## Repo y build
 
@@ -113,7 +113,7 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
 - [ ] Construir una vez por PR y compartir el artefacto entre jobs (hoy cada job con caché fría reconstruye).
 - [~] `cola_fusiones.py` sin espera a la carga: en #1935. Luego limpiar código muerto previo al corte
   (congelar_main, carga_en_curso en inicio.py, etiqueta congelada-con-auto-merge).
-- [ ] Paridad de filtros en páginas profundas: fallo intermitente visto el 07/12; reproducir y cubrir la clase.
+- [x] Paridad de filtros en páginas profundas: causa = refresh (pageshow/60 s) entre location.hash y hashchange reescribía la página; arreglo restoredHash + regresión en la QA (rama fix/catalogo-hash-carrera, 08/12; lote #1942).
 - [ ] Build incremental / capas inmutables («congelar lo viejo, entra lo nuevo»).
 
 ## Carga y robustez
@@ -128,7 +128,14 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
 - [ ] 100 % automatizado: alta → texto → foto → clasificación; enlazar los bucles de textos a la carga nocturna.
 - [ ] Textos fase 1: `_publish_once` abre la PR solo con data/ y despacha regenerar-pr (medir antes una regeneración
   de catálogo entero, >75 min en #1846).
-- [ ] UX de fichas y autor: orden en móvil. Filtros y buscador (libros y autores): batería de pruebas.
+- [x] Ficha en móvil: portada pequeña junto al título, H1 de 660 a 338 px (rama ux/ficha-movil-compacta, 08/12; lote #1942).
+- [x] Títulos con coletilla de categoría Amazon («(Castellano - A PARTIR DE 3 AÑOS - MANIPULATIVOS ...)», «(NARRATIVA (NOVELA))»): display_title los quita (51 fichas; rama seo/titulo-limpio-ficha, 08/12).
+- [x] Ficha de autor en móvil: foto pequeña junto al nombre (libros de 852 a 744 px; misma rama, 08/12).
+- [x] Buscador: palabras en cualquier orden («allende isabel» daba 0) y solo espacios = vacío (rama
+  fix/catalogo-hash-carrera, 08/12). Prefijo de ISBN con guiones: rama fix/isbn-prefijo apilada sobre el lote (PR tras #1942).
+- [ ] Gancho pre-push de la puerta previa sin instalar en este clon (#1940 llegó roja a Actions por
+  test-ci-content-lane). No instalar a ciegas: los push del bucle de textos pasarían por él; decidir con David.
+- [x] Batería de filtros y buscador contra producción (08/12): 5 suites de catálogo PASS (matriz de 168 combinaciones, fuzz, vacío, reset, visibles); autores: 97 facetas con resultados y la recarga conserva el estado (scratchpad bateria_autores.mjs). Pregunta UX para David: estáticas 96 por página, al filtrar el JS pagina de 24 en 24.
 - [ ] Editoriales: aparcado hasta que libros y autores estén al 100 %.
 
 ## SEO, IA y monetización
@@ -147,6 +154,6 @@ No rehacer la web: mejorar lo que hay, decidiendo junto con David. Se empieza cu
 la carga y el método.
 - [ ] Nueva página de inicio que reparta bien al usuario (#1892 y portada v0.7/v0.8 como punto de partida).
 - [ ] Menús y desplegables con mejor UX; llevar al usuario a donde busca.
-- [ ] Guía con pop-ups por zona en toda la web, como en automatizasinhumo (adoptar la misma librería).
+- [x] Guía con pop-ups por zona (Driver.js, como automatizasinhumo): #1941.
 - [ ] Mejor diseño sobre lo existente.
 - [ ] Vídeos por zona en YouTube (y en la web si encaja) para atraer tráfico.
