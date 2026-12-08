@@ -1256,6 +1256,10 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     quarantined = reading_quarantine.apply(ROOT)
     # Una regla corregida libera libros apartados: eso también se publica, aunque no haya novedades.
     released = held_before - {h['libro']['id'] for h in quarantined}
+    # Una persona por autor también en los libros ya publicados: una ficha nueva de esta noche cambia la grafía
+    # canónica de libros de otras noches («Adolfo Garcia Ortega» -> «Adolfo García Ortega», run 47962134295) y
+    # el contrato fallaba sin que apartar libros nuevos pudiera arreglarlo (ReglaRota «contratos sin resolver»).
+    command(sys.executable, 'scripts/normalize-reading-authors.py')
     # A scheduled RSS item can become due without a new book or rating. Build
     # current pages first, then advance feeds inside this SAME daily writer.
     command(sys.executable, 'scripts/build-reading-catalogue.py')
@@ -1270,7 +1274,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # Un contrato de datos que nombra libros (p. ej. una sinopsis que empieza gritando) los aparta y se reconstruye;
     # si un fallo no nombra ningún libro, o vuelve a señalar los mismos, es una regla rota y la carga para (10/11).
     # La cuarentena solo existe si alguna vez apartó un libro: git add falla con una ruta que no existe.
-    staged = ('assets/page-order.generated.js', 'assets/reading-market.json', *catalogue_store.add_pathspecs(ROOT), 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json',
+    staged = ('assets/page-order.generated.js', 'assets/reading-market.json', *catalogue_store.add_pathspecs(ROOT), 'data/reading-authors.json', 'data/reading-author-retirements.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json',
               'data/reading-quarantine.json', 'data/content-registry.json', 'assets/reading-covers', 'assets/reading-audio', 'recomendaciones', 'editoriales', 'editoriales-sitemap.xml', 'mapa-del-sitio/index.html')
     # Register new routes before builders that deliberately consume git ls-files.
     def registrar(_root):
