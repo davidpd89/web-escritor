@@ -170,6 +170,32 @@ try {
   assert.ok(withTabindexMinusOneFocus.top >= VIEWPORT.height || withTabindexMinusOneFocus.bottom <= restingRect3.top,
     `overlap shift should move the banner clear of its resting position (was top=${restingRect3.top}, now top=${withTabindexMinusOneFocus.top})`);
 
+  // --- Scenario 4: the banner APPEARS while focus already sits where it
+  // lands. No focusin/scroll follows, so a listener-only fix never shifts it
+  // (07-08/12: intermittent "fully-obscured blocker=button" on Home in
+  // reflow-sitewide). Reopen it via the delegated [data-analytics-preferences]
+  // trigger with a programmatic click, which does not move focus.
+  await page3.evaluate(() => {
+    document.querySelector('[data-analytics-consent-banner]').remove();
+    const t = document.createElement('button');
+    t.setAttribute('data-analytics-preferences', '');
+    t.textContent = 'prefs';
+    document.body.appendChild(t);
+  });
+  await page3.locator('#qa-focus-probe-tabindex-minus-one').focus();
+  await page3.waitForTimeout(150);
+  await page3.evaluate(() => document.querySelector('[data-analytics-preferences]').click());
+  const appearedOverFocus = await page3.evaluate(() => {
+    const bar = document.querySelector('[data-analytics-consent-banner]');
+    return { transform: bar.style.transform, top: bar.getBoundingClientRect().top, focused: document.activeElement.id };
+  });
+  assert.equal(appearedOverFocus.focused, 'qa-focus-probe-tabindex-minus-one', 'the reopen click must not move focus');
+  assert.notEqual(appearedOverFocus.transform, '',
+    'a banner that appears on top of the already-focused element must move out of its way at once, ' +
+    'without waiting for a focusin/scroll that never comes');
+  assert.ok(appearedOverFocus.top >= VIEWPORT.height,
+    `banner appearing over the focus should be shifted below the viewport (top=${appearedOverFocus.top})`);
+
   await context3.close();
 } finally {
   await browser.close();

@@ -75,7 +75,7 @@ HASH_LOCK_PATH = ROOT / "scripts" / "asset-version-hashes.json"
 # page still on the old version, or still completely unversioned.
 TRACKED_ASSETS = {
     "script.js": "202610-launch-34",
-    "analytics-consent-banner.js": "17",
+    "analytics-consent-banner.js": "18",
     "email-reveal.js": "5",
     "styles.css": "202609-launch-1",
     "v1-fonts.css": "3",

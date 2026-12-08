@@ -216,8 +216,10 @@ function showAnalyticsConsentBanner() {
   actions.append(rejectBtn, acceptBtn);
   bar.append(text, actions, link);
   document.body.appendChild(bar);
-  avoidBottomBarOverlap(bar);
-  avoidObscuringFocus(bar);
+  // Focus first, then the bottom offset: every move of the bar (appearing,
+  // #sticky-cta, resize) re-checks the focused element, not just focus/scroll.
+  const keepFocusVisible = avoidObscuringFocus(bar);
+  avoidBottomBarOverlap(bar, keepFocusVisible);
 }
 
 // WCAG 2.2 SC 2.4.11 Focus Not Obscured (Minimum): a keyboard user tabbing
@@ -301,9 +303,19 @@ function avoidObscuringFocus(bar) {
       reposition();
     }, 30);
   }
-  document.addEventListener("focusin", scheduleReposition);
+  // Immediately as well as after the scroll settles: the banner can appear,
+  // or move, while focus already sits underneath it (no focusin then), and a
+  // focus change inside the viewport has no scroll to wait for (07-08/12:
+  // intermittent "fully-obscured blocker=button" on Home in reflow-sitewide).
+  function repositionNowAndLater() {
+    reposition();
+    scheduleReposition();
+  }
+  document.addEventListener("focusin", repositionNowAndLater);
   document.addEventListener("focusout", () => setTimeout(scheduleReposition, 0));
   window.addEventListener("scroll", scheduleReposition, { passive: true });
+  repositionNowAndLater();
+  return repositionNowAndLater;
 }
 
 // Reopens the banner on demand so a visitor can change an earlier choice
@@ -353,7 +365,7 @@ function visualViewportInset() {
 // only a real vertical offset does. Measured, not hardcoded, because its
 // height varies by viewport and it slides in/out (transform, not
 // display:none) after the reader scrolls a threshold.
-function avoidBottomBarOverlap(bar) {
+function avoidBottomBarOverlap(bar, afterMove = () => {}) {
   const conflict = document.getElementById("sticky-cta");
   const reposition = () => {
     let basePx = 12; // matches the original bottom:.75rem default (16px root font-size)
@@ -363,6 +375,7 @@ function avoidBottomBarOverlap(bar) {
       if (overlapping) basePx = Math.max(12, window.innerHeight - rect.top + 12);
     }
     bar.style.bottom = `${basePx + visualViewportInset()}px`;
+    afterMove();
   };
   reposition();
   window.addEventListener("resize", reposition);
