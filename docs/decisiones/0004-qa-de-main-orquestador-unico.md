@@ -63,6 +63,31 @@ final. Comparar contra el último SHA validado evita perder cobertura: si se sus
     - el grupo `main-qa`;
     - `max-parallel: 4`;
     - que no haya `push` a main en los workflows migrados.
+  - **P1a, sombra (08/12).** `main-qa.yml` corre en cada push con un solo job de segundos y no lanza ninguna QA.
+    `scripts/main_qa_seleccion.py` toma el inventario de los `on.push.paths` de los workflows en carril (la misma
+    fuente que usa GitHub: no hay una lista aparte que se desincronice), aplica la semántica de filtros de GitHub
+    (`*` no cruza `/`, `**` sí, decide el último patrón que casa) y compara, para el diff `before..sha`, su
+    selección con los runs que GitHub creó para ese SHA. Paridad = ninguna QA lanzada por GitHub que la selección no
+    lance. Aviso en el run si no hay paridad y JSON como artefacto (30 días). Contrato:
+    `tests/test_main_qa_seleccion.py`.
+  - **P1b, corte**, en otra PR y solo tras varios días de paridad con datos reales. Se decide entonces, con esos
+    datos, cómo ejecuta las suites: matriz de grupos (esta ADR) o workflows reutilizables (`workflow_call`), que no
+    admiten matriz (`uses` no acepta expresiones), tienen un límite de 50 llamadas por run y heredan
+    `github.workflow`/`github.event_name` del llamador. Requisitos del corte (revisión GPT 08/12, contrastada con
+    la documentación de GitHub):
+    - **Base certificada, no run verde.** Un run de la sombra termina en verde sin haber ejecutado QA: la base del
+      diff acumulado sale solo de runs con un job final `certificar` (todas las suites seleccionadas ejecutadas y en
+      verde, ninguna omitida por un `if` interno) y su artefacto. Sin base certificada ancestra, todas las suites.
+    - **Paridad con el mismo diff.** La sombra compara `before..sha` con lo que GitHub disparó; el diff acumulado
+      (último certificado..sha) se valida aparte, porque es legítimo que seleccione más.
+    - **Entrega del HTML por artefacto.** Un job `preparar` restaura la caché o genera; las suites dependen de él
+      (`needs`) y bajan un artefacto por id. La caché queda para reutilizar entre runs, no como canal entre jobs, y
+      desaparece el sondeo que hoy ocupa runners 14–23 min.
+    - **Carriles en el llamador.** La concurrencia `qa-main-carril-N` va en los jobs de `main-qa.yml` (así cuenta
+      igual para push, cron y dispatch); nunca el mismo grupo en llamador y llamado.
+    - **Revisión completa garantizada.** `queue: single` puede reemplazar un cron pendiente por un push: el selector
+      fuerza todas las suites si no hay certificado completo en 24 h. Un dispatch parcial nunca certifica.
+    - Primero un piloto con 4 suites (Playwright, Lighthouse, una con dos jobs y una con diff) antes de las 44.
 - **P2: medir y congelar.** 14 días o 150 fusiones sin tocar parámetros salvo fallo funcional:
 
   | Indicador | Objetivo |

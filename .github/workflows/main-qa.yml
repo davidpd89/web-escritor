@@ -1,0 +1,59 @@
+name: QA de main (orquestador, sombra)
+
+# ADR 0004, P1 fase sombra. Aún no lanza ninguna QA: para cada push a main calcula qué QA lanzaría el orquestador
+# (diff desde el último SHA validado) y, con el mismo diff que usa GitHub (before..sha), lo compara con los workflows
+# que GitHub disparó por sus filtros `paths`. El corte (las QA pasan a `workflow_call` y pierden `push`) va en otra
+# PR cuando haya varios días sin «cobertura perdida». Cuesta un runner unos segundos por push.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  # Uno activo y uno pendiente; nunca se cancela una validación de main (ADR 0004).
+  group: main-qa
+  cancel-in-progress: false
+
+jobs:
+  seleccionar:
+    name: Selección de QA (sombra)
+    # Un dispatch desde otra rama no debe dejar runs verdes en el historial del orquestador.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
+      - name: Seleccionar y comparar con GitHub
+        id: sel
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          args=(--head "$HEAD_SHA" --base auto --guardar)
+          if [ -n "$BEFORE" ]; then args+=(--comparar-con-before "$BEFORE"); fi
+          python scripts/main_qa_seleccion.py "${args[@]}"
+      - name: Avisar si se perdería cobertura
+        if: steps.sel.outputs.paridad == 'false'
+        run: echo "::warning title=Sombra main-qa::la selección no cubre una QA que GitHub lanzó; ver el resumen"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: main-qa-sombra
+          path: seleccion.json
+          retention-days: 30
