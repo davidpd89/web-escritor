@@ -124,6 +124,9 @@
     aviso = null;
   };
 
+  // Quien la abre no espera a la promesa: un fallo inesperado no debe quedar como rechazo sin atender.
+  const lanzar = () => { empezar().catch(() => {}); };
+
   async function empezar() {
     cerrarAviso();
     const pasos = pasosVisibles();
@@ -168,7 +171,7 @@
       + '</div>';
     aviso.addEventListener('click', (e) => {
       const accion = e.target.closest?.('[data-guia]')?.getAttribute('data-guia');
-      if (accion === 'empezar') empezar();
+      if (accion === 'empezar') lanzar();
       if (accion === 'ahora-no') { guardar({ [zona.id]: 'no' }); cerrarAviso(); }
       if (accion === 'nunca') { guardar({ todo: 'no' }); cerrarAviso(); }
     });
@@ -205,9 +208,9 @@
 
   function iniciar() {
     enlazarPie();
-    addEventListener('hashchange', () => { if (pedidaPorEnlace()) empezar(); });
+    addEventListener('hashchange', () => { if (pedidaPorEnlace()) lanzar(); });
     if (pedidaPorEnlace()) {
-      empezar();
+      lanzar();
       return;
     }
     const estado = leer();
