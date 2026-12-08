@@ -19,6 +19,14 @@ class AuditorHubs(unittest.TestCase):
         for ruta in HUBS:
             self.assertIn(ruta, ai.DEFAULT_PATHS)
 
+    def test_rutas_por_defecto_son_las_publicas(self):
+        """La canónica es la URL pública (sin .html, rutas_publicas): /autor.html daba «canonical mismatch» (06/12)."""
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import rutas_publicas
+        for ruta in ai.DEFAULT_PATHS:
+            fichero = rutas_publicas.fichero_de_ruta(ROOT, ruta).relative_to(ROOT).as_posix()
+            self.assertEqual(rutas_publicas.ruta_de_fichero(fichero), ruta)
+
     def test_los_workflows_comprueban_las_paginas(self):
         for wf in ('content-index-check.yml', 'global-discoverability-closure-qa.yml'):
             texto = (ROOT / '.github/workflows' / wf).read_text(encoding='utf-8')

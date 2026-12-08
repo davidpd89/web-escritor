@@ -65,8 +65,8 @@ def render_preview_source() -> str:
       <p class="support-preview__legal">Cuando se active, la aportación será
         voluntaria y única, y el pago se completará en el proveedor elegido.
         Esta web no recogerá datos de tarjeta.</p>
-      <p><a href="/privacidad.html">Privacidad</a> ·
-        <a href="/aviso-legal.html">Aviso legal</a></p>
+      <p><a href="/privacidad">Privacidad</a> ·
+        <a href="/aviso-legal">Aviso legal</a></p>
     </section>
   </main>
   <footer class="site-footer"></footer>

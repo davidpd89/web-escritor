@@ -60,7 +60,7 @@ EXPECTED_EXPLORE_TERRITORY_IDS = [
     "press",
 ]
 REQUIRED_WORK_IDS = ("work-manecillas", "work-samuel")
-LEGAL_PUBLIC_NOINDEX = {"/privacidad.html", "/aviso-legal.html"}
+LEGAL_PUBLIC_NOINDEX = {"/privacidad", "/aviso-legal"}
 # Fichas del catálogo que el mapa del sitio no lista una a una: libros y autores (no sus páginas de listado).
 CATALOGUE_ITEM = re.compile(r"/recomendaciones/(?:libros/[^/]+|autores/(?!pagina/)[^/]+)/")
 

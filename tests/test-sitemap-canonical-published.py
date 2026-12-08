@@ -5,6 +5,9 @@ _sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml -> hijos)
 from urllib.parse import urlsplit
 from contratos_html import HTMLParser  # caché de eventos compartida (scripts/html_eventos.py)
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública <-> fichero, como Workers)
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://davidportodiaz.com'
@@ -34,7 +37,7 @@ class TestSitemapCanonical(unittest.TestCase):
                 parsed = urlsplit(url)
                 self.assertEqual(parsed.netloc, urlsplit(DOMAIN).netloc, url)
                 path = parsed.path
-                file = ROOT / (path.lstrip('/') + 'index.html' if path.endswith('/') else path.lstrip('/'))
+                file = rutas_publicas.fichero_de_ruta(ROOT, path)
                 self.assertTrue(file.is_file(), f'{url}: HTML publicado inexistente: {file}')
                 parser = Metadata()
                 parser.feed(file.read_text(encoding='utf-8'))

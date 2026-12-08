@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 HTML = (ROOT / "eventos.html").read_text(encoding="utf-8")
-CANONICAL = "https://davidportodiaz.com/eventos.html"
+CANONICAL = "https://davidportodiaz.com/eventos"
 EXPECTED = {
     "feria-libro-madrid-2026": "2026-06-10T19:00:00+02:00",
     "feria-libro-aranjuez-2026": "2026-05-23",

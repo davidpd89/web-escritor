@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / "ferias.html"
 HTML = PAGE.read_text(encoding="utf-8")
-CANONICAL = "https://davidportodiaz.com/ferias.html"
+CANONICAL = "https://davidportodiaz.com/ferias"
 EVENT_IDS = {
     "feria-libro-aranjuez-2026": "2026-05-23",
     "feria-libro-madrid-2026": "2026-06-10",
@@ -107,7 +107,7 @@ for src in re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', HTML):
     path = local_path(src)
     require(path is not None and path.is_file(), f"local image missing: {src}")
 
-require('href="/eventos.html"' in HTML, "archive lacks a clear exit to /eventos.html")
+require('href="/eventos"' in HTML, "archive lacks a clear exit to /eventos")
 require("Ver agenda completa" in HTML, "agenda exit copy missing")
 require(
     'href="/cuaderno/feria-libro-madrid-2026-samuel-entre-mundos/"' in HTML,

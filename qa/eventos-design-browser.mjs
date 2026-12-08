@@ -64,7 +64,7 @@ async function noOverflow(p,label){
   assert.ok(state.overflow<=1,`${label}: overflow ${state.overflow}px; offenders=${JSON.stringify(state.offenders)}`);return state.overflow;
 }
 async function open(page){
-  const r=await page.goto(`${ORIGIN}/eventos.html`,{waitUntil:'networkidle',timeout:20000});
+  const r=await page.goto(`${ORIGIN}/eventos`,{waitUntil:'networkidle',timeout:20000});
   assert.ok(r?.ok(),'Eventos no carga');
   await page.evaluate(()=>document.fonts?.ready);await page.waitForTimeout(100);
 }
@@ -90,10 +90,10 @@ try{
       assert.equal(await p.locator('main#contenido').getAttribute('data-family'),'identity',`${name}: familia identity alterada`);
       assert.equal(await p.locator('main#contenido').getAttribute('data-page'),'events',`${name}: scope estático events perdido`);
       assert.equal(await p.locator('link[href^="/assets/v1-events.css"]').count(),1,`${name}: owner CSS de Eventos ausente o duplicado`);
-      assert.equal(await p.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/eventos.html',`${name}: canonical alterado`);
+      assert.equal(await p.locator('link[rel="canonical"]').getAttribute('href'),'https://davidportodiaz.com/eventos',`${name}: canonical alterado`);
       assert.equal(await p.locator('h1').count(),1,`${name}: H1 no único`);
       assert.equal((await p.locator('h1').textContent()).trim(),'Eventos',`${name}: H1 alterado`);
-      assert.equal(await p.locator('.section-context [aria-current="page"]').getAttribute('href'),'/eventos.html',`${name}: navegación contextual no marca Eventos`);
+      assert.equal(await p.locator('.section-context [aria-current="page"]').getAttribute('href'),'/eventos',`${name}: navegación contextual no marca Eventos`);
 
       const upcoming=p.locator('#proximos');
       const archive=p.locator('#pasados');
@@ -180,7 +180,7 @@ try{
     }catch(error){failures.push({viewport:name,width,height,error:error instanceof Error?error.message:String(error)});}finally{await c.close();}
   }
 
-  for(const route of ['/autor.html','/premios.html','/prensa.html']){
+  for(const route of ['/autor','/premios','/prensa']){
     const c=await context(browser,{width:1440,height:1000});const p=await c.newPage();
     try{
       const r=await p.goto(ORIGIN+route,{waitUntil:'networkidle'});assert.ok(r?.ok(),`${route}: control de aislamiento no carga`);
@@ -195,7 +195,7 @@ try{
   {
     const c=await context(browser,{width:390,height:900},false);const p=await c.newPage();
     try{
-      const r=await p.goto(`${ORIGIN}/eventos.html`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Eventos no carga');
+      const r=await p.goto(`${ORIGIN}/eventos`,{waitUntil:'load'});assert.ok(r?.ok(),'no-js: Eventos no carga');
       assert.equal(await p.locator('main#contenido').getAttribute('data-page'),'events','no-js: scope events ausente');
       assert.equal(await p.locator('#pasados .event-entry').count(),4,'no-js: archivo incompleto');
       assert.equal(await p.locator('#hitos-editoriales .event-entry').count(),1,'no-js: hito editorial ausente');
@@ -226,6 +226,6 @@ try{
   }
 }finally{await browser.close();}
 
-fs.writeFileSync(path.join(OUT,'eventos-design-report.json'),JSON.stringify({route:'/eventos.html',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
+fs.writeFileSync(path.join(OUT,'eventos-design-report.json'),JSON.stringify({route:'/eventos',phase:'visual-system-contract',viewports:viewports.length,measurements,failures},null,2));
 assert.deepEqual(failures,[],`Eventos visual-system-contract failures:\n${JSON.stringify(failures,null,2)}`);
 console.log(`Eventos visual-system contract: PASS (${viewports.length} viewports + 3 isolation controls + no-JS + separated WCAG stress)`);

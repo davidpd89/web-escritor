@@ -23,7 +23,7 @@ que, tras el fix, una ruta con `status != "public"` en el registry:
 2. si se cuela de todos modos (fixture que simula una regresión futura),
    `check_contents()` la detecta y falla explícitamente;
 3. una ruta legítimamente pública-pero-`noindex` (`status: "public"`, como
-   `/privacidad.html` en el repo real) SÍ se publica -- demostrando que la
+   `/privacidad` en el repo real) SÍ se publica -- demostrando que la
    diferencia no es el meta robots, es el estado editorial.
 
 También confirma, contra el repositorio real (sin escribir nada), que
@@ -85,7 +85,7 @@ def make_fixture_repo(root: Path) -> None:
         encoding="utf-8",
     )
 
-    # Ruta legitimamente publica pero no indexada (igual que /privacidad.html
+    # Ruta legitimamente publica pero no indexada (igual que /privacidad
     # en el repo real): status "public" en el registry, noindex en el HTML.
     (root / "privacidad.html").write_text(
         '<!DOCTYPE html><html><head><title>Privacidad</title>'
@@ -109,7 +109,7 @@ def make_fixture_repo(root: Path) -> None:
         "defaults": {"status": "public", "searchIndex": True, "sitemap": True},
         "entries": [
             {"id": "home", "url": "/", "status": "public", "sourceFile": "index.html"},
-            {"id": "privacy", "url": "/privacidad.html", "status": "public", "searchIndex": False, "sitemap": False, "sourceFile": "privacidad.html"},
+            {"id": "privacy", "url": "/privacidad", "status": "public", "searchIndex": False, "sitemap": False, "sourceFile": "privacidad.html"},
             {"id": "jaula-staging", "url": "/donde-empieza-la-jaula/", "status": "noindex", "searchIndex": False, "sitemap": False, "sourceFile": "donde-empieza-la-jaula/index.html"},
         ],
     }

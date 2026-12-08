@@ -7,7 +7,7 @@ const S=(process.env.EXPECTED_RELEASE_SHA||'').trim();
 // /editoriales/ and /convocatorias-escritores/ ship `frame-src 'none'` and the
 // shell deliberately skips the widget there (initAssistantWidget), so they are
 // not representative routes for it.
-const ROUTES=['/autor.html','/premios.html','/prensa.html','/cuaderno/','/herramientas/'];
+const ROUTES=['/autor','/premios','/prensa','/cuaderno/','/herramientas/'];
 
 await assertProductionRelease({origin:O,sha:S,label:'late-widget'});
 const browser=await chromium.launch({headless:true});

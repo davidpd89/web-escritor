@@ -28,7 +28,7 @@ try{
     await f.locator('[role=status]').filter({hasText:code===429?/demasiados intentos/i:/error al suscribirse/i}).waitFor({state:'visible',timeout:5000});
     assert.equal(await f.locator('[type=submit]').isEnabled(),true,code+': submit bloqueado');
     assert.equal(await f.locator('input[type=email]').inputValue(),email,code+': email perdido');
-    assert.ok((await f.locator('a[href="/privacidad.html"]').count())>0,code+': política inaccesible');
+    assert.ok((await f.locator('a[href="/privacidad"]').count())>0,code+': política inaccesible');
     await context.close();
   }
 }finally{await browser.close();}

@@ -110,7 +110,7 @@
       '<form id="nl-popup-form" novalidate>' +
       '<label class="sr-only" for="nl-popup-email">Correo electrónico</label>' +
       '<input type="email" id="nl-popup-email" name="email" placeholder="tu@email.com" autocomplete="email" required />' +
-      '<p class="nl-popup-consent">Al enviar tu email, aceptas la <a href="/privacidad.html">política de privacidad</a>.</p>' +
+      '<p class="nl-popup-consent">Al enviar tu email, aceptas la <a href="/privacidad">política de privacidad</a>.</p>' +
       '<button type="submit" class="button primary" id="nl-popup-submit">' + copy.cta + '</button>' +
       '<div aria-hidden="true" inert style="position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;"><input type="text" name="website" autocomplete="off" tabindex="-1" /></div>' +
       '<p id="nl-popup-status" role="status" aria-live="polite"></p>' +

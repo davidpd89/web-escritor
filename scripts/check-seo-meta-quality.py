@@ -16,6 +16,7 @@ from __future__ import annotations
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+import rutas_publicas  # noqa: E402  (fichero <-> URL pública, única)
 import io
 import re
 import sys
@@ -186,7 +187,7 @@ def check_seo_meta_quality(base_dir: Path | None = None) -> list[str]:
             else:
                 canon = parser.canonicals[0]
                 canonicals[canon].append(rel_path)
-                expected_route = "/" if rel_path == "index.html" else ("/" + rel_path[:-10] if rel_path.endswith("/index.html") else "/" + rel_path)
+                expected_route = rutas_publicas.ruta_de_fichero(rel_path)
                 expected_canon = f"https://davidportodiaz.com{expected_route}"
                 if canon != expected_canon:
                     failures.append(f"{rel_path}: canonical mismatch: expected '{expected_canon}', got '{canon}'")

@@ -98,7 +98,7 @@ CONTEXTS: tuple[Context, ...] = (
             ("/las-manecillas-del-recuerdo/", "La novela"),
             ("/las-manecillas-del-recuerdo/kindle/", "Kindle"),
             ("/las-manecillas-del-recuerdo/fragmentos/", "Fragmentos"),
-            ("/prensa.html#ficha-manecillas", "Ficha de prensa"),
+            ("/prensa#ficha-manecillas", "Ficha de prensa"),
         ),
     ),
     Context(
@@ -132,7 +132,7 @@ CONTEXTS: tuple[Context, ...] = (
         key="cuaderno", label="Cuaderno", home="/cuaderno/",
         prefixes=("/cuaderno/",), exacts=(),
         links=(
-            ("/autor.html", "← Autor"),
+            ("/autor", "← Autor"),
             ("/cuaderno/", "Archivo"),
         ),
     ),
@@ -190,25 +190,25 @@ CONTEXTS: tuple[Context, ...] = (
         ),
     ),
     Context(
-        key="autor", label="Autor", home="/autor.html",
+        key="autor", label="Autor", home="/autor",
         # Mismo orden que el submenú «Autor» de Explorar (data/navigation.json).
-        prefixes=("/lectores-beta/",), exacts=("/autor.html", "/premios.html", "/al-otro-lado/"),
+        prefixes=("/lectores-beta/",), exacts=("/autor", "/premios", "/al-otro-lado/"),
         links=(
-            ("/autor.html", "Autor"),
-            ("/premios.html", "Premios"),
-            ("/eventos.html", "Eventos"),
+            ("/autor", "Autor"),
+            ("/premios", "Premios"),
+            ("/eventos", "Eventos"),
             ("/cuaderno/", "Cuaderno"),
             ("/lectores-beta/", "Lectores beta"),
         ),
     ),
     Context(
-        key="prensa", label="Prensa y agenda", home="/prensa.html",
-        prefixes=(), exacts=("/prensa.html", "/eventos.html", "/ferias.html"),
+        key="prensa", label="Prensa y agenda", home="/prensa",
+        prefixes=(), exacts=("/prensa", "/eventos", "/ferias"),
         links=(
-            ("/prensa.html", "Prensa"),
-            ("/eventos.html", "Eventos"),
-            ("/ferias.html", "Ferias"),
-            ("/premios.html", "Premios"),
+            ("/prensa", "Prensa"),
+            ("/eventos", "Eventos"),
+            ("/ferias", "Ferias"),
+            ("/premios", "Premios"),
         ),
     ),
 )
@@ -219,10 +219,8 @@ class BuildError(RuntimeError):
 
 
 def normalise(path: str) -> str:
-    path = re.sub(r"/index\.html$", "/", path)
-    if len(path) > 1 and not path.endswith("/") and not path.lower().endswith(".html"):
-        path += "/"
-    return path
+    # Igual que normalise() de assets/v1-editorial-interior-v4.js: URL pública sin .html (rutas_publicas).
+    return re.sub(r"\.html$", "", re.sub(r"/index\.html$", "/", path, flags=re.I), flags=re.I)
 
 
 def find_context(current_path: str) -> Context | None:

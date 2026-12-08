@@ -167,9 +167,9 @@ for (const [width, height] of viewports) {
     check(body?.protocol_version === 1, "remote mock: protocol mismatch");
     check(body?.turnstile_token === "qa-token", "remote mock: Turnstile token missing");
     if (invalidMode) {
-      return route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ protocol_version: 1, ok: true, answer: "Dato [spoof]", abstained: false, sources: [{ id: "author", url: "/autor.html", title: "David Porto Díaz" }] }) });
+      return route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ protocol_version: 1, ok: true, answer: "Dato [spoof]", abstained: false, sources: [{ id: "author", url: "/autor", title: "David Porto Díaz" }] }) });
     }
-    return route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ protocol_version: 1, ok: true, answer: '<img src=x onerror="alert(1)"> David es escritor. [author]', abstained: false, sources: [{ id: "author", url: "/autor.html", title: "David Porto Díaz" }] }) });
+    return route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ protocol_version: 1, ok: true, answer: '<img src=x onerror="alert(1)"> David es escritor. [author]', abstained: false, sources: [{ id: "author", url: "/autor", title: "David Porto Díaz" }] }) });
   });
   page.on("request", request => {
     const combined = request.url() + " " + (request.postData() || "");
@@ -188,7 +188,7 @@ for (const [width, height] of viewports) {
   const remoteSourceCount = await remoteSources.count();
   check(remoteSourceCount >= 1, `remote mock: source link missing; CSP violations ${JSON.stringify(runtime.cspViolations)}`);
   if (remoteSourceCount >= 1) {
-    check(await remoteSources.last().getAttribute("href") === "/autor.html", "remote mock: source href drift");
+    check(await remoteSources.last().getAttribute("href") === "/autor", "remote mock: source href drift");
   }
   check(posts === 1, `remote mock: expected exactly one POST, got ${posts}`);
   check(leaked.length === 0, `remote mock: query leaked outside assistant POST ${JSON.stringify(leaked)}`);

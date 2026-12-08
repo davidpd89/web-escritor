@@ -6,7 +6,7 @@ SPEC=importlib.util.spec_from_file_location('cal',ROOT/'scripts/build-event-cale
 cal=importlib.util.module_from_spec(SPEC);SPEC.loader.exec_module(cal)
 
 def event(start,end):
-    return {'@type':'Event','@id':'https://davidportodiaz.com/eventos.html#qa-zero-duration','name':'Firma de prueba','startDate':start,'endDate':end,'dateModified':'2026-01-01'}
+    return {'@type':'Event','@id':'https://davidportodiaz.com/eventos#qa-zero-duration','name':'Firma de prueba','startDate':start,'endDate':end,'dateModified':'2026-01-01'}
 
 invalid=[
     ('2026-11-03T19:00:00+01:00','2026-11-03T19:00:00+01:00'),

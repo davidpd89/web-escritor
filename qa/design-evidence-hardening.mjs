@@ -60,19 +60,19 @@ async function noOverflow(page,label){
 
 const cases=[
   {
-    id:'autor-js-1440',route:'/autor.html',width:1440,height:1000,js:true,
+    id:'autor-js-1440',route:'/autor',width:1440,height:1000,js:true,
     selectors:['.author-portrait img','.author-bio__aside img'],
   },
   {
-    id:'autor-no-js-390',route:'/autor.html',width:390,height:844,js:false,
+    id:'autor-no-js-390',route:'/autor',width:390,height:844,js:false,
     selectors:['.author-portrait img','.author-bio__aside img'],
   },
   {
-    id:'eventos-no-js-390',route:'/eventos.html',width:390,height:900,js:false,
+    id:'eventos-no-js-390',route:'/eventos',width:390,height:900,js:false,
     selectors:['#feria-libro-madrid-2026 img'],
   },
   {
-    id:'prensa-no-js-390',route:'/prensa.html',width:390,height:900,js:false,
+    id:'prensa-no-js-390',route:'/prensa',width:390,height:900,js:false,
     selectors:['.press-author-photo img','.event-photo-grid img','#ficha-manecillas img','#ficha img'],
   },
 ];

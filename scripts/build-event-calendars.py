@@ -101,7 +101,7 @@ def _event_fragment(event: dict) -> str:
     if (
         parsed.scheme != "https"
         or parsed.netloc != "davidportodiaz.com"
-        or parsed.path != "/eventos.html"
+        or parsed.path != "/eventos"
         or parsed.query
     ):
         raise ValueError(f"@id de EventScheduled fuera de eventos.html oficial: {event_id!r}")

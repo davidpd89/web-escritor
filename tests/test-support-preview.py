@@ -56,7 +56,7 @@ def main() -> None:
     assert 'sk_live_' not in html
     assert 'hosted_button_id' not in html
     assert 'role="status"' in source
-    assert '/privacidad.html' in source and '/aviso-legal.html' in source
+    assert '/privacidad' in source and '/aviso-legal' in source
 
     # Este archivo generado vive solo en lab, nunca en el artefacto público.
     assert builder.OUTPUT == ROOT / "lab" / "donaciones-preview" / "index.html"

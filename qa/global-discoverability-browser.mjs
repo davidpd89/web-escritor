@@ -3,6 +3,7 @@ import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const OUT = process.env.GLOBAL_QA_OUT || path.join(ROOT, 'artifacts', 'global-discoverability');
@@ -18,11 +19,7 @@ const MIME = new Map([
 ]);
 
 function resolvePath(pathname) {
-  const clean = decodeURIComponent(pathname.split('?')[0]).replace(/^\/+/, '');
-  if (!clean) return path.join(ROOT, 'index.html');
-  const candidate = pathname.endsWith('/') ? path.join(ROOT, clean, 'index.html') : path.join(ROOT, clean);
-  const normalized = path.resolve(candidate);
-  return normalized.startsWith(ROOT) ? normalized : null;
+  return publicFile(ROOT, pathname);
 }
 
 const page404 = fs.readFileSync(path.join(ROOT, '404.html'));
@@ -42,10 +39,10 @@ await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
 const ORIGIN = `http://127.0.0.1:${server.address().port}`;
 
 const representative = [
-  '/', '/las-manecillas-del-recuerdo/', '/libros/samuel-entre-mundos/', '/autor.html',
+  '/', '/las-manecillas-del-recuerdo/', '/libros/samuel-entre-mundos/', '/autor',
   '/cuaderno/', '/herramientas/', '/recomendaciones/', '/editoriales/',
-  '/convocatorias-escritores/', '/prensa.html', '/eventos.html', '/ferias.html',
-  '/privacidad.html', '/mapa-del-sitio/', '/ai/',
+  '/convocatorias-escritores/', '/prensa', '/eventos', '/ferias',
+  '/privacidad', '/mapa-del-sitio/', '/ai/',
 ];
 const viewports = [
   { name: '320x900', width: 320, height: 900 },
@@ -178,9 +175,9 @@ try {
     const trigger = page.locator('[data-explore-open]').first();
     await revealExploreTrigger(page, trigger);
     await trigger.click();
-    await page.locator('.explore-row[href="/autor.html"]').click();
+    await page.locator('.explore-row[href="/autor"]').click();
     await page.waitForLoadState('load');
-    assert.equal(new URL(page.url()).pathname, '/autor.html', 'Explore mobile: one tap did not navigate');
+    assert.equal(new URL(page.url()).pathname, '/autor', 'Explore mobile: one tap did not navigate');
     report.contracts.singleTap = true;
     await context.close();
   }
@@ -198,7 +195,7 @@ try {
     await context.close();
   }
 
-  for (const route of ['/', '/mapa-del-sitio/', '/privacidad.html', '/autor.html', '/herramientas/', '/404.html']) {
+  for (const route of ['/', '/mapa-del-sitio/', '/privacidad', '/autor', '/herramientas/', '/404.html']) {
     const context = await browser.newContext({ viewport: { width: 390, height: 900 }, javaScriptEnabled: false });
     const page = await context.newPage();
     const response = await page.goto(`${ORIGIN}${route}`, { waitUntil: 'load' });

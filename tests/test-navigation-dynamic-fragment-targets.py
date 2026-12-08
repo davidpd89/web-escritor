@@ -1,3 +1,6 @@
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
+import rutas_publicas  # noqa: E402  (URL pública → fichero, como Workers)
 from pathlib import Path
 from urllib.parse import urlsplit,unquote
 import re
@@ -11,12 +14,7 @@ assert len(hrefs)==5,f'Se esperaban cinco accesos moviles, encontrados {hrefs}'
 for href in hrefs:
     parsed=urlsplit(href)
     route=parsed.path
-    if route=='/':
-        target=ROOT/'index.html'
-    elif route.endswith('/'):
-        target=ROOT/route.lstrip('/')/'index.html'
-    else:
-        target=ROOT/route.lstrip('/')
+    target=rutas_publicas.fichero_de_ruta(ROOT,route)
     assert target.is_file(),f'{href}: documento inexistente'
     if parsed.fragment:
         source=target.read_text(encoding='utf-8')

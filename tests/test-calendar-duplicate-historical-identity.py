@@ -11,7 +11,7 @@ spec.loader.exec_module(module)
 
 class CalendarIdentity(unittest.TestCase):
     def test_duplicate_event_identity_across_past_and_future_is_rejected(self):
-        common = {'@type': 'Event', '@id': 'https://davidportodiaz.com/eventos.html#feria-repetida', 'eventStatus': module.EVENT_SCHEDULED, 'name': 'Feria repetida'}
+        common = {'@type': 'Event', '@id': 'https://davidportodiaz.com/eventos#feria-repetida', 'eventStatus': module.EVENT_SCHEDULED, 'name': 'Feria repetida'}
         old = dict(common, startDate='2020-01-01')
         future = dict(common, startDate='2030-01-01')
         html = '<script type="application/ld+json">' + json.dumps({'@graph': [old, future]}) + '</script><a data-calendar-download href="/assets/events/calendar/feria-repetida.ics">Calendario</a>'

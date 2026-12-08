@@ -8,7 +8,7 @@ pa11y = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(pa11y)
 
 LIBROS = [f'/recomendaciones/libros/libro-{i}/' for i in range(3949)]
-SUELTAS = ['/', '/cuaderno/', '/recomendaciones/', '/atlas-literario/praga/', '/autor.html']
+SUELTAS = ['/', '/cuaderno/', '/recomendaciones/', '/atlas-literario/praga/', '/autor']
 RUTAS = SUELTAS + LIBROS + [f'/recomendaciones/autores/a-{i}/' for i in range(799)]
 
 

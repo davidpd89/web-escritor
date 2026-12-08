@@ -65,5 +65,8 @@ jobs:
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: bash scripts/ci/playwright-install-deps.sh deps chromium
 
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
       - name: Run navigation menus multi-device QA
         run: node qa/navigation-menus-multidevice.mjs

@@ -4,9 +4,9 @@ import {chromium} from 'playwright';
 const origin=(process.env.QA_ORIGIN||'http://127.0.0.1:4173').replace(/\/$/,'');
 const browser=await chromium.launch({headless:true,...(process.env.QA_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.QA_CHROMIUM_EXECUTABLE_PATH}:{})});
 const cases=[
-  ['/autor.html','.author-portrait img'],
-  ['/prensa.html','img[src*="retrato-editorial-prensa"]'],
-  ['/eventos.html','img[src*="feria-libro-madrid-2026-caseta-337"]']
+  ['/autor','.author-portrait img'],
+  ['/prensa','img[src*="retrato-editorial-prensa"]'],
+  ['/eventos','img[src*="feria-libro-madrid-2026-caseta-337"]']
 ];
 try {
   for(const [route,selector] of cases){

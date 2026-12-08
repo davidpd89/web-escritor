@@ -6,6 +6,7 @@ import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const MIME = new Map([
@@ -20,7 +21,7 @@ const MIME = new Map([
 const server = createServer((req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   const clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
-  const file = path.join(ROOT, clean.endsWith('/') || clean === '' ? clean + 'index.html' : clean);
+  const file = publicFile(ROOT, '/' + clean);
   if (!fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); res.end(); return; }
   res.writeHead(200, { 'Content-Type': MIME.get(path.extname(file).toLowerCase()) || 'application/octet-stream' });
   res.end(fs.readFileSync(file));
@@ -75,7 +76,7 @@ assert.equal(emptyResults.length, 0, 'Inexistent query must return 0 results');
 
 // Noindex check: private/staging pages never leak in public search
 const noindexResults = await runSearch(page, 'aviso legal responsabilidad');
-const leaksNoindex = noindexResults.some(r => r.url === '/aviso-legal.html' || r.url === '/privacidad.html');
+const leaksNoindex = noindexResults.some(r => r.url === '/aviso-legal' || r.url === '/privacidad');
 assert.equal(leaksNoindex, false, 'Noindex pages must not appear in search results');
 
 await browser.close();

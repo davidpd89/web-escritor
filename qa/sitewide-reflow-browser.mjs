@@ -162,8 +162,8 @@ function collectRoutes() {
 
   // Explicit machine/readability surfaces that are part of release smoke.
   routes.add('/ai/');
-  routes.add('/privacidad.html');
-  routes.add('/aviso-legal.html');
+  routes.add('/privacidad');
+  routes.add('/aviso-legal');
   routes.add('/asistente/');
 
   return [...routes].sort((a, b) => a.localeCompare(b));

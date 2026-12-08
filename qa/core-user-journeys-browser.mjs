@@ -7,6 +7,7 @@ import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const MIME = new Map([
@@ -21,7 +22,7 @@ const MIME = new Map([
 const server = createServer((req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   const clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
-  const file = path.join(ROOT, clean.endsWith('/') || clean === '' ? clean + 'index.html' : clean);
+  const file = publicFile(ROOT, '/' + clean);
   if (!fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); res.end(); return; }
   res.writeHead(200, { 'Content-Type': MIME.get(path.extname(file).toLowerCase()) || 'application/octet-stream' });
   res.end(fs.readFileSync(file));
@@ -53,9 +54,9 @@ try {
   const authorLink = page.locator('main a[href*="autor.html"]:visible').first();
   await authorLink.click();
   await page.waitForURL('**/autor.html**');
-  assert.ok(page.url().includes('/autor.html'), 'Journey 2 failed: did not arrive at Autor');
+  assert.ok(page.url().includes('/autor'), 'Journey 2 failed: did not arrive at Autor');
   assert.ok((await page.textContent('h1')).includes('David Porto Díaz'), 'Journey 2: H1 mismatch on Autor page');
-  console.log('  ok   Journey 2: Home -> Autor bio (/autor.html)');
+  console.log('  ok   Journey 2: Home -> Autor bio (/autor)');
 
   // Journey 3: Home / Book -> Specific Reading Fragment
   await page.goto(`${ORIGIN}/las-manecillas-del-recuerdo/`, { waitUntil: 'domcontentloaded' });
@@ -92,7 +93,7 @@ try {
   console.log('  ok   Journey 5: Herramientas -> Contador de palabras cálculo en vivo');
 
   // Journey 6: Explore Dialog -> Open & navigate
-  await page.goto(`${ORIGIN}/autor.html`, { waitUntil: 'domcontentloaded' });
+  await page.goto(`${ORIGIN}/autor`, { waitUntil: 'domcontentloaded' });
   const exploreTrigger = page.locator('[data-explore-open]').first();
   assert.equal(await exploreTrigger.count(), 1, 'Journey 6: Explore trigger must exist on page');
   await exploreTrigger.click();

@@ -55,7 +55,7 @@ class LinkParser(HTMLParser):
                 )
             # noreferrer only buys something when the destination is a third
             # party, and it costs real data on our own links: it strips the
-            # Referer for same-origin navigation too, so /prensa.html opening
+            # Referer for same-origin navigation too, so /prensa opening
             # /press-kit/*.json in a new tab would arrive with no referrer and
             # the site's own analytics could not tell where it came from. Asked
             # for cross-origin targets only.

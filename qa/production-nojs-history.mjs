@@ -14,7 +14,7 @@ const ROUTES=[
   '/editoriales/',
   '/convocatorias-escritores/',
   '/metodologia-editorial/',
-  '/prensa.html',
+  '/prensa',
   '/mapa-del-sitio/',
 ];
 

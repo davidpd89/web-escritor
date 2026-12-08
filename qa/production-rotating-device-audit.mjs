@@ -21,7 +21,7 @@ const all=[...new Map(registry.entries
 const mandatory=[
   '/', '/libros/', '/las-manecillas-del-recuerdo/', '/libros/samuel-entre-mundos/',
   '/cuaderno/', '/herramientas/', '/editoriales/', '/convocatorias-escritores/',
-  '/metodologia-editorial/', '/prensa.html', '/mapa-del-sitio/'
+  '/metodologia-editorial/', '/prensa', '/mapa-del-sitio/'
 ];
 
 function score(route){

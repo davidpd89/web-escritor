@@ -21,6 +21,7 @@ import { chromium } from 'playwright';
 import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const MIME = new Map([
@@ -32,7 +33,7 @@ const MIME = new Map([
 const server = createServer((req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   const clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
-  const file = path.join(ROOT, clean.endsWith('/') || clean === '' ? clean + 'index.html' : clean);
+  const file = publicFile(ROOT, '/' + clean);
   if (!file.startsWith(ROOT) || !fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); res.end(); return; }
   res.writeHead(200, { 'Content-Type': MIME.get(path.extname(file).toLowerCase()) || 'application/octet-stream' });
   res.end(fs.readFileSync(file));
@@ -57,14 +58,14 @@ const VIEWPORTS = [
 const PAGES = [
   '/', '/libros/', '/las-manecillas-del-recuerdo/', '/las-manecillas-del-recuerdo/fragmentos/',
   '/las-manecillas-del-recuerdo/kindle/', '/libros/samuel-entre-mundos/', '/fragmento/', '/universo/noveris/',
-  '/clubes-de-lectura/samuel-entre-mundos/', '/autor.html', '/premios.html', '/al-otro-lado/', '/cuaderno/',
+  '/clubes-de-lectura/samuel-entre-mundos/', '/autor', '/premios', '/al-otro-lado/', '/cuaderno/',
   '/cuaderno/que-es-el-portal-fantasy/', '/lectores-beta/', '/lectores-beta/enviar-manuscrito/',
   '/recomendaciones/', '/recomendaciones/autores/', '/recomendaciones/autores/stephen-king/',
   '/recomendaciones/libros/coraline/', '/recomendaciones/editoriales/', '/editoriales/', '/editoriales/minotauro/',
   '/metodologia-editorial/', '/atlas-literario/', '/atlas-literario/praga/', '/convocatorias-escritores/',
   '/herramientas/', '/herramientas/manuscrito/', '/herramientas/metadatos-libro/', '/clubes-de-lectura/preparar-sesion/',
-  '/recursos/ficha-historia-objeto-heredado/', '/prensa.html', '/eventos.html', '/ferias.html',
-  '/privacidad.html', '/aviso-legal.html', '/accesibilidad/', '/mapa-del-sitio/', '/redes-sociales/', '/apoyar/',
+  '/recursos/ficha-historia-objeto-heredado/', '/prensa', '/eventos', '/ferias',
+  '/privacidad', '/aviso-legal', '/accesibilidad/', '/mapa-del-sitio/', '/redes-sociales/', '/apoyar/',
   '/empieza-aqui/',
 ];
 // En estas se hace la prueba completa del ☰ (abrir todo, pulsar cada enlace,

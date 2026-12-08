@@ -33,7 +33,7 @@ for(const route of ['/editoriales/','/convocatorias-escritores/','/metodologia-e
 }
 
 // Canonical routes themselves must not bounce to another host/path.
-for(const route of ['/','/prensa.html','/autor.html','/editoriales/','/convocatorias-escritores/']){
+for(const route of ['/','/prensa','/autor','/editoriales/','/convocatorias-escritores/']){
   const r=await fetchTimeout(`${O}${route}?qa_direct=1`,{redirect:'follow'});
   assert.equal(r.status,200,`${route}: HTTP ${r.status}`);
   const final=new URL(r.url);

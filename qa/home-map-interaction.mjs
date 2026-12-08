@@ -17,10 +17,10 @@ await fs.mkdir(OUT, { recursive: true });
 
 const TERRITORIES = [
   ['works-hub', '/libros/'],
-  ['author', '/autor.html'],
+  ['author', '/autor'],
   ['recommendations-hub', '/recomendaciones/'],
   ['tools-hub', '/herramientas/'],
-  ['press', '/prensa.html'],
+  ['press', '/prensa'],
   // «Lectores beta» ya es estático (data/navigation.json → exploreExtras,
   // scripts/build-site-shell.py): está también sin JavaScript, así que la
   // aserción no-js espera las mismas 6 entradas que con JS.

@@ -16,6 +16,7 @@ import { chromium } from 'playwright';
 import { createServer } from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = process.cwd();
 const MIME = new Map([
@@ -27,7 +28,7 @@ const MIME = new Map([
 const server = createServer((req, res) => {
   const url = new URL(req.url, 'http://127.0.0.1');
   const clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
-  const file = path.join(ROOT, clean.endsWith('/') || clean === '' ? clean + 'index.html' : clean);
+  const file = publicFile(ROOT, '/' + clean);
   if (!fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); res.end(); return; }
   res.writeHead(200, { 'Content-Type': MIME.get(path.extname(file).toLowerCase()) || 'application/octet-stream' });
   res.end(fs.readFileSync(file));
@@ -70,8 +71,8 @@ try {
   // 2. searchIndex:false content must not surface even via distinctive terms.
   const privacidad = await search(page, 'política de privacidad datos personales');
   assert.ok(
-    !privacidad.some((item) => item.url === '/privacidad.html'),
-    `/privacidad.html has searchIndex:false and must not appear, got: ${JSON.stringify(privacidad)}`,
+    !privacidad.some((item) => item.url === '/privacidad'),
+    `/privacidad has searchIndex:false and must not appear, got: ${JSON.stringify(privacidad)}`,
   );
 
   // 3. Gated/staging content (content-registry status != "public") must not surface.

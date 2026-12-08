@@ -4,7 +4,7 @@ import path from 'node:path';
 
 const BASE = process.env.IDENTITY_BASE_URL || 'http://127.0.0.1:4173';
 const OUT = process.env.IDENTITY_ARTIFACT_DIR || 'artifacts/identity-public';
-const route = '/premios.html';
+const route = '/premios';
 const viewports = [
   { name: '320x900', width: 320, height: 900 },
   { name: '390x900', width: 390, height: 900 },

@@ -11,7 +11,7 @@ const BASE = process.env.IDENTITY_BASE_URL || 'http://127.0.0.1:4173';
 const OUT = process.env.CLS_TRACE_DIR || 'artifacts/cls-trace';
 const RUNS = Number.parseInt(process.env.CLS_TRACE_RUNS || '5', 10);
 const MIN = Number.parseFloat(process.env.CLS_TRACE_MIN || '0.001');
-const routes = ['/autor.html', '/prensa.html'];
+const routes = ['/autor', '/prensa'];
 // Mismas condiciones que Lighthouse movil: 412x823, CPU x4, 4G lenta.
 const profiles = [
   { name: 'lh-mobile', width: 412, height: 823, cpu: 4, latency: 150, down: 1.6 * 1024 * 1024 / 8 },

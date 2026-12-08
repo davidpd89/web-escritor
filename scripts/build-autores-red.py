@@ -89,7 +89,7 @@ def layout(title: str, description: str, body: str, canonical: str, jsonld: dict
 <a href="/libros/">Libros</a>
 <a href="/cuaderno/">Cuaderno</a>
 <a href="/autores/" aria-current="page">Autores</a>
-<a href="/autor.html">Autor</a>
+<a href="/autor">Autor</a>
 </nav>
 </header>
 <main id="contenido" tabindex="-1">

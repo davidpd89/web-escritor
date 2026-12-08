@@ -3,6 +3,7 @@ import { readFileSync, existsSync, statSync } from 'node:fs';
 import { resolve, relative, extname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
+import { publicFile } from './lib/public-path.mjs';
 
 const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const MIME = new Map([
@@ -21,8 +22,7 @@ export async function startSite(overrides = {}) {
       response.end(overrides[pathname]);
       return;
     }
-    const rel = pathname.endsWith('/') ? pathname + 'index.html' : pathname;
-    const file = resolve(ROOT, '.' + rel);
+    const file = publicFile(ROOT, pathname) || resolve(ROOT, '..');
     const inside = !relative(ROOT, file).startsWith('..' + sep) && relative(ROOT, file) !== '..';
     if (!inside || !existsSync(file) || !statSync(file).isFile()) {
       response.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });

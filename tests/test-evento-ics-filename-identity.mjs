@@ -7,7 +7,7 @@ import {
 
 const base = {
   name: 'Firma de Samuel entre mundos',
-  url: 'https://davidportodiaz.com/eventos.html#firma-madrid-turno-1',
+  url: 'https://davidportodiaz.com/eventos#firma-madrid-turno-1',
   description: 'Primer turno de firmas',
   venueName: 'Feria del Libro de Madrid',
   streetAddress: 'Parque del Retiro',
@@ -39,7 +39,7 @@ function uidOf(ics) {
 test('una URL distinta conserva fecha y horario, pero exige otro filename', () => {
   const changedUrl = {
     ...base,
-    url: 'https://davidportodiaz.com/eventos.html#firma-madrid-turno-2',
+    url: 'https://davidportodiaz.com/eventos#firma-madrid-turno-2',
   };
 
   const original = generateValidated(base, 'URL: original');

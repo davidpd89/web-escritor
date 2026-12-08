@@ -13,10 +13,10 @@ const ROUTES=[...new Set([
   '/cuaderno/',
   '/herramientas/',
   '/asistente/',
-  '/eventos.html',
-  '/ferias.html',
+  '/eventos',
+  '/ferias',
   '/mapa-del-sitio/',
-  '/prensa.html',
+  '/prensa',
   '/lectores-beta/',
   ...PRO,
 ])];

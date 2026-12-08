@@ -7,7 +7,7 @@ try {
   const context = await browser.newContext({ javaScriptEnabled: false });
   try {
     const page = await context.newPage();
-    for (const [source, target] of [['/autor.html', '/prensa.html'], ['/prensa.html', '/autor.html']]) {
+    for (const [source, target] of [['/autor', '/prensa'], ['/prensa', '/autor']]) {
       const response = await page.goto(new URL(source, BASE).href, { waitUntil: 'load' });
       assert.equal(response?.status(), 200, `${source}: HTTP ${response?.status()}`);
       const links = page.locator(`a[href='${target}']`);
