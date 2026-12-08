@@ -18,7 +18,9 @@ const OFFER_MAX_DAYS = 3;
 export const normalize = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
 export const searchQuery = s => {
   const candidate = s.trim().replace(/^ISBN(?:-13)?\s*:?\s*/i, '');
-  return /^97[89](?:[\s-]*\d){10}$/.test(candidate) ? candidate.replace(/[\s-]/g, '') : normalize(s);
+  if (/^97[89](?:[\s-]*\d){10}$/.test(candidate)) return candidate.replace(/[\s-]/g, '');
+  // Un trozo de ISBN con guiones («978-84-01») busca como sus cifras seguidas.
+  return normalize(s).split(' ').map(w => /^97[89](?:-?\d)+-?$/.test(w) ? w.replace(/-/g, '') : w).join(' ');
 };
 const pick = x => Array.isArray(x) ? x : x ? [x] : [];
 const isDay = s => /^\d{4}-\d{2}-\d{2}$/.test(s || '');

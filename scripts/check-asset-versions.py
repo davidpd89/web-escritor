@@ -192,7 +192,7 @@ TRACKED_ASSETS = {
     "vendor/driver/driver.css": "1",
     "reading-list.css": "2",
     "reading-catalogue.css": "47",
-    "reading-catalogue.js": "58",
+    "reading-catalogue.js": "59",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "2",
     "v1-samuel.css": "2",

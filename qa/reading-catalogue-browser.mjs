@@ -205,6 +205,10 @@ try {
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
     assert.equal(await query.inputValue(), persisted);
     assert.deepEqual(await visibleIds(), expected);
+    for (const prefix of ['979-13-8809', '9791388092']) {
+      await setQuery(prefix);
+      assert((await visibleIds()).includes('isbn-9791388092268'), `El prefijo ${prefix} debe encontrar Ponte fino`);
+    }
     await setQuery('9790000000000');
     assert.deepEqual(await visibleIds(), []);
     assert(await page.locator('[data-catalogue-empty]').isVisible());
