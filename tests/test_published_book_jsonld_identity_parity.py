@@ -5,6 +5,7 @@ from contratos_html import HTMLParser  # caché de eventos compartida (scripts/h
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from reading_titles import display_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tests'))
@@ -66,8 +67,10 @@ class JsonLdIdentityParity(unittest.TestCase):
                 bad[book['id']] = 'se esperaban un único Book y URL canónica'
                 continue
             actual = books[0]
-            if actual.get('name') != book['titulo']:
-                bad[book['id']] = f'título JSON-LD {actual.get("name")!r}, esperado {book["titulo"]!r}'
+            # 08/12: name es el título limpio (display_title) y el original va en alternateName si difiere.
+            esperado = display_title(book['titulo'])
+            if actual.get('name') != esperado or actual.get('alternateName', book['titulo']) != book['titulo']:
+                bad[book['id']] = f'título JSON-LD {actual.get("name")!r}, esperado {esperado!r}'
             elif actual.get('isbn') != book['isbn13']:
                 bad[book['id']] = f'ISBN JSON-LD {actual.get("isbn")!r}, esperado {book["isbn13"]!r}'
             checked += 1
