@@ -12,7 +12,6 @@ ADR: docs/decisiones/0001-metodo-de-trabajo.md. Configuración: .claude/settings
 import json
 import re
 import shlex
-import subprocess
 import sys
 from pathlib import Path
 
@@ -50,19 +49,6 @@ def es(p, *prefijo):
     return [cabeza, *p[1:len(prefijo)]] == list(prefijo)
 
 
-def carga_en_curso():
-    """Código de scripts/carga_en_curso.py (0 libre, 1 en curso, 2 no se pudo mirar); None si no existe."""
-    script = RAIZ / 'scripts' / 'carga_en_curso.py'
-    if not script.exists():
-        return None, ''
-    try:
-        r = subprocess.run([sys.executable, str(script)], capture_output=True, text=True, encoding='utf-8',
-                           timeout=60, cwd=RAIZ)
-    except (subprocess.SubprocessError, OSError):
-        return 2, 'no se pudo consultar'
-    return r.returncode, (r.stdout + r.stderr).strip()
-
-
 def numero_pr(p):
     for x in p[3:]:
         m = re.search(r'(?:^|/pull/)(\d+)$', x)
@@ -83,7 +69,7 @@ def texto_de_ficheros(p):
     return '\n'.join(out)
 
 
-def motivo(orden, cfg, consultar_carga=carga_en_curso):
+def motivo(orden, cfg):
     """Primer motivo de bloqueo de la orden, o None si puede ejecutarse."""
     for t in tramos(orden):
         p = palabras(t)

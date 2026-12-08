@@ -17,8 +17,8 @@ en repos personales (ADR `docs/decisiones/0001-metodo-de-trabajo.md`).
    (lote del 04/12: se perdió una dependencia). Comprobar con
    `python scripts/lote_union.py <PR> <PR> ...` desde la rama del lote (código 1 = falta algo).
 4. **Tests de lo tocado** en local; la CI completa en Actions sobre la PR del lote, abierta sin borrador.
-5. **Fusionar** solo con todo verde (UNSTABLE no vale) y sin carga en curso (`python scripts/carga_en_curso.py`,
-   código 0). El hook `scripts/agente/guarda.py` lo impide si hay carga.
+5. **Fusionar** solo con todo verde (UNSTABLE no vale). Una carga en curso no frena la fusión: lo generado no va
+   en git (#1934).
 6. **Cerrar las originales** con un comentario que enlace la PR del lote, y borrar sus ramas.
 
 Si la CI del lote falla: identificar qué PR lo causa, sacarla del lote y seguir con el resto; la sacada se arregla
