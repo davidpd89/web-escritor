@@ -52,7 +52,12 @@ def is_shouting(title):
 
 
 SERIES_NUMBER = re.compile(r'\d')
-TITLE_PART = re.compile(r'^(?:y|o|e|u|ni)\s', re.I)
+TITLE_PART = re.compile(r'^(?:(?:y|o|e|u|ni)\s|(?:contiene|incluye)\b)', re.I)
+# Grupo final con un nivel de anidamiento: «(NARRATIVA (NOVELA))», «(Castellano - A PARTIR DE 3 AÑOS - MANIPULATIVOS
+# (LIBROS PARA TOCAR...) - Otros libros)». Solo para display_title; is_shouting sigue con TRAILING_GROUP.
+DISPLAY_GROUP = re.compile(r'\s*\((?:[^()]|\([^()]*\))*\)\s*$')
+# Edad lectora: su cifra no es un número de serie («a partir de 3 años», «de 6 a 8 años», «0 meses»).
+READER_AGE = re.compile(r'\b(?:a partir de|desde|de)?\s*\d+\s*(?:[-–a]\s*\d+\s*)?(?:años|meses)\b', re.I)
 
 
 def display_title(title):
@@ -62,12 +67,12 @@ def display_title(title):
     como señal. Se conserva el grupo con número de serie («(Pecados placenteros 2)»), salvo que lleve « | » (campaña),
     y el que continúa el título («(y otros relatos)»). Nunca deja el título vacío y siempre es un prefijo del original."""
     out = title.strip()
-    while (m := TRAILING_GROUP.search(out)):
+    while (m := DISPLAY_GROUP.search(out)):
         inner = out[m.start():].strip()[1:-1].strip()
         rest = out[:m.start()].rstrip(' -–—:.,;')
         if sum(c.isalpha() for c in rest) < 2 or TITLE_PART.match(inner):
             break
-        if SERIES_NUMBER.search(inner) and '|' not in inner:
+        if SERIES_NUMBER.search(READER_AGE.sub('', inner)) and '|' not in inner:
             break
         out = rest
     return out

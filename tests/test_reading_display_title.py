@@ -22,6 +22,25 @@ class DisplayTitleTest(unittest.TestCase):
             with self.subTest(original=original):
                 self.assertEqual(display_title(original), esperado)
 
+    def test_quita_grupos_anidados_y_edad_lectora(self):
+        # 08/12: el paréntesis anidado y la cifra de la edad dejaban la coletilla de categoría en el H1.
+        casos = {
+            'Enciende las luces de Navidad (Castellano - A PARTIR DE 3 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR, JUGAR Y PINTAR), POP-UPS - Otros libros)':
+                'Enciende las luces de Navidad',
+            'El corazón habitante (NARRATIVA (NOVELA))': 'El corazón habitante',
+            'Conquistarás la lluvia (Conrad (Novela))': 'Conquistarás la lluvia',
+            'Amigos nuevos: En letra MAYÚSCULA (libros para niños a partir de 5 años)': 'Amigos nuevos: En letra MAYÚSCULA',
+            'Tallaferro: 1 (Tallaferro (Blasco))': 'Tallaferro: 1',
+        }
+        for original, esperado in casos.items():
+            with self.subTest(original=original):
+                self.assertEqual(display_title(original), esperado)
+        # Contenido y series siguen intactos aunque haya anidamiento.
+        for titulo in ('Estuche HelloFun (contiene: La última (página) y nos vamos | ¿Quién robó el fuet?)',
+                       'Saga (Libro 2 (Edición especial))'):
+            with self.subTest(titulo=titulo):
+                self.assertEqual(display_title(titulo), titulo)
+
     def test_conserva_lo_que_es_titulo(self):
         for titulo in ('Pecados placenteros (Pecados placenteros 2)', 'El Aleph (y otros relatos)',
                        '(Mis) cuentos', 'IT (Eso)'[:0] + 'Ella (B)', 'Coraline', '1984'):

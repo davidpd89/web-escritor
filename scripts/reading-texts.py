@@ -525,7 +525,7 @@ def answer_label(ids):
     return label
 
 
-def save_results(payloads, rows, state, out=OUT):
+def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
     by_id = {r.get('id'): r for r in rows if isinstance(r, dict)}
     saved = rejected = 0
     for p in payloads:
@@ -551,7 +551,7 @@ def save_results(payloads, rows, state, out=OUT):
             rejected += 1
             continue
         record = {'id': p['id'], 'familia': p['familia'], 'bloques': blocks,
-                  'descartados': errors, 'version': VERSION, 'fuente_hash': h, 'origen': 'chatgpt-web'}
+                  'descartados': errors, 'version': VERSION, 'fuente_hash': h, 'origen': origen}
         write_json(out / (p['id'] + '.json'), record)
         saved += 1
     return saved, rejected
@@ -787,6 +787,8 @@ def idle_seconds(exc):
         return max(60, quiet_hours.seconds_until_active())
     if type(exc).__name__ == 'ChatGPTLoginRequired':
         return LOGIN_WAIT
+    if type(exc).__name__ == 'SinCupo':  # cupo diario de la API: lo que pida el servicio
+        return exc.segundos
     return 60
 
 
@@ -802,6 +804,8 @@ def consult_batch(payloads, state, args):
     SIN_SESION si ChatGPT pide iniciar sesión: entonces el lote tampoco cuenta como atascado."""
     ids = [p['id'] for p in payloads]
     try:
+        if getattr(args, 'send', None):
+            return converse(payloads, state, args.port, args.wait_min, send=args.send)
         return converse(payloads, state, args.port, args.wait_min)
     except Exception as exc:  # noqa: BLE001 - un lote fallido no para el bucle
         wait = idle_seconds(exc)
@@ -1149,6 +1153,13 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     done = since_publish = owed = 0
     publishing, last, retry_at = None, '', 0
     streak, parked = {}, set()
+    out = getattr(args, 'out', None) or OUT
+    args.send = None
+    if getattr(args, 'proveedor', 'chatgpt') != 'chatgpt':
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import llm_api
+        args.send = llm_api.make_send(args.proveedor, args.modelo)
+    origen = args.send.origen if args.send else 'chatgpt-web'
     while time.time() < deadline and done < args.max_books:
         now = datetime.now(ZoneInfo('Europe/Madrid'))
         if publishing is not None and publishing.poll() is not None:
@@ -1166,7 +1177,10 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
             owed = ready
             publishing, last, since_publish, retry_at = start_publish(), now.strftime('%Y-%m-%d %H'), 0, 0
             print('Publicación lanzada en segundo plano', flush=True)
-        books = next_batch(pending(data, state=state), parked, args.batch)
+        cola = pending(data, out=out, state=state)
+        if getattr(args, 'desde_final', False):  # un segundo bucle (API) recorre la cola al revés sin pisar al primero
+            cola.reverse()
+        books = next_batch(cola, parked, args.batch)
         if books:
             payloads = [payload(data, b) for b in books]
             rows = consult_batch(payloads, state, args)
@@ -1176,7 +1190,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 streak = note_failure([b['id'] for b in books], streak, parked)
                 continue
             streak = {}
-            saved, rejected = save_results(payloads, rows, state)
+            saved, rejected = save_results(payloads, rows, state, out=out, origen=origen)
             write_json(STATE, state)
             done += len(books)
             since_publish += saved
@@ -1221,6 +1235,12 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--publish-at', type=int, nargs='*', default=[],
                     help='horas de Madrid a las que publicar en segundo plano (p. ej. 21); sustituye a --publish-every')
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
+    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq'], default='chatgpt',
+                    help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py)')
+    ru.add_argument('--modelo', help='modelo de la API (por defecto el de llm_api.PROVEEDORES)')
+    ru.add_argument('--out', type=Path, help='carpeta de textos (por defecto .local/reading-texts/out); '
+                    'la del bucle GPT para que publique también estos')
+    ru.add_argument('--desde-final', action='store_true', help='recorrer la cola de pendientes desde el final')
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
     sub.add_parser('publish')
     args = parser.parse_args(argv)

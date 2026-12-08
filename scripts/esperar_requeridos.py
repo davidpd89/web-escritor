@@ -46,8 +46,10 @@ def estado(pr: int, requeridos: set[str]) -> tuple[list[str], list[str]]:
             previo = vistos.get(c['name'])
             if previo != 'pass' or c['bucket'] == 'pass':
                 vistos[c['name']] = c['bucket']
-    rojos = sorted(n for n, b in vistos.items() if b in ('fail', 'cancel'))
-    pendientes = sorted(n for n in requeridos if vistos.get(n) not in ('pass', 'skipping', 'fail', 'cancel'))
+    # 08/12: la concurrencia cancela el run viejo al llegar un push o un update-branch y el vigilante lo daba por
+    # rojo. Un cancelado no es un fallo del cambio: sigue pendiente hasta su relanzamiento (o hasta --plazo).
+    rojos = sorted(n for n, b in vistos.items() if b == 'fail')
+    pendientes = sorted(n for n in requeridos if vistos.get(n) not in ('pass', 'skipping', 'fail'))
     return rojos, pendientes
 
 

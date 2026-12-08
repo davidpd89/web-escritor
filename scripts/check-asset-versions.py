@@ -191,8 +191,8 @@ TRACKED_ASSETS = {
     "vendor/driver/driver.js.iife.js": "1",
     "vendor/driver/driver.css": "1",
     "reading-list.css": "2",
-    "reading-catalogue.css": "46",
-    "reading-catalogue.js": "57",
+    "reading-catalogue.css": "47",
+    "reading-catalogue.js": "58",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "2",
     "v1-samuel.css": "2",
@@ -219,7 +219,14 @@ TRACKED_ASSETS = {
 # "assets/v1-shell.css" etc. with no leading "/", which the old /assets/-only
 # pattern silently never matched at all, so this script reported "OK" while
 # never actually checking a single asset reference on the homepage.
-REF_RE = re.compile(r'(?:href|src)=["\']\.?/?assets/(' + '|'.join(re.escape(a) for a in TRACKED_ASSETS) + r')(\?v=([a-zA-Z0-9_.-]+))?(["\'])')
+#
+# script.js y styles.css se sirven desde la raíz (/script.js?v=...), no desde assets/. El patrón solo aceptaba
+# assets/ y ni el check ni --sync-refs veían esas referencias: el 08/12 había páginas en launch-24 y launch-33 con
+# launch-34 declarado. _PREFIJO acepta assets/ para cualquiera y la raíz solo para ROOT_ASSETS.
+ROOT_ASSETS = ("script.js", "styles.css")
+_NOMBRES = '|'.join(re.escape(a) for a in TRACKED_ASSETS)
+_PREFIJO = r'\.?/?(?:assets/|(?=(?:' + '|'.join(re.escape(a) for a in ROOT_ASSETS) + r')[?"\']))'
+REF_RE = re.compile(r'(?:href|src)=["\']' + _PREFIJO + '(' + _NOMBRES + r')(\?v=([a-zA-Z0-9_.-]+))?(["\'])')
 
 # JS-side counterpart: v1-shell.js loads assets/assistant-widget.{js,css} via
 # a runtime `import(...)`/`style.href = ...`, and assistant-widget.js/
@@ -231,7 +238,7 @@ REF_RE = re.compile(r'(?:href|src)=["\']\.?/?assets/(' + '|'.join(re.escape(a) f
 # assets (see module docstring). Matches `href = "..."` (JS assignment,
 # spaced), `import("...")` (dynamic import) and `from "..."` (static
 # ESM import specifier).
-JS_REF_RE = re.compile(r'(?:href\s*=\s*|import\(|from\s+)["\']\.?/?assets/(' + '|'.join(re.escape(a) for a in TRACKED_ASSETS) + r')(\?v=([a-zA-Z0-9_.-]+))?(["\'])')
+JS_REF_RE = re.compile(r'(?:href\s*=\s*|import\(|from\s+)["\']' + _PREFIJO + '(' + _NOMBRES + r')(\?v=([a-zA-Z0-9_.-]+))?(["\'])')
 
 
 def git_tracked_html():
