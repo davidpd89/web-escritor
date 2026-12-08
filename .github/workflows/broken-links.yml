@@ -64,6 +64,9 @@ jobs:
       # arbol_publicado.listar materializa sin caché (~8 min) si falta lo generado: antes, la acción (con caché).
       - name: Materializar generados
         uses: ./.github/actions/materializar
+        with:
+          # Con pagefind/ lychee comprueba también los enlaces reales a /pagefind/ (contrato de lectores de pagefind).
+          pagefind: 'true'
 
       - name: Select all changed pages or the full scheduled audit
         id: scope
