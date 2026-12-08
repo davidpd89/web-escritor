@@ -137,7 +137,7 @@
       "id": "analitica",
       "nombre": "Analítica y privacidad",
       "mision": "Medir sin romper el consentimiento ni enviar datos a quien no toca.",
-      "workflows": ["analytics-hostname-allowlist-qa", "consent-banner-visual-viewport-qa", "newsletter-consent-qa", "privacy-legal-browser-qa", "third-party-integrations-qa"],
+      "workflows": ["analytics-hostname-allowlist-qa", "newsletter-consent-qa", "privacy-legal-browser-qa", "third-party-integrations-qa"],
       "cubiertos": [
         {"herramienta": "GDPR Site Auditor", "motivo": "privacy-legal-browser-qa ya comprueba consentimiento, cookies y textos legales."},
         {"herramienta": "Klaro", "motivo": "El sitio ya tiene su propio banner de consentimiento, probado en CI."}

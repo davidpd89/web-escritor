@@ -249,7 +249,34 @@ def evaluate(root: Path, manifest: dict) -> list[str]:
                     if host not in csp[directive] and f"https://{host}" not in csp[directive]:
                         errors.append(f"{item_id}: {host} no permitido por {directive} en CSP publico")
 
+        if item["status"] == "retired":
+            errors.extend(check_retired(root, item, csp, cache))
+
     errors.extend(check_single_loading_path(root, manifest, cache))
+    return errors
+
+
+def check_retired(root: Path, item: dict, csp: dict, cache: dict[str, str]) -> list[str]:
+    """Un proveedor retirado no vuelve sin revisar el inventario (Microsoft Clarity, 08/12): ni sus hosts en la
+    CSP pública ni su firma de carga en script.js o en una página."""
+    errors: list[str] = []
+    for host_rule in item.get("browser_hosts") or []:
+        host = host_rule.get("host") if isinstance(host_rule, dict) else None
+        for directive, sources in csp.items():
+            if host and (host in sources or f"https://{host}" in sources):
+                errors.append(f"{item['id']}: retirado, pero {host} sigue en {directive} de la CSP pública")
+    signatures = item.get("loading_signatures") or []
+    if signatures:
+        for path in [root / "script.js", *list_html_files(root)]:
+            rel = path.relative_to(root).as_posix()
+            try:
+                text = cache.get(rel) or path.read_text(encoding="utf-8", errors="replace")
+            except OSError:
+                continue
+            cache[rel] = text
+            hit = next((s for s in signatures if s in text), None)
+            if hit:
+                errors.append(f"{item['id']}: retirado, pero {rel} lo carga ({hit!r})")
     return errors
 
 

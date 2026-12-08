@@ -61,10 +61,7 @@ async function visit(origin) {
   await serveFakeOrigin(context, origin);
   const page = await context.newPage();
   await page.goto(`${origin}/`, { waitUntil: 'load' });
-  // scheduleBackgroundIdle's scheduler.postTask("background") path (real
-  // Chromium has Scheduler API) needs to actually get a turn; 1s is well
-  // past its 2000ms requestIdleCallback timeout fallback too, so this also
-  // exercises that this deferral doesn't quietly never fire.
+  // Gives any deferred loader a turn before counting attempts.
   await page.waitForTimeout(1000);
   await context.close();
   return seen;
@@ -75,13 +72,13 @@ try {
     const seen = await visit('https://davidportodiaz.com');
     assert.equal(seen.goatcounter, 1, `production must load GoatCounter exactly once, saw ${seen.goatcounter}`);
     assert.equal(seen.metricool, 1, `production must load Metricool exactly once, saw ${seen.metricool}`);
-    assert.equal(seen.clarity, 1, `production must load Clarity exactly once, saw ${seen.clarity}`);
+    assert.equal(seen.clarity, 0, `Clarity was removed on 2026-12-08 and must never load, saw ${seen.clarity}`);
   }
   {
     const seen = await visit('https://www.davidportodiaz.com');
     assert.equal(seen.goatcounter, 1, `www production must load GoatCounter exactly once, saw ${seen.goatcounter}`);
     assert.equal(seen.metricool, 1, `www production must load Metricool exactly once, saw ${seen.metricool}`);
-    assert.equal(seen.clarity, 1, `www production must load Clarity exactly once, saw ${seen.clarity}`);
+    assert.equal(seen.clarity, 0, `Clarity was removed on 2026-12-08 and must never load, saw ${seen.clarity}`);
   }
   {
     // The real, currently-configured Cloudflare Pages preview hostname

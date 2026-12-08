@@ -6,25 +6,6 @@ function scheduleTask(fn, priority = "background") {
   return Promise.resolve().then(fn);
 }
 
-// Real deferral for the one call site (Clarity injection, below) where the
-// point is to push work off the current task, not just off the call stack.
-// scheduleTask's own no-Scheduler-API fallback is a same-tick microtask —
-// correct for its other "background"-priority callers (FAQ toggles,
-// newsletter submit, copy buttons), which want to run promptly even on
-// Safari/Firefox, but wrong here, where a microtask still competes with the
-// LCP paint in the same task. requestIdleCallback actually yields until the
-// browser is idle (or `timeout` elapses) on engines without Scheduler API;
-// setTimeout is the last-resort fallback for engines with neither.
-function scheduleBackgroundIdle(fn) {
-  if (typeof scheduler !== "undefined" && scheduler.postTask) {
-    return scheduler.postTask(fn, { priority: "background" });
-  }
-  if (typeof requestIdleCallback === "function") {
-    return requestIdleCallback(fn, { timeout: 2000 });
-  }
-  return setTimeout(fn, 200);
-}
-
 // Client contract (2026-08-23): only { email, source, result?, website? } is ever
 // sent to the Worker. `website` is a honeypot and is never forwarded by the Worker.
 // listIds/attributes/templateId/redirectionUrl are never client-controlled —
@@ -483,14 +464,12 @@ document.querySelectorAll(".faq-question").forEach((btn) => {
 // blocklist itself was still incomplete: STAGING_HOSTNAMES above (line ~105)
 // is a real, reachable Cloudflare Pages preview hostname that was never in
 // the block set, so opening the staging preview was still sending real
-// traffic to production Clarity/GoatCounter/Metricool. An allowlist can't
+// traffic to production GoatCounter/Metricool. An allowlist can't
 // have that class of gap -- any hostname not explicitly production
 // (including staging, and any future preview/CI hostname) is excluded by
-// default. getStoredAnalyticsConsent/applyAnalyticsConsent/
-// showAnalyticsConsentBanner below are untouched by this -- the consent-flow
-// UI itself is real product behavior other tests correctly still exercise
-// on localhost; applyAnalyticsConsent is already a documented no-op
-// wherever window.clarity was never loaded (see that function's own guard).
+// default. (Microsoft Clarity and its consent banner were removed on
+// 2026-12-08: little data, a banner on every first visit and a CSP
+// widened to *.clarity.ms for nothing in return.)
 const ANALYTICS_PRODUCTION_HOSTNAMES = new Set(["davidportodiaz.com", "www.davidportodiaz.com"]);
 const IS_ANALYTICS_PRODUCTION_HOST = ANALYTICS_PRODUCTION_HOSTNAMES.has(location.hostname);
 
@@ -498,16 +477,16 @@ const IS_ANALYTICS_PRODUCTION_HOST = ANALYTICS_PRODUCTION_HOSTNAMES.has(location
 // with "block all cookies", under some enterprise policies and behind a few
 // privacy extensions, every Storage.prototype call throws SecurityError
 // instead. Our own call sites all handle that (v1-shell.js, newsletter-popup.js,
-// assistant-widget.js, analytics-consent-banner.js, the modo-samuel cleanup
-// above), but the two third-party analytics scripts do not: GoatCounter reads
-// localStorage.getItem('skipgc') inside its own filter() before counting, and
-// Clarity reads storage from its internal timers. Both threw an uncaught
+// assistant-widget.js, the modo-samuel cleanup
+// above), but GoatCounter does not: it reads
+// localStorage.getItem('skipgc') inside its own filter() before counting
+// (Clarity, removed 2026-12-08, did too). Both threw an uncaught
 // SecurityError on every pageview, which qa/production-session-resilience.mjs
 // caught against production on 2026-10-06 (two uncaught errors per page).
 //
 // Not injecting them when storage throws loses no data: GoatCounter's filter()
 // raises before the beacon is sent, so those pageviews were never counted
-// anyway, and Clarity cannot hold a session without storage. Metricool is left
+// anyway. Metricool is left
 // alone on purpose -- it touches no storage at all (verified against
 // tracker.metricool.com/resources/be.js, see privacidad.html).
 const IS_WEB_STORAGE_USABLE = (function () {
@@ -551,103 +530,6 @@ if (IS_ANALYTICS_PRODUCTION_HOST) (function () {
     beTracker.t({ hash: "45cbe9cb61a4afede1c287f1f545a629" });
   });
 })();
-
-// Analytics-consent banner, storage and preferences control now live in
-// assets/analytics-consent-banner.js (split out 2026-09-08 so the legal
-// pages can load a working "Preferencias de analítica" control without also
-// pulling in the Clarity/GoatCounter/Metricool loaders below -- see that
-// file's own header comment). Every page that loads this script loads that
-// one first, so getStoredAnalyticsConsent/applyAnalyticsConsent/
-// showAnalyticsConsentBanner are already global by the time the Clarity
-// block below calls them.
-
-// Microsoft Clarity: heatmaps and session recordings, UX/conversion insight
-// only (not SEO). Same reach as GoatCounter/Metricool above -- loaded from
-// this shared script so it only runs on the pages whose CSP already allows
-// third-party analytics; tool pages keep their stricter local CSP untouched.
-//
-// Samuel's Noveris quiz (assets/samuel-quiz.js) carries its own explicit
-// promise to readers, visible on the page, that answering it never sends
-// anything to a third party (qa/samuel-book-fragment-browser.mjs enforces
-// zero external network calls during that interaction). Clarity's session
-// recording is sitewide by nature -- it would capture exactly the
-// interaction that promise covers -- so this is the one page it must not
-// load on, rather than something to explain away after the fact.
-//
-// Microsoft's Clarity terms bar it from sites/apps "directed to" or
-// "targeted at" users under 18 -- reviewed 2026-09-08 against every page
-// on this site, not just the quiz: the novels are YA fantasy, but the
-// *website* (author bio, book sales, blog, reading-club guides) is a
-// general-audience/adult-facing property, the same distinction Microsoft's
-// own guidance draws from "may incidentally receive traffic from minors".
-// The one exception already excluded above is the direct-interaction quiz.
-// clubes-de-lectura/samuel-entre-mundos/ looked like a second candidate at
-// a glance, but its own JSON-LD declares audienceType "Coordinadores de
-// clubes de lectura, profesores de secundaria" -- it's a resource page
-// for teachers/librarians, not a page minors use directly. No other page
-// is framed as a direct child-facing product.
-if (!document.querySelector('[data-samuel-quiz]')) {
-  // Deferred (2026-09-15 perf audit, corrected 2026-09-16): a Performance-
-  // trace A/B on the throttled first-visit path (intro <video>,
-  // hero-tinta-poster.jpg as LCP element) measured Clarity's own script
-  // costing 526ms of main-thread time landing inside the LCP element's
-  // "render delay" window, and fully blocking Clarity's request dropped LCP
-  // from 7248ms to 4388ms (-39%) in that test. That shows Clarity is a
-  // material contributor to that render delay -- it does NOT show Clarity
-  // causally explains the full ~2860ms gap: the actual shipped fix (defer,
-  // not block) only recovered ~100-150ms of it in a second A/B measured
-  // against production, so most of that gap remains unexplained. Root cause
-  // of the render delay stays open (see
-  // docs/tracking/performance-lighthouse-2026-09-09.md). `async=1` below
-  // only ever stopped it from blocking the HTML parser; once the tag is
-  // inserted it competes for the same main thread the decode/paint needs
-  // regardless. Wrapping the whole injection (tag creation included, so the
-  // request itself is pushed back too, not just post-load execution) in a
-  // background-priority task is what measured that smaller but real
-  // ~100-150ms improvement.
-  //
-  // Uses scheduleBackgroundIdle(), not the shared scheduleTask(), because
-  // scheduleTask's own fallback (no Scheduler API) is `Promise.resolve()
-  // .then(fn)` -- a same-tick microtask, chosen deliberately so every other
-  // scheduleTask("background") caller (FAQ toggles, newsletter submit,
-  // copy buttons -- all "background" priority by default, see scheduleTask's
-  // default parameter) still runs promptly on browsers without Scheduler
-  // API. That fallback is fine for those interactive call sites but would
-  // silently undo this specific deferral's purpose on the same browsers
-  // (Safari/Firefox lack scheduler.postTask): the injection would still run
-  // in the same task as everything else competing for the LCP paint. Found
-  // 2026-09-16 review; scoped a dedicated helper to this one call site
-  // rather than changing scheduleTask's fallback for everyone.
-  if (ANALYTICS_CAN_USE_STORAGE) scheduleBackgroundIdle(() => (function (c, l, a, r, i, t, y) {
-    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
-    t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
-    y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
-  })(window, document, "clarity", "script", "wxkseslr28"));
-  // Clarity enforces its own consent gate for EEA/UK/CH visitors (since
-  // 2025-10-31): without a 'granted' signal, sessions get a per-pageview ID
-  // and no cookie instead of a real cross-page session. Reporting 'granted'
-  // without asking anyone would just be lying about a consent that was
-  // never given (2026-09-08 fix). Reporting 'denied' forever is honest but
-  // throws away exactly the cross-page session data this tool exists for.
-  // Minimal-banner: ask once, remember the answer, and apply whatever the
-  // visitor chose. Unless explicitly denied, initial analytics_Storage is
-  // granted to allow active session recording and UX heatmaps.
-  // ad_Storage is always denied regardless of the analytics choice -- this
-  // project has no Microsoft Ads/UET account linked and no use for
-  // Clarity's identity-sync pixel.
-  // With storage blocked there is nothing left to ask about: Clarity is the
-  // only reason this banner exists and it was not injected above, while
-  // GoatCounter and Metricool are cookieless either way (privacidad.html).
-  // Showing a consent bar whose answer cannot be stored would ask the same
-  // question on every single pageview and change nothing.
-  if (IS_WEB_STORAGE_USABLE) {
-    const storedConsent = getStoredAnalyticsConsent();
-    applyAnalyticsConsent(storedConsent ? storedConsent.value : "granted");
-    if (!storedConsent) {
-      scheduleTask(showAnalyticsConsentBanner, "user-visible");
-    }
-  }
-}
 
 // GoatCounter custom event tracking: send immediately when GC is ready so
 // navigation clicks are not lost; fall back to a background retry otherwise.
