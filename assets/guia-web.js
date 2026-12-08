@@ -2,14 +2,14 @@
    la misma librería que automatizasinhumo. La carga v1-shell.js en todas las páginas.
    - Primera visita a una zona: aviso discreto «¿Te enseño esta página?». La elección se guarda por zona
      en localStorage (CLAVE); «No volver a ofrecer» la apaga en toda la web.
-   - El enlace «Guía de esta página» que se añade al pie (#guia) la abre siempre.
+   - El enlace «Guía de esta página» que se añade al pie (#guia-de-esta-pagina) la abre siempre.
    - Driver.js (47 KB) y su CSS solo se descargan al empezar la guía.
    - Un paso cuyo bloque no está visible se salta; una zona con menos de dos pasos visibles no ofrece guía.
    - No compite con otros avisos: espera a que se cierren el banner de analítica y el popup de newsletter. */
 (() => {
   'use strict';
   const CLAVE = 'dp-guia-web-v1';
-  const ANCLA = 'guia';
+  const ANCLA = 'guia-de-esta-pagina'; // «guia» ya es una sección del Club (id duplicado, pa11y)
   const DRIVER_JS = '/assets/vendor/driver/driver.js.iife.js?v=1';
   const DRIVER_CSS = '/assets/vendor/driver/driver.css?v=1';
   // Estilos en fichero aparte: el CSP (style-src 'self') bloquea un <style> inyectado.
@@ -195,7 +195,7 @@
     if (!grupo || document.querySelector('[data-guia-enlace]')) return;
     const a = document.createElement('a');
     a.href = `#${ANCLA}`;
-    a.id = ANCLA; // el ancla existe (pa11y avisa de enlaces a anclas inexistentes); el hash lo quita pedidaPorEnlace
+    if (!document.getElementById(ANCLA)) a.id = ANCLA; // nunca un id repetido; el ancla existe (pa11y avisa de enlaces a anclas inexistentes); el hash lo quita pedidaPorEnlace
     a.dataset.guiaEnlace = '';
     a.textContent = 'Guía de esta página';
     if (grupo.tagName === 'UL') {
