@@ -284,6 +284,49 @@ class RecoveryTests(unittest.TestCase):
    self.assertEqual(result['b'],'B de main')
    self.assertIn('main-book',result)
    self.assertEqual((repo.work/'assets/reading-covers/a.webp').read_bytes(),b'portada nueva')
+ def test_a_malformed_source_book_is_set_aside_and_the_rest_is_recovered(self):
+  """Codex #1969: un libro del origen con `autores: null` (alta) o con forma rota (existente) tumbaba la
+  recuperación entera; ahora se aparta y el resto viaja."""
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-catalogue-2026-12-08-malformed'
+   repo.git('switch','-q','-c',branch,'origin/main')
+   data=json.loads(books('a','b','c','d','e','f'))
+   data['libros'][0]['titulo']='A corregido';data['libros'][1]['autores']='No es lista'
+   data['libros']+=[{'id':'roto','titulo':'Roto','autores':None},{'titulo':'Sin id'},{'id':'sano','titulo':'Sano','autores':['X']}]
+   repo.write({CATALOGUE:json.dumps(data)})
+   repo.commit('source');repo.git('push','-q','origin',branch);repo.git('switch','-q','--detach','origin/main')
+   repo.main_moves({CATALOGUE:books('a','b','c','d','e','f','main-book')})
+   skipped=[]
+   self.assertEqual(refresh.carry(branch,root=repo.work,skipped=skipped),['sano'])
+   self.assertEqual(set(skipped),{'b','roto','libro-sin-id'})
+   result={b['id']:b for b in json.loads((repo.work/CATALOGUE).read_text(encoding='utf-8'))['libros']}
+   self.assertEqual(result['a']['titulo'],'A corregido')
+   self.assertNotIn('autores',result['b'])
+   self.assertNotIn('roto',result)
+   self.assertIn('main-book',result)
+ def test_a_category_removal_on_an_untouched_book_survives(self):
+  """Codex #1969: solo viajaban relaciones nuevas; una baja de categoría se perdía y un punto de guardado con
+  solo esa baja devolvía None (y se descartaba). Si main también cambió las relaciones del libro, main gana."""
+  with tempfile.TemporaryDirectory() as tmp:
+   repo=Repo(tmp);branch='automation/reading-catalogue-2026-12-08-removal'
+   base=json.loads(books('a','b','c','d','e','f'));base['categorias']=[{'id':'c1'},{'id':'c2'}]
+   base['libro_categorias']=[{'libro_id':'a','categoria_id':'c1'},{'libro_id':'a','categoria_id':'c2'},
+                             {'libro_id':'b','categoria_id':'c1'},{'libro_id':'b','categoria_id':'c2'}]
+   repo.main_moves({CATALOGUE:json.dumps(base)});repo.git('fetch','-q','origin')
+   repo.git('switch','-q','-c',branch,'origin/main')
+   source=json.loads(json.dumps(base))
+   source['libro_categorias']=[r for r in base['libro_categorias'] if r['categoria_id']=='c1']
+   repo.write({CATALOGUE:json.dumps(source)})
+   repo.commit('source');repo.git('push','-q','origin',branch);repo.git('switch','-q','--detach','origin/main')
+   moved=json.loads(json.dumps(base));moved['libros'].append({'id':'main-book','titulo':'M'})
+   moved['libro_categorias'].append({'libro_id':'b','categoria_id':'c3'});moved['categorias'].append({'id':'c3'})
+   repo.main_moves({CATALOGUE:json.dumps(moved)})
+   self.assertEqual(refresh.carry(branch,root=repo.work),[])
+   result=json.loads((repo.work/CATALOGUE).read_text(encoding='utf-8'))
+   rel=lambda b:sorted(r['categoria_id'] for r in result['libro_categorias'] if r['libro_id']==b)
+   self.assertEqual(rel('a'),['c1'])
+   self.assertEqual(rel('b'),['c1','c2','c3'])
+   self.assertIn('main-book',{b['id'] for b in result['libros']})
  def test_existing_book_dependencies_and_asset_only_changes_survive(self):
   """CodeRabbit #1320: editorial y categoría nuevas de un libro actualizado, y la portada nueva de un libro cuya
   ficha no cambió, se perdían al recuperar con choque."""
