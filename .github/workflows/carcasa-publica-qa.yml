@@ -3,7 +3,13 @@ name: QA de la carcasa pública
 # Une Analytics taxonomy QA, CSP public shell QA y Runtime scoping QA (antes, tres jobs en cada PR con su
 # npm ci y su Playwright cada uno): mismas comprobaciones en un job, y solo si cambia lo que se publica.
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
   pull_request:
+    paths:
+      - '.github/workflows/carcasa-publica-qa.yml'
+      - 'tests/test-check-runtime-scoping.py'
+  push:
+    branches: [main]
     paths:
       - '**'
       # Vía rápida: un PR solo de contenido generado (scripts/ci_content_lane.py CONTENT_GLOBS) no lo dispara;
@@ -76,9 +82,9 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   carcasa:

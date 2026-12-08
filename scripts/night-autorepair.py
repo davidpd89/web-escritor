@@ -60,6 +60,8 @@ VIGILADOS = (
     'npm-supply-chain-watch.yml', 'main-contratos.yml',
 )
 INGESTA = 'reading-catalogue-sync.yml'
+# ADR 0003: los QA no obligatorios se comprueban en main tras fusionar; sus rojos se reparan como los de VIGILADOS.
+MARCA_QA_MAIN = 'ADR 0003: en la PR solo si cambia su propio test'
 LOCAL = 'local:'         # flujos que corren en este equipo; su estado lo deja scripts/estado_local.py
 PR_BLOQUEADA_MIN = 30    # todas las comprobaciones acabadas en rojo durante 30 min: la PR no va a entrar
 PR_CADUCA_H = 4          # una PR de reparación que no entra en 4 h no va a entrar
@@ -298,6 +300,12 @@ def gh_json(*args):
 def flujos_locales(carpeta: Path | None = None) -> list[str]:
     carpeta = carpeta or estado_local.LOCALES
     return sorted(LOCAL + p.stem for p in carpeta.glob('*.json')) if carpeta.is_dir() else []
+
+
+def flujos_qa_main() -> list[str]:
+    """Workflows con la marca del ADR 0003 en origin/main (lo ya fusionado, no la rama local)."""
+    r = sh(['git', 'grep', '-l', '-F', MARCA_QA_MAIN, MAIN_REF, '--', '.github/workflows/'])
+    return sorted({linea.rsplit('/', 1)[-1] for linea in r.stdout.splitlines() if linea.endswith('.yml')} - set(VIGILADOS))
 
 
 def ultima_ejecucion(flujo):
@@ -905,7 +913,7 @@ def pasada(dry=False, solo=None, ahora=None):  # skipcq: PY-R1000 (orden P2-1: r
         log(f"GitHub Actions en incidencia ({caida}): no relanzo ni reparo nada; reintento en la siguiente pasada")
     if (not solo or solo == INGESTA) and not caida:
         vigia_carga(dry, ahora)
-    for flujo in [solo] if solo else [*VIGILADOS, *flujos_locales()]:
+    for flujo in [solo] if solo else [*VIGILADOS, *flujos_qa_main(), *flujos_locales()]:
         try:
             run = ultima_ejecucion(flujo)
             previo = estado.get(flujo)

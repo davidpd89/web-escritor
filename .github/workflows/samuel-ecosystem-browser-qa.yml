@@ -1,7 +1,19 @@
 name: Samuel ecosystem browser QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
   pull_request:
+    paths:
+      - 'tests/test-samuel-ecosystem-parity.py'
+      - 'qa/samuel-book-fragment-browser.mjs'
+      - 'qa/samuel-ecosystem-browser.mjs'
+      - 'qa/samuel-design-browser.mjs'
+      - 'qa/samuel-design-cross-engine.mjs'
+      - 'qa/samuel-ecosystem-text-resilience.css'
+      - 'qa/samuel-ecosystem-lighthouserc.json'
+      - '.github/workflows/samuel-ecosystem-browser-qa.yml'
+  push:
+    branches: [main]
     paths:
       - 'libros/samuel-entre-mundos/**'
       - 'fragmento/**'
@@ -28,9 +40,9 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   browser-qa:
@@ -39,7 +51,7 @@ jobs:
     env:
       QA_ORIGIN: http://127.0.0.1:4173
       QA_OUT: qa-artifacts/samuel-ecosystem
-      PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+      PR_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
     steps:
       - uses: actions/checkout@v7
         with:

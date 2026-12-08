@@ -249,6 +249,24 @@ class PublicacionesLocales(unittest.TestCase):
         self.assertIn('SystemExit', r['registro'])
         self.assertIn('17 metas', na.registro_fallo(r['databaseId'], run=r))
 
+    def test_la_vigilancia_incluye_los_qa_de_main(self):
+        salida = (f'{na.MAIN_REF}:.github/workflows/findability-browser-qa.yml\n'
+                  f'{na.MAIN_REF}:.github/workflows/main-contratos.yml\n')
+        llamadas, original = [], na.sh
+        na.sh = lambda args, **kw: llamadas.append(list(args)) or subprocess.CompletedProcess(args, 0, salida, '')
+        try:
+            self.assertEqual(na.flujos_qa_main(), ['findability-browser-qa.yml'])
+        finally:
+            na.sh = original
+        self.assertIn(na.MARCA_QA_MAIN, llamadas[0])
+
+    def test_todo_qa_partido_lleva_la_marca(self):
+        """ADR 0003: sin la marca, el rojo en main de un QA partido pasaría sin reparar."""
+        import test_qa_tras_fusion as adr3
+        sin_marca = [f.name for f, _ in adr3.candidatos()
+                     if f.name not in adr3.PENDIENTES and na.MARCA_QA_MAIN not in f.read_text(encoding='utf-8')]
+        self.assertEqual(sin_marca, [])
+
     def test_la_vigilancia_incluye_las_locales(self):
         with na.estado_local.vigilado('publicacion-amazon', self.log, ['py'], self.carpeta, self.carpeta):
             pass

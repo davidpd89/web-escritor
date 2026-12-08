@@ -1,7 +1,14 @@
 name: Convocatorias browser QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
   pull_request:
+    paths:
+      - 'qa/convocatorias-design-browser.mjs'
+      - 'qa/pro-resources-browser.mjs'
+      - '.github/workflows/convocatorias-browser-qa.yml'
+  push:
+    branches: [main]
     paths:
       - 'convocatorias-escritores/**'
       - 'assets/radar-convocatorias.css'
@@ -18,9 +25,9 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   browser-qa:

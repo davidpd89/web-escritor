@@ -1,7 +1,21 @@
 name: Tools events and memory browser QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
   pull_request:
+    paths:
+      - 'tests/test-evento-escritor-core.mjs'
+      - 'tests/test-evento-ics-rfc5545.mjs'
+      - 'tests/test-tiempo-lectura-voz-alta.mjs'
+      - 'tests/test-club-session-engine.mjs'
+      - 'tests/test-entrevista-familiar-core.mjs'
+      - 'tests/test-objeto-heredado-core.mjs'
+      - 'qa/tools-events-memory-browser.mjs'
+      - 'qa/tools-events-memory-text-resilience.css'
+      - 'qa/tools-events-memory-lighthouserc.json'
+      - '.github/workflows/tools-events-memory-browser-qa.yml'
+  push:
+    branches: [main]
     paths:
       - 'herramientas/eventos-ics/**'
       - 'herramientas/tiempo-lectura-voz-alta/**'
@@ -39,9 +53,9 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   browser-qa:

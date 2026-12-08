@@ -1,7 +1,14 @@
 name: Manecillas fragments navigation QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
   pull_request:
+    paths:
+      - 'qa/manecillas-fragments-nav.mjs'
+      - 'qa/manecillas-fragments-hash-regression.mjs'
+      - '.github/workflows/manecillas-fragments-nav-qa.yml'
+  push:
+    branches: [main]
     paths:
       - 'las-manecillas-del-recuerdo/fragmentos/index.html'
       - 'assets/v1-fragments.css'
@@ -15,9 +22,9 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   fragments-nav:
@@ -26,7 +33,7 @@ jobs:
     env:
       QA_ORIGIN: http://127.0.0.1:4173
       QA_OUT: qa-artifacts
-      PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+      PR_BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7

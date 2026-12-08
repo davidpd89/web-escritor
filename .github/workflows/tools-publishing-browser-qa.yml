@@ -1,7 +1,22 @@
 name: Publishing tools browser QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
   pull_request:
+    paths:
+      - 'tests/test-metadatos-libro.mjs'
+      - 'tests/test-jsonld-escritores-core.mjs'
+      - 'tests/test-kit-prensa-core.mjs'
+      - 'tests/test-book-page-audit-rules.mjs'
+      - 'tests/test-tarjeta-estoy-leyendo.mjs'
+      - 'qa/tools-publishing-browser.mjs'
+      - 'qa/tarjeta-estoy-leyendo-browser.mjs'
+      - 'qa/text-spacing-publishing.css'
+      - 'qa/validate-press-kit.py'
+      - 'qa/publishing-metadata-preservation.mjs'
+      - '.github/workflows/tools-publishing-browser-qa.yml'
+  push:
+    branches: [main]
     paths:
       - 'herramientas/metadatos-libro/**'
       - 'herramientas/json-ld-escritores/**'
@@ -35,9 +50,9 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   browser-qa:
@@ -61,7 +76,7 @@ jobs:
 
       - name: Preserve production metadata
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha || 'origin/implementacion-web-2026' }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before || 'origin/implementacion-web-2026' }}
         run: node qa/publishing-metadata-preservation.mjs
 
       - name: Install CI/QA dependencies (Node)
