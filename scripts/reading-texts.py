@@ -1218,6 +1218,10 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         sys.path.insert(0, str(ROOT / 'scripts'))
         import meta_web
         args.send = meta_web.make_send(args.meta_port)
+    elif getattr(args, 'proveedor', 'chatgpt') == 'perplexity':
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import meta_web  # mismo driver de chat web, otro sitio (SITIOS['perplexity'])
+        args.send = meta_web.make_send(args.meta_port, sitio='perplexity')
     elif getattr(args, 'proveedor', 'chatgpt') != 'chatgpt':
         sys.path.insert(0, str(ROOT / 'scripts'))
         import llm_api
@@ -1305,10 +1309,10 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--publish-at', type=int, nargs='*', default=[],
                     help='horas de Madrid a las que publicar en segundo plano (p. ej. 21); sustituye a --publish-every')
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
-    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq', 'meta'], default='chatgpt',
+    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq', 'meta', 'perplexity'], default='chatgpt',
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
-                    'meta = chat web de Meta AI por Edge (--meta-port, scripts/meta_web.py)')
-    ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI (por defecto META_PUERTO o 9265)')
+                    'meta/perplexity = chat web por Edge (--meta-port, scripts/meta_web.py)')
+    ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI y Perplexity (por defecto META_PUERTO o 9265)')
     ru.add_argument('--modelo', help='modelo de la API (por defecto el de llm_api.PROVEEDORES)')
     ru.add_argument('--out', type=Path, help='carpeta de textos (por defecto .local/reading-texts/out); '
                     'la del bucle GPT para que publique también estos')
