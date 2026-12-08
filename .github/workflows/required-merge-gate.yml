@@ -283,12 +283,6 @@ jobs:
         with:
           node-version: '22'
 
-      # 04/12: #1766 cambió reading-catalogue.css sin subir ?v=; solo lo vigilaba content-indexes, que no es
-      # obligatorio, y entró con la puerta verde dejando en rojo cada PR posterior. Comprobarlo cuesta segundos y no
-      # depende de datos de la carga: va en la puerta. Arreglo: gh workflow run regenerar-pr.yml -f pr=N.
-      - name: Check runtime asset cache-busting versions
-        run: python scripts/check-asset-versions.py
-
       # This workflow is a required ruleset context. Universal repository
       # contracts must therefore execute here too; otherwise a red optional
       # workflow can coexist with a green
@@ -304,6 +298,13 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+
+      # 04/12: #1766 cambió reading-catalogue.css sin subir ?v=; solo lo vigilaba content-indexes, que no es
+      # obligatorio, y entró con la puerta verde dejando en rojo cada PR posterior. Arreglo: gh workflow run
+      # regenerar-pr.yml -f pr=N. Va después de materializar: lista el árbol publicado y, antes, construía todo sin
+      # caché y forzaba una segunda construcción en la acción (~16 min por PR, 08/12).
+      - name: Check runtime asset cache-busting versions
+        run: python scripts/check-asset-versions.py
 
       - name: Verify third-party integration governance
         run: python scripts/check-third-party-integrations.py --check

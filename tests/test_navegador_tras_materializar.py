@@ -69,3 +69,47 @@ def test_lighthouse_de_paginas_generadas_materializa_antes():
                 if m and GENERADAS.search((ROOT / m.group(1)).read_text(encoding='utf-8')) and i < mat:
                     fallos.append(f'{f.name}:{nombre}: «{p.get("name", "")}» mide páginas generadas sin materializar antes')
     assert not fallos, '\n'.join(fallos)
+
+
+PY_SCRIPT = re.compile(r'python3?\s+(?:-\S+\s+)*(scripts/[\w-]+\.py)')
+IMPORTA = re.compile(r'^\s*(?:from\s+([\w.]+)\s+import|import\s+([\w.]+))', re.M)
+
+
+def _usa_arbol_publicado(script: Path, vistos=None) -> bool:
+    """¿El script (o un módulo de scripts/ que importa, en cadena) usa arbol_publicado?"""
+    vistos = vistos if vistos is not None else set()
+    if script in vistos or not script.exists():
+        return False
+    vistos.add(script)
+    texto = script.read_text(encoding='utf-8')
+    if re.search(r'^\s*(?:import|from)\s+arbol_publicado\b', texto, re.M):
+        return True
+    for m in IMPORTA.finditer(texto):
+        modulo = ROOT / 'scripts' / ((m.group(1) or m.group(2)).split('.')[0] + '.py')
+        if _usa_arbol_publicado(modulo, vistos):
+            return True
+    return False
+
+
+def test_arbol_publicado_no_materializa_antes_que_la_accion():
+    """arbol_publicado.listar materializa entero si falta lo generado (~8 min, sin caché).
+
+    En «Comprobaciones del artefacto» check-asset-versions corría antes de actions/materializar: construía todo
+    sin caché y, como el shell reescribe páginas versionadas, la huella cambiaba y la acción volvía a construir
+    (otros ~8 min): 16 de los 26 min del job más lento de una PR normal (#1958, 08/12). Cualquier script que liste
+    el árbol publicado va después de la acción en su job.
+    """
+    fallos = []
+    for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
+        wf = yaml.safe_load(f.read_text(encoding='utf-8')) or {}
+        for nombre, job in (wf.get('jobs') or {}).items():
+            pasos = job.get('steps') or []
+            mat = next((i for i, p in enumerate(pasos) if 'actions/materializar' in str(p.get('uses', ''))), None)
+            if mat is None:
+                continue
+            for p in pasos[:mat]:
+                for m in PY_SCRIPT.finditer(str(p.get('run', ''))):
+                    if _usa_arbol_publicado(ROOT / m.group(1)):
+                        fallos.append(f'{f.name}:{nombre}: «{p.get("name", "")}» ({m.group(1)}) lista el árbol '
+                                      'publicado antes de actions/materializar')
+    assert not fallos, '\n'.join(fallos)
