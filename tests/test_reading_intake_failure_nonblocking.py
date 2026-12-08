@@ -302,6 +302,28 @@ class AutoresRefresh(unittest.TestCase):
                 with self.assertRaisesRegex(refresh.reading_quarantine.build.ValidationError, 'Campos de autor'):
                     refresh.autores_refresh()
 
+    def test_fotos_por_wikipedia_corren_con_el_mismo_plazo_y_su_fallo_no_para_la_fase(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            (root / 'data/reading-authors.json').write_text('{}', encoding='utf-8')
+            plazos = []
+
+            def fotos(r, stop, log):
+                plazos.append(stop)
+                (r / 'data/reading-authors-wikidata.json').write_text('{"ana": {"wikipedia_foto": "2026-12-08"}}', encoding='utf-8')
+                return {'fotos': 1}
+            comunes = (patch.object(refresh, 'ROOT', root), patch.object(refresh.authors_enrich, 'run', return_value={}),
+                       patch.object(refresh.authors_enrich.third_party_links, 'check', return_value={}),
+                       patch.object(refresh.publisher.publication, 'limite_del_job', return_value=None))
+            with comunes[0], comunes[1], comunes[2], comunes[3], patch.object(refresh.author_photos, 'run', side_effect=fotos):
+                self.assertTrue(refresh.autores_refresh())
+            self.assertEqual(len(plazos), 1)
+            self.assertFalse(plazos[0]())
+            with comunes[0], comunes[1], comunes[2], comunes[3], \
+                    patch.object(refresh.author_photos, 'run', side_effect=OSError('wikipedia caída')):
+                self.assertFalse(refresh.autores_refresh())
+
 
 if __name__ == '__main__':
     unittest.main()
