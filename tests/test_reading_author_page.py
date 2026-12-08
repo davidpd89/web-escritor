@@ -132,5 +132,32 @@ class AuthorLeadTest(unittest.TestCase):
         self.assertEqual(builder.author_lead({**a, 'wikidata_descripcion': 'grupo'}, ['novela'], False, 'recuento'), 'recuento')
 
 
+class BuyButtonTest(unittest.TestCase):
+    """El botón de compra dice formato y precio igual en la ficha del libro y en la de autor (08/12)."""
+
+    def setUp(self):
+        self.saved = builder.primary_format, builder.main_offer
+
+    def tearDown(self):
+        builder.primary_format, builder.main_offer = self.saved
+
+    def test_format_goes_before_the_price(self):
+        builder.primary_format = lambda b: 'tapa-blanda'
+        builder.main_offer = lambda b, anchor: {'precio_centimos': 1890}
+        self.assertEqual(builder.buy_suffix({}, '2026-12-08'), ' · Tapa blanda · ' + builder.money(1890))
+
+    def test_without_price_or_format_says_only_what_is_known(self):
+        builder.primary_format = lambda b: 'ebook'
+        builder.main_offer = lambda b, anchor: None
+        self.assertEqual(builder.buy_suffix({}, '2026-12-08'), ' · Kindle')
+        builder.primary_format = lambda b: None
+        self.assertEqual(builder.buy_suffix({}, None), '')
+
+    def test_author_page_uses_the_shared_label(self):
+        source = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
+        author = source[source.index('def render_author('):source.index('def render_author_filters(')]
+        self.assertIn('buy_suffix(b, anchor)', author)
+
+
 if __name__ == '__main__':
     unittest.main()

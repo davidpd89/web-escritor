@@ -1210,6 +1210,16 @@ def main_offer(b, anchor):
                  and amazon_es(o['url']) == destination and offer_is_current(o, anchor)), None)
 
 
+def buy_suffix(b, anchor):
+    """« · Formato · precio» del botón de compra: el formato al que lleva y su precio vigente, si se conocen.
+
+    Lo comparten la ficha del libro y la de autor para que un mismo libro diga lo mismo en las dos: un precio sin
+    formato no dice si es el Kindle o la tapa dura."""
+    fmt = primary_format(b)
+    offer = main_offer(b, anchor) if anchor else None
+    return (' · ' + FORMATS[fmt] if fmt else '') + (' · ' + money(offer['precio_centimos']) if offer else '')
+
+
 def offer_is_current(o, anchor):
     """Comprobada por Amazon en los últimos OFFER_MAX_DAYS días respecto a la fecha de los datos."""
     try:
@@ -1848,10 +1858,10 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     if external:
         extra+='<details class="catalogue-details"><summary>Opiniones y referencias externas ('+str(len(external))+')</summary><ul>'+''.join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener noreferrer">{esc(r["titulo"])}{NEW_TAB}</a></li>' for r in external)+'</ul></details>'
     destination=amazon_destination(b)
-    main_format=primary_format(b)
-    offer=main_offer(b, cached(data,'anchor',lambda:data_anchor(published_books(data))))
-    buy_label=amazon_action_label(b)+(' · '+FORMATS[main_format] if main_format else '')+(' · '+money(offer['precio_centimos']) if offer else '')
-    buy=format_box(b, anchor=cached(data,'anchor',lambda:data_anchor(published_books(data))))+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')
+    anchor=cached(data,'anchor',lambda:data_anchor(published_books(data)))
+    offer=main_offer(b, anchor)
+    buy_label=amazon_action_label(b)+buy_suffix(b, anchor)
+    buy=format_box(b, anchor=anchor)+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')
     cover=image(b, sizes='(max-width: 700px) 32vw, 400px')
     amazon_href = amazon_destination(b)
     if amazon_href:
@@ -2391,8 +2401,8 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     for b,others in group_editions(selected):
         metadata=' · '.join(str(v) for v in (publication_date_label(b),b.get('editorial'),(str(b['numero_paginas'])+' páginas') if b.get('numero_paginas') else '') if v)
         buy=amazon_destination(b)
-        # Precio vigente del formato al que lleva el botón, el mismo que el botón de la ficha del libro.
-        price=(' · '+money(o['precio_centimos'])) if anchor and (o:=main_offer(b,anchor)) else ''
+        # Formato y precio vigente del enlace del botón: lo mismo que dice el botón de la ficha del libro.
+        price=buy_suffix(b, anchor)
         more=('<p>Otras ediciones: '+', '.join('<a href="'+url(o)+'">'+esc(' · '.join(str(v) for v in (o.get('editorial'),publication_date_label(o)) if v) or o['titulo'])+'</a>' for o in others)+'</p>') if others else ''
         items+=('<li><a href="'+url(b)+'">'+image(b,True)+'<span>'+esc(b['titulo'])+'</span></a><p>'+esc(metadata)+'</p>'+more
                 +('<a class="catalogue-buy-link" href="'+esc(buy)+'"'+sponsored+' aria-label="Comprar «'+esc(b['titulo'])+'» en Amazon'+price+' (otra pestaña)">'+amazon_action_label(b)+price+' <span aria-hidden="true">↗</span></a>' if buy else '')+'</li>')
