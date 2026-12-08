@@ -45,6 +45,9 @@ jobs:
         run: python tests/test-ferias-parity.py
 
   browser-qa:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     needs: contract   # r23: sin contrato verde no se gasta navegador
     if: ${{ !cancelled() && needs.contract.result == 'success' }}
     runs-on: ubuntu-24.04

@@ -1,0 +1,17 @@
+/* Guía de la web (assets/guia-web.js): aviso y estilo de Driver.js con los tokens v1. */
+.dp-guia-aviso{position:fixed;left:1rem;bottom:1rem;z-index:var(--z-dialog,1000);max-width:min(22rem,calc(100vw - 2rem));
+  background:var(--surface-page,#fff);color:var(--color-text,#171412);border:1px solid var(--color-border,rgba(0,0,0,.18));
+  border-radius:.75rem;box-shadow:0 8px 28px rgba(0,0,0,.16);padding:.9rem 1rem;font-size:.95rem}
+.dp-guia-aviso__titulo{margin:0 0 .6rem;font-weight:600}
+.dp-guia-aviso__acciones{display:flex;flex-wrap:wrap;gap:.4rem}
+.dp-guia-aviso button{font:inherit;font-size:.88rem;min-height:2.75rem;padding:.35rem .8rem;border-radius:999px;cursor:pointer;
+  border:1px solid var(--color-border,rgba(0,0,0,.18));background:transparent;color:inherit}
+.dp-guia-aviso button[data-guia="empezar"]{background:var(--color-accent,#0075b8);border-color:transparent;color:#fff}
+.dp-guia-aviso button:focus-visible{outline:2px solid var(--focus-color,#4D372C);outline-offset:2px}
+.driver-popover.dp-guia{background:var(--surface-page,#fff);color:var(--color-text,#171412);border-radius:.75rem;
+  max-width:min(22rem,calc(100vw - 2rem))}
+.driver-popover.dp-guia .driver-popover-title{font-size:1.05rem}
+.driver-popover.dp-guia .driver-popover-description{color:var(--color-muted,#50565b)}
+.driver-popover.dp-guia .driver-popover-footer button{text-shadow:none;border-radius:999px;padding:.4rem .9rem;min-height:2.75rem}
+.driver-popover.dp-guia .driver-popover-next-btn{background:var(--color-accent,#0075b8);color:#fff;border-color:transparent}
+@media print{.dp-guia-aviso{display:none}}

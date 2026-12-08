@@ -49,6 +49,9 @@ concurrency:
 
 jobs:
   contracts:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -128,6 +131,9 @@ jobs:
           retention-days: 14
 
   browser:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     needs: contracts   # r23: sin contrato verde no se gasta navegador
     if: ${{ !cancelled() && needs.contracts.result == 'success' }}
     runs-on: ubuntu-24.04

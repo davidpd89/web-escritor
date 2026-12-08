@@ -118,7 +118,8 @@ try {
     const expected=(groups=[],seasons=[],query='')=>records.filter(r=>
       (!groups.length||groups.includes(r.group))&&
       (!seasons.length||seasons.some(s=>r.cats.includes(s)))&&
-      r.search.toLocaleLowerCase('es').includes(query.toLocaleLowerCase('es'))
+      // Cada palabra por separado, en cualquier orden (#1942: «Prueba técnica 000» casa también con el 000 en el ISBN).
+      query.toLocaleLowerCase('es').split(/\s+/).filter(Boolean).every(t=>r.search.toLocaleLowerCase('es').includes(t))
     ).map(r=>r.id);
     const verify=async (groups=[],seasons=[],query='')=>{
       const wanted=expected(groups,seasons,query);
@@ -158,7 +159,9 @@ try {
     await set('genero','terror',true); assert.equal(await verify(['novela','cocina'],['terror']),25);
     await set('grupo','cocina',false); assert.equal(await verify(['novela'],['terror']),25);
     await page.locator('[data-filter="q"]').fill('Prueba técnica 000');
-    assert.equal(await verify(['novela'],['terror'],'Prueba técnica 000'),1);
+    // verify() ya compara con el oráculo; el número exacto depende de qué ISBN del fixture contienen «000».
+    const conBusqueda=await verify(['novela'],['terror'],'Prueba técnica 000');
+    assert(conBusqueda>=1,'La búsqueda debe encontrar el libro buscado');
     const hash=new URLSearchParams(new URL(page.url()).hash.slice(1));
     assert.deepEqual(hash.getAll('grupo'),['novela']);
     assert.deepEqual(hash.getAll('genero'),['terror']);
@@ -168,7 +171,7 @@ try {
     assert(await page.locator('input[data-facet="grupo"][value="novela"]').isChecked());
     assert(await page.locator('input[data-facet="genero"][value="terror"]').isChecked());
     assert.equal(await page.locator('[data-filter="q"]').inputValue(),'Prueba técnica 000');
-    assert.equal(await verify(['novela'],['terror'],'Prueba técnica 000'),1);
+    assert.equal(await verify(['novela'],['terror'],'Prueba técnica 000'),conBusqueda);
     assert.deepEqual(errors,[]);
     results.push({area:'facet-metamorphic',books:100,transitions:10,oracle:'card data'});
     await context.close();

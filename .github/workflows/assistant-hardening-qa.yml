@@ -84,6 +84,9 @@ jobs:
           ! grep -RIn 'ASSISTANT_QA_SECRET_582931' asistente assets/assistant* data/assistant-source-registry.json cloudflare-worker-assistant.js
 
   browser-qa:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     needs: contract-and-security   # r23: sin contrato verde no se gasta navegador
     if: ${{ !cancelled() && needs.contract-and-security.result == 'success' }}
     runs-on: ubuntu-24.04

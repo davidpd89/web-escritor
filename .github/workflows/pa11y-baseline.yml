@@ -35,6 +35,9 @@ jobs:
       suite: pa11y
 
   pa11y-shard:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     name: pa11y shard ${{ matrix.shard }}/${{ needs.plan.outputs.total || 4 }}
     needs: plan
     # Saltado a nivel de job (sin runner) si el plan dice que no aplica; plan caído = auditoría completa.
@@ -123,6 +126,8 @@ jobs:
       - name: Materializar generados
         if: steps.scope.outputs.run == 'true'
         uses: ./.github/actions/materializar
+        with:
+          esperar-en-pr: 'true'  # check obligatorio: espera a «construir» de la puerta (ADR 0003 fase 2a)
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
         if: steps.scope.outputs.run == 'true'
