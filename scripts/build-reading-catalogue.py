@@ -1537,6 +1537,7 @@ def render_llms_index(data, books, authors, publishers):
              f'- Catálogo con filtros: {SITE}/recomendaciones/',
              f'- Autores del catálogo ({len(authors)}): {SITE}/recomendaciones/autores/',
              f'- Editoriales del catálogo ({len(publishers)}): {SITE}/recomendaciones/editoriales/',
+             f'- Libros que salen esta semana en España, por día: {SITE}{WEEK_URL}',
              *([f'- Novedades y próximos lanzamientos por género ({len(hubs)}): {SITE}{GENRES_BASE}'] if (hubs := genre_hubs(data, books)) else []),
              *(f'  - {c["nombre"]} ({len(selected)}): {SITE}{genre_url(c)}' for c, selected in hubs),
              f'- Política de recomendaciones: {SITE}/recomendaciones/politica-de-recomendaciones/', '',
@@ -2804,12 +2805,136 @@ def render_genres_index(hubs, books, template):
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Géneros</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Libros por género: novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p></header>'
             '<section aria-labelledby="genres-list"><h2 id="genres-list">Géneros del catálogo</h2><ul class="catalogue-author-books">' + rows + '</ul></section>'
-            '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+            '<div class="catalogue-end"><a class="text-action" href="' + WEEK_URL + '">Libros que salen esta semana</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros por género', 'description': summary, 'inLanguage': 'es',
          'dateModified': genre_modified(books, anchor), 'hasPart': [{'@id': SITE + genre_url(c)} for c, _ in hubs]},
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Géneros', GENRES_BASE)])]}
     return render_detail_page(template, main, canonical, 'Libros por género: novedades y próximos | David Porto Díaz', summary, schema)
+
+
+WEEK_URL = '/recomendaciones/novedades-de-la-semana/'
+WEEK_DAY_LIMIT = 12  # portadas por día; el resto, enlace al catálogo filtrado (una semana trae cientos de libros)
+WEEK_AHEAD = 6
+DAYS_ES = ('lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo')
+
+
+def week_range_label(monday):
+    """«7 al 13 de diciembre de 2026»; si cruza de mes o de año, cada extremo con lo suyo."""
+    sunday = monday + timedelta(days=6)
+    if monday.month == sunday.month:
+        return f'{monday.day} al {sunday.day} de {MONTHS_ES[sunday.month]} de {sunday.year}'
+    if monday.year == sunday.year:
+        return f'{monday.day} de {MONTHS_ES[monday.month]} al {sunday.day} de {MONTHS_ES[sunday.month]} de {sunday.year}'
+    return f'{monday.day} de {MONTHS_ES[monday.month]} de {monday.year} al {sunday.day} de {MONTHS_ES[sunday.month]} de {sunday.year}'
+
+
+def catalogue_range_url(first, last):
+    return '/recomendaciones/#estado=todos&desde=' + first.isoformat() + '&hasta=' + last.isoformat()
+
+
+def render_week_page(books, data, template, hubs):
+    """Libros que salen esta semana (lunes a domingo del día de referencia), por día, y lo que viene las siguientes.
+    Solo cuenta el día exacto de salida: un libro con solo mes o año no se coloca en ningún día."""
+    anchor = data_anchor(books)
+    if not anchor:
+        return None
+    today = date.fromisoformat(anchor)
+    monday = today - timedelta(days=today.weekday())
+    sunday = monday + timedelta(days=6)
+    canonical = SITE + WEEK_URL
+    index = category_index(data)
+    hub_by_id = {c['id']: c for c, _ in hubs}
+    dated = sorted((b for b in books if b.get('fecha_publicacion')), key=lambda b: (b['fecha_publicacion'], b['titulo'].casefold(), b['id']))
+
+    def between(first, last):
+        return [b for b in dated if first.isoformat() <= b['fecha_publicacion'] <= last.isoformat()]
+
+    def top_genres(selected, limit):
+        counts = {}
+        for b in selected:
+            for c in categories(data, b, index):
+                if c['id'] in hub_by_id:
+                    counts[c['id']] = counts.get(c['id'], 0) + 1
+        return [(hub_by_id[i], n) for i, n in sorted(counts.items(), key=lambda kv: (-kv[1], hub_by_id[kv[0]]['nombre'].casefold()))[:limit]]
+
+    # Dentro de cada día, primero lo que más se busca: autores con más libros en el catálogo, con sinopsis y con
+    # precio comprobado. Por título salían antes reediciones menores y la portada del día no decía nada.
+    per_author = {}
+    for b in books:
+        for name in b['autores']:
+            if name not in COLLECTIVE_AUTHORS:
+                per_author[name] = per_author.get(name, 0) + 1
+
+    def weight(b):
+        known = max((per_author.get(n, 0) for n in b['autores']), default=0)
+        return -(min(known, 20) + (5 if synopsis(b) else 0) + (3 if amazon_prices(b) else 0))
+
+    week = between(monday, sunday)
+    publishers = {b['editorial'] for b in week if b.get('editorial')}
+    label = week_range_label(monday)
+    if week:
+        summary = (str(len(week)) + (' libro sale' if len(week) == 1 else ' libros salen') + ' en España esta semana, del ' + label
+                   + (', de ' + str(len(publishers)) + (' editorial' if len(publishers) == 1 else ' editoriales') if publishers else '')
+                   + ': por día de salida, con editorial y edición de cada uno.')
+    else:
+        summary = 'Esta semana, del ' + label + ', no hay libros con día de salida en el catálogo. Debajo, lo que llega las próximas semanas.'
+    shown = []
+    days = ''
+    for offset in range(7):
+        day = monday + timedelta(days=offset)
+        selected = between(day, day)
+        if not selected:
+            continue
+        visible = sorted(selected, key=lambda b: (weight(b), b['titulo'].casefold(), b['id']))[:WEEK_DAY_LIMIT]
+        shown += visible
+        name = DAYS_ES[offset].capitalize() + ' ' + str(day.day) + ' de ' + MONTHS_ES[day.month]
+        state = 'hoy' if day == today else ('ya a la venta' if day < today else 'próximamente')
+        more = ('<p><a href="' + esc(catalogue_range_url(day, day)) + '">Ver los ' + str(len(selected)) + ' libros del ' + esc(DAYS_ES[offset]) + '</a></p>') if len(selected) > len(visible) else ''
+        days += ('<section aria-labelledby="week-' + day.isoformat() + '"><h2 id="week-' + day.isoformat() + '">' + esc(name) + ' · ' + str(len(selected))
+                 + (' libro' if len(selected) == 1 else ' libros') + '</h2><p>' + esc(state.capitalize()) + '.</p><ul class="catalogue-author-books">' + _book_items(visible) + '</ul>' + more + '</section>')
+    genres = top_genres(week, 10)
+    context = ''
+    if genres:
+        context = ('<section aria-labelledby="week-genres"><h2 id="week-genres">Géneros de la semana</h2><p>'
+                   + ' · '.join('<a href="' + genre_url(c) + '">' + esc(c['nombre']) + '</a> (' + str(n) + ')' for c, n in genres) + '</p>'
+                   + '<p><a href="' + esc(catalogue_range_url(monday, sunday)) + '">Ver los ' + str(len(week)) + ' libros de la semana con filtros de formato, edad y precio</a>.</p></section>')
+    ahead = ''
+    ahead_facts = []
+    for k in range(1, WEEK_AHEAD + 1):
+        first = monday + timedelta(days=7 * k)
+        selected = between(first, first + timedelta(days=6))
+        if not selected:
+            continue
+        lead = top_genres(selected, 3)
+        ahead += ('<li><a href="' + esc(catalogue_range_url(first, first + timedelta(days=6))) + '">Semana del ' + esc(week_range_label(first)) + '</a>: '
+                  + str(len(selected)) + (' libro' if len(selected) == 1 else ' libros') + (' (' + ', '.join(esc(c['nombre']) + ' ' + str(n) for c, n in lead) + ')' if lead else '') + '</li>')
+        ahead_facts.append('del ' + week_range_label(first) + ', ' + str(len(selected)) + (' libro' if len(selected) == 1 else ' libros'))
+    upcoming_html = ('<section aria-labelledby="week-ahead"><h2 id="week-ahead">Las próximas semanas</h2><ul>' + ahead + '</ul>'
+                     '<p><a href="/' + ICS_PATH + '">Añadir los próximos lanzamientos a tu calendario</a> · <a href="/' + NEWS_FEED_PATH + '">Novedades por RSS</a></p></section>') if ahead else ''
+    faq = [('¿Qué libros salen esta semana en España?',
+            ('Del ' + label + ' salen ' + str(len(week)) + ' libros del catálogo; por ejemplo: ' + '; '.join('«' + display_title(b['titulo']) + '», de ' + ', '.join(b['autores']) + ' (' + publication_date_label(b) + ')' for b in sorted(week, key=lambda b: (weight(b), b['fecha_publicacion'], b['titulo'].casefold(), b['id']))[:3]) + '.') if week
+            else 'Del ' + label + ' no hay libros con día de salida en el catálogo.')]
+    if genres:
+        faq.append(('¿Qué géneros tienen más novedades esta semana?', ', '.join(c['nombre'] + ' (' + str(n) + ')' for c, n in genres[:5]) + '.'))
+    if ahead_facts:
+        faq.append(('¿Qué libros salen las próximas semanas?', 'Semana ' + '; semana '.join(ahead_facts[:3]) + '. Puedes suscribirte al calendario de próximos lanzamientos.'))
+    faq_html = '<section aria-labelledby="week-faq"><h2 id="week-faq">Preguntas frecuentes</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>'
+    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Novedades de la semana</li></ol></nav>'
+            '<header class="catalogue-author-hero"><p class="eyebrow">Novedades · Libros recomendados</p><h1>Libros que salen esta semana en España (' + esc(label) + ')</h1><p>' + esc(summary) + '</p></header>'
+            + context + days + upcoming_html + faq_html
+            + '<div class="catalogue-end"><a class="text-action" href="' + GENRES_BASE + '">Novedades por género</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    item_list = {'@type': 'ItemList', '@id': canonical + '#lista', 'name': 'Libros que salen del ' + label, 'numberOfItems': len(shown),
+                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(shown)]}
+    modified = max([monday.isoformat()] + ([genre_modified(week, anchor)] if week else []))
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros que salen esta semana en España', 'description': summary,
+         'inLanguage': 'es', 'dateModified': min(modified, anchor), 'temporalCoverage': monday.isoformat() + '/' + sunday.isoformat(), 'mainEntity': {'@id': canonical + '#lista'}},
+        item_list,
+        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Novedades de la semana', WEEK_URL)])]}
+    page = render_detail_page(template, main, canonical, 'Libros que salen esta semana en España | David Porto Díaz', summary, schema, (shown or dated or books)[0])
+    feed = '<link rel="alternate" type="application/rss+xml" title="Novedades de libros" href="/' + NEWS_FEED_PATH + '">'
+    return page.replace('</head>', feed + '\n</head>', 1)
 
 
 def first_sentence(text, limit=160):
@@ -3228,7 +3353,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, genre
     if publisher_links:
         block += '<details class="directory-reading-books"><summary>Ver editoriales del catálogo</summary><ul class="directory-list">' + publisher_links + '</ul></details>'
     if genres:
-        genre_links = '<li><a href="' + GENRES_BASE + '">Libros por género</a></li>' + ''.join(f'<li><a href="{genre_url(c)}">Libros de {esc(_genre_label(c))}</a></li>' for c in genres)
+        genre_links = '<li><a href="' + WEEK_URL + '">Libros que salen esta semana</a></li><li><a href="' + GENRES_BASE + '">Libros por género</a></li>' + ''.join(f'<li><a href="{genre_url(c)}">Libros de {esc(_genre_label(c))}</a></li>' for c in genres)
         block += '<details class="directory-reading-books"><summary>Ver géneros del catálogo</summary><ul class="directory-list">' + genre_links + '</ul></details>'
     block += '</section>' + end + '\n'
     require('</main>' in original, 'Mapa del sitio sin main')
@@ -3287,6 +3412,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[NEWS_FEED_PATH] = render_feed('Novedades de libros · David Porto Díaz', '/recomendaciones/', 'Últimos libros publicados en el catálogo, con ficha de edición.', books, anchor_day, NEWS_FEED_PATH)
     if hubs:
         outputs[GENRES_BASE.lstrip('/') + 'index.html'] = render_genres_index(hubs, books, template)
+    if week_page := render_week_page(books, data, template, hubs):
+        outputs[WEEK_URL.lstrip('/') + 'index.html'] = week_page
     outputs[ICS_PATH] = render_release_ics(books)
     outputs[DEALS_PATH] = render_deals(books)
     outputs[OFFERS_STATE_PATH] = json.dumps({'schema_version': 1, 'comprobado': OFFERS_SWEEP}) + '\n'
@@ -3313,6 +3440,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id': 'reading-genre-' + c['slug'], 'url': genre_url(c), 'label': 'Libros de ' + _genre_label(c), 'shortLabel': c['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': genre_url(c).lstrip('/') + 'index.html'} for c, _ in hubs]
     if hubs:
         registry['entries'] += [{'id': 'reading-index-generos', 'url': GENRES_BASE, 'label': 'Libros por género', 'shortLabel': 'Géneros', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': GENRES_BASE.lstrip('/') + 'index.html'}]
+    if week_page:
+        registry['entries'] += [{'id': 'reading-index-novedades-semana', 'url': WEEK_URL, 'label': 'Libros que salen esta semana', 'shortLabel': 'Novedades de la semana', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': WEEK_URL.lstrip('/') + 'index.html'}]
     registry['entries'] += [{'id':f'reading-page-{n}','url':catalogue_page_url(n),'label':f'Libros recomendados: página {n}','shortLabel':f'Página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':catalogue_page_url(n).lstrip('/')+'index.html'} for n in range(2, max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)) + 1)]
     registry['entries'].append({'id':'reading-autores-creditos-fotos','url':PHOTO_CREDITS_URL,'label':'Créditos de las fotos de autores','shortLabel':'Créditos de fotos','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':PHOTO_CREDITS_URL.lstrip('/')+'index.html'})
     registry['entries'] += [{'id':f'reading-page-autores-{n}','url':authors_page_url(n),'label':f'Autores: página {n}','shortLabel':f'Autores · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':authors_page_url(n).lstrip('/')+'index.html'} for n in range(2, author_pages + 1)]
