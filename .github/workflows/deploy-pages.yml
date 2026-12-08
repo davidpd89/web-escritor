@@ -140,57 +140,16 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
 
-      - name: Derive changed public URLs for IndexNow
-        env:
-          EVENT_NAME: ${{ github.event_name }}
-          BEFORE_SHA: ${{ github.event.before || inputs.before_sha }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          out="$RUNNER_TEMP/indexnow-urls.json"
-          if [ -z "${BEFORE_SHA:-}" ] || [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
-            python scripts/indexnow.py empty --output "$out"
-            exit 0
-          fi
-          before_root="$RUNNER_TEMP/indexnow-before-src"
-          before_dist="$RUNNER_TEMP/indexnow-before-dist"
-          # IndexNow no puede impedir el despliegue (caso 23 de la revisión GPT, 25/11): si no se puede reconstruir
-          # la web anterior (BEFORE_SHA que no es ancestro, build antiguo roto, disco), se publica igual con la lista
-          # de cambios vacía y un aviso. El subshell conserva `set -e` (en un `if !` bash lo ignoraría).
-          set +e
-          (
-          set -euo pipefail
-          [[ "$BEFORE_SHA" =~ ^[0-9a-f]{40}$ ]]
-          git merge-base --is-ancestor "$BEFORE_SHA" HEAD
-          git worktree add --detach "$before_root" "$BEFORE_SHA"
-          # Tras el corte, el árbol «antes» no trae lo generado: se materializa igual que el actual (antes del
-          # corte, --asegurar no hace nada; un commit anterior a --asegurar trae lo generado versionado).
-          if grep -q -- '--asegurar' "$before_root/scripts/materializar_generados.py" 2>/dev/null; then
-            (cd "$before_root" && GITHUB_OUTPUT=/dev/null python scripts/materializar_generados.py --asegurar)
-          fi
-          python "$before_root/scripts/build-public-dist.py" --out "$before_dist"
-          python scripts/indexnow.py derive \
-            --before-dist "$before_dist" \
-            --before-registry "$before_root/data/content-registry.json" \
-            --after-dist .preview-dist \
-            --after-registry data/content-registry.json \
-            --output "$out"
-          )
-          rc=$?
-          set -e
-          git worktree remove --force "$before_root" 2>/dev/null || true
-          if [ "$rc" -ne 0 ]; then
-            echo "::warning title=IndexNow sin derivar::No se pudo comparar con $BEFORE_SHA (rc $rc): se despliega sin avisar a IndexNow."
-            python scripts/indexnow.py empty --output "$out"
-          fi
-
-      - name: Upload IndexNow change set
+      # IndexNow se deriva en el job `indexnow`, a la vez que `deploy`: reconstruir la web anterior costaba ~6 min
+      # en el camino crítico del despliegue (run 47966215721, 08/12). Aquí solo se guarda el registro tal como lo
+      # deja el build: se regenera (REGENERADOS_VERSIONADOS) y el de git no vale como «después».
+      - name: Upload content registry for IndexNow
         uses: actions/upload-artifact@v7
         with:
-          name: indexnow-change-set
-          path: ${{ runner.temp }}/indexnow-urls.json
+          name: indexnow-registro-despues
+          path: data/content-registry.json
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 1
 
       # /version.json {sha, hoy}: qué commit y qué día de Madrid están publicados (R5-13, vigilancia del día).
       - name: Stamp exact release identity
@@ -253,6 +212,119 @@ jobs:
             [ "$BLOQUEANTE" = "true" ] && exit 1 || exit 0
           fi
           SITE_BASE_URL="https://$HOST" node tests/test-staging-smoke.mjs
+
+  # Lista de URL cambiadas para IndexNow, fuera del camino crítico: corre a la vez que `deploy` y no lo retiene.
+  # Nunca tumba el run: sin derivar, lista vacía y aviso; indexnow-after-deploy.yml la recoge al acabar.
+  # Mismo entorno que el build (Python, requisitos, Node y lockfile): el árbol «antes» se materializa igual.
+  indexnow:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    continue-on-error: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Dependencias Python
+        run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
+
+      # Contrato de adoptar_materializar.py: todo job que construye la distribución materializa antes (con
+      # Pagefind: el árbol «antes» se reconstruye con materializar_generados.py, que lo lee).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'
+
+      - name: Set up Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: Instalar Pagefind (lockfile)
+        run: npm ci --ignore-scripts --no-audit --no-fund
+
+      - name: Download built artifact
+        uses: actions/download-artifact@v8
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/pages-artifact
+
+      - name: Download content registry
+        uses: actions/download-artifact@v8
+        with:
+          name: indexnow-registro-despues
+          path: ${{ runner.temp }}/registro-despues
+
+      - name: Unpack built artifact
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .preview-dist
+          tar -xf "$RUNNER_TEMP/pages-artifact/artifact.tar" -C .preview-dist
+
+      - name: Derive changed public URLs for IndexNow
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before || inputs.before_sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/indexnow-urls.json"
+          if [ -z "${BEFORE_SHA:-}" ] || [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            python scripts/indexnow.py empty --output "$out"
+            exit 0
+          fi
+          before_root="$RUNNER_TEMP/indexnow-before-src"
+          before_dist="$RUNNER_TEMP/indexnow-before-dist"
+          # IndexNow no puede impedir el despliegue (caso 23 de la revisión GPT, 25/11): si no se puede reconstruir
+          # la web anterior (BEFORE_SHA que no es ancestro, build antiguo roto, disco), se publica igual con la lista
+          # de cambios vacía y un aviso. El subshell conserva `set -e` (en un `if !` bash lo ignoraría).
+          set +e
+          (
+          set -euo pipefail
+          [[ "$BEFORE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$BEFORE_SHA" HEAD
+          git worktree add --detach "$before_root" "$BEFORE_SHA"
+          # Tras el corte, el árbol «antes» no trae lo generado: se materializa igual que el actual (antes del
+          # corte, --asegurar no hace nada; un commit anterior a --asegurar trae lo generado versionado).
+          if grep -q -- '--asegurar' "$before_root/scripts/materializar_generados.py" 2>/dev/null; then
+            (cd "$before_root" && GITHUB_OUTPUT=/dev/null python scripts/materializar_generados.py --asegurar)
+          fi
+          python "$before_root/scripts/build-public-dist.py" --out "$before_dist"
+          python scripts/indexnow.py derive \
+            --before-dist "$before_dist" \
+            --before-registry "$before_root/data/content-registry.json" \
+            --after-dist .preview-dist \
+            --after-registry "$RUNNER_TEMP/registro-despues/content-registry.json" \
+            --output "$out"
+          )
+          rc=$?
+          set -e
+          git worktree remove --force "$before_root" 2>/dev/null || true
+          if [ "$rc" -ne 0 ]; then
+            echo "::warning title=IndexNow sin derivar::No se pudo comparar con $BEFORE_SHA (rc $rc): se despliega sin avisar a IndexNow."
+            python scripts/indexnow.py empty --output "$out"
+          fi
+
+      - name: Upload IndexNow change set
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexnow-change-set
+          path: ${{ runner.temp }}/indexnow-urls.json
+          if-no-files-found: error
+          retention-days: 7
 
   deploy:
     needs: build
