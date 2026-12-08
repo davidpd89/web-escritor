@@ -18,6 +18,15 @@ class ContextTests(unittest.TestCase):
         self.assertEqual(tildes.restore_accents(text), text)
         self.assertEqual(self.flagged('Una obra de Frances Bianchi'), [])
 
+    def test_first_name_mid_sentence_is_a_name(self):
+        # #1980 (08/12): la biografía de Poe tumbó la publicación de textos de las 21 h.
+        text = 'fue acogido por el comerciante John Allan y su esposa Frances en Richmond, Virginia.'
+        self.assertEqual(self.flagged(text), [])
+        self.assertEqual(self.flagged('Un poeta frances del siglo XIX.'), ['frances'])
+        self.assertEqual(self.flagged('Frances es la lengua que estudia.'), ['Frances'])
+        # La reparación de títulos de la carga no cambia: solo afecta a lo que se señala.
+        self.assertEqual(tildes.restore_accents('Diccionario Español Aleman'), 'Diccionario Español Alemán')
+
     def test_practica_as_a_verb_is_valid_spanish(self):
         text = 'El soporte permite consultar los pasos mientras se practica con los materiales de pintura.'
         self.assertEqual(self.flagged(text), [])
