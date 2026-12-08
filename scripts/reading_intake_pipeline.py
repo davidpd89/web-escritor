@@ -24,7 +24,7 @@ from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageOps
 from reading_editorial_sources import CachedHTTP, SourceError, penguin_edition, product_links, publisher_author_bio
-from reading_intake_core import affiliate_destination, canonical_authors, clean_author, clean_title, split_authors, normalize_text, publisher_slug, tidy_prose
+from reading_intake_core import affiliate_destination, author_index, canonical_authors, clean_author, clean_title, split_authors, normalize_text, publisher_slug, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
 from reading_intake_publishers import resolve_publishers
 import sinopsis_google_books
