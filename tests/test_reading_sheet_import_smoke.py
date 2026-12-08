@@ -103,6 +103,38 @@ class UnregisteredRule(unittest.TestCase):
 
 
 
+class OneBadBookDoesNotSinkTheBatch(unittest.TestCase):
+    """#1370: un libro con `numero_paginas` ilegible tumbaba toda la importación sin nombrarlo."""
+
+    def _convert(self, mutate):
+        catalogue = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        snapshot = read('data/reading-sheet-snapshot.json')
+        mutate(snapshot)
+        return catalogue, sheet.convert(snapshot, read('data/reading-import-review.json'),
+                                        json.loads(json.dumps(catalogue)), ROOT)
+
+    def test_a_book_with_unreadable_pages_keeps_its_published_version_and_is_reported(self):
+        target = {}
+
+        def mutate(snapshot):
+            row = sheet.rows(snapshot['sheets']['01_LIBROS'])[0]
+            target['id'] = row['id']
+            headers = snapshot['sheets']['01_LIBROS'][0]
+            raw = next(r for r in snapshot['sheets']['01_LIBROS'][1:] if r and r[0] == row['id'])
+            col = headers.index('numero_paginas')
+            raw.extend([''] * (col + 1 - len(raw)))
+            raw[col] = 'pendiente'
+        catalogue, (data, report) = self._convert(mutate)
+        entry = next(r for r in report if r['id'] == target['id'])
+        self.assertTrue(entry.get('error'), 'el libro defectuoso debe quedar nombrado en el informe')
+        self.assertEqual(len(data['libros']), len(catalogue['libros']))
+        self.assertEqual(data, catalogue)
+
+    def test_the_sheet_is_read_without_a_row_limit(self):
+        source = (ROOT / 'scripts/import-reading-sheet.py').read_text(encoding='utf-8')
+        self.assertNotIn('Z1000', source)
+
+
 class CoverDimensions(unittest.TestCase):
     def test_a_cover_in_the_external_store_keeps_its_published_size(self):
         """#1588: las portadas viven en el almacén y no en el checkout; sin esto la importación dejaba el libro sin
