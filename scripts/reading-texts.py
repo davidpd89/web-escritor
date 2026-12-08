@@ -1096,6 +1096,21 @@ PUBLISH_DEFERRED = 75
 PUBLISH_RETRY = 1800
 
 
+def parte_arg(texto):
+    k, _, n = texto.partition('/')
+    if not (k.isdigit() and n.isdigit() and 0 <= int(k) < int(n)):
+        raise argparse.ArgumentTypeError('--parte es K/N con 0 <= K < N, p. ej. 0/2')
+    return int(k), int(n)
+
+
+def de_mi_parte(cola, parte):
+    """Reparto estable por id (sha256, no hash(), que cambia entre procesos): cada libro cae siempre en la misma parte."""
+    if not parte:
+        return cola
+    k, n = parte
+    return [b for b in cola if int(hashlib.sha256(str(b['id']).encode('utf-8')).hexdigest(), 16) % n == k]
+
+
 def publish_now(args, now, last, ready, retry_at, clock):
     """Lanzar la publicación: hay textos sin publicar y llega su hora, o vence el reintento de una aplazada."""
     if not ready:
@@ -1180,6 +1195,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         cola = pending(data, out=out, state=state)
         if getattr(args, 'desde_final', False):  # un segundo bucle (API) recorre la cola al revés sin pisar al primero
             cola.reverse()
+        cola = de_mi_parte(cola, getattr(args, 'parte', None))
         books = next_batch(cola, parked, args.batch)
         if books:
             payloads = [payload(data, b) for b in books]
@@ -1241,6 +1257,8 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--out', type=Path, help='carpeta de textos (por defecto .local/reading-texts/out); '
                     'la del bucle GPT para que publique también estos')
     ru.add_argument('--desde-final', action='store_true', help='recorrer la cola de pendientes desde el final')
+    ru.add_argument('--parte', type=parte_arg, help='K/N: solo los libros cuyo id cae en la parte K de N, para que '
+                    'varios bucles de API (groq, gemini, otro modelo) se repartan la cola sin pisarse')
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
