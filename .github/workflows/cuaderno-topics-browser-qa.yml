@@ -21,6 +21,7 @@ on:
       - '.github/workflows/cuaderno-topics-browser-qa.yml'
 
 permissions:
+  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read
 
 concurrency:

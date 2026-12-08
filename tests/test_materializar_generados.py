@@ -170,7 +170,8 @@ jobs:
         texto = (ROOT / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
         self.assertIn('key: generados-v3-${{ steps.huella.outputs.huella }}', texto)
         self.assertIn('python3 scripts/materializar_generados.py --huella', texto)
-        self.assertEqual(texto.count('          ' + mat.HUELLA.as_posix() + chr(10)), 2)  # restore y save
+        # restore, restore2 (tras esperar al productor, ADR 0003 fase 1c) y save
+        self.assertEqual(texto.count('          ' + mat.HUELLA.as_posix() + chr(10)), 3)
         self.assertNotIn("hashFiles('data/**'", texto)
 
     def test_fuentes_son_el_cierre_de_imports_de_los_builders(self):
