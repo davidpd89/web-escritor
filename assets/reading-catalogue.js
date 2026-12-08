@@ -392,7 +392,7 @@ const readingOffers = (() => {
       if (chosen) group.open = true;
     }
   }
-  let facetJob = 0;
+  let facetJob = 0, restoredHash = null;
   function apply(save = true) {
     const v = values();
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
@@ -441,11 +441,13 @@ const readingOffers = (() => {
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + shownPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       renderActive(v);
-      if (save) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); }
-      else if (!held) {
-        // #pagina fuera de rango: se corrige sin historial ni hashchange.
+      if (save) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
+      else if (!held && location.hash === restoredHash) {
+        // #pagina fuera de rango: se corrige sin historial ni hashchange. Solo si el hash es el que se restauró: un
+        // refresh (pageshow, intervalo de 60 s) entre `location.hash = X` y su hashchange reescribía la página del
+        // hash nuevo con la vieja (paridad de filtros intermitente, 07/12).
         const hash = new URLSearchParams(location.hash.slice(1)), page = currentPage > 1 ? String(currentPage) : null;
-        if (hash.get('pagina') !== page && (hash.has('pagina') || page)) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', location.pathname + location.search + (hash.size ? '#' + hash : '')); }
+        if (hash.get('pagina') !== page && (hash.has('pagina') || page)) { if (page) hash.set('pagina', page); else hash.delete('pagina'); history.replaceState(history.state, '', location.pathname + location.search + (hash.size ? '#' + hash : '')); restoredHash = location.hash; }
       }
     }
   }
@@ -503,6 +505,7 @@ const readingOffers = (() => {
   }
   const pageFromHash = raw => /^\d+$/.test(raw || '') ? Math.max(1, Math.min(100000, Number(raw))) : 1;
   function restore() {
+    restoredHash = location.hash;
     const params = new URLSearchParams(location.hash.slice(1));
     currentPage = pageFromHash(params.get('pagina'));
     for (const f of fields) { const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); f.value = f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v; }

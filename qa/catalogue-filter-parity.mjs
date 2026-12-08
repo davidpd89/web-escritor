@@ -74,6 +74,18 @@ try {
   const estado = JSON.parse(await get('/recomendaciones/ofertas-estado.json'));
   const ctx = { today, offersChecked: estado.comprobado };
 
+  // Carrera del 07/12: un refresh (pageshow o el intervalo de 60 s) entre `location.hash = X` y su hashchange
+  // reescribía el #pagina del hash nuevo con la página vieja. Se fuerza el refresh en ese hueco y la página pedida
+  // debe sobrevivir; luego, una consulta sin página no hereda la anterior.
+  const carrera = await page.evaluate(async () => {
+    const go = hash => new Promise(resolve => { window.addEventListener('hashchange', resolve, { once: true }); location.hash = hash; window.dispatchEvent(new PageTransitionEvent('pageshow')); });
+    const out = [];
+    await go('orden=fecha_asc&pagina=2'); out.push(location.hash);
+    await go('orden=fecha_desc'); out.push(location.hash);
+    return out;
+  });
+  assert.deepEqual(carrera, ['#orden=fecha_asc&pagina=2', '#orden=fecha_desc'], 'un refresh antes del hashchange cambió la página pedida');
+
   // Aplica el estado por la URL como un enlace compartido; el oyente propio va detrás del del motor (restore → apply),
   // así que al dispararse la página ya está filtrada. Luego se esperan los recuentos de facetas (rAF + tarea).
   const aplicar = hash => page.evaluate(async hash => {
