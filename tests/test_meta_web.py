@@ -146,10 +146,32 @@ class MetaWeb(unittest.TestCase):
         with self.assertRaises(meta.SinSesion):
             self.correr(pagina, reloj, lambda r, n: None)
 
-    def test_el_cli_acepta_meta(self):
+        # La pestaña propia se cierra también cuando no llega a servir.
+        self.assertTrue(pagina.cerrada)
+
+    def test_perplexity_usa_su_url_selectores_y_origen(self):
+        reloj = Reloj()
+        pagina = Pagina(reloj, ['{"fichas": []}'])
+        selectores = []
+        evaluar = pagina.evaluate
+        pagina.evaluate = lambda js, sel: (selectores.append(sel), evaluar(js, sel))[1]
+        parches, _pw = preparar(pagina, reloj)
+        for p in parches:
+            p.start()
+            self.addCleanup(p.stop)
+        send = meta.make_send(9265, sitio='perplexity')
+        self.assertEqual(send.origen, 'perplexity-web')
+        send('pregunta', None, 3, lambda r, n: None)
+        self.assertEqual(pagina.url, 'https://www.perplexity.ai/')
+        self.assertEqual(set(selectores), {'div.prose'})
+        self.assertTrue(pagina.cerrada)
+
+    def test_el_cli_acepta_meta_y_perplexity(self):
         texto = (RAIZ / 'scripts/reading-texts.py').read_text(encoding='utf-8')
         self.assertIn("'meta'", texto)
         self.assertIn('meta_web.make_send(args.meta_port)', texto)
+        self.assertIn("'perplexity'", texto)
+        self.assertIn("meta_web.make_send(args.meta_port, sitio='perplexity')", texto)
 
 
 if __name__ == '__main__':
