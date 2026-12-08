@@ -221,6 +221,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     continue-on-error: true
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: materializar espera la caché de «Generados en main»
     steps:
       - name: Checkout
         uses: actions/checkout@v7
