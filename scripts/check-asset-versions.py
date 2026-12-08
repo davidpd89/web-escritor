@@ -186,7 +186,7 @@ TRACKED_ASSETS = {
     "manecillas-book.js": "1",
     "v1-editorial-interior-v4.js": "15",
     "reading-list.css": "2",
-    "reading-catalogue.css": "46",
+    "reading-catalogue.css": "47",
     "reading-catalogue.js": "57",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "2",
