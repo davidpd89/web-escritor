@@ -757,6 +757,30 @@ class GenreGroupingTests(unittest.TestCase):
         jobs = channel_jobs(channel, [adult, kids, teen], date(2026, 11, 19), "t-21")
         self.assertEqual(sorted(j["asin"] for j in jobs), ["X2", "X3"])
 
+    def test_each_book_goes_only_to_the_themed_group_of_its_first_label(self):
+        kids_group = {"chat_id": "@j", "group": "infantil-juvenil", "categories": ["infantil", "juvenil"]}
+        humor = {"chat_id": "@h", "categories": ["humor"]}
+        romance = {"chat_id": "@r", "categories": ["romance"]}
+        general = {"chat_id": "@g"}
+        discord_humor = {"chat_id": "d-h", "platform": "discord", "categories": ["humor"]}
+        channels = [kids_group, humor, romance, general, discord_humor]
+        base = self.books()[0]
+        kids_humor = {**base, "asin": "K1", "categories": ["infantil", "humor"]}
+        novel = {**base, "asin": "N1", "categories": ["humor", "romance"]}
+        teen_romance = {**base, "asin": "T1", "categories": ["juvenil", "romance"]}  # infantil-juvenil la veta
+        books = [kids_humor, novel, teen_romance]
+        day = date(2026, 11, 19)
+
+        def got(channel):
+            return sorted(j["asin"] for j in channel_jobs(channel, books, day, "t", channels=channels)
+                          if not j.get("separator"))
+
+        self.assertEqual(got(kids_group), ["K1"])
+        self.assertEqual(got(humor), ["N1"])  # el infantil con humor no se repite en humor
+        self.assertEqual(got(romance), ["T1"])  # la novela con humor no se repite en romance
+        self.assertEqual(got(general), ["K1", "N1", "T1"])  # el canal general lo recibe todo
+        self.assertEqual(got(discord_humor), ["K1", "N1"])  # cada plataforma reparte por su cuenta
+
     def test_digest_groups_by_genre_with_headers(self):
         from reading_telegram import digest
 

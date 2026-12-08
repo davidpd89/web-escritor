@@ -799,6 +799,24 @@ def excluded_here(channel: dict, book: dict) -> bool:
     return bool(banned & cats) and "infantil" not in cats
 
 
+def home_chat(book: dict, channels: list[dict], platform: str) -> str:
+    """El único canal temático de una plataforma donde sale el libro: el de su primera etiqueta.
+
+    Se recorren las etiquetas del libro en orden (infantil va primero) y, para cada una, los canales
+    temáticos en el orden de la configuración; gana el primero que la acoge y no la veta. Así un libro
+    infantil con humor sale solo en infantil, y una novela solo en el grupo de su primera etiqueta.
+    """
+    topical = [
+        c for c in channels
+        if c.get("categories") and c.get("platform", "telegram") == platform
+    ]
+    for category in book.get("categories", []):
+        for channel in topical:
+            if category in channel["categories"] and not excluded_here(channel, book):
+                return channel["chat_id"]
+    return ""
+
+
 def channel_jobs(
     channel: dict,
     books: list[dict],
@@ -806,9 +824,15 @@ def channel_jobs(
     tag: str,
     known: frozenset | set = frozenset(),
     done: frozenset | set = frozenset(),
+    channels: list[dict] | None = None,
 ) -> list[dict]:
-    """What a channel publishes today: one digest, or one message per book; weekly only on its day."""
+    """What a channel publishes today: one digest, or one message per book; weekly only on its day.
+
+    With ``channels`` (the whole configuration) a themed channel only takes the books whose first
+    label is its own (``home_chat``): no book is repeated across two themed groups.
+    """
     day = today.isoformat()
+    platform = channel.get("platform", "telegram")
     mine = [
         b
         for b in books
@@ -816,6 +840,7 @@ def channel_jobs(
         or (
             set(b.get("categories", [])) & set(channel["categories"])
             and not excluded_here(channel, b)
+            and (channels is None or home_chat(b, channels, platform) == channel["chat_id"])
         )
     ]
     label = channel.get("label", "")
@@ -854,7 +879,7 @@ def digest_candidate_keys(catalog: dict, today: date) -> list[str]:
     for channel in catalog["channels"]:
         keys += [
             job["asin"]
-            for job in channel_jobs(channel, catalog["books"], today, "")
+            for job in channel_jobs(channel, catalog["books"], today, "", channels=catalog["channels"])
             if job.get("separator") or job.get("digest")
         ]
     return list(dict.fromkeys(keys))
@@ -893,6 +918,7 @@ def run(
                 (c, channel_jobs(
                         c, catalog["books"], today, tag,
                         known_by_chat.get(c["chat_id"], set()), done_by_chat.get(c["chat_id"], set()),
+                        catalog["channels"],
                     ))
                 for c in catalog["channels"]
             ]
