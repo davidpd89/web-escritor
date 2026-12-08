@@ -14,12 +14,20 @@
   const DRIVER_CSS = '/assets/vendor/driver/driver.css?v=1';
   // Estilos en fichero aparte: el CSP (style-src 'self') bloquea un <style> inyectado.
   const GUIA_CSS = '/assets/guia-web.css?v=1';
+  // Promesa que se cumple cuando la hoja ya se aplica (o falla): quien mide posiciones espera a tener estilos.
   const enlazarCss = (href) => {
-    if (document.querySelector(`link[href="${href}"]`)) return;
-    const link = document.createElement('link');
-    link.rel = 'stylesheet';
-    link.href = href;
-    document.head.append(link);
+    let link = document.querySelector(`link[href="${href}"]`);
+    if (link && link.sheet) return Promise.resolve();
+    if (!link) {
+      link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = href;
+      document.head.append(link);
+    }
+    return new Promise((ok) => {
+      link.addEventListener('load', ok, { once: true });
+      link.addEventListener('error', ok, { once: true });
+    });
   };
 
   const ZONAS = [
@@ -163,9 +171,14 @@
     }).drive();
   }
 
-  function ofrecer() {
-    if (aviso || pasosVisibles().length < 2) return;
-    enlazarCss(GUIA_CSS);
+  let ofreciendo = false;
+  async function ofrecer() {
+    if (aviso || ofreciendo || pasosVisibles().length < 2) return;
+    // Sin su CSS el aviso no es fijo: medirlo antes daría una caja falsa y luego taparía el foco sin enterarse.
+    ofreciendo = true;
+    await enlazarCss(GUIA_CSS);
+    ofreciendo = false;
+    if (aviso) return;
     aviso = document.createElement('aside');
     aviso.className = 'dp-guia-aviso';
     aviso.setAttribute('aria-label', 'Guía de esta página');
@@ -182,6 +195,8 @@
       if (accion === 'nunca') { guardar({ todo: 'no' }); cerrarAviso(); }
     });
     document.body.append(aviso);
+    // Si cambia su caja (fuente cargada, zoom, texto), se vuelve a comprobar el foco.
+    if (typeof ResizeObserver === 'function') new ResizeObserver(() => recolocarAviso()).observe(aviso);
     apartarDelFoco();
   }
 
@@ -204,6 +219,7 @@
   }
   let pendiente = false;
   const programar = () => {
+    recolocarAviso(); // en el acto, y otra vez cuando acabe el scroll al foco
     if (pendiente) return;
     pendiente = true;
     setTimeout(() => { pendiente = false; recolocarAviso(); }, 30); // tras el scroll al foco
