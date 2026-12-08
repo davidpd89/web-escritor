@@ -119,7 +119,7 @@ class EsperaSinRunner(unittest.TestCase):
 
 # Los que dan checks obligatorios (shards) o vigilan main siguen sin tope: esperan en el environment.
 CON_ESPERA = {'main-contratos.yml', 'pa11y-baseline.yml', 'sitewide-reflow-qa.yml'}
-CARRILES = 4
+CARRILES = 12
 
 
 class QaEnCarriles(unittest.TestCase):

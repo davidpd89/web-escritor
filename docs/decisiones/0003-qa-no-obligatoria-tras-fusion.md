@@ -106,6 +106,10 @@ mezclar varias piezas en un mismo cambio.
   cola de las PR sigue larga, se baja a 2 carriles. Propuesta de GPT (08/12, High con búsqueda web): una matriz
   única de QA de main con `max-parallel: 4`. Los carriles dan el mismo tope sin reescribir 41 workflows y
   conservan sus filtros `paths`.
+- **Fase 1f (08/12, tarde): 12 carriles.** Medido en el push de las 09:59: 4 carriles para 44 jobs de 2-5 min
+  daban 10-68 min de cola en main, y un rojo de main tardaba más de 1 h en verse. Con 12 carriles quedan unos 8
+  runners de los 20 para las PR y el productor, y la tanda de una fusión cabe en unos 15 min. El freno era el tope
+  propio, no los runners.
 - **Fase 2.** Productor único de los generados (artifact) + shards de lo obligatorio + gate `always()`, en
   cuarentena junto a lo actual hasta demostrar paridad.
 
