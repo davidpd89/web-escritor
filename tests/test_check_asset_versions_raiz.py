@@ -6,7 +6,6 @@ escritas a mano en launch-24 y launch-33 con launch-34 declarado (al-otro-lado, 
 from __future__ import annotations
 
 import importlib.util
-import subprocess
 import unittest
 from pathlib import Path
 
@@ -38,8 +37,8 @@ class RaizTest(unittest.TestCase):
                 self.assertFalse((ROOT / 'assets' / asset).exists())
 
     def test_ninguna_pagina_seguida_cita_una_version_vieja_de_raiz(self):
-        seguidos = subprocess.run(['git', 'ls-files', '*.html'], cwd=ROOT, capture_output=True, text=True,
-                                  check=True).stdout.split()
+        # Árbol publicado (versionado + generado en disco): tras el corte, git no ve lo generado.
+        seguidos = cav.arbol_publicado.listar(ROOT, '*.html')
         malos = []
         for rel in seguidos:
             ruta = ROOT / rel
