@@ -33,4 +33,15 @@ with tempfile.TemporaryDirectory() as tmp:
     else:
         raise AssertionError("un generated_on inválido debe fallar")
 
+    # Regeneración normal otro día: con las mismas cifras se conserva la fecha
+    # (si no, autor.html cambia solo por la fecha y entra en PR de datos).
+    same = [{"key": "books", "value": 3}]
+    generated.write_text(json.dumps({"generated_on": "2026-08-22", "stats": same}), encoding="utf-8")
+    kept = module.resolve_generated_on(None, False, generated, same)
+    assert kept == "2026-08-22", kept
+
+    # Si cambia una cifra, la fecha avanza a hoy.
+    moved = module.resolve_generated_on(None, False, generated, [{"key": "books", "value": 4}])
+    assert moved == module.date.today().isoformat(), moved
+
 print("test-human-site-stats-date-stability: OK")

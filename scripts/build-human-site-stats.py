@@ -273,19 +273,25 @@ def inject(target: Path, fragment: str, check: bool) -> int:
     return 0
 
 
-def resolve_generated_on(explicit_date: str | None, check: bool, json_output: Path | None) -> str:
+def resolve_generated_on(explicit_date: str | None, check: bool, json_output: Path | None,
+                         items: list[dict] | None = None) -> str:
     """Resolve the display date without making --check fail just because midnight passed.
 
     A normal regeneration records today's date. In check mode, however, the
     existing generated JSON is the artifact being verified, so its own
     generated_on value is reused. That makes the check a comparison of content
     against content, not a hidden comparison against the runner's wall clock.
+
+    Outside check mode the previous date is kept while the figures are the same:
+    a regeneration on another day must not rewrite autor.html with only a new
+    date (that churn pushed autor.html into data PRs, outside their policy).
+    The date moves only when a figure moves.
     """
     if explicit_date:
         date.fromisoformat(explicit_date)
         return explicit_date
 
-    if check and json_output and json_output.exists():
+    if json_output and json_output.exists() and (check or items is not None):
         try:
             payload = json.loads(read_text(json_output))
         except json.JSONDecodeError as exc:
@@ -297,7 +303,8 @@ def resolve_generated_on(explicit_date: str | None, check: bool, json_output: Pa
             date.fromisoformat(generated_on)
         except ValueError as exc:
             raise ValueError(f'{json_output}: generated_on no es fecha ISO: {generated_on!r}') from exc
-        return generated_on
+        if check or payload.get('stats') == items:
+            return generated_on
 
     return date.today().isoformat()
 
@@ -313,8 +320,8 @@ def main() -> int:
     args = ap.parse_args()
 
     root = args.root.resolve()
-    generated_on = resolve_generated_on(args.date, args.check, args.json_output)
     items = stats(root)
+    generated_on = resolve_generated_on(args.date, args.check, args.json_output, items)
     markup = render(items, generated_on)
     payload = json.dumps({'generated_on': generated_on, 'stats': items}, ensure_ascii=False, indent=2) + '\n'
 
