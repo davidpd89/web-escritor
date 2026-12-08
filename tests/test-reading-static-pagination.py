@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from reading_titles import display_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
@@ -63,7 +64,7 @@ for path, route in zip(pages, routes):
     for card, item in zip(page.cards, itemlist['itemListElement']):
         book = expected[card['data-book-id']]
         assert card['data-title'] == book['titulo']
-        assert item['item']['name'] == book['titulo']
+        assert item['item']['name'] == display_title(book['titulo'])  # el mismo name que el Book de la ficha
         assert item['item']['url'] == 'https://davidportodiaz.com/recomendaciones/libros/' + book['slug'] + '/'
         ids.append(card['data-book-id'])
 assert len(ids) == len(set(ids)) == len(expected)

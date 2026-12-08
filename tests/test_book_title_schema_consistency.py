@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from reading_titles import display_title  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -44,7 +45,11 @@ class BookTitleConsistency(unittest.TestCase):
                 parser.feed(page.read_text(encoding='utf-8'))
                 entities = [item for item in parser.items if item.get('@type') == 'Book']
                 self.assertEqual(len(entities), 1, f'{page}: entidad Book ausente o duplicada')
-                self.assertEqual(entities[0].get('name'), book['titulo'], f'{page}: título publicado distinto de {book["titulo"]!r}')
+                # 08/12: name es el título limpio y el original queda en alternateName cuando difiere.
+                shown = display_title(book['titulo'])
+                self.assertEqual(entities[0].get('name'), shown, f'{page}: título publicado distinto de {shown!r}')
+                if shown != book['titulo']:
+                    self.assertEqual(entities[0].get('alternateName'), book['titulo'], f'{page}: falta el título original')
                 count += 1
         self.assertGreater(count, 0, 'No se revisaron fichas publicadas')
 
