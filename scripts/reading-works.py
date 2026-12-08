@@ -136,7 +136,7 @@ def refresh(check):
     if check:
         return int(before != after)
     if before != after:
-        (ROOT / WORKS).write_text(after, encoding='utf-8')
+        (ROOT / WORKS).write_text(after, encoding='utf-8', newline='\n')
     return 0
 
 
