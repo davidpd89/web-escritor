@@ -108,7 +108,7 @@ class RevisionExistenteTests(unittest.TestCase):
             llamadas.append(args)
             if args[:2] == ('pr', 'list'):
                 return json.dumps([{'url': 'https://github.com/x/y/pull/9',
-                                    'comments': [{'body': rev.DISPAROS[0] + chr(10)}]}])
+                                    'comments': []}])
             return ''
 
         def git(*args, **_):  # sin red ni repo: solo importa que no se empuje nada
@@ -120,8 +120,8 @@ class RevisionExistenteTests(unittest.TestCase):
             rev.abrir('prueba', publicar=True)
         self.assertEqual(empujes, [])
         self.assertFalse([a for a in llamadas if a[:2] == ('pr', 'create')])
-        self.assertEqual([a[2:] for a in llamadas if a[:2] == ('pr', 'comment')],
-                         [('9', '--body', rev.DISPAROS[1])])
+        # 08/12: las órdenes a Codex y CodeRabbit ya no las escribe la App (scripts/revision_disparos.py)
+        self.assertFalse([a for a in llamadas if a[:2] == ('pr', 'comment')])
 
 
 if __name__ == '__main__':
