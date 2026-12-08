@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
 import { readPublished } from './lib/cover-store-view.mjs';
+import { scopePages } from './lib/audit-scope.mjs';
 
 const ROOT=process.cwd();
 const ORIGIN=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
@@ -13,8 +14,8 @@ const MAX_EXACT=3*1024*1024;
 const ALLOWED_EXT=new Set(['.css','.js','.mjs','.json','.xml','.svg','.png','.jpg','.jpeg','.webp','.avif','.woff2','.woff','.ico']);
 const registry=JSON.parse(fs.readFileSync('data/content-registry.json','utf8'));
 const defs=registry.defaults||{};
-const htmlFiles=registry.entries.map(x=>({...defs,...x}))
-  .filter(x=>x.status==='public'&&String(x.sourceFile||'').endsWith('.html'))
+const htmlFiles=scopePages(registry.entries.map(x=>({...defs,...x}))
+  .filter(x=>x.status==='public'&&String(x.sourceFile||'').endsWith('.html')),{label:'asset-parity'})
   .map(x=>x.sourceFile);
 for(const extra of ['404.html','offline.html']) if(fs.existsSync(extra)) htmlFiles.push(extra);
 

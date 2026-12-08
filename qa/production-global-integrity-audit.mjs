@@ -6,6 +6,7 @@ import { sinBloqueCloudflare } from './lib/robots-cloudflare.mjs';
 import { comprobar404 } from './lib/real-404.mjs';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
 import { childName, parseSitemap } from './sitemap-urls.mjs';
+import { scopePages } from './lib/audit-scope.mjs';
 
 const ORIGIN=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const SHA=(process.env.EXPECTED_RELEASE_SHA||'').trim().toLowerCase();
@@ -43,7 +44,7 @@ if((await assertProductionRelease({origin:ORIGIN,sha:SHA,label:'global-integrity
 const registry=JSON.parse(read('data/content-registry.json'));
 const defs=registry.defaults||{};
 const entries=registry.entries.map(x=>({...defs,...x}));
-const pages=entries.filter(x=>x.status==='public'&&String(x.sourceFile||'').endsWith('.html')&&!metaRefresh(read(x.sourceFile)));
+const pages=scopePages(entries.filter(x=>x.status==='public'&&String(x.sourceFile||'').endsWith('.html')),{label:'global-integrity-audit'}).filter(x=>!metaRefresh(read(x.sourceFile)));
 
 const failures=[];
 // Clase de fallo «red»: un timeout o error de red sin respuesta HTTP no es un defecto de la página. Se aparta y se

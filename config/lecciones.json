@@ -129,6 +129,14 @@
       "control": ["scripts/noche.py", "tests/test_noche_pr_abierta.py"],
       "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
       "estado": "automatica"
+    },
+    {
+      "id": "auditoria-produccion-crece-con-catalogo",
+      "clase": "ci",
+      "invariante": "Una auditoría de producción que recorre todas las páginas públicas no corre entera tras cada despliegue: con 24.000 fichas, production-parity no terminó ni una vez en 150 runs (45 min). Tras el despliegue, muestra (páginas fijas + fichas que rotan con el SHA); el sitio entero, en el cron nocturno (08/12).",
+      "control": ["qa/lib/audit-scope.mjs", "tests/test_auditoria_ambito.py"],
+      "adr": "docs/decisiones/0003-qa-no-obligatoria-tras-fusion.md",
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
