@@ -126,6 +126,11 @@ class RestosTest(unittest.TestCase):
         wt.limpiar_restos([path], borrar=True, procesos=None)
         self.assertTrue(path.exists())
 
+    def test_restos_fuera_de_la_carpeta_del_script(self):
+        # El script puede correr desde un worktree que la propia limpieza borra (08/12).
+        self.assertEqual(self.viejo.parent, wt.BASE)
+        self.assertNotEqual(self.viejo.parent, Path(wt.__file__).resolve().parent)
+
     def test_pendiente_de_la_pasada_anterior_se_reintenta(self):
         path = self.resto('ash-z')
         wt.RESTOS.write_text(str(path) + chr(10), encoding='utf-8')
