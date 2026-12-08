@@ -14,7 +14,12 @@
   - revisión completa si no hay ninguna certificada en las últimas 24 h;
   - piloto con 4 suites.
 
+- #1970: `worktrees.py limpiar --borrar` lanzado desde un worktree fusionado lo borraba y después fallaba al
+  escribir `scripts/restos.txt` dentro de él (FileNotFoundError). `restos.txt` pasa a `<repo>/.worktrees/`.
+
 ## Verificaciones
+- `tests/test_limpieza_disco.py`: 24 OK, con un test nuevo de la ubicación. La limpieza relanzada desde
+  `.worktrees/restos` termina sin error y no quita nada, porque lo que queda tiene PR, cambios o no tiene rama.
 - `tests/test_main_qa_seleccion.py`: 12 OK.
 - `tests/test_reading_texts.py`: 39 OK.
 - Sonar de #1967 y #1968 sin issues tras las correcciones.
@@ -37,7 +42,7 @@
 - Cron de postdeploy cancelado en 49eb5160 por concurrencia (lo sustituye uno más nuevo).
 
 ## Estado final
-- #1967 y #1968 fusionadas: los obligatorios en verde, Sonar sin issues.
+- #1967, #1968 y #1970 (3f360e64) fusionadas: los obligatorios en verde, Sonar sin issues.
 - Quedan abiertas:
   - #1892, vetada;
   - #1714, este informe;
@@ -53,4 +58,4 @@
 
 ## Enlaces
 - ADR: `docs/decisiones/0004-qa-de-main-orquestador-unico.md`
-- PR: #1967, #1968
+- PR: #1967, #1968, #1970
