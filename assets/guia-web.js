@@ -119,7 +119,7 @@
     if (window.driver?.js?.driver) return Promise.resolve(window.driver.js.driver);
     if (carga) return carga;
     carga = new Promise((resolve, reject) => {
-      enlazarCss(DRIVER_CSS);
+      void enlazarCss(DRIVER_CSS);
       const script = document.createElement('script');
       script.src = DRIVER_JS;
       script.onload = () => (window.driver?.js?.driver ? resolve(window.driver.js.driver) : reject(new Error('driver.js')));
@@ -143,7 +143,7 @@
     cerrarAviso();
     const pasos = pasosVisibles();
     if (!pasos.length) return;
-    enlazarCss(GUIA_CSS);
+    void enlazarCss(GUIA_CSS);
     const previo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     let driver;
     try {
@@ -279,7 +279,7 @@
         if (++intentos < 30) setTimeout(probar, 2000);
         return;
       }
-      ofrecer();
+      void ofrecer();
     };
     setTimeout(probar, 4000);
   }
