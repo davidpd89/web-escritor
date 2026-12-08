@@ -846,7 +846,9 @@ def _own_meta(b, ident=''):
     # del 09 y 10/11 con 17 y 33 metas largas, y el número solo crecía con el catálogo.
     first = b['autores'][0] if b['autores'] else ''
     authors = [', '.join(b['autores'])] + ([first + ' y otros'] if len(b['autores']) > 1 else [])
-    titles = short_titles(b['titulo'])
+    # Título limpio (sin colección ni campaña de Amazon), como el H1; si dos fichas quedan iguales, own_meta_description
+    # las rehace con el ISBN.
+    titles = short_titles(display_title(b['titulo']))
     plain = titles + [n.split(' / ')[0].strip() for n in titles if ' / ' in n]
     # Etapas: autoría completa, «y otros», título sin traducción y, solo al final, título recortado por palabras.
     stages = [(who, titles) for who in authors] + [(who, plain) for who in authors]
@@ -968,7 +970,14 @@ def book_title(b, books=()):
     authors = ', '.join(b['autores'])
     clash = {x['titulo'].casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
     clash |= {t.casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores'] for t in short_titles(x['titulo'])}
-    for i, name in enumerate(short_titles(b['titulo'])):
+    clash |= {display_title(x['titulo']).casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
+    names = short_titles(b['titulo'])
+    # 08/12: el <title> llevaba el paréntesis de colección o campaña de Amazon («(Best Seller | Ficción)») siempre que
+    # cupiera. Va primero el título limpio, el del H1, salvo que otra ficha del mismo autor quede con el mismo.
+    shown = display_title(b['titulo'])
+    if shown != b['titulo'] and shown.casefold() not in clash:
+        names = [shown] + [n for n in short_titles(shown) if n != shown]
+    for i, name in enumerate(names):
         if i and name.casefold() in clash:
             break
         # El sufijo de marca solo si todo cabe en los ~60 caracteres que Google muestra sin cortar.
