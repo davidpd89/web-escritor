@@ -45,12 +45,12 @@ runs:
           .local/materializado.huella
         key: generados-v3-${{ steps.huella.outputs.huella }}
     # ADR 0003 fase 1c: tras una fusión, los QA que arrancan a la vez no construyen cada uno: esperan a que
-    # main-contratos guarde la caché en main (scripts/esperar_cache_main.py). Sin productor, sin permiso
+    # «Generados en main» guarde la caché en main (scripts/esperar_cache_main.py). Sin productor, sin permiso
     # `actions: read` o con el plazo vencido, se construye aquí, como antes.
     - id: esperar
       if: >-
         steps.estado.outputs.versionado != 'true' && steps.restore.outputs.cache-hit != 'true' &&
-        github.event_name == 'push' && github.workflow != 'Contratos en main tras fusionar'
+        github.event_name == 'push' && github.workflow != 'Generados en main'
       shell: bash
       env:
         GH_TOKEN: ${{ github.token }}

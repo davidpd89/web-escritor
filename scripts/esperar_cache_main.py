@@ -1,11 +1,11 @@
-"""ADR 0003, fase 1c: en push a main, un QA que falla la caché de generados espera a que main-contratos la guarde.
+"""ADR 0003, fase 1c: en push a main, un QA que falla la caché de generados espera a que «Generados en main» la guarde.
 
 08/12: tras una fusión que cambia las fuentes (o la primera del día: la huella lleva el día de Madrid), todos los QA
 que dispara arrancaban a la vez, fallaban la caché `generados-v3-<huella>` y construían cada uno 6-7 min. La caché de
-una PR no sirve en main (ámbito por ref). main-contratos ya la construye y la guarda en main: esperar a que acabe sale
+una PR no sirve en main (ámbito por ref). generados-main.yml la construye una vez y la guarda en main: esperar a que acabe sale
 más barato que repetir la construcción.
 
-No espera si nadie la está construyendo (main-contratos no corre en este commit), si vence el plazo o si la API
+No espera si nadie la está construyendo (el productor no corre en este commit), si vence el plazo o si la API
 falla (sin `actions: read`, por ejemplo): entonces el job construye por su cuenta, como antes.
 
 Uso (lo llama .github/actions/materializar): CLAVE, SHA, GITHUB_REPOSITORY y GH_TOKEN en el entorno.
@@ -19,8 +19,8 @@ import subprocess
 import sys
 import time
 
-PRODUCTOR = 'main-contratos.yml'
-PLAZO_S = 15 * 60   # main-contratos tarda 6-7 min en construir; un margen holgado sigue saliendo más barato
+PRODUCTOR = 'generados-main.yml'
+PLAZO_S = 15 * 60   # el productor tarda 6-7 min en construir; un margen holgado sigue saliendo más barato
 CADA_S = 20
 
 

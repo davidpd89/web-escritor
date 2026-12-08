@@ -11,6 +11,7 @@ concurrency:
 
 # R5-8: el token por defecto del repo es de escritura; en pull_request basta con leer.
 permissions:
+  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read
 
 jobs:

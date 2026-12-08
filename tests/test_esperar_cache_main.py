@@ -1,4 +1,4 @@
-"""ADR 0003 fase 1c: un QA en main espera la caché que construye main-contratos en vez de construir a la vez."""
+"""ADR 0003 fase 1c: un QA en main espera la caché que construye «Generados en main» en vez de construir a la vez."""
 from pathlib import Path
 import importlib.util
 import subprocess
@@ -45,7 +45,7 @@ class Esperar(unittest.TestCase):
         api = Api([cache(), cache(), cache('generados-v3-abc')], [runs('in_progress')])
         self.assertEqual(self.correr(api), 'hay')
         self.assertIn('ref=refs/heads/main', api.rutas[0])
-        self.assertIn('main-contratos.yml/runs?head_sha=sha1', api.rutas[1])
+        self.assertIn('generados-main.yml/runs?head_sha=sha1', api.rutas[1])
 
     def test_sin_productor_construye_ya(self):
         api = Api([cache()], [runs('completed')])
@@ -74,12 +74,29 @@ class Accion(unittest.TestCase):
         texto = (RAIZ / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
         self.assertIn('scripts/esperar_cache_main.py', texto)
         self.assertIn("github.event_name == 'push'", texto)
-        self.assertIn("github.workflow != 'Contratos en main tras fusionar'", texto)
+        self.assertIn("github.workflow != 'Generados en main'", texto)
         self.assertIn("steps.restore2.outputs.cache-hit != 'true'", texto)
 
     def test_el_productor_conserva_su_nombre(self):
-        texto = (RAIZ / '.github/workflows/main-contratos.yml').read_text(encoding='utf-8')
-        self.assertIn('name: Contratos en main tras fusionar', texto)
+        import yaml
+        wf = yaml.safe_load((RAIZ / '.github/workflows/generados-main.yml').read_text(encoding='utf-8'))
+        self.assertEqual(wf['name'], 'Generados en main')
+        push = wf[True]['push']
+        self.assertEqual(push['branches'], ['main'])
+        self.assertNotIn('paths', push)
+        self.assertIs(wf['concurrency']['cancel-in-progress'], False)
+
+    def test_quien_materializa_en_main_puede_esperar(self):
+        import yaml
+        for ruta in sorted((RAIZ / '.github/workflows').glob('*.yml')):
+            texto = ruta.read_text(encoding='utf-8')
+            if ruta.name == 'generados-main.yml' or 'actions/materializar' not in texto and 'construir-como-despliegue' not in texto:
+                continue
+            wf = yaml.safe_load(texto)
+            if 'push' not in (wf.get(True) or {}):
+                continue
+            with self.subTest(ruta.name):
+                self.assertEqual((wf.get('permissions') or {}).get('actions'), 'read')
 
 
 if __name__ == '__main__':

@@ -18,6 +18,7 @@ on:
         type: string
 
 permissions:
+  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read
   pages: write
   id-token: write
