@@ -21,6 +21,8 @@
   - ResizeObserver;
   - recolocación en el acto.
   - Versiones: guia-web v3 y v1-shell v41 (95 referencias).
+- **#1941:** Sonar S9383 tras convertir funciones en promesas. Se arregla con `void` en las 3 llamadas sin await (01d49fa8153).
+- **#1945 (fix/carga-normaliza-autores):** la carga 47962134295 paró con `ReglaRota: contratos sin resolver`. Una ficha nueva («Adolfo García Ortega») cambió la grafía canónica de un libro ya publicado (isbn-9791387641764, «Garcia»), y apartar libros nuevos no lo corrige. Ahora `assemble` ejecuta `normalize-reading-authors.py` antes de construir y de los contratos, y publica `data/reading-author-retirements.json`. Tiene test nuevo, que falla sin el cambio, y auto-merge. El reintento 47965899740 usa los mismos datos: probablemente falle igual, y el lote se recupera en la siguiente carga tras fusionar #1945.
 - **Ramas listas sin PR:** `fix/isbn-prefijo` (reading-catalogue.js v59) y `chore/quitar-carga-en-curso`.
 
 ## Verificaciones
