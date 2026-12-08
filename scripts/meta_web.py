@@ -25,6 +25,18 @@ LEER = '''(sel) => {
   copia.querySelectorAll('[data-testid="thinking-status"], [data-testid*="reasoning"], button').forEach(e => e.remove());
   return {n: todas.length, t: copia.innerText.trim()};
 }'''
+# Meta pinta cada bloque ```json como un árbol plegable («{"fichas":[{3 keys}]}»): su innerText no trae el JSON.
+# Se pasa cada bloque de la última respuesta a la vista «Raw» antes de leerla. Devuelve cuántos ha cambiado.
+CRUDO = '''([sel, bloque]) => {
+  const todas = document.querySelectorAll(sel);
+  if (!todas.length || !bloque) return 0;
+  let n = 0;
+  todas[todas.length - 1].querySelectorAll(bloque).forEach(b => {
+    const raw = [...b.querySelectorAll('button')].find(x => x.textContent.trim() === 'Raw');
+    if (raw && raw.getAttribute('aria-pressed') !== 'true') { raw.click(); n++; }
+  });
+  return n;
+}'''
 GENERANDO = 'button[aria-label*="Detener" i], button[aria-label*="Stop" i], [data-testid*="stop" i]'
 ESTABLE_S = 6       # la respuesta no cambia durante este tiempo y no hay botón de detener: terminada
 SIN_SESION = ('Iniciar sesión', 'Log in')
@@ -39,10 +51,11 @@ class Sitio:
     compositor: str
     respuesta: str
     origen: str
+    crudo: str = ''     # bloques de código con vista «Raw» que hay que activar para leer el JSON
 
 
 SITIOS = {
-    'meta': Sitio('Meta AI', META_URL, COMPOSITOR, RESPUESTA, 'meta-web'),
+    'meta': Sitio('Meta AI', META_URL, COMPOSITOR, RESPUESTA, 'meta-web', crudo='[data-server-code-block]'),
     # Perplexity: editor Lexical (contenteditable) y una respuesta `.prose` por turno.
     'perplexity': Sitio('Perplexity', 'https://www.perplexity.ai/', 'div[contenteditable="true"][role="textbox"]:visible',
                         'div.prose', 'perplexity-web'),
@@ -66,6 +79,9 @@ def _esperar_respuesta(page, previas, plazo_s, sitio=SITIOS['meta']):
             texto, desde = r['t'], time.time()
             continue
         if texto and time.time() - desde >= ESTABLE_S and not page.locator(GENERANDO).count():
+            if sitio.crudo and page.evaluate(CRUDO, [sitio.respuesta, sitio.crudo]):
+                page.wait_for_timeout(800)
+                return page.evaluate(LEER, sitio.respuesta)['t']
             return texto
     raise TimeoutError(f'{sitio.nombre} sin respuesta completa en {plazo_s // 60} min')
 
@@ -82,7 +98,8 @@ def _enviar(page, texto, sitio=SITIOS['meta']):
 def _abrir(contexto, sitio=SITIOS['meta']):
     page = contexto.new_page()
     try:
-        page.goto(sitio.url, timeout=60000)
+        # Sin esperar a «load»: los chats cargan recursos sin fin y el compositor es lo que importa.
+        page.goto(sitio.url, timeout=60000, wait_until='domcontentloaded')
         page.locator(sitio.compositor).first.wait_for(timeout=30000)
     except Exception:
         sin_sesion = any(page.get_by_role('button', name=n).count() or page.get_by_role('link', name=n).count()

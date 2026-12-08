@@ -58,9 +58,10 @@ class Pagina:
         self.reloj, self.respuestas, self.con_sesion = reloj, list(respuestas), con_sesion
         self.mensajes, self.escrito, self.visibles = [], '', []
         self.cerrada = False
+        self.crudos = []
         self.keyboard = types.SimpleNamespace(insert_text=self._escribir)
 
-    def goto(self, url, timeout):
+    def goto(self, url, timeout, wait_until='load'):
         self.url = url
 
     def locator(self, sel):
@@ -82,6 +83,13 @@ class Pagina:
         self.reloj.t += ms / 1000
 
     def evaluate(self, js, sel):
+        if js == meta.CRUDO:
+            # Árbol plegable de Meta: «Raw» cambia la vista al JSON entero.
+            pasos = self.visibles[-1] if self.visibles else []
+            arbol = [i for i, x in enumerate(pasos) if x.startswith('JSON{') and 'keys}' in x]
+            for i in arbol:
+                pasos[i] = self.crudos.pop(0)
+            return len(arbol)
         if not self.visibles:
             return {'n': 0, 't': ''}
         pasos = self.visibles[-1]
@@ -132,6 +140,14 @@ class MetaWeb(unittest.TestCase):
         self.assertEqual(vistas, [(1, '{"fichas": []} uno'), (2, '{"fichas": []} dos')])
         self.assertTrue(pagina.cerrada)
         pw.chromium.connect_over_cdp.assert_called_once_with('http://127.0.0.1:9265', timeout=15000)
+
+    def test_meta_lee_el_json_crudo_del_arbol_plegable(self):
+        reloj = Reloj()
+        pagina = Pagina(reloj, ['JSON{"fichas":[{3 keys}]}'])
+        pagina.crudos = ['JSON{"fichas":[{"id":"x1","titulo":"T","texto":"Hola."}]}']
+        vistas = []
+        self.correr(pagina, reloj, lambda r, n: vistas.append(r))
+        self.assertEqual(vistas, ['JSON{"fichas":[{"id":"x1","titulo":"T","texto":"Hola."}]}'])
 
     def test_respuesta_vacia_falla_y_cierra(self):
         reloj = Reloj()
