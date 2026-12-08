@@ -11,7 +11,7 @@ Las QA son los workflows con un job en un grupo `qa-main-carril-N` (ADR 0003 fas
 último que casa (`!` excluye).
 https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax#filter-pattern-cheat-sheet
 
-  python3 scripts/main_qa_seleccion.py --head SHA [--base SHA|auto] [--comparar-con-before SHA] [--salida FICHERO]
+  python3 scripts/main_qa_seleccion.py --head SHA [--base SHA|auto] [--comparar-con-before SHA] [--guardar]
 """
 import argparse
 import json
@@ -35,6 +35,7 @@ WORKFLOWS = RAIZ / '.github' / 'workflows'
 MARCA = re.compile(r"'qa-main-carril-\d+'")
 ORQUESTADOR = 'main-qa.yml'
 SIN_SHA = re.compile(r'^0+$')
+SALIDA = 'seleccion.json'  # nombre fijo: ninguna ruta de escritura llega por argumentos (Sonar S8707)
 
 
 def patron(glob):
@@ -100,13 +101,6 @@ def base_o_modo(valor):
     return valor if valor in ('auto', 'todas') or SIN_SHA.match(valor or '') else sha(valor)
 
 
-def fichero_local(valor):
-    """Solo un nombre de fichero en el directorio actual: nada de rutas que salgan de él."""
-    if Path(valor).name != valor or valor in ('.', '..'):
-        raise ValueError(f'--salida debe ser un nombre de fichero, no una ruta: {valor!r}')
-    return Path.cwd() / valor
-
-
 def cambiados(base, head):
     return [f for f in git_estado.nombres(RAIZ, 'diff', '--name-only', sha(base), sha(head), '--') if f]
 
@@ -168,7 +162,7 @@ def main(argv=None):
     ap.add_argument('--head', required=True, type=sha)
     ap.add_argument('--base', default='auto', type=base_o_modo, help="SHA, 'auto' (último validado) o 'todas'")
     ap.add_argument('--comparar-con-before', type=base_o_modo, help='before del push: compara con lo que GitHub disparó')
-    ap.add_argument('--salida', type=fichero_local, help='JSON con el resultado (nombre en el directorio actual)')
+    ap.add_argument('--guardar', action='store_true', help=f'escribe el resultado en {SALIDA} (directorio actual)')
     a = ap.parse_args(argv)
 
     inventario = suites()
@@ -189,8 +183,8 @@ def main(argv=None):
     if 'github' in res:
         texto += '\nMismo diff que GitHub (before..sha): ' + informe(res['sombra'], res['github'])
     print(texto)
-    if a.salida:
-        Path(a.salida).write_text(json.dumps(res, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    if a.guardar:
+        Path(SALIDA).write_text(json.dumps(res, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as fh:
             fh.write('## QA de main: selección (sombra)\n\n' + texto.replace('\n', '\n\n') + '\n')

@@ -59,7 +59,7 @@ class Seleccion(unittest.TestCase):
                                            esperas=(0, 0, 0))
         self.assertEqual(vistos, ['a.yml', 'b.yml'])
 
-    def test_argumentos_solo_sha_y_nombre_de_fichero(self):
+    def test_argumentos_solo_sha_y_salida_fija(self):
         bueno = 'a' * 40
         self.assertEqual(sel.sha(bueno), bueno)
         for malo in ('--output=/tmp/x', 'HEAD~1', 'a' * 39, ''):
@@ -68,10 +68,8 @@ class Seleccion(unittest.TestCase):
         self.assertEqual(sel.base_o_modo('0' * 40), '0' * 40)
         self.assertEqual(sel.base_o_modo('auto'), 'auto')
         self.assertFalse(sel.es_ancestro('--help', bueno))
-        self.assertEqual(sel.fichero_local('seleccion.json').name, 'seleccion.json')
-        for malo in ('../x.json', 'dir/x.json', '..'):
-            with self.assertRaises(ValueError):
-                sel.fichero_local(malo)
+        with self.assertRaises(SystemExit):
+            sel.main(['--head', bueno, '--salida', '../x.json'])
 
     def test_informe_marca_cobertura_perdida(self):
         texto = sel.informe(['a.yml'], ['a.yml', 'b.yml'])

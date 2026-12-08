@@ -30,6 +30,10 @@ jobs:
       - uses: actions/checkout@v7
         with:
           filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
           fetch-depth: 0
       - uses: actions/setup-python@v7
         with:
@@ -42,7 +46,7 @@ jobs:
           BEFORE: ${{ github.event.before }}
           HEAD_SHA: ${{ github.sha }}
         run: |
-          args=(--head "$HEAD_SHA" --base auto --salida seleccion.json)
+          args=(--head "$HEAD_SHA" --base auto --guardar)
           if [ -n "$BEFORE" ]; then args+=(--comparar-con-before "$BEFORE"); fi
           python scripts/main_qa_seleccion.py "${args[@]}"
       - name: Avisar si se perdería cobertura
