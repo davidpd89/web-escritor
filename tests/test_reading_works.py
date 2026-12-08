@@ -93,7 +93,9 @@ class WorksRegistryTest(unittest.TestCase):
             obra = builder.work_schema(books[1])['exampleOfWork']
             # Anidada: la página conserva un único Book de primer nivel (la edición).
             self.assertEqual(obra['@type'], 'Book')
-            self.assertEqual(obra['@id'], builder.SITE + '/id/obras/w_000001#work')
+            self.assertEqual(obra['@id'], 'urn:davidportodiaz:obra:w_000001')
+            # Contrato con qa/production-jsonld-link-integrity.mjs: un @id del dominio sin página da 404 en vivo.
+            self.assertFalse(obra['@id'].startswith(builder.SITE))
             self.assertEqual(obra['workExample'], [{'@id': builder.SITE + builder.url(books[0]) + '#book'}])
             self.assertNotIn('isbn', obra)
             self.assertEqual(builder.work_schema(books[2]), {})

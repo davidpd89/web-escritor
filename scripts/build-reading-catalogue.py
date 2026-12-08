@@ -700,6 +700,11 @@ def load_works(root, books):
     return editions, {b['id']: wid for wid, (_, _, g) in editions.items() for b in g}
 
 
+# La obra no tiene página propia: su @id es un identificador estable, no una URL. Con https://dominio/id/obras/... la
+# auditoría en vivo (qa/production-jsonld-link-integrity.mjs) lo pide y da 404; un URN no se resuelve ni se audita.
+WORK_ID_PREFIX = 'urn:davidportodiaz:obra:'
+
+
 def work_schema(b):
     """`exampleOfWork` para el Book de la edición, o {} si no pertenece a una obra publicada.
 
@@ -709,7 +714,7 @@ def work_schema(b):
     if not wid:
         return {}
     title, authors, editions = WORK_EDITIONS[wid]
-    return {'exampleOfWork': {'@type': 'Book', '@id': SITE + '/id/obras/' + wid + '#work', 'name': title,
+    return {'exampleOfWork': {'@type': 'Book', '@id': WORK_ID_PREFIX + wid, 'name': title,
                               'author': [{'@type': 'Person', 'name': a} for a in authors],
                               'workExample': [{'@id': SITE + url(e) + '#book'} for e in editions if e['id'] != b['id']]}}
 
