@@ -14,7 +14,7 @@ inputs:
 outputs:
   cache-hit:
     description: true si vino de la caché
-    value: ${{ steps.restore.outputs.cache-hit }}
+    value: ${{ steps.restore.outputs.cache-hit == 'true' || steps.restore2.outputs.cache-hit == 'true' }}
 runs:
   using: composite
   steps:
@@ -44,10 +44,38 @@ runs:
           data/content-registry.json
           .local/materializado.huella
         key: generados-v3-${{ steps.huella.outputs.huella }}
+    # ADR 0003 fase 1c: tras una fusión, los QA que arrancan a la vez no construyen cada uno: esperan a que
+    # main-contratos guarde la caché en main (scripts/esperar_cache_main.py). Sin productor, sin permiso
+    # `actions: read` o con el plazo vencido, se construye aquí, como antes.
+    - id: esperar
+      if: >-
+        steps.estado.outputs.versionado != 'true' && steps.restore.outputs.cache-hit != 'true' &&
+        github.event_name == 'push' && github.workflow != 'Contratos en main tras fusionar'
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        CLAVE: ${{ steps.restore.outputs.cache-primary-key }}
+        SHA: ${{ github.sha }}
+      run: python3 scripts/esperar_cache_main.py
+    - id: restore2
+      if: steps.esperar.outputs.hay == 'true'
+      uses: actions/cache/restore@v5
+      with:
+        path: |
+          recomendaciones
+          editoriales
+          editoriales-sitemap.xml
+          sitemap*.xml
+          mapa-del-sitio/index.html
+          assets/page-order.generated.js
+          pagefind
+          data/content-registry.json
+          .local/materializado.huella
+        key: ${{ steps.restore.outputs.cache-primary-key }}
     # --asegurar no hace nada mientras lo generado esté versionado (el checkout ya lo trae) y, tras el corte,
     # construye con la cadena única. Solo se guarda caché si de verdad construyó.
     - id: build
-      if: steps.restore.outputs.cache-hit != 'true'
+      if: steps.restore.outputs.cache-hit != 'true' && steps.restore2.outputs.cache-hit != 'true'
       shell: bash
       run: |
         # La cadena termina en Pagefind (build-pagefind-index.py usa el binario de npm).

@@ -41,6 +41,7 @@ on:
 
 permissions:
   contents: read
+  actions: read  # ADR 0003 fase 1c: esperar la caché de main-contratos
 
 concurrency:
   # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
