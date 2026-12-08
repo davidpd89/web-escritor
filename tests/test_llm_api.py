@@ -72,6 +72,13 @@ class Completar(Base):
             llm.completar('gemini', [])
         self.assertEqual(self.pausas, [])
 
+    def test_clave_o_modelo_malos_son_error_de_configuracion(self):
+        for code in (401, 403, 404):
+            self.urlopen(http(code, '{"code":"model_not_found"}'))
+            with self.assertRaises(llm.ErrorConfiguracion):
+                llm.completar('groq', [])
+        self.assertEqual(self.pausas, [])
+
     def test_agota_los_reintentos(self):
         self.urlopen(*[http(503)] * (llm.REINTENTOS + 1))
         with self.assertRaises(RuntimeError):

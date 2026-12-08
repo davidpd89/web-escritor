@@ -17,7 +17,6 @@ import json
 import re
 import sys
 import time
-import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,6 +29,15 @@ WIKIS = ('es', 'en')
 WRITER = re.compile(r'escritor|novelist|poet|ilustrador|dibujant|historiador|periodista|ensayist|guionist|dramaturg|traductor|'
                     r'writer|author|illustrator|journalist|historian|essayist|playwright|screenwriter|cartoonist|translator|'
                     r'academic|filósof|philosopher|psicólog|psycholog|científic|scientist|médic|physician', re.I)
+# La imagen de cabecera del artículo no siempre es un retrato (08/12: «Signature_of_Ana_Huang.svg»). Solo formatos de
+# foto y nunca un fichero que se nombra como firma, logo, portada, escudo, mapa, cartel, tumba, estatua o placa.
+PHOTO_EXT = re.compile(r'\.(jpe?g|png|webp|tiff?)$', re.I)
+NOT_PORTRAIT = re.compile(r'signat|firma|autogra|logo|cover|portada|book|libro|map|escudo|coat.of.arms|poster|cartel|'
+                          r'grave|tumba|statue|estatua|plaque|placa|monument', re.I)
+
+
+def is_portrait_file(file: str) -> bool:
+    return bool(PHOTO_EXT.search(file)) and not NOT_PORTRAIT.search(file)
 
 
 def candidate(name: str) -> str | None:
@@ -42,7 +50,7 @@ def candidate(name: str) -> str | None:
         for page in data.get('query', {}).get('pages', []):
             if page.get('missing') or base.norm(page.get('title', '')) != wanted:
                 continue
-            if page.get('pageimage') and WRITER.search(page.get('description', '')):
+            if page.get('pageimage') and is_portrait_file(page['pageimage']) and WRITER.search(page.get('description', '')):
                 return page['pageimage']
     return None
 

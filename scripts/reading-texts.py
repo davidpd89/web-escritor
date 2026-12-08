@@ -808,8 +808,11 @@ def consult_batch(payloads, state, args):
             return converse(payloads, state, args.port, args.wait_min, send=args.send)
         return converse(payloads, state, args.port, args.wait_min)
     except Exception as exc:  # noqa: BLE001 - un lote fallido no para el bucle
+        if type(exc).__name__ == 'ErrorConfiguracion':  # clave o modelo malos: ningún lote saldrá, se para
+            raise
         wait = idle_seconds(exc)
-        print(f'Lote {ids[0]}…: {type(exc).__name__}; espera {wait // 60:.0f} min', flush=True)
+        # El mensaje, no solo el tipo: «RuntimeError» no distingue un 413 (lote demasiado grande) de un 401.
+        print(f'Lote {ids[0]}…: {type(exc).__name__}: {str(exc)[:300]}; espera {wait // 60:.0f} min', flush=True)
         time.sleep(wait)
         return SIN_SESION if type(exc).__name__ == 'ChatGPTLoginRequired' else None
 
