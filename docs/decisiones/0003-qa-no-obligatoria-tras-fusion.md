@@ -1,0 +1,91 @@
+# 0003 — QA de navegador no obligatoria: en la PR solo su propio test, lo compartido tras fusionar
+
+Estado: Aceptada (fase 1)
+Fecha: 2026-12-08
+
+## Contexto
+
+- **Cola.** El plan gratuito da 20 jobs simultáneos. Solo 10 checks del ruleset deciden la fusión, y desde #1934 un
+  check no obligatorio en rojo no la frena: se arregla después en main.
+- **Medido tras el corte del HTML** (check-runs del último commit de cada PR, 08/12):
+
+  | PR | Obligatorios | No obligatorios |
+  |---|---|---|
+  | #1936 (SEO, amplia) | 14 jobs, 73 min | 135 jobs, 292 min |
+  | #1937 (toca workflows) | 22 jobs, 124 min | 75 jobs, 303 min |
+  | #1935 (pequeña) | 17 jobs, 58 min | 18 jobs, 34 min |
+
+  El 70-80 % del tiempo de runner de una PR amplia se va en checks que no deciden nada. Lo obligatorio espera
+  en cola detrás de ellos: la fusión tarda 1-2 h, cuando el job más largo dura 22-28 min.
+- **Causa.** 61 workflows de QA no obligatorios se lanzan con `pull_request` y un filtro `paths`. Ese filtro
+  incluye ficheros compartidos (`assets/v1-shell.js` está en 10, `script.js` en 9, `index.html` en 7, más los
+  builders), así que una PR amplia los dispara casi todos. Cada job dedica además un 27 % a preparación (checkout,
+  materializar los generados, npm, Playwright).
+- **Restricciones.** Repositorio personal: no hay merge queue. Un solo desarrollador, sin presupuesto. GitHub no
+  deja dar prioridad a unos jobs sobre otros en la cola de los runners alojados.
+
+## Alternativas
+
+1. **No hacer nada.** No cuesta nada. Cada PR amplia sigue tardando 1-2 h y la carga nocturna compite por la
+   misma cola.
+2. **Partir el disparador de cada workflow** (elegida para la fase 1). En `pull_request` quedan solo sus rutas
+   propias (`qa/`, `tests/`, su workflow) y en `push` a main las rutas amplias, con `concurrency` que cancela el
+   run anterior de main. Coste: 1-2 h, con un script mecánico y un contrato. Es reversible por workflow. Riesgo:
+   una regresión de un fichero compartido se ve justo después de fusionar, no antes. Así ya se tratan hoy los
+   rojos no obligatorios.
+3. **Etiqueta opcional `qa-completa`** que vuelve a lanzar todo en la PR. Es compatible con la 2 y queda para
+   una fase posterior si se echa de menos.
+4. **Un workflow `qa-pr` que decida qué suites correr** (dorny/paths-filter o tj-actions/changed-files) y las
+   agrupe en pocos jobs. Ahorra preparación, pero cuesta días: hay que reescribir 48 workflows a la vez. Va a la
+   fase 2, junto con el productor único.
+5. **Productor único + shards + gate `always()`** para lo obligatorio (propuesta de GPT del 07/12). Es el
+   siguiente paso grande: construir una vez y repartir. Fase 2.
+6. **Pasar todo a nocturno (`schedule`).** Detecta tarde, un día después, y deja a la carga nocturna sin margen.
+   Descartada como regla general.
+
+## Decisión
+
+Los 43 workflows de QA de navegador no obligatorios que solo tenían `pull_request` corren en la PR solo cuando
+cambian sus propios ficheros, y tras cada fusión en main con sus rutas amplias. Lo obligatorio no cambia.
+
+## Motivo
+
+Quita de la cola de la PR lo que no decide la fusión sin perder la comprobación, que se hace en main minutos
+después, en coherencia con la regla de #1934. Es la alternativa más barata y reversible. Prepara la fase 2 sin
+mezclar varias piezas en un mismo cambio.
+
+## Consecuencias
+
+- **Fase 1 (esta PR).** 43 workflows partidos (script mecánico, `jobs` idénticos comprobados con YAML).
+  - En push, la base de comparación es `github.event.before`: antes era `pull_request.base.sha`, que en push va
+    vacío.
+  - En main, un push nuevo cancela el run anterior del mismo workflow: el commit nuevo ya contiene el anterior.
+  - Cinco workflows que ya tenían `push` o `workflow_run` quedan como estaban (`PENDIENTES` en el contrato).
+- **Vigilar.**
+  - Los rojos en main de estos workflows. `night-autorepair.py` aún no los vigila todos: entra en la fase 1b.
+  - La cola de main tras fusiones seguidas (la `concurrency` las agrupa).
+  - Medir los check-runs del último commit en las PR siguientes: objetivo, obligatorios en verde en menos de
+    30 min.
+- **Fase 1b.** Avisar de los rojos en main de estos workflows: un aviso agregado o su entrada en el
+  autorreparador.
+- **Fase 2.** Productor único de los generados (artifact) + shards de lo obligatorio + gate `always()`, en
+  cuarentena junto a lo actual hasta demostrar paridad.
+
+## Control automático
+
+`tests/test_qa_tras_fusion.py`:
+- falla si un workflow con navegador o generados que no da un check obligatorio vuelve a tener una ruta
+  compartida en `pull_request`;
+- falla si lo compartido no se comprueba en `push` a main;
+- falla si queda una entrada muerta en `PENDIENTES`.
+
+`tests/test_workflow_base_ref_dispatch.py` sigue exigiendo una alternativa `||` para los valores que solo
+existen en una PR.
+
+## Fuentes
+
+- Medición: check-runs de #1935-#1939 (08/12) e inventario de medianas de 175 jobs (07/12).
+- GPT (07/12, High con búsqueda web): productor único, `concurrency` con `queue: max`, sin merge queue en repos
+  personales.
+- GitHub Docs: [Events that trigger workflows (push, paths)](https://docs.github.com/actions/reference/events-that-trigger-workflows),
+  [Control the concurrency of workflows and jobs](https://docs.github.com/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency).

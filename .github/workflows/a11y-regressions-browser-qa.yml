@@ -1,7 +1,20 @@
 name: Accessibility regressions browser QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
   pull_request:
+    paths:
+      - 'qa/accesibilidad-computed-contrast.mjs'
+      - 'qa/accesibilidad-fixture.mjs'
+      - 'qa/errores-progresivo-browser-fixture.mjs'
+      - 'qa/microstory-offline-harness.mjs'
+      - 'qa/microstory-print-contract.mjs'
+      - 'qa/tool-print-contract.mjs'
+      - 'qa/newsletter-popup-invalid-email-browser.mjs'
+      - 'qa/mobile-form-typography-browser.mjs'
+      - '.github/workflows/a11y-regressions-browser-qa.yml'
+  push:
+    branches: [main]
     paths:
       - 'accesibilidad/index.html'
       - 'al-otro-lado/index.html'
@@ -32,9 +45,9 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   browser-qa:

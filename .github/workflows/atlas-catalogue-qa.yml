@@ -1,7 +1,13 @@
 name: Atlas catalogue QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
   pull_request:
+    paths:
+      - 'qa/atlas-catalogue-browser.mjs'
+      - '.github/workflows/atlas-catalogue-qa.yml'
+  push:
+    branches: [main]
     paths:
       - 'atlas-literario/**'
       - 'data/atlas/**'
@@ -15,9 +21,9 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
 
 jobs:
   browser-qa:

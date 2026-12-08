@@ -15,17 +15,12 @@ EXPR = re.compile(r"\$\{\{([^}]*)\}\}")
 SOLO_PR = re.compile(r"\bgithub\.base_ref\b|\bgithub\.event\.pull_request\.base\.")
 # Workflows que usan el valor sin `||` porque tratan el vacío explícitamente. Sin entradas muertas.
 TRATA_VACIO = {
-    "content-parity-manecillas.yml": "qa/manecillas-fragments-nav.mjs aborta si falta la base (fallo ruidoso)",
-    "manecillas-fragments-nav-qa.yml": "qa/manecillas-fragments-nav.mjs aborta si falta la base (fallo ruidoso)",
-    "findability-browser-qa.yml": "si PR_BASE_SHA está vacío usa origin/implementacion-web-2026",
     "higiene-repo.yml": "fuera de pull_request usa --since=35.days",
     "lighthouse-ci.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
     "pa11y-baseline.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
     "sitewide-reflow-qa.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
-    "recommendations-browser-qa.yml": "${BASE_SHA:-origin/main} y rama explícita por event_name",
     "visual-regression-qa.yml": "el diff solo corre tras comprobar event_name == pull_request",
     "required-merge-gate.yml": "check-no-skip-ci-markers.py solo mira la PR; en dispatch no hay commits de PR",
-    "samuel-ecosystem-browser-qa.yml": "sin base omite la comparación literal (solo en PR con fragmento/)",
 }
 
 
