@@ -125,7 +125,8 @@ class DespliegueTest(unittest.TestCase):
         self.assertEqual(crons, {'5 22 * * *', '5 23 * * *'})  # 00:05 Madrid en verano y en invierno
         dia = self.wf['jobs']['dia']['steps'][0]['run']
         self.assertIn('TZ=Europe/Madrid date +%F', dia)
-        self.assertEqual(self.wf['jobs']['build']['if'], "needs.dia.outputs.seguir == 'true'")
+        # En push y a mano `dia` no corre (test_deploy_dia_solo_programado): se publica igual.
+        self.assertIn("needs.dia.outputs.seguir == 'true'", self.wf['jobs']['build']['if'])
 
     def test_un_solo_despliegue_diario_por_el_cron_que_disparo(self):
         # En verano los dos horarios caen a las 00:05 y 01:05 de Madrid: decidir por la hora publicaba dos veces.
@@ -160,7 +161,7 @@ class DespliegueTest(unittest.TestCase):
             if paso.get('uses') == './.github/actions/construir-como-despliegue':
                 accion = yaml.safe_load((ROOT / '.github/actions/construir-como-despliegue/action.yml')
                                         .read_text(encoding='utf-8'))
-                self.assertEqual(paso['with']['hoy'], '${{ needs.dia.outputs.hoy }}')
+                self.assertEqual(paso['with']['hoy'], '${{ steps.hoy.outputs.hoy }}')  # = needs.dia.outputs.hoy o el día de Madrid
                 pasos += accion['runs']['steps']
             else:
                 pasos.append(paso)
@@ -179,7 +180,7 @@ class DespliegueTest(unittest.TestCase):
         rehacer = nombres.index('Rehacer lo generado con el día')
         self.assertLess(nombres.index('Materializar generados'), rehacer)
         self.assertLess(rehacer, nombres.index('Build public artifact (allowlist-first)'))
-        self.assertEqual(pasos[rehacer]['env']['CATALOGO_HOY'], '${{ inputs.hoy }}')  # = needs.dia.outputs.hoy
+        self.assertEqual(pasos[rehacer]['env']['CATALOGO_HOY'], '${{ inputs.hoy }}')  # = steps.hoy.outputs.hoy
         # la cadena acaba en `npx --no-install pagefind`: Node y el lockfile instalados antes de rehacer
         self.assertLess(nombres.index('Set up Node'), rehacer)
         npm = nombres.index('Instalar Pagefind (lockfile)')
