@@ -18,7 +18,7 @@ const publicSources=scopePages([...new Set(
     .filter(x=>x.status==='public'&&String(x.sourceFile||'').endsWith('.html'))
     .map(x=>x.sourceFile)
     .filter(p=>fs.existsSync(p))
-)].sort(),{label:'jsonld-link-integrity'});
+)].sort((a,b)=>a.localeCompare(b)),{label:'jsonld-link-integrity'});
 
 const JSONLD_RE=/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
 const forbidden=[];
