@@ -1,0 +1,46 @@
+name: Generados en main
+
+# ADR 0003 fase 1c (08/12): el único que construye los generados tras una fusión. Los demás workflows de main
+# (contratos, QA, despliegue) que fallan la caché `generados-v3-<huella>` esperan a este en vez de construir cada uno
+# 6-7 min a la vez (scripts/esperar_cache_main.py). Sin filtro de rutas: con la caché ya guardada acaba en un minuto,
+# y una fusión de solo datos (la carga nocturna) también cambia la huella.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # Uno por commit y sin cancelar: quien espera a este commit necesita que termine.
+  group: generados-main-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    name: Construir y guardar los generados
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Install shared Python dependencies
+        run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+        with:
+          pagefind: 'true'

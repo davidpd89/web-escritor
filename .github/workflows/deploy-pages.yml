@@ -72,6 +72,11 @@ jobs:
           sleep 60  # la cancelación llega en segundos; sin esperar, el job acabaría antes en success
 
   build:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     needs: dia
     if: needs.dia.outputs.seguir == 'true'
     # La concurrencia va en el build, no en el workflow: un disparo descartado no cancela un despliegue por push.

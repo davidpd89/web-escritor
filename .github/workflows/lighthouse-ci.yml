@@ -56,6 +56,9 @@ jobs:
       suite: lighthouse
 
   lighthouse:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     needs: plan
     if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
@@ -138,6 +141,8 @@ jobs:
       - name: Materializar generados
         if: steps.changes.outputs.relevant == 'true'
         uses: ./.github/actions/materializar
+        with:
+          esperar-en-pr: 'true'  # check obligatorio: espera a «construir» de la puerta (ADR 0003 fase 2a)
 
       # collect y assert van separados a proposito: con `lhci autorun`, un fallo
       # de assertions terminaba el proceso antes de los pasos siguientes.

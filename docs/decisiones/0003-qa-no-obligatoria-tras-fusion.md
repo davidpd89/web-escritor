@@ -72,9 +72,18 @@ mezclar varias piezas en un mismo cambio.
   `generados-v3`, cada job construye por su cuenta. En main-contratos son de 6 a 7 min por job (runs 47949576315 y
   47933847571), y la caché de una PR no se puede restaurar desde main. Una fusión que cambia las fuentes, o la primera
   del día, porque la huella lleva el día, haría construir a la vez a todos los QA que dispare. En la PR ya pasaba lo
-  mismo, y en cada push. Se arreglará en `materializar`: en push a main, si falla la caché, esperar a que
-  main-contratos la guarde y solo después construir. Esto exige `actions: read` y que main-contratos corra
-  también cuando cambian `data/` o los builders.
+  mismo, y en cada push. Solución: un productor dedicado, `generados-main.yml` («Generados en main»), sin filtro
+  de rutas y con concurrency por SHA sin cancelar, es el único que construye tras fusionar. En `materializar`, en
+  push a main y fuera del productor, si falla la caché se consulta la API (`scripts/esperar_cache_main.py`, con
+  `actions: read`): si el productor corre en ese commit se espera hasta 15 min y se restaura su caché; si no hay
+  productor, vence el plazo o la API falla, se construye como antes.
+  `tests/test_esperar_cache_main.py` exige el nombre, la ausencia de `paths` y el permiso en quien materializa.
+- **Fase 2a: en la PR, los checks obligatorios esperan a `construir` de la puerta.** Desde #1939 la puerta
+  construye una vez y guarda la caché en `refs/pull/N/merge`, pero pa11y-baseline, lighthouse, sitewide-reflow y
+  content-indexes (obligatorios) seguían construyendo cada uno a la vez. El mismo script, con
+  `PRODUCTOR=required-merge-gate.yml` y `REF=refs/pull/N/merge`, los hace esperar. Solo quien pide
+  `esperar-en-pr: 'true'`: si esperasen los ~45 QA a la vez ocuparían los 20 runners del cupo y `construir` no
+  arrancaría hasta que venciera el plazo. El test exige que lo pidan exactamente los cuatro obligatorios.
 - **Fase 2.** Productor único de los generados (artifact) + shards de lo obligatorio + gate `always()`, en
   cuarentena junto a lo actual hasta demostrar paridad.
 
