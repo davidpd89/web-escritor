@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import { readPublished } from './lib/cover-store-view.mjs';
 import { assertProductionRelease } from './production-release-marker.mjs';
 import { auditUrl, fetchWithBackoff, isTransientStatus } from './production-fetch.mjs';
+import { scopePages } from './lib/audit-scope.mjs';
 
 const ORIGIN=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const SHA=(process.env.EXPECTED_RELEASE_SHA||'').trim();
@@ -11,13 +12,13 @@ const defaults=registry.defaults||{};
 
 await assertProductionRelease({origin:ORIGIN,sha:SHA,label:'jsonld-link-integrity'});
 
-const publicSources=[...new Set(
+const publicSources=scopePages([...new Set(
   (registry.entries||[])
     .map(x=>({...defaults,...x}))
     .filter(x=>x.status==='public'&&String(x.sourceFile||'').endsWith('.html'))
     .map(x=>x.sourceFile)
     .filter(p=>fs.existsSync(p))
-)].sort();
+)].sort(),{label:'jsonld-link-integrity'});
 
 const JSONLD_RE=/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi;
 const forbidden=[];

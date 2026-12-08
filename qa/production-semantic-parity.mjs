@@ -3,6 +3,7 @@ import { assertProductionRelease } from './production-release-marker.mjs';
 import fs from 'node:fs';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
 import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
+import { scopePages } from './lib/audit-scope.mjs';
 
 const O=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const S=(process.env.EXPECTED_RELEASE_SHA||'').trim().toLowerCase();
@@ -100,9 +101,9 @@ if((await assertProductionRelease({origin:O,sha:S,label:'semantic-parity'})||{})
 
 const registry=JSON.parse(read('data/content-registry.json'));
 const defs=registry.defaults||{};
-const pages=registry.entries
+const pages=scopePages(registry.entries
   .map(x=>({...defs,...x}))
-  .filter(x=>x.status==='public'&&String(x.sourceFile||'').endsWith('.html'))
+  .filter(x=>x.status==='public'&&String(x.sourceFile||'').endsWith('.html')),{label:'semantic-parity'})
   .filter(x=>!/<meta\b[^>]*http-equiv=["']refresh["']/i.test(read(x.sourceFile)));
 
 const failures=[];

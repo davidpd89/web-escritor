@@ -375,12 +375,14 @@ jobs:
     concurrency:
       group: ${{ github.event_name == 'push' && 'qa-main-carril-3' || format('qa-{0}-production-parity', github.run_id) }}
       queue: max
-    # 30: el carril lento de production-fetch puede añadir minutos cuando GitHub Pages limita (429);
-    # +15: reconstruir como el despliegue (~4-8 min).
-    timeout-minutes: 45
+    # ADR 0004: tras el despliegue se valida la versión viva con una muestra (qa/lib/audit-scope.mjs: páginas
+    # fijas + 1500 fichas que rotan con el SHA); el sitio entero (~24.000 páginas, integrity y semantic parity
+    # 20-35 min cada una) solo en el cron nocturno y a mano. Con 45 min para todo, el job no terminó en 150 runs.
+    timeout-minutes: ${{ github.event_name == 'workflow_run' && 45 || 170 }}
     env:
       SITE_BASE_URL: https://davidportodiaz.com
       EXPECTED_RELEASE_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+      AUDIT_SCOPE: ${{ github.event_name == 'workflow_run' && 'muestra' || 'completo' }}
     steps:
       - name: Checkout audited release
         uses: actions/checkout@v7
