@@ -112,7 +112,9 @@ Qué buscar (ver AGENTS.md, «Review guidelines»):
 Indica cada fallo con un escenario concreto (entrada → resultado incorrecto). No hace falta comentar estilo.
 """
 
-DISPAROS = ('@codex review', '@coderabbitai full review')
+# Vacío desde el 08/12: Codex y CodeRabbit ignoran las órdenes escritas por la App («Bot user detected» / «create a
+# Codex account»). Las escribe la cuenta de David con scripts/revision_disparos.py desde una tarea de Windows.
+DISPAROS = ()
 
 
 ESPEJO = '_revision/'
