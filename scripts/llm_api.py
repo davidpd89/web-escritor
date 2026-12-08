@@ -11,6 +11,7 @@ import json
 import math
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -74,7 +75,9 @@ def completar(proveedor, mensajes, modelo=None, plazo=300):
                 raise SinCupo(espera, f'{proveedor} {exc.code}: espera {espera} s') from exc
             if fallos > REINTENTOS:
                 raise RuntimeError(f'{proveedor} HTTP {exc.code} tras {REINTENTOS} reintentos: {texto[:200]}') from exc
-            time.sleep(espera or min(300, 15 * 2 ** fallos))
+            pausa = espera or min(300, 15 * 2 ** fallos)
+            print(f'  {proveedor} HTTP {exc.code}: reintento {fallos} en {pausa:.0f} s', file=sys.stderr, flush=True)
+            time.sleep(pausa)
         except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
             fallos += 1
             if fallos > REINTENTOS:
