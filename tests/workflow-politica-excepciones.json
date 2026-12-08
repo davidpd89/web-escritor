@@ -13,6 +13,7 @@
     {"clave": "deploy-pages.yml|build|Deploy split artifact to Cloudflare Workers mirror", "motivo": "espejo en staging; Pages sigue publicando", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "deploy-pages.yml|build|Smoke test Workers mirror (non-blocking while staging)", "motivo": "espejo en staging", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "deploy-pages.yml|deploy|Deploy to GitHub Pages", "motivo": "respaldo con Workers primario; falla si el artefacto pasa de 1 GB", "responsable": "davidpd89", "revisa": "2027-03-07"},
+    {"clave": "deploy-pages.yml|indexnow", "motivo": "lista de URL para IndexNow fuera del camino crítico: nunca tumba el despliegue; sin lista, indexnow-after-deploy avisa", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "duplicados-codigo.yml|jscpd|jscpd", "motivo": "informativo; el informe guía refactors", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "empleados-expertos.yml|experto|SiteOne Crawler (MIT)", "motivo": "rastreo informativo de producción", "responsable": "davidpd89", "revisa": "2027-03-07"},
     {"clave": "findability-browser-qa.yml|findability-qa|Upload Lighthouse reports to temporary storage", "motivo": "subida a almacenamiento externo; el resultado no depende de ella", "responsable": "davidpd89", "revisa": "2027-03-07"},
