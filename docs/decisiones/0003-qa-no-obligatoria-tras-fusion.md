@@ -93,6 +93,19 @@ mezclar varias piezas en un mismo cambio.
   mismo y el productor lo relance: pide `actions: write` en workflows de `pull_request`, y
   `tests/test_workflow_secret_boundaries.py` lo prohíbe con razón. `tests/test_esperar_cache_main.py` exige el
   environment en cada job que materializa en main, salvo el productor y el despliegue.
+- **Fase 1e (08/12): tope de 4 QA de main a la vez.** GitHub no da prioridades entre jobs alojados. Sin tope,
+  cada fusión lanzaba hasta ~45 jobs de QA y las PR esperaban detrás de ellos 1-2 h. En push a main, cada QA no
+  obligatorio entra en uno de 4 grupos de concurrencia de job (`qa-main-carril-1..4`) con `queue: max`
+  (changelog del 07/05/2026). Así corre uno por carril y el resto espera en cola, sin runner y sin que uno cancele
+  al otro. La `concurrency` de cada workflow sigue cancelando su run anterior en main. Fuera de main el grupo es
+  único por run y job, así que no cambia nada. Estos jobs dejan el environment de 1d: si el wait timer cuenta
+  después de entrar en el carril, lo ocuparía 5 min sin trabajar. Con el tope, el productor ya encuentra runner.
+  Siguen en 1d main-contratos y los shards de pa11y y reflow, porque dan checks obligatorios en la PR.
+  `tests/test_esperar_cache_main.py` (`QaEnCarriles`) exige el carril, `queue: max`, que no haya matriz y que no
+  haya environment. Coste: un rojo en main se ve más tarde, porque el QA de una fusión pasa a ir en tandas. Si la
+  cola de las PR sigue larga, se baja a 2 carriles. Propuesta de GPT (08/12, High con búsqueda web): una matriz
+  única de QA de main con `max-parallel: 4`. Los carriles dan el mismo tope sin reescribir 41 workflows y
+  conservan sus filtros `paths`.
 - **Fase 2.** Productor único de los generados (artifact) + shards de lo obligatorio + gate `always()`, en
   cuarentena junto a lo actual hasta demostrar paridad.
 

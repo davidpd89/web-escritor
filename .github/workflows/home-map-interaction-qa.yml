@@ -27,11 +27,11 @@ concurrency:
 jobs:
   home-map:
     runs-on: ubuntu-24.04
-    # ADR 0003 fase 1d: en push a main el environment hace esperar al job sin ocupar runner (wait timer), y el
-    # productor «Generados en main» arranca primero. En PR y a mano, un environment sin reglas.
-    environment:
-      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
-      deployment: false
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-4' || format('qa-{0}-home-map', github.run_id) }}
+      queue: max
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
