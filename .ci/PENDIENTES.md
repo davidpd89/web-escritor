@@ -7,7 +7,8 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 
 ## Normas fijas
 
-- Prohibidas: no fusionar #1892 (portada, espera a David), #1563, #1744, #1784, #1823, #1880.
+- Prohibida: no fusionar #1892 (portada, espera a David). #1563, #1744, #1784, #1823, #1880 y #1928 están
+  cerradas (08/12); #1563 la sustituye #1967, ya fusionada. Las PR `revision/paquete-*` no se fusionan y se cierran solas.
 - #1714 (este informe) se sube solo al cerrar sesión.
 - Fusionar no espera a la carga (#1934): auto-merge siempre y `python scripts/esperar_requeridos.py <PR>` (#1935).
   update-branch de una PR a la vez.
@@ -92,6 +93,9 @@ Todo apoyado en GPT (High, con búsqueda web), consumiendo poco y adoptando lo q
   compartido; build --check por hashes de blob; quitar navegador donde no hace falta JS; `ubuntu-slim` en jobs ligeros.
 - [ ] Un único workflow de QA de navegador con `plan` y los contextos obligatorios como jobs (saltados = verdes).
 - [ ] Build único compartido entre jobs (artifact); consolidar las PR nocturnas de datos.
+- [~] QA de main en orquestador único (ADR 0004): P1a, la sombra, fusionada en #1968 (08/12; primer run en e9ca33a9). P1b, el corte, cuando los
+  artefactos `main-qa-sombra` lleven varios días sin «cobertura perdida». El corte sigue los requisitos del ADR
+  (base certificada, HTML por artefacto, carriles en el llamador, revisión completa cada 24 h, piloto con 4 suites).
 - [ ] Merge Queue: solo en organización (decidido no trasladar); los lotes `lote/*` hacen ese papel.
 - [x] Backlog menor: `sync_refs`/REF_RE ven ya `/script.js?v=` raíz (rama fix/versiones-assets-raiz, 08/12; lote #1942).
 
@@ -171,6 +175,9 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
 - [ ] README y docs públicas: decidir qué texto sobra (repo privado descartado: 2.000 min/mes de Actions).
 
 ## Esperando a David
+
+- [ ] CodeRabbit salta las PR `revision/paquete-*` desde ~19/11: el autor es un bot sin asiento. Asignar el asiento
+  en el panel de CodeRabbit; si no, apagar el cron de `revision-existente.yml` (sin revisión no aporta nada).
 
 
 ## ÚLTIMO — Mejora de la web existente (07/12, solo con base 100 % estable y automática)
