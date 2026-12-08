@@ -64,8 +64,28 @@ def groups(books, builder):
     return out
 
 
+# Contenido que cambia de una edición a otra: ampliada, cuaderno de actividades, pegatinas…
+VARIABLE = re.compile(r'ampliad[ao]|aumentad[ao]|actividades|cuaderno|colorear|pegatinas|recortables|libro juego|'
+                      r'pasatiempos|solucionario')
+# Autoría que no identifica a una persona: una editorial, un equipo, «varios autores», anónimo.
+CORPORATE = re.compile(r'\b(?:ediciones|editorial|editores|editions|publishing|equipo|redaccion|varios|vv ?aa|'
+                       r'autores|anonimo|colectivo)\b|\bs ?[al]\b$')
+
+
 def state(group, plain):
-    if len({b.get('idioma') for b in group}) > 1 or any(ADAPTATION.search(plain(b['titulo'])) for b in group):
+    """`verificada` solo si nada hace dudar; si no, `probable` (ronda GPT 08/12: agrupar ≠ verificar; ante la
+    duda, no publicar). Se parte del grupo ya hecho por `groups()` (mismos autores y misma clave de título).
+
+    Un homónimo (dos libros distintos con el mismo título y los mismos autores) casi solo se da con una autoría
+    corporativa («La granja» de Susaeta) o un contenido que varía (cuadernos, actividades). No se usa el largo del
+    título ni una lista de colecciones: «Ficciones (Hispánica)» o «Siddhartha (Spanish Edition)» son la misma obra,
+    y una lista habría que mantenerla a mano (probado sobre las 123 obras del 08/12)."""
+    titles = [plain(b['titulo']) for b in group]
+    if len({b.get('idioma') for b in group}) > 1 or not all(b.get('idioma') for b in group):
+        return 'probable'
+    if any(ADAPTATION.search(t) or VARIABLE.search(t) for t in titles):
+        return 'probable'
+    if any(CORPORATE.search(re.sub(r'[^a-z0-9 ]+', ' ', plain(a)).strip()) for a in group[0]['autores']):
         return 'probable'
     return 'verificada'
 
@@ -74,11 +94,19 @@ def next_id(obras):
     return 'w_%06d' % (max((int(k[2:]) for k in obras if re.fullmatch(r'w_\d{6}', k)), default=0) + 1)
 
 
-def update(registry, found, plain, display=lambda t: t):
-    """Añade o actualiza las obras de `found` en `registry` (en sitio). Devuelve {nuevas, cambiadas}."""
+def update(registry, found, plain, display=lambda t: t, published=()):
+    """Añade o actualiza las obras de `found` en `registry` (en sitio). Devuelve {nuevas, cambiadas}.
+
+    `published`: ids de las ediciones publicadas hoy. Una publicada que ya no cae en ningún grupo (el título se
+    corrigió y el grupo se partió) pierde su obra: si no, seguiría en el JSON-LD como edición de un libro que ya
+    no es. Una retirada (no está en `published`) conserva su entrada."""
     ediciones, obras = registry['ediciones'], registry['obras']
     claimed = set()
     stats = {'nuevas': 0, 'cambiadas': 0}
+    grouped = {b['id'] for group in found for b in group}
+    for book_id in sorted(set(published) - grouped):
+        if ediciones.pop(book_id, None) is not None:
+            stats['cambiadas'] += 1
     for group in found:
         # La obra que ya tenía alguna de estas ediciones, la más antigua si había varias; nunca una que ya ha
         # reclamado otro grupo en esta pasada (si un grupo se parte, la segunda mitad estrena id).
@@ -126,7 +154,8 @@ def refresh(check):
     data = store.load(ROOT / 'data/reading-catalogue.json')
     registry = read()
     before = dumps(registry)
-    stats = update(registry, groups(builder.published_books(data), builder), builder._plain, builder.display_title)
+    books = builder.published_books(data)
+    stats = update(registry, groups(books, builder), builder._plain, builder.display_title, [b['id'] for b in books])
     after = dumps(registry)
     estados = defaultdict(int)
     for o in registry['obras'].values():

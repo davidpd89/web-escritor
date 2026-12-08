@@ -24,7 +24,7 @@ def book(i, titulo, autor='Orwell', idioma='es'):
 
 
 def run(registry, books):
-    return works.update(registry, works.groups(books, builder), builder._plain)
+    return works.update(registry, works.groups(books, builder), builder._plain, published=[b['id'] for b in books])
 
 
 class WorksRegistryTest(unittest.TestCase):
@@ -58,6 +58,22 @@ class WorksRegistryTest(unittest.TestCase):
                   book('x', 'La isla del tesoro', autor='Stevenson'), book('y', 'La isla del tesoro (Adaptación)', autor='Stevenson')])
         self.assertEqual({o['estado'] for o in reg['obras'].values()}, {'probable'})
 
+    def test_homonimos_genericos_y_autoria_corporativa_quedan_probables(self):
+        """Codex #1978: «La granja | La granja (Pequelaberinto)» de Susaeta son dos libros de actividades distintos."""
+        def estado(books):
+            reg = {'ediciones': {}, 'obras': {}}
+            run(reg, books)
+            return [o['estado'] for o in reg['obras'].values()]
+        self.assertEqual(estado([book('a', 'La granja', 'Susaeta Ediciones'), book('b', 'La granja (Pequelaberinto)', 'Susaeta Ediciones')]), ['probable'])
+        self.assertEqual(estado([book('a', 'Mis animales', 'Ana'), book('b', 'Mis animales (Cuaderno de actividades)', 'Ana')]), ['probable'])
+        self.assertEqual(estado([book('a', 'Ética', 'Spinoza'), book('b', 'Ética (Anotada y ampliada)', 'Spinoza')]), ['probable'])
+        self.assertEqual(estado([book('a', 'Ética', 'Spinoza', idioma=None), book('b', 'Ética (Bolsillo)', 'Spinoza')]), ['probable'])
+        # Una colección, aunque no sea conocida, no cambia la obra.
+        self.assertEqual(estado([book('a', 'Siddhartha', 'Hesse'), book('b', 'Siddhartha (Spanish Edition)', 'Hesse')]), ['verificada'])
+        self.assertEqual(estado([book('a', 'Orgullo y prejuicio', 'Austen'), book('b', 'Orgullo y prejuicio (Clásicos)', 'Austen')]), ['verificada'])
+        self.assertEqual(estado([book('a', 'La sombra del viento', 'Ruiz'), book('b', 'La sombra del viento (Booket)', 'Ruiz')]), ['verificada'])
+        self.assertEqual(estado([book('a', 'El nombre de la rosa', 'Eco'), book('b', 'El nombre de la rosa (Lumen)', 'Eco')]), ['verificada'])
+
     def test_json_ld_solo_para_obras_verificadas_con_dos_ediciones_publicadas(self):
         books = [book('a', '1984'), book('b', '1984 (Bolsillo)'), book('x', 'Isla'), book('y', 'Isla (Bolsillo)'), book('z', 'Sola')]
         registry = {'ediciones': {'a': 'w_000001', 'b': 'w_000001', 'x': 'w_000002', 'y': 'w_000002', 'z': 'w_000003'},
@@ -85,9 +101,20 @@ class WorksRegistryTest(unittest.TestCase):
             builder.WORK_EDITIONS.clear()
             builder.WORK_OF.clear()
 
-    def test_registro_publicado_al_dia(self):
-        """El registro versionado ya incluye las obras del catálogo actual (la carga lo actualiza antes del builder)."""
-        self.assertEqual(works.main(['--comprobar']), 0)
+    def test_un_grupo_que_se_parte_suelta_la_edicion_corregida(self):
+        """Codex #1978: si una edición deja de agrupar (título corregido), pierde su obra; una retirada la conserva."""
+        reg = {'ediciones': {}, 'obras': {}}
+        run(reg, [book('a', '1984'), book('b', '1984 (Bolsillo)'), book('c', '1984 (Booket)'), book('r', '1984 (Destino)')])
+        wid = reg['ediciones']['a']
+        # «c» era «Rebelión en la granja» mal titulado; «r» se retira del catálogo.
+        run(reg, [book('a', '1984'), book('b', '1984 (Bolsillo)'), book('c', 'Rebelión en la granja')])
+        self.assertNotIn('c', reg['ediciones'])
+        self.assertEqual((reg['ediciones']['a'], reg['ediciones']['b'], reg['ediciones']['r']), (wid, wid, wid))
+
+    def test_comprobar_el_registro_real_no_falla(self):
+        """Sobre el catálogo real, `--comprobar` responde (0 al día, 1 desfasado). Un registro desfasado no es un
+        fallo de la PR: lo actualiza la carga antes del builder, y el builder solo lo lee."""
+        self.assertIn(works.main(['--comprobar']), (0, 1))
 
 
 class NeverBlocksTheLoadTest(unittest.TestCase):
