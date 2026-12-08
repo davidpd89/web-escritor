@@ -47,6 +47,17 @@ class Esperar(unittest.TestCase):
         self.assertIn('ref=refs/heads/main', api.rutas[0])
         self.assertIn('generados-main.yml/runs?head_sha=sha1', api.rutas[1])
 
+    def test_en_pr_espera_a_la_puerta_en_su_ref(self):
+        """Fase 2a: en una PR la caché la guarda `construir` de la puerta, en refs/pull/N/merge."""
+        t = [0]
+        api = Api([cache(), cache('generados-v3-abc')], [runs('in_progress')])
+        motivo = ecm.esperar(api, 'o/r', 'generados-v3-abc', 'cabeza', plazo=100, cada=20,
+                             dormir=lambda s: t.__setitem__(0, t[0] + s), reloj=lambda: t[0],
+                             productor='required-merge-gate.yml', ref='refs/pull/7/merge')
+        self.assertEqual(motivo, 'hay')
+        self.assertIn('ref=refs/pull/7/merge', api.rutas[0])
+        self.assertIn('required-merge-gate.yml/runs?head_sha=cabeza', api.rutas[1])
+
     def test_sin_productor_construye_ya(self):
         api = Api([cache()], [runs('completed')])
         self.assertEqual(self.correr(api), 'sin-productor')
@@ -73,9 +84,30 @@ class Accion(unittest.TestCase):
     def test_materializar_espera_solo_en_push_y_fuera_del_productor(self):
         texto = (RAIZ / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')
         self.assertIn('scripts/esperar_cache_main.py', texto)
-        self.assertIn("github.event_name == 'push'", texto)
+        self.assertIn("github.event_name == 'push' && github.ref == 'refs/heads/main'", texto)
         self.assertIn("github.workflow != 'Generados en main'", texto)
         self.assertIn("steps.restore2.outputs.cache-hit != 'true'", texto)
+        # En PR solo quien lo pide, y nunca la propia puerta (se esperaría a sí misma hasta el plazo).
+        self.assertIn("inputs.esperar-en-pr == 'true' && github.workflow != 'Required merge gate'", texto)
+        self.assertIn("'required-merge-gate.yml'", texto)
+        self.assertIn("format('refs/pull/{0}/merge', github.event.pull_request.number)", texto)
+        self.assertIn('github.event.pull_request.head.sha', texto)
+
+    def test_en_pr_solo_esperan_los_obligatorios(self):
+        """Los ~45 QA esperando a la vez ocuparían los 20 runners y `construir` no arrancaría."""
+        import yaml
+        obligatorios = {'pa11y-baseline.yml', 'lighthouse-ci.yml', 'sitewide-reflow-qa.yml', 'content-index-check.yml'}
+        piden = set()
+        for ruta in sorted((RAIZ / '.github/workflows').glob('*.yml')):
+            for job in (yaml.safe_load(ruta.read_text(encoding='utf-8')).get('jobs') or {}).values():
+                for paso in job.get('steps') or []:
+                    if paso.get('uses') == './.github/actions/materializar' and \
+                            str((paso.get('with') or {}).get('esperar-en-pr')) == 'true':
+                        piden.add(ruta.name)
+        self.assertEqual(piden, obligatorios)
+        puerta = (RAIZ / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8')
+        self.assertEqual(yaml.safe_load(puerta)['name'], 'Required merge gate')
+        self.assertIn('construir:', puerta)
 
     def test_el_productor_conserva_su_nombre(self):
         import yaml
@@ -96,7 +128,8 @@ class Accion(unittest.TestCase):
             if 'push' not in (wf.get(True) or {}):
                 continue
             with self.subTest(ruta.name):
-                self.assertEqual((wf.get('permissions') or {}).get('actions'), 'read')
+                # write incluye read (atlas-directory-sync despacha workflows).
+                self.assertIn((wf.get('permissions') or {}).get('actions'), ('read', 'write'))
 
 
 if __name__ == '__main__':

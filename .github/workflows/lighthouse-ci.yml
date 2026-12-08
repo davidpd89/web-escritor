@@ -139,6 +139,8 @@ jobs:
       - name: Materializar generados
         if: steps.changes.outputs.relevant == 'true'
         uses: ./.github/actions/materializar
+        with:
+          esperar-en-pr: 'true'  # check obligatorio: espera a «construir» de la puerta (ADR 0003 fase 2a)
 
       # collect y assert van separados a proposito: con `lhci autorun`, un fallo
       # de assertions terminaba el proceso antes de los pasos siguientes.

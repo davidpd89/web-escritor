@@ -78,6 +78,12 @@ mezclar varias piezas en un mismo cambio.
   `actions: read`): si el productor corre en ese commit se espera hasta 15 min y se restaura su caché; si no hay
   productor, vence el plazo o la API falla, se construye como antes.
   `tests/test_esperar_cache_main.py` exige el nombre, la ausencia de `paths` y el permiso en quien materializa.
+- **Fase 2a: en la PR, los checks obligatorios esperan a `construir` de la puerta.** Desde #1939 la puerta
+  construye una vez y guarda la caché en `refs/pull/N/merge`, pero pa11y-baseline, lighthouse, sitewide-reflow y
+  content-indexes (obligatorios) seguían construyendo cada uno a la vez. El mismo script, con
+  `PRODUCTOR=required-merge-gate.yml` y `REF=refs/pull/N/merge`, los hace esperar. Solo quien pide
+  `esperar-en-pr: 'true'`: si esperasen los ~45 QA a la vez ocuparían los 20 runners del cupo y `construir` no
+  arrancaría hasta que venciera el plazo. El test exige que lo pidan exactamente los cuatro obligatorios.
 - **Fase 2.** Productor único de los generados (artifact) + shards de lo obligatorio + gate `always()`, en
   cuarentena junto a lo actual hasta demostrar paridad.
 

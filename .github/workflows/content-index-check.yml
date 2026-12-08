@@ -85,6 +85,7 @@ jobs:
         with:
           # --check-contents exige pagefind-ui.js y el --check del índice compara pagefind/ (ya no versionado).
           pagefind: ${{ matrix.grupo == 'general' }}
+          esperar-en-pr: 'true'  # check obligatorio: espera a «construir» de la puerta (ADR 0003 fase 2a)
 
       # Tras materializar: comprueban el árbol con lo generado en disco, igual que la puerta, que en PR ya no los
       # repite (required-merge-gate.yml, `if: github.event_name != 'pull_request'`).

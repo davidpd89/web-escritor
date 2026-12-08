@@ -161,6 +161,8 @@ jobs:
       - name: Materializar generados
         if: steps.sel.outputs.run == 'true'
         uses: ./.github/actions/materializar
+        with:
+          esperar-en-pr: 'true'  # check obligatorio: espera a «construir» de la puerta (ADR 0003 fase 2a)
 
       - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
         if: steps.sel.outputs.run == 'true'

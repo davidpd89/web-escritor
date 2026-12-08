@@ -11,6 +11,13 @@ inputs:
       el lockfile; si falla, npm ci y build-pagefind-index.py (~1 min con 18 000 páginas).
     required: false
     default: 'false'
+  esperar-en-pr:
+    description: >
+      'true' para que, en una PR, espere la caché del job `construir` de «Required merge gate» en vez de construir
+      (ADR 0003 fase 2a). Solo los checks obligatorios: si esperasen los ~45 QA a la vez ocuparían los 20 runners
+      del cupo y `construir` no encontraría sitio hasta que venciera el plazo.
+    required: false
+    default: 'false'
 outputs:
   cache-hit:
     description: true si vino de la caché
@@ -45,17 +52,21 @@ runs:
           .local/materializado.huella
         key: generados-v3-${{ steps.huella.outputs.huella }}
     # ADR 0003 fase 1c: tras una fusión, los QA que arrancan a la vez no construyen cada uno: esperan a que
-    # «Generados en main» guarde la caché en main (scripts/esperar_cache_main.py). Sin productor, sin permiso
+    # «Generados en main» guarde la caché en main (scripts/esperar_cache_main.py). Fase 2a: en una PR esperan al
+    # job `construir` de «Required merge gate», que la guarda en refs/pull/N/merge. Sin productor, sin permiso
     # `actions: read` o con el plazo vencido, se construye aquí, como antes.
     - id: esperar
       if: >-
-        steps.estado.outputs.versionado != 'true' && steps.restore.outputs.cache-hit != 'true' &&
-        github.event_name == 'push' && github.workflow != 'Generados en main'
+        steps.estado.outputs.versionado != 'true' && steps.restore.outputs.cache-hit != 'true' && (
+        (github.event_name == 'push' && github.ref == 'refs/heads/main' && github.workflow != 'Generados en main') ||
+        (github.event_name == 'pull_request' && inputs.esperar-en-pr == 'true' && github.workflow != 'Required merge gate'))
       shell: bash
       env:
         GH_TOKEN: ${{ github.token }}
         CLAVE: ${{ steps.restore.outputs.cache-primary-key }}
-        SHA: ${{ github.sha }}
+        SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+        PRODUCTOR: ${{ github.event_name == 'pull_request' && 'required-merge-gate.yml' || 'generados-main.yml' }}
+        REF: ${{ github.event_name == 'pull_request' && format('refs/pull/{0}/merge', github.event.pull_request.number) || 'refs/heads/main' }}
       run: python3 scripts/esperar_cache_main.py
     - id: restore2
       if: steps.esperar.outputs.hay == 'true'
