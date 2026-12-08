@@ -131,7 +131,9 @@ const readingOffers = (() => {
   // Solo los ISBN-13 completos admiten separadores y prefijos de presentación.
   const searchQuery = s => {
     const candidate = s.trim().replace(/^ISBN(?:-13)?\s*:?\s*/i, '');
-    return /^97[89](?:[\s-]*\d){10}$/.test(candidate) ? candidate.replace(/[\s-]/g, '') : normalize(s);
+    if (/^97[89](?:[\s-]*\d){10}$/.test(candidate)) return candidate.replace(/[\s-]/g, '');
+    // Un trozo de ISBN con guiones («978-84-01») busca como sus cifras seguidas.
+    return normalize(s).split(' ').map(w => /^97[89](?:-?\d)+-?$/.test(w) ? w.replace(/-/g, '') : w).join(' ');
   };
   const form = root.querySelector('[data-catalogue-filters]');
   let cards, searchIndex, originalOrder, hasDiscounts;
