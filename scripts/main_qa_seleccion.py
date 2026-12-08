@@ -26,6 +26,11 @@ from pathlib import Path
 import yaml
 
 RAIZ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RAIZ / 'scripts'))
+import gh_listas  # noqa: E402
+import git_estado  # noqa: E402
+
+SHA = re.compile(r'^[0-9a-f]{40}$')
 WORKFLOWS = RAIZ / '.github' / 'workflows'
 MARCA = re.compile(r"'qa-main-carril-\d+'")
 ORQUESTADOR = 'main-qa.yml'
@@ -83,15 +88,32 @@ def seleccionar(cambiados, inventario):
     return sorted(wf for wf, r in reglas.items() if any(incluido(f, r) for f in cambiados))
 
 
-def git(*args):
-    return subprocess.run(['git', *args], cwd=RAIZ, capture_output=True, encoding='utf-8', check=True).stdout
+def sha(valor):
+    """Solo un SHA completo llega a git: ni opciones (`--output=...`) ni rangos."""
+    if not SHA.match(valor or ''):
+        raise ValueError(f'no es un SHA: {valor!r}')
+    return valor
+
+
+def base_o_modo(valor):
+    """'auto', 'todas', el SHA nulo de un push que crea la rama, o un SHA."""
+    return valor if valor in ('auto', 'todas') or SIN_SHA.match(valor or '') else sha(valor)
+
+
+def fichero_local(valor):
+    """Solo un nombre de fichero en el directorio actual: nada de rutas que salgan de él."""
+    if Path(valor).name != valor or valor in ('.', '..'):
+        raise ValueError(f'--salida debe ser un nombre de fichero, no una ruta: {valor!r}')
+    return Path.cwd() / valor
 
 
 def cambiados(base, head):
-    return [l for l in git('diff', '--name-only', '--no-renames', base, head).splitlines() if l]
+    return [f for f in git_estado.nombres(RAIZ, 'diff', '--name-only', sha(base), sha(head), '--') if f]
 
 
 def es_ancestro(a, b):
+    if not (SHA.match(a or '') and SHA.match(b or '')):
+        return False
     return subprocess.run(['git', 'merge-base', '--is-ancestor', a, b], cwd=RAIZ, capture_output=True).returncode == 0
 
 
@@ -105,8 +127,9 @@ def api(ruta):
 
 def base_validada(head, consultar=api, ancestro=es_ancestro):
     """Último SHA con el orquestador en verde que es ancestro de head; None = sin base (se lanzan todas)."""
-    runs = consultar(f'actions/workflows/{ORQUESTADOR}/runs?branch=main&status=success&per_page=50')
-    for run in runs.get('workflow_runs', []):
+    runs = gh_listas.rest_ultimas(consultar, f'actions/workflows/{ORQUESTADOR}/runs?branch=main&status=success',
+                                  'workflow_runs', 50)
+    for run in runs:
         sha = run.get('head_sha')
         if sha and sha != head and ancestro(sha, head):
             return sha
@@ -119,7 +142,7 @@ def disparados_por_github(head, inventario, consultar=api, esperas=(20, 40, 60))
     previo = None
     for espera in (0, *esperas):
         time.sleep(espera)
-        runs = consultar(f'actions/runs?head_sha={head}&event=push&per_page=100').get('workflow_runs', [])
+        runs = gh_listas.rest_todas(consultar, f'actions/runs?head_sha={head}&event=push', 'workflow_runs')
         vistos = sorted({Path(r['path']).name for r in runs if Path(r.get('path', '')).name in inventario})
         if vistos == previo:
             break
@@ -142,10 +165,10 @@ def informe(sel, github=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
-    ap.add_argument('--head', required=True)
-    ap.add_argument('--base', default='auto', help="SHA, 'auto' (último validado) o 'todas'")
-    ap.add_argument('--comparar-con-before', help='before del push: compara con lo que GitHub disparó')
-    ap.add_argument('--salida', help='JSON con el resultado')
+    ap.add_argument('--head', required=True, type=sha)
+    ap.add_argument('--base', default='auto', type=base_o_modo, help="SHA, 'auto' (último validado) o 'todas'")
+    ap.add_argument('--comparar-con-before', type=base_o_modo, help='before del push: compara con lo que GitHub disparó')
+    ap.add_argument('--salida', type=fichero_local, help='JSON con el resultado (nombre en el directorio actual)')
     a = ap.parse_args(argv)
 
     inventario = suites()
