@@ -93,7 +93,7 @@ mezclar varias piezas en un mismo cambio.
   mismo y el productor lo relance: pide `actions: write` en workflows de `pull_request`, y
   `tests/test_workflow_secret_boundaries.py` lo prohíbe con razón. `tests/test_esperar_cache_main.py` exige el
   environment en cada job que materializa en main, salvo el productor y el despliegue.
-- **Fase 1e (08/12): tope de 4 QA de main a la vez.** GitHub no da prioridades entre jobs alojados. Sin tope,
+- **Fase 1e (08/12): tope de 4 QA de main a la vez.** *Sustituida por 0004 (orquestador único) cuando se aplique su P1.* GitHub no da prioridades entre jobs alojados. Sin tope,
   cada fusión lanzaba hasta ~45 jobs de QA y las PR esperaban detrás de ellos 1-2 h. En push a main, cada QA no
   obligatorio entra en uno de 4 grupos de concurrencia de job (`qa-main-carril-1..4`) con `queue: max`
   (changelog del 07/05/2026). Así corre uno por carril y el resto espera en cola, sin runner y sin que uno cancele
