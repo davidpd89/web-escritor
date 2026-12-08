@@ -785,7 +785,7 @@ def idle_seconds(exc):
         sys.path.insert(0, str(RRSS_TOOLS))
         import quiet_hours
         return max(60, quiet_hours.seconds_until_active())
-    if type(exc).__name__ == 'ChatGPTLoginRequired':
+    if type(exc).__name__ in LOGIN_ERRORS:
         return LOGIN_WAIT
     if type(exc).__name__ == 'SinCupo':  # cupo diario de la API: lo que pida el servicio
         return exc.segundos
@@ -797,6 +797,7 @@ def idle_seconds(exc):
 # cuanto David vuelve a iniciar sesión.
 LOGIN_WAIT = 30 * 60
 SIN_SESION = 'sin-sesion'
+LOGIN_ERRORS = {'ChatGPTLoginRequired', 'SinSesion'}  # SinSesion: scripts/meta_web.py
 
 
 def consult_batch(payloads, state, args):
@@ -814,17 +815,57 @@ def consult_batch(payloads, state, args):
         # El mensaje, no solo el tipo: «RuntimeError» no distingue un 413 (lote demasiado grande) de un 401.
         print(f'Lote {ids[0]}…: {type(exc).__name__}: {str(exc)[:300]}; espera {wait // 60:.0f} min', flush=True)
         time.sleep(wait)
-        return SIN_SESION if type(exc).__name__ == 'ChatGPTLoginRequired' else None
+        return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS else None
 
 
 STUCK_AFTER = 2  # fallos seguidos del mismo lote antes de apartarlo hasta el final de la sesión
 
 
-def next_batch(books, parked, size):
+def next_batch(books, parked, size, out=None):
     """Siguiente lote sin los libros apartados; si no queda otro, se reintentan los apartados.
-    02/12: un lote que agotaba el plazo de ChatGPT se repitió de 00:05 a 04:20 y no salió ningún otro libro."""
+    02/12: un lote que agotaba el plazo de ChatGPT se repitió de 00:05 a 04:20 y no salió ningún otro libro.
+    Con `out`, solo entran los libros que este proceso logra reservar (ver `reservar`)."""
     fresh = [b for b in books if b['id'] not in parked]
-    return (fresh or books)[:size]
+    pool = fresh or books
+    if out is None:
+        return pool[:size]
+    elegidos = []
+    for b in pool:
+        if len(elegidos) == size:
+            break
+        if reservar(out, b['id']):
+            elegidos.append(b)
+    return elegidos
+
+
+# 08/12: varios bucles (chat de ChatGPT, Meta AI, APIs de Groq y Gemini) escriben en la misma carpeta de textos.
+# Repartirse la cola por dirección o por `--parte` obligaba a reiniciarlos todos para sumar uno y aun así se pisaban
+# al cruzarse. Cada libro en consulta tiene una reserva en `out/.reservas/<id>`, creada de forma atómica (O_EXCL):
+# ningún otro bucle lo toma mientras exista. Se borra al terminar el lote, salga bien o mal; si el proceso muere,
+# caduca a las RESERVA_TTL (más que el plazo de cualquier consulta, con sus turnos de corrección).
+RESERVA_TTL = 2 * 3600
+
+
+def reservar(out, book_id):
+    path = Path(out) / '.reservas' / book_id
+    path.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        if time.time() - path.stat().st_mtime > RESERVA_TTL:
+            path.unlink(missing_ok=True)
+    except FileNotFoundError:
+        pass
+    try:
+        fd = os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        return False
+    os.write(fd, str(os.getpid()).encode())
+    os.close(fd)
+    return True
+
+
+def liberar(out, ids):
+    for book_id in ids:
+        (Path(out) / '.reservas' / book_id).unlink(missing_ok=True)
 
 
 def note_failure(ids, streak, parked):
@@ -1173,7 +1214,11 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     streak, parked = {}, set()
     out = getattr(args, 'out', None) or OUT
     args.send = None
-    if getattr(args, 'proveedor', 'chatgpt') != 'chatgpt':
+    if getattr(args, 'proveedor', 'chatgpt') == 'meta':
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import meta_web
+        args.send = meta_web.make_send(args.meta_port)
+    elif getattr(args, 'proveedor', 'chatgpt') != 'chatgpt':
         sys.path.insert(0, str(ROOT / 'scripts'))
         import llm_api
         args.send = llm_api.make_send(args.proveedor, args.modelo)
@@ -1199,21 +1244,27 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         if getattr(args, 'desde_final', False):  # un segundo bucle (API) recorre la cola al revés sin pisar al primero
             cola.reverse()
         cola = de_mi_parte(cola, getattr(args, 'parte', None))
-        books = next_batch(cola, parked, args.batch)
+        books = next_batch(cola, parked, args.batch, out=out)
         if books:
             payloads = [payload(data, b) for b in books]
-            rows = consult_batch(payloads, state, args)
+            try:
+                rows = consult_batch(payloads, state, args)
+                if rows is not SIN_SESION and rows is not None:
+                    saved, rejected = save_results(payloads, rows, state, out=out, origen=origen)
+            finally:
+                liberar(out, [b['id'] for b in books])
             if rows is SIN_SESION:
                 continue
             if rows is None:
                 streak = note_failure([b['id'] for b in books], streak, parked)
                 continue
             streak = {}
-            saved, rejected = save_results(payloads, rows, state, out=out, origen=origen)
             write_json(STATE, state)
             done += len(books)
             since_publish += saved
             print(f'Lote de {len(books)}: {saved} guardados, {rejected} rechazados', flush=True)
+        elif cola:  # todo lo pendiente lo tienen reservado otros bucles: se espera a que acaben o caduque la reserva
+            time.sleep(60)
         elif not args.refresh_data:
             # revisión de #1612: sigue vivo el reintento de una aplazada, o hay textos (de una fallida) para la próxima hora fija
             if publishing is not None or retry_at or (args.publish_at and since_publish):
@@ -1254,8 +1305,10 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--publish-at', type=int, nargs='*', default=[],
                     help='horas de Madrid a las que publicar en segundo plano (p. ej. 21); sustituye a --publish-every')
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
-    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq'], default='chatgpt',
-                    help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py)')
+    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq', 'meta'], default='chatgpt',
+                    help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
+                    'meta = chat web de Meta AI por Edge (--meta-port, scripts/meta_web.py)')
+    ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI (por defecto META_PUERTO o 9265)')
     ru.add_argument('--modelo', help='modelo de la API (por defecto el de llm_api.PROVEEDORES)')
     ru.add_argument('--out', type=Path, help='carpeta de textos (por defecto .local/reading-texts/out); '
                     'la del bucle GPT para que publique también estos')
