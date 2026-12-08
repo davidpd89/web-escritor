@@ -66,8 +66,15 @@ mezclar varias piezas en un mismo cambio.
   - La cola de main tras fusiones seguidas (la `concurrency` las agrupa).
   - Medir los check-runs del último commit en las PR siguientes: objetivo, obligatorios en verde en menos de
     30 min.
-- **Fase 1b.** Avisar de los rojos en main de estos workflows: un aviso agregado o su entrada en el
-  autorreparador.
+- **Fase 1b (esta PR).** `night-autorepair.py` lee de origin/main los workflows con la marca del ADR y repara sus
+  rojos como los de `VIGILADOS`. El test `test_todo_qa_partido_lleva_la_marca` exige que lleven esa marca.
+- **Fase 1c: esperar a la caché, no construir a la vez.** Comprobado el 08/12: cuando falla la caché
+  `generados-v3`, cada job construye por su cuenta. En main-contratos son de 6 a 7 min por job (runs 47949576315 y
+  47933847571), y la caché de una PR no se puede restaurar desde main. Una fusión que cambia las fuentes, o la primera
+  del día, porque la huella lleva el día, haría construir a la vez a todos los QA que dispare. En la PR ya pasaba lo
+  mismo, y en cada push. Se arreglará en `materializar`: en push a main, si falla la caché, esperar a que
+  main-contratos la guarde y solo después construir. Esto exige `actions: read` y que main-contratos corra
+  también cuando cambian `data/` o los builders.
 - **Fase 2.** Productor único de los generados (artifact) + shards de lo obligatorio + gate `always()`, en
   cuarentena junto a lo actual hasta demostrar paridad.
 
@@ -87,5 +94,11 @@ existen en una PR.
 - Medición: check-runs de #1935-#1939 (08/12) e inventario de medianas de 175 jobs (07/12).
 - GPT (07/12, High con búsqueda web): productor único, `concurrency` con `queue: max`, sin merge queue en repos
   personales.
+- GPT, ronda crítica (08/12, High con búsqueda web). Aprueba la fase 1 y señala riesgos:
+  - la caché de una PR no se puede restaurar desde main (comprobado: fase 1c);
+  - por encima de 3000 ficheros cambiados, los filtros `paths` pueden no dispararse;
+  - `queue: max` (07/05/2026) no se puede combinar con `cancel-in-progress`, y aquí se quiere cancelar.
+
+  Propone además agrupar el QA de main en una matriz con `max-parallel` (fase 2) y la etiqueta `qa-completa`.
 - GitHub Docs: [Events that trigger workflows (push, paths)](https://docs.github.com/actions/reference/events-that-trigger-workflows),
   [Control the concurrency of workflows and jobs](https://docs.github.com/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency).
