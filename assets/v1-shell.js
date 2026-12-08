@@ -583,6 +583,7 @@
   // content changes.
   const HOME_EDITORIAL_SRC = '/assets/v1-home-editorial-v3.js?v=14';
   const EDITORIAL_INTERIOR_SRC = '/assets/v1-editorial-interior-v4.js?v=15';
+  const GUIA_WEB_SRC = '/assets/guia-web.js?v=3';
   const root = document.documentElement;
   const houseSvg = `
     <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
@@ -828,6 +829,10 @@
     enhanceUtilityHeader();
     enhanceHomeMasthead();
     loadScript(EDITORIAL_INTERIOR_SRC, 'editorialInteriorV4');
+    // Guía por zonas (guia-web.js): pequeña y en reposo; Driver.js solo se descarga si se usa.
+    const loadGuide = () => loadScript(GUIA_WEB_SRC, 'guiaWeb');
+    if ('requestIdleCallback' in window) requestIdleCallback(loadGuide, { timeout: 4000 });
+    else setTimeout(loadGuide, 2000);
     document.addEventListener('click', (event) => {
       if (!event.target.closest('.masthead-nav__item')) closeSubmenus();
     });
