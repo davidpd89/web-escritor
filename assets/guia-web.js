@@ -12,6 +12,15 @@
   const ANCLA = 'guia';
   const DRIVER_JS = '/assets/vendor/driver/driver.js.iife.js?v=1';
   const DRIVER_CSS = '/assets/vendor/driver/driver.css?v=1';
+  // Estilos en fichero aparte: el CSP (style-src 'self') bloquea un <style> inyectado.
+  const GUIA_CSS = '/assets/guia-web.css?v=1';
+  const enlazarCss = (href) => {
+    if (document.querySelector(`link[href="${href}"]`)) return;
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = href;
+    document.head.append(link);
+  };
 
   const ZONAS = [
     {
@@ -102,12 +111,7 @@
     if (window.driver?.js?.driver) return Promise.resolve(window.driver.js.driver);
     if (carga) return carga;
     carga = new Promise((resolve, reject) => {
-      if (!document.querySelector(`link[href="${DRIVER_CSS}"]`)) {
-        const link = document.createElement('link');
-        link.rel = 'stylesheet';
-        link.href = DRIVER_CSS;
-        document.head.append(link);
-      }
+      enlazarCss(DRIVER_CSS);
       const script = document.createElement('script');
       script.src = DRIVER_JS;
       script.onload = () => (window.driver?.js?.driver ? resolve(window.driver.js.driver) : reject(new Error('driver.js')));
@@ -131,6 +135,7 @@
     cerrarAviso();
     const pasos = pasosVisibles();
     if (!pasos.length) return;
+    enlazarCss(GUIA_CSS);
     const previo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     let driver;
     try {
@@ -160,6 +165,7 @@
 
   function ofrecer() {
     if (aviso || pasosVisibles().length < 2) return;
+    enlazarCss(GUIA_CSS);
     aviso = document.createElement('aside');
     aviso.className = 'dp-guia-aviso';
     aviso.setAttribute('aria-label', 'Guía de esta página');
@@ -189,6 +195,7 @@
     if (!grupo || document.querySelector('[data-guia-enlace]')) return;
     const a = document.createElement('a');
     a.href = `#${ANCLA}`;
+    a.id = ANCLA; // el ancla existe (pa11y avisa de enlaces a anclas inexistentes); el hash lo quita pedidaPorEnlace
     a.dataset.guiaEnlace = '';
     a.textContent = 'Guía de esta página';
     if (grupo.tagName === 'UL') {
@@ -227,26 +234,6 @@
     };
     setTimeout(probar, 4000);
   }
-
-  const estilo = document.createElement('style');
-  estilo.textContent = `
-.dp-guia-aviso{position:fixed;left:1rem;bottom:1rem;z-index:var(--z-dialog,1000);max-width:min(22rem,calc(100vw - 2rem));
-  background:var(--surface-page,#fff);color:var(--color-text,#171412);border:1px solid var(--color-border,rgba(0,0,0,.18));
-  border-radius:.75rem;box-shadow:0 8px 28px rgba(0,0,0,.16);padding:.9rem 1rem;font-size:.95rem}
-.dp-guia-aviso__titulo{margin:0 0 .6rem;font-weight:600}
-.dp-guia-aviso__acciones{display:flex;flex-wrap:wrap;gap:.4rem}
-.dp-guia-aviso button{font:inherit;font-size:.88rem;min-height:2.75rem;padding:.35rem .8rem;border-radius:999px;cursor:pointer;
-  border:1px solid var(--color-border,rgba(0,0,0,.18));background:transparent;color:inherit}
-.dp-guia-aviso button[data-guia="empezar"]{background:var(--color-accent,#0075b8);border-color:transparent;color:#fff}
-.dp-guia-aviso button:focus-visible{outline:2px solid var(--focus-color,#4D372C);outline-offset:2px}
-.driver-popover.dp-guia{background:var(--surface-page,#fff);color:var(--color-text,#171412);border-radius:.75rem;
-  max-width:min(22rem,calc(100vw - 2rem))}
-.driver-popover.dp-guia .driver-popover-title{font-size:1.05rem}
-.driver-popover.dp-guia .driver-popover-description{color:var(--color-muted,#50565b)}
-.driver-popover.dp-guia .driver-popover-footer button{text-shadow:none;border-radius:999px;padding:.4rem .9rem;min-height:2.75rem}
-.driver-popover.dp-guia .driver-popover-next-btn{background:var(--color-accent,#0075b8);color:#fff;border-color:transparent}
-@media print{.dp-guia-aviso{display:none}}`;
-  document.head.append(estilo);
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', iniciar, { once: true });
