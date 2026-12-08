@@ -33,14 +33,17 @@ class GateEsperaTests(unittest.TestCase):
     def test_la_puerta_no_puede_quedar_saltada(self):
         self.assertNotIn('if', JOBS['previa'])
         puerta = JOBS['required-merge-gate']
-        self.assertEqual(puerta['needs'], ['previa', *TRABAJOS])
+        self.assertEqual(puerta['needs'], ['previa', 'construir', *TRABAJOS])
+        # #1939: los generados se construyen una vez (job construir) y los jobs que los usan esperan a ese job.
+        self.assertEqual(JOBS['construir']['needs'], 'previa')
+        self.assertNotIn('if', JOBS['construir'])
         # always() y no !cancelled(): con una dependencia cancelada el agregador quedaba saltado y GitHub da por
         # aprobado un check obligatorio saltado; los pasos test rechazan cancelled y skipped.
         self.assertEqual(puerta['if'], '${{ always() }}')
         # Todo corre tras la previa, y la puerta exige cada resultado: saltados o cancelados = roja.
         # Jobs sueltos, sin matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
         for job in TRABAJOS:
-            self.assertEqual(JOBS[job]['needs'], 'previa')
+            self.assertIn(JOBS[job]['needs'], ('previa', ['previa', 'construir']), job)
             self.assertNotIn('if', JOBS[job])
             self.assertNotIn('strategy', JOBS[job])
         exige = [s for s in puerta['steps'] if s.get('env') == {
@@ -82,9 +85,9 @@ class GateEsperaTests(unittest.TestCase):
 
     def test_si_la_previa_no_acaba_bien_la_puerta_cae(self):
         pasos = [s for s in JOBS['required-merge-gate']['steps'] if 'run' in s]
-        self.assertEqual(pasos[0]['env'], {'PREVIA': '${{ needs.previa.result }}'})
+        self.assertEqual(pasos[0]['env'], {'PREVIA': '${{ needs.previa.result }}', 'CONSTRUIR': '${{ needs.construir.result }}'})
         self.assertNotIn('if', pasos[0])
-        self.assertEqual(pasos[0]['run'].strip(), 'test "$PREVIA" = success')
+        self.assertEqual(pasos[0]['run'].strip(), 'test "$PREVIA" = success && test "$CONSTRUIR" = success')
 
     def test_gate_local_conoce_todas_las_expresiones(self):
         local = _modulo('gate_local', 'scripts/gate-local.py')
