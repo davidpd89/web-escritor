@@ -46,7 +46,7 @@ spec.loader.exec_module(authors_enrich)
 # (fichas HTML, pagefind, mapas, registro) se reconstruye con el código actual y nunca se arrastra.
 SOURCE_PATHS = ('data/reading-catalogue.json', 'data/reading-catalogue', 'assets/reading-market.json', 'data/reading-authors.json',
                 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-quarantine.json', 'data/reading-covers-store.json', 'assets/reading-covers', 'assets/reading-audio',
-                'data/reading-authors-wikidata.json', 'data/reading-author-links.json')
+                'data/reading-authors-wikidata.json', 'data/reading-author-links.json', 'data/reading-works.json')
 
 
 def command(*args):
@@ -1260,6 +1260,8 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # canónica de libros de otras noches («Adolfo Garcia Ortega» -> «Adolfo García Ortega», run 47962134295) y
     # el contrato fallaba sin que apartar libros nuevos pudiera arreglarlo (ReglaRota «contratos sin resolver»).
     command(sys.executable, 'scripts/normalize-reading-authors.py')
+    # Ediciones de una misma obra: el registro guarda ids estables, así que va antes del builder que los publica.
+    command(sys.executable, 'scripts/reading-works.py')
     # A scheduled RSS item can become due without a new book or rating. Build
     # current pages first, then advance feeds inside this SAME daily writer.
     command(sys.executable, 'scripts/build-reading-catalogue.py')
@@ -1275,7 +1277,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None):
     # si un fallo no nombra ningún libro, o vuelve a señalar los mismos, es una regla rota y la carga para (10/11).
     # La cuarentena solo existe si alguna vez apartó un libro: git add falla con una ruta que no existe.
     staged = ('assets/page-order.generated.js', 'assets/reading-market.json', *catalogue_store.add_pathspecs(ROOT), 'data/reading-authors.json', 'data/reading-author-retirements.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json',
-              'data/reading-quarantine.json', 'data/content-registry.json', 'assets/reading-covers', 'assets/reading-audio', 'recomendaciones', 'editoriales', 'editoriales-sitemap.xml', 'mapa-del-sitio/index.html')
+              'data/reading-quarantine.json', 'data/reading-works.json', 'data/content-registry.json', 'assets/reading-covers', 'assets/reading-audio', 'recomendaciones', 'editoriales', 'editoriales-sitemap.xml', 'mapa-del-sitio/index.html')
     # Register new routes before builders that deliberately consume git ls-files.
     def registrar(_root):
         git_estado.preparar(ROOT, [*staged, 'assets/pinterest/feeds'])
