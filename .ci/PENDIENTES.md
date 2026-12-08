@@ -153,6 +153,13 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   - [~] Rama `feat/titulo-sin-coletilla` (bd90b72e555, subida, sin PR): `display_title` en title, meta, H1 y migas.
     Medido en las 20 552 publicadas: cambian 5 393 titles, 0 de más de 75 caracteres, 0 sin autor, 0 repetidos.
     Abrir cuando haya hueco; anotar la fecha de despliegue para comparar en GSC el grupo con coletilla y el que no.
+    08/12 03:00: REDUNDANTE. `seo/titulo-limpio-ficha` (dentro del lote #1942) ya hace H1, migas, title, meta y
+    JSON-LD (alternateName con el original); 135f264d805 añade el ItemList del catálogo y de los géneros (rompía
+    test_reading_itemlist_detail_title_parity). No abrir PR; borrar rama y worktree `titulo-limpio` tras fusionar
+    #1942. GPT pedía grupo de control (1 000 fichas, ediciones de una obra en el mismo grupo, sin Reset): con el
+    lote sale a todas; medir antes/después en GSC con la fecha de fusión de #1942 y las 5 393 fichas afectadas.
+  - [ ] P0 de GPT (08/12) para la ficha: respuesta directa bajo el H1 (para quién es, en una frase), FAQ visibles
+    sin marcado FAQPage y sin precio en el title. Ronda propia antes de tocar `_own_meta` (contratos de 24 000 fichas).
   - Mapa del sitio: 23 981 impresiones con CTR 0,23 %. «alice walker» 2 393 con 0,13 %.
   - Indexación de 46 URL: 37 indexadas, 7 «Google no reconoce esta URL» (sobre todo autores: mijail-bulgakov,
     elizabeth-strout, lewis-spence, martin-ortega), 2 «Descubierta: sin indexar». Todas en el sitemap, 200 e
