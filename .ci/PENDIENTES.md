@@ -16,21 +16,22 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 ## Encargo de la noche 08→09/12 (David duerme; autónomo; alarmas 3:00 y 8:00)
 
 Meta: al levantarse, todo hecho, la web 100 % funcionando y nada pendiente. Si se acaba el trabajo, más rondas GPT.
-1. [~] Todas las PR pendientes. #1982 (fotos en la carga) fusionada. En vigilancia: #1981 (datos fotos),
-   #1983 (tildes: nombre de pila a mitad de frase), #1984 (fecha de cifras de autor.html estable; causa de que
-   cayera la publicación de #1980), y #1980 (update-branch tras #1983).
+1. [~] Todas las PR pendientes. Fusionadas: #1980, #1981, #1982, #1983, #1984, #1985, #1986, #1988. Abiertas con
+   auto-merge: #1987 (guía + Telegram; 09/12 00:50 contraste #017db8 y prueba sync_refs), #1989 (color por familia
+   de género; v50 + cuadrícula a 320 px), #1990 (semana; publicador/carril/hash de estado). #1892 vetada.
 2. [~] Lista de pendientes hecha, desplegada y probada.
-3. [~] Carga nocturna vigilada en paralelo (reading-catalogue-sync: 3 verdes el 08/12).
-4. [~] Arreglos de fondo, sin parches (#1983 y #1984 cubren clases de fallo).
-5. [ ] Catálogo de libros cerrado (diseño, SEO, posicionamiento, CTA, UX, filtros) con rondas GPT; mejorar lo existente.
-6. [ ] Lo mismo para autores.
-7. [ ] Lo mismo para géneros.
-8. [ ] Menús guía: que se activen siempre al entrar y que haya un botón para volver a abrirlos.
-9. [ ] Textos con Meta/Gemini/Perplexity para acelerar: bucle Meta en 9265; drivers Perplexity y Gemini.
-10. [ ] Diseño atractivo y puntero: buscar repo público de referencia e incorporar matices.
-11. [ ] ¿Nos recomendarán las IA cuando alguien busque un libro? Seguir mejorando (llms.txt, datos estructurados).
-12. [ ] Bots de Telegram/Discord sin duplicar libros: un libro solo en el grupo de su primera etiqueta.
-13. [ ] Botón redondo de Telegram con icono y más CTA/UX visual («la gente no lee, solo ve colores»).
+3. [~] Carga nocturna vigilada (intake 08/12: 3 verdes; la de esta noche aún no había arrancado a las 00:50).
+4. [~] Arreglos de fondo: --sync-refs alcanza builders y plantillas; #clave=valor no es un id; publicador admite la semana.
+5. [~] Catálogo: #1989 (familias de color) y #1990 (semana). Ronda GPT r3: P1 pendientes tras fusionar (géneros
+   rápidos+búsqueda, chips activos, cabecera móvil más baja, respuesta directa bajo el H1, data-estado).
+6. [~] Autores: color por familia en #1989; «empieza por aquí» del autor pendiente (r3 P1).
+7. [~] Géneros: color por familia y próximos en #1989.
+8. [~] Menús guía siempre + botón «?»: #1987.
+9. [~] Textos: bucles Meta y Perplexity (9265), Gemini (429, espera cupo), GPT y Groq x2 activos.
+10. [~] Diseño: familias de color y botón Telegram redondo; repo público de referencia pendiente.
+11. [ ] ¿Nos recomiendan las IA? (llms.txt, datos estructurados).
+12. [x] Bots sin duplicar libros: #1985 fusionada.
+13. [~] Botón redondo de Telegram con icono: #1987.
 
 ## Encargo 08/12 tarde (David: «encárgate de todo, déjalo hecho, rondas con GPT, sin parches ni bandazos»)
 
