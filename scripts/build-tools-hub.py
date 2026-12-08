@@ -257,7 +257,7 @@ def render(data, tools, directories):
   <footer class="site-footer"></footer>
 
   <script defer src="/assets/v1-shell.js?v=41"></script>
-  <script defer src="/assets/analytics-consent-banner.js?v=17"></script>
+  <script defer src="/assets/analytics-consent-banner.js?v=18"></script>
   <script defer src="/script.js?v=202610-launch-34"></script>
   <script src="/assets/herramientas-hub.js?v=20260819-1" defer></script>
 </body>

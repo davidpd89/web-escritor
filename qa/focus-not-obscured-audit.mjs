@@ -39,6 +39,21 @@ export async function auditFocusNotObscured(page, { maxStops = 60 } = {}) {
       }
       return s;
     }
+    // The blocker alone ("button") does not say who covers the focus: name the
+    // nearest fixed/sticky container too, with its data-* hook if it has one.
+    function describeBlocker(el) {
+      let s = describe(el);
+      for (let p = el; p && p !== document.body; p = p.parentElement) {
+        const pos = getComputedStyle(p).position;
+        if (pos !== 'fixed' && pos !== 'sticky') continue;
+        const data = [...p.attributes].find((a) => a.name.startsWith('data-'));
+        if (p !== el) s += ` in ${describe(p)}`;
+        if (data) s += `[${data.name}]`;
+        s += ` (${pos})`;
+        break;
+      }
+      return s;
+    }
     function isVisible(el) {
       const cs = getComputedStyle(el);
       if (cs.visibility === 'hidden' || cs.display === 'none') return false;
@@ -81,15 +96,23 @@ export async function auditFocusNotObscured(page, { maxStops = 60 } = {}) {
         [r.right - pad, r.bottom - pad],
         [(r.left + r.right) / 2, (r.top + r.bottom) / 2],
       ];
-      let hitTarget = false;
-      let blocker = null;
-      for (const [x, y] of points) {
-        const hit = document.elementFromPoint(x, y);
-        if (hit && (hit === el || el.contains(hit) || hit.contains(el))) {
-          hitTarget = true;
-          break;
+      const sample = () => {
+        let blocker = null;
+        for (const [x, y] of points) {
+          const hit = document.elementFromPoint(x, y);
+          if (hit && (hit === el || el.contains(hit) || hit.contains(el))) return { hitTarget: true };
+          if (hit && !blocker) blocker = describeBlocker(hit);
         }
-        if (hit && !blocker) blocker = describe(hit);
+        return { hitTarget: false, blocker };
+      };
+      let { hitTarget, blocker } = sample();
+      if (!hitTarget) {
+        // Fixed UI that moves out of the focus's way (consent banner, guide
+        // notice) may be mid-move when it appeared during the settle wait:
+        // the criterion is the resting state, so sample once more.
+        await new Promise((resolve) => setTimeout(resolve, 150));
+        if (document.activeElement !== el) continue;
+        ({ hitTarget, blocker } = sample());
       }
       if (!hitTarget) {
         failures.push({
