@@ -150,6 +150,9 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
     tapa blanda, 256 páginas. Antes de elegirlo: para quién es y qué formato elegir.»: repite el título y la cola es
     genérica. Cambiar `_own_meta` (build-reading-catalogue.py) afecta a 24 000 fichas y a sus contratos de longitud y
     unicidad: ronda GPT y A/B en una muestra antes. Lo que más pesa es la posición, no el snippet.
+  - [~] Rama `feat/titulo-sin-coletilla` (bd90b72e555, subida, sin PR): `display_title` en title, meta, H1 y migas.
+    Medido en las 20 552 publicadas: cambian 5 393 titles, 0 de más de 75 caracteres, 0 sin autor, 0 repetidos.
+    Abrir cuando haya hueco; anotar la fecha de despliegue para comparar en GSC el grupo con coletilla y el que no.
   - Mapa del sitio: 23 981 impresiones con CTR 0,23 %. «alice walker» 2 393 con 0,13 %.
   - Indexación de 46 URL: 37 indexadas, 7 «Google no reconoce esta URL» (sobre todo autores: mijail-bulgakov,
     elizabeth-strout, lewis-spence, martin-ortega), 2 «Descubierta: sin indexar». Todas en el sitemap, 200 e
