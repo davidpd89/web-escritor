@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { assertProductionRelease } from './production-release-marker.mjs';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -51,11 +52,8 @@ async function fetchRetry(url){
 }
 async function pool(items,n,fn){let i=0;await Promise.all(Array.from({length:n},async()=>{while(true){const k=i++;if(k>=items.length)return;await fn(items[k])}}))}
 
-if(SHA){
-  const r=await fetchRetry(`${ORIGIN}/_release/${SHA}.json?qa_asset_release=1`);
-  assert.equal(r.status,200,'release marker missing');
-  assert.deepEqual(JSON.parse(r.body.toString('utf8')),{schemaVersion:1,sha:SHA},'release marker mismatch');
-}
+// Compara el build de SHA con producción: si otro despliegue lo sustituyó, no hay nada que comparar (08/12).
+if((await assertProductionRelease({origin:ORIGIN,sha:SHA,label:'asset-parity'})||{}).superseded) process.exit(0);
 
 const failures=[],observations=[];
 await pool([...refs.values()],8,async item=>{

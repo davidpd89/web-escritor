@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { assertProductionRelease } from './production-release-marker.mjs';
 
 const O=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const S=(process.env.EXPECTED_RELEASE_SHA||'').trim();
@@ -20,11 +21,8 @@ async function get(path,opts={}){
   }
   throw last;
 }
-if(S){
-  const r=await get(`/_release/${S}.json?qa_format_release=1`);
-  assert.equal(r.status,200,'release marker missing');
-  assert.deepEqual(await r.json(),{schemaVersion:1,sha:S},'release marker mismatch');
-}
+// Compara el build de S con producción: si otro despliegue lo sustituyó, no hay nada que comparar (08/12).
+if((await assertProductionRelease({origin:O,sha:S,label:'format-contract'})||{}).superseded) process.exit(0);
 
 const cases=[
   {path:'/sitemap.xml',type:/\b(?:application|text)\/xml\b/i,body:/<(?:urlset|sitemapindex)\b/i},

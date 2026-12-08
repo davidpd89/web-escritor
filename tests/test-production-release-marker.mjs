@@ -25,4 +25,15 @@ await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`
 tipSha='c'.repeat(40);
 await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,...opt}),/unavailable/);
 srv.close();
+
+// Un solo sitio comprueba el marcador (08/12): seis auditorías lo pedían a mano, sin el caso «sustituido», y un
+// despliegue posterior las ponía en rojo («release marker missing») auditando un SHA que ya no estaba publicado.
+{
+  const fs=await import('node:fs');
+  const path=await import('node:path');
+  const qa=path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/,'$1')),'..','qa');
+  const manual=fs.readdirSync(qa).filter(f=>f.endsWith('.mjs')&&f!=='production-release-marker.mjs')
+    .filter(f=>fs.readFileSync(path.join(qa,f),'utf8').includes('/_release/'));
+  assert.deepEqual(manual,[],`marker fetched by hand (use assertProductionRelease): ${manual.join(', ')}`);
+}
 console.log('PASS production release marker selftest');
