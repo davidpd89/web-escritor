@@ -201,7 +201,7 @@
   }
 
   // WCAG 2.4.11: el aviso fijo no tapa lo que tiene el foco; se aparta fuera de la pantalla (transform, no
-  // visibility, para que siga en el orden de tabulación). Mismo patrón que analytics-consent-banner.js.
+  // visibility, para que siga en el orden de tabulación).
   let apartando = false;
   function recolocarAviso() {
     if (!aviso) return;

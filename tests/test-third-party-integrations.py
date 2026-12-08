@@ -89,6 +89,26 @@ def test_server_side_cannot_claim_browser_host() -> None:
     assert any("server_side no debe declarar browser_hosts" in error for error in errors), errors
 
 
+def retired_manifest() -> dict:
+    manifest = basic_manifest()
+    manifest["integrations"][0].update(status="retired", decision="retired_do_not_reactivate_without_review",
+                                       loading_signatures=["tracker.example.test/tag/"])
+    return manifest
+
+
+def test_retired_provider_cannot_come_back() -> None:
+    """Microsoft Clarity se retiró el 08/12: su host en la CSP o su firma de carga lo traerían de vuelta."""
+    clean = [e for e in MODULE.evaluate(fixture_root(csp_host="other.example.test"), retired_manifest())
+             if "retirado" in e]
+    assert clean == [], clean
+    in_csp = MODULE.evaluate(fixture_root(), retired_manifest())
+    assert any("retirado, pero tracker.example.test sigue en script-src" in e for e in in_csp), in_csp
+    root = fixture_root(csp_host="other.example.test")
+    write(root, "script.js", "load('https://tracker.example.test/tag/x')")
+    loaded = MODULE.evaluate(root, retired_manifest())
+    assert any("retirado, pero script.js lo carga" in e for e in loaded), loaded
+
+
 def test_missing_csp_host_fails() -> None:
     root = fixture_root(csp_host="other.example.test")
     errors = MODULE.evaluate(root, basic_manifest())
@@ -153,6 +173,7 @@ if __name__ == "__main__":
         test_single_loading_path_catches_legacy_duplicate_tag,
         test_single_loading_path_allows_declared_exception,
         test_single_loading_path_ignores_prose_mentions,
+        test_retired_provider_cannot_come_back,
     ]
     for test in tests:
         test()
