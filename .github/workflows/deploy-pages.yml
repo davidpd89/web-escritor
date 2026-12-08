@@ -34,7 +34,10 @@ jobs:
   # De los dos horarios, solo publica el que corresponde a las 00:05 de Madrid (22:05 UTC en verano, 23:05 en
   # invierno), decidido por el cron que disparó y el horario vigente, no por la hora de llegada: un retraso de
   # GitHub no lo pierde y en verano no se publica dos veces. Push y manuales, siempre.
+  # En push y a mano siempre se publica: el job no corre y `build` calcula el día él mismo. Medido el 08/12: con
+  # Actions lleno, este job de 2 s esperaba 4,4 min en cola antes de que `build` pudiera ni pedir runner.
   dia:
+    if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions:
@@ -78,7 +81,8 @@ jobs:
       id-token: write
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     needs: dia
-    if: needs.dia.outputs.seguir == 'true'
+    # `dia` omitido (push o manual) = publicar; programado, solo si `dia` dijo seguir.
+    if: ${{ !cancelled() && (needs.dia.result == 'skipped' || needs.dia.outputs.seguir == 'true') }}
     # La concurrencia va en el build, no en el workflow: un disparo descartado no cancela un despliegue por push.
     concurrency:
       group: pages-build
@@ -102,10 +106,18 @@ jobs:
       # de Madrid de hoy, no con la de los datos del último commit: así el día cambia aunque una noche no haya
       # carga. Toda la cadena (shell, sitemap, Pagefind) para que nada quede del día anterior.
       # La misma acción la usa postdeploy-deep-audit para comparar producción con lo que de verdad se publicó.
+      # El día lo fija `dia` en el disparo programado; en push y a mano, este paso (mismo cálculo).
+      - name: Día de Madrid
+        id: hoy
+        env:
+          DIA_HOY: ${{ needs.dia.outputs.hoy }}
+        shell: bash
+        run: echo "hoy=${DIA_HOY:-$(TZ=Europe/Madrid date +%F)}" >> "$GITHUB_OUTPUT"
+
       - name: Construir como el despliegue (día de Madrid)
         uses: ./.github/actions/construir-como-despliegue
         with:
-          hoy: ${{ needs.dia.outputs.hoy }}
+          hoy: ${{ steps.hoy.outputs.hoy }}
 
       - name: Build public artifact (allowlist-first)
         run: python scripts/build-public-dist.py --out .preview-dist
@@ -154,7 +166,7 @@ jobs:
       # /version.json {sha, hoy}: qué commit y qué día de Madrid están publicados (R5-13, vigilancia del día).
       - name: Stamp exact release identity
         env:
-          CATALOGO_HOY: ${{ needs.dia.outputs.hoy }}
+          CATALOGO_HOY: ${{ steps.hoy.outputs.hoy }}
         run: |
           python scripts/stamp-release-identity.py --out .preview-dist --sha "$GITHUB_SHA" --hoy "$CATALOGO_HOY"
           python scripts/stamp-release-identity.py --check --out .preview-dist --sha "$GITHUB_SHA" --hoy "$CATALOGO_HOY"
@@ -218,6 +230,8 @@ jobs:
   # Mismo entorno que el build (Python, requisitos, Node y lockfile): el árbol «antes» se materializa igual.
   indexnow:
     needs: build
+    # Sin esto heredaría el «skipped» de `dia` (omitido en push) a través de `build`.
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     continue-on-error: true
@@ -331,6 +345,8 @@ jobs:
 
   deploy:
     needs: build
+    # Sin esto heredaría el «skipped» de `dia` (omitido en push) a través de `build`.
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     concurrency:
       group: pages-deploy
       cancel-in-progress: false  # un despliegue a medias no se corta; el siguiente espera
