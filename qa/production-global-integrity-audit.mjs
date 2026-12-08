@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { assertProductionRelease } from './production-release-marker.mjs';
 import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
 import fs from 'node:fs';
 import { sinBloqueCloudflare } from './lib/robots-cloudflare.mjs';
@@ -36,11 +37,8 @@ async function pool(xs,n,fn){
   }));
 }
 
-if(SHA){
-  const r=await get('/_release/'+SHA+'.json');
-  assert.equal(r.status,200,'release marker missing');
-  assert.deepEqual(JSON.parse(r.body),{schemaVersion:1,sha:SHA},'release marker mismatch');
-}
+// Compara el build de SHA con producción: si otro despliegue lo sustituyó, no hay nada que comparar (08/12).
+if((await assertProductionRelease({origin:ORIGIN,sha:SHA,label:'global-integrity-audit'})||{}).superseded) process.exit(0);
 
 const registry=JSON.parse(read('data/content-registry.json'));
 const defs=registry.defaults||{};

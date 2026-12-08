@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { assertProductionRelease } from './production-release-marker.mjs';
 import fs from 'node:fs';
 import { auditUrl, fetchWithBackoff } from './production-fetch.mjs';
 import { expectedPublished, readPublished } from './lib/cover-store-view.mjs';
@@ -94,11 +95,8 @@ async function pool(xs,n,fn){
   }));
 }
 
-if(S){
-  const {r,body}=await get(`/_release/${S}.json`);
-  assert.equal(r.status,200,'release marker missing');
-  assert.deepEqual(JSON.parse(body),{schemaVersion:1,sha:S},'release marker mismatch');
-}
+// Compara el build de S con producción: si otro despliegue lo sustituyó, no hay nada que comparar (08/12).
+if((await assertProductionRelease({origin:O,sha:S,label:'semantic-parity'})||{}).superseded) process.exit(0);
 
 const registry=JSON.parse(read('data/content-registry.json'));
 const defs=registry.defaults||{};

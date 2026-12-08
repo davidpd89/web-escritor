@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { assertProductionRelease } from './production-release-marker.mjs';
 import { chromium } from 'playwright';
 
 const O=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
@@ -17,11 +18,8 @@ async function retryFetch(url){
   }
   throw last;
 }
-if(S){
-  const r=await retryFetch(`${O}/_release/${S}.json?qa_pagefind_release=1`);
-  assert.equal(r.status,200,'release marker missing');
-  assert.deepEqual(await r.json(),{schemaVersion:1,sha:S},'release marker mismatch');
-}
+// Compara el build de S con producción: si otro despliegue lo sustituyó, no hay nada que comparar (08/12).
+if((await assertProductionRelease({origin:O,sha:S,label:'pagefind-search'})||{}).superseded) process.exit(0);
 
 // Durante un deploy Pages puede servir pagefind.js y trozos del índice de versiones distintas
 // (o un 503): la búsqueda devuelve cero resultados o «invalid gzip data». Se repite el audit
