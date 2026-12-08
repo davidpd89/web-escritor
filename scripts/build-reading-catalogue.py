@@ -1849,7 +1849,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     offer=main_offer(b, cached(data,'anchor',lambda:data_anchor(published_books(data))))
     buy_label=amazon_action_label(b)+(' · '+FORMATS[main_format] if main_format else '')+(' · '+money(offer['precio_centimos']) if offer else '')
     buy=format_box(b, anchor=cached(data,'anchor',lambda:data_anchor(published_books(data))))+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')
-    cover=image(b, sizes='(max-width: 600px) 65vw, 400px')
+    cover=image(b, sizes='(max-width: 700px) 32vw, 400px')
     amazon_href = amazon_destination(b)
     if amazon_href:
         cover='<a href="'+esc(amazon_href)+'" aria-label="'+esc(amazon_action_label(b))+': '+esc(b['titulo'])+' (otra pestaña)" target="_blank" rel="sponsored nofollow noopener noreferrer">'+cover+'</a>'
