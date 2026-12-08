@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mundos: 259 (Calle del Aire) está dirigido a lectores de poesía que buscan una obra de Dionisia García en una edición breve. Con 88 páginas, se distingue de las novelas extensas y de los ensayos, por lo que responde menos a quienes prefieren una narración en prosa.",
+      "texto": "Se orienta a lectores de poesía en castellano y a quienes siguen la producción literaria de Dionisia García. Su naturaleza de poemario lo diferencia de las lecturas centradas en una trama novelesca o en el desarrollo de personajes.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una colección de poesía inédita que amplía la producción lírica de Dionisia García. Se inscribe en la trayectoria de una escritora que también ha trabajado el cuento, el aforismo y el ensayo, aunque este volumen pertenece específicamente a su obra poética.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mundos: 259 (Calle del Aire) se ofrece en tapa blanda, con 88 páginas publicadas por Editorial Renacimiento. Su extensión facilita llevar el ejemplar y regresar a sus páginas durante distintas sesiones de lectura en papel.",
+      "texto": "El poemario se presenta en tapa blanda y tiene 88 páginas. Su extensión permite alternar la lectura de poemas individuales con sesiones dedicadas al conjunto del volumen, en un ejemplar de encuadernación flexible.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la expresión poética con 100 poemas para matar el tiempo, de Manuel Vivanco, y 12 sones para 12 poetas, de Anthony Geist y Paco Díez. Frente a estas propuestas de distinta autoría, el volumen de Dionisia García reúne poesía inédita de una única escritora.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b4c1a0e3158dfb5",
+  "fuente_hash": "0b68f3b5aab06989",
   "origen": "chatgpt-web"
 }

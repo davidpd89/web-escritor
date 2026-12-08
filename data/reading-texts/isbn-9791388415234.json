@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La canción del fiordo está orientada a lectores interesados en el romance dentro del cómic y la novela gráfica. Sus 80 páginas ofrecen una extensión breve frente a obras narrativas de varios cientos de páginas; no responde a la búsqueda de una novela extensa centrada en el misterio o la acción.",
+      "texto": "Encaja con lectores juveniles interesados en el romance fantástico, los matrimonios concertados y las leyendas sobre seres feéricos. Se distancia del romance realista y cotidiano al incorporar desapariciones, amenazas sobrenaturales y conflictos ligados a las obligaciones familiares.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una historia de fantasía romántica en formato de novela gráfica, donde la libertad personal constituye el centro del conflicto sentimental. La amenaza sobrenatural añade incertidumbre a las decisiones de una protagonista dividida entre sus sentimientos y la supervivencia económica de su familia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La canción del fiordo se publica en tapa dura, con 80 páginas y edición de Serendipia Editorial. Es un volumen físico que permite conservar y consultar sus páginas directamente, además de entregarlo como regalo sin recurrir a un dispositivo de lectura.",
+      "texto": "La edición en tapa dura reúne 80 páginas, una extensión que permite organizar la lectura en pocas sesiones. La cubierta rígida aporta protección al ejemplar durante su conservación y las sucesivas relecturas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Blood Bank 2 (Distrito Manhwa), de Silb, la combinación de tensión sentimental y amenazas que rodean a sus personajes. La canción del fiordo sitúa esa tensión en un entorno de obligaciones matrimoniales, intereses dinásticos y leyendas feéricas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419819994"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: habla de las fuentes en vez de informar: la fuente",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "21da74ac5771cc6c",
+  "fuente_hash": "163cdeb185b1a194",
   "origen": "chatgpt-web"
 }

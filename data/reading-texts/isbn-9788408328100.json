@@ -4,43 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "9 de noviembre (Bestseller), de Colleen Hoover, se dirige a lectores de romance y narrativa contemporánea. Con 384 páginas, pertenece a la ficción narrativa centrada en este género; no corresponde a quien busque una novela histórica o un libro práctico sobre relaciones personales.",
+      "texto": "9 de noviembre (Bestseller) encaja con lectores adultos que buscan una historia romántica marcada por los encuentros repetidos y el paso del tiempo. También puede interesar a quienes prefieren protagonistas con aspiraciones personales y profesionales; no es una novela centrada en la fantasía, el misterio o la aventura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "9 de noviembre (Bestseller) plantea una relación sentimental condicionada por el paso de los años y una cita que se repite en la misma fecha. La historia combina las aspiraciones de Fallon como actriz de teatro con el deseo de Ben de convertirse en escritor, mientras ambos afrontan los cambios que afectan a sus vidas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "9 de noviembre (Bestseller) se presenta en tapa blanda, concretamente en una edición de bolsillo de Booket. Sus 384 páginas se reúnen en un formato pensado para transportar el libro y leerlo en papel, sin necesitar un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne sus 384 páginas en un libro de bolsillo de Booket, un formato físico manejable para llevar y leer fuera de casa. Es la única edición incluida en los formatos de este título, por lo que la elección se centra en el ejemplar impreso.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "9 de noviembre (Bestseller) puede compararse con All your perfects (Titania fresh) y Finding cinderella (Titania fresh), también escritos por Colleen Hoover. La coincidencia principal es la autoría, mientras que 9 de noviembre (Bestseller) figura como romance y narrativa contemporánea en una edición de bolsillo de Booket, frente a los títulos identificados con Titania fresh.",
+      "texto": "Finding cinderella (Titania fresh), de Colleen Hoover, comparte el punto de partida de un encuentro fortuito que da lugar a una relación amorosa. La diferencia está en que 9 de noviembre (Bestseller) desarrolla el vínculo mediante citas anuales durante varios años, mientras Finding cinderella parte de un encuentro a oscuras entre dos jóvenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "edicion",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410391833",
         "isbn-9788410391826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf63038b76a2a322",
+  "fuente_hash": "3e7c51b8a1c8f2b4",
   "origen": "chatgpt-web"
 }

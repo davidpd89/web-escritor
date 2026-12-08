@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vino y pan: 48 (Narrativa) encaja con lectores adultos que buscan narrativa literaria en castellano y prefieren una obra de cierta extensión. Sus 400 páginas y su clasificación como narrativa contemporánea lo separan de los manuales prácticos y de las lecturas breves.",
+      "texto": "Se dirige a lectores de narrativa literaria interesados en los dilemas políticos, las contradicciones ideológicas y la responsabilidad moral bajo una dictadura. Resulta menos afín a quienes buscan una aventura de persecución centrada exclusivamente en la acción y la supervivencia física.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de ficción política en la que la clandestinidad sirve para explorar las contradicciones entre las convicciones personales y la realidad social. La convivencia del protagonista con campesinos empobrecidos desplaza el conflicto hacia cuestiones de justicia, dignidad y fe.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vino y pan: 48 (Narrativa) puede leerse en tapa blanda o en Kindle. La edición impresa reúne sus 400 páginas en un volumen físico, mientras que Kindle permite llevar la obra en un lector electrónico o dispositivo compatible sin transportar el libro.",
+      "texto": "La edición en tapa blanda contiene 400 páginas y permite señalar pasajes relacionados con los debates políticos y morales de la novela. El formato Kindle facilita continuar la lectura durante los desplazamientos sin transportar el volumen físico y recuperar fragmentos mediante la búsqueda de texto.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vino y pan: 48 (Narrativa) y 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) comparten su orientación hacia la narrativa. La obra de Ignazio Silone tiene 400 páginas, mientras que el título de Andrea Menéndez Faya plantea desde su propio encabezamiento el aprendizaje y la autonomía de sus protagonistas.",
+      "texto": "Dentro de la narrativa literaria, 1+1 Clásicos POP ofrece un punto de comparación por su vinculación con los clásicos. La diferencia está en la autoría: frente a una publicación firmada por Varios autores, Ignazio Silone desarrolla una novela individual centrada en la conciencia moral y el compromiso político.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408246176"
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5ecd26af02d7598",
+  "fuente_hash": "74c54f60e42da11c",
   "origen": "chatgpt-web"
 }

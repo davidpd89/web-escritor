@@ -4,52 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nocilla dream. Edición definitiva (Hispánica) se dirige a lectores adultos interesados en la narrativa contemporánea de Agustín Fernández Mallo. Su clasificación literaria la sitúa fuera de los manuales prácticos y de las lecturas infantiles, por lo que encaja con quien busca una obra narrativa y no un ensayo temático.",
+      "texto": "Encaja con lectores interesados en la narrativa experimental y en las relaciones entre literatura, ciencia y cultura popular. Su construcción fragmentaria puede resultar menos adecuada para quienes buscan una historia cronológica con una trama central claramente delimitada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela propone una lectura discontinua, construida mediante asociaciones entre personajes, lugares, objetos y referencias culturales. En lugar de seguir una sucesión convencional de acontecimientos, invita a establecer relaciones entre fragmentos de procedencia diversa.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Nocilla dream. Edición definitiva (Hispánica) se identifica en su propio título como la edición definitiva de la obra de Agustín Fernández Mallo. Publicada por Alfaguara, pertenece a la colección Hispánica y reúne 216 páginas en castellano con encuadernación en tapa blanda.",
+      "texto": "Alfaguara recupera la novela publicada originalmente en 2006 mediante una edición conmemorativa de su 20.º aniversario. El volumen consta de 216 páginas en tapa blanda e incorpora un prólogo de Laura Férnandez y un epílogo de Agustín Fernández Mallo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formato_edicion",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nocilla dream. Edición definitiva (Hispánica) puede leerse en tapa blanda o en Kindle. La edición impresa reúne 216 páginas y permite conservar un ejemplar físico de Alfaguara; Kindle facilita llevar el texto en un dispositivo compatible sin transportar el volumen. La elección depende de si se prefiere la lectura en papel o en pantalla.",
+      "texto": "La tapa blanda de 216 páginas permite hojear el volumen y regresar a fragmentos anteriores para establecer conexiones. Kindle facilita la lectura en sesiones breves desde dispositivos compatibles, una modalidad que encaja con la organización fragmentaria de la novela.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ángel de la Inteligencia Artificial (Ensayo) y Nocilla dream. Edición definitiva (Hispánica) comparten autor: Agustín Fernández Mallo. La diferencia principal está en el tipo de lectura: el primero se identifica como ensayo y el segundo pertenece a la narrativa contemporánea. La comparación permite elegir entre una obra ensayística y una literaria del mismo escritor.",
+      "texto": "Teoría general de la basura- rústica: (cultura, apropiación, complejidad) (Ensayo) comparte con esta novela de Agustín Fernández Mallo el interés por la cultura y las conexiones entre elementos diversos. La diferencia reside en el planteamiento: aquí esos materiales forman parte de una construcción narrativa fragmentaria, mientras que aquella obra adopta la forma del ensayo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387605919"
+        "isbn-9788418526046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57e49db4c063a3f0",
+  "fuente_hash": "4c554525a96e18f7",
   "origen": "chatgpt-web"
 }

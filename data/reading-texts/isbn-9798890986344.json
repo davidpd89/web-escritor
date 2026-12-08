@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En Construcción. Una Historia Real: Work in Progress se dirige a quienes buscan relatos reales de carácter biográfico y vinculados al ámbito familiar. Sus 288 páginas corresponden a una obra de Devon Rodriguez, no a una novela de fantasía ni a un manual de actividades familiares.",
+      "texto": "En Construcción. Una Historia Real: Work in Progress se dirige a lectores adultos interesados en memorias personales, experiencias familiares difíciles y trayectorias vinculadas al arte. Su contenido aborda situaciones de maltrato, convivencia con personas relacionadas con las drogas y dificultades económicas durante la infancia, por lo que no es una biografía centrada exclusivamente en técnicas de dibujo o pintura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda la infancia de Devon Rodriguez en el South Bronx y la influencia de su entorno familiar en su desarrollo personal. También trata el papel del dibujo y la pintura en su trayectoria, desde sus primeros años hasta su incorporación al mundo de las galerías de arte, con atención a la relación entre experiencias personales y creación artística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Construcción. Una Historia Real: Work in Progress se publica en tapa blanda, con 288 páginas en castellano. Esta edición de Vintage Espanol permite leer el relato en papel y conservarlo como volumen físico; su extensión facilita organizar la lectura en varias sesiones.",
+      "texto": "La tapa blanda reúne 288 páginas de memorias personales y recorrido artístico en un único volumen físico. Es el formato disponible de esta edición de Vintage Espanol, publicada en castellano.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El tiempo que pasa, de Manuel Medina, comparte con En Construcción. Una Historia Real: Work in Progress el interés por las experiencias personales y la memoria. El primero recupera recuerdos infantiles situados en la España de la posguerra, mientras que el segundo se presenta como una historia real de Devon Rodriguez vinculada a las biografías y memorias. Son aproximaciones de distinta autoría al relato de experiencias vitales.",
+      "texto": "Habitar el silencio (Vergara), de Laura Sánchez-Maroto, comparte el carácter testimonial y la atención a experiencias familiares traumáticas durante la infancia. En Construcción. Una Historia Real: Work in Progress aborda esas dificultades desde las memorias de Devon Rodriguez y las relaciona con su desarrollo como artista, mientras que el otro título se presenta como el testimonio de una mujer sobre la violencia sufrida de niña.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788401040580"
+        "isbn-9788410467804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8edf9545364e6931",
+  "fuente_hash": "e34103b6af7c96ba",
   "origen": "chatgpt-web"
 }

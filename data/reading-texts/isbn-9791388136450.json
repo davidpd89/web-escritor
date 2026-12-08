@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de las horas perdidas: Libro del año (Éxitos literarios), de Hayley Gelfuso, se dirige a lectores interesados en aventuras y ciencia ficción. Con 416 páginas, se diferencia de las lecturas breves y de los libros centrados exclusivamente en asuntos cotidianos o realistas.",
+      "texto": "Encaja con lectores de fantasía que disfrutan de los enigmas temporales, las bibliotecas mágicas y los conflictos relacionados con la memoria. Se distancia de la fantasía épica centrada en batallas, pues el peligro surge del control institucional sobre los recuerdos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía especulativa, suspense y romance mediante dos líneas temporales situadas en 1938 y 1965. El elemento sobrenatural convierte los recuerdos de los fallecidos en documentos que pueden conservarse o destruirse, de modo que la investigación del pasado adquiere consecuencias políticas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de las horas perdidas: Libro del año (Éxitos literarios) está disponible en tapa dura y Kindle. La edición física reúne sus 416 páginas en un volumen para conservar o regalar, mientras que Kindle permite leer la misma obra en un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "La tapa dura ofrece 416 páginas en una edición física apropiada para conservar o regalar. Kindle permite llevar la novela completa en un dispositivo móvil y ajustar el tamaño de letra durante las sesiones de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) en la combinación de elementos fantásticos, afectivos y misteriosos. Frente al planteamiento de misterio sobrenatural de aquel título, Hayley Gelfuso construye su conflicto alrededor de los recuerdos manipulados y las alteraciones temporales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409912780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42bdc0d5cb1dbac5",
+  "fuente_hash": "d595c5aef1ddff67",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las mil y una noches (Panorama) encaja con lectores que buscan una obra clásica vinculada a la fantasía y las aventuras. Sus 480 páginas la sitúan entre las lecturas de cierta extensión, por lo que se aleja de los libros breves y de quienes prefieren una obra de no ficción.",
+      "texto": "Se ajusta a lectores interesados en los cuentos tradicionales, las aventuras sobrenaturales y la literatura clásica de transmisión popular. Quienes prefieran una novela con un único conflicto desarrollado de principio a fin encontrarán una estructura diferente, formada por historias enlazadas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se organiza alrededor de cuentos sucesivos unidos por una situación de peligro que convierte la narración en una estrategia de supervivencia. Dentro de ese marco alternan aventuras marítimas, personajes vinculados al poder y episodios sobrenaturales, con el suspense como recurso para mantener abierta la historia principal.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Alma presenta una selección de cuentos en tapa dura, con 480 páginas e ilustraciones de Madalina Andronic. El texto toma como base la versión castellana de Vicente Blasco Ibáñez, elaborada a partir del trabajo de traducción de J. C. Mardrus.",
+      "evidencias": [
+        "editorial",
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las mil y una noches (Panorama) se publica en tapa dura, con 480 páginas en castellano. La edición de Editorial Alma ofrece un volumen físico de extensión considerable, que puede conservarse en una biblioteca personal y utilizarse para sucesivas lecturas.",
+      "texto": "La tapa dura favorece la conservación de este volumen ilustrado de 480 páginas, especialmente si se destina a una biblioteca personal. La organización en cuentos permite distribuir la lectura en sesiones independientes y regresar a determinados episodios sin recorrer nuevamente toda la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Mil Y Un Dias: Cuentos Persas, Indios, Turcos Y Chinos. Ed., Ilustrada... comparte el planteamiento de recopilación ilustrada de narraciones tradicionales. Frente a la diversidad geográfica anunciada en aquel título, este volumen organiza sus cuentos alrededor de la amenaza que pesa sobre la narradora y de su necesidad de mantener interesado al sultán.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781021230836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1009a50e2dcfddc",
+  "fuente_hash": "c8b21cd2030db343",
   "origen": "chatgpt-web"
 }

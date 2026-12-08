@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juegos de estrategia: 116 (Los Versos de Cordelia) se dirige a lectores de poesía contemporánea en castellano. Sus 192 páginas y su pertenencia a una colección de versos lo alejan de quienes buscan una novela narrativa o un ensayo de carácter práctico.",
+      "texto": "Está dirigido a lectores de poesía interesados en las relaciones entre intimidad, naturaleza, conflicto social y experiencia femenina. Su estructura reúne composiciones de distintas etapas creativas, por lo que responde a una búsqueda diferente de la de quienes prefieren una historia con argumento continuo.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen permite seguir la evolución poética de Julia Barella mediante el contraste entre etapas de escritura. Las composiciones de 1975 a 1980 relacionan los afectos con la violencia social, mientras que Cuerpo arrecife desplaza la atención hacia la supervivencia de las mujeres y sus espacios de protección.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juegos de estrategia: 116 (Los Versos de Cordelia) se publica en tapa blanda, con 192 páginas en castellano. El formato físico permite consultar y releer los textos poéticos sin depender de una pantalla, además de conservar el volumen en una biblioteca personal.",
+      "texto": "La tapa blanda contiene 192 páginas de poesía correspondientes a diferentes momentos creativos. Su extensión permite alternar la lectura continuada con sesiones dedicadas a poemas individuales, y el papel facilita señalar imágenes recurrentes y comparar composiciones de distintas etapas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con este volumen el formato de recopilación poética. La particularidad de la obra de Julia Barella reside en reunir etapas distantes de su escritura, lo que permite observar cambios temáticos entre sus composiciones juveniles y las de madurez.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f8acbc90807697a",
+  "fuente_hash": "4b7fb2986da46969",
   "origen": "chatgpt-web"
 }

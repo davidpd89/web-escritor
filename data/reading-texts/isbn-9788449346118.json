@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de tener la razón (El arte de...) está dirigido a lectores adultos interesados en la filosofía y en las cuestiones relacionadas con la argumentación. Su enfoque corresponde a una obra de pensamiento, no a una novela ni a una guía de actividades infantiles.",
+      "texto": "El arte de tener la razón (El arte de...) está dirigido a lectores adultos interesados en la filosofía, la psicología de las relaciones y los mecanismos de la discusión. Su contenido se centra en las estrategias para imponerse durante una conversación, por lo que no es un manual de comunicación centrado exclusivamente en alcanzar acuerdos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El arte de tener la razón (El arte de...) analiza las tácticas argumentativas que aparecen cuando alguien quiere imponerse en una discusión. Arthur Schopenhauer examina recursos como exagerar las ideas del adversario, recurrir a las emociones o desacreditar al interlocutor, relacionando el debate con el orgullo y la vanidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta las 176 páginas de El arte de tener la razón (El arte de...) en una edición física de Ediciones Paidós, adecuada para conservar y consultar. Kindle permite leer el texto en formato digital y transportarlo sin añadir otro volumen a la biblioteca.",
+      "texto": "La tapa dura reúne las 176 páginas de El arte de tener la razón (El arte de...) en un ejemplar físico compacto, apropiado para conservar y consultar. Kindle permite leer la misma obra en dispositivos electrónicos, una alternativa para quienes prefieren llevar sus lecturas en formato digital.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de tener razón: Ediciones icónicas (Penguin Clásicos | Vintage) es la comparación más directa con El arte de tener la razón (El arte de...), pues ambas obras llevan la firma de Arthur Schopenhauer y sus títulos tratan la misma cuestión. La diferencia comprobable está en la edición: la de Ediciones Paidós pertenece a la colección El arte de... y ofrece 176 páginas en tapa dura o Kindle.",
+      "texto": "El arte de tener la razón (El arte de...) comparte autor y tema central con El arte de tener razón: Ediciones icónicas (Penguin Clásicos | Vintage). Ambas ediciones permiten acercarse a la reflexión de Arthur Schopenhauer sobre las discusiones y la argumentación; la comparación resulta especialmente pertinente para quien busca distintas ediciones de un mismo texto filosófico.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491057529"
@@ -39,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76fc2ebe293d7e73",
+  "fuente_hash": "34bf23f37f99d277",
   "origen": "chatgpt-web"
 }

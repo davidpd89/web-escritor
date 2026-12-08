@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Warhammer the horus heresy: Siege OF terra 07 ecos de la ete, de Aaron Dembski-Bowden, se dirige a lectores de ciencia ficción interesados en una obra de 480 páginas. El título la identifica con el número 07 dentro de Siege OF terra. Quien prefiera una novela breve o ajena a la ciencia ficción encontrará un enfoque diferente al que busca.",
+      "texto": "Se dirige a lectores de ciencia ficción interesados en conflictos militares, asedios y situaciones de resistencia extrema. Encaja menos con quienes buscan historias centradas en la exploración espacial o en el funcionamiento de tecnologías futuristas, pues el conflicto presentado parte de una derrota defensiva.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura de ciencia ficción bélica desde una situación de inferioridad militar. La destrucción de las defensas y el estado ruinoso del Palacio Interior establecen un conflicto marcado por la pérdida de posiciones y la supervivencia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Warhammer the horus heresy: Siege OF terra 07 ecos de la ete se publica en tapa blanda, con 480 páginas en castellano. La encuadernación flexible permite manejar un volumen extenso sin la rigidez de una cubierta dura. Es la edición de Minotauro para quien quiera conservar la obra en papel.",
+      "texto": "La edición en tapa blanda de Minotauro contiene 480 páginas. Su encuadernación flexible permite manejar un volumen de esta extensión sin añadir la rigidez propia de las cubiertas duras.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 1984 (edición especial limitada con cantos tintados), de George Orwell, por presentar escenarios de ciencia ficción donde los personajes afrontan circunstancias opresivas. Aaron Dembski-Bowden sitúa el conflicto en una derrota militar, mientras que George Orwell aborda el control de la población mediante la vigilancia del pensamiento.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58557b9387cc5b67",
+  "fuente_hash": "d833378578a0bb78",
   "origen": "chatgpt-web"
 }

@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de cómic interesados en los enfrentamientos armados, las sospechas entre compañeros y las operaciones con objetivos encubiertos. Encaja menos con quienes buscan aventuras de combate con alianzas inequívocas, porque la desconfianza condiciona las decisiones de Leo.",
+      "texto": "Hero organization 03: 3 está dirigido a lectores juveniles interesados en la ciencia ficción, los enfrentamientos armados y los conflictos dentro de organizaciones. La investigación de una posible infiltración y la intervención de un grupo rebelde articulan una trama de acción militar, menos centrada en el romance o en las aventuras cotidianas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina acción militar e intriga mediante un conflicto en el que las lealtades resultan tan importantes como los enfrentamientos. Leo participa en una operación contra fuerzas rebeldes mientras persigue intereses propios que condicionan su actuación frente al enemigo.",
+      "texto": "El manga combina una investigación interna con un conflicto armado entre organizaciones enfrentadas. Leo busca identificar a un posible colaborador infiltrado en su promoción, pero recibe órdenes de combatir a un grupo rebelde y termina intentando establecer contacto con el capitán enemigo durante el enfrentamiento.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 232 páginas en castellano y permite disfrutar de los enfrentamientos mediante las viñetas impresas. Su encuadernación flexible resulta práctica para transportar el ejemplar y reunir físicamente las entregas de la colección.",
+      "texto": "La tapa blanda contiene las 232 páginas de esta entrega en un volumen físico. Es la opción disponible de la edición de Norma Editorial, adecuada para quien prefiere leer el manga en papel en lugar de recurrir a un formato digital o de audio.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hero organization 02: 2 y Hero organization 03: 3 comparten la autoría de Kei Saikawa y Akira Takahashi. La numeración de sus títulos distingue ambas entregas, y el volumen identificado como 03 centra parte de su conflicto en la búsqueda de un colaborador infiltrado y los intereses ocultos de Leo durante una operación militar.",
+      "texto": "Hero organization 02: 2 es otra entrega de la misma colección, firmada también por Kei Saikawa y Akira Takahashi. Frente a otras novelas gráficas de ciencia ficción del catálogo, Hero organization 03: 3 desarrolla su conflicto mediante una investigación de infiltración y un enfrentamiento entre fuerzas armadas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -46,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a14a2f224a43a7a",
+  "fuente_hash": "0786b0786d87580d",
   "origen": "chatgpt-web"
 }

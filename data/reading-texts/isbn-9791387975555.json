@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Salón de belleza (Hispánica), de Mario Bellatin, se dirige a lectores de narrativa contemporánea que buscan una obra breve en castellano. Sus 128 páginas permiten abordar el libro sin la extensión de una novela larga; encaja menos con quien prefiere lecturas extensas.",
+      "texto": "Encaja con lectores de narrativa contemporánea interesados en la vulnerabilidad humana, la enfermedad y la proximidad de la muerte. Su materia narrativa puede resultar incómoda para quienes prefieren ficciones alejadas del deterioro físico y el abandono familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una ficción de carácter reflexivo alrededor de un establecimiento convertido en lugar para morir. El contraste entre la función habitual de un salón de belleza y su nueva finalidad concentra la atención en la fragilidad del cuerpo y el trato dispensado a las personas vulnerables.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salón de belleza (Hispánica) puede leerse en tapa blanda, Kindle o escucharse en audiolibro. La edición física de Alfaguara reúne 128 páginas, mientras que Kindle permite llevar la lectura en un dispositivo y el audiolibro ofrece una alternativa sin necesidad de seguir el texto impreso.",
+      "texto": "Las 128 páginas de la edición en tapa blanda permiten abordar la obra en un volumen breve y facilitan volver sobre determinados pasajes. Kindle ofrece una alternativa para leer en dispositivos electrónicos, mientras que el audiolibro permite seguir el texto mediante la escucha.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra reunida (Hispánica) comparte autoría con Salón de belleza (Hispánica): ambos títulos corresponden a Mario Bellatin. La diferencia para quien consulta el catálogo está en el planteamiento editorial de los títulos: uno se presenta como obra reunida y el otro como un libro individual de narrativa contemporánea.",
+      "texto": "Obra reunida (Hispánica) y Salón de belleza / Beauty Salon comparten la autoría de Mario Bellatin. La primera constituye una opción para ampliar el acercamiento a su producción literaria, mientras que la segunda se presenta bajo una denominación que incorpora el título en inglés.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387975562"
+        "isbn-9791387975562",
+        "isbn-9786073871952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "400599c8c8061c7b",
+  "fuente_hash": "1227b87b21de15b6",
   "origen": "chatgpt-web"
 }

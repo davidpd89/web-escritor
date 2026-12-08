@@ -4,43 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emma: 16 (Club Victoria) se dirige a lectores de narrativa clásica y a quienes buscan obras de Jane Austen en castellano. Sus 544 páginas suponen una lectura extensa, distinta de la novela breve contemporánea; el título la identifica con el número 16 de Club Victoria.",
+      "texto": "Encaja con lectores de clásicos románticos interesados en las convenciones sociales, los malentendidos sentimentales y las relaciones condicionadas por el matrimonio. Su conflicto se construye alrededor de las decisiones personales y las expectativas sociales, no de la acción física o el suspense criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la comedia de costumbres con el conflicto sentimental y la observación de las diferencias sociales. La posición privilegiada de Emma Woodhouse permite examinar las contradicciones entre la libertad personal y las normas matrimoniales que condicionan a otras mujeres.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Emma: 16 (Club Victoria) cuenta con una edición en tapa dura de 544 páginas, publicada por Ediciones Invisibles. La cubierta rígida aporta protección a un volumen extenso y resulta apropiada para conservarlo en una biblioteca personal o entregarlo como regalo físico.",
+      "texto": "La edición en tapa dura de Ediciones Invisibles contiene 544 páginas y está pensada como volumen físico independiente. La encuadernación rígida aporta protección durante la conservación en una biblioteca personal y las sucesivas relecturas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma: 16 (Club Victoria) comparte autoría con Orgullo y prejuicio. Edición ilustrada, de Jane Austen, y ambas pertenecen a su narrativa clásica. La diferencia editorial es concreta: Emma se presenta en tapa dura dentro de Club Victoria, mientras que la otra obra se identifica expresamente como edición ilustrada.",
+      "texto": "Emma (Biblioteca Jane Austen) y Emma (Pocket) presentan la misma novela de Jane Austen bajo denominaciones editoriales diferentes. La edición de Club Victoria se distingue por ofrecer el texto en un volumen de tapa dura con 544 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
+        "titulo",
         "formatos_disponibles",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388220203",
-        "isbn-9788467070835"
+        "isbn-9788408304982",
+        "isbn-9791387752606",
+        "isbn-9788491057345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7828d37eaec48e9a",
+  "fuente_hash": "9072dbc332ce30b4",
   "origen": "chatgpt-web"
 }

@@ -3,31 +3,43 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "como_se_utiliza",
-      "texto": "La lectura incorpora solapas como elemento de interacción con el libro, dentro de una colección concebida para iniciarse en la lectura. El misterio anunciado en el título proporciona el hilo narrativo, mientras que las 40 páginas delimitan la extensión de esta entrega.",
+      "modulo": "para_quien",
+      "texto": "Está pensado para lectores infantiles desde los 6 años que disfrutan de los enigmas, el humor y las aventuras ambientadas en el colegio. La historia incorpora una búsqueda relacionada con un pulpo desaparecido y una posible trampa; por su planteamiento y extensión, no está dirigida a quienes buscan novelas juveniles largas o misterios adultos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee manipulando las solapas que acompañan la narración y siguiendo las pistas del misterio. Sus 40 páginas utilizan letra de imprenta y presentan una aventura protagonizada por los alumnos del Circo Poltroni; al final, el libro incluye un premio.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 40 páginas de La Escuela del Circo 02 - El misterio de la señora Enigma en una edición física de Editorial el Pirata. Es una presentación manejable para alternar la lectura del misterio con la interacción mediante las solapas anunciadas en el título.",
+      "texto": "La tapa blanda reúne las 40 páginas de la historia y permite manipular las solapas durante la lectura. Es una edición física con letra de imprenta, pensada para seguir las pistas y participar en la actividad del libro; no se ofrecen otros formatos para este título.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abre el misterio 1 - El robo de las croquetas comparte con este libro el planteamiento de un enigma dentro de la literatura infantil. Mientras Carlos G. Gurpegui parte de la desaparición de unas croquetas, Max Olivetti sitúa el misterio en una escuela de circo e incorpora solapas a la lectura.",
+      "texto": "«Abre el misterio 1 - El robo de las croquetas», de Carlos G. Gurpegui, comparte el planteamiento de una investigación infantil alrededor de un suceso desconcertante. En La Escuela del Circo 02 - El misterio de la señora Enigma, de Max Olivetti, la búsqueda conduce a los protagonistas hasta el desierto para intentar recuperar a un pulpo; el otro título parte de la desaparición de unas croquetas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427256644"
@@ -36,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1348df462c31b9cf",
+  "fuente_hash": "5fd105b44431d2b1",
   "origen": "chatgpt-web"
 }

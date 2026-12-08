@@ -4,28 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El niño (MAXI), de Fernando Aramburu, se dirige a lectores de narrativa contemporánea y novela histórica. Sus 272 páginas permiten identificar su extensión antes de elegirlo; no responde a la búsqueda de un manual práctico ni de una obra centrada en la fantasía.",
+      "texto": "El niño (MAXI), de Fernando Aramburu, está dirigido a lectores adultos interesados en historias familiares, memoria y consecuencias humanas de acontecimientos reales. Su argumento gira alrededor de la muerte de varios niños en un accidente escolar y del duelo que atraviesa una familia, por lo que no se orienta a quienes buscan una lectura ligera o de entretenimiento.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El niño (MAXI), de Fernando Aramburu, aborda una tragedia colectiva desde la experiencia íntima de quienes sufren sus consecuencias. La narración alterna la perspectiva del abuelo, el testimonio de la madre y una reconstrucción de lo ocurrido a la familia, con atención a los cambios psicológicos y personales que provoca el duelo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El niño (MAXI) se ofrece en tapa blanda, Kindle y audiolibro. La edición física de Maxi-tusquets es un libro de bolsillo de 272 páginas, mientras que Kindle permite leerlo en dispositivos compatibles y el audiolibro ofrece una alternativa de escucha para quien prefiere no seguir el texto impreso.",
+      "texto": "La tapa blanda reúne sus 272 páginas en una edición de bolsillo, manejable para la lectura habitual y para llevar fuera de casa. Kindle permite acceder al texto en formato digital, mientras que el audiolibro ofrece la posibilidad de seguir la historia escuchándola.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El niño (Andanzas), también de Fernando Aramburu, comparte con El niño (MAXI) el accidente ocurrido en el País Vasco y sus consecuencias sobre una familia. Ambas referencias corresponden a la misma obra, pero esta ficha identifica expresamente la edición de bolsillo Maxi-tusquets, con 272 páginas. Patria (edición 10 aniversario con cantos tintados) (Andanzas), del mismo autor, permite ampliar la comparación dentro de su catálogo de novelas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411074445",
+        "isbn-9788411078153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72757dc1482b51df",
+  "fuente_hash": "4d0f966eac6e35fb",
   "origen": "chatgpt-web"
 }

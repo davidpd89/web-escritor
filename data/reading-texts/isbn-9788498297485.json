@@ -4,26 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta guía se dirige a lectores interesados en la escalada y en las actividades al aire libre en Gredos. Su contenido se centra en 50 escaladas, por lo que se aleja de los libros de pasatiempos, los juegos de lógica y otras actividades de ocio realizadas en interiores.",
+      "texto": "Está dirigida a personas adultas que practican escalada y buscan itinerarios en el entorno de Gredos. La selección contempla distintos niveles y combina vías con anclajes fijos y opciones de autoprotección, por lo que interesa tanto a quienes buscan recorridos equipados como a quienes contemplan la escalada con material propio. No está orientada a lectores que buscan una guía general de senderismo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Gredos, 50 escaladas es una guía de itinerarios de escalada en el entorno de Gredos. Raúl Lora del Cerro reúne vías que ha recorrido personalmente y describe recorridos de distintos niveles, con anclajes fijos o alternativas de autoprotección. También aborda las características de la roca, el interés técnico de las vías y el entorno de las paredes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa blanda reúne 176 páginas en castellano y está publicada por Ediciones Desnivel, S. L. El formato físico permite consultar las 50 escaladas de Gredos durante la planificación de las actividades y transportar el ejemplar junto al material de lectura habitual.",
+      "texto": "La tapa blanda reúne sus 176 páginas en un volumen físico que puede consultarse durante la preparación de las salidas y conservarse como referencia. Es el formato disponible para quienes prefieren llevar una guía impresa y revisar los itinerarios sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena comparte con la guía de Raúl Lora del Cerro el carácter práctico y su relación con actividades de ocio. Se diferencian por su contenido: la primera aborda juegos colaborativos y convivencia, mientras que la obra de Raúl Lora reúne itinerarios de escalada, características de las vías y opciones de autoprotección en Gredos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9aafff4e6e89641",
+  "fuente_hash": "8a3f25393c958d5c",
   "origen": "chatgpt-web"
 }

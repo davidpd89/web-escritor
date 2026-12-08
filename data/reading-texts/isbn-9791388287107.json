@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro me hizo pensar en ti (VR), de Libby Page, encaja con lectores de romance y narrativa contemporánea que buscan una novela de extensión considerable. Sus 440 páginas la alejan de las lecturas breves y su clasificación temática no responde a quien busque principalmente fantasía o divulgación histórica.",
+      "texto": "Encaja con lectores de narrativa contemporánea interesados en el duelo, las relaciones afectivas y la recuperación de la autonomía personal. Se aleja de las novelas románticas centradas exclusivamente en la formación de una pareja.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de transformación personal organizada alrededor de doce libros distribuidos a lo largo de un año. Las experiencias de la protagonista fuera de su entorno habitual permiten abordar la convivencia entre el recuerdo de su marido y la posibilidad de establecer nuevos vínculos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este libro me hizo pensar en ti (VR) puede leerse en tapa blanda o Kindle. La edición física de Vera contiene 440 páginas y permite conservar o regalar el volumen; Kindle ofrece la misma obra en formato digital para leerla en dispositivos compatibles sin cargar con el ejemplar impreso.",
+      "texto": "La tapa blanda permite disfrutar de las 440 páginas en papel y conservar el ejemplar en la biblioteca personal. La edición Kindle facilita la lectura durante desplazamientos sin cargar con el volumen físico.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, y Este libro me hizo pensar en ti (VR) permiten explorar propuestas narrativas de distintas autoras. La particularidad de la novela de Libby Page reside en la reconstrucción emocional tras una pérdida matrimonial mediante un calendario de lecturas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387871673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "256405c2e12bebdf",
+  "fuente_hash": "f41644824aebe6c4",
   "origen": "chatgpt-web"
 }

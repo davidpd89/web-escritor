@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario de cocina está pensado para lectores interesados en la gastronomía y en las referencias relacionadas con el mundo culinario. Su enfoque temático lo diferencia de los libros centrados en recetas saludables o en el análisis especializado del vino, por lo que no responde necesariamente a quien busca un recetario para cocinar paso a paso.",
+      "texto": "Diccionario de cocina, de Alejandro Dumas, está dirigido a lectores interesados en la gastronomía, la historia culinaria y la literatura del siglo XIX. Reúne recetas, anécdotas y referencias sobre el arte de cocinar; su contenido también incluye explicaciones históricas y pasajes biográficos, por lo que no se limita a quienes buscan instrucciones prácticas de cocina.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Diccionario de cocina, de Alejandro Dumas, combina recetas con anécdotas gastronómicas, episodios biográficos y referencias a la cultura culinaria. La edición selecciona materiales de la obra original e incluye una introducción sobre la historia de la cocina; sus entradas distinguen mediante mayúsculas los alimentos e ingredientes y mediante minúsculas las recetas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aporta una cubierta más resistente para conservar y consultar Diccionario de cocina, mientras que la tapa blanda ofrece una alternativa física más flexible. Con 220 páginas, ambas opciones reúnen el mismo título de Alejandro Dumas en papel; la elección depende de si se prioriza la resistencia de la cubierta o la flexibilidad del ejemplar.",
+      "texto": "La tapa dura ofrece una encuadernación más resistente para consultar sus 220 páginas y conservar el diccionario en la biblioteca. La tapa blanda permite acceder al mismo contenido en un volumen físico de menor rigidez, una alternativa para la lectura habitual y la consulta de recetas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario de cocina, de Alejandro Dumas, comparte con Atlas mundial del café: Exploración, análisis y disfrute del café, del grano a la elaboración (GASTRONOMIA), de James Hoffmann, el interés por la cultura gastronómica y sus productos. El primero reúne recetas, recuerdos y conocimientos culinarios; el segundo concentra su temática en el café, desde el grano hasta su preparación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387934064",
+        "isbn-9788419043559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f86158f3cc1947d2",
+  "fuente_hash": "10dcddc807f1f529",
   "origen": "chatgpt-web"
 }

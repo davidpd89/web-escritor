@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788425375415",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apartamento 3B (Ficción), de Carolina Moura, está dirigido a lectores que buscan ficción romántica. Su adscripción al romance lo diferencia de quienes prefieren relatos ajenos a las relaciones sentimentales; el título identifica además una obra de ficción, no un ensayo.",
+      "texto": "Encaja con lectores de romance que disfrutan de las relaciones marcadas por la desconfianza y los secretos personales. Se aleja de las historias sentimentales en las que el pasado de los protagonistas apenas condiciona la relación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina el desarrollo de una relación sentimental con la incertidumbre sobre la identidad de su protagonista. El conflicto nace de la contradicción entre el deseo de establecer nuevos vínculos y la necesidad de proteger una vida construida bajo otro nombre.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece sus 320 páginas en un ejemplar físico, adecuado para quien prefiere leer sin depender de una pantalla. Kindle permite llevar Apartamento 3B (Ficción) en formato digital y leerlo en un dispositivo compatible. Ambos formatos están disponibles.",
+      "texto": "La edición en tapa blanda reúne las 320 páginas de la novela en un volumen físico. El formato Kindle permite continuar la lectura desde el móvil o un lector electrónico sin transportar el ejemplar.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por las relaciones sentimentales con 9 de noviembre (Bestseller), de Colleen Hoover. Mientras esta última presenta una relación entre un escritor y su musa, la novela de Carolina Moura centra el conflicto en una identidad oculta y las consecuencias de establecer nuevos vínculos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce4d870776adde95",
+  "fuente_hash": "a6c5f860173c2030",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Warhammer Age of Sigmar. La guía visual definitiva está dirigida a quienes buscan una obra de consulta sobre ese universo y prefieren las guías visuales. Por su clasificación como guía y referencia, responde menos a quien desea una novela de aventuras con una trama narrativa.",
+      "texto": "Está pensado para jugadores, modelistas, coleccionistas y aficionados que desean conocer el trasfondo de Warhammer Age of Sigmar, tanto si empiezan como si ya conocen su universo. Su contenido documental y fotográfico responde a una necesidad diferente de la lectura de una novela de fantasía o del aprendizaje mediante ejercicios prácticos de modelismo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Documenta los Reinos Mortales mediante información sobre sus ejércitos, personajes, criaturas y territorios. Combina fotografías de miniaturas en alta resolución con ilustraciones y explicaciones del trasfondo de las distintas facciones. Su carácter oficial vincula el contenido con el propio estudio responsable del universo de Warhammer.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Warhammer Age of Sigmar. La guía visual definitiva se publica en tapa dura y reúne 288 páginas en castellano. El formato físico permite tenerla a mano como volumen de consulta y colocarla en una estantería junto a otras guías de referencia.",
+      "texto": "La tapa dura reúne 288 páginas y resulta adecuada para un volumen destinado a consultas repetidas y a formar parte de una colección. La encuadernación rígida protege el contenido fotográfico e ilustrado durante su almacenamiento y permite consultar las imágenes junto a las propias miniaturas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dungeons & Dragons. El libro de los dragones, de Michael Witwer, comparte el formato de guía ilustrada dedicada a un universo fantástico, pero concentra su contenido en los dragones y adopta la perspectiva narrativa de Tiamat y Bahamut. Phil Kelly y Jordan Green ofrecen una visión más amplia de su universo mediante la documentación de facciones, escenarios y personajes, acompañada de fotografías de miniaturas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241838099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45c82f9b95a04e8b",
+  "fuente_hash": "894154b8df7ad0db",
   "origen": "chatgpt-web"
 }

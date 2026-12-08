@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lacrima: El agua no olvida (Literatura), de Lucien Arcan, encaja con lectores interesados en el misterio y la narrativa contemporánea. Sus 312 páginas plantean una lectura de extensión media; quien busque fantasía o una obra centrada en el humor encontrará aquí una orientación de género distinta.",
+      "texto": "Encaja con lectores de misterio criminal que disfrutan interpretando símbolos y relacionando investigaciones actuales con acontecimientos antiguos. La muerte violenta de un menor y las referencias al sacrificio pueden resultar incómodas para quienes prefieren intrigas policiales de contenido menos perturbador.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina una investigación policial con un enigma histórico de carácter ritual. La resolución del crimen exige interpretar documentos y símbolos mesoamericanos, de modo que el misterio depende tanto de las pesquisas criminales como de la reconstrucción del pasado.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lacrima: El agua no olvida (Literatura) se publica en tapa blanda, con 312 páginas en castellano. Esta edición de Erasmus Ediciones permite leer en papel y conservar el ejemplar en una biblioteca personal; por su extensión, resulta razonable repartir la lectura entre varias sesiones.",
+      "texto": "Sus 312 páginas en tapa blanda permiten distribuir la investigación en varias sesiones de lectura. El ejemplar físico facilita volver a pasajes anteriores para comprobar conexiones entre las pistas policiales, los documentos antiguos y los símbolos que articulan el misterio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alarcón y el caso protestante comparte el planteamiento de un caso vinculado a referencias religiosas. La particularidad de Lacrima: El agua no olvida (Literatura) reside en combinar una investigación criminal contemporánea con la interpretación de códices mesoamericanos y conexiones históricas entre España y México.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca5d08791bb36f71",
+  "fuente_hash": "bf99522886f3df8e",
   "origen": "chatgpt-web"
 }

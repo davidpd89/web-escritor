@@ -4,26 +4,67 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En esta ciudad turgente está dirigido a lectores de poesía en castellano. Sus 86 páginas ofrecen una extensión breve dentro de este género, mientras que quienes busquen una novela de trama continuada encontrarán aquí una propuesta literaria de otra naturaleza.",
+      "texto": "En esta ciudad turgente se dirige a lectores adultos interesados en la poesía sobre identidad, memoria, vínculos personales y pertenencia a un lugar. Su escritura parte de experiencias urbanas y afectivas, por lo que se distancia de quienes buscan narrativa argumental, poesía exclusivamente formal o textos de carácter técnico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En esta ciudad turgente es un poemario que examina cómo influyen los espacios habitados en la identidad y los recuerdos personales. Cecilia Taboada Palafox recorre referencias a Madrid, Valencia y Perú, y las relaciona con experiencias de amor, amistad, familia y convivencia entre lo individual y lo colectivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El volumen publicado por La Consentida Editorial el 15 de noviembre de 2026 consta de 86 páginas, está escrito en castellano y se presenta con encuadernación de tapa blanda. Incluye dibujos de Jorge Romero y un prólogo de Miguel Sánchez Santamaría que acompaña el trabajo poético de Cecilia Taboada Palafox.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En esta ciudad turgente se presenta en tapa blanda, con 86 páginas. Es una edición en papel de extensión reducida, que permite transportarla y volver a sus páginas sin necesidad de manejar un libro voluminoso.",
+      "texto": "La tapa blanda reúne los 86 páginas de En esta ciudad turgente en un volumen físico de extensión breve. Es una edición que permite conservar el poemario, consultar sus ilustraciones y releer poemas de forma independiente, sin necesidad de seguir una narración continua.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En esta ciudad turgente puede compararse con 100 poemas para matar el tiempo, de Manuel Vivanco, porque ambos títulos se sitúan en el terreno de la poesía. La diferencia está en el enfoque que anuncian: Cecilia Taboada Palafox centra su poemario en la ciudad, la identidad y los vínculos afectivos, mientras que el libro de Manuel Vivanco se presenta como una colección de 100 poemas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e61a4c6932dfc75a",
+  "fuente_hash": "5556154687ef3463",
   "origen": "chatgpt-web"
 }

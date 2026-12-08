@@ -1,31 +1,62 @@
 {
   "id": "isbn-9791388002045",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La maldición del amor verdadero -edición especial ilustrada (#Fantasy), de Stephanie Garber, se orienta a lectores de fantasía que buscan una edición con ilustraciones. Sus 336 páginas corresponden a una obra de extensión media; por género y presentación, se aleja de quien prefiera narrativa realista sin elementos fantásticos.",
+      "texto": "Encaja con lectores juveniles de fantasía romántica interesados en los cuentos de hadas que esconden engaños y amenazas. Al cerrar una trilogía, resulta menos adecuada para quien busca una historia independiente sin acontecimientos previos que condicionen las relaciones entre sus personajes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina fantasía de inspiración principesca con un conflicto sentimental marcado por los secretos y la manipulación. La relación matrimonial de Evangeline Fox y la amenaza contra Jacks convierten la confianza y el desconocimiento del pasado en elementos centrales del conflicto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La presencia de ilustraciones y la encuadernación rígida distinguen esta edición especial publicada por Puck en noviembre de 2026. Sus 336 páginas en castellano recogen el cierre de Érase una vez un corazón roto, trilogía escrita por Stephanie Garber.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "formato_edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La maldición del amor verdadero -edición especial ilustrada (#Fantasy) puede elegirse en tapa dura o Kindle. La tapa dura corresponde a la edición especial ilustrada de Puck, con 336 páginas, y permite conservarla como volumen físico; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "texto": "La tapa dura permite conservar la edición especial ilustrada como objeto físico de colección o regalo. Kindle facilita llevar la novela en un dispositivo compatible y ajustar el tamaño de letra, sin cargar con el volumen impreso de 336 páginas.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos (SIREN FANTASY) ofrece otro título de fantasía cuyo planteamiento titular relaciona los vínculos personales con la traición. La diferencia es que la novela de Stephanie Garber cierra una trilogía y sitúa su conflicto amoroso dentro de un matrimonio condicionado por secretos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fdf6bfee95a69f7",
+  "fuente_hash": "183d37dd4c48a325",
   "origen": "chatgpt-web"
 }

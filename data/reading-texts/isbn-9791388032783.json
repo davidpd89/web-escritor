@@ -4,28 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Champán: Una historia burbujeante: 466 (Libros del Tiempo) está dirigido a quienes buscan una lectura sobre el champán desde el ámbito gastronómico y del ocio. El libro de Becky Sue Epstein tiene 152 páginas y, por su enfoque temático, se diferencia de los manuales de cocina general o de la narrativa de ficción.",
+      "texto": "Champán: Una historia burbujeante: 466 (Libros del Tiempo) encaja con lectores adultos interesados en la historia de las bebidas, la cultura gastronómica y el mundo del vino. También se dirige a quienes quieren conocer aspectos de conservación y consumo, más que a quienes buscan un recetario o una guía centrada exclusivamente en la cocina.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Champán: Una historia burbujeante: 466 (Libros del Tiempo) reúne historia, conocimientos científicos y orientaciones prácticas sobre los vinos espumosos. Sus 152 páginas recorren la evolución de estas bebidas desde sus primeros antecedentes hasta los viñedos modernos e incluyen explicaciones sobre las burbujas, la conservación y las técnicas de consumo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Champán: Una historia burbujeante: 466 (Libros del Tiempo) se ofrece en tapa dura y Kindle. La edición física de 152 páginas permite conservarlo como volumen de consulta gastronómica o regalarlo, mientras que Kindle facilita la lectura digital de la obra de Becky Sue Epstein sin transportar el libro impreso.",
+      "texto": "La tapa dura ofrece una edición física de 152 páginas, apropiada para conservar y consultar un libro de historia gastronómica. Kindle permite acceder al mismo contenido desde el móvil o un lector electrónico, sin necesidad de transportar el ejemplar físico.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Recetas con historia (GASTRONOMIA), de James Winter, comparte el interés por relacionar la gastronomía con su pasado. Mientras ese título plantea cuestiones sobre el origen de los nombres de los platos, Champán: Una historia burbujeante: 466 (Libros del Tiempo) concentra su recorrido histórico en los vinos espumosos y añade explicaciones científicas y pautas de conservación y consumo.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387934224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16d01465c383bc56",
+  "fuente_hash": "8ebcb1a9265eb100",
   "origen": "chatgpt-web"
 }

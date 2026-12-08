@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Después del grito: 009 (Vdb Teatro Negro) se dirige a lectores interesados en publicaciones relacionadas con el teatro y las artes. Sus 100 páginas ofrecen una extensión reducida; por su identificación con una colección teatral, se aparta de las lecturas centradas en divulgación científica o historia general.",
+      "texto": "Encaja con lectores de teatro interesados en el terror cósmico y los conflictos psicológicos. Queda lejos de quienes prefieren historias de suspense sin componentes sobrenaturales o buscan una lectura ajena a la violencia institucional.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura teatral de terror ambientada en una institución psiquiátrica donde se producen desapariciones nocturnas. La amenaza sobrenatural comparte protagonismo con el cuestionamiento de la autoridad y los límites entre cordura y locura.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Después del grito: 009 (Vdb Teatro Negro) cuenta con una edición en tapa blanda de 100 páginas. El formato permite transportarlo con facilidad y mantener el volumen junto a otras publicaciones teatrales, tanto para una lectura seguida como para consultas posteriores.",
+      "texto": "La edición en tapa blanda tiene 100 páginas y permite abordar la obra en un volumen de extensión reducida. El soporte físico facilita las anotaciones durante el análisis teatral y la consulta de pasajes concretos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito teatral con 1936: 278 (Teatro) y Adolescentes. Antología de obras breves teatrales. Frente a la autoría colectiva de esos títulos, Francisco de los Ríos firma una obra individual centrada en el horror sobrenatural y la represión.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410060739",
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b606f7d10f695969",
+  "fuente_hash": "1eed1970b40eab2b",
   "origen": "chatgpt-web"
 }

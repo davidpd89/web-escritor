@@ -1,33 +1,45 @@
 {
   "id": "isbn-9791388415227",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un viernes cualquiera, de Miguel Domínguez Palomares, encaja con lectores interesados en el ensayo, el desarrollo personal y el ámbito jurídico. Sus 112 páginas ofrecen una extensión breve dentro de esas materias. No está orientado específicamente a quienes buscan una novela de aventuras o un tratado jurídico de gran extensión.",
+      "texto": "Encaja con lectores interesados en las relaciones humanas, los conflictos cotidianos y la comprensión de realidades ajenas. Se aleja de las preferencias de quienes buscan aventuras extraordinarias o una trama centrada exclusivamente en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura coral construida alrededor de cuatro historias conectadas mediante la lluvia. Las experiencias de sus personajes permiten observar situaciones ordinarias desde perspectivas diferentes, con la empatía como elemento común.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un viernes cualquiera se presenta en tapa dura, con 112 páginas en castellano. La encuadernación rígida resulta apropiada para conservar el ejemplar en una biblioteca personal o entregarlo como regalo. Serendipia Editorial publica esta edición física.",
+      "texto": "La edición en tapa dura reúne 112 páginas en un volumen de extensión reducida. Su encuadernación favorece la conservación del ejemplar y resulta adecuada para quienes desean incorporarlo a su biblioteca personal o regalarlo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1 el interés por las experiencias humanas en entornos cotidianos. Mientras aquella obra parte de una decisión familiar relacionada con la adopción, Miguel Domínguez Palomares distribuye la atención entre cuatro historias conectadas por una circunstancia meteorológica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467983074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5829f9b3bbbc228d",
+  "fuente_hash": "306428d0b595e6e0",
   "origen": "chatgpt-web"
 }

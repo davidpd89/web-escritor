@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788428576161",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teología de santa Teresa de Lisieux, doctora de la Iglesia (Caminos) se dirige a lectores interesados en la teología cristiana y las figuras religiosas. Por su enfoque en la espiritualidad y la memoria biográfica, se aleja de las lecturas centradas en asuntos históricos o personales ajenos a la religión.",
+      "texto": "Se orienta a lectores interesados en la espiritualidad cristiana, el pensamiento teológico y la figura de Teresa de Lisieux. Su atención a los escritos y las ideas religiosas de la carmelita lo distingue de las biografías centradas exclusivamente en reconstruir acontecimientos personales.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Teología de santa Teresa de Lisieux, doctora de la Iglesia (Caminos) se publica en tapa blanda, con 166 páginas en castellano. Esta edición de Editorial San Pablo permite consultar y señalar pasajes en papel sin recurrir a un dispositivo de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Combina el recorrido biográfico de Teresa de Lisieux con el análisis de su pensamiento religioso. Juan José Llamedo González estudia la confianza, la misericordia y el significado espiritual de las acciones cotidianas, incorporando poemas de la propia carmelita para examinar su experiencia.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 166 páginas e incorpora poemas de Teresa de Lisieux junto al estudio de su pensamiento. El volumen permite alternar la lectura del análisis teológico con la consulta de los textos poéticos y realizar anotaciones sobre ambos contenidos.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez, comparte el interés por la reflexión teológica cristiana, aunque aborda la adopción desde una perspectiva bíblica y pastoral. Juan José Llamedo González estudia la espiritualidad a partir de la trayectoria, las ideas y los poemas de Teresa de Lisieux.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387625535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8e406e4b3c33367",
+  "fuente_hash": "a25ad2aea6c9c730",
   "origen": "chatgpt-web"
 }

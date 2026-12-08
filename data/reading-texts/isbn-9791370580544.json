@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca conan. conan el barbaro 24 se dirige a lectores de cómic interesados en las historias de Conan el bárbaro y en colecciones numeradas. El título lo identifica como el n.º 24, por lo que encaja menos con quien busca una obra independiente o prefiere la narrativa sin ilustraciones.",
+      "texto": "Está dirigido a lectores adultos de cómic fantástico y de aventuras interesados en las historias de Conan y en las colecciones clásicas del personaje. Su propuesta se aleja de quienes buscan narrativa juvenil contemporánea o cómics infantiles, pues pertenece a una colección de aventuras de fantasía.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Este volumen reúne seis entregas de Conan the Barbarian, con relatos de aventuras y fantasía protagonizados por el personaje. Continúa el trabajo de Bruce Jones, Val Mayerik y John Buscema dentro de una colección dedicada al universo de Conan.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Biblioteca conan. conan el barbaro 24 se presenta en tapa blanda de tipo bunko, con 160 páginas en castellano. Es una opción física para leer y conservar junto a otros volúmenes de la colección, con una extensión delimitada para organizar la lectura.",
+      "texto": "La tapa blanda (Bunko) contiene 160 páginas y recopila los números 139-144 de Conan the Barbarian. Su extensión permite reunir seis entregas en un solo volumen físico, pensado para seguir la colección en papel.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca marvel 146. el poderoso thor 16 comparte con Biblioteca conan. conan el barbaro 24 el formato de colección numerada de cómics y la participación de John Buscema. La diferencia está en el personaje que identifica cada título: Thor en el primero y Conan el bárbaro en el segundo.",
+      "texto": "Biblioteca marvel 146. el poderoso thor 16, de Stan Lee, John Romita Sr., Neal Adams y John Buscema, comparte con Conan la aventura fantástica protagonizada por un héroe de cómic y la participación de John Buscema. La diferencia está en sus universos: el primero gira alrededor de Thor y el segundo desarrolla las aventuras de Conan.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370582159"
@@ -37,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6df5983027c2eb6e",
+  "fuente_hash": "488d1237217a9502",
   "origen": "chatgpt-web"
 }

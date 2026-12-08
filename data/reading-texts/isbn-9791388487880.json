@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mis 100 novias que me quieren mogollon mogollon 16 está dirigido a quienes leen cómic y novela gráfica y buscan un volumen identificado con el número 16. Sus 200 páginas en castellano responden a ese formato de lectura; no está planteado como una novela convencional de prosa continua.",
+      "texto": "Encaja con lectores de cómic que disfrutan del humor romántico y las historias protagonizadas por estudiantes. La intervención de una divinidad amorosa y la acumulación de rechazos sentimentales lo distancian de las historias de pareja centradas en situaciones realistas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una comedia romántica en formato de cómic con elementos sobrenaturales. Rentaro Aijo acumula 100 rechazos sentimentales durante su vida, una circunstancia que introduce el humor mediante la exageración. Su encuentro con el Dios del Amor incorpora una dimensión fantástica a la historia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mis 100 novias que me quieren mogollon mogollon 16 se publica en tapa blanda, en una edición bunko de Ivrea. Sus 200 páginas forman un volumen físico que puede incorporarse a una colección de cómics, prestarse o leerse en papel, sin necesidad de utilizar un dispositivo electrónico.",
+      "texto": "Ivrea publica este volumen en tapa blanda de tipo Bunko, con 200 páginas en castellano. Este formato permite seguir la colección mediante ejemplares físicos manejables y conservar la disposición de las viñetas durante la lectura.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alya a veces me susurra en ruso 9 (Shônen - Alya) comparte el ambiente estudiantil y las complicaciones amorosas. La obra de Rikito Nakamura y Yukiko Nozawa añade un componente sobrenatural mediante la aparición del Dios del Amor y construye su situación inicial alrededor de 100 rechazos sentimentales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791043309670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f55b19175a8ebade",
+  "fuente_hash": "28a1a0ff06cdba81",
   "origen": "chatgpt-web"
 }

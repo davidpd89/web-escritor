@@ -4,41 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Eyre | Charlotte Brontë | Colección Grandes Autores de la Literatura Gredos se dirige a lectores de clásicos literarios con componentes románticos. Sus 952 páginas plantean una lectura extensa, menos ajustada a quien busca una novela breve o un romance contemporáneo.",
+      "texto": "Encaja con lectores de clásicos interesados en la independencia femenina, las relaciones sentimentales y las desigualdades sociales. Resulta menos adecuado para quienes buscan una historia romántica breve centrada exclusivamente en la pareja.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Jane Eyre | Charlotte Brontë | Colección Grandes Autores de la Literatura Gredos se presenta en tapa dura y reúne 952 páginas en castellano. Este volumen de RBA Coleccionables permite conservar la obra en un único ejemplar físico, aunque su extensión supone más peso para transportarlo que el de una edición breve.",
+      "modulo": "encaje_documentado",
+      "texto": "El volumen combina narrativa romántica, análisis psicológico y crítica social mediante las novelas Jane Eyre y Shirley. La primera aborda la autonomía personal frente a las convenciones sociales, mientras que la segunda incorpora las tensiones laborales de una sociedad industrial.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne ambas novelas en un volumen de 952 páginas con estampaciones doradas. Su encuadernación favorece la conservación y el uso como pieza de colección, aunque la extensión hace menos cómodo transportarlo a diario.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jane Eyre (edición especial con sobrecubierta troquelada) (La biblioteca de los libros prohibidos) (Ficción crossover) comparte con esta edición la obra de Charlotte Brontë. La diferencia identificable está en la presentación: aquella destaca una sobrecubierta troquelada, mientras que Jane Eyre | Charlotte Brontë | Colección Grandes Autores de la Literatura Gredos pertenece a la colección de Gredos y se publica en tapa dura.",
+      "texto": "Jane Eyre (Colección Alfaguara Clásicos) comparte con este volumen la novela de Charlotte Brontë que da nombre a ambas ediciones. La diferencia de contenido está en la incorporación de Shirley al volumen de Gredos, que amplía la lectura hacia los conflictos laborales y sociales.",
       "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788427259782"
+        "isbn-9788419688132",
+        "isbn-9788427259782",
+        "isbn-9788491055266",
+        "isbn-9788491056027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5239bdc90108148",
+  "fuente_hash": "4060ea971b926cb2",
   "origen": "chatgpt-web"
 }

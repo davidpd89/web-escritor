@@ -4,34 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al cine interesados en el diseño visual y los procesos de producción cinematográfica. Quienes busquen una novela de ciencia ficción o un cómic narrativo encontrarán, en cambio, materiales relacionados con la realización de una película.",
+      "texto": "El arte y el alma de Dune. Parte tres se dirige a lectores interesados en el diseño cinematográfico, el arte conceptual y los procesos creativos del cine. También encaja con seguidores de Dune que quieran consultar storyboards, fotografías del rodaje y materiales relacionados con el trabajo de Denis Villeneuve y sus equipos.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura visual centrada en la elaboración de la última película de la trilogía cinematográfica de Dune. Los bocetos conceptuales, las fotografías y los guiones gráficos permiten examinar distintas fases del trabajo creativo, con atención a la colaboración entre el director y su equipo.",
+      "texto": "Es un libro de arte cinematográfico centrado en la tercera parte de Dune dirigida por Denis Villeneuve. Reúne arte conceptual, storyboards y fotografías del rodaje, además de mostrar el trabajo de los equipos creativos y el proceso de construcción visual de la película.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas de contenido dedicado a la producción cinematográfica. El soporte impreso permite detenerse en las fotografías y los diseños conceptuales, alternando la lectura con la consulta de los materiales visuales.",
+      "texto": "La tapa blanda reúne sus 240 páginas en una edición física de Norma Editorial. Es la opción disponible para consultar las imágenes y los materiales de producción en papel, especialmente cuando se quiere conservar el volumen junto a otros libros de arte cinematográfico.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte y el alma de Dune parte 2 comparte con este volumen el interés por la dimensión artística de Dune. La diferencia está en la entrega cinematográfica que identifica cada título: este libro se concentra en la tercera parte y en el trabajo creativo correspondiente al cierre de la trilogía.",
+      "texto": "El arte y el alma de Dune parte 2, de Tanya Lapointe, Stefanie Broos, es el título más cercano para comparar ambos volúmenes: comparten el universo de Dune y el interés por su dimensión artística. La diferencia está en la parte de la historia que aborda cada libro, ya que este volumen corresponde a la tercera parte y el otro a la segunda.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467964530"
@@ -40,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7cde3c75666d86b",
+  "fuente_hash": "e0819e99b4279361",
   "origen": "chatgpt-web"
 }

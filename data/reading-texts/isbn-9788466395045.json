@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de romance interesados en la serie Cincuenta sombras de E.L. James. El título lo identifica como el n.º 2, por lo que no responde a la búsqueda de una historia presentada como entrega inicial o independiente.",
+      "texto": "Se dirige a lectores adultos de romance erótico interesados en relaciones marcadas por el deseo, los secretos personales y las dificultades emocionales. Encaja menos con quienes buscan historias sentimentales sin contenido sexual o relaciones alejadas de los conflictos intensos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es la segunda entrega de una trilogía romántica con un componente erótico central. El conflicto gira alrededor de la reconciliación sentimental, el peso de las experiencias anteriores y las decisiones que condicionan la continuidad de la relación.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de bolsillo de 592 páginas, pensada para llevar el libro en papel sin recurrir a una encuadernación rígida. Kindle permite leer esa misma obra en un dispositivo electrónico o en el móvil, sin transportar el volumen físico.",
+      "texto": "La edición de bolsillo permite leer sus 592 páginas en papel y conservar el volumen junto al resto de la trilogía. Kindle resulta más manejable para llevar una novela de esta extensión en el móvil o en un lector electrónico.",
       "evidencias": [
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cincuenta sombras liberadas (Cincuenta sombras 3) (Best Seller | Ficción) comparte autoría con esta entrega: ambas son de E.L. James. La diferencia está en su posición dentro de la serie, ya que los títulos las identifican como los números 3 y 2, respectivamente.",
+      "texto": "Cincuenta sombras de Grey (Cincuenta sombras 1) (Best Seller | Ficción) constituye el comienzo de la misma trilogía de E.L. James. Cincuenta sombras liberadas (Cincuenta sombras 3) (Best Seller | Ficción) ofrece su desenlace, mientras que esta segunda entrega desarrolla la reconciliación y los conflictos pendientes de la relación.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788466395038",
         "isbn-9788466395021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57456c531eda711a",
+  "fuente_hash": "d492c98f9ae8ca79",
   "origen": "chatgpt-web"
 }

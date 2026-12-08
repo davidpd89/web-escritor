@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viñetas 10: Robots RAM & ROM se orienta a lectores de cómic y novela gráfica juvenil interesados en los robots. Su clasificación también lo vincula al arte y el diseño, de modo que responde mejor a una búsqueda de narrativa visual que a la de un manual técnico de robótica.",
+      "texto": "Encaja con lectores juveniles interesados en las historietas humorísticas y en personajes que reflejan emociones reconocibles. La presencia de robots responde a una propuesta de identificación personal más que a una exploración técnica de la robótica.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta combina narración gráfica y humor mediante personajes robóticos que experimentan sentimientos humanos. Las situaciones representadas buscan establecer una conexión entre las experiencias de estos personajes y las del lector.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Viñetas 10: Robots RAM & ROM se publica en tapa blanda, con 220 páginas en castellano. La edición impresa permite recorrer las páginas y volver a las viñetas anteriores, una forma de lectura vinculada al cómic y la novela gráfica.",
+      "texto": "La edición en tapa blanda contiene 220 páginas de narración gráfica. El soporte impreso permite recorrer las viñetas en su disposición original y alternar sesiones de lectura con consultas posteriores de las páginas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crecer es bonito (Sarah's Scribbles 5) (Biblioteca Sarah Andersen) comparte con la obra de Salmarina el lenguaje de las historietas. La diferencia está en que Sarah Andersen incorpora contenido sobre su proceso creativo, mientras que Salmarina utiliza personajes robóticos para representar emociones humanas mediante el humor.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388220555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "361d0fc441d1fe05",
+  "fuente_hash": "ac6cd57ff91d12c6",
   "origen": "chatgpt-web"
 }

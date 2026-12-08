@@ -4,52 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Fiódor Dostoyevski se dirige a lectores adultos interesados en los clásicos literarios y la narrativa de fondo psicológico. Por su extensión de 700 páginas, encaja menos con quienes buscan una lectura breve o un primer acercamiento de pocas sesiones.",
+      "texto": "Encaja con lectores de clásicos literarios interesados en la psicología, los dilemas morales y las consecuencias de las decisiones individuales. Se aleja de las preferencias de quienes buscan una novela policiaca centrada en resolver un asesinato.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura psicológica en la que importa más la conciencia del protagonista que el descubrimiento del culpable. El conflicto de Rodión Raskólnikov enfrenta sus convicciones intelectuales con la responsabilidad moral de sus actos y la posibilidad del perdón.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos) se distingue por el acabado tintado de los bordes de sus páginas y la encuadernación en tapa dura. Alianza Editorial presenta esta edición en castellano con 700 páginas.",
+      "texto": "La edición especial de Alianza Editorial presenta el clásico en castellano, con encuadernación en tapa dura y cantos tintados. Sus 700 páginas forman un volumen concebido también como objeto de colección.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
-        "edicion",
-        "idioma"
+        "idioma",
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 700 páginas de Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos) en un volumen físico con cantos tintados, apropiado para conservar en una biblioteca. Kindle permite llevar esa lectura extensa en un dispositivo electrónico sin transportar el volumen impreso.",
+      "texto": "La tapa dura conserva el acabado de los cantos tintados y ofrece una presentación física adecuada para regalo o biblioteca personal. Kindle facilita la lectura de una obra de 700 páginas durante desplazamientos, sin cargar con el volumen impreso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El doble comparte autoría con Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos), pues ambas obras pertenecen a Fiódor Dostoyevski. También puede compararse con El pequeño héroe por esa misma autoría, aunque la edición de Crimen y castigo se distingue aquí por sus 700 páginas y sus cantos tintados.",
+      "texto": "El doble comparte autor, ambientación urbana en San Petersburgo y atención a la soledad del individuo, aunque centra su conflicto en la inseguridad y la desconfianza. Noches blancas: Edición ilustrada por Nuria Riaza (Especial (Ilustrados)) aborda el deseo amoroso, frente al peso de la culpa y la responsabilidad moral de esta novela.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388472152",
-        "isbn-9791388472176"
+        "isbn-9791370094409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d281cf303045379d",
+  "fuente_hash": "03b17a5070e281c7",
   "origen": "chatgpt-web"
 }

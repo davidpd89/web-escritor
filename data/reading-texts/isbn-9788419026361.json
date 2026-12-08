@@ -4,40 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos interesados en la poesía y su historia, especialmente en las publicaciones literarias vinculadas a Santo Domingo entre 1943 y 1947. Por su carácter de facsímil y sus 408 páginas, se orienta más a la consulta histórica y literaria que a una antología breve de poemas.",
+      "texto": "Encaja con lectores interesados en las revistas literarias, el surrealismo y las relaciones culturales entre Europa y América. Su naturaleza documental responde menos a quien busca un poemario contemporáneo de autor único o una introducción práctica a la escritura de versos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición facsimilar de Ulises consta de 408 páginas en castellano y tapa blanda. El volumen forma parte del trabajo investigador de Eva Valcárcel sobre Eugenio Granell y la presencia del surrealismo en República Dominicana, con especial atención a la actividad de la revista entre 1943 y 1947.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La poesía sorprendida aborda una propuesta poética vinculada al hombre universal y situada en Santo Domingo, República Dominicana, entre 1943 y 1947. Su presentación dentro de FACSIMILES relaciona la materia literaria con la recuperación de documentos de una época concreta, en un volumen de 408 páginas.",
+      "texto": "Examina la relación entre creación literaria, vanguardias artísticas y resistencia cultural frente a la dictadura de Rafael Leónidas Trujillo. La revista reunió aportaciones de escritores como Juan Ramón Jiménez y André Breton, representativas del intercambio intelectual entre distintos ámbitos lingüísticos y geográficos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ulises publica esta obra en tapa blanda, con 408 páginas en castellano. El formato permite manejar físicamente un volumen de carácter histórico y poético, útil para consultar sus páginas y conservarlo junto a otras ediciones facsimilares.",
+      "texto": "La tapa blanda ofrece un soporte físico para consultar las 408 páginas de esta recuperación facsimilar. Su carácter documental permite recorrer el volumen por colaboradores y textos, además de utilizarlo como material de consulta durante el estudio de las vanguardias literarias.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mediodía: Revista de Sevilla. 1926-1933 (FACSIMILES), de José María Barrera López, comparte el enfoque histórico y literario de esta edición facsimilar. Ambas obras se diferencian por su contexto geográfico y temporal: una se sitúa en Sevilla y la otra en Santo Domingo entre 1943 y 1947.",
+      "texto": "Mediodía: Revista de Sevilla. 1926-1933 (FACSIMILES), de José María Barrera López, comparte el interés por recuperar publicaciones literarias históricas. La diferencia reside en el ámbito cultural: aquella revista se vincula a un grupo literario sevillano, mientras que la edición de Eva Valcárcel documenta la colaboración internacional alrededor del surrealismo en República Dominicana.",
       "evidencias": [
+        "autores",
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419026354"
@@ -46,6 +55,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8d43f35d188b149",
+  "fuente_hash": "eb85b3d16d85c71a",
   "origen": "chatgpt-web"
 }

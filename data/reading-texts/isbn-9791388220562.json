@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crecer es un mito (Sarah's Scribbles 1) (Biblioteca Sarah Andersen) encaja con lectores adultos interesados en el humor gráfico sobre la vida cotidiana, la introversión y las relaciones personales. Sus situaciones giran alrededor de las inseguridades y contradicciones de la adultez, por lo que puede no encajar con quien busque una narración de aventuras o una trama continua.",
+      "texto": "Encaja con lectores adultos que disfrutan del humor gráfico sobre la introversión, las inseguridades físicas y las relaciones personales. Su estructura de tiras cómicas se aleja de lo que busca quien prefiere una novela gráfica con una trama extensa y continuada.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura fragmentada mediante viñetas humorísticas de dibujo sencillo. Los conflictos surgen de pequeñas incomodidades sociales, contradicciones personales y hábitos cotidianos. Es la primera recopilación de Sarah's Scribbles, centrada en las dificultades de desenvolverse en la edad adulta.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,31 +20,20 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Crecer es un mito (Sarah's Scribbles 1) (Biblioteca Sarah Andersen) presenta una recopilación de viñetas independientes basadas en situaciones cotidianas. Sarah Andersen aborda mediante el humor cuestiones como la imagen corporal, la introversión y las relaciones personales en la vida adulta, con una narración construida a partir de escenas breves.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura reúne 112 páginas de historietas en un volumen pensado para la lectura visual. Su extensión permite leerlo en sesiones cortas, mientras que la encuadernación rígida protege las páginas durante las consultas y relecturas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 112 páginas de viñetas en un volumen físico de lectura ágil y consulta ocasional. Es el formato disponible para quien prefiera conservar el cómic en papel o regalar una recopilación ilustrada.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Crecer es bonito (Sarah's Scribbles 5) (Biblioteca Sarah Andersen), de Sarah Andersen, comparte autora, serie y formato de recopilación de historietas con este primer volumen. La quinta entrega incorpora además una mirada al proceso creativo de la dibujante, mientras que Crecer es un mito (Sarah's Scribbles 1) (Biblioteca Sarah Andersen) reúne algunas de sus viñetas más conocidas.",
+      "texto": "Crecer es bonito (Sarah's Scribbles 5) (Biblioteca Sarah Andersen) pertenece a la misma serie de historietas de Sarah Andersen. Frente a esta primera recopilación dedicada a las contradicciones de la adultez, aquel volumen incorpora nuevas tiras y contenido relacionado con el trabajo creativo de la dibujante.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -46,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "846d3f8edff85076",
+  "fuente_hash": "70cebdfdcc750ce1",
   "origen": "chatgpt-web"
 }

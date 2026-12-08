@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valientes FC: Un Equipo de Locos (Montena) se dirige al público infantil y juvenil interesado en lecturas relacionadas con el ocio y el desarrollo personal. Sus 160 páginas y la referencia a un equipo en el título lo distinguen de los libros centrados exclusivamente en actividades manuales o recetas.",
+      "texto": "Está dirigido a lectores infantiles aficionados al fútbol que disfrutan de las historias de compañerismo, competición y humor. Encaja menos con quienes buscan ejercicios para mejorar su técnica deportiva, pues el centro de la aventura es la formación de un equipo.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se plantea como una lectura narrativa en la que el fútbol sirve de escenario para los conflictos entre personajes. Los entrenamientos, las dificultades para reunir jugadores y los enigmas que surgen durante la competición forman parte de la aventura.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Valientes FC: Un Equipo de Locos (Montena) está disponible en tapa blanda y Kindle, con una extensión de 160 páginas. La edición física de Montena permite tener el libro en papel, mientras que Kindle facilita leerlo desde un dispositivo compatible sin transportar el ejemplar.",
+      "texto": "La tapa blanda contiene 160 páginas y resulta manejable para llevar la lectura en la mochila. La edición Kindle permite continuar la historia en un lector electrónico o en un dispositivo móvil sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el fútbol y el humor infantil con 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados). Mientras este último reúne chistes, la obra de Reysa y Rudagoni desarrolla una aventura centrada en las dificultades de formar un equipo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419085665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a38f377c83efa45",
+  "fuente_hash": "a2d247f11295d868",
   "origen": "chatgpt-web"
 }

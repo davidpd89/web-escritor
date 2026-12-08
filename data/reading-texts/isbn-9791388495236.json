@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atelier OF Witch hat special stories encaja con lectores de cómic interesados en las publicaciones de Kamome Shirahama y en historias vinculadas a Atelier OF Witch hat. Su presentación como special stories lo distingue de los volúmenes numerados de la colección; no responde a la búsqueda de una novela extensa en prosa.",
+      "texto": "Atelier OF Witch hat special stories está dirigido a lectores de manga interesados en la magia, los dragones y las historias protagonizadas por personajes de este universo. Reúne varias aventuras independientes, con situaciones que incluyen desapariciones, encargos mágicos y operaciones encubiertas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen reúne tres historias breves ambientadas en un mundo de magia, con distintos grupos de personajes y conflictos. Sus argumentos incluyen la búsqueda de Qifrey, un encargo relacionado con un dragón plateado y una operación secreta motivada por el hallazgo de un objeto mágico ilegal.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atelier OF Witch hat special stories cuenta con una edición en tapa dura de 144 páginas publicada por Milky Way Ediciones. La encuadernación rígida resulta apropiada para conservar esta publicación junto a otros volúmenes de Kamome Shirahama y para regalarla en formato físico.",
+      "texto": "La tapa dura reúne las 144 páginas en una edición física de extensión breve. La primera edición incluye un marcapáginas de regalo y ha sido revisada íntegramente por Kamome Shirahama, dos características que distinguen esta presentación del volumen.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "autores",
-        "edicion"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atelier OF Witch hat special stories comparte autoría con Atelier 05 OF Witch hat ED. Grimorio vol 5, ambos de Kamome Shirahama. El primero se presenta como una publicación de historias especiales, mientras que el segundo lleva numeración en su título.",
+      "texto": "«Atelier 05 OF Witch hat ED. Grimorio vol 5» comparte autora y universo narrativo con Atelier OF Witch hat special stories. Mientras aquel título se centra en la confianza de Coco hacia su maestro tras conocer su pasado, este volumen reúne tres relatos con búsquedas, dragones y una operación relacionada con objetos mágicos ilegales.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41fc05bafe60dce0",
+  "fuente_hash": "d476e1fb20f10ade",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Porgy: 33 (Empero) se dirige a lectores de narrativa contemporánea que prefieren obras de extensión contenida. Sus 220 páginas ofrecen una alternativa a los volúmenes más extensos, aunque no responde a quien busca específicamente manuales técnicos o libros de consulta.",
+      "texto": "Encaja con lectores interesados en la narrativa social y en la representación literaria de la discapacidad. El interés por la convivencia, la desigualdad económica y la pertenencia comunitaria lo distancia de las lecturas centradas en la aventura o la acción.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de carácter social en la que las circunstancias personales del protagonista condicionan sus vínculos con los demás. La discapacidad física y la precariedad económica forman parte de una reflexión narrativa sobre la pertenencia a una comunidad.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta publicación de Ediciones Cinca presenta por primera vez la novela en español desde su aparición original en 1925. Sus 220 páginas incorporan una introducción y una traducción realizadas por Guillermo López Gallego.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Porgy: 33 (Empero) cuenta con una edición en tapa blanda de 220 páginas publicada por Ediciones Cinca. Este formato permite transportar el libro para leer durante los desplazamientos y guardarlo en una estantería sin necesitar el espacio de una encuadernación rígida.",
+      "texto": "El volumen en tapa blanda reúne la novela y su introducción en 220 páginas. El formato permite consultar el texto introductorio durante la lectura y facilita transportar el ejemplar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Porgy: 33 (Empero) y 1+1 Clásicos POP ofrecen dos posibilidades de acercamiento a la narrativa literaria. El primero recupera una novela publicada en 1925 por DuBose Heyward, mientras que el segundo reúne una autoría colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5db12c85e1a925fc",
+  "fuente_hash": "24628eab67a81694",
   "origen": "chatgpt-web"
 }

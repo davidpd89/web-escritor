@@ -4,26 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bosque de héroes y mitos: Donde nacen las leyendas (Montaigne) se dirige a lectores interesados en mitos, historia y cuestiones relacionadas con la religión y la espiritualidad. Sus 304 páginas lo alejan de una introducción muy breve; encaja menos con quien busca un manual práctico de cocina o una aventura deportiva.",
+      "texto": "Está dirigido a lectores adultos interesados en la mitología, la historia cultural y las representaciones del héroe en la literatura y otros medios. También se dirige a quienes disfrutan relacionando relatos clásicos con personajes del cómic y el cine, pero no a quienes buscan una novela de aventuras protagonizada por un héroe.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Luis Alberto de Cuenca estudia la figura del héroe como representación recurrente de aspiraciones humanas y culturales. El ensayo relaciona mitología, historia, literatura popular, cine y cómic, siguiendo las transformaciones de ese arquetipo a través de distintas épocas y tradiciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bosque de héroes y mitos: Donde nacen las leyendas (Montaigne) se publica en tapa blanda, con 304 páginas en castellano. Esta encuadernación permite llevar el libro en papel y leerlo por partes, sin el volumen rígido de una edición de tapa dura.",
+      "texto": "La tapa blanda contiene las 304 páginas de Bosque de héroes y mitos: Donde nacen las leyendas (Montaigne) en una edición física. Su extensión permite consultar el ensayo por partes o seguir sus conexiones entre personajes y tradiciones culturales en papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor) comparte con Bosque de héroes y mitos: Donde nacen las leyendas (Montaigne) el interés por explorar tradiciones culturales e históricas. Se diferencian en el objeto de estudio: el libro de Luis Alberto de Cuenca se ocupa del imaginario heroico, mientras que el título de Serge Hutin aborda la alquimia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b749dd8d14edec1",
+  "fuente_hash": "6f29a125a9642a13",
   "origen": "chatgpt-web"
 }

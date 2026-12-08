@@ -4,52 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en el misterio y el thriller, con una extensión de 560 páginas. Por su clasificación temática y longitud, se aleja de quienes buscan lecturas infantiles o narraciones breves.",
+      "texto": "Se dirige a lectores interesados en el espionaje internacional, las conspiraciones gubernamentales y las investigaciones criminales vinculadas al poder político. Encaja menos con quienes prefieren misterios domésticos o tramas centradas exclusivamente en las relaciones sentimentales.",
       "evidencias": [
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un thriller geopolítico en el que una investigación criminal puede tener consecuencias internacionales. La colaboración entre agentes de distintos servicios de inteligencia incorpora un conflicto personal a una trama dominada por las operaciones encubiertas y la amenaza de guerra.",
+      "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de La caza del ejecutor: Edición limitada a precio especial (Colección Especial) pertenece al sello Booket y se presenta en tapa dura. Publicada el 11 de noviembre de 2026, reúne 560 páginas en castellano y se identifica como una edición limitada dentro de la Colección Especial.",
+      "texto": "Esta edición de la Colección Especial de Booket reúne 560 páginas en un volumen de tapa dura escrito en castellano. Publicada el 11 de noviembre de 2026, corresponde al ISBN 9788467084382.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 560 páginas de esta edición de Booket en un volumen físico, apropiado para colocar en una biblioteca o regalar. El audiolibro ofrece la alternativa de escuchar la obra durante desplazamientos o actividades que no requieren atención visual.",
+      "texto": "La tapa dura permite consultar y releer las 560 páginas, algo práctico para seguir una investigación con numerosos escenarios internacionales. El audiolibro facilita continuar la historia durante desplazamientos o actividades que impiden sostener un ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1001 Maneras de matarte, de Lourdes Tello, ofrece otra opción relacionada con el crimen y la muerte, frente al enfoque de misterio y thriller de La caza del ejecutor: Edición limitada a precio especial (Colección Especial). Estuche de Vicente Vallés (ESPASA NARRATIVA) comparte la autoría de Vicente Vallés, pero se presenta como un estuche en lugar de una edición individual en tapa dura.",
+      "texto": "Estuche de Vicente Vallés (ESPASA NARRATIVA) comparte autor y el interés por los mecanismos ocultos del poder. Esta novela concentra la lectura en la persecución de un asesino relacionado con operaciones internacionales de inteligencia, mientras que el estuche ofrece una presentación conjunta de obras del escritor.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias",
-        "edicion"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467084474",
-        "isbn-9791399038118"
+        "isbn-9788467084474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4607ff93bfa07cd8",
+  "fuente_hash": "6c236d809fca7b16",
   "origen": "chatgpt-web"
 }

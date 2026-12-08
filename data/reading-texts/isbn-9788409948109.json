@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sostener el silencio (Trilogía del silencio) encaja con lectores de narrativa contemporánea que prefieren obras breves en castellano. Sus 159 páginas lo alejan de las novelas extensas, mientras que la referencia a una trilogía en el título puede interesar a quienes buscan libros relacionados entre sí.",
+      "texto": "Se dirige a lectores de narrativa contemporánea interesados en las jerarquías profesionales, los dilemas éticos y el desgaste psicológico. Encaja menos con quienes buscan una historia dominada por la acción, pues el conflicto gira alrededor de las relaciones de poder y la responsabilidad individual.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de conflicto psicológico e institucional ambientada en el ámbito universitario. Constituye la segunda entrega de la trilogía iniciada con Aprender a callar y examina las consecuencias personales de tolerar conductas abusivas dentro de una estructura profesional.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sostener el silencio (Trilogía del silencio) cuenta con una edición en tapa blanda de 159 páginas, publicada por Ediciones Zalba. Es un volumen físico breve, fácil de transportar y guardar, que permite conservar en papel esta entrega identificada por su título con una trilogía.",
+      "texto": "La tapa blanda presenta una novela de 159 páginas, una extensión manejable para alternar la lectura con otras actividades. El formato físico también permite conservar esta segunda entrega junto a los demás volúmenes de la trilogía.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1+1 Clásicos POP comparte con este libro el carácter literario, aunque figura bajo una autoría colectiva. La obra de Sara Zalba Beisti presenta una propuesta de autoría individual integrada en una trilogía sobre el silencio, la autoridad y la responsabilidad personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b048de935caf7807",
+  "fuente_hash": "bca7e89c64a1a409",
   "origen": "chatgpt-web"
 }

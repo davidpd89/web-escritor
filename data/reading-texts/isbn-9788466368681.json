@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788466368681",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lecciones de liderazgo creativo se dirige a lectores adultos interesados en el liderazgo, la creatividad aplicada a la dirección y el ámbito empresarial. Su enfoque profesional lo aleja de quienes buscan una novela o una guía centrada en hábitos personales ajenos al trabajo.",
+      "texto": "Encaja con profesionales, responsables de equipos y lectores interesados en el liderazgo dentro del ámbito empresarial. La experiencia personal de Robert Iger sirve de base al contenido, por lo que responde menos a quien busca un tratado académico de economía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,42 +13,54 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de Lecciones de liderazgo creativo pertenece a Penguin Bolsillo y se presenta en castellano. Reúne 288 páginas en una publicación de bolsillo con tapa blanda, una combinación que permite identificarla frente a presentaciones de distinta encuadernación o extensión.",
+      "texto": "La edición limitada de Penguin Bolsillo presenta la obra de Robert Iger en formato de bolsillo y tapa blanda. Publicada en septiembre de 2025, reúne 288 páginas en castellano con una presentación física orientada a facilitar su transporte.",
       "evidencias": [
         "titulo",
         "editorial",
+        "autores",
         "edicion",
-        "idioma",
+        "formato_edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El liderazgo creativo y la dirección empresarial constituyen los ejes del libro. Robert Iger desarrolla estas cuestiones a partir de su propia trayectoria al frente de una empresa, combinando la perspectiva autobiográfica con la reflexión sobre la gestión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar el libro durante desplazamientos o llevarlo a reuniones y sesiones de trabajo sin recurrir a un dispositivo electrónico. Es una opción física para quienes prefieren marcar pasajes sobre liderazgo y recuperar después las ideas que quieran revisar.",
+      "texto": "Con 288 páginas en tapa blanda y presentación de bolsillo, el volumen resulta manejable para alternar su lectura con la actividad profesional. La edición física permite marcar los pasajes sobre liderazgo que el lector quiera recuperar posteriormente.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "categorias",
+        "edicion",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anticiparse al futuro: Pensamiento estratégico y liderazgo anticipador comparte con Lecciones de liderazgo creativo el interés por la dirección, pero sitúa el pensamiento estratégico y la anticipación en primer plano. Acierta (Best Seller | No Ficción), de Brian Tracy, ofrece otra referencia de no ficción, con un planteamiento distinto al relato de experiencia empresarial de Robert Iger.",
+      "texto": "Atrevi2: Emprendedores en primera persona comparte el interés por la experiencia empresarial narrada desde una perspectiva personal. Buffett: La construcción de un capitalista (IMPULSA) aborda la trayectoria de un inversor, mientras que Robert Iger centra su relato en el liderazgo creativo y la dirección de una empresa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788466379427",
-        "isbn-9791387813437"
+        "isbn-9789569986949",
+        "isbn-9788411005630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7628e25e5dc1edf0",
+  "fuente_hash": "0867681934d1772f",
   "origen": "chatgpt-web"
 }

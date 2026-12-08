@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucrecia: La hermosura no contada de mi violador: 47 (Letra Bastarda), de Rodrigo García Marina, se dirige a lectores de poesía que buscan obras centradas en asuntos personales y delicados. La referencia a la violencia sexual en el título puede resultar incómoda para quienes prefieren lecturas alejadas de esa temática.",
+      "texto": "Se dirige a lectores adultos interesados en la poesía que explora la violencia, el deseo y la vergüenza. Su escritura barroca y la crudeza de los temas pueden distanciar a quienes prefieren una lírica sencilla o de contenido amable.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética de carácter barroco, construida alrededor de imágenes laberínticas y referencias literarias. Los poemas examinan la convivencia entre la belleza y la violencia, con especial atención a los horrores que permanecen ocultos en la historia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lucrecia: La hermosura no contada de mi violador: 47 (Letra Bastarda) se presenta en tapa blanda, con 230 páginas en castellano. Es una opción física para leer, conservar o regalar, con una extensión que permite distribuir la lectura en varias sesiones.",
+      "texto": "La edición en tapa blanda permite abordar sus 230 páginas mediante sesiones de lectura pausada. El soporte físico facilita marcar poemas, realizar anotaciones y regresar a pasajes cuya densidad invita a la relectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 poemas para matar el tiempo, de Manuel Vivanco, el empleo de la expresión poética. La propuesta de Rodrigo García Marina se distingue por su elaboración barroca y por situar la violencia, el deseo y la belleza en el centro de los poemas.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce3bfc89372ac739",
+  "fuente_hash": "1abcc5f627826ed4",
   "origen": "chatgpt-web"
 }

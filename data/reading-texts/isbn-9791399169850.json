@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El extraño caso del doctor Jekyll y el señor Hyde (CON-PULSIÓN) se dirige a lectores de misterio y thriller que buscan una obra de extensión breve. Sus 144 páginas permiten abordar la lectura sin afrontar una novela larga; encaja menos con quienes prefieren la fantasía o el romance.",
+      "texto": "Se dirige a lectores interesados en la literatura gótica, la dualidad de la identidad y las consecuencias de la dependencia química. El conflicto se centra en la pérdida de autonomía del protagonista, más que en la resolución de un enigma policial.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Esta edición plantea una lectura del relato gótico desde la perspectiva de la dependencia química. El conflicto enfrenta al protagonista con una identidad alternativa cuya aparición depende del consumo de una sustancia. La interpretación de la colección CON-PULSIÓN pone el acento en la tolerancia, la abstinencia y la disociación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El extraño caso del doctor Jekyll y el señor Hyde (CON-PULSIÓN) está disponible en tapa blanda, con 144 páginas en castellano. Publicada por Yonki Books, ofrece una extensión manejable en papel para leer durante desplazamientos o llevar en el bolso.",
+      "texto": "La edición de Yonki Books se comercializa en tapa blanda y tiene 144 páginas. Su extensión permite distribuir la lectura en pocas sesiones y disponer de un ejemplar físico para realizar anotaciones sobre los temas psicológicos de la obra.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El extraño caso del dr. Jekyll y mr. Hyde recoge la misma obra de Robert Louis Stevenson, mientras que la edición CON-PULSIÓN destaca su dimensión relacionada con las adicciones. El Club de los Suicidas | Robert Louis Stevenson | Colección Maestros del Fantástico comparte autoría y elementos de intriga, pero sitúa el conflicto alrededor de una sociedad secreta.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411490825",
+        "isbn-9786078738700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffdda141af3b76ac",
+  "fuente_hash": "270d9fd1ba248703",
   "origen": "chatgpt-web"
 }

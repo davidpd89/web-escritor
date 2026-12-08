@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tailandia 10 (Guías de País Lonely Planet) encaja con lectores adultos que organizan una estancia turística en Tailandia y buscan material de consulta en castellano. Sus 632 páginas y su alcance nacional responden a necesidades diferentes de las de quienes buscan relatos personales o guías dedicadas a una sola ciudad.",
+      "texto": "Tailandia 10 (Guías de País Lonely Planet) está dirigida a viajeros que quieren organizar una ruta por el país combinando templos, playas, parques naturales y gastronomía. Encaja con quienes buscan alternar visitas culturales y experiencias al aire libre; no es una guía limitada a un único destino urbano o a una sola actividad.",
       "evidencias": [
         "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una guía de país orientada a diseñar itinerarios flexibles por Tailandia y organizar los desplazamientos. Sus contenidos abarcan patrimonio histórico, parques nacionales, santuarios de elefantes, gastronomía y mercados, con propuestas locales, fotografías, mapas e información práctica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Tailandia 10 (Guías de País Lonely Planet) reúne 632 páginas en un ejemplar físico para consultar antes y durante el viaje. Kindle evita transportar ese volumen y permite mantener la guía en formato digital, una diferencia práctica cuando se busca reducir el equipaje.",
+      "texto": "La tapa blanda reúne sus 632 páginas en un volumen amplio, pensado para consultar rutas, mapas y referencias durante la preparación del viaje. Kindle permite llevar toda la guía en el móvil o lector electrónico, una alternativa que evita transportar un ejemplar de considerable extensión.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "33 islas: Un periplo mediterráneo. De Marettimo a Venecia. comparte con Tailandia 10 (Guías de País Lonely Planet) el interés por los destinos turísticos, pero plantea un recorrido mediterráneo en lugar de una guía nacional. La obra sobre Tailandia, de David Eimer y otros autores, tiene 632 páginas y pertenece a la colección Guías de País Lonely Planet.",
+      "texto": "33 islas: Un periplo mediterráneo. De Marettimo a Venecia. comparte el interés por conocer distintos territorios a través de un recorrido viajero. La diferencia está en la escala y el destino: Tailandia 10 (Guías de País Lonely Planet) aborda un país asiático completo con itinerarios y orientación práctica, mientras que el otro título se centra en un periplo por islas mediterráneas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387873127",
@@ -38,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81bc1dbc1cce5171",
+  "fuente_hash": "5f2d27909dfd2547",
   "origen": "chatgpt-web"
 }

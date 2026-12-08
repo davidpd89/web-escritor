@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dostoievski, mi marido, de Ana G. Dostoievskaia, se orienta a lectores interesados en biografías, memorias e historia, especialmente en relatos personales vinculados a figuras literarias. Su enfoque se aleja de las novelas de ficción histórica y de los estudios generales sobre acontecimientos políticos o sociales.",
+      "texto": "Se dirige a lectores interesados en las memorias personales, la historia literaria y la experiencia de las mujeres vinculadas al mundo editorial. Su enfoque autobiográfico se aleja de lo que busca quien prefiere una novela de ficción o un análisis exclusivamente literario.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ana G. Dostoievskaia aborda la convivencia matrimonial, el duelo, la dependencia del juego y los problemas económicos desde su experiencia personal. También examina la relación entre los acontecimientos familiares y la escritura de novelas como El idiota y Los demonios.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dostoievski, mi marido se publica en tapa blanda, con 388 páginas en castellano. Esta edición de Espinas permite leer el texto en papel, conservarlo en una biblioteca personal o entregarlo como regalo; su extensión corresponde a un volumen que requiere varias sesiones de lectura.",
+      "texto": "La edición en tapa blanda reúne 388 páginas de memorias en castellano. La encuadernación flexible permite disponer de un ejemplar físico en el que realizar anotaciones y señalar pasajes sobre la creación literaria.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dostoievski, mi marido comparte con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) el interés por la trayectoria vital de las mujeres. Ana G. Dostoievskaia escribe desde su experiencia matrimonial y profesional, mientras que Sandra Elmert presenta una obra de alcance colectivo dirigida al público infantil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427215023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "315d457d8a437c9e",
+  "fuente_hash": "fa9edaccf18f4f4c",
   "origen": "chatgpt-web"
 }

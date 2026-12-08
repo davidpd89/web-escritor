@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores infantiles que disfrutan de los viajes y quieren registrar sus experiencias mediante actividades. Su propuesta participativa se diferencia de una guía turística convencional destinada a adultos que buscan principalmente información práctica sobre destinos.",
+      "texto": "Está pensado para niños que disfrutan dibujando, escribiendo y guardando recuerdos de sus excursiones o vacaciones. Requiere una participación activa, por lo que responde menos a quienes prefieren una historia para leer sin realizar actividades.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como diario de viaje, combinando las experiencias del lector con las sugerencias, actividades y curiosidades anunciadas en el título. Sus 96 páginas ofrecen un soporte físico para acompañar las salidas y conservar recuerdos de las aventuras realizadas.",
+      "texto": "Se utiliza como cuaderno personal durante los desplazamientos y después de regresar a casa. Permite crear postales, completar actividades, registrar experiencias y guardar pequeños recuerdos en el bolsillo incorporado.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda y cuenta con 96 páginas en castellano. El formato físico permite llevar el diario durante los desplazamientos y utilizarlo como cuaderno de actividades y recuerdos, de acuerdo con su planteamiento participativo.",
+      "texto": "La edición en tapa blanda reúne 96 páginas que el lector puede completar con sus propias anotaciones y dibujos. Su formato físico permite utilizar el cuaderno durante las vacaciones y conservar después las actividades realizadas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primera guía de Francia (Lonely Planet Junior) comparte la autoría de Paige Towler y el acercamiento infantil a los viajes. Mientras que la guía se centra en un destino concreto, el diario combina actividades, curiosidades y experiencias personales que pueden acompañar diferentes desplazamientos.",
+      "texto": "Comparte autora y colección con Mi primera guía de Francia (Lonely Planet Junior), también de Paige Towler. Frente al enfoque geográfico de esa guía, este diario permite registrar experiencias personales de distintos destinos mediante actividades y dibujos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408311478"
@@ -45,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75a5049044380da2",
+  "fuente_hash": "d29db09e9f928a28",
   "origen": "chatgpt-web"
 }

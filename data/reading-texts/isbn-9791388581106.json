@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pero no se lo digas: 148 (VdB Teatro contemporáneo), de Ferran González, se orienta a lectores interesados en el teatro contemporáneo y las publicaciones de arte. Su título lo vincula expresamente al ámbito teatral, por lo que se distancia de las lecturas centradas en narrativa novelesca. La edición consta de 122 páginas.",
+      "texto": "Está dirigido a lectores de teatro que disfrutan del humor incómodo y las situaciones disparatadas surgidas de la convivencia matrimonial. Encaja menos con quienes buscan una novela romántica convencional o un tratamiento exclusivamente dramático de las rupturas sentimentales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una comedia teatral construida alrededor de una visita entre amigos que termina exponiendo los conflictos de un matrimonio. El humor nace del contraste entre el consuelo que necesita el visitante y las confesiones sobre los problemas de convivencia de sus anfitriones.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pero no se lo digas: 148 (VdB Teatro contemporáneo) se publica en tapa blanda, con 122 páginas. Esta edición de Uvedebe permite leer y consultar el texto en papel, una opción para quienes prefieren conservar físicamente sus publicaciones teatrales.",
+      "texto": "Sus 122 páginas en tapa blanda forman un volumen manejable para leer la obra o consultar pasajes concretos durante un ensayo teatral. La cubierta flexible también facilita su transporte a clases y reuniones de lectura dramática.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El sueño de una noche de verano: Edición con prólogo y notas el interés por la lectura teatral. Mientras aquella edición incorpora materiales de contextualización, Ferran González plantea una comedia contemporánea sobre las dificultades sentimentales y la incomunicación matrimonial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410908109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6325432e9d9ad0a",
+  "fuente_hash": "b0d116207259ba46",
   "origen": "chatgpt-web"
 }

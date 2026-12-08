@@ -4,41 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia universal de la infamia (Hispánica) se dirige a lectores de relatos y narrativa contemporánea que busquen una obra de Jorge Luis Borges. Sus 120 páginas permiten abordar un volumen breve; quien prefiera una novela extensa y de desarrollo continuado encontrará aquí una propuesta de género diferente.",
+      "texto": "Historia universal de la infamia encaja con lectores adultos interesados en relatos literarios sobre impostores, delincuentes, piratas y figuras marginales. Su estructura de historias independientes y su tratamiento de personajes infames se alejan de la novela convencional con una única trama continuada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Historia universal de la infamia reúne relatos construidos alrededor de personajes históricos y figuras del engaño, el saqueo y la traición. Jorge Luis Borges reelabora historias ajenas y combina esas vidas con otros textos, entre ellos Hombre de la esquina rosada, en un conjunto que juega con los límites entre narración y recreación literaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 120 páginas de Historia universal de la infamia (Hispánica) en una edición física manejable. Kindle permite leerla en formato digital y el audiolibro sustituye la lectura visual por la escucha, una alternativa para seguir los relatos durante desplazamientos o actividades cotidianas.",
+      "texto": "La tapa blanda concentra sus 120 páginas en un volumen físico ligero, adecuado para leer relatos por separado y transportar el libro con facilidad. Kindle facilita llevarlo en el móvil o en un lector electrónico, mientras que el audiolibro permite acceder al contenido mediante escucha.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ficciones (Hispánica) comparte autoría con Historia universal de la infamia (Hispánica): ambos títulos pertenecen a Jorge Luis Borges. Cuentos completos (edición especial en tapa dura) reúne todos sus cuentos, mientras que Historia universal de la infamia (Hispánica) se presenta como un volumen independiente de 120 páginas centrado en relatos.",
+      "texto": "Historia universal de la infamia comparte con El Aleph (Hispánica), de Jorge Luis Borges, la autoría y el interés por la narrativa breve. También se relaciona con El informe Brodie (Hispánica), del mismo autor, aunque este último constituye otra colección de relatos y no reúne las recreaciones de vidas infames que caracterizan este volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387846107",
-        "isbn-9788466392297"
+        "isbn-9791387846114",
+        "isbn-9791387846152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f93d46f3e1d9f22c",
+  "fuente_hash": "03d0d9f018e95e19",
   "origen": "chatgpt-web"
 }

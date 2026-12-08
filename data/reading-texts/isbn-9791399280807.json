@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obras completas de Félix Francisco Casanova: Edición 50 aniversario (EDICIONES ESPECIALES) se orienta a lectores interesados en la narrativa contemporánea y juvenil y en reunir la obra de un autor. Sus 696 páginas plantean una lectura más extensa que la de quien busca un libro breve e independiente.",
+      "texto": "Encaja con lectores interesados en conocer la producción literaria de Félix Francisco Casanova más allá de su narrativa. Quienes buscan exclusivamente una novela encontrarán una edición de alcance más amplio, que incorpora poesía, escritura autobiográfica y documentos relacionados con su actividad creativa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura que alterna creación literaria y documentación personal. Junto a la novela El don de Vorace figura el diario Yo hubiera o hubiese amado, donde el escritor cuenta que completó aquella obra en 44 días. También recoge su producción poética, entrevistas, relatos y textos inéditos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obras completas de Félix Francisco Casanova: Edición 50 aniversario (EDICIONES ESPECIALES) se publica en tapa blanda, con 696 páginas. Es un volumen físico extenso, apropiado para consultar diferentes partes de la obra y mantenerlas reunidas en una misma edición conmemorativa.",
+      "texto": "Las 696 páginas de la edición en tapa blanda concentran distintos géneros literarios en un único volumen. Su extensión permite utilizarlo como biblioteca personal del autor, alternando la lectura de la novela con sesiones dedicadas a los poemas, los relatos o el diario.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La dimensión poética permite compararlo con El Viaje Antes del Horizonte: Un poemario sobre los caminos que nos convierten en quienes somos, de Estefanía del Azar. Frente a ese poemario centrado en las experiencias vitales, Félix Francisco Casanova ofrece una recopilación que abarca también novela, relatos y escritura personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798889925507",
+        "isbn-9788409955879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e448885ef4db5ec",
+  "fuente_hash": "283df4695f1428c9",
   "origen": "chatgpt-web"
 }

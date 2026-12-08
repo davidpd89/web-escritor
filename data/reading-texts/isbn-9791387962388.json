@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "After God 7 (Shônen) se dirige a lectores de manga con elementos de fantasía y narración gráfica. La obra de Sumi Eno tiene 192 páginas y el título la identifica con el número 7, por lo que se diferencia de una novela convencional escrita únicamente en prosa.",
+      "texto": "Encaja con lectores jóvenes de manga que disfrutan de la fantasía oscura, las amenazas sobrenaturales y los conflictos afectivos en escenarios distópicos. Resulta menos adecuado para quienes buscan una historia autoconclusiva o prefieren evitar situaciones de peligro y supervivencia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El séptimo tomo desarrolla una distopía sobrenatural en la que la presencia de divinidades hostiles condiciona la supervivencia humana. La acción combina decisiones de protección personal con revelaciones de identidad que afectan a los vínculos entre los personajes.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "After God 7 (Shônen) cuenta con una edición en tapa blanda publicada por Distrito Manga. Sus 192 páginas en castellano reúnen el contenido gráfico en un volumen físico que puede guardarse junto a otros títulos de la misma colección.",
+      "texto": "La tapa blanda contiene 192 páginas de manga en castellano y permite incorporar el séptimo tomo a una colección física. El papel facilita consultar viñetas anteriores durante las revelaciones y seguir los detalles visuales de la narración.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
+        "sinopsis_editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "After God 8 (Shônen), también de Sumi Eno, continúa la misma historia de supervivencia frente a las amenazas divinas. Mientras este tomo concentra parte del conflicto en la protección de los personajes y sus secretos personales, la siguiente entrega amplía el peligro dentro de la capital.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d83525784383b286",
+  "fuente_hash": "7938c9b6b08c5dd5",
   "origen": "chatgpt-web"
 }

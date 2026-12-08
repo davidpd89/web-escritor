@@ -1,29 +1,54 @@
 {
   "id": "isbn-9788401039690",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un gato vino a verme (Obras diversas), de Maestro Bokyeong, se dirige a lectores interesados en el desarrollo personal, el ensayo y la filosofía. Su clasificación lo sitúa fuera de la narrativa de ficción centrada en una trama romántica o de aventuras, y lo relaciona con lecturas orientadas a la reflexión sobre cuestiones personales.",
+      "texto": "Un gato vino a verme (Obras diversas), de Maestro Bokyeong, encaja con lectores adultos interesados en la filosofía cotidiana, la espiritualidad y la relación con los animales y la naturaleza. Su enfoque reflexivo puede resultar menos adecuado para quien busque un ensayo académico, un tratado filosófico sistemático o una guía práctica de cuidado felino.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Un gato vino a verme (Obras diversas), de Maestro Bokyeong, aborda la calma, el paso del tiempo y las distintas maneras de entender la vida desde la convivencia entre un monje y un gato. Sus reflexiones relacionan la experiencia cotidiana con la naturaleza y la espiritualidad zen, mediante consejos y observaciones sobre la existencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Un gato vino a verme (Obras diversas) contiene 256 páginas en castellano y permite leer y conservar el texto en papel. Kindle ofrece una alternativa digital para llevar la lectura en el móvil o en un lector electrónico, sin transportar el ejemplar físico.",
+      "texto": "La tapa blanda reúne sus 256 páginas en una edición física manejable, adecuada para leer y consultar sus reflexiones sin depender de una pantalla. Kindle permite llevar Un gato vino a verme (Obras diversas) en el móvil o un lector electrónico, mientras que la edición física ofrece el formato tradicional para conservar o regalar.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un gato vino a verme (Obras diversas), de Maestro Bokyeong, comparte con Aforismos para reflexionar y meditar: 109 (Fragmentos) el interés por las ideas destinadas a la reflexión personal. La diferencia está en el enfoque: el primero desarrolla sus observaciones a partir de la convivencia con un animal y la espiritualidad zen, mientras que el segundo se presenta desde el propio formato de los aforismos. También puede compararse con Advaita-Vedanta: Blanco y en botella, de Antonio Plana, por su orientación filosófica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399101379",
+        "isbn-9791387548278",
+        "isbn-9791388381522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30af85d40bacf107",
+  "fuente_hash": "9b22b888e7bd4de2",
   "origen": "chatgpt-web"
 }

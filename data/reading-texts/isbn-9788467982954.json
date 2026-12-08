@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que disfrutan de las aventuras de ninjas donde los enfrentamientos conviven con las complicaciones sentimentales. Se aleja de las historias de acción centradas exclusivamente en el combate, pues los sentimientos de Yodaka hacia Aoi también intervienen en el conflicto.",
+      "texto": "Shinobi undercover 03: 3 encaja con lectores juveniles que buscan manga de ninjas, acción y enredos sentimentales. La trama combina las misiones de protección con los sentimientos que empiezan a surgir entre los personajes, por lo que tiene menos relación con el suspense adulto o la acción realista.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura que combina acción, protección encubierta y tensión sentimental. La incorporación de Suzume al equipo modifica las relaciones entre sus integrantes, mientras Yodaka empieza a experimentar sentimientos inesperados hacia Aoi.",
+      "texto": "Es un manga de acción ninja que incorpora una trama de sentimientos y situaciones románticas. El regreso de Yodaka tras enfrentarse a Tobi altera la relación con Aoi, mientras Suzume se incorpora al equipo de protección y propone hacerse pasar por su pareja.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 192 páginas de cómic en castellano, una extensión manejable para llevar durante los desplazamientos. El formato físico permite seguir las viñetas en papel y conservar el ejemplar junto a las demás entregas.",
+      "texto": "La tapa blanda presenta sus 192 páginas en un volumen físico manejable para leer la historia en papel. Es el formato disponible de esta edición de Norma Editorial; no se ofrece aquí una alternativa en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "titulo",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Shinobi undercover 02: 2 comparte autoría con Shinobi undercover 03: 3, ambos firmados por Ippon Takegushi y Santa Mitarashi. Sus títulos permiten distinguir la numeración de las entregas, mientras que el volumen identificado como 03 incorpora a Suzume al equipo de protección y desarrolla los sentimientos de Yodaka.",
+      "texto": "Shinobi undercover 02: 2 es el título anterior del catálogo firmado por Ippon Takegushi y Santa Mitarashi, mientras que Shinobi undercover 03: 3 mantiene la misma autoría en un nuevo volumen. Ambos pertenecen a la misma colección, por lo que la comparación corresponde a dos entregas de una misma serie y no a historias independientes.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467982947"
@@ -46,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fef11265933f0a0",
+  "fuente_hash": "a542ea0bc05c1394",
   "origen": "chatgpt-web"
 }

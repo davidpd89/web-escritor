@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Duelo con varitas (Harry Potter): Guía oficial de hechizos para aprendices de magia está dirigido al público infantil y juvenil interesado en la magia de Harry Potter. Sus 40 páginas y su carácter de guía lo diferencian de las novelas largas de la serie, por lo que encaja menos con quien busca una narración extensa.",
+      "texto": "Está dirigido a niños que disfrutan del universo de Harry Potter y quieren representar enfrentamientos mágicos mediante el juego. Encaja menos con quienes buscan una novela de fantasía para leer de principio a fin, pues su contenido gira alrededor de los hechizos y su práctica.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El juego consiste en practicar los movimientos de los encantamientos y representar duelos utilizando las dos varitas incluidas. Sus sensores detectan el movimiento y reproducen aleatoriamente hasta cinco efectos sonoros. También permite recrear enfrentamientos entre personajes del mundo mágico.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Duelo con varitas (Harry Potter): Guía oficial de hechizos para aprendices de magia se publica en tapa dura, con 40 páginas y edición de Salamandra. Su extensión breve y presentación física permiten utilizarlo como libro de consulta sobre hechizos o como regalo relacionado con Harry Potter.",
+      "texto": "La edición en tapa dura contiene 40 páginas y se plantea como un libro para consultar durante el juego. Su componente físico incluye dos varitas con sensores, de modo que la experiencia combina la lectura de las instrucciones con la representación de los hechizos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte autoría y universo mágico, pero centra su contenido en las criaturas fantásticas. Duelo con varitas (Harry Potter): Guía oficial de hechizos para aprendices de magia se orienta hacia los encantamientos y el juego físico con accesorios sonoros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466395687",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17762daf3e030022",
+  "fuente_hash": "8cde5790b892adb7",
   "origen": "chatgpt-web"
 }

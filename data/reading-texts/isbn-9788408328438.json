@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un invierno (in)esperado (Matchstories Romántica Contemporánea) está dirigido a lectores de romance ambientado en la narrativa contemporánea. La novela de Enara Ziaran tiene 440 páginas y se aleja, por su clasificación editorial, de la fantasía épica y de la narrativa histórica.",
+      "texto": "Encaja con lectores de romance contemporáneo que buscan relaciones nacidas de la amistad, ambientación navideña y conflictos familiares. Se aleja de las historias centradas exclusivamente en el cortejo al incorporar dudas vocacionales, rupturas sentimentales y dificultades personales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un romance de acercamiento progresivo durante las fiestas navideñas. Las actividades compartidas y el boxeo sirven de contexto para una relación en la que ambos protagonistas deben afrontar sus propios problemas antes de reconocer sus sentimientos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un invierno (in)esperado (Matchstories Romántica Contemporánea) puede leerse en tapa blanda o Kindle. La edición impresa de Esencia tiene 440 páginas y permite conservar el libro en papel; Kindle ofrece la alternativa digital para leerlo desde un dispositivo compatible sin transportar el volumen físico.",
+      "texto": "La tapa blanda reúne las 440 páginas en un volumen físico adecuado para regalar durante las fiestas. La versión Kindle permite repartir la lectura entre distintos momentos del día sin transportar el ejemplar.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la ambientación festiva y el interés romántico con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. La diferencia está en la estructura: Enara Ziaran desarrolla una relación central a lo largo de la novela, mientras que Patricia Bonet reúne historias independientes en formato de relatos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cf2c6850866a943",
+  "fuente_hash": "2bd1b5e0ac0be2c7",
   "origen": "chatgpt-web"
 }

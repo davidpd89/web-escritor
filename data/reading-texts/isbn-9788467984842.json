@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The seven deadly sins 29 (Nuevo pvp) se dirige a lectores de cómic interesados en continuar la colección de Nakaba Suzuki. El título lo identifica como el n.º 29, una entrega alejada del comienzo numerado y menos indicada para quien busca iniciarse por los primeros volúmenes.",
+      "texto": "Está dirigido a lectores juveniles que disfrutan de los enfrentamientos sobrenaturales y las rivalidades entre guerreros con poderes extraordinarios. Encaja menos con quienes prefieren aventuras sin violencia o conflictos resueltos mediante el diálogo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La fantasía de combate se combina con un conflicto relacionado con la pérdida de control sobre el propio poder. La transformación de Meliodas convierte su fuerza en una amenaza, mientras la aparición de antiguos demonios amplía el enfrentamiento más allá del duelo entre guerreros.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de The seven deadly sins 29 (Nuevo pvp) es de tapa blanda y contiene 192 páginas. Está publicada en castellano por Norma Editorial y mantiene un formato físico apropiado para colocarla junto a otras entregas de la colección.",
+      "texto": "Las 192 páginas de esta edición en tapa blanda permiten seguir los enfrentamientos mediante la composición gráfica impresa. El ejemplar en castellano puede transportarse durante desplazamientos y conservarse junto a otros volúmenes de la colección.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "editorial"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The seven deadly sins 02 (Nuevo pvp): 2 y The seven deadly sins 34 (Nuevo pvp) pertenecen a la misma colección que The seven deadly sins 29 (Nuevo pvp), todos de Nakaba Suzuki. Sus títulos identifican entregas distintas: la segunda, la vigesimonovena y la trigésima cuarta, respectivamente, una diferencia relevante para ordenar la lectura y completar los volúmenes.",
+      "texto": "The seven deadly sins 34 (Nuevo pvp) comparte con este volumen la presencia de combates sobrenaturales y fuerzas demoníacas. La diferencia está en el enfrentamiento central: aquí se disputa la superioridad entre guerreros, mientras que aquel título introduce un combate contra un ángel.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467984774",
         "isbn-9788467984859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15584368bd808472",
+  "fuente_hash": "0a42fb26904c294c",
   "origen": "chatgpt-web"
 }

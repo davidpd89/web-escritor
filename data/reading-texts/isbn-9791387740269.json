@@ -4,26 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guerra mundial Z: Una historia oral de la guerra zombi (Reservoir Narrativa), de Max Brooks, está dirigida a lectores de terror y narrativa contemporánea interesados en las historias de zombis. Su temática no corresponde a quienes buscan lecturas centradas en la divulgación, la filosofía o la ficción ajena al terror.",
+      "texto": "Encaja con lectores adultos que buscan terror apocalíptico narrado desde las experiencias de quienes sobreviven a una catástrofe. Su estructura basada en testimonios y su atención a las consecuencias psicológicas resultan menos afines a quienes prefieren una aventura lineal protagonizada por un único personaje.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela adopta la forma de una historia oral ficticia reconstruida después de una guerra contra los zombis. El conflicto se examina desde distintas experiencias de supervivencia, con especial atención al miedo, la resistencia humana y las consecuencias de la victoria. La perspectiva retrospectiva desplaza parte de la tensión hacia las secuelas de la catástrofe.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 456 páginas de Guerra mundial Z: Una historia oral de la guerra zombi (Reservoir Narrativa) en un ejemplar físico. Kindle permite leerlo en dispositivos electrónicos, mientras que el audiolibro ofrece una tercera alternativa para seguir la obra mediante escucha.",
+      "texto": "La edición en tapa dura reúne 456 páginas, una introducción nueva y más de 350 anotaciones sobre la creación de la obra. Kindle facilita transportar la novela y recuperar pasajes concretos mediante marcadores. El audiolibro permite seguir los testimonios de los supervivientes mediante la escucha, un uso acorde con su estructura de historia oral.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apocalipsis Z. Los días oscuros: 2 (Literatura fantástica) constituye otro punto de entrada a la ficción apocalíptica. La particularidad de la novela de Max Brooks reside en reconstruir una guerra zombi mediante testimonios retrospectivos. Black Paradox (Novela gráfica) ofrece una alternativa dentro del terror para quienes prefieren el lenguaje visual de la novela gráfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408176596",
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9873ebcf3804b2ed",
+  "fuente_hash": "4050d83e25de6567",
   "origen": "chatgpt-web"
 }

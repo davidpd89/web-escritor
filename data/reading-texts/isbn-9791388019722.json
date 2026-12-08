@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Schönberg o la muerte de la música: Cuarteto de la guerra IV (Narrativa) se orienta a lectores interesados en narrativa contemporánea e histórica vinculada a la música. Por su planteamiento y clasificación, queda lejos de quienes buscan fantasía juvenil o cómic; el título lo identifica como la cuarta entrega de Cuarteto de la guerra.",
+      "texto": "Encaja con lectores interesados en la historia de la música, las vidas de los compositores y las relaciones entre creación artística y pensamiento político. Se aleja de las novelas históricas centradas principalmente en aventuras o conflictos militares.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una reconstrucción novelada de acontecimientos reales en la que la innovación musical convive con los conflictos familiares y las controversias públicas. Es el cuarto y último volumen del Cuarteto de la guerra, de Xavier Güell, dedicado en esta ocasión a Arnold Schönberg.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Schönberg o la muerte de la música: Cuarteto de la guerra IV (Narrativa) tiene una edición en tapa dura de 248 páginas. El volumen de Galaxia Gutenberg permite conservar una edición encuadernada en cartoné, tanto para una biblioteca personal como para regalar un libro físico.",
+      "texto": "La edición en tapa dura reúne 248 páginas en un volumen pensado para la lectura en papel. Su encuadernación favorece la conservación y permite incorporarlo a una colección de narrativa histórica o regalarlo a lectores interesados en la música.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "36-39: Malos tiempos: Edición total (Reservoir Gráfica), de Carlos Giménez, ofrece otro acercamiento narrativo al pasado mediante el formato gráfico. Xavier Güell recurre a la novela para reconstruir la trayectoria de un compositor y relacionar sus decisiones artísticas con su entorno social.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6a7a59b33934d04",
+  "fuente_hash": "f165d029e0de5a87",
   "origen": "chatgpt-web"
 }

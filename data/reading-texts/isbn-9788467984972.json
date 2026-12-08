@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo de edena. Edición integral (Nuevo pvp): 1 (Mundo edena) está dirigido a lectores de cómic y novela gráfica interesados en MOEBIUS y en ediciones integrales. Sus 400 páginas en castellano y su encuadernación en tapa dura responden a una preferencia por volúmenes físicos extensos. No es una edición pensada para quien prefiere libros ligeros de bolsillo.",
+      "texto": "Está orientado a lectores de ciencia ficción gráfica interesados en el simbolismo y la experimentación visual. Su tratamiento de la sexualidad y la tecnología lo acerca a quienes buscan una lectura reflexiva, frente a quienes prefieren aventuras espaciales centradas exclusivamente en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de ciencia ficción en la que las imágenes simbólicas conviven con elementos surrealistas. La exploración de un planeta sirve de marco para abordar cuestiones relacionadas con los instintos humanos y la transformación tecnológica de la sociedad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mundo de edena. Edición integral (Nuevo pvp): 1 (Mundo edena) se publica en tapa dura, con 400 páginas. La encuadernación rígida resulta práctica para conservar el volumen en una estantería y para regalar una edición física. Norma Editorial ofrece esta edición integral en castellano.",
+      "texto": "El formato integral reúne 400 páginas en un volumen de tapa dura. La encuadernación protege el contenido gráfico durante las consultas repetidas y permite conservar la obra reunida en una sola pieza.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inside moebius. Edición integral: 1 comparte autoría con esta obra de MOEBIUS y permite comparar dos formas de expresión gráfica. Aquí predomina la ficción planetaria con componentes simbólicos, mientras que el otro volumen adopta la estructura de un diario personal dibujado.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467985283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78ba945aede8cd49",
+  "fuente_hash": "2b2b270bc30ca5e2",
   "origen": "chatgpt-web"
 }

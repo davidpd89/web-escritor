@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La banda sonora de nuestras vidas: Cómo y por qué la música clásica se coló en lo que somos (El árbol del silencio) se dirige a lectores interesados en la presencia cultural de la música clásica. Luis Ángel de Benito aborda esta materia desde el ensayo, por lo que su planteamiento difiere del de una novela musical o un libro de ejercicios instrumentales.",
+      "texto": "Se dirige a lectores interesados en comprender por qué determinadas composiciones clásicas siguen presentes en acontecimientos deportivos, anuncios y celebraciones. Su enfoque histórico y cultural responde a una curiosidad distinta de la de quienes buscan aprender interpretación musical o estudiar técnicas de composición.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo la música clásica pasó a formar parte de la experiencia cotidiana del público. Luis Ángel de Benito sitúa el origen de esa transformación en Londres, en 1672, con los conciertos de John Banister, y relaciona la evolución de la escucha musical con ejemplos procedentes de la publicidad, el cine y las celebraciones.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 152 páginas y está publicada por Cántico. Su extensión permite abordar el ensayo en varias sesiones y regresar a los apartados dedicados a la relación entre la música clásica y la cultura cotidiana.",
+      "texto": "Sus 152 páginas en tapa blanda permiten alternar la lectura con la escucha de las composiciones mencionadas. El soporte impreso facilita señalar nombres de músicos y episodios históricos para recuperar después las referencias musicales.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la música con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos), centrado en la dimensión creativa. También admite una comparación con All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial, aunque Luis Ángel de Benito estudia la incorporación de la música clásica a la vida cotidiana en lugar de centrarse en la música industrial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419969323",
+        "isbn-9788410045538"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "e91c39488f50a61d",
+  "fuente_hash": "551f35bdc3b03f88",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La imitación de Cristo: Edicion Lux (Clásicos cristianos lux), de Tomás De Kempis, se dirige a lectores interesados en la espiritualidad cristiana y los textos religiosos clásicos. Su enfoque religioso lo aleja de las lecturas de ficción y de quienes buscan una introducción general a otras tradiciones espirituales.",
+      "texto": "Encaja con lectores interesados en cultivar la espiritualidad cristiana mediante la reflexión sobre su conducta y sus preocupaciones diarias. Se dirige menos a quienes buscan una historia de ficción religiosa o un método de desarrollo personal desvinculado de la fe.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de carácter devocional basada en enseñanzas vinculadas a la devotio moderna. El contenido gira alrededor de la humildad, el recogimiento personal y la búsqueda de serenidad mediante el acercamiento a Dios.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición Lux de Editorial San Pablo contiene 272 páginas en castellano y presenta una encuadernación de cartoné. Sus elementos distintivos son la ornamentación de la cubierta, los detalles dorados sobre acabado mate y la impresión en color de guardas y cantos.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial San Pablo se presenta en tapa dura y reúne 272 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca personal y consultarlo repetidamente; también ofrece una presentación física apropiada para regalar.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar y consultar periódicamente las 272 páginas de enseñanzas espirituales. Los detalles ornamentales y las estampaciones doradas también permiten plantear el ejemplar como regalo religioso.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La imitación de Cristo: Edicion Lux (Clásicos cristianos lux) comparte el ámbito cristiano con 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana), de Cardenal Robert Sarah. El primero se identifica como un clásico de espiritualidad cristiana, mientras que el segundo anuncia una reflexión sobre las perspectivas de la Iglesia. También puede compararse con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez, centrado por su título en una cuestión teológica y pastoral concreta.",
+      "texto": "Comparte con 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana) el interés por el cristianismo. La diferencia está en el ámbito de reflexión: Tomás De Kempis centra sus enseñanzas en la vida interior del creyente, mientras que el título del Cardenal Robert Sarah plantea perspectivas sobre el futuro de la Iglesia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413686349",
-        "isbn-9791387625535"
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9663d3efcc16fc7e",
+  "fuente_hash": "22c2cd5a03c8de85",
   "origen": "chatgpt-web"
 }

@@ -1,31 +1,49 @@
 {
   "id": "isbn-9788467985269",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sinsentido se dirige a quienes buscan una lectura de cómic o novela gráfica en castellano, firmada por Manu Larcenet. Sus 176 páginas responden a una extensión concreta y no al formato de una novela escrita únicamente en prosa.",
+      "texto": "Se orienta a lectores adultos de novela gráfica interesados en la soledad, el envejecimiento y la revisión de las decisiones vitales. Encaja menos con quienes prefieren historias dominadas por la acción, pues el conflicto parte de la rutina de un hombre aislado y de un problema de salud.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El sinsentido propone una narración gráfica de carácter introspectivo, centrada en la experiencia cotidiana de Francis Barbot. El aislamiento del protagonista y su hospitalización introducen un conflicto personal vinculado a la fragilidad física y al balance de su existencia. El interés narrativo reside en la dimensión humana de ese cambio.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 176 páginas de El sinsentido en una edición física de Norma Editorial. Esta encuadernación resulta práctica para conservar el volumen en una estantería o regalarlo, mientras que su extensión permite calcular el tiempo de lectura antes de elegirlo.",
+      "texto": "La edición en tapa dura de 176 páginas está orientada a la lectura en soporte físico y a la conservación del volumen. La encuadernación rígida protege las páginas durante las relecturas y facilita mantener la obra gráfica como parte de una colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bakuman. Edición coleccionista 01: 1 comparte con El sinsentido la presencia del dibujo en la vida de sus personajes. La diferencia está en su función narrativa: el primero plantea la creación de manga como proyecto profesional compartido, mientras que en la obra de Manu Larcenet dibujar forma parte de la existencia solitaria de un anciano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467982732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5e795f89d37ada1",
+  "fuente_hash": "226722dd7264e2de",
   "origen": "chatgpt-web"
 }

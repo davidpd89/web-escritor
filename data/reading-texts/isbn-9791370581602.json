@@ -4,27 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quiero comerme tu pancreas encaja con lectores que buscan cómic o novela gráfica en castellano y prefieren una obra extensa. Sus 444 páginas exigen más tiempo que un volumen breve; por su clasificación editorial, no responde a la búsqueda de una novela exclusivamente en prosa.",
+      "texto": "Quiero comerme tu pancreas encaja con lectores interesados en historias románticas presentadas en formato manga y vinculadas a las relaciones entre compañeros de clase. Su planteamiento incorpora una enfermedad terminal, por lo que también aborda circunstancias relacionadas con la salud y la fragilidad de la vida; no corresponde a una aventura fantástica o de acción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra plantea una historia de vínculos personales a partir del encuentro de un joven con el diario de una compañera de clase. La enfermedad terminal de ella introduce un conflicto emocional que sitúa las relaciones entre personajes en el centro de la narración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Quiero comerme tu pancreas es en tapa dura y reúne 444 páginas. La cubierta rígida resulta práctica para conservar un volumen de esta extensión en una estantería o entregarlo como regalo; el formato disponible es físico y está publicado en castellano.",
+      "texto": "La tapa dura reúne las 444 páginas de Quiero comerme tu pancreas en un volumen físico de encuadernación rígida, apropiado para quien prefiere conservar una edición impresa. Kindle permite llevar la obra en el móvil o en un lector electrónico y leerla sin transportar un tomo de estas dimensiones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akira fracasa en el amor Núm. 02: 2, de Shinta Harekawa, comparte el interés por las relaciones sentimentales y el formato manga, aunque su planteamiento se centra en las dificultades amorosas. Alya a veces me susurra en ruso 9 (Shônen - Alya), de SunSunSun, también aborda relaciones entre personajes jóvenes, pero Quiero comerme tu pancreas se distingue por incorporar la enfermedad terminal como núcleo de su conflicto emocional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370520106",
+        "isbn-9791043309670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03629b7e62ee4dd2",
+  "fuente_hash": "579680dfb5c70b8b",
   "origen": "chatgpt-web"
 }

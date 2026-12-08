@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yona 02, princesa del amanecer (Nuevo pvp): 2 se dirige a lectores de cómic y novela gráfica que siguen la obra de Mizuho Kusanagi. El título lo identifica como el n.º 2, de modo que no es el volumen señalado como inicio de la numeración. Contiene 192 páginas en castellano.",
+      "texto": "Encaja con lectores juveniles interesados en la fantasía romántica, las intrigas palaciegas y los conflictos sentimentales. Se aleja de las preferencias de quienes buscan romances contemporáneos sin disputas relacionadas con el poder.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la fantasía de ambientación monárquica con un conflicto sentimental y familiar. Los afectos de la protagonista están ligados al destino del reino, de modo que las relaciones personales tienen también consecuencias políticas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Yona 02, princesa del amanecer (Nuevo pvp): 2 reúne 192 páginas en castellano. Su extensión permite transportarlo y guardarlo como volumen individual dentro de una colección física. Esta edición está publicada por Norma Editorial.",
+      "texto": "La edición en tapa blanda contiene 192 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y conservar el volumen junto a otras entregas de la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yona 02, princesa del amanecer (Nuevo pvp): 2 se relaciona directamente con Yona 05, princesa del amanecer (Nuevo pvp): 5 y Yona 06, princesa del amanecer (Nuevo pvp): 6. Los tres títulos pertenecen a la misma colección y están firmados por Mizuho Kusanagi. Se distinguen por los números que figuran en sus títulos: 2, 5 y 6, respectivamente.",
+      "texto": "Comparte protagonista y autoría con Yona 05, princesa del amanecer (Nuevo pvp): 5. Mientras este volumen aborda los vínculos familiares y sentimentales de la princesa, el otro desarrolla la búsqueda de guerreros vinculada a la recuperación del trono.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467983524",
-        "isbn-9788467983531"
+        "isbn-9788467983524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47762700e0809691",
+  "fuente_hash": "08803e129812cb18",
   "origen": "chatgpt-web"
 }

@@ -4,39 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atelier 05 OF Witch hat ED. Grimorio vol 5 encaja con lectores de cómic que siguen las publicaciones de Kamome Shirahama y buscan una edición física de colección. El título lo identifica como el n.º 5, por lo que no responde a la búsqueda de una entrega inicial ni a la de un manual práctico de dibujo.",
+      "texto": "Atelier 05 OF Witch hat ED. Grimorio vol 5, de Kamome Shirahama, se dirige a lectores adultos de manga interesados en historias de magia, aprendizaje y conflictos entre maestros y aprendices. La clasificación SEINEN identifica su orientación editorial, por lo que no debe confundirse automáticamente con una publicación infantil por tratarse de una historia protagonizada por una aprendiz.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Atelier 05 OF Witch hat ED. Grimorio vol 5, de Kamome Shirahama, combina fantasía mágica y formación personal a través de las dificultades de Coco como aprendiz. La búsqueda de conocimientos que podrían ayudar a su madre la enfrenta a los límites de su preparación, mientras los acontecimientos del Festival de la Noche de Plata alteran los planes del atelier. La historia también introduce un conflicto relacionado con los Sombreros de Ala.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Atelier 05 OF Witch hat ED. Grimorio vol 5 reúne 416 páginas en castellano. Su encuadernación rígida protege el volumen durante la consulta y la relectura, además de ofrecer una presentación uniforme para una colección de ediciones físicas.",
+      "texto": "La tapa dura reúne sus 416 páginas en un volumen físico de Milky Way Ediciones. Esta presentación permite conservar el manga en papel y consultar sus ilustraciones sin depender de una pantalla. Es la opción disponible para esta edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atelier 05 OF Witch hat ED. Grimorio vol 5 comparte autoría con Atelier OF Witch hat special stories, también de Kamome Shirahama. Mientras que el primero pertenece a una colección numerada, el segundo se presenta como una publicación de historias especiales.",
+      "texto": "Atelier 04 OF Witch hat ED. Grimorio vol. 4, de Kamome Shirahama, es la lectura más cercana para situar esta entrega dentro de la misma colección. Ambos títulos comparten autoría y universo narrativo, mientras que sus numeraciones permiten distinguir las entregas: el volumen 4 precede al volumen 5.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388495236"
+        "isbn-9791388055843"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aae1751b0e30f745",
+  "fuente_hash": "cc855179120403d1",
   "origen": "chatgpt-web"
 }

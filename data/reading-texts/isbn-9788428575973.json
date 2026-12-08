@@ -4,28 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia de un alma: Edición Lux (Clásicos cristianos lux) se dirige a lectores interesados en biografías, memorias y obras vinculadas a la tradición cristiana. Santa Teresa De Lisieux firma este volumen de 360 páginas, cuyo enfoque biográfico lo distingue de una novela de ficción o de un manual práctico.",
+      "texto": "Se dirige a lectores interesados en testimonios personales de fe y en la espiritualidad cristiana aplicada a las acciones cotidianas. Encaja menos con quienes buscan una biografía histórica centrada en acontecimientos externos o un manual de bienestar ajeno a las creencias religiosas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición Lux de Editorial San Pablo presenta 360 páginas en castellano con encuadernación rígida. Combina una cubierta ornamental de acabado mate con motivos dorados y decoración en color tanto en los cantos como en las guardas interiores.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda la confianza en Dios y la búsqueda de la santidad mediante acciones ordinarias realizadas con amor. Su perspectiva es autobiográfica: la autora explica su manera de entender la fe a partir de su propia experiencia espiritual.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historia de un alma: Edición Lux (Clásicos cristianos lux) se publica en tapa dura, con 360 páginas en castellano. La encuadernación rígida de Editorial San Pablo resulta adecuada para conservar el ejemplar, consultarlo repetidamente o entregarlo como regalo físico.",
+      "texto": "La tapa dura responde especialmente a un uso de conservación, regalo o consulta periódica de sus 360 páginas. Los acabados dorados y la decoración de los cantos forman parte del atractivo material de esta edición física.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Autobiografía de un yogui (Best Seller | No Ficción) el acercamiento a la espiritualidad mediante la experiencia personal. Santa Teresa De Lisieux desarrolla una perspectiva cristiana centrada en los actos cotidianos, mientras que la obra de Paramahansa Yogananda presenta la experiencia espiritual de un yogui.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388147838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29fb8480326db68c",
+  "fuente_hash": "5e1efe4d1b9ce2be",
   "origen": "chatgpt-web"
 }

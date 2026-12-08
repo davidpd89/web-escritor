@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A lomos de mi borrico: 537 (El Acantilado), de Andrzej Stasiuk, se dirige a lectores que buscan textos de viajes con un enfoque ensayístico. Por su clasificación temática, se aparta de las novelas de aventuras y de los relatos de ficción centrados en una trama imaginaria.",
+      "texto": "Se dirige a lectores adultos interesados en la literatura de viajes y la interpretación de las diferencias culturales. Su combinación de crónica personal y reflexión sobre los lugares recorridos responde a una búsqueda distinta de la planificación práctica de unas vacaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda los prejuicios culturales mediante la observación directa de territorios y personas durante un recorrido por carretera. La narración sigue el itinerario por Ucrania, Rusia, Kazajistán y Mongolia, alternando los encuentros del camino con reflexiones sobre la manera de interpretar otras culturas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A lomos de mi borrico: 537 (El Acantilado) está disponible en tapa blanda, con 224 páginas en castellano. Es una edición física de extensión intermedia que puede transportarse para leer durante desplazamientos y conservarse en una biblioteca personal.",
+      "texto": "La tapa blanda reúne 224 páginas en un volumen que puede transportarse durante desplazamientos. La extensión permite distribuir la lectura en varias sesiones y acompañar de forma pausada el avance del recorrido narrado.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Descifrando Washington (Ciudades contadas), de Sara Canals Serra, comparte el interés por comprender los lugares más allá de su imagen convencional. La diferencia reside en la escala geográfica: aquel libro se concentra en la capital estadounidense, mientras Andrzej Stasiuk desarrolla su crónica a través de un recorrido terrestre por varios países.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408321491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ce0703a7592e600",
+  "fuente_hash": "324d48fe79296e94",
   "origen": "chatgpt-web"
 }

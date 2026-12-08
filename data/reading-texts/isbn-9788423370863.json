@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Afanes sin provecho (Relatos), de Lorenzo Silva, encaja con lectores que buscan relatos dentro de la narrativa contemporánea. Su edición de bolsillo tiene 304 páginas; por el tipo de obra indicado en el título, se diferencia de una novela presentada como una única narración extensa.",
+      "texto": "Encaja con lectores de narrativa breve que disfrutan alternando ficción histórica, género negro y escritura autobiográfica. Quienes busquen una novela con un conflicto sostenido de principio a fin encontrarán una estructura diferente, formada por textos independientes.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta reúne narrativa breve y escritura personal de Lorenzo Silva correspondiente al periodo comprendido entre 1984 y 2024. La convivencia de ficción y autobiografía permite observar distintas facetas de su trayectoria sin seguir una única historia.",
+      "evidencias": [
         "autores",
         "categorias",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Afanes sin provecho (Relatos) se ofrece en tapa blanda, Kindle y audiolibro. La edición de bolsillo de Booket reúne 304 páginas para leer en papel; Kindle permite llevar el texto en formato digital y el audiolibro ofrece la alternativa de escucharlo en lugar de leerlo.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 304 páginas y resulta manejable para leer cuentos por separado. Kindle permite distribuir la lectura en sesiones breves desde un dispositivo electrónico. El audiolibro ofrece la posibilidad de escuchar los relatos durante desplazamientos o tareas cotidianas.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Afanes sin provecho (Relatos) y Erguido hacia las estrellas: Una vida de Francisco de Vitoria (Áncora & Delfín) comparten autor: Lorenzo Silva. El primero se presenta como una obra de relatos de narrativa contemporánea, mientras que el segundo anuncia en su título una vida de Francisco de Vitoria; la diferencia principal está en el tipo de contenido que busca el lector.",
+      "texto": "Carta blanca (Áncora & Delfín) comparte autoría con esta recopilación de Lorenzo Silva. La diferencia principal está en la estructura: aquella obra desarrolla una novela, mientras que este volumen reúne cuentos de distintos géneros y textos de carácter autobiográfico.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423370917"
+        "isbn-9788423336029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6cba5297e11a881",
+  "fuente_hash": "2a0a1894cf694a3f",
   "origen": "chatgpt-web"
 }

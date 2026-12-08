@@ -4,33 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pieza invisible (Serie César Giralt, 1) (Crimen y misterio) se dirige a lectores adultos de novelas de misterio que quieren comenzar una serie desde su primera entrega. Sus 448 páginas y su orientación hacia el crimen la diferencian de los relatos breves y de las novelas centradas en el romance.",
+      "texto": "Está dirigido a lectores adultos que buscan novela negra, investigaciones policiales y misterios construidos alrededor de muertes sospechosas. Encaja especialmente con quienes prefieren protagonistas marcados por conflictos personales y pesquisas que destapan secretos; no es una novela juvenil de enigmas ni un thriller de acción ligera.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina investigación policial y suspense psicológico mediante un inspector que reabre un caso después de conocer una segunda muerte relacionada con él. La trama incorpora una subinspectora con vínculos con uno de los fallecidos y una red de secretos que pone a prueba la interpretación inicial de los hechos.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La pieza invisible (Serie César Giralt, 1) (Crimen y misterio) está disponible en tapa blanda y Kindle. La edición de bolsillo de Booket reúne 448 páginas en papel, mientras que Kindle permite continuar la lectura en dispositivos compatibles sin llevar el volumen físico.",
+      "texto": "La tapa blanda de bolsillo reúne 448 páginas en un ejemplar manejable para leer fuera de casa y transportar durante desplazamientos. Kindle permite llevar la investigación en el móvil o un lector electrónico y continuarla sin cargar con el libro físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La pieza invisible (Serie César Giralt, 1) (Crimen y misterio) se relaciona directamente con Donde lloran los demonios (Serie César Giralt, 2) (Crimen y misterio), también de Pedro Martí. El título identifica la primera obra como entrega 1 y la segunda como entrega 2 de la misma serie, por lo que la diferencia principal es su posición en la secuencia.",
+      "texto": "Donde lloran los demonios (Serie César Giralt, 2) continúa la misma serie de Pedro Martí y comparte el universo del inspector César Giralt; La pieza invisible es el primer título de esa secuencia. Ambos pertenecen a la línea de misterio criminal centrada en la culpa, la venganza y los secretos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788423370894"
@@ -39,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "935f15dd3b110027",
+  "fuente_hash": "623fe96abd7dfe68",
   "origen": "chatgpt-web"
 }

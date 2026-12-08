@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cleopatra y Frankenstein (Books4pocket narrativa) se dirige a quienes leen narrativa contemporánea y prefieren novelas de cierta extensión. Sus 448 páginas requieren más tiempo que un relato breve; no corresponde a quienes buscan principalmente fantasía, cómic o literatura infantil.",
+      "texto": "Encaja con lectores adultos interesados en las relaciones sentimentales imperfectas y las consecuencias de la dependencia emocional y económica. Se aleja de las historias románticas centradas exclusivamente en la felicidad de la pareja, pues también examina cómo sus decisiones afectan a otras personas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de narrativa contemporánea centrada en los desequilibrios de una relación sentimental. La diferencia de edad, la precariedad económica y las aspiraciones artísticas condicionan el vínculo entre los protagonistas y sus decisiones.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cleopatra y Frankenstein (Books4pocket narrativa) tiene una edición en tapa blanda de 448 páginas, publicada por Books4pocket. El formato permite llevar la novela en papel y continuarla a lo largo de distintas sesiones; la cubierta flexible ocupa menos espacio que una encuadernación rígida equivalente.",
+      "texto": "La edición en tapa blanda reúne las 448 páginas de la novela en un volumen físico de cubierta flexible. Este formato permite alternar la lectura en casa con los desplazamientos y facilita su almacenamiento en la biblioteca personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa contemporánea, puede compararse por autoría con (A)típicas y 13 Elefantes Rosados. Frente a la autoría compartida del primero y la firma de Gaba Agudo Adriani en el segundo, Coco Mellors desarrolla una novela centrada en las consecuencias de una relación sentimental desigual.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9789801883333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5466033cdc672610",
+  "fuente_hash": "06a402a8b618f6be",
   "origen": "chatgpt-web"
 }

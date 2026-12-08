@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El asesino de la almarada (Novela Histórica), de Gastón Morata, se dirige a lectores que buscan una combinación de novela histórica y misterio. Con 336 páginas, responde a una lectura narrativa de cierta extensión; no encaja con quien prefiere exclusivamente ensayo histórico o relatos breves independientes.",
+      "texto": "Encaja con lectores de ficción histórica que disfrutan reconstruyendo crímenes mediante indicios y conexiones entre sospechosos. Resulta menos afín a quienes prefieren relatos históricos sin violencia explícita o investigaciones criminales de tono ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la investigación criminal con la reconstrucción de la Granada de 1892. Las reformas urbanísticas y los intereses económicos intervienen en el desarrollo del misterio, de modo que el contexto histórico forma parte del conflicto y no funciona únicamente como escenario.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El asesino de la almarada (Novela Histórica) se presenta en tapa blanda, con 336 páginas en castellano. Esta edición permite leer la novela en papel y utilizar un marcapáginas para retomar la trama de misterio; su encuadernación flexible facilita transportarla frente a un volumen rígido de dimensiones semejantes.",
+      "texto": "La edición en tapa blanda reúne 336 páginas y permite distribuir la investigación criminal entre varias sesiones de lectura. El soporte físico facilita volver a los pasajes anteriores para revisar indicios y posibles conexiones entre las víctimas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinatos en el Harem Imperial 04 comparte el motivo criminal dentro de un entorno histórico. Gastón Morata sitúa la investigación en una ciudad española sometida a reformas urbanísticas, frente al espacio cortesano que identifica el título de Tabasa Iori.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388487347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56e5055e08f231bc",
+  "fuente_hash": "c6457502b391c8b4",
   "origen": "chatgpt-web"
 }

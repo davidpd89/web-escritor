@@ -4,26 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El incidente Darwin 1 (Seinen): Universo Manga se dirige a quienes buscan ciencia ficción contada mediante viñetas. La obra de Shun Umezawa pertenece al ámbito del manga seinen; quien prefiera una novela de prosa o una historia ajena a la ciencia ficción encontrará aquí otro tipo de lectura.",
+      "texto": "El incidente Darwin 1 (Seinen): Universo Manga, de Shun Umezawa, encaja con lectores interesados en la ciencia ficción, los conflictos de identidad y las cuestiones sociales relacionadas con la experimentación biológica. Su planteamiento incluye violencia organizada, amenazas contra una ciudad y tensiones alrededor de un joven híbrido; no es una historia centrada únicamente en la vida escolar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El incidente Darwin 1 (Seinen): Universo Manga, de Shun Umezawa, combina ciencia ficción y crítica social en una historia sobre los límites de la experimentación biológica. La aparición de un híbrido de humano y chimpancé plantea un conflicto de identidad que se desarrolla entre la integración escolar y las acciones de una organización animalista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El incidente Darwin 1 (Seinen): Universo Manga está disponible en tapa blanda y reúne 192 páginas. Este formato permite leer el manga en papel y conservarlo junto a otros volúmenes de la colección, con una encuadernación flexible frente a la rigidez de la tapa dura.",
+      "texto": "La tapa blanda ofrece una edición física de 192 páginas, manejable para leer y conservar junto a otros volúmenes de manga. Es el formato disponible de El incidente Darwin 1 (Seinen): Universo Manga, publicado en castellano por Distrito Manga.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "edicion",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El incidente Darwin 9 (Seinen), de Shun Umezawa, pertenece a la misma serie y permite seguir comparando su planteamiento de ciencia ficción a través de otra entrega. 1984. La novela gráfica: La Novela Gráfica/ Graphic Novel (Best Seller | Ficción), de George Orwell, comparte el formato de novela gráfica, aunque corresponde a otra obra y autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387962616",
+        "isbn-9788466352062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3793ad1836794d59",
+  "fuente_hash": "090ee60fb600212f",
   "origen": "chatgpt-web"
 }

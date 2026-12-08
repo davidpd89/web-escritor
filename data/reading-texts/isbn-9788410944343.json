@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los cimientos del cielo, de Juan Miguel Zunzunegui, se dirige a lectores de novela histórica que buscan ficción vinculada al pasado. Sus 368 páginas permiten abordar una narración de extensión media; quienes prefieran manuales de historia o testimonios documentales encontrarán aquí otro género.",
+      "texto": "Encaja con lectores interesados en la conquista de América, los enfrentamientos religiosos y las historias familiares que abarcan distintas generaciones. La presencia de un personaje inmortal introduce un componente sobrenatural que lo distingue de la ficción histórica estrictamente realista.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina novela histórica, conflictos entre linajes y elementos sobrenaturales. La construcción de la Catedral de México funciona como eje narrativo de una venganza prolongada durante siglos, en un contexto marcado por la conquista y las persecuciones religiosas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los cimientos del cielo está disponible en tapa blanda y Kindle. La edición física de La Esfera de los Libros reúne 368 páginas y permite conservar el volumen en papel o regalarlo; Kindle ofrece la alternativa de leerlo en un dispositivo electrónico o en el móvil, sin transportar el libro impreso.",
+      "texto": "En tapa blanda, Los cimientos del cielo ocupa 368 páginas y permite conservar un ejemplar físico de la novela. La versión Kindle contiene la obra en soporte digital para leerla en dispositivos electrónicos sin transportar el volumen impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al día siguiente de la conquista / The Day After the Conquest: Una Historia De Lo Que España Hizo En América/ a History of What Spain Did in the Americas comparte autor y contexto histórico con Los cimientos del cielo. Esta última aborda las consecuencias de la conquista mediante una trama de ficción familiar, persecuciones religiosas y una venganza sobrenatural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073863155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ecf3eada58abb7c",
+  "fuente_hash": "a7105e2cdf378570",
   "origen": "chatgpt-web"
 }

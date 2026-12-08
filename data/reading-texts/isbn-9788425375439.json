@@ -4,29 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Incel (Grijalbo Narrativa) se orienta a quienes buscan narrativa contemporánea en castellano. La obra de Gema del Castillo tiene 224 páginas y encaja menos con lectores que prefieren cómics, novelas gráficas o relatos de fantasía frente a la narrativa contemporánea.",
+      "texto": "Incel (Grijalbo Narrativa), de Gema del Castillo, se dirige a lectores adultos interesados en los conflictos sociales y las comunidades digitales vinculadas al resentimiento hacia las mujeres. Su protagonista es un hombre de treinta años cuya relación con el entorno está marcada por la frustración y el aislamiento; no es una lectura centrada en romances ni en relaciones sentimentales idealizadas.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de narrativa contemporánea construida alrededor de un monólogo interno y de la exposición de una mentalidad marcada por el resentimiento. La vida laboral, las discusiones en redes sociales y el cuestionamiento de las propias convicciones articulan un conflicto centrado en las relaciones entre hombres y mujeres y en la responsabilidad individual.",
+      "evidencias": [
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Incel (Grijalbo Narrativa) puede leerse en tapa blanda o en Kindle. La edición impresa de Grijalbo tiene 224 páginas y permite leer sin dispositivos; Kindle facilita llevar el texto en un lector electrónico o en el móvil y ajustar su visualización.",
+      "texto": "La tapa blanda reúne sus 224 páginas en una edición física de Grijalbo, adecuada para quien prefiere leer en papel y conservar el ejemplar. Kindle permite acceder a la misma obra en formato digital y leerla desde dispositivos compatibles sin depender del volumen físico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1001 Maneras de matarte, de Lourdes Tello, ofrece un título con un enfoque verbal muy distinto al de Incel (Grijalbo Narrativa), de Gema del Castillo. Mientras esta última sitúa su conflicto en el resentimiento masculino y las relaciones sociales contemporáneas, la referencia a la muerte del otro título marca un contraste temático desde su propio planteamiento nominal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bef8c921e547f5f",
+  "fuente_hash": "7e60646c47646df9",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,50 @@
 {
   "id": "isbn-9788478448159",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo de Sofía: Novela sobre la historia de la filosofía: 1 (Las Tres Edades / Biblioteca Gaarder) encaja con lectores juveniles interesados en conocer la filosofía mediante una narración. Su extensión de 584 páginas y su temática histórica y filosófica la alejan de quienes buscan una lectura breve o centrada únicamente en la acción.",
+      "texto": "Encaja con lectores jóvenes interesados en las grandes preguntas filosóficas y en la formación de la identidad personal. Se aleja de las novelas juveniles centradas exclusivamente en la acción, pues el aprendizaje intelectual ocupa un lugar central en la historia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela de formación que incorpora contenidos de divulgación filosófica dentro de la ficción. La búsqueda de respuestas de su protagonista sirve para introducir el pensamiento occidental y relacionarlo con el conocimiento de uno mismo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Siruela se presenta en tapa blanda y contiene 584 páginas. Es un volumen extenso para lectura continuada, cuyo formato físico permite conservarlo y consultar sus páginas sin utilizar dispositivos electrónicos.",
+      "texto": "La tapa blanda reúne las 584 páginas de esta edición en castellano. Por su extensión y contenido filosófico, el ejemplar físico permite alternar la lectura continuada con consultas y anotaciones sobre las ideas tratadas.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, en el interés por el crecimiento personal durante la juventud. La particularidad de Jostein Gaarder es vincular ese proceso con la evolución histórica del pensamiento filosófico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4cee2b041298448",
+  "fuente_hash": "396ebe7f8711f0a7",
   "origen": "chatgpt-web"
 }

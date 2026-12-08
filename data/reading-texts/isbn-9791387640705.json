@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El milagro de San Genaro (Salamandra Narrativa) encaja con lectores que buscan narrativa contemporánea y obras de clásicos. Sus 336 páginas corresponden a una novela en edición de tapa blanda; quienes prefieran fantasía, romance o libros de desarrollo personal encontrarán aquí una propuesta de otro ámbito.",
+      "texto": "Se dirige a lectores adultos interesados en las consecuencias personales del exilio y los conflictos políticos europeos del siglo XX. Encaja menos con quienes buscan una novela policiaca centrada exclusivamente en resolver una muerte, pues la investigación sirve para explorar cuestiones morales y existenciales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura introspectiva en la que confluyen la ficción literaria y la reflexión política. La condición de refugiado del protagonista y las creencias religiosas de la comunidad napolitana permiten examinar distintas respuestas individuales ante la incertidumbre de la posguerra.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 336 páginas de El milagro de San Genaro (Salamandra Narrativa) en una edición física de Salamandra. Kindle permite acceder a la misma lectura en formato digital y llevarla en el móvil, sin transportar el volumen impreso.",
+      "texto": "La edición en tapa blanda de Salamandra reúne 336 páginas y permite señalar pasajes durante la lectura. Kindle facilita el transporte de la novela y permite ajustar el tamaño de letra durante sesiones prolongadas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "«Die Weltbühne»: Semanario de política, arte y economía (1918-1933): 529 (El Acantilado) comparte la participación de Sándor Márai y el interés por la política europea. Frente al carácter periodístico y colectivo del semanario, la novela aborda las consecuencias del totalitarismo mediante la experiencia personal de un refugiado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387964689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8a19296c4f65b97",
+  "fuente_hash": "7a0da567a262808c",
   "origen": "chatgpt-web"
 }

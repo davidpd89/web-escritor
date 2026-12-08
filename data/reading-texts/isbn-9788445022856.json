@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Abismo Lovecraft (Minotauro Ilustrados) se dirige a lectores de terror, ciencia ficción y relatos interesados en H. P. Lovecraft y Tomás Hijo. Por su combinación de géneros, encaja menos con quienes buscan una novela realista o una narración centrada en conflictos cotidianos.",
+      "texto": "Encaja con lectores de terror sobrenatural interesados en las criaturas desconocidas y los misterios de origen remoto. Las ilustraciones de Tomás Hijo refuerzan su componente visual, mientras que la naturaleza inquietante de los relatos lo aleja de la fantasía de tono amable.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche combina relatos de horror cósmico con ilustraciones de Tomás Hijo. Contiene tres obras: La sombra sobre Innsmouth, El morador de las tinieblas y Dagón y otros relatos. Las imágenes trasladan al papel las criaturas desconocidas y los misterios que caracterizan estas historias.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Estuche Abismo Lovecraft (Minotauro Ilustrados) se presenta en tapa dura y reúne 192 páginas en castellano. Este formato permite conservar el volumen en una estantería y utilizarlo como regalo físico, con una encuadernación rígida frente a las cubiertas flexibles de una edición de bolsillo.",
+      "texto": "La presentación en tapa dura, con una extensión de 192 páginas, permite apreciar las ilustraciones de Tomás Hijo en soporte físico. El formato de estuche y la encuadernación rígida favorecen su conservación como conjunto y su presentación para regalo.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Necronomicón comparte con Estuche Abismo Lovecraft (Minotauro Ilustrados) la autoría de H. P. Lovecraft y su relación con el terror. El estuche incorpora también a Tomás Hijo y está clasificado entre los relatos, el terror y la ciencia ficción, mientras que Necronomicón se presenta como una obra vinculada al terror y la fantasía oscura.",
+      "texto": "Cuentos de H. P. Lovecraft (Austral Cuentos) y Los mitos de Cthulhu (Panorama) comparten la autoría literaria con Estuche Abismo Lovecraft (Minotauro Ilustrados). Este último se distingue por reunir varias obras concretas en un estuche que incorpora la interpretación gráfica de Tomás Hijo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387574536"
+        "isbn-9788445020616",
+        "isbn-9791387752415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "081f3bc6b895662b",
+  "fuente_hash": "db25d7a98bbed145",
   "origen": "chatgpt-web"
 }

@@ -1,28 +1,54 @@
 {
   "id": "isbn-9791387949976",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a quienes buscan mitos y leyendas de España desde una perspectiva de no ficción ilustrada. Su temática histórica y legendaria lo diferencia de una novela fantástica o de una investigación centrada en acontecimientos políticos concretos.",
+      "texto": "Está dirigido a lectores infantiles interesados en los seres mitológicos, las criaturas fantásticas y las leyendas de España. Comparte temática con Breve viaje por la España de las brujas, de Javier Prado Coronel, Clara Dies Valls, aunque amplía el foco más allá de las brujas para recorrer distintas criaturas y tradiciones legendarias.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Alfaguara presenta el bestiario en tapa dura y reúne 96 páginas de contenido ilustrado. Su formato físico permite conservar el volumen como libro de consulta y recorrer sus referencias a las criaturas y tradiciones mitológicas de España.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Alfaguara presenta sus 96 páginas en una edición física adecuada para conservar y regalar un libro ilustrado. Kindle permite leer el mismo título en un dispositivo digital, sin ocupar espacio en la estantería.",
+      "texto": "La tapa dura reúne las 96 páginas en un ejemplar físico, con una encuadernación apropiada para conservarlo y compartir su consulta. Kindle permite acceder al mismo contenido desde un dispositivo electrónico, sin necesidad de transportar el libro.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve viaje por la España de las brujas, de Javier Prado Coronel, Clara Dies Valls, comparte con Bestiario de España: Mitos y leyendas de nuestro país el interés por las tradiciones y el imaginario legendario español. El primero se concentra en las brujas, mientras que el segundo amplía el recorrido a diferentes criaturas mitológicas. Atlas de mitos (Myth Atlas - Spanish Edition), de Thiago de Moraes, ofrece otra comparación por su temática mitológica, aunque su título plantea un enfoque más amplio.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412536591",
+        "isbn-9788417222208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2dd829f221eaa28b",
+  "fuente_hash": "cdc67b3625f53d77",
   "origen": "chatgpt-web"
 }

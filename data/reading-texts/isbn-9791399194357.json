@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en el conocimiento y la divulgación científica que buscan una obra extensa. Las huellas del conocimiento, de Miguel Angel Alvarez Areces, cuenta con 744 páginas en castellano. Por su clasificación temática, no responde a la búsqueda de una novela de ficción ni de un manual breve de consulta.",
+      "texto": "Las huellas del conocimiento se dirige a lectores interesados en la historia industrial, la investigación científica y la gestión patrimonial. Su estructura de 55 contribuciones académicas encaja menos con quien busca una introducción breve y lineal a la industrialización.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen examina cómo se estudia, protege y transmite el patrimonio generado por la actividad industrial y científica. Sus 55 trabajos proceden de un congreso celebrado en Gijón en junio de 2025 y reúnen perspectivas de dieciséis países. La educación y los museos forman parte de ese análisis.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las huellas del conocimiento se publica en tapa blanda, en una edición de Cicees de 744 páginas. Por su extensión, es un volumen pensado para dedicarle varias sesiones de lectura y conservarlo para consultas posteriores. La edición en castellano permite trabajar sobre el texto impreso y señalar los pasajes de interés.",
+      "texto": "La edición en tapa blanda contiene 744 páginas distribuidas entre las distintas contribuciones del volumen. Por su extensión y organización en trabajos independientes, permite alternar la lectura continuada con la consulta selectiva de investigaciones según los intereses del lector.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las huellas del conocimiento comparte con Aguas subterráneas en España y Portugal durante la segunda mitad del siglo XX (Sociedad y Ciencias Sociales) el interés por las relaciones entre tecnología y territorio. La obra de Lucía Alvaredo se concentra en la explotación de los acuíferos, mientras que Las huellas del conocimiento reúne investigaciones sobre distintas manifestaciones del patrimonio industrial y científico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491597582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c624fa874a7742a5",
+  "fuente_hash": "5c7bf78cca61c0bd",
   "origen": "chatgpt-web"
 }

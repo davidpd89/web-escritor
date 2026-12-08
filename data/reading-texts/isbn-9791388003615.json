@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infierno Azul. Edición Integral se dirige a lectores interesados en la historia y las biografías y memorias. Sus 480 páginas plantean una lectura extensa, menos adecuada para quien busque una obra breve o una novela de fantasía.",
+      "texto": "Se dirige a lectores de novela gráfica histórica interesados en las consecuencias humanas de los conflictos armados. Quienes busquen aventuras militares ligeras encontrarán una perspectiva centrada en el hambre, el miedo y las dificultades de supervivencia.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la pérdida de las ilusiones juveniles ante la experiencia directa de la guerra. Paco Asenjo parte de hechos reales para explorar el contraste entre las expectativas de un voluntario de 19 años y las condiciones que afronta en el frente del Voljov.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Infierno Azul. Edición Integral está disponible en tapa dura, con 480 páginas en castellano. Es una edición física de Cartem Cómics que permite conservar el volumen completo en la estantería y consultarlo sin depender de un dispositivo.",
+      "texto": "La tapa dura protege un volumen integral de 480 páginas destinado a una lectura extensa. Su encuadernación favorece la conservación y las relecturas, aunque la extensión hace menos cómodo transportarlo a diario.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Infierno Azul. Edición Integral y Antiguas Civilizaciones en Cómic: 2 (Mi Primer Cómic) comparten el tratamiento gráfico de asuntos históricos. El trabajo de Paco Asenjo se distingue por abordar la experiencia individual de un combatiente, frente al acercamiento a las civilizaciones antiguas del otro volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466242660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f9490cdf792f89f",
+  "fuente_hash": "0d79ed3196237302",
   "origen": "chatgpt-web"
 }

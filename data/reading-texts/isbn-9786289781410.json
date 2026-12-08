@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazón sincero (Plata) se orienta a lectores interesados en narrativa contemporánea en castellano. Con 224 páginas, ofrece una extensión delimitada para quienes prefieren volúmenes de tamaño moderado; encaja menos con quien busca específicamente fantasía o una obra de consulta técnica.",
+      "texto": "Encaja con lectores interesados en la adopción internacional, la identidad familiar y el significado de la maternidad. Aunque existe una incógnita sobre el pasado de la protagonista, su dimensión personal y afectiva se aleja del planteamiento habitual de una investigación criminal.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela contemporánea de búsqueda personal en la que reconstruir el pasado implica revisar la propia identidad. La maternidad y la realización de un documental proporcionan el contexto para explorar las consecuencias emocionales de la adopción internacional.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Corazón sincero (Plata) está disponible en tapa dura, tapa blanda y Kindle. La edición de Plata en tapa blanda tiene 224 páginas y permite leer en papel con una cubierta flexible; la tapa dura ofrece una encuadernación rígida y Kindle permite llevar el texto en formato digital.",
+      "texto": "La edición en tapa blanda tiene 224 páginas, una extensión manejable para transportar el ejemplar durante los desplazamientos. La tapa dura ofrece una cubierta más rígida para conservarlo o regalarlo. Kindle permite leerlo en dispositivos compatibles y adaptar el tamaño del texto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La autoría permite establecer una primera comparación con (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, una obra firmada conjuntamente. Corazón sincero (Plata), de Cho Haejin, presenta una perspectiva narrativa centrada en la experiencia individual de una mujer adoptada y su búsqueda de pertenencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac5b0fe8e95069db",
+  "fuente_hash": "e99c17e70eb862d6",
   "origen": "chatgpt-web"
 }

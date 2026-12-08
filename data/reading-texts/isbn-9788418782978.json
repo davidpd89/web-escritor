@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Traslación: 44 (Libros inútiles) se dirige a lectores interesados en la poesía y en publicaciones literarias de extensión breve. Sus 60 páginas lo diferencian de las novelas largas de aventuras o fantasía, tanto por su clasificación poética como por el tamaño del volumen.",
+      "texto": "Encaja con lectores interesados en la poesía experimental y las relaciones entre escritura, lenguaje y autoría. Su construcción mediante fragmentos de textos ajenos se aparta de la lectura de poemarios organizados en composiciones independientes.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta consiste en una composición poética extensa dividida en dos movimientos. Mariano Peyrou reorganiza materiales escritos por Olvido García Valdés para producir nuevos significados y explorar los límites de la autoría literaria.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Traslación: 44 (Libros inútiles) está editado en tapa blanda y reúne 60 páginas en castellano. Es un volumen corto para llevar en papel, consultar pasajes y guardar en una colección de poesía sin ocupar el espacio de una obra extensa.",
+      "texto": "Sus 60 páginas en tapa blanda permiten abordar la composición completa en un volumen breve. El soporte impreso facilita volver sobre determinados versos y examinar las relaciones entre los fragmentos que forman el poema.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el interés por la expresión poética, pero su título presenta una colección de poemas. Mariano Peyrou trabaja con una composición extensa construida a partir de textos de Olvido García Valdés, con especial atención al significado que adquieren al reorganizarlos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcee9b5747db6d74",
+  "fuente_hash": "340f67ca83d2bc10",
   "origen": "chatgpt-web"
 }

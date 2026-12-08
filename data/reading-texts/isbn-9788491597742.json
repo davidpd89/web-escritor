@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la historia de la corte, las ceremonias y los acontecimientos relacionados con la monarquía. Relación del viaje, entrada en Sevilla y casamiento de la emperatriz Isabel de Portugal: 5 (El discurso cortesano) se centra en unos hechos históricos concretos, lejos de una biografía general o de una narración de ficción.",
+      "texto": "Se dirige a lectores interesados en la historia imperial, las ceremonias cortesanas y el análisis de documentos históricos. Su carácter académico y bilingüe responde menos a quienes buscan una narración histórica de ficción o una biografía novelada.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Reúne el manuscrito en portugués, su traducción anotada al español y un estudio con ilustraciones. Las 204 páginas permiten consultar el documento original y contrastarlo con su interpretación académica dentro del mismo volumen.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra trata el viaje, la llegada a Sevilla y el matrimonio de la emperatriz Isabel de Portugal desde el ámbito del discurso cortesano. Sagrario López Poza y Nieves Pena Sueiro figuran como responsables de esta edición, cuyo tema relaciona acontecimientos históricos con su representación ceremonial.",
+      "texto": "Examina las ceremonias imperiales y las convenciones sociales de la corte durante el siglo XVI. El testimonio presencial de los acontecimientos de 1526 permite estudiar los desplazamientos cortesanos, la arquitectura ceremonial temporal y los rituales matrimoniales desde una perspectiva documental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "UJA Editorial ofrece esta obra en tapa blanda, con 204 páginas en castellano. La edición física permite consultar los episodios del viaje, la entrada en Sevilla y el casamiento, así como volver a pasajes concretos durante una lectura de carácter histórico.",
+      "texto": "La edición en tapa blanda contiene 204 páginas y permite alternar la consulta del documento portugués con su traducción española. El soporte impreso facilita marcar pasajes y volver a las anotaciones durante el estudio.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Almunias: Huertas, jardines y arquitecturas de prestigio: 28 (Estudios árabo-islámicos de Almonaster la Real) comparte el interés por las manifestaciones materiales y culturales del pasado, pero se centra en espacios y construcciones. Relación del viaje, entrada en Sevilla y casamiento de la emperatriz Isabel de Portugal: 5 (El discurso cortesano) aborda acontecimientos y ceremonias vinculados a una figura de la corte.",
+      "texto": "Comparte con Almunias: Huertas, jardines y arquitecturas de prestigio: 28 (Estudios árabo-islámicos de Almonaster la Real) el interés histórico por los espacios vinculados al poder. Mientras aquella monografía estudia las propiedades de las élites, este volumen examina las celebraciones imperiales mediante un testimonio escrito.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788447232499"
@@ -46,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d65a284a6cebe13a",
+  "fuente_hash": "e7ef15b593d91823",
   "origen": "chatgpt-web"
 }

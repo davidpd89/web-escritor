@@ -1,10 +1,18 @@
 {
   "id": "isbn-9791399236132",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Habitar la consulta: Manual jurídico, ético, deontológico y de buena praxis para la práctica privada de la psicología se dirige a profesionales interesados en las obligaciones y criterios que rodean el ejercicio privado de la psicología. Su enfoque jurídico y deontológico lo distingue de los libros de desarrollo personal dirigidos a trabajar cuestiones individuales.",
+      "texto": "Está dirigido a profesionales de la psicología que ejercen o preparan su actividad en una consulta privada. Su atención a las obligaciones jurídicas, la documentación clínica y la confidencialidad lo diferencia de los libros destinados a pacientes que buscan comprender sus propios problemas psicológicos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual profesional sobre las responsabilidades legales y éticas derivadas de la atención psicológica privada. Examina la normativa española aplicable al tratamiento de la documentación clínica, el alcance de la confidencialidad profesional y las actuaciones necesarias ante situaciones de peligro vital.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +21,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Habitar la consulta: Manual jurídico, ético, deontológico y de buena praxis para la práctica privada de la psicología está disponible en tapa blanda. Sus 290 páginas permiten consultar el manual por apartados y volver a los contenidos relacionados con la práctica profesional; la encuadernación flexible facilita transportarlo entre distintos lugares de trabajo.",
+      "texto": "La edición en tapa blanda reúne 290 páginas de orientación jurídica y deontológica para el ejercicio de la psicología. Su presentación impresa permite conservar el manual en la consulta, marcar procedimientos y recuperar apartados relacionados con la documentación clínica o la confidencialidad.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la intersección entre psicología y derecho con Psicopatía y adolescencia. Un análisis clínico, jurídico y criminológico: Un análisis clínico, jurídico y criminológico (Derecho penal). Mientras este último se centra en la psicopatía durante la adolescencia, el manual de Luis Fernando López-Martínez y Eva M. Carretero aborda las responsabilidades profesionales del psicólogo en la consulta privada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788429030358"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3dd8b831974bf755",
+  "fuente_hash": "35c3f7aacb0f19ae",
   "origen": "chatgpt-web"
 }

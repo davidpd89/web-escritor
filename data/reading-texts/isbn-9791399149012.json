@@ -1,32 +1,44 @@
 {
   "id": "isbn-9791399149012",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Latidos Invisibles: Ciencia, tecnología y políticas para la salud vascular de las mujeres está orientado a personas interesadas en la salud cardiovascular femenina desde una perspectiva científica y social. Su enfoque en tecnología y políticas sanitarias lo diferencia de las guías centradas exclusivamente en hábitos personales.",
+      "texto": "Latidos Invisibles se dirige a lectores adultos interesados en la salud vascular de las mujeres y en la relación entre ciencia, tecnología y políticas sanitarias. Su enfoque reúne distintas dimensiones de la salud cardiovascular femenina, por lo que se diferencia de los libros centrados exclusivamente en hábitos personales de bienestar.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Latidos Invisibles aborda la salud vascular de las mujeres desde tres perspectivas: ciencia, tecnología y políticas públicas. El planteamiento sitúa la salud cardiovascular femenina como una cuestión que requiere atención científica y también decisiones tecnológicas y políticas, más allá del cuidado individual.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Latidos Invisibles: Ciencia, tecnología y políticas para la salud vascular de las mujeres se presenta en tapa blanda, con 164 páginas. La edición en castellano de Desenfoque Books permite consultar en papel los contenidos sobre ciencia, tecnología y políticas de salud vascular.",
+      "texto": "La tapa blanda reúne sus 164 páginas en un volumen físico para consultar y releer sus contenidos. Es el formato disponible de Latidos Invisibles, una obra colectiva firmada por Alicia del Saz Lara, Iván Cavero-Redondo y otros autores.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Latidos Invisibles: Ciencia, tecnología y políticas para la salud vascular de las mujeres comparte temática cardiovascular con Eva. Envejecimiento vascular acelerado: Prevención y ciencia para la salud cardiovascular. Ambos reúnen entre sus autores a Iván Cavero-Redondo y Alicia del Saz Lara, pero el primero se centra en la salud vascular femenina y las políticas sanitarias, mientras el segundo destaca la prevención y el envejecimiento vascular.",
+      "texto": "Latidos Invisibles y Eva. Envejecimiento vascular acelerado: Prevención y ciencia para la salud cardiovascular comparten autores y el interés por la salud vascular. El primero aborda la ciencia, la tecnología y las políticas relacionadas con la salud vascular femenina; el segundo pone el foco en el envejecimiento vascular y su prevención.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "120c2b0850410b6e",
+  "fuente_hash": "91df11f8909b2e2c",
   "origen": "chatgpt-web"
 }

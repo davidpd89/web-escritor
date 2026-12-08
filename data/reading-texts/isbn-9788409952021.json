@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788409952021",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los fenómenos misteriosos, las biografías y los escenarios de Canarias. Su planteamiento se acerca al ensayo y la historia, por lo que se aparta de quien busque una novela de intriga con una trama de ficción.",
+      "texto": "Se orienta a lectores interesados en los fenómenos misteriosos y su vinculación con Canarias. Su planteamiento ensayístico encaja menos con quienes buscan una novela de suspense o una guía turística convencional.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el misterio desde una perspectiva territorial que sitúa Canarias como eje temático. El planteamiento reúne fenómenos, perfiles biográficos y lugares relacionados con esa materia, en lugar de limitarse a una única figura histórica.",
+      "evidencias": [
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 342 páginas de CANARIAS TERRITORIO DEL MISTERIO: Fenómenos, biografías y escenarios para el misterio en Canarias. Es una opción física para leer y consultar los contenidos sobre fenómenos, biografías y lugares del archipiélago.",
+      "texto": "La tapa blanda contiene 342 páginas y ofrece una edición física manejable para una lectura prolongada. Su extensión permite distribuir la lectura en varias sesiones y conservar el ejemplar para posteriores consultas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aquitania: Edición limitada a precio especial (Colección Especial) comparte con este libro la relación con la historia y el misterio, aunque se presenta como una obra narrativa. CANARIAS TERRITORIO DEL MISTERIO: Fenómenos, biografías y escenarios para el misterio en Canarias se distingue por su enfoque en fenómenos, biografías y escenarios de un territorio concreto.",
+      "texto": "Comparte con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 el interés por asuntos vinculados a un territorio concreto. Francisco Martín Moreno aborda los mitos históricos mexicanos, mientras José Gregorio González Gutiérrez centra su trabajo en el misterio y sus manifestaciones en Canarias.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408326649"
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90bba83c2b15b143",
+  "fuente_hash": "691e577459f2b61c",
   "origen": "chatgpt-web"
 }

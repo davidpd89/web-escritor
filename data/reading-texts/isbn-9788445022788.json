@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Saga de Dhamon nº 03/03 Redención: 3 (D&D Dragonlance) se dirige a lectores de fantasía y aventuras que buscan una entrega identificada dentro de una saga. El título la señala como el n.º 03/03, un dato relevante para quienes prefieren seguir una serie en orden. No responde a la búsqueda de narrativa realista ni de una obra presentada como independiente.",
+      "texto": "Encaja con lectores de fantasía épica interesados en protagonistas atormentados, maldiciones y conflictos de redención personal. Al tratarse del desenlace de una saga, se ajusta menos a quienes buscan una aventura autoconclusiva sin continuidad con libros anteriores.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de fantasía épica que combina aventuras con un conflicto de carácter moral. Dhamon Fierolobo debe afrontar una maldición vinculada a un dragón mientras intenta reparar sus errores anteriores. El volumen constituye el cierre de la saga.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Saga de Dhamon nº 03/03 Redención: 3 (D&D Dragonlance) puede leerse en tapa blanda o en Kindle. La edición física de Minotauro tiene 352 páginas en castellano y permite conservar el volumen junto a otras entregas. Kindle facilita llevar la lectura en formato digital y continuarla desde un dispositivo compatible.",
+      "texto": "La edición en tapa blanda contiene 352 páginas y permite conservar físicamente el volumen que cierra la saga. Kindle facilita continuar la lectura durante desplazamientos y consultar nombres de personajes o lugares mediante la búsqueda de texto.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Saga de Dhamon nº 02/03 Traición: 2 (D&D Dragonlance), de Jean Rabe, pertenece a la misma serie y comparte autoría. El título de esa entrega la identifica como el n.º 2, mientras que el presente volumen desarrolla la conclusión del conflicto de redención del protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445011546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb94b824bf3bd436",
+  "fuente_hash": "7c5ca0a3d992a4d5",
   "origen": "chatgpt-web"
 }

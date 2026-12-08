@@ -4,17 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) encaja con lectores juveniles interesados en el romance oscuro, los secretos familiares y los misterios ambientados en universidades. La combinación de venganza, acoso y tensión sentimental puede no encajar con quienes buscan una historia romántica sin suspense ni conflictos amenazantes.",
+      "texto": "Encaja con lectores de romance juvenil que disfrutan de los ambientes universitarios sombríos y las relaciones condicionadas por secretos familiares. La presencia de un acosador, una investigación sobre muertes sospechosas y el deseo de venganza lo alejan del romance ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La historia combina el ambiente dark academia de una universidad escocesa con una investigación sobre una muerte y una relación sentimental marcada por la desconfianza. La protagonista debe decidir entre continuar con su búsqueda de justicia o dar espacio a sus sentimientos por alguien vinculado a su principal sospechoso.",
+      "texto": "Propone una lectura de dark academia donde el suspense y la atracción romántica comparten protagonismo. El conflicto sentimental nace de la relación entre una estudiante que investiga la muerte de sus padres y el hijo del hombre al que considera responsable.",
       "evidencias": [
         "sinopsis_editorial",
         "categorias"
@@ -22,38 +20,37 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición de Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) en formato de bolsillo y tapa blanda. El volumen contiene 432 páginas en castellano y forma parte de Colección Especial.",
+      "texto": "Booket publica una edición limitada en formato de bolsillo dentro de Colección Especial. Sus 432 páginas en castellano corresponden a la primera entrega de la bilogía Universidad Sorrowsong.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "idioma",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece sus 432 páginas en una edición de bolsillo de Booket, pensada para leer la novela en papel. Es el único formato disponible en esta edición, sin alternativa Kindle o audiolibro en el catálogo.",
+      "texto": "La tapa blanda en formato de bolsillo facilita el transporte de una novela de 432 páginas. Su encuadernación flexible resulta práctica para leer durante desplazamientos o repartir la lectura en sesiones breves fuera de casa.",
       "evidencias": [
-        "numero_paginas",
+        "formatos_disponibles",
         "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Universidad Sorrowsong 2. Daybreak continúa la historia iniciada en Nightshade, por lo que permite seguir el mismo universo narrativo y la misma autoría. Belle Morte 1 - Belle Morte (edición en español): Fantasía, romance y vampiros (Wattpad) también combina romance y elementos oscuros, pero introduce la fantasía y los vampiros en lugar del entorno universitario y la investigación familiar.",
+      "texto": "Universidad Sorrowsong 2. Daybreak continúa la historia y cierra la bilogía de Autumn Woods. Universidad Sorrowsong 1. Nightshade: Edición con cantos tintados (Ficción) ofrece la misma primera entrega con un acabado decorativo, frente al formato de bolsillo de esta edición.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788408324485",
-        "isbn-9788419085603"
+        "isbn-9788408313052",
+        "isbn-9788408324485"
       ]
     }
   ],

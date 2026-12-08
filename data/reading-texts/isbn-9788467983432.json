@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de cómic y novela gráfica interesados en las historias cortas de Death note y en la edición Black. No responde a quien busque una novela convencional en prosa: es un volumen de 230 páginas publicado dentro del ámbito del cómic.",
+      "texto": "Encaja con lectores juveniles de manga de suspense que desean ampliar su conocimiento de personajes y acontecimientos anteriores. Quienes prefieran una trama única y continua encontrarán una estructura diferente, compuesta por relatos independientes, material sobre el pasado de los personajes y tiras humorísticas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Se trata de una recopilación de manga que combina suspense sobrenatural y narraciones breves de distinta naturaleza. Incluye episodios protagonizados por C Kira y Minoru Tanaka, una historia piloto centrada en Tarô Kagami, relatos retrospectivos sobre L y tiras cómicas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Death note historias cortas Black edition (Nuevo pvp): 1 se publica en tapa blanda, con 230 páginas en castellano. Esta edición de Norma Editorial permite leer las historias cortas en un volumen físico y conservarlo junto a otros títulos de la misma línea.",
+      "texto": "La edición en tapa blanda concentra 230 páginas de historias cortas y material complementario en un único volumen. Su estructura recopilatoria permite repartir la lectura por relatos y regresar a episodios concretos sin necesidad de releer todo el manga.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Death note historias cortas (Nuevo pvp): 1, también de Takeshi Obata, comparte el título de historias cortas y se diferencia por la identificación Black edition del volumen consultado. Death note 02 (Nuevo pvp): 2, de Tsugumi Ohba y Takeshi Obata, pertenece igualmente a Death note, pero su título lo identifica como el n.º 2.",
+      "texto": "Death note historias cortas (Nuevo pvp): 1 comparte autoría y episodios con esta recopilación, incluidos los relacionados con C Kira y aKira. La diferencia identificable entre ambos títulos es la denominación Black edition del presente volumen, por lo que la elección entre ellos responde a una preferencia de edición más que de temática.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467984101",
         "isbn-9788467983449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90cd9efc854d6c00",
+  "fuente_hash": "ea4ce36f6b0aa95b",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Palabra de perro: A partir de Cervantes: 79 (Libros robados) se dirige a lectores interesados en la narrativa contemporánea y sus vínculos con el arte. Sus 106 páginas ofrecen una extensión breve; por su clasificación juvenil, se aleja de quienes buscan exclusivamente narrativa para adultos.",
+      "texto": "Encaja con lectores de teatro interesados en las reinterpretaciones de clásicos y en los conflictos relacionados con la identidad y la memoria. Aunque sus protagonistas son animales parlantes, su dimensión moral y política lo aleja de una lectura infantil centrada en las aventuras de animales.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una reinterpretación teatral de El coloquio de los perros que convierte la conversación entre sus protagonistas en una exploración de la identidad. El relato retrospectivo de sus experiencias sostiene una reflexión sobre la necesidad de ser escuchado y las consecuencias de privar a alguien de su voz.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Palabra de perro: A partir de Cervantes: 79 (Libros robados) se presenta en tapa blanda y reúne 106 páginas. Es un volumen físico de extensión breve, que puede transportarse sin el peso habitual de una novela extensa y colocarse en una estantería junto a otros títulos de la colección.",
+      "texto": "La tapa blanda presenta el texto teatral en 106 páginas, una extensión que facilita tanto la lectura individual como la lectura dramatizada. El ejemplar impreso permite marcar intervenciones de los personajes y revisar los pasajes dedicados a la reconstrucción de sus recuerdos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con 1936: 278 (Teatro), obra colectiva en la que también participa Juan Mayorga. En este caso, la escritura corresponde exclusivamente a Juan Mayorga y parte de un texto cervantino para explorar la memoria y la capacidad liberadora del lenguaje.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410060739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2221aa5cc818c490",
+  "fuente_hash": "56afbcda253680bc",
   "origen": "chatgpt-web"
 }

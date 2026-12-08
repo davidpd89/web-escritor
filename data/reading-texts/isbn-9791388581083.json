@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grecia con gracia. VOL.2: 080 (Vdb Nuevo Teatro), de Florián Recio, se dirige a lectores interesados en publicaciones de arte y diseño. Su edición en castellano y tapa blanda encaja con quienes buscan este ámbito editorial, más que con quienes prefieren obras de divulgación científica o narrativa.",
+      "texto": "Se dirige a lectores de teatro que prefieren el tono cómico dentro de la publicación Vdb Nuevo Teatro. Quienes busquen drama serio o narrativa juvenil sin guiños humorísticos pueden no encontrar lo que esperan con esta obra de Florián Recio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "formatos_disponibles"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Grecia con gracia. VOL.1: 079 (Vdb Nuevo Teatro) y Grecia con gracia. VOL.3: 081 (Vdb Nuevo Teatro) comparten autor y denominación con el libro de esta ficha. Los tres títulos son de Florián Recio y se distinguen por sus números de volumen: 1, 2 y 3.",
+      "texto": "Pertenece a la misma línea que Grecia con gracia. VOL.1: 079 (Vdb Nuevo Teatro) y Grecia con gracia. VOL.3: 081 (Vdb Nuevo Teatro), ambas de Florián Recio, donde también el humor teatral es el eje principal. A diferencia de Del teatro y otros males que acechan en los corrales: 26 (Pigmalión Candilejas) de Fernando Aguado, este título mantiene la coherencia de autoría y series dentro del catálogo de Vdb.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791388581076",
-        "isbn-9791388581090"
+        "isbn-9791388581090",
+        "isbn-9788419370396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cd6792d084da8ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a07727767f86bb99",
+  "origen": "groq-api:qwen/qwen3.8-27b"
 }

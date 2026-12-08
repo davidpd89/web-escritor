@@ -4,26 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cartas a Lucilio: Edición íntegra (Clásicos) se dirige a lectores interesados en la filosofía, los clásicos y la escritura epistolar de Séneca. Sus 656 páginas y su carácter de edición íntegra la alejan de las introducciones breves al pensamiento filosófico y de quienes buscan una selección reducida de textos.",
+      "texto": "Encaja con lectores interesados en la filosofía práctica, la administración del tiempo y la búsqueda de serenidad ante la muerte. Quien prefiera ejercicios de desarrollo personal encontrará aquí un intercambio epistolar de carácter filosófico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Clásicos Arpa reúne las 124 epístolas en 656 páginas y se publica en noviembre de 2026. Antonio Cascón Dorado, profesor de Filología Latina, firma una nueva traducción del texto íntegro.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Séneca reflexiona sobre la mortalidad, el aprovechamiento del tiempo, la libertad personal y el dominio de los vicios. El formato epistolar permite abordar estas cuestiones mediante la relación entre un maestro y su discípulo.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cartas a Lucilio: Edición íntegra (Clásicos) puede leerse en tapa blanda o en Kindle. La edición física reúne 656 páginas para consultar y conservar el texto en papel; Kindle permite llevar la obra completa en un lector electrónico o en el móvil sin transportar el volumen impreso.",
+      "texto": "La tapa blanda permite consultar y anotar físicamente las 656 páginas de esta edición. El formato Kindle facilita la lectura de las cartas por separado en dispositivos compatibles, sin necesidad de transportar el volumen completo.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ideario: Guía elemental para vivir estoicamente (Austral Sabiduría) comparte autor y orientación hacia la filosofía práctica, pero se presenta como una guía elemental. A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto) aborda la incertidumbre desde la búsqueda de sabiduría, frente al planteamiento epistolar de Séneca.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325659",
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95d5f6fb0daae962",
+  "fuente_hash": "20f9385e96083b15",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Honey lemon soda 4 (Shôjo), de Mayu Murata, encaja con lectores de manga romántico contemporáneo que buscan un volumen numerado. Sus 352 páginas suponen una extensión considerable dentro de la lectura gráfica; no responde a las preferencias de quien quiera un ensayo o una narración sin viñetas. El título lo identifica como el n.º 4.",
+      "texto": "Honey lemon soda 4 (Shôjo), de Mayu Murata, encaja con lectores juveniles interesados en el romance escolar y en personajes que empiezan a reconocer y expresar sus sentimientos. Su argumento gira alrededor de una relación afectiva y de las emociones que surgen al dar un paso adelante; no está dirigido a quien busque principalmente acción o fantasía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manga shôjo centrado en el desarrollo sentimental de sus personajes. Honey lemon soda 4 (Shôjo) aborda el reconocimiento de los propios sentimientos y su expresión dentro del entorno escolar, con el festival del deporte como escenario de un momento decisivo para Uka.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Honey lemon soda 4 (Shôjo) se ofrece en tapa blanda, con 352 páginas en castellano editadas por Distrito Manga. El formato físico permite seguir la narración gráfica sobre papel y conservar el tomo en una estantería. Su extensión requiere más espacio que la de un volumen breve, algo que conviene considerar al transportarlo.",
+      "texto": "La tapa blanda reúne sus 352 páginas en un volumen físico de lectura y colección. Es el formato disponible de Honey lemon soda 4 (Shôjo), una edición en castellano publicada por Distrito Manga.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "idioma",
-        "editorial",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Honey lemon soda 3 (Shôjo) y Honey lemon soda 2 (Shôjo), ambos de Mayu Murata, permiten comparar este volumen con otras entregas de la misma serie. Comparten la autoría y el universo narrativo; Honey lemon soda 4 (Shôjo) se distingue por el momento en que Uka decide expresar sus sentimientos, mientras que los otros títulos corresponden a entregas anteriores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387962210",
+        "isbn-9791387962227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4592b740ebf612b",
+  "fuente_hash": "c1b5c3f7b58f55a6",
   "origen": "chatgpt-web"
 }

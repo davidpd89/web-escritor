@@ -1,32 +1,53 @@
 {
   "id": "isbn-9791388356353",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brumar (POESIA), de Luis Bugarini, se dirige a quienes buscan poesía contemporánea en castellano y prefieren libros de extensión breve. Sus 96 páginas permiten abordar el volumen en sesiones cortas o volver sobre sus textos. No responde a la búsqueda de una novela con una trama narrativa continuada.",
+      "texto": "Brumar (POESIA) encaja con lectores de poesía interesados en textos breves, impresiones personales y reflexiones sobre el paso del tiempo. Su planteamiento se aleja de la narración convencional y se concentra en imágenes cambiantes y experiencias condensadas, por lo que no responde a quien busca una historia con argumento continuado.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Brumar (POESIA) propone una sucesión de impresiones poéticas articuladas alrededor del tiempo y la transformación. La brevedad ocupa un lugar central, con imágenes vinculadas al agua marina y la materia mineral que sirven para explorar la percepción y el cambio.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Brumar (POESIA) se publica en tapa blanda, con 96 páginas y texto en castellano. Su extensión facilita llevarlo en el bolso o consultarlo durante desplazamientos, además de regresar a determinados pasajes sin manejar un volumen extenso. La edición en papel pertenece a Valparaiso Ediciones.",
+      "texto": "La tapa blanda reúne las 96 páginas de Brumar (POESIA) en un volumen físico de lectura y consulta. Es el formato disponible de esta edición de Valparaiso Ediciones, publicada en castellano.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "edicion",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con Brumar (POESIA) el terreno de la poesía y una referencia explícita al tiempo en su título. También puede compararse con 12 sones para 12 poetas, de Anthony Geist, Paco Díez, cuyo título plantea una relación entre poesía y música; Brumar (POESIA), de Luis Bugarini, se presenta como una colección de impresiones breves.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "792ca9ed41688c02",
+  "fuente_hash": "9caf1cc6dfb86ee5",
   "origen": "chatgpt-web"
 }

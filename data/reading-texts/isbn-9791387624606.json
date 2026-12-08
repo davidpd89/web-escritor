@@ -4,28 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos: 15 (Clásicos), de Francisco Nieva, se dirige a lectores interesados en los clásicos y la narrativa contemporánea en formato de cuentos. Por su extensión de 584 páginas, encaja mejor con quien busca una recopilación amplia que con quien prefiere una lectura breve.",
+      "texto": "Cuentos completos: 15 (Clásicos), de Francisco Nieva, se dirige a lectores adultos interesados en la narrativa breve fantástica, gótica y de humor negro. Sus relatos incluyen deseo, muerte, culpa y secretos familiares; no responde a quien busque una novela única con una trama continua o una narración infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cuentos completos: 15 (Clásicos) reúne la producción narrativa que Francisco Nieva reconoció como parte de su obra, desde sus primeros cuentos hasta ciclos posteriores y tres novelas breves. La colección combina elementos fantásticos y góticos con situaciones grotescas, humor negro y conflictos relacionados con la identidad, el deseo y la culpa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos completos: 15 (Clásicos) se presenta en tapa blanda, con 584 páginas en castellano. Esta edición de Punto de Vista Editores reúne una extensión considerable en un volumen de cubierta flexible, apropiado para leer por partes y conservar en una biblioteca personal.",
+      "texto": "Cuentos completos: 15 (Clásicos) está publicado en tapa blanda y reúne 584 páginas. Su extensión permite disponer de una colección amplia de relatos y novelas breves en un único volumen físico, pensado para la lectura en papel y la consulta posterior.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte con Cuentos completos: 15 (Clásicos), de Francisco Nieva, el formato de colección de relatos. Se diferencian en su planteamiento: el primero se identifica por su temática romántica y navideña, mientras el segundo reúne narraciones de distintas etapas y combina elementos fantásticos, góticos y humor negro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e9b51d378901946",
+  "fuente_hash": "bd06c01d500492a6",
   "origen": "chatgpt-web"
 }

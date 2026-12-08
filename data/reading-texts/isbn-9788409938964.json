@@ -1,44 +1,55 @@
 {
   "id": "isbn-9788409938964",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pionero de la calidad: 150 años de sistema preventivo, 40 de normalización encaja con lectores interesados en el ensayo, la economía y los sistemas de calidad. Sus 321 páginas abordan una temática especializada, por lo que no responde a quienes buscan ficción, entretenimiento narrativo o lecturas de desarrollo personal desvinculadas del ámbito empresarial.",
+      "texto": "El libro se dirige a profesionales de la gestión, responsables de centros educativos y equipos directivos interesados en aplicar sistemas de calidad. Su orientación técnica y pedagógica lo aleja de una biografía convencional de Don Bosco o de una introducción exclusivamente religiosa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura profesional que relaciona los requisitos de la ISO 9001 con el Sistema Preventivo de Don Bosco. Cada apartado vincula las exigencias normativas con experiencias pedagógicas y posibles actuaciones de los responsables de una organización.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de 321 páginas incorpora orientaciones relativas a la versión 2026 de la ISO 9001. Incluye listas de comprobación, infografías, un glosario y materiales destinados a facilitar la aplicación de los principios estudiados en centros educativos.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 321 páginas de El pionero de la calidad: 150 años de sistema preventivo, 40 de normalización en un volumen físico. Kindle ofrece la alternativa digital para leerlo en dispositivos electrónicos y acceder al contenido sin transportar el ejemplar.",
+      "texto": "La tapa blanda facilita trabajar sobre las 321 páginas con anotaciones y consultar las herramientas de gestión durante reuniones. Kindle permite llevar el contenido en un dispositivo electrónico y acceder a los apartados técnicos sin transportar el ejemplar impreso.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pionero de la calidad: 150 años de sistema preventivo, 40 de normalización comparte el ámbito económico y empresarial con Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08, de José Antonio Vela Martín. La diferencia está en el enfoque: el primero aborda la calidad y la normalización, mientras que el segundo se centra en la rentabilidad de los establecimientos hoteleros.",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte con esta obra el ámbito de la gestión profesional y el interés por las personas. Arturo Alonso SDB centra su trabajo en los sistemas de calidad y su relación con la pedagogía preventiva, frente al tratamiento del talento y la transformación digital del otro título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388586446",
-        "isbn-9788411354684"
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "387258eb31f67ad9",
+  "fuente_hash": "6fd471e71155675f",
   "origen": "chatgpt-web"
 }

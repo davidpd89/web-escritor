@@ -1,43 +1,47 @@
 {
   "id": "isbn-9788428378697",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1784 Procesos para impartir acciones formativas (Servicios Socioculturales y a la Comunidad) se dirige a lectores interesados en los procesos de impartición de formación dentro del ámbito sociocultural. Su orientación temática queda alejada de la narrativa de entretenimiento y de los libros centrados exclusivamente en competencias digitales o evaluación educativa.",
+      "texto": "Se dirige a profesionales y estudiantes que necesitan adquirir competencias para impartir formación. Su enfoque pedagógico y laboral se aleja de las lecturas destinadas al entretenimiento o al aprendizaje de una materia ajena a la docencia.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual de preparación para el Certificado de Competencia SSC_B_1784, cuya formación comprende 90 horas. Aborda la organización del aprendizaje, la comunicación en el aula y los métodos para comprobar las competencias adquiridas por el alumnado.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "1784 Procesos para impartir acciones formativas (Servicios Socioculturales y a la Comunidad) cuenta con una edición en tapa blanda de 378 páginas. Publicada en castellano por Ediciones Paraninfo, permite trabajar sobre un ejemplar físico y señalar secciones para posteriores consultas durante el estudio.",
+      "texto": "La edición en tapa blanda reúne 378 páginas de contenido formativo. El soporte impreso permite incorporar anotaciones y señaladores para localizar conceptos durante la preparación de las clases.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1784 Procesos para impartir acciones formativas (Servicios Socioculturales y a la Comunidad) comparte autora y ámbito formativo con 1786 Competencia digital para la práctica docente (Servicios Socioculturales y a la Comunidad). El primero trata los procesos de impartición y el segundo se centra en la competencia digital del profesorado. Frente a ambos, 1783 Evaluación del proceso enseñanza-aprendizaje (Servicios Socioculturales y a la Comunidad) sitúa la evaluación educativa como materia principal y comparte la autoría de Mónica Suárez Martínez.",
+      "texto": "Comparte ámbito profesional con 1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad). Ambos manuales cuentan con Mónica Suárez Martínez entre sus responsables, aunque uno aborda la planificación didáctica y el otro se ocupa de la impartición de la formación.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788428378710",
-        "isbn-9788428378703"
+        "isbn-9788428378673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54d60b8faad52f40",
+  "fuente_hash": "3e33328342e43c8f",
   "origen": "chatgpt-web"
 }

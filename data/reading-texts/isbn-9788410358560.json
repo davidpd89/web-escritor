@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788410358560",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la espiritualidad y en las experiencias de mujeres vinculadas a distintas tradiciones. Su planteamiento mediante conversaciones con maestras religiosas o espirituales se aleja de una biografía individual y de los manuales de práctica religiosa.",
+      "texto": "Encaja con lectores interesados en la espiritualidad femenina y en las distintas maneras de integrar las creencias religiosas en la vida cotidiana. Se aleja de lo que busca quien prefiere un manual de meditación con instrucciones concretas o centrado exclusivamente en una tradición religiosa.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina experiencias autobiográficas con conversaciones sobre espiritualidad desde diferentes tradiciones religiosas. Erica Bassani aborda cuestiones como el duelo, el deseo y la relación entre el cuidado personal y las obligaciones cotidianas a través de los testimonios de distintas maestras.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 224 páginas de esta edición de Ediciones Koan en un volumen físico. La versión Kindle permite consultar el texto desde un lector electrónico o un dispositivo compatible, sin necesidad de transportar el ejemplar impreso.",
+      "texto": "La edición en tapa blanda tiene 224 páginas y permite marcar pasajes o tomar anotaciones durante la lectura. El formato Kindle facilita la consulta de las conversaciones desde un lector electrónico o un dispositivo móvil.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la dimensión religiosa de la vida con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas. Mientras este último presenta una propuesta devocional cristiana, Erica Bassani reúne conversaciones con representantes de distintas tradiciones espirituales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c352d6b93036f6af",
+  "fuente_hash": "e5b71b4012bc6465",
   "origen": "chatgpt-web"
 }

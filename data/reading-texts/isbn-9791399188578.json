@@ -4,29 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orlando enamorado, Orlando furioso (El Bosque Viejo) se dirige a lectores interesados en los clásicos literarios y en obras de Matteo Maria Boiardo y Ludovico Ariosto. Sus 152 páginas ofrecen una extensión más breve que la de una novela larga; encaja menos con quien busca exclusivamente narrativa contemporánea.",
+      "texto": "Encaja con lectores jóvenes y adultos aficionados a las aventuras caballerescas, los encantamientos y los conflictos sentimentales. Resulta menos afín a quienes prefieren una recreación histórica realista, pues los acontecimientos sobrenaturales intervienen de forma directa en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la aventura caballeresca con una fantasía en la que los límites físicos del mundo pueden romperse mediante la magia. La pasión amorosa de Orlando condiciona sus actos y convierte la pérdida de la razón en uno de los conflictos centrales, junto con las pruebas de amistad y lealtad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Gadir Editorial, S.l. reúne en 152 páginas una versión accesible de las obras de Matteo Maria Boiardo y Ludovico Ariosto. La encuadernación en tapa blanda y las ilustraciones de Eugenia Ábalos caracterizan esta presentación conjunta de los clásicos renacentistas.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Orlando enamorado, Orlando furioso (El Bosque Viejo) está disponible en tapa blanda, con 152 páginas en castellano. Esta edición de Gadir Editorial, S.l. permite tener el texto en papel en un volumen relativamente breve, tanto para leerlo como para incorporarlo a una colección de clásicos.",
+      "texto": "La tapa blanda y la extensión de 152 páginas favorecen una lectura portátil, tanto en casa como durante desplazamientos. El soporte impreso permite alternar el seguimiento de las aventuras con la observación de las ilustraciones de Eugenia Ábalos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Orlando furioso (Clásica) comparte el universo caballeresco y la aportación literaria de Ludovico Ariosto. La diferencia está en que este volumen incorpora también la obra de Matteo Maria Boiardo mediante una versión conjunta e ilustrada, permitiendo conocer las dos composiciones dentro de una misma lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467050486"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f1305a3351005e8",
+  "fuente_hash": "b1b1ff883e4c8f8e",
   "origen": "chatgpt-web"
 }

@@ -1,42 +1,51 @@
 {
   "id": "isbn-9788408333159",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tu cuerpo tiene las respuestas se dirige a lectores adultos interesados en comprender las relaciones entre los sistemas del organismo y su influencia en la salud. Su enfoque sobre el cerebro, las defensas, la respiración, los músculos y la piel se aleja de los libros centrados exclusivamente en dietas o ejercicio.",
+      "texto": "Se dirige a lectores que desean comprender el funcionamiento del organismo y la relación entre sus distintos sistemas. Su perspectiva divulgativa y reflexiva se distancia de los manuales clínicos especializados y de los libros centrados exclusivamente en dietas o rutinas de ejercicio.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda de Tu cuerpo tiene las respuestas reúne 384 páginas. Este formato permite llevar la obra en papel y consultar sus contenidos sobre el organismo sin depender de una pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina las funciones del cerebro, las defensas inmunitarias, la musculatura, la piel y los pulmones desde una perspectiva integradora. Giulia Enders relaciona los conocimientos científicos sobre estos componentes del organismo con la dependencia humana del entorno y sus implicaciones para el bienestar individual y colectivo.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de bolsillo de Booket reúne 384 páginas en tapa blanda, con un formato pensado para facilitar el transporte. El soporte físico permite señalar las explicaciones sobre los distintos sistemas corporales y volver a ellas cuando se quiera consultar una cuestión concreta del organismo.",
+      "evidencias": [
         "edicion",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La obra de Giulia Enders comparte con A la mierda la dieta: Una guía sobre cómo sanar tu relación con la comida y tu cuerpo (Sin límites) el interés por el bienestar corporal. La primera aborda la interacción entre los sistemas del organismo y su equilibrio, mientras que la segunda se centra en la relación personal con la alimentación y el propio cuerpo.",
+      "texto": "10 Preguntas Clave en Psiquiatría Clínica: Genética en psiquiatría: depresión y ansiedad comparte el interés por las bases biológicas de la salud humana. Su ámbito es más específico, centrado en la genética relacionada con determinados trastornos, mientras que Giulia Enders ofrece una visión conjunta del funcionamiento corporal y su relación con el entorno.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387949624"
+        "isbn-9791388501135",
+        "isbn-9791388501142",
+        "isbn-9791388501159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cd43c91cb6c4830",
+  "fuente_hash": "62e017bf6b916240",
   "origen": "chatgpt-web"
 }

@@ -1,32 +1,51 @@
 {
   "id": "isbn-9791399284935",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entalegado, de Paco Morgan, está dirigido a lectores que buscan un ensayo en castellano. Sus 246 páginas corresponden a una obra de extensión intermedia, por lo que responde menos a quien busca una lectura muy breve o una novela de ficción.",
+      "texto": "Se dirige a lectores adultos interesados en el funcionamiento de las prisiones y las experiencias laborales de sus funcionarios. Los episodios de violencia, las adicciones y los conflictos personales lo alejan de quienes buscan una lectura de evasión con situaciones cotidianas amables.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Entalegado es una autoficción narrada en primera persona que combina experiencia profesional, crítica institucional y humor negro. Abarca veinticinco años de trabajo penitenciario y relaciona el encierro físico con otras formas de dependencia presentes en la vida cotidiana.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entalegado se presenta en tapa blanda, con 246 páginas y texto en castellano. La encuadernación flexible permite transportarlo y manejarlo durante la lectura; para quien acostumbre a consultar o subrayar ensayos, el papel ofrece un soporte físico donde trabajar con anotaciones.",
+      "texto": "La tapa blanda de Editorial Elvira reúne 246 páginas en castellano. Permite abordar una trayectoria profesional de varias décadas en un volumen de extensión moderada, adecuado para alternar sesiones de lectura en casa y durante desplazamientos.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entalegado y 1+1 Clásicos POP permiten contrastar propuestas de distinta autoría dentro de la narrativa. El primero desarrolla una experiencia penitenciaria mediante una voz individual, la de Paco Morgan, mientras que el segundo reúne la participación de varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f43845829934b975",
+  "fuente_hash": "7ab6d5d80b35e7db",
   "origen": "chatgpt-web"
 }

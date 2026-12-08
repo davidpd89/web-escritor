@@ -4,28 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zeinab (Doble orilla narrativa) se dirige a lectores interesados en los clásicos y la narrativa literaria. Su clasificación la sitúa lejos de la fantasía y de los manuales prácticos; sus 310 páginas ofrecen una extensión intermedia dentro de la narrativa.",
+      "texto": "Encaja con lectores interesados en los clásicos literarios que examinan las relaciones amorosas desde una perspectiva social. Se dirige menos a quienes buscan una novela romántica centrada exclusivamente en la relación de pareja, pues las diferencias económicas y las obligaciones familiares condicionan el conflicto.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de carácter social en la que los sentimientos individuales entran en conflicto con las convenciones matrimoniales y las diferencias de clase. El entorno agrícola del delta del Nilo permite abordar también la precariedad económica y la dependencia de los trabajadores respecto a los propietarios.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Cántico incorpora la traducción al castellano de Juan Pedro Monferrer Sala y supone la primera publicación de la obra para el público español. El volumen tiene 310 páginas y apareció en noviembre de 2026, mientras que la novela original se publicó en 1914.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Zeinab (Doble orilla narrativa) se presenta en tapa blanda, con 310 páginas en castellano. La edición de Cántico permite leerla en papel y volver a pasajes anteriores, una opción útil para quien acostumbra a consultar o releer obras clásicas.",
+      "texto": "La edición en tapa blanda reúne las 310 páginas en un volumen físico adecuado para alternar la lectura en casa con los desplazamientos. La cubierta flexible facilita su transporte frente a una encuadernación rígida de extensión equivalente.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1+1 Clásicos POP la referencia a la tradición literaria clásica. La diferencia está en la autoría: el primero desarrolla una historia rural de Muhammad Husayn Haykal, mientras que 1+1 Clásicos POP figura firmado por Varios autores.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af5c21d24cde34d4",
+  "fuente_hash": "b861afbf57cb47a9",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cabezones del universo se dirige a lectores de cómic y novela gráfica que buscan una obra de extensión contenida. Sus 104 páginas y su edición en tapa dura lo diferencian de la narrativa contemporánea en prosa y de los libros de varios centenares de páginas.",
+      "texto": "Encaja con aficionados al cómic humorístico y lectores familiarizados con las aventuras clásicas de espada y brujería. Se aparta de la fantasía épica que mantiene un tratamiento solemne de sus héroes y conflictos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la aventura fantástica con la parodia de una franquicia clásica de espada y brujería. La disputa por el Castillo de Greyscol sirve para reinterpretar con humor los enfrentamientos entre héroes y villanos y la búsqueda de poderes extraordinarios.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cabezones del universo está editado en tapa dura y tiene 104 páginas, una combinación apropiada para conservar el volumen en una estantería o regalarlo en formato físico. La edición de Plan B Publicaciones, S.l. reúne el contenido en castellano dentro de una encuadernación rígida.",
+      "texto": "La edición en tapa dura contiene 104 páginas de cómic. La rigidez de las cubiertas aporta protección al volumen durante su conservación en una colección, las consultas repetidas o su uso como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiene en común con Dragon Fall returns la participación de Enrique Vegas. En ese título comparte autoría con otros creadores, mientras que Cabezones del universo es una obra individual centrada en la reinterpretación humorística de la espada y brujería.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387689476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e189f0e5aeaa338",
+  "fuente_hash": "65597f280742ba3f",
   "origen": "chatgpt-web"
 }

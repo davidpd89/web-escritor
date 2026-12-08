@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788419794949",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en caminar como actividad de ocio y en los consejos relacionados con esta práctica. El arte de caminar: Consejos para partir con buen pie: 4 (Senderos), de Luca Gianotti, se centra en el senderismo y se diferencia de las novelas juveniles cuyo principal interés reside en una trama de ficción.",
+      "texto": "Se dirige tanto a quienes empiezan a practicar el senderismo como a caminantes que desean prestar mayor atención al entorno. Su combinación de preparación práctica y reflexión personal se aleja de las necesidades de quien busca exclusivamente itinerarios o información cartográfica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Luca Gianotti aborda la preparación de las caminatas, el equipamiento de la mochila y la observación respetuosa del medio natural. El enfoque combina cuestiones materiales con una reflexión sobre cómo caminar modifica la percepción del tiempo y del paisaje.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de El arte de caminar: Consejos para partir con buen pie: 4 (Senderos) reúne 192 páginas en una edición física de Vegueta Ediciones. Este formato permite llevar el libro durante desplazamientos, consultar sus consejos sobre caminar y marcar los apartados que resulten pertinentes para futuras salidas.",
+      "texto": "La edición en tapa blanda reúne 192 páginas de orientaciones prácticas y reflexiones sobre el acto de caminar. El formato permite llevar el ejemplar en la mochila y consultar las indicaciones sobre preparación y equipamiento antes de una salida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Del boxeo (Contemporánea | Narrativa), de Joyce Carol Oates, el interés por una actividad física como asunto literario. Luca Gianotti centra su propuesta en caminar, preparar las salidas y observar la naturaleza, frente al ámbito pugilístico del otro título.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466330237"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e0adefcbaafe39f",
+  "fuente_hash": "e11ba1c84097d93b",
   "origen": "chatgpt-web"
 }

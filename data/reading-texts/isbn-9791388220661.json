@@ -1,40 +1,45 @@
 {
   "id": "isbn-9791388220661",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en testimonios personales sobre el trabajo de cuidados y la vida en familias de gran riqueza. Su planteamiento confesional se distingue de los manuales de crianza centrados en pautas educativas o consejos para padres.",
+      "texto": "Encaja con lectores interesados en testimonios personales sobre la desigualdad económica, la educación de los hijos y las relaciones familiares. Se aleja de los manuales prácticos de crianza: su materia principal son las experiencias profesionales de una niñera al servicio de familias adineradas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la influencia de la riqueza sobre la infancia, los vínculos afectivos y la educación. La perspectiva de una trabajadora doméstica permite abordar también la distancia entre padres e hijos, la intimidad familiar y la posición subordinada de quienes cuidan a los menores.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La niñera anónima se publica en tapa blanda, con 352 páginas y edición de Lunwerg Editores. Esta presentación permite leer el testimonio en papel y retomar sus distintos pasajes sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 352 páginas y resulta adecuada para alternar la lectura en casa con los desplazamientos cotidianos. Su encuadernación flexible facilita el manejo del volumen durante sesiones de lectura prolongadas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Calles que he vivido comparte con La niñera anónima su vinculación con los relatos de experiencias personales. La diferencia está en el enfoque anunciado por los títulos: el primero remite a lugares vividos, mientras que el segundo presenta confesiones de una niñera en el entorno de los ultrarricos.",
+      "texto": "Comparte la perspectiva autobiográfica con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer. Mientras ese título plantea una reflexión sobre las enseñanzas vitales, La Niñera Anónima centra su testimonio en el trabajo de cuidados y las contradicciones del privilegio económico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399211337"
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16b3bf25906ab985",
+  "fuente_hash": "9a2f37b9c2802fa0",
   "origen": "chatgpt-web"
 }

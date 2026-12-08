@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Acheron Delacroix está dirigida a lectores interesados en cultos, tradiciones ocultas y espiritualidad de distintas partes del mundo. Su temática se aleja de quienes buscan una novela de ficción o una guía dedicada exclusivamente a los horóscopos.",
+      "texto": "Encaja con lectores interesados en el ocultismo, las creencias ancestrales y las distintas manifestaciones de la espiritualidad. Se aleja de quienes buscan una novela de terror sobrenatural o una lectura centrada exclusivamente en una religión.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aproximación cultural a las prácticas espirituales vinculadas con el misterio y lo sobrenatural. Acheron Delacroix examina ceremonias, símbolos y creencias de diferentes civilizaciones, con especial atención a su relación con lo inexplicable.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de Acheron Delacroix está disponible en tapa blanda y Kindle. La edición física de Luciérnaga CAS reúne 208 páginas para leer y conservar en papel, mientras que Kindle permite llevar el contenido en formato digital y consultarlo desde un dispositivo compatible.",
+      "texto": "La tapa blanda permite consultar y marcar pasajes de sus 208 páginas en un volumen físico de extensión moderada. La edición Kindle facilita la lectura desde dispositivos electrónicos y la consulta de términos mediante el buscador.",
       "evidencias": [
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acuario 2027: Tu Guía de Horóscopos y Rituales, de Alina a Rubi, comparte con la obra de Acheron Delacroix el interés por las prácticas espirituales. La primera se centra en horóscopos y rituales vinculados a Acuario, mientras que Cultos y sombras aborda las tradiciones ocultas de diferentes partes del mundo, con un alcance temático más amplio.",
+      "texto": "Comparte con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley el interés por las creencias religiosas. Mientras ese título se plantea como una guía de estudio doctrinal, Acheron Delacroix aborda manifestaciones espirituales y tradiciones ocultas de distintas culturas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798237693881"
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfd0e7383995b63a",
+  "fuente_hash": "250e53bc349542a1",
   "origen": "chatgpt-web"
 }

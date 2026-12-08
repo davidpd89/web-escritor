@@ -1,29 +1,48 @@
 {
   "id": "isbn-9788409940585",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los fundamentos de la Falange y otros textos está dirigido a lectores interesados en política, ideologías y cuestiones relacionadas con el poder. Su temática lo distancia de quienes buscan narrativa de ficción o una introducción general a asuntos ajenos al pensamiento político.",
+      "texto": "Se dirige a lectores adultos interesados en el pensamiento político falangista y sus fundamentos ideológicos. Encaja menos con quienes buscan una introducción histórica neutral, puesto que el autor defiende una interpretación concreta de la oposición de la Falange al sistema político vigente.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina los fundamentos ideológicos de la Falange desde una perspectiva contraria a la modernidad. Miguel Argaya Roca sostiene que su oposición al sistema trasciende el rechazo del liberalismo capitalista y recurre al pensamiento de José Antonio Primo de Rivera para desarrollar esa tesis.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los fundamentos de la Falange y otros textos se publica en tapa blanda, con 240 páginas en castellano bajo el sello de Amadís Ediciones. La edición física permite consultar distintos pasajes y conservar el volumen como parte de una biblioteca dedicada a textos políticos.",
+      "texto": "La edición en tapa blanda contiene 240 páginas de contenido ensayístico en un volumen de cubierta flexible. El soporte físico permite subrayar argumentos, incorporar anotaciones y recuperar pasajes durante el estudio de las ideas políticas expuestas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre lo espontáneo y lo difícil y otros ensayos comparte autoría e interés por el pensamiento falangista, mientras que La España por venir y otros textos presenta una orientación histórica. En este volumen, Miguel Argaya Roca concentra su argumentación en la interpretación de la Falange como movimiento contrario a la modernidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409945771",
+        "isbn-9788409945764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "813b35086e1cae27",
+  "fuente_hash": "b76668a9ac005392",
   "origen": "chatgpt-web"
 }

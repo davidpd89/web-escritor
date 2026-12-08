@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stalin: Una biografía, de Robert Service, está dirigido a lectores interesados en las biografías históricas y en el estudio del poder político. Sus 904 páginas plantean una lectura extensa, menos ajustada a quienes buscan una introducción breve o una novela de ficción.",
+      "texto": "Encaja con lectores interesados en la historia soviética, las biografías políticas y el estudio del poder. Por su extensión de 904 páginas y su base documental, se aleja de las introducciones breves a personajes históricos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La opción en papel de Stalin: Una biografía es la tapa blanda, con una extensión de 904 páginas. El volumen de Robert Service permite distribuir la lectura en varias sesiones y consultar pasajes anteriores sin utilizar dispositivos electrónicos. Su extensión también conviene tenerla en cuenta si se pretende transportar el libro habitualmente.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Robert Service examina la trayectoria política del dirigente soviético y las repercusiones de su actuación. El enfoque biográfico se apoya en documentación cuyo acceso fue posible después de la desaparición de la Unión Soviética.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne las 904 páginas en un volumen físico destinado a la lectura prolongada. Permite incorporar marcadores y anotaciones durante el seguimiento de la trayectoria política del biografiado.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Antonio Gramsci: Vidas Rebeldes (Rebel Lives) el interés por figuras vinculadas al pensamiento y la actividad política. Robert Service centra su investigación en la trayectoria de un dirigente soviético, mientras que Nestor Kohan aborda otra figura histórica.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781920888596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0d1c6b91fc0ab7e",
+  "fuente_hash": "237640ba0e3441dd",
   "origen": "chatgpt-web"
 }

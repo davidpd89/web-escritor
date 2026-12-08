@@ -1,30 +1,47 @@
 {
   "id": "isbn-9791370550301",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Programa de Inteligencia Emocional para Adolescentes con Problemas de Conducta (PIECA): 92 (Educación) se dirige a quienes buscan materiales sobre inteligencia emocional y dificultades de conducta durante la adolescencia. Sus 186 páginas se inscriben en el desarrollo personal y la educación. No está planteado como una novela de entretenimiento ni como una lectura infantil de ficción.",
+      "texto": "Está dirigido a profesionales de la psicología que intervienen con adolescentes afectados por dificultades emocionales y conductuales. Su orientación metodológica lo diferencia de los libros de autoayuda destinados a la lectura autónoma del adolescente.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura técnica orientada a la intervención psicológica, con doce sesiones organizadas alrededor de las competencias emocionales. Combina la fundamentación del programa con materiales prácticos y pautas para valorar su aplicación.",
+      "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Programa de Inteligencia Emocional para Adolescentes con Problemas de Conducta (PIECA): 92 (Educación) está disponible en tapa blanda, en una edición de 186 páginas publicada por Sintesis. El soporte impreso permite consultar distintos apartados y volver a ellos durante el trabajo con el programa. Su extensión también facilita organizar la lectura en varias sesiones.",
+      "texto": "La edición en tapa blanda reúne 186 páginas en un soporte que facilita la consulta durante la preparación de las sesiones. El ejemplar físico permite señalar actividades, localizar recursos y regresar a las orientaciones metodológicas durante la planificación profesional.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) comparte el interés por la intervención psicológica durante la adolescencia. Frente al enfoque de terapia breve de Matthew D. Selekman, el PIECA organiza sus actividades alrededor del desarrollo de habilidades emocionales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e59c827aff473f3e",
+  "fuente_hash": "e6f7019a019ebe40",
   "origen": "chatgpt-web"
 }

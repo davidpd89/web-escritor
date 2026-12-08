@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La muerte en Venecia · La engañada: 54 (Piteas) se dirige a lectores de clásicos literarios y narrativa que prefieren reunir dos obras bajo un mismo volumen. Sus 216 páginas ofrecen una extensión contenida; por su orientación literaria, encaja menos con quienes buscan fantasía o aventuras juveniles.",
+      "texto": "Se dirige a lectores adultos interesados en los clásicos literarios y en los conflictos psicológicos relacionados con el envejecimiento y el deseo. Encaja menos con quienes buscan una historia romántica centrada en la felicidad de sus protagonistas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen reúne dos novelas breves de Thomas Mann que permiten comparar su tratamiento literario del deseo en diferentes etapas de su trayectoria. Publicadas en 1912 y 1953, ambas examinan cómo la atracción hacia personas más jóvenes altera la percepción de la edad y los propios límites.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trotalibros publica La muerte en Venecia · La engañada: 54 (Piteas) en tapa dura, con 216 páginas en castellano. La encuadernación rígida protege el volumen durante su conservación y facilita tener ambas obras juntas en una biblioteca, sin necesidad de adquirirlas por separado.",
+      "texto": "La edición en tapa dura reúne ambas novelas en 216 páginas y facilita su conservación en una biblioteca personal. La extensión del volumen permite abordar cada historia por separado y reservar tiempo para comparar sus planteamientos.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Muerte en Venecia y La muerte en Venecia · La engañada: 54 (Piteas) comparten autor, Thomas Mann, y la referencia a Venecia. La diferencia editorial más visible es que el segundo título reúne también La engañada en una edición de tapa dura de 216 páginas, mientras que el primero se identifica por una sola obra.",
+      "texto": "Muerte en Venecia comparte autor y una de las historias reunidas en este volumen. La diferencia para el lector está en la incorporación de La engañada, que permite contrastar dos perspectivas sobre el deseo durante la madurez.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370310431"
@@ -39,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e4f32c9c2fbe9ea",
+  "fuente_hash": "1f5b2b7e2ba62968",
   "origen": "chatgpt-web"
 }

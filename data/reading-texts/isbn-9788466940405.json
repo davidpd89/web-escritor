@@ -4,28 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El nacimiento de la novela moderna (1595-1605): 10 (Estudios literarios), de Juan Ramón Muñoz Sánchez, encaja con lectores interesados en la historia literaria y el estudio de la novela. Por su enfoque de ensayo y sus 371 páginas, se aleja de lo que busca quien prefiere una narración de ficción antes que un trabajo de análisis.",
+      "texto": "Se dirige a estudiantes de literatura, investigadores y lectores interesados en la formación histórica de la novela como género. Su delimitación cronológica y su atención a las transformaciones narrativas lo alejan de una introducción general a la lectura de ficción o de un manual práctico de escritura creativa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica sobre la evolución de la ficción hispánica en prosa entre 1595 y 1605. El estudio sitúa ese periodo dentro de una transformación literaria más amplia y considera tanto la renovación de los modelos narrativos como la participación de autores, traductores, impresores y libreros.",
+      "evidencias": [
+        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Ediciones Complutense publica esta monografía en castellano, con 371 páginas y encuadernación en tapa blanda. El título delimita el estudio al periodo 1595-1605 e identifica el volumen como el n.º 10 de Estudios literarios.",
+      "evidencias": [
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El nacimiento de la novela moderna (1595-1605): 10 (Estudios literarios) se publica en tapa blanda, con 371 páginas en castellano. Esta edición de Ediciones Complutense permite consultar el contenido en papel, marcar pasajes y volver a ellos durante el estudio.",
+      "texto": "La tapa blanda ofrece un volumen de 371 páginas destinado a una lectura de estudio que puede distribuirse en varias sesiones. El soporte físico permite incorporar marcadores y anotaciones sobre los periodos históricos, los modelos narrativos y los procesos de renovación literaria examinados.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD349PO) Programa avanzado en transformación digital comparte con la obra de Juan Ramón Muñoz Sánchez la orientación hacia el conocimiento especializado. Sus ámbitos de estudio son distintos: el primero se ocupa de la transformación digital, mientras que Juan Ramón Muñoz Sánchez investiga el desarrollo histórico de la ficción literaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cefc3417fce7aa13",
+  "fuente_hash": "e8ba47948eefe461",
   "origen": "chatgpt-web"
 }

@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Winter Blood 4 (Uprising Comics) se dirige a lectores de cómic interesados en el terror y las aventuras. Sus 24 páginas ofrecen una lectura breve en formato de historieta, distinta de una novela extensa o de los libros infantiles destinados al aprendizaje de la lectura.",
+      "texto": "Se dirige a lectores de cómics que disfrutan del terror sobrenatural, los enfrentamientos armados y las leyendas nórdicas. Al cerrar una saga marcada por conflictos anteriores, encaja menos con quienes buscan una primera aproximación a sus personajes o una aventura alejada del horror.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un cómic de acción y terror que resuelve el conflicto central de la saga. La disputa por un tesoro de origen vikingo enfrenta a los supervivientes con las consecuencias de una antigua maldición, dentro de un escenario montañoso noruego.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Winter Blood 4 (Uprising Comics) está disponible en tapa blanda, con una edición grapada de 24 páginas publicada por Cartem Cómics. Este formato permite guardar el ejemplar junto a otros números de cómic y leerlo sin manejar un volumen de gran extensión.",
+      "texto": "La presentación física corresponde a un cuaderno grapado de 24 páginas publicado por Cartem Cómics. Su extensión permite leer el desenlace en una sesión breve y su encuadernación ocupa poco espacio junto a otras entregas de la colección.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Winter Blood 4 (Uprising Comics) comparte autores, Antonio Rojo y Jason Michalski, con Winter Blood 4. Especial (Uprising Comics), aunque el primero se identifica con el número 4 y el segundo como especial. Ambos pertenecen a la misma serie, pero Winter Blood 4 (Uprising Comics) ofrece 24 páginas en formato grapado y se sitúa entre el terror y las aventuras.",
+      "texto": "Winter Blood 1. Especial comparte la autoría de Antonio Rojo y Jason Michalski, mientras que esta entrega cierra la saga. After God 7 (Shônen) también plantea una lucha por sobrevivir, pero traslada el peligro a un entorno urbano apocalíptico en lugar de vincularlo con una maldición de origen vikingo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "edicion",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388003646"
+        "isbn-9791388003523",
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a74d05fa8fcec21",
+  "fuente_hash": "69446a7048cfce88",
   "origen": "chatgpt-web"
 }

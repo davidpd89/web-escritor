@@ -1,28 +1,57 @@
 {
   "id": "isbn-9788499502779",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la filosofía, el desarrollo personal y los relatos relacionados con lo imposible. Las llaves del misterio, las nueve puertas: Nueve relatos donde lo imposible sucede.: 49 (TEOSOFÍA, LA SABIDURÍA ANTIGUA), de Helena Petrovna Blavatsky, encaja menos con quienes buscan exclusivamente explicaciones científicas o una novela realista.",
+      "texto": "Se dirige a lectores adultos interesados en el esoterismo, la teosofía y la interpretación espiritual de los relatos sobrenaturales. Encaja menos con quienes buscan cuentos de terror destinados exclusivamente al entretenimiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura combina nueve relatos de atmósfera sobrenatural con enseñanzas de carácter iniciático. El componente fantástico y las situaciones inquietantes funcionan como punto de partida para explorar interpretaciones esotéricas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición ilustrada incorpora comentarios explicativos asociados a cada uno de los relatos. Sus 444 páginas reúnen el contenido narrativo y las interpretaciones destinadas a examinar su significado esotérico.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 444 páginas de Las llaves del misterio, las nueve puertas: Nueve relatos donde lo imposible sucede.: 49 (TEOSOFÍA, LA SABIDURÍA ANTIGUA). El papel permite volver a pasajes concretos y consultar el volumen sin dispositivos, aunque su extensión resulta menos práctica para llevarlo en un bolsillo.",
+      "texto": "La tapa blanda reúne en un único volumen de 444 páginas los relatos, las ilustraciones y los comentarios. El soporte físico facilita volver sobre determinados pasajes y contrastarlos con sus interpretaciones durante una lectura pausada.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La voz del silencio: Escucha tu sabiduría interior.: 43 (TEOSOFIA) comparte autora y orientación teosófica con este volumen. La diferencia está en el planteamiento: aquí las enseñanzas espirituales se desarrollan mediante relatos sobrenaturales acompañados de comentarios interpretativos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788499502540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0664187ec8b18953",
+  "fuente_hash": "6ca9259a6367a287",
   "origen": "chatgpt-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan divulgación científica sobre la evolución de nuestra especie y sus conexiones con la psicología. Humanos. La evolución de nuestra especie (Enciclopedia visual), de Alice Roberts, se aleja de la ficción y de los manuales centrados exclusivamente en hábitos personales.",
+      "texto": "Está dirigido a lectores interesados en la evolución humana, la anatomía y la historia natural. Su combinación de explicaciones científicas y recursos gráficos encaja menos con quienes buscan una historia centrada exclusivamente en acontecimientos políticos o civilizaciones antiguas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite consultar y conservar las 320 páginas de Humanos. La evolución de nuestra especie (Enciclopedia visual) en un volumen físico. La edición Kindle facilita llevar el contenido en un dispositivo y consultar sus apartados sin transportar el libro impreso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Explica la evolución de nuestra especie desde los cambios experimentados por el cuerpo humano. Examina la relación entre las capacidades cerebrales, la destreza manual, el aprendizaje social y el desarrollo tecnológico. Las ilustraciones y los gráficos complementan los contenidos de anatomía, arqueología y antropología.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura de 320 páginas favorece la consulta repetida y la observación detenida de las ilustraciones anatómicas y los gráficos. Kindle reduce el espacio necesario para transportar la obra, aunque una pantalla pequeña puede dificultar la apreciación de los detalles visuales.",
+      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo funcionan las cosas: De las palancas al láser, de los molinos de viento al wifi: una guía visual sobre el funcionamiento de todo lo que nos rodea. (Ciencia y naturaleza) comparte el enfoque divulgativo apoyado en recursos visuales. La diferencia está en el objeto de estudio: los mecanismos tecnológicos frente a la anatomía y la evolución de nuestra especie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410380202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da406b6b4a294f32",
+  "fuente_hash": "b4b8e6c6c2e42063",
   "origen": "chatgpt-web"
 }

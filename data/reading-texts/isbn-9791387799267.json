@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "XLV premio José hierro de poesia y relato breve 2026 se dirige a lectores interesados en poesía y relatos breves. Sus 80 páginas ofrecen una extensión reducida frente a una novela larga, por lo que encaja menos con quienes buscan una narración extensa y continuada.",
+      "texto": "Encaja con lectores interesados en la creación literaria de autores jóvenes y en alternar poesía con narrativa breve. La atención a la métrica, la introspección y la construcción de escenas narrativas ofrece una experiencia distinta de la lectura de una novela extensa con personajes recurrentes.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La publicación propone una lectura que alterna la expresión lírica y las posibilidades narrativas del relato breve. Entre las obras distinguidas figuran composiciones en verso endecasílabo, textos vinculados a la gimnasia rítmica y relatos que exploran tanto la tensión propia del cine negro como las inquietudes espirituales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "XLV premio José hierro de poesia y relato breve 2026 se publica en tapa blanda y tiene 80 páginas. La edición en castellano de El Desvelo permite leerlo en papel y transportarlo sin el volumen de una obra más extensa.",
+      "texto": "La edición en tapa blanda reúne 80 páginas dedicadas a la poesía y al relato breve. Su extensión facilita alternar sesiones de lectura independientes y regresar a determinados versos o pasajes narrativos para observar su construcción formal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Antología Mundial de poesía y narrativa: 2026 la convivencia de diferentes formas de expresión literaria. La diferencia está en el ámbito de selección: mientras el título de Leo Zelada presenta una antología de alcance mundial, este volumen se vincula a un certamen destinado a fomentar la escritura entre jóvenes cántabros.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399134087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0834497a4b6822f3",
+  "fuente_hash": "96f61b43394bf59f",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gachiakuta 12 (Nuevo isbn) encaja con lectores que buscan cómic y novela gráfica en castellano. El número incluido en el título permite distinguir este volumen de otros de la misma obra; no responde a quien busca una novela escrita únicamente en prosa.",
+      "texto": "Se dirige a lectores juveniles de manga fantástico interesados en los secretos familiares y las conexiones entre mundos. Su dependencia de personajes y acontecimientos anteriores lo aleja de quienes buscan una historia autoconclusiva para iniciarse en el género.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El misterio sobre la ascendencia de Rudo ocupa el centro de este manga fantástico. El parentesco con Canis Surebrec introduce una cuestión de mayor alcance: qué papel puede desempeñar el protagonista en la comprensión del vínculo entre Altomundo y Sotomundo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Gachiakuta 12 (Nuevo isbn) se presenta en tapa blanda, con 188 páginas publicadas por Norma Editorial. Es una opción en papel para leer las páginas ilustradas y conservar el volumen junto a otros cómics de la colección.",
+      "texto": "Las 188 páginas en tapa blanda permiten incorporar este tomo a una colección física de manga sin ocupar demasiado espacio. La edición en papel facilita volver a las viñetas relacionadas con el emblema de la colección custodia y sus implicaciones para el protagonista.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "After God 7 (Shônen), de Sumi Eno, comparte con este manga la presencia de conflictos que superan la dimensión individual de sus personajes. La diferencia está en el foco narrativo: Kei Urana explora una incógnita genealógica vinculada a dos mundos, mientras que Sumi Eno plantea la supervivencia humana en un escenario apocalíptico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "419b93f986b019f8",
+  "fuente_hash": "a0e559abfd979c49",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "NeuroWorld: The Space Between - Life Fading - Cyberfreak - Neurohabitat: 35 (Los tebeos de Cordelia) se dirige a lectores de ciencia ficción interesados en el cómic y la novela gráfica. Sus 120 páginas encajan menos con quienes buscan una novela extensa presentada exclusivamente en prosa.",
+      "texto": "Se dirige a lectores adultos de cómic interesados en la ciencia ficción, el humor ácido y las consecuencias sociales de la tecnología. Su dibujo en blanco y negro y el tratamiento de cuestiones como la eutanasia lo diferencian de las historietas orientadas al entretenimiento infantil.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne historietas de ciencia ficción que utilizan principalmente escenarios espaciales para abordar conflictos tecnológicos y sociales. Las obras fueron dibujadas entre finales de los años ochenta y comienzos de los noventa e incorporan cuestiones como la robótica, la inteligencia artificial y la dependencia de dispositivos electrónicos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "NeuroWorld: The Space Between - Life Fading - Cyberfreak - Neurohabitat: 35 (Los tebeos de Cordelia) se publica en tapa blanda, con 120 páginas en castellano. Esta edición permite leer el cómic en papel, consultar sus páginas directamente y transportarlo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda concentra 120 páginas de historietas en blanco y negro. El volumen integral incorpora páginas restauradas y rotuladas de nuevo, además de una historieta creada originalmente para una edición portuguesa, y permite reunir las obras en un único ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) comparte con este volumen el formato narrativo gráfico y el interés por cuestiones sociales. La diferencia es que Miguel Ángel Martín reúne historietas propias sobre tecnología y escenarios espaciales, mientras que el otro título parte de una obra literaria de George Orwell.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "694854d20e8f1bfe",
+  "fuente_hash": "9ff246a78a37c009",
   "origen": "chatgpt-web"
 }

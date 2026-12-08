@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vida de Tolstói: Una experiencia de lectura: 7 (Eclecta libros) se dirige a quienes buscan biografías y ensayos relacionados con figuras literarias. La obra de Andrei Zorin tiene 288 páginas y se aparta de las expectativas de quien prefiera una novela de ficción antes que una aproximación biográfica.",
+      "texto": "Se dirige a lectores interesados en las biografías literarias y en las relaciones entre creación artística, convicciones religiosas y posición social. No responde tanto a la búsqueda de una obra de ficción como al interés por comprender las contradicciones personales de un escritor.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Andrei Zorin estudia la evolución personal, artística y espiritual de Tolstói mediante correspondencia, escritos íntimos y relatos de testigos. El enfoque conecta sus decisiones vitales con su producción novelística y su posterior distanciamiento del reconocimiento público.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vida de Tolstói: Una experiencia de lectura: 7 (Eclecta libros) cuenta con una edición en tapa blanda de 288 páginas. El formato en papel de Eclecta Editorial facilita volver a pasajes concretos y consultar el texto durante una lectura pausada de carácter biográfico.",
+      "texto": "La edición de 288 páginas está disponible en tapa blanda. Su extensión permite distribuir la lectura biográfica en varias sesiones y utilizar el ejemplar físico para señalar las conexiones entre los acontecimientos personales y las obras literarias analizadas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Algo quedará de mí: Historia de diez heroínas de la Resistencia en el campo de Ravensbrück (Ensayo) el interés por reconstruir trayectorias humanas reales. La diferencia reside en el enfoque individual y literario de Andrei Zorin frente a la dimensión colectiva e histórica del libro de Mercedes Monmany.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387605735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7992dc185d26f8e6",
+  "fuente_hash": "baba57aed4382a52",
   "origen": "chatgpt-web"
 }

@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788497294812",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "APRENDIENDO EN MOVIMIENTO: Guía docente para diseñar e implementar clases físicamente activas a través de la METODOLOGÍA SINERGIA se dirige a docentes que quieren incorporar actividad física a sus clases. Por su enfoque de diseño e implementación educativa, encaja menos con quienes buscan rutinas de ejercicio personal o una lectura deportiva recreativa.",
+      "texto": "Está dirigido al profesorado de Primaria y Secundaria que busca integrar la actividad física en la enseñanza de diferentes asignaturas. Su orientación hacia la planificación educativa y la organización de los centros lo distingue de los libros de ejercicio físico destinados directamente al alumnado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas en un volumen físico que puede consultarse durante la preparación de clases. Su encuadernación permite trasladarlo entre espacios de trabajo y mantenerlo a mano para revisar el planteamiento de la METODOLOGÍA SINERGIA.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de formación docente centrada en trasladar la Metodología Sinergia al aula. Combina fundamentos pedagógicos con modelos de sesiones y pautas para resolver cuestiones organizativas, entre ellas la distribución de horarios, el aprovechamiento de espacios y la colaboración entre profesores.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda consta de 192 páginas y puede llevarse al centro educativo para preparar las clases. El ejemplar impreso permite marcar los ejemplos de actividades físicas y consultar los criterios de planificación mientras se organizan las sesiones escolares.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital en su orientación hacia el aprendizaje profesional y las metodologías de trabajo. La diferencia está en el ámbito de aplicación: la guía docente desarrolla actividades escolares que incorporan movimiento, mientras que el otro título aborda la gestión del talento y la transformación digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a241621d523f4bef",
+  "fuente_hash": "354b8beaa4e1058e",
   "origen": "chatgpt-web"
 }

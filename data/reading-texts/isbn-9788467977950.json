@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Erase una vez en Francia. Edición integral (Nuevo pvp): 1 se dirige a quienes buscan una lectura gráfica extensa en un solo volumen. Sus 416 páginas y su presentación integral encajan menos con lectores que prefieren relatos breves o novelas construidas únicamente con texto.",
+      "texto": "Encaja con lectores adultos interesados en el cómic histórico y en personajes cuyas decisiones admiten interpretaciones morales enfrentadas. Se aleja de las historias bélicas centradas exclusivamente en las operaciones militares o protagonizadas por héroes sin contradicciones.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una reconstrucción histórica en viñetas que examina las contradicciones de Joseph Joanovici durante la ocupación nazi. La convivencia entre enriquecimiento, colaboracionismo y resistencia sitúa la ambigüedad moral del personaje en el centro de la narración. El dosier gráfico complementa la historia con materiales relacionados con su documentación.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para las 416 páginas de Erase una vez en Francia. Edición integral (Nuevo pvp): 1. Es una opción física para conservar el volumen en una estantería o regalarlo, especialmente cuando se busca una edición integral con cubierta resistente.",
+      "texto": "La edición en tapa dura reúne la totalidad de la serie en 416 páginas, junto con un dosier gráfico. Permite conservar la obra completa sin adquirir entregas separadas y consultar los materiales de documentación en el mismo volumen. La encuadernación rígida favorece su conservación en una biblioteca personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) el interés por la narración gráfica ambientada en el pasado. Frente a una historia de naufragio presentada por entregas, este volumen reúne una serie completa centrada en las contradicciones de un personaje durante la ocupación nazi.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e18f94183fe5cb08",
+  "fuente_hash": "ae120c4fd6f373e2",
   "origen": "chatgpt-web"
 }

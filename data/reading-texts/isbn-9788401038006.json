@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierra baldía (Nora Kelly 5) (Éxitos) encaja con lectores que buscan misterio y aventuras en una novela de 352 páginas. Su planteamiento editorial se dirige a quienes prefieren la intriga y la investigación antes que la fantasía o la narrativa romántica.",
+      "texto": "Está dirigido a lectores adultos que disfrutan de las investigaciones criminales vinculadas a culturas antiguas y escenarios naturales aislados. Las muertes por deshidratación y los indicios de sacrificios rituales lo alejan del misterio ligero centrado únicamente en resolver un enigma.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina investigación criminal, aventura y elementos inquietantes asociados a antiguas prácticas rituales. La aparición de objetos ceremoniales junto a las víctimas introduce una dimensión arqueológica en el caso y plantea distintas explicaciones para las muertes. El título lo identifica como el n.º 5 de Nora Kelly.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 352 páginas, adecuada para leer sin depender de una pantalla y conservar en la estantería. Kindle permite acceder a la novela en formato digital; la elección depende de si se prefiere pasar páginas o leer en un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 352 páginas y permite alternar la lectura con la consulta de pasajes anteriores de la investigación. Kindle ofrece el mismo título en formato digital, con la posibilidad de ajustar el tamaño de letra y buscar referencias dentro del texto.",
       "evidencias": [
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La montaña muerta (Nora Kelly 4), de Douglas Preston, Lincoln Child, comparte con Tierra baldía (Nora Kelly 5) (Éxitos) la autoría y la identificación de la serie Nora Kelly. La numeración permite distinguir ambas entregas: La montaña muerta corresponde al n.º 4 y Tierra baldía al n.º 5.",
+      "texto": "La montaña muerta (Nora Kelly 4) (Best Seller | Ficción) comparte protagonista y autores, pero su investigación parte de una historia real. El gabinete del Dr. Leng (Inspector Pendergast 21) (Best Seller | Ficción), también de Douglas Preston y Lincoln Child, plantea la persecución de un asesino en serie. Tierra baldía (Nora Kelly 5) (Éxitos) vincula las muertes con objetos ceremoniales y posibles sacrificios.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788466389006",
         "isbn-9788466392761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fb07d2d02ec6f9b",
+  "fuente_hash": "c99b293c129752ae",
   "origen": "chatgpt-web"
 }

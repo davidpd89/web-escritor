@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791388234545",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ganar la carrera equivocada, de Mariano Frangi, se dirige al público interesado en la narrativa juvenil. Sus 222 páginas corresponden a una novela de este ámbito, por lo que no responde a la búsqueda de un ensayo académico o de una obra de divulgación especializada.",
+      "texto": "Se dirige a directivos, profesionales y lectores interesados en las consecuencias empresariales de la inteligencia artificial. Encaja especialmente con quienes necesitan distinguir entre eficiencia operativa y diferenciación competitiva, más que con quienes buscan aprender a manejar herramientas tecnológicas concretas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ganar la carrera equivocada plantea una reflexión sobre la estrategia empresarial ante la generalización de la inteligencia artificial. Mariano Frangi combina experiencias de empresas, aportaciones de especialistas y conversaciones con responsables de organizaciones para examinar los límites de la innovación tecnológica como ventaja competitiva.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ganar la carrera equivocada está disponible en tapa blanda, con una extensión de 222 páginas. Esta edición de NPQ permite leer en papel, prestar el ejemplar y conservarlo en una biblioteca personal; su longitud también facilita transportarlo para leer fuera de casa.",
+      "texto": "La edición en tapa blanda de 222 páginas permite trabajar sobre los argumentos empresariales en un volumen manejable. El soporte físico facilita subrayar conceptos estratégicos, señalar casos de interés y recuperar pasajes durante posteriores consultas profesionales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD352PO) Transformación digital de la empresa y (ADGD349PO) Programa avanzado en transformación digital, ambos de María José Rivas, comparten el interés por los cambios tecnológicos en las organizaciones. Mariano Frangi centra su análisis en cómo conservar una ventaja competitiva cuando las empresas incorporan tecnologías semejantes.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334702",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d01a7856c38a2bc0",
+  "fuente_hash": "88773b9dcdfe2f9f",
   "origen": "chatgpt-web"
 }

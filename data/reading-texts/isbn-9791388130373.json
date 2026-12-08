@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la inteligencia artificial y sus consecuencias para el futuro del trabajo. Su ubicación en economía y empresa lo acerca a cuestiones profesionales y organizativas, en lugar de a la ficción sobre tecnologías futuras o a la programación informática.",
+      "texto": "Se dirige a profesionales interesados en anticipar los cambios laborales derivados de la inteligencia artificial. Su enfoque empresarial y prospectivo responde a inquietudes sobre el empleo y la automatización, más que a la búsqueda de instrucciones para programar aplicaciones.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura de análisis empresarial que examina la evolución de la inteligencia artificial en el trabajo hasta 2035. Utiliza ejemplos de empresas y estudios prospectivos para estudiar la transformación de las funciones profesionales y los límites de la autonomía tecnológica.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las cuatro olas de la IA y el futuro del trabajo está disponible en tapa blanda, con 216 páginas en castellano. La edición física permite consultar sus contenidos sobre inteligencia artificial y trabajo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 216 páginas y permite consultar físicamente los distintos escenarios laborales que analiza el autor. El soporte impreso facilita marcar pasajes sobre automatización y recuperar conceptos durante consultas posteriores.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD352PO) Transformación digital de la empresa comparte el interés por los cambios tecnológicos dentro de las organizaciones. El libro de Isidoro Sanchez delimita ese ámbito mediante el estudio de la inteligencia artificial, sus efectos sobre el empleo y la evolución del trabajo hasta 2035.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "098e466e51f5c07b",
+  "fuente_hash": "dd7947be54a4c16b",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animales que flotan lejos de casa: 43 (Leteo) se dirige a quienes buscan poesía contemporánea en castellano y prefieren una lectura de extensión breve. No responde a las expectativas de quien busca una novela con una trama desarrollada o un manual práctico.",
+      "texto": "Encaja con lectores de poesía interesados en el desarraigo, la soledad y la transformación de la identidad personal. Aunque utiliza imágenes de astronautas, planetas y satélites, su propósito introspectivo lo distancia de las novelas de ciencia ficción centradas en la exploración espacial.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta poética relaciona la experiencia de perder el hogar con imágenes del espacio exterior. Los satélites abandonados, las órbitas planetarias y la figura de Odiseo convertido en astronauta funcionan como recursos para explorar el silencio, el olvido y las dificultades del regreso.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Eolas Ediciones contiene 126 páginas, una extensión que permite llevar el volumen en el bolso o la mochila. Su presentación física facilita consultar poemas concretos y volver a ellos sin depender de una pantalla.",
+      "texto": "El volumen de 126 páginas se presenta en tapa blanda y permite organizar la lectura poética en sesiones breves. Su extensión facilita volver sobre las imágenes relacionadas con el espacio, la memoria y la identidad, además de señalar pasajes para posteriores relecturas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con la obra de Nicolás Peña la elección de la poesía como forma literaria. Frente al planteamiento temporal que anuncia aquel título, Nicolás Peña desarrolla una reflexión sobre la pérdida del hogar y la identidad mediante imágenes vinculadas al espacio exterior.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32751f994cb2c7e0",
+  "fuente_hash": "da25050c436bb114",
   "origen": "chatgpt-web"
 }

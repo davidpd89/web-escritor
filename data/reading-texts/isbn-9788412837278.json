@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caníbales de caramelandia se dirige a lectores de fantasía, aventuras y relatos que buscan ficción de Carlton Mellick Iii. Sus 200 páginas y su clasificación literaria lo alejan de los ensayos realistas y de los libros prácticos, aunque el título por sí solo no determina su tono narrativo.",
+      "texto": "Se dirige a lectores adultos de terror grotesco y fantasía que admiten situaciones absurdas dentro de una historia violenta. El contenido sexual, el canibalismo y las agresiones contra menores lo alejan de la fantasía infantil y del suspense sin violencia gráfica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina terror corporal y ficción fantástica dentro de la literatura bizarra. El conflicto enfrenta la obsesión de un protagonista marcado por una experiencia traumática durante su infancia con la existencia de criaturas antropófagas hechas de caramelo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caníbales de caramelandia está disponible en tapa blanda, con 200 páginas editadas por Orciny Press. El formato permite leerlo en papel, transportarlo y conservar un ejemplar físico de esta obra de fantasía y aventuras.",
+      "texto": "La edición de Orciny Press presenta Caníbales de caramelandia en tapa blanda, con 200 páginas en castellano. Su extensión permite abordar la novela en pocas sesiones o repartirla entre trayectos y ratos de lectura. Si se adquiere como regalo, conviene tener presente que, pese a su título relacionado con las golosinas, contiene escenas de violencia gráfica, canibalismo y sexo destinadas a lectores adultos.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Bicho hambriento la autoría de Carlton Mellick III, por lo que ambos títulos permiten explorar la producción del mismo escritor. After God 7 (Shônen) también plantea amenazas contra la supervivencia humana, pero desde una distopía apocalíptica, frente al canibalismo fantástico de esta novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412604207",
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e94f40ef81f1246",
+  "fuente_hash": "451b37de97c155e9",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta novela se dirige a lectores adultos de misterio interesados en Los crímenes de Fjällbacka y en las obras de Camilla Läckberg. Su pertenencia a una serie de crímenes la distingue de la narrativa romántica o de aventuras sin componente de investigación.",
+      "texto": "La sombra de la sirena encaja con lectores adultos interesados en investigaciones policiales, desapariciones y secretos familiares. También aborda relaciones tóxicas, amenazas y violencia, por lo que se aleja del misterio amable centrado únicamente en resolver un enigma.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La sombra de la sirena combina una investigación criminal con secretos personales que afectan a los habitantes de Fjällbacka. El inspector Patrik Hedström y Erica Falck siguen pistas relacionadas con un cadáver hallado en el hielo y unos mensajes amenazantes dirigidos a alguien cercano a Erica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 496 páginas en una edición de bolsillo de Booket para lectura y consulta en papel. Kindle permite acceder al texto desde dispositivos compatibles, mientras que el audiolibro proporciona una opción de escucha sin necesidad de seguir las páginas impresas.",
+      "texto": "La tapa blanda ofrece 496 páginas en una edición de bolsillo de Booket. Kindle permite leerla en dispositivos electrónicos, mientras que el audiolibro ofrece la alternativa de escuchar la historia sin depender de un ejemplar impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formato_edicion",
         "edicion",
-        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen en directo (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg) comparte con esta novela autora y serie, aunque se trata de otro título de la colección. El mentalista: 1 (Crimen y misterio) también cuenta con Camilla Läckberg, pero incorpora a Henrik Fexeus en la autoría y se identifica como el n.º 1 de otra propuesta de misterio.",
+      "texto": "La princesa de hielo (Los crímenes de Fjällbacka) (Biblioteca Camilla Läckberg), de Camilla Läckberg, comparte con esta novela la serie y sus protagonistas. Ambas pertenecen al universo de Fjällbacka, aunque La sombra de la sirena se centra en un cadáver encontrado bajo el hielo y en amenazas anónimas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408323624",
-        "isbn-9788408268284"
+        "isbn-9788408323600"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6cc59d9ecf2e630",
+  "fuente_hash": "9d4294b022888643",
   "origen": "chatgpt-web"
 }

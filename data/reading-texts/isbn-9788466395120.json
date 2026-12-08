@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la narrativa de Gabriel García Márquez, especialmente en las historias de amor, las sagas familiares y los conflictos humanos. No es una colección centrada en un único argumento, pues reúne distintas obras con personajes, situaciones y recorridos narrativos independientes.",
+      "texto": "Este estuche encaja con lectores adultos interesados en la narrativa de Gabriel García Márquez y en reunir varias de sus obras en una misma colección. Combina historias de amor, memoria, vida familiar y conflictos relacionados con la muerte; no es una novela única ni una continuación de una sola trama.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Este estuche reúne distintas formas de narrativa contemporánea, desde una historia de amor que se prolonga durante décadas hasta los conflictos de una familia y la investigación de un asesinato. Las obras presentan personajes condicionados por el paso del tiempo, las relaciones personales y las circunstancias de su entorno.",
+      "texto": "Propone recorrer distintas formas de narrativa contemporánea, con elementos del realismo mágico y relatos centrados en relaciones humanas, memoria y conflictos personales. El conjunto reúne obras con argumentos independientes, desde la historia de Fermina y Florentino hasta la investigación de un asesinato ocurrido años atrás.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra 1384 páginas de narrativa de Gabriel García Márquez en una colección de varios títulos. Es una edición en papel pensada para quien quiere mantener reunidas estas obras y avanzar por ellas en distintos momentos de lectura.",
+      "texto": "La tapa blanda reúne 1384 páginas en un estuche de varias obras de Gabriel García Márquez, en lugar de repartir la lectura entre ediciones independientes. Es una edición de bolsillo en castellano de Penguin Bolsillo; el catálogo ofrece este formato para el conjunto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "edicion",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todos los cuentos (Random House), de Gabriel García Márquez comparte autoría, pero reúne relatos en lugar de las distintas novelas y obras incluidas en este estuche. El amor en los tiempos del cólera (edición especial con cantos pintados) (Campaña | Edición con cantos tintados) desarrolla una de las historias amorosas que también forma parte de esta colección, aunque aquí se presenta acompañada de otras obras del autor.",
+      "texto": "Crónica de una muerte anunciada (Best Seller | Ediciones Conmemorativas) permite acercarse por separado a una de las historias reunidas en este estuche: la de un asesinato y la búsqueda posterior de la verdad. En agosto nos vemos también comparte autoría con el conjunto y permite leer individualmente otra de sus obras; el estuche, en cambio, reúne varias historias independientes en un mismo volumen.",
       "evidencias": [
         "titulo",
         "autores",
@@ -43,13 +44,14 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788439748540",
-        "isbn-9788466395878"
+        "isbn-9788466395137",
+        "isbn-9788466395076",
+        "isbn-9788466390361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f92a4eee4134a6d",
+  "fuente_hash": "edd7e6f37e31d8e6",
   "origen": "chatgpt-web"
 }

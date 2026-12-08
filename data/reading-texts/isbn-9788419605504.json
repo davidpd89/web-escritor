@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788419605504",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La palmera se dirige a lectores que buscan obras relacionadas con biografías y memorias, ensayo y cómic o novela gráfica. Sus 148 páginas en castellano permiten optar por una extensión más breve; no corresponde a quien busque una novela clasificada como ciencia ficción.",
+      "texto": "Está orientado a lectores interesados en la vivienda, las desigualdades urbanas y la recuperación de la memoria familiar mediante el cómic. Aunque incorpora un misterio, su planteamiento se aleja del suspense criminal y concede mayor importancia a los conflictos sociales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La palmera plantea una narración gráfica de carácter social que conecta la investigación del pasado familiar con los problemas contemporáneos de acceso a la vivienda. Las consultas documentales y los testimonios familiares sirven para relacionar las transformaciones urbanas con la experiencia de sus habitantes.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La palmera se presenta en tapa blanda y tiene 148 páginas. Esta edición en castellano de Andana Gráfica permite llevar el libro en formato físico y consultarlo sin pantalla; su extensión es menor que la de otros volúmenes más largos.",
+      "texto": "La edición en tapa blanda contiene 148 páginas de narrativa gráfica. La cubierta flexible favorece el transporte del ejemplar y permite alternar la lectura en casa con sesiones fuera de ella.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1 comparte con La palmera el interés narrativo por los vínculos familiares y el lugar donde se construye un hogar. La primera parte de una adopción en un entorno rural, mientras que la segunda examina las dificultades residenciales y la memoria de una comunidad urbana.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467983074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1d63fbb10e08be8",
+  "fuente_hash": "5914cfd1978496ca",
   "origen": "chatgpt-web"
 }

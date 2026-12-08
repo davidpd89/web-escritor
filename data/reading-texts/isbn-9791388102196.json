@@ -4,24 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hajime no Ippo nº 18 (Manga Shonen) está orientado a lectores de manga juvenil que siguen colecciones por entregas. El título lo identifica como el n.º 18, una característica relevante para quienes desean mantener el orden de sus volúmenes. Su formato de cómic se distancia de la novela convencional escrita únicamente en prosa.",
+      "texto": "Encaja con lectores juveniles que disfrutan del manga deportivo, las estrategias de combate y la superación física. La atención al desgaste corporal y al dolor durante el enfrentamiento puede alejarlo de quienes prefieren historias deportivas sin violencia física.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manga deportivo centrado en la resistencia física y mental durante un combate de boxeo. El título lo identifica como el n.º 18 y su conflicto gira alrededor de la defensa del campeonato ante un rival que explota las limitaciones físicas del protagonista.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hajime no Ippo nº 18 (Manga Shonen) se publica en tapa blanda y cuenta con 368 páginas. Es una edición física para leer y conservar junto a otros volúmenes de la colección. El título identifica esta entrega como el n.º 18, un dato útil al organizar los tomos en una estantería.",
+      "texto": "La edición en tapa blanda consta de 368 páginas de manga. El formato impreso permite consultar las secuencias del combate y guardar el volumen junto a los demás ejemplares de la colección.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte serie, autoría y orientación deportiva con Hajime no Ippo nº 19 (Manga Shonen). Mientras el volumen actual se concentra en la defensa del campeonato de Ippo frente a Sanada, el otro sitúa a Miyata ante la posibilidad de conquistar un título mediante un contraataque.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388103919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "279bab50a4787ce5",
+  "fuente_hash": "3ce78344d9c12184",
   "origen": "chatgpt-web"
 }

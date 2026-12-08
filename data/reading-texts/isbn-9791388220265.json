@@ -4,50 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a quienes leen poesía de Federico García Lorca y prestan atención a la presentación gráfica de las obras literarias. No responde a la búsqueda de una novela convencional ni a la de un libro dedicado exclusivamente a técnicas de ilustración.",
+      "texto": "Se dirige a lectores de poesía clásica interesados también en la interpretación visual de los textos literarios. Su combinación de versos, imágenes y símbolos responde menos a quienes buscan una narración lineal o una lectura centrada exclusivamente en la acción.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética en la que el lenguaje literario comparte protagonismo con la expresión gráfica. Ricardo Cavolo interpreta mediante colores y símbolos los poemas de Federico García Lorca, lo que permite alternar la atención al verso con la observación de las imágenes.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Romancero gitano aparece aquí en una edición especial con cantos tintados, integrada en Literatura ilustrada. La publicación de Lunwerg Editores tiene 256 páginas, encuadernación en tapa dura y acredita a Federico García Lorca y Ricardo Cavolo.",
+      "texto": "Lunwerg Editores reúne los poemas de Federico García Lorca y la interpretación gráfica de Ricardo Cavolo en 256 páginas encuadernadas en tapa dura. Los cantos tintados distinguen físicamente esta edición especial, cuyo componente ilustrado forma parte de la experiencia de lectura.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "autores"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición se ofrece en tapa dura y reúne 256 páginas en castellano. Los cantos tintados forman parte de su presentación material, de modo que el formato físico permite conservar ese acabado junto con el contenido poético e ilustrado.",
+      "texto": "La tapa dura favorece la conservación de un poemario ilustrado que puede consultarse de manera intermitente. Sus 256 páginas y los cantos tintados aportan al ejemplar un componente material que cobra importancia cuando se adquiere como regalo o para una colección personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poeta en Nueva York (edición especial con cantos tintados) (Literatura ilustrada) es la comparación más directa por compartir autores y características de edición. Ambos presentan poesía de Federico García Lorca con la participación de Ricardo Cavolo; lo que cambia es el título de la obra recogida en cada volumen.",
+      "texto": "Poeta en Nueva York (edición especial con cantos tintados) (Literatura ilustrada) mantiene la colaboración entre Federico García Lorca y Ricardo Cavolo, pero traslada la interpretación gráfica a otro poemario. Llanto por Ignacio Sánchez Mejías: (edición glosada): 47 (el paseo central) comparte la autoría literaria y ofrece un planteamiento editorial centrado en las glosas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388220272"
+        "isbn-9788419188632",
+        "isbn-9791388220272",
+        "isbn-9791370094171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be52c77a70a336db",
+  "fuente_hash": "6202241bf9866e05",
   "origen": "chatgpt-web"
 }

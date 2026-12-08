@@ -4,29 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi amor por Yamada está al Nv. 999 1 (Shôjo): Universo Manga, de Mashiro, encaja con lectores de manga romántico y narrativa contemporánea. Sus 184 páginas presentan una lectura gráfica de extensión moderada; quien busque un ensayo o una novela escrita exclusivamente en prosa encontrará aquí otro tipo de narración.",
+      "texto": "Mi amor por Yamada está al Nv. 999 1 (Shôjo): Universo Manga, de Mashiro, se dirige a lectores juveniles interesados en el romance y las historias ambientadas en entornos de videojuegos. La relación entre una estudiante universitaria y un jugador experimentado combina sentimientos tras una ruptura con encuentros dentro de un juego de rol online.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El título lo identifica como el n.º 1 y presenta el comienzo de una historia romántica desarrollada entre el entorno universitario y un videojuego online. Mashiro plantea el contraste entre una protagonista que atraviesa una ruptura sentimental y un jugador de élite reservado, con el juego como espacio de encuentro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi amor por Yamada está al Nv. 999 1 (Shôjo): Universo Manga se publica en tapa blanda, con 184 páginas en castellano. Esta edición física de Distrito Manga permite consultar las viñetas sobre papel y conservar el volumen en una colección de manga. Su extensión facilita transportarlo sin recurrir a un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne las 184 páginas de Mi amor por Yamada está al Nv. 999 1 (Shôjo): Universo Manga en un volumen físico de manga. Es el formato disponible para conservar la lectura en papel y consultar las páginas sin depender de una pantalla.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi amor por Yamada está al Nv. 999 8 (Shôjo), de Mashiro, permite comparar este comienzo con otro volumen de la misma historia y autoría. Mi amor por Yamada está al Nv. 999 9 (Shôjo), también de Mashiro, incorpora la llegada de un nuevo personaje, mientras el primer tomo presenta el encuentro inicial de sus protagonistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962258",
+        "isbn-9791387962241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b04354a95a67f7a1",
+  "fuente_hash": "7181d8f7f7223c55",
   "origen": "chatgpt-web"
 }

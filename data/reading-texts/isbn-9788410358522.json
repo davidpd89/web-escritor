@@ -1,31 +1,59 @@
 {
   "id": "isbn-9788410358522",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terapia psicodélica se dirige a lectores interesados en la psicología y en el tratamiento de cuestiones de salud y bienestar desde una perspectiva de ensayo. La obra de Will Van Derveer y Keith Kurlander tiene 352 páginas. Por su asunto central, se diferencia de los libros de desarrollo personal dedicados a hábitos cotidianos como el descanso o la organización del tiempo.",
+      "texto": "Se dirige a adultos interesados en comprender las aplicaciones clínicas de los psicodélicos, especialmente pacientes, familiares y profesionales de la salud mental. Su atención al trauma, los riesgos y la relación terapéutica lo aleja de las lecturas centradas en el consumo recreativo o las experiencias exclusivamente espirituales.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de psicología aplicada que combina investigación, experiencia clínica y casos de pacientes. Will Van Derveer y Keith Kurlander explican las fases del tratamiento y examinan cómo intervienen la confianza, el acompañamiento profesional y la elaboración posterior de la experiencia.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Ediciones Koan publica este volumen en castellano, con 352 páginas y encuadernación en tapa blanda. La edición incorpora un prólogo de Gabor Maté y reúne las aportaciones de un psiquiatra y un psicoterapeuta especializados en el abordaje clínico del trauma.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Terapia psicodélica está disponible en tapa blanda y Kindle. La edición física de Ediciones Koan contiene 352 páginas y permite consultar el contenido en papel; Kindle ofrece lectura digital y facilita llevar el texto en el móvil o en un lector electrónico. La elección depende de cómo se prefiera leer y consultar una obra de esta extensión.",
+      "texto": "La tapa blanda facilita la anotación de conceptos y la consulta de las distintas fases del tratamiento a lo largo de sus 352 páginas. Kindle permite acceder al contenido desde dispositivos compatibles y localizar términos relacionados con las sustancias, los riesgos y los procedimientos terapéuticos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Abraza a tu niño interior: Nunca es tarde para sanar tu infancia el interés por comprender el origen del sufrimiento emocional. Mientras Victoria Cadarso centra su atención en las experiencias infantiles y su influencia sobre la conducta, Will Van Derveer y Keith Kurlander estudian el tratamiento del trauma mediante intervenciones clínicas asistidas con psicodélicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410944206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "661b028f96680154",
+  "fuente_hash": "d0c9d38ee6dc53db",
   "origen": "chatgpt-web"
 }

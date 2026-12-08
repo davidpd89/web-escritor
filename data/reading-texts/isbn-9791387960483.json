@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen Calvo.: Platos Giratorios. (Libros de autor) se dirige a lectores interesados en arte y diseño y en publicaciones vinculadas a una autora concreta. Sus 107 páginas en castellano lo sitúan entre los volúmenes breves de esta temática, no entre las novelas de ficción narrativa.",
+      "texto": "Se orienta a lectores interesados en el arte contemporáneo, la experimentación visual y las perspectivas feministas aplicadas a la creación. Su planteamiento expositivo se aparta de los manuales que enseñan procedimientos artísticos mediante ejercicios prácticos.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una aproximación al arte contemporáneo centrada en la transformación de imágenes y materiales cotidianos. La producción de Carmen Calvo incorpora el collage, la manipulación fotográfica y los objetos recuperados para desarrollar una reflexión artística sobre la infancia y la mujer.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Carmen Calvo.: Platos Giratorios. (Libros de autor) está disponible en tapa dura, publicada por La Fábrica. Sus 107 páginas permiten consultar el volumen sin manejar un libro extenso, mientras que la encuadernación rígida facilita conservarlo en una biblioteca de arte.",
+      "texto": "La edición en tapa dura consta de 107 páginas y está vinculada a una exposición artística. Su encuadernación permite conservar el volumen para futuras consultas y volver a examinar las distintas técnicas y materiales presentes en la obra de Carmen Calvo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carmen Calvo.: Platos Giratorios. (Libros de autor) puede compararse con 720 retrats, de Xavier Mollà i Revert, por su vinculación con el ámbito artístico. La diferencia identificable está en la autoría y el enfoque anunciado: el primero lleva el nombre de Carmen Calvo y pertenece a Libros de autor, mientras que el segundo presenta los retratos en su título.",
+      "texto": "100 fotografías que remueven la conciencia comparte el protagonismo de la imagen visual, aunque su contenido se centra en fotografías conocidas de la historia contemporánea. Carmen Calvo trabaja también con imágenes fotográficas, pero las transforma e incorpora a una práctica artística que incluye collage, barro y objetos encontrados.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412678802"
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8fa45c4622d701f",
+  "fuente_hash": "68947e93ea07d71d",
   "origen": "chatgpt-web"
 }

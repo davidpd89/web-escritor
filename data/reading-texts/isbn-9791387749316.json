@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que buscan una historia relacionada con la magia y un refugio de gatos. El mágico refugio de gatos de Agnes Aubert (Umbriel narrativa), de Heather Fawcett, también se sitúa en la narrativa contemporánea; quienes prefieren exclusivamente historias realistas encontrarán aquí un componente fantástico.",
+      "texto": "Está orientado a lectores de fantasía interesados en los animales, la recuperación emocional y las relaciones personales. Su conflicto parte de las responsabilidades cotidianas de una mujer viuda, por lo que se distancia de la fantasía centrada exclusivamente en grandes enfrentamientos épicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía que introduce lo extraordinario en un entorno dedicado al cuidado de animales. La convivencia entre las responsabilidades del refugio y los problemas asociados a un mago permite abordar el duelo, la confianza y la apertura a nuevas relaciones.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mágico refugio de gatos de Agnes Aubert (Umbriel narrativa) puede leerse en tapa blanda o en Kindle. La edición física de Umbriel tiene 352 páginas y permite conservar el libro en papel o regalarlo; Kindle ofrece una alternativa digital para leerlo en dispositivos compatibles sin transportar el volumen.",
+      "texto": "Sus 352 páginas en tapa blanda permiten conservar la novela como volumen independiente en una biblioteca personal. La versión Kindle facilita continuar la lectura durante desplazamientos sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Las crónicas de Emily Wilde (Umbriel narrativa) comparte autoría con El mágico refugio de gatos de Agnes Aubert (Umbriel narrativa): ambos son de Heather Fawcett. La diferencia visible está en la presentación, pues el primero es un estuche y el segundo una novela de 352 páginas disponible en tapa blanda y Kindle. Para quien busca otra obra de la misma autora, esa distinción condiciona la elección.",
+      "texto": "Estuche Las crónicas de Emily Wilde (Umbriel narrativa) permite continuar explorando la obra de Heather Fawcett mediante una colección de tres volúmenes. Frente a ese conjunto, esta novela concentra su propuesta fantástica en un refugio de animales y en la recuperación emocional de su responsable.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387749347"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f74a02f39ee87e9",
+  "fuente_hash": "1edbb4ae27bf7edc",
   "origen": "chatgpt-web"
 }

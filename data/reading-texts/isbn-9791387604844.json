@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espectro del Mojave: Poema novelado: 252 (Poesía), de Forrest Gander, se dirige a lectores interesados en la poesía y en las formas que combinan recursos poéticos y narrativos. Sus 176 páginas plantean una extensión concreta para esa lectura; no responde a quien busca una novela convencional escrita íntegramente en prosa.",
+      "texto": "Espectro del Mojave: Poema novelado: 252 (Poesía) se dirige a lectores adultos interesados en poesía narrativa, memoria personal y reflexiones sobre el duelo y la pérdida. Su enfoque combina experiencia íntima y observación del paisaje, por lo que se distancia de la poesía centrada exclusivamente en juegos formales o composiciones breves independientes.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Espectro del Mojave: Poema novelado: 252 (Poesía) combina narración autobiográfica e investigación poética del paisaje. El duelo, la memoria y la relación entre el entorno físico y la identidad articulan una lectura introspectiva que alterna recuerdos y presente.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Espectro del Mojave: Poema novelado: 252 (Poesía) se presenta en tapa blanda, con 176 páginas en castellano. Es una opción física que permite consultar y releer fragmentos sin depender de un dispositivo electrónico; su extensión también facilita llevar el volumen durante los desplazamientos.",
+      "texto": "La tapa blanda reúne las 176 páginas de Espectro del Mojave: Poema novelado: 252 (Poesía) en un volumen físico. Es el formato disponible de esta edición de Vaso Roto Ediciones, publicada en castellano.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, permite establecer una comparación desde la poesía y la relación que su título plantea con el tiempo. Espectro del Mojave: Poema novelado: 252 (Poesía), de Forrest Gander, se distingue por su estructura narrativa y por relacionar duelo, memoria y paisaje; el otro título identifica expresamente una colección de 100 poemas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a6593c617359bce",
+  "fuente_hash": "0ab35433541ec42a",
   "origen": "chatgpt-web"
 }

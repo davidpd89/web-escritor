@@ -1,31 +1,57 @@
 {
   "id": "isbn-9791387955571",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Deporte de contacto (Otros deportes), de Fredi Mosteirín, se sitúa en el ámbito del ocio, las aficiones y el tiempo libre. Su clasificación lo aproxima a lectores interesados en estas materias, mientras que quienes busquen específicamente poesía o ficción literaria encontrarán un enfoque editorial diferente.",
+      "texto": "Encaja con practicantes de deportes de combate, entrenadores y lectores interesados en la dimensión humana de la competición. Su atención a los vínculos personales, las exigencias físicas y los problemas profesionales lo aleja de los manuales centrados exclusivamente en técnicas de lucha.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Libros de Ruta reúne 304 páginas en castellano y tapa blanda. Incluye un prólogo de César Alonso y testimonios de profesionales del sector que complementan la experiencia personal de Fredi Mosteirín.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la cultura de los deportes de combate desde la experiencia deportiva y el conocimiento científico. Aborda las reducciones extremas de peso, la preparación de los entrenadores, la organización de competiciones y el desgaste psicológico asociado a las derrotas y al abandono deportivo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Deporte de contacto (Otros deportes) está editado en tapa blanda y tiene 304 páginas. El volumen de Libros de Ruta ofrece una edición física que puede consultarse por partes y conservarse en una estantería dedicada a las aficiones y el tiempo libre.",
+      "texto": "La tapa blanda permite transportar sus 304 páginas con una encuadernación flexible. Es un formato manejable para alternar la lectura en casa con desplazamientos o descansos entre sesiones de entrenamiento.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del boxeo (Contemporánea | Narrativa), de Joyce Carol Oates, comparte el interés por los deportes de combate y concentra su atención en el boxeo. Fredi Mosteirín adopta una perspectiva más amplia que incorpora la preparación deportiva, las relaciones entre compañeros y las condiciones profesionales del sector.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466330237"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e123526151417b41",
+  "fuente_hash": "ab8097ff90516e9c",
   "origen": "chatgpt-web"
 }

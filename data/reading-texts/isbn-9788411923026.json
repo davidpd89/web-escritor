@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788411923026",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El factor emocional en la toma de decisiones: Un estudio de caso se orienta a lectores adultos interesados en analizar cómo intervienen las emociones al decidir. Su planteamiento como estudio de caso y sus 108 páginas lo diferencian de las novelas y de los manuales generales de desarrollo personal.",
+      "texto": "Se dirige a docentes, educadores y lectores interesados en la psicología emocional durante la adolescencia. Su orientación hacia el ámbito escolar lo aleja de los libros de autoayuda centrados en el crecimiento personal del adulto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de carácter psicológico y educativo articulada alrededor de un estudio de caso. Examina cómo la gestión emocional del alumnado influye en sus decisiones, sus relaciones interpersonales y sus resultados académicos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El factor emocional en la toma de decisiones: Un estudio de caso se publica en tapa blanda, con 108 páginas en castellano. Su extensión permite manejarlo como un volumen de estudio relativamente breve, con acceso directo a las páginas impresas para consultar y revisar el análisis.",
+      "texto": "La edición en tapa blanda reúne 108 páginas en un volumen manejable para la consulta académica. El soporte físico permite subrayar conceptos y añadir anotaciones durante el estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) el interés por la psicología durante la adolescencia. Se diferencia por estudiar la inteligencia emocional en contextos educativos, frente al planteamiento terapéutico y familiar del libro de Matthew D. Selekman.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab8f11218608d1f3",
+  "fuente_hash": "76c76eb1b165c55f",
   "origen": "chatgpt-web"
 }

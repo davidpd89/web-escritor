@@ -1,33 +1,53 @@
 {
   "id": "isbn-9791387902254",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Disney. ¿Dónde está? Especial Navidad está dirigido al público infantil interesado en los libros de Disney y la temática navideña. Su planteamiento de búsqueda, anunciado en el título, lo diferencia de las novelas juveniles extensas y de los libros para adultos.",
+      "texto": "Disney. ¿Dónde está? Especial Navidad está recomendado para niños a partir de 5 años que disfrutan buscando personajes y objetos escondidos en ilustraciones. Su propuesta se basa en la observación y la atención visual, por lo que no corresponde a quienes buscan un cuento con una narración continua.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Disney. ¿Dónde está? Especial Navidad se utiliza buscando objetos festivos y personajes en diferentes escenarios ilustrados. El lector recorre bosques, castillos, salones, hogares y calles nevadas, y puede consultar al final del libro las soluciones y otros personajes que también debe localizar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disney. ¿Dónde está? Especial Navidad se presenta en tapa dura, con 48 páginas en castellano. La encuadernación rígida permite manejarlo y conservarlo como libro infantil de temática navideña, mientras que su extensión facilita consultarlo en sesiones breves.",
+      "texto": "La tapa dura reúne sus 48 páginas en un volumen resistente para las consultas y actividades de búsqueda infantil. Este formato físico permite recorrer las ilustraciones y volver a ellas para localizar nuevos objetos; es la edición disponible de Disney. ¿Dónde está? Especial Navidad.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disney. ¿Dónde está? Especial Navidad y 5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), de Disney, comparten personajes y universo editorial. El primero propone localizar objetos y personajes en escenarios ilustrados, mientras que el segundo reúne relatos de Mickey vinculados a la hora de dormir.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419487803"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "a52e4c2e77aa3be2",
+  "fuente_hash": "94059fd5329d718c",
   "origen": "chatgpt-web"
 }

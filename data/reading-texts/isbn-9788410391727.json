@@ -3,31 +3,45 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Oye, Catrina (Titania fresh) está disponible en tapa blanda y Kindle, con una edición física de 336 páginas publicada por Titania. La tapa blanda permite conservarlo o regalarlo como volumen impreso, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro de papel.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de fantasía romántica que buscan criaturas sobrenaturales, relaciones amorosas complicadas y referencias sexuales tratadas con humor. Se distancia tanto del romance realista como de la fantasía que concede escasa importancia a las relaciones sentimentales.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "para_quien",
-      "texto": "Oye, Catrina (Titania fresh) se dirige a lectores que buscan fantasía con romance y elementos propios de la romantasy. Sus 336 páginas reúnen una propuesta de ficción fantástica y romántica, por lo que no corresponde a quien busca una novela histórica o una narración centrada en la realidad contemporánea.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía romántica de ambientación caribeña que combina la búsqueda de una vampiresa desaparecida con una amenaza sobrenatural. La narración en primera persona incorpora humor irreverente, mientras que la brujería y las creencias taínas forman parte del conflicto.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne 336 páginas y ofrece un ejemplar físico para conservar o regalar. La versión Kindle permite ajustar el tamaño de letra y continuar la lectura en dispositivos compatibles, una diferencia práctica para quienes alternan sesiones en casa y durante desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al oeste de la maldad (DARK ROMANCE) constituye otro punto de comparación para lectores interesados en relaciones sentimentales asociadas a conflictos oscuros. Oye, Catrina (Titania fresh) se distingue por incorporar folclore caribeño, cacerías sobrenaturales y una voz narrativa marcada por el humor sexual.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788415955429"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: habla de las fuentes en vez de informar: la fuente",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "861f80f5be7afdb5",
+  "fuente_hash": "791d3e314ea87271",
   "origen": "chatgpt-web"
 }

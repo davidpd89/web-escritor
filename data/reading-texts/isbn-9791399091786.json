@@ -4,39 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Devocionario: Oraciones de ayer, hoy y siempre se dirige a quienes buscan textos de oración y lecturas vinculadas con la espiritualidad religiosa. Por su orientación devocional y sus 400 páginas, encaja menos con lectores que prefieren una narración de ficción o un estudio jurídico.",
+      "texto": "Está dirigido a quienes buscan incorporar la oración y las devociones religiosas a su práctica espiritual. Su naturaleza recopilatoria encaja menos con lectores interesados en una exposición histórica de las religiones o en una narración de temática religiosa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura de consulta espiritual que permite acudir a diferentes oraciones según las necesidades del lector. La recopilación actualiza materiales devocionales anteriores para facilitar su utilización en la práctica religiosa.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Nueva Eva incorpora el trabajo de revisión y actualización de Pablo Cervera Barranco sobre los materiales de Jaime Socías Piarnau. El resultado se presenta en un volumen de 400 páginas que reúne oraciones y devociones.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Devocionario: Oraciones de ayer, hoy y siempre es de tapa blanda y reúne 400 páginas en castellano. El papel permite consultar las oraciones y regresar a distintos pasajes sin depender de un dispositivo; su extensión aconseja tener en cuenta el tamaño del volumen para transportarlo.",
+      "texto": "Las 400 páginas en tapa blanda reúnen los materiales devocionales en un único ejemplar físico. Este soporte permite señalar las oraciones de uso frecuente y recuperarlas en sucesivas consultas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Devocionario: Oraciones de ayer, hoy y siempre comparte el ámbito religioso con Magnificat enero 2027: N°278, en cuya autoría también figura Pablo Cervera Barranco. La diferencia visible está en el planteamiento: el primero reúne oraciones de distintas épocas, mientras que el segundo identifica un número correspondiente a un mes concreto.",
+      "texto": "Comparte con Magnificat enero 2027: N°278 y Magnificat FEBRERO 2027: n°279 la participación de Pablo Cervera Barranco. Frente a esos títulos vinculados a meses concretos, el devocionario reúne materiales de oración concebidos para una consulta sin delimitación mensual.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418607820"
+        "isbn-9788418607820",
+        "isbn-9788418607837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea1999ed339fcaec",
+  "fuente_hash": "6a9d9b5fe2aabcdc",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Uno, el todo: En busca del dios primigenio (Novela Histórica) se dirige a lectores de novela histórica interesados en cuestiones religiosas y espirituales. La obra de Javier Fernández se aleja de los libros de divulgación religiosa al presentar su materia dentro de una narración de ficción.",
+      "texto": "Encaja con lectores adultos interesados en la historia de las civilizaciones, la mitología y las preguntas filosóficas sobre la existencia. Se aleja de la novela histórica estrictamente realista al introducir un protagonista inmortal cuya búsqueda tiene una dimensión religiosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina aventuras históricas y ficción especulativa mediante la experiencia de Tereo, un griego nacido en el siglo II que posee el don de la inmortalidad. Los cambios de época y escenario permiten abordar la evolución de las sociedades, mientras que la búsqueda del Edén introduce interrogantes sobre la naturaleza divina y la condición humana.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Uno, el todo: En busca del dios primigenio (Novela Histórica) está editado en tapa blanda por Almuzara. Con 424 páginas, es una novela de extensión considerable que puede leerse por sesiones y conservarse en una biblioteca personal sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "La edición en tapa blanda reúne 424 páginas de narrativa que abarca diferentes periodos históricos y tradiciones religiosas. El formato impreso permite marcar pasajes relacionados con cada civilización y recuperar referencias mitológicas durante la lectura.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El hijo de David: La vida de San José novelada el tratamiento narrativo de cuestiones religiosas. Mientras que este último se centra en una figura bíblica, la novela de Javier Fernández aborda la búsqueda de respuestas divinas mediante un personaje inmortal que atraviesa distintas civilizaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409955701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a09429d12374658",
+  "fuente_hash": "0b2c5f849e93c2b2",
   "origen": "chatgpt-web"
 }

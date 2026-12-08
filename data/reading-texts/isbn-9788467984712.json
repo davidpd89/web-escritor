@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blue exorcist 01 (Nuevo pvp): 1 encaja con lectores de cómic y novela gráfica que buscan una obra de Kazue Kato en castellano. El título lo identifica como el n.º 1, frente a otras entregas numeradas, aunque no responde a quien prefiere una novela escrita sin el formato de cómic.",
+      "texto": "Se dirige a lectores juveniles interesados en la fantasía demoníaca, los conflictos de identidad y el aprendizaje de poderes sobrenaturales. Se aleja de quienes prefieren historias sin referencias religiosas, pérdidas familiares ni enfrentamientos contra demonios.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una historia de formación fantástica marcada por el conflicto entre la ascendencia del protagonista y sus propias decisiones. La muerte de su padre adoptivo convierte el aprendizaje del exorcismo en una respuesta personal contra su origen demoníaco.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Blue exorcist 01 (Nuevo pvp): 1 se ofrece en tapa blanda, con 192 páginas impresas en castellano. Esta edición de Norma Editorial permite leer el volumen en papel y conservarlo como ejemplar físico de la colección.",
+      "texto": "La edición de Norma Editorial reúne 192 páginas en castellano y está encuadernada en tapa blanda. El título identifica el volumen como el número 1, por lo que su formato físico permite comenzar una colección en papel desde esa numeración.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blue exorcist 02 (Nuevo pvp): 2 comparte con Blue exorcist 01 (Nuevo pvp): 1 la autoría de Kazue Kato, pero el título lo identifica como el n.º 2 frente al n.º 1. Blue exorcist 03 (Nuevo pvp): 3 es otra obra de la misma autora y se diferencia por llevar el número 3.",
+      "texto": "Blue exorcist 02 (Nuevo pvp): 2 mantiene el conflicto sobrenatural y la aspiración del protagonista de ejercer el exorcismo. Mientras Blue exorcist 01 (Nuevo pvp): 1 aborda el origen de esa decisión, el otro volumen traslada el aprendizaje a un entorno académico.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467984729",
-        "isbn-9788467984736"
+        "isbn-9788467906394",
+        "isbn-9788467984729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e14fcefe6ea0d7ff",
+  "fuente_hash": "a77f65562410ad86",
   "origen": "chatgpt-web"
 }

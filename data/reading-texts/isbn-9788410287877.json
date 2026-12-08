@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Paseo Lunar (Novela Gráfica) se dirige a lectores juveniles interesados en historias contadas mediante el lenguaje del cómic. Sus 200 páginas corresponden a una novela gráfica, por lo que se diferencia de una novela juvenil presentada únicamente en prosa.",
+      "texto": "Se dirige a lectores de ciencia ficción interesados en la mitología y el nacimiento de las civilizaciones. Su combinación de exploración espacial, violencia y preguntas sobre el pasado humano se aparta de las aventuras centradas exclusivamente en la tecnología futurista.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela gráfica de ciencia ficción ambientada en los orígenes de la civilización humana. La investigación de una desaparición sirve para plantear cuestiones sobre la influencia de seres extraterrestres en la historia y la formación de los relatos mitológicos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Paseo Lunar (Novela Gráfica) se presenta en tapa dura, con una extensión de 200 páginas. La encuadernación rígida ofrece una opción física para conservar la obra y volver a consultar sus páginas, algo especialmente pertinente en una novela gráfica.",
+      "texto": "La tapa dura protege las 200 páginas de esta novela gráfica frente al desgaste habitual de la lectura. Es un formato orientado a conservar el volumen en una biblioteca personal o entregarlo como regalo.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Paseo Lunar (Novela Gráfica) y Ace of Spades comparten su pertenencia al ámbito del cómic y la narración gráfica. La primera obra está firmada por Simon Spruyt y se presenta como novela gráfica juvenil, mientras que Ace of Spades figura con David Rubín y Benja Amorín como autores.",
+      "texto": "Comparte el formato narrativo visual con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic). Mientras ese volumen adapta una obra literaria, Simon Spruyt desarrolla una investigación espacial vinculada a los mitos sobre el origen de la civilización.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370520021"
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ff43395c2174736",
+  "fuente_hash": "ad66a6d16e914bb0",
   "origen": "chatgpt-web"
 }

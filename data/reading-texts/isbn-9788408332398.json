@@ -1,12 +1,19 @@
 {
   "id": "isbn-9788408332398",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas del más allá: Testimonios de experiencias con el «Otro Lado» (Autoayuda y superación) se dirige a lectores adultos interesados en las experiencias relacionadas con la muerte y las creencias sobre la vida después de ella. Su contenido gira alrededor de testimonios y reflexiones espirituales, no de ejercicios prácticos para desarrollar hábitos o habilidades personales.",
+      "texto": "Se dirige a lectores interesados en las experiencias relacionadas con la muerte y las interpretaciones espirituales de la conciencia. Su aproximación testimonial encaja menos con quienes buscan una explicación médica o experimental de estos fenómenos.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura testimonial y reflexiva sobre la posibilidad de que la conciencia perdure después de la muerte. Sol Blanco-Soler reúne experiencias atribuidas a personas que afirman haber tenido contacto con esa realidad y explora su interpretación espiritual. El planteamiento parte de relatos personales y de las creencias asociadas a ellos.",
+      "evidencias": [
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -14,42 +21,39 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Zenith presenta Crónicas del más allá: Testimonios de experiencias con el «Otro Lado» (Autoayuda y superación) en tapa blanda y con 320 páginas. El volumen reúne los testimonios recopilados por Sol Blanco-Soler a partir de los encuentros del Grupo Hepta con personas que relatan experiencias relacionadas con el Más Allá.",
+      "texto": "La edición de Zenith presenta la recopilación de Sol Blanco-Soler en un volumen de 320 páginas en castellano. Entre sus materiales figura un prólogo de Javier Sierra que reflexiona sobre la actitud ante la muerte y su posible dimensión espiritual.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "autores",
         "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 320 páginas, con los testimonios y reflexiones reunidos en un único volumen. Es el formato indicado para quien prefiere leer el contenido en papel y conservar el libro como referencia para futuras consultas.",
+      "texto": "La presentación en tapa blanda reúne las 320 páginas en un volumen flexible para la lectura habitual. El carácter testimonial y reflexivo de la obra permite alternar sesiones de lectura con la revisión de pasajes dedicados a la conciencia y la muerte.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives comparte la dimensión espiritual y la reflexión sobre la conciencia, aunque se centra en la compasión y su transformación personal. Crónicas del más allá, en cambio, reúne testimonios relacionados con la muerte y las experiencias atribuidas a otra existencia.",
+      "texto": "Comparte el interés por la dimensión espiritual de la existencia con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas. Mientras este último plantea una práctica devocional cristiana, la obra de Sol Blanco-Soler recopila testimonios e interpretaciones sobre la existencia después de la muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073864572"
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c43313def38b771b",
+  "fuente_hash": "c79bcb88c0d517fd",
   "origen": "chatgpt-web"
 }

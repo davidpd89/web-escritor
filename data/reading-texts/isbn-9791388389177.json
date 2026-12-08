@@ -1,32 +1,46 @@
 {
   "id": "isbn-9791388389177",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi rincón cozy (Cozy coloring), de Pomiechi, se orienta a quienes buscan una actividad de coloreado vinculada al ocio personal. Sus 80 páginas en tapa blanda corresponden a una propuesta de tiempo libre, no a una novela juvenil ni a una lectura narrativa convencional. El título sitúa la actividad en una estética acogedora.",
+      "texto": "Encaja con pequeños lectores que disfrutan coloreando animales y escenas domésticas con contornos gruesos. Su actividad principal es la experimentación con el color, por lo que se aleja de los libros infantiles centrados en cuentos, acertijos o ejercicios escolares.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El libro se utiliza coloreando sus ilustraciones con rotuladores y probando distintas combinaciones de colores. Sus dibujos presentan animales y escenas cotidianas con líneas gruesas y formas redondeadas que delimitan las zonas que se pueden pintar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi rincón cozy (Cozy coloring) se presenta en tapa blanda, con 80 páginas y edición en castellano de Editorial Alma. El formato físico permite utilizar el libro directamente como actividad de coloreado y guardarlo después en una estantería. Es una edición en papel pensada para trabajar sobre sus páginas.",
+      "texto": "La edición en tapa blanda contiene 80 páginas y permite colorear directamente sobre el papel. El formato físico facilita su utilización como actividad de ocio sin pantallas, tanto en casa como fuera de ella.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Animales en piedra (Mandalas en piedra) la representación de animales mediante actividades creativas. La propuesta de Katie Cameron incluye piedras y materiales para pintarlas, mientras Pomiechi plantea una actividad de coloreado sobre las ilustraciones del propio libro.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370345921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "805804c77123f56e",
+  "fuente_hash": "1fa5297efbff51bd",
   "origen": "chatgpt-web"
 }

@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual), de DK, se dirige a lectores interesados en la aviación y en conocer distintos tipos de aeronaves. Su enfoque de enciclopedia visual y divulgación científica lo diferencia de las obras narrativas o de los libros centrados en otras disciplinas.",
+      "texto": "El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual), de DK, está dirigido a lectores interesados en la historia de la aviación y en conocer distintos tipos de aeronaves. Su contenido también aborda motores, constructores y tecnología, por lo que se diferencia de una lectura centrada exclusivamente en relatos de pilotos o aventuras aéreas.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra recorre la evolución de la aviación mediante sus aeronaves, sus motores y los avances tecnológicos que han transformado el vuelo. El libro combina fotografías detalladas, información técnica y curiosidades para presentar distintos modelos y explicar su importancia en la historia de este medio de transporte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 320 páginas en un volumen físico de consulta, mientras que Kindle ofrece la alternativa de lectura digital. El primero permite conservar la enciclopedia en la estantería; el segundo evita depender del espacio físico para acceder al contenido.",
+      "texto": "La tapa dura reúne las 320 páginas de El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual), de DK, en un volumen físico apropiado para consultar y conservar. Kindle permite acceder a la obra en formato digital desde dispositivos de lectura compatibles, sin ocupar espacio en la estantería.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual), de DK, comparte con El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual), de DK, el formato de enciclopedia visual y la misma autoría. La diferencia está en el contenido: uno se ocupa de las aeronaves y el otro de la historia de una civilización.",
+      "texto": "La luna: Una historia ilustrada (La guía visual definitiva), de DK, comparte con El libro de los aviones (Transportes): Helicópteros, planeadores, dirigibles y otras aeronaves (Enciclopedia visual) el formato de divulgación visual y el tratamiento de un tema mediante imágenes y explicaciones. La diferencia está en el objeto de estudio: uno aborda la aviación y sus avances tecnológicos, mientras que el otro se centra en nuestro satélite natural.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9780241837610"
+        "isbn-9780241837597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "274d8a214e0d0ce4",
+  "fuente_hash": "3456e822e9f00285",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Barón Rampante: 5 (Siruela Gráfica), de Sara Colaone, encaja con lectores de novela gráfica, cómic y narrativa juvenil. Sus 144 páginas en castellano lo sitúan en una extensión contenida; quienes busquen un ensayo histórico o una novela exclusivamente en prosa encontrarán aquí otro tipo de lectura.",
+      "texto": "Se dirige a lectores juveniles interesados en las aventuras fantásticas y las historias ilustradas protagonizadas por personajes que cuestionan las normas familiares. Quienes prefieren relatos realistas o historias centradas en la vida cotidiana encontrarán aquí una ambientación histórica y una situación fantástica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una adaptación gráfica de un relato fantástico de Italo Calvino, ambientado en la época de la Ilustración. Las aventuras del protagonista sirven para explorar la independencia personal y las consecuencias de mantener una decisión frente a las expectativas familiares.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Barón Rampante: 5 (Siruela Gráfica) está disponible en tapa dura y Kindle, con una edición física de 144 páginas. La tapa dura permite conservar las páginas de esta novela gráfica en papel y utilizarla como regalo; Kindle ofrece una alternativa digital para leerla en dispositivos compatibles.",
+      "texto": "La tapa dura ofrece 144 páginas en un soporte físico adecuado para conservar las ilustraciones y regalar el volumen. Kindle permite acceder a la adaptación desde un dispositivo electrónico, aunque una pantalla pequeña puede dificultar la apreciación de los detalles gráficos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Barón Rampante: 5 (Siruela Gráfica) y Anzu y el reino de la oscuridad (BRUFALO EN LA CUPULA) ofrecen puntos de partida vinculados a la fantasía. La particularidad de la obra de Sara Colaone es su condición de adaptación literaria, con una ambientación histórica y la libertad individual como eje del relato.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9723ba1adff070dc",
+  "fuente_hash": "4651b1e1554142a5",
   "origen": "chatgpt-web"
 }

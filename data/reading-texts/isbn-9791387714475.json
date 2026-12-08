@@ -4,29 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche saga Compostela (Istoría), de Francisco Narla, está orientado a lectores de novela histórica que buscan una lectura extensa en castellano. Sus 1816 páginas lo alejan de quienes prefieren libros breves o lecturas centradas en la fantasía.",
+      "texto": "Está dirigido a lectores de novela histórica interesados en el Camino de Santiago, la arquitectura religiosa y los conflictos eclesiásticos. Su extensión y la inclusión de tres novelas lo distinguen de las lecturas breves o las guías prácticas de peregrinación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne tres novelas históricas que pueden leerse de manera independiente, ambientadas en 1117, 1168 y 1589. La evolución arquitectónica de la catedral sirve de vínculo entre historias protagonizadas por personajes sometidos a conflictos religiosos, políticos y personales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche saga Compostela (Istoría) se presenta en tapa dura, con una extensión total indicada de 1816 páginas. El formato de estuche permite conservar la edición de Francisco Narla como conjunto físico y resulta una opción de regalo para lectores interesados en la novela histórica.",
+      "texto": "El estuche en tapa dura reúne tres novelas que suman 1816 páginas. Su presentación conjunta permite conservar la colección en la biblioteca personal o entregarla como regalo, con las ventajas de una cubierta rígida para la conservación.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Santiago (Istoría) y Ultreia (Istoría), ambos de Francisco Narla. Frente a la adquisición de títulos individuales, este estuche reúne tres narraciones autónomas conectadas por la historia de la catedral compostelana.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387714413",
+        "isbn-9791387714239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76f629460f5b8d56",
+  "fuente_hash": "7e0ca37e032d2a61",
   "origen": "chatgpt-web"
 }

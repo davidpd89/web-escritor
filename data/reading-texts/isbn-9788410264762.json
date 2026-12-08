@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Detonación (NOVELA GRAFICA) está orientado a quienes prefieren la narración mediante viñetas frente a la novela convencional en prosa. Es una obra de Miguel Vila de 176 páginas, por lo que responde a una búsqueda de cómic y novela gráfica, no a la de un relato exclusivamente textual.",
+      "texto": "Se dirige a lectores adultos de novela gráfica interesados en la ficción criminal y las tensiones familiares. Encaja menos con quienes prefieren misterios ligeros o desean evitar historias que incluyen lesiones graves y comportamientos humanos perturbadores.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el thriller criminal con la exploración de las relaciones familiares. Un episodio violento relacionado con un precedente criminal italiano funciona como detonante de una crisis doméstica, donde las mentiras y los conflictos personales adquieren importancia narrativa.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Detonación (NOVELA GRAFICA) cuenta con una edición en tapa blanda de 176 páginas, publicada por Ediciones la Cúpula, S.l. El formato permite leer las páginas impresas y conservar el cómic como volumen físico, sin depender de una pantalla para seguir la narración gráfica.",
+      "texto": "La edición en tapa blanda reúne 176 páginas de novela gráfica. El formato impreso permite detenerse en la composición de las viñetas y volver a escenas anteriores durante la lectura del misterio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "American Caper nº 01: 1 (Thriller) comparte con la obra de Miguel Vila el terreno de la ficción criminal. Mientras aquel título se presenta como el comienzo de una serie, Miguel Vila centra su planteamiento en las consecuencias de un episodio violento sobre dos familias.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491738107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb72b78ec92f024c",
+  "fuente_hash": "f023b8ee5cbb8674",
   "origen": "chatgpt-web"
 }

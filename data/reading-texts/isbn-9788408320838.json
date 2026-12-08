@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Suiza 5 (Guías de País Lonely Planet) está dirigida a lectores adultos que buscan una guía de viaje dedicada a Suiza. Con 368 páginas y un enfoque de país, responde a una necesidad distinta de la de quien prefiere una guía limitada a una ciudad o una lectura narrativa sobre viajes.",
+      "texto": "Suiza 5 (Guías de País Lonely Planet) está pensada para viajeros interesados en combinar paisajes alpinos, ciudades, pueblos de montaña y recorridos en tren. Encaja con quienes preparan un itinerario por distintas zonas del país; no está planteada como una guía específica de escapadas urbanas de corta duración.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una guía de país que combina planificación de rutas con información cultural y geográfica sobre Suiza. Incluye propuestas de expertos locales, referencias a los Alpes suizos, trenes panorámicos, gastronomía y tradiciones, además de mapas y datos prácticos para organizar los desplazamientos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Suiza 5 (Guías de País Lonely Planet) ofrece sus 368 páginas en un volumen que puede llevarse durante el viaje y consultarse sin dispositivos electrónicos. La edición Kindle permite guardar la guía digitalmente y acceder a ella desde el móvil o un lector compatible.",
+      "texto": "La tapa blanda concentra sus 368 páginas en un ejemplar físico para consultar itinerarios y mapas durante la preparación del recorrido. Kindle permite llevar el contenido en el móvil o lector electrónico y evitar el peso del libro durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Austria 7 comparte con Suiza 5 (Guías de País Lonely Planet) el carácter de guía de viaje y la participación de Anthony Haywood. La primera se ocupa de Austria y destaca su patrimonio histórico y sus paisajes naturales, mientras que la segunda dedica sus 368 páginas a Suiza.",
+      "texto": "Austria 7 comparte con Suiza 5 (Guías de País Lonely Planet) el interés por combinar patrimonio histórico y paisajes naturales en un viaje. La diferencia está en el contenido geográfico: esta guía se centra en Suiza y aborda especialmente sus Alpes, trenes panorámicos y pueblos de montaña.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408322221"
@@ -36,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "583c2dbc0768eb3f",
+  "fuente_hash": "fbb3292ccd0741c9",
   "origen": "chatgpt-web"
 }

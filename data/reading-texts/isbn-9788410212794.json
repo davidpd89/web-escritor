@@ -4,27 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rabo de las cerezas (El Semillero) está dirigido a lectores de poesía en castellano. Con 123 páginas, ofrece una extensión acotada dentro del género y se aleja de las expectativas de quien busca una novela de trama continua.",
+      "texto": "Se dirige a lectores de poesía interesados en la maternidad, los cambios personales y las relaciones afectivas después de una separación. Su escritura en verso libre y su dimensión filosófica se alejan de las expectativas de quien busca una novela sentimental con una trama continuada.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética de experiencias domésticas y transformaciones personales mediante composiciones en verso libre. Carmen Madorrán Ayerra utiliza situaciones familiares, desplazamientos y conversaciones cotidianas para reflexionar sobre los afectos, la identidad y las responsabilidades del cuidado.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La Consentida Editorial publica este primer poemario de Carmen Madorrán Ayerra en castellano, con 123 páginas y encuadernación en tapa blanda. Las composiciones se distribuyen en tres secciones, acompañadas por un prólogo de Ana Martínez Mongay y un epílogo de Jorge Riechmann.",
+      "evidencias": [
+        "editorial",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El rabo de las cerezas (El Semillero) está disponible en tapa blanda, publicada por La Consentida Editorial. Sus 123 páginas forman un volumen físico relativamente breve, manejable para llevarlo consigo y volver a sus textos en distintas sesiones de lectura.",
+      "texto": "La tapa blanda facilita el transporte de un poemario de 123 páginas. La distribución en secciones y la escritura en verso libre permiten alternar sesiones breves de lectura con la relectura de composiciones relacionadas con distintas experiencias personales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con El rabo de las cerezas (El Semillero) la posibilidad de leer por composiciones poéticas. El libro de Carmen Madorrán Ayerra articula sus versos alrededor de experiencias como la maternidad, la ruptura sentimental y la recuperación de la identidad personal.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8d7a72d135e78e2",
+  "fuente_hash": "7f5f7a2604ff1734",
   "origen": "chatgpt-web"
 }

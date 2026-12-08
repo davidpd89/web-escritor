@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791388228032",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viajes fuera del cuerpo: La obra de referencia sobre las experiencias extracorpóreas., de Robert A. Monroe, se dirige a lectores interesados en el bienestar y en las experiencias extracorpóreas. Sus 352 páginas configuran una lectura de no ficción; quienes buscan recetas, consejos nutricionales o ficción encontrarán un tema diferente.",
+      "texto": "Se dirige a lectores adultos interesados en la espiritualidad, la conciencia y los testimonios sobre experiencias extracorpóreas. Su perspectiva personal encaja menos con quienes buscan una explicación exclusivamente experimental del fenómeno o una investigación clínica sobre la percepción corporal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Robert A. Monroe examina las experiencias extracorpóreas mediante un relato autobiográfico que comienza en 1958. Expone su reacción inicial ante estas vivencias y su posterior acercamiento a tradiciones orientales y testimonios semejantes. El planteamiento vincula la experiencia subjetiva con interrogantes sobre la existencia física y la muerte.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Viajes fuera del cuerpo: La obra de referencia sobre las experiencias extracorpóreas. está disponible en tapa blanda. Sus 352 páginas se reúnen en un ejemplar físico, una opción para quienes prefieren leer en papel y conservar el libro para futuras consultas.",
+      "texto": "La edición en tapa blanda contiene 352 páginas en castellano. El formato físico permite alternar la lectura continuada del testimonio con la anotación de pasajes relacionados con la conciencia, las experiencias extracorpóreas y las interpretaciones espirituales del autor.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autobiografía de un yogui (Best Seller | No Ficción), de Paramahansa Yogananda, comparte el interés por la espiritualidad desde una perspectiva autobiográfica. Atrévete a vivir: Un viaje espiritual para renacer sin miedo (Primera persona), de Juan Cruz Martínez, aborda las creencias y el sufrimiento personal, mientras que Robert A. Monroe centra su testimonio en las experiencias extracorpóreas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403527140",
+        "isbn-9791388147838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0160e89af3b837e7",
+  "fuente_hash": "e521e354263724c6",
   "origen": "chatgpt-web"
 }

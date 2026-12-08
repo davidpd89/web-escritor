@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La escritora invisible se dirige a lectores de narrativa juvenil que también se interesan por el cómic y la novela gráfica. Quien busque una novela exclusivamente en prosa o una lectura clasificada para adultos encontrará una propuesta de otro ámbito.",
+      "texto": "Se dirige a lectores interesados en la historia política contemporánea y en su representación mediante el cómic. Su tratamiento de la violencia ideológica y los movimientos de resistencia se aparta de las historias juveniles centradas en conflictos personales o aventuras ficticias.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura histórica en viñetas sobre el fascismo y las organizaciones que se han enfrentado a él. El contenido relaciona acontecimientos de distintos países y épocas para examinar la evolución de ambos movimientos desde sus orígenes hasta tiempos recientes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 168 páginas en un volumen físico manejable, adecuado para leer fuera de casa o incorporar a una colección. Es el formato disponible de La escritora invisible, de Gord Hill.",
+      "texto": "La edición en tapa blanda contiene 168 páginas y corresponde a una versión ampliada con 36 páginas adicionales. El soporte impreso permite consultar las viñetas en su disposición original y retroceder entre episodios para relacionar los acontecimientos históricos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "111 cosas que podrías hacer en lugar de depilarte (111 cosas) (No ficción juvenil), de Alexis Ortiz, comparte con la obra de Gord Hill su orientación hacia contenidos de no ficción. Mientras aquel título plantea alternativas a una práctica cotidiana, Gord Hill aborda movimientos políticos y conflictos históricos mediante viñetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427235144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22e7be05cc3fd35f",
+  "fuente_hash": "9d6b9d9cf1f73885",
   "origen": "chatgpt-web"
 }

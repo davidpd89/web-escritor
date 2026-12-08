@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias de la guerra 4 - nuestros gansos salvajes encaja con lectores de cómic y novela gráfica interesados en la narrativa juvenil. Sus 80 páginas ofrecen una extensión contenida frente a novelas juveniles más largas; su orientación no corresponde a quienes buscan un ensayo o un manual de arte.",
+      "texto": "Se dirige a lectores de cómic bélico interesados en las tensiones personales y políticas que surgen entre combatientes. Su tratamiento de la violencia y las divisiones internas encaja menos con quienes buscan aventuras militares ligeras centradas exclusivamente en la acción.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una narración gráfica de ambientación histórica situada al final de la Segunda Guerra Mundial. El conflicto combina la participación de voluntarios irlandeses en operaciones aliadas con las discrepancias que arrastran desde su país de origen.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra sus 80 páginas en una edición física de Aleta Ediciones, de extensión reducida frente a novelas gráficas más voluminosas. Es el formato disponible para Historias de la guerra 4 - nuestros gansos salvajes, de Garth Ennis.",
+      "texto": "La edición en tapa blanda consta de 80 páginas, una extensión que permite completar la lectura en pocas sesiones. El soporte físico facilita conservar el cómic y volver sobre sus secuencias gráficas.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Johnny Red. Una pareja de héroes (One Shot) y Johnny Red. El Hurricane (One Shot) comparten la autoría de Garth Ennis y la ambientación en la Segunda Guerra Mundial. Ambos desarrollan conflictos vinculados a operaciones militares, mientras que Historias de la guerra 4 - nuestros gansos salvajes concede especial importancia a las divisiones entre voluntarios irlandeses.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388003608",
+        "isbn-9791388003738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5133516b989ea7da",
+  "fuente_hash": "c00bea36e941cc38",
   "origen": "chatgpt-web"
 }

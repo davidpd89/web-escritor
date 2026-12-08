@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788499177892",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tragedia catara se dirige a lectores interesados en la historia y, por su título, en los acontecimientos relacionados con los cátaros. Su orientación histórica la diferencia de las novelas de ficción y de los manuales prácticos, que responden a otras expectativas de lectura.",
+      "texto": "Encaja con lectores interesados en la historia medieval, las disidencias religiosas y los mecanismos de persecución institucional. Su tratamiento histórico y filosófico lo aleja de quienes buscan una novela medieval o una lectura exclusivamente devocional.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina el nacimiento del catarismo, sus fundamentos doctrinales y las circunstancias históricas de su desaparición. Combina el análisis de la represión religiosa con cuestiones filosóficas sobre el dualismo, el origen del mal y la posición de las mujeres dentro del movimiento.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tragedia catara se edita en tapa blanda y cuenta con 184 páginas en castellano. El volumen publicado por Redbook permite una lectura en papel y la consulta posterior de pasajes sobre su materia histórica.",
+      "texto": "La edición en tapa blanda concentra el estudio histórico en 184 páginas. Su extensión facilita una lectura por sesiones y permite consultar cuestiones doctrinales e históricas en un volumen relativamente manejable.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asia Menor en tiempos de Pablo, Lucas y Juan: Aspectos sociales y económicos para la comprensión del Nuevo Testamento (Colección el Almendro) comparte el interés por situar las creencias cristianas en su contexto histórico. Mientras aquel estudio aborda los primeros tiempos del cristianismo, este libro se centra en el catarismo medieval y su persecución.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425455346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96d0112943f7840f",
+  "fuente_hash": "8e6cc3eaf4fe3b9c",
   "origen": "chatgpt-web"
 }

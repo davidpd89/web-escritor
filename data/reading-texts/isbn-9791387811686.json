@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El día en que Pippi Längstrump dejó de quererte: XXV PREMIO INTERNACIONAL DE POESÍA VICENTE NÚÑEZ (Lorca), de Pedro Flores, se dirige a lectores de poesía en castellano que buscan un libro de extensión breve. Sus 64 páginas lo distinguen de las recopilaciones poéticas extensas; no responde a la búsqueda de una novela con una trama narrativa continuada.",
+      "texto": "Se dirige a lectores de poesía interesados en la memoria, la identidad y las relaciones entre escritura y experiencia cotidiana. Queda fuera de las preferencias de quienes buscan una narración convencional con personajes y una trama continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética que alterna la introspección personal con la reflexión sobre el propio acto de escribir. Pedro Flores incorpora experiencias generacionales y homenajes literarios, vinculando el paso del tiempo con la construcción de la identidad.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Editorial Berenice, con 64 páginas en castellano. Su extensión permite llevarla en un bolso o mochila y volver a determinados poemas sin manejar un volumen grande; también puede regalarse como libro físico de poesía.",
+      "texto": "Sus 64 páginas en tapa blanda permiten abordar el poemario en sesiones breves y regresar a determinados textos durante la relectura. La edición física también facilita anotar versos y señalar las composiciones de interés personal.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El punto de encuentro con 100 poemas para matar el tiempo, de Manuel Vivanco, es la lectura en verso y la presencia del tiempo como referencia temática. Pedro Flores aborda además la memoria personal, la identidad y los mecanismos de la creación poética.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d65e277f372deb27",
+  "fuente_hash": "23107ee613a4dc70",
   "origen": "chatgpt-web"
 }

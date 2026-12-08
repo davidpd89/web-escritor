@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brasil 8 (Guías de País Lonely Planet) está dirigido a lectores adultos que buscan una guía de viaje dedicada a Brasil. Sus 656 páginas corresponden a una obra extensa de consulta, distinta de una novela ambientada en el país o de un relato personal de viaje.",
+      "texto": "Está dirigida a viajeros que quieren organizar un recorrido por Brasil combinando ciudades, espacios naturales y actividades culturales. Su cobertura nacional resulta más adecuada para planificar varias etapas que para preparar exclusivamente una escapada urbana.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de consulta que combina planificación turística y conocimiento del territorio. Incluye más de 110 mapas, propuestas de especialistas locales, recomendaciones gastronómicas e información sobre historia, política y música. Permite preparar itinerarios que alternen destinos urbanos y entornos naturales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Brasil 8 (Guías de País Lonely Planet) se presenta en tapa blanda, con 656 páginas en castellano publicadas por Geoplaneta. El formato permite consultar físicamente la guía durante la preparación del viaje o en destino, aunque su extensión puede resultar menos cómoda para llevarla constantemente encima.",
+      "texto": "La edición en tapa blanda contiene 656 páginas y más de 110 mapas. Por su extensión, resulta especialmente funcional para preparar el itinerario antes de salir y consultar las distintas regiones durante el recorrido. El soporte impreso permite revisar los mapas sin depender de dispositivos electrónicos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Indonesia 7 comparte con Brasil 8 (Guías de País Lonely Planet) el formato de guía dedicada a un país y la participación de Anthony Ham, aunque cada título se ocupa de un destino diferente. Polonia 6 (Guías de País Lonely Planet) pertenece a la misma colección y también cuenta con Anthony Ham entre sus autores afines solo en el caso de Brasil 8, mientras que la guía de Polonia incluye otros colaboradores.",
+      "texto": "Comparte colección y autoría parcial con Australia 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet). Ambas guías cuentan con la participación de Trent Holden y Anthony Ham, aunque cubren destinos nacionales diferentes. La guía brasileña dedica atención específica a la Amazonia, el Pantanal y la arquitectura colonial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408329534",
-        "isbn-9788408323914"
+        "isbn-9788408218746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f35518f383a301d7",
+  "fuente_hash": "132c488e5684ac56",
   "origen": "chatgpt-web"
 }

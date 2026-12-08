@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El círculo de Acheron (Pulp) se dirige a lectores de fantasía que prefieren el cómic y la novela gráfica a la narrativa exclusivamente textual. Sus 80 páginas lo sitúan entre las lecturas de extensión breve; encaja menos con quien busca una novela larga en prosa.",
+      "texto": "Encaja con lectores de cómics que buscan aventuras marítimas, combates y amenazas sobrenaturales. Se aleja de la fantasía centrada en las relaciones románticas o en la vida cotidiana.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura gráfica de espada y brujería en territorio desconocido. El conflicto combina la supervivencia frente a criaturas monstruosas con los peligros de la magia negra y la exploración de una isla misteriosa.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El círculo de Acheron (Pulp) está disponible en tapa dura, con una extensión de 80 páginas. Esta edición de Cartem Cómics permite conservar el volumen en formato físico y consultarlo de nuevo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa dura reúne 80 páginas de narrativa gráfica. La cubierta rígida protege el volumen durante las relecturas y resulta práctica para conservarlo en una colección de cómics.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El círculo de Acheron (Pulp) comparte la fantasía y el formato de cómic con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán. La diferencia está en la autoría: El círculo de Acheron (Pulp) reúne a Ángel G. Nieto y Mariano Saura. También puede compararse con After God 8 (Shônen), de Sumi Eno, por su pertenencia al ámbito de la narrativa gráfica, aunque este último se identifica como shônen.",
+      "texto": "6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn) comparte la presencia de la magia, aunque aborda sus consecuencias, mientras que El círculo de Acheron (Pulp) combina la brujería con aventuras de piratas y amenazas monstruosas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399305517",
-        "isbn-9791387962647"
+        "isbn-9788468382968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "720f731686022508",
+  "fuente_hash": "daee7403c3020bd4",
   "origen": "chatgpt-web"
 }

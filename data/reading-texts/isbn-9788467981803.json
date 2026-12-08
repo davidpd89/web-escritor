@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piel de hombre (Nuevo pvp) (Comic europeo) se dirige a lectores interesados en el cómic europeo y en obras de ZANZIM y Hubert Hubert. Sus 160 páginas lo distinguen de las novelas gráficas de mayor extensión, aunque no responde a quien busca una novela escrita únicamente en prosa.",
+      "texto": "Se dirige a lectores interesados en la fantasía que explora la identidad y las normas sociales mediante situaciones ficticias. Su planteamiento se distancia del cómic centrado exclusivamente en aventuras o enfrentamientos físicos, pues aborda las diferencias entre las experiencias sociales de hombres y mujeres.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fábula gráfica de ambientación medieval sobre la identidad y las expectativas sociales. La transformación física de Bianca funciona como recurso fantástico para examinar las libertades asociadas al género y las convenciones matrimoniales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Piel de hombre (Nuevo pvp) (Comic europeo) está editado en tapa dura y reúne 160 páginas en castellano. La cubierta rígida facilita su conservación como libro de estantería y ofrece una presentación física adecuada para regalar.",
+      "texto": "Las 160 páginas de esta edición se presentan en tapa dura. La cubierta rígida protege el interior durante su almacenamiento y manipulación, tanto para conservar el ejemplar en una biblioteca personal como para regalarlo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Piel de hombre (Nuevo pvp) (Comic europeo) puede compararse con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, dentro del ámbito del cómic. La diferencia está en la propuesta identificada por sus títulos y en la autoría: Piel de hombre (Nuevo pvp) (Comic europeo) se presenta como cómic europeo de ZANZIM y Hubert Hubert, mientras que el otro pertenece a Enseñanza Mágica Obligatoria.",
+      "texto": "Tanto 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn) como esta obra incorporan elementos mágicos, pero ZANZIM y Hubert Hubert recurren a una transformación física para abordar las convenciones sociales y la identidad de género en un contexto medieval.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399305517"
+        "isbn-9788468382968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d3f466f2ade5981",
+  "fuente_hash": "72b8b764c2f52e47",
   "origen": "chatgpt-web"
 }

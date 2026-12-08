@@ -4,50 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cantos rodados se dirige a lectores adultos interesados en el cómic y la novela gráfica, especialmente en obras vinculadas al ámbito artístico. Por su clasificación editorial, se distingue de los tratados de filosofía y de los manuales de técnicas artísticas.",
+      "texto": "Cantos rodados encaja con lectores interesados en el pensamiento filosófico expresado mediante aforismos y composiciones gráficas. Su estructura fragmentaria se distancia de las obras que desarrollan una argumentación continua o presentan una narración convencional.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Cantos rodados publicada por Galaxia Gutenberg tiene 248 páginas y encuadernación en tapa dura. El volumen está escrito en castellano y pertenece al ámbito del cómic y la novela gráfica.",
+      "texto": "El volumen de Galaxia Gutenberg reúne más de cuatrocientos aforismos y 129 dibujos inéditos, creados entre 2023 y 2025. La edición consta de 248 páginas en tapa dura y distribuye textos e imágenes sin establecer correspondencias temáticas deliberadas entre ellos.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra aborda la condición humana desde una perspectiva centrada en las cuestiones metafísicas y aquello que escapa a la percepción inmediata. El pensamiento escrito y la expresión gráfica funcionan de manera autónoma, dejando al lector establecer sus propias relaciones e interpretaciones.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 248 páginas de Cantos rodados en una encuadernación rígida, apropiada para consultas repetidas y para mantener el volumen en una biblioteca. También proporciona una presentación física diferenciada cuando se adquiere como regalo.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para un volumen de 248 páginas que combina escritura y dibujo. Su composición fragmentaria permite abrir el ejemplar por distintas páginas, detenerse en las imágenes y recuperar aforismos concretos durante sucesivas lecturas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía) y El oscuro mito del arte: Cuestiones disputadas sobre arte y estética comparten con Cantos rodados su vinculación al ámbito artístico. Los títulos afines anuncian ensayos y cuestiones de estética, mientras que Cantos rodados figura editorialmente como cómic y novela gráfica.",
+      "texto": "De lo espiritual en el arte (Contemporánea), de Vasili Kandinsky, comparte el interés por la dimensión intangible de la creación artística. Cantos rodados aborda ese terreno mediante dibujos y aforismos independientes, en lugar de centrar su planteamiento exclusivamente en el arte.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425454257",
-        "isbn-9788478486656"
+        "isbn-9788408267454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2598298cefe0f6d2",
+  "fuente_hash": "4746e76511d1834e",
   "origen": "chatgpt-web"
 }

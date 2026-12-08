@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias cortas Ai Yazawa nº 03 (Usubeni no arashi / escape): 3 (Manga Josei) se dirige a lectores de manga y narrativa gráfica juvenil interesados en historias breves. Sus 304 páginas reúnen una propuesta distinta de la novela tradicional en prosa y de las lecturas ajenas al formato cómic.",
+      "texto": "Historias cortas Ai Yazawa nº 03 (Usubeni no arashi / escape): 3 (Manga Josei) encaja con lectores adultos de manga interesados en relatos románticos y personajes que afrontan sueños e inseguridades personales. También puede interesar a quienes siguen la obra de Ai Yazawa; no está planteado como un manual ni como una narración juvenil de una sola trama.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una recopilación de historias breves de manga de Ai Yazawa, con el romance y las inquietudes personales como temas centrales. Los relatos reúnen personajes vinculados a la moda, los sueños y las inseguridades, y el volumen incorpora contenido extra y una entrevista extensa sobre el proceso creativo de la autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historias cortas Ai Yazawa nº 03 (Usubeni no arashi / escape): 3 (Manga Josei) está disponible en tapa blanda y Kindle. La edición impresa de 304 páginas permite leer el manga de Ai Yazawa en papel, mientras que Kindle ofrece una alternativa digital para consultar sus páginas en un dispositivo compatible.",
+      "texto": "La tapa blanda reúne sus 304 páginas en un tomo físico, con espacio para consultar las distintas historias y el contenido adicional. Kindle ofrece una alternativa digital para leer el manga desde un dispositivo electrónico sin llevar el ejemplar en papel.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias cortas Ai Yazawa nº 01 ¡Sé como el viento!: 1 (Manga Josei), de Ai Yazawa, comparte autora y formato de recopilación de primeras obras. Historias cortas Ai Yazawa nº 03 (Usubeni no arashi / escape): 3 (Manga Josei) también reúne relatos breves, con historias relacionadas con el romance, la moda y las inquietudes personales.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387920371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b138a8f14de5b5b8",
+  "fuente_hash": "e2aaea2a011141f2",
   "origen": "chatgpt-web"
 }

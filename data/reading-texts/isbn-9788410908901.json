@@ -1,63 +1,50 @@
 {
   "id": "isbn-9788410908901",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la devoción a la Santísima Virgen María desde una perspectiva religiosa. Por su carácter de tratado, se aparta de las lecturas narrativas y de los estudios históricos generales sobre las religiones.",
+      "texto": "Se dirige a lectores interesados en la espiritualidad cristiana y la devoción mariana. Por su naturaleza de tratado religioso, responde a intereses distintos de quienes buscan ficción narrativa o una introducción general a las religiones.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Letra Minúscula publica el tratado de San Luis María Grignion de Montfort en una edición con prólogo y notas. El volumen tiene 184 páginas, está escrito en castellano y se presenta en tapa blanda, con fecha de publicación del 23 de noviembre de 2026.",
+      "texto": "Esta edición del tratado de San Luis María Grignion de Montfort incorpora un prólogo y notas. Publicada por Editorial Letra Minúscula, presenta el texto en castellano, en tapa blanda y con una extensión de 184 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "edicion",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El eje de la obra es la verdadera devoción a la Santísima Virgen María, abordada mediante un tratado religioso. El prólogo y las notas incorporados a esta edición acompañan el texto principal y permiten distinguirla de una presentación sin esos elementos.",
-      "evidencias": [
-        "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 184 páginas del tratado, incluido el prólogo y las notas anunciados en el título. Es una presentación física que permite consultar y señalar pasajes durante la lectura, sin el peso habitual de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda contiene 184 páginas, con prólogo y notas. El formato impreso permite marcar pasajes del tratado, añadir anotaciones personales y volver a fragmentos concretos durante sucesivas lecturas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al servicio de la dignidad humana: Claves de lectura de 'Magnifica humanitas': 508 (El Pozo de Siquén) comparte el ámbito de la reflexión religiosa, pero se centra en la dignidad humana, mientras este tratado aborda la devoción mariana. Apariencia y vacuidad: 09 (Biblioteca de Sabiduría y Compasión) ofrece otra referencia de pensamiento espiritual, con una cuestión central distinta.",
+      "texto": "Comparte la temática mariana con A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014), de Federico Pradas Ibáñez. El primero desarrolla un tratado devocional, mientras que el segundo centra su atención en una cofradía concreta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788429333343",
-        "isbn-9788495094995"
+        "isbn-9788484654629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cdfd289d542c49d",
+  "fuente_hash": "74105f1fd2e29b94",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una conspiración de monstruos encantadores (Los habitantes del aire) se presenta como una lectura vinculada al poder y la política, con la conspiración como elemento explícito del título. Sus 432 páginas pueden interesar a quienes buscan una obra extensa sobre estas cuestiones, pero se aleja de una lectura breve centrada exclusivamente en asuntos cotidianos.",
+      "texto": "Se dirige a lectores juveniles de fantasía que disfrutan de las criaturas feéricas, los conflictos sentimentales y las historias ambientadas en cortes sobrenaturales. Encaja menos con quienes prefieren una novela de argumento único frente a una colección de relatos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne seis relatos de fantasía juvenil con ilustraciones en color, ambientados en territorios feéricos y humanos. Los conflictos giran en torno a las obligaciones del poder, los sacrificios sentimentales y la búsqueda de la propia identidad, con protagonistas que afrontan deseos contrapuestos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una conspiración de monstruos encantadores (Los habitantes del aire) cuenta con una edición en tapa dura de 432 páginas, publicada por Editorial Hidra. La encuadernación rígida facilita conservar el ejemplar en una estantería y utilizarlo como regalo físico, aunque ocupa más espacio que un libro de bolsillo de menor extensión.",
+      "texto": "La edición en tapa dura contiene 432 páginas y reúne relatos acompañados de ilustraciones en color. Es un formato orientado a conservar el componente visual de la obra y permite organizar la lectura en sesiones dedicadas a cada historia.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados) comparte la estructura de antología vinculada a universos fantásticos. Este volumen se distingue por sus relatos ilustrados sobre criaturas feéricas y sus relaciones con los mortales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466397049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11f1e9be61e2043d",
+  "fuente_hash": "8196006eee1acd8f",
   "origen": "chatgpt-web"
 }

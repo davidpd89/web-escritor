@@ -4,27 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kakegurui Twin: Jugadores dementes Núm. 12, de Homura Kawamoto, se dirige a lectores juveniles de misterio y thriller en formato de cómic o novela gráfica. El título lo identifica como el n.º 12, una característica relevante para quienes prefieren comenzar por volúmenes con numeración inicial.",
+      "texto": "Encaja con lectores juveniles interesados en mangas de misterio, rivalidades escolares y situaciones que alteran la vida de una academia. La historia gira alrededor de Mary Saotome y de unos visitantes inesperados; no está centrada en el romance ni en una aventura histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen introduce un nuevo conflicto en la Academia después de la disolución de la Asociación Zenshô y la marcha de Aoi Mibuomi. La llegada de visitantes de secundaria altera la rutina de Mary Saotome y sitúa el desarrollo de la historia alrededor de ese cambio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kakegurui Twin: Jugadores dementes Núm. 12 está editado en tapa blanda, con 226 páginas en castellano. El volumen de Devir permite mantener una colección física ordenada por numeración y transportarlo sin recurrir a un lector electrónico.",
+      "texto": "La tapa blanda reúne las 226 páginas de Kakegurui Twin: Jugadores dementes Núm. 12 en un tomo físico, pensado para incorporarlo junto a los números anteriores de la colección. Esta edición de Devir está publicada en castellano y corresponde al volumen 12 de la historia de Mary Saotome, con un nuevo conflicto en la Academia. Es el formato disponible para quien quiera seguir la colección en papel y conservar los tomos reunidos en la estantería.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "formato_edicion",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kakegurui Twin: Jugadores dementes núm. 09: 9, de Homura Kawamoto, pertenece a la misma serie y comparte el protagonismo de Mary Saotome. Este volumen continúa la colección en el número 12 y presenta un conflicto relacionado con la llegada de visitantes a la Academia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387885939",
+        "isbn-9791370520069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7723065c87612240",
+  "fuente_hash": "3b09bc27b778902a",
   "origen": "chatgpt-web"
 }

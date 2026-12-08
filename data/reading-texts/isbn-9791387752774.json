@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli) está dirigido a quienes buscan resolver sudokus como actividad de ocio y entretenimiento mental. Su propuesta se centra en los pasatiempos numéricos, por lo que no corresponde a quien busque una lectura narrativa o una historia de ficción.",
+      "texto": "Está dirigido a aficionados al sudoku que buscan ejercicios de deducción de nivel avanzado. Su dificultad de nivel 8 dentro de una escala de 10 lo aleja de quienes prefieren comenzar con pasatiempos elementales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una actividad de razonamiento lógico basada en la resolución de 100 sudokus elaborados manualmente. Los ejercicios requieren observar las relaciones entre las casillas y deducir sus valores, en lugar de realizar operaciones aritméticas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Editorial Alma combina los pasatiempos con contenidos sobre su origen, técnicas de resolución y cincuenta curiosidades relacionadas con Japón. Sus 160 páginas se presentan en castellano y cuentan con una cubierta ilustrada por Kazuhisa Uragami.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 160 páginas en un cuaderno físico que permite resolver los sudokus directamente sobre el papel. Es el formato disponible de esta edición, publicado por Editorial Alma.",
+      "texto": "La tapa blanda permite resolver los sudokus directamente sobre el papel y anotar posibles soluciones a lápiz. Sus 160 páginas ofrecen un cuaderno de trabajo que puede utilizarse en sesiones independientes, sin necesidad de completar todos los ejercicios consecutivamente.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli) comparte colección y autoría con Sudokus Originales Nikoli Nivel 1 (Sudokus Nikoli) y Sudokus Originales Nikoli Nivel 4 (Sudokus Nikoli). Los tres títulos se identifican mediante niveles numéricos distintos, por lo que la comparación permite localizar esta entrega dentro de la misma serie de pasatiempos de NIKOLI.",
+      "texto": "Sudokus Originales Nikoli Nivel 1 (Sudokus Nikoli) y Sudokus Originales Nikoli Nivel 4 (Sudokus Nikoli) pertenecen a la misma colección de NIKOLI. Comparten el tipo de pasatiempo, pero ofrecen grados de dificultad inferiores al nivel 8 de este volumen.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387752750",
@@ -36,6 +52,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7700a2bceb6b97d1",
+  "fuente_hash": "0ec2260753ecadb1",
   "origen": "chatgpt-web"
 }

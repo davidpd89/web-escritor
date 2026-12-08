@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ojos que no ven (Narrativa) se orienta a lectores adultos que buscan ficción vinculada al misterio y la narrativa contemporánea. Sus 192 páginas permiten abordar una novela de extensión relativamente breve; no responde a la búsqueda de un ensayo ni de una obra de divulgación.",
+      "texto": "Ojos que no ven (Narrativa) se dirige a lectores adultos interesados en el misterio criminal y la ficción ambientada en acontecimientos históricos. La investigación de una muerte se entrelaza con el espionaje y las tensiones políticas de la guerra civil española; no es una novela centrada exclusivamente en la acción policial ni una reconstrucción histórica documental.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela entrelaza un asesinato en Buenos Aires con el espionaje y las consecuencias políticas de la guerra civil española. Martín Caparrós sitúa a sus personajes entre las redes de poder, el contrabando de armas y el periodismo, mientras la decisión de viajar al frente se complica por una noticia familiar inesperada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ojos que no ven (Narrativa) puede leerse en tapa blanda o Kindle, según se prefiera un ejemplar físico o una edición digital. La tapa blanda reúne sus 192 páginas en papel, mientras que Kindle permite llevar la obra en un lector electrónico o dispositivo compatible sin transportar el volumen.",
+      "texto": "La tapa blanda reúne sus 192 páginas en un volumen físico de extensión contenida, adecuado para quien prefiere leer sin pantalla. Kindle permite llevar Ojos que no ven (Narrativa) en el móvil o en un lector electrónico, sin ocupar espacio en la estantería. Los dos formatos ofrecen la novela completa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los suicidios de Gardel (Narrativa) comparte autor con Ojos que no ven (Narrativa): ambas obras son de Martín Caparrós. La segunda está identificada editorialmente con el misterio y la narrativa contemporánea, mientras que la primera constituye otra lectura del mismo escritor, útil para comparar su producción narrativa.",
+      "texto": "Los suicidios de Gardel (Narrativa), también de Martín Caparrós, permite comparar otra obra de la misma autoría, mientras que Ojos que no ven (Narrativa) desarrolla una trama de asesinato y espionaje vinculada a la guerra civil española. La iglesia condenada (Narrativa) comparte el interés por los conflictos relacionados con la ciudad, aunque su punto de partida está ligado a la especulación sobre residencias señoriales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +41,13 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388236457",
         "isbn-9791388019838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e13b1b5e091e018c",
+  "fuente_hash": "ea55277eaebce79a",
   "origen": "chatgpt-web"
 }

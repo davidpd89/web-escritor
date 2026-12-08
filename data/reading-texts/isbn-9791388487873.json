@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sakamoto days 26 se dirige a lectores de cómic y novela gráfica que prefieren seguir historias en entregas numeradas. El título lo identifica como el n.º 26 y sus 200 páginas en castellano lo alejan de quienes buscan una novela en prosa o una lectura infantil breve.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las aventuras gráficas donde el humor surge del contraste entre la vida familiar y un pasado violento. Se aleja de las preferencias de quienes buscan historias costumbristas sin conflictos relacionados con la delincuencia.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una comedia de aventuras protagonizada por un antiguo asesino profesional que ha cambiado su oficio por la atención de un comercio. El contraste narrativo nace de conservar las habilidades de su anterior profesión mientras lleva una existencia doméstica.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sakamoto days 26 está disponible en tapa blanda, en edición bunko de Ivrea. Sus 200 páginas en castellano forman un volumen físico que puede guardarse junto a otras entregas de la colección; la cubierta flexible facilita llevarlo en una mochila.",
+      "texto": "La edición en tapa blanda de Ivrea reúne 200 páginas en formato Bunko. Es una presentación manejable para transportar el cómic y conservarlo junto a otros volúmenes de la colección.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "formatos_disponibles",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más cercana es Sakamoto Days 25, que comparte serie y la autoría de Yuto Suzuki. La diferencia entre ambos títulos reside en la numeración de sus respectivos volúmenes, un aspecto relevante para mantener el orden de lectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25eda3dfba1e54c9",
+  "fuente_hash": "f9fe9c562edbb956",
   "origen": "chatgpt-web"
 }

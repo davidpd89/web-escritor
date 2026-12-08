@@ -4,11 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los estudios de género, las expresiones performativas y las formas de resistencia social y cultural. Su planteamiento académico no corresponde a quien busca una novela, un manual de interpretación escénica o una guía práctica de actividades artísticas.",
+      "texto": "Cuerpos que hablan: Performance, género y resistencia en España y México, de Adris Díaz Fernández, Laura Luque Rodrigo y Yadira Nieves Lahaba, se dirige a lectores adultos interesados en estudios culturales, cuestiones de género y expresiones artísticas. Su enfoque corresponde al ensayo y al análisis de fenómenos sociales, no a una novela ni a un manual práctico de actividades.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 140 páginas de Cuerpos que hablan: Performance, género y resistencia en España y México, de Adris Díaz Fernández, Laura Luque Rodrigo y Yadira Nieves Lahaba. Es la edición física disponible para quienes prefieren leer en papel y conservar el ensayo como material de consulta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, comparte con Cuerpos que hablan: Performance, género y resistencia en España y México la referencia a México. Sus enfoques son distintos: el primero se presenta como una obra sobre mitos históricos mexicanos, mientras que el segundo aborda la performance, el género y la resistencia en España y México.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073848442"
       ]
     },
     {
@@ -18,31 +41,12 @@
         "titulo",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y consta de 140 páginas en castellano. Es un volumen físico de extensión contenida, pensado para consultar y conservar junto a otras lecturas sobre género y estudios culturales.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "100 actividades Montessori (Educación), de Sylvie D´Esclaibes y Noémie D´Esclaibes, presenta un enfoque educativo centrado en actividades, mientras que Cuerpos que hablan: Performance, género y resistencia en España y México aborda cuestiones culturales y sociales relacionadas con el cuerpo. Ambos títulos permiten acercarse a ámbitos distintos de reflexión sobre las personas y sus formas de expresión.",
-      "evidencias": [
-        "titulo",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788418956225"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "5e9c9e122a81b34e",
   "origen": "chatgpt-web"

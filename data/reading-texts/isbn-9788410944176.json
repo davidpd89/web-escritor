@@ -4,26 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corona Nostra: De Felipe VI a Felipe V se dirige a lectores interesados en la historia y en las figuras de la monarquía que aparecen en su título. Sus 528 páginas lo sitúan entre las lecturas extensas de no ficción, alejadas de quien busca una novela de aventuras o una obra breve.",
+      "texto": "Corona Nostra: De Felipe VI a Felipe V se dirige a lectores adultos interesados en la historia de la monarquía española y la trayectoria de la dinastía de los Borbones. Su enfoque histórico y familiar no corresponde a quien busque una novela de ficción o un manual de historia general sin centrarse en una familia reinante.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Corona Nostra: De Felipe VI a Felipe V examina la historia de los Borbones a través de sus sucesivas generaciones y de su relación con el poder. Nieves Concostrina aborda cuestiones como la herencia dinástica, los privilegios, los regresos al trono, los conflictos familiares y la relación de la monarquía con el país.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Corona Nostra: De Felipe VI a Felipe V reúne 528 páginas publicadas por La Esfera de los Libros. Kindle permite consultar el contenido en formato digital y evita transportar un volumen físico de esa extensión.",
+      "texto": "La tapa blanda reúne las 528 páginas de Corona Nostra: De Felipe VI a Felipe V en un volumen físico, pensado para la lectura en papel y la consulta posterior. Kindle ofrece la alternativa digital para acceder al mismo libro sin transportar un ejemplar impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "editorial",
+        "edicion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, comparte el interés por los acontecimientos históricos, aunque se dirige expresamente al público infantil. Corona Nostra: De Felipe VI a Felipe V concentra su recorrido en la dinastía de los Borbones y su relación con la monarquía española, mientras el otro título presenta la historia desde una selección de momentos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ab605cd5354f1bc",
+  "fuente_hash": "679d206966c4b4c1",
   "origen": "chatgpt-web"
 }

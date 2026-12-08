@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Habla como un hombre: 28 (Vidas), de Nacho Duato y Lupe Bohorques, se dirige a lectores de biografías, memorias y ensayos relacionados con el arte. Sus 276 páginas ofrecen una extensión intermedia dentro de la no ficción. Quien busque una novela fantástica o un manual técnico encontrará una clase de lectura diferente.",
+      "texto": "Encaja con lectores interesados en la danza, las trayectorias artísticas y la dimensión privada de las figuras públicas. Se aleja de los manuales de técnica coreográfica para centrarse en las experiencias y convicciones personales de Nacho Duato.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la creación artística, la libertad personal, la emigración y las dificultades de mantener una carrera profesional. Las conversaciones entre Nacho Duato y Lupe Bohorques permiten conocer al coreógrafo desde la perspectiva de una amistad iniciada en la infancia.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Habla como un hombre: 28 (Vidas) puede leerse en tapa dura o en Kindle. La edición física de Pepitas de calabaza reúne 276 páginas y ofrece una cubierta rígida para conservarla o regalarla; Kindle permite llevar la obra en un dispositivo compatible sin transportar el volumen. Ambas opciones corresponden al mismo título de Nacho Duato y Lupe Bohorques.",
+      "texto": "La edición en tapa dura reúne 276 páginas y ofrece una encuadernación resistente para conservar el volumen o regalarlo. Kindle permite ajustar el tamaño de letra y continuar la lectura desde distintos dispositivos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Alfredo Kraus: El hombre que cantaba por amor: 13 (Nuestro ilustres canarios) el interés por la trayectoria de una figura de las artes escénicas. Frente al retrato de un tenor lírico, Nacho Duato y Lupe Bohorques exploran la danza y la personalidad del coreógrafo mediante conversaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788494723797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca3dcd4637131168",
+  "fuente_hash": "4de1f26903c051b2",
   "origen": "chatgpt-web"
 }

@@ -4,42 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sukima, vol. 1 está orientado a quienes leen cómics y novelas gráficas y buscan una obra identificada como inicio de una serie. Sus 250 páginas en castellano ofrecen una lectura gráfica de cierta extensión, distinta de un libro de ilustraciones concebido únicamente para consulta artística.",
+      "texto": "Encaja con lectores de historias intimistas sobre el duelo, las rupturas sentimentales y la búsqueda de autonomía personal. Su atención a la recuperación emocional responde menos a quienes buscan una trama centrada en la acción o en la formación de una pareja.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una narración gráfica contemporánea centrada en las consecuencias emocionales de la pérdida y el desengaño sentimental. El cambio de entorno universitario funciona como punto de partida para explorar la reconstrucción personal de la protagonista.",
+      "evidencias": [
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sukima, vol. 1 se publica en tapa blanda y reúne 250 páginas en la edición de Milky Way Ediciones. El formato físico permite seguir la lectura en papel y colocar este volumen junto a otras entregas de una colección.",
+      "texto": "La edición en tapa blanda contiene 250 páginas y ofrece un formato manejable para seguir la evolución emocional de la protagonista. Su extensión permite repartir la lectura en varias sesiones sin renunciar a la experiencia visual del cómic impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sukima, vol. 1 y Afterimage slow motion, vol 2 se relacionan por su presencia entre las lecturas gráficas del catálogo. La primera obra está firmada por Gao Yan y su título la identifica como el n.º 1; la segunda pertenece a JYANOME y su título la identifica como el n.º 2.",
+      "texto": "Comparte con Hirayasumi, vol.10 la presencia de personajes universitarios dentro de una narración gráfica. La obra de Keigo Shinzo presenta un vínculo familiar entre sus personajes, mientras que Gao Yan sitúa el duelo y la ruptura sentimental en el centro de una historia de reconstrucción personal.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388495366"
+        "isbn-9791388495304"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f7a0c77ea3b0a30",
+  "fuente_hash": "ecf2b83de510823e",
   "origen": "chatgpt-web"
 }

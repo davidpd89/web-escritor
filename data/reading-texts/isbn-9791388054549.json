@@ -4,31 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El buen suceso (La Cruz del Sur) se dirige a lectores de poesía en castellano interesados en la obra de Andrés Trapiello. Sus 144 páginas corresponden a una publicación poética, por lo que se aparta de las novelas centradas en una trama narrativa.",
+      "texto": "El buen suceso (La Cruz del Sur) se dirige a lectores de poesía contemporánea interesados en la escritura de Andrés Trapiello. Encaja con quienes siguen la trayectoria de un autor que ha publicado diez libros de poemas durante cincuenta años; no es una obra de narrativa ni un manual sobre creación literaria.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El buen suceso (La Cruz del Sur) propone una lectura centrada en la expresión poética y en la continuidad de una trayectoria literaria. La escritura de Andrés Trapiello mantiene una orientación hacia la sencillez y la naturalidad, con atención a la emoción que da origen a los poemas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El buen suceso (La Cruz del Sur) está disponible en tapa blanda, con 144 páginas y edición de Editorial Pre-Textos. Es un volumen físico de extensión relativamente breve que puede transportarse y consultarse sin necesidad de un dispositivo electrónico.",
+      "texto": "La tapa blanda contiene sus 144 páginas en un volumen físico de lectura directa y fácil de transportar. Es el formato disponible para esta edición de El buen suceso (La Cruz del Sur), sin alternativas digitales o de escucha.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El buen suceso (La Cruz del Sur) y A las mil maravillas, de Andrés Trapiello, pertenecen a la producción literaria del mismo autor. El primero es un libro de poesía, mientras que el segundo aborda la colaboración entre escritores e ilustradores en la prensa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410944138"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: habla de las fuentes en vez de informar: la fuente",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "f1bda7f4f8653847",
+  "fuente_hash": "440ce58f88e01843",
   "origen": "chatgpt-web"
 }

@@ -4,25 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orient. Samurai Quest, 11 (Shônen - Orient) se dirige a lectores de cómic y novela gráfica con interés por la fantasía y los relatos de samuráis. El título lo identifica como el n.º 11, por lo que encaja menos con quienes prefieren empezar una serie desde su primera entrega o buscan narrativa exclusivamente en prosa.",
+      "texto": "Encaja con lectores juveniles que disfrutan del manga fantástico, los enfrentamientos sobrenaturales y las victorias que dependen del trabajo colectivo. Al tratarse de la undécima entrega, responde mejor a quienes siguen la serie que a quienes buscan una aventura independiente.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La undécima entrega plantea una aventura fantástica centrada en la resolución de un conflicto armado. La acción gira alrededor de la batalla por Awaji, donde la cooperación entre los protagonistas resulta determinante para enfrentarse a los demonios.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Orient. Samurai Quest, 11 (Shônen - Orient) se publica en tapa dura, con 192 páginas. Este formato permite conservar el volumen en papel y consultarlo como parte de una colección de cómics, con una cubierta rígida para protegerlo durante el uso.",
+      "texto": "La tapa dura reúne 192 páginas en una edición física que favorece la conservación del manga. Su encuadernación resulta especialmente útil para quienes mantienen una colección de entregas y vuelven a consultar los tomos anteriores.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Orient. Samurai Quest, 11 (Shônen - Orient) y Anzu y el reino de la oscuridad (BRUFALO EN LA CUPULA) comparten referencias a amenazas sobrenaturales. El elemento distintivo de la obra de Shinobu Ohtaka es el enfrentamiento colectivo entre samuráis y demonios dentro de una serie ya avanzada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6851990c1eca86c",
+  "fuente_hash": "bc532ac92e34c096",
   "origen": "chatgpt-web"
 }

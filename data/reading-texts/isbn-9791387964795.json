@@ -4,27 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hielo: 405 (Narrativa del Acantilado) encaja con lectores de narrativa contemporánea interesados también en obras relacionadas con la familia. Es una lectura de 416 páginas, por lo que se aleja de quienes buscan un cuento breve o un libro infantil.",
+      "texto": "Hielo: 405 (Narrativa del Acantilado) se dirige a lectores adultos interesados en las novelas históricas, los conflictos políticos y la memoria de varias generaciones. Su argumento combina la experiencia de un escritor contemporáneo con los diarios de un veterano de la Gran Guerra; no está planteado como una novela histórica centrada exclusivamente en una época o un personaje.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hielo: 405 (Narrativa del Acantilado) construye un relato histórico y familiar a partir del encuentro entre un escritor y los diarios de Konrad Widuch, veterano de la Gran Guerra. La trayectoria del personaje atraviesa su adhesión a la utopía bolchevique, el desencanto ante el régimen y su posterior vida en una comunidad aislada, mientras el narrador reconstruye la historia de la generación de sus abuelos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hielo: 405 (Narrativa del Acantilado) está disponible en tapa blanda, en una edición de Editorial Acantilado de 416 páginas. Su extensión permite una lectura repartida en varias sesiones, mientras que la encuadernación flexible facilita transportarlo y manejarlo sin la rigidez de una tapa dura.",
+      "texto": "La tapa blanda reúne las 416 páginas de Hielo: 405 (Narrativa del Acantilado) en un volumen físico de Editorial Acantilado. Es la opción para quienes prefieren leer en papel y conservar la novela; el formato permite manejar un texto extenso sin recurrir a un dispositivo electrónico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hija del joyero, de Inma Aguilera, comparte con Hielo: 405 (Narrativa del Acantilado) su planteamiento de novela histórica. La diferencia está en el marco temporal y geográfico: La hija del joyero se sitúa en Málaga, 1867, mientras que la obra de Szczepan Twardoch enlaza la Gran Guerra, el pasado político de Silesia y la experiencia de un narrador contemporáneo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466685016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54d7daf132925568",
+  "fuente_hash": "29fa5b0f9bcf3c3d",
   "origen": "chatgpt-web"
 }

@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan recetas domésticas adaptadas a intolerancias o determinadas alergias, así como herramientas para organizar la alimentación familiar. También aborda la planificación de menús vegetarianos, omnívoros y bajos en FODMAPS; no se limita a ofrecer recetas sin explicaciones sobre nutrición.",
+      "texto": "Está pensado para personas que organizan la alimentación familiar y buscan preparaciones adaptadas a intolerancias o determinadas alergias. Su orientación hacia la cocina cotidiana y la planificación doméstica encaja menos con quienes buscan un estudio especializado de la microbiota.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne 80 recetas nuevas adaptadas a intolerancias o ciertas alergias, junto con consejos para organizar la compra y los menús semanales. Añade pautas para conservar los alimentos, distribuir los grupos alimentarios en el plato, sustituir el azúcar y comprender las grasas y el índice glucémico. Incluye propuestas para alimentación omnívora, vegetariana y dietas bajas en FODMAPS.",
+      "texto": "Incluye 80 recetas, consejos de conservación de alimentos y orientaciones para distribuir los grupos alimentarios en cada plato. También aborda la sustitución del azúcar, la reducción del índice glucémico y la organización de compras y menús para dietas omnívoras, vegetarianas o bajas en FODMAPS.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece sus 200 páginas en un volumen físico para consultar las recetas y las pautas de organización mientras se cocina. Kindle proporciona una alternativa digital para llevar el recetario en dispositivos compatibles y consultar las preparaciones sin transportar el libro.",
+      "texto": "La tapa blanda reúne 200 páginas que pueden consultarse durante la preparación de platos o la organización semanal de las comidas. Kindle facilita llevar las recetas y las orientaciones alimentarias en el móvil para consultarlas mientras se realiza la compra.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dime qué como ahora: Mejora tu microbiota, tus digestiones y tu energía (Best Seller | No Ficción) comparte autoría e interés por la salud intestinal. Este recetario centra su atención en la elaboración de platos, la conservación de alimentos y la organización de las comidas familiares.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466390828"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "0f039b672470eccf",
+  "fuente_hash": "e1b9927ee8a8a613",
   "origen": "chatgpt-web"
 }

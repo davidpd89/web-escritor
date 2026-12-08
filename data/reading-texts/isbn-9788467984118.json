@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a seguidores de CLAMP y a lectores interesados en la ilustración vinculada al manga y al anime. Su naturaleza de libro de arte responde a un interés por el lenguaje visual y la trayectoria creativa, distinto del que lleva a buscar una historia con personajes y conflictos narrativos.",
+      "texto": "Clamp color shiro encaja con lectores interesados en la ilustración, el dibujo y el universo visual de CLAMP, especialmente quienes siguen su trayectoria en el manga y el anime. No es una lectura narrativa convencional: su planteamiento pertenece al terreno de los libros de arte y se dirige a quienes buscan conocer el trabajo gráfico del grupo.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Clamp color shiro es un libro de arte que sitúa la creación visual de CLAMP por encima del desarrollo narrativo. Nacido de una exposición celebrada en 2024, permite acercarse a una estética de carácter etéreo cuya influencia supera los límites del manga y la animación japonesa.",
+      "texto": "Clamp color shiro es una publicación dedicada al trabajo de ilustración de CLAMP y a la evolución de su identidad artística desde sus primeros trabajos profesionales. El volumen se relaciona con una exposición celebrada en Tokyo en 2024 y traslada al formato de libro de arte una selección vinculada a aquel acontecimiento.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,31 +23,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 148 páginas en castellano destinadas a la consulta artística. El soporte físico permite detenerse en las imágenes, volver a páginas concretas y conservar el ejemplar junto a otras publicaciones dedicadas a la obra visual de CLAMP.",
+      "texto": "La edición en tapa blanda reúne 148 páginas en castellano y concentra el contenido en un volumen físico manejable. Es el formato disponible de esta edición de Norma Editorial, una opción para consultar sus imágenes en papel en lugar de depender de una pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "autores",
-        "sinopsis_editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Clamp color kuro es la comparación más directa por compartir autoría y naturaleza de libro de arte. Ambas publicaciones se distinguen de Tokyo Babylon 06 (Manga Shojo), también de CLAMP, por su enfoque expositivo y artístico frente al formato de una entrega de manga.",
+      "texto": "Clamp color kuro es la comparación más directa: ambos libros de CLAMP nacen del mismo contexto expositivo y están dedicados a su producción artística. Frente a los volúmenes de Tokyo Babylon, que pertenecen al manga narrativo del grupo, Clamp color shiro se sitúa en el terreno de la publicación de arte.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467984125",
-        "isbn-9791387919665"
+        "isbn-9788467984125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4139347493aef9d7",
+  "fuente_hash": "f8a44be3263f2b48",
   "origen": "chatgpt-web"
 }

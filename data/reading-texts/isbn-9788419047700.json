@@ -1,31 +1,62 @@
 {
   "id": "isbn-9788419047700",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida exterior, de Annie Ernaux, se sitúa en la narrativa contemporánea y se dirige a lectores interesados en ese ámbito literario. Tiene 160 páginas, una extensión contenida frente a las novelas de mayor volumen; quien busque específicamente fantasía o un ensayo encontrará aquí otro género.",
+      "texto": "La vida exterior encaja con lectores de literatura autobiográfica interesados en la memoria y las transformaciones de la sociedad cotidiana. Su composición mediante anotaciones y observaciones personales se aparta de las novelas construidas alrededor de una trama de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Cabaret Voltaire publica esta obra de Annie Ernaux en castellano, con 160 páginas y encuadernación en tapa blanda. La edición de noviembre de 2026 recoge una escritura autobiográfica organizada alrededor de escenas y observaciones del entorno cotidiano.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El paso del tiempo, la memoria individual y los cambios sociales constituyen el núcleo de la obra. Annie Ernaux examina su propia trayectoria a través de acontecimientos externos, desde el envejecimiento de las personas hasta la desaparición de comercios y las modificaciones de los espacios habituales.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida exterior está disponible en tapa blanda y Kindle. La edición en papel de Cabaret Voltaire tiene 160 páginas y cubierta flexible, mientras que Kindle permite leer el mismo título en formato digital, incluso desde un móvil compatible, sin llevar el ejemplar físico.",
+      "texto": "La tapa blanda permite subrayar y anotar las reflexiones distribuidas a lo largo de sus 160 páginas. Kindle facilita la lectura en dispositivos electrónicos y permite recuperar fragmentos concretos mediante búsquedas dentro del texto, una función útil en una obra compuesta por anotaciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escribir la intimidad: 04 (Maestrale) comparte la autoría de Annie Ernaux y el interés por la escritura vinculada a la experiencia personal. Frente al carácter compartido de aquella obra con Rose-Marie Lagrave, La vida exterior recoge observaciones individuales centradas en los cambios del entorno.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387938390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f66bdb55933a93c",
+  "fuente_hash": "d50582cd9c009497",
   "origen": "chatgpt-web"
 }

@@ -4,44 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Escrituras Perdidas de Nag Hammadi ― Edición Library of Alexandria: Evangelios gnósticos de Tomás y Felipe, el Libro Secreto de Juan y los escritos perdidos de la Iglesia primitiva se dirige a quienes buscan textos religiosos antiguos relacionados con el gnosticismo y el cristianismo primitivo. Sus 222 páginas lo alejan de una guía breve de rituales o de una novela de ficción.",
+      "texto": "Está dirigido a lectores interesados en el gnosticismo, los textos religiosos antiguos y los orígenes del cristianismo. Encaja menos con quienes buscan ficción histórica o una lectura centrada en ejercicios de espiritualidad cotidiana.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Las Escrituras Perdidas de Nag Hammadi ― Edición Library of Alexandria: Evangelios gnósticos de Tomás y Felipe, el Libro Secreto de Juan y los escritos perdidos de la Iglesia primitiva comparte el ámbito religioso con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez. El primero reúne escritos antiguos atribuidos a autores antiguos, Varios; el segundo se centra, según su título, en la adopción desde una perspectiva teológica y pastoral.",
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una lectura de carácter religioso centrada en escritos vinculados al cristianismo primitivo. El contenido anunciado comprende los evangelios gnósticos de Tomás y Felipe, el Libro Secreto de Juan y otros textos religiosos antiguos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387625535"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Library Of Alexandria se presenta en tapa blanda, con encuadernación flexible y texto en castellano. Este formato permite consultar los distintos escritos en papel, marcar pasajes y volver a ellos durante el estudio.",
+      "texto": "La tapa blanda de 222 páginas facilita la consulta física de los escritos religiosos. El volumen incorpora además un enlace y un código QR para acceder a cinco volúmenes y otras 242 obras en formatos electrónicos y de audio.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "formatos_disponibles",
-        "idioma",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana) comparte el interés por la tradición cristiana desde una perspectiva religiosa. Frente a una obra orientada hacia el futuro de la Iglesia, esta recopilación dirige la atención hacia los evangelios gnósticos y los escritos cristianos antiguos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "97c10ec3e64a2402",
+  "fuente_hash": "c2b6998750b061e8",
   "origen": "chatgpt-web"
 }

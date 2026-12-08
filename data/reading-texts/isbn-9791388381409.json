@@ -4,29 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casa en venta: II Premio Internacional de Poesía \"Gonzalo de Berceo\": 258 (Calle del Aire), de Gabriel Insausti, pertenece al ámbito de la poesía. Sus 64 páginas en castellano se dirigen a lectores de este género, mientras que quienes buscan una novela extensa o una trama de thriller encontrarán un tipo de lectura diferente.",
+      "texto": "Está dirigido a lectores de poesía interesados en la intimidad doméstica, los vínculos familiares y el significado emocional de los espacios habitados. Su planteamiento se aleja de la ficción argumental y de los libros de viajes centrados en describir destinos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura poética de carácter introspectivo que utiliza los espacios físicos para explorar los afectos y la pertenencia. El poema titular adopta la perspectiva ficticia de un agente inmobiliario, mientras el conjunto amplía su mirada desde el entorno doméstico hacia otros lugares significativos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Renacimiento presenta este poemario en castellano y tapa blanda, con una extensión de 64 páginas. El volumen lleva el número 258 de Calle del Aire, identificado en el título de la edición.",
+      "evidencias": [
+        "editorial",
+        "idioma",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Casa en venta: II Premio Internacional de Poesía \"Gonzalo de Berceo\": 258 (Calle del Aire) se publica en tapa blanda. Con 64 páginas, es un volumen breve que puede transportarse fácilmente y permite volver a los textos en papel, tanto para una lectura seguida como para consultas posteriores.",
+      "texto": "La edición en tapa blanda permite disponer de un poemario breve de 64 páginas en soporte físico. Su extensión facilita tanto una lectura completa como las sesiones dedicadas a poemas individuales, con la posibilidad de señalar versos y regresar a ellos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte con el libro de Gabriel Insausti la lectura en verso, aunque presenta una selección cuya cantidad de poemas figura en el título. Gabriel Insausti organiza su propuesta alrededor de la casa, los vínculos familiares y los espacios asociados a su experiencia personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf8521cd1c53bc40",
+  "fuente_hash": "f21b162c3055fb35",
   "origen": "chatgpt-web"
 }

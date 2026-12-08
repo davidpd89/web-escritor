@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791388387326",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jaque mate: Talento, mentiras y ambición en el mayor escándalo de la historia del ajedrez (Sociedad) se dirige a lectores interesados en el ajedrez, los conflictos deportivos y sus protagonistas. Por su orientación hacia la historia y las biografías, encaja menos con quienes buscan un manual de aperturas o ejercicios para jugar.",
+      "texto": "Se dirige a lectores interesados en las rivalidades profesionales, las controversias deportivas y la influencia de la tecnología sobre la competición. Su contenido se aparta de los manuales destinados a aprender aperturas, estrategias o movimientos de ajedrez.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Jaque mate: Talento, mentiras y ambición en el mayor escándalo de la historia del ajedrez (Sociedad) puede leerse en tapa blanda o Kindle. La edición física reúne 296 páginas para consultar en papel; Kindle permite llevar la obra en un lector electrónico o en el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Combina la reconstrucción periodística de una polémica real con el análisis del negocio del ajedrez profesional. La tensión narrativa procede de una acusación de trampas, la investigación posterior y los intereses personales y económicos que rodean la competición.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite leer sus 296 páginas en un volumen físico manejable. Kindle facilita continuar la lectura desde un dispositivo electrónico sin transportar el ejemplar, una diferencia práctica para desplazamientos habituales.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El mentalista: 1 (Crimen y misterio) el interés por la investigación y la incertidumbre que rodea un caso. La diferencia fundamental está en el origen del conflicto: Ben Mezrich reconstruye una controversia real del ajedrez profesional en lugar de plantear un misterio de ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408268284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cae4708a77da6c9d",
+  "fuente_hash": "776eff66c2d738c4",
   "origen": "chatgpt-web"
 }

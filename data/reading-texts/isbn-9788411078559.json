@@ -4,28 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Más allá, más acá (Marginales), de José Corredor-Matheos, se dirige a quienes buscan poesía contemporánea en castellano. Su extensión de 144 páginas permite identificarlo como un volumen breve frente a obras narrativas extensas, por lo que no responde a una búsqueda de novela de trama continuada.",
+      "texto": "Más allá, más acá (Marginales) encaja con lectores adultos interesados en la poesía de reflexión existencial, la naturaleza y la tradición zen. Su planteamiento se dirige a quienes buscan expresión poética depurada y exploración del conocimiento, no a quienes prefieren relatos con personajes y una trama narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Más allá, más acá (Marginales) plantea la poesía como una forma de conocimiento y reflexión sobre la existencia. José Corredor-Matheos trabaja la relación entre identidad y naturaleza desde una perspectiva vinculada a la tradición zen, con atención a las paradojas y contradicciones de la experiencia humana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Más allá, más acá (Marginales) puede leerse en tapa blanda o en Kindle. La edición impresa reúne 144 páginas en un volumen manejable para consultar y releer poemas, mientras que Kindle permite llevar el texto en un lector electrónico o en el móvil sin transportar el libro físico.",
+      "texto": "La tapa blanda reúne sus 144 páginas en una edición física de Tusquets Editores, adecuada para conservar el libro y volver a sus poemas. Kindle permite llevar Más allá, más acá (Marginales) en un dispositivo electrónico y leerlo sin depender del ejemplar impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con Más allá, más acá (Marginales) la forma poética y la autoría individual, aunque corresponde a otro escritor. También puede compararse con 12 sones para 12 poetas, de Anthony Geist, Paco Díez, cuyo título sitúa la poesía en una propuesta vinculada a doce autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcef739b6555c6a6",
+  "fuente_hash": "aef2252b1c17b270",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791388182471",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sé tú mismo y que arda el mundo: El narcisismo como combustible de la revolución reaccionaria (Ensayo), de Pedro Vallín, aborda el narcisismo desde una perspectiva vinculada a la política y la psicología. Se orienta a lectores de ensayo interesados en las conductas individuales y su dimensión colectiva, más que a quienes buscan ejercicios prácticos de autoayuda.",
+      "texto": "Encaja con lectores interesados en las relaciones entre cultura, comportamiento social y política contemporánea. Su planteamiento argumentativo se distancia de los manuales de psicología práctica y de los libros orientados a mejorar la autoestima.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Analiza la relación entre el culto a la autenticidad personal y determinadas transformaciones del discurso político. Pedro Vallín examina la exposición pública de la intimidad, el rechazo de la ironía y la pérdida de convenciones sociales desde una perspectiva cultural y filosófica.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sé tú mismo y que arda el mundo: El narcisismo como combustible de la revolución reaccionaria (Ensayo) se ofrece en tapa blanda y Kindle. La edición de Arpa consta de 128 páginas, una extensión que permite manejar el ensayo en papel; la versión Kindle facilita la lectura digital y el subrayado electrónico.",
+      "texto": "La tapa blanda ofrece un volumen de 128 páginas que facilita subrayar argumentos y anotar reflexiones. Kindle permite leer el ensayo en dispositivos móviles y recuperar términos concretos durante consultas posteriores.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Tiempos críticos: Escritos sobre artes, literatura y libertad (Contemporánea | Narrativa), de George Orwell, el interés por las relaciones entre cultura y sociedad. Pedro Vallín concentra su reflexión en la autenticidad personal, la exposición de la intimidad y sus consecuencias políticas.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466363099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ac1c62dc0481e4d",
+  "fuente_hash": "7ef2dc6f9b40e95c",
   "origen": "chatgpt-web"
 }

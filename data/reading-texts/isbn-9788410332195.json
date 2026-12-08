@@ -1,35 +1,52 @@
 {
   "id": "isbn-9788410332195",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la historia contada mediante cómic y novela gráfica. La balada del norte. Tomo 1 (Sillón Orejero), de Alfonso Zapico, reúne ambos ámbitos en 232 páginas; no responde a quien busca un ensayo histórico exclusivamente en prosa.",
+      "texto": "Encaja con lectores de novela gráfica interesados en los conflictos laborales, las desigualdades sociales y la historia española. Queda más lejos de quienes prefieren historietas de evasión sin trasfondo político.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura histórica en formato de novela gráfica, ambientada en los años de la II República. El regreso de Tristán Valdivia al entorno minero familiar permite abordar el enfrentamiento entre los intereses aristocráticos y las transformaciones sociales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Astiberri Ediciones recupera el volumen inaugural de una tetralogía cuyo comienzo se publicó en 2015. La entrega cuenta con 232 páginas en castellano y encuadernación rígida.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La balada del norte. Tomo 1 (Sillón Orejero) se presenta en tapa dura, con 232 páginas en castellano. Esta encuadernación permite conservar el volumen en una estantería y consultarlo de nuevo en papel, tanto por sus páginas de cómic como por su contenido histórico.",
+      "texto": "La tapa dura ofrece una encuadernación resistente para conservar las 232 páginas de esta novela gráfica. Su estructura rígida resulta práctica para las relecturas y para mantener el volumen junto al resto de la tetralogía.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La balada del norte. Tomo 2 (Sillón Orejero) comparte autor y título principal con este volumen, mientras que La balada del norte 03 (nueva edición) (Sillón Orejero) pertenece a la misma línea de obras de Alfonso Zapico. La diferencia visible está en la numeración: el libro consultado es el Tomo 1 y los otros títulos identifican entregas distintas.",
+      "texto": "La balada del norte. Tomo 2 (Sillón Orejero) y La balada del norte 03 (nueva edición) (Sillón Orejero) pertenecen a la misma tetralogía de Alfonso Zapico. El volumen inicial aborda los antecedentes del conflicto revolucionario, mientras que el tercero parte del fracaso de la revolución.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419670373",
@@ -39,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72e8691bcefb2d73",
+  "fuente_hash": "b3d6633b0d3ccd87",
   "origen": "chatgpt-web"
 }

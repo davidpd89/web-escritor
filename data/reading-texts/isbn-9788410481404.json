@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rejuvenecimiento de la señorita Semaphore (Clásicos), de Charlotte O'Conor Eccles, encaja con lectores interesados en obras clasificadas como clásicos y narrativa contemporánea. Por su orientación editorial, no responde a la búsqueda de un manual de consulta o una guía práctica.",
+      "texto": "Se dirige a lectores que disfrutan de las situaciones sobrenaturales tratadas con humor y de las historias sobre las relaciones familiares. El deseo de recuperar la juventud de una de las hermanas centra el conflicto en las aspiraciones personales, lejos de las aventuras propias de la fantasía épica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Utiliza un elemento sobrenatural para introducir el humor en un entorno cotidiano. El rejuvenecimiento provocado por el consumo excesivo de una sustancia fantástica permite explorar el contraste entre las aspiraciones personales y las consecuencias imprevistas de satisfacerlas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El rejuvenecimiento de la señorita Semaphore (Clásicos) reúne 288 páginas en castellano y permite conservar el libro físicamente. Kindle ofrece una alternativa para leerlo en formato digital sin transportar el volumen impreso.",
+      "texto": "La tapa blanda ofrece un ejemplar de 288 páginas para leer en papel y transportar sin cubiertas rígidas. Kindle permite acceder a la novela desde dispositivos compatibles, modificar el tamaño de la letra y prescindir del volumen físico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Aliada del villano (Romantasy), de Hannah Nicole Maehrer, la combinación de fantasía y humor. Charlotte O'Conor Eccles introduce lo sobrenatural mediante el rejuvenecimiento de una mujer madura en un ambiente doméstico, mientras que Hannah Nicole Maehrer desarrolla una comedia romántica dentro de un mundo fantástico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387739645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdad23afec1bdd5e",
+  "fuente_hash": "69fa9c322750a831",
   "origen": "chatgpt-web"
 }

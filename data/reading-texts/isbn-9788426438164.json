@@ -4,45 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Tan poca vida (Narrativa), de Hanya Yanagihara, está orientado a lectores de narrativa contemporánea que buscan una edición presentada en estuche. Sus 1008 páginas requieren una lectura prolongada, por lo que no encaja con quienes prefieren novelas cortas o formatos digitales.",
+      "texto": "Estuche Tan poca vida (Narrativa) se dirige a lectores adultos interesados en historias extensas sobre amistad, relaciones personales y las consecuencias de una infancia traumática. Sus 1008 páginas recorren varias décadas y abordan también la adicción, el sexo y la culpa; no es una lectura juvenil ligera ni una narración breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela construye un relato coral de amistad y relaciones personales alrededor de cuatro compañeros de universidad que comienzan su vida en Nueva York. Jude ocupa el centro de sus vínculos, mientras su pasado traumático condiciona el desarrollo de la historia. El relato abarca varias décadas y trata cuestiones como la ambición, la adicción, el éxito y la culpa.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche Tan poca vida (Narrativa) se comercializa en tapa blanda, con una extensión declarada de 1008 páginas. La presentación en estuche lo diferencia de la edición corriente y permite conservar la obra de Hanya Yanagihara en una edición física de Lumen.",
+      "texto": "La edición en tapa blanda concentra 1008 páginas en un estuche que incorpora un cuadernillo con una conversación inédita con Hanya Yanagihara sobre la creación de la obra. Es la opción disponible para conservar el material complementario en papel y consultar el contenido como volumen físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "editorial"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Tan poca vida (Narrativa) comparte obra y autora con Tan poca vida (Narrativa), de Hanya Yanagihara. La diferencia para el lector está en la presentación: el estuche reúne una edición física de Lumen con 1008 páginas, mientras que el otro título se presenta sin esa denominación. Ambos pertenecen a la narrativa contemporánea.",
+      "texto": "Tan poca vida (edición especial por el 10º aniversario): Cantos pintados / Sprayed Edges (Narrativa), de Hanya Yanagihara, presenta la misma obra en una edición diferenciada por sus cantos pintados. Este Estuche Tan poca vida (Narrativa) también reúne la novela de Hanya Yanagihara, pero añade un cuadernillo con una conversación inédita sobre su proceso de creación. Ambas referencias permiten comparar distintas presentaciones editoriales del mismo título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788426431301",
         "isbn-9788426438171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a397156f28ce9235",
+  "fuente_hash": "580f353484a0efe1",
   "origen": "chatgpt-web"
 }

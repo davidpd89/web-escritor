@@ -4,29 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Éric (Periscopio) está orientado a lectores de narrativa juvenil y contemporánea que buscan una novela de Care Santos. Sus 256 páginas lo sitúan en una extensión intermedia, distinta de los cuentos infantiles cortos y de las obras centradas en consulta o referencia.",
+      "texto": "Éric (Periscopio) se dirige al público juvenil interesado en historias sobre el futuro y las expectativas personales. Su planteamiento gira alrededor de la distancia entre lo que las personas imaginan para sus vidas y lo que finalmente sucede, por lo que no responde a la búsqueda de un ensayo práctico sobre planificación o predicciones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Éric (Periscopio) plantea una lectura narrativa centrada en la incertidumbre sobre el futuro y en la diferencia entre las expectativas y los acontecimientos reales. La reflexión sobre los planes personales constituye el punto de partida de la obra de Care Santos, encuadrada en la narrativa juvenil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Éric (Periscopio) se publica en tapa blanda, con 256 páginas en castellano y edición de Edebé. La encuadernación flexible permite llevar el libro en una mochila y distribuir la lectura en varias sesiones, una opción práctica para su extensión dentro de la narrativa juvenil.",
+      "texto": "La tapa blanda contiene sus 256 páginas en una edición física que permite leer y conservar el libro sin depender de dispositivos electrónicos. Es el formato disponible para esta edición de Éric (Periscopio), de Care Santos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "111 cosas que podrías hacer en lugar de depilarte (111 cosas) (No ficción juvenil), de Alexis Ortiz, comparte la orientación hacia lectores jóvenes, pero presenta desde su título un planteamiento práctico y de no ficción. Éric (Periscopio), de Care Santos, pertenece a la narrativa juvenil y aborda las expectativas sobre el futuro, de modo que ambos títulos se diferencian en el tipo de lectura que ofrecen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427235144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a5188b41bfcdcde",
+  "fuente_hash": "1d558e828ce277c9",
   "origen": "chatgpt-web"
 }

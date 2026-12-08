@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788466394642",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gaudí: el misterio (Best Seller | Ficción) está dirigido a lectores interesados en el misterio y el thriller. La obra de Paloma Pía Gasset se identifica con ese género y plantea desde el título una incógnita, por lo que se distancia de las lecturas centradas en la fantasía o el humor.",
+      "texto": "Encaja con lectores interesados en la dimensión religiosa y personal de Antonio Gaudí. Quienes busquen un estudio técnico de arquitectura encontrarán un planteamiento distinto, centrado en sus creencias, su trayectoria vital y las controversias que rodean su figura.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Paloma Pía Gasset examina las convicciones religiosas de Antonio Gaudí y las versiones contradictorias sobre su vida privada. La investigación biográfica recurre a fuentes documentales, declaraciones de testigos y materiales vinculados a su beatificación, con recursos narrativos propios del thriller.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gaudí: el misterio (Best Seller | Ficción) se publica en tapa blanda, dentro de la colección de bolsillo de Penguin Bolsillo. Sus 280 páginas en castellano permiten una lectura en papel sin recurrir a un volumen de gran formato. La edición resulta manejable para transportarla y conservarla en una estantería.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 280 páginas y está orientada a la lectura en papel. Su formato facilita el transporte y permite consultar o marcar los pasajes dedicados a la investigación biográfica.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autobiografía de un yogui (Best Seller | No Ficción), de Paramahansa Yogananda, comparte el interés por la espiritualidad vinculada a una trayectoria vital. La diferencia reside en la perspectiva: frente al planteamiento autobiográfico de ese título, Paloma Pía Gasset reconstruye la vida de otra persona mediante una investigación documental.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388147838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77c51d1f953ac622",
+  "fuente_hash": "0b07f533814aa25c",
   "origen": "chatgpt-web"
 }

@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Las crónicas de Emily Wilde (Umbriel narrativa), de Heather Fawcett, se dirige a lectores de fantasía y aventuras que buscan una edición agrupada. Sus 992 páginas lo alejan de las lecturas breves y de quienes prefieren una única novela de extensión reducida.",
+      "texto": "Encaja con lectores de fantasía acogedora que disfrutan del folclore feérico, las investigaciones sobre criaturas sobrenaturales y las relaciones entre personajes con intereses académicos enfrentados. Su propuesta se aleja de las historias cuyo atractivo principal reside en las campañas militares o las grandes batallas épicas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La serie combina fantasía acogedora, misterio sobrenatural y tensión romántica desde una perspectiva académica. La investigación de Emily Wilde sobre las hadas proporciona el eje fantástico, mientras que su rivalidad con Wendell Bambleby introduce un conflicto personal relacionado con la confianza y los sentimientos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche Las crónicas de Emily Wilde (Umbriel narrativa) está disponible en tapa blanda y reúne una extensión editorial de 992 páginas. El formato físico permite conservar el conjunto como estuche y resulta una opción de regalo para quienes buscan una edición agrupada de Heather Fawcett.",
+      "texto": "El estuche en tapa blanda reúne los tres primeros volúmenes de la serie, con 992 páginas en conjunto. Permite conservar las entregas agrupadas, adquirirlas para una lectura consecutiva o regalarlas juntas, con la posibilidad de transportar cada volumen por separado.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Las crónicas de Emily Wilde (Umbriel narrativa) comparte autoría con El mágico refugio de gatos de Agnes Aubert (Umbriel narrativa), de Heather Fawcett. La diferencia está en la presentación: el primero es un estuche de 992 páginas, mientras que el segundo se identifica como una obra individual. Ambos títulos pertenecen a la línea Umbriel narrativa.",
+      "texto": "El mágico refugio de gatos de Agnes Aubert (Umbriel narrativa) comparte autora con este estuche: Heather Fawcett. Ambos títulos presentan protagonistas vinculadas a la magia, aunque las crónicas de Emily Wilde se distinguen por el estudio académico de las hadas, la elaboración de una enciclopedia y la rivalidad entre investigadores.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387749316"
@@ -40,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8da26be66704aaaf",
+  "fuente_hash": "f8371caacdd7b5e0",
   "origen": "chatgpt-web"
 }

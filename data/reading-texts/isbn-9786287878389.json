@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Escudo de Valor / The Value Shield se dirige a lectores adultos interesados en economía y empresa. Por su clasificación temática, encaja menos con quienes buscan una novela o una lectura de ficción, ya que se presenta como una obra de contenido económico.",
+      "texto": "El Escudo de Valor / The Value Shield está dirigido a lectores interesados en estrategia empresarial, diferenciación comercial y gestión de equipos de venta. Su contenido se centra en empresas que necesitan explicar mejor el valor de sus productos o servicios, por lo que no corresponde a una lectura de ficción ni a un manual de introducción general a la economía.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de El Escudo de Valor / The Value Shield está disponible en tapa blanda y contiene 384 páginas. Este formato permite conservar el volumen en papel para consultar sus contenidos y volver a determinados pasajes, sin depender de un dispositivo electrónico.",
+      "modulo": "encaje_documentado",
+      "texto": "El Escudo de Valor / The Value Shield plantea cómo conseguir que una empresa compita por el valor que aporta y no únicamente por sus precios. David Gómez desarrolla una metodología de ocho pasos que aborda la diferenciación, la participación de las distintas áreas de la organización, las propuestas comerciales y la gestión de los descuentos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 384 páginas en un volumen físico dedicado a la metodología empresarial de David Gómez. Es el formato disponible de esta edición de Ediciones B, publicada en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Escudo de Valor / The Value Shield puede compararse con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital por su vinculación con el ámbito empresarial. La diferencia está en el enfoque anunciado: el segundo título identifica la gestión del talento y la transformación digital, mientras que El Escudo de Valor / The Value Shield se presenta dentro de economía sin concretar una especialidad en su título.",
+      "texto": "El Escudo de Valor / The Value Shield comparte el interés por la organización empresarial con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. Mientras este último se centra en talento y transformación digital, David Gómez aborda la diferenciación comercial y la defensa del valor ante los clientes.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a5c5b9396b25ce8",
+  "fuente_hash": "415e40c9ca453a1c",
   "origen": "chatgpt-web"
 }

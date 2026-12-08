@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eduardo Garcia de enterria. Obra juridica completa, de Eduardo Garcia de Enterria, se dirige a lectores interesados en el estudio del derecho y en la obra jurídica de un autor concreto. Por su carácter de recopilación jurídica, encaja menos con quienes buscan narrativa de ficción o manuales introductorios sobre materias ajenas al ámbito legal.",
+      "texto": "Dirigido a juristas, abogados y estudiantes que buscan una recopilación integral del pensamiento de Eduardo García de Enterría. No es apto para lectores que busquen entretenimiento generalista ni textos divulgativos sin rigor técnico jurídico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eduardo Garcia de enterria. Obra juridica completa puede compararse con Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal, de Víctor Rodríguez Alonso, por su orientación jurídica. La primera reúne la obra jurídica de Eduardo Garcia de Enterria, mientras que la segunda delimita su estudio a una cuestión concreta del derecho penal. La diferencia principal está entre una recopilación de autor y una investigación jurídica especializada.",
+      "texto": "Se relaciona directamente con «Abogacía Internacional: Nuevos horizontes de una profesión global», de Ana Fernández Pérez, aunque aquel se centra en la práctica global. También resuena con «Acoso en el trabajo: Guía práctica para trabajadores, mandos y empresas», de José Luis Efraín Zeballos, pero este último aborda casos laborales concretos y protocolos de actuación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370475949"
+        "isbn-9791388078644",
+        "isbn-9791399320732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfc21eadce923d63",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f9521ddf27e24f08",
+  "origen": "groq-api:qwen/qwen3.8-27b"
 }

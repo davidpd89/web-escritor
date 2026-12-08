@@ -4,25 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crochet esencial: 12 patrones para disfrutar tejiendo (Craft) se dirige a quienes buscan patrones de crochet para dedicar tiempo a una actividad manual. Su enfoque en el tejido lo diferencia de los libros de pasatiempos numéricos y de las propuestas centradas en resolver enigmas.",
+      "texto": "Crochet esencial: 12 patrones para disfrutar tejiendo (Craft) está dirigido a personas interesadas en el ganchillo y la creación de prendas, complementos y objetos decorativos. Su contenido también contempla a quienes quieren seguir instrucciones visuales y adaptar los diseños a su propio estilo; no es una obra de narrativa ni un ensayo sobre diseño.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crochet esencial: 12 patrones para disfrutar tejiendo (Craft) se edita en tapa blanda, con 168 páginas en castellano. El formato impreso permite mantener los patrones a mano durante el tejido, consultar distintas páginas y retomar cada proyecto sin depender de una pantalla.",
+      "texto": "La tapa blanda reúne sus 168 páginas en un volumen físico para consultar patrones, gráficos y fotografías mientras se trabaja con el ganchillo. Es el formato disponible para tener las instrucciones junto al material de tejido y volver a ellas durante cada proyecto.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena comparte el carácter práctico y la orientación hacia actividades que se desarrollan siguiendo propuestas concretas. La diferencia está en su finalidad: Crochet esencial: 12 patrones para disfrutar tejiendo (Craft) se centra en crear bolsos, prendas y piezas decorativas mediante técnicas de ganchillo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399267525"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta reúne doce trabajos de ganchillo con distintos niveles de aplicación creativa. Josune González presenta modelos de bolsos, ropa y decoración acompañados de recursos gráficos, imágenes y orientaciones para ejecutar cada pieza y personalizar el resultado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: módulo no permitido"
+  ],
   "version": 3,
-  "fuente_hash": "929f65d9832fe850",
+  "fuente_hash": "55b9f9c75a2bcab5",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nosotros o ellos: 20 años de polarización política en España (Ciudadela Libros), de Aurken Sierra Iso y Jordi Rodríguez Virgili, se dirige a quienes buscan lecturas sobre política española y polarización. Sus 176 páginas delimitan una obra centrada en ese ámbito. No responde a la búsqueda de ficción ni de una lectura desvinculada de la actualidad política.",
+      "texto": "Se dirige a lectores interesados en comprender el enfrentamiento político, la comunicación pública y los problemas de convivencia democrática. Su enfoque analítico se aparta de las lecturas centradas en experiencias personales o acontecimientos novelados.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura de análisis político que examina los mecanismos que convierten las diferencias ideológicas en enfrentamientos. Los autores relacionan las divisiones sociales con el comportamiento de partidos y medios de comunicación, además de plantear posibles vías para reducir la hostilidad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 176 páginas, una extensión manejable para alternar la lectura con otras actividades. El formato en papel facilita marcar argumentos, incorporar anotaciones y recuperar pasajes durante una conversación sobre política.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Nosotros o ellos: 20 años de polarización política en España (Ciudadela Libros) se ofrece en tapa blanda, con 176 páginas. Su extensión permite transportar el ejemplar y consultar distintos pasajes sin manejar un volumen especialmente grueso. La edición en castellano pertenece a Ciudadela Libros.",
+      "modulo": "lecturas_afines",
+      "texto": "A la sombra del Estado comparte el interés por la comunicación y los mecanismos del poder político. Sin embargo, aborda el espionaje y la desinformación, mientras que este libro estudia la polarización y sus efectos sobre las relaciones entre ciudadanos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434441057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b362271865d63e2",
+  "fuente_hash": "3ab50db296b3a93e",
   "origen": "chatgpt-web"
 }

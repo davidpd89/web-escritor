@@ -4,41 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre el olor de las páginas se dirige a lectores adultos que buscan narrativa contemporánea en castellano. La obra de Jesús Gordo Batuecas tiene 192 páginas y se aleja, por su clasificación editorial, de las lecturas centradas específicamente en fantasía o ciencia ficción.",
+      "texto": "Entre el olor de las páginas, de Jesús Gordo Batuecas, se dirige a lectores que buscan narrativa contemporánea en castellano y prefieren las ediciones breves. Sus 192 páginas permiten incorporarlo a una lectura de extensión contenida, aunque el título por sí solo no permite identificar preferencias temáticas o argumentos concretos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Entre el olor de las páginas se presenta en tapa blanda, con 192 páginas en castellano. Este formato permite manejar el volumen sin el peso habitual de una encuadernación rígida y facilita guardarlo en una bolsa para leer fuera de casa.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Entre el olor de las páginas puede compararse con 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.) por su presencia entre las lecturas narrativas del catálogo. La diferencia identificable está en la autoría: Jesús Gordo Batuecas firma el primero y fjromero el segundo, mientras que Entre el olor de las páginas figura expresamente como narrativa contemporánea.",
+      "modulo": "encaje_documentado",
+      "texto": "Entre el olor de las páginas, de Jesús Gordo Batuecas, pertenece a la narrativa contemporánea y cuenta con una extensión de 192 páginas. La edición de Letrame Grupo Editorial se publica en castellano y presenta una obra de narrativa en formato físico, dentro de un catálogo que reúne títulos de distintos planteamientos literarios.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 192 páginas de Entre el olor de las páginas en un volumen físico de Letrame Grupo Editorial. Es la presentación disponible para esta edición y permite leer el libro en papel y transportarlo sin depender de una pantalla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1+1 Clásicos POP, de Varios autores, comparte con Entre el olor de las páginas su presencia en el catálogo de narrativa y lectura literaria. Frente al título de Jesús Gordo Batuecas, firmado por un único autor y publicado por Letrame Grupo Editorial, el otro volumen se presenta bajo una autoría colectiva y una denominación vinculada a los clásicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412983401"
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f573611c7d42e3d",
+  "fuente_hash": "c161273da798623e",
   "origen": "chatgpt-web"
 }

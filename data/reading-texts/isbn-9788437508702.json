@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las vidas de José Murientes (Tezontle), de Fermín Goñi, se dirige a lectores de narrativa contemporánea en castellano. Sus 246 páginas permiten abordar una obra de extensión media; por su clasificación literaria, no responde a quien busca un ensayo o un manual práctico.",
+      "texto": "Se dirige a lectores de misterio que disfrutan reconstruyendo el pasado de personajes aparentemente respetables. Los secretos matrimoniales, las relaciones familiares y una desaparición ocupan el centro del conflicto, por lo que su planteamiento se distancia del suspense basado exclusivamente en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de suspense familiar construida alrededor de una investigación sobre la identidad y el pasado de un empresario. La búsqueda de una hija desaparecida conecta el misterio con las consecuencias personales de haber mantenido relaciones familiares en secreto durante décadas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las vidas de José Murientes (Tezontle) se presenta en tapa blanda, con 246 páginas en castellano. Esta edición de FCE de España permite leer en papel y transportarla sin la rigidez de una cubierta dura; también puede guardarse en una estantería junto a otras obras de narrativa contemporánea.",
+      "texto": "La edición en tapa blanda reúne 246 páginas. Su encuadernación flexible facilita llevar el libro durante los desplazamientos y consultar pasajes anteriores conforme avanza la investigación familiar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el género de suspense con 25 días hasta Navidad, de Per Jacobsen. Mientras ese título plantea un thriller vinculado al calendario de adviento, Fermín Goñi organiza el misterio alrededor de una desaparición y de los secretos que salen a la luz tras una muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65017b8f584dbe12",
+  "fuente_hash": "7522ff48293127ec",
   "origen": "chatgpt-web"
 }

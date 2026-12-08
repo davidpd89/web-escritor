@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último día del invierno está dirigido a lectores que buscan ficción romántica. Sus 432 páginas y su pertenencia al género romance sitúan la obra de Alejandra Abad dentro de la narrativa centrada en las relaciones sentimentales.",
+      "texto": "Encaja con lectores de romance que buscan reencuentros sentimentales, vínculos familiares y conflictos emocionales relacionados con el pasado. La presencia de una enfermedad terminal puede resultar delicada para quienes prefieren historias románticas alejadas del duelo y la pérdida.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Desarrolla un romance de segundas oportunidades condicionado por una situación familiar dolorosa. El regreso de Amber enfrenta a los protagonistas con sentimientos pendientes, mientras que el deterioro de la salud de su abuelo introduce una limitación temporal en el conflicto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 432 páginas de El último día del invierno en papel, mientras que Kindle permite acceder a la novela desde un dispositivo electrónico. La elección depende de si se prefiere conservar una edición física o llevar la lectura en formato digital.",
+      "texto": "La edición en tapa blanda contiene 432 páginas y permite conservar la novela en una biblioteca personal. Kindle resulta práctico para distribuir una lectura de esta extensión entre desplazamientos, descansos y sesiones en casa.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte el componente romántico, pero se presenta como una colección de relatos navideños. El último día del invierno, de Alejandra Abad, ofrece una novela de romance, frente al formato de historias breves del libro de Patricia Bonet.",
+      "texto": "Comparte el protagonismo de las relaciones sentimentales con 9 de noviembre (Bestseller), de Colleen Hoover. Alejandra Abad desarrolla el vínculo amoroso desde un regreso marcado por la enfermedad familiar y los recuerdos dolorosos, mientras que Colleen Hoover plantea una relación vinculada a la escritura y la inspiración creativa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fe8d8df5d6bec45",
+  "fuente_hash": "636d85511daf4f80",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Capullo de seda: 4 (Narrativa XXI) encaja con lectores que buscan narrativa contemporánea y prefieren novelas de extensión considerable. Sus 442 páginas lo sitúan lejos de las lecturas breves; quienes busquen ensayo o libros de consulta encontrarán aquí una propuesta de ficción narrativa.",
+      "texto": "Encaja con lectores de narrativa contemporánea interesados en personajes marginados por su entorno familiar y social. Se aparta de las historias de infancia amables mediante la presencia de castigos, incomprensión y situaciones de marcada dureza.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela de crecimiento personal que combina elementos surrealistas, humor y suspense. El conflicto nace del contraste entre el rechazo que experimenta Hércules Fornido durante su infancia y la construcción de una identidad propia. La obra continúa de manera flexible La Familia Berlín.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Capullo de seda: 4 (Narrativa XXI). Sus 442 páginas forman un volumen extenso en papel, una opción para quienes prefieren leer una obra completa en edición física y conservarla en su biblioteca.",
+      "texto": "La edición en tapa blanda reúne 442 páginas, por lo que admite una lectura repartida en varias jornadas. La cubierta flexible resulta práctica para quienes alternan la lectura doméstica con los desplazamientos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1+1 Clásicos POP ofrece otro punto de comparación dentro de las lecturas literarias del catálogo. Frente a la autoría colectiva de ese título, Capullo de seda: 4 (Narrativa XXI) desarrolla una historia individual escrita por Fede Durán, centrada en la evolución de su protagonista desde la infancia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "313a7fe1506b22e4",
+  "fuente_hash": "74ac5119612124b6",
   "origen": "chatgpt-web"
 }

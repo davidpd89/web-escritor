@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ETA 1958-2018: Historia completa (ORREAGA), de Iñaki Egaña Sevilla, se dirige a lectores interesados en la historia y los asuntos políticos. Su extensión de 575 páginas corresponde a una lectura prolongada de no ficción, alejada de quienes buscan relatos breves o novelas de aventuras.",
+      "texto": "ETA 1958-2018: Historia completa (ORREAGA) encaja con lectores interesados en la historia contemporánea, los movimientos políticos y la evolución de las organizaciones clandestinas. Sus 575 páginas recorren los orígenes, los debates internos, la actividad armada, la represión y los procesos de negociación, por lo que se dirige a quien busca un estudio histórico extenso y no una crónica breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "ETA 1958-2018: Historia completa (ORREAGA) reconstruye la trayectoria de Euskadi ta Askatasuna desde sus orígenes hasta su disolución. Iñaki Egaña Sevilla aborda su evolución política y organizativa, los debates internos, la actividad armada, la represión y los procesos de negociación, situando el recorrido en el contexto de la dictadura franquista y de las transformaciones políticas y sociales posteriores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ETA 1958-2018: Historia completa (ORREAGA) está editado en tapa blanda y tiene 575 páginas. El volumen de Txalaparta permite consultar en papel una obra histórica extensa, con la posibilidad de marcar páginas y volver a apartados anteriores durante la lectura.",
+      "texto": "La tapa blanda reúne las 575 páginas de ETA 1958-2018: Historia completa (ORREAGA) en una edición física de cubierta flexible. Es un volumen extenso, concebido para desarrollar una lectura histórica amplia y consultar sus distintos periodos y procesos políticos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ETA 1958-2018: Historia completa (ORREAGA) comparte con A la sombra del imperio: Rusia, Occidente y el camino hacia el abismo, de Ricardo Marquina, el interés por los procesos políticos contemporáneos y sus consecuencias históricas. La diferencia está en el ámbito estudiado: Iñaki Egaña Sevilla reconstruye la trayectoria de una organización política vasca, mientras que el libro de Marquina examina las ambiciones imperiales de Moscú y sus relaciones con Occidente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410648043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "162d3b02e5720f93",
+  "fuente_hash": "a71b709c35f33787",
   "origen": "chatgpt-web"
 }

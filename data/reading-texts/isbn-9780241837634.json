@@ -4,26 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vida salvaje (La guía visual definitiva) se dirige a lectores interesados en conocer el mundo animal mediante una enciclopedia visual de divulgación científica. Sus 480 páginas responden a una consulta extensa sobre naturaleza, no a la búsqueda de una novela protagonizada por animales.",
+      "texto": "Vida salvaje encaja con lectores interesados en el comportamiento animal, la biología y la conservación de especies. Su planteamiento divulgativo y visual permite acercarse a cuestiones científicas mediante explicaciones y fotografías; no es una guía centrada en una única especie ni un atlas de identificación.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Vida salvaje aborda cómo se comportan los animales y qué mecanismos biológicos explican sus conductas. Trata cuestiones como la comunicación, la inteligencia, el aprendizaje, la reproducción, la cooperación y la supervivencia, con fotografías, explicaciones científicas y estudios de campo sobre comportamiento animal y conservación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de DK reúne las 480 páginas de esta enciclopedia visual en un volumen físico para consultar sus contenidos. Kindle permite acceder a la obra en formato digital; para elegir entre ambos conviene considerar el tamaño de pantalla utilizado para visualizar el material.",
+      "texto": "La tapa dura reúne sus 480 páginas en un volumen físico, apropiado para consultar fotografías y apartados concretos con comodidad. Kindle permite acceder al contenido desde un dispositivo o móvil y llevar la enciclopedia sin transportar el ejemplar físico.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida salvaje comparte con Atlas de aves nidificantes de la Comarca de Pamplona = Iruñerriko hegazti habiagileen atlasa, de Xabier Esparza, Maite Laso, Olatz Aizpurua, Luis M. Carrascal, Javier Rodríguez-Pérez y Juan Arizaga, el interés por el mundo animal. Se diferencia por abarcar el comportamiento de numerosas especies, mientras que el atlas se centra en las aves nidificantes de una comarca concreta.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410192508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab1b32eadf17c556",
+  "fuente_hash": "8cf268ac7dcddf2d",
   "origen": "chatgpt-web"
 }

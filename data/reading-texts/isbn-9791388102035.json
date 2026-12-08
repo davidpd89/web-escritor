@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cult of the Lamb nº 01 (Novela gráfica) encaja con lectores de narrativa juvenil que prefieren historias contadas mediante viñetas. Alex Paknadel y Troy Little firman una obra situada en el terreno del cómic, por lo que se aleja de quienes buscan una novela convencional narrada principalmente en prosa.",
+      "texto": "Se dirige a lectores juveniles interesados en la fantasía oscura, los cultos ficticios y los conflictos con entidades sobrenaturales. Su protagonista es un joven Cordero que regresa de la muerte con poderes y emprende la fundación de un culto; la violencia, los sacrificios y la destrucción de adversarios pueden no encajar con lectores que busquen fantasía de tono ligero.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cult of the Lamb nº 01 (Novela gráfica) desarrolla una historia de fantasía oscura sobre un sacrificio ritual que termina convirtiéndose en el origen de un nuevo culto. El conflicto enfrenta al Cordero con los Cuatro Obispos de la Antigua Fe y gira alrededor del poder, la manipulación religiosa y la lucha por gobernar la creación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cult of the Lamb nº 01 (Novela gráfica) está disponible en tapa dura y Kindle. La edición física de Planeta Cómic reúne 144 páginas y permite recorrer las viñetas sobre papel, mientras que Kindle facilita llevar la obra en un dispositivo compatible y leerla sin transportar el volumen. La tapa dura también resulta práctica para conservarla en una colección.",
+      "texto": "La tapa dura reúne sus 144 páginas en una edición física de Planeta Cómic, con una encuadernación pensada para conservar el volumen. Kindle permite leer la novela gráfica en dispositivos digitales, sin ocupar espacio físico y con acceso al contenido en formato electrónico.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teenage Mutant Ninja Turtles: Casey Jones, de Alex Paknadel y Amancay Nahuelpan, comparte con Cult of the Lamb nº 01 (Novela gráfica) la participación de Alex Paknadel y el formato de novela gráfica. Se diferencian en el planteamiento: Cult of the Lamb nº 01 (Novela gráfica) desarrolla una historia de fantasía oscura con sacrificios, cultos y entidades sobrenaturales, mientras que el otro título centra su relato en un personaje distinto.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388484162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d217c98789a3e504",
+  "fuente_hash": "1d82d536a10c5a7c",
   "origen": "chatgpt-web"
 }

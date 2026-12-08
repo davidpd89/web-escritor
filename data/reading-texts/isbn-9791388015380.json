@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791388015380",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Rami Abou Jamous se dirige a lectores interesados en la narrativa contemporánea en castellano. Sus 192 páginas ofrecen una extensión más breve que la de novelas de mayor volumen, mientras que su clasificación editorial lo diferencia de las obras centradas específicamente en el romance o los clásicos.",
+      "texto": "Se dirige a lectores adultos interesados en testimonios personales sobre la guerra, la paternidad y la supervivencia familiar. Su perspectiva cotidiana y afectiva se distingue de la que busca un lector interesado principalmente en el análisis militar o geopolítico.",
       "evidencias": [
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda las consecuencias de la guerra en la infancia desde la experiencia de una familia en Gaza. La pérdida de la normalidad, los desplazamientos forzados y la transformación del juego en un recurso de protección emocional articulan el relato desde una perspectiva familiar.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Newton Compton Editores se presenta en tapa dura y contiene 192 páginas en castellano. La encuadernación rígida protege el volumen durante su conservación en una estantería y permite entregarlo como ejemplar físico de regalo.",
+      "texto": "La edición en tapa dura contiene 192 páginas. La cubierta rígida proporciona protección adicional al volumen, tanto para conservarlo en una biblioteca personal como para realizar sucesivas consultas y relecturas.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Antes de irme (Espasa Actualidad), de Miguel Ángel Revilla, el tratamiento personal de experiencias vinculadas a la actualidad. Mientras ese título se aproxima a la figura de un político desde su dimensión personal, el relato de Rami Abou Jamous aborda la guerra desde la responsabilidad de un padre hacia su hijo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467085044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2345bc39bffbb3cb",
+  "fuente_hash": "af4007d69e608c02",
   "origen": "chatgpt-web"
 }

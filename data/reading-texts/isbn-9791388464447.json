@@ -1,40 +1,48 @@
 {
   "id": "isbn-9791388464447",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores adultos que estudian o trabajan en la intervención socioeducativa con personas en situación de dependencia. Su orientación hacia la promoción de la autonomía personal lo diferencia de una lectura general sobre bienestar o desarrollo personal sin aplicación formativa.",
+      "texto": "Está dirigido a estudiantes y profesionales que necesitan formarse en la atención a personas dependientes. Su orientación hacia la capacitación profesional lo diferencia de las guías de cuidados destinadas exclusivamente al entorno familiar.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La promoción de la autonomía personal constituye el eje del contenido, dentro del ámbito de la atención a personas en situación de dependencia. Miguel Ángel Ladrón Jiménez encuadra la materia en la intervención socioeducativa, con una orientación formativa vinculada a ese campo profesional.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura formativa que combina contenidos profesionales, actividades y una prueba final. Permite trabajar competencias relacionadas con la movilidad, las relaciones sociales y la estimulación cognitiva, con soluciones a los ejercicios que pueden solicitarse gratuitamente.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tutor Formación publica esta obra en tapa blanda, con 324 páginas en castellano. El formato impreso facilita su utilización como material de estudio, con posibilidad de consultar apartados sobre autonomía personal e intervención socioeducativa mientras se trabaja con otros apuntes.",
+      "texto": "La edición en tapa blanda reúne 324 páginas de formación profesional. El soporte impreso permite consultar los contenidos durante las clases, anotar conceptos y revisar los ejercicios antes de la evaluación final.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y orientación profesional con Experiencias enoturísticas. HOT_B_1737. (Enoturismo). Ambos manuales preparan para certificados de competencia, aunque uno aborda la actividad turística vinculada al vino y el otro desarrolla habilidades para favorecer la autonomía de personas dependientes.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388464409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "445245fa12fbe9cc",
+  "fuente_hash": "ab5e97a352df209b",
   "origen": "chatgpt-web"
 }

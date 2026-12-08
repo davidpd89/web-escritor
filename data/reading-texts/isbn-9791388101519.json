@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sacamantecas (Novela gráfica), de Miguel Herraiz y Ángel Abellán Victorio, se dirige a lectores de cómic interesados en el misterio y las historias de intriga. Sus 144 páginas corresponden a una novela gráfica, por lo que no encaja con quien busca una narración exclusivamente en prosa o un libro centrado en el humor.",
+      "texto": "Se orienta a lectores de novela gráfica interesados en crímenes históricos y en las dificultades sociales que rodean una investigación. Encaja menos con quienes prefieren misterios ligeros, debido al tratamiento de la violencia contra las mujeres y la búsqueda de justicia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la reconstrucción de un caso criminal histórico con una investigación narrada en viñetas. La búsqueda de justicia permite abordar también los prejuicios sociales y la resistencia institucional en una comunidad afectada por las consecuencias de la guerra.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sacamantecas (Novela gráfica) se ofrece en tapa dura y Kindle. La edición impresa de Planeta Cómic tiene 144 páginas y permite consultar las ilustraciones en papel; Kindle facilita llevar la novela gráfica en formato digital, aunque la visualización de las páginas dependerá del dispositivo utilizado.",
+      "texto": "La tapa dura ofrece una edición física de 144 páginas para conservar y consultar las viñetas en papel. El formato Kindle permite acceder a la novela gráfica desde un dispositivo electrónico y prescindir del volumen impreso durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "American Caper nº 01: 1 (Thriller) comparte con esta novela gráfica el interés por la narrativa criminal. La diferencia reside en que Sacamantecas (Novela gráfica) parte de un caso histórico documentado y sitúa la búsqueda de justicia en el centro del relato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491738107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56315f7233c9a408",
+  "fuente_hash": "17bdadff61f10c15",
   "origen": "chatgpt-web"
 }

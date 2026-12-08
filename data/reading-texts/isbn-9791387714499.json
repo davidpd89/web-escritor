@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los héroes del Capitolio (Novela histórica), de Massimiliano Colombo, se dirige a lectores adultos interesados en la ficción histórica con elementos de aventura. Sus 656 páginas corresponden a una novela extensa, alejada de los manuales de historia y de las lecturas breves.",
+      "texto": "Encaja con lectores de ficción histórica interesados en la antigua Roma, los enfrentamientos militares y las familias divididas por la guerra. Su conflicto bélico y las amenazas contra los personajes lo alejan de quienes prefieren relatos históricos centrados en la vida cotidiana sin violencia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina novela histórica y aventuras militares mediante una trama ambientada en el año 390 a. C. Los distintos destinos de los miembros de la familia Claudio Marcelo permiten abordar la resistencia de Roma desde perspectivas familiares, defensivas y estratégicas, con la supervivencia de la República en juego.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una presentación rígida para conservar y regalar esta novela de 656 páginas; la tapa blanda de bolsillo facilita su transporte y lectura en papel. Kindle permite llevar el texto en un dispositivo compatible sin cargar con un volumen físico de esa extensión.",
+      "texto": "La tapa blanda de Booket presenta 656 páginas en formato de bolsillo, pensado para transportar el volumen durante una lectura prolongada. La tapa dura ofrece una encuadernación más rígida para conservarlo en la biblioteca personal. Kindle evita cargar con un libro de esa extensión y permite ajustar el tamaño de letra.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica), de Santiago Posteguillo, comparte con Los héroes del Capitolio (Novela histórica) su orientación hacia la novela histórica, pero el título de Africanus lo identifica como el n.º 1 de una trilogía. Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, también se relaciona con la ficción histórica, aunque su título identifica una segunda entrega.",
+      "texto": "Comparte con Al otro lado de la niebla (Novela) el uso de la ficción para representar sociedades de épocas remotas. La obra de Juan Luis Arsuaga se sitúa en la prehistoria, mientras que Massimiliano Colombo concentra el conflicto en la resistencia militar de Roma durante el año 390 a. C.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466681902",
-        "isbn-9786287897090"
+        "isbn-9788423370849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2297b66558d46b1",
+  "fuente_hash": "4ec964533f0abdd5",
   "origen": "chatgpt-web"
 }

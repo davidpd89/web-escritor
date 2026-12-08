@@ -1,44 +1,49 @@
 {
   "id": "isbn-9788410574748",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a los videojuegos de acción interesados en la relación entre tecnología y narrativa interactiva. Sus contenidos sobre motores gráficos, simulación física y realidad virtual amplían el interés más allá de los personajes. No tiene el enfoque de una novela de acción ni el de un manual práctico de programación.",
+      "texto": "Está dirigido a aficionados a los videojuegos de acción en primera persona y a lectores interesados en la historia de la industria. También puede interesar a quienes siguen la realidad virtual y la tecnología aplicada al videojuego; no es una novela protagonizada por Gordon Freeman ni un manual técnico.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura divulgativa que conecta la historia de los videojuegos con sus posibilidades técnicas y narrativas. El motor Source, la simulación física y la realidad virtual permiten examinar distintas etapas de innovación. También presta atención a los proyectos surgidos alrededor de la comunidad de jugadores.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro examina la evolución de Half-Life desde sus comienzos hasta sus entregas posteriores, incluida su incursión en la realidad virtual. Trata la narrativa interactiva, los avances del motor Source, la física aplicada al juego y la influencia de proyectos surgidos alrededor de su comunidad.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición ilustrada en tapa dura consta de 152 páginas y permite combinar la lectura histórica con la consulta de material gráfico. Su encuadernación favorece la conservación del libro para volver a revisar las explicaciones sobre personajes, tecnologías y desarrollo de videojuegos.",
+      "texto": "La tapa dura reúne 152 páginas en una edición física pensada para conservar y consultar. Es el formato disponible para este volumen, una opción de colección para quienes siguen la historia de los videojuegos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "God of War Ragnarök. La acción más cinematográfica | Colección Videojuegos Legendarios | Libro XXXII comparte el estudio de una franquicia de acción y su evolución narrativa. Este volumen pone mayor énfasis en las innovaciones técnicas y las posibilidades de interacción, mientras que el otro centra su atención en la transformación del protagonista y el desenlace de su historia.",
+      "texto": "League of Legends. El rey de los esport | Colección Videojuegos Legendarios | Libro XXXIX también analiza una franquicia con repercusión entre los jugadores, aunque se centra en la competición y los deportes electrónicos. God of War Ragnarök. La acción más cinematográfica | Colección Videojuegos Legendarios | Libro XXXII comparte el interés por la evolución de una saga de videojuegos, pero aborda una franquicia de acción desde sus personajes y su desarrollo creativo.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410574687"
+        "isbn-9788410574687",
+        "isbn-9788410574755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10f63e53ba4676ee",
+  "fuente_hash": "49f7d003804ecf0a",
   "origen": "chatgpt-web"
 }

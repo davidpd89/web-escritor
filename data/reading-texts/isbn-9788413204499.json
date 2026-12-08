@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788413204499",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las matemáticas y, específicamente, en las funciones analíticas multiformes y las superficies de Rieamnn. Por la especialización de su materia, encaja menos con quienes buscan divulgación científica general o explicaciones de matemáticas elementales.",
+      "texto": "Se dirige a estudiantes de matemáticas y lectores familiarizados con los fundamentos del análisis complejo. Su especialización lo aleja de quienes buscan una primera aproximación divulgativa a las matemáticas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica que combina teoría matemática y resolución de problemas. Distribuye el estudio analítico de las superficies de Riemann en siete capítulos e incorpora más de cien ejercicios para trabajar los conceptos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 198 páginas y está publicada en castellano por Ediciones Universidad de Valladolid. El soporte impreso permite mantener a la vista las expresiones matemáticas y volver a apartados anteriores durante el estudio.",
+      "texto": "La edición en tapa blanda reúne 198 páginas en un volumen manejable para las sesiones de estudio. El soporte impreso facilita las anotaciones y la consulta simultánea de los desarrollos teóricos y los ejercicios.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(ENAC0019) Herramientas de análisis coste/beneficio aplicadas a la eficiencia energética también plantea un ámbito de análisis técnico, pero aplicado a decisiones sobre energía. Funciones analíticas multiformes: Una introducción a las superficies de Rieamnn se ocupa de conceptos matemáticos, sin ese objetivo de aplicación económica.",
+      "texto": "Comparte la finalidad formativa de (ADGD349PO) Programa avanzado en transformación digital. Mientras este último aborda la transformación tecnológica, el manual matemático desarrolla conocimientos especializados mediante teoría analítica y ejercicios.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388334627",
-        "isbn-9791388334559"
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "595560d93b5af14e",
+  "fuente_hash": "71c8ab7d58c7aa89",
   "origen": "chatgpt-web"
 }

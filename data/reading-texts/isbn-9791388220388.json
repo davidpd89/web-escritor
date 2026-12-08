@@ -1,42 +1,47 @@
 {
   "id": "isbn-9791388220388",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mamutland 3 (Lunwergg) se dirige al público juvenil interesado en títulos de narrativa vinculados al ocio. El título lo identifica como el n.º 3, por lo que quien busque una obra sin numeración puede preferir otra lectura.",
+      "texto": "Encaja con lectores jóvenes aficionados al fútbol que buscan historias sobre competiciones deportivas, amistad y conflictos de equipo. Se aleja de quienes prefieren los manuales de técnica futbolística o las biografías de deportistas reales.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la competición futbolística con una trama de suspense judicial. La amenaza del descenso mantiene la tensión deportiva, mientras las acusaciones de amaño introducen conflictos relacionados con la justicia, la confianza y la reputación colectiva.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mamutland 3 (Lunwergg) está disponible en tapa blanda, con 200 páginas en castellano. Esta edición de Lunwerg Editores permite conservar el volumen en papel y consultarlo sin dispositivos electrónicos.",
+      "texto": "Mamutland 3 (Lunwergg) se publica en tapa blanda con 200 páginas, una extensión manejable para lectores jóvenes que alternan la lectura con otras actividades. La cubierta flexible facilita su transporte en la mochila y su lectura durante los desplazamientos. El formato físico también permite incorporar esta tercera entrega a la colección junto a los volúmenes anteriores.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Genshin Impact. Guía para jugadores comparte con Mamutland 3 (Lunwergg) su vinculación al ocio, pero se presenta como una guía para jugadores y no como narrativa juvenil. Cómo se hizo Assassin's Creed. 15 aniversario se centra, por su título, en la elaboración de un videojuego, mientras que Mamutland 3 (Lunwergg) figura entre las obras juveniles.",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) comparte el interés por el aprendizaje y la superación. La diferencia está en que Mamutland 3 (Lunwergg) desarrolla estos temas mediante una competición futbolística y una investigación judicial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445016114",
-        "isbn-9788408286066"
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26ae3fbac944d91e",
+  "fuente_hash": "9618af2cdee6490f",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los hermanos Sisters (Plata), de Patrick Dewitt, se dirige a lectores de narrativa contemporánea en castellano. Por su clasificación editorial, se aleja de quienes buscan específicamente un ensayo político o un manual práctico.",
+      "texto": "Se dirige a lectores adultos que disfrutan del wéstern, las aventuras protagonizadas por delincuentes y el humor asociado a situaciones violentas. Se aparta de las historias del Oeste construidas alrededor de héroes ejemplares, pues concede protagonismo a unos asesinos y a sus contradicciones morales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reinterpreta el wéstern clásico mediante una persecución que combina episodios cómicos con reflexiones sobre la violencia. El desplazamiento de Eli y Charlie Sisters hacia Sacramento sirve para examinar la relación entre ambos hermanos y las dudas de Eli acerca de su oficio.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 352 páginas de Los hermanos Sisters (Plata) en un volumen físico, mientras que Kindle ofrece la alternativa digital. La primera opción sirve para conservarlo en papel o regalarlo; la segunda permite llevar la lectura en un dispositivo compatible.",
+      "texto": "La tapa blanda ofrece una encuadernación flexible para leer sus 352 páginas en sesiones prolongadas o llevar el volumen fuera de casa. Kindle permite ajustar la tipografía y continuar la aventura desde distintos dispositivos sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Astérix. El reino de Nubia. El álbum de la película la combinación de aventura, humor y personajes enfrentados a situaciones adversas. La diferencia está en el tratamiento de esos elementos: frente al álbum ilustrado de aventuras, Patrick Dewitt construye una novela del Oeste marcada por los asesinatos y las dudas morales de sus protagonistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788469646571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51c0430ad87f07a9",
+  "fuente_hash": "0be1c9593bdb0c90",
   "origen": "chatgpt-web"
 }

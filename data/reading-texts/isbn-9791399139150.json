@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lóbrego 2 - Horror: Antología de Horror se dirige a lectores adultos interesados en el terror contado por distintas voces. Su estructura de antología encaja con quienes prefieren cambiar de autor y de relato, pero no con quienes buscan una única novela de desarrollo continuo.",
+      "texto": "Lóbrego 2 - Horror: Antología de Horror reúne a quince autores en una obra dirigida a lectores adultos interesados en el terror contado mediante relatos. Su formato colectivo permite acercarse a distintas autorías dentro de un mismo volumen, en lugar de seguir una única historia escrita por un solo autor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,36 +13,35 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra propone una lectura de horror en formato de antología colectiva, con textos atribuidos a diferentes autores. La variedad de firmas permite distinguirla de una novela de terror escrita por una sola persona. El título la identifica como entrega 2, sin que eso determine una continuidad argumental entre sus relatos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Lóbrego 2 - Horror: Antología de Horror está disponible en tapa blanda, con 258 páginas en castellano. La encuadernación flexible facilita transportarlo y alternar sus lecturas con otros libros. Su extensión permite reunir diferentes contribuciones en un único volumen físico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) comparte con Lóbrego 2 - Horror: Antología de Horror la participación de numerosos autores y su temática de terror. La diferencia radica en su planteamiento: el primero se presenta como un compendio vinculado a una saga, mientras que el segundo reúne relatos de horror en una antología colectiva.",
+      "texto": "Lóbrego 2 - Horror: Antología de Horror reúne relatos dentro del género del terror y cuenta con quince autores. Sus 258 páginas corresponden a una obra colectiva publicada por Segasaturno Productions, diferenciada de una novela firmada por una sola persona.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 258 páginas de Lóbrego 2 - Horror: Antología de Horror en una edición física. Es el formato disponible para quienes prefieren leer relatos en papel y conservar el ejemplar en su biblioteca.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lóbrego 2 - Horror: Antología de Horror comparte con «Bloodland (Stoker)», de Katherine Vega, una autora presente en ambos títulos. La diferencia está en la autoría: Lóbrego 2 reúne a quince escritores, mientras que Bloodland (Stoker) figura bajo el nombre de una sola autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412604238"
+        "isbn-9791388074325"
       ]
     }
   ],

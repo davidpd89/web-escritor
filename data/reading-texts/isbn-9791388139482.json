@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bad Bunny: Un icono: sin permiso, sin límite, sin miedo (No ficción), de Jaime Valero, se orienta a lectores interesados en las biografías, las figuras culturales y su representación gráfica. Sus 136 páginas se sitúan entre la no ficción, el arte y el cómic, por lo que no responde a quien busque una novela de argumento ficticio.",
+      "texto": "Se dirige a seguidores de Bad Bunny y lectores interesados en la evolución del reggaetón y la presencia internacional de la cultura hispanohablante. Su perspectiva biográfica y social lo diferencia de los manuales de técnica musical o producción discográfica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la trayectoria musical de Bad Bunny desde su relación con Puerto Rico y su influencia en la cultura popular. El recorrido por su discografía se combina con cuestiones de identidad, masculinidad, moda y compromiso social, mediante una edición que incorpora ilustraciones en color.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bad Bunny: Un icono: sin permiso, sin límite, sin miedo (No ficción) se ofrece en tapa dura y Kindle. La edición física de Roca Editorial reúne 136 páginas en una encuadernación rígida, adecuada para conservar o regalar; Kindle permite leerlo en formato digital sin transportar el volumen.",
+      "texto": "La tapa dura ofrece un volumen de 136 páginas con ilustraciones en color, adecuado para conservar como parte de una colección musical o entregar como regalo. La edición Kindle permite consultar la trayectoria del artista y su discografía desde dispositivos compatibles sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfredo Kraus: El hombre que cantaba por amor: 13 (Nuestro ilustres canarios), de Santiago Gil, comparte el interés biográfico por una figura de la música. La diferencia reside en el ámbito artístico y cultural: Jaime Valero estudia el reggaetón y su repercusión social, mientras que Santiago Gil aborda la figura de un tenor lírico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788494723797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6eb370715cdc4751",
+  "fuente_hash": "364af6c5d40c0f6b",
   "origen": "chatgpt-web"
 }

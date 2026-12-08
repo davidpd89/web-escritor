@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "After School Dice Club 9 (Shônen) encaja con lectores interesados en manga y narrativa gráfica contemporánea. Sus 568 páginas ofrecen una lectura extensa en papel, menos ajustada a quienes buscan un libro breve o un ensayo de no ficción.",
+      "texto": "Se orienta a lectores juveniles que disfrutan del manga sobre relaciones personales y juegos de mesa. Al tratarse del tomo final, encaja menos con quienes buscan comenzar una serie o prefieren historias centradas en combates y aventuras.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Este manga combina humor, conflictos sentimentales y la creación de juegos de mesa. Su condición de último tomo sitúa la lectura en el cierre de la serie, con especial atención a las decisiones afectivas y creativas de sus personajes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de After School Dice Club 9 (Shônen) es en tapa blanda y reúne 568 páginas en castellano. Por su extensión, conviene tener en cuenta el volumen físico para transportarlo o leerlo fuera de casa; Distrito Manga publica esta edición.",
+      "texto": "La edición en tapa blanda contiene 568 páginas, una extensión que conviene considerar para las sesiones de lectura fuera de casa. El soporte impreso permite recorrer las viñetas y conservar el tomo final junto al resto de la serie.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akira fracasa en el amor Núm. 02: 2, de Shinta Harekawa, ofrece un punto de comparación por el interés en las dificultades sentimentales que anuncia su título. Hirô Nakamichi incorpora además la amistad y el diseño de juegos de mesa como elementos del conflicto narrativo.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370520106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08177af460d8cc73",
+  "fuente_hash": "04c8893e814a1e8b",
   "origen": "chatgpt-web"
 }

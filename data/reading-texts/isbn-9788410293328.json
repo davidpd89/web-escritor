@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410293328",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La palabra exacta: ¿Alguna vez has querido expresar algo y no has sabido cómo? Edición limitada a precio especial (Colección Especial) se dirige a quienes desean ampliar sus recursos para expresar ideas y sentimientos. Su planteamiento lingüístico resulta menos afín a lectores que buscan narrativa de ficción o manuales sobre habilidades ajenas al lenguaje.",
+      "texto": "Se dirige a quienes desean expresarse con mayor precisión y encontrar palabras adecuadas para comunicar lo que piensan. Su orientación de consulta lingüística responde a una necesidad diferente de la lectura de ficción por entretenimiento.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,22 +12,26 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publicó en 2025 esta edición de bolsillo de la obra de Miguel Ángel Velasco, identificada en su título como edición limitada a precio especial. Contiene 352 páginas en castellano, presenta encuadernación de tapa blanda y corresponde al ISBN 9788410293328.",
+      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, en formato de bolsillo y con 352 páginas. El volumen está editado en castellano y combina una extensión amplia con un formato físico pensado para facilitar su transporte.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la dificultad de encontrar las palabras adecuadas para expresar aquello que se desea comunicar. Su planteamiento se sitúa en el terreno de la consulta lingüística, con la precisión expresiva como cuestión central.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "edicion",
-        "formato_edicion",
-        "idioma",
-        "isbn13"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato disponible es tapa blanda, presentado por Booket como libro de bolsillo. Sus 352 páginas permiten combinar la lectura seguida con consultas puntuales cuando se busca una forma más precisa de expresar algo, sin depender de una pantalla.",
+      "texto": "La tapa blanda en formato de bolsillo reúne 352 páginas en un volumen fácil de transportar. El soporte impreso permite marcar pasajes y volver a ellos cuando surge una dificultad relacionada con la expresión verbal.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
@@ -37,20 +41,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de remedios literarios: Cómo curarnos con libros: 98 (El Ojo del Tiempo) comparte el interés por utilizar recursos escritos para necesidades personales, aunque se centra en los libros y no en encontrar palabras. La palabra exacta, de Miguel Ángel Velasco, aborda la expresión verbal, mientras que el manual de Ella Berthoud y Susan Elderkin se orienta hacia las lecturas.",
+      "texto": "Comparte con 321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados) la orientación hacia la adquisición de conocimientos. Se diferencia por su atención a la precisión del lenguaje, mientras que aquel título se centra en el conocimiento de hechos y curiosidades históricas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417454289"
+        "isbn-9788408324775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d4984053a7dc361",
+  "fuente_hash": "e1141c00e819e236",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alya a veces me susurra en ruso 9 (Shônen - Alya), de SunSunSun, se dirige a lectores de narrativa juvenil y cómic que siguen publicaciones identificadas como Shônen. El título señala una novena entrega, de modo que no es la opción más directa para quien quiera comenzar por un volumen inicial.",
+      "texto": "Alya a veces me susurra en ruso 9 (Shônen - Alya), de SunSunSun, encaja con lectores juveniles que buscan manga romántico con humor y relaciones estudiantiles. Su trama gira alrededor de los sentimientos entre Alya y Kuze, por lo que no corresponde a quien busca principalmente acción o aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alya a veces me susurra en ruso 9 (Shônen - Alya), de SunSunSun, combina romance juvenil, humor y conflictos sentimentales en un entorno estudiantil. El debate compartido por Alya y Kuze da paso a un problema que ella necesita resolver con su ayuda, mientras los sentimientos de ambos adquieren mayor protagonismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alya a veces me susurra en ruso 9 (Shônen - Alya) se ofrece en tapa dura, con 192 páginas en castellano. Esta edición de Pika Ediciones proporciona una encuadernación rígida para conservar el volumen y consultarlo en papel.",
+      "texto": "La tapa dura es la opción disponible para esta edición de Alya a veces me susurra en ruso 9 (Shônen - Alya), de SunSunSun. Sus 192 páginas ofrecen un volumen físico de extensión contenida, con encuadernación rígida para conservarlo en una colección de manga.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enamoraos,falsos ángeles, vol. 7 comparte con Alya a veces me susurra en ruso 9 (Shônen - Alya) el protagonismo de las relaciones románticas dentro del manga. La diferencia está en que el volumen de SunSunSun sitúa a sus personajes en un entorno estudiantil con debates y problemas sentimentales, mientras que el otro título pertenece a una serie distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e65e2faa97a34cc",
+  "fuente_hash": "324d6b3610cd090c",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche de Vicente Vallés (ESPASA NARRATIVA), de Vicente Vallés, se dirige a lectores de narrativa contemporánea interesados en asuntos de poder y política. Su extensión de 984 páginas requiere una lectura prolongada y lo diferencia de quienes buscan una novela breve o un manual centrado exclusivamente en teoría política.",
+      "texto": "Encaja con lectores de thrillers políticos interesados en los servicios de inteligencia, las conspiraciones internacionales y las relaciones entre potencias. Su tratamiento ficticio de los conflictos geopolíticos se diferencia de los libros destinados al estudio documental de la historia o la política.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche reúne dos novelas de espionaje protagonizadas por Teresa Fuentes y Pablo Perkins. Ambas combinan operaciones de inteligencia y amenazas internacionales, con conflictos que vinculan la actividad de los servicios secretos rusos con la seguridad de Occidente.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche de Vicente Vallés (ESPASA NARRATIVA) se presenta en tapa dura, con 984 páginas y edición de Editorial Espasa. Es una opción física para conservar en una biblioteca o regalar, especialmente por su presentación como estuche; su extensión también supone un volumen considerable de lectura en papel.",
+      "texto": "La presentación en tapa dura reúne 984 páginas distribuidas entre las novelas Operación Kazán y La caza del ejecutor. El estuche permite conservar ambos títulos juntos en la biblioteca personal o entregarlos como un único regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La caza del ejecutor: Edición limitada a precio especial (Colección Especial) permite adquirir por separado una de las novelas incluidas en Estuche de Vicente Vallés (ESPASA NARRATIVA). El estuche incorpora además Operación Kazán, que amplía el conjunto con otra conspiración vinculada al espionaje ruso y sus antecedentes históricos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467084382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1919065e714e5218",
+  "fuente_hash": "41adc3afea0639f1",
   "origen": "chatgpt-web"
 }

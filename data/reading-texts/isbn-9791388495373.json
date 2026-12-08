@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Más allá de las palabras, vol. 6 está orientado a quienes leen cómics seriados y buscan continuar una colección. El título lo identifica como el n.º 6, una característica menos ajustada a lectores que prefieren obras independientes de un solo tomo.",
+      "texto": "Está orientado a lectores adultos de manga romántico interesados en las relaciones que escapan a las definiciones convencionales. Su atención a las dudas afectivas y a la dificultad de expresar sentimientos encaja menos con quienes buscan romances centrados en declaraciones inequívocas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El manga josei plantea un conflicto sentimental centrado en cómo definir una relación ante los demás. Las preguntas del antiguo entorno universitario de Arita ponen de manifiesto la distancia entre lo que siente por Takeda y las palabras que encuentra para expresarlo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Más allá de las palabras, vol. 6 se publica en tapa blanda y contiene 192 páginas en castellano. Esta presentación permite conservar el volumen junto a otros ejemplares físicos de la colección, con una extensión delimitada para su lectura en papel.",
+      "texto": "La edición en tapa blanda contiene 192 páginas en castellano. El formato impreso permite detenerse en las viñetas durante las escenas de reflexión personal y conservar el volumen junto al resto de la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Más allá de las palabras, vol 5 comparte autoría con Más allá de las palabras, vol. 6 y pertenece a la misma serie, aunque el título señala un número anterior. Afterimage slow motion, vol 2 ofrece otra lectura de cómic por volúmenes, pero está firmado por JYANOME en lugar de Fumiya Hayashi.",
+      "texto": "Más allá de las palabras, vol 5 pertenece a la misma serie de Fumiya Hayashi y precede a este volumen según su numeración. Blue summer haze, vol. 1 también aborda un vínculo personal difícil de resolver, aunque parte de una separación entre amigos de la infancia en lugar de la dificultad para definir una relación presente.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388055942",
-        "isbn-9791388495366"
+        "isbn-9791388495212"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a9632ac00237f13",
+  "fuente_hash": "6f952919a162bee8",
   "origen": "chatgpt-web"
 }

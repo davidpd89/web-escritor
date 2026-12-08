@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cenicienta en Gaza: 5 (POESÍA NECESARIA), de Hind Joudah, se dirige a lectores de poesía en castellano interesados en una obra cuyo título sitúa Gaza como referencia. Con 112 páginas, pertenece al ámbito poético y no al de las novelas de aventuras o los estudios históricos sobre ese territorio.",
+      "texto": "Se dirige a lectores de poesía contemporánea interesados en la intimidad, el deseo y su relación con la experiencia colectiva palestina. La presencia de imágenes domésticas y referencias sensuales lo distingue de las obras que abordan los conflictos políticos exclusivamente mediante el análisis histórico o periodístico.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra poética de carácter intimista que relaciona los deseos individuales con las circunstancias de una comunidad. Hind Joudah recurre al maquillaje, los objetos cotidianos y las imágenes naturales para expresar emociones vinculadas a la frustración y la sensualidad. El lenguaje directo acerca esas experiencias a situaciones reconocibles.",
+      "evidencias": [
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción en papel de Cenicienta en Gaza: 5 (POESÍA NECESARIA) es la tapa blanda, con 112 páginas. El volumen de Hind Joudah, editado por Ediciones del Oriente y del Mediterráneo, permite consultar y señalar poemas directamente sobre el soporte físico, además de conservarlo en una biblioteca personal.",
+      "texto": "La edición en tapa blanda reúne 112 páginas y permite una lectura pausada, con intervalos entre poemas. El soporte impreso facilita volver sobre las imágenes relacionadas con la intimidad y la experiencia colectiva, además de realizar anotaciones durante la relectura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse por su forma de lectura con 100 poemas para matar el tiempo, de Manuel Vivanco, cuyo título presenta una colección de poemas. Cenicienta en Gaza: 5 (POESÍA NECESARIA) ofrece un eje temático centrado en el deseo personal, la intimidad y su relación con la realidad colectiva palestina.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89e39ee235380b3a",
+  "fuente_hash": "6c83b9d6718e4d09",
   "origen": "chatgpt-web"
 }

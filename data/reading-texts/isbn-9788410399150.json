@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escuela de mitos y magia. El beso de la ondina: 1 (Inlov Romantasy) se dirige a lectores que buscan fantasía con componentes románticos y de aventura. Su combinación de géneros se aparta de la narrativa realista y de las historias centradas únicamente en relaciones sentimentales.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las academias sobrenaturales, los poderes desconocidos y las relaciones románticas dentro de mundos fantásticos. Se aleja del romance realista, pues el aprendizaje mágico y los secretos escolares ocupan un lugar central en la historia.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía de ambientación académica con romance e intriga. El aprendizaje de los poderes de Devin transcurre entre criaturas mitológicas, relaciones personales y amenazas vinculadas a los secretos de la institución en la que estudia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Escuela de mitos y magia. El beso de la ondina: 1 (Inlov Romantasy) está editado en tapa blanda y tiene 416 páginas. Esta presentación permite leer una novela extensa en papel, con una encuadernación flexible para transportarla y guardarla.",
+      "texto": "La edición en tapa blanda ofrece una novela de 416 páginas para quienes prefieren leer en papel. La encuadernación flexible facilita llevar el volumen fuera de casa y repartir su lectura entre distintas sesiones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia selentia, de Judith Camacho, comparte desde su título la referencia a un entorno académico. La propuesta de Jennifer Alice Jager se distingue por situar el aprendizaje de poderes sobrenaturales entre criaturas mitológicas y combinarlo con relaciones románticas y misterios escolares.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd705189c3cda1d5",
+  "fuente_hash": "3cf22ec404d75c12",
   "origen": "chatgpt-web"
 }

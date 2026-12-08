@@ -1,32 +1,55 @@
 {
   "id": "isbn-9791388220364",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una maleta, dos libros y un corazón (Literatura ilustrada) se dirige a lectores de narrativa contemporánea interesados en publicaciones de extensión contenida. La obra de Máximo Huerta reúne 128 páginas en castellano y encaja menos con quienes buscan novelas de fantasía o lecturas considerablemente más largas.",
+      "texto": "Una maleta, dos libros y un corazón (Literatura ilustrada) encaja con lectores adultos interesados en los viajes, la literatura, los recuerdos personales y las ilustraciones. No responde a quien busca una guía práctica con rutas, recomendaciones de transporte o información para organizar vacaciones: su planteamiento parte de las experiencias y reflexiones del autor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Una maleta, dos libros y un corazón (Literatura ilustrada) aborda los vínculos entre viajar, leer y construir recuerdos personales. Máximo Huerta relaciona sus experiencias con ciudades como Roma, Nueva York, Londres, Tánger, Venecia, Praga y París, e incorpora referencias a escritoras, cineastas, artistas y librerías mediante un texto acompañado de acuarelas propias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una maleta, dos libros y un corazón (Literatura ilustrada) se ofrece en tapa dura y Kindle. La edición física de Lunwerg Editores tiene 128 páginas y una cubierta rígida para conservarla o regalarla; Kindle permite leer el contenido en el móvil o en un lector electrónico sin llevar el volumen.",
+      "texto": "La tapa dura reúne sus 128 páginas en una edición ilustrada de Lunwerg Editores, con las acuarelas del autor integradas en la propuesta del libro. Kindle ofrece una alternativa electrónica para leerlo en dispositivos digitales, aunque la edición física permite conservar el volumen ilustrado.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, comparte con Una maleta, dos libros y un corazón (Literatura ilustrada) la relación entre los desplazamientos y las experiencias personales. La diferencia está en el punto de partida: el primero se centra en el Camino de Santiago, mientras Máximo Huerta reúne recuerdos vinculados a distintas ciudades, libros y expresiones artísticas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388099496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3683b31e5f54f558",
+  "fuente_hash": "d674ed67023781a5",
   "origen": "chatgpt-web"
 }

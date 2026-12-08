@@ -1,29 +1,58 @@
 {
   "id": "isbn-9791399206531",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Código Editorial - La guía definitiva para hackear los filtros de la industria y lograr que publiquen tu libro: Los secretos invisibles para superar ... la industria y lograr que publiquen tu libro se dirige a quienes escriben y quieren conocer cómo afrontar el acceso a la publicación editorial. Su planteamiento de guía y ensayo encaja menos con lectores que buscan ficción o técnicas de escritura creativa desvinculadas del proceso de publicación.",
+      "texto": "Está dirigido a escritores que desean presentar un manuscrito a una editorial y necesitan entender cómo se evalúa su viabilidad comercial. Resulta menos adecuado para quienes buscan ejercicios de escritura creativa, técnicas narrativas o herramientas para desarrollar personajes.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece formación práctica sobre el recorrido de un manuscrito desde su presentación hasta la negociación editorial. Álex Rosal aborda la preparación de propuestas, los criterios de selección, los anticipos, los contratos y la participación del escritor en la promoción de su obra.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Libros Libres publica esta guía en castellano, con 200 páginas y encuadernación en tapa blanda. Entre sus materiales de consulta figuran 40 preguntas dirigidas a un editor y un apéndice que examina 11 causas de rechazo editorial.",
+      "evidencias": [
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra de Álex Rosal se ofrece en tapa blanda y Kindle, con una edición impresa de 200 páginas. La tapa blanda permite consultar y marcar apartados en papel; Kindle facilita llevar el texto en un lector electrónico o en el móvil y buscar pasajes durante el proceso de preparación editorial.",
+      "texto": "La tapa blanda permite trabajar sobre las 200 páginas del manual, subrayar criterios de selección y tomar notas mientras se prepara una propuesta editorial. Kindle facilita consultar los apartados sobre contratos, derechos y presentación de manuscritos desde el móvil o un lector electrónico.",
       "evidencias": [
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, en su orientación hacia la formación profesional. La diferencia está en el ámbito de aplicación: Álex Rosal se ocupa de la selección de manuscritos y de las relaciones comerciales entre escritores y editoriales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1592efd7c14c6a8",
+  "fuente_hash": "88a59bcc71631c18",
   "origen": "chatgpt-web"
 }

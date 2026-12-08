@@ -4,40 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores juveniles interesados en la fantasía vinculada a los dioses y a los relatos de guerra de inspiración mitológica. Por su planteamiento narrativo, se diferencia de los estudios históricos académicos y de las obras que abordan los mitos únicamente desde la explicación documental.",
+      "texto": "Encaja con lectores juveniles interesados en la mitología griega, las guerras legendarias y los conflictos entre mortales y divinidades. Se aleja de la reconstrucción histórica estricta al incorporar la intervención directa de seres sobrenaturales.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela de fantasía mitológica con protagonismo coral y un conflicto bélico central. Los juramentos humanos, las rivalidades divinas y las decisiones de Aquiles condicionan el desarrollo de la guerra. Constituye el cierre de la saga Anthropos.",
+      "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión se identifica expresamente como EDICIÓN CANTOS TINTADOS y pertenece a la colección Historias de hoy. Publicada por Temas de Hoy en tapa dura, contiene 328 páginas en castellano y se distingue por esa denominación editorial de otras presentaciones de la obra.",
+      "texto": "La edición de Temas de Hoy, publicada en noviembre de 2026, presenta 328 páginas en castellano, encuadernación en tapa dura y cantos tintados. Reúne en un volumen independiente la novela que concluye la saga Anthropos, dedicada al enfrentamiento troyano y la participación de los dioses griegos. Su presentación física la distingue de la versión Kindle y del estuche que reúne Pandora y Troya.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece las 328 páginas en un volumen físico identificado como EDICIÓN CANTOS TINTADOS, adecuado para conservar en una colección. La versión Kindle permite llevar la misma obra en un lector electrónico o en el móvil, sin depender del volumen impreso.",
+      "texto": "La tapa dura permite conservar el acabado de los cantos tintados y disponer de un ejemplar físico para la colección. Kindle facilita la lectura de la novela en dispositivos electrónicos sin transportar sus 328 páginas impresas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Anthropos: Pandora + Troya (Historias de hoy), de Pol Gise, comparte autor y universo mitológico, pero presenta dos obras reunidas en un estuche. Hades, el dios menos malo (Novela), también de Pol Gise, desplaza el foco hacia otra figura divina, mientras que Troya, la guerra que acabó con los dioses: EDICIÓN CANTOS TINTADOS (Historias de hoy) sitúa la guerra en el centro de su título.",
+      "texto": "Estuche Anthropos: Pandora + Troya (Historias de hoy) reúne títulos de la misma saga, frente al volumen individual que la concluye. Hades, el dios menos malo (Novela) comparte autoría y tradición mitológica, aunque sitúa el foco en una divinidad concreta en lugar del enfrentamiento troyano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388279539",
@@ -47,6 +58,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b82fb386d93b6ea",
+  "fuente_hash": "69d628c264c84b2c",
   "origen": "chatgpt-web"
 }

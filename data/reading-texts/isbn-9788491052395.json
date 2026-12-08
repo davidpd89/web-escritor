@@ -4,43 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La máquina del tiempo: Ediciones icónicas (Penguin Clásicos), de H.G. Wells, encaja con lectores que buscan clásicos literarios en ediciones breves de bolsillo. Sus 152 páginas ofrecen una extensión contenida frente a novelas más largas. No está orientado a quienes buscan un manual práctico o una obra de consulta especializada.",
+      "texto": "La máquina del tiempo: Ediciones icónicas (Penguin Clásicos) encaja con lectores adultos interesados en la ciencia ficción clásica, los viajes temporales y las reflexiones sobre la evolución de las sociedades. Su planteamiento combina una expedición hacia un futuro remoto con cuestiones relacionadas con el progreso y las desigualdades humanas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela plantea una exploración de las transformaciones de la humanidad a través de una hipótesis científica: el tiempo puede recorrerse mediante un dispositivo construido por un investigador. El escenario futuro permite abordar la evolución, las diferencias sociales y los efectos de los cambios en la civilización.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Penguin Clásicos incluye un prólogo de Marcial Souto y reúne 152 páginas en castellano. Se presenta como libro de bolsillo, con una edición física de tapa blanda publicada bajo el sello Ediciones icónicas.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda y Kindle para leer sus 152 páginas en castellano. La edición de bolsillo de Penguin Clásicos facilita llevar el libro físico, mientras que Kindle permite leerlo en un dispositivo compatible sin transportar el volumen. La elección depende de si se prefiere conservar el ejemplar impreso o utilizar lectura digital.",
+      "texto": "La tapa blanda reúne las 152 páginas en un libro de bolsillo, mientras que Kindle permite acceder a la novela desde dispositivos electrónicos. La edición física incluye el prólogo de Marcial Souto; ambos formatos corresponden a esta publicación de Penguin Clásicos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "edicion",
+        "sinopsis_editorial",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La máquina del tiempo: Ediciones icónicas (Penguin Clásicos) puede compararse con 1984 (edición especial limitada con cantos tintados), de George Orwell, por su vinculación con la narrativa literaria y las realidades distintas de la vida cotidiana. En 1984, el control de los ciudadanos por la Policía del Pensamiento constituye un conflicto explícito; el título de H.G. Wells sitúa el interés en el tiempo. También difieren en la edición: uno se presenta como libro de bolsillo y el otro anuncia cantos tintados.",
+      "texto": "La guerra de los mundos: Ediciones icónicas (Penguin Clásicos | Vintage), de H.G. Wells, comparte autor y el marco de la ciencia ficción con La máquina del tiempo: Ediciones icónicas (Penguin Clásicos). El hombre invisible (Penguin Clásicos), también de H.G. Wells, permite ampliar la comparación dentro de la narrativa del mismo escritor; aquí el eje es el desplazamiento temporal y sus consecuencias sociales.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "edicion",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058298"
+        "isbn-9788491056522",
+        "isbn-9788491055419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51d9c8b2175221a6",
+  "fuente_hash": "41e1baa9a0ea52a7",
   "origen": "chatgpt-web"
 }

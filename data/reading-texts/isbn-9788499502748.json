@@ -4,26 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de Hadas chinos: Comentados e interpretados.: Cuentos de hadas literarios y cuentos variados: 58 (cuentos orientales), de Richard Wilhelm, se dirige a lectores interesados en los relatos fantásticos de tradición china. La presencia de comentarios e interpretaciones lo distingue de una novela de aventuras continua y lo acerca a una lectura de cuentos con análisis.",
+      "texto": "Se dirige a jóvenes y adultos interesados en los cuentos tradicionales chinos y su interpretación filosófica. Encaja menos con quienes buscan una novela fantástica de argumento continuo o una lectura centrada exclusivamente en la acción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Combina relatos fantásticos de tradición china con reflexiones sobre la conducta humana y la existencia. Los personajes sobrenaturales sirven para explorar cuestiones relacionadas con el taoísmo, el budismo y el confucianismo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El rasgo distintivo de esta edición es el trabajo de traducción y comentario realizado por Norberto Tucci. Sus 156 páginas permiten abordar los cuentos tanto desde su dimensión literaria como desde su significado filosófico.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 156 páginas de Cuentos de Hadas chinos: Comentados e interpretados.: Cuentos de hadas literarios y cuentos variados: 58 (cuentos orientales). Su extensión permite abordar los cuentos y sus comentarios en un volumen físico relativamente breve, que puede transportarse para leer fuera de casa.",
+      "texto": "La tapa blanda permite transportar con facilidad una recopilación de 156 páginas. El formato físico facilita alternar la lectura de los cuentos con la consulta de sus comentarios e interpretaciones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blancanieves y otros cuentos (Austral Intrépida) comparte con este volumen el interés por los cuentos de hadas, aunque corresponde a otra autoría y tradición literaria. La recopilación de Richard Wilhelm incorpora además interpretaciones vinculadas al pensamiento chino.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408299837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc26c063b36940cf",
+  "fuente_hash": "373463b09ea6b325",
   "origen": "chatgpt-web"
 }

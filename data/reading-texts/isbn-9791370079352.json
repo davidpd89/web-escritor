@@ -1,41 +1,52 @@
 {
   "id": "isbn-9791370079352",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thom Browne | Colección Leyendas de la Moda | Libro LXV está dirigido a lectores interesados en la moda y en publicaciones sobre figuras del diseño. Por su planteamiento de arte y ensayo, responde a una búsqueda distinta de la de quienes prefieren novelas, relatos de ficción o historias con una trama narrativa.",
+      "texto": "Thom Browne | Colección Leyendas de la Moda | Libro LXV se dirige a lectores interesados en la sastrería, la evolución del traje y la experimentación en el diseño contemporáneo. Su contenido se concentra en la trayectoria de un diseñador y sus propuestas estéticas, no en la ficción ni en instrucciones prácticas para confeccionar prendas.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen examina cómo Thom Browne reinterpretó la sastrería clásica mediante nuevas proporciones, siluetas recortadas y códigos visuales propios. También aborda sus desfiles como propuestas narrativas y la extensión de su identidad creativa desde la moda masculina hasta la femenina.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Thom Browne | Colección Leyendas de la Moda | Libro LXV cuenta con una edición en tapa dura de 128 páginas en castellano. Su presentación física permite incorporarlo a una colección de libros sobre moda, conservarlo en una estantería y consultarlo sin necesidad de dispositivos electrónicos.",
+      "texto": "La tapa dura reúne la trayectoria del diseñador en 128 páginas y ofrece una edición física publicada por RBA Coleccionables. Es la alternativa disponible para quien quiere conservar el volumen dentro de una colección dedicada a figuras de la moda.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emilio Pucci | Colección Leyendas de la Moda | Libro LXVI comparte con Thom Browne | Colección Leyendas de la Moda | Libro LXV la autoría editorial de RBA Coleccionables España y su pertenencia a una serie dedicada a la moda. La diferencia está en la figura que identifica cada volumen y en su posición dentro de la colección, señalada expresamente en ambos títulos.",
+      "texto": "Donna Karan | Colección Leyendas de la Moda | Libro LX, de RBA Coleccionables España, comparte el interés por diseñadores que transformaron los códigos del vestir, aunque se centra en la elegancia práctica de la moda americana. Alberta Ferretti | Colección Leyendas de la Moda | Libro LXII, de RBA Coleccionables España, ofrece otra perspectiva de la moda italiana, frente a la experimentación con la sastrería que caracteriza a Thom Browne.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370079369"
+        "isbn-9791370079321",
+        "isbn-9791370077914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f869c255c62d722",
+  "fuente_hash": "8412864cde44f35f",
   "origen": "chatgpt-web"
 }

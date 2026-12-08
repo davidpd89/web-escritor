@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791399207729",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Algunos coleccionistas (Elba) se orienta a lectores interesados en arte y diseño, especialmente en el coleccionismo sugerido por su título. Con 128 páginas, ofrece una extensión relativamente breve dentro de los libros sobre estas materias. No corresponde a quien busca una novela de ficción romántica o una guía de cocina.",
+      "texto": "Interesa a lectores atraídos por el coleccionismo, la cultura material y los vínculos afectivos que se establecen con los objetos. Su aproximación personal y artística se distancia de las guías destinadas a tasar antigüedades o gestionar colecciones con criterios comerciales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Pierre Le-Tan examina las motivaciones personales que llevan a reunir y conservar objetos. Combina semblanzas de coleccionistas, dibujos de sus pertenencias y reflexiones sobre su propia experiencia para abordar el deseo de posesión, la memoria y la identidad.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Algunos coleccionistas (Elba) se publica en tapa blanda y reúne 128 páginas en castellano. Esta presentación permite manejar el volumen con una cubierta flexible y guardarlo sin el espacio adicional que suele exigir una encuadernación rígida. La edición pertenece a Elba.",
+      "texto": "La tapa blanda reúne 128 páginas en castellano y permite consultar directamente los dibujos que acompañan las semblanzas. La extensión y la organización en retratos de coleccionistas favorecen una lectura repartida en sesiones cortas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor y arte: Protoestética, de Ellen Dissanayake, ofrece otro punto de entrada a la relación entre las personas y el arte desde una perspectiva estética. Pierre Le-Tan centra su atención en casos particulares de coleccionismo y en el significado personal que adquieren los objetos acumulados.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419243560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1095d1b9e190a2d1",
+  "fuente_hash": "755fec641a822868",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791387873127",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "33 islas: Un periplo mediterráneo. De Marettimo a Venecia. se dirige a lectores interesados en viajes, territorios mediterráneos y ensayo. Su enfoque geográfico se aleja de las novelas de aventuras y de los manuales de planificación turística.",
+      "texto": "Encaja con lectores interesados en la navegación, las culturas mediterráneas y las consecuencias del turismo sobre las poblaciones locales. Su perspectiva social lo aleja de las guías destinadas a organizar vacaciones o seleccionar lugares que visitar.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de viajes que combina navegación y observación social. Es el segundo volumen del recorrido de Lucio Bellomo, quien conversa con jóvenes isleños para conocer sus razones para emigrar, regresar o permanecer en sus comunidades.",
+      "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "33 islas: Un periplo mediterráneo. De Marettimo a Venecia. está editado en tapa blanda y reúne 280 páginas en castellano. Su presentación en papel permite consultar el recorrido mediterráneo y regresar a las partes dedicadas a distintos lugares.",
+      "texto": "La edición en tapa blanda reúne 280 páginas en un volumen físico. Permite consultar pasajes sobre diferentes islas, señalar las etapas del recorrido y retomar la lectura durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y proyecto de navegación con 33 islas: Un periplo mediterráneo. De Ústica a San Pietro. Ambos títulos identifican recorridos insulares diferentes, mientras que este segundo volumen aborda las comunidades del sur y del este del Mediterráneo recorrido por Lucio Bellomo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387873103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0993e9fddd919ea",
+  "fuente_hash": "75f6825821394c16",
   "origen": "chatgpt-web"
 }

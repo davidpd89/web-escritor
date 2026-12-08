@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan una combinación de romance, misterio y aventuras en una misma obra. Sus 872 páginas reúnen dos títulos bajo el nombre de Universidad Sorrowsong, por lo que no está planteado como una lectura breve.",
+      "texto": "Encaja con lectores juveniles interesados en el romance dark academia, los secretos familiares y las relaciones marcadas por la desconfianza. Las amenazas, el acoso y las sospechas de asesinato lo alejan de las historias románticas centradas exclusivamente en conflictos sentimentales cotidianos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La bilogía combina suspense universitario y romance mediante una relación que enfrenta los sentimientos con la búsqueda de justicia. La investigación familiar y las amenazas externas condicionan las decisiones de los protagonistas, cuya confianza mutua constituye uno de los conflictos centrales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne Nightshade y Daybreak en un estuche de 872 páginas, con ambos títulos en una misma edición física. Es el formato disponible para quien quiera conservar los dos libros juntos en papel.",
+      "texto": "El estuche en tapa blanda reúne Nightshade y Daybreak, con una extensión conjunta de 872 páginas. Permite disponer de la bilogía completa en una sola compra y conservar ambos títulos juntos, tanto para colección personal como para regalo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nightshade (Universidad Sorrowsong, 1): Edición limitada a precio especial (Colección Especial) permite comparar esta edición conjunta con el primer título identificado individualmente, ambos de Autumn Woods. Universidad Sorrowsong 2. Daybreak, también de Autumn Woods, ofrece el punto de comparación con el segundo título que aparece en el estuche.",
+      "texto": "Universidad Sorrowsong 1. Nightshade: Edición con cantos tintados (Ficción) y Universidad Sorrowsong 2. Daybreak pertenecen a la misma bilogía de Autumn Woods. El estuche reúne las dos novelas, mientras que las ediciones individuales permiten adquirir cada entrega por separado y elegir la presentación con cantos tintados para la primera.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408331681",
+        "isbn-9788408313052",
         "isbn-9788408324485"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2499585d16f7b44e",
+  "fuente_hash": "db1615d57e1facaf",
   "origen": "chatgpt-web"
 }

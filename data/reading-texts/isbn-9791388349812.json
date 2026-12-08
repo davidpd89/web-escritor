@@ -1,39 +1,42 @@
 {
   "id": "isbn-9791388349812",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la cultura de paz, los derechos humanos y la investigación académica. Su planteamiento colectivo encaja con quienes buscan estudiar estas cuestiones desde el trabajo de grupos de investigación, más que con quienes prefieren una narración de ficción.",
+      "texto": "Se orienta a estudiantes universitarios, investigadores y lectores interesados en los derechos humanos desde una perspectiva académica. Su planteamiento colectivo resulta más próximo al estudio de cuestiones sociales que a una introducción divulgativa sobre convivencia cotidiana.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda los desafíos actuales relacionados con la cultura de paz y los derechos humanos. El enfoque se presenta como un trabajo colaborativo de cuerpos académicos y grupos de investigación conectados en red, por lo que sitúa ambas cuestiones dentro de una actividad de estudio compartida.",
+      "modulo": "encaje_documentado",
+      "texto": "Presenta un enfoque académico sobre los problemas contemporáneos relacionados con la paz y los derechos fundamentales. La participación de grupos investigadores y la autoría compartida sitúan el libro dentro de la producción ensayística basada en la colaboración entre especialistas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 284 páginas de la obra en un volumen físico. Este formato permite consultar y marcar pasajes durante el estudio, además de volver a apartados concretos sin depender de un dispositivo electrónico.",
+      "texto": "Sus 284 páginas en tapa blanda permiten incorporar el volumen a una bibliografía universitaria de consulta física. El soporte en papel facilita señalar aportaciones de interés, preparar notas de lectura y recuperar contenidos durante el estudio de los derechos humanos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estado de derecho, función jurisdiccional y administración pública en México comparte el interés por cuestiones institucionales y jurídicas, pero concentra su título en el funcionamiento del Estado y la administración pública. Esta obra desplaza el foco hacia la cultura de paz y los derechos humanos mediante una colaboración entre grupos académicos.",
+      "texto": "Comparte con Estado de derecho, función jurisdiccional y administración pública en México la autoría colectiva y la participación de Dante Jaime Haro Reyes. Ambos títulos abordan cuestiones relacionadas con el ámbito jurídico, aunque uno se centra en la convivencia pacífica y los derechos humanos, mientras el otro estudia las instituciones judiciales y administrativas mexicanas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388349805"
@@ -42,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bdee1bb549986ad",
+  "fuente_hash": "6894743b0ddf6d47",
   "origen": "chatgpt-web"
 }

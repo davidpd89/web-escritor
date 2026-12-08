@@ -1,45 +1,49 @@
 {
   "id": "isbn-9788466394604",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El genio griego: Ilíada o el poema de la fuerza y otros textos (Contemporánea | Narrativa), de Simone Weil, se dirige a lectores interesados en la reflexión sobre la tradición griega, la fuerza y los textos de carácter ensayístico. Sus 168 páginas reúnen un título principal y otros textos. No responde a la búsqueda de una novela de ficción centrada en una trama continuada.",
+      "texto": "Encaja con lectores interesados en la filosofía moral y en la interpretación de la literatura clásica desde cuestiones éticas. No responde a la búsqueda de una narración mitológica convencional, pues utiliza los textos antiguos como punto de partida para reflexionar sobre la condición humana.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la vulnerabilidad humana frente al poder, la violencia y el destino mediante una interpretación filosófica de la cultura griega. Simone Weil relaciona la literatura, el pensamiento y la ciencia antiguos con cuestiones como la justicia y el significado de la fuerza.",
+      "evidencias": [
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y Kindle, con 168 páginas en su edición impresa de Penguin Bolsillo. La tapa blanda permite conservar y consultar los textos en papel; Kindle ofrece una alternativa para leerlos en formato digital. La edición física se presenta como libro de bolsillo en castellano.",
+      "texto": "La edición de bolsillo en tapa blanda reúne 168 páginas y facilita el transporte de la antología para consultas y relecturas. Kindle permite ajustar el tamaño de letra y realizar búsquedas dentro del texto durante la lectura de los ensayos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es La Ilíada o el poema de la fuerza: Seguido de No empecemos otra vez la guerra de Troya (ENSAYO), también de Simone Weil, porque ambos títulos incluyen la reflexión sobre la fuerza vinculada a la Ilíada. El genio griego: Ilíada o el poema de la fuerza y otros textos (Contemporánea | Narrativa) anuncia otros textos, mientras que la obra afín identifica expresamente el escrito que acompaña al principal. Curso de Filosofía: Le Puy 1931-1932 (fuera de colección), de la misma autora, desplaza el foco hacia la enseñanza filosófica.",
+      "texto": "Esenciales comparte autoría con esta antología, pero ofrece una perspectiva más amplia del pensamiento de Simone Weil. La diferencia reside en el alcance de ambas selecciones: una presenta una panorámica de sus escritos y la otra concentra la reflexión en la cultura griega y el problema de la fuerza.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399203035",
-        "isbn-9788425453366"
+        "isbn-9788430629138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13dd30072e606bbd",
+  "fuente_hash": "da52101e2986e352",
   "origen": "chatgpt-web"
 }

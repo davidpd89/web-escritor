@@ -4,29 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mata a todos los magos: 1 (Las cuentas del bárbaro) encaja con lectores que buscan fantasía en una extensión de 176 páginas. La obra de Jedediah Berry se aparta de los géneros realistas y de las novelas especialmente largas; el título la identifica como el n.º 1 de Las cuentas del bárbaro.",
+      "texto": "Mata a todos los magos: 1 (Las cuentas del bárbaro) encaja con lectores de fantasía que buscan brujería, espadas, venganzas y conflictos entre personajes de mundos imaginarios. Su protagonista es un bárbaro enfrentado a los magos de un imperio, por lo que la propuesta se aleja de la fantasía infantil centrada en protagonistas escolares o aventuras familiares.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina fantasía de espada y brujería con una trama de venganza que introduce al protagonista en los círculos de poder del imperio. Gotchimus debe desenvolverse entre conspiraciones, dioses olvidados y reuniones de la alta sociedad, un entorno que contrasta con su identidad de guerrero y su enfrentamiento con los magos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mata a todos los magos: 1 (Las cuentas del bárbaro) está disponible en tapa dura, con 176 páginas en castellano. La edición de Lubre reúne una extensión relativamente breve en un volumen de cubierta rígida, una opción física tanto para conservar en la estantería como para regalar.",
+      "texto": "La tapa dura reúne sus 176 páginas en una edición física de cubierta rígida. Es la opción disponible para quienes prefieren conservar el ejemplar en papel y tenerlo junto al resto de sus libros de fantasía.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena) comparte la presencia de la magia y las aventuras, pero se orienta al público middle grade y al humor. Mata a todos los magos: 1 (Las cuentas del bárbaro) presenta una fantasía de espada y brujería protagonizada por un guerrero adulto envuelto en una venganza contra los magos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab2858ec04a9ed36",
+  "fuente_hash": "9a8eab7401e794d9",
   "origen": "chatgpt-web"
 }

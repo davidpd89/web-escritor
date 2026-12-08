@@ -4,26 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La orfandad del centinela: 43 (Ultramarinos) está dirigida a lectores adultos que buscan poesía contemporánea en formato libro. Su clasificación poética la distingue de la narrativa en prosa y de los ensayos dedicados al análisis literario.",
+      "texto": "La orfandad del centinela encaja con lectores adultos interesados en la poesía contemporánea y en las obras que combinan distintos registros literarios. Sus textos alternan composiciones poéticas y prosa, por lo que no responde al formato de un poemario exclusivamente lírico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La orfandad del centinela combina poesía y prosa alrededor de quince personajes de apariencia ficticia. Jesús Miranda construye una propuesta literaria que explora la identidad, la multiplicidad de voces y la relación entre creación y expresión personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La orfandad del centinela: 43 (Ultramarinos) se publica en tapa blanda y tiene 216 páginas. El formato impreso permite leer los textos de forma pausada, regresar a páginas concretas y conservar el volumen dentro de una colección de poesía.",
+      "texto": "La tapa blanda reúne sus 216 páginas en un volumen físico de lectura y consulta. Es el único formato disponible para esta edición de La orfandad del centinela, publicada por Ultramarinos Editorial.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con La orfandad del centinela su vinculación directa con la poesía. También puede compararse con 12 sones para 12 poetas, de Anthony Geist, Paco Díez, aunque este último presenta una autoría compartida, frente a la obra de Jesús Miranda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "683df50709cdf635",
+  "fuente_hash": "388ddb4e616cfe64",
   "origen": "chatgpt-web"
 }

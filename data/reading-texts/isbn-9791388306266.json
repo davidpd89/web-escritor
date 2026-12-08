@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer la trayectoria personal de escritores mediante biografías breves acompañadas de ilustraciones. Su estructura de retratos independientes responde mejor a ese interés que a la búsqueda de una biografía extensa dedicada a una sola figura literaria.",
+      "texto": "Encaja con lectores interesados en las vidas de escritores y en las biografías de extensión reducida acompañadas de ilustraciones. Su estructura de retratos independientes se aparta de las biografías exhaustivas dedicadas a una sola figura literaria.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición de Nórdica Libros reúne en 352 páginas diez biografías literarias escritas por Jesús Marchamalo e ilustradas por Antonio Santos. Publicada en septiembre de 2026, incorpora un prólogo de Luis Landero y presenta conjuntamente unos retratos concebidos originalmente como pequeños libros.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda la dimensión humana de distintas figuras de la literatura mediante retratos biográficos condensados. Combina la escritura de Jesús Marchamalo con los grabados de Antonio Santos, de manera que la aproximación a cada escritor tiene un componente textual y otro visual.",
+      "modulo": "esta_edicion",
+      "texto": "La edición reúne diez semblanzas biográficas que combinan los textos de Jesús Marchamalo con las ilustraciones de Antonio Santos. Incorpora un prólogo firmado por Luis Landero y concentra los retratos en un volumen de 352 páginas.",
       "evidencias": [
         "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda las trayectorias personales de figuras literarias mediante una aproximación biográfica breve e ilustrada. El enfoque busca caracterizar a cada escritor a través de una selección de episodios y rasgos personales, con el apoyo visual de los grabados.",
+      "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar por separado las distintas biografías reunidas en sus 352 páginas. El formato impreso facilita alternar la lectura de los textos con la observación de los grabados que acompañan cada retrato.",
+      "texto": "La tapa blanda concentra las biografías ilustradas en un volumen de 352 páginas. Su organización en retratos permite realizar lecturas independientes y volver a consultar cada semblanza junto con sus grabados.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -40,14 +38,14 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 200 de psa el interés por retratar vidas reales desde una perspectiva personal. Mientras Jesús Marchamalo reúne semblanzas de diferentes escritores, Javier Marquina centra su relato en la enfermedad de su padre y en el deterioro que experimenta durante años.",
+      "texto": "Comparte con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) el planteamiento de reunir varias figuras en una misma obra. Se diferencia por su especialización en personalidades literarias y por combinar semblanzas biográficas con grabados, frente al enfoque infantil del otro título.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467985665"
+        "isbn-9788427215023"
       ]
     }
   ],

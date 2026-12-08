@@ -4,26 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Secretos y mentiras: Crónica sentimental de la Transición (Espasa Periodismo) se dirige a lectores interesados en la Transición desde una perspectiva política, memorialística y personal. Su orientación hacia la crónica y el ensayo lo separa de las novelas históricas que reconstruyen acontecimientos mediante personajes ficticios.",
+      "texto": "Secretos y mentiras: Crónica sentimental de la Transición (Espasa Periodismo) encaja con lectores adultos interesados en la historia reciente de España, el periodismo y los testimonios personales. Su enfoque combina recuerdos, relaciones con protagonistas políticos y vivencias de una generación, por lo que se aleja de quienes buscan una exposición exclusivamente cronológica o una novela histórica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda la Transición española desde los recuerdos y las confidencias reunidos por una periodista durante cinco décadas. Nativel Preciado reconstruye relaciones con políticos, intelectuales, mujeres destacadas y otras figuras de la época, vinculando sus experiencias personales con la evolución de la democracia y sus desafíos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Secretos y mentiras: Crónica sentimental de la Transición (Espasa Periodismo) puede leerse en tapa blanda o en Kindle. La edición física de Editorial Espasa tiene 312 páginas y permite conservar el volumen en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro. Ambas opciones responden a hábitos de lectura distintos.",
+      "texto": "La tapa blanda reúne las 312 páginas en un ejemplar físico manejable para leer y consultar sus testimonios. Kindle permite acceder a Secretos y mentiras: Crónica sentimental de la Transición (Espasa Periodismo) desde dispositivos electrónicos, sin transportar el volumen impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memoria de la Dictadura y de la Transición. 2ª edición: 6 (Instituto de Estudios de la Democracia), de José Miguel Ortí Bordás, comparte con Secretos y mentiras: Crónica sentimental de la Transición (Espasa Periodismo) el interés por la memoria histórica de España y el periodo de la Transición. Se diferencian en el enfoque: Nativel Preciado parte de sus experiencias periodísticas y confidencias personales, mientras que el otro título sitúa su atención en la memoria de la Dictadura y la Transición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387860738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9928b277ebe939bb",
+  "fuente_hash": "9bca57c0a7200684",
   "origen": "chatgpt-web"
 }

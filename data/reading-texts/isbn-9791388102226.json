@@ -1,44 +1,52 @@
 {
   "id": "isbn-9791388102226",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inuyasha nº 25/30 (Manga Shonen) se dirige a lectores de manga juvenil que siguen la obra de Rumiko Takahashi. El título lo identifica como el n.º 25 de 30, por lo que resulta menos adecuado para quien busca comenzar una colección desde su primera entrega.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 352 páginas en castellano publicadas por Planeta Cómic. Permite conservar este volumen junto a los demás de la colección y consultar sus páginas en papel.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Inuyasha nº 26/30 (Manga Shonen) es la comparación más directa porque pertenece a la misma colección de Rumiko Takahashi y su título indica el número siguiente. MAO nº 11 comparte autora y formato de manga seriado, pero presenta una investigación sobre un asesino misterioso en lugar de continuar la colección Inuyasha.",
+      "texto": "Inuyasha nº 25/30 (Manga Shonen), de Rumiko Takahashi, se dirige a lectores juveniles interesados en el manga de fantasía y aventuras, con amenazas sobrenaturales y vínculos entre personajes. La trama incluye sacrificios, sentimientos enfrentados y una misión individual de Kagome; el título identifica el volumen como el n.º 25 de una colección de 30.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Inuyasha nº 25/30 (Manga Shonen) desarrolla una misión centrada en Kagome, que debe conseguir un objeto capaz de ayudar a Kikyo frente a una amenaza sobrenatural. Mientras sus compañeros permanecen atrapados y Kikyo está gravemente herida, la protagonista afronta una prueba en el Monte Azusa, con Naraku como responsable de una nueva amenaza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Inuyasha nº 25/30 (Manga Shonen) se publica en tapa blanda y tiene 352 páginas. El formato físico permite conservar el volumen como parte de la colección y leer sus páginas ilustradas en papel; el título lo identifica como el n.º 25 de una serie de 30 entregas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inuyasha nº 26/30 (Manga Shonen), de Rumiko Takahashi, comparte con Inuyasha nº 25/30 (Manga Shonen) la autoría, la serie y el formato manga. Este volumen sitúa a Kagome en una misión para ayudar a Kikyo, mientras que el siguiente centra su planteamiento en lo que hará Sesshomaru para salvar a Rin.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388103728",
-        "isbn-9791388103612"
+        "isbn-9791388103728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6a676572a5eb0ec",
+  "fuente_hash": "0d0f878966242288",
   "origen": "chatgpt-web"
 }

@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de Navidad (Otras Latitudes) encaja con lectores de clásicos y narrativa juvenil que buscan relatos vinculados a la Navidad. Reúne textos atribuidos a Nikolái Gógol, E.t.a. Hoffmann y Dylan Thomas, por lo que se aleja de la lectura de una novela centrada en un único autor.",
+      "texto": "Está dirigido a lectores de literatura clásica que buscan cuentos ambientados en las celebraciones navideñas. Su composición permite recuperar el hábito de leer mediante historias independientes, aunque no responde a quien busca una novela navideña con personajes recurrentes y una trama continua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen reúne cinco cuentos clásicos vinculados por la temática navideña, pero escritos por autores diferentes. Incluye Nochebuena, Cascanueces y El regalo de Reyes, entre otros textos, lo que permite abordar una misma celebración desde distintas voces literarias sin seguir una narración común.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos de Navidad (Otras Latitudes) se ofrece en tapa dura y Kindle, dos opciones para sus 256 páginas. La tapa dura de Nórdica Libros permite conservarlo como volumen físico o regalarlo; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "texto": "La tapa dura de 256 páginas responde al uso como regalo navideño o volumen destinado a conservarse y releerse cada temporada. La edición Kindle permite llevar la antología en un dispositivo móvil y ajustar el tamaño de letra durante la lectura de cada cuento.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Navidad (Otras Latitudes) y Las almas muertas comparten la autoría de Nikolái Gógol, aunque el primero reúne también a E.t.a. Hoffmann y Dylan Thomas. Frente a la obra individual Las almas muertas, Cuentos de Navidad (Otras Latitudes) propone una selección de relatos de distintos escritores con un vínculo navideño.",
+      "texto": "Cuentos completos: 386 (Voces / Literatura) comparte con esta antología la presencia de Nikolái Gógol, pero concentra la lectura en su producción cuentística. Las almas muertas presenta otra faceta del mismo escritor mediante una trama centrada en una operación comercial insólita, frente a la selección de historias navideñas de diferentes autores.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788483933824",
         "isbn-9788410180604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0fd1ef0a3027f8a8",
+  "fuente_hash": "7fa93afadf1bf932",
   "origen": "chatgpt-web"
 }

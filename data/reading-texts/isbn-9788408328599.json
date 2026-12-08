@@ -4,51 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos que buscan novelas románticas de Ana Huang y siguen los títulos de la Serie Pecados. El título identifica esta entrega como la n.º 3; no responde a quien busca una novela independiente de otro género.",
+      "texto": "Encaja con lectores de romance adulto interesados en las segundas oportunidades sentimentales y las crisis matrimoniales provocadas por la ambición profesional. Se distancia de las historias centradas en el primer enamoramiento o en parejas que todavía están construyendo su relación.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La tercera entrega de la serie Pecados plantea un romance de segundas oportunidades dentro de un matrimonio deteriorado. El conflicto enfrenta la búsqueda de éxito económico de Dominic Davenport con la decisión de Alessandra Davenport de abandonar una relación en la que se siente relegada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Booket se presenta como una tirada limitada a precio especial dentro de la Colección Especial. Publicada el 11 de noviembre de 2026, reúne 368 páginas en tapa dura y está escrita en castellano.",
+      "texto": "Booket incorpora la tercera entrega de la serie Pecados a su Colección Especial mediante una edición limitada en tapa dura. El volumen contiene 368 páginas en castellano y fue publicado el 11 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción de compra recogida para este título de Ana Huang. Sus 368 páginas forman un volumen físico que puede conservarse en una colección de la Serie Pecados y utilizarse como regalo.",
+      "texto": "La encuadernación en tapa dura está orientada a quienes desean conservar las entregas de la serie Pecados en formato físico. Sus 368 páginas permiten repartir la lectura en varias sesiones sin manejar un volumen de gran extensión.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pecados 6. Rey de la gula. Edición Especial: Edición especial con cantos tintados (Ficción) comparte autoría y serie con este libro, aunque el título lo identifica como la entrega 6 frente a la 3. Rey de la IRA / King of Wrath: 1 (Pecados) pertenece también a la obra de Ana Huang, pero figura como entrega 1.",
+      "texto": "Rey de la IRA / King of Wrath: 1 (Pecados) comparte autora y pertenece a la misma serie, pero su título lo identifica como el n.º 1. Dioses del juego 3. The Keeper también está escrito por Ana Huang y traslada el romance al ámbito deportivo, frente al conflicto matrimonial ligado a la ambición económica de esta novela.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408324706",
+        "isbn-9788408330783",
         "isbn-9786073947930"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e74dec4b61959d75",
+  "fuente_hash": "ad9642699a85a856",
   "origen": "chatgpt-web"
 }

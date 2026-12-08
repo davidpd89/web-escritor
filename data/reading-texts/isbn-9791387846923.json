@@ -1,21 +1,31 @@
 {
   "id": "isbn-9791387846923",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Curso de Literatura inglesa y norteamericana: Universidad de Mar del Plata, 1966 está dirigido a lectores interesados en la literatura y en el estudio de las tradiciones literarias inglesa y norteamericana. Su planteamiento de curso académico lo diferencia de quienes buscan principalmente una colección de relatos o una novela de ficción.",
+      "texto": "Se dirige a lectores adultos interesados en la literatura inglesa y norteamericana, especialmente a quienes disfrutan de las explicaciones literarias y el análisis de autores y obras. Su origen universitario y su enfoque docente lo sitúan lejos de una antología de relatos o de una introducción infantil a la lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Curso de Literatura inglesa y norteamericana: Universidad de Mar del Plata, 1966 recoge las clases de Jorge Luis Borges sobre autores y obras de esas dos tradiciones literarias. El recorrido combina referencias a textos y contextos con una perspectiva personal y didáctica, conservando el registro de las explicaciones impartidas en el aula.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 368 páginas en un volumen físico para una lectura continuada y consulta; Kindle permite acceder al texto desde un dispositivo electrónico. El audiolibro añade la posibilidad de escucharlo, por lo que la elección depende de si se prefiere leer en papel, en pantalla o escuchar.",
+      "texto": "La tapa blanda concentra sus 368 páginas en un volumen físico para consultar las clases y volver sobre las referencias literarias. Kindle facilita la lectura desde un dispositivo electrónico, mientras que el audiolibro permite escuchar el contenido sin depender de la lectura en pantalla o papel.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "formato_edicion"
@@ -23,19 +33,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Curso de Literatura inglesa y norteamericana: Universidad de Mar del Plata, 1966 comparte autor con Textos recobrados 1956-1986, ambos de Jorge Luis Borges. El primero identifica un curso dedicado a las tradiciones literarias inglesa y norteamericana, mientras que el segundo delimita su contenido mediante un periodo concreto de textos del escritor argentino.",
+      "texto": "Conferencias reunidas: 1960-1985 (Hispánica), de Jorge Luis Borges, comparte la presencia de su voz y su pensamiento en un formato basado en intervenciones orales. La diferencia está en el contenido: Curso de Literatura inglesa y norteamericana: Universidad de Mar del Plata, 1966 se concentra en las clases de literatura impartidas en la universidad. El aprendizaje del escritor (Ensayo), del mismo autor, permite comparar ese enfoque docente con una aproximación centrada en el oficio de escribir.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388364068"
+        "isbn-9791387846640",
+        "isbn-9788426431714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bca5792916dc568",
+  "fuente_hash": "29d87fc646277fe8",
   "origen": "chatgpt-web"
 }

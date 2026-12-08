@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hate Me, Take Me. Amor a ciegas (Ediciones B), de Laura Bishop, se dirige a lectores que buscan ficción romántica. Sus 440 páginas permiten dedicar varias sesiones a la lectura, mientras que quienes prefieren otros géneros, como la fantasía o la narrativa empresarial, encontrarán aquí una propuesta de otro tipo.",
+      "texto": "Encaja con lectores adultos interesados en romances de segundas oportunidades, identidades ocultas y relaciones marcadas por la desconfianza. Se aleja de las historias sentimentales ligeras en las que el conflicto amoroso surge sin una ruptura previa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una comedia romántica oscura que combina el reencuentro sentimental con el misterio de una identidad encubierta. El conflicto gira alrededor de una aplicación de citas que utiliza inteligencia artificial y de la desigualdad de información entre los protagonistas, pues uno conoce el pasado que la otra ignora de su supuesto nuevo pretendiente.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hate Me, Take Me. Amor a ciegas (Ediciones B) ofrece tres posibilidades: tapa blanda, Kindle y audiolibro. La edición impresa reúne sus 440 páginas en un volumen físico; Kindle permite llevar la lectura en formato digital y el audiolibro ofrece la alternativa de escucharla.",
+      "texto": "La tapa blanda contiene 440 páginas y permite disponer de la novela en papel sin recurrir a una encuadernación rígida. Kindle facilita repartir la lectura en sesiones breves desde el móvil o un lector electrónico. El audiolibro permite seguir la historia durante desplazamientos o actividades cotidianas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "9 de noviembre (Bestseller), de Colleen Hoover, comparte el protagonismo de una relación sentimental, aunque parte del encuentro entre un escritor y su musa. Laura Bishop construye el romance alrededor de un matrimonio roto y una identidad encubierta. 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, ofrece en cambio varias historias amorosas vinculadas a las fiestas navideñas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26aeb50ce7583dfb",
+  "fuente_hash": "f532aa0058ed4d75",
   "origen": "chatgpt-web"
 }

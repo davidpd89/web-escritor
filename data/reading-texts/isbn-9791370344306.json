@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buenas noches, osito está dirigido al público infantil y se presenta como un libro de cartón de 10 páginas. Por su extensión y presentación física, encaja con momentos breves de lectura compartida; no responde a la búsqueda de una historia larga destinada a lectores autónomos.",
+      "texto": "Buenas noches, osito, de Susaeta Ediciones, está dirigido a los primeros lectores y a quienes comparten con un adulto los momentos previos al sueño. Su propuesta gira alrededor de una rutina nocturna y de la interacción con un interruptor, por lo que se diferencia de los cuentos infantiles centrados únicamente en seguir una narración.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Buenas noches, osito puede incorporarse a una rutina de lectura breve antes de dormir, siguiendo el tema que anuncia su título. Sus 10 páginas permiten recorrer el libro en una sesión corta, mientras que la encuadernación de cartón facilita pasar las hojas durante una lectura compartida.",
+      "texto": "El libro convierte cada página en una pequeña interacción: el lector pulsa un interruptor para encender o apagar la luz mientras acompaña a Osito durante la noche. La manipulación del interruptor forma parte de la actividad de lectura y relaciona el relato con una rutina antes de dormir.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Buenas noches, osito es un libro de cartón presentado en tapa dura, con 10 páginas. Su estructura física está pensada para manejarse como un objeto de lectura infantil y permite mantenerlo abierto durante la lectura acompañada, sin depender de una pantalla.",
+      "texto": "La tapa dura presenta una edición de cartón de 10 páginas, con una estructura física pensada para manipular sus elementos interactivos. Es el formato disponible de esta edición de Susaeta Ediciones, publicada en castellano, y concentra la experiencia de lectura en un volumen breve.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales también pertenece a Susaeta Ediciones y presenta seis cuentos ilustrados protagonizados por animales, frente al planteamiento breve de Buenas noches, osito. Aprende a contar animales combina personajes animales con el aprendizaje de los números del 1 al 10, por lo que su objetivo es distinto del tema nocturno que anuncia Buenas noches, osito.",
+      "texto": "A rodar, de Susaeta Ediciones, comparte la autoría editorial y el planteamiento de libro infantil. Buenas noches, osito incorpora una actividad relacionada con encender y apagar una luz durante la rutina nocturna, mientras que Aprende a contar animales, también de Susaeta Ediciones, introduce el aprendizaje de los números del 1 al 10 mediante animales.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370344283",
         "isbn-9791370341589",
         "isbn-9791370341176"
       ]
@@ -48,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61c1abf370757a61",
+  "fuente_hash": "6c83421e3b11eb1d",
   "origen": "chatgpt-web"
 }

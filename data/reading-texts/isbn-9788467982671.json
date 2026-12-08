@@ -4,27 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sombra de la grulla dorada se dirige a lectores que buscan obras de terror en castellano. Sus 112 páginas ofrecen una extensión relativamente breve, menos ajustada a quien prefiera una novela larga o una lectura centrada en aventuras infantiles.",
+      "texto": "La sombra de la grulla dorada encaja con lectores de cómic interesados en el terror paranormal, las investigaciones misteriosas y los secretos familiares. Su planteamiento reúne una investigación de la AIDP y una sociedad hermética, por lo que no responde al perfil de quien busca una aventura ligera o una historia de humor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra combina investigación paranormal y misterio familiar a través de un caso ambientado en los años sesenta. La agente Sue Xiang debe reconstruir la historia de la Sociedad de la Grulla Dorada y enfrentarse a los secretos vinculados con su propia familia, en una trama desarrollada a través del tiempo.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sombra de la grulla dorada está disponible en tapa blanda, con 112 páginas. La edición de Norma Editorial reúne el contenido en un volumen físico de extensión breve, adecuado para llevarlo consigo o leerlo en varias sesiones cortas.",
+      "texto": "La tapa blanda concentra sus 112 páginas en una edición física de extensión contenida. Es un volumen manejable para leer la historia en papel y conservarla junto a otros cómics de Mike Mignola; es el único formato disponible para este título.",
+      "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aidp integral vol.6 (Nuevo p.V.P), de Mike Mignola, John Arcudi y Guy Davis, comparte con La sombra de la grulla dorada el universo de la AIDP y la autoría de Mike Mignola. La serpiente en el jardín: ED Grey y la última batalla por Inglaterra, de Mike Mignola, permite comparar otra obra de este autor, aunque su título plantea un contexto diferente al misterio familiar de Sue Xiang.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467982909",
+        "isbn-9788467964448"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "085f8ec39216571d",
+  "fuente_hash": "f3583615048d7a56",
   "origen": "chatgpt-web"
 }

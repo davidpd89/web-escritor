@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un pájaro herido (Andanzas), de Aki Shimazaki, encaja con lectores de narrativa contemporánea que buscan una novela de extensión breve. Sus 160 páginas permiten distinguirla de obras considerablemente más largas. No responde a la búsqueda de un ensayo, un manual práctico o una novela de fantasía.",
+      "texto": "Se dirige a lectores interesados en las relaciones familiares, la adolescencia y las decisiones que acompañan el paso a la edad adulta. Su conflicto es principalmente emocional, alejado de las historias centradas en la acción o la resolución de enigmas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela contemporánea de formación personal y exploración de los afectos familiares. El cuidado de un gorrión herido acompaña las dudas de Suzuko sobre su futuro y sus sentimientos hacia su hermanastro.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un pájaro herido (Andanzas) puede leerse en tapa blanda o Kindle, y también está disponible como audiolibro. La edición física reúne 160 páginas en un volumen manejable; Kindle permite llevar la lectura en el móvil o un lector electrónico sin cargar con el libro. El audiolibro ofrece la alternativa de escucharlo durante desplazamientos u otras actividades.",
+      "texto": "La edición en tapa blanda reúne 160 páginas en un volumen físico de extensión reducida. Kindle permite leer la obra en dispositivos electrónicos, mientras que el audiolibro ofrece acceso a la narración mediante la escucha.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viejo escritorio (Andanzas) y Luna llena (Andanzas) comparten autora con Un pájaro herido (Andanzas). En esta obra de Aki Shimazaki, el conflicto particular nace de las incertidumbres de una adolescente ante su futuro y sus relaciones familiares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411077521",
+        "isbn-9788411070713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5510aa2fd725371",
+  "fuente_hash": "d4e13383f6ad614b",
   "origen": "chatgpt-web"
 }

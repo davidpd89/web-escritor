@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elsa. La huella de Oesterheld (Sillón Orejero) se orienta a lectores de cómic y novela gráfica interesados en contenidos históricos. La combinación de historia y narración gráfica lo diferencia de una novela escrita únicamente en prosa o de un manual de historia convencional.",
+      "texto": "Encaja con lectores interesados en la memoria histórica, los derechos humanos y las biografías narradas mediante viñetas. Su tratamiento de las desapariciones familiares y la violencia política lo aleja del cómic concebido únicamente como entretenimiento ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la memoria familiar, la represión política y la búsqueda de justicia desde una perspectiva testimonial. La reconstrucción gráfica parte de una entrevista realizada a Elsa Sánchez en 2003 y relaciona su experiencia personal con la historia argentina y la defensa de los derechos humanos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elsa. La huella de Oesterheld (Sillón Orejero) se publica en tapa dura, con 136 páginas en castellano. La encuadernación rígida protege las páginas durante las consultas y facilita conservar esta obra gráfica de Javier Mora e IÑAKET en una colección física.",
+      "texto": "La tapa dura proporciona una encuadernación rígida para conservar las 136 páginas de esta novela gráfica. El ejemplar físico permite detenerse en las viñetas y regresar a las secuencias visuales durante la lectura del testimonio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Anne Frank (pack con: Diario de Anne Frank | Dónde está Anne Frank) (Best Seller | Ficción) ofrece otro punto de entrada a la memoria personal mediante el formato de diario. La obra de Javier Mora e IÑAKET se diferencia por reconstruir una experiencia familiar mediante dibujos y un testimonio recogido en una entrevista.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466374217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b0664d757270965",
+  "fuente_hash": "c8e050f0a30b215e",
   "origen": "chatgpt-web"
 }

@@ -1,38 +1,41 @@
 {
   "id": "isbn-9788410312548",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la atención sanitaria de personas con vejiga hiperactiva. Por su asunto clínico específico y sus 50 páginas, responde a una búsqueda centrada en esta condición, no a quien pretende una panorámica general de la salud.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El asunto central es la atención a pacientes con vejiga hiperactiva, abordada desde una perspectiva sanitaria. La obra delimita su campo a una condición concreta y al cuidado de quienes la presentan, en lugar de tratar las enfermedades urológicas en conjunto.",
+      "texto": "Por su temática sanitaria, encaja con profesionales y estudiantes interesados en la atención a personas con vejiga hiperactiva. Su concentración en una cuestión clínica concreta lo diferencia de las publicaciones dedicadas al bienestar general o al conjunto de las enfermedades urinarias.",
       "evidencias": [
         "titulo",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de carácter sanitario centrada específicamente en la atención a pacientes con vejiga hiperactiva. Su extensión de 50 páginas y su autoría colectiva corresponden a una publicación de formación especializada sobre un problema clínico delimitado.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física es un volumen grapado de 50 páginas, identificado entre los formatos disponibles como tapa blanda. Su extensión permite consultar el contenido en papel sin manejar un libro voluminoso, algo práctico para volver a cuestiones concretas relacionadas con la atención al paciente.",
+      "texto": "La edición física de tapa blanda presenta una encuadernación grapada y contiene 50 páginas en castellano. Esta configuración permite transportar el documento junto con otros materiales de formación sanitaria y realizar consultas puntuales sin manejar un manual clínico voluminoso.",
       "evidencias": [
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "idioma",
+        "categorias",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "SemergenDOC Dolor Agudo comparte el enfoque sanitario y la participación de Antonio Alcántara Montero entre sus autores. La diferencia está en el problema clínico tratado: aquel título se ocupa del dolor agudo, mientras que La atención a los pacientes con vejiga hiperactiva se concentra en una condición urológica.",
+      "texto": "Comparte con SemergenDOC Dolor Agudo la temática sanitaria especializada y la participación de Antonio Alcántara Montero entre sus autores. Ambos títulos se distinguen por su objeto de atención clínica: los pacientes con vejiga hiperactiva en el primero y el dolor agudo en el segundo.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -45,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "799f0aacceb8878a",
+  "fuente_hash": "57a5efb1c9d78a28",
   "origen": "chatgpt-web"
 }

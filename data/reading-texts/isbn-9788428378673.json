@@ -1,42 +1,47 @@
 {
   "id": "isbn-9788428378673",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad), de Mónica Suárez Martínez y Mario Corrales Álvarez, trata la programación didáctica dentro de ese ámbito formativo. Su orientación temática corresponde a lectores interesados en la organización de la enseñanza, no a quienes buscan ficción o contenidos ajenos a la formación.",
+      "texto": "Está destinado a personas que se forman para diseñar y organizar acciones de formación profesional. Su contenido responde a necesidades de planificación docente y aplicación normativa, en lugar de abordar la educación desde una perspectiva exclusivamente teórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual de formación profesional dedicado a preparar, estructurar y organizar propuestas docentes para los grados A, B y C. Incluye contenidos sobre legislación educativa, coordinación de actividades formativas y distribución de objetivos y contenidos en una planificación adaptada a cada curso.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad) está editado en tapa blanda y tiene 312 páginas. La edición de Ediciones Paraninfo permite trabajar con el volumen en papel, consultar sus páginas y mantenerlo como material físico de referencia.",
+      "texto": "El manual se presenta en tapa blanda y consta de 312 páginas. El soporte impreso permite marcar apartados, incorporar anotaciones y consultar contenidos concretos durante la preparación de programaciones didácticas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad) comparte autores y ámbito formativo con 1706 Gestión de materiales, medios y recursos didácticos (Servicios Socioculturales y a la Comunidad). El primero aborda la programación de la enseñanza y el segundo se centra en los recursos didácticos. También se relaciona con 1783 Evaluación del proceso enseñanza-aprendizaje (Servicios Socioculturales y a la Comunidad), que desplaza el foco hacia la evaluación y comparte la autoría de Mónica Suárez Martínez.",
+      "texto": "Comparte autores y ámbito profesional con 1706 Gestión de materiales, medios y recursos didácticos (Servicios Socioculturales y a la Comunidad). Ambos desarrollan certificados de competencia diferentes: este manual aborda la planificación de las acciones formativas, mientras que el otro se ocupa de los recursos empleados en la enseñanza.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788428378680",
-        "isbn-9788428378710"
+        "isbn-9788428378680"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cf67888a4868d12",
+  "fuente_hash": "c924d59ea5958bb3",
   "origen": "chatgpt-web"
 }

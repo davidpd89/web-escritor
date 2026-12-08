@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791387811679",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Septimo izquierda, de Pedro Lendinez, se sitúa en el ámbito del arte y el diseño y puede interesar a lectores que buscan publicaciones de esa temática. Con 80 páginas, se presenta como un volumen breve, distinto de los manuales extensos de formación técnica o de las novelas de gran extensión.",
+      "texto": "Encaja con lectores de teatro interesados en las relaciones de pareja, las aspiraciones profesionales y los cambios que introduce la maternidad en un proyecto compartido. Se aleja de quienes buscan conflictos de aventuras o una lectura centrada en el entretenimiento ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura dramática de carácter intimista que abarca varias décadas de convivencia. Los contrastes temporales permiten examinar las consecuencias de las decisiones personales y la pérdida de identidad vinculada a la transformación del entorno urbano.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Septimo izquierda se publica en tapa blanda, con 80 páginas en castellano y edición de Editorial Berenice. Es un volumen de extensión reducida que puede transportarse y consultarse en papel, con espacio para anotaciones personales en sus páginas.",
+      "texto": "La edición en tapa blanda contiene 80 páginas y permite abordar la obra en una sesión de lectura relativamente breve. Su extensión también facilita el transporte y la consulta durante una actividad de lectura teatral.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la escritura dramática con Adolescentes. Antología de obras breves teatrales. Mientras esta última reúne piezas breves de distintos autores, Pedro Lendinez desarrolla un conflicto familiar que se prolonga hasta la vejez de sus protagonistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bbd064f6b66821a",
+  "fuente_hash": "f465b86b1bf6c4b8",
   "origen": "chatgpt-web"
 }

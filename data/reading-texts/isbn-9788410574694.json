@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a los videojuegos clásicos, especialmente quienes disfrutan de la estética gótica y desean conocer los orígenes del género metroidvania. Aunque aborda vampiros y castillos encantados, su contenido es histórico y divulgativo, no una novela de terror.",
+      "texto": "Está dirigido a lectores interesados en la historia de los videojuegos, el terror gótico y las sagas de fantasía oscura. Su contenido estudia la evolución de Castlevania y sus personajes, por lo que no ofrece una novela de terror ni una narración independiente de la franquicia.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una lectura ilustrada sobre la historia de Castlevania desde su aparición en 1986. Examina la evolución de sus entregas, las novedades introducidas en sus mecánicas y el papel de personajes como Alucard y Simon Belmont en la identidad de la franquicia.",
+      "texto": "El volumen estudia la evolución de Castlevania desde su debut hasta sus entregas más recientes. Aborda la lucha entre los Belmont y Drácula, el desarrollo del género metroidvania, los cambios en las mecánicas y los personajes que han definido la franquicia.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 152 páginas en tapa dura están orientadas a la conservación y consulta del contenido ilustrado. Es un formato pensado para mantener en una colección física y volver a consultar las cronologías, los personajes y los cambios introducidos en los videojuegos.",
+      "texto": "La tapa dura contiene 152 páginas en una edición física que permite conservar el recorrido por la historia de Castlevania. Es la opción disponible para quien prefiera consultar el volumen en papel y mantenerlo junto a otros libros de la colección.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Half-life. La nueva generación del shooter | Colección Videojuegos Legendarios | Libro XXXVIII comparte el enfoque histórico sobre la evolución de los videojuegos. La diferencia está en las innovaciones examinadas: aquel volumen aborda la narrativa interactiva y la acción en primera persona, mientras que este estudia el terror gótico y el nacimiento del metroidvania.",
+      "texto": "Castlevania. Drácula aterroriza las consolas | Colección Videojuegos Legendarios | Libro XXXIII comparte colección con God of War Ragnarök. La acción más cinematográfica | Colección Videojuegos Legendarios | Libro XXXII: ambos estudian sagas de videojuegos con personajes y universos propios. Castlevania se centra en el terror gótico y el enfrentamiento entre los Belmont y Drácula, mientras que God of War Ragnarök aborda la evolución de la saga de Kratos.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410574748"
+        "isbn-9788410574687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50b40fdd717ee11d",
+  "fuente_hash": "b6d77136c3405f09",
   "origen": "chatgpt-web"
 }

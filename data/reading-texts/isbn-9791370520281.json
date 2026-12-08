@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tallaferro: 1 (Tallaferro (Blasco)) se dirige a lectores de cómic y novela gráfica interesados en aventuras de ambientación histórica. Sus 256 páginas corresponden a una obra de Víctor Mora, distinta de una novela histórica presentada exclusivamente como narrativa en prosa.",
+      "texto": "Encaja con aficionados al cómic histórico que disfrutan de las expediciones militares, los combates medievales y los elementos sobrenaturales. Queda más lejos de quienes prefieren reconstrucciones históricas estrictamente realistas, pues incorpora alquimia, hechicería y maldiciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina aventuras medievales de carácter episódico con elementos fantásticos. Las cuatro historias parten de una expedición militar situada en 1303 y recuperan material publicado en prensa entre 1987 y 1989.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tallaferro: 1 (Tallaferro (Blasco)) cuenta con una edición en tapa dura de 256 páginas. Esta presentación de Devir ofrece una cubierta rígida para conservar y consultar el cómic de aventuras históricas en papel.",
+      "texto": "La edición en tapa dura contiene 256 páginas y reúne cuatro aventuras. La cubierta rígida proporciona mayor protección al volumen durante las consultas repetidas y su conservación en una colección de cómics.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Héroe Fugitivo nº 17 el protagonismo de los enfrentamientos militares y las situaciones de peligro. Johnny Red. Una pareja de héroes (One Shot) también presenta aventuras bélicas, aunque traslada la acción a la Segunda Guerra Mundial, frente al escenario medieval y sobrenatural de las historias de Víctor Mora.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388103599",
+        "isbn-9791388003608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4288dc28ded66001",
+  "fuente_hash": "2c55a946a688eebf",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sadorski y el ángel del pecado se dirige a lectores de novela histórica que también buscan misterio e investigación. Es la tercera entrega de la Trilogía de los Colaboracionistas, protagonizada por el inspector Léon Sadorski, por lo que resulta menos adecuada para quien prefiera una historia independiente de cualquier serie.",
+      "texto": "Encaja con lectores adultos de novela histórica que disfrutan de las investigaciones criminales protagonizadas por personajes moralmente cuestionables. Quienes prefieran detectives íntegros o misterios alejados de la violencia política encontrarán una historia marcada por la corrupción policial y la persecución durante la Ocupación.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina investigación criminal y reconstrucción histórica del París de 1943, con el mercado negro y la corrupción como elementos del conflicto. Es la tercera entrega de la Trilogía de los Colaboracionistas, protagonizada por el inspector Léon Sadorski, cuyas motivaciones personales complican su actuación policial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sadorski y el ángel del pecado se publica en tapa dura, con 512 páginas en castellano. La edición de Malpaso reúne esta tercera entrega de la Trilogía de los Colaboracionistas en un volumen físico, una elección para quien quiera conservar la serie en papel.",
+      "texto": "La edición en tapa dura de 512 páginas ofrece una encuadernación rígida para una novela de extensión considerable. Su formato resulta adecuado para conservar la tercera entrega de la trilogía en una biblioteca personal o adquirirla como regalo.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alarcón y el caso protestante y Asesinatos en el Harem Imperial 04 comparten el interés por los casos criminales y las investigaciones vinculadas a entornos institucionales. La novela de Romain Slocombe sitúa ese conflicto en el París ocupado de 1943 y concede especial importancia a la corrupción del propio investigador.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388290671",
+        "isbn-9791388487347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "932b8af2b3a3d53f",
+  "fuente_hash": "87dec7d345fc6cd5",
   "origen": "chatgpt-web"
 }

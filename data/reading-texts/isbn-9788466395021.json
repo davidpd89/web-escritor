@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que quieran continuar la serie Cincuenta sombras de E.L. James. El título lo identifica como el n.º 3, por lo que quien busque comenzar la serie encontrará una entrada anterior en Cincuenta sombras de Grey (Cincuenta sombras 1) (Best Seller | Ficción).",
+      "texto": "Está dirigido a lectores adultos de romance erótico interesados en las dificultades de mantener la autonomía dentro de una relación intensa. Encaja menos con quienes buscan historias sentimentales sin contenido sexual ni conflictos relacionados con el control de la pareja.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es el cierre de una trilogía romántica en la que el conflicto pasa del descubrimiento de la pareja a la consolidación de su compromiso. La independencia personal, las conductas controladoras y las consecuencias del pasado articulan las dificultades de la relación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 656 páginas de esta edición de Penguin Bolsillo en un volumen físico, apropiado para conservarlo junto a los demás títulos de la serie. Kindle permite llevar esa lectura en un dispositivo electrónico sin cargar con el libro de papel.",
+      "texto": "La edición de bolsillo ofrece las 656 páginas en un volumen físico de tapa blanda, apropiado para completar la colección. Kindle evita transportar un libro de esa extensión y permite ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cincuenta sombras de Grey (Cincuenta sombras 1) (Best Seller | Ficción) y Cincuenta sombras más oscuras (Cincuenta sombras 2) (Best Seller | Ficción) comparten autoría y orientación romántica con este libro. La diferencia es la posición indicada en los títulos: aquellos aparecen como los números 1 y 2, mientras que Cincuenta sombras liberadas (Cincuenta sombras 3) (Best Seller | Ficción) se identifica como el n.º 3.",
+      "texto": "Cincuenta sombras de Grey (Cincuenta sombras 1) (Best Seller | Ficción) y Cincuenta sombras más oscuras (Cincuenta sombras 2) (Best Seller | Ficción) son las entregas anteriores de la misma trilogía de E.L. James. Frente al desarrollo inicial de la relación, este volumen aborda su consolidación y desenlace.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466395038",
@@ -39,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1bf336694be3a1d",
+  "fuente_hash": "4eb608787a297e0c",
   "origen": "chatgpt-web"
 }

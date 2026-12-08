@@ -1,29 +1,52 @@
 {
   "id": "isbn-9788419467911",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de la guerra: El influyente tratado sobre estrategia militar (Filosofía), de Sun Tzu, se dirige a lectores interesados en el pensamiento estratégico y la filosofía. Sus 136 páginas corresponden a un tratado, no a una novela bélica con personajes y una trama de ficción.",
+      "texto": "Se dirige a lectores interesados en el pensamiento estratégico, la negociación y la gestión de conflictos personales o profesionales. Su contenido gira alrededor de principios tácticos y máximas, en lugar de ofrecer una narración histórica de campañas militares.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Estudia cómo alcanzar objetivos mediante la planificación, el conocimiento de las propias capacidades y la reducción del enfrentamiento directo. Sun Tzu concede especial importancia al engaño estratégico y a la posibilidad de vencer sin combatir, con aplicaciones en ámbitos empresariales, deportivos y diplomáticos.",
+      "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El arte de la guerra: El influyente tratado sobre estrategia militar (Filosofía) se ofrece en tapa blanda y audiolibro. La edición impresa permite consultar sus 136 páginas y volver a pasajes concretos; el audiolibro facilita escuchar el tratado durante desplazamientos o actividades cotidianas.",
+      "texto": "La tapa blanda, de 136 páginas, facilita subrayar las máximas estratégicas y recuperar fragmentos para reflexionar sobre ellos. El audiolibro permite escuchar el tratado durante desplazamientos o actividades cotidianas, mientras que el papel favorece la consulta puntual de sus principios.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de la guerra (SEXTO PISO ILUSTRADO) y El arte de la guerra (nueva traducción) (Penguin Clásicos) presentan el mismo tratado de Sun Tzu. Sus títulos identifican dos propuestas editoriales distintas, una ilustrada y otra con una nueva traducción, frente a esta edición de 136 páginas en tapa blanda.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788467084481",
+        "isbn-9791388051142",
+        "isbn-9788491056652",
+        "isbn-9788491057123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed883f446802f9e7",
+  "fuente_hash": "fd56d3e656130e66",
   "origen": "chatgpt-web"
 }

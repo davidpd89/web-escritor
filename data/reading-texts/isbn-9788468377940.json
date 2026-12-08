@@ -4,28 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viernes. Saga laberinto: 4 (Biblioteca Care Santos), de Care Santos, pertenece a la narrativa contemporánea juvenil. Sus 288 páginas ofrecen una extensión intermedia dentro de la novela juvenil; por su clasificación, se distancia de quienes buscan principalmente fantasía o aventuras en mundos imaginarios.",
+      "texto": "Viernes. Saga laberinto: 4 (Biblioteca Care Santos) se dirige a lectores juveniles interesados en historias de relaciones personales que desembocan en conflictos graves. La trama parte de una cita entre dos enamorados y gira alrededor de un suceso organizado que cambiará sus vidas y las de cinco agresores, por lo que no encaja con quienes buscan una historia romántica sin componentes de violencia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Viernes. Saga laberinto: 4 (Biblioteca Care Santos) presenta un conflicto juvenil que comienza durante una cita entre Nayara y Enzo en el Parque del Laberinto. La confianza de ella contrasta con un acontecimiento preparado del que desconoce los detalles, mientras las consecuencias alcanzarán también a cinco agresores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Viernes. Saga laberinto: 4 (Biblioteca Care Santos) tiene una edición en tapa blanda de Edebé, con 288 páginas en castellano. El volumen puede transportarse como libro físico y guardarse en una estantería junto a otras entregas; el título lo identifica con el número 4.",
+      "texto": "La tapa blanda reúne sus 288 páginas en un volumen físico de extensión intermedia. Es el formato disponible de Viernes. Saga laberinto: 4 (Biblioteca Care Santos), publicado por Edebé en castellano, y permite leer la obra en papel sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amaranta (Jóvenes lectores), de Care Santos, comparte con Viernes. Saga laberinto: 4 (Biblioteca Care Santos) la autoría y su vinculación con la narrativa juvenil. La diferencia está en el planteamiento que presenta este último: una cita entre dos enamorados se convierte en el punto de partida de un conflicto con consecuencias graves para sus protagonistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490433690"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9429c9023e6c5942",
+  "fuente_hash": "ddc45e225b0c436e",
   "origen": "chatgpt-web"
 }

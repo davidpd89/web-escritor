@@ -4,27 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kase y Yamada nº 02: 2 (Manga Yuri) está orientado al público juvenil que lee manga y narrativa gráfica. Por su formato de cómic, se aparta de las novelas juveniles escritas únicamente en prosa y de la narrativa dirigida específicamente a adultos.",
+      "texto": "Kase y Yamada nº 02: 2 (Manga Yuri) está dirigido a lectores juveniles interesados en el manga romántico y las relaciones entre chicas. Su historia aborda el primer amor, los celos y la confianza dentro de una pareja; no corresponde a quienes buscan una aventura de acción o una trama centrada en el misterio.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kase y Yamada nº 02: 2 (Manga Yuri) desarrolla una historia romántica protagonizada por una pareja que comparte experiencias durante el verano. Los momentos cotidianos y las actividades juntas conviven con la aparición de nuevas personas, los celos y las dudas que ponen a prueba la confianza entre ambas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kase y Yamada nº 02: 2 (Manga Yuri) tiene una edición en tapa blanda de 178 páginas, publicada en castellano por Planeta Cómic. Este formato permite conservar el volumen físico dentro de una colección de manga y transportarlo sin el peso añadido de una encuadernación rígida.",
+      "texto": "La tapa blanda reúne sus 178 páginas en un volumen físico de manga, pensado para seguir la historia mediante la lectura de sus páginas ilustradas. Es el formato disponible de Kase y Yamada nº 02: 2 (Manga Yuri), editado por Planeta Cómic.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kase y Yamada nº 02: 2 (Manga Yuri) continúa la historia de la pareja presentada en Kase y Yamada nº 01: 1 (Manga Yuri), de Hiromi Takashima. Ambos comparten protagonistas y enfoque romántico, mientras que este segundo volumen incorpora nuevas situaciones durante el verano y conflictos relacionados con los celos y la confianza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387920760"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d3c66a216f61620",
+  "fuente_hash": "9473246bcfb682cf",
   "origen": "chatgpt-web"
 }

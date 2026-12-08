@@ -4,28 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los clásicos que hay que leer al menos una vez en la vida (Cofanetto), de Varios autores, se dirige a lectores interesados en obras clásicas y narrativa en castellano. Sus 128 páginas ofrecen una extensión contenida, aunque su orientación literaria no coincide con la búsqueda de manuales prácticos o divulgación científica.",
+      "texto": "Está dirigido a lectores adultos interesados en acercarse a diferentes clásicos de la literatura mediante una selección de 24 obras. No responde a quien busca una novela completa de un solo autor o un recorrido limitado a un género, pues reúne títulos de narrativa, poesía, ensayo y otras formas literarias.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los clásicos que hay que leer al menos una vez en la vida (Cofanetto) ofrece una selección de 24 obras de distintas épocas y tradiciones literarias. Incluye títulos como Lazarillo de Tormes, Sherlock Holmes. El signo de los cuatro, Romancero gitano y Una habitación propia, junto a textos de reflexión y relatos de terror.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los clásicos que hay que leer al menos una vez en la vida (Cofanetto) se ofrece en tapa blanda, con 128 páginas. Esta edición de Newton Compton Editores permite tener el texto en papel, guardarlo en una biblioteca o entregarlo como regalo sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne sus 128 páginas en un volumen físico que contiene la selección de 24 clásicos. Permite conservar el conjunto en papel y consultar los distintos títulos desde un mismo ejemplar, en lugar de reunir cada obra por separado.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1+1 Clásicos POP, de Varios autores, comparte la orientación hacia la literatura clásica y las selecciones de varios textos. Los clásicos que hay que leer al menos una vez en la vida (Cofanetto), de Varios autores, reúne 24 obras de formas y procedencias diversas, mientras que Antología del cuento grotesco: 1 (Clásica), de Varios autores, delimita su propuesta a un tipo concreto de relato.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476",
+        "isbn-9788467026191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bd100803e99be6c",
+  "fuente_hash": "2927f824346edc67",
   "origen": "chatgpt-web"
 }

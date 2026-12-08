@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de romance que buscan una obra identificada también como erótica y romántica. Para nadar hay que mojarse. Primera ola: 28 (Erótica | Romántica), de Jackie Valand, se aleja de las preferencias de quienes buscan narrativa sin componentes románticos o eróticos.",
+      "texto": "Se dirige a lectores adultos de romance interesados en las crisis personales y el cuestionamiento de una relación estable. Encaja menos con quienes buscan una historia sentimental ligera, alejada de los conflictos médicos y existenciales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta romántica gira alrededor de la insatisfacción personal y la búsqueda de autonomía. El entorno hospitalario y la preocupación por los animales marinos acompañan un conflicto centrado en la distancia entre las expectativas sociales y los deseos propios.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Para nadar hay que mojarse. Primera ola: 28 (Erótica | Romántica) está disponible en tapa blanda. Sus 366 páginas ofrecen una lectura de extensión media en un volumen físico de cubierta flexible, que puede guardarse y transportarse sin la rigidez de una tapa dura.",
+      "texto": "La tapa blanda contiene 366 páginas y permite distribuir la lectura en varias sesiones. Su cubierta flexible facilita el manejo del volumen durante periodos prolongados de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Para nadar hay que mojarse. Segunda ola: 29 (Erótica | Romántica) comparte autoría, género y contexto hospitalario con esta novela. La primera ola centra su conflicto en las dudas vitales de Danna, mientras que la segunda aborda la salida del hospital de Aylén tras un coma prolongado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419879776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c80cedc0c60cf8b",
+  "fuente_hash": "28a14e2b63073977",
   "origen": "chatgpt-web"
 }

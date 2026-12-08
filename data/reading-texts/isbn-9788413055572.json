@@ -1,40 +1,50 @@
 {
   "id": "isbn-9788413055572",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las religiones del antiguo Egipto y de Babilonia: La concepción de lo divino entre egipcios y babilonios (El velo de Isis) se dirige a lectores adultos interesados en las creencias religiosas de ambas civilizaciones. Su enfoque sobre la idea de divinidad lo distingue de las novelas históricas y de los libros dedicados exclusivamente a relatos mitológicos.",
+      "texto": "Las religiones del antiguo Egipto y de Babilonia: La concepción de lo divino entre egipcios y babilonios está dirigido a lectores interesados en la historia de las religiones y las civilizaciones antiguas. Su temática se centra en Egipto y Babilonia, por lo que no corresponde a una introducción general a todas las tradiciones religiosas ni a una narración de ficción histórica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Nowtilus tiene 384 páginas y permite conservar el texto en papel para su consulta. La versión Kindle facilita llevarlo en un dispositivo electrónico y buscar pasajes durante la lectura. Ambos formatos corresponden a una obra escrita en castellano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las religiones del antiguo Egipto y de Babilonia: La concepción de lo divino entre egipcios y babilonios estudia las ideas religiosas de dos civilizaciones antiguas. Su eje es la manera en que egipcios y babilonios concebían lo divino, con la religión como punto de partida para abordar sus respectivas culturas.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 384 páginas de Las religiones del antiguo Egipto y de Babilonia: La concepción de lo divino entre egipcios y babilonios en un volumen físico. Kindle permite acceder a la misma obra en formato digital, una alternativa para leerla en dispositivos electrónicos y llevarla sin transportar el ejemplar.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A propósito de la palabra: Comentario a los evangelios dominicales (Ciclos A, B y C) (Fuera de Colección) también trata cuestiones religiosas, pero se centra en los evangelios. Las religiones del antiguo Egipto y de Babilonia: La concepción de lo divino entre egipcios y babilonios (El velo de Isis) aborda, en cambio, las concepciones de lo divino en dos civilizaciones antiguas. Son enfoques distintos dentro del estudio de la religión.",
+      "texto": "Las religiones del antiguo Egipto y de Babilonia: La concepción de lo divino entre egipcios y babilonios puede compararse con Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin. Ambos títulos se acercan a conocimientos y creencias del pasado, aunque el primero estudia las concepciones religiosas de dos civilizaciones y el segundo aborda la historia de la alquimia.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788428844307"
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b112374795ef9ecd",
+  "fuente_hash": "0dfba938cdb7db91",
   "origen": "chatgpt-web"
 }

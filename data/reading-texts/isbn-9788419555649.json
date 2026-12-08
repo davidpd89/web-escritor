@@ -4,29 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Verano perdido: 2 (Alterego), de Pablo Dávila Castañeda, se sitúa en la narrativa contemporánea y cuenta con 346 páginas. Se ajusta a lectores que buscan ficción de extensión media en castellano, mientras que quienes prefieren cómics o novelas gráficas encontrarán aquí una clasificación editorial distinta. El título lo identifica como el n.º 2.",
+      "texto": "Verano perdido: 2 (Alterego), de Pablo Dávila Castañeda, se dirige a lectores adultos interesados en conflictos personales y situaciones en las que las decisiones de una etapa vital tienen consecuencias inesperadas. El protagonista es un arquitecto de poco más de treinta años que atraviesa dificultades profesionales y sentimentales; no es una novela juvenil ni una lectura centrada en aventuras veraniegas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de narrativa contemporánea que introduce un conflicto judicial a partir de unas vacaciones de verano. La situación de partida enfrenta la trayectoria profesional de un arquitecto con una relación sentimental deteriorada y plantea cómo una experiencia vacacional puede desembocar en un proceso ante la justicia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Verano perdido: 2 (Alterego) se presenta en tapa blanda, con 346 páginas publicadas por Experimenta. Es una edición física de cubierta flexible, adecuada para leer en papel y guardar en una estantería sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "La tapa blanda de Experimenta reúne sus 346 páginas en una edición física para quien prefiere leer en papel y conservar el volumen. Es el formato disponible para esta edición, con una extensión que permite seguir la historia en un único libro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1001 Maneras de matarte, de Lourdes Tello, permite establecer un contraste con Verano perdido: 2 (Alterego), de Pablo Dávila Castañeda, desde sus propios títulos. El segundo plantea una situación judicial relacionada con unas vacaciones y los problemas personales de un arquitecto, mientras que el primero introduce una referencia explícita a la muerte; sus puntos de partida apuntan a conflictos de naturaleza diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49d8c61506cbb7f9",
+  "fuente_hash": "26d29e245cf11b92",
   "origen": "chatgpt-web"
 }

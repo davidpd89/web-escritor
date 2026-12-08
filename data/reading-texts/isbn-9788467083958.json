@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Carlos del Amor (NO FICCIÓN) se dirige a lectores adultos interesados en el ensayo y el arte, especialmente en los libros de Carlos del Amor. Su enfoque de no ficción lo aleja de quienes buscan una novela o una narración de aventuras.",
+      "texto": "Encaja con lectores adultos interesados en pintura, historia del arte y las historias humanas que pueden interpretarse a través de los cuadros. También se dirige a quienes prefieren acercarse al arte mediante relatos y reflexiones literarias, no a quienes buscan un manual técnico de dibujo o pintura.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El estuche aborda las emociones, los retratos y las relaciones amorosas a través de obras de arte. Reúne Emocionarte, Retratarte y Amarte, tres enfoques que combinan interpretación de pinturas, referencias a sus creadores y recreaciones de las vidas e historias vinculadas a las imágenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 736 páginas publicadas por Editorial Espasa. Es una opción física para conservar el conjunto en la biblioteca, consultar sus páginas y prestar los textos sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne los tres libros en un conjunto de 736 páginas. Es una edición física para consultar las distintas aproximaciones a las obras de arte y conservar juntas las tres partes de la propuesta de Carlos del Amor.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amarte: Cuando amor y arte se dan la mano (Espasa Ensayo) comparte con Estuche Carlos del Amor (NO FICCIÓN) la autoría de Carlos del Amor y el ámbito del ensayo. El primero identifica expresamente el amor y el arte como asuntos centrales, mientras que el estuche presenta una propuesta de no ficción de 736 páginas.",
+      "texto": "Amarte: Cuando amor y arte se dan la mano (Espasa Ensayo) comparte autor y pertenece a la misma trilogía, pero se concentra en las historias amorosas representadas en los cuadros. El estuche amplía ese recorrido al reunir también Emocionarte y Retratarte, dedicados a las emociones y al retrato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f290c255f051b65d",
+  "fuente_hash": "ad9ada6883bb7ede",
   "origen": "chatgpt-web"
 }

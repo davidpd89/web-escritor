@@ -4,40 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La estética como si fuera arte: 246 (La balsa de la Medusa), de Arturo Leyte, está orientado a lectores interesados en la filosofía, el ensayo y las cuestiones estéticas. Sus 208 páginas corresponden a una obra de reflexión sobre el arte; no es una elección equivalente a una novela de ficción o un manual de técnicas artísticas.",
+      "texto": "La estética como si fuera arte: 246 (La balsa de la Medusa), de Arturo Leyte, se dirige a lectores adultos interesados en la filosofía y en las cuestiones conceptuales que rodean la interpretación del arte. Su planteamiento se aparta de los manuales de historia artística organizados únicamente por épocas, estilos y autores.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre arte, estética y realidad constituye el eje de estos ensayos de Arturo Leyte. El autor examina los límites del juicio de gusto y de las explicaciones teóricas sobre las obras, con referencias a Platón, Kant, Hegel, Schelling, Benjamin y Heidegger.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La estética como si fuera arte: 246 (La balsa de la Medusa) se presenta en tapa blanda, con 208 páginas publicadas por A. Machado Libros. Es una edición física que permite consultar pasajes, volver sobre argumentos y trabajar con el texto en papel durante su lectura.",
+      "texto": "La tapa blanda reúne sus 208 páginas en un volumen físico para leer y consultar sus ensayos filosóficos. Es el formato disponible de La estética como si fuera arte: 246 (La balsa de la Medusa), de Arturo Leyte, una edición que permite conservar el texto en la biblioteca personal.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La estética como si fuera arte: 246 (La balsa de la Medusa) comparte con El oscuro mito del arte: Cuestiones disputadas sobre arte y estética el interés por la reflexión filosófica sobre el arte. Arturo Leyte aborda la relación entre estética y arte, mientras que Luis Carlos Martín Jiménez plantea cuestiones disputadas sobre ambos conceptos; la diferencia está en el enfoque anunciado por cada título.",
+      "texto": "El oscuro mito del arte: Cuestiones disputadas sobre arte y estética, de Luis Carlos Martín Jiménez, comparte con La estética como si fuera arte: 246 (La balsa de la Medusa), de Arturo Leyte, la reflexión filosófica sobre el significado y la interpretación del arte. También se relaciona con Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía), de Varios autores, cuyo título sitúa el análisis en los vínculos entre creación artística y vida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788425454257",
         "isbn-9788478486656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2057f4ea6fb3781",
+  "fuente_hash": "3257fb63f5f4d945",
   "origen": "chatgpt-web"
 }

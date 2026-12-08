@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788402431660",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores interesados en enseñanzas cristianas aplicadas a la vida y en la relación entre espiritualidad y desarrollo personal. No está orientado a quienes buscan una aproximación desligada del cristianismo, ya que su planteamiento parte expresamente de esa tradición religiosa.",
+      "texto": "Se dirige a lectores que buscan orientación personal desde la tradición cristiana y las enseñanzas de sus figuras religiosas. Su perspectiva basada en la fe lo diferencia de los libros de desarrollo personal que abordan las dificultades emocionales desde un planteamiento exclusivamente secular.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de reflexión espiritual con aplicaciones a situaciones cotidianas de incertidumbre y sufrimiento emocional. Las enseñanzas de san Agustín, san Francisco de Asís y santa Teresa de Calcuta sirven para abordar cuestiones relacionadas con la esperanza y la confianza en Dios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Bruguera contiene 224 páginas en castellano y permite consultar las enseñanzas en un ejemplar físico. Kindle facilita la lectura digital y permite llevar el contenido en el móvil o en un lector electrónico.",
+      "texto": "La edición en tapa blanda reúne 224 páginas y permite subrayar pasajes o incorporar anotaciones personales durante la reflexión. Kindle facilita consultar las enseñanzas desde un dispositivo compatible y mantener el libro accesible durante los desplazamientos.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación espiritual cristiana con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas. La obra de Clara Duarte plantea una práctica devocional con tarjetas bíblicas, mientras que María Gómez Zúñiga y Laura Trueba recurren a enseñanzas de santos y pensadores cristianos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78ef33093e503f1a",
+  "fuente_hash": "73633f58c034d54c",
   "origen": "chatgpt-web"
 }

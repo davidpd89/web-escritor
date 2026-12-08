@@ -1,31 +1,51 @@
 {
   "id": "isbn-9791387644963",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Medea: 062 (Vdb Mérida), de Manuel Canseco, se dirige a lectores interesados en publicaciones de arte y diseño en castellano. Sus 122 páginas ofrecen una extensión contenida; quien busque una obra extensa tendrá otras opciones.",
+      "texto": "Se dirige a lectores interesados en el teatro y en las representaciones escénicas de Medea. Su vinculación con un montaje dirigido por Manuel Canseco la diferencia de las lecturas destinadas a quienes buscan exclusivamente narrativa novelística.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura está vinculada a una producción teatral estrenada el 8 de julio de 1983. El montaje tuvo lugar en el Teatro Romano de Mérida, bajo la dirección de Manuel Canseco y con Julia Trujillo en el papel protagonista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Medea: 062 (Vdb Mérida) está disponible en tapa blanda, con una extensión de 122 páginas. Esta edición física de Vdb permite consultar el contenido en papel y transportarlo sin el volumen habitual de publicaciones más extensas.",
+      "texto": "La tapa blanda presenta la obra teatral en 122 páginas. El ejemplar físico permite trabajar sobre el texto, señalar intervenciones y realizar anotaciones relacionadas con su estudio escénico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con ALGUIEN NOS RECORDARÁ: Sobre textos de Safo y Alceo: 24 (Pigmalión Candilejas) en su relación con figuras de la tradición literaria clásica. La edición de Manuel Canseco está vinculada a una representación concreta de Medea, mientras que el otro título toma como referencia textos de Safo y Alceo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419370044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60ddf26e7f9670ff",
+  "fuente_hash": "1f13c7bf145746eb",
   "origen": "chatgpt-web"
 }

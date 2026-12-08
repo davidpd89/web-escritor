@@ -1,40 +1,52 @@
 {
   "id": "isbn-9791387920838",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragon Quest: The Adventure of Dai nº 11/25 (Manga Shonen) está dirigido a lectores de cómic y manga interesados en la aventura juvenil. Su presentación como manga shonen lo sitúa en una línea de lectura distinta de los álbumes infantiles y de los libros de narrativa convencional.",
+      "texto": "Encaja con lectores jóvenes aficionados al manga de fantasía, los enfrentamientos entre personajes y las aventuras protagonizadas por compañeros de combate. Su condición de entrega numerada lo aleja de quienes buscan una historia independiente o una novela escrita en prosa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura fantástica en formato manga, centrada en el combate y la cooperación frente al peligro. El título lo identifica como el n.º 11 de una serie de 25 entregas, con un conflicto que forma parte de una guerra más amplia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece sus 256 páginas en papel, en un volumen que puede incorporarse a una colección física. Kindle permite acceder a la edición en formato digital y leerla sin guardar ni transportar el ejemplar impreso.",
+      "texto": "La tapa blanda reúne 256 páginas y permite incorporar este tomo a una colección física de la serie. Kindle facilita llevarlo en un dispositivo electrónico, aunque una pantalla amplia favorece la lectura de las viñetas y los detalles gráficos.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Quest: The Adventure of Dai nº 12/25, de Koji Inada, comparte título, autoría y serie con este volumen; además, su numeración lo identifica como el siguiente número de la colección. Frente al nº 11/25, el volumen posterior presenta el asalto a la Tierra de Muerte y la decisión de los reinos de atacar ese territorio.",
+      "texto": "Dragon Quest: The Adventure of Dai nº 12/25 pertenece a la misma serie de Koji Inada y comparte su conflicto fantástico. Mientras este tomo gira alrededor de una trampa y el rescate de un compañero, el siguiente presenta los preparativos de una ofensiva conjunta de varios reinos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387780906",
         "isbn-9791387920852"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0dba044609eff4fe",
+  "fuente_hash": "de01d7e3d60199f9",
   "origen": "chatgpt-web"
 }

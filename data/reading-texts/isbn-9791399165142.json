@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adiós, Europa del Este: Una historia íntima de una tierra dividida (La espuma de los días) se orienta a lectores interesados en la historia de Europa del Este y en las divisiones territoriales y sociales. Sus 464 páginas plantean una lectura histórica extensa; no corresponde a quien busca una guía turística práctica o una obra breve de consulta.",
+      "texto": "Se dirige a lectores adultos interesados en la historia europea, la diversidad cultural y las identidades de los pueblos. Encaja especialmente con quienes prefieren conocer los acontecimientos históricos a través de comunidades, costumbres y experiencias personales, en lugar de limitarse a una sucesión cronológica de Estados y gobiernos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Jacob Mikanowski aborda la diversidad histórica, lingüística y religiosa de Europa del Este mediante relatos de comunidades y personajes. El recorrido combina memoria familiar, leyendas, tradiciones y acontecimientos políticos, desde la influencia de los imperios hasta el comunismo y la guerra de Ucrania.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Adiós, Europa del Este: Una historia íntima de una tierra dividida (La espuma de los días) se publica en tapa blanda, con 464 páginas en castellano. La edición de Ladera Norte permite leer y conservar en papel este volumen de historia, aunque su extensión lo hace menos ligero de transportar que un libro corto.",
+      "texto": "La tapa blanda reúne sus 464 páginas en un volumen físico para una lectura que combina historia, relatos y memoria familiar. Es el formato disponible en la edición de Ladera Norte, publicada en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1927: La revolución de la cultura (Historia), de José-Carlos Mainer, comparte el interés por interpretar la historia a través de sus expresiones culturales. Se diferencian en el territorio y el enfoque: aquel se centra en un periodo de transformación cultural, mientras que Adiós, Europa del Este examina la diversidad de pueblos, tradiciones y religiones de una región a lo largo de un amplio arco histórico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bd288fcd4bed940",
+  "fuente_hash": "994de988dd536a00",
   "origen": "chatgpt-web"
 }

@@ -1,30 +1,48 @@
 {
   "id": "isbn-9788410944701",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volver del infierno se dirige a lectores adultos interesados en el desarrollo personal y los relatos vinculados a experiencias vitales. La obra de Arkano se sitúa entre la autoayuda y las biografías y memorias, no entre los manuales técnicos ni las novelas de ficción.",
+      "texto": "Encaja con lectores interesados en testimonios personales sobre las adicciones y la reconstrucción de la identidad. Su carácter autobiográfico lo distingue de los manuales que ofrecen instrucciones generales para superar una dependencia.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La influencia familiar en el consumo de alcohol, la vergüenza asociada a la adicción y el proceso de recuperación constituyen los principales temas del libro. Arkano aborda estas cuestiones desde su experiencia personal y concede especial importancia a la terapia y la transformación de sus hábitos.",
+      "evidencias": [
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Volver del infierno cuenta con una edición en tapa blanda de 192 páginas. Su extensión permite leer el volumen en varias sesiones y volver a los pasajes que interesen dentro de su temática de desarrollo personal.",
+      "texto": "La edición en tapa blanda reúne 192 páginas en castellano. Su extensión permite distribuir la lectura del testimonio autobiográfico en varias sesiones sin manejar un volumen demasiado grueso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por las enseñanzas extraídas de la experiencia personal. Volver del infierno concentra esa reflexión en la dependencia del alcohol y el esfuerzo necesario para recuperar el control de la propia vida.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57b0357d62c15325",
+  "fuente_hash": "c67e1f3558874189",
   "origen": "chatgpt-web"
 }

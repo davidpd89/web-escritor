@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sudokus Originales Nikoli Nivel 4 (Sudokus Nikoli) está dirigido a quienes buscan pasatiempos numéricos y quieren trabajar con el nivel 4 de la colección de NIKOLI. Su contenido se orienta a resolver sudokus, por lo que no corresponde a lectores que buscan una novela o un libro de divulgación.",
+      "texto": "Está dirigido a aficionados a los pasatiempos de deducción que buscan ejercicios de nivel 4 dentro de una escala de 10 niveles. Responde a un interés por el razonamiento lógico, distinto del de quienes buscan practicar operaciones matemáticas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una actividad individual basada en completar cuadrículas mediante la observación y la deducción. Los 100 sudokus están diseñados a mano y comparten un mismo nivel de dificultad dentro de la colección.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El volumen de Editorial Alma contiene 160 páginas con 100 sudokus, una guía de resolución y cincuenta curiosidades sobre Japón. La cubierta incorpora una ilustración de Kazuhisa Uragami y el contenido incluye una introducción histórica al pasatiempo.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sudokus Originales Nikoli Nivel 4 (Sudokus Nikoli) se presenta en tapa blanda, con 160 páginas destinadas a una actividad de ocio basada en sudokus. El formato impreso permite escribir las respuestas directamente sobre el papel y trabajar los ejercicios sin utilizar una pantalla.",
+      "texto": "La tapa blanda permite completar directamente sobre el papel las cuadrículas distribuidas a lo largo de sus 160 páginas. El formato físico facilita el uso del lápiz y la corrección de anotaciones durante la resolución.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sudokus Originales Nikoli Nivel 1 (Sudokus Nikoli) y Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli) pertenecen a la misma colección y comparten la autoría de NIKOLI con Sudokus Originales Nikoli Nivel 4 (Sudokus Nikoli). Los títulos identifican respectivamente los niveles 1, 8 y 4, de modo que la diferencia explícita entre estos volúmenes es el nivel señalado para sus sudokus.",
+      "texto": "Sudokus Originales Nikoli Nivel 1 (Sudokus Nikoli) y Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli) pertenecen a la misma colección de NIKOLI. El primero plantea una dificultad inferior a la de este volumen de nivel 4, mientras que el segundo corresponde a un grado más avanzado.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +53,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7e4e45e860b6fc3",
+  "fuente_hash": "80637c0055f627f3",
   "origen": "chatgpt-web"
 }

@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance interesados en una historia que vincula a una parca con un ángel de la guarda. El planteamiento incorpora figuras sobrenaturales, por lo que se distancia de quienes prefieren relaciones románticas planteadas exclusivamente en contextos cotidianos y realistas.",
+      "texto": "Encaja con lectores de romance fantástico que disfrutan de las relaciones entre personajes enfrentados por sus obligaciones. Se aleja de quienes prefieren historias sentimentales realistas, sin criaturas sobrenaturales ni conflictos relacionados con la magia.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina una relación romántica marcada por la desconfianza con un conflicto sobrenatural. El componente fantástico plantea las consecuencias de desobedecer las obligaciones vinculadas a la muerte, mientras que el sentimental gira alrededor de la posibilidad de superar los prejuicios.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grim Tidings: La parca y el ángel de la guarda (Titania fresh) puede leerse en tapa blanda o Kindle. La edición física reúne 320 páginas y permite conservar el volumen o regalarlo; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "La edición en tapa blanda reúne 320 páginas en un volumen físico para lectura continuada. Kindle permite distribuir la lectura en sesiones breves desde un dispositivo electrónico y ajustar el tamaño de la letra.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adversaria del villano (Faeris Editorial) ofrece un punto de comparación por la figura del villano presente en su título y el papel que desempeña la protagonista de B.K. Borison. En esta última novela, la transgresión de las obligaciones sobrenaturales se combina con una relación sentimental entre figuras vinculadas a la muerte y la protección.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c63d3cdce60fbd54",
+  "fuente_hash": "fdd95144fc5700a5",
   "origen": "chatgpt-web"
 }

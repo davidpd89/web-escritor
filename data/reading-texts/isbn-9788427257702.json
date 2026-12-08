@@ -4,44 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Juegos del Hambre 5 - Amanecer en la cosecha (edición especial) se dirige al público juvenil interesado en ciencia ficción y aventuras dentro de una serie de novelas. Su pertenencia a una colección identificada por entregas lo diferencia de las lecturas independientes y de la narrativa contemporánea realista.",
+      "texto": "Está orientado a lectores juveniles interesados en las distopías, la supervivencia y la resistencia frente al poder. La separación forzosa de los seres queridos y la lucha contra una autoridad hostil lo alejan de las aventuras juveniles de carácter ligero.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Suzanne Collins propone una historia de ciencia ficción distópica en la que el conflicto individual está condicionado por el poder político. La lucha de Haymitch Abernathy enfrenta sus deseos personales con los intereses del Capitolio, que pretende impedir su éxito.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial publicada por Molino presenta una encuadernación de tapa dura y una extensión de 496 páginas. El título identifica la obra como el número 5 de la colección. Esta versión en castellano salió el 5 de noviembre de 2026 y se distingue de las alternativas en tapa blanda y Kindle por su presentación física rígida.",
+      "texto": "La edición especial de Molino se distingue por su encuadernación en tapa dura y el acabado tintado de los bordes de las páginas. Contiene 496 páginas en castellano y su fecha de publicación es el 5 de noviembre de 2026.",
       "evidencias": [
-        "titulo",
         "editorial",
         "formato_edicion",
+        "sinopsis_editorial",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece las 496 páginas de Los Juegos del Hambre 5 - Amanecer en la cosecha (edición especial) en una encuadernación rígida, apropiada para conservar junto a otros volúmenes de la serie. La tapa blanda facilita el transporte de la edición física y Kindle permite leerla digitalmente en un dispositivo compatible.",
+      "texto": "La tapa dura con cantos tintados responde al interés por las ediciones de colección y los regalos. Para transportar una novela de esta extensión, la tapa blanda ofrece una encuadernación más flexible. Kindle permite continuar la lectura en dispositivos compatibles sin llevar el ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Juegos del Hambre 5 - Amanecer en la cosecha (edición película) (Best Seller | Ficción) corresponde a otra edición de la obra de Suzanne Collins, mientras que la edición especial se presenta en tapa dura. Los Juegos del Hambre 4 - Balada de pájaros cantores y serpientes (edición especial limitada Verano) (Campaña | Ahora por menos) pertenece a la misma colección, pero su título identifica una entrega distinta.",
+      "texto": "Los Juegos del Hambre 4 - Balada de pájaros cantores y serpientes (edición especial limitada Verano) (Campaña | Ahora por menos) pertenece al mismo universo narrativo de Suzanne Collins, pero constituye una entrega distinta. Los Juegos del Hambre 5 - Amanecer en la cosecha (edición película) (Best Seller | Ficción) ofrece otra edición de la misma historia protagonizada por Haymitch Abernathy.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387871635",
@@ -51,6 +59,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f8fa987c47997f4",
+  "fuente_hash": "bd654275d5e52e4d",
   "origen": "chatgpt-web"
 }

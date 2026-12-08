@@ -1,45 +1,54 @@
 {
   "id": "isbn-9788408328971",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tormenta (Novela) está orientada al público juvenil que busca ficción narrativa de extensión breve. Sus 160 páginas y su edición de bolsillo la distinguen de las novelas largas; encaja menos con lectores que prefieren obras extensas o libros de no ficción.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tormenta (Novela) está disponible en tapa blanda, con 160 páginas en la edición de bolsillo de Booket. Su extensión y encuadernación permiten llevarla en una mochila o bolso y leerla en papel sin el volumen de una novela más larga.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "31 días para enamorarte: Cada día, una carta (Destino Juvenil) comparte con La tormenta (Novela) su orientación hacia lectores juveniles, aunque el primero plantea el enamoramiento desde su título. La tormenta (Novela), de Arturo Padilla de Juan, se presenta como narrativa juvenil de 160 páginas, sin esa referencia temática en su título.",
+      "texto": "La tormenta encaja con lectores juveniles interesados en conflictos familiares, experiencias traumáticas y relaciones complicadas durante la adolescencia. La protagonista afronta un miedo intenso a las tormentas y mantiene una relación difícil con su madre, por lo que el relato se aleja de las historias juveniles centradas en aventuras o humor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La tormenta plantea un conflicto psicológico y familiar a través de Naara, una adolescente cuya conducta está marcada por una experiencia dolorosa de la infancia. El miedo a la lluvia y los recuerdos que la persiguen contrastan con su popularidad en el instituto y con la hostilidad que dirige hacia su madre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda presenta La tormenta en una edición física de 160 páginas, manejable para quienes prefieren leer en papel. Su extensión permite llevar un volumen compacto, sin necesidad de recurrir a una edición digital o a un audiolibro.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, comparte el interés por las experiencias de chicas jóvenes y su desarrollo personal. La tormenta aborda ese crecimiento desde la ficción y un conflicto familiar relacionado con un trauma infantil, mientras que el otro título presenta un enfoque distinto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408312604"
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be7cfb656487749a",
+  "fuente_hash": "df91e45ac85a8f89",
   "origen": "chatgpt-web"
 }

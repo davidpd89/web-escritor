@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animación y gestión cultural (CFGS ANIMACIÓN SOCIOCULTURAL Y TURÍSTICA) se dirige a lectores interesados en la animación sociocultural y la gestión cultural. Sus 304 páginas en castellano permiten abordar estos ámbitos desde una publicación vinculada al CFGS de Animación Sociocultural y Turística, más que desde una historia de ficción.",
+      "texto": "Está dirigido a estudiantes de formación profesional interesados en organizar actividades culturales, administrar recursos y conocer el funcionamiento de las instituciones culturales. Su orientación formativa se aleja de las necesidades de quien busca una novela ambientada en museos o una guía turística.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura formativa centrada en los fundamentos y procedimientos de la intervención cultural. Combina cuestiones económicas y políticas con contenidos sobre patrimonio, planificación de actividades y administración de recursos, además del papel de bibliotecas y museos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Animación y gestión cultural (CFGS ANIMACIÓN SOCIOCULTURAL Y TURÍSTICA) se presenta en tapa blanda, con 304 páginas. Este formato permite llevar el volumen a clase o consultarlo durante el estudio, además de marcar apartados para volver a ellos.",
+      "texto": "La edición en tapa blanda contiene 304 páginas destinadas al estudio de la animación sociocultural. El soporte impreso permite incorporar anotaciones durante las clases, señalar conceptos de gestión y recuperar apartados concretos sobre patrimonio o instituciones culturales.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte una orientación hacia la formación profesional con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital. La diferencia reside en el ámbito de aplicación: este manual aborda la intervención cultural y sus recursos, mientras que el otro se centra en la gestión del talento y la transformación digital.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "715684c3cfcb5a0d",
+  "fuente_hash": "e561b672a4d2b783",
   "origen": "chatgpt-web"
 }

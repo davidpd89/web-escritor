@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El maestro armero: Iniciación al cuidado, el ajuste, la reparación y la puesta a punto de las armas de caza y tiro deportivo (Cinegética) está dirigido a lectores interesados en el mantenimiento de armas destinadas a estas actividades. Su orientación práctica lo aleja de los libros de entretenimiento basados en acertijos, juegos o relatos.",
+      "texto": "Está dirigido a cazadores y practicantes del tiro deportivo interesados en conocer el funcionamiento, la conservación y la seguridad de sus equipos. Su orientación técnica lo diferencia de los libros centrados en experiencias cinegéticas o competiciones deportivas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual especializado que combina conocimientos profesionales de armería con experiencias personales de taller. La organización por tipos de armas permite distinguir sus contenidos técnicos, mientras que los apartados históricos y las anécdotas aportan contexto sobre el oficio.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El maestro armero: Iniciación al cuidado, el ajuste, la reparación y la puesta a punto de las armas de caza y tiro deportivo (Cinegética) cuenta con 312 páginas en tapa blanda. La edición física de Almuzara permite consultar el volumen por apartados y manejarlo sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda contiene 312 páginas y admite tanto una lectura completa como consultas puntuales. Su organización temática facilita localizar apartados sobre seguridad, conservación o historia de la armería y señalar las secciones de interés para futuras consultas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fútbol fundamental: La revolución invisible del fútbol formativo (Educar en valores) comparte la orientación hacia el aprendizaje dentro de una actividad deportiva. Mientras ese título se centra en la formación futbolística y los valores educativos, José Luis Varona aborda conocimientos técnicos y experiencias profesionales relacionados con la armería.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388155345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3c7deb7df883323",
+  "fuente_hash": "285a824965fd8e4a",
   "origen": "chatgpt-web"
 }

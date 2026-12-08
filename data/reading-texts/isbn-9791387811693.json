@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Club de la Derrota, de Fernando Mendez Germain, se encuadra en la narrativa contemporánea y se dirige a quienes buscan ficción dentro de ese género. Con 184 páginas, plantea una lectura de extensión moderada frente a novelas mucho más largas; no responde a una búsqueda específica de fantasía o literatura infantil.",
+      "texto": "Encaja con lectores adultos que disfrutan de la ironía, el humor negro y las historias protagonizadas por personajes desafortunados. Se aleja de las preferencias de quienes buscan una novela continua o conflictos resueltos desde el optimismo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne quince relatos de humor negro centrados en personajes marcados por el fracaso. Las historias combinan situaciones irónicas y desenlaces inesperados, con protagonistas que ven frustradas sus aspiraciones personales o profesionales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Club de la Derrota está disponible en tapa blanda, en una edición de Editorial Berenice de 184 páginas. Su extensión permite llevarlo como lectura física habitual sin el volumen de una novela de muchas más páginas. El texto está publicado en castellano.",
+      "texto": "La tapa blanda contiene 184 páginas y permite alternar sesiones breves de lectura con otras más prolongadas. La división en relatos ofrece puntos naturales donde interrumpir la lectura sin necesidad de abandonar una historia a medias.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estamos hechos de partes que nos falt_n: Viñetas y relatos (Cuentahílos) comparte con El Club de la Derrota el formato de relato. La diferencia formal está en la combinación de viñetas y relatos del primero, frente a las historias de fracaso personal narradas con humor negro por Fernando Mendez Germain.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fe2e6119c9aaabf",
+  "fuente_hash": "f078ecea424d2f8c",
   "origen": "chatgpt-web"
 }

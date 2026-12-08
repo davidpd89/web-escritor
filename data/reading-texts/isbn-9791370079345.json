@@ -1,41 +1,52 @@
 {
   "id": "isbn-9791370079345",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roberto Cavalli | Colección Leyendas de la Moda | Libro LXIV se dirige a lectores interesados en la moda, el diseño y las publicaciones dedicadas a sus figuras. Su pertenencia a una colección de arte y ensayo lo distancia de quienes buscan narrativa de ficción o una novela con argumento.",
+      "texto": "Roberto Cavalli | Colección Leyendas de la Moda | Libro LXIV está dirigido a lectores interesados en la historia de la moda, el diseño de prendas y la trayectoria de los grandes creadores. Su contenido se centra en una firma de lujo y en su identidad estética; no es una novela ni un manual de confección.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un recorrido por la trayectoria de Roberto Cavalli y la evolución de su propuesta dentro de la moda italiana. El volumen aborda su trabajo con estampados animales, colores intensos, patchwork y denim, además de las siluetas y recursos visuales que definieron la identidad de la firma.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Roberto Cavalli | Colección Leyendas de la Moda | Libro LXIV se publica en tapa dura, con 128 páginas en castellano. Esta encuadernación permite conservar el volumen junto a otros títulos de la colección y consultarlo en papel, tanto de forma independiente como dentro de una biblioteca dedicada al diseño.",
+      "texto": "La tapa dura ofrece una edición física de 128 páginas, publicada por RBA Coleccionables. Su encuadernación permite conservar el volumen como parte de una colección dedicada a diseñadores y casas de moda; es el formato disponible para esta edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alberta Ferretti | Colección Leyendas de la Moda | Libro LXII y Roberto Cavalli | Colección Leyendas de la Moda | Libro LXIV pertenecen a la misma colección de RBA Coleccionables España. Ambos se sitúan en el ámbito de la moda, pero cada título identifica a una figura diferente y ocupa un número distinto dentro de la serie.",
+      "texto": "Alberta Ferretti | Colección Leyendas de la Moda | Libro LXII, de RBA Coleccionables España, permite comparar otra trayectoria de la moda italiana dentro de la misma colección. Donna Karan | Colección Leyendas de la Moda | Libro LX, de RBA Coleccionables España, desplaza la atención hacia una diseñadora vinculada a la moda americana y a la elegancia práctica, frente a los estampados y el glamour característicos de Roberto Cavalli.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370079321"
+        "isbn-9791370079321",
+        "isbn-9791370077914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0cbd87be18ef32f",
+  "fuente_hash": "0a7c8e8fd7597a99",
   "origen": "chatgpt-web"
 }

@@ -4,25 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos semanas para seducirla: 3258 (Bianca) está dirigido a lectores que buscan romance en una extensión relativamente breve. Con 160 páginas, se diferencia de las novelas de largo recorrido y no responde a quienes prefieren una historia centrada en la fantasía o el misterio.",
+      "texto": "Dos semanas para seducirla: 3258 (Bianca) encaja con lectores adultos de romance contemporáneo interesados en relaciones sentimentales complicadas y segundas oportunidades. El conflicto gira alrededor de un embarazo inesperado y una propuesta de matrimonio que ella rechaza, por lo que el centro de la lectura es la negociación entre sentimientos y decisiones personales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dos semanas para seducirla: 3258 (Bianca) plantea un romance de reconciliación con un matrimonio de conveniencia como conflicto central. La protagonista debe decidir si acepta la propuesta de un hombre con quien mantiene una historia sentimental, mientras él intenta cambiar su postura durante una estancia de dos semanas en Italia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dos semanas para seducirla: 3258 (Bianca) puede leerse en tapa blanda o Kindle. La edición en papel reúne 160 páginas y permite conservar o prestar el ejemplar; Kindle facilita llevar la lectura en formato digital y continuarla desde un dispositivo compatible.",
+      "texto": "La tapa blanda reúne sus 160 páginas en una edición física de Harlequin Ibérica, S.a., mientras que Kindle permite leerla en formato digital desde dispositivos compatibles. El papel facilita conservar el ejemplar y el formato electrónico permite llevar la novela sin añadir un volumen a la lectura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 citas y un café (ACTUAL), de Laura Alonso, comparte con Dos semanas para seducirla: 3258 (Bianca) el punto de partida sentimental que anuncian sus títulos. También puede compararse con 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, aunque este último plantea desde su propio título una estructura basada en cartas y un periodo de 31 días, frente a las dos semanas de la novela de Rebecca Hunter.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399120578",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2686f3cd13e519c3",
+  "fuente_hash": "3bea65aef7a04387",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No mires atrás (NOVELA GRAFICA) está dirigido a lectores que buscan fantasía narrada mediante el lenguaje del cómic. Sus 132 páginas y su clasificación como novela gráfica lo diferencian de una novela fantástica escrita únicamente en prosa, por lo que encaja menos con quienes prefieren ese formato narrativo.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las novelas gráficas donde lo cotidiano adquiere una dimensión inquietante. La presencia de una muerte y de fenómenos inexplicables puede resultar menos adecuada para quienes buscan una lectura ligera.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un misterio sobrenatural construido alrededor de la percepción de Blanca y sus relaciones personales. La aparición de una criatura invisible para los demás, junto al descubrimiento de un cadáver, introduce dudas sobre la naturaleza de lo que está ocurriendo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No mires atrás (NOVELA GRAFICA) se presenta en tapa blanda, con 132 páginas en castellano. La edición física de Ediciones la Cúpula, S.l. reúne la obra de Anabel Colazo en un volumen de cubierta flexible que puede guardarse junto a otros cómics.",
+      "texto": "La tapa blanda contiene 132 páginas de narrativa gráfica. Su extensión facilita una lectura concentrada en pocas sesiones y el formato impreso permite apreciar la composición de las páginas sin depender del tamaño de una pantalla.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bungou stray dogs 02 (Nuevo pvp): 2 comparte con No mires atrás (NOVELA GRAFICA) la presencia de acontecimientos violentos y conflictos personales. El primero desarrolla su trama alrededor de una agencia de detectives, mientras que No mires atrás (NOVELA GRAFICA) parte de una aparición inexplicable y un cadáver encontrado en la playa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e47da84455cf21e",
+  "fuente_hash": "0591a4ff357cdbbb",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de literatura infantil que buscan una historia navideña con personajes de Disney. Clásicos Disney. Cuento de Navidad: Una historia de Mickey y sus amigos combina el cuento clásico con las aventuras infantiles; por su planteamiento, se aleja de las novelas juveniles extensas y de la fantasía para adultos.",
+      "texto": "Encaja con lectores infantiles que disfrutan de los personajes de Disney y de los cuentos navideños con elementos sobrenaturales. También permite compartir la lectura en familia, aunque quienes busquen el texto original de Charles Dickens encontrarán una adaptación protagonizada por personajes de Disney.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Cliper Plus pertenece a la colección Mis clásicos Disney y presenta el relato en castellano. Sus 72 páginas en tapa dura recogen una adaptación del cuento de Charles Dickens concebida para la lectura familiar.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa dura, con 72 páginas en castellano. Esta edición de Cliper Plus permite conservar el cuento en una encuadernación rígida y manejarlo como lectura breve en papel. Por su extensión y presentación, también puede utilizarse como regalo navideño.",
+      "texto": "La tapa dura protege mejor las 72 páginas del cuento frente a la manipulación frecuente durante las lecturas familiares. La encuadernación también favorece su conservación como regalo navideño o libro destinado a releerse cada temporada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Princesas. Obras maestras (Disney. Princesas) comparte la recuperación de historias clásicas de Disney para lectores infantiles. Frente a esa recopilación de cuentos protagonizados por princesas, la historia navideña de Mickey se centra en la generosidad y las consecuencias del egoísmo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387526382"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66ccab0b317dcb09",
+  "fuente_hash": "d11bdc88115731e0",
   "origen": "chatgpt-web"
 }

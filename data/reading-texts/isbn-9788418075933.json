@@ -4,26 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas Mundial Del Vino (NATURART) se dirige a lectores interesados en el vino desde una perspectiva gastronómica y de consulta. Sus 416 páginas, firmadas por Hugh Johnson, encajan menos con quienes buscan un recetario de cocina rápida o una novela.",
+      "texto": "Está dirigido tanto a quienes empiezan a interesarse por el vino como a aficionados que desean ampliar sus conocimientos geográficos y enológicos. Su enfoque territorial y cartográfico responde a intereses distintos de los de quien busca principalmente un recetario de cocina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La octava edición actualiza el panorama vitivinícola con información sobre sostenibilidad, evolución climática y avances enológicos. Blume (naturart) la publica en castellano, con 416 páginas encuadernadas en tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El atlas reúne 230 mapas que permiten estudiar la distribución geográfica de las zonas productoras de vino, incluidos mapas específicos de sus suelos. Los textos introductorios abordan cuestiones de interés para el consumidor, mientras que la información regional permite relacionar productores, viñedos y características del territorio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar y consultar las 416 páginas de Atlas Mundial Del Vino (NATURART) en una edición física, también apropiada para regalar. Kindle ofrece la alternativa digital para llevar el libro en un lector electrónico o consultarlo desde el móvil.",
+      "texto": "La tapa dura de 416 páginas favorece la consulta sobre una mesa y el examen de la cartografía en papel. Kindle permite acceder a la obra desde dispositivos compatibles sin transportar el volumen físico, aunque la visualización de los mapas depende del tamaño de la pantalla.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas mundial del café: Exploración, comprensión y disfrute del café, del grano a la preparación (BEBIDAS) comparte el interés por conocer una bebida desde una perspectiva amplia. Mientras el libro de Hugh Johnson concede especial importancia a la geografía vitivinícola, el de James Hoffmann aborda el café desde su materia prima hasta su preparación.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387934064",
+        "isbn-9788419043559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "106a825ce02975c0",
+  "fuente_hash": "6a207633f8f93253",
   "origen": "chatgpt-web"
 }

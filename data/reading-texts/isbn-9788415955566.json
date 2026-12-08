@@ -1,40 +1,48 @@
 {
   "id": "isbn-9788415955566",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Del trono (DARK ROMANCE) se dirige a lectores de romance interesados en la vertiente oscura del género. Su identificación como dark romance lo distingue de las historias románticas de tono ligero y de las lecturas centradas en relaciones sin conflictos sombríos.",
+      "texto": "Encaja con lectores adultos de romance oscuro que disfrutan de las relaciones condicionadas por la ambición y las rivalidades criminales. Se aleja del romance ligero centrado en el cortejo, pues incorpora violencia y disputas por el liderazgo de la mafia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La bilogía combina tensión romántica y conflictos de poder dentro de una organización mafiosa. El matrimonio concertado funciona como instrumento político, mientras que la relación entre la protagonista y su antiguo protector enfrenta los intereses personales con la lucha por el liderazgo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche Del trono (DARK ROMANCE) está disponible en tapa blanda y tiene una extensión indicada de 541 páginas. Esta presentación permite leerlo en papel y conservarlo físicamente, aunque su volumen requiere más espacio que una novela breve durante los desplazamientos.",
+      "texto": "La edición en tapa blanda reúne la bilogía en un estuche de 541 páginas. Este formato permite conservar juntos los volúmenes y adquirir la historia completa en una sola compra, tanto para lectura personal como para regalo.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hermoso veneno (DARK ROMANCE) comparte con Estuche Del trono (DARK ROMANCE) la autoría de Rina Kent y su identificación con el romance oscuro. Kiss the villain (Villanos 1), también de Rina Kent, introduce explícitamente el encuentro entre dos personajes asociados a la oscuridad, mientras que Estuche Del trono (DARK ROMANCE) se presenta bajo la denominación Del trono.",
+      "texto": "Comparte autora y género con God of Malice (Legado de Dioses 1): Un dark romance universitario (Lo más visto), de Rina Kent. La diferencia está en el escenario del conflicto romántico: el entorno universitario frente a las disputas por el control de una organización mafiosa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415955627",
-        "isbn-9791387972486"
+        "isbn-9791387924713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8aca778af53ac07",
+  "fuente_hash": "0d5b4d854c8c6adb",
   "origen": "chatgpt-web"
 }

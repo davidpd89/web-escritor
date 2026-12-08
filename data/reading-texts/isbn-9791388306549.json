@@ -4,42 +4,64 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Henrik Ibsen: Teatro I y II (Letras Nórdicas) está dirigido a lectores interesados en el teatro de Henrik Ibsen y en reunir sus textos en una edición extensa. Sus 1168 páginas y su carácter teatral lo alejan de quien busca una novela breve de lectura lineal.",
+      "texto": "Estuche Henrik Ibsen: Teatro I y II (Letras Nórdicas) encaja con lectores interesados en el teatro clásico y en los conflictos familiares, sociales y morales. Sus doce dramas abordan cuestiones relacionadas con las convenciones de la sociedad y las tensiones entre las personas, por lo que no corresponde a una lectura de narrativa convencional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Estuche Henrik Ibsen: Teatro I y II (Letras Nórdicas) reúne doce obras teatrales escritas entre 1877 y 1899. Henrik Ibsen desarrolla conflictos relacionados con la familia, las estructuras sociales y las tensiones entre el individuo y las convenciones de su entorno, mediante textos concebidos para la representación escénica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El estuche de tapa blanda de Nórdica Libros reúne Teatro I y II en una edición de 1168 páginas en castellano. Su presentación conjunta permite conservar ambos volúmenes y consultarlos dentro de una misma colección, aunque la extensión total requiere espacio para transportarlos.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Nórdica Libros reúne dos volúmenes con doce dramas de Henrik Ibsen, entre ellos Casa de muñecas, Espectros y Hedda Gabler. La traducción es de Cristina Gómez-Baggethun y el conjunto alcanza las 1168 páginas, con publicación en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne los dos volúmenes en una edición de 1168 páginas, pensada para consultar y leer distintas obras del autor en papel. Es el formato disponible de Estuche Henrik Ibsen: Teatro I y II (Letras Nórdicas), de Henrik Ibsen, publicado por Nórdica Libros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casa de muñecas / Hedda Gabler: Edición con prólogo y notas y Casa de Muñecas y Hedda Gabler: 83 (NUEVA FONTANA) comparten autoría con Estuche Henrik Ibsen: Teatro I y II (Letras Nórdicas). Ambos títulos se centran en dos obras concretas, mientras que el estuche se presenta como una recopilación teatral en dos volúmenes, con 1168 páginas en total.",
+      "texto": "Casa de muñecas / Hedda Gabler: Edición con prólogo y notas permite comparar dos de las obras que también aparecen en Estuche Henrik Ibsen: Teatro I y II (Letras Nórdicas). La diferencia está en la amplitud: el estuche reúne doce dramas de Henrik Ibsen, mientras que el otro título concentra su propuesta en esas dos piezas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410907652",
-        "isbn-9788416827794"
+        "isbn-9788410907652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e6d22eb5a102d01",
+  "fuente_hash": "17d7bf9ff0622c88",
   "origen": "chatgpt-web"
 }

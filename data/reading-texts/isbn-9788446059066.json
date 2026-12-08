@@ -4,60 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terrores femeninos. Edición anotada: Antología de relatos sobrenaturales de escritoras victorianas y modernistas. Edición anotada: 31 (Grandes Libros) se dirige a lectores interesados en el terror sobrenatural y en la narrativa breve de distintas autoras. Su planteamiento de antología anotada encaja menos con quien busca una novela de trama única o una lectura infantil.",
+      "texto": "Se dirige a lectores de terror gótico interesados en recuperar la aportación de las escritoras a la literatura sobrenatural. Encaja menos con quienes prefieren una novela de argumento continuo o buscan ficción de miedo sin acompañamiento crítico.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra propone una lectura de terror a través de relatos sobrenaturales escritos por mujeres de los periodos victoriano y modernista. Al tratarse de una antología anotada, reúne narraciones independientes dentro de un mismo volumen, en lugar de desarrollar una sola historia extensa. Su enfoque combina ficción breve y anotaciones editoriales.",
+      "texto": "La lectura combina ficción sobrenatural y análisis de su contexto literario mediante 17 relatos anotados. El miedo funciona también como expresión simbólica de las inquietudes femeninas ante las limitaciones sociales de las épocas representadas.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Ediciones Akal publica esta antología en tapa dura y castellano, con una extensión de 664 páginas. El título identifica el volumen como edición anotada y lo sitúa en la colección Grandes Libros con el número 31. Su publicación editorial está fechada el 2026-10-29.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta antología de 664 páginas. Su encuadernación rígida permite conservar un volumen extenso de relatos y consultar sus anotaciones sobre papel. La edición de Ediciones Akal está concebida como un libro físico de lectura y consulta.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Ediciones Akal reúne 664 páginas en tapa dura y en castellano. Su rasgo distintivo es el aparato de anotaciones que acompaña una selección de 17 relatos, con presencia de escritoras reconocidas y otras menos conocidas.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura proporciona una encuadernación rígida para un volumen de 664 páginas destinado tanto a la lectura como a la consulta. La organización en relatos permite distribuir la lectura en sesiones independientes, sin necesidad de abordar toda la antología de forma consecutiva.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Anatomía del miedo comparte con Terrores femeninos. Edición anotada: Antología de relatos sobrenaturales de escritoras victorianas y modernistas. Edición anotada: 31 (Grandes Libros) el interés por el miedo, aunque esta última reúne ficción sobrenatural de escritoras de periodos históricos concretos. ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) también reúne múltiples firmas, pero se presenta como un compendio vinculado a una saga y no como una antología histórica anotada.",
+      "texto": "Anatomía del miedo comparte el formato de antología y la exploración literaria del terror, aunque reúne más de 80 cuentos frente a los 17 de este volumen. La diferencia está también en el enfoque histórico y las anotaciones dedicadas aquí a la narrativa sobrenatural escrita por mujeres.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786316730589",
-        "isbn-9788412604238"
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4bbd012be653c50",
+  "fuente_hash": "9f13d9005211b3e4",
   "origen": "chatgpt-web"
 }

@@ -4,34 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los regresos de María, de Carmina Roura Dalmau, encaja con lectores interesados en historias familiares, identidad cultural y relaciones entre generaciones. Su protagonista es una traductora de castellano-chino vinculada a tradiciones ancestrales y a una familia barcelonesa; no se orienta a quienes buscan una trama de acción o una novela centrada en el romance.",
+      "texto": "Encaja con lectores interesados en las raíces familiares, la identidad cultural y las tradiciones filosóficas orientales. Su atención a la vida cotidiana y al pasado de una familia resulta menos adecuada para quienes buscan aventuras dominadas por la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los regresos de María plantea una narración contemporánea sobre la identidad familiar y el vínculo entre herencia cultural y vida actual. La historia sigue a una traductora de castellano-chino que combina su actividad empresarial con el voluntariado en una escuela filosófica y la colaboración con un maestro chino. Los viajes, las prácticas de silencio y el pasado familiar articulan el relato.",
+      "texto": "Es una novela contemporánea que relaciona la memoria familiar con la búsqueda de pertenencia cultural. La profesión de traductora de María y su actividad en una escuela filosófica permiten abordar el contacto entre culturas, mientras que el conflicto familiar introduce una dimensión de recuperación del pasado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Exlibric consta de 246 páginas en castellano y está publicada en tapa blanda. Presenta la obra completa de Carmina Roura Dalmau en un volumen físico, con una extensión que permite llevarlo y leerlo en distintos momentos.",
+      "texto": "La edición de Exlibric, publicada el 23 de noviembre de 2026, presenta la novela de Carmina Roura Dalmau en castellano y tapa blanda. Sus 246 páginas reúnen una historia familiar marcada por la emigración, la recuperación de las raíces culturales y la búsqueda espiritual. La combinación de una extensión moderada y una cubierta flexible favorece la lectura durante desplazamientos y su manejo en sesiones prolongadas. El ISBN 9791388445729 permite identificar esta presentación editorial concreta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa contemporánea puede compararse con (A)típicas y 13 Elefantes Rosados como opciones de distinta autoría. El rasgo particular de la novela de Carmina Roura Dalmau es la relación entre la herencia cultural china, la emigración familiar y la recuperación de los orígenes.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9789801883333"
       ]
     },
     {
@@ -44,22 +56,12 @@
         "formato_edicion",
         "formatos_disponibles"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), de Andrea Menéndez Faya, comparte el protagonismo femenino con Los regresos de María, de Carmina Roura Dalmau. El primero presenta a varias mujeres desde la idea del aprendizaje autónomo, mientras el segundo concentra su relato en María y en las relaciones entre su historia familiar, sus raíces culturales y su vida adulta.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9788408246176"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "10f5b2a3257bc116",
   "origen": "chatgpt-web"

@@ -4,27 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La llamada del oeste. 5 historias de lucky luke se dirige a lectores de cómic y novela gráfica interesados en una recopilación de historias de un mismo personaje. Sus 96 páginas reúnen cinco historias, por lo que su estructura se aparta de la de una novela convencional de narración continua.",
+      "texto": "La llamada del oeste. 5 historias de lucky luke está dirigido a lectores de cómic interesados en las aventuras del western y el humor. Reúne cinco relatos protagonizados por Lucky Luke y permite acercarse a distintas interpretaciones del personaje; no es una novela gráfica centrada en una única trama extensa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La llamada del oeste. 5 historias de lucky luke reúne cinco aventuras independientes que reinterpretan al personaje creado por Morris. El álbum celebra sus ocho décadas de trayectoria mediante relatos realizados por autores europeos, entre ellos Jorge García y Sagar, responsables de Una tumba para Lucky Luke.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La llamada del oeste. 5 historias de lucky luke está disponible en tapa dura, con 96 páginas en castellano. La encuadernación rígida resulta práctica para conservar las cinco historias juntas, consultar sus páginas repetidamente o regalar un volumen físico de cómic.",
+      "texto": "La tapa dura presenta las cinco historias de La llamada del oeste. 5 historias de lucky luke en un álbum físico de 96 páginas. La edición de Norma Editorial permite conservar juntas las distintas interpretaciones del personaje en un único volumen ilustrado y en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars Thrawn nº 01 (manga): 1 (Manga Shonen), de Varios autores, comparte con La llamada del oeste. 5 historias de lucky luke el formato de cómic y la presencia de aventuras protagonizadas por personajes reconocibles. La diferencia está en el escenario y el conflicto: Lucky Luke ofrece historias de western con humor, mientras que Star Wars Thrawn presenta el origen de un militar temido en la galaxia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388103216",
+        "isbn-9791388102349",
+        "isbn-9791388103506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6e6ee871ec87cdc",
+  "fuente_hash": "cdeeadaf3051db6f",
   "origen": "chatgpt-web"
 }

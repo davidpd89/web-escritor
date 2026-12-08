@@ -1,0 +1,30 @@
+{
+  "id": "isbn-9789587040999",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos interesados en la gastronomía conectada a la literatura y en las recetas vinculadas a figuras de las letras. Queda fuera de lo que busca quien prefiera ficción novelesca o recetarios técnicos centrados en repostería.",
+      "evidencias": [
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 recetas de pasta (SABORES), de Jeni Wright, que reúne fórmulas culinarias centradas exclusivamente en un ingrediente, la propuesta de Tina Alarcon se vincula a autores y sus creaciones en la mesa. El enfoque combina la cocina con el perfil cultural de los escritores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425342738"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "078a3547c685f16f",
+  "origen": "gemini-api:gemini-flash-latest"
+}

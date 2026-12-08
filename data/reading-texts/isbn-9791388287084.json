@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pesadilla bajo el muérdago (VR YA) encaja con lectores que buscan fantasía y aventuras en una novela extensa. Sara Raasch firma una obra de 496 páginas que también se sitúa en la narrativa contemporánea; no responde a quien prefiere un ensayo o una lectura breve.",
+      "texto": "Encaja con lectores de romantasy que buscan relaciones prohibidas, rivalidades familiares y ambientaciones vinculadas a las festividades. La presencia de contenido sensual y el protagonismo del conflicto amoroso la alejan de la fantasía centrada exclusivamente en aventuras.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina romance fantástico con una competición matrimonial retransmitida ante las cámaras. El conflicto enfrenta los intereses políticos de distintas festividades con los deseos personales de sus herederos, cuya atracción compromete las alianzas familiares.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pesadilla bajo el muérdago (VR YA) puede leerse en tapa blanda o Kindle. La edición física reúne sus 496 páginas en un volumen de papel que se puede prestar o regalar; Kindle permite llevar esa misma extensión en un lector electrónico o en el móvil sin cargar con el libro.",
+      "texto": "La edición en tapa blanda reúne 496 páginas y permite conservar la novela en una encuadernación flexible. Kindle resulta práctico para distribuir una lectura de esta extensión entre distintas sesiones, ajustar el tamaño de letra y evitar transportar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, ofrece otro punto de referencia dentro de la fantasía. La particularidad de la novela de Sara Raasch reside en convertir las festividades en poderes enfrentados y situar una relación prohibida en el centro de una competición pública.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b35e080b4901f68",
+  "fuente_hash": "0fe49fd5caa400b4",
   "origen": "chatgpt-web"
 }

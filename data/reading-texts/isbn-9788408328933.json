@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anna Kadabra. El Gran Libro de Anna Kadabra. El despertar de las brujas: 1 está dirigido al público infantil interesado en historias de brujas, fantasía y aventuras. Sus 336 páginas requieren disposición para una lectura extensa; encaja menos con quienes buscan cuentos muy breves o relatos realistas.",
+      "texto": "Anna Kadabra. El Gran Libro de Anna Kadabra. El despertar de las brujas: 1 está dirigido a lectores infantiles que disfrutan de las brujas, la magia, las aventuras y los libros ilustrados. La amistad y el humor acompañan una historia ambientada en el reino de Oz; su planteamiento fantástico y su presentación están orientados al público infantil, no a lectores que busquen fantasía adulta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Anna Kadabra. El Gran Libro de Anna Kadabra. El despertar de las brujas: 1 presenta tapa dura, cantos tintados y cinco olores incorporados al interior del volumen. Sus 336 páginas reúnen una aventura ambientada en Oz, con el Club de la Luna Llena como protagonista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anna Kadabra. El Gran Libro de Anna Kadabra. El despertar de las brujas: 1 está disponible en tapa dura y Kindle. La tapa dura reúne sus 336 páginas en un volumen físico para conservar o regalar, mientras que Kindle facilita llevar la lectura en formato digital sin cargar con el libro.",
+      "texto": "La tapa dura ofrece una edición física con cantos tintados y cinco olores, características que forman parte de esta presentación especial de Anna Kadabra. Kindle permite leer la historia en un dispositivo sin transportar el volumen físico, aunque no reproduce los elementos sensoriales de la edición impresa. La edición encuadernada reúne 336 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anna Kadabra. Estuche Aventuras legendarias 1 y 2 comparte autoría con El despertar de las brujas, ambos firmados por Pedro Mañas y David Sierra Listón. El estuche agrupa aventuras, mientras que el libro de las brujas ofrece una lectura de 336 páginas en un único volumen.",
+      "texto": "Anna Kadabra. Estuche Aventuras legendarias 1 y 2 comparte protagonistas y universo con esta edición, aunque reúne otras aventuras del Club de la Luna Llena. Marcus Pocus 9. Ruedas embrujadas, también de Pedro Mañas y David Sierra Listón, mantiene la combinación de fantasía y magia dirigida al público infantil, pero cambia el protagonista y la historia.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408295518"
+        "isbn-9788408295518",
+        "isbn-9788408324645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1df59783ece45183",
+  "fuente_hash": "c701e4e6e0d8e363",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un caballero en Moscú (Salamandra Narrativa), de Amor Towles, se dirige a lectores interesados en la novela histórica y en las historias relacionadas con el poder y la política. Su planteamiento editorial también lo sitúa en la narrativa contemporánea, por lo que no responde a quien busca principalmente fantasía o romance.",
+      "texto": "Encaja con quienes disfrutan de la novela histórica centrada en las relaciones humanas y las consecuencias individuales de los cambios políticos. Se distancia de las aventuras históricas construidas alrededor de batallas, desplazamientos constantes o grandes campañas militares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura histórica desde un espacio cerrado que funciona como representación de una sociedad cambiante. El confinamiento del protagonista comienza en 1922 y permite observar, durante décadas, las consecuencias de las transformaciones políticas a través de la convivencia cotidiana.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 512 páginas en un ejemplar físico, una opción para quien prefiere conservar una novela extensa en papel. Kindle ofrece la alternativa digital para leer Un caballero en Moscú sin transportar el volumen físico. Los dos formatos están disponibles.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar sus 512 páginas y corresponde a una edición concebida para regalo. Kindle facilita la lectura durante desplazamientos sin cargar con un volumen de esa extensión.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón revolucionario del mundo: XXI Premio Tusquets Editores de Novela 2025 (MAXI), de Francisco Serrano, comparte el interés por la relación entre política y experiencia personal. Mientras Francisco Serrano centra su historia en una mujer vinculada a un grupo anticapitalista, Amor Towles examina la vida de un aristócrata confinado por decisión del poder revolucionario.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411078344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc07b4939ba47815",
+  "fuente_hash": "5a4c02f1ff8ebd0a",
   "origen": "chatgpt-web"
 }

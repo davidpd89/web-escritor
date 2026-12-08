@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Decesura: 72 (ποίησις [poíesis]), de Julio Prieto, se dirige a lectores que buscan poesía contemporánea en castellano. Sus 136 páginas lo sitúan en una extensión contenida y lo distinguen de las recopilaciones poéticas de gran tamaño o de quienes prefieren narrativa en prosa.",
+      "texto": "Se dirige a lectores interesados en la poesía experimental, los juegos lingüísticos y la sátira política. Se aleja de quienes buscan composiciones líricas convencionales o poemas construidos alrededor de sentimientos expresados de forma directa.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Julio Prieto propone una forma de poesía basada en la recombinación de las letras de un nombre. La construcción de identidades ficticias prescinde de verbos, adjetivos y nombres comunes para explorar las posibilidades expresivas del lenguaje.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Decesura: 72 (ποίησις [poíesis]) se ofrece en tapa blanda, con 136 páginas publicadas por Libros de la Resistencia. Esta edición permite leer los textos en papel, volver a pasajes concretos y realizar anotaciones en los márgenes durante la lectura.",
+      "texto": "La edición en tapa blanda reúne 136 páginas y permite consultar las combinaciones lingüísticas sobre papel. Su extensión facilita volver a determinadas composiciones y comparar los nombres que construye el autor.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito poético con 100 poemas para matar el tiempo, de Manuel Vivanco. Frente a la presentación de este último como una colección de poemas, Julio Prieto construye su propuesta mediante nombres inventados y permutaciones de letras.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cac5ca8cda5f0e5f",
+  "fuente_hash": "9558d36d6ecc6e5e",
   "origen": "chatgpt-web"
 }

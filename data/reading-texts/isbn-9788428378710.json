@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788428378710",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos vinculados con la formación que buscan estudiar la evaluación del proceso de enseñanza-aprendizaje. Su enfoque especializado lo diferencia de las introducciones generales a la educación y de los materiales escolares dirigidos directamente a niños o adolescentes.",
+      "texto": "Está destinado a quienes necesitan aprender a evaluar al alumnado en contextos de formación profesional. Su especialización en procedimientos, instrumentos y criterios de evaluación lo distancia de las lecturas divulgativas sobre educación.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Desarrolla los contenidos del Certificado de Competencia SSC_B_1783, asociado a una formación de 60 horas. El estudio comprende la valoración inicial del alumnado, las comprobaciones durante el curso, la evaluación final y el análisis del propio desempeño docente.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 318 páginas y está escrita en castellano. El soporte impreso permite consultar secciones concretas, realizar anotaciones y revisar los conceptos de evaluación durante el estudio o la preparación de tareas relacionadas con la enseñanza.",
+      "texto": "El manual está editado en tapa blanda y tiene 318 páginas. Su presentación en papel permite señalar los contenidos dedicados a instrumentos de evaluación y recuperarlos al preparar las pruebas del alumnado.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con 1785 Acción tutorial de los Grados A/B/C (Servicios Socioculturales y a la Comunidad), también firmado por Mónica Suárez Martínez y Cristina de Alba Galván. Ambos títulos pertenecen al mismo ámbito formativo, pero el primero se ocupa de la acción tutorial y 1783 Evaluación del proceso enseñanza-aprendizaje (Servicios Socioculturales y a la Comunidad) centra su atención en la evaluación.",
+      "texto": "Comparte autoría con 1785 Acción tutorial de los Grados A/B/C (Servicios Socioculturales y a la Comunidad), escrito también por Mónica Suárez Martínez y Cristina de Alba Galván. Mientras aquel aborda la tutoría, este volumen estudia los procedimientos para valorar el aprendizaje y la actividad docente.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788428378727"
@@ -36,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "530867642a5365ee",
+  "fuente_hash": "aed2e202e0a32a9d",
   "origen": "chatgpt-web"
 }

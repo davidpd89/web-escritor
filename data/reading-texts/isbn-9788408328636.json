@@ -4,29 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madame Borges (Autores Españoles e Iberoamericanos), de Florencia Etcheves, encaja con lectores que buscan narrativa contemporánea en castellano. La edición cuenta con 264 páginas, una extensión intermedia para una obra de ficción; no está orientada a quienes prefieren manuales de consulta o libros de desarrollo personal.",
+      "texto": "Encaja con lectores adultos interesados en novelas sobre relaciones personales, memoria, literatura y figuras vinculadas al mundo cultural. Su enfoque también puede interesar a quienes siguen la trayectoria de Jorge Luis Borges y María Kodama; no está planteada como una biografía documental ni como un estudio académico de su obra.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Madame Borges es una novela de ficción que toma como figura central a María Kodama y su relación con el legado literario de Jorge Luis Borges. Florencia Etcheves construye una narración alrededor de la memoria, el amor, la protección de una obra literaria y las controversias que acompañaron esa responsabilidad. El relato incorpora una última aventura imaginaria en torno a la protagonista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Madame Borges (Autores Españoles e Iberoamericanos) está disponible en tapa blanda, Kindle y audiolibro. La edición impresa de Editorial Planeta contiene 264 páginas y puede transportarse sin la rigidez de una tapa dura; Kindle permite leer en digital y el audiolibro ofrece la alternativa de escuchar la obra.",
+      "texto": "La tapa blanda reúne sus 264 páginas en un volumen físico ligero, apropiado para quien prefiere leer novelas en papel y conservarlas. Kindle permite llevar la novela en un dispositivo electrónico, mientras que el audiolibro ofrece la posibilidad de seguir la narración escuchándola.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madame Borges (Novela Autobiográfica / An Autobiographical Novel), de Florencia Etcheves, es el título más próximo de este catálogo: comparte autora y protagonista con Madame Borges. Ambas referencias remiten al universo narrativo de María Kodama, aunque la primera incorpora expresamente la denominación de novela autobiográfica en su título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073948951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14fd6dd1ce56a435",
+  "fuente_hash": "daff7cdc1ffba9f8",
   "origen": "chatgpt-web"
 }

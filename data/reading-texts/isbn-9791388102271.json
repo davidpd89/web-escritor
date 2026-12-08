@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "One Piece nº 114 (Manga Shonen) encaja con lectores juveniles interesados en el manga de aventuras y fantasía de Eiichiro Oda. El título lo identifica como el n.º 114, una numeración avanzada que lo distancia de las preferencias de quienes buscan iniciarse en la serie o leer historias independientes.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Planeta Cómic reúne 216 páginas y permite conservar el ejemplar junto a otros volúmenes del manga. Kindle ofrece una alternativa digital para leer desde una pantalla compatible, ampliar la visualización cuando el dispositivo lo permita y ahorrar espacio de almacenamiento físico.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "One Piece nº 113 (Manga Shonen) comparte autoría, serie y orientación juvenil con One Piece nº 114 (Manga Shonen); su título lo identifica como el n.º 113. One Piece Academia nº 07: 7 (Manga Shonen), también de Eiichiro Oda, se distingue por pertenecer a una línea con denominación y numeración propias.",
+      "texto": "One Piece nº 114 (Manga Shonen) encaja con lectores juveniles que siguen el manga de aventuras y las historias de piratas, misterios y grandes conflictos. También puede interesar a lectores adultos de la serie, aunque no está planteado como una novela convencional de prosa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "One Piece nº 114 (Manga Shonen) desarrolla una revelación sobre el incidente de God Valley y su influencia en la historia del mundo pirata. Eiichiro Oda combina secretos del pasado, alianzas y figuras legendarias dentro de una aventura de fantasía publicada en formato manga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece sus 216 páginas en una edición física de manga. Kindle permite llevar One Piece nº 114 (Manga Shonen) en formato digital, sin ocupar espacio en la estantería; ambos formatos están disponibles para esta entrega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "One Piece nº 113 (Manga Shonen), de Eiichiro Oda, es la comparación más directa con One Piece nº 114 (Manga Shonen): ambos pertenecen a la misma serie y comparten autor. El volumen 114 centra su planteamiento en el incidente de God Valley, mientras que el título del 113 identifica la entrega anterior de la colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388100215",
-        "isbn-9791388103827"
+        "isbn-9791388100215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44275e7b8ae9af07",
+  "fuente_hash": "55990a851852cfed",
   "origen": "chatgpt-web"
 }

@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vecinos en prácticas (Romántica) encaja con lectores juveniles que buscan historias de romance y narrativa contemporánea. Su planteamiento editorial se dirige al público juvenil; no corresponde a quien busque fantasía, ensayo o una obra centrada en otro género.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las comedias románticas universitarias, los sentimientos ocultos entre amigos y las rivalidades con tensión sentimental. Su interés reside en las relaciones personales y los enredos de convivencia, más que en conflictos ajenos al romance.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una comedia romántica universitaria que entrelaza distintos conflictos amorosos dentro de un edificio. La convivencia entre Kate y Hugo introduce el desequilibrio sentimental entre amigos, mientras que los encuentros entre Marcos y Emma exploran la tensión entre rivalidad y atracción.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 384 páginas de Vecinos en prácticas (Romántica) en un ejemplar físico, adecuado para leer fuera de casa y conservar en papel. Kindle ofrece la alternativa digital para llevar la novela en un dispositivo sin transportar el volumen.",
+      "texto": "La tapa blanda contiene 384 páginas y ofrece una presentación física flexible para una novela de extensión media. Kindle permite distribuir la lectura en sesiones breves desde el móvil o un lector electrónico, sin necesidad de transportar el volumen.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin reglas (Game On 1) (Ficción juvenil) comparte autora y público juvenil, con un planteamiento relacionado con la competición. Vecinos en prácticas (Romántica) traslada el interés a las relaciones sentimentales entre universitarios, con la convivencia y los encuentros vecinales como origen de los enredos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427258808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be0141d1e161ffcc",
+  "fuente_hash": "541c458f0419b462",
   "origen": "chatgpt-web"
 }
