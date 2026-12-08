@@ -42,7 +42,7 @@ class WeekPageTest(unittest.TestCase):
         self.assertEqual([n['@type'] for n in nodes], ['CollectionPage', 'ItemList', 'BreadcrumbList'])
         self.assertEqual(nodes[0]['temporalCoverage'], monday.isoformat() + '/' + (monday + timedelta(days=6)).isoformat())
         listed = {i['url'].removeprefix(builder.SITE) for i in nodes[1]['itemListElement']}
-        self.assertTrue(listed <= {builder.url(b) for b in week})
+        self.assertLessEqual(listed, {builder.url(b) for b in week})
         self.assertEqual(nodes[1]['numberOfItems'], len(nodes[1]['itemListElement']))
         self.assertIn('<link rel="canonical" href="' + builder.SITE + builder.WEEK_URL + '">', html)
         if week:
