@@ -11,6 +11,7 @@ import json
 import math
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.error
@@ -33,10 +34,24 @@ class SinCupo(RuntimeError):
         self.segundos = segundos
 
 
+def checkout_principal(raiz=ROOT):
+    """Carpeta del checkout principal, también desde un worktree fuera de .worktrees/ (C:/GIT/wt-textos-bucle).
+
+    El 08/12 el bucle Gemini de wt-textos-bucle no encontraba la clave: ROOT.parents[1] era C:/ y no el repo.
+    """
+    try:
+        comun = subprocess.run(['git', 'rev-parse', '--path-format=absolute', '--git-common-dir'], cwd=raiz,
+                               capture_output=True, text=True, timeout=10, check=True).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return Path(comun).parent if comun else None
+
+
 def clave(nombre):
     if os.environ.get(nombre):
         return os.environ[nombre]
-    for env in (ROOT / '.env.local', ROOT.parents[1] / '.env.local'):  # .worktrees/x -> checkout principal
+    principal = checkout_principal()
+    for env in (ROOT / '.env.local', *([principal / '.env.local'] if principal else [])):
         if env.exists():
             for line in env.read_text(encoding='utf-8').splitlines():
                 k, _, v = line.partition('=')
@@ -78,7 +93,7 @@ def completar(proveedor, mensajes, modelo=None, plazo=300):
             pausa = espera or min(300, 15 * 2 ** fallos)
             print(f'  {proveedor} HTTP {exc.code}: reintento {fallos} en {pausa:.0f} s', file=sys.stderr, flush=True)
             time.sleep(pausa)
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
             fallos += 1
             if fallos > REINTENTOS:
                 raise

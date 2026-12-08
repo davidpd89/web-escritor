@@ -4,6 +4,7 @@ import importlib.util
 import io
 import json
 import sys
+import tempfile
 import unittest
 import urllib.error
 from unittest import mock
@@ -100,6 +101,31 @@ class Send(Base):
     def test_proveedor_desconocido(self):
         with self.assertRaises(ValueError):
             llm.make_send('otro')
+
+
+class ClaveTest(unittest.TestCase):
+    def setUp(self):
+        self._d = tempfile.TemporaryDirectory()
+        self.tmp = Path(self._d.name)
+
+    def tearDown(self):
+        self._d.cleanup()
+
+    def test_checkout_principal_desde_un_worktree(self):
+        principal = llm.checkout_principal()
+        self.assertIsNotNone(principal)
+        self.assertTrue((principal / '.git').exists())
+
+    def test_clave_del_checkout_principal(self):
+        (self.tmp / '.env.local').write_text('GROQ_API_KEY="abc"\n', encoding='utf-8')
+        with mock.patch.dict('os.environ', {}, clear=True), \
+                mock.patch.object(llm, 'checkout_principal', return_value=self.tmp), \
+                mock.patch.object(llm, 'ROOT', self.tmp / 'no-existe'):
+            self.assertEqual(llm.clave('GROQ_API_KEY'), 'abc')
+
+    def test_sin_git_no_rompe(self):
+        with mock.patch.object(llm.subprocess, 'run', side_effect=OSError):
+            self.assertIsNone(llm.checkout_principal())
 
 
 if __name__ == '__main__':
