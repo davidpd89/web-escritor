@@ -18,8 +18,9 @@ Objetivo: que la web no vuelva a caer por el error 1027 (cupo diario de Workers 
 | `/d/` | 200, `d/index.html` | `html_handling: auto-trailing-slash` |
 | `/d` (con o sin query) | 307 a `/d/`, conserva la query | auto-trailing-slash |
 | `/d/index.html` | 307 a `/d/` | auto-trailing-slash |
-| `/x.html` (canónica) | 200 sin redirigir | `_redirects`: `/x.html /x 200` |
-| `/x` | 301 a `/x.html` | `_redirects`: `/x /x.html 301` |
+| `/x` (canónica desde #1936) | 200, `x.html` | auto-trailing-slash |
+| `/x.html` | 301 a `/x` | `_redirects`: `/x.html /x 301` |
+| `/offline.html`, `/asistente/embed.html`, `/404.html` | 200 sin redirigir (`/x` → 301 a `/x.html`) | `_redirects`, lista `rutas_publicas.CON_EXTENSION` |
 | Ruta inexistente | 404 con la página 404 (noindex) | `not_found_handling: 404-page` |
 
 - `_redirects` se genera por Worker para cada `x.html` que no es índice. Si existe `x/index.html`, `/x` se deja al directorio.
@@ -40,6 +41,6 @@ Objetivo: que la web no vuelva a caer por el error 1027 (cupo diario de Workers 
 ## Alternativas descartadas
 
 - **Pasar al plan de pago** (5 $/mes): David no quiere pagar por ahora.
-- **Reescribir los enlaces a la forma sin extensión** (`/x` en vez de `/x.html`): son 3.204 referencias en 495 ficheros, para el mismo resultado que dos reglas `_redirects` por página.
+- ~~Reescribir los enlaces a la forma sin extensión~~: se hizo en #1936 (Search Console). El 08/12 las reglas seguían mandando `/x` a `/x.html`, así que la canónica redirigía. Ahora las genera `reglas_redirects` a partir de `scripts/rutas_publicas.py`.
 - **Reglas de zona o WAF para los bots:** el token local no tiene permisos de rulesets. Además, bloquear bots no elimina la clase de fallo: cualquier tráfico a un script consume cupo.
 - **`run_worker_first`:** sería lo contrario de lo que se busca, porque cada petición gastaría cupo.

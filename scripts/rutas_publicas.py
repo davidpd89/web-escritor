@@ -13,6 +13,10 @@ from pathlib import Path
 
 DOMINIO = 'https://davidportodiaz.com'
 
+# Únicas páginas cuya URL pública conserva `.html` (no indexables): el service worker precarga /offline.html (un 30x
+# rompe la PWA offline, #1855), el widget carga /asistente/embed.html en un iframe y /404.html es la página de error.
+CON_EXTENSION = frozenset({'offline', 'asistente/embed', '404'})
+
 
 def ruta_de_fichero(rel: str) -> str:
     """`index.html` → `/`; `a/index.html` → `/a/`; `autor.html` → `/autor`; el resto, tal cual."""
