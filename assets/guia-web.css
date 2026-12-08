@@ -14,4 +14,12 @@
 .driver-popover.dp-guia .driver-popover-description{color:var(--color-muted,#50565b)}
 .driver-popover.dp-guia .driver-popover-footer button{text-shadow:none;border-radius:999px;padding:.4rem .9rem;min-height:2.75rem}
 .driver-popover.dp-guia .driver-popover-next-btn{background:var(--color-accent,#0075b8);color:#fff;border-color:transparent}
-@media print{.dp-guia-aviso{display:none}}
+/* Botón «?» para abrir la guía cuando se quiera (zonas con guía propia). 44 px: objetivo táctil WCAG 2.5.5. */
+.dp-guia-boton{position:fixed;left:max(1rem,env(safe-area-inset-left));bottom:max(1rem,env(safe-area-inset-bottom));
+  z-index:var(--z-sticky,500);width:2.75rem;height:2.75rem;padding:0;display:grid;place-items:center;border-radius:50%;
+  border:1px solid var(--color-border,rgba(0,0,0,.18));background:var(--surface-page,#fff);color:var(--color-accent,#0075b8);
+  font:700 1.25rem/1 var(--font-ui,system-ui,sans-serif);box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer}
+.dp-guia-boton[hidden]{display:none}
+.dp-guia-boton:hover{background:var(--color-accent,#0075b8);color:#fff}
+.dp-guia-boton:focus-visible{outline:2px solid var(--focus-color,#4D372C);outline-offset:2px}
+@media print{.dp-guia-aviso,.dp-guia-boton{display:none}}
