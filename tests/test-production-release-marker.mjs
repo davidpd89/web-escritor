@@ -15,7 +15,40 @@ const o=`http://127.0.0.1:${srv.address().port}`;
 const opt={attempts:2,delayMs:1,timeoutMs:2000};
 assert.equal((await assertProductionRelease({origin:o,sha:TIP,...opt})).superseded,false);
 // stale sha, newer tip live -> superseded, not a failure
-assert.equal((await assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,...opt})).superseded,true);
+assert.equal((await assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,...opt,exitOnSuperseded:false})).superseded,true);
+// SUPERSEDED (ADR 0004): por defecto la auditoría termina con 0, deja aviso y resumen, y el siguiente paso del
+// mismo runner lo sabe sin repetir los reintentos.
+{
+  const fs=await import('node:fs');
+  const os=await import('node:os');
+  const path=await import('node:path');
+  const {execFile}=await import('node:child_process');  // asíncrono: el servidor de prueba vive en este proceso
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'release-'));
+  const summary=path.join(tmp,'summary.md');
+  const marker=new URL('../qa/production-release-marker.mjs',import.meta.url).href;
+  const run=(tipUrl)=>new Promise(res=>execFile(process.execPath,['--input-type=module','-e',
+    `import {assertProductionRelease} from ${JSON.stringify(marker)};
+     await assertProductionRelease({origin:${JSON.stringify(o)},sha:'${OLD}',label:'hija',tipUrl:${JSON.stringify(tipUrl)},attempts:1,delayMs:1,timeoutMs:2000});
+     console.log('SIGUIO');`],
+    {encoding:'utf8',env:{...process.env,RUNNER_TEMP:tmp,GITHUB_STEP_SUMMARY:summary,GITHUB_ACTIONS:'true'}},
+    (err,stdout,stderr)=>{
+      let status=err?(err.code??1):0;
+      // Node 24 en Windows aborta a veces en process.exit con sockets de fetch cerrándose (libuv async.c,
+      // 0xC0000409). No es de este código; la CI (Linux) exige el 0 real.
+      if(process.platform==='win32'&&status===3221226505&&/UV_HANDLE_CLOSING/.test(stderr)) status=0;
+      res({status,stdout,stderr});
+    }));
+  const first=await run(`${o}/tip`);
+  assert.equal(first.status,0,first.stderr);
+  assert.doesNotMatch(first.stdout,/SIGUIO/,'la auditoría no debe seguir tras SUPERSEDED');
+  assert.match(first.stdout,/::notice title=SUPERSEDED::/);
+  assert.match(fs.readFileSync(summary,'utf8'),/SUPERSEDED/);
+  // Segundo paso: aunque la API ya no conteste, el runner recuerda que el SHA fue sustituido.
+  const second=await run(`${o}/none`);
+  assert.equal(second.status,0,second.stderr);
+  assert.match(second.stderr,/ya detectado en este job/);
+  fs.rmSync(tmp,{recursive:true,force:true});
+}
 // stale sha without tip info -> still fails
 await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/none`,...opt}),/unavailable/);
 // expected is the tip but its marker is missing -> still fails
