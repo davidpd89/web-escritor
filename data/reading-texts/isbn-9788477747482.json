@@ -1,31 +1,47 @@
 {
   "id": "isbn-9788477747482",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bass Culture: La historia del reggae: 3 (En la carretera), de Lloyd Bradley, se dirige a quienes buscan una lectura sobre la historia del reggae. Sus 424 páginas y su clasificación dentro del ámbito artístico lo alejan de una guía breve de escucha o de un manual para aprender a tocar un instrumento.",
+      "texto": "Encaja con aficionados al reggae que quieren conocer sus antecedentes musicales y las circunstancias sociales de su desarrollo. Su perspectiva histórica se aparta de las necesidades de quienes buscan partituras, ejercicios instrumentales o formación musical práctica.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Lloyd Bradley estudia el reggae como expresión musical de una comunidad marcada por tensiones políticas, desigualdades económicas y movimientos sociales. Los testimonios de músicos y productores acompañan el análisis de estilos como el ska, el rocksteady, el dub y el dancehall.",
+      "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bass Culture: La historia del reggae: 3 (En la carretera) cuenta con una edición en tapa blanda de 424 páginas. A. Machado Libros lo publica en castellano, en un volumen de papel apropiado para consultar distintos pasajes de una lectura extensa sobre historia musical.",
+      "texto": "La edición en tapa blanda comprende 424 páginas y permite alternar la lectura histórica con la consulta de los pasajes dedicados a distintos estilos musicales. Su extensión favorece una lectura repartida en varias sesiones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 comparte el interés por la recuperación de la historia musical. Juan Antonio Prieto centra su atención en la zarzuela montañesa, mientras Lloyd Bradley estudia el reggae y las circunstancias sociales que acompañaron su evolución.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399183030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1f0660bfef74e1b",
+  "fuente_hash": "75ab9bb12f244722",
   "origen": "chatgpt-web"
 }

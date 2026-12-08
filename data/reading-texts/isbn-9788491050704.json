@@ -4,50 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores adultos interesados en textos de filosofía y espiritualidad religiosa, especialmente si desean consultar una edición bilingüe. Su presentación en sánscrito y español, acompañada de una introducción académica, responde mejor a una lectura reflexiva o de estudio que a la búsqueda de ficción narrativa.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Bhagavad Gita (edición bilingüe sánscrito-español): con introducción de un profesor de la Universidad de Cambridge (Penguin Clásicos) reúne el texto en dos lenguas y una introducción académica. La edición de Penguin Clásicos consta de 352 páginas, está encuadernada en tapa blanda y se identifica con el ISBN 9788491050704.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "edicion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro pertenece al ámbito de la filosofía y la espiritualidad religiosa. La edición permite aproximarse al Bhagavad Gita mediante el texto sánscrito y su versión española, con una introducción de un profesor de la Universidad de Cambridge que aporta un marco académico de lectura.",
+      "texto": "Encaja con lectores adultos interesados en la filosofía religiosa y en el estudio de textos en sánscrito acompañados de su versión española. Responde menos a las expectativas de quien busca ejercicios prácticos de desarrollo personal.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "El rasgo distintivo de esta edición es la combinación del texto en sánscrito y su versión española con una introducción académica. El volumen pertenece a Penguin Clásicos y reúne 352 páginas en formato de bolsillo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El pensamiento filosófico y la espiritualidad constituyen los ámbitos de lectura de esta obra anónima. La presentación en sánscrito y español permite acercarse al texto desde el interés religioso o desde el estudio comparado de ambas lenguas.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y formato de bolsillo, con 352 páginas. El volumen físico permite alternar entre el sánscrito y el español, tomar anotaciones y consultar la introducción académica sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda concentra 352 páginas en un volumen de bolsillo adecuado para transportar entre sesiones de lectura. El ejemplar físico permite señalar pasajes en sánscrito y español para consultarlos posteriormente.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
+        "edicion",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dhammapada (edición bilingüe): con introducción de un profesor de la Universidad de Cambridge (Penguin Clásicos) comparte autoría atribuida a Anónimo, colección y presentación bilingüe. Bhagavad Gita se distingue por indicar expresamente la combinación sánscrito-español; ambos se sitúan en la lectura de textos religiosos y filosóficos.",
+      "texto": "Dhammapada (edición bilingüe): con introducción de un profesor de la Universidad de Cambridge (Penguin Clásicos) comparte la autoría anónima, la presentación bilingüe y el acompañamiento académico. El presente volumen identifica expresamente el sánscrito y el español como lenguas de la edición.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788491050711"
@@ -56,6 +54,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b0e7cea9ae4075e",
+  "fuente_hash": "574049f2648de162",
   "origen": "chatgpt-web"
 }

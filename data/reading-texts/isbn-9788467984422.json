@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de cuphead IN the delicious last course: 1 encaja con lectores interesados en publicaciones gráficas y libros vinculados al arte, más que con quienes buscan una novela convencional en prosa. La obra de Eli Cymet y Tyler Moldenhauer tiene 264 páginas y está publicada en castellano.",
+      "texto": "El arte de cuphead IN the delicious last course: 1 encaja con lectores interesados en el diseño de personajes, la animación tradicional y el desarrollo visual de videojuegos. También se dirige a quienes siguen el universo de Cuphead; no es una narración de aventuras, sino un recorrido por su creación artística.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un libro de arte dedicado al trabajo visual de una expansión del videojuego Cuphead. Reúne referencias a la animación dibujada fotograma a fotograma, diseños preliminares, materiales de producción e ideas descartadas para personajes, jefes y escenarios.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de El arte de cuphead IN the delicious last course: 1 contiene 264 páginas y está publicada por Norma Editorial. El volumen físico permite consultar sus páginas directamente y conservarlo como libro de estantería; la encuadernación rígida también es una característica relevante al elegirlo como regalo.",
+      "texto": "La tapa dura reúne sus 264 páginas en un volumen físico dedicado a la ilustración y el diseño de videojuegos. Es el único formato disponible para consultar sus contenidos gráficos en papel y conservar el libro como parte de una colección.",
+      "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Arte De Cuphead, de Eli Cymet y Tyler Moldenhauer, comparte con El arte de cuphead IN the delicious last course: 1 el universo del videojuego y su tratamiento artístico, mientras que este último se centra en The Delicious Last Course. 30 misiones para ver el mundo con otros ojos: Retos de fotografía con móvil para descubrir, crear y contar historias, de Gustavo Duarte, también aborda la creación visual, pero desde la fotografía y sus ejercicios prácticos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467943207",
+        "isbn-9788409910434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c7a5772d1f70f30",
+  "fuente_hash": "58c3a68f9fc52776",
   "origen": "chatgpt-web"
 }

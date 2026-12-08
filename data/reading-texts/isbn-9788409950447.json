@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi última conversación: Todo lo que pienso, todo lo que siento y todo lo que quiero dejar escrito antes de morir se dirige a lectores adultos interesados en los testimonios personales, las reflexiones vitales y la memoria. Su planteamiento sobre los pensamientos y sentimientos ante la muerte lo aleja de quienes buscan ficción de aventuras o un manual práctico.",
+      "texto": "Está dirigido a adultos que quieren poner por escrito recuerdos, experiencias personales y pensamientos para conservarlos y compartirlos con otras personas. Su planteamiento se centra en la escritura autobiográfica guiada, por lo que no corresponde a quien busca una biografía convencional escrita por un tercero.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Jesús Ariza plantea una conversación personal sobre lo que piensa, lo que siente y aquello que desea dejar por escrito antes de morir. El enfoque se sitúa en el terreno autobiográfico y de las memorias, con cuestiones relacionadas con el legado personal y la expresión de experiencias y sentimientos.",
-      "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para las 472 páginas de Mi última conversación: Todo lo que pienso, todo lo que siento y todo lo que quiero dejar escrito antes de morir. Su encuadernación flexible facilita sujetar el libro durante sesiones largas y guardarlo en una bolsa, aunque ofrece menos rigidez protectora que una tapa dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la memoria personal, las relaciones, las decisiones vitales y el legado familiar desde la escritura autobiográfica. Jesús Ariza plantea un recorrido mediante preguntas y espacios para desarrollar respuestas propias, con atención a los recuerdos, los sentimientos y los mensajes que cada persona desea conservar.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 472 páginas en un volumen físico destinado a escribir y conservar las respuestas. Es el formato disponible para quien quiera trabajar directamente sobre el papel y guardar sus recuerdos en un ejemplar que pueda compartir con otras personas.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formato_edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), de Dick Van Dyke, comparte el interés por la experiencia vital y el paso del tiempo, aunque se centra en consejos y reflexiones sobre la longevidad. Mi última conversación: Todo lo que pienso, todo lo que siento y todo lo que quiero dejar escrito antes de morir, de Jesús Ariza, desplaza el foco hacia la escritura de recuerdos y mensajes personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387852290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cec26540dcd7c245",
+  "fuente_hash": "526b7462b360aa94",
   "origen": "chatgpt-web"
 }

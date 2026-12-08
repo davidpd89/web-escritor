@@ -1,29 +1,54 @@
 {
   "id": "isbn-9788491459866",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan una lectura breve relacionada con el siglo XIX y el humor. Sus 32 páginas y su presentación como álbum ilustrado responden a un formato distinto del ensayo histórico extenso, por lo que encaja menos con quien busca un estudio académico detallado.",
+      "texto": "Está dirigido a niños que sienten curiosidad por los camiones, las excavadoras y otros vehículos de trabajo, especialmente cuando llega la hora de acostarse. No encaja con quienes buscan información histórica o explicaciones técnicas sobre maquinaria, pues plantea una historia infantil rimada sobre las rutinas nocturnas de estos vehículos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como cuento para compartir antes de dormir, siguiendo las rutinas nocturnas de distintos vehículos. Sus rimas acompañan escenas de cuentos, abrazos, mantas y descanso, con máquinas de trabajo y vehículos de bomberos como protagonistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Estado desde la sociedad, El. Espacios de poder en la España del siglo XIX. (ÁLBUMES ILUSTRADOS) se presenta en tapa dura, con 32 páginas en castellano. Es una opción física para conservar en una estantería, consultar de nuevo o entregar como regalo, sin necesidad de dedicar espacio a un volumen extenso.",
+      "texto": "La tapa dura reúne sus 32 páginas en un volumen físico manejable para la lectura compartida antes de dormir. Es un formato pensado para pasar las páginas junto al niño y conservar el álbum ilustrado en la biblioteca infantil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa!, de María Rubio, el planteamiento de una lectura infantil breve, aunque aquí el humor acompaña las rutinas nocturnas de los vehículos en lugar de centrarse en historias para provocar la risa. Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, propone ficción rimada en vez de preguntas y respuestas divulgativas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e198fbc24bd045b9",
+  "fuente_hash": "d5741104784b0949",
   "origen": "chatgpt-web"
 }

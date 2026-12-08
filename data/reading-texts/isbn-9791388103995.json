@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles de manga que disfrutan de los duelos estratégicos, los rivales con habilidades extraordinarias y los enfrentamientos entre personajes. La historia gira alrededor de Yugi y su desafío frente a Pegasus; no corresponde a una lectura centrada en el romance o en conflictos cotidianos.",
+      "texto": "Encaja con lectores juveniles aficionados al manga fantástico, los duelos y los enfrentamientos estratégicos entre personajes con poderes sobrenaturales. Se aleja de las preferencias de quienes buscan historias realistas o conflictos ajenos a la competición.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de acción y estrategia construida alrededor de un duelo en el que conocer los movimientos del adversario supone una ventaja decisiva. El título lo identifica como el n.º 5 de una colección de 22 entregas, y el enfrentamiento de Yugi con Pegasus ocupa el centro de este volumen.",
+      "texto": "El conflicto combina fantasía sobrenatural y competición estratégica mediante un duelo en el que Pegasus cuenta con una ventaja mental sobre Yugi. La tensión nace de la necesidad de elaborar una estrategia contra un adversario que puede conocerla de antemano.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 298 páginas en un volumen físico, pensado para leer esta entrega de la colección y conservarla junto a los demás números. Es el formato disponible de la edición de Planeta Cómic.",
+      "texto": "La edición en tapa blanda reúne 298 páginas en castellano. Este formato permite manejar el volumen durante sesiones prolongadas de lectura y conservarlo junto a las demás entregas de la colección.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yu-Gi-Oh! nº 04/22, de Kazuki Takahashi, es la comparación directa por pertenecer a la misma colección y compartir autoría. Esta quinta entrega concentra el enfrentamiento con Pegasus y su capacidad para anticipar las estrategias rivales, mientras que el volumen anterior presenta el despertar del poder milenario como elemento central.",
+      "texto": "Yu-Gi-Oh! nº 04/22 comparte autoría y universo narrativo con esta entrega, además del protagonismo de los poderes milenarios. La diferencia está en que este volumen centra el enfrentamiento en la capacidad de Pegasus para anticipar las estrategias de Yugi.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -47,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49d33904d69c53f4",
+  "fuente_hash": "3cc868814a2ce160",
   "origen": "chatgpt-web"
 }

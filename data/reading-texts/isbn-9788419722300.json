@@ -1,31 +1,53 @@
 {
   "id": "isbn-9788419722300",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo matar a una chismosa, de M.C. Beaton, está dirigido a quienes buscan lecturas de misterio y thriller en castellano. Sus 208 páginas lo sitúan en una extensión relativamente breve; no corresponde a una obra de divulgación ni a un manual de consulta.",
+      "texto": "Cómo matar a una chismosa encaja con lectores adultos interesados en los misterios criminales ambientados en pequeñas comunidades, con investigaciones policiales y conflictos entre vecinos. La historia combina una muerte, secretos personales y antiguas rencillas; se aleja de la novela romántica y de los relatos centrados en la acción física.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela propone una investigación criminal de ambiente rural, en la que las relaciones entre vecinos forman parte del conflicto. M.C. Beaton sitúa al agente Hamish Macbeth ante una muerte rodeada de sospechosos, comentarios maliciosos y enfrentamientos anteriores, dentro de un pueblo de las Tierras Altas de Escocia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómo matar a una chismosa está disponible en tapa blanda y Kindle. La edición impresa de Catedral tiene 208 páginas y permite leer sin pantalla; Kindle facilita llevar la obra en un lector electrónico o consultarla desde el móvil sin transportar el ejemplar físico.",
+      "texto": "La tapa blanda contiene 208 páginas en una edición física manejable, apropiada para llevar durante los desplazamientos. Kindle ofrece la alternativa digital para leer el misterio desde un dispositivo electrónico, sin transportar el ejemplar impreso.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agatha Raisin y el veterinario cruel (Agatha Raisin 2) (Best Seller | Ficción) comparte autora y el enfoque de misterio criminal con Cómo matar a una chismosa. Agatha Raisin y la quiche letal (Agatha Raisin 1) (Best Seller | Ficción) permite comparar otra historia de M.C. Beaton; aquí el protagonismo corresponde al agente Hamish Macbeth y el conflicto nace de los secretos de una comunidad escocesa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466375474",
+        "isbn-9788466376211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a294d6f7d71016e",
+  "fuente_hash": "0de9329d3cba50ca",
   "origen": "chatgpt-web"
 }

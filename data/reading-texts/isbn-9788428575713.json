@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil interesado en libros de temática religiosa y espiritual. Sus 20 páginas lo sitúan entre las lecturas breves, frente a obras de mayor extensión o centradas en aventuras y ficción juvenil.",
+      "texto": "Está pensado para niños de todas las edades y familias que desean incorporar referencias cristianas a la rutina de acostarse. Su contenido visual y sus textos breves encajan menos con quienes buscan cuentos extensos o actividades infantiles desvinculadas de la religión.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se despliega en acordeón y puede colocarse de pie sobre la mesilla antes de dormir. Los niños pueden observar las ilustraciones de 19 santos y santas y leer, solos o acompañados, las pequeñas descripciones de cada figura.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 20 páginas de Mis amigos del cielo (Pequelibros) en un volumen físico de cubierta rígida. Este formato permite conservarlo en una biblioteca infantil y manipularlo durante lecturas compartidas.",
+      "texto": "La edición en tapa dura tiene 20 páginas y está elaborada con cartón resistente. Su estructura desplegable permite utilizar el volumen tanto para la lectura compartida como para mantener las ilustraciones expuestas junto a la cama.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del Evangelio (Paso a paso) comparte con Mis amigos del cielo (Pequelibros) el ámbito religioso, aunque su título remite específicamente al Evangelio. La Biblia para niños: Las mejores historias del Antiguo y del Nuevo Testamento | Libro infantil con juegos y actividades extra (Mi primera biblioteca) incorpora juegos y actividades, mientras que Mis amigos del cielo (Pequelibros) se presenta como un volumen infantil de 20 páginas.",
+      "texto": "Comparte con Nuevo Testamento: Edición popular la autoría de Equipo San Pablo y la temática cristiana. Su particularidad es el formato en acordeón dirigido al público infantil, con ilustraciones de 19 santos y santas acompañadas de textos breves.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413686332",
-        "isbn-9788413617732"
+        "isbn-9788428574594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2d1bf9d257b6a0c",
+  "fuente_hash": "3c8dda4ac738ff24",
   "origen": "chatgpt-web"
 }

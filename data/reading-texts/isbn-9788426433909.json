@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El dilema del erizo (Narrativa) encaja con lectores que buscan narrativa contemporánea y obras alejadas de los géneros romántico o fantástico. Su extensión de 160 páginas también permite abordar una lectura en un volumen relativamente breve.",
+      "texto": "Encaja con lectores interesados en la soledad, las dificultades para establecer vínculos y las contradicciones afectivas. Su planteamiento filosófico mediante personajes animales se aleja de las novelas centradas en la acción o de los manuales que ofrecen instrucciones para mejorar las relaciones personales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una fábula filosófica contemporánea que explora la necesidad de compañía y el temor a sufrir por la cercanía emocional. Parte del dilema formulado por Schopenhauer y lo traslada a las preocupaciones cotidianas de un erizo. La reflexión sobre la convivencia se construye mediante situaciones narrativas, humor y elementos poéticos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 160 páginas en una edición física de mayor consistencia, adecuada para conservar o regalar. Kindle permite llevar el libro en el móvil o un lector electrónico, mientras que el audiolibro ofrece la alternativa de escucharlo.",
+      "texto": "Con 160 páginas, la edición en tapa dura ofrece un volumen breve para conservar, regalar o releer con calma. Kindle permite ajustar la letra y recuperar pasajes concretos durante la lectura. El audiolibro facilita escuchar la fábula sin depender del soporte impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dilema del erizo (Narrativa) y 13 Elefantes Rosados comparten su presencia en la narrativa del catálogo y el uso de referencias animales en sus títulos. La diferencia concreta está en el planteamiento de Toon Tellegen, que convierte al erizo en protagonista de una fábula sobre la distancia emocional y la necesidad de compañía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789801883333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5ad764670344616",
+  "fuente_hash": "6e463415c84d3266",
   "origen": "chatgpt-web"
 }

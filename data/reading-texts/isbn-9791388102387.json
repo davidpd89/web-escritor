@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Remarried Empress nº 03: 3 (Manhwa), de Alphatart, encaja con lectores de cómic juvenil y romance que buscan una historia presentada como manhwa. El título lo identifica como el n.º 03, por lo que resulta menos adecuado para quien prefiera comenzar una lectura sin referencias a entregas anteriores.",
+      "texto": "Se dirige a lectores juveniles que disfrutan del romance fantástico, los conflictos sentimentales y las disputas por el poder. Encaja menos con quienes buscan aventuras centradas en combates o una historia romántica ajena a las rivalidades políticas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina narrativa gráfica, fantasía romántica y conflictos cortesanos en los que las relaciones personales tienen consecuencias políticas. El título lo identifica como el n.º 03 y la trama desarrolla las repercusiones de decisiones anteriores, junto con la intervención de una poción amorosa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The Remarried Empress nº 03: 3 (Manhwa) está disponible en tapa blanda, con 288 páginas en castellano. Esta edición de Planeta Cómic permite leer y conservar el volumen en papel, una opción para quienes prefieren seguir el cómic físicamente y reunir sus entregas.",
+      "texto": "La edición en tapa blanda reúne 288 páginas de narrativa gráfica en un volumen físico. Este formato permite seguir la composición de las viñetas y conservar la entrega junto a los demás volúmenes de la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The Remarried Empress nº 01: 1 (Manhwa) y The Remarried Empress nº 04: 4 (Webtoon Romance) pertenecen a la misma colección de Alphatart. La primera entrega precede a este volumen, mientras que la posterior continúa las intrigas relacionadas con el pasado de Rashta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387920357",
+        "isbn-9791388545016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "559ab76ae75bf322",
+  "fuente_hash": "0c15013fa3afd49d",
   "origen": "chatgpt-web"
 }

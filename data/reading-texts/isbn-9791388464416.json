@@ -1,40 +1,46 @@
 {
   "id": "isbn-9791388464416",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos que estudian intervención social, mediación comunitaria o convivencia en entornos colectivos. Por su identificación como material de formación y su temática especializada, responde a necesidades de aprendizaje profesional más que a la búsqueda de narrativa o divulgación general.",
+      "texto": "Está dirigido a estudiantes y docentes de formación profesional interesados en la resolución de conflictos comunitarios. Su orientación hacia la adquisición de competencias profesionales lo aleja de las lecturas sobre convivencia destinadas al público general.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual didáctico ajustado al Certificado de Competencia SSC_B_0340. Combina la preparación de intervenciones comunitarias con procedimientos de prevención y evaluación de conflictos. Las soluciones de los ejercicios y de la prueba final pueden solicitarse gratuitamente por correo electrónico.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 211 páginas de este material formativo en un volumen que puede subrayarse y consultarse durante el estudio. Su presentación impresa permite trabajar directamente con los contenidos sobre mediación comunitaria y conservar las anotaciones junto al texto.",
+      "texto": "La edición en tapa blanda permite trabajar directamente sobre sus 211 páginas durante las sesiones formativas. El soporte impreso facilita el subrayado, las anotaciones y la consulta de las actividades durante el estudio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Apoyo a la intervención educativa. SSC_B_0341. (Apoyo a la intervención socioeducativa del alumnado con necesidad específica de apoyo educativo (ACNEAE). SSC_C_008_5.) comparte autoría y orientación formativa con este libro, pero se ocupa del apoyo al alumnado, frente a la mediación y la convivencia comunitaria.",
+      "texto": "Comparte autoría y finalidad formativa con Experiencias enoturísticas. HOT_B_1737. (Enoturismo), aunque ambos manuales desarrollan competencias profesionales diferentes: la mediación aborda la prevención de conflictos comunitarios, mientras que el otro se centra en las actividades enoturísticas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388464423"
+        "isbn-9791388464409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cff2a316a719d3ed",
+  "fuente_hash": "26de8f8fc34ad704",
   "origen": "chatgpt-web"
 }

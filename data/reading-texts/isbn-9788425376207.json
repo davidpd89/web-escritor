@@ -1,28 +1,53 @@
 {
   "id": "isbn-9788425376207",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sissi investiga. Los diamantes de la emperatriz (Ficción) se dirige a quienes buscan ficción con una investigación vinculada a unos diamantes. El título sitúa a Sissi en el centro de esa búsqueda y la edición tiene 240 páginas. No corresponde a una biografía documental ni a un estudio histórico sobre una emperatriz.",
+      "texto": "Sissi investiga. Los diamantes de la emperatriz encaja con lectores adultos que buscan misterios detectivescos ambientados en un contexto histórico, con humor y elementos románticos. La investigación de un robo y las intrigas políticas ocupan el centro de la historia, por lo que no es una novela histórica centrada exclusivamente en acontecimientos políticos o biográficos.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela plantea una investigación criminal protagonizada por la emperatriz Sissi, que intenta esclarecer la desaparición de uno de los diamantes de su diadema. Un mensaje escrito con caracteres del alfabeto griego abre el misterio, mientras las intrigas políticas y la situación personal de la protagonista amplían el conflicto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sissi investiga. Los diamantes de la emperatriz (Ficción) se ofrece en tapa blanda y Kindle. La edición física de Grijalbo tiene 240 páginas y permite conservar o regalar el libro en papel; Kindle facilita leer la misma obra desde un dispositivo compatible. La elección depende de si se prefiere un ejemplar físico o una lectura digital.",
+      "texto": "La tapa blanda reúne las 240 páginas en una edición física, adecuada para quien prefiere leer la investigación en papel. Kindle ofrece una alternativa digital para llevar la novela en un dispositivo y acceder a ella sin transportar el volumen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinatos en el Harem Imperial 04 comparte con Sissi investiga. Los diamantes de la emperatriz el escenario imperial y la presencia de una trama criminal. La diferencia está en el conflicto central: Fritzi von Wahl presenta una investigación sobre la desaparición de un diamante de la diadema de Sissi, mientras el otro título sitúa su trama alrededor de asesinatos en un harén imperial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ace74171e9613ad",
+  "fuente_hash": "485b9d576c780707",
   "origen": "chatgpt-web"
 }

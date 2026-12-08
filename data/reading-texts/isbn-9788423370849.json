@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al otro lado de la niebla (Novela) se dirige a lectores adultos interesados en la novela histórica y las aventuras. Sus 384 páginas ofrecen una extensión intermedia dentro de la narrativa, menos ajustada a quien busca una lectura breve o un texto divulgativo.",
+      "texto": "Al otro lado de la niebla encaja con lectores interesados en la prehistoria, la supervivencia y las relaciones humanas en sociedades antiguas. La amistad, el amor y la búsqueda de pertenencia acompañan el desarrollo del protagonista, por lo que no es una obra de divulgación paleontológica ni un ensayo científico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Al otro lado de la niebla combina ficción prehistórica y conocimientos paleontológicos mediante la historia de un muchacho huérfano que busca su lugar entre otros seres humanos. La narración incorpora elementos de leyenda tribal y sigue su evolución a través de la amistad, el amor y las dificultades para sobrevivir.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Booket reúne las 384 páginas en una edición de bolsillo, pensada para transportar el libro. Kindle permite leerlo en un dispositivo electrónico o en el móvil, mientras que el audiolibro ofrece la alternativa de escucharlo sin depender de la lectura en papel.",
+      "texto": "La tapa blanda reúne sus 384 páginas en un volumen físico de bolsillo. Kindle permite leer la novela en formato electrónico, mientras que el audiolibro ofrece una alternativa para escuchar la historia sin necesidad de sostener un ejemplar.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El sello indeleble: Pasado, presente y futuro del ser humano (Imago Mundi) comparte con Al otro lado de la niebla (Novela) la autoría de Juan Luis Arsuaga, pero aborda el ser humano desde otro tipo de obra. La primera se centra en el pasado, presente y futuro humanos; la segunda se presenta como novela histórica de aventuras.",
+      "texto": "El sello indeleble: Pasado, presente y futuro del ser humano (Imago Mundi), de Juan Luis Arsuaga y Manuel Martín-Loeches, comparte el interés por la evolución humana, pero aborda el tema desde la divulgación. Al otro lado de la niebla, de Juan Luis Arsuaga, desarrolla ese contexto mediante personajes y una historia de ficción ambientada en la prehistoria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df9a587c33ddc851",
+  "fuente_hash": "c40c5a15af87c479",
   "origen": "chatgpt-web"
 }

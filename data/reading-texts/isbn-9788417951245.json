@@ -1,42 +1,64 @@
 {
   "id": "isbn-9788417951245",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Meditaciones para nuestro tiempo (SIN COLECCION) encaja con lectores interesados en la filosofía y su relación con las cuestiones personales. La obra de Marco Aurelio y Paloma Ortiz se sitúa también en el ámbito histórico, por lo que no responde a quien busca una novela de aventuras o una guía de ejercicios prácticos.",
+      "texto": "Encaja con lectores que desean acercarse al estoicismo mediante reflexiones breves sobre la existencia y el pensamiento personal. Su estructura de sentencias favorece la lectura por fragmentos, frente a las preferencias de quienes buscan una narración histórica o una biografía del emperador.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Alfabeto publica una selección de los escritos filosóficos de Marco Aurelio con una traducción renovada al castellano. El volumen, fechado en noviembre de 2026, reúne 136 páginas en tapa blanda.",
+      "evidencias": [
+        "editorial",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra aborda la existencia humana, la relación con el mundo y el examen de la propia vida interior desde el pensamiento estoico. Presenta estas cuestiones mediante apuntes y reflexiones de extensión breve, en lugar de desarrollar una exposición filosófica continua.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Meditaciones para nuestro tiempo (SIN COLECCION) se ofrece en tapa blanda, con 136 páginas que permiten manejar y consultar el volumen en papel. Es una edición física de Editorial Alfabeto, adecuada para quien prefiere conservar sus lecturas filosóficas en la estantería y volver a pasajes concretos.",
+      "texto": "La tapa blanda y las 136 páginas favorecen el transporte del ejemplar para realizar lecturas breves fuera de casa. El soporte físico permite marcar las sentencias y regresar a ellas durante sucesivas consultas.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Meditaciones: 103 (Los pequeños libros de la sabiduría) comparte con Meditaciones para nuestro tiempo (SIN COLECCION) la autoría de Marco Aurelio y el ámbito filosófico. La diferencia bibliográfica es que el segundo título incorpora también a Paloma Ortiz, mientras que el primero aparece atribuido únicamente a Marco Aurelio.",
+      "texto": "Meditaciones - Edición ilustrada: El libro que reúne todo el saber del estoicismo (Clásicos) comparte con este volumen los escritos filosóficos de Marco Aurelio. La diferencia reside en la presentación: esta edición ofrece una selección traducida de 136 páginas, mientras que la otra incorpora más de cincuenta ilustraciones en color y utiliza un formato de mayor tamaño.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399285055"
+        "isbn-9789361901614",
+        "isbn-9791388182488",
+        "isbn-9791399285055",
+        "isbn-9788434440883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "983534e58d73c76e",
+  "fuente_hash": "64cdf2b0e35a8961",
   "origen": "chatgpt-web"
 }

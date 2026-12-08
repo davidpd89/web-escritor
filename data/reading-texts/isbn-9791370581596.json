@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel premiere. destino de x 02. los trabajos de magik encaja con lectores de cómic interesados en las historias de Marvel y en el personaje de Magik. La numeración del título lo hace menos apropiado para quien prefiera una obra independiente sin referencias a otras entregas.",
+      "texto": "Este volumen encaja con lectores de cómic de superhéroes interesados en el universo de los mutantes y en personajes con poderes mágicos. Reúne historias protagonizadas por Magik y otros personajes vinculados a New Mutants y Secret X-Men, sin orientación infantil indicada.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Panini Marvel ofrece esta edición en tapa blanda de tipo bunko, con 160 páginas en castellano. Es un volumen físico de extensión delimitada que puede conservarse junto a otras entregas de Marvel premiere.",
+      "modulo": "encaje_documentado",
+      "texto": "La obra aborda la identidad de Magik desde su faceta mágica y su relación con el Limbo. Los episodios reunidos pertenecen a New Mutants y Secret X-Men, con una historia centrada en Illyana Rasputin y su condición de Hechicera Suprema.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 160 páginas en un volumen físico de lectura manejable. Es la única edición incluida en este catálogo para esta obra, por lo que la elección se centra en disponer de la historia en papel.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marvel premiere. destino de x 02. los trabajos de magik y #drcl midnight children, vol.7 comparten el formato narrativo del cómic y la identificación mediante números de entrega. El primero pertenece al ámbito de Marvel y cuenta con la autoría de Rod Reis Vita Ayala Tini Howard Jan Duursema Francesco Mobili; el segundo está firmado por Sakamoto Shin'ichi.",
+      "texto": "«#drcl midnight children, vol.7» comparte con Marvel premiere. destino de x 02. los trabajos de magik el formato de cómic y la presencia de personajes enfrentados a situaciones fuera de lo cotidiano. La diferencia está en sus protagonistas y su planteamiento: el primero se presenta como una historia de manga, mientras que este volumen reúne episodios de New Mutants y Secret X-Men centrados en Magik.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be3a9d0e284f24f9",
+  "fuente_hash": "681a1c89e90aa689",
   "origen": "chatgpt-web"
 }

@@ -4,12 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el ensayo y en el análisis crítico de la sociedad tecnológica global. Su planteamiento corresponde a una reflexión sobre la sociedad y la tecnología, no a una narración de ficción ni a un manual práctico de utilización de dispositivos.",
+      "texto": "La sociedad de los pixeles. Descripción crítica de la sociedad tecnológica global (Plural -Colombia-) se dirige a lectores adultos interesados en el análisis crítico de la tecnología y sus efectos sociales. Su planteamiento corresponde al ensayo sobre la sociedad tecnológica, no a una obra de ficción ni a un manual de aprendizaje técnico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 328 páginas en un volumen físico para una lectura continuada y consulta. Es el formato disponible de esta edición de Tirant Humanidades, publicada en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor virtual con variaciones: 7 (Ucronía), de Martha Riva Palacio Obón, comparte con La sociedad de los pixeles. Descripción crítica de la sociedad tecnológica global (Plural -Colombia-) la referencia a un entorno virtual. La diferencia está en el enfoque: el primero se presenta como una obra de ficción, mientras que el libro de Gabriel Andrés Arévalo-Robles plantea una descripción crítica de la sociedad tecnológica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399004632"
       ]
     },
     {
@@ -21,30 +44,12 @@
         "categorias",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para sus 328 páginas. Se trata de una edición física que permite avanzar en la lectura por capítulos y conservar el volumen para futuras consultas; no se ofrecen otros formatos digitales o de audio en esta edición.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Algoritmos de resistencia (Ensayo), de Emiliano Treré y Tiziano Bonini, permite establecer una comparación por su referencia a la tecnología y su dimensión social. La sociedad de los pixeles. Descripción crítica de la sociedad tecnológica global presenta un enfoque más amplio sobre la sociedad tecnológica, mientras que el otro título sitúa su atención en los algoritmos y la resistencia.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788483813218"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "ad994b9764ab9970",
   "origen": "chatgpt-web"

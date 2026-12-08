@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Medea y sus hijos: 88 (Narrativa), de Liudmila Ulítskaya, se dirige a lectores de narrativa contemporánea que prefieren novelas de cierta extensión. Sus 368 páginas la sitúan lejos de los relatos muy breves y permiten prever una lectura de mayor recorrido. No encaja con quien busca un manual práctico o una obra de divulgación científica.",
+      "texto": "Se orienta a lectores de novelas familiares que disfrutan explorando las relaciones entre generaciones y la influencia de la historia sobre la vida privada. Su interés por los recuerdos y los conflictos afectivos responde a gustos distintos de quienes buscan aventuras o investigaciones criminales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela familiar que combina la memoria personal con las transformaciones históricas de la sociedad soviética. Las reuniones en torno a Medea Méndez permiten explorar los conflictos sentimentales y las experiencias de distintas generaciones vinculadas a Crimea.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Medea y sus hijos: 88 (Narrativa) se presenta en tapa blanda, con 368 páginas en castellano. Este formato permite conservar la novela en papel sin recurrir a una encuadernación rígida y llevarla durante desplazamientos. La edición publicada por Narrativa corresponde a un volumen físico para lectura tradicional.",
+      "texto": "La edición en tapa blanda comprende 368 páginas en castellano. El formato físico permite marcar los pasajes dedicados a los distintos integrantes de la familia y volver a consultarlos durante la lectura.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Medea y sus hijos: 88 (Narrativa) y (A)típicas ofrecen un contraste de autoría dentro de la narrativa. La primera es una novela de Liudmila Ulítskaya centrada en la memoria familiar y la sociedad soviética, mientras que la segunda figura bajo la autoría conjunta de Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e232ebf911e4c4bd",
+  "fuente_hash": "6a69fa591eabbc63",
   "origen": "chatgpt-web"
 }

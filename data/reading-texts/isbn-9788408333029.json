@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que quieren conocer los complementos alimenticios y su posible integración en las rutinas de salud. Encaja con quienes buscan información sobre vitaminas, minerales y otros suplementos, pero no con quienes esperan un recetario o un manual dedicado exclusivamente a la alimentación cotidiana.",
+      "texto": "Se dirige a adultos interesados en conocer los usos, beneficios potenciales y riesgos de los complementos alimenticios. Su enfoque resulta menos adecuado para quienes buscan exclusivamente recetas de cocina o pautas de ejercicio físico.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de la Colección Especial pertenece al catálogo de Booket y se presenta en formato de libro de bolsillo. Conserva las 272 páginas dedicadas a la suplementación y su aplicación en distintos ámbitos de la salud.",
+      "texto": "Booket publica esta edición limitada en castellano dentro de su colección de bolsillo. Sus 272 páginas reúnen orientaciones sobre suplementación, hábitos saludables y necesidades nutricionales relacionadas con distintas etapas vitales.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de bolsillo reúne sus 272 páginas en un volumen de tapa blanda, adecuado para quien prefiere un ejemplar físico que pueda transportar y consultar. Es el único formato disponible para esta edición limitada de Booket.",
+      "texto": "La tapa blanda de bolsillo facilita el transporte de sus 272 páginas y permite señalar apartados para futuras consultas. El soporte impreso también permite anotar dudas sobre los complementos alimenticios tratados.",
       "evidencias": [
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "«Mis recetas anticáncer (Edición actualizada y ampliada): Vida y alimentación anticáncer (No Ficción)», también de Odile Fernández, permite comparar dos aproximaciones a la salud desde la misma autora. El primero se centra en la alimentación y el cáncer, mientras que El poder de la suplementación: Edición limitada a precio especial (Colección Especial) aborda los complementos alimenticios y su incorporación a las rutinas.",
+      "texto": "Comparte autoría y temática sanitaria con Mis recetas anticáncer (Edición actualizada y ampliada): Vida y alimentación anticáncer (No Ficción), de Odile Fernández. Mientras aquel título se centra en la alimentación relacionada con el cáncer, este amplía el campo de estudio a los suplementos y sus aplicaciones en diferentes ámbitos de la salud.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo",
         "sinopsis_editorial"
@@ -46,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2e6f05b4900a05a",
+  "fuente_hash": "611a8cee9c20225f",
   "origen": "chatgpt-web"
 }

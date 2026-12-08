@@ -1,10 +1,32 @@
 {
   "id": "isbn-9788466388580",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el poder político, la estrategia y el pensamiento de Maquiavelo. Pedro Baños aborda estas cuestiones desde una obra que incorpora una nueva traducción de El príncipe; no responde a la búsqueda de un manual práctico de gestión empresarial.",
+      "texto": "Se dirige a lectores interesados en el ejercicio del poder, el pensamiento político y la estrategia. Su combinación de interpretación contemporánea y lectura de Maquiavelo encaja menos con quien busca una novela de intrigas políticas o una introducción exclusivamente económica.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El volumen incorpora una nueva traducción de El príncipe de Maquiavelo junto al trabajo interpretativo de Pedro Baños. Penguin Bolsillo publicó esta edición de 368 páginas en castellano el 12 de noviembre de 2025, con encuadernación en tapa blanda y presentación de bolsillo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "edicion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El asunto central es el poder político examinado desde el pensamiento estratégico. Pedro Baños toma como referencia El príncipe de Maquiavelo, lo que permite relacionar la lectura del texto clásico con la interpretación que desarrolla el autor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,44 +34,32 @@
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo reúne el texto de Pedro Baños y la nueva traducción de El príncipe anunciada en el título. Publicada el 12 de noviembre de 2025, tiene 368 páginas, está escrita en castellano y se presenta como libro de bolsillo.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta obra de Pedro Baños. Sus 368 páginas en edición de bolsillo permiten llevar el volumen en una bolsa y consultar por separado sus pasajes sobre estrategia y la traducción de El príncipe incluida en el libro.",
+      "texto": "La presentación de bolsillo en tapa blanda facilita transportar las 368 páginas y alternar la lectura del ensayo con la del texto de Maquiavelo. La flexibilidad de la cubierta también resulta práctica para quienes acostumbran a subrayar o tomar notas durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El poder. Un estratega lee a Maquiavelo: Incluye nueva traducción de El príncipe de Maquiavelo (Campaña Ahora por menos) comparte autor y obra principal con esta edición. El dominio mental: La geopolítica de la mente. Edición limitada (Colección Especial), también de Pedro Baños, desplaza el foco hacia la geopolítica de la mente, mientras que aquí se examina el poder a través de Maquiavelo.",
+      "texto": "El dominio mental: La geopolítica de la mente. Edición limitada (Colección Especial) comparte autoría con este ensayo, pero centra su atención en la dimensión mental de la geopolítica. Pedro Baños aborda aquí el poder desde otro punto de partida: la interpretación estratégica del pensamiento de Maquiavelo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466382625",
         "isbn-9788408278528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54e9d76bed4bd3f1",
+  "fuente_hash": "74f023d4069bb9e9",
   "origen": "chatgpt-web"
 }

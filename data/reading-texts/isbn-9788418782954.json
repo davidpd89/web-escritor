@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heridas: 45 (Libros inútiles), de Regina Fiz Santos, se sitúa entre las lecturas de poesía y literatura juvenil. Sus 66 páginas encajan con quien busca un libro breve dentro de esos ámbitos, pero menos con lectores que prefieren novelas largas o exclusivamente narrativas.",
+      "texto": "Encaja con lectores de poesía que buscan explorar la identidad corporal, el deseo y la vulnerabilidad mediante imágenes físicas. Se aleja de quienes prefieren una poesía amorosa centrada en el afecto y ajena a la violencia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética en la que el cuerpo travesti ocupa el centro de la experiencia. Los versos relacionan el placer con el dolor y recurren a imágenes de heridas, caricias y objetos cortantes para expresar esa tensión.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Heridas: 45 (Libros inútiles) se ofrece en tapa blanda, en una edición de Ediciones la Uña Rota. Sus 66 páginas hacen que el volumen resulte manejable para llevarlo en papel y volver a consultar sus textos, sin depender de un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda de Ediciones la Uña Rota reúne 66 páginas de poesía en castellano, con una extensión cómoda para llevar fuera de casa. La intensidad de los versos sobre el deseo, la violencia y la identidad corporal favorece una lectura pausada, poema a poema. El formato físico permite subrayar imágenes recurrentes y volver a ellas para establecer conexiones entre los textos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 poemas para matar el tiempo, de Manuel Vivanco, la elección del poema como unidad de lectura. Regina Fiz Santos centra su escritura en las relaciones entre identidad corporal, violencia y deseo, con la herida como motivo recurrente.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49fb1955d708bb0e",
+  "fuente_hash": "f44cd88a7c0bbefc",
   "origen": "chatgpt-web"
 }

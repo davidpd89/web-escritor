@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una lectura para quienes buscan acercarse a la filosofía mediante una obra introductoria de Javier Gomá Lanzón. Por su enfoque general y sus 128 páginas, se distingue de un tratado extenso dedicado a desarrollar una única corriente filosófica.",
+      "texto": "Introducción a la filosofía (Serie ENDEBATE) está dirigido a lectores interesados en pensar sobre la existencia, la interpretación de la vida y el papel de la filosofía en la experiencia cotidiana. Su planteamiento se aleja de los manuales académicos centrados en enumerar corrientes y autores: Javier Gomá Lanzón sitúa al propio lector en el centro de la reflexión.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro plantea qué significa filosofar y defiende que la actividad filosófica no pertenece exclusivamente a quienes escriben libros. Javier Gomá Lanzón relaciona la interpretación de la experiencia humana con el pensamiento filosófico y atribuye a la lectura una función transformadora: ayudar a comprender la propia vida con mayor profundidad y significado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Debate reúne 128 páginas, una extensión manejable para leer y consultar conceptos filosóficos en papel. Kindle permite acceder al texto en formato digital y continuar la lectura desde el móvil o un lector electrónico.",
+      "texto": "La edición en tapa blanda ofrece 128 páginas en papel, un formato compacto para leer y conservar junto a otros libros de filosofía. Kindle permite acceder al mismo contenido en formato digital desde dispositivos compatibles, una alternativa para quien prefiere llevar sus lecturas en electrónico.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Introducción a la filosofía (Serie ENDEBATE), de Javier Gomá Lanzón, puede compararse con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir. Ambos títulos se relacionan con la reflexión filosófica, pero el primero plantea una introducción general a la disciplina y el segundo organiza su propuesta alrededor de cinco pilares de sabiduría para afrontar cambios.",
+      "texto": "A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, comparte el interés por la filosofía aplicada a la comprensión de la vida. Se diferencia en el enfoque: Introducción a la filosofía (Serie ENDEBATE) reflexiona sobre quién filosofa y qué función tiene la interpretación, mientras que el otro título presenta cinco pilares relacionados con la sabiduría y la incertidumbre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9931d1a8c2ecf9c8",
+  "fuente_hash": "2cfb3e2cd9487931",
   "origen": "chatgpt-web"
 }

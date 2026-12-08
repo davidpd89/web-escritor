@@ -4,26 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars: Honor entre ladrones (novela) (Star Wars: Novelas) se dirige a lectores de ciencia ficción y narrativa juvenil interesados en el universo Star Wars. Por su clasificación y planteamiento editorial, encaja menos con quienes buscan narrativa contemporánea ajena a la ciencia ficción.",
+      "texto": "Está dirigida a lectores juveniles que disfrutan de la ciencia ficción espacial, las misiones de espionaje y las aventuras de Star Wars. También puede interesar a quienes siguen las historias de Han Solo, Leia Organa y Luke Skywalker; su planteamiento de acción galáctica encaja menos con lectores que prefieren la ficción realista o los conflictos cotidianos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Star Wars: Honor entre ladrones (novela) combina ciencia ficción espacial, espionaje y acción dentro del conflicto entre la Rebelión y el Imperio. Han Solo acompaña a la agente Scarlet Hark en una operación relacionada con secretos robados, mientras Leia y otros miembros de la Alianza afrontan una amenaza que puede alterar el equilibrio de poder en la galaxia. La narración alterna infiltraciones, traiciones y enfrentamientos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 328 páginas de Star Wars: Honor entre ladrones (novela) (Star Wars: Novelas) en una edición física de Planeta Cómic. Kindle permite llevar la novela en un lector electrónico o en el móvil, sin transportar el volumen impreso.",
+      "texto": "La tapa blanda ofrece sus 328 páginas en un volumen físico para quienes prefieren leer en papel y conservar la edición. Kindle permite llevar la novela completa en un dispositivo electrónico, una alternativa para leer fuera de casa sin transportar el libro.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La puerta de Abadón (The Expanse 3) (Best Seller | Ficción) comparte con Star Wars: Honor entre ladrones (novela) la autoría de James S.A. Corey y su vinculación con la ciencia ficción espacial. La diferencia está en el universo narrativo: esta obra se desarrolla en el enfrentamiento entre la Rebelión y el Imperio, con Han Solo y Leia como protagonistas, mientras que el otro título pertenece a The Expanse.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387871123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "094031e4d2616f84",
+  "fuente_hash": "4deda883b78b160f",
   "origen": "chatgpt-web"
 }

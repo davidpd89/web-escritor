@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando el viento hable: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos interesados en novelas que combinan historia, misterio y asuntos familiares. Sus 368 páginas y su clasificación narrativa la distinguen de los manuales de crianza y de las lecturas infantiles.",
+      "texto": "Encaja con lectores de novela histórica interesados en la posguerra española, los secretos familiares y las consecuencias personales de la represión. Su atención al sufrimiento y al aislamiento de la protagonista la aleja de quienes buscan una lectura histórica ligera o centrada en acontecimientos militares.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el drama familiar de ambientación histórica con un misterio construido alrededor de los recuerdos y las percepciones de la protagonista. La infancia de Sofía, marcada por la vigilancia familiar, introduce una investigación sobre su propio pasado en la Galicia de posguerra.",
+      "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta versión de Cuando el viento hable: Edición limitada a precio especial (Colección Especial) en tapa dura y castellano. La edición, fechada el 11 de noviembre de 2026, tiene 368 páginas y forma parte de una colección identificada por su carácter limitado y su precio especial.",
+      "texto": "La Colección Especial de Booket presenta esta novela de Ángela Banzas en tapa dura, con 368 páginas en castellano. La edición limitada se publicó el 11 de noviembre de 2026 y lleva el ISBN 9788408328414.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 368 páginas, publicada por Booket. Su encuadernación rígida permite mantener el ejemplar en una biblioteca personal y facilita su presentación como regalo, sin depender de un dispositivo de lectura.",
+      "texto": "Con 368 páginas, la edición en tapa dura ofrece un volumen de extensión intermedia para alternar sesiones de lectura y conservarlo posteriormente en la biblioteca personal. La cubierta rígida también resulta práctica cuando se adquiere como regalo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando el viento hable: Finalista Premio Planeta 2025 (Autores Españoles e Iberoamericanos) comparte obra y autora, Ángela Banzas, pero se identifica como una edición distinta de la Colección Especial. Estuche Premio Planeta 2025: Vera, una historia de amor + Cuando el viento hable (Autores Españoles e Iberoamericanos) incorpora también la obra de Juan del Val, mientras que esta edición de Booket contiene un único libro de 368 páginas.",
+      "texto": "Cuando el viento hable: Finalista Premio Planeta 2025 (Autores Españoles e Iberoamericanos) presenta la misma novela de Ángela Banzas bajo otra edición. Estuche Premio Planeta 2025: Vera, una historia de amor + Cuando el viento hable (Autores Españoles e Iberoamericanos) incorpora esa misma obra junto a una novela adicional, frente al volumen individual de Booket.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408311638",
@@ -52,6 +57,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e804e0c7c18234e3",
+  "fuente_hash": "54be48394d6221bf",
   "origen": "chatgpt-web"
 }

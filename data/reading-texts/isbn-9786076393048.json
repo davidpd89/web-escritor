@@ -4,11 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la justicia social, las políticas públicas y el contraste entre ideales políticos y resultados. Su planteamiento ensayístico se aleja de la ficción y de las guías prácticas de intervención social.",
+      "texto": "Falacias de la Justicia Social: El Idealismo de la Agenda Social Frente a la Realidad de Los Hechos / Social Justice Fallacies se dirige a lectores adultos interesados en el pensamiento político, el debate sobre la justicia social y el contraste entre planteamientos ideológicos y hechos. No es una obra de ficción ni un manual técnico, sino un ensayo relacionado con cuestiones de poder y política.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 208 páginas en un volumen manejable para la lectura y consulta en papel. Es el único formato disponible de Falacias de la Justicia Social: El Idealismo de la Agenda Social Frente a la Realidad de Los Hechos / Social Justice Fallacies, de Thomas Sowell, en esta edición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Economía básica: Un manual de economía escrito desde el sentido común (Deusto), también de Thomas Sowell, permite comparar dos obras del mismo autor desde ámbitos relacionados con el análisis de la sociedad. Mientras Falacias de la Justicia Social se ocupa de la justicia social y el contraste entre ideales y hechos, Economía básica se presenta expresamente como un manual de economía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440627"
       ]
     },
     {
@@ -19,32 +42,12 @@
         "autores",
         "categorias"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda, con 208 páginas en castellano. El formato impreso permite consultar pasajes y volver a los argumentos durante la lectura, sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Caciquismo, cuestión social y regeneracionismo: Escritos políticos y sociales, 1903-1926: 11 (Cuadernos Insulanos) comparte el interés por las cuestiones sociales y políticas, aunque reúne escritos situados en un periodo histórico concreto. Asalto evangélico. Una religión al servicio del poder: 6 (A fondo) aborda la relación entre religión y poder, mientras Thomas Sowell centra su ensayo en las falacias de la justicia social.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
-      ],
-      "enlaces": [
-        "isbn-9788446059202",
-        "isbn-9791399234633"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "2ca7f2bfad36d673",
   "origen": "chatgpt-web"

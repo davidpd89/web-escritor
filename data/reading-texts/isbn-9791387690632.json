@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cuidadora: 55 (Noches Negras), de Marcus Kliewer, se dirige a lectores que buscan misterio y thriller. Su clasificación editorial encaja menos con quienes prefieren una lectura centrada en el romance o un ensayo de carácter informativo.",
+      "texto": "Encaja con lectores de terror que disfrutan de escenarios aislados, instrucciones inquietantes y enigmas escondidos en el texto. Se distancia del misterio detectivesco tradicional al situar a su protagonista ante una amenaza cuya naturaleza resulta difícil de comprender.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina terror doméstico y suspense mediante una situación laboral sometida a normas extrañas. La necesidad económica de Macy Mullins condiciona sus decisiones, mientras que los rituales y los mensajes cifrados añaden elementos de interpretación para el lector.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La cuidadora: 55 (Noches Negras) está disponible en tapa blanda, en una edición de Nocturna Ediciones. Sus 300 páginas en castellano permiten distribuir la lectura en varias sesiones, mientras que la cubierta flexible facilita sujetar el ejemplar y transportarlo.",
+      "texto": "La edición en tapa blanda de Nocturna Ediciones contiene 300 páginas. El soporte impreso permite volver a pasajes anteriores y revisar los mensajes ocultos que forman parte de la construcción del misterio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Anima Italia, de Aránzazu Vicente Rincón, el uso de un inmueble asociado a circunstancias inquietantes. La novela de Marcus Kliewer parte de un empleo temporal sujeto a rituales, mientras que Anima Italia vincula el misterio con el pasado de un convento sometido a restauración.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388599095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a44c3484fe61159",
+  "fuente_hash": "627c19abe72fd7a1",
   "origen": "chatgpt-web"
 }

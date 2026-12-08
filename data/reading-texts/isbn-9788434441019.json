@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro genético de los muertos: Una ensoñación darwiniana (Ariel) se dirige a lectores de divulgación científica interesados en la genética y el pensamiento darwiniano. Su enfoque temático encaja menos con quienes buscan ficción o un manual de aplicaciones tecnológicas, ya que pertenece al ámbito de la ciencia.",
+      "texto": "Está dirigido a lectores interesados en comprender la evolución mediante la genética y las características físicas de los animales. Su combinación de explicaciones biológicas y reflexiones filosóficas lo distancia de los manuales destinados al aprendizaje de procedimientos científicos.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo la selección natural deja huellas del pasado evolutivo en los organismos actuales. Richard Dawkins utiliza ejemplos biológicos para relacionar las características hereditarias con las condiciones ambientales de los antepasados y reflexionar sobre la conservación de esa información a través del tiempo.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 400 páginas, apropiada para conservar y consultar en una biblioteca de divulgación científica. Kindle permite llevar el texto de Richard Dawkins en un lector electrónico o dispositivo compatible, sin transportar el volumen impreso.",
+      "texto": "La tapa dura protege las cubiertas de un volumen de 400 páginas pensado para una lectura que puede alternarse con consultas posteriores. Kindle facilita la búsqueda de términos relacionados con la genética y la evolución, además de permitir ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "50 cosas que hay que saber sobre IA y El libro genético de los muertos: Una ensoñación darwiniana (Ariel) comparten el interés por explicar asuntos científicos. Keith Mansfield aborda la inteligencia artificial, mientras que Richard Dawkins se centra en la genética y la perspectiva darwiniana. La elección depende de si interesa más la tecnología o la biología.",
+      "texto": "Comparte con 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, el interés por interpretar la realidad mediante herramientas de conocimiento. Richard Dawkins recurre a la genética y la evolución, mientras que Tim Harford centra su propuesta en la interpretación de información numérica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434441309"
+        "isbn-9788466368216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f401a3e8c2a7431",
+  "fuente_hash": "506fed84da18b517",
   "origen": "chatgpt-web"
 }

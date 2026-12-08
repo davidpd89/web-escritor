@@ -4,43 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el cine, la sátira social y las preguntas sobre la identidad personal. Se aleja de quienes prefieren una novela centrada exclusivamente en acontecimientos externos, pues la memoria y la naturaleza de la creación artística ocupan un lugar central.",
+      "texto": "Mundo hormiga se dirige a lectores adultos interesados en novelas que mezclan ficción, reflexión sobre el arte y referencias al cine. Su protagonista es un crítico cinematográfico y la historia incorpora cuestiones de identidad, memoria y existencia; no responde al planteamiento de una novela de acción convencional.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de ficción contemporánea que utiliza el mundo cinematográfico para examinar la relación entre arte y existencia. La desaparición de una obra audiovisual convierte los recuerdos de su único testigo en el centro de una reflexión sobre la conservación y la transmisión de la experiencia artística.",
+      "texto": "Mundo hormiga construye una historia literaria alrededor de una película desaparecida y de la memoria de quien asegura haberla conocido. Charlie Kaufman utiliza el mundo del cine como punto de partida para tratar la identidad, el paso del tiempo, la creación artística y la relación entre realidad y recuerdo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 744 páginas está orientada a una lectura prolongada en formato físico. Su encuadernación rígida protege el volumen durante las consultas y relecturas, aunque su extensión favorece un uso doméstico frente al transporte cotidiano.",
+      "texto": "La tapa dura reúne sus 744 páginas en un volumen físico de considerable extensión, adecuado para quien prefiere conservar una edición impresa. Kindle permite leer la novela en formato digital y evita transportar un ejemplar de ese tamaño.",
       "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Arrebatos verbales (Obra completa Canetti 9): Dramas, ensayos, discursos y conversaciones (Contemporánea | Narrativa) por su aproximación literaria a la reflexión intelectual. El volumen de Elias Canetti reúne distintas formas de escritura, mientras que Charlie Kaufman desarrolla sus preguntas sobre el arte y la identidad mediante una novela.",
+      "texto": "Cómo se filma un unicornio (Las Hespérides), de Emilio Belmonte, permite establecer una comparación desde la referencia cinematográfica que comparten los títulos. Mundo hormiga, de Charlie Kaufman, desarrolla esa relación mediante un crítico de cine, una película perdida y una reflexión sobre la creación artística, con el peso añadido de la memoria y la identidad.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788490325339"
+        "isbn-9788418657863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea35ea6f64bf1c40",
+  "fuente_hash": "7ac3db25ed638a10",
   "origen": "chatgpt-web"
 }

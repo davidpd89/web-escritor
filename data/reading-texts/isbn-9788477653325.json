@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las desobedientes (Biografías), de Elisabetta Rasy, se dirige a quienes leen biografías, memorias y ensayos relacionados con el arte. Con 272 páginas en castellano, responde a un interés por las vidas y su contexto cultural, más que a la búsqueda de ficción juvenil o narrativa de aventuras.",
+      "texto": "Responde al interés de quienes leen biografías de artistas y buscan comprender los obstáculos sociales que condicionaron sus carreras. No se orienta a lectores que desean aprender técnicas pictóricas, pues concede protagonismo a las experiencias personales de las pintoras.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Elisabetta Rasy aborda la autonomía femenina y el reconocimiento artístico mediante las biografías de seis pintoras. Los autorretratos que introducen los capítulos vinculan la identidad de cada protagonista con sus circunstancias personales y las convenciones sociales de su época.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las desobedientes (Biografías) se publica en tapa blanda y tiene 272 páginas. El formato permite leer y consultar el volumen en papel sin la rigidez de una cubierta dura; también facilita guardarlo junto a otros ensayos y biografías en una biblioteca personal.",
+      "texto": "Sus 272 páginas en tapa blanda permiten organizar la lectura por perfiles biográficos. El ejemplar impreso también facilita volver a los autorretratos situados al comienzo de los capítulos y relacionarlos con las experiencias de cada artista.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí (Contemporánea | Ensayo) comparte el interés por figuras vinculadas a la creación artística. Frente al título de Gijs van Hensbergen, centrado en una figura individual, Elisabetta Rasy reúne distintas trayectorias de pintoras para examinar los condicionantes sociales de su actividad artística.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466388306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c05786473a7c14ab",
+  "fuente_hash": "bf00babf500c822d",
   "origen": "chatgpt-web"
 }

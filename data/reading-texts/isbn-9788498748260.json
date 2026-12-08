@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes quieren aprender a pintar paisajes naturales con acuarela y trabajar sus distintos elementos. Su enfoque práctico sobre pintura y diseño no corresponde a una novela ni a una lectura centrada en personajes.",
+      "texto": "Está orientado tanto a principiantes en la pintura con acuarela como a aficionados que desean mejorar la representación de paisajes. Su contenido práctico se distancia de las preferencias de quienes buscan historia del arte o una introducción exclusivamente teórica a la pintura.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como un manual práctico de representación del paisaje mediante acuarelas, con más de 50 ejemplos ilustrados que descomponen el proceso pictórico en etapas. Trabaja elementos naturales como los acantilados y el cielo, además de procedimientos para transmitir profundidad y conseguir resultados realistas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 144 páginas dedicadas a los paisajes naturales y su representación en acuarela. El formato permite consultar el contenido durante las sesiones de pintura y trasladar el libro entre distintos espacios de trabajo.",
+      "texto": "La edición en tapa blanda contiene 144 páginas y permite mantener las instrucciones ilustradas cerca de la superficie de trabajo mientras se pinta. Su presentación física facilita volver a los ejemplos durante la práctica de distintas técnicas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Escuela de dibujo kawaii: Con más de 40 tutoriales paso a paso, de Mei Yu, un método de aprendizaje basado en ejercicios progresivos. La diferencia está en el objetivo artístico: Johannes Vloothuis trabaja la representación realista de entornos naturales mediante acuarela, mientras que Mei Yu se centra en el dibujo de personajes kawaii.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241856833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2eb37f7e92f6e965",
+  "fuente_hash": "80b33f1df05becd4",
   "origen": "chatgpt-web"
 }

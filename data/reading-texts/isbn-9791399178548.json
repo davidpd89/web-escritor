@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lienzo de las musas: Relatos premiados encaja con lectores juveniles interesados en la narrativa contemporánea y los libros de relatos. Sus 88 páginas permiten abordar una obra breve; por su clasificación y su título, se diferencia de los manuales divulgativos y de las novelas extensas.",
+      "texto": "Se dirige a lectores jóvenes que disfrutan de las historias introspectivas, la sensibilidad artística y los conflictos familiares. Encaja menos con quienes prefieren seguir una única trama extensa dominada por la acción.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El lienzo de las musas: Relatos premiados reúne nueve historias de orientación intimista y expresión poética. La pintura funciona como recurso narrativo para explorar los recuerdos, las emociones y aquello que permanece oculto dentro de las familias.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El lienzo de las musas: Relatos premiados está editado en tapa blanda y contiene 88 páginas en castellano. Su extensión y encuadernación flexible permiten llevarlo con facilidad, mientras que el formato físico reúne los relatos bajo una misma cubierta.",
+      "texto": "Sus 88 páginas en tapa blanda permiten llevar el libro durante los desplazamientos cotidianos. La organización en nueve relatos facilita distribuir la lectura en sesiones dedicadas a historias individuales.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El lienzo de las musas: Relatos premiados y Bajo la estela de un legado son obras de Carmen Galvañ Bernabé vinculadas a la narrativa juvenil y contemporánea. El primer título se presenta como relatos premiados, mientras que el segundo remite al legado desde su denominación. La diferencia más clara para el lector está en la identificación expresa del primero como libro de relatos.",
+      "texto": "Bajo la estela de un legado, también de Carmen Galvañ Bernabé, comparte el interés por los vínculos familiares y la influencia del pasado. Frente a la conservación de una herencia familiar, El lienzo de las musas: Relatos premiados aborda distintas experiencias personales mediante historias independientes.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399178555"
@@ -37,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2371394430cb5f2a",
+  "fuente_hash": "335af3fec701d78a",
   "origen": "chatgpt-web"
 }

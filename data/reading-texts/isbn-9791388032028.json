@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El nazi y el peluquero: 587 (Nuevos Tiempos) se orienta a lectores de narrativa contemporánea interesados en asuntos relacionados con la historia. Edgar Hilsenrath firma una obra de 400 páginas publicada por Ediciones Siruela. Su clasificación editorial la diferencia de los manuales históricos y de las lecturas centradas en fantasía o aventuras.",
+      "texto": "Se dirige a lectores adultos interesados en la ficción histórica que aborda la responsabilidad individual ante el nazismo. Su combinación de sátira y tragedia se aleja tanto del humor ligero como de la reconstrucción histórica estrictamente documental.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura histórica con elementos de novela picaresca y humor negro. La perspectiva de Max Schulz permite examinar la persecución de los judíos desde la posición de quien participa en ella, en lugar de adoptar el punto de vista de las víctimas.",
+      "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El nazi y el peluquero: 587 (Nuevos Tiempos) dispone de edición en tapa blanda y versión Kindle. Las 400 páginas de la edición de Ediciones Siruela permiten conservar el libro físico o prestarlo, mientras que Kindle facilita leerlo en formato digital. Las dos opciones ofrecen alternativas para una obra de extensión considerable.",
+      "texto": "La edición en tapa blanda reúne 400 páginas y permite alternar la lectura con anotaciones sobre su contexto histórico. Kindle facilita la consulta de términos durante la lectura y permite ajustar el tamaño de la letra.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los hermanos Sisters (Plata), de Patrick Dewitt, comparte con esta novela la presencia de la violencia y la muerte en el conflicto narrativo. Edgar Hilsenrath centra su ficción en la responsabilidad del verdugo durante el Holocausto, con una perspectiva marcada por la sátira.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410439399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4b7bd657f882760",
+  "fuente_hash": "623b80ed54ecb26d",
   "origen": "chatgpt-web"
 }

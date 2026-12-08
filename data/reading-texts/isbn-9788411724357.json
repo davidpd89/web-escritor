@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788411724357",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo generar ingresos con las opciones: Así transformé la bola de nieve en avalancha (EMPRESA) se orienta a lectores interesados en las opciones financieras y en la generación de ingresos. Su planteamiento económico y de desarrollo personal encaja menos con quienes buscan una introducción general a la contabilidad o a la gestión de empresas.",
+      "texto": "Se dirige a inversores interesados en comprender las opciones financieras y desarrollar una metodología propia de inversión. Su especialización en estos instrumentos lo aleja de quienes buscan una introducción general al ahorro doméstico o a la organización de las finanzas familiares.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Cómo generar ingresos con las opciones: Así transformé la bola de nieve en avalancha (EMPRESA) es de tapa dura y tiene 208 páginas. El formato permite conservar el volumen para consultas posteriores y resulta apropiado para regalar un libro físico sobre economía y finanzas.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura práctica sobre la inversión mediante opciones financieras, con especial atención a la generación de ingresos recurrentes. Combina conceptos fundamentales con estrategias de venta de puts y covered calls, dentro de una metodología que incorpora el control del riesgo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura reúne 208 páginas dedicadas a los fundamentos y las estrategias de inversión con opciones. La encuadernación rígida facilita conservar el ejemplar como material de consulta durante el estudio de los instrumentos financieros y sus riesgos.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte con el libro de Renato Antinori el interés por cuestiones económicas, aunque desde una perspectiva tributaria. La diferencia está en que Renato Antinori desarrolla procedimientos de inversión mediante opciones financieras y gestión del riesgo asociado al capital.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca66d9b4964b14e9",
+  "fuente_hash": "475b6dcdb5d79615",
   "origen": "chatgpt-web"
 }

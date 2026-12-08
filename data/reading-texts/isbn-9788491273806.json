@@ -1,31 +1,57 @@
 {
   "id": "isbn-9788491273806",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un diálogo que no acaba. Antología poética de José María Valverde: (En el centenario de su nacimiento): 24 (Textos UEx) se dirige a lectores adultos de poesía interesados en la obra de José María Valverde. Su carácter antológico lo diferencia de un ensayo monográfico o de una narración de ficción.",
+      "texto": "Está destinada tanto a quienes se acercan por primera vez a la poesía de José María Valverde como a lectores interesados en su estudio académico. Encaja menos con quienes buscan una recopilación de versos sin comentarios críticos ni materiales de investigación.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una lectura antológica que permite recorrer la producción poética del autor mediante textos procedentes de sus distintos poemarios. El estudio introductorio proporciona herramientas para interpretar sus temas y recursos estilísticos, mientras que el cotejo de ediciones permite examinar las variantes textuales.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Publicauex Editorial contiene 326 páginas en castellano. Su formato físico permite recorrer la antología de José María Valverde por poemas y volver a los textos durante la consulta o la relectura.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición crítica reúne en 326 páginas una selección de 115 poemas procedentes de los distintos poemarios de José María Valverde. Su carácter conmemorativo se acompaña de una revisión de las variantes textuales, una introducción sobre los temas y el estilo del autor y una bibliografía especializada.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "formatos_disponibles"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne en un volumen de 326 páginas la selección poética y los materiales críticos. El soporte impreso permite alternar la lectura de los versos con anotaciones personales y consultas al estudio introductorio o a la bibliografía.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte el formato de recopilación poética, aunque presenta textos de Manuel Vivanco. La antología de José María Valverde se distingue por su propósito crítico y conmemorativo, con revisión de distintas ediciones y materiales destinados al estudio literario.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e29961ed047ad1cc",
+  "fuente_hash": "9996a41b17040b57",
   "origen": "chatgpt-web"
 }

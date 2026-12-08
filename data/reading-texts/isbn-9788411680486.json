@@ -1,42 +1,50 @@
 {
   "id": "isbn-9788411680486",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fundamentos de Navegación Aérea: 18 (Postgrado), de José Antonio Calvo, se orienta a lectores que buscan contenidos científicos relacionados con la navegación aérea. Su título identifica un enfoque de fundamentos y una vinculación con Postgrado, por lo que no responde a quien busca relatos de viajes o literatura de aventuras.",
+      "texto": "Se dirige a estudiantes y profesionales interesados en comprender los fundamentos técnicos y organizativos de la navegación aérea. El tratamiento del electromagnetismo, los procedimientos de vuelo y la regulación aeronáutica lo diferencia de las lecturas divulgativas sobre aviones destinadas al público general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura técnica que relaciona los principios científicos de la navegación aérea con su funcionamiento operativo y su marco institucional. Incluye cuestiones como la cartografía, la organización del espacio aéreo, las comunicaciones por satélite y la incorporación de aeronaves no tripuladas, con apoyo en documentación normativa internacional y europea.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fundamentos de Navegación Aérea: 18 (Postgrado) se publica en tapa blanda por UAM Ediciones. Sus 282 páginas permiten utilizar el ejemplar como material de lectura y consulta sobre navegación aérea, con una encuadernación flexible para transportarlo entre casa y el lugar de estudio.",
+      "texto": "UAM Ediciones publica este manual de 282 páginas en tapa blanda, un formato transportable para combinar el estudio en casa con las consultas durante la formación. El ejemplar físico permite subrayar conceptos técnicos y señalar los apartados dedicados a procedimientos aeronáuticos, sistemas de navegación y normativa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fundamentos de Navegación Aérea: 18 (Postgrado), de José Antonio Calvo, puede compararse con (ENAC0019) Herramientas de análisis coste/beneficio aplicadas a la eficiencia energética, de Nelson Pompeyo Martínez Rodríguez, por su orientación hacia materias técnicas. El primero aborda los fundamentos de la navegación aérea y el segundo se centra en herramientas de análisis económico aplicadas a la eficiencia energética; sus objetos de estudio pertenecen a ámbitos distintos.",
+      "texto": "Comparte con (ENAA0004) Transformación digital en el sector del agua la orientación hacia conocimientos tecnológicos aplicados a un sector profesional concreto. El manual de José Antonio Calvo aborda la navegación aeronáutica, incluidas las comunicaciones por satélite y la vigilancia aérea, mientras que el otro título se centra en la digitalización del sector del agua.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388334627"
+        "isbn-9791388334719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2cbc23ef8b49111f",
+  "fuente_hash": "61852bc5f9175d3a",
   "origen": "chatgpt-web"
 }

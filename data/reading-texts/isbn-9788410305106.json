@@ -4,30 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los pecados de la familia Ichinose 6 (Shônen) encaja con lectores interesados en el misterio y la narrativa gráfica. Su clasificación incluye cómic y novela gráfica, además de narrativa contemporánea; no está dirigido a quien busque exclusivamente prosa narrativa sin elementos gráficos.",
+      "texto": "Está orientado a lectores juveniles de manga que disfrutan de los misterios familiares y los conflictos entre sueño y realidad. Al cerrar una historia iniciada en volúmenes anteriores, encaja menos con quienes buscan un manga independiente que pueda leerse sin conocer la serie.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Este volumen concluye un drama familiar que utiliza el sueño como refugio frente a los conflictos de la realidad. El desenlace aborda la necesidad de afrontar los secretos compartidos y cuestiona las relaciones dentro de la familia. También incorpora los relatos independientes Política autopublicada y Oda.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 200 páginas en un volumen físico, pensado para quien prefiere leer cómic en papel y conservar cada entrega. Es el formato disponible para esta edición de Los pecados de la familia Ichinose 6 (Shônen).",
+      "texto": "La edición en tapa blanda consta de 200 páginas e incluye el desenlace de la serie y dos historias independientes. Su extensión permite leer el cierre en sesiones relativamente cortas y conservar el ejemplar físico junto a los volúmenes anteriores.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pecado original de Takopi (pack 1-2) (Shônen), también de Taizan 5, comparte autoría y clasificación editorial con Los pecados de la familia Ichinose 6 (Shônen). La diferencia está en la presentación: uno reúne los volúmenes 1-2 en un pack y el otro se identifica como el n.º 6 por su título.",
+      "texto": "El pecado original de Takopi (pack 1-2) (Shônen) comparte con este manga la autoría de Taizan 5 y su orientación hacia el público juvenil. La diferencia está en el punto de entrada: aquel estuche reúne la serie completa, mientras que este volumen contiene el desenlace de una historia familiar y dos relatos adicionales.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387962982"
@@ -36,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b89c618dc88af2f7",
+  "fuente_hash": "444c5a671c2dc521",
   "origen": "chatgpt-web"
 }

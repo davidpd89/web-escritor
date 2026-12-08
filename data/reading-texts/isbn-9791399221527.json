@@ -4,27 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tempestad (New Adult), de Victoria Aveyard, se dirige a lectores interesados en fantasía, aventuras y narrativa juvenil con orientación New Adult. Sus 624 páginas plantean una lectura extensa; por género y público, se aleja de quienes buscan realismo cotidiano o una novela breve.",
+      "texto": "Encaja con lectores de fantasía que buscan aventuras marítimas, disputas territoriales y relaciones sentimentales sometidas a decisiones difíciles. La amenaza de ejecución y el enfrentamiento entre intereses personales y políticos lo alejan de las aventuras ligeras destinadas a los lectores más pequeños.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una aventura fantástica de ambientación marítima donde la expansión imperial amenaza la autonomía de una comunidad pirata. El conflicto sentimental adquiere consecuencias políticas cuando la protagonista debe decidir entre proteger al hombre que ama y garantizar su propia supervivencia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Gran Travesía presenta una edición especial limitada para Navidad de 2026, vinculada a las existencias de esa tirada. El volumen de Victoria Aveyard reúne 624 páginas en castellano con encuadernación en tapa blanda.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tempestad (New Adult) cuenta con una edición en tapa blanda de 624 páginas, publicada por Gran Travesía. El volumen físico permite leer una obra extensa sin depender de dispositivos electrónicos, aunque su número de páginas puede resultar menos cómodo para transportarlo a diario.",
+      "texto": "La tapa blanda evita añadir el peso de una cubierta rígida a una novela de 624 páginas. Por su extensión, sigue siendo un volumen considerable, más adecuado para sesiones prolongadas de lectura que para quien busca transportar un libro breve.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Abril Abremundos 1 - El bosque susurrador (Montena) la combinación de elementos fantásticos y aventuras. La diferencia reside en el público y los conflictos: Mar Benegas escribe para lectores infantiles, mientras que Victoria Aveyard aborda la supervivencia, las relaciones amorosas y la lucha por el dominio territorial desde una orientación New Adult.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a4c615766483b1d",
+  "fuente_hash": "12c5b703a9d3b1c4",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tonaya no perdona (piel de zapa), de Edson Lechuga, se sitúa en la narrativa contemporánea. Sus 202 páginas ofrecen una extensión intermedia dentro de la narrativa en libro, mientras que su clasificación lo separa de las búsquedas centradas en cómics y novelas gráficas.",
+      "texto": "Se dirige a lectores adultos interesados en la narrativa social, los personajes marginalizados y las historias de supervivencia cotidiana. Su lenguaje popular mexicano, la crudeza y la presencia de obscenidad pueden alejar a quienes prefieren una prosa formal, un tono amable o relatos de conflictos menos duros.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El tonaya no perdona propone una novela coral construida alrededor de las vidas de cinco personas sin hogar en Ciudad de México. La narración combina habla popular mexicana, humor, crudeza y poesía para abordar la amistad y la resistencia desde experiencias reales transformadas en ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El tonaya no perdona (piel de zapa) se publica en tapa blanda, con 202 páginas en castellano. La edición de Piel de Zapa utiliza una cubierta flexible, una opción para quienes prefieren manejar un libro físico sin la rigidez de una tapa dura.",
+      "texto": "La tapa blanda reúne sus 202 páginas en un volumen físico de extensión contenida, fácil de transportar y manejar durante la lectura. Es el formato disponible para esta edición de Piel de Zapa.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1001 Maneras de matarte, de Lourdes Tello, presenta una coincidencia temática con El tonaya no perdona en la presencia de la muerte, aunque desde planteamientos narrativos diferentes. La novela de Edson Lechuga centra su atención en las experiencias de personas sin hogar y en los vínculos que construyen, con una narración coral de carácter social.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d72d5e980d1eeec2",
+  "fuente_hash": "0fa88297196332d8",
   "origen": "chatgpt-web"
 }

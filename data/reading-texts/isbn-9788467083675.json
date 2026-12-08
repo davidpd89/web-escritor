@@ -1,31 +1,49 @@
 {
   "id": "isbn-9788467083675",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Tomás Alía se dirige a lectores interesados en la artesanía española, el diseño y sus vínculos con la historia. Su enfoque combina arte y ensayo, por lo que se aleja de la narrativa de ficción y de los manuales centrados en enseñar técnicas artesanales paso a paso.",
+      "texto": "Se dirige a lectores interesados en el diseño, la artesanía española y la conservación de los conocimientos tradicionales. Su perspectiva cultural encaja menos con quienes buscan instrucciones técnicas para fabricar objetos o trabajar materiales concretos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura cultural sobre la relación entre los materiales, los oficios artesanales y la identidad española. Tomás Alía aborda la madera, el vidrio, la piedra y otros materiales desde su experiencia profesional en el diseño y el interiorismo, atendiendo también a la evolución de las técnicas tradicionales.",
       "evidencias": [
         "autores",
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Espasa se presenta en tapa dura, con 320 páginas en castellano dedicadas a una obra sobre artesanía española. La encuadernación rígida permite conservar el volumen como libro de consulta sobre arte y diseño, además de utilizarlo como regalo.",
+      "texto": "La edición en tapa dura de 320 páginas favorece la conservación del volumen como parte de una biblioteca de arte y diseño. Su encuadernación resulta adecuada para consultas sucesivas sobre materiales y tradiciones artesanales, además de ofrecer una presentación apropiada para regalo.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 el interés por la memoria cultural española. Juan Antonio Prieto aborda el patrimonio musical de un periodo histórico concreto, mientras Tomás Alía centra su atención en los materiales, los oficios artesanales y la continuidad de sus tradiciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399183030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "006c57a51c058d94",
+  "fuente_hash": "684264eddab9ade5",
   "origen": "chatgpt-web"
 }

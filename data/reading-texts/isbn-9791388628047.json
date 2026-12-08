@@ -1,41 +1,47 @@
 {
   "id": "isbn-9791388628047",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la anamnesis y en su relación con la simulación mediante Inteligencia Artificial. Su orientación técnica, vinculada a la colección UPC Postgrau, lo distancia de las introducciones generales a la tecnología y de las obras narrativas.",
+      "texto": "Se dirige a estudiantes y profesionales de optometría interesados en mejorar la entrevista clínica y entrenar situaciones asistenciales mediante simulaciones. Su contenido especializado se diferencia de las introducciones generales a la inteligencia artificial destinadas al público no sanitario.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual especializado que combina comunicación clínica, razonamiento diagnóstico y simulación mediante inteligencia artificial. También aborda las responsabilidades profesionales asociadas al uso de estas herramientas, desde la privacidad del paciente hasta la supervisión de las decisiones clínicas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 136 páginas en tapa blanda conforman un volumen de extensión reducida para la consulta técnica. El soporte impreso permite marcar pasajes y añadir anotaciones durante el estudio de la anamnesis y la simulación mediante inteligencia artificial.",
+      "texto": "La edición en tapa blanda reúne 136 páginas de contenido especializado. El ejemplar físico permite anotar conceptos relacionados con la entrevista clínica y consultar los apartados dedicados al entrenamiento mediante simulaciones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(ENAC0019) Herramientas de análisis coste/beneficio aplicadas a la eficiencia energética comparte con esta obra su orientación hacia cuestiones técnicas. Nelson Pompeyo Martínez Rodríguez trata herramientas de análisis energético, mientras que Lluís Pérez Mañá aborda la anamnesis y su simulación con Inteligencia Artificial.",
+      "texto": "Comparte el interés por la incorporación de tecnología a la actividad profesional con (ADGD349PO) Programa avanzado en transformación digital. La diferencia reside en el ámbito de aplicación: Lluís Pérez Mañá estudia la entrevista optométrica y la simulación clínica, mientras que María José Rivas aborda la transformación digital.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388334627",
-        "isbn-9791388334559"
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dca73af39a40243d",
+  "fuente_hash": "9a4fe7371e3a9a7e",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La traición, de Terry Lynn Thomas, se dirige a lectores de misterio y suspense psicológico interesados en conflictos legales y acusaciones personales. Su protagonista es una abogada que debe demostrar su inocencia, y el título completo identifica la novela como el libro 1 de la Serie Olivia Sinclair; no corresponde a una lectura centrada en el romance.",
+      "texto": "Encaja con lectores de suspense psicológico que disfrutan de las investigaciones criminales vinculadas a conflictos matrimoniales. La infidelidad, el asesinato y la amenaza de encarcelamiento lo alejan de quienes prefieren misterios sin violencia ni tensiones personales intensas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un thriller psicológico que combina sospechas criminales y desconfianza dentro del matrimonio. La experiencia profesional de la protagonista como abogada contrasta con su vulnerabilidad al convertirse en sospechosa de asesinato, lo que añade presión personal a la investigación.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La traición, de Terry Lynn Thomas, está disponible en tapa blanda y Kindle, con una edición impresa de 288 páginas. La tapa blanda permite conservar o prestar el ejemplar físico, mientras que Kindle facilita la lectura digital en un dispositivo compatible sin transportar el volumen.",
+      "texto": "La tapa blanda ofrece una novela de 288 páginas que puede leerse en varias sesiones sin manejar un volumen especialmente extenso. Kindle permite ajustar el tamaño de letra y continuar la investigación desde el móvil durante los desplazamientos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el género del thriller. Mientras este último vincula el suspense al calendario de adviento, Terry Lynn Thomas construye la tensión alrededor de una acusación de asesinato y las sospechas que despierta una traición matrimonial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6cbd77e7120f19a",
+  "fuente_hash": "da212f4f706f21c8",
   "origen": "chatgpt-web"
 }

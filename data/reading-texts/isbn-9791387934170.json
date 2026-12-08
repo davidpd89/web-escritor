@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Champagne: El vino más famoso del mundo (GASTRONOMIA) se orienta a lectores interesados en el vino y la gastronomía. Sus 202 páginas sitúan el tema en una obra de extensión media; quien busque principalmente recetas de cocina doméstica encontrará un enfoque diferente al anunciado por Aurélie Soubiran.",
+      "texto": "Está dirigido tanto a aficionados al vino como a lectores con conocimientos especializados que desean comprender la tradición vitivinícola de Champagne. Su enfoque histórico y cultural lo diferencia de los libros destinados principalmente a aprender recetas o técnicas culinarias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El libro aborda la historia del champagne, sus variedades de uva, los métodos de elaboración y las características de su territorio de origen. Recurre a datos, anécdotas y perfiles de figuras relevantes para explicar cómo una producción regional adquirió reconocimiento internacional y se vinculó culturalmente con las celebraciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Champagne: El vino más famoso del mundo (GASTRONOMIA) está editado en tapa dura por Cinco Tintas y tiene 202 páginas. La encuadernación rígida permite conservarlo como volumen de consulta sobre vino y gastronomía y facilita su presentación como regalo para personas interesadas en estos temas.",
+      "texto": "Las 202 páginas se presentan en una edición en tapa dura dedicada a la cultura y la elaboración del champagne. El formato físico permite conservar el volumen en una biblioteca gastronómica, consultarlo por temas o entregarlo como regalo a lectores interesados en el vino.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 recetas de pasta (SABORES) y 101 platos de pescado y marisco (SABORES), ambos de Jeni Wright, comparten con el libro de Aurélie Soubiran el ámbito gastronómico. Mientras aquellos se centran en la preparación de alimentos, Aurélie Soubiran aborda el vino desde su historia, su elaboración y las particularidades de su territorio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425342295",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a595785244d293f",
+  "fuente_hash": "5cb9832636e9b32b",
   "origen": "chatgpt-web"
 }

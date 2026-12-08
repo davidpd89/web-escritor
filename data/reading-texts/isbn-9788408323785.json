@@ -4,55 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los conflictos del siglo XX y en la interpretación de acontecimientos históricos. Se aleja de los intereses de quienes buscan una novela de ficción o una biografía centrada en una trayectoria individual.",
+      "texto": "Encaja con lectores interesados en la historia del siglo XX que buscan una obra centrada en la guerra civil. Su planteamiento histórico lo diferencia de las novelas ambientadas durante el conflicto y de los relatos protagonizados por personajes ficticios.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta versión como parte de su Colección Especial, con carácter limitado. El ISBN 9788408323785 permite identificar esta presentación editorial frente a otras ediciones de la obra.",
+      "texto": "Booket publica esta edición limitada en formato de bolsillo dentro de la Colección Especial. El volumen contiene 448 páginas en castellano y corresponde a la publicación de julio de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
-        "isbn13"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La cuestión central es la guerra civil, abordada desde la historia y el ensayo. Juan Eslava Galán presenta el conflicto como materia de interpretación histórica, mientras que el propio título anuncia una perspectiva susceptible de provocar desacuerdos entre lectores.",
+      "texto": "Juan Eslava Galán aborda la guerra civil desde la escritura histórica y ensayística. El asunto central es un conflicto del siglo XX, presentado mediante una obra de no ficción cuyo título anticipa una perspectiva deliberadamente incómoda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, presentada en formato de libro de bolsillo. Sus 448 páginas reúnen el contenido en un volumen físico que puede transportarse y consultarse sin depender de un dispositivo electrónico.",
+      "texto": "La edición de bolsillo en tapa blanda facilita el transporte de un volumen histórico de 448 páginas. Es un formato pensado para la lectura física que permite alternar sesiones en casa con desplazamientos sin recurrir a una encuadernación rígida.",
       "evidencias": [
-        "formatos_disponibles",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor y sexo en España contado para escépticos (Historia) comparte autoría con esta obra de Juan Eslava Galán, aunque desplaza la atención hacia las relaciones y la sexualidad. La Guerra Fría contada para escépticos también trata un conflicto histórico, pero sitúa su materia en la confrontación internacional del siglo XX en lugar de la guerra civil.",
+      "texto": "La Guerra Fría contada para escépticos comparte autor y periodo histórico con esta obra. Juan Eslava Galán aborda en aquella un conflicto internacional del siglo XX con un tratamiento alejado de la solemnidad, mientras aquí concentra la atención en la guerra civil.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408326441",
         "isbn-9788408326380"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d92ae5fbc249a42",
+  "fuente_hash": "66bdd727b01bd845",
   "origen": "chatgpt-web"
 }

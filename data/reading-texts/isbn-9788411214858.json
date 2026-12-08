@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788411214858",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El monje urbano: Manual de meditación y vida simple (Sabiduría perenne) se dirige a lectores interesados en la meditación, la espiritualidad y las formas de vida sencillas. Su carácter de manual lo sitúa en el terreno de la reflexión y la práctica personal, por lo que se aleja de quienes buscan una novela con trama y personajes.",
+      "texto": "Se dirige a adultos interesados en incorporar la meditación y la atención consciente a sus actividades cotidianas. Su orientación espiritual y práctica responde a necesidades diferentes de las de quienes buscan un tratado clínico sobre el estrés o la ansiedad.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de El monje urbano: Manual de meditación y vida simple (Sabiduría perenne) contiene 344 páginas y permite consultar físicamente sus contenidos sobre meditación y vida sencilla. Kindle ofrece una alternativa digital para leerlo en un dispositivo compatible. La edición en papel favorece su conservación como manual de consulta, mientras que la digital facilita llevarlo sin el volumen físico.",
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye ejercicios de meditación, reflexiones sobre el funcionamiento mental y enseñanzas relacionadas con la sencillez cotidiana. Chema Muela combina el estudio de los suttas con experiencias individuales y compartidas para trasladar estas prácticas a la vida en sociedad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne 344 páginas que permiten señalar ejercicios y recuperar pasajes durante las sesiones de meditación. Kindle facilita la consulta de las prácticas desde el móvil o un lector electrónico en distintos momentos de la jornada.",
+      "evidencias": [
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives el interés por aplicar enseñanzas espirituales a la experiencia cotidiana. Chema Muela concede especial atención a la meditación y la sencillez, mientras que Thupten Jinpa sitúa la compasión budista en el centro de su propuesta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073864572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16062eb91d57e90d",
+  "fuente_hash": "21f53fdbdcffe901",
   "origen": "chatgpt-web"
 }

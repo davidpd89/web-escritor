@@ -4,49 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En las montañas de la locura (edición especial conmemorativa) (Ediciones Conmemorativas) está dirigido a lectores adultos de literatura de terror. Su encuadre temático y la referencia a la locura lo alejan de una lectura infantil o de quien busque una historia real de exploración geográfica.",
+      "texto": "Se dirige a lectores de terror literario interesados en su combinación con la ciencia ficción. Por su orientación temática, encaja menos con quienes buscan una lectura centrada en las relaciones sentimentales o una historia de carácter humorístico.",
       "evidencias": [
-        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial conmemorativa de Penguin Clásicos presenta En las montañas de la locura (edición especial conmemorativa) (Ediciones Conmemorativas) en tapa dura. Contiene 160 páginas en castellano y pertenece a la colección Ediciones Conmemorativas, rasgos que identifican esta versión editorial.",
+      "texto": "Esta edición especial conmemorativa de Penguin Clásicos presenta la obra en castellano, con encuadernación en tapa dura y una extensión de 160 páginas. Pertenece a Ediciones Conmemorativas, una presentación diferenciada de las ediciones de otras colecciones.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "idioma",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura contiene las 160 páginas de En las montañas de la locura (edición especial conmemorativa) (Ediciones Conmemorativas) en un volumen físico de extensión contenida. La encuadernación rígida favorece su conservación y encaja con el carácter conmemorativo de esta presentación, tanto para lectura como para regalo.",
+      "texto": "La tapa dura ofrece una cubierta rígida que protege las 160 páginas del volumen. Es una presentación adecuada para conservar el ejemplar en una biblioteca personal, regalarlo o recuperarlo en sucesivas relecturas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El terror sobrenatural en la literatura (Novelas de Terror) y En las montañas de la locura (edición especial conmemorativa) (Ediciones Conmemorativas) comparten autor, H.P. Lovecraft, y su relación con el terror. El primero aborda expresamente el terror sobrenatural como materia literaria; el segundo se presenta como una obra narrativa del género.",
+      "texto": "En las montañas de la locura (Biblioteca Austral de Terror) y En las montañas de la locura (Austral Singular) contienen la misma obra que esta edición conmemorativa. La diferencia para el lector reside en la colección editorial y la presentación del ejemplar, que en esta edición consta de 160 páginas en tapa dura.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791370314088"
+        "isbn-9788432251337",
+        "isbn-9788432237676"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f13ae5e04e8ade1f",
+  "fuente_hash": "003e332f03831eb0",
   "origen": "chatgpt-web"
 }

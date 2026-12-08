@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791388102233",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kagurabachi nº 07: 7 (Manga Shonen) se dirige a lectores de manga shonen y cómic juvenil. La obra de Takeru Hokazono encaja con quienes prefieren la narración gráfica, pero no con quienes buscan una novela escrita principalmente en prosa.",
+      "texto": "Encaja con lectores juveniles de manga que buscan enfrentamientos sobrenaturales, rivalidades y conflictos motivados por la venganza. Se aleja de los gustos de quienes prefieren aventuras con poca violencia o fantasía centrada en la convivencia entre personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manga de fantasía y acción donde las armas sobrenaturales condicionan el desarrollo de una guerra. Los enfrentamientos entre sus portadores tienen consecuencias que van más allá de la victoria individual, pues también modifican el equilibrio entre los bandos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kagurabachi nº 07: 7 (Manga Shonen) está disponible en tapa blanda y Kindle. La edición física de Planeta Cómic reúne 192 páginas y permite conservar el volumen en papel; Kindle ofrece la alternativa digital para leerlo en un dispositivo compatible.",
+      "texto": "La tapa blanda reúne 192 páginas en un volumen físico que puede incorporarse a la colección de manga. La edición Kindle permite continuar la serie en un dispositivo electrónico sin aumentar el espacio ocupado por los ejemplares impresos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kagurabachi nº 05: 5 (Manga Shonen) pertenece a la misma serie de Takeru Hokazono y presenta una numeración anterior. El título del volumen actual lo identifica como el n.º 07, con un conflicto centrado en los enfrentamientos entre portadores de espadas encantadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388100338"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aba0d3e6f855d9db",
+  "fuente_hash": "cbce7989147a3583",
   "origen": "chatgpt-web"
 }

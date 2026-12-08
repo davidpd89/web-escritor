@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia moral de la España contemporánea; de 1808 a nuestros días está orientado a lectores interesados en la historia española desde una perspectiva moral. Su recorrido temporal y sus 600 páginas lo alejan de las introducciones breves a un único acontecimiento y de las obras de ficción histórica.",
+      "texto": "Se dirige a lectores interesados en comprender la historia española mediante las decisiones éticas de sus protagonistas y sus consecuencias colectivas. Se distancia de quienes buscan una introducción histórica breve, centrada exclusivamente en fechas y acontecimientos.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Historia moral de la España contemporánea; de 1808 a nuestros días se presenta en tapa blanda, con 600 páginas en castellano. Su extensión permite una lectura prolongada y la consulta de distintos periodos históricos dentro de un mismo volumen físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la historia contemporánea de España desde 1808 mediante una perspectiva ética. Las crisis de legitimidad, la convivencia política y la responsabilidad institucional se estudian atendiendo tanto a las figuras históricas destacadas como a la población corriente.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 600 páginas, la edición en tapa blanda permite abordar el ensayo de manera progresiva y reservar tiempo para cada periodo histórico. El formato impreso facilita incorporar anotaciones y recuperar pasajes relacionados con cuestiones políticas o morales concretas.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adiós, Europa del Este: Una historia íntima de una tierra dividida (La espuma de los días) comparte el interés por comprender la identidad colectiva desde la historia. Jacob Mikanowski examina la diversidad cultural de una región europea, mientras Ángela Vallvey centra su análisis en las decisiones morales y los conflictos institucionales españoles.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399165142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe8b611bf584af5d",
+  "fuente_hash": "b19d047495d3d854",
   "origen": "chatgpt-web"
 }

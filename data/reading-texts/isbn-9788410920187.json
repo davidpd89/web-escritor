@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De las 5 Eras. 1 Continenthar: Continenthar encaja con lectores de fantasía épica interesados en mundos con magia, criaturas míticas y conflictos por el poder. Quien busque una historia realista o centrada exclusivamente en relaciones sentimentales encontrará aquí una propuesta de aventuras y construcción de mundo.",
+      "texto": "De las 5 Eras. 1 Continenthar: Continenthar encaja con lectores adultos que buscan fantasía épica, mundos regidos por tradiciones antiguas y protagonistas cuyo destino está ligado al de un reino. La presencia de magia, criaturas míticas, traiciones y disputas por el poder define una lectura de aventuras fantásticas, no una historia romántica como eje principal.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,33 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra abre una saga fantástica construida alrededor de un reino, sus tradiciones y unas eras que condicionan su historia. La trayectoria de Bredamor conecta la exploración de ese mundo con una amenaza para la supervivencia del reino y con el cambio periódico de la estrella de las Eras.",
+      "texto": "De las 5 Eras. 1 Continenthar: Continenthar inicia una historia de fantasía épica construida alrededor de un mundo dividido en ciclos históricos. Bredamor vive en un reino donde una estrella altera el rumbo de los acontecimientos cada 210 años, mientras las leyendas, la magia y las luchas por el poder condicionan su futuro.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene sus 260 páginas en una edición física de extensión moderada. Es la opción disponible para quien prefiera leer el comienzo de esta saga en papel y conservar el volumen.",
+      "texto": "La tapa blanda concentra sus 260 páginas en un volumen manejable para leer la historia de principio a fin. Es el formato disponible de esta primera entrega de De las 5 Eras, una opción física para conservar junto a los siguientes títulos de la saga.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "formato_edicion",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De las 5 Eras. 2 El oscurecer de Kaothee es la continuación catalogada de la misma saga y comparte la autoría de Miguel Ángel Soriano Argudo, mientras que Continenthar presenta su comienzo. Estrella de Acos también pertenece al catálogo de este autor, aunque su presentación gira alrededor de un pueblo y los sentimientos hacia sus habitantes.",
+      "texto": "De las 5 Eras. 2 El oscurecer de Kaothee: 2 El oscurecer de Kaothee, del mismo Miguel Ángel Soriano Argudo, permite continuar dentro del universo narrativo de De las 5 Eras. Estrella de Acos, también del autor, ofrece otra referencia de su producción literaria, mientras Continenthar se distingue por abrir la historia de Bredamor y presentar el mundo de la saga.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410929524",
@@ -48,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b3b4e88a27e3bec",
+  "fuente_hash": "a8767d41d91d98e8",
   "origen": "chatgpt-web"
 }

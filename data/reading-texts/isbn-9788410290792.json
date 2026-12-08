@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kati Horna: Lo insolito es lo cotidiano se dirige a lectores interesados en el arte y el diseño, especialmente en publicaciones vinculadas a una autora concreta. Sus 280 páginas lo sitúan lejos de las lecturas breves de narrativa o poesía.",
+      "texto": "Encaja con lectores interesados en la fotografía artística, el surrealismo y la cultura mexicana. Se aleja de las necesidades de quien busca un manual práctico para aprender técnicas fotográficas, pues su interés reside en la trayectoria creativa de Kati Horna.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura que combina la contemplación fotográfica con el análisis artístico. Los ensayos permiten contextualizar las imágenes desde perspectivas como la memoria, la enseñanza y el compromiso social, dentro de una retrospectiva de la producción de Kati Horna.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kati Horna: Lo insolito es lo cotidiano está disponible en tapa dura, con 280 páginas en castellano. Esta encuadernación permite conservarlo como volumen físico de consulta y entregarlo como regalo, sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa dura reúne 280 páginas y resulta adecuada para la consulta reposada de fotografías y textos especializados. La encuadernación rígida facilita su conservación como volumen de consulta artística y permite volver a las imágenes durante sucesivas lecturas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 fotografías que remueven la conciencia comparte el interés por la imagen fotográfica, pero reúne imágenes conocidas de la historia contemporánea, frente al estudio individual de Kati Horna. LAS FORMAS DE LA ENERGÍA. Obras emblemáticas del Centre Pompidou ofrece otra aproximación al arte mediante una selección de obras pertenecientes a una colección museística.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410290891",
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aef2f26354b739e2",
+  "fuente_hash": "cb7b7d8fddc3e6e1",
   "origen": "chatgpt-web"
 }

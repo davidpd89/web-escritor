@@ -1,27 +1,48 @@
 {
   "id": "isbn-9788409949113",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LA EXIGENCIA IDÓNEA: Separar el Yo Persona del Yo Profesional para dirigir personas, construir equipos y decidir bajo presión se dirige a adultos interesados en el liderazgo y la gestión de personas. Su planteamiento sobre la identidad profesional y la toma de decisiones encaja menos con quienes buscan memorias personales o una biografía empresarial.",
+      "texto": "Está dirigido a responsables de equipos y profesionales interesados en gestionar la presión asociada al liderazgo. Su enfoque se centra en las relaciones humanas dentro de las organizaciones, frente a las lecturas especializadas en contabilidad o finanzas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ricard Casas plantea una lectura práctica sobre liderazgo empresarial a partir de su experiencia deportiva. El contenido se organiza en cinco estrategias relacionadas con la identidad profesional, la exigencia, la cohesión del equipo, las decisiones difíciles y la continuidad del trabajo realizado.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "LA EXIGENCIA IDÓNEA: Separar el Yo Persona del Yo Profesional para dirigir personas, construir equipos y decidir bajo presión puede leerse en tapa blanda o Kindle. Sus 68 páginas permiten una lectura breve en papel, con posibilidad de subrayar, mientras que Kindle facilita llevar el texto en un dispositivo compatible y consultar pasajes sin transportar el ejemplar físico.",
+      "texto": "Las 68 páginas de la edición en tapa blanda permiten consultar las estrategias durante reuniones o sesiones de trabajo y añadir anotaciones manuscritas. Kindle facilita recuperar los pasajes subrayados desde un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la gestión de personas con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. Ricard Casas aborda el liderazgo desde su experiencia deportiva, mientras que el otro título incorpora la transformación digital al estudio del talento profesional.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "574eb8314a15a397",
+  "fuente_hash": "c3153be463bb5c9a",
   "origen": "chatgpt-web"
 }

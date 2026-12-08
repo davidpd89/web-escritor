@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387803247",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Control discreto está dirigido a estudiantes y profesionales adultos de ingeniería interesados en analizar y diseñar sistemas de control discreto. Su planteamiento combina teoría, experimentación con MATLAB y resolución de problemas, por lo que se orienta al aprendizaje técnico y no a la divulgación científica general.",
+      "texto": "Control discreto está dirigido a lectores que estudian o trabajan con el análisis y diseño de sistemas de control discretos. Aborda conceptos teóricos, aplicaciones mediante MATLAB y ejercicios resueltos, por lo que se orienta a la formación técnica y no a lectores que busquen una introducción general a la informática.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,8 +13,8 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Control discreto estudia los métodos matemáticos y prácticos empleados para trabajar con sistemas de control que operan mediante señales discretas. Basil Mohammed Al-Hadithi combina explicaciones teóricas con pruebas en MATLAB y 160 ejercicios desarrollados, que abarcan desde operaciones con transformadas Z hasta aplicaciones avanzadas de diseño y puesta en funcionamiento en hardware.",
+      "modulo": "encaje_documentado",
+      "texto": "Control discreto combina explicación teórica con ejercicios e implementación práctica en MATLAB. Esta tercera edición incorpora 160 problemas resueltos paso a paso y recorre contenidos que incluyen transformada Z, ecuaciones en diferencias y diseño de sistemas discretos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,18 +23,17 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 740 páginas de Control discreto en un volumen físico de consulta y estudio. Por su extensión y contenido técnico, permite trabajar con los desarrollos teóricos y los problemas resueltos teniendo el libro a mano durante las sesiones de aprendizaje y experimentación.",
+      "texto": "La tapa blanda reúne 740 páginas de contenido técnico, teoría y problemas desarrollados. Por su extensión y orientación práctica, el volumen físico permite tener reunidos los ejercicios y explicaciones para consultarlos durante el estudio o el trabajo.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción) comparte el interés por utilizar herramientas cuantitativas para interpretar problemas, aunque su enfoque es general y no se centra en ingeniería. Control discreto desarrolla aplicaciones técnicas mediante MATLAB y ejercicios resueltos, mientras que 50 cosas que hay que saber sobre IA aborda otra área de conocimiento tecnológico.",
+      "texto": "Control discreto comparte el enfoque formativo con (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, y (ADGD352PO) Transformación digital de la empresa, también de María José Rivas. La diferencia está en el campo de aplicación: este manual desarrolla conceptos de ingeniería y sistemas de control, mientras los otros títulos se centran en la transformación digital.",
       "evidencias": [
         "titulo",
         "autores",
@@ -42,13 +41,13 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466368216",
-        "isbn-9788434441309"
+        "isbn-9791388334702",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96b631f1237fa12b",
+  "fuente_hash": "5c0cc546133347ff",
   "origen": "chatgpt-web"
 }

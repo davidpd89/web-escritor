@@ -4,27 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obra reunida (Hispánica) encaja con lectores de narrativa contemporánea interesados en una recopilación de textos de Mario Bellatin. Sus 512 páginas requieren más tiempo que un libro breve; no responde a quien busca específicamente cómic o novela gráfica.",
+      "texto": "Obra reunida (Hispánica) se dirige a lectores adultos interesados en la narrativa contemporánea y en las posibilidades formales de la ficción. El volumen permite acercarse a la escritura de Mario Bellatin y a su relación con la historia literaria y las distintas maneras de construir relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta gira alrededor de la experimentación narrativa y de la relación entre ficción y realidad. El prólogo de Mark Haber sitúa la escritura de Mario Bellatin en diálogo con la tradición literaria y con distintas posibilidades de interpretar el mundo mediante la narración.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Alfaguara presenta 512 páginas en castellano y tapa blanda, bajo el sello Hispánica. Incorpora un prólogo de Mark Haber dedicado a la escritura de Mario Bellatin y a su relación con la tradición literaria.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra reunida (Hispánica) puede leerse en tapa blanda o Kindle. La edición física de Alfaguara reúne 512 páginas y permite consultar el volumen en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "texto": "La tapa blanda reúne las 512 páginas en un volumen físico de extensión considerable, apropiado para conservar una edición reunida. Kindle ofrece una alternativa electrónica para leer el contenido en dispositivos compatibles, sin depender del ejemplar impreso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Salón de belleza (Hispánica), de Mario Bellatin, permite comparar otra obra del mismo autor dentro del catálogo. Mientras Obra reunida (Hispánica) se presenta como un volumen dedicado a su producción literaria, Salón de belleza / Beauty Salon, también de Mario Bellatin, ofrece una referencia concreta de otro título de su bibliografía.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975555",
+        "isbn-9786073871952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57969c4cb06e6c46",
+  "fuente_hash": "4765f0afd3eee509",
   "origen": "chatgpt-web"
 }

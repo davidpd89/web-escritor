@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que disfruta de los cómics y las historias de fantasía. Sus 312 páginas y su identificación como n.º 01 encajan con lectores que buscan comenzar una serie gráfica, pero menos con quienes prefieren relatos breves o novelas exclusivamente en prosa.",
+      "texto": "Encaja con lectores infantiles que disfrutan de los misterios escolares, la fantasía y los personajes con secretos por descubrir. La protagonista investiga si sus compañeros son brujos mientras la academia oculta una realidad nocturna marcada por el miedo y la oscuridad; estos elementos pueden resultar menos adecuados para quienes prefieren historias sin suspense ni ambientes inquietantes.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Planeta Manga: Mientras Yubooh Duerme se presenta en tapa dura y contiene 312 páginas en castellano. El título la identifica como el n.º 01 de Universo Planeta Manga, y Planeta Cómic figura como editorial de esta versión publicada el 18 de noviembre de 2026.",
+      "texto": "Esta edición especial presenta el primer volumen de Mientras Yubooh Duerme en una edición de lujo de tapa dura. Reúne 312 páginas de la obra de Paulina Palacios y sitúa la historia en la Academia Saturno, donde Yubooh Rowell intenta averiguar qué esconden sus compañeros y el propio internado.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible para este volumen de 312 páginas, concebido como una edición especial de manga. La encuadernación rígida facilita conservar el ejemplar en una colección y permite regalar el volumen inicial en su formato físico.",
+      "texto": "La tapa dura reúne sus 312 páginas en un volumen encuadernado para conservar la edición especial y facilitar su consulta o relectura. Es el formato disponible de esta publicación de Planeta Cómic, editada en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Planeta Manga: Mientras Yubooh Duerme nº 06: 6 (Universo Planeta Manga) pertenece a la misma serie y comparte autoría con este volumen, pero su título lo identifica como el n.º 06. Planeta Manga: Mientras Yubooh Duerme n.º 01 (Edición especial): 1 (Universo Planeta Manga) se identifica como el n.º 01 y se presenta en una edición especial de tapa dura.",
+      "texto": "Planeta Manga: Mientras Yubooh Duerme nº 06: 6 (Universo Planeta Manga), de Paulina Palacios, comparte protagonista, universo y planteamiento fantástico con esta primera entrega. Ambas publicaciones desarrollan la historia de Yubooh dentro de la misma serie, por lo que permiten comparar la continuidad de sus misterios escolares y elementos sobrenaturales.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "formatos_disponibles"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388102066"
@@ -49,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19bf736fa0d20bde",
+  "fuente_hash": "20f7f9e4b48b84d9",
   "origen": "chatgpt-web"
 }

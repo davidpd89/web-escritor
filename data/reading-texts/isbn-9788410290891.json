@@ -1,39 +1,41 @@
 {
   "id": "isbn-9788410290891",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las vanguardias artísticas, las exposiciones museísticas y la evolución del arte moderno y contemporáneo. Su atención a la experimentación visual y material lo diferencia de los manuales prácticos de creación artística y de las historias generales del arte.",
+      "texto": "Encaja con lectores interesados en las vanguardias artísticas, la experimentación visual y las colecciones de arte moderno y contemporáneo. Su recorrido por obras de una exposición concreta se aleja de los manuales destinados a aprender técnicas de dibujo, pintura o creación artística.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La energía funciona como eje conceptual para estudiar la transformación de la obra artística mediante el movimiento, la luz y la percepción. La selección de piezas del Centre Pompidou permite relacionar distintas corrientes de vanguardia y examinar la contribución de los creadores latinoamericanos al arte moderno y contemporáneo.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura expositiva y temática de la creación artística a partir de obras del Centre Pompidou. El recorrido relaciona el movimiento, la luz y el color con la percepción de las piezas seleccionadas. También aborda la contribución de los artistas latinoamericanos al desarrollo del arte moderno y contemporáneo.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de este volumen de 176 páginas como libro de consulta artística. Su vinculación con una exposición permite utilizarlo tanto para una lectura continuada como para recuperar contenidos sobre movimientos, artistas y formas de experimentación.",
+      "texto": "La edición en tapa dura reúne 176 páginas en castellano y está concebida en torno a una exposición artística. La encuadernación rígida favorece su conservación como volumen de consulta, facilita las relecturas dedicadas a distintas obras y permite plantearlo como regalo relacionado con el arte.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kati Horna: Lo insolito es lo cotidiano comparte su vinculación con la Fundación Jenkins y con exposiciones celebradas en el Museo del Palacio de Bellas Artes. Mientras aquella publicación acompaña una retrospectiva individual, LAS FORMAS DE LA ENERGÍA. Obras emblemáticas del Centre Pompidou reúne creaciones de distintos artistas alrededor de un eje temático común.",
+      "texto": "Kati Horna: Lo insolito es lo cotidiano comparte su vinculación con exposiciones artísticas y la participación de Fundación Jenkins. Mientras ese volumen se organiza alrededor de una retrospectiva individual, LAS FORMAS DE LA ENERGÍA. Obras emblemáticas del Centre Pompidou reúne creaciones de distintos artistas para examinar la experimentación y la percepción visual.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -43,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72f8d079ab7e38ea",
+  "fuente_hash": "cf57a16ccea28ea7",
   "origen": "chatgpt-web"
 }

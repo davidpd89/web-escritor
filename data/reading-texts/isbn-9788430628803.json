@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mito del genio: Historia de una ficción (Artes) está orientado a lectores interesados en el ensayo, la historia y el arte. Sus 576 páginas corresponden a una obra de no ficción, por lo que encaja menos con quienes buscan una novela de ficción o una lectura narrativa breve.",
+      "texto": "Se dirige a lectores interesados en la historia cultural y en cuestionar las ideas heredadas sobre el talento artístico. Su enfoque resulta menos afín a quienes buscan exclusivamente biografías individuales de creadores o instrucciones para desarrollar habilidades artísticas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la genialidad como una construcción cultural cuya legitimidad merece ser cuestionada. Eugenia Tenenbaum estudia la asociación entre creatividad, precocidad, originalidad y aislamiento, además del vínculo establecido entre el talento excepcional y las vidas marcadas por la inestabilidad. La investigación adopta una perspectiva histórica que abarca distintas disciplinas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mito del genio: Historia de una ficción (Artes) está disponible en tapa blanda, Kindle y audiolibro. La edición física consta de 576 páginas y permite conservar el ensayo en papel; Kindle facilita llevarlo en formato digital y el audiolibro ofrece la posibilidad de escucharlo.",
+      "texto": "La tapa blanda reúne 576 páginas y permite consultar pasajes anteriores o incorporar anotaciones al ejemplar durante el estudio. Kindle facilita la búsqueda de términos y el ajuste tipográfico en una obra extensa. El audiolibro permite distribuir la escucha en sesiones sin necesidad de transportar el volumen físico.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora e interés por la interpretación artística con La mirada inquieta: Cómo disfrutar del arte con tus propios ojos (Divulgación), de Eugenia Tenenbaum. Frente al acercamiento a la experiencia de contemplar obras que plantea ese título, El mito del genio: Historia de una ficción (Artes) investiga las creencias culturales asociadas a quienes las crean.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410293946"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac6ea22e1b2d769b",
+  "fuente_hash": "bc25ff0234642eea",
   "origen": "chatgpt-web"
 }

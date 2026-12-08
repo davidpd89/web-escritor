@@ -4,28 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dead Mount Death Play 9 (Seinen) se dirige a lectores de manga que buscan aventuras en formato de cómic y novela gráfica. La obra de Shinta Fujimoto y Ryohgo Narita tiene 232 páginas y se aleja de la lectura de ensayo o historia.",
+      "texto": "Dead Mount Death Play 9 (Seinen), de Shinta Fujimoto y Ryohgo Narita, encaja con lectores adultos interesados en la fantasía oscura, los enfrentamientos entre personajes y las historias de reencarnación. Su planteamiento reúne rivalidades, resentimientos, venganza y una guerra de grandes dimensiones; no se centra en el romance ni en una aventura escolar.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Esta entrega combina fantasía oscura y elementos de misterio en una trama de enfrentamientos y conflictos entre distintos grupos. La confrontación entre Polka y Civil se entrelaza con secretos del pasado, aspiraciones enfrentadas y una guerra que alcanza Shinjuku.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dead Mount Death Play 9 (Seinen) está disponible en tapa blanda, con 232 páginas en castellano. La edición de Distrito Manga permite leerlo en papel y conservarlo junto a otros volúmenes de la colección.",
+      "texto": "La tapa blanda reúne las 232 páginas de Dead Mount Death Play 9 (Seinen) en un volumen físico de manga. Es el formato disponible de esta edición en castellano, publicada por Distrito Manga.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bungou stray dogs 04 (Nuevo pvp): 4, de Kafka Asagiri y Sango Harukawa, comparte la presencia de personajes con habilidades especiales y enfrentamientos entre organizaciones. Dead Mount Death Play 9 (Seinen) desarrolla estos elementos desde la fantasía oscura y la reencarnación, mientras que Bungou stray dogs 04 (Nuevo pvp): 4 se sitúa alrededor de una agencia de detectives.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d67bb4ee89da01b8",
+  "fuente_hash": "331ef96ff8668547",
   "origen": "chatgpt-web"
 }

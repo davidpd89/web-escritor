@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Incorruptibles: Por qué las buenas empresas desaparecen y las excelentes siguen creciendo (Deusto) se dirige a lectores adultos interesados en la gestión empresarial y la continuidad de las organizaciones. Sus 464 páginas y su enfoque económico lo alejan de la ficción y de las lecturas breves de iniciación general.",
+      "texto": "Incorruptibles: Por qué las buenas empresas desaparecen y las excelentes siguen creciendo (Deusto) está dirigido a lectores adultos interesados en el emprendimiento, la dirección empresarial y la continuidad de los valores corporativos. Su enfoque sobre propiedad, inversión y gobierno de las organizaciones resulta menos adecuado para quien busca una introducción general a la economía o una lectura de ficción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Incorruptibles: Por qué las buenas empresas desaparecen y las excelentes siguen creciendo (Deusto) examina qué decisiones permiten mantener la identidad de una compañía mientras aumenta su tamaño. Eric Ries estudia la influencia de los modelos de propiedad, las recompensas económicas y las estructuras de gobierno empresarial, apoyándose en ejemplos de organizaciones reales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Deusto reúne las 464 páginas en un volumen físico que permite consultar y marcar pasajes sobre gestión empresarial. Kindle ofrece el mismo título en formato digital para leerlo y consultarlo desde un dispositivo electrónico, sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda ofrece las 464 páginas de Incorruptibles: Por qué las buenas empresas desaparecen y las excelentes siguen creciendo (Deusto) en un volumen físico. Kindle permite acceder al mismo libro desde dispositivos electrónicos y facilita consultar sus contenidos sin transportar el ejemplar.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El método Lean Startup: Cómo crear empresas de éxito utilizando la innovación continua (Empresa y Talento) e Incorruptibles: Por qué las buenas empresas desaparecen y las excelentes siguen creciendo (Deusto) son obras de Eric Ries sobre empresas. El primero se centra en crear negocios mediante innovación continua; el segundo aborda por qué unas organizaciones desaparecen y otras mantienen su crecimiento.",
+      "texto": "Incorruptibles: Por qué las buenas empresas desaparecen y las excelentes siguen creciendo (Deusto) comparte autor con El método Lean Startup: Cómo crear empresas de éxito utilizando la innovación continua (Empresa y Talento) y mantiene el interés por la construcción de empresas. Mientras aquel se centra en la innovación continua, este aborda la propiedad, los incentivos y la conservación del propósito corporativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788423440900"
@@ -36,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e50ecdb18fc44472",
+  "fuente_hash": "3d725b6ad4b28e6b",
   "origen": "chatgpt-web"
 }

@@ -1,42 +1,51 @@
 {
   "id": "isbn-9786287649668",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en cuestiones relacionadas con la familia y la vida cotidiana. Por su clasificación editorial, queda más cerca de las lecturas sobre relaciones personales y tiempo libre que de los manuales especializados en salud o alimentación infantil.",
+      "texto": "Se dirige a lectores que disfrutan del humor aplicado a las relaciones personales y a las expectativas sobre hombres y mujeres. Su planteamiento ensayístico encaja menos con quienes buscan una historia romántica de ficción o un manual académico sobre relaciones de pareja.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Grijalbo se presenta como revisada y actualizada, tal como indica su título. Publicada en castellano el 17 de junio de 2025, reúne 304 páginas en tapa blanda y lleva la firma de Isabella Santo Domingo.",
+      "texto": "Se trata de la versión revisada y actualizada de la obra de Isabella Santo Domingo, publicada por Grijalbo el 17 de junio de 2025. Esta edición contiene 304 páginas, está escrita en castellano y se presenta con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
         "idioma",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 304 páginas. Permite conservar el volumen en papel y transportarlo sin la rigidez de una encuadernación de tapa dura, tanto para leerlo por partes como para consultarlo después.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "formato_edicion"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro utiliza el humor para abordar las expectativas que rodean las relaciones entre hombres y mujeres. Su planteamiento combina la reflexión sobre los comportamientos personales con una perspectiva humorística sobre los papeles atribuidos a cada sexo.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece una cubierta flexible para un volumen de 304 páginas destinado a la lectura de ocio. Es una presentación manejable para llevar fuera de casa y alternar la lectura con otras actividades cotidianas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "50 sombras de mami: Ser mujer, amiga, amante... y la madre que los parió (Guías ilustradas) comparte el interés por las experiencias personales y familiares, aunque su título se centra expresamente en la maternidad. Los caballeros las prefieren brutas (Edición revisada y actualizada) / Gentlemen Prefer Them Dumb (Revised and Updated Edition) se presenta desde un título vinculado a las relaciones entre hombres y mujeres.",
+      "texto": "50 sombras de mami: Ser mujer, amiga, amante... y la madre que los parió (Guías ilustradas) comparte el interés por las expectativas asociadas a las mujeres, aunque incorpora específicamente la maternidad. Isabella Santo Domingo orienta su ensayo humorístico hacia las relaciones y las preferencias atribuidas a los hombres.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo",
         "categorias"
       ],
@@ -47,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "734f3677b340f64b",
+  "fuente_hash": "3ab5e10b4cea3ffb",
   "origen": "chatgpt-web"
 }

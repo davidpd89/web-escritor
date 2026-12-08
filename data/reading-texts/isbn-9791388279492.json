@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escape room para resolver mientras haces caca (Voces de hoy) está dirigido a quienes buscan entretenimiento mediante retos de resolución y actividades de ocio. Su planteamiento encaja menos con lectores que prefieren una novela convencional o una lectura centrada en el desarrollo de personajes.",
+      "texto": "Encaja con aficionados a los acertijos, los mensajes cifrados y los desafíos de observación que buscan entretenimiento para ratos libres. Su planteamiento interactivo se aleja de la lectura convencional y exige participar activamente en la resolución de problemas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una actividad de resolución de enigmas mediante 60 escape rooms sobre papel. Los desafíos incluyen laberintos, mapas, secuencias numéricas y códigos binarios, con ejercicios que requieren combinar observación y razonamiento lógico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Escape room para resolver mientras haces caca (Voces de hoy) cuenta con una edición en tapa blanda de 272 páginas. El papel permite tener los retos a mano y consultar páginas anteriores durante su resolución, sin utilizar una pantalla.",
+      "texto": "La edición en tapa blanda contiene 272 páginas de actividades y desafíos. El papel permite examinar los detalles gráficos, señalar posibles pistas y anotar combinaciones durante la resolución de los acertijos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la resolución de enigmas con 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores). Mientras ese título plantea casos breves para lectores jóvenes, el libro de Crispin Fenwick organiza sus desafíos alrededor de cerraduras, códigos y objetos bloqueados.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419982919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca2422dce9567f1f",
+  "fuente_hash": "ff9255ff3da46c1e",
   "origen": "chatgpt-web"
 }

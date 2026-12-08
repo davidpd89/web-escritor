@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos desechos de mujer: 47 (Narrativa) se dirige a lectores de narrativa contemporánea que prefieren obras de extensión breve. Armanda Guiducci firma un volumen de 136 páginas, alejado por su clasificación editorial de las lecturas centradas en fantasía o literatura infantil.",
+      "texto": "Encaja con lectores adultos interesados en la literatura feminista y los conflictos relacionados con la autonomía económica de las mujeres. Su estructura de monólogos se aleja de las novelas que desarrollan el conflicto mediante acontecimientos externos y diálogos entre personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se construye mediante dos monólogos que confrontan experiencias femeninas aparentemente opuestas. El contraste entre el trabajo doméstico y la prostitución permite examinar cómo la dependencia económica y los prejuicios sociales condicionan la libertad individual.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dos desechos de mujer: 47 (Narrativa) se presenta en tapa blanda, con 136 páginas en castellano. Esta edición de Altamarea Ediciones permite llevar el volumen en papel sin el peso habitual de una novela extensa y resulta manejable para leer durante los desplazamientos.",
+      "texto": "La edición en tapa blanda reúne 136 páginas y permite abordar los dos monólogos en sesiones relativamente breves. Su extensión facilita alternar la lectura de cada voz con una pausa para reflexionar sobre las diferencias y semejanzas entre ambas experiencias.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa contemporánea, puede compararse por su planteamiento autoral con (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez. Frente a esa obra de autoría compartida, Armanda Guiducci construye individualmente dos voces femeninas contrapuestas para examinar la desigualdad económica y social.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d484e90eec7cc3c1",
+  "fuente_hash": "29cef4a3a29dabe1",
   "origen": "chatgpt-web"
 }

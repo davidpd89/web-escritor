@@ -4,41 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Whittier (Best Seller | Ficción) encaja con lectores de narrativa contemporánea interesados en historias vinculadas a la familia. La propuesta de Danielle Steel se sitúa en ese ámbito temático, por lo que queda alejada de quienes buscan principalmente fantasía, aventuras sobrenaturales o divulgación.",
+      "texto": "Los Whittier encaja con lectores de narrativa contemporánea interesados en las relaciones familiares, los problemas de pareja y las decisiones que afectan a varias generaciones. Quienes busquen una trama de acción o una historia romántica centrada en una sola pareja encontrarán aquí un relato coral, con varios hermanos y conflictos personales simultáneos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela aborda cómo una familia reorganiza su vida después de una tragedia que cambia su estructura habitual. Los seis hijos de Preston y Constance Whittier afrontan problemas matrimoniales, laborales y personales, mientras intentan conservar la casa familiar. El conflicto combina el duelo con las responsabilidades compartidas y las diferencias entre hermanos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Whittier (Best Seller | Ficción) está disponible en tapa blanda y Kindle. La edición de Penguin Bolsillo contiene 272 páginas en formato de bolsillo, adecuado para transportarlo en un bolso o mochila. Kindle permite leerlo en un dispositivo compatible sin llevar el ejemplar físico.",
+      "texto": "La tapa blanda ofrece sus 272 páginas en un libro de bolsillo, manejable para la lectura física. Kindle permite acceder a la novela desde un dispositivo electrónico y llevarla sin ocupar espacio en la bolsa. Son los dos formatos disponibles de Los Whittier, publicado por Penguin Bolsillo.",
       "evidencias": [
         "titulo",
         "edicion",
         "editorial",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nunca digas nunca (Best Seller | Ficción) y Un baile en Versalles comparten con Los Whittier (Best Seller | Ficción) la autoría de Danielle Steel. Un baile en Versalles sitúa su historia en una gala durante el verano de 1959, mientras que Los Whittier se clasifica como narrativa contemporánea de temática familiar. La comparación permite distinguir una ambientación histórica explícita de un enfoque centrado en la familia.",
+      "texto": "Los Whittier comparte con Nunca digas nunca (Best Seller | Ficción) la autoría de Danielle Steel y el interés por las crisis personales y las relaciones sentimentales. La diferencia está en el enfoque: aquella sigue el comienzo de una nueva etapa para una mujer tras su matrimonio, mientras esta reúne a seis hermanos alrededor de una crisis familiar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466393898",
-        "isbn-9788401037894"
+        "isbn-9788466393898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28a48dfc0a7185ee",
+  "fuente_hash": "af797db0473479f0",
   "origen": "chatgpt-web"
 }

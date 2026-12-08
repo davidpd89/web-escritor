@@ -4,29 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida de los animales: 21 (esenciales), de JM Coetzee, se dirige a lectores interesados en el ensayo y la reflexión filosófica relacionada con los animales. Sus 148 páginas corresponden a una obra situada también en el ámbito del derecho. Quien busque una guía práctica de cuidado animal o una novela de aventuras encontrará un enfoque distinto.",
+      "texto": "Se dirige a lectores interesados en la ética animal, la filosofía moral y las relaciones entre literatura y pensamiento. Su combinación de ficción y argumentación se aleja tanto de los manuales sobre cuidado animal como de las novelas centradas exclusivamente en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Bauplan reúne el texto original completo en 148 páginas. Incluye ambas conferencias ficticias, la introducción de Amy Gutmann y las intervenciones críticas de especialistas procedentes de distintas disciplinas.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la responsabilidad moral humana ante el sufrimiento de los animales y cuestiona los límites de la razón para comprenderlo. J.M. Coetzee utiliza una escritora ficticia para confrontar el pensamiento filosófico con la sensibilidad literaria y las aportaciones científicas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida de los animales: 21 (esenciales) está disponible en tapa blanda, con 148 páginas en castellano. La extensión y la cubierta flexible facilitan llevar el ensayo en el bolso o consultarlo durante desplazamientos. Esta edición de Bauplan reúne el texto en un volumen físico manejable.",
+      "texto": "La tapa blanda reúne las 148 páginas en un volumen manejable para alternar la lectura de las conferencias con sus comentarios críticos. El soporte físico permite anotar argumentos y regresar a las intervenciones anteriores durante la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Freud y el matrimonio (Serie ENDEBATE) la autoría de J.M. Coetzee y el interés por cuestiones que afectan al comportamiento humano. Mientras aquel aborda la relación de Freud con el matrimonio, este volumen examina las obligaciones morales hacia los animales.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387904593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77c8e4d2bbe98984",
+  "fuente_hash": "0005518c76985aff",
   "origen": "chatgpt-web"
 }

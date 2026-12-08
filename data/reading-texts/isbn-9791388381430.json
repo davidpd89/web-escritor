@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elisabeth Vigée-Le Brun. Pintora de reinas: 23 (Biblioteca de la Memoria), de Carlota O'Neill, se orienta a lectores interesados en biografías, historia personal y arte. Sus 332 páginas combinan el ámbito biográfico con el artístico, por lo que se distancia de los manuales de técnicas de pintura y de la ficción narrativa.",
+      "texto": "Se dirige a lectores adultos interesados en las biografías de artistas, la pintura cortesana y la participación femenina en la historia del arte. Su perspectiva histórica y social la distingue de los manuales sobre técnicas pictóricas o los libros centrados exclusivamente en el análisis de cuadros.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la relación entre creación artística, poder político y autonomía femenina a través de Elisabeth Vigée-Le Brun. La experiencia del exilio de la pintora tras la Revolución francesa establece un paralelismo con las circunstancias de Carlota O'Neill, que escribió esta biografía bajo seudónimo durante la posguerra.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Elisabeth Vigée-Le Brun. Pintora de reinas: 23 (Biblioteca de la Memoria) se presenta en tapa blanda y reúne 332 páginas en castellano. El formato permite consultar el texto en papel y colocarlo en una biblioteca dedicada a biografías y arte, sin recurrir a un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda reúne 332 páginas en un volumen en castellano de Editorial Renacimiento. Su encuadernación flexible facilita alternar la lectura biográfica con la consulta puntual de episodios relacionados con la trayectoria artística y el exilio de la pintora.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Antoni Gaudí (Contemporánea | Ensayo), de Gijs van Hensbergen, el interés por una figura vinculada a la creación artística. Carlota O'Neill centra su atención en el retrato cortesano, las consecuencias del exilio y el reconocimiento histórico de las mujeres artistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466388306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea541509dfe6ad7b",
+  "fuente_hash": "9a819440c0207d36",
   "origen": "chatgpt-web"
 }

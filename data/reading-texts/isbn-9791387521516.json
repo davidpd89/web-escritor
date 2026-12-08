@@ -4,28 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Filosofía de la mitología: 0 (LECTURAS DE FILOSOFÍA) se dirige a lectores interesados en la filosofía y el ensayo. La obra de F.W.J. Schelling cuenta con 488 páginas, por lo que se aleja de las lecturas breves y de quienes buscan una novela de ficción.",
+      "texto": "Filosofía de la mitología: 0 (LECTURAS DE FILOSOFÍA) se dirige a lectores adultos interesados en Schelling, la filosofía de la religión y el origen de las mitologías. Su planteamiento requiere interés por el razonamiento filosófico y el análisis de las creencias; no es una narración mitológica ni un manual de consulta sobre dioses.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Filosofía de la mitología: 0 (LECTURAS DE FILOSOFÍA) estudia el origen y la evolución de las divinidades desde el pensamiento filosófico de F.W.J. Schelling. Las lecciones recorren tradiciones religiosas de distintos pueblos y relacionan la formación de los mitos con la conciencia humana, la filosofía de la naturaleza y las formas simbólicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Filosofía de la mitología: 0 (LECTURAS DE FILOSOFÍA) se presenta en tapa blanda, con 488 páginas en castellano. Este formato permite consultar y señalar pasajes en papel, especialmente en una obra de filosofía de esta extensión.",
+      "texto": "La tapa blanda reúne las 488 páginas de Filosofía de la mitología: 0 (LECTURAS DE FILOSOFÍA) en un único volumen físico de Abada Editores, S.l. Es el formato disponible para quienes prefieren leer en papel y conservar una obra extensa de consulta filosófica.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afectividad y cristianismo. Fenomenología de la religión, de Paul Gilbert, permite comparar dos aproximaciones filosóficas a la experiencia religiosa. Filosofía de la mitología: 0 (LECTURAS DE FILOSOFÍA), de F.W.J. Schelling, se concentra en el origen y desarrollo de los mitos y las divinidades, mientras que el otro título sitúa su atención en el cristianismo y la afectividad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399254525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6533ce062d8e506a",
+  "fuente_hash": "ac29aae7addfe6f4",
   "origen": "chatgpt-web"
 }

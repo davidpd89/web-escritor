@@ -4,25 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La visigoda (Saga de la Reconquista) (Éxitos) está dirigida a lectores adultos interesados en la novela histórica y las relaciones románticas. Quienes busquen principalmente fantasía, ciencia ficción o una narración juvenil encontrarán aquí una propuesta de género diferente.",
+      "texto": "La visigoda (Saga de la Reconquista) (Éxitos) se dirige a lectores adultos interesados en la historia medieval de España, los conflictos entre reinos y las protagonistas que luchan por recuperar su libertad. También incorpora amor, desamor y relaciones personales; encaja menos con quien busca una novela romántica contemporánea o una narración histórica sin aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La visigoda (Saga de la Reconquista) (Éxitos) combina novela histórica, aventuras y romance en el contexto de la península ibérica medieval. La protagonista, Alana, atraviesa el cautiverio y la persecución mientras la narración recorre la Córdoba de los Omeya, Toledo y los comienzos del reino de Asturias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 384 páginas en una edición física apropiada para conservar; la tapa blanda permite una alternativa física más flexible. Kindle facilita la lectura en dispositivos electrónicos y el audiolibro permite seguir la obra escuchándola, sin depender del libro impreso.",
+      "texto": "La tapa dura y la tapa blanda permiten leer sus 384 páginas en papel, con la primera como opción de edición física para conservar o regalar. Kindle ofrece una alternativa de lectura digital, mientras que el audiolibro permite seguir la historia mediante escucha, sin depender del formato impreso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astur (Saga de la Reconquista) (Éxitos), de Isabel San Sebastián, comparte con La visigoda (Saga de la Reconquista) (Éxitos) la autoría y el marco histórico de la Reconquista. Ambos títulos permiten comparar relatos ambientados en los comienzos de ese proceso histórico. A bordo del Destino: 347 (HQN), de Maia Clark, ofrece otra referencia romántica, aunque su argumento se centra en una relación sentimental y un desplazamiento a Nueva York.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401039539",
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9cc2cce7f08aabb",
+  "fuente_hash": "e8c69c7c6ee3eaa8",
   "origen": "chatgpt-web"
 }

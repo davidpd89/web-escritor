@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791370550295",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan contenidos de psicología centrados en las terapias grupales dentro de la sanidad pública. Terapias grupales en el sistema sanitario público: 36 (Psicologia), de Luis Javier Sanz Rodríguez y Beatriz Vallejo Sánchez, aborda un ámbito específico de la atención psicológica, distinto de los libros sobre motivación personal o relaciones sentimentales.",
+      "texto": "Está destinado a profesionales sanitarios, residentes y estudiantes que necesitan conocer distintas modalidades de psicoterapia grupal. Su perspectiva clínica lo diferencia de los libros de psicología dirigidos al crecimiento personal del lector.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual de formación clínica centrado en la aplicación de tratamientos psicológicos grupales dentro de la sanidad pública. Combina experiencias asistenciales con reflexiones sobre las dificultades de intervención y los mecanismos terapéuticos propios del grupo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Terapias grupales en el sistema sanitario público: 36 (Psicologia) se presenta en tapa blanda, con 372 páginas en castellano. Esta edición de Editorial Sintesis SA permite consultar físicamente los contenidos y volver a los apartados de interés durante el estudio de las terapias grupales.",
+      "texto": "Sus 372 páginas se presentan en tapa blanda. La edición física permite marcar apartados, incorporar notas de estudio y consultar distintos modelos de intervención durante la formación sanitaria.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la intervención psicológica con Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar). La diferencia reside en el ámbito de aplicación: ese título se centra en adolescentes, mientras que este manual examina tratamientos grupales en distintos contextos sanitarios.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f15282b2c7d26b89",
+  "fuente_hash": "e19af16666666b77",
   "origen": "chatgpt-web"
 }

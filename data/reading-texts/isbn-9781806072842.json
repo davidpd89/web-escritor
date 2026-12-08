@@ -4,52 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lago de los cisnes (Grandes piezas musicales para peques) está dirigido a niños pequeños que se acercan a las historias clásicas y al universo musical. Su edición en cartón de 10 páginas corresponde a una lectura breve y manipulable, distinta de las novelas extensas para lectores infantiles autónomos.",
+      "texto": "Está pensado para niños pequeños que disfrutan escuchando música mientras observan ilustraciones o siguen un cuento acompañado de un adulto. Su propuesta se aleja de las lecturas infantiles extensas destinadas a practicar la comprensión lectora autónoma.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El lago de los cisnes (Grandes piezas musicales para peques) puede utilizarse para compartir una lectura breve entre un adulto y un niño, pasando sus páginas de cartón. Sus 10 páginas permiten recorrer el libro en sesiones cortas y volver a las imágenes y al relato clásico durante lecturas sucesivas.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El lago de los cisnes (Grandes piezas musicales para peques) se ofrece como libro de cartón, incluido entre los formatos de tapa dura. Sus 10 páginas y su encuadernación rígida permiten manipularlo durante la lectura compartida y conservarlo como libro físico infantil.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Cada escena permite combinar la observación de las ilustraciones con la escucha musical mediante un botón. El niño puede seguir la historia de los personajes mientras activa los fragmentos adaptados de Chaikovsky y relaciona la música con lo que sucede en las imágenes.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición física de 10 páginas utiliza cartón rígido, adecuado para la manipulación frecuente por manos pequeñas. Este soporte permite integrar los botones musicales y combinar la exploración de las imágenes con la escucha durante la lectura compartida.",
+      "evidencias": [
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El cascanueces (Libros pop-up), de Rosie Dickins, comparte con El lago de los cisnes (Grandes piezas musicales para peques) su relación con obras clásicas adaptadas al público infantil. El primero se identifica como libro desplegable, mientras que el segundo, firmado por Micaela Tapsell, pertenece a una colección de piezas musicales y tiene 10 páginas de cartón.",
+      "texto": "Comparte con Cornelia Circus 1 - Escuela de Acrobacias: Aventuras y volteretas a la luz de las estrellas (Circo Mágico) la presencia de las artes escénicas en una historia infantil. Mientras aquel título gira alrededor de las acrobacias circenses, Micaela Tapsell acerca el ballet y la música clásica mediante ilustraciones y botones sonoros.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781806072804"
+        "isbn-9788419688392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a4c87c5e49b1d0d",
+  "fuente_hash": "368c87368d583d88",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El husky y su gato blanco shizun 05: 5 se dirige a lectores interesados en obras clasificadas como cómic y novela gráfica que aceptan una extensión considerable. El título lo identifica como el n.º 5 y sus 515 páginas lo alejan de las lecturas breves; resulta menos adecuado para quien busca una obra corta o un ensayo.",
+      "texto": "El husky y su gato blanco shizun 05: 5 encaja con lectores adultos interesados en la fantasía de ambientación cultivacional, las intrigas entre personajes y los conflictos sentimentales. La presencia de violencia, secretos y tensiones dentro de una secta lo aleja de quienes buscan una historia romántica ligera sin enfrentamientos ni elementos sobrenaturales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Esta entrega desarrolla una trama de fantasía cultivacional alrededor de una boda que deja al descubierto las tensiones internas de una secta. Las relaciones entre sus personajes se cruzan con rivalidades, conflictos del pasado y una sucesión de acontecimientos violentos que altera la celebración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 515 páginas de El husky y su gato blanco shizun 05: 5 en una edición física de Norma Editorial. Es el formato disponible para leer en castellano, conservar el volumen en papel y colocarlo junto a otros ejemplares de la colección identificada en el título.",
+      "texto": "La tapa blanda reúne sus 515 páginas en un volumen físico extenso, pensado para una lectura continuada. Es el formato disponible para quienes prefieren conservar el ejemplar en papel y seguir la historia en una edición impresa.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "«El husky y su gato blanco shizun 04: 4», de Rou Bao Bu Chi Rou, comparte autoría y denominación de serie con esta entrega; sus títulos permiten comparar dos volúmenes de la misma obra. «Compendio de expedientes 05: 5», del mismo autor, ofrece otra referencia de su producción narrativa dentro del catálogo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467976397",
+        "isbn-9788467973266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4409d121ac2e1351",
+  "fuente_hash": "c0262d6e7d3abcdb",
   "origen": "chatgpt-web"
 }

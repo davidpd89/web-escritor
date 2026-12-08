@@ -1,31 +1,47 @@
 {
   "id": "isbn-9791370315658",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enriquéceme despacio que tengo prisa (Libros de práctica), de Carlos Tusquets, se orienta a lectores adultos interesados en desarrollo personal y autoayuda. Es una obra de 216 páginas, ajena a la estructura de una novela de ficción y dirigida a quienes prefieren contenidos prácticos.",
+      "texto": "Está dirigido a personas que desean comprender las finanzas personales y gestionar sus ahorros con independencia de sus ingresos. Su lenguaje accesible y sus ejemplos elementales lo alejan de los tratados especializados destinados a profesionales financieros.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura práctica de iniciación a las finanzas personales, planteada desde la experiencia de un banquero. Los ejemplos sobre el ahorro sirven para explicar conceptos económicos aplicables a la gestión de los ingresos y a la relación con las entidades bancarias.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Enriquéceme despacio que tengo prisa (Libros de práctica) cuenta con una edición en tapa blanda de 216 páginas. Su extensión permite manejarlo como libro físico de consulta y volver a determinados pasajes sin depender de un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda reúne 216 páginas de contenido sobre finanzas personales. El formato físico permite marcar explicaciones y recuperar los ejemplos sobre el ahorro cuando se necesite consultar algún concepto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte el interés por cuestiones económicas que afectan a la gestión del dinero. La diferencia está en el ámbito de estudio: la fiscalidad en ese título y el ahorro personal, la rentabilidad y las relaciones bancarias en el libro de Carlos Tusquets.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c5678259604a02c",
+  "fuente_hash": "17f6834672374579",
   "origen": "chatgpt-web"
 }

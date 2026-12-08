@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conversaciones sobre la escritura: 10 (Tascabili) se dirige a lectores adultos interesados en la escritura y en las reflexiones de Andrea Camilleri y Manuel Vázquez Montalbán. Su carácter de ensayo y conversación literaria lo separa de quienes buscan una novela protagonizada por personajes de ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 96 páginas de Conversaciones sobre la escritura: 10 (Tascabili) en un volumen físico de Altamarea Ediciones, adecuado para consultar y señalar fragmentos. Kindle permite llevar el mismo título en formato digital y leerlo en un dispositivo compatible.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El traje gris (Salamandra Narrativa) comparte con Conversaciones sobre la escritura: 10 (Tascabili) la presencia de Andrea Camilleri como autor. La diferencia está en el tipo de lectura: el primero pertenece a una colección narrativa, mientras que Conversaciones sobre la escritura: 10 (Tascabili), firmado también por Manuel Vázquez Montalbán, se centra en la reflexión sobre el oficio de escribir.",
+      "texto": "Está dirigido a lectores adultos interesados en la escritura, la literatura y el trabajo creativo de los novelistas. También puede interesar a quienes siguen la novela negra y quieren conocer las reflexiones de sus autores, pero no a quienes buscan una nueva investigación protagonizada por Salvo Montalbano o Pepe Carvalho.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda el oficio de escribir mediante una conversación entre Andrea Camilleri y Manuel Vázquez Montalbán. Sus reflexiones pasan por la construcción de personajes como Salvo Montalbano y Pepe Carvalho, además de cuestiones relacionadas con la literatura, la sociedad y la vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las conversaciones en 96 páginas, en una edición física de extensión reducida. Kindle ofrece la alternativa digital para leer el texto desde el móvil o cualquier dispositivo compatible, sin transportar el ejemplar.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carvalho 3. Los mares del sur (De capa y colmillos) comparte a Manuel Vázquez Montalbán y el universo de Pepe Carvalho, pero se presenta como una obra protagonizada por ese personaje. El traje gris (Salamandra Narrativa) comparte la autoría de Andrea Camilleri y se orienta hacia el misterio psicológico, mientras que este libro recoge conversaciones sobre literatura y escritura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788467948851",
         "isbn-9791388428067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64bae3d10b98769d",
+  "fuente_hash": "4ca41626a911d3c8",
   "origen": "chatgpt-web"
 }

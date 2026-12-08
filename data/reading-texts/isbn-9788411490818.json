@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El talón de hierro | Jack London | Colección Maestros del Fantástico se encuadra en la narrativa clásica y contemporánea. Su clasificación interesa a lectores que buscan obras de narrativa y clásicos, no a quienes buscan específicamente manga o narrativa juvenil.",
+      "texto": "Encaja con lectores de ciencia ficción clásica interesados en las distopías políticas y las consecuencias sociales de la concentración del poder. Su atención a las desigualdades económicas y la resistencia colectiva la distancia de las novelas de anticipación centradas en inventos tecnológicos o exploraciones espaciales.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de anticipación política publicada originalmente en 1908. La perspectiva de Avis Everhard permite examinar el enfrentamiento entre una sociedad sometida a una élite económica y quienes intentan preservar sus libertades, combinando ficción especulativa y reflexión social.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta sus 296 páginas en una edición física de RBA Coleccionables. Es la opción disponible de El talón de hierro | Jack London | Colección Maestros del Fantástico y ofrece una encuadernación rígida para conservar el volumen.",
+      "texto": "La edición en tapa dura reúne 296 páginas e incorpora ilustraciones, elementos ornamentales y una cubierta inspirada en el diseño histórico de La máquina del tiempo. Su encuadernación rígida y sus acabados responden tanto a la lectura individual como a la conservación de una colección de clásicos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El talón de hierro | Jack London | Colección Maestros del Fantástico comparte colección editorial con De la Tierra a la Luna | Julio Verne | Colección Maestros del Fantástico, de RBA Coleccionables España. Ambos títulos pertenecen a Maestros del Fantástico, aunque identifican obras y autores diferentes.",
+      "texto": "De la Tierra a la Luna | Julio Verne | Colección Maestros del Fantástico pertenece a la misma colección y comparte el interés por anticipar posibilidades futuras. Frente a la exploración espacial imaginada por Julio Verne, Jack London especula sobre la transformación de las estructuras económicas y políticas de la sociedad.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411490801"
@@ -34,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "021999fa84d40f48",
+  "fuente_hash": "084e137d0649b742",
   "origen": "chatgpt-web"
 }

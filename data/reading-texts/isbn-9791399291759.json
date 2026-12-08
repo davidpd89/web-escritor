@@ -1,32 +1,52 @@
 {
   "id": "isbn-9791399291759",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "entre el amor y la pena, de Paula Ferga, se dirige a quienes buscan poesía en castellano y prefieren libros breves. Sus 116 páginas encajan con la lectura de poemas, pero no con quien busca una novela de desarrollo narrativo extenso.",
+      "texto": "Se dirige a lectores de poesía íntima interesados en las rupturas sentimentales, la nostalgia y los vínculos afectivos. Su planteamiento se distancia de las novelas románticas centradas en desarrollar una historia de pareja mediante una trama continuada.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "entre el amor y la pena reúne textos que combinan expresión poética y escritura personal. Paula Ferga aborda la recuperación emocional después de una pérdida amorosa, con especial atención a la amistad, los afectos familiares y la autoestima.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "entre el amor y la pena está disponible en tapa blanda, con 116 páginas publicadas por Postdata Ediciones. Es una edición física que permite volver a los poemas y consultar distintos pasajes sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda reúne 116 páginas de textos poéticos y personales. El ejemplar físico permite realizar lecturas discontinuas, marcar fragmentos relacionados con distintas experiencias emocionales y regresar a ellos sin seguir necesariamente el orden del volumen.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "entre el amor y la pena comparte el terreno de la expresión poética con 100 poemas para matar el tiempo, de Manuel Vivanco, y 12 sones para 12 poetas, de Anthony Geist, Paco Díez. La diferencia está en el enfoque íntimo de Paula Ferga, que combina escritura cercana al diario con poesía sobre el duelo sentimental.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3835f23662eb1302",
+  "fuente_hash": "5e30f121be7d5d01",
   "origen": "chatgpt-web"
 }

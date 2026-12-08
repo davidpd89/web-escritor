@@ -4,28 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hiraeth, el final de la travesía (edición integral) (Seinen) se dirige a lectores de fantasía que prefieren las historias desarrolladas mediante cómic. La edición integral de Yuhki Kamatani tiene 576 páginas, de modo que no responde a quien busque una lectura gráfica breve o una novela de prosa.",
+      "texto": "Hiraeth, el final de la travesía (edición integral) (Seinen) encaja con lectores de manga que buscan fantasía con elementos espirituales y un trasfondo emocional relacionado con la pérdida. Sus 576 páginas reúnen una historia que combina personajes sobrenaturales, divinidades y el deseo de reencontrarse con alguien fallecido; no se centra en la aventura ligera.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hiraeth, el final de la travesía (edición integral) (Seinen) combina fantasía sobrenatural y aventura con una historia marcada por el duelo. Yuhki Kamatani plantea una travesía hacia la tierra de los muertos, acompañada por un ser inmortal y una deidad, en la que los encuentros con espíritus y divinidades forman parte del recorrido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hiraeth, el final de la travesía (edición integral) (Seinen) se ofrece en tapa dura, con 576 páginas en castellano. La encuadernación rígida permite conservar esta edición integral como volumen de estantería y utilizarla para relecturas, aunque ocupa más espacio que una edición breve en tapa blanda.",
+      "texto": "La tapa dura reúne la edición integral de Hiraeth, el final de la travesía (edición integral) (Seinen), con sus 576 páginas en un único volumen. Es el formato disponible para conservar la obra completa en papel y consultar o releer sus páginas sin depender de una pantalla.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hiraeth, el final de la travesía (edición integral) (Seinen) comparte con *** the legend OF zelda perfect edition Box (Sin derecho a devolu un territorio de fantasía y aventura adaptado al manga, aunque aquí el eje está en el duelo y el mundo de los muertos, no en una franquicia de videojuegos. Frente a Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland, presenta otra aproximación a la fantasía gráfica, con un planteamiento emocional y espiritual distinto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467980028",
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffa661770181292b",
+  "fuente_hash": "9e1f895f0b418ef6",
   "origen": "chatgpt-web"
 }

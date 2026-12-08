@@ -1,28 +1,55 @@
 {
   "id": "isbn-9791370077914",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donna Karan | Colección Leyendas de la Moda | Libro LX está orientado a lectores interesados en la moda, el diseño y las figuras que dan nombre a esta colección. El volumen de RBA Coleccionables España se sitúa en el ámbito del ensayo y el arte, por lo que no responde a la búsqueda de una novela o un manual general de costura.",
+      "texto": "Donna Karan | Colección Leyendas de la Moda | Libro LX está dirigido a lectores interesados en la historia de la moda, las trayectorias de sus diseñadores y la evolución de las firmas. Su contenido se centra en una figura profesional y en sus creaciones, por lo que no es una novela ni un manual práctico de confección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Donna Karan | Colección Leyendas de la Moda | Libro LX recorre la trayectoria de Donna Karan y la evolución de su propuesta de moda estadounidense. El contenido aborda su firma, la creación de DKNY y el concepto Seven Easy Pieces, además de prendas, colecciones y estilos vinculados a su trayectoria profesional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Donna Karan | Colección Leyendas de la Moda | Libro LX se publica en tapa dura, con 128 páginas. Esta presentación permite mantener el volumen junto a otros títulos de la colección y ofrece una encuadernación rígida para su conservación o para regalarlo a alguien interesado en la moda.",
+      "texto": "La edición en tapa dura reúne sus 128 páginas en un volumen físico de RBA Coleccionables. Este formato permite conservar y consultar el contenido impreso, incluidas las imágenes dedicadas a la trayectoria y las creaciones de la diseñadora; es la presentación disponible para esta edición.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donna Karan | Colección Leyendas de la Moda | Libro LX comparte con Alberta Ferretti | Colección Leyendas de la Moda | Libro LXII, de RBA Coleccionables España, el recorrido biográfico por una diseñadora y su trayectoria dentro de la moda. Se diferencia en que el primero aborda la elegancia urbana y la evolución de la moda estadounidense, mientras que el segundo se centra en la diseñadora italiana y su relación con la delicadeza y los estampados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370079321"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b72bc4b64d6cb69d",
+  "fuente_hash": "7ae99f379ca4a888",
   "origen": "chatgpt-web"
 }

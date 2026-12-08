@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maldita ignorancia se dirige a lectores de narrativa contemporánea en castellano que buscan una obra de extensión media. Sus 306 páginas la alejan de las lecturas especialmente breves; tampoco pertenece al ámbito del cómic o la novela gráfica.",
+      "texto": "Maldita ignorancia encaja con lectores interesados en las relaciones familiares, la identidad y las consecuencias emocionales de una pérdida. Resulta menos afín a quienes buscan una lectura de evasión que evite cuestiones como el duelo o la culpa.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela propone una lectura centrada en los conflictos emocionales y las relaciones humanas. El encuentro entre personajes marcados por distintas pérdidas permite explorar la comprensión mutua y la posibilidad de reconstruir sus vínculos.",
+      "evidencias": [
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maldita ignorancia está disponible en tapa blanda, con 306 páginas en castellano. Esta edición permite leerla en papel y transportarla sin la rigidez de una cubierta dura; es la opción recogida para esta obra de Andrés Cañas Muñoz.",
+      "texto": "La edición en tapa blanda ofrece 306 páginas para quienes prefieren leer en papel o conservar el ejemplar. Kindle permite continuar la lectura desde dispositivos compatibles sin transportar el volumen físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maldita ignorancia y (A)típicas ofrecen alternativas dentro de la narrativa contemporánea de distintos autores. La primera desarrolla conflictos relacionados con el duelo y la identidad bajo una autoría individual, mientras que la segunda está firmada conjuntamente por Laura Távora de la Riva y Paula Domínguez Domínguez.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d609f807ccb0294",
+  "fuente_hash": "4dfc99bf6d0478b0",
   "origen": "chatgpt-web"
 }

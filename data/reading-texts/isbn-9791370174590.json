@@ -4,25 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrapados por el deseo: 3255 (Bianca) se dirige a lectores de narrativa romántica que buscan una historia centrada en el deseo y las relaciones sentimentales. Sus 160 páginas ofrecen una extensión relativamente breve; por género y planteamiento, se aleja de quienes prefieren ensayos o relatos centrados en otros temas.",
+      "texto": "Atrapados por el deseo: 3255 (Bianca) está dirigido a lectores de romance contemporáneo interesados en relaciones entre compañeros de trabajo, diferencias de posición y embarazos inesperados. La trama incorpora aislamiento durante una tormenta de nieve y una relación entre una secretaria y su jefe; no es una historia de fantasía ni de misterio.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Atrapados por el deseo: 3255 (Bianca) desarrolla un romance entre una secretaria y su jefe que cambia tras una noche de aislamiento durante una tormenta. El embarazo posterior introduce una nueva responsabilidad y obliga a ambos personajes a afrontar una relación que no habían resuelto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atrapados por el deseo: 3255 (Bianca) puede leerse en tapa blanda o en Kindle. La edición física reúne 160 páginas y permite conservar el volumen en papel, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "La tapa blanda reúne sus 160 páginas en un volumen físico de Harlequin Ibérica, S.a., adecuado para leer sin depender de una pantalla. La edición Kindle permite llevar la novela en un dispositivo electrónico y acceder a ella sin transportar el libro impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrapados por el deseo: 3255 (Bianca), de Sharon Kendrick, comparte con 25 citas y un café (ACTUAL), de Laura Alonso, el interés por las relaciones sentimentales contemporáneas. Se diferencia por situar a una secretaria y su jefe en el centro de una relación marcada por una tormenta de nieve y un embarazo, mientras que el otro título plantea su historia alrededor de las citas y el café.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1585a2626298b699",
+  "fuente_hash": "113fa5d9c14549a9",
   "origen": "chatgpt-web"
 }

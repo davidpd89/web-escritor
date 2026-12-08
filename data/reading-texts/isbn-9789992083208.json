@@ -4,47 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mirada del ángel (edición especial), de Thomas Wolfe, se dirige a lectores adultos interesados en los clásicos literarios y en la narrativa de gran extensión. Sus 792 páginas requieren una lectura prolongada, por lo que encaja menos con quienes buscan libros breves o formatos digitales para leer durante los desplazamientos.",
+      "texto": "Encaja con lectores de novelas de formación y crónicas familiares interesados en la infancia, los vínculos afectivos y la búsqueda de independencia. Sus 792 páginas y su atención al desarrollo personal del protagonista se alejan de las preferencias de quien busca una narración breve centrada en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de formación con componentes autobiográficos, construida alrededor del crecimiento de Eugene Gant y de sus relaciones familiares. El conflicto nace de la necesidad de encontrar una identidad propia en un hogar marcado por las rivalidades entre hermanos, el alcohol y las aspiraciones económicas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La mirada del ángel (edición especial) es una edición en castellano publicada por Trotalibros en tapa dura. Reúne 792 páginas y lleva expresamente la denominación de edición especial en su título, dos características que permiten identificar esta presentación editorial.",
+      "texto": "Trotalibros conmemora su aniversario con una edición limitada a 2.000 ejemplares, de 792 páginas y en tapa dura. Presenta una cubierta metalizada con plumas blancas, revisiones de la traducción y la maquetación, e incorpora un posfacio de Maxwell Perkins.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mirada del ángel (edición especial) está disponible en tapa dura, con 792 páginas en la edición de Trotalibros. Es una presentación física destinada a conservar el volumen y consultarlo en papel; su extensión y encuadernación hacen más relevante el espacio que ocupa que en una lectura breve de bolsillo.",
+      "texto": "La tapa dura protege un volumen de 792 páginas destinado a una lectura prolongada, aunque su extensión reduce la comodidad para transportarlo a diario. Como ejemplar de colección o regalo, esta edición incorpora una cubierta metalizada y un posfacio de Maxwell Perkins.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La mirada del ángel (edición especial) puede contrastarse con 1+1 Clásicos POP por su relación editorial con los clásicos. La primera es una obra de Thomas Wolfe presentada en tapa dura y con 792 páginas, mientras que 1+1 Clásicos POP aparece firmado por Varios autores, una diferencia relevante en la autoría de ambas publicaciones.",
+      "texto": "1+1 Clásicos POP comparte con esta novela su vinculación con la literatura clásica, aunque figura bajo la autoría de Varios autores. La obra de Thomas Wolfe concentra la lectura en una historia familiar y en la evolución de un protagonista, con elementos procedentes de los recuerdos del escritor.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias",
-        "edicion",
-        "numero_paginas",
-        "afines_catalogo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387788476"
@@ -53,6 +53,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67c8e10cab6342e1",
+  "fuente_hash": "d27551f2789e8483",
   "origen": "chatgpt-web"
 }

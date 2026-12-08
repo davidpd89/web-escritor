@@ -4,30 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guerra de los vecinos: La geopolítica dentro de un edificio encaja con lectores interesados en el cómic y la novela gráfica que buscan una perspectiva sobre la convivencia y la geopolítica. Sus 176 páginas, firmadas por Mikko, se sitúan en la narrativa contemporánea. No responde a la búsqueda de una novela exclusivamente textual.",
+      "texto": "Encaja con lectores interesados en la actualidad internacional que prefieren acercarse a cuestiones políticas mediante el humor gráfico. Se aleja de las preferencias de quienes buscan una historieta de aventuras o una exposición académica de las relaciones internacionales.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el cómic de contenido político con una explicación humorística de la geopolítica. Mikko utiliza la convivencia entre propietarios de un inmueble como metáfora de las tensiones internacionales, los intereses enfrentados y las dificultades para alcanzar acuerdos.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La guerra de los vecinos: La geopolítica dentro de un edificio se presenta en tapa blanda, con 176 páginas publicadas por Garbuix Books. Este soporte permite consultar físicamente las páginas y volver a ellas durante la lectura, algo pertinente para una obra situada en el ámbito del cómic y la novela gráfica. Es una edición en castellano.",
+      "texto": "La edición en tapa blanda reúne 176 páginas en un soporte físico adecuado para seguir la narración gráfica. Permite volver sobre las situaciones humorísticas y sus correspondencias con la política internacional durante la relectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Corrupcionario: Diccionario en viñetas de corrupción española (Random Cómics) el tratamiento gráfico de cuestiones políticas. Mientras Bernardo Vergara centra su obra en la corrupción española, Mikko aborda las relaciones internacionales mediante una metáfora vecinal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417247003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58d235918081be14",
+  "fuente_hash": "15eea232db37d626",
   "origen": "chatgpt-web"
 }

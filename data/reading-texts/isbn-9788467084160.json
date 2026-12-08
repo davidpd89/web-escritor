@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de historia literaria que quieran acercarse a la Generación del 27 desde una perspectiva histórica. Su orientación hacia un movimiento cultural concreto lo distancia de las memorias personales y de las novelas de ficción contemporánea.",
+      "texto": "El libro encaja con lectores interesados en la historia literaria española, las trayectorias de sus escritores y la recuperación de figuras femeninas relegadas. Su carácter histórico y biográfico responde a intereses distintos de los de quien busca una antología poética o una obra de ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El eje del libro es la Generación del 27, tratada como asunto de historia literaria. La combinación de historia, ensayo y biografías que recoge su clasificación permite situarlo en el estudio de un movimiento cultural y de las personas vinculadas a él.",
+      "texto": "Benjamín Prado estudia la evolución de la Generación del 27 antes y después de la Guerra Civil, prestando atención a la producción literaria durante el exilio y bajo el franquismo. Mediante escritos poco difundidos y episodios biográficos, revisa interpretaciones establecidas sobre el grupo y recupera la participación de sus integrantes femeninas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Espasa publica esta edición en tapa dura, con 200 páginas en castellano. La encuadernación rígida permite conservarla como volumen de consulta sobre historia literaria, mientras que su extensión facilita una lectura seguida.",
+      "texto": "La edición en tapa dura de Editorial Espasa contiene 200 páginas y está orientada al lector que prefiere conservar un ejemplar físico. Su encuadernación favorece las consultas posteriores de los episodios históricos y biográficos tratados, sin el volumen propio de una obra de referencia extensa.",
       "evidencias": [
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Plata en los ojos: Una historia de la Generación del 27 (Espasa Lengua y Literatura) comparte con Algo quedará de mí: Historia de diez heroínas de la Resistencia en el campo de Ravensbrück (Ensayo) el interés por recuperar trayectorias femeninas dentro de un contexto histórico colectivo. Benjamín Prado aborda la historia literaria española, mientras que Mercedes Monmany centra su obra en mujeres vinculadas a la Resistencia.",
+      "evidencias": [
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387605735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3961e809b725ea4",
+  "fuente_hash": "b4bcf2026387793c",
   "origen": "chatgpt-web"
 }

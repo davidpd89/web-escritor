@@ -4,35 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles que disfrutan de las aventuras fantásticas y las historias vinculadas al cómic. Su propuesta se aleja de las narraciones realistas y de los libros infantiles de carácter didáctico.",
-      "evidencias": [
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 176 páginas en un volumen físico que puede conservarse, prestarse o regalarse. Kindle permite acceder a la obra desde un dispositivo compatible sin transportar el ejemplar impreso.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Animal Jack 2 la montaña mágica comparte el componente fantástico y pertenece a una serie de aventuras diferente. Mientras que su título anuncia un elemento mágico asociado a una montaña, el libro de Mikecrack anticipa un conflicto relacionado con la traición.",
+      "texto": "Las Perrerías de Mike 5. Mikecrack y la traición final está dirigido a lectores infantiles interesados en la fantasía, las aventuras y los mundos imaginarios. La trama aborda la confianza entre compañeros, los pactos con antiguos enemigos y los engaños, por lo que se aleja de quienes prefieren historias realistas y cotidianas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Las Perrerías de Mike 5. Mikecrack y la traición final presenta una aventura fantástica que sigue a un grupo de amigos en busca de aliados para afrontar una amenaza. La lectura avanza mediante viajes entre mundos, acuerdos con personajes de dudosa lealtad y decisiones en las que distinguir a los aliados de los enemigos resulta fundamental.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne las 176 páginas de Las Perrerías de Mike 5. Mikecrack y la traición final en un ejemplar físico para conservar y releer. Kindle permite acceder a la obra desde dispositivos electrónicos, una alternativa para quienes prefieren llevar sus lecturas en formato digital.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Perrerías de Mike 5. Mikecrack y la traición final comparte con Animal Jack 1. El corazón del bosque la orientación infantil y la presencia de elementos fantásticos. También puede compararse con Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), aunque aquí el conflicto se concentra en la confianza, las alianzas y los engaños entre personajes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387744410"
+        "isbn-9788427223516",
+        "isbn-9791387744397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a15e412636f97c02",
+  "fuente_hash": "afe3f89a5fb8d266",
   "origen": "chatgpt-web"
 }

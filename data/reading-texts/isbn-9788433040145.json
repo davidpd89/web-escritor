@@ -1,28 +1,56 @@
 {
   "id": "isbn-9788433040145",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terapia de procesamiento cognitivo para el TEPT. Un manual completo para el terapeuta: 308 (Biblioteca de Psicología) está orientado a lectores interesados en la intervención psicológica y, especialmente, a terapeutas. Su carácter de manual profesional y sus 448 páginas lo alejan de quienes buscan una introducción breve al bienestar cotidiano.",
+      "texto": "Está dirigido a terapeutas que trabajan con pacientes afectados por experiencias traumáticas y necesitan recursos estructurados de intervención psicológica. Su orientación clínica lo diferencia de los libros de autoayuda destinados a lectores que buscan ejercicios de aplicación personal.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como manual de consulta profesional organizado según el desarrollo de las sesiones terapéuticas. Combina fundamentos científicos, ejemplos de conversaciones clínicas y procedimientos de intervención, con aplicaciones adaptadas a la atención remota y a tratamientos intensivos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta segunda edición revisa y actualiza el contenido clínico e incorpora un capítulo dedicado a la formulación cognitiva de los casos. Sus 448 páginas incluyen pestañas laterales para localizar contenidos y materiales de trabajo que pueden reproducirse o descargarse.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se ofrece en tapa blanda, con 448 páginas destinadas a la consulta en papel. Esta extensión permite trabajar con el manual por apartados y mantenerlo como volumen de referencia durante el estudio o la práctica terapéutica.",
+      "texto": "La tapa blanda permite disponer de las 448 páginas del manual como material físico de consulta profesional. La organización por sesiones y las pestañas marginales facilitan localizar procedimientos concretos durante la preparación o el desarrollo de una intervención.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte la orientación hacia la formación profesional, pero aborda competencias relacionadas con la gestión del talento. Este manual pertenece al ámbito clínico y desarrolla procedimientos específicos para el tratamiento psicológico del trauma.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e298520120335a6",
+  "fuente_hash": "74e7bc448217b68f",
   "origen": "chatgpt-web"
 }

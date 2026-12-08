@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo la estela de un legado encaja con lectores de narrativa juvenil y contemporánea que prefieren obras breves. Sus 82 páginas ofrecen una extensión reducida frente a novelas más largas, mientras que su clasificación narrativa lo aleja de quienes buscan ensayos o libros de divulgación.",
+      "texto": "Encaja con lectores jóvenes interesados en las relaciones familiares, la música y las promesas que condicionan una vida. Se aleja de las preferencias de quienes buscan aventuras fantásticas o investigaciones criminales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Bajo la estela de un legado propone una lectura sobre la memoria familiar y las contradicciones de la fama. La historia contrapone la tradición de las orquestas populares con las exigencias del espectáculo contemporáneo, a través de un compromiso adquirido en el pasado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bajo la estela de un legado está publicado en tapa blanda y tiene 82 páginas. Esta extensión facilita llevar el ejemplar en el bolso o la mochila y leerlo en sesiones cortas, sin el volumen físico de una novela extensa.",
+      "texto": "La edición en tapa blanda tiene 82 páginas y resulta manejable para llevar fuera de casa. Su extensión permite organizar la lectura en pocas sesiones sin necesidad de transportar un volumen pesado.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo la estela de un legado comparte autoría con El lienzo de las musas, de Carmen Galvañ Bernabé. La primera obra pertenece a la narrativa juvenil y contemporánea y tiene 82 páginas, mientras que la segunda se presenta como una colección de relatos. La comparación permite distinguir una lectura juvenil breve de otra propuesta narrativa de la misma autora.",
+      "texto": "El lienzo de las musas: Relatos premiados comparte la autoría de Carmen Galvañ Bernabé y el interés por la relación entre el arte y la experiencia humana. Mientras aquel título reúne relatos, Bajo la estela de un legado concentra su atención en una herencia familiar vinculada a la música.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399178548"
@@ -37,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5630be869dd94a1",
+  "fuente_hash": "b1d820c735490faf",
   "origen": "chatgpt-web"
 }

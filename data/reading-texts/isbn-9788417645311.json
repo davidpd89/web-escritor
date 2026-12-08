@@ -4,29 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ayer enterramos a un niño en Palma: Vida y muerte de Chocolate (1965-1978) se dirige a lectores de biografías, memorias e historia interesados en una vida situada entre 1965 y 1978. Sus 144 páginas corresponden a una obra de Tomeu Canyelles Canyelles, alejada de la ficción fantástica y las novelas de aventuras.",
+      "texto": "Ayer enterramos a un niño en Palma: Vida y muerte de Chocolate (1965-1978) está dirigido a lectores interesados en las biografías, la historia social y la contracultura de la Mallorca de la Transición. Su reconstrucción aborda la muerte de un menor y el entorno de las drogas y la marginalidad, por lo que trata cuestiones alejadas de una biografía ligera o de una narración de ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ayer enterramos a un niño en Palma: Vida y muerte de Chocolate (1965-1978) reconstruye una trayectoria personal vinculada a la contracultura y los sectores marginados de Mallorca durante la Transición. Tomeu Canyelles Canyelles combina el recuerdo de quienes conocieron a Chocolate con el contexto social de la época, incluyendo la ocupación de la Dragonera y los ambientes artísticos y musicales de la isla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ayer enterramos a un niño en Palma: Vida y muerte de Chocolate (1965-1978) se publica en tapa blanda por Es Pop Ediciones. Sus 144 páginas en castellano forman un volumen físico de extensión contenida, apropiado para transportar y conservar junto a otros libros de historia y memorias.",
+      "texto": "La tapa blanda reúne sus 144 páginas en un volumen físico compacto, apropiado para transportar y consultar durante la lectura. Es el formato disponible de Ayer enterramos a un niño en Palma: Vida y muerte de Chocolate (1965-1978), una edición de Es Pop Ediciones.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ayer enterramos a un niño en Palma: Vida y muerte de Chocolate (1965-1978) comparte el enfoque biográfico con Agustín penón y Federico García Lorca, de Juan Carlos García de Polavieja. Ambos títulos reconstruyen historias vinculadas a personas reales, aunque el primero se centra en Chocolate y la contracultura de Mallorca, mientras que el segundo aborda la investigación sobre Federico García Lorca realizada por Agustín Penón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418567933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22912c0ffbd1a945",
+  "fuente_hash": "e6e6d042615f9afb",
   "origen": "chatgpt-web"
 }

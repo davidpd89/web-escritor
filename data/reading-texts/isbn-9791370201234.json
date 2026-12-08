@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cocina con Jerez (Gastronomía) se dirige a lectores interesados en cocina y gastronomía, especialmente en el tema de Jerez que identifica su título. Sus 240 páginas lo sitúan entre los libros de extensión media; encaja menos con quien busca una novela o una lectura de ficción.",
+      "texto": "Está pensado para profesionales y aficionados que quieran incorporar los vinos de Jerez a sus elaboraciones culinarias. Su contenido se dirige a quienes buscan recetas con fino, manzanilla, amontillado u oloroso, más que a lectores interesados exclusivamente en conocer los vinos desde una perspectiva de cata.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El recetario organiza sus propuestas en cinco apartados: entrantes fríos, entrantes calientes, pescados, carnes, postres y cócteles. Presenta elaboraciones en las que los distintos vinos de Jerez participan en la preparación, junto con ingredientes y técnicas vinculados al entorno gastronómico jerezano, como los sarmientos empleados para aromatizar las brasas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cocina con Jerez (Gastronomía) tiene una edición en tapa dura de 240 páginas, publicada por Almuzara. Es un formato físico apropiado para mantener el volumen en una biblioteca de cocina, consultarlo sobre una mesa o entregarlo como regalo relacionado con la gastronomía.",
+      "texto": "La tapa dura reúne sus 240 páginas en un volumen físico adecuado para consultar las recetas mientras se cocina y conservarlo como parte de una colección gastronómica. Es la edición disponible de Almuzara, en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs) comparte el planteamiento de reunir recetas en un libro de cocina, mientras que Cocina con Jerez (Gastronomía) concentra su propuesta en el uso culinario de los vinos de Jerez. 101 platos de pescado y marisco (SABORES) también presenta recetas, pero delimita su contenido a los productos del mar, frente a las distintas secciones de entrantes, carnes, pescados, postres y cócteles de esta obra.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408327158",
+        "isbn-9788425342295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3509270d89010241",
+  "fuente_hash": "2af41f7d14110951",
   "origen": "chatgpt-web"
 }

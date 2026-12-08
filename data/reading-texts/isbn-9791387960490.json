@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Bola Negra.: Fotografías del rodaje. (Libros de autor) se dirige a lectores interesados en la fotografía y los libros visuales vinculados a producciones audiovisuales. Sus 184 páginas y su presentación en tapa dura corresponden a un volumen de arte y diseño, no a una novela de ficción.",
+      "texto": "El libro se dirige a lectores interesados en la fotografía cinematográfica y en las relaciones entre poesía e imagen. También aborda la memoria de un país marcado por la guerra y el golpe de Estado, pero se aleja de quienes buscan un manual técnico de fotografía o una narración cinematográfica convencional.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta combina fotografías realizadas durante un rodaje con una composición poética de Federico García Lorca. Los versos introducen las distintas secciones fotográficas y establecen relaciones entre las imágenes, las emociones de los personajes y la memoria histórica, hasta presentar el soneto íntegro al cierre del volumen.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de La Bola Negra.: Fotografías del rodaje. (Libros de autor), en un volumen de 184 páginas publicado por La Fábrica. Esta encuadernación ofrece un ejemplar físico para conservar, consultar y colocar en una biblioteca junto a otros libros visuales.",
+      "texto": "La edición en tapa dura reúne 184 páginas dedicadas a la fotografía cinematográfica y su relación con la poesía. La encuadernación rígida favorece la conservación del volumen y su consulta repetida, especialmente cuando interesa detenerse en imágenes concretas y relacionarlas con los versos que las acompañan.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Bola Negra.: Fotografías del rodaje. (Libros de autor) puede compararse con 720 retrats, de Xavier Mollà i Revert, por su relación con la fotografía. El primero se centra en las imágenes de un rodaje, mientras que el título del segundo identifica una colección de retratos; ambos sitúan la imagen en el centro de la propuesta editorial.",
+      "texto": "100 fotografías que remueven la conciencia comparte con la obra de Carla Oset el protagonismo de la imagen fotográfica y su relación con la historia. La diferencia está en el alcance: el primero reúne fotografías conocidas de la época contemporánea, mientras que Carla Oset concentra su trabajo en un rodaje cinematográfico y su diálogo con la poesía.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412678802"
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5ba1c95a4f71f0e",
+  "fuente_hash": "ff79cc80547eb40d",
   "origen": "chatgpt-web"
 }

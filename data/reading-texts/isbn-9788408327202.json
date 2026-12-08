@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Te receto un gato + Te receto otro gato (Planeta Internacional), de Syou Ishida, se dirige a lectores de narrativa contemporánea interesados en historias relacionadas con los gatos. Reúne dos títulos en una misma edición, por lo que se diferencia de quienes buscan una obra independiente o un libro práctico sobre el cuidado de animales.",
+      "texto": "Se dirige a lectores interesados en la narrativa japonesa sobre el bienestar emocional y la relación entre las personas y los animales. Encaja menos con quienes buscan una novela de acción o un manual práctico sobre el cuidado de gatos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de ficción reconfortante que aborda el bienestar personal mediante una consulta médica poco convencional. El humor nace de convertir la compañía de los gatos en una respuesta narrativa a las necesidades de los pacientes.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche Te receto un gato + Te receto otro gato (Planeta Internacional) se comercializa en tapa dura, con una extensión indicada de 640 páginas. El estuche reúne ambos títulos en una presentación física que permite conservarlos juntos y entregarlos como regalo.",
+      "texto": "El estuche en tapa dura reúne los dos primeros volúmenes de la serie, con una extensión conjunta de 640 páginas. La presentación permite regalar ambas obras en una sola compra o conservarlas juntas para leerlas consecutivamente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas del gato viajero (Narrativa), de Hiro Arikawa, comparte el protagonismo literario de los gatos. El estuche de Syou Ishida se distingue por reunir dos novelas vinculadas a una clínica que emplea la compañía felina como tratamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426430601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04c01286bef7b0cc",
+  "fuente_hash": "fdda551c1eb6a3b3",
   "origen": "chatgpt-web"
 }

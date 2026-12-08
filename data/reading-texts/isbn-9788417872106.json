@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788417872106",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cosmética para peluquería (CFGM PELUQUERÍA Y COSMETICA CAPILAR) se dirige a lectores interesados en la cosmética aplicada a la peluquería y en la formación profesional de este ámbito. Por su enfoque técnico, se aleja de las novelas y de las lecturas centradas en el entretenimiento.",
+      "texto": "Está dirigido al alumnado de formación profesional de grado medio en peluquería y a quienes necesitan adquirir conocimientos técnicos sobre cosmética capilar. Su contenido químico, comercial y de manipulación de productos lo diferencia de una guía doméstica de peinados o cuidado personal.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,22 +12,31 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Cosmética para peluquería (CFGM PELUQUERÍA Y COSMETICA CAPILAR) se presenta en tapa blanda, con 240 páginas en castellano. El volumen físico permite consultar sus contenidos durante el estudio y conservarlo junto a otros materiales de peluquería.",
+      "modulo": "encaje_documentado",
+      "texto": "El manual organiza el aprendizaje desde los fundamentos químicos de los cosméticos hasta su utilización profesional en peluquería. Abarca productos destinados a modificar el color y la forma del cabello, además de cuestiones relacionadas con su conservación, preparación y comercialización.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 240 páginas en un soporte físico que permite subrayar conceptos químicos y señalar contenidos para el repaso. Su encuadernación flexible facilita transportar el manual entre el domicilio y el centro de formación, así como consultarlo durante el estudio de las técnicas capilares.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cosmética para peluquería (CFGM PELUQUERÍA Y COSMETICA CAPILAR) y Análisis capilar (CFGM PELUQUERÍA Y COSMETICA CAPILAR) comparten el ámbito de la peluquería y los mismos autores. El primero se centra en la cosmética para peluquería, mientras que el segundo aborda el análisis capilar.",
+      "texto": "Análisis capilar (CFGM PELUQUERÍA Y COSMETICA CAPILAR) comparte autoría y ciclo formativo con Cosmética para peluquería (CFGM PELUQUERÍA Y COSMETICA CAPILAR). Ambos títulos cubren ámbitos complementarios: el primero se orienta al análisis del cabello y el segundo desarrolla la composición, preparación y aplicación de los productos cosméticos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788415309130"
@@ -36,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1e8f26443af37f9",
+  "fuente_hash": "7b2080f4a13b1bff",
   "origen": "chatgpt-web"
 }

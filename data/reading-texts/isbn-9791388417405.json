@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Querido Papá Noel: quiero un asesinato está pensado para quienes disfrutan resolviendo enigmas mediante eliminación de sospechosos. Su planteamiento navideño parte de un crimen y 40.000 sospechosos, por lo que encaja menos con lectores que buscan una novela de misterio convencional sin participación en la resolución.",
+      "texto": "Está dirigido a lectores aficionados a los acertijos de deducción que prefieren participar en la resolución de un misterio. Encaja menos con quienes buscan una novela policial convencional en la que la investigación avance sin intervención del lector.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta funciona como un juego de investigación basado en eliminar sospechosos mediante pistas. El lector debe aplicar la deducción para identificar al responsable de un asesinato entre una multitud de personas con una apariencia semejante.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Querido Papá Noel: quiero un asesinato se edita en tapa blanda, con 192 páginas en castellano. El formato físico permite consultar las pistas y volver a páginas anteriores durante la resolución de los enigmas por eliminación.",
+      "texto": "La edición en tapa blanda contiene 192 páginas dedicadas a una investigación mediante enigmas. El soporte físico facilita volver a las pistas anteriores y consultar distintas partes del volumen mientras se descartan sospechosos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Querido Papá Noel: quiero un asesinato comparte autor, Tim Collins, y el interés por los enigmas con Detectograms: El topo que se infiltró. Mientras este último se presenta como una propuesta de intriga para jóvenes aficionados a descifrar códigos, el primero plantea identificar a un asesino entre 40.000 sospechosos mediante eliminación.",
+      "texto": "Detectograms: El topo que se infiltró comparte autoría con este libro y plantea también una actividad detectivesca. Mientras aquel título se orienta al descifrado de códigos, la investigación navideña de Tim Collins se organiza alrededor de la eliminación progresiva de sospechosos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788408316091",
         "isbn-9788408325024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86e0f0267fcaeda7",
+  "fuente_hash": "42247f3334ca456b",
   "origen": "chatgpt-web"
 }

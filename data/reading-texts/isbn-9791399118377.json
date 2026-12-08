@@ -1,0 +1,31 @@
+{
+  "id": "isbn-9791399118377",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Atrapa a quienes buscan fantasía con una protagonista específica: Selene, resurreccionista a sueldo. Las personas que prefieren historias infantiles sin matices profesionales concretos pueden buscar otro enfoque en este apartado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No guarda relación directa con las aventuras de «4 cobayas mutantes. La bestia de las profundidades» ni con las «brujas de brooklyn», títulos orientados a un público más joven o de tono ligero. Su enfoque adulto difiere también de «4 dormitorios con piscina» y «A bailar 6: Coppélia y el brujo».",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412958409",
+        "isbn-9788410558595"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "8d98490d5af758ba",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

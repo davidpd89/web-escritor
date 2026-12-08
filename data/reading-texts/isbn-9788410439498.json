@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El expreso a cualquier lugar (Plata), de Samantha Sotto Yambao, pertenece a la narrativa contemporánea y se dirige a lectores que buscan obras de este ámbito. Su clasificación no corresponde a quienes desean específicamente una novela de terror, un thriller policial o un manual de no ficción.",
+      "texto": "Encaja con lectores que buscan fantasía centrada en el duelo, la identidad y la recuperación de las aspiraciones personales. Se distancia de las historias de conquista y enfrentamientos militares al situar el conflicto dentro de un tren sobrenatural.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía de carácter introspectivo con una investigación sobrenatural. Los espacios imposibles del tren acompañan la búsqueda personal de Raya, mientras que la presencia de un pasajero clandestino introduce un conflicto relacionado con la supervivencia de sus ocupantes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El expreso a cualquier lugar (Plata) está disponible en tapa blanda y Kindle. La edición física reúne sus 480 páginas en un volumen de cubierta flexible, mientras que Kindle permite llevar la lectura en un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "La tapa blanda ofrece una edición física de 480 páginas para quienes prefieren leer en papel o conservar la novela. Kindle permite llevar el texto en un dispositivo electrónico, ajustar el tamaño de letra y continuar la lectura sin transportar el volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la presencia de elementos sobrenaturales con A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte. La novela de Samantha Sotto Yambao sitúa la magia en un tren donde la investigación de una amenaza se combina con la búsqueda de sentido vital y la superación del duelo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410558595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd54f56dd4e693c5",
+  "fuente_hash": "45f482b4d6e9d1ec",
   "origen": "chatgpt-web"
 }

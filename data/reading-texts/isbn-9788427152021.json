@@ -4,26 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soy un hijo de San Agustín: El papa León XIV sobre su santo favorito: 28 (Testimonios), de Papa Leon XIV, se dirige a lectores interesados en la espiritualidad cristiana y en la relación del pontífice con San Agustín. Su orientación religiosa encaja menos con quienes buscan una biografía histórica general o una lectura desvinculada de la fe.",
+      "texto": "Se dirige a lectores interesados en la espiritualidad cristiana y las raíces intelectuales de Papa Leon XIV. Su contenido documental y religioso responde a una búsqueda distinta de la que plantea una biografía novelada o una obra de ficción.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura religiosa de carácter documental mediante escritos académicos, pastorales y personales. La selección permite examinar la influencia de San Agustín en el pensamiento del pontífice a través de sus propios textos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Ediciones Mensajero consta de 112 páginas en castellano. Incorpora un prólogo firmado por Margaret Atkins, una cronología biográfica y la versión íntegra de La Regla de San Agustín, junto con los escritos seleccionados.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Soy un hijo de San Agustín: El papa León XIV sobre su santo favorito: 28 (Testimonios) se publica en tapa blanda, con 112 páginas en castellano. Su extensión permite leerlo en pocas sesiones y volver a los pasajes de interés; el formato físico también facilita prestarlo o regalarlo a alguien interesado en el tema.",
+      "texto": "La tapa blanda reúne en 112 páginas una selección de documentos religiosos y materiales complementarios. Su extensión permite alternar la lectura de las reflexiones personales con la consulta puntual de los textos incluidos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana) comparte el interés por el pensamiento religioso y la institución eclesiástica. Frente a la perspectiva de futuro que plantea ese título, Papa Leon XIV examina sus raíces espirituales mediante reflexiones sobre San Agustín.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72c9be542dc09ebe",
+  "fuente_hash": "417ac152157511e2",
   "origen": "chatgpt-web"
 }

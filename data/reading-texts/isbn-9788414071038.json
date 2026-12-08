@@ -4,40 +4,65 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las sombras del Titanic (Contempla), de Cécile Roumiguière, se sitúa en la narrativa juvenil y contemporánea, con una referencia histórica reconocible en su título. Puede encajar con lectores que buscan ficción juvenil relacionada con el Titanic, mientras que quienes prefieren obras jurídicas o ensayos especializados encontrarán aquí un planteamiento de otra naturaleza.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las sombras del Titanic (Contempla) se publica en tapa dura y tiene 157 páginas en castellano. La edición de Contempla reúne una extensión relativamente breve en un volumen de cubierta rígida, adecuado para conservarlo en una estantería o entregarlo como regalo físico. También permite leer la obra completa en pocas sesiones.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Las sombras del Titanic (Contempla) puede compararse con Las sirenas y otras quimeras (Enciclopedia de seres mágicos), también de Cécile Roumiguière. Comparten autoría, pero sus títulos apuntan a materias distintas: el primero remite al Titanic y el segundo a criaturas mágicas. La elección depende de si interesa una referencia histórica o un repertorio de seres fantásticos.",
+      "texto": "Las sombras del Titanic (Contempla) se dirige a lectores juveniles interesados en las novelas históricas, los secretos del pasado y los relatos relacionados con el Titanic. Su argumento incorpora visiones traumáticas, hipnosis y recuerdos de un naufragio, por lo que puede no encajar con quienes buscan una narración histórica sin elementos de misterio o tensión psicológica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica que combina una ambientación en el París de los años veinte con un misterio relacionado con el hundimiento del Titanic. La narración sigue a Catherine, cuya identidad y pasado se vinculan con el desastre marítimo de 1912, mediante recuerdos que emergen durante una sesión de hipnosis.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Contempla, publicada el 15 de noviembre de 2026, presenta Las sombras del Titanic (Contempla) en tapa dura, con 157 páginas en castellano. La editorial la identifica como una edición ilustrada de lujo, una característica que distingue su presentación física de una edición de texto convencional.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne las 157 páginas de Las sombras del Titanic (Contempla) en un volumen físico de encuadernación rígida. Su presentación ilustrada y su acabado de tapa dura permiten conservarlo como libro de biblioteca o incorporarlo a una colección de ediciones ilustradas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las sombras del Titanic (Contempla), de Cécile Roumiguière, comparte autoría con Agua (Todo lo que me rodea), también de Cécile Roumiguière, y ambos títulos incorporan una referencia al agua. Se diferencian en su planteamiento: el primero desarrolla una novela histórica vinculada al Titanic, mientras que el segundo pertenece a una colección identificada como Todo lo que me rodea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788414075050"
+        "isbn-9791399153347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90399f0b6efb1515",
+  "fuente_hash": "59b8fe148c4d1100",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas está dirigido a personas interesadas en el bordado de letras y cifras. Sus 128 páginas reúnen diagramas para trabajos manuales; no es una novela ni una lectura centrada en personajes y argumento.",
+      "texto": "Está destinado a aficionados al bordado que buscan patrones para personalizar labores mediante letras, cifras y motivos ornamentales. Su especialización en abecedarios lo aleja de quienes necesitan una obra centrada en otras modalidades de costura.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como un repertorio práctico de diseños para bordar caracteres y consultar las técnicas necesarias para reproducirlos. Reúne más de 1.000 motivos acompañados de fotografías, esquemas e indicaciones sobre materiales y puntadas, por lo que admite una consulta selectiva según cada labor.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas está disponible en tapa blanda. La edición de Editorial el Drac tiene 128 páginas en castellano, lo que permite consultar los diagramas sobre papel mientras se realiza el trabajo de bordado.",
+      "texto": "La edición en tapa blanda contiene 128 páginas que pueden consultarse junto a los materiales de bordado. El formato impreso permite mantener a la vista los diagramas y las fotografías mientras se trabaja sobre la tela.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Bloc de Crucigramas 20 y Bloc de Sudokus 12 (\"Desafío\") su orientación hacia actividades de ocio que requieren participación activa. A diferencia de los pasatiempos de resolución, este volumen proporciona modelos gráficos para reproducir diseños mediante una labor textil.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789493361928",
+        "isbn-9789493482067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de5fe6ca5fbe389b",
+  "fuente_hash": "be63f0020f513d25",
   "origen": "chatgpt-web"
 }

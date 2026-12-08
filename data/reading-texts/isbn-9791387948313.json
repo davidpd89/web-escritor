@@ -3,25 +3,51 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "como_se_utiliza",
-      "texto": "La lectura incorpora solapas que permiten interactuar físicamente con el libro mientras se sigue el misterio de la escuela del circo. Sus 40 páginas ofrecen una extensión breve para alternar la lectura del texto con la exploración de esos elementos.",
+      "modulo": "para_quien",
+      "texto": "La Escuela del Circo 01 - ¿Qué está pasando aquí?, de Max Olivetti, está dirigido a niños y niñas desde los 6 años que empiezan a leer historias de misterio y humor. Sus 40 páginas, la letra de imprenta y las solapas acompañan una lectura infantil; el conflicto gira en torno a una amenaza contra el circo.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura incorpora solapas que permiten explorar elementos del libro mientras se avanza por la historia. La edición utiliza letra de imprenta y reserva un premio para el final, por lo que combina la lectura del relato con elementos de participación y descubrimiento.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 40 páginas e incorpora solapas que el lector puede levantar durante la lectura. Su extensión permite combinar la exploración de estos elementos físicos con sesiones breves de lectura infantil.",
+      "texto": "La tapa blanda reúne las 40 páginas en un volumen físico con solapas, pensado para manipular durante la lectura. Es el formato disponible de esta edición de Editorial el Pirata, publicada en castellano, y permite conservar el libro como parte de la colección.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Escuela del Circo 02 - El misterio de la señora Enigma, también de Max Olivetti, comparte el escenario circense y la continuidad de la colección. Este primer título plantea el conflicto alrededor de una amenaza contra el circo, mientras que el segundo lleva el misterio al personaje de la Señora Enigma.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387948337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aad5b85026c9081e",
+  "fuente_hash": "eb3bd612db0620fe",
   "origen": "chatgpt-web"
 }

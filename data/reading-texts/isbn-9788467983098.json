@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reiraku (Nuevo pvp): 1 (Inio asano) se dirige a lectores de cómic y novela gráfica interesados en obras de Inio Asano. Sus 246 páginas en castellano permiten elegirlo por autor y extensión; no responde a quien busca una novela escrita únicamente en prosa.",
+      "texto": "Se dirige a lectores adultos interesados en las crisis creativas, el desgaste de las relaciones personales y la insatisfacción profesional. Su atención al deterioro emocional durante la madurez lo distancia de los mangas centrados en aventuras juveniles o en la superación optimista de los obstáculos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un drama psicológico contemporáneo en formato manga, centrado en un dibujante que atraviesa una crisis después de alcanzar el reconocimiento profesional. La ruptura matrimonial y la pasividad ante su propio deterioro definen el conflicto. El interés narrativo recae en las decisiones personales y sus consecuencias.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Reiraku (Nuevo pvp): 1 (Inio asano) es de tapa blanda y reúne 246 páginas en castellano. Este formato permite llevar el volumen en una mochila y consultarlo en papel, sin depender de un dispositivo de lectura. Norma Editorial publica esta edición física.",
+      "texto": "La edición en tapa blanda ofrece 246 páginas de narrativa gráfica. El soporte impreso permite alternar la lectura de los diálogos con la observación de los dibujos y volver sobre determinadas secuencias. Su extensión facilita distribuir la historia en varias sesiones sin manejar un volumen especialmente largo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bakuman. Edición coleccionista 01: 1 comparte con este manga el interés por la profesión de dibujante de historietas. Sin embargo, aborda la aspiración de convertirse en mangaka mediante la colaboración, mientras que la obra de Inio Asano examina el desgaste personal y creativo después de haber conseguido el éxito profesional.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467982732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72b2b6c210661c70",
+  "fuente_hash": "0c76869d5b657e89",
   "origen": "chatgpt-web"
 }

@@ -1,28 +1,49 @@
 {
   "id": "isbn-9788410944374",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El juego de tronos de la IA: Cómo un puñado de hombres se disputa el dominio del mundo se dirige a lectores adultos interesados en la inteligencia artificial y las relaciones de poder. Su planteamiento se centra en quién disputa el control de esta tecnología, no en aprender a utilizar herramientas informáticas.",
+      "texto": "Se dirige a lectores interesados en la inteligencia artificial desde una perspectiva empresarial y humana. Queda fuera de las expectativas de quienes buscan aprender programación, desarrollar algoritmos o utilizar herramientas de inteligencia artificial mediante ejercicios prácticos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de actualidad centrada en la competencia por el control de una tecnología estratégica. Gustavo Entrala aborda las rivalidades, ambiciones e incertidumbres de los empresarios que participan en esa disputa, por encima del funcionamiento técnico de sus productos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 256 páginas de El juego de tronos de la IA: Cómo un puñado de hombres se disputa el dominio del mundo en una edición física de La Esfera de los Libros. Kindle permite consultar el texto desde un lector electrónico o un móvil, sin transportar el ejemplar impreso.",
+      "texto": "La edición en tapa blanda tiene 256 páginas y permite consultar o anotar los pasajes dedicados a cada empresario sobre papel. La versión Kindle facilita la búsqueda de nombres y conceptos, además de permitir la lectura desde dispositivos compatibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) por su atención a las relaciones entre economía y poder. El libro de Gustavo Entrala examina rivalidades empresariales concretas, mientras que el otro título aborda los fundamentos intelectuales de una corriente política.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388182457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "793a27789984c075",
+  "fuente_hash": "1a740cba5a6335dc",
   "origen": "chatgpt-web"
 }

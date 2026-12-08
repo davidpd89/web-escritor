@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La falacia del escritor: Anatomía de una fe sin milagros: 7 (im-verso) se sitúa entre el ensayo, la poesía y la escritura vinculada a las experiencias personales. Puede interesar a lectores que exploran la figura del escritor y su relación con las creencias, pero no responde a la búsqueda de un manual técnico de edición o publicación.",
+      "texto": "Encaja con escritores, aspirantes a publicar y lectores interesados en las dificultades profesionales y emocionales de la creación literaria. No está orientado a quienes buscan aprender técnicas narrativas mediante un manual, sino a quienes desean examinar las expectativas asociadas al oficio y al reconocimiento público.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Víctor Morata Cortado examina la distancia entre la vocación literaria y las condiciones del mercado editorial desde una perspectiva personal y crítica. Trata la edición tradicional, la autopublicación y las estrategias de promoción, junto con cuestiones psicológicas relacionadas con el rechazo, el ego y la búsqueda de reconocimiento.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Im-verso está disponible en tapa blanda, con 250 páginas en castellano. Su extensión permite una lectura en papel y la consulta posterior de pasajes, especialmente para quien conserve libros relacionados con la escritura, el ensayo y la poesía.",
+      "texto": "La edición en tapa blanda contiene 250 páginas y permite alternar la lectura continuada con sesiones de reflexión sobre el oficio literario. El soporte físico facilita anotar experiencias propias junto a los pasajes dedicados a la publicación, el reconocimiento y las dificultades profesionales.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1927: La revolución de la cultura (Historia), de José-Carlos Mainer, ofrece otro punto de entrada al estudio de la actividad cultural desde una perspectiva histórica. Víctor Morata Cortado adopta un enfoque centrado en la experiencia individual del escritor, sus dificultades para publicar y la relación entre vocación y reconocimiento profesional.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b33875122de62b91",
+  "fuente_hash": "5cbea35a3d916ff1",
   "origen": "chatgpt-web"
 }

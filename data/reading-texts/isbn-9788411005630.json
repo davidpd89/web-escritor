@@ -4,26 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buffett: La construcción de un capitalista (IMPULSA) se dirige a lectores interesados en biografías, economía y trayectoria empresarial. Sus 640 páginas corresponden a una lectura extensa sobre una figura del capitalismo; no responde a quien busca una novela de ficción o una introducción breve a conceptos económicos.",
+      "texto": "Se dirige a lectores adultos interesados en biografías empresariales, historia económica y decisiones de inversión. También aborda la trayectoria personal de Warren Buffett, por lo que encaja con quien busca conocer a la persona detrás de una figura del capitalismo, no únicamente aprender técnicas financieras.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra combina trayectoria empresarial, pensamiento inversor y retrato biográfico de Warren Buffett. Roger Lowenstein examina sus relaciones profesionales, sus aciertos, sus errores y la formación de sus principios económicos, dentro de una aproximación al capitalismo estadounidense.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Buffett: La construcción de un capitalista (IMPULSA) está disponible en tapa dura y Kindle. La edición física de Ediciones Península reúne 640 páginas y ofrece una encuadernación rígida para conservar o regalar; Kindle permite llevar esa misma extensión en formato digital sin cargar con un volumen de papel.",
+      "texto": "La tapa dura reúne sus 640 páginas en una edición física de Ediciones Península, adecuada para conservar como biografía de consulta o regalar. Kindle permite acceder al mismo contenido en formato digital y leerlo en distintos dispositivos sin transportar el volumen.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El póquer del mentiroso (Deusto), de Michael Lewis, comparte el interés por el funcionamiento de Wall Street y la cultura financiera. La diferencia está en el enfoque: Buffett: La construcción de un capitalista sigue la trayectoria personal y empresarial de un inversor, mientras que el otro título se centra en el entorno financiero y sus dinámicas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423441365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d2504524fa345cd",
+  "fuente_hash": "dbf637310f2910e0",
   "origen": "chatgpt-web"
 }

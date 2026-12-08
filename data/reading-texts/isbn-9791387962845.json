@@ -4,26 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Astro Royale 1 (Shônen): Universo Manga se dirige a quienes leen manga de fantasía y aventuras en formato de cómic. Su propuesta se aleja de la narrativa juvenil escrita únicamente en prosa y de las historias centradas en el romance.",
+      "texto": "Astro Royale 1 (Shônen): Universo Manga, de Ken Wakui, encaja con lectores juveniles interesados en las historias de clanes, las disputas por el liderazgo y los poderes sobrenaturales. Su conflicto combina rivalidad familiar y elementos fantásticos; no está planteado como un romance escolar ni como una historia cotidiana.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manga shônen de fantasía que combina una disputa por el liderazgo familiar con la aparición de poderes extraordinarios. Tras la muerte del cabeza de familia, Hibaru Yotsurugi debe enfrentarse a los demás ahijados mientras una lluvia de meteoros provoca un cambio inesperado en la humanidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Astro Royale 1 (Shônen): Universo Manga está disponible en tapa blanda, con 200 páginas en castellano. Esta edición de Distrito Manga permite leer el volumen en papel y guardarlo junto a otros títulos de manga sin recurrir a una encuadernación rígida.",
+      "texto": "La tapa blanda presenta las 200 páginas de Astro Royale 1 (Shônen): Universo Manga en un volumen físico de manga. Es el formato disponible de esta edición en castellano, publicada por Distrito Manga.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Shinjuku Swan 08: 8, también de Ken Wakui, permite comparar Astro Royale 1 (Shônen): Universo Manga con otra obra del mismo autor. En esta entrega, la disputa por el liderazgo de un clan se mezcla con la aparición de poderes extraordinarios tras una lluvia de meteoros, elementos que definen su planteamiento fantástico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467968491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fa1eb6325d037cc",
+  "fuente_hash": "fb838d8980f24f3d",
   "origen": "chatgpt-web"
 }

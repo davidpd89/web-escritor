@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los enemigos: 6 (Los niños ocultos), de Margaret Peterson Haddix, se dirige a lectores de narrativa contemporánea interesados en una obra identificada como parte de una serie. El título lo identifica como el n.º 6 de Los niños ocultos, de modo que quien prefiera empezar una colección por su primer volumen deberá tener en cuenta esa numeración.",
+      "texto": "Se dirige a lectores juveniles interesados en sociedades distópicas, persecuciones y dilemas morales. Encaja menos con quienes buscan aventuras ligeras, pues el conflicto plantea las consecuencias de sacrificar vidas inocentes para proteger a otras personas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina ciencia ficción distópica con suspense basado en la infiltración y la identidad secreta. La tensión nace del conflicto entre las convicciones de Matthias y su relación con quienes persiguen a los niños clandestinos. El título lo identifica como el n.º 6 de Los niños ocultos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre los enemigos: 6 (Los niños ocultos) está disponible en tapa blanda, con 214 páginas en castellano. Es una edición física de Bibliotheca Homo Legens que permite incorporar el volumen a una colección y consultarlo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 214 páginas en castellano. Su extensión facilita llevar el volumen fuera de casa y distribuir la lectura entre varias sesiones, especialmente cuando se alterna con otros títulos de la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna en la cueva: Anna Dédalus detective: 4 comparte el interés por las situaciones de incertidumbre y peligro. Mientras Miguel Ángel Giner Bou presenta una investigación protagonizada por una detective con conocimientos científicos, Margaret Peterson Haddix sitúa el conflicto en la supervivencia clandestina bajo un régimen represivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419605528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2853538b28ce6cda",
+  "fuente_hash": "0634373f10ce924d",
   "origen": "chatgpt-web"
 }

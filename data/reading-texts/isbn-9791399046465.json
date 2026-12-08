@@ -4,29 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo de Suzie Wong, de Richard Mason, se encuadra en la narrativa contemporánea y el romance, por lo que responde a búsquedas de ficción centradas en las relaciones personales. Sus 480 páginas plantean una lectura extensa dentro de estos géneros, diferente de la fantasía romántica o de los relatos breves.",
+      "texto": "El mundo de Suzie Wong encaja con lectores adultos interesados en historias de amor ambientadas en otras épocas y contextos culturales. La relación entre sus protagonistas transcurre en el Hong Kong de los años cincuenta, lejos de los escenarios románticos contemporáneos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El mundo de Suzie Wong combina romance y narrativa ambientada en el Hong Kong de los años cincuenta. La historia sigue el encuentro entre un aspirante a pintor británico y una joven vinculada al ambiente de un hotel frecuentado por marineros y prostitutas, en una relación que entra en conflicto con las convenciones sociales de la época.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mundo de Suzie Wong está disponible en tapa blanda, con 480 páginas en castellano publicadas por Albo & Zarco. Esta edición permite leer la novela en papel, marcar el punto de lectura y conservar el ejemplar en la biblioteca personal. Su extensión corresponde a una novela larga en formato físico.",
+      "texto": "La tapa blanda reúne sus 480 páginas en un único volumen físico, con un formato manejable para leer en casa o transportar. Es la edición disponible para quienes prefieren conservar el libro en papel y pasar sus páginas durante la lectura.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo de Suzie Wong comparte con 25 citas y un café (ACTUAL), de Laura Alonso, el interés por las relaciones amorosas, aunque cambia el entorno contemporáneo por el Hong Kong de los años cincuenta. Frente a 9 de noviembre (Bestseller), de Colleen Hoover, también centrado en una historia de amor, plantea una relación marcada por las convenciones sociales de otra época.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399120578",
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3aec7c0a0f66cffb",
+  "fuente_hash": "3ed350cdf872d25f",
   "origen": "chatgpt-web"
 }

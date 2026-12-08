@@ -4,27 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche El nombre de la rosa (novela gráfica, vols. 1 y 2) (Lumen Gráfica) se dirige a quienes buscan misterio contado mediante el lenguaje del cómic. La participación de Umberto Eco y Milo Manara y su presentación como novela gráfica lo distinguen de una edición convencional de narrativa exclusivamente textual.",
+      "texto": "Estuche El nombre de la rosa (novela gráfica, vols. 1 y 2) (Lumen Gráfica) está dirigido a lectores adultos interesados en el cómic histórico y las investigaciones detectivescas. La trama aborda una serie de crímenes en una abadía medieval, por lo que combina el misterio criminal con un escenario religioso e histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La adaptación gráfica traslada a viñetas una investigación criminal protagonizada por el fraile Guillermo de Baskerville y el novicio Adso. Los dos personajes intentan esclarecer varios crímenes ocurridos en una abadía benedictina en 1327, dentro de una historia de ambientación medieval.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche El nombre de la rosa (novela gráfica, vols. 1 y 2) (Lumen Gráfica) se ofrece en tapa blanda y reúne, según su título, los volúmenes 1 y 2. La edición de Lumen declara 144 páginas y está publicada en castellano, con una presentación física que permite consultar las ilustraciones sobre papel.",
+      "texto": "La edición en tapa blanda reúne 144 páginas en un estuche con los dos volúmenes de la novela gráfica y una lámina firmada por Milo Manara. Es una edición física cuyo contenido incluye tanto la adaptación ilustrada como una pieza adicional con dibujos del interior.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El nombre de la rosa (edición especial) (Best Seller | Ediciones Conmemorativas) comparte con Estuche El nombre de la rosa (novela gráfica, vols. 1 y 2) (Lumen Gráfica) la misma obra de Umberto Eco. La diferencia está en la propuesta editorial: este estuche reúne la adaptación gráfica de Milo Manara en dos volúmenes y añade una lámina firmada, mientras el otro título identifica una edición especial de la novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466387743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ed8391f892298c8",
+  "fuente_hash": "1cb60ffcfea8af70",
   "origen": "chatgpt-web"
 }

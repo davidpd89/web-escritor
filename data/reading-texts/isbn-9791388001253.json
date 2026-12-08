@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una historia divertida (Books4pocket narrativa), de Emily Henry, encaja con quienes buscan una novela romántica en castellano. Sus 448 páginas permiten dedicar varias sesiones a la lectura; no responde a quien prefiera un ensayo o una obra centrada en la fantasía.",
+      "texto": "Encaja con lectores de romance contemporáneo que disfrutan de las relaciones fingidas, la convivencia entre personajes opuestos y las segundas oportunidades sentimentales. Se aleja de quienes prefieren historias amorosas ambientadas en otras épocas o centradas en conflictos sobrenaturales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela desarrolla una comedia romántica en torno a una convivencia surgida tras sendas rupturas. El contraste entre la personalidad reservada de Daphne y el carácter desordenado de Miles Nowak sostiene una tensión sentimental marcada por las apariencias y los sentimientos inesperados.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una historia divertida (Books4pocket narrativa) está disponible en tapa blanda, con 448 páginas. Esta edición de Books4pocket permite leer en papel y transportarla entre sesiones, aunque su extensión supone llevar un volumen considerable.",
+      "texto": "La edición en tapa blanda contiene 448 páginas, una extensión que permite distribuir la lectura en varias sesiones. El formato físico facilita marcar pasajes y retomar la historia durante las pausas de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una historia divertida (Books4pocket narrativa) y Clásico moderno (Titania fresh) comparten autora: Emily Henry. La primera se presenta como romance en una edición de Books4pocket de 448 páginas; la segunda permite continuar con la misma escritora desde otro título de su catálogo.",
+      "texto": "Comparte el interés por las relaciones sentimentales con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. Mientras ese título reúne relatos de ambientación navideña, Emily Henry desarrolla una trama romántica continuada alrededor de una convivencia y unas vacaciones de verano.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410391888"
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d710e11e50ad95b4",
+  "fuente_hash": "98b15556c8f29e55",
   "origen": "chatgpt-web"
 }

@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Planeta Manga nº 07: 7 (Universo Planeta Manga) encaja con lectores de manga, cómic y narrativa juvenil que buscan una publicación de varios autores. Sus 144 páginas corresponden a una edición de extensión contenida; no es la elección orientada a quien busca exclusivamente una novela en prosa de un único escritor.",
+      "texto": "Planeta Manga nº 07: 7 (Universo Planeta Manga) se dirige a lectores juveniles interesados en el manga y en las historias de ciencia ficción, romance y aventuras. Reúne varias series y relatos cortos, por lo que también tiene cabida entre quienes prefieren alternar distintas tramas en lugar de seguir una única historia durante todo el volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Planeta Manga nº 07: 7 (Universo Planeta Manga) es un recopilatorio de varias historias de manga, con predominio de las tramas seriadas y la diversidad de planteamientos. Incluye Brain, una historia de ciencia ficción militar alrededor de un niño capaz de controlar restos de un kaiju, además de capítulos de Amor en Píxels, Awaken, Gray Paradigma, Valentine y Pigüi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Planeta Manga nº 07: 7 (Universo Planeta Manga) se ofrece en tapa blanda y Kindle, con una extensión de 144 páginas. La edición de papel permite conservar el volumen físico de Planeta Cómic; Kindle permite consultar su contenido digital desde un dispositivo compatible, sin transportar el ejemplar.",
+      "texto": "La tapa blanda reúne sus 144 páginas en un volumen físico de Planeta Cómic, adecuado para quien prefiere leer manga en papel y conservar los capítulos juntos. Kindle ofrece una alternativa digital para leer las distintas historias en un dispositivo electrónico sin transportar el ejemplar.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Planeta Manga nº 07: 7 (Universo Planeta Manga) y Belles Ruelles nº 02: 2 (Manga Josei) comparten el formato narrativo del manga y la autoría colectiva de Varios autores. El primero pertenece al ámbito juvenil y reúne 144 páginas, mientras que el segundo se identifica como manga josei. Sus títulos los identifican como los números 7 y 2, respectivamente, de sus colecciones.",
+      "texto": "Creepy nº 11/29 comparte con Planeta Manga nº 07: 7 (Universo Planeta Manga) el formato de recopilación de distintas historias en un mismo volumen. La diferencia está en el contenido: Planeta Manga reúne series y relatos de distintos planteamientos, con ciencia ficción, romance y otros registros, mientras que Creepy se presenta como una recopilación vinculada al terror.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388101922"
+        "isbn-9788411406130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecf3be991de0378a",
+  "fuente_hash": "ad7e5be3537df130",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mejor perro del mundo: Ensayos sobre el amor (Tendencias), de Alice Hoffman, se dirige a lectores interesados en reflexiones sobre el amor desde el ensayo. Con 224 páginas, ofrece una extensión más contenida que un ensayo largo; no responde a quien busca principalmente una novela romántica con una trama de ficción.",
+      "texto": "El mejor perro del mundo: Ensayos sobre el amor (Tendencias) encaja con lectores adultos interesados en los perros y en las experiencias personales que nacen de convivir con ellos. Reúne textos de catorce autores con perspectivas sobre el vínculo entre personas y animales; no es una novela ni un manual de educación canina.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro aborda la relación afectiva entre humanos y perros mediante experiencias personales narradas por distintos escritores. Sus temas incluyen la convivencia con animales, la llegada de un cachorro, la despedida y las emociones asociadas a ese vínculo, con aportaciones de catorce autores reunidas por Alice Hoffman.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mejor perro del mundo: Ensayos sobre el amor (Tendencias) puede elegirse en tapa dura o Kindle. La edición física de Tendencias reúne 224 páginas en castellano y ofrece una cubierta rígida para conservar o regalar; Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el volumen.",
+      "texto": "La tapa dura ofrece una edición física de 224 páginas, adecuada para conservar en una biblioteca o regalar a alguien interesado en los perros. Kindle permite acceder a la lectura en formato digital, sin ocupar espacio físico y con posibilidad de llevar el libro en un dispositivo electrónico.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MEJOR PERRO DEL MUNDO, EL (CHI): Ensayos sobre el amor (Tendencias) comparte autora y planteamiento, pues ambos títulos remiten a esta recopilación de textos sobre los perros. El libro de la magia práctica (Umbriel narrativa), también de Alice Hoffman, permite cambiar de registro: frente a los ensayos sobre vínculos con animales, pertenece al terreno de la ficción narrativa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566402824",
+        "isbn-9791387749187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "829e6433fdb3b24e",
+  "fuente_hash": "61b0e5ce8e47d236",
   "origen": "chatgpt-web"
 }

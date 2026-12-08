@@ -1,30 +1,49 @@
 {
   "id": "isbn-9788410944541",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doctor, ¿esto es normal?: Las mejores respuestas médicas a las consultas más disparatadas y virales está orientado a lectores adultos interesados en cuestiones de salud explicadas mediante preguntas y respuestas. El enfoque de Dr. Bueno MedicinaClara se diferencia del de los recetarios de alimentación y los programas centrados en modificar hábitos concretos.",
+      "texto": "Se dirige a lectores adultos que buscan explicaciones médicas accesibles sobre dudas cotidianas, creencias sanitarias y cuestiones íntimas. El tratamiento humorístico de preguntas procedentes de las redes sociales lo diferencia de los manuales clínicos destinados a la formación de profesionales sanitarios.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Doctor, ¿esto es normal?: Las mejores respuestas médicas a las consultas más disparatadas y virales cuenta con una edición de 304 páginas en tapa blanda. Publicada por La Esfera de los Libros en castellano, permite consultar en papel las cuestiones médicas que plantea su título y volver a ellas cuando resulte necesario.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Utiliza consultas recibidas en redes sociales para explicar cuestiones de sexualidad, nutrición, farmacología y salud mental. También examina creencias relacionadas con la orinoterapia, el dióxido de cloro y la biodescodificación desde una perspectiva médica crítica. El humor sirve como recurso divulgativo para abordar preguntas que pueden resultar incómodas en una consulta presencial.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 304 páginas en castellano y reúne consultas médicas sobre asuntos diversos. El formato permite distribuir la lectura entre preguntas concretas, señalar las explicaciones relacionadas con determinados temas sanitarios y recuperar posteriormente los pasajes dedicados a creencias pseudocientíficas.",
+      "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 Preguntas Clave en Psiquiatría Clínica: Trastornos depresivos y de ansiedad comparte el interés por las cuestiones relacionadas con la salud mental y el planteamiento mediante preguntas. Frente a la especialización psiquiátrica de ese título, Dr. Bueno MedicinaClara aborda distintas áreas médicas con un lenguaje cotidiano y recursos humorísticos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388501135",
+        "isbn-9791388501142",
+        "isbn-9791388501159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ca49bb761ad99eb",
+  "fuente_hash": "7feb4854b5219761",
   "origen": "chatgpt-web"
 }

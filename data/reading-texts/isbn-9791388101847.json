@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en el manga, la comedia y las aventuras de acción. La historia combina conflictos entre los poderes de un barrio con situaciones cotidianas y humor absurdo; su formato de cómic la diferencia de una novela juvenil convencional.",
+      "texto": "Se dirige al público juvenil que disfruta del manga de acción con situaciones cómicas y personajes recurrentes. Encaja menos con quienes prefieren historias independientes o aventuras de tono exclusivamente serio.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Esta entrega combina el conflicto entre los cuatro grandes poderes de Kabukichô con episodios de la vida cotidiana de sus habitantes. La aparición de una nueva discípula altera el equilibrio del barrio y la situación de Otose obliga a los personajes a intervenir, mientras continúan las escenas humorísticas y las aventuras en Edo.",
+      "texto": "Combina la comedia cotidiana con un conflicto que amenaza la convivencia entre los grupos dominantes del barrio. La alternancia entre situaciones absurdas y momentos de peligro permite que el humor conviva con la acción sin dominar toda la trama.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 560 páginas en un único volumen físico de Planeta Cómic. Es la edición indicada para leer esta entrega en papel y conservarla junto a los otros números de la colección Gintama, cuyo título identifica este volumen como el n.º 12 de 26.",
+      "texto": "La edición en tapa blanda reúne 560 páginas de manga en un único volumen. Por su extensión, resulta práctica para distribuir la lectura en varias sesiones y conservar la entrega junto al resto de la colección.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gintama nº 11/26 comparte autor, serie y escenario con Gintama nº 12/26; ambos mantienen el tono de comedia y el caos alrededor de sus protagonistas. En el n.º 12 aparece una nueva discípula y Otose corre peligro, mientras que la descripción del n.º 11 destaca el caos que vuelve a invadir Edo. Gintama nº 10/26 completa la comparación con otra entrega de la misma colección.",
+      "texto": "Sus referencias más próximas son Gintama nº 10/26 (Manga Shonen) y Gintama nº 11/26, ambas de Hideaki Sorachi. El título identifica esta entrega como el n.º 12 de la colección, cuyo conflicto particular gira alrededor de una nueva discípula y las tensiones entre los poderes del barrio.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387920302",
@@ -49,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdf170260cd375f3",
+  "fuente_hash": "d0e80b4555e66081",
   "origen": "chatgpt-web"
 }

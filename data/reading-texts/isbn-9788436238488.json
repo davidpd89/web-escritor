@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Introducción a la filosofía de la lógica (GRADO) está orientado a lectores interesados en estudiar la lógica desde una perspectiva filosófica. Su título incorpora la referencia GRADO y cuenta con 150 páginas; quien busque narrativa de ficción o reflexiones filosóficas ajenas a la lógica encontrará un enfoque distinto.",
+      "texto": "Se dirige a estudiantes universitarios de filosofía y lectores interesados en los fundamentos conceptuales de la lógica. Su tratamiento de la verdad, la identidad y los metalenguajes encaja menos con quienes buscan un manual centrado exclusivamente en resolver ejercicios de cálculo lógico.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina problemas filosóficos relacionados con el significado y la estructura de las expresiones lógicas. Amparo Díez Martínez estudia los mundos posibles, la necesidad de las identidades verdaderas y la relación entre afirmación y doble negación. También plantea si determinados enunciados admiten grados de verdad o falsedad.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Introducción a la filosofía de la lógica (GRADO) se publica en tapa blanda, con 150 páginas en castellano y edición de Uned. El soporte físico permite subrayar, añadir anotaciones y consultar páginas concretas durante el estudio, especialmente cuando se necesita regresar a conceptos anteriores.",
+      "texto": "La edición en tapa blanda reúne 150 páginas en castellano. Su extensión facilita organizar el estudio universitario por sesiones y consultar el volumen durante las clases, con espacio físico para incorporar anotaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde) el interés por cuestiones filosóficas fundamentales. Mientras este último relaciona la experiencia humana con las ciencias cognitivas y la fenomenología, Amparo Díez Martínez concentra su análisis en el lenguaje lógico y sus implicaciones para comprender la verdad y la realidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425454851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4faba4b6fc898700",
+  "fuente_hash": "0f72a92401b29a62",
   "origen": "chatgpt-web"
 }

@@ -4,54 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sherlock se dirige a lectores de relatos detectivescos que prefieren resolver distintos enigmas en lugar de seguir una única investigación extensa. Sus historias recuperan a Sherlock Holmes mediante crímenes y misterios escritos por autores actuales; encaja menos con quien busca una novela de argumento continuo.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Se trata de una antología de misterio construida alrededor de Sherlock Holmes, con diez relatos inéditos de diferentes escritores. Cada contribución plantea una aproximación al detective y a los enigmas criminales, por lo que la lectura se organiza en historias independientes y no en una sola trama prolongada.",
+      "texto": "Se dirige a lectores de ficción detectivesca que disfrutan de los enigmas criminales y de las distintas interpretaciones de Sherlock Holmes. Su estructura de relatos resulta menos adecuada para quienes buscan una novela extensa articulada alrededor de una única investigación.",
       "evidencias": [
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La edición de Temas de Hoy presenta Sherlock en castellano, con 416 páginas y encuadernación cartoné sin sobrecubierta. Publicada el 11 de noviembre de 2026, incorpora una introducción de Stephen Fry y relatos de diez autores, entre ellos Anthony Horowitz, Kate Mosse y Joe Hill.",
+      "modulo": "encaje_documentado",
+      "texto": "Sherlock propone una lectura fragmentada en diez misterios escritos por distintos autores de ficción criminal. El elemento común es el homenaje a Sherlock Holmes, mientras que la diversidad de firmas permite alternar diferentes maneras de construir enigmas y abordar investigaciones.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Temas de Hoy publica esta antología en castellano, con 416 páginas y encuadernación en cartoné sin sobrecubierta. El volumen incorpora diez relatos inéditos y una introducción escrita por Stephen Fry.",
+      "evidencias": [
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
         "idioma",
+        "numero_paginas",
+        "edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 416 páginas de Sherlock en un volumen físico de cartoné, adecuado para conservar los relatos juntos o regalar el libro. Kindle permite llevar la misma obra en un dispositivo de lectura o en el móvil, sin transportar el ejemplar encuadernado.",
+      "texto": "La tapa dura protege las 416 páginas de la antología durante el almacenamiento y las sucesivas consultas, además de ofrecer una presentación física para regalo. En Kindle, la división en relatos permite alternar sesiones de lectura independientes sin transportar el volumen completo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sherlock comparte con Merry Murdle el interés por los crímenes y los enigmas detectivescos. La diferencia está en la estructura: Sherlock reúne diez relatos inéditos de distintos autores, mientras Merry Murdle plantea una investigación desencadenada por varios asesinatos durante las fiestas.",
+      "texto": "Murdle: Muchos más crímenes por resolver: 100 acertijos nuevos para agudizar tu lógica y desenmascarar al asesino (Voces de hoy) comparte con Sherlock la presencia de enigmas criminales y la participación de G. T. Karber. La diferencia está en la actividad del lector: Murdle plantea acertijos para resolver, mientras que Sherlock reúne relatos de ficción detectivesca.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388279324"
+        "isbn-9791387869953"
       ]
     }
   ],

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El estuche de Zapatos de lluvia y Vientos de ira, de Mayte Magdalena, se dirige a lectores de novela histórica y narrativa contemporánea interesados en historias de amor y superación durante épocas difíciles. Sus dos obras suman 1144 páginas, por lo que se aleja de quienes buscan una lectura breve o una única novela independiente.",
+      "texto": "Encaja con lectores de sagas familiares que buscan relaciones afectivas condicionadas por acontecimientos históricos. Quienes prefieran romances ligeros encontrarán una propuesta distinta, marcada por la precariedad, la guerra y las consecuencias del exilio.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura histórica de largo recorrido que sigue la evolución personal y familiar de Paola durante varias décadas. El amor comparte protagonismo con las desigualdades sociales, la maternidad y las decisiones necesarias para sobrevivir en periodos de violencia y represión.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche de Zapatos de lluvia y Vientos de ira se presenta en tapa dura y reúne dos obras de Mayte Magdalena. Sus 1144 páginas corresponden al conjunto, una edición física que permite conservar ambas historias en un mismo estuche o entregarlas juntas como regalo.",
+      "texto": "El estuche en tapa dura reúne ambas novelas y suma 1144 páginas. Su presentación conjunta favorece la conservación de la saga en la biblioteca personal y permite regalar las dos historias sin adquirirlas por separado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Aquellas mujercitas | Louisa May Alcott | Colección Novelas Eternas el interés por la maduración femenina, los afectos y los proyectos personales. La diferencia reside en el contexto de las decisiones: las protagonistas de Mayte Magdalena afrontan además las consecuencias de la guerra, la represión y el exilio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413293622"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86623dd44f0d24be",
+  "fuente_hash": "276cd033c56ac3f4",
   "origen": "chatgpt-web"
 }

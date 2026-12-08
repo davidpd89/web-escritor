@@ -4,56 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en Chernóbil, la memoria histórica y las crónicas sobre acontecimientos reales. Su carácter documental lo diferencia de las novelas de ficción y de las lecturas centradas en una aventura inventada.",
+      "texto": "Encaja con lectores interesados en la historia contemporánea y en las consecuencias humanas de las catástrofes. La perspectiva de los supervivientes de Chernóbil responde mejor a esos intereses que a los de quien busca un estudio técnico sobre energía nuclear.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta publicación de Penguin Bolsillo se identifica como edición especial dentro de Ediciones Conmemorativas. Apareció el 12 de febrero de 2026 y lleva el ISBN 9788466387590, una referencia específica para localizar esta presentación editorial.",
+      "texto": "Esta edición conmemorativa de Penguin Bolsillo se publicó el 12 de febrero de 2026. Reúne 408 páginas en castellano y presenta la obra de Svetlana Alexievich en tapa dura, una característica que distingue físicamente esta edición.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
-        "isbn13"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Voces de Chernóbil (edición especial): Crónica del futuro (Best Seller | Ediciones Conmemorativas) aborda Chernóbil desde el terreno de la crónica histórica. La referencia a las voces en el título sitúa el relato humano en primer plano, mientras que su clasificación editorial lo vincula también con las memorias y el ensayo.",
+      "texto": "La obra aborda las consecuencias del desastre de Chernóbil desde la experiencia de quienes sobrevivieron. El enfoque testimonial permite acercarse tanto a la dimensión humana de la catástrofe como al silencio institucional que rodeó a los afectados.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura proporciona una encuadernación rígida para conservar y consultar un volumen de 408 páginas. Su presentación conmemorativa también responde a quienes buscan una edición física para regalar o incorporar a una biblioteca personal de historia.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición especial de 408 páginas. Ofrece un ejemplar físico de cubierta rígida, apropiado para conservarlo en una biblioteca personal y volver a consultar pasajes de la crónica.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Voces de Chernóbil: Crónica del futuro (Historia) comparte autora y obra con esta edición especial de Svetlana Alexievich, aunque aparece bajo otra presentación editorial. Una solitaria voz humana (Láurea) también pertenece a Svetlana Alexievich, pero se identifica mediante un título distinto y otra colección.",
+      "texto": "Voces de Chernóbil: Crónica del futuro (Historia) recoge la misma obra de Svetlana Alexievich, mientras que esta edición pertenece a una colección conmemorativa y se presenta en tapa dura. Una solitaria voz humana (Láurea) permite continuar la lectura de la misma autora mediante otro título de su bibliografía.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791388092503",
-        "isbn-9791388387937"
+        "isbn-9791388387937",
+        "isbn-9791388092503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac97b345f88f42a3",
+  "fuente_hash": "f5ab7160c6f137d9",
   "origen": "chatgpt-web"
 }

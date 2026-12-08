@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte a crédito (Edhasa Literaria) se sitúa en la narrativa contemporánea y se dirige a quienes buscan una lectura de ficción extensa. Con 576 páginas, exige más tiempo que una novela breve y no responde a la búsqueda de una guía práctica o un manual temático.",
+      "texto": "Se dirige a lectores adultos que buscan ficción literaria de inspiración autobiográfica, personajes marginales y una visión áspera de la sociedad. Encaja menos con quienes prefieren relatos cronológicos, protagonistas ejemplares o historias que evitan la sexualidad y la miseria cotidiana.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de inspiración autobiográfica cuya estructura recurre de forma reiterada a los recuerdos del protagonista. Escrita en 1936, combina experiencias médicas, precariedad y episodios sexuales mediante un estilo deliberadamente tosco que retrata la degradación social y las dificultades de subsistencia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Muerte a crédito (Edhasa Literaria) puede leerse en tapa dura o Kindle. La versión impresa, de 576 páginas, permite conservar el volumen en una biblioteca personal o entregarlo como regalo; Kindle facilita llevar la lectura en un dispositivo electrónico sin transportar el libro físico.",
+      "texto": "La tapa dura ofrece una encuadernación resistente para conservar y releer una novela de 576 páginas. La versión Kindle evita transportar un volumen de esa extensión y permite ajustar el tamaño de letra, una ventaja práctica durante sesiones prolongadas de lectura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la ficción literaria, 1+1 Clásicos POP ofrece un punto de comparación por su planteamiento de autoría colectiva. Frente a esa participación de varios autores, Louis-Ferdinand Céline desarrolla una perspectiva individual mediante un personaje que reelabora recuerdos y experiencias de inspiración autobiográfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "771af2d80128871b",
+  "fuente_hash": "694e9ceed9c93fee",
   "origen": "chatgpt-web"
 }

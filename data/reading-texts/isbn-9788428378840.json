@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788428378840",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientación profesional en los Grados A/B/C 1707 (Servicios Socioculturales y a la Comunidad) se dirige a lectores interesados en la orientación profesional dentro del ámbito indicado en su título. La obra de Amaranta Lara Iglesias y Pablo Matamala Jordan tiene 228 páginas y responde a un interés formativo, por lo que encaja menos con quienes buscan narrativa de ficción.",
+      "texto": "Se dirige a quienes se preparan para ejercer funciones de orientación académica y laboral. Su propósito es desarrollar competencias profesionales de asesoramiento, frente a los libros de desarrollo personal centrados en la motivación individual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es material de estudio para el Certificado de Competencia SSC_B_1707, cuya formación abarca 60 horas. Vincula el asesoramiento académico y laboral con la empleabilidad, las competencias tecnológicas y la incorporación de criterios de sostenibilidad al trabajo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Orientación profesional en los Grados A/B/C 1707 (Servicios Socioculturales y a la Comunidad) está disponible en tapa blanda. Sus 228 páginas permiten consultar el volumen físico durante el estudio y volver a distintos apartados en papel; la edición corresponde a Ediciones Paraninfo.",
+      "texto": "La edición física consta de 228 páginas encuadernadas en tapa blanda. Permite subrayar conceptos y marcar apartados para su consulta durante el estudio de las competencias de orientación laboral.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital en el interés por las competencias laborales y la tecnología. El libro de María José Rivas aborda la gestión del talento, mientras que este manual se centra en el asesoramiento académico y profesional para favorecer la empleabilidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f1176521280c197",
+  "fuente_hash": "48de5cf84c21e987",
   "origen": "chatgpt-web"
 }

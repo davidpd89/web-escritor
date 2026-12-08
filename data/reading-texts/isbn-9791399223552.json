@@ -1,0 +1,31 @@
+{
+  "id": "isbn-9791399223552",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores que buscan relatos de terroreditados en castellano. No es adecuado para quienes prefieren narrativas ligeras o aventureras sin connotaciones de miedo, dado que la obra se cataloga específicamente en la sección de terror.",
+      "evidencias": [
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la atmósfera de intriga con «A ciegas: 51 (Noches Negras)», de Josh Malerman, aunque este último pertenece a una saga numérica y «25 días hasta Navidad», de Per Jacobsen, plantea un thriller con estructura de adviento. «La casa al final de lacelean Street» se diferencia al ser un relato independiente publicado por Dilatando Mentes Editorial, sin pertenecer a una serie ni tener formato de calendario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063",
+        "isbn-9791387690458"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "b193f1ad1ad966ac",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

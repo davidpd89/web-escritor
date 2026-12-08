@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valencia (LAS AFUERAS) se orienta a lectores de narrativa contemporánea que buscan una obra de Michelle Tea en castellano. Sus 272 páginas corresponden a una extensión intermedia; por su clasificación editorial, no es una elección centrada en el ensayo ni en la novela gráfica.",
+      "texto": "Encaja con lectores adultos interesados en la literatura lésbica, la construcción de la identidad y las experiencias de la juventud urbana. La presencia de drogas, relaciones sexuales y precariedad laboral la distancia de las historias románticas centradas en la estabilidad sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una lectura centrada en la búsqueda de identidad dentro de la comunidad queer de San Francisco durante los años noventa. Las relaciones afectivas, la escritura y la inestabilidad económica sirven para explorar la tensión entre la libertad personal y la necesidad de pertenencia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Valencia (LAS AFUERAS) está disponible en tapa blanda, en una edición de 272 páginas publicada por Las afueras. Es un volumen físico para leer en papel, prestar o conservar en la estantería; la cubierta flexible facilita transportarlo durante los desplazamientos cotidianos.",
+      "texto": "La edición en tapa blanda contiene 272 páginas en castellano. Su encuadernación flexible facilita llevar el libro durante desplazamientos y permite alternar sesiones de lectura fuera de casa con la relectura de pasajes dedicados a la identidad y las relaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa contemporánea, 1+1 Clásicos POP, firmado por Varios autores, ofrece un contraste de autoría con la obra individual de Michelle Tea. Valencia (LAS AFUERAS) concentra su atención en una experiencia personal de la juventud queer, marcada por el deseo, la creación literaria y la búsqueda de comunidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9806f6351202150b",
+  "fuente_hash": "e44613068755ddb0",
   "origen": "chatgpt-web"
 }

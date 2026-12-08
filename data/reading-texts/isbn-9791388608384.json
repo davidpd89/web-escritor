@@ -1,39 +1,43 @@
 {
   "id": "isbn-9791388608384",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en el bienestar adolescente y en las posibilidades de la tecnología para combatir el aislamiento social. Su planteamiento temático encaja mejor con una lectura de estudio o consulta que con quien busque una novela juvenil sobre relaciones personales.",
+      "texto": "Encaja con adultos interesados en psicología adolescente, prevención del aislamiento y aplicaciones sociales de la tecnología. Su objeto de estudio es el bienestar de los adolescentes, por lo que responde a un interés diferente del que motiva la lectura de manuales informáticos o narrativa juvenil.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una aproximación científica al papel de la tecnología frente a los problemas de desconexión social durante la adolescencia. El interés recae sobre sus posibles aplicaciones preventivas y su contribución a reducir situaciones de soledad involuntaria.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición impresa en tapa blanda tiene 40 páginas, una extensión que permite organizar su lectura en sesiones cortas. El ejemplar puede utilizarse como material complementario de estudio sobre tecnología, relaciones sociales y bienestar psicológico adolescente.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda el uso de recursos tecnológicos para prevenir y reducir la soledad no deseada entre adolescentes. Distingue dos problemas relacionados, la experiencia de soledad y el aislamiento social, y sitúa las tecnologías como posibles instrumentos de intervención sobre ambos.",
-      "evidencias": [
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 40 páginas en castellano y permite consultar el contenido en un volumen físico de poca extensión. Resulta manejable para trabajar sobre el tema, tomar notas durante la lectura y conservarlo entre materiales relacionados con la adolescencia.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Eficacia de la motivación, las terapias conductuales y los factores relacionados en la deshabituación tabáquica. también trata intervenciones relacionadas con la conducta y comparte autoras con esta obra. La diferencia está en el objetivo: abandonar el tabaco frente a prevenir la soledad y el aislamiento adolescente mediante tecnologías.",
+      "texto": "Coincide en autoría e interés por la prevención psicológica con Eficacia de la motivación, las terapias conductuales y los factores relacionados en la deshabituación tabáquica. La diferencia está en las intervenciones estudiadas: recursos tecnológicos contra el aislamiento adolescente frente a estrategias conductuales para abandonar el tabaco.",
       "evidencias": [
+        "autores",
         "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791388608377"
@@ -42,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "067275d2d5cb6cfd",
+  "fuente_hash": "603cdf00ffd231c7",
   "origen": "chatgpt-web"
 }

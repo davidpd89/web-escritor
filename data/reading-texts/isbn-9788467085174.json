@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El momento es ahora: Un manifiesto contra la resignación (Espasa Ensayo) se dirige a lectores adultos interesados en el pensamiento político y los textos de intervención pública. Su carácter de manifiesto lo diferencia de una obra narrativa y de los manuales jurídicos orientados al estudio de normas.",
+      "texto": "Está dirigido a lectores interesados en la precariedad juvenil, el empleo, los salarios y las dificultades para acceder a una vivienda. Se centra especialmente en quienes buscan reflexiones sobre los problemas económicos y sociales de una generación, no en quienes esperan un ensayo sobre política institucional o legislación.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,31 +12,38 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El momento es ahora: Un manifiesto contra la resignación (Espasa Ensayo) está disponible en tapa blanda, con 96 páginas publicadas por Editorial Espasa. Su extensión permite leer el manifiesto en un volumen físico breve y conservarlo para posteriores consultas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro plantea una crítica a la resignación ante los problemas que afectan a los jóvenes y defiende la acción colectiva como respuesta. Trata cuestiones como el paro juvenil, la sobrecualificación, los salarios bajos y las dificultades para emanciparse y acceder a una vivienda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 96 páginas en un volumen breve, pensado para una lectura concentrada en papel. Es el formato disponible para consultar el manifiesto y volver a sus planteamientos sin recurrir a una edición digital.",
+      "evidencias": [
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memoria Sobre La Necesidad De Construir Una Carretera Desde Lérida A Seo De Urgel Y Puigcerdá... comparte con El momento es ahora: Un manifiesto contra la resignación (Espasa Ensayo) la autoría atribuida a Anónimo y el planteamiento de una necesidad de actuación. El primero trata una infraestructura concreta, mientras que el segundo formula una posición general contra la resignación desde el ensayo político.",
+      "texto": "Idealista*: 1 (Catálogo a ciegas) comparte la preocupación por el acceso a la vivienda y las dificultades de tener un hogar. La diferencia está en el enfoque: El momento es ahora amplía la cuestión a la precariedad juvenil, el empleo y la emancipación, mientras que Idealista* se concentra en el deseo de conseguir una vivienda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021291233"
+        "isbn-9788418690891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bc1c8186a855858",
+  "fuente_hash": "c2eb4992afd14fbc",
   "origen": "chatgpt-web"
 }

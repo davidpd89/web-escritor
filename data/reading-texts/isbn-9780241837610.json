@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual) está dirigida a lectores interesados en la historia de las civilizaciones antiguas. Su planteamiento enciclopédico y visual se diferencia del de una novela histórica, por lo que responde mejor a una búsqueda de consulta y conocimiento que a una lectura de ficción.",
+      "texto": "Está dirigido a lectores interesados en conocer la civilización griega mediante explicaciones históricas y recursos gráficos. Su amplitud temática encaja con quienes buscan comprender tanto las instituciones políticas como las costumbres cotidianas, antes que profundizar exclusivamente en una batalla o un personaje.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra estudia la evolución histórica de la civilización griega desde las culturas minoica y micénica hasta el periodo de dominio romano. Relaciona los acontecimientos políticos y militares con el pensamiento filosófico, las prácticas religiosas y la organización social. Emplea cartografía, fotografías arqueológicas y reconstrucciones digitales para contextualizar cada materia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual) se edita en tapa dura y contiene 320 páginas en castellano. La encuadernación rígida de DK permite mantener el volumen en una biblioteca de consulta y manejarlo como una obra de referencia histórica, también cuando se utiliza para estudiar.",
+      "texto": "La edición en tapa dura reúne 320 páginas y resulta adecuada para consultas recurrentes en casa. El soporte impreso permite examinar conjuntamente las explicaciones, los mapas y las reconstrucciones visuales, además de proteger el volumen durante su conservación en una biblioteca personal.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los aztecas (Civilizaciones antiguas para niños): La vida en la era de un gran imperio (Enciclopedia visual juvenil) comparte con este volumen de DK el enfoque enciclopédico y el interés por las civilizaciones antiguas. Se diferencia por su orientación infantil y juvenil, mientras que el volumen dedicado al mundo griego abarca cuestiones políticas, filosóficas y médicas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241839379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bdb2ba396ec5d8d",
+  "fuente_hash": "54e8da7298f55c9c",
   "origen": "chatgpt-web"
 }

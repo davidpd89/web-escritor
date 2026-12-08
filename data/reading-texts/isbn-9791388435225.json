@@ -4,25 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cacadoku (FUERA DE ESCENA) El sudoku nunca había sido tan estimulante, de Hugh Jassburn, se dirige a quienes buscan entretenimiento basado en el sudoku. Por su planteamiento de pasatiempo, no responde a la búsqueda de una novela con personajes y una trama narrativa continuada.",
+      "texto": "Cacadoku (FUERA DE ESCENA) El sudoku nunca había sido tan estimulante se dirige a adultos que disfrutan resolviendo sudokus y pasatiempos de dificultad variable. No es una lectura narrativa ni un libro de enigmas para seguir una historia: propone ejercicios independientes con números, letras, palabras e imágenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un cuaderno de pasatiempos centrado en sudokus y rompecabezas de distintos niveles. Combina ejercicios con números, letras, palabras e imágenes para resolver de manera independiente, en sesiones cortas o más prolongadas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cacadoku (FUERA DE ESCENA) El sudoku nunca había sido tan estimulante se publica en tapa blanda y reúne 128 páginas. El formato físico permite trabajar sobre las páginas directamente y llevar el libro para resolver sudokus en distintos momentos del día.",
+      "texto": "La tapa blanda reúne 128 páginas en un volumen físico que permite escribir y resolver los pasatiempos directamente sobre el papel. Su planteamiento de ejercicios independientes facilita retomarlo en distintos momentos sin seguir un orden narrativo.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), de Varios autores, comparte la propuesta de resolver retos mediante el razonamiento. La diferencia está en el tipo de actividad: Cacadoku trabaja con sudokus y rompecabezas, mientras que el otro título plantea casos que hay que descifrar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419982919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d8a52da36fb3254",
+  "fuente_hash": "a81eec20a21f3cf0",
   "origen": "chatgpt-web"
 }

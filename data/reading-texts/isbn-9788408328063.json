@@ -4,52 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta edición se dirige a lectores adultos interesados en la narrativa de Paulo Coelho y en libros relacionados con la espiritualidad. El estuche y los cantos tintados también pueden interesar a quienes coleccionan ediciones especiales. Encaja menos con quien busca un ensayo académico sobre religión o una edición de bolsillo sencilla.",
+      "texto": "Encaja con lectores interesados en novelas que relacionan la búsqueda de un propósito vital con la espiritualidad. Se aleja de las aventuras centradas exclusivamente en la acción, pues los obstáculos del protagonista sirven para explorar sus aspiraciones personales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de carácter simbólico en la que la búsqueda de riquezas adquiere un significado personal. El desplazamiento de Santiago hacia las pirámides permite abordar la relación entre los deseos, las dificultades y el conocimiento de uno mismo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta presentación de El Alquimista se distingue por el estuche y los cantos tintados anunciados en su título. Editorial Planeta la publica en tapa dura, con 200 páginas y dentro de Biblioteca Paulo Coelho. Estos elementos permiten diferenciarla de otras presentaciones de la misma obra, especialmente cuando se busca una edición física para conservar o regalar.",
+      "texto": "Editorial Planeta presenta esta edición especial de 200 páginas en tapa dura, con cantos tintados y estuche. Publicada el 11 de noviembre de 2026, incorpora elementos ornamentales que distinguen su presentación física.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación de este estuche de 200 páginas, con cantos tintados como rasgo distintivo. Su encuadernación rígida y los elementos especiales del conjunto favorecen su uso como ejemplar de colección o regalo. Es una edición pensada para quien da importancia al objeto físico además de a la lectura.",
+      "texto": "La tapa dura permite conservar el volumen de 200 páginas con sus cantos tintados protegidos por el estuche. Su presentación física tiene especial sentido para quienes buscan un ejemplar de colección o para regalar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Alquimista. Edición especial con cantos decorados (Colección Especial) es la comparación más directa, porque presenta la misma obra de Paulo Coelho con un acabado especial. El estuche añade una presentación diferenciada y anuncia cantos tintados. Maktub (Biblioteca Paulo Coelho) comparte autoría y colección, pero corresponde a otro título.",
+      "texto": "El Alquimista. Edición especial con cantos decorados (Colección Especial) contiene la misma obra de Paulo Coelho en otra presentación ornamental. La diferencia concreta de esta edición es que incorpora un estuche y cantos tintados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "edicion"
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408310488",
-        "isbn-9788408289814"
+        "isbn-9788408310488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9509e9d0e201f92e",
+  "fuente_hash": "ca1d797c0941aa28",
   "origen": "chatgpt-web"
 }

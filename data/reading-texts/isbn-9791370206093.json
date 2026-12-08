@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relatos de la dehesa: I Premio Maximiliano Jabugo de Relatos de la Dehesa (Naturaleza y Mundo Rural), de Almudena Villegas Becerril, se dirige a lectores interesados en relatos relacionados con el entorno rural y la naturaleza. Sus 216 páginas se sitúan en la narrativa contemporánea; no es la elección para quien busca específicamente una novela extensa de argumento único.",
+      "texto": "Encaja con lectores de narrativa breve interesados en las tradiciones rurales, la naturaleza y la memoria gastronómica familiar. No está orientado a quienes buscan una novela con una trama continua ni a quienes necesitan un recetario o un manual de ganadería.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una colección de narraciones breves vinculadas al paisaje de la dehesa y a sus costumbres. La convivencia entre generaciones, las tareas agrícolas y la cultura del jamón ibérico proporcionan una unidad temática a historias que alternan situaciones humorísticas y recuerdos familiares.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 216 páginas de Relatos de la dehesa: I Premio Maximiliano Jabugo de Relatos de la Dehesa (Naturaleza y Mundo Rural). El formato rígido favorece su conservación y presentación como regalo, mientras que la extensión permite tener reunidos los relatos en un solo volumen físico.",
+      "texto": "La edición en tapa dura reúne 216 páginas y ofrece una cubierta rígida adecuada para conservar el volumen o entregarlo como regalo. La estructura de relatos permite repartir la lectura en sesiones independientes y regresar posteriormente a historias concretas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia Universal de la Alimentación comparte autoría e interés por la dimensión cultural de los alimentos. En este volumen, Almudena Villegas Becerril figura al frente de una colección de relatos vinculados a la dehesa, frente al alcance histórico general que identifica el título de la otra obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370202132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e858d4a73d522ba",
+  "fuente_hash": "bb641674e9fecd2c",
   "origen": "chatgpt-web"
 }

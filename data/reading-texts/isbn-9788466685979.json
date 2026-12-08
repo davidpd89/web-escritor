@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las chicas de la fábrica (Grandes novelas) se dirige a lectores de novela histórica y narrativa contemporánea. Sus 480 páginas ofrecen una lectura de mayor extensión que una novela breve, por lo que encaja menos con quien busca terminar un libro en pocas sesiones.",
+      "texto": "Encaja con lectores de novela histórica interesados en la emancipación femenina, las diferencias de clase y las relaciones sentimentales. Se aleja de las historias centradas exclusivamente en el romance, pues el reconocimiento profesional y la independencia de sus protagonistas también condicionan el conflicto.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina conflictos sociales y sentimentales en el Londres de 1887. La posición de una trabajadora ascendida a capataz y la de una heredera empresarial permiten abordar la desigualdad desde perspectivas económicas distintas. La amistad y las ambiciones personales articulan la dimensión humana del relato histórico.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las chicas de la fábrica (Grandes novelas) está disponible en tapa blanda y Kindle. La edición física de Ediciones B reúne 480 páginas para leer o conservar en papel, mientras que Kindle permite llevar esa misma extensión en formato digital sin cargar con el volumen.",
+      "texto": "La tapa blanda permite disfrutar de sus 480 páginas en papel, con la posibilidad de marcar pasajes y conservar el ejemplar. Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra sin transportar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A bordo del Destino: 347 (HQN), de Maia Clark, comparte el protagonismo femenino y la presencia de aspiraciones sentimentales. Mientras ese título plantea un desplazamiento motivado por el amor, la novela de Naomi López concede especial importancia al trabajo industrial, la independencia económica y las barreras sociales.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc8cc8029ae3a7be",
+  "fuente_hash": "7b31642cdd7451d4",
   "origen": "chatgpt-web"
 }

@@ -3,50 +3,53 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la historia colonial, las identidades afroespañolas y las manifestaciones de disidencia. Su delimitación a los siglos XX y XXI lo sitúa en el terreno del estudio histórico, lejos de una introducción general a todas las etapas de la historia africana.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "Afroespañolidad examina las relaciones entre colonialismo y disidencia durante los siglos XX y XXI. Ana León-Távora y Rosalía Cornejo-Parriego sitúan la afroespañolidad como eje de un estudio histórico integrado en la Serie Biblioteca Hispanoafricana.",
+      "texto": "La obra examina las huellas del colonialismo en la construcción de la identidad española y en las representaciones culturales de la población afroespañola. También presta atención a las respuestas de escritores, artistas y activistas, combinando herramientas de análisis histórico, literario y artístico para estudiar sus formas de expresión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Verbum, S.l. contiene 316 páginas en castellano. El volumen físico permite consultar el estudio sobre colonialismos y disidencias y regresar a sus distintos periodos históricos sin depender de un dispositivo electrónico.",
+      "texto": "Quien prefiera trabajar con un ejemplar físico puede elegir la tapa blanda, que reúne las 316 páginas en un único volumen. Esta presentación permite conservar el libro y volver a consultar sus capítulos; es el formato disponible de la edición de Editorial Verbum, S.l.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "América en los márgenes de la libertad (Miscelánea), de Emilio Redondo Carrero, Carlos Moreno Amador y Amorina Villarreal Brasca, comparte el interés por las relaciones entre historia y libertad. Afroespañolidad delimita su análisis a los colonialismos y las disidencias de los siglos XX y XXI, mientras que la obra afín sitúa su objeto de estudio en América.",
+      "texto": "Aguas subterráneas en España y Portugal durante la segunda mitad del siglo XX (Sociedad y Ciencias Sociales) comparte el interés por los procesos históricos desarrollados durante el siglo XX, aunque centra su atención en la explotación de acuíferos y las políticas públicas. América en los márgenes de la libertad (Miscelánea) coincide en abordar cuestiones históricas y políticas, pero pone el foco en los distintos significados de la libertad.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491597582",
+        "isbn-9788497445436"
+      ]
+    },
+    {
+      "modulo": "para_quien",
+      "texto": "Afroespañolidad: Colonialismos y disidencias en los siglos XX y XXI: 1 (Serie Biblioteca Hispanoafricana), de Ana León-Távora y Rosalía Cornejo-Parriego, se dirige a lectores interesados en historia colonial, identidad española y estudios culturales. Su orientación académica y el análisis de cuestiones históricas y sociales lo sitúan lejos de la narrativa de ficción y de los manuales introductorios.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788497445436"
+        "sinopsis_editorial"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: copia 8 palabras seguidas de la sinopsis",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "be717df5ee031243",
+  "fuente_hash": "ed47ab70deee1fda",
   "origen": "chatgpt-web"
 }

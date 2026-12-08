@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Por negocios o por amor? - Del despacho al dormitorio: 587 (Ómnibus Deseo) se dirige a lectores de romance contemporáneo interesados en historias que relacionan el ámbito profesional con el sentimental. Jules Bennett firma una obra vinculada también a los relatos, por lo que se aparta de quienes buscan fantasía épica, ensayo o narrativa histórica.",
+      "texto": "Se dirige a lectores de romance adulto que disfrutan de las relaciones sentimentales condicionadas por el trabajo y las ambiciones profesionales. Encaja menos con quienes prefieren historias amorosas alejadas de las jerarquías laborales y los conflictos empresariales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen reúne dos historias románticas independientes en las que los sentimientos entran en conflicto con los intereses profesionales. Una desarrolla la tensión entre una secretaria y su jefe; la otra explora las posibilidades de recuperar una relación sacrificada por la carrera laboral.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra de Jules Bennett está disponible en tapa blanda y Kindle, dos opciones para leer este romance contemporáneo. La edición física de 320 páginas, publicada por Harlequin Ibérica, permite conservar el libro en papel o regalarlo. Kindle facilita llevar la lectura en el móvil o en un dispositivo compatible sin transportar el volumen impreso.",
+      "texto": "La tapa blanda reúne las dos historias en un volumen de 320 páginas, adecuado para quien desea conservarlas juntas en su biblioteca. La versión Kindle permite alternar ambas lecturas desde un dispositivo electrónico sin transportar el ejemplar físico.",
       "evidencias": [
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte con el volumen de Jules Bennett la reunión de historias sentimentales en un mismo libro. La diferencia está en el contexto: las celebraciones navideñas frente a las relaciones laborales y las decisiones profesionales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c03cecf878d3ec9",
+  "fuente_hash": "e2aaf42d0038649f",
   "origen": "chatgpt-web"
 }

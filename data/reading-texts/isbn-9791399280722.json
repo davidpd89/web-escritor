@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sobre la charlatanería de los eruditos (Grandes Clásicos) se orienta a lectores de ensayo y filosofía interesados en el conocimiento y su cuestionamiento. Por su enfoque ensayístico, se aparta de las lecturas que buscan una historia de ficción o una guía de ejercicios prácticos.",
+      "texto": "Se dirige a lectores interesados en la sátira intelectual, las imposturas académicas y el uso del lenguaje para aparentar conocimientos. Su estructura argumentativa encaja menos con quienes buscan una historia de ficción o una colección de chistes.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la distancia entre el conocimiento auténtico y las apariencias de sabiduría mediante dos disertaciones satíricas. La primera cuestiona la vanidad académica y el prestigio superficial; la segunda analiza las imposturas presentes en profesiones y disciplinas intelectuales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sobre la charlatanería de los eruditos (Grandes Clásicos) se presenta en tapa blanda, con 208 páginas en castellano. La edición de Editorial Funambulista permite leer el ensayo en papel y volver a sus pasajes sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 208 páginas en un volumen que puede transportarse y consultarse con facilidad. El soporte impreso permite subrayar argumentos y añadir anotaciones durante la lectura de las disertaciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Allegro ma non troppo: Leyes fundamentales de la estupidez humana (Divulgación) en el interés por cuestionar las limitaciones del comportamiento intelectual. Johann Burckhardt Mencke concentra su crítica en la vanidad de los eruditos, frente al planteamiento más general sobre la estupidez humana del otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408323761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a15b696b5c42151f",
+  "fuente_hash": "8fb9db59aacf91d4",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siete Shakespeares Núm. 02: 2 encaja con lectores adultos interesados en el manga histórico, los enigmas literarios y los relatos de personajes del pasado. Harold Sakuishi combina el contexto de William Shakespeare con el drama y elementos de misterio, por lo que se aleja de quienes buscan una historia contemporánea o una aventura juvenil.",
+      "texto": "Se dirige a lectores interesados en el misterio histórico, la literatura y las historias ambientadas en épocas de conflicto religioso. No es una biografía convencional de William Shakespeare, sino una narración de ficción que combina personajes históricos, elementos misteriosos y drama personal.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una reinterpretación narrativa de los enigmas relacionados con William Shakespeare, combinando misterio histórico y drama. La trama alterna una competición teatral con episodios del pasado, en los que aparecen los orígenes del escritor, la Reforma protestante y una experiencia que marca la vida de un muchacho.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,40 +22,26 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El volumen desarrolla una ficción histórica alrededor de William Shakespeare y su contexto religioso y cultural. La narración alterna el misterio relacionado con una muchacha que recita poemas y un episodio del pasado marcado por la Reforma protestante y una experiencia personal traumática.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 544 páginas en un único volumen físico, con una extensión considerable para una lectura ilustrada. Es el formato disponible de esta edición de Devir, en castellano, y permite conservar el tomo completo en la estantería.",
+      "texto": "La tapa blanda contiene 544 páginas, una extensión considerable para seguir el desarrollo de la historia y conservar el volumen como parte de una colección. Es el único formato disponible en esta edición de Devir.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial",
-        "idioma",
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Siete Shakespeares núm. 01: 1 es la comparación directa: comparte autor y universo narrativo con este segundo volumen de la serie. El nombre de la rosa (edición especial) (Best Seller | Ediciones Conmemorativas), de Umberto Eco, también permite acercarse a la ficción vinculada con la historia, aunque desde una obra distinta y sin el formato manga de Harold Sakuishi.",
+      "texto": "Siete Shakespeares núm. 01: 1 comparte autor, protagonista y planteamiento histórico con Siete Shakespeares Núm. 02: 2. Ambos forman parte del mismo universo narrativo dedicado a la figura de William Shakespeare; esta segunda entrega presenta episodios relacionados con sus orígenes y la Reforma protestante.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370520014",
-        "isbn-9788466387743"
+        "isbn-9791370520014"
       ]
     }
   ],

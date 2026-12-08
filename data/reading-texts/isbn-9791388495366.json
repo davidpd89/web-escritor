@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Afterimage slow motion, vol 2 está dirigido a lectores de narrativa gráfica interesados en una obra de JYANOME cuyo título identifica el n.º 2. Sus 192 páginas en castellano ofrecen lectura en formato cómic, por lo que no corresponde a quien busque un manual práctico de ilustración o una novela exclusivamente textual.",
+      "texto": "Afterimage slow motion, vol 2 encaja con lectores interesados en romances adolescentes entre chicos, relaciones de pareja y cambios asociados al final de la etapa escolar. No está dirigido a quien busque principalmente acción, fantasía o una trama de suspense: el núcleo está en los sentimientos de Jin y Giichi y en su futuro juntos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Afterimage slow motion, vol 2 desarrolla un romance BL sobre una pareja que intenta aprovechar el tiempo compartido antes de terminar el instituto. La graduación y la perspectiva de tomar caminos diferentes ponen a prueba su relación, mientras un viaje y una promesa marcan un avance en su historia. El tomo incorpora además la historia Aroma a olivo fragante BL.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Afterimage slow motion, vol 2 se publica en tapa blanda, con 192 páginas y texto en castellano. Esta presentación permite incorporar el ejemplar a una colección física de cómics y transportarlo con facilidad gracias a su encuadernación flexible.",
+      "texto": "La tapa blanda ofrece sus 192 páginas en un volumen físico de manga. Es la alternativa disponible para quien prefiera leer en papel, conservar el tomo junto a otras entregas de la colección o prestarlo una vez terminado.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ataque a los titanes 25 (Nuevo pvp) comparte con Afterimage slow motion, vol 2 el formato de narrativa gráfica y la identificación mediante un número de entrega, aunque sus autores son distintos. Atelier 05 OF Witch hat ED. Grimorio vol 5, de Kamome Shirahama, ofrece otra referencia de cómic numerado. Afterimage slow motion, vol 2 se diferencia por la autoría de JYANOME y por identificarse como el n.º 2.",
+      "texto": "Afterimage slow motion, vol 2 puede compararse con Atelier 05 OF Witch hat ED. Grimorio vol 5 por su formato manga, aunque sus historias siguen caminos distintos. El primero desarrolla un romance BL entre dos estudiantes que afrontan la graduación y los cambios en su relación; el segundo presenta una historia de fantasía y magia centrada en Coco y su maestro.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467978339",
         "isbn-9791388495229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d58a6fe0257cd14",
+  "fuente_hash": "93a8c12cc8b2ab65",
   "origen": "chatgpt-web"
 }

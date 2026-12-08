@@ -4,47 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al faro: Nueva traducción al español: 82 (Clásicos en español) se dirige a lectores adultos de narrativa clásica interesados en las relaciones familiares. Por su pertenencia a la narrativa literaria, no responde a la búsqueda de un manual práctico de crianza ni de una guía para familias.",
+      "texto": "Encaja con lectores de clásicos literarios interesados en las relaciones familiares y la percepción del tiempo. Quienes prefieran novelas centradas en aventuras o conflictos externos encontrarán aquí una lectura de carácter más introspectivo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Virginia Woolf plantea una novela de carácter reflexivo en la que la convivencia familiar sirve para explorar la memoria y la pérdida. Una actividad cotidiana, como visitar un faro, adquiere importancia por las expectativas que despierta entre los personajes.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por incorporar una nueva traducción al español, tal como anuncia su título. Publicada por Rosetta Edu dentro de la colección Clásicos en español, presenta 205 páginas encuadernadas en tapa blanda.",
+      "texto": "Esta edición de Rosetta Edu presenta una nueva traducción al castellano de la novela de Virginia Woolf. Consta de 205 páginas en tapa blanda y pertenece a la colección Clásicos en español.",
       "evidencias": [
         "titulo",
         "editorial",
+        "autores",
+        "idioma",
         "numero_paginas",
-        "edicion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite llevar las 205 páginas de esta traducción en una encuadernación flexible, adecuada para leer fuera de casa. La tapa dura ofrece una estructura más rígida para conservar el volumen y colocarlo en una biblioteca personal.",
+      "texto": "La tapa blanda de 205 páginas resulta manejable para alternar la lectura en casa con los desplazamientos. La tapa dura ofrece una cubierta más rígida para quienes desean conservar el ejemplar en una biblioteca personal o regalarlo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al Faro: 81 (NUEVA FONTANA) es otra edición de la misma obra de Virginia Woolf; la diferencia identificable es que Al faro: Nueva traducción al español: 82 (Clásicos en español) anuncia expresamente una nueva traducción. La señora Dalloway (edición especial limitada con cantos tintados) comparte autora, pero presenta una historia distinta, centrada en una jornada de la vida de Clarissa.",
+      "texto": "Al Faro: 81 (NUEVA FONTANA) permite comparar otra edición de la misma novela de Virginia Woolf con esta nueva traducción. Flush: Biografía de un perro (Contemporánea | Narrativa) comparte autoría, pero cambia el entorno familiar junto al mar por una historia centrada en un animal.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788416827770",
-        "isbn-9788491057031"
+        "isbn-9788466373579"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4d3ab4e10a7fdee",
+  "fuente_hash": "5a281a61fddae6d8",
   "origen": "chatgpt-web"
 }

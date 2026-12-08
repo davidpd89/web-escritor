@@ -4,25 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guaracha del Macho Camacho (Ed. conmemorativa) (Ediciones conmemorativas) se orienta a lectores de narrativa contemporánea interesados en una edición conmemorativa. Su clasificación también incluye cómic y novela gráfica, por lo que responde menos a una búsqueda centrada exclusivamente en fantasía o novela histórica.",
+      "texto": "Encaja con lectores interesados en la sátira social, la literatura caribeña y las posibilidades expresivas del lenguaje popular. Su estructura de voces entrecruzadas puede resultar menos afín a quienes prefieren una narración lineal o un humor basado exclusivamente en situaciones cómicas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura satírica de la sociedad puertorriqueña mediante escenas simultáneas y diferentes voces narrativas. Una canción popular conecta a los personajes, mientras sus experiencias reflejan las desigualdades sociales, la influencia de la publicidad y las contradicciones del consumo.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Se trata de una edición conmemorativa respaldada por la RAE y la ASALE, publicada en castellano. El volumen consta de 424 páginas y presenta la obra de Luis Rafael Sánchez en tapa dura.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "idioma",
+        "numero_paginas",
+        "autores",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de La guaracha del Macho Camacho (Ed. conmemorativa) (Ediciones conmemorativas) permite conservar sus 424 páginas en un volumen físico de carácter conmemorativo. Kindle ofrece una alternativa digital para leer sin cargar con el ejemplar impreso.",
+      "texto": "La tapa dura ofrece una presentación conmemorativa destinada a la conservación y la colección de clásicos literarios. Kindle permite llevar el equivalente a las 424 páginas impresas en un dispositivo y ajustar el tamaño de letra durante la lectura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "50 sombras de Luisi: 1 (Novela) comparte el ámbito de la narrativa humorística, aunque pertenece a otro autor. La particularidad de la obra de Luis Rafael Sánchez reside en utilizar el humor, la música popular y la experimentación verbal para examinar las contradicciones de una sociedad.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445019191",
+        "isbn-9788445022139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95c598b9bbd979bc",
+  "fuente_hash": "b8a62199899ae60d",
   "origen": "chatgpt-web"
 }

@@ -4,24 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Litoral: Málaga 1926-1929: 27 (Facsímiles de Revistas) se dirige a lectores interesados en la poesía, el ensayo y las publicaciones literarias de época. Su carácter de facsímil encaja con la consulta de materiales históricos y menos con quien busca una novela de ficción contemporánea.",
+      "texto": "El volumen encaja con lectores de poesía española interesados en la Generación del 27 y en las relaciones entre literatura y artes plásticas. Quienes busquen un poemario de autor único encontrarán, en cambio, una publicación colectiva con aportaciones de distintos escritores y artistas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición facsimilar recupera los nueve números correspondientes a las etapas malagueñas de la revista, publicadas en 1926-1927 y 1929. Editorial Renacimiento reúne este material en 392 páginas, acompañado de una introducción que contextualiza la publicación.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen permite estudiar la colaboración entre poetas y pintores en el entorno de la Generación del 27. El motivo marítimo domina la primera entrega de la revista, que posteriormente amplía sus intereses literarios y artísticos mediante nuevas colaboraciones.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Litoral: Málaga 1926-1929: 27 (Facsímiles de Revistas) está disponible en tapa blanda y reúne 392 páginas. Este formato permite consultar el volumen en papel y trasladarlo entre lugares de lectura, aunque requiere espacio físico para guardarlo y conservarlo.",
+      "texto": "La tapa blanda reúne en 392 páginas las reproducciones de los nueve números de la revista. El soporte impreso permite consultar la disposición gráfica de las publicaciones originales y comparar sus aportaciones literarias y pictóricas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor y dolor en el Cancionero de Petrarca: 269 (Los Cuatro Vientos), de Francisco Martínez Cuadrado, comparte con este volumen el interés por la tradición poética. La diferencia reside en el objeto de lectura: el primero se centra en los motivos amorosos y dolorosos de un cancionero, mientras que Litoral: Málaga 1926-1929: 27 (Facsímiles de Revistas) recupera una revista literaria colectiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387939700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3220e312bfd8e523",
+  "fuente_hash": "3ead35bf08618ffe",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oxymoron Brothers (Mascarón ficción), de FJ Batle, se dirige a lectores de narrativa contemporánea que buscan una obra extensa en castellano. Sus 834 páginas requieren más tiempo de lectura que una novela breve, por lo que encaja menos con quienes prefieren libros cortos o cómics.",
+      "texto": "Se dirige a lectores interesados en las novelas sobre inconformismo social, experimentación tecnológica y dilemas éticos. Se aleja de la narrativa realista centrada exclusivamente en conflictos cotidianos o familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina narrativa contemporánea con situaciones extraordinarias provocadas mediante recursos científicos y artísticos. El conflicto gira alrededor de los límites morales de quienes pretenden transformar la sociedad sin contar con el consentimiento de las personas afectadas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oxymoron Brothers (Mascarón ficción) puede leerse en tapa blanda o en Kindle. La edición impresa de Mascarón de Proa reúne 834 páginas en un volumen físico, mientras que Kindle permite llevar la obra en un dispositivo compatible sin transportar un libro de esa extensión.",
+      "texto": "La edición en tapa blanda reúne 834 páginas en un volumen físico que permite incorporar marcadores y anotaciones. El formato Kindle permite distribuir la lectura en sesiones y transportar el texto completo sin cargar con el ejemplar impreso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Oxymoron Brothers (Mascarón ficción) comparte el ámbito de la narrativa contemporánea con (A)típicas y 13 Elefantes Rosados. La primera es una novela de FJ Batle centrada en la transformación social mediante intervenciones científicas y artísticas, mientras que (A)típicas cuenta con autoría compartida y 13 Elefantes Rosados pertenece a Gaba Agudo Adriani.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9789801883333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a5c07349aeb03a8",
+  "fuente_hash": "31814605b5c19baa",
   "origen": "chatgpt-web"
 }

@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores interesados en resolver un asesinato dentro de una historia planteada alrededor de 25 días. La combinación de investigación y aventura se aleja de las lecturas centradas exclusivamente en relaciones cotidianas o conflictos sin componente criminal.",
+      "texto": "Encaja con lectores jóvenes aficionados a las investigaciones criminales que disfrutan resolviendo acertijos por su cuenta. Resulta menos adecuado para quienes prefieren una novela policiaca convencional, sin interrupciones destinadas a la participación del lector.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el misterio navideño de ambiente acogedor con una investigación interactiva distribuida en veinticinco capítulos. Los cincuenta enigmas convierten la deducción en parte de la experiencia, mientras que la amnesia del protagonista añade una incógnita personal al asesinato.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 224 páginas y presenta una historia articulada alrededor de un plazo de 25 días para resolver un asesinato. Su extensión permite abordar el libro en varias sesiones de lectura, y la encuadernación flexible facilita transportarlo.",
+      "texto": "La tapa blanda permite manejar sus 224 páginas durante las sesiones de resolución de enigmas. El soporte físico facilita volver a capítulos anteriores, consultar pistas y realizar anotaciones junto a los acertijos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mentalista: 1 (Crimen y misterio), de Camilla Läckberg y Henrik Fexeus, comparte el interés por la ficción criminal. La particularidad de la obra de Richard Wolfrik Galland reside en su estructura de calendario navideño y en los acertijos que debe resolver el propio lector.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408268284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76f0ebcf576b6437",
+  "fuente_hash": "50878b484f337838",
   "origen": "chatgpt-web"
 }

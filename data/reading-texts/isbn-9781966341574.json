@@ -4,28 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una tarde de junio: La tragedia de la Puerta 12 se dirige a lectores interesados en acontecimientos trágicos tratados desde la historia y la no ficción. El libro de Pablo Lisotto tiene 192 páginas y se aleja de quienes buscan una novela de entretenimiento sin un suceso histórico como eje.",
+      "texto": "Se orienta a lectores interesados en la reconstrucción histórica de acontecimientos trágicos y sus consecuencias posteriores. La presencia de referencias a las víctimas mortales lo distancia de las lecturas recreativas centradas exclusivamente en el entretenimiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Superfan contiene un prólogo firmado por Ezequiel Fernández Moores, una relación de víctimas mortales y referencias bibliográficas. Sus 192 páginas combinan la exposición cronológica de los acontecimientos con materiales de consulta.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la tragedia desde una perspectiva cronológica que distingue los antecedentes, el acontecimiento y sus consecuencias. La organización por décadas de parte del contenido amplía el marco temporal más allá del episodio central.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una tarde de junio: La tragedia de la Puerta 12 está editado en tapa blanda y consta de 192 páginas. La edición de Superfan en castellano permite leer en papel un volumen de extensión moderada sobre el acontecimiento que identifica su título.",
+      "texto": "La edición en tapa blanda tiene 192 páginas y reúne el desarrollo histórico con sus materiales documentales. El ejemplar físico facilita volver a las referencias bibliográficas y consultar apartados concretos durante la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 366 historias del fútbol mundial que deberías conocer (Divulgación) el interés por recuperar acontecimientos del pasado. Frente a la variedad de episodios del libro de Alfredo Relaño, Pablo Lisotto centra su investigación en una tragedia concreta, sus antecedentes y sus consecuencias posteriores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467076899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64bb6cda664ac269",
+  "fuente_hash": "8ca3abe84e77c520",
   "origen": "chatgpt-web"
 }

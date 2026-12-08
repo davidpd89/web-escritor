@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La joven del corazón de nieve (Minotauro Ilustrados) se dirige a lectores interesados en fantasía y en publicaciones de extensión breve. La obra de Loputyn tiene 64 páginas en castellano y encaja menos con quienes buscan novelas fantásticas extensas, de varios centenares de páginas.",
+      "texto": "Encaja con lectores juveniles y adultos que disfrutan de las leyendas tradicionales con componentes fantásticos y sentimentales. Sus 64 páginas y su atención al amor y la soledad responden a gustos distintos de los de quienes prefieren extensas sagas de aventuras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una narración fantástica breve de raíz folclórica japonesa, centrada en los sentimientos y la naturaleza transitoria de la belleza. La nieve funciona como elemento ambiental y temático dentro de una historia que vincula el primer amor con la soledad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La joven del corazón de nieve (Minotauro Ilustrados) ofrece tapa dura y Kindle. La edición física de Minotauro reúne 64 páginas en una encuadernación rígida, apropiada para conservar el volumen o regalarlo; Kindle permite leerlo en una pantalla sin transportar el libro impreso.",
+      "texto": "La tapa dura ofrece un volumen de 64 páginas perteneciente a Minotauro Ilustrados, adecuado como objeto de colección o regalo. Kindle permite acceder a esta narración breve desde dispositivos electrónicos sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A una traición de perdernos (SIREN FANTASY) el marco de la literatura fantástica y el interés por los vínculos personales. La diferencia temática está en la reinterpretación de una leyenda japonesa que realiza Loputyn, frente al conflicto de traición anunciado por el título de Lidia Castillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9e6f5c3c2a1ddca",
+  "fuente_hash": "b0e70a0c85d58ee9",
   "origen": "chatgpt-web"
 }

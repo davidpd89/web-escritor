@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788410176225",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en el periodismo, los medios de comunicación y su transformación tecnológica. Su enfoque sectorial lo diferencia de los manuales generales de inteligencia artificial y de las obras centradas exclusivamente en gestión empresarial.",
+      "texto": "Se dirige a periodistas, estudiantes de comunicación y lectores interesados en las consecuencias de la inteligencia artificial generativa sobre los medios informativos. Encaja menos con quien busca aprender programación o profundizar exclusivamente en el funcionamiento técnico de estas herramientas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura reflexiva sobre la transformación tecnológica del periodismo desde la perspectiva de la responsabilidad profesional. Contrasta las posibilidades de automatizar tareas de investigación y planificación con la necesidad de mantener el criterio humano en la comprobación de noticias y las decisiones editoriales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 170 páginas en castellano y pertenece al catálogo de Comunicación Social Ediciones y Publicaciones. El soporte impreso permite consultar los conceptos relacionados con la evolución del periodismo y revisar apartados concretos.",
+      "texto": "La edición en tapa blanda tiene 170 páginas y aborda la transformación del periodismo mediante la inteligencia artificial. El soporte impreso permite subrayar argumentos, incorporar anotaciones y recuperar pasajes concretos durante debates académicos o profesionales.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa, de María José Rivas, el interés por los cambios tecnológicos dentro de las organizaciones. La diferencia reside en su ámbito de aplicación: este libro se concentra en los medios informativos y concede especial atención a la ética periodística y la supervisión humana.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "751315bfd44ceb5f",
+  "fuente_hash": "8578b343375e9dc4",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estados alterados (CON-PULSIÓN), de Horacio Quiroga, se dirige a quienes buscan lecturas de misterio en castellano. Sus 136 páginas ofrecen una extensión relativamente breve; por su clasificación temática, se aleja de las lecturas centradas en el romance o el humor.",
+      "texto": "Se dirige a lectores adultos de terror psicológico interesados en los límites de la conciencia y la percepción. Las experiencias de intoxicación, sufrimiento y pérdida de autonomía pueden resultar incómodas para quienes buscan relatos de evasión ligera.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una colección de cuentos de terror centrados en la alteración de la conciencia. El conflicto nace de la incapacidad de los personajes para controlar sus percepciones y reacciones físicas ante las drogas, las enfermedades o las experiencias traumáticas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estados alterados (CON-PULSIÓN) está disponible en tapa blanda y Kindle. La edición impresa de Yonki Books SL reúne 136 páginas y permite conservar el ejemplar físico; Kindle ofrece una alternativa digital para leer en dispositivos compatibles sin transportar el libro en papel.",
+      "texto": "La edición en tapa blanda reúne 136 páginas en un volumen manejable para leer por sesiones. Kindle permite alternar los cuentos con otras lecturas y retomarlos desde el móvil o un lector electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía del miedo comparte con Estados alterados (CON-PULSIÓN) el formato de colección de cuentos y la presencia de situaciones perturbadoras. Mientras aquella antología explora la irrupción de lo macabro en la vida cotidiana, Horacio Quiroga concentra estos relatos en las alteraciones de la percepción y la voluntad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7581ec40798e8539",
+  "fuente_hash": "a7a68d49a70e895c",
   "origen": "chatgpt-web"
 }

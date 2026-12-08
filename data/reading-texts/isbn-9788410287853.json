@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yojimbot - 3: Nieve de acero se dirige a lectores juveniles interesados en el cómic y la novela gráfica. Sus 152 páginas presentan una propuesta distinta de la narrativa juvenil escrita únicamente en prosa, por lo que encaja menos con quienes buscan ese tipo de lectura.",
+      "texto": "Encaja con lectores juveniles de cómics que buscan aventuras con robots, enfrentamientos y situaciones de supervivencia. Las heridas graves y las amenazas físicas forman parte del conflicto, por lo que se aleja de las historietas centradas en el humor cotidiano.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una aventura gráfica de ciencia ficción en la que predominan la supervivencia y los enfrentamientos contra adversarios tecnológicamente modificados. El título lo identifica como el n.º 3 y la historia recupera las consecuencias de los combates anteriores.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yojimbot - 3: Nieve de acero está disponible en tapa dura, con 152 páginas en castellano. Esta encuadernación permite conservar el volumen en una estantería y consultarlo de nuevo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa dura reúne 152 páginas de narrativa gráfica. La encuadernación rígida protege el volumen durante su almacenamiento y las consultas repetidas, tanto para releer las secuencias de acción como para conservarlo en una colección.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yojimbot - 3: Nieve de acero comparte el terreno de las aventuras gráficas con Beyond Mars. Aventuras en el conturon de asteroides y Burton & Cyb (Cómic Gold). La obra de Sylvain Repos sitúa su conflicto en una isla, con enfrentamientos entre robots y un cíborg, frente al escenario espacial que identifica el título de Beyond Mars.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387995287",
+        "isbn-9791370520144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9638fd4cee53032",
+  "fuente_hash": "46c0968483216023",
   "origen": "chatgpt-web"
 }

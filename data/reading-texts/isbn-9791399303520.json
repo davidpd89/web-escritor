@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las aventuras que mezclan ciencia, historia, misterio y viajes temporales. También incorpora actividades de estimulación lectora; no está planteado como una obra de divulgación científica independiente ni como una novela histórica convencional.",
+      "texto": "Encaja con lectores juveniles interesados en los misterios históricos, los viajes temporales y las aventuras en equipo. Quienes prefieran una lectura exclusivamente recreativa deben tener en cuenta que también incorpora actividades de estimulación lectora y contenidos científicos.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una aventura juvenil de ciencia ficción construida alrededor de la alteración del pasado y sus consecuencias tecnológicas. La trama combina personajes que protegen el curso de la historia, figuras históricas y actividades de estimulación lectora.",
+      "texto": "Es el inicio de una serie juvenil que utiliza los viajes temporales para combinar ficción y divulgación científica. El conflicto plantea las consecuencias de alterar acontecimientos históricos, mientras que las actividades de estimulación lectora añaden una dimensión educativa a la aventura.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,21 +20,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 248 páginas en un volumen físico, con una encuadernación pensada para conservarlo entre las lecturas juveniles. Es la edición disponible para quien prefiera leer en papel y tener el ejemplar en su biblioteca.",
+      "texto": "La edición en tapa dura reúne 248 páginas de aventura juvenil y actividades de estimulación lectora. La rigidez de las cubiertas favorece la conservación del ejemplar durante las consultas repetidas, la lectura compartida y su uso como material educativo.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Rompemitos y las piedras fantasma comparte con esta obra la combinación de ciencia y aventura, además de las actividades de estimulación lectora. La diferencia está en el planteamiento: aquel sigue a una familia de divulgadores que desmonta mitos, mientras que El Archivo del Tiempo. Misión de alto voltaje incorpora viajes temporales y una misión relacionada con la historia.",
+      "texto": "Los Rompemitos y las piedras fantasma comparte con este libro la autoría de Laura Díaz y María Choza, la divulgación científica y las actividades de estimulación lectora. La diferencia está en el planteamiento narrativo: una familia desmonta mitos mediante la ciencia en el primero, mientras que esta aventura explora las consecuencias de modificar el pasado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399303513"
@@ -43,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca6c95da25cf028d",
+  "fuente_hash": "64e95f8d94f857d0",
   "origen": "chatgpt-web"
 }

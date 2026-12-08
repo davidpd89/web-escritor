@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El anillo y la máscara (Narrativas históricas), de José Luis González García, encaja con lectores de novela histórica que buscan una narración de 264 páginas. Por su clasificación literaria, se orienta a quienes prefieren ficción ambientada en la historia antes que un ensayo histórico o un manual de consulta.",
+      "texto": "Encaja con lectores interesados en la vida cultural de la antigua Roma y su relación con el poder político. Se aleja de las novelas históricas centradas exclusivamente en campañas militares al conceder protagonismo a los actores, las representaciones teatrales y las rivalidades sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela histórica ambientada en el siglo I a. C., con el teatro romano como espacio de conflicto. Combina la lucha por la supervivencia de un joven intérprete con las consecuencias políticas del contrabando y la persecución de los partidarios de Sertorio.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para El anillo y la máscara (Narrativas históricas), de José Luis González García. Sus 264 páginas se presentan en una encuadernación rígida, que facilita conservar el ejemplar en una biblioteca y utilizarlo como regalo. La edición pertenece al sello Editora y Distribuidora Hispano Americana, S.a.",
+      "texto": "La edición en tapa dura contiene 264 páginas. La cubierta rígida ofrece protección para conservar el volumen en una biblioteca personal y su extensión permite abordar la novela mediante sesiones de lectura repartidas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) por su ambientación en el pasado y las situaciones de supervivencia. La diferencia está en el medio narrativo y el escenario: una novela sobre el teatro romano frente a un cómic sobre un naufragio.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10c7ab978b23a501",
+  "fuente_hash": "7e27c134c098254b",
   "origen": "chatgpt-web"
 }

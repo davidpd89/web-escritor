@@ -4,52 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela romántica contemporánea de extensión considerable. Sus 576 páginas y su identificación como parte de Quererte la distinguen de las novelas autoconclusivas breves.",
+      "texto": "Encaja con lectores de comedia romántica que disfrutan de las rivalidades profesionales y las relaciones nacidas de una colaboración obligada. Quienes busquen aventuras fantásticas encontrarán aquí una historia sentimental ambientada en el sector editorial, aunque uno de sus protagonistas escriba fantasía.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La comedia romántica parte del enfrentamiento creativo entre un novelista y una profesional de la edición. Las discrepancias sobre cómo escribir una historia de amor y la necesidad de terminar juntos el manuscrito sostienen el conflicto sentimental.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Grijalbo publica Yo también no es te quiero (Quererte 1) (edición especial limitada) (Ficción) en tapa dura, con 576 páginas en castellano. El título identifica esta versión como edición especial limitada y como la entrega número 1 de Quererte.",
+      "texto": "Grijalbo publicó esta edición especial limitada de la novela de Violeta Reed el 29 de octubre de 2026, en castellano y con 576 páginas. La encuadernación en tapa dura aporta rigidez a un volumen de considerable extensión, una característica relevante para quienes desean conservarlo o regalarlo. El título identifica la obra como el n.º 1 de Quererte, lo que permite localizar el comienzo de la serie entre sus distintas ediciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Grijalbo reúne las 576 páginas de esta edición especial limitada en un volumen físico. Es una opción para conservar la novela en papel, colocarla en una colección de Quererte o entregarla como regalo.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar o regalar esta edición limitada. Sus 576 páginas hacen que resulte menos manejable durante los desplazamientos que un volumen de menor extensión.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Quizá sí quiero (Quererte 2) (Best Seller | Ficción), de Violeta Reed, comparte autora y pertenece a Quererte, aunque su título la identifica como la segunda entrega. Pack Quererte (Contiene: Yo también no es te quiero | Quizá sí quiero) (Best Seller | Ficción), también de Violeta Reed, reúne ambas novelas, frente a esta edición especial limitada de la primera.",
+      "texto": "Los finales perfectos no existen comparte con esta novela la autoría de Violeta Reed y las referencias a las convenciones de la comedia romántica. Mientras Ben Sharp cuestiona los desenlaces perfectos, esta historia centra el conflicto en las discrepancias entre un escritor y una profesional de la edición.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466381666",
-        "isbn-9788466380096",
-        "isbn-9788466381215"
+        "isbn-9788425371745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c571f8f7089f41ab",
+  "fuente_hash": "21c86c94b7d3884b",
   "origen": "chatgpt-web"
 }

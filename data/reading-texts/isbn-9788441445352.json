@@ -4,38 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la Guerra Civil Española que prefieren estudiar los acontecimientos mediante recursos visuales. Los datos, mapas e imágenes permiten abordar el tema desde distintas formas de representación histórica. Encaja menos con quien busca una novela ambientada en el conflicto o una narración centrada en personajes ficticios.",
+      "texto": "Se dirige a lectores interesados en comprender la Guerra Civil española mediante información visual y datos históricos. Su atención a los movimientos militares, los recursos disponibles y la intervención extranjera encaja menos con quienes buscan una narración centrada en experiencias personales.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda la Guerra Civil Española desde una perspectiva histórica apoyada en infografías, datos, mapas e imágenes. Su planteamiento visual permite relacionar la información histórica con representaciones gráficas. Pertenece a la colección Crónicas de la historia y se sitúa en el ámbito del siglo XX.",
-      "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque combina historia militar, política y cultura material mediante infografías. Las representaciones cartográficas y cronológicas ayudan a relacionar las operaciones bélicas con los efectivos y medios de cada contendiente. También dedica espacio a la indumentaria militar, los distintivos y la propaganda política.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas dedicadas a explicar la Guerra Civil Española mediante información gráfica. El papel permite consultar mapas e infografías mientras se avanza por el contenido histórico. Es una opción física para quienes prefieren examinar imágenes y datos directamente en las páginas.",
+      "texto": "La edición en tapa blanda reúne 192 páginas concebidas para la consulta visual. El soporte impreso permite alternar entre mapas, cronologías y esquemas durante la lectura, además de volver sobre determinadas operaciones militares sin seguir necesariamente el orden de las páginas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guerras sin recuerdo. Conflictos olvidados entre 1939 y 1945 (Crónicas de la historia) comparte con La Guerra Civil en infografías: La Historia de la Guerra Civil Española, Explicada a Través de Sus Datos, Mapas E Imágenes (Crónicas de la historia) la colección y la participación de Miguel del Rey. El primero trata conflictos olvidados entre 1939 y 1945; el segundo se concentra en la Guerra Civil Española mediante mapas, imágenes y datos.",
+      "texto": "Comparte autoría e interés por la historia militar con Guerras sin recuerdo. Conflictos olvidados entre 1939 y 1945 (Crónicas de la historia). Mientras este último aborda conflictos de aquel periodo, la obra de Miguel del Rey concentra su atención en la Guerra Civil española y utiliza recursos gráficos para explicar su desarrollo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788441444980"
@@ -44,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fb6a4a7e682f47f",
+  "fuente_hash": "f1318de4ee162d15",
   "origen": "chatgpt-web"
 }

@@ -1,28 +1,49 @@
 {
   "id": "isbn-9791388377112",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el derecho ambiental, la criminología azul y la protección de los ecosistemas marinos. Su tratamiento jurídico de las praderas mediterráneas de Posidonia oceanica lo diferencia de las guías de naturaleza y de las obras generales sobre vida submarina.",
+      "texto": "Está orientado a profesionales del derecho, la criminología y las ciencias ambientales que trabajan con daños sobre ecosistemas marinos. Su tratamiento de la normativa y la acreditación pericial lo diferencia de los libros divulgativos sobre naturaleza marina destinados al público general.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura técnica sobre la consideración jurídica y criminológica del deterioro de los ecosistemas marinos. Utiliza las praderas de Posidonia oceanica para relacionar las actividades humanas perjudiciales con la responsabilidad penal, los procedimientos probatorios y las medidas de recuperación ambiental.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y subrayar las 176 páginas de la edición física publicada por Aula Magna Proyecto Clave Mcgraw Hill. La versión Kindle ofrece el mismo título en formato de lectura digital, una alternativa para llevarlo en un dispositivo compatible y consultarlo sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda ofrece 176 páginas que pueden anotarse durante el estudio de cuestiones jurídicas y ambientales. Kindle permite realizar búsquedas de términos dentro del texto y consultar el contenido desde dispositivos compatibles, una función útil para localizar referencias normativas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Abogacía Internacional: Nuevos horizontes de una profesión global la atención a cuestiones jurídicas de alcance profesional. Mientras ese título se ocupa de la abogacía desde una perspectiva internacional, Esteban Morelle Hungría concentra su análisis en la protección penal y ecológica de los ecosistemas marinos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "085c0edd4f3c5416",
+  "fuente_hash": "fced03aade264850",
   "origen": "chatgpt-web"
 }

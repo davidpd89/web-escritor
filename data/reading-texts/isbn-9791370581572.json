@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel premiere.el asombroso spiderman de zeb wells 06.lengua muerta segunda parte encaja con lectores de cómics que siguen las entregas de Spiderman. El título lo identifica como el n.º 06 y señala una segunda parte, de modo que resulta menos apropiado para quien busca comenzar una historia desde su primera entrega.",
+      "texto": "Encaja con aficionados a los cómics de superhéroes interesados en resolver conflictos planteados en entregas anteriores. Resulta menos adecuado para quienes buscan una historia independiente sin conexiones con otros números de la colección.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura combina aventuras de superhéroes con la resolución de una incógnita sobre el pasado de Peter. El volumen reúne los números 24-26 de The Amazing Spider-Man junto con publicaciones complementarias, por lo que amplía la trama más allá de la serie regular.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Marvel premiere.el asombroso spiderman de zeb wells 06.lengua muerta segunda parte se publica en tapa blanda de tipo bunko, con 176 páginas en castellano. Este formato permite leer y conservar el ejemplar físico dentro de una colección de cómics de Panini Marvel.",
+      "texto": "La edición en tapa blanda reúne 176 páginas en un volumen manejable para continuar la colección. Su encuadernación facilita el transporte y permite leer las distintas entregas recopiladas sin recurrir a ejemplares separados.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marvel premiere.el asombroso spiderman de zeb wells 06.lengua muerta segunda parte y #drcl midnight children, vol.7 comparten su condición de cómics con numeración en el título. El primero identifica a Spiderman y reúne a autores como Takeshi Miyazawa y Zeb Wells, mientras el segundo está firmado por Sakamoto Shin'ichi y pertenece a otra colección.",
+      "texto": "Comparte con *** the legend OF zelda perfect edition Box (Sin derecho a devolu el interés por las aventuras protagonizadas por personajes de franquicias conocidas. Mientras el manga de Akira Himekawa adapta un universo procedente de los videojuegos, este volumen desarrolla conflictos pendientes de una colección de superhéroes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388495007"
+        "isbn-9788467980028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b71885b0c6fba0b6",
+  "fuente_hash": "c30b90ac73d58f83",
   "origen": "chatgpt-web"
 }

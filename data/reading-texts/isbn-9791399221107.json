@@ -4,26 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuento de Navidad: 46 (Pequeños Placeres) encaja con lectores de clásicos literarios que buscan una obra vinculada a la Navidad y al género narrativo. Su clasificación también incluye terror, por lo que no responde exclusivamente a la búsqueda de una lectura navideña de tono festivo.",
+      "texto": "Se dirige a lectores interesados en los clásicos literarios y en los relatos navideños con elementos sobrenaturales. La presencia de fantasmas y el conflicto moral de un protagonista avaro forman parte de su planteamiento, por lo que no responde al perfil de quien busca una historia navideña exclusivamente costumbrista.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura combina una ambientación victoriana con elementos fantásticos y un conflicto centrado en la conducta de su protagonista. La aparición de varios fantasmas introduce una dimensión sobrenatural en la historia de Ebenezer Scrooge, mientras la víspera de Navidad enmarca su confrontación con las consecuencias de sus actos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuento de Navidad: 46 (Pequeños Placeres) está disponible en tapa blanda, en una edición de 176 páginas de Ediciones Invisibles. Su extensión permite leerlo en varias sesiones y el soporte físico facilita conservar esta versión concreta de la obra de Charles Dickens.",
+      "texto": "La tapa blanda presenta el relato en un volumen físico de 176 páginas, con un tamaño de lectura manejable para quienes prefieren los libros impresos. Es el único formato disponible de esta edición de Ediciones Invisibles, publicada en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canción de Navidad (Clasicos), de Charles Dickens, comparte autoría y título de la obra, al igual que Un cuento de Navidad, del mismo escritor. Cuentos de Navidad: Edición especial con cantos tintados (Alianza Clásicos) se distingue por identificar expresamente una edición especial con cantos tintados, mientras esta ficha corresponde a Cuento de Navidad: 46 (Pequeños Placeres).",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388398025",
+        "isbn-9791370093457",
+        "isbn-9791388577000",
+        "isbn-9788408292074",
+        "isbn-9791370313258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48c7346f02a8adae",
+  "fuente_hash": "b69646279f95c7cf",
   "origen": "chatgpt-web"
 }

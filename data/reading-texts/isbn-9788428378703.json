@@ -1,42 +1,47 @@
 {
   "id": "isbn-9788428378703",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1786 Competencia digital para la práctica docente (Servicios Socioculturales y a la Comunidad) se orienta a lectores interesados en la dimensión digital del trabajo docente. Su temática se distingue de la programación didáctica general y de la acción tutorial, por lo que encaja menos con quienes buscan exclusivamente esas materias.",
+      "texto": "Encaja con docentes y profesionales de la formación interesados en incorporar herramientas digitales a sus clases. Su finalidad educativa lo distingue de los libros de informática general destinados al uso doméstico de la tecnología.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se articula alrededor del Certificado de Competencia SSC_B_1786, correspondiente a una formación de 30 horas. Relaciona el uso educativo de la tecnología con la accesibilidad, la evaluación del alumnado y el tratamiento responsable de contenidos e información digital.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 1786 Competencia digital para la práctica docente (Servicios Socioculturales y a la Comunidad) tiene 234 páginas. Ediciones Paraninfo la publica en castellano, en un volumen físico que permite realizar anotaciones y consultar sus contenidos sobre competencia digital docente sin depender de una pantalla.",
+      "texto": "Sus 234 páginas se presentan en tapa blanda. La edición física permite consultar los contenidos sobre tecnología educativa junto al ordenador y marcar apartados relacionados con las tareas docentes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1786 Competencia digital para la práctica docente (Servicios Socioculturales y a la Comunidad) comparte autora, Mónica Suárez Martínez, con 1784 Procesos para impartir acciones formativas (Servicios Socioculturales y a la Comunidad). La diferencia reside en el objeto de estudio: competencia digital docente frente a procesos de impartición. También se relaciona con 1706 Gestión de materiales, medios y recursos didácticos (Servicios Socioculturales y a la Comunidad), cuyo título sitúa el foco en los recursos utilizados para enseñar.",
+      "texto": "Tiene en común con 1784 Procesos para impartir acciones formativas (Servicios Socioculturales y a la Comunidad) la autoría de Mónica Suárez Martínez y la preparación de competencias docentes. Se diferencian en su especialización: el primero aborda la impartición de clases y este manual se centra en el componente tecnológico de la enseñanza.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788428378680",
         "isbn-9788428378697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "214706733fb11d59",
+  "fuente_hash": "d4253d3d79a27df2",
   "origen": "chatgpt-web"
 }

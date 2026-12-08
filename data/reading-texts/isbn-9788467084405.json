@@ -4,27 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chicas del barrio, las (Novela), de Tania Juste, se dirige a lectores de novela histórica que buscan una narración de cierta extensión. Sus 480 páginas responden a una lectura prolongada; no encaja con quien prefiera un relato breve o un libro de divulgación histórica sin estructura novelística.",
+      "texto": "Chicas del barrio, las (Novela) se dirige a lectores adultos interesados en las sagas familiares y en la historia social de la España del siglo XX. La trama combina cambios históricos, relaciones entre hermanas y experiencias de barrio; no está planteada como una novela centrada exclusivamente en aventuras o en una trama romántica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Chicas del barrio, las (Novela) plantea una saga familiar ambientada entre Valencia y Barcelona, con cinco hermanas como protagonistas. La vida de los Molina en el barrio de Sants transcurre durante la República, la guerra y la posguerra, mientras las hijas afrontan relaciones afectivas, celebraciones populares y cambios en sus aspiraciones personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Booket permite leer las 480 páginas de Chicas del barrio, las (Novela) en papel y conservar el ejemplar físico. Kindle facilita llevar esa misma obra en formato digital, especialmente cuando se quiere evitar transportar un libro de esta extensión.",
+      "texto": "La tapa blanda ofrece las 480 páginas de Chicas del barrio, las (Novela) en una edición física de Booket. Kindle permite acceder a la misma obra en formato digital, una alternativa para leerla en dispositivos electrónicos sin transportar el volumen impreso.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A bordo del Destino: 347 (HQN), de Maia Clark, comparte con la novela de Tania Juste la presencia de relaciones familiares y afectivas en la vida de sus protagonistas. Se diferencian en el contexto: Chicas del barrio, las (Novela) sigue a cinco hermanas durante los acontecimientos históricos de la España del siglo XX, mientras Maia Clark sitúa su historia en Nueva York y desarrolla una relación amorosa mantenida en secreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a89755ec35c9f6ed",
+  "fuente_hash": "4df2a024de7953a2",
   "origen": "chatgpt-web"
 }

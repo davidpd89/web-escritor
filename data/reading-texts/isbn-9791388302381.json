@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El procés (Teatro Éride), de Gabriel Albendea, se orienta a lectores interesados en el teatro y las obras vinculadas a las artes escénicas. Sus 104 páginas ofrecen una extensión relativamente breve dentro de la edición impresa, mientras que su identificación teatral lo diferencia de las novelas y los manuales de dibujo.",
+      "texto": "Encaja con lectores de teatro político que disfrutan de la sátira y de las alusiones a personajes públicos reconocibles. Su tratamiento sarcástico de los acontecimientos se distancia de una exposición histórica neutral o de una novela convencional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una tragicomedia en verso sobre el intento de independencia de Cataluña, abordado desde una perspectiva satírica. Los personajes remiten a figuras políticas reales mediante nombres alterados, mientras que la música forma parte del planteamiento escénico de la obra.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El procés (Teatro Éride) está editado en tapa blanda por Éride Ediciones y tiene 104 páginas. Su extensión permite manejar el volumen en papel durante la lectura o la consulta de pasajes, sin necesitar un dispositivo electrónico. Es una edición en castellano publicada dentro de la línea Teatro Éride.",
+      "texto": "Con 104 páginas en tapa blanda, la obra presenta una extensión reducida para la lectura individual. El soporte impreso también permite marcar los versos y las intervenciones de los personajes durante una lectura dramatizada.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El procés (Teatro Éride) puede compararse con Ahorcados, de Miguel Ávila Cabezas, dentro de una selección de lecturas vinculadas al arte y el diseño. La diferencia identificable está en la presentación: Gabriel Albendea firma una obra cuyo título señala su pertenencia a Teatro Éride, mientras que Ahorcados aparece bajo un título independiente. Para quien busca específicamente teatro, esa identificación distingue la primera obra.",
+      "texto": "Comparte con Adolescentes. Antología de obras breves teatrales el formato dramático. Frente a la recopilación de piezas de Varios autores, Gabriel Albendea presenta una tragicomedia en verso centrada en un conflicto político concreto.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399276725"
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d501cda09a725abc",
+  "fuente_hash": "2edf82f105dffdb6",
   "origen": "chatgpt-web"
 }

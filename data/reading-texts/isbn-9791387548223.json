@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791387548223",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cántico del hermano Sol y otros escritos: 102 (Fragmentos) se dirige a lectores interesados en los escritos de Francisco de Asís y en textos de carácter ensayístico. El volumen reúne 110 páginas en castellano. No corresponde a una búsqueda centrada en ficción contemporánea de aventuras o en manuales de aplicación práctica.",
+      "texto": "Se dirige a lectores interesados en la espiritualidad cristiana y en las formas de vida alejadas de la riqueza material. Encaja menos con quienes buscan una narración de aventuras o un estudio científico sobre la naturaleza.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de carácter espiritual centrada en el pensamiento de Francisco de Asís. La pobreza entendida como forma de libertad y el vínculo fraternal con la naturaleza permiten abordar sus escritos desde inquietudes religiosas y medioambientales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 110 páginas en castellano. Su extensión permite distribuir la lectura en sesiones breves y volver sobre determinados pasajes sin manejar un volumen demasiado extenso.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cántico del hermano Sol y otros escritos: 102 (Fragmentos) cuenta con una edición en tapa blanda de 110 páginas, publicada por Fragmenta Editorial, SL. Su extensión permite abordar el volumen en sesiones breves y consultar los escritos en papel. El formato físico facilita conservar el ejemplar y regresar a fragmentos concretos durante la lectura.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Asalto evangélico. Una religión al servicio del poder: 6 (A fondo) el interés por las manifestaciones del cristianismo. Mientras Alejandro Pérez Polo aborda la relación entre religión y poder, Francisco de Asís centra sus escritos en la renuncia material y la experiencia espiritual.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788446059202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c834e30111fc6132",
+  "fuente_hash": "b16ca4967aa10a5b",
   "origen": "chatgpt-web"
 }

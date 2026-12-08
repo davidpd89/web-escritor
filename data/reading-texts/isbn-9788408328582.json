@@ -4,45 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una corte de alas y ruina: Edición limitada a precio especial (Colección Especial) se dirige a lectores de fantasía con elementos románticos y de aventura. La combinación de fantasía y romantasy la diferencia del romance contemporáneo sin componentes fantásticos. Sus 672 páginas corresponden a una lectura extensa.",
+      "texto": "Encaja con lectores de fantasía romántica que disfrutan de las intrigas políticas, las alianzas inciertas y los enfrentamientos mágicos. Se aleja de las preferencias de quienes buscan una historia sentimental sin conflictos bélicos o una novela independiente.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina fantasía romántica, intrigas políticas y estrategia militar, con especial atención a los pactos entre poderes enfrentados. Feyre recurre al espionaje y busca aliados mientras intenta controlar sus capacidades mágicas. Es la tercera parte de la saga Una corte de rosas y espinas, con un conflicto que amplía el alcance de las amenazas personales hasta una guerra territorial.",
+      "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta presentación de Una corte de alas y ruina: Edición limitada a precio especial (Colección Especial) pertenece a una colección especial de Booket y está encuadernada en tapa dura. Se publicó el 11 de noviembre de 2026, en castellano, con 672 páginas. El título la identifica expresamente como una edición limitada.",
+      "texto": "Booket publica esta edición limitada en castellano, con encuadernación en tapa dura y 672 páginas. Está identificada como Colección Especial y su fecha de publicación es el 11 de noviembre de 2026.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
-        "fecha_publicacion",
         "idioma",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 672 páginas de esta obra de Sarah J. Maas en un ejemplar de encuadernación rígida. Es una presentación orientada a la conservación en estantería y al regalo, especialmente por su identificación como edición limitada de una colección especial. La extensión y el peso propios de un volumen de estas características favorecen la lectura apoyada.",
+      "texto": "La tapa dura proporciona una cubierta rígida para proteger un volumen de 672 páginas durante su lectura y conservación. Su extensión y encuadernación favorecen el uso doméstico o como ejemplar de colección frente al transporte cotidiano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "titulo",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casa de cielo y aliento (Ciudad Medialuna 2) comparte la autoría de Sarah J. Maas y el ámbito de la fantasía, pero su título lo identifica como el n.º 2 de otra saga. Casa de llama y sombra (Ciudad Medialuna 3) también pertenece a esa línea y el título lo identifica como el n.º 3, mientras que Una corte de alas y ruina: Edición limitada a precio especial (Colección Especial) se presenta aquí como una edición especial de otra obra.",
+      "texto": "Casa de cielo y aliento (Ciudad Medialuna 2) y Casa de llama y sombra (Ciudad Medialuna 3) (Best Seller | Ficción) comparten autora y pertenecen también a una saga. La diferencia está en la continuidad narrativa: esta novela corresponde a Una corte de rosas y espinas, mientras que las otras pertenecen a Ciudad Medialuna.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "titulo",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466396080",
@@ -52,6 +55,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fac50d68d903c40d",
+  "fuente_hash": "ef989ea016936294",
   "origen": "chatgpt-web"
 }

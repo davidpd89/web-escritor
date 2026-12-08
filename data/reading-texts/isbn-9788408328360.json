@@ -4,50 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emperador de Roma: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos interesados en la historia romana y el poder imperial. Por su temática y extensión de 592 páginas, encaja menos con quienes buscan una introducción histórica breve o una novela de ficción.",
+      "texto": "Se dirige a lectores interesados en la historia romana y en los mecanismos que permiten ejercer el poder político. Su atención al funcionamiento de la corte y a la vida privada de los gobernantes lo distancia de una lectura centrada exclusivamente en campañas militares.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Emperador de Roma: Edición limitada a precio especial (Colección Especial) identifica expresamente esta publicación como una edición limitada de la Colección Especial. Booket la presenta en tapa dura, en castellano, con 592 páginas y fecha de publicación del 11 de noviembre de 2026.",
+      "texto": "Booket publica una edición limitada perteneciente a la Colección Especial, con encuadernación en tapa dura. Sus 592 páginas reúnen en castellano el estudio de Mary Beard sobre los gobernantes imperiales y su entorno.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "idioma",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El estudio examina la autoridad imperial desde sus dimensiones política, doméstica y social. Mary Beard analiza tanto las atribuciones de los gobernantes como la influencia de quienes los rodeaban, desde familiares y miembros de la corte hasta personas que solicitaban su intervención.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Emperador de Roma: Edición limitada a precio especial (Colección Especial) se ofrece en tapa dura, con 592 páginas. Esta encuadernación permite conservar el volumen como libro de consulta y lectura prolongada, aunque su extensión supone manejar un ejemplar físico considerable.",
+      "texto": "La tapa dura proporciona una encuadernación apropiada para conservar y consultar un volumen histórico de 592 páginas. Su extensión favorece un uso doméstico, con lecturas repartidas en distintas sesiones y posibilidad de regresar a cuestiones concretas del estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Clásicos Sin Filtros: El Impacto del Mundo Antiguo / Talking Classics: The Shock of the Old comparte autoría con Emperador de Roma: Edición limitada a precio especial (Colección Especial), de Mary Beard. Mientras el primero aborda el impacto del mundo antiguo desde una perspectiva amplia, el segundo concentra su atención en la figura imperial romana.",
+      "texto": "Comparte con Mujeres y poder: Un manifiesto, también de Mary Beard, el interés por las relaciones de autoridad. El presente volumen estudia el gobierno imperial y su entorno social, mientras que el manifiesto concentra su reflexión en la relación de las mujeres con el ejercicio del poder.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786076393055"
+        "isbn-9788491999645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "516f8b0a15a20c41",
+  "fuente_hash": "5e98e8cc9307b03a",
   "origen": "chatgpt-web"
 }

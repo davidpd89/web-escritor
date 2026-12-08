@@ -1,35 +1,38 @@
 {
   "id": "isbn-9788419722263",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El enigma de Navidad está dirigido a lectores que buscan misterio en una obra vinculada a la Navidad. Por su clasificación como misterio y thriller, se aparta de los libros navideños centrados únicamente en celebraciones o tradiciones.",
+      "texto": "Encaja con quienes disfrutan de los misterios clásicos, los grupos de sospechosos y las investigaciones desarrolladas en espacios delimitados. La ambientación navideña de 1943 sirve de escenario para un asesinato, por lo que se distancia de las lecturas festivas centradas en la convivencia familiar o el romance.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de misterio que transforma una actividad recreativa de investigación criminal en un caso auténtico. El hotel concentra las sospechas, mientras que las desapariciones y las presiones militares introducen incertidumbre en la resolución del crimen. La ambientación bélica añade conflictos ajenos al propio asesinato.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El enigma de Navidad se ofrece en tapa blanda y Kindle, con una edición física de 208 páginas en castellano. La tapa blanda permite leerlo y conservarlo en papel, mientras que Kindle facilita llevar la obra en un dispositivo de lectura compatible.",
+      "texto": "La edición en tapa blanda reúne 208 páginas en un volumen manejable para las vacaciones navideñas. Kindle facilita la lectura durante desplazamientos y permite buscar nombres de personajes o recuperar pasajes anteriores para contrastar posibles pistas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigma de Navidad y 25 días hasta Navidad coinciden en combinar una referencia navideña con el misterio o el thriller. El primero es una obra de Nicola Upson publicada en tapa blanda, mientras que el segundo, de Per Jacobsen, se presenta como un thriller de adviento, con una referencia temporal más marcada.",
+      "texto": "Coincide con 25 días hasta Navidad, de Per Jacobsen, en combinar el suspense con el calendario festivo. El enigma de Navidad concentra su investigación en un hotel durante la Nochebuena de 1943, mientras que la obra de Per Jacobsen se presenta bajo el planteamiento de un thriller de adviento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffe22a2b77a41017",
+  "fuente_hash": "fa960ebeca5a2f4e",
   "origen": "chatgpt-web"
 }

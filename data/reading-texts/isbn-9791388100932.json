@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de cómic juvenil y ciencia ficción interesados en Boba Fett y el universo Star Wars. Sus 128 páginas pertenecen a un tomo de cómic de Varios autores, no a una novela convencional escrita únicamente en prosa. Encaja con quien busca una lectura gráfica centrada en este personaje.",
+      "texto": "Star Wars Boba Fett: Blanco, negro y rojo (Star Wars: Cómics Tomo Marvel) encaja con lectores juveniles interesados en la ciencia ficción, los cazarrecompensas y las historias de acción espacial. Su planteamiento se dirige a quienes disfrutan de enfrentamientos, persecuciones y misiones peligrosas, no a quienes buscan una narración centrada en la vida cotidiana o el romance.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Star Wars Boba Fett: Blanco, negro y rojo (Star Wars: Cómics Tomo Marvel) reúne varias historias de ciencia ficción protagonizadas por un cazarrecompensas. Sus tramas combinan encargos peligrosos, cuentas pendientes y persecuciones de adversarios, con una estética monocromática marcada por el rojo. El volumen recopila cuatro entregas publicadas en 2024.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Star Wars Boba Fett: Blanco, negro y rojo (Star Wars: Cómics Tomo Marvel) está disponible en tapa dura y Kindle. La tapa dura reúne sus 128 páginas en un volumen físico para conservar o regalar; Kindle permite llevar la lectura en un dispositivo compatible sin transportar el libro. Ambas opciones corresponden al mismo título de Varios autores.",
+      "texto": "La tapa dura reúne sus 128 páginas en un volumen físico resistente, apropiado para conservar una edición de cómic en la estantería. Kindle ofrece una alternativa digital para leer las historias desde una pantalla sin transportar el ejemplar.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars Darth Vader nº 08: 8 (Star Wars: Cómics Tomo Marvel) comparte el universo de Star Wars y el formato de cómic con Star Wars Boba Fett: Blanco, negro y rojo (Star Wars: Cómics Tomo Marvel). La diferencia está en el protagonista: este volumen sigue las misiones y enfrentamientos de Boba Fett, mientras que el otro se centra en Darth Vader.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411613095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dac65c8ad4d93ef0",
+  "fuente_hash": "52c9262693adc373",
   "origen": "chatgpt-web"
 }

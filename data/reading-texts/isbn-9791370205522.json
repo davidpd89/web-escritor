@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Largo das Almas: Premio Jaén de Novela 2026, de Diego Doncel, se orienta a quienes leen narrativa contemporánea en castellano. Con 216 páginas, se sitúa entre las novelas de extensión moderada y queda fuera de las preferencias de quienes buscan específicamente fantasía o libros de no ficción.",
+      "texto": "Encaja con lectores interesados en novelas donde la investigación de un pasado oculto permite explorar la memoria, la culpa y las consecuencias personales de una dictadura. Aunque incorpora espionaje y desapariciones, su dimensión amorosa y moral la distancia de las historias centradas exclusivamente en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina una investigación personal con una historia amorosa marcada por la represión política. El manuscrito que recibe el narrador y las contradicciones entre los testimonios convierten la reconstrucción del pasado en el motor del relato, donde averiguar la verdad importa tanto como comprender la responsabilidad de quienes la ocultaron.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Largo das Almas: Premio Jaén de Novela 2026 contiene 216 páginas y está publicada por Almuzara. Permite leer la novela en papel, transportarla y conservarla como ejemplar físico; la cubierta flexible facilita su manejo durante la lectura.",
+      "texto": "La edición en tapa blanda contiene 216 páginas y permite abordar la novela sin el volumen adicional de una cubierta rígida. El ejemplar físico facilita volver a las confidencias, los testimonios y los detalles del manuscrito conforme aparecen nuevas interpretaciones de los acontecimientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa, Largo das Almas: Premio Jaén de Novela 2026 puede compararse con 1+1 Clásicos POP por el contraste entre sus propuestas de autoría. Diego Doncel desarrolla una investigación novelesca individual sobre la memoria portuguesa, mientras que 1+1 Clásicos POP reúne la participación de varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8eec80a821c0dbc7",
+  "fuente_hash": "39d7001f88dfc471",
   "origen": "chatgpt-web"
 }

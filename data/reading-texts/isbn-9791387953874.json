@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valiant Beyond: Relatos de Shadowman vol. 2 se dirige a lectores de cómic y novela gráfica que buscan una entrega identificada como parte de una serie. El título la presenta como el volumen 2, mientras que sus 80 páginas pueden quedarse cortas para quien prefiera obras gráficas extensas.",
+      "texto": "Encaja con lectores de cómic que buscan historias donde el terror sobrenatural convive con la persecución de criminales. Resulta menos afín a quienes prefieren una fantasía sin amenazas violentas o una trama completamente independiente, puesto que recupera acontecimientos de la entrega anterior.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Valiant Beyond: Relatos de Shadowman vol. 2 combina una amenaza criminal con elementos fantásticos y sobrenaturales. El conflicto sitúa a Shadowman frente a un asesino cuya actividad afecta tanto a Nueva Orleans como al Lado Muerto, ampliando el peligro más allá del entorno urbano convencional.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Valiant Beyond: Relatos de Shadowman vol. 2 es en tapa blanda y reúne 80 páginas en castellano. Su cubierta flexible facilita llevar el cómic en una bolsa y guardarlo junto a otros volúmenes; la extensión permite distinguirlo de recopilaciones gráficas de mayor tamaño.",
+      "texto": "La tapa blanda contiene 80 páginas, una extensión reducida que permite abordar esta entrega en pocas sesiones. Su encuadernación flexible ocupa poco espacio y facilita conservar el volumen junto a las demás entregas de la colección sin recurrir a una edición física más voluminosa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "After God 7 (Shônen) comparte con Valiant Beyond: Relatos de Shadowman vol. 2 la presencia de amenazas que ponen en peligro a los habitantes de una ciudad. La obra de Sumi Eno desarrolla la supervivencia humana en un escenario apocalíptico, mientras que Shadowman afronta una amenaza criminal que alcanza también un ámbito sobrenatural.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9fd79c860dc360e",
+  "fuente_hash": "cd64828db8116583",
   "origen": "chatgpt-web"
 }

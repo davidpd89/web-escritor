@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Verborrea: 78 (Libros robados), de Pablo Remón, se dirige a lectores interesados en la narrativa contemporánea y en publicaciones relacionadas con el arte y el diseño. También figura entre las lecturas juveniles, aunque su clasificación temática lo aleja de quienes buscan exclusivamente fantasía o aventuras.",
+      "texto": "Se dirige a lectores de teatro interesados en los conflictos familiares, la contracultura musical y las transformaciones sociales posteriores al franquismo. Encaja menos con quienes prefieren relatos cronológicos donde los recuerdos y los hechos ofrecen una versión inequívoca del pasado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra adopta una estructura inspirada en las dos caras de un casete y combina testimonios que pueden contradecirse. La oralidad, la música punk y la incertidumbre sobre lo sucedido sirven para examinar cómo se construyen los mitos familiares y colectivos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Verborrea: 78 (Libros robados) se publica en tapa blanda, con 108 páginas en castellano. Esta edición de Ediciones la Uña Rota permite llevar el volumen en papel sin el peso habitual de una obra extensa y conservarlo junto a otros títulos de la colección.",
+      "texto": "La tapa blanda presenta el texto en un volumen de 108 páginas. Su extensión facilita tanto la lectura individual como la consulta de fragmentos durante una lectura compartida o un trabajo de análisis teatral.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Adolescentes. Antología de obras breves teatrales por su pertenencia al ámbito dramático. Frente a la reunión de piezas breves de Varios autores, Pablo Remón desarrolla una ficción articulada alrededor de la memoria familiar, la música punk y la reconstrucción del pasado.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6e08eee48501f4e",
+  "fuente_hash": "aada29a378adf62d",
   "origen": "chatgpt-web"
 }

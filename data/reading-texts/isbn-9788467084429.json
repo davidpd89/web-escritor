@@ -4,53 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Después de medianoche. Trece historias para no dormir: Prólogo de Stephen King (Espasa Narrativa) se dirige a lectores adultos de relatos de terror y misterio. La recopilación de trece historias permite una lectura por piezas, aunque sus temas inquietantes la alejan de quienes buscan narraciones infantiles o de tono ligero.",
+      "texto": "Está dirigido a lectores de terror psicológico que disfrutan de la incertidumbre, las atmósferas amenazantes y los conflictos emocionales. Su estructura de relatos encaja menos con quienes buscan una única trama extensa o prefieren historias de miedo centradas exclusivamente en la acción.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne trece relatos en los que el miedo surge de la tensión psicológica y de la percepción de amenazas difíciles de interpretar. La colección incluye Los pájaros y No mires ahora, dentro de una propuesta narrativa vinculada al terror gótico y al suspense.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Después de medianoche. Trece historias para no dormir: Prólogo de Stephen King (Espasa Narrativa) incluye un prólogo de Stephen King y trece historias de Daphne Du Maurier. Editorial Espasa la publica en tapa dura, con 648 páginas en castellano y fecha del 11 de noviembre de 2026.",
+      "texto": "Editorial Espasa reúne trece relatos de Daphne Du Maurier en una edición en castellano de 648 páginas. Publicada en tapa dura el 11 de noviembre de 2026, incorpora un prólogo escrito por Stephen King.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "numero_paginas",
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
         "idioma",
+        "numero_paginas",
+        "edicion",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 648 páginas de esta colección de relatos en un volumen físico pensado para conservarse y consultarse. Kindle permite llevar las trece historias en un lector electrónico o dispositivo compatible, sin cargar con el ejemplar impreso.",
+      "texto": "La tapa dura permite conservar los trece relatos y su prólogo en un único volumen físico de 648 páginas. Kindle facilita leer cada historia por separado durante desplazamientos o sesiones nocturnas, sin cargar con el peso del ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas), de Edgar Allan Poe, comparte el formato de recopilación y la temática inquietante, aunque reúne textos de otro autor. Rebeca (Penguin Clásicos | Góticos), de Daphne Du Maurier, mantiene la misma autoría y el vínculo con lo gótico, pero se presenta como una obra individual frente a las trece historias de Después de medianoche. Trece historias para no dormir: Prólogo de Stephen King (Espasa Narrativa).",
+      "texto": "Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas), de Edgar Allan Poe, comparte la estructura de trece relatos y el interés por el suspense. Mientras aquella recopilación incorpora lo sobrenatural como elemento temático, la de Daphne Du Maurier pone especial atención en la vulnerabilidad emocional y la amenaza psicológica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491058014",
         "isbn-9788491058458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1d9d136ac2674a3",
+  "fuente_hash": "6a8c564baef4dba2",
   "origen": "chatgpt-web"
 }

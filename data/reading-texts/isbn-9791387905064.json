@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Última Navidad en Madrid (Novela) está dirigida a quienes buscan terror y misterio en una lectura vinculada a la Navidad y a Madrid. No responde a la expectativa de una historia navideña centrada únicamente en celebraciones familiares o romance; sus géneros apuntan hacia el suspense.",
+      "texto": "Se dirige a lectores de suspense psicológico interesados en las versiones contradictorias de un crimen y la posible intervención de fuerzas sobrenaturales. Encaja menos con quienes buscan una investigación policial convencional o prefieren evitar historias sobre posesiones demoníacas y deterioro psicológico.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un thriller psicológico con componentes judiciales y sobrenaturales. El diario del acusado funciona como pieza central para interpretar los acontecimientos y valorar su responsabilidad en un asesinato. La tensión nace de la incertidumbre entre una experiencia inexplicable y una posible estrategia de defensa.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Última Navidad en Madrid (Novela) tiene 408 páginas en su edición de tapa blanda de Roca Editorial, una opción para quienes prefieren leer en papel. La versión Kindle permite llevar esa extensión en formato digital y continuar la lectura desde un dispositivo compatible.",
+      "texto": "Las 408 páginas en tapa blanda permiten volver físicamente a los pasajes relacionados con el diario y el juicio. La edición Kindle facilita transportar la novela, buscar referencias dentro del texto y ajustar la presentación de la lectura en pantalla.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Última Navidad en Madrid (Novela), de J. K. Franko, comparte la ambientación navideña y el suspense con 25 días hasta Navidad, de Per Jacobsen, presentado como thriller de adviento. La diferencia está en que el primero incorpora también el terror y sitúa Madrid en su título, mientras que el segundo destaca su estructura vinculada al adviento.",
+      "texto": "Comparte con 25 días hasta Navidad la combinación de suspense y ambientación navideña. El libro de Per Jacobsen plantea un thriller de adviento, mientras que el de J. K. Franko articula su misterio alrededor de un asesinato, un proceso judicial y la posibilidad de una posesión demoníaca.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427055063"
@@ -36,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "726f3758e24d511d",
+  "fuente_hash": "ea8f0e11dcdb49be",
   "origen": "chatgpt-web"
 }

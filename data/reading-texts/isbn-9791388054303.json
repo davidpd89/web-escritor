@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obra completa III. Cuaderno blanco: Poemas (2009-2016) (Biblioteca de Clásicos Contemporaneos) se dirige a lectores adultos interesados en la poesía y en reunir la obra de Eduardo Chirinos. Sus 558 páginas y su identificación como tercer volumen de una obra completa lo alejan de quienes buscan una antología breve o narrativa en prosa.",
+      "texto": "Se dirige a lectores adultos de poesía interesados en una escritura reflexiva que relaciona la experiencia autobiográfica con la creación literaria. También puede atraer a quienes buscan conexiones entre poesía, pensamiento religioso y artes plásticas; no está planteado como una introducción breve a la poesía ni como una selección de poemas independientes de distintas autorías.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Este volumen propone una lectura poética de carácter reflexivo, centrada en la escritura y en la propia labor del poeta. Los poemas incorporan elementos autobiográficos y establecen relaciones con los Evangelios y las artes plásticas, por lo que la experiencia de lectura combina creación literaria y reflexión intelectual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Obra completa III. Cuaderno blanco: Poemas (2009-2016) (Biblioteca de Clásicos Contemporaneos) se presenta en tapa dura, con 558 páginas. Esta encuadernación resulta apropiada para conservar el volumen en una biblioteca personal y volver a consultar los poemas reunidos.",
+      "texto": "La tapa dura reúne 558 páginas en un volumen físico de poesía completa correspondiente a los poemas de 2009-2016. Es la edición disponible para quienes prefieren conservar un libro extenso y consultar sus textos en papel.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte el formato poético y se presenta como otra propuesta de lectura en verso, aunque su título apunta a una selección de poemas y no a un volumen de obra completa. 12 sones para 12 poetas introduce además una dimensión musical y reúne referencias a distintas voces poéticas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84f28c7afd17be9e",
+  "fuente_hash": "c67fb7dbcc22af99",
   "origen": "chatgpt-web"
 }

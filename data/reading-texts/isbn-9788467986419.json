@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788467986419",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de cómic histórico interesados en las figuras reales del Oeste norteamericano y en las mujeres que desafiaron las normas de su época. Su atención a la independencia personal y la construcción de una reputación pública lo distingue de las aventuras centradas exclusivamente en pistoleros y duelos.",
+      "texto": "La verdadera historia del Far west. Calamity Jane: 1 está dirigida a lectores adultos interesados en biografías históricas y cómics ambientados en el Oeste norteamericano. Se centra en una figura real y en su relación con las convenciones sociales de su época, por lo que no es una aventura de ficción protagonizada por personajes inventados.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Combina narrativa gráfica histórica y retrato biográfico de Martha Jane Canary. El interés reside en la distancia entre sus experiencias reales y la imagen legendaria que ella misma contribuyó a construir, dentro de una sociedad que cuestionaba su independencia.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El cómic aborda la vida de Martha Jane Canary, conocida como Calamity Jane, y la construcción de su propia leyenda en el Oeste norteamericano. Trata cuestiones como la independencia femenina, el rechazo de las convenciones sociales y la ayuda a personas desfavorecidas y enfermas, mostrando también las distintas ocupaciones que desempeñó.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 56 páginas en castellano forman un volumen de tapa dura que puede leerse en pocas sesiones. La cubierta rígida protege el interior durante las relecturas y facilita su conservación como parte de una colección de cómics históricos.",
+      "texto": "La edición en tapa dura contiene 56 páginas en castellano y presenta la biografía en un volumen físico compacto. Es el formato disponible de Norma Editorial, adecuado para quien prefiera conservar el cómic en papel y consultar su contenido sin depender de un dispositivo digital.",
       "evidencias": [
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "formato_edicion",
         "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La verdadera historia del Far west: Fort alamo: 1 comparte la temática del Oeste norteamericano y la participación de AMEUR en la autoría. La diferencia está en el referente histórico de cada título: este volumen aborda la trayectoria personal de una mujer, mientras que el otro toma Fort alamo como asunto central.",
+      "texto": "La verdadera historia del Far west: Fort alamo: 1 comparte con este volumen el marco histórico del Oeste norteamericano y el formato de cómic. La diferencia está en el enfoque: La verdadera historia del Far west. Calamity Jane: 1 reconstruye la trayectoria de una mujer real, mientras que el otro título se centra en Fort Alamo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467985566"
@@ -45,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "635c0b21843ddb2f",
+  "fuente_hash": "51ac0f37f79734b0",
   "origen": "chatgpt-web"
 }

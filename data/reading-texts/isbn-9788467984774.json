@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The seven deadly sins 02 (Nuevo pvp): 2 encaja con lectores de cómic que quieren reunir las primeras entregas de la colección de Nakaba Suzuki. El título lo identifica como el n.º 2, así que quien busque empezar exactamente por el primer volumen tendrá que elegir otra entrega.",
+      "texto": "Encaja con lectores juveniles interesados en las aventuras de fantasía donde los personajes perseguidos pueden convertirse en defensores de un reino. Se aleja de las preferencias de quienes buscan historias realistas o narrativa exclusivamente en prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura gráfica construida alrededor de la reputación de unos antiguos rebeldes. El conflicto contrapone la persecución emprendida por los Caballeros Sagrados y la confianza que una joven deposita en aquellos a quienes el reino considera enemigos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The seven deadly sins 02 (Nuevo pvp): 2 se edita en tapa blanda, con una extensión de 192 páginas. Su publicación en castellano por Norma Editorial permite incorporarlo a una biblioteca física de cómics sin recurrir a un volumen de gran tamaño.",
+      "texto": "La tapa blanda contiene 192 páginas en castellano y conserva la presentación gráfica de la obra en papel. Su encuadernación flexible permite transportarla durante desplazamientos e incorporarla a una colección física de cómics.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The seven deadly sins 29 (Nuevo pvp) comparte colección y autor, Nakaba Suzuki, con The seven deadly sins 02 (Nuevo pvp): 2. Four knights OF the apocalypse 21 también es obra de Nakaba Suzuki, pero pertenece a otra colección; el contraste permite distinguir entre seguir distintos números de una misma serie y elegir otro título del autor.",
+      "texto": "Comparte autoría con The seven deadly sins 20 (Nuevo pvp) y el conflicto fantástico relacionado con el dominio de un territorio. Mientras este volumen gira alrededor de la búsqueda de antiguos rebeldes, el otro presenta una amenaza de conquista encabezada por los Diez Mandamientos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467983487",
-        "isbn-9788467984842"
+        "isbn-9788467984811"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc4552c3550345d8",
+  "fuente_hash": "46873e60f17bc88a",
   "origen": "chatgpt-web"
 }

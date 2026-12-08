@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dc finest. wonder woman: la leyenda de wonder woman está dirigido a lectores de cómics centrados en Wonder Woman y a quienes buscan volúmenes extensos de una misma colección. Sus 640 páginas y su formato de historieta lo alejan de las lecturas breves y de las novelas escritas únicamente en prosa.",
+      "texto": "Dc finest. wonder woman: la leyenda de wonder woman está dirigido a lectores de cómic de superhéroes interesados en las aventuras de personajes del universo DC. Su planteamiento reúne distintas entregas protagonizadas por Wonder Woman y material complementario, por lo que se orienta a quien busca historias de continuidad superheroica y no una novela convencional.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La recopilación reúne distintas etapas de las aventuras de Wonder Woman dentro del universo de DC. Incluye los números 306-329 de Wonder Woman, además de tres publicaciones complementarias y cuatro entregas de The Legend of Wonder Woman, con trabajos de Kurt Busiek, Gerry Conway, Eduardo Barreto, Don Heck y Mark Beachum.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Dc finest. wonder woman: la leyenda de wonder woman consta de 640 páginas en tapa blanda de tipo bunko. Es un volumen físico de considerable extensión, adecuado para conservar en una biblioteca de cómics y consultar sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda concentra 640 páginas en una edición Bunko de Panini DC. Su extensión permite reunir en un solo volumen numerosos episodios y materiales complementarios de Wonder Woman, en lugar de adquirir cada entrega por separado.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marvel essentials 49: doctor muerte. señor de latveria comparte con Dc finest. wonder woman: la leyenda de wonder woman su pertenencia al cómic de personajes identificados en el título y la participación de Kurt Busiek. Mientras el primero se centra en Doctor Muerte, el segundo se presenta alrededor de Wonder Woman y reúne también trabajos de Gerry Conway, Eduardo Barreto, Don Heck y Mark Beachum.",
+      "texto": "«Marvel essentials 49: doctor muerte. señor de latveria» es otra recopilación de cómic superheroico, en este caso vinculada al universo Marvel. Dc finest. wonder woman: la leyenda de wonder woman se centra en las aventuras de Wonder Woman y reúne material de distintas publicaciones de DC, mientras que el volumen de Doctor Muerte se articula alrededor de ese personaje.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo",
         "categorias"
       ],
@@ -39,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c086f81863a93beb",
+  "fuente_hash": "ac3b9f1e892ce86f",
   "origen": "chatgpt-web"
 }

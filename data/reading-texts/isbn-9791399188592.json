@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mecanópolis: Cuentos filosóficos para todas las edades se dirige a lectores interesados en relatos con contenido filosófico, sin restringirse a una franja de edad concreta. Su planteamiento como colección de cuentos lo diferencia de una novela de argumento único o de un tratado filosófico.",
+      "texto": "Mecanópolis: Cuentos filosóficos para todas las edades, de Varios autores, está pensado para lectores desde la adolescencia temprana y también para adultos interesados en relatos con cuestiones filosóficas. Reúne dilemas éticos, reflexiones sobre la dignidad y el sentido de la vida, además de humor; su planteamiento no corresponde a una antología centrada exclusivamente en aventuras o acción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mecanópolis: Cuentos filosóficos para todas las edades, de Varios autores, propone una antología de relatos clásicos que utiliza la ficción para plantear preguntas filosóficas. La tecnología, la automatización, la dignidad humana y los dilemas éticos atraviesan una selección que también incorpora el humor y reúne autores como Miguel de Unamuno, Mark Twain y Oscar Wilde.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mecanópolis: Cuentos filosóficos para todas las edades cuenta con una edición en tapa blanda de 250 páginas, publicada por Gadir Editorial, S.l. El formato permite leer los cuentos en papel y volver a ellos de manera independiente, de acuerdo con su presentación como colección de relatos.",
+      "texto": "La tapa blanda reúne sus 250 páginas en un único volumen físico, con los distintos relatos de la antología. Es el formato disponible para quienes prefieren leer en papel y consultar las narraciones sin recurrir a un dispositivo electrónico.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mecanópolis: Cuentos filosóficos para todas las edades, de Varios autores, coincide con Antes de los dieciocho. Antología de cuentos (Contemporánea), de Varios autores, en reunir narraciones breves de distintos autores. La diferencia está en el enfoque: Mecanópolis articula sus relatos alrededor de cuestiones filosóficas, tecnológicas y éticas, mientras que el otro título sitúa su selección en la etapa anterior a los dieciocho años.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408309819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48d7940022e33f3c",
+  "fuente_hash": "2e27ae0c75e2da4e",
   "origen": "chatgpt-web"
 }

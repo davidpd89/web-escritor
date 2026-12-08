@@ -1,31 +1,55 @@
 {
   "id": "isbn-9788467986358",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El britbook, de Hervé Bourhis, se dirige a lectores que buscan obras relacionadas con las biografías y las memorias. Sus 272 páginas lo sitúan en una extensión intermedia; no corresponde a quien busca específicamente una novela de fantasía o un manual de aprendizaje práctico.",
+      "texto": "El britbook se dirige a lectores interesados en la historia de la música y la cultura popular británicas, desde los movimientos musicales hasta los cambios culturales relacionados con el Brexit. No es una biografía individual ni un manual de música, sino una panorámica histórica que recorre distintas manifestaciones culturales a lo largo de seis décadas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El britbook repasa seis décadas de influencia cultural británica a través de la música y las expresiones populares. Su recorrido avanza año a año y relaciona fenómenos como la Beatlemanía, los mods, los Sleaford Mods y el Brexit dentro de una panorámica de la evolución cultural de la isla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El britbook se publica en tapa dura, con 272 páginas en castellano y edición de Norma Editorial. La encuadernación rígida ofrece mayor protección para conservarlo en una biblioteca o regalarlo, mientras que su extensión permite valorar el espacio que ocupará como volumen físico.",
+      "texto": "La tapa dura reúne sus 272 páginas en un volumen físico dedicado a la historia cultural británica. Es una edición encuadernada para consultar sus contenidos y conservarlos como parte de una biblioteca sobre música e historia; no se ofrecen otros formatos para este título.",
+      "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paul. La resurrección de James Paul mccartney (1969-1973), de Hervé Bourhis, comparte con El britbook el interés por la música británica y la trayectoria de sus protagonistas, aunque se concentra en una figura concreta. Los mundos extraños de la ciencia ficción de Wally Wood, de Wally Wood y Hervé Bourhis, permite comparar otro trabajo de este autor, pero cambia el foco musical por la ciencia ficción.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387995379",
+        "isbn-9788467986426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2285f8b4f4349bfe",
+  "fuente_hash": "2b6f012fc14dd009",
   "origen": "chatgpt-web"
 }

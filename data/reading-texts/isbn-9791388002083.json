@@ -1,34 +1,43 @@
 {
   "id": "isbn-9791388002083",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una corona de ruinas (#Fantasy), de Jennifer Armentrout, se dirige a lectores de fantasía que buscan una obra de 192 páginas. Por su clasificación temática, se diferencia de las lecturas realistas o de los libros de divulgación centrados en hechos documentados.",
+      "texto": "Encaja con lectores adultos de fantasía interesados en los conflictos entre dioses y mortales, las lealtades y las consecuencias de una pérdida amorosa. Su componente romántico convive con la responsabilidad política y personal de quienes deben afrontar un reino alterado por la ausencia de alguien importante.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Esta obra reúne momentos de amor, pérdida y transformación dentro de un universo fantástico marcado por las tensiones entre dioses y mortales. La narración sigue las consecuencias de la estasis de Poppy y la carga que asumen Casteel y Kieran mientras afrontan un reino dividido y un futuro incierto.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Puck contiene 192 páginas y permite leer la obra en papel sin recurrir a dispositivos. La edición Kindle ofrece una alternativa digital para llevar el libro en un lector electrónico o en el móvil, sin ocupar espacio físico en la biblioteca.",
+      "texto": "La tapa blanda reúne sus 192 páginas en un volumen físico de extensión breve, cómodo para transportar y leer en papel. Kindle ofrece la alternativa digital para llevar el texto sin cargar con el ejemplar físico.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una corona de huesos dorados - Edición Especial Limitada (#RomanceParanormal) comparte autora con Una corona de ruinas (#Fantasy): ambas obras son de Jennifer Armentrout. La diferencia explícita está en su presentación editorial: una se identifica como edición especial limitada de romance paranormal y la otra aparece bajo el distintivo de fantasía.",
+      "texto": "Una corona de huesos dorados - Edición Especial Limitada (#RomanceParanormal), de Jennifer Armentrout, comparte autora y una orientación hacia la fantasía romántica con elementos paranormales. Una corona de ruinas (#Fantasy) concentra su propuesta en las consecuencias de la pérdida, la lealtad y la transformación de sus personajes, mientras que el otro título se presenta con una llamada centrada en el poder y la amenaza.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "461c89ab2c768304",
+  "fuente_hash": "b348cbc5060d6242",
   "origen": "chatgpt-web"
 }

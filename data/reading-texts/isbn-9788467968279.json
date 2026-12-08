@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Akira color 04 (Nuevo pvp): 4 encaja con quienes leen cómics de larga extensión y buscan un tomo identificado por su número. Esta obra de Katsuhiro Otomo tiene 400 páginas y el título la señala como el n.º 4; resulta menos afín a lectores que prefieren narraciones sin componente gráfico.",
+      "texto": "Encaja con aficionados al manga de ciencia ficción que disfrutan siguiendo las aventuras de unos mismos protagonistas durante varios volúmenes. Al tratarse de la cuarta entrega, resulta menos adecuado para lectores que prefieren relatos autoconclusivos o quieren comenzar la serie desde su origen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una narración gráfica de ciencia ficción que continúa las peripecias de Kaneda y Tetsuo. Su estructura corresponde a una historia desarrollada por entregas, con personajes recurrentes y una trama que se prolonga más allá de este volumen. El gran formato y el color forman parte de la presentación visual.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Akira color 04 (Nuevo pvp): 4 contiene 400 páginas en una encuadernación flexible. Permite leer las viñetas en papel y guardar el ejemplar junto a los demás tomos, sin la rigidez de una cubierta dura.",
+      "texto": "Sus 400 páginas se presentan en tapa blanda, con una edición de gran formato en color. La superficie de lectura permite apreciar los detalles del dibujo y detenerse en la composición de las viñetas. Por sus características, es un volumen pensado tanto para la lectura en papel como para conservar la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Akira color 03 (Nuevo pvp): 3 y Akira color 05 (Nuevo pvp): 5 comparten autor con Akira color 04 (Nuevo pvp): 4: Katsuhiro Otomo. La diferencia entre ellos es la numeración que figura en sus títulos; el libro consultado se identifica como el n.º 4, frente al 3 y el 5 de las otras entregas.",
+      "texto": "Akira color 03 (Nuevo pvp): 3 comparte con este volumen la presentación en gran formato y color de la obra de Katsuhiro Otomo. Akira color 05 (Nuevo pvp): 5 introduce el tramo próximo al desenlace. La cuarta entrega se sitúa entre ambas y continúa las aventuras de Kaneda y Tetsuo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467968262",
@@ -38,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e9e68a51b7939d3",
+  "fuente_hash": "942174594e4904e6",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Otilia: 1 (Omen Clásicos) se dirige a lectores interesados en los clásicos y la narrativa contemporánea. La obra de George Călinescu tiene 452 páginas, por lo que se ajusta menos a quienes buscan una lectura de extensión breve.",
+      "texto": "Otilia: 1 (Omen Clásicos) encaja con lectores adultos interesados en los clásicos realistas, las relaciones familiares y los conflictos relacionados con el dinero y la posición social. No está planteada como una novela de acción ni como un romance convencional, sino como una historia de rivalidades, ambiciones y libertad individual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Otilia: 1 (Omen Clásicos) desarrolla una novela realista de intrigas familiares ambientada en Bucarest. La disputa por una herencia enfrenta a distintos miembros de una familia, mientras el personaje de Otilia introduce el conflicto entre las expectativas sociales y la autonomía de una mujer que busca decidir su propio destino.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Otilia: 1 (Omen Clásicos) se presenta en tapa blanda, con 452 páginas en castellano. Esta edición de Omen Ediciones permite leer una obra extensa en formato físico, con una encuadernación flexible para transportarla y manejarla durante la lectura.",
+      "texto": "La tapa blanda reúne sus 452 páginas en una edición de Omen Ediciones. Es el formato disponible para quien prefiere leer novelas extensas en papel y conservar una edición física dentro de su biblioteca de clásicos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1+1 Clásicos POP comparte con Otilia: 1 (Omen Clásicos) la vinculación editorial con la literatura clásica. La diferencia está en que Otilia desarrolla una novela realista de rivalidades familiares, herencias y convenciones sociales, mientras que el otro título se presenta como una propuesta de clásicos bajo una selección editorial distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bba56260d47a3fd2",
+  "fuente_hash": "62abe29756eec31e",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Indomito: SA YE 02: 2 se orienta a lectores interesados en el romance y el cómic o la novela gráfica. Sus 440 páginas requieren una lectura más extensa que la de un volumen breve; no responde a la búsqueda de ensayo o narrativa ajena a las relaciones sentimentales.",
+      "texto": "Indomito: SA YE 02: 2 está dirigido a lectores adultos interesados en el romance entre dos personajes masculinos y en las relaciones condicionadas por las responsabilidades familiares y las dificultades personales. Su componente sentimental y sus conflictos internos no corresponden a quienes buscan una historia centrada exclusivamente en la acción o la aventura.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una historia romántica sobre dos jóvenes que intentan construir una relación mientras afrontan circunstancias personales muy diferentes. La determinación de Jiang Cheng contrasta con la resignación de Gu Fei ante sus responsabilidades familiares, y esa diferencia condiciona sus decisiones y su manera de apoyarse.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Indomito: SA YE 02: 2 está disponible en tapa blanda, con 440 páginas en castellano. Esta edición de Norma Editorial reúne una lectura extensa en un volumen físico flexible, aunque menos rígido que una encuadernación de tapa dura.",
+      "texto": "La tapa blanda contiene 440 páginas en una edición física de Norma Editorial. Es el formato disponible para quienes prefieren leer esta historia en papel y conservar el volumen dentro de su colección de cómic y novela gráfica.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "«Indomito: SA YE 01: 1», de Wu Zhe, comparte autoría y denominación de serie con este volumen, lo que permite comparar dos entregas de la misma historia. «Antidoto 02: 2», también de Wu Zhe, presenta otra relación entre personajes masculinos: su descripción sitúa el conflicto en el descubrimiento de la atracción de Jiang Yuduo por Cheng Ke.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467983685",
+        "isbn-9788467986389"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8b3fc8f68ded267",
+  "fuente_hash": "65de224ca2355dcf",
   "origen": "chatgpt-web"
 }

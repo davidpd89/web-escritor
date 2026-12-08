@@ -4,25 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las confesiones: Edición Lux (Clásicos cristianos LUX) se dirige a lectores interesados en los textos cristianos, la espiritualidad y las obras de carácter autobiográfico. Por su clasificación como biografía y memoria religiosa, se distancia de la ficción y de los manuales prácticos de bienestar.",
+      "texto": "Se dirige a lectores interesados en el pensamiento cristiano, la introspección y los testimonios de transformación espiritual. Su planteamiento autobiográfico y reflexivo se distancia de las biografías centradas exclusivamente en acontecimientos externos de una vida.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición Lux combina una encuadernación en cartoné con una cubierta decorada de acabado mate y detalles estampados en oro. Tanto los cantos como las guardas incorporan impresión en color. Editorial San Pablo presenta el texto en castellano dentro de un volumen de 488 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra relaciona la experiencia autobiográfica con la búsqueda de respuestas sobre la verdad, la fe y la existencia humana. La conversión religiosa constituye uno de sus ejes, desarrollado mediante una reflexión personal que adopta la forma de una conversación con Dios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las confesiones: Edición Lux (Clásicos cristianos LUX) cuenta con una edición en tapa dura de 488 páginas en castellano. La encuadernación rígida favorece su conservación como volumen de consulta y resulta apropiada para una lectura prolongada o para regalar una edición física de un clásico cristiano.",
+      "texto": "La tapa dura proporciona una estructura rígida para conservar y consultar un texto de 488 páginas. La decoración exterior, las guardas en color y los cantos impresos añaden elementos materiales que tienen especial relevancia cuando el ejemplar se adquiere como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aforismos para reflexionar y meditar: 109 (Fragmentos) comparte con esta obra el interés por la reflexión interior, pero organiza el pensamiento en anotaciones breves. Amo ergo sum: Mi visión del mundo: el sentido de la vida, los estados expandidos de la consciencia y el contacto con lo trascendente (Ensayo) aborda también las cuestiones existenciales, mientras que esta edición de Las confesiones se articula alrededor de una experiencia de conversión cristiana.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387548278",
+        "isbn-9791388381522",
+        "isbn-9791388182365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d619c594988752e6",
+  "fuente_hash": "a43a6c83275975fb",
   "origen": "chatgpt-web"
 }

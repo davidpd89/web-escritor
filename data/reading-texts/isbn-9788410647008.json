@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de thriller psicológico interesados en los secretos del pasado y las consecuencias de intentar escapar de él. Su planteamiento de misterio y amenaza puede resultar poco adecuado para quienes prefieren historias sin tensión psicológica.",
+      "texto": "Encaja con lectores de suspense psicológico interesados en la identidad, los secretos familiares y las consecuencias de la exposición pública. Resulta menos adecuado para quienes prefieren misterios alejados de la violencia criminal y de las experiencias traumáticas durante la infancia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela plantea un suspense psicológico en primera persona que gira alrededor de la credibilidad de su protagonista. La aparición de un podcast convierte su pasado familiar en un asunto público, mientras una desaparición reciente introduce dudas sobre su posible relación con antiguos asesinatos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 368 páginas de la novela en un volumen físico, mientras que Kindle permite llevar la lectura en un dispositivo electrónico compatible. La primera opción sirve para quien prefiere el papel; la segunda facilita leer sin transportar el ejemplar impreso.",
+      "texto": "La edición en tapa blanda consta de 368 páginas y permite consultar episodios anteriores para revisar detalles de la intriga. Kindle ofrece una alternativa para leer fuera de casa, ajustar la tipografía y continuar desde el último punto de lectura.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el suspense con 25 días hasta Navidad, de Per Jacobsen. La diferencia está en el planteamiento: mientras este último se presenta como un thriller de adviento, N V Peacock construye la tensión alrededor de una desaparición, la identidad de una madre y los antecedentes criminales de su familia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15493757542e4882",
+  "fuente_hash": "a5e37ffc5ec529ea",
   "origen": "chatgpt-web"
 }

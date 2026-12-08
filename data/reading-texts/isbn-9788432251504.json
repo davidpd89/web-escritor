@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) se dirige a lectores interesados en Cervantes, la escritura y el ensayo literario. Sus 448 páginas y su clasificación entre historia y ensayo lo alejan de una lectura infantil o de una novela de aventuras centrada en la acción.",
+      "texto": "El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) está dirigido a lectores adultos interesados en Don Quijote, la historia de la literatura y la reflexión sobre el oficio de escribir. Combina investigación literaria y memoria personal, por lo que no corresponde a quien busca una nueva novela de ficción o un resumen argumental de la obra de Cervantes.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) examina la influencia de Don Quijote en la literatura y en la formación de un escritor. Antonio Muñoz Molina combina sus recuerdos de infancia y primeras lecturas con referencias a autores como Melville, Balzac, Joyce, Thomas Mann y Mark Twain, además de reflexionar sobre cómo la ficción afecta a la mente humana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda permite leer sus 448 páginas en papel con un volumen pensado para transportar. Kindle facilita continuar la lectura en el móvil o en un lector electrónico, mientras que el audiolibro ofrece la posibilidad de escuchar el texto durante desplazamientos u otras actividades.",
+      "texto": "El libro de bolsillo reúne 448 páginas en una edición de Booket, apropiada para quienes prefieren el papel y un volumen físico manejable. Kindle permite acceder al ensayo desde dispositivos electrónicos, mientras que el audiolibro ofrece la posibilidad de escuchar el texto en lugar de leerlo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: valoración: imprescindible",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "5f8bed42f0f6c5aa",
+  "fuente_hash": "011cc7ca124da977",
   "origen": "chatgpt-web"
 }

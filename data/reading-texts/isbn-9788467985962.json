@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El convoy. Nueva edición integral se dirige a quienes buscan cómic o novela gráfica en una edición identificada expresamente como integral. La obra de Denis Lapière y Eduard Torrents reúne 144 páginas en castellano, por lo que se diferencia de una novela extensa centrada exclusivamente en texto.",
+      "texto": "Se dirige a lectores interesados en el exilio, la memoria histórica y las consecuencias personales de los conflictos armados. Su perspectiva familiar y retrospectiva se distancia de las historias bélicas centradas en las operaciones militares.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela gráfica histórica que examina el desarraigo desde la experiencia individual. El regreso de Angelita a Barcelona permite relacionar los recuerdos de la huida con las consecuencias del exilio y la reconstrucción de su vida familiar.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El convoy. Nueva edición integral está publicado en tapa dura y reúne 144 páginas bajo el sello de Norma Editorial. La encuadernación rígida permite conservar esta edición integral como un único volumen físico, tanto para consulta y relectura como para incorporarlo a una colección de cómics.",
+      "texto": "La edición integral en tapa dura contiene 144 páginas. Su extensión permite distribuir la lectura en pocas sesiones, mientras que la encuadernación rígida facilita la conservación del trabajo gráfico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "36-39: Malos tiempos: Edición total (Reservoir Gráfica), de Carlos Giménez, ofrece un punto de comparación por su marco histórico y su presentación gráfica. El convoy. Nueva edición integral distingue su propuesta al situar el exilio y la recuperación de los recuerdos familiares en el centro del relato.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0caa80e5ba632d01",
+  "fuente_hash": "1724d3860b869fa5",
   "origen": "chatgpt-web"
 }

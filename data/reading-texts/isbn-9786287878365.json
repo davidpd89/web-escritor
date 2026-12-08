@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marina y el caso de plata / Marina and the Silver Case se dirige a lectores de misterio interesados en historias construidas alrededor de un caso. La obra de Verónica Villa Agudelo se aleja de los libros centrados exclusivamente en el romance o la fantasía, pues su clasificación principal corresponde al misterio y thriller.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ediciones B ofrece 288 páginas para leer y conservar en papel. La versión Kindle permite llevar Marina y el caso de plata / Marina and the Silver Case en un lector electrónico o en el móvil, sin cargar con el ejemplar físico.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Marina y el caso de plata / Marina and the Silver Case comparte con 25 días hasta Navidad el género de misterio y suspense. Verónica Villa Agudelo presenta una historia vinculada a un caso concreto, mientras que Per Jacobsen sitúa su thriller en el marco temporal del adviento.",
+      "texto": "Marina y el caso de plata / Marina and the Silver Case encaja con lectores adultos que buscan investigaciones criminales relacionadas con el poder, la ambición y los secretos personales. El humor negro y la manipulación de identidades forman parte de su planteamiento, por lo que se aleja del misterio juvenil centrado en acertijos o investigaciones escolares.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Marina y el caso de plata / Marina and the Silver Case combina investigación criminal y conflictos políticos en un entorno colombiano. La protagonista sigue pistas que conectan un robo con un asesinato y una trama de identidades manipuladas, mientras el humor negro acompaña el desarrollo de la investigación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 288 páginas en un volumen físico de lectura convencional. Kindle permite acceder a la novela en formato digital y llevarla en dispositivos electrónicos; ambos formatos están disponibles en castellano.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marina y el caso de plata / Marina and the Silver Case comparte el terreno del thriller con 25 días hasta Navidad, de Per Jacobsen. La novela de Verónica Villa Agudelo desarrolla una investigación criminal atravesada por el poder y las identidades, mientras que la obra de Per Jacobsen se presenta como un thriller de adviento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ead872e35b0d0837",
+  "fuente_hash": "e76ddfe6f00147bf",
   "origen": "chatgpt-web"
 }

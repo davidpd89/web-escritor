@@ -1,30 +1,53 @@
 {
   "id": "isbn-9788445022863",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas de Lovecraft (Minotauro Ilustrados) se dirige a quienes buscan un ensayo relacionado con la fantasía y el terror. Por su enfoque de atlas ilustrado, se distingue de las novelas que desarrollan una historia mediante personajes y acontecimientos ficticios.",
+      "texto": "Atlas de Lovecraft (Minotauro Ilustrados) encaja con lectores adultos interesados en la literatura fantástica, el terror y la construcción de universos ficticios. También se dirige a quienes disfrutan de mapas, documentos e ilustraciones; no sigue la estructura de una novela ni desarrolla una trama independiente.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Atlas de Lovecraft (Minotauro Ilustrados) se publica en tapa dura, con 180 páginas en castellano. Esta edición física permite consultar el volumen, conservarlo en una biblioteca y utilizarlo como regalo para lectores interesados en el terror y la fantasía.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Atlas de Lovecraft (Minotauro Ilustrados) estudia la geografía imaginaria creada alrededor del universo literario de H. P. Lovecraft. Su enfoque es visual y documental: combina mapas, planos, croquis, fotografías e ilustraciones para representar lugares, expediciones y escenarios vinculados a sus relatos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne las 180 páginas en un volumen físico para consultar mapas, planos, fotografías e ilustraciones. Es el formato disponible y permite conservar el atlas como libro de consulta y volver a sus representaciones visuales sin depender de una pantalla.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragón: el mito alrededor del mundo (Minotauro Ilustrados), de José Luis Flores, Carlos Herrera, comparte con Atlas de Lovecraft (Minotauro Ilustrados) el tratamiento visual de universos fantásticos y figuras procedentes del imaginario literario y cultural. Se diferencian en el objeto de estudio: uno aborda la figura del dragón en distintas culturas y el otro cartografía los escenarios de la literatura de H. P. Lovecraft.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445023921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a385d4b9200c1749",
+  "fuente_hash": "6041b2c395372de2",
   "origen": "chatgpt-web"
 }

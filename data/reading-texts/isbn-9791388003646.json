@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Winter Blood 4. Especial (Uprising Comics), de Antonio Rojo y Jason Michalski, se dirige a quienes leen cómics de terror y aventuras. Sus 24 páginas corresponden a una entrega breve, por lo que se distancia de quienes buscan una novela extensa en prosa.",
+      "texto": "Encaja con lectores de cómic que buscan enfrentamientos militares combinados con criaturas sobrenaturales y leyendas vikingas. Resulta menos adecuado para quienes prefieren historias independientes, pues presenta la resolución de un conflicto desarrollado en entregas anteriores.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un cómic de terror sobrenatural con elementos bélicos y mitológicos que cierra la saga. La disputa por un tesoro vikingo reúne amenazas físicas, conflictos entre supervivientes y las consecuencias de una antigua maldición.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Winter Blood 4. Especial (Uprising Comics) se publica en tapa blanda, con encuadernación grapada y 24 páginas. Este formato permite guardar la entrega junto a otros números de cómic y transportarla sin el peso de un tomo recopilatorio.",
+      "texto": "La edición en tapa blanda y grapado contiene 24 páginas, una extensión apropiada para una sesión breve de lectura. Su presentación física permite incorporarla a una colección de entregas de la saga.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Winter Blood 4. Especial (Uprising Comics) se relaciona directamente con Winter Blood 4 (Uprising Comics): ambos llevan las firmas de Antonio Rojo y Jason Michalski. El primero se identifica expresamente como Especial, mientras que el segundo conserva la numeración sin esa indicación.",
+      "texto": "Winter Blood 1. Especial comparte universo narrativo y autores, Antonio Rojo y Jason Michalski, pero corresponde al comienzo de la saga. Winter Blood 4. Especial (Uprising Comics) presenta su desenlace y ofrece una portada alternativa.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388003523",
         "isbn-9791388003479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80243bfac5d40f80",
+  "fuente_hash": "7381bd1e289856f2",
   "origen": "chatgpt-web"
 }

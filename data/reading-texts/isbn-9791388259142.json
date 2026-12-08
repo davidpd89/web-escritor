@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La biblioteca de los crímenes (THRILLER), de Ande Pliego, se dirige a lectores de misterio y thriller, géneros centrados en enigmas y conflictos que requieren esclarecer hechos. No responde a la búsqueda de una novela romántica ni de una historia ajena al suspense.",
+      "texto": "Encaja con lectores de intriga criminal que disfrutan formulando hipótesis sobre la identidad del asesino entre un grupo reducido de sospechosos. Se aleja de los misterios amables por la violencia del crimen y la amenaza que pesa sobre los supervivientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un thriller de espacio cerrado que combina investigación criminal y supervivencia. La biblioteca funciona como escenario del delito y lugar de confinamiento, mientras los secretos de los invitados dificultan la identificación del responsable.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La biblioteca de los crímenes (THRILLER) cuenta con una edición en tapa dura de 416 páginas. La cubierta rígida protege el volumen durante su conservación y permite incorporarlo a una colección física de novelas de misterio, aunque ocupa más espacio que una edición de bolsillo.",
+      "texto": "La edición en tapa dura reúne 416 páginas en un volumen con cubiertas rígidas. Este formato protege el ejemplar durante su conservación en la estantería y permite regalar la novela en una presentación física.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el género del thriller. Mientras este último vincula la intriga al calendario de adviento, Ande Pliego concentra el peligro en una visita nocturna a una biblioteca, con un grupo de sospechosos que permanece encerrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1e48d9541f1bb40",
+  "fuente_hash": "9e43b9abc8dba792",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El médico en la era tecnológica (fuera de colección) se dirige a lectores interesados en la filosofía y en las cuestiones relacionadas con la medicina y la tecnología. Su clasificación como ensayo lo aleja de quienes buscan un manual de procedimientos médicos o una narración de ficción.",
+      "texto": "Se dirige a profesionales sanitarios y lectores interesados en la ética médica y la filosofía de la ciencia. Su reflexión sobre el trato al paciente responde a inquietudes distintas de las que aborda un manual de procedimientos clínicos.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El médico en la era tecnológica (fuera de colección) está disponible en tapa blanda y Kindle, con una extensión de 176 páginas. La edición impresa permite consultar y señalar pasajes sobre papel; Kindle facilita llevar la lectura en un dispositivo electrónico sin transportar el volumen.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Karl Jaspers examina las consecuencias de reducir la práctica médica a la interpretación de datos objetivos. Los ensayos, redactados entre 1950 y 1955, plantean cómo integrar el saber científico con la responsabilidad humana hacia el paciente.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite subrayar y anotar directamente los argumentos filosóficos a lo largo de sus 176 páginas. La versión Kindle facilita la consulta de los ensayos desde un dispositivo electrónico sin transportar el ejemplar físico.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (L.P. XXXIX) Ética para empresarios (Obras Completas de Leonardo Polo) el interés por aplicar la reflexión filosófica al ejercicio profesional. Karl Jaspers centra sus argumentos en la medicina y la relación asistencial, mientras que Leonardo Polo Barrena aborda la ética empresarial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788431341497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4720794e2af52ae6",
+  "fuente_hash": "8be44a13c0c4bc14",
   "origen": "chatgpt-web"
 }

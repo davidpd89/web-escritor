@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miti Mota: 11 (Aristas Gráfica), de Amanda Baeza, se dirige al público juvenil interesado en el cómic y la novela gráfica. Con 128 páginas, se distingue de las novelas juveniles escritas únicamente en prosa y de las lecturas de mayor extensión.",
+      "texto": "Miti Mota: 11 (Aristas Gráfica) se dirige a lectores de cómic interesados en propuestas que reúnen distintas formas de abordar las relaciones humanas, el mundo y el amor. Su carácter de antología permite acercarse a varias historias y expresiones gráficas, en lugar de seguir una única trama continuada; también figura dentro de la novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Miti Mota: 11 (Aristas Gráfica) reúne cómics en una antología centrada en las personas, el mundo y el amor. La propuesta combina técnicas, temáticas y formas de expresión diferentes, de modo que el contenido se articula mediante una pluralidad de aproximaciones gráficas y narrativas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Miti Mota: 11 (Aristas Gráfica) se publica en tapa blanda y reúne 128 páginas en castellano. Su extensión permite transportarlo en una mochila y leerlo en papel sin el volumen de una edición más larga; la cubierta flexible facilita guardarlo.",
+      "texto": "La tapa blanda reúne las 128 páginas de Miti Mota: 11 (Aristas Gráfica) en una edición física de encuadernación flexible. Es el formato disponible para leer la antología en papel, transportarla con facilidad o conservarla junto a otros cómics.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miti Mota: 11 (Aristas Gráfica) puede compararse con #drcl midnight children, vol.7 por su pertenencia al cómic. Sin embargo, la antología de Amanda Baeza reúne distintas aproximaciones a las relaciones humanas y al mundo, mientras que el título de Sakamoto Shin'ichi presenta una obra organizada en volúmenes dentro de una serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388495007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc3c9e8cbe64f80e",
+  "fuente_hash": "0de25c1182596f0c",
   "origen": "chatgpt-web"
 }

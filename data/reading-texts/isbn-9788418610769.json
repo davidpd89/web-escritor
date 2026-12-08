@@ -4,49 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spidey y su superequipo. Libro con 10 sonidos está dirigido al público infantil que disfruta de los personajes de Marvel y los libros con elementos sonoros. Sus 10 páginas lo alejan de los cuentos extensos y de las lecturas juveniles centradas en una narración larga.",
+      "texto": "Está dirigido a niños pequeños que empiezan a reconocer palabras y disfrutan de los personajes de Marvel. Su propuesta combina una historia de superhéroes con estímulos sonoros, por lo que encaja con una primera aproximación a los libros; no está planteado como una lectura narrativa extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Spidey y su superequipo. Libro con 10 sonidos combina la lectura de un libro infantil con los sonidos anunciados en el título. Su extensión de 10 páginas permite recorrerlo en sesiones cortas y alternar la atención entre las páginas y el componente sonoro.",
+      "texto": "Se utiliza como un libro interactivo de pestañas que incorpora diez sonidos. Los pequeños pueden manipular sus elementos mientras reconocen a Spidey, Spin y Spider Fantasma y se familiarizan con sus primeras palabras; sus diez páginas concentran la actividad en un formato breve.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Spidey y su superequipo. Libro con 10 sonidos se presenta en tapa dura y reúne 10 páginas. La encuadernación rígida facilita su manipulación como libro físico infantil y mantiene juntos el contenido impreso y los elementos sonoros anunciados en el título.",
+      "texto": "La tapa dura es el formato disponible y reúne diez páginas con diez sonidos. Su estructura física permite manipular las pestañas y utilizar los elementos interactivos durante la lectura compartida, mientras que el formato compacto facilita tenerlo a mano para sesiones breves.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete comparte con Spidey y su superequipo. Libro con 10 sonidos la combinación de personajes de Marvel y elementos de entretenimiento. El primero incorpora figuras y un tapete, mientras que el segundo centra su propuesta en los sonidos.",
+      "texto": "«Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete» comparte los superhéroes de Marvel, pero incorpora figuritas y un tapete como elementos de juego. «Pequeña Biblioteca Disney. Iron Man construye un robot» también se centra en un personaje de Marvel; este título, en cambio, reúne diez sonidos y actividades con pestañas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788415343806"
+        "isbn-9788415343806",
+        "isbn-9788410362574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d185bc4a31f64a3",
+  "fuente_hash": "9399c78c40767be8",
   "origen": "chatgpt-web"
 }

@@ -1,30 +1,50 @@
 {
   "id": "isbn-9791388450815",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dungeon elf 03 se dirige a lectores que consultan publicaciones relacionadas con el arte y el diseño y buscan una edición física de formato compacto. No responde al perfil de quien busca principalmente narrativa contemporánea, ensayo o manuales de desarrollo personal.",
+      "texto": "Está dirigido a lectores juveniles de cómic fantástico familiarizados con los juegos de rol, las mazmorras y sus recompensas. Encaja menos con quienes buscan aventuras realistas o prefieren una narración exclusivamente en prosa.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Dungeon elf 03 plantea una aventura fantástica que convierte una convención de los juegos de rol en un misterio narrativo. La colocación aparentemente deliberada de tesoros en las mazmorras constituye el punto de partida del conflicto, que invita a reconsiderar el funcionamiento de estos escenarios.",
       "evidencias": [
         "titulo",
         "categorias",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda (Bunko) reúne las 200 páginas de Dungeon elf 03 en un volumen físico. Es el formato disponible para esta edición de Ivrea, una opción para quien prefiere conservar el ejemplar en papel en lugar de utilizar un dispositivo digital.",
+      "texto": "La edición en tapa blanda presenta 200 páginas en formato bunko. Sus dimensiones compactas favorecen el transporte y la lectura fuera de casa, además de facilitar el almacenamiento junto a otros volúmenes de la colección.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "edicion",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dungeons & Dragons - Mundos y reinos: Aventuras Desde Greyhawk Hasta Faerun Y Mas Alla (No ficción ilustrados) comparte el interés por los escenarios propios de los juegos de rol. La diferencia está en el tratamiento del tema: Dungeon elf 03 convierte las convenciones de las mazmorras en materia narrativa, frente al planteamiento de no ficción ilustrada del otro volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410396623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5653f611dd56e63e",
+  "fuente_hash": "10944158b5a77ba2",
   "origen": "chatgpt-web"
 }

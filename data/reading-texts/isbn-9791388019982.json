@@ -1,44 +1,47 @@
 {
   "id": "isbn-9791388019982",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de invierno (Narrativa) se dirige a lectores interesados en relatos relacionados con la familia y la crianza. La obra de Ingvild H. Rishøi tiene 200 páginas, una extensión contenida para quien prefiere libros breves; por su orientación familiar, se aleja de las lecturas centradas exclusivamente en la aventura fantástica.",
+      "texto": "Encaja con lectores adultos que buscan ficción social centrada en los vínculos familiares y las dificultades económicas. Quienes prefieran historias familiares ligeras encontrarán conflictos relacionados con la pobreza, la exclusión y el temor a perder a los seres queridos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne tres relatos de ficción social articulados alrededor de la responsabilidad familiar. El conflicto nace de las decisiones que afrontan personas vulnerables cuando sus circunstancias amenazan la estabilidad de quienes dependen de ellas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos de invierno (Narrativa) puede leerse en tapa blanda o Kindle. La edición impresa de Galaxia Gutenberg reúne 200 páginas y permite conservar el ejemplar en papel; Kindle facilita llevar la obra en un dispositivo de lectura o en el móvil, sin ocupar espacio físico.",
+      "texto": "Las 200 páginas de la edición en tapa blanda permiten conservar los tres relatos en un volumen manejable. Kindle ofrece la posibilidad de leerlos por separado en distintas sesiones y retomar cada historia desde un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de invierno (Narrativa) y Abuelas Y Abuelos (Álbumes Ilustrados castellano) comparten su relación temática con la familia. La obra de Ingvild H. Rishøi se presenta como narrativa de 200 páginas, mientras que la de Helene Delforge pertenece al ámbito de los álbumes ilustrados; cambia, por tanto, el tipo de publicación.",
+      "texto": "Comparte con Cuentos para fabricar sueños: Cuentos para ser leídos por las amamas y los aitites a sus nietos el formato de cuento y el interés por la familia. Frente a la lectura intergeneracional que plantea ese título, Ingvild H. Rishøi explora las consecuencias de la precariedad y la exclusión social sobre los vínculos familiares.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491429586"
+        "isbn-9788409943760"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e37d561c569fe42c",
+  "fuente_hash": "59343bfb1f6bcbf0",
   "origen": "chatgpt-web"
 }

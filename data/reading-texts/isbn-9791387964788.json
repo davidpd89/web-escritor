@@ -4,28 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infancia. Adolescencia. Juventud: 404 (El Acantilado) se orienta a lectores interesados en los clásicos y en una obra cuyo título recorre distintas etapas de la vida. Sus 512 páginas requieren una lectura más prolongada que la de un relato breve; encaja menos con quienes buscan fantasía o una novela de poca extensión.",
+      "texto": "Encaja con lectores de clásicos interesados en la formación de la personalidad y los recuerdos de las primeras etapas vitales. Su atención a las percepciones y decepciones del personaje lo distancia de las novelas centradas principalmente en la acción exterior.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de formación compuesta por piezas que transforman experiencias autobiográficas en ficción. El interés narrativo reside en cómo cambia la percepción del protagonista conforme madura, con especial atención a sus descubrimientos y contradicciones emocionales.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Acantilado reúne en un volumen de 512 páginas Infancia (1852), Adolescencia (1854) y Juventud (1857). La edición incorpora la traducción de Selma Ancira y permite leer conjuntamente las distintas etapas de este proyecto novelístico.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Infancia. Adolescencia. Juventud: 404 (El Acantilado), de Lev Tolstói, está disponible en tapa blanda. La edición de Editorial Acantilado contiene 512 páginas en castellano y permite conservar la obra en papel, marcar pasajes o retomarla a lo largo de varias sesiones de lectura.",
+      "texto": "La edición en tapa blanda reúne las 512 páginas del ciclo novelístico en un único ejemplar de encuadernación flexible. La división en distintas etapas vitales permite distribuir la lectura en sesiones dedicadas a cada periodo del protagonista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna Karénina (VINTAGE) y La sonata a Kreutzer permiten continuar la lectura de Lev Tolstói con otras obras del mismo autor. Infancia. Adolescencia. Juventud: 404 (El Acantilado) se distingue por reunir sus primeras novelas y trasladar experiencias de su propia formación al terreno de la ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388015878",
+        "isbn-9788410908376"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe3975d3fbe527ad",
+  "fuente_hash": "8b6b1089b60aac86",
   "origen": "chatgpt-web"
 }

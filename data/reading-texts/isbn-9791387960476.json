@@ -1,31 +1,57 @@
 {
   "id": "isbn-9791387960476",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid.: Retrato de una ciudad. (Libros de Autor) se dirige a lectores interesados en Madrid y en publicaciones relacionadas con el arte y el diseño. Sus 304 páginas y su presentación en tapa dura corresponden a una edición extensa; por su enfoque urbano, se diferencia de las historias centradas en mundos imaginarios.",
+      "texto": "Encaja con lectores interesados en la fotografía documental, la memoria urbana y las transformaciones sociales de Madrid. Queda fuera de las necesidades de quien busca una guía turística práctica con itinerarios para recorrer la capital.",
       "evidencias": [
         "titulo",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición revisada de La Fábrica incorpora trabajos de 14 fotógrafos adicionales y amplía el recorrido hasta la etapa posterior a la pandemia. Se publica en tapa dura, con 304 páginas y un ensayo introductorio de Antonio Muñoz Molina.",
+      "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Reconstruye la evolución social de Madrid mediante fotografías de sus habitantes y espacios urbanos. El recorrido abarca la guerra, la posguerra, el desarrollismo, la Movida y los cambios experimentados por la ciudad durante la pandemia y después de ella.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Madrid.: Retrato de una ciudad. (Libros de Autor) está editado en tapa dura, una encuadernación rígida apropiada para conservar el volumen y consultarlo repetidamente. La Fábrica reúne 304 páginas en castellano, características que también permiten considerarlo como libro físico para regalar.",
+      "texto": "La tapa dura de 304 páginas está orientada a la consulta pausada de las fotografías y a la conservación del volumen. Su encuadernación rígida resulta práctica para mantenerlo como libro de consulta visual o para regalarlo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 el interés por recuperar el patrimonio cultural del pasado. El primero documenta la evolución urbana mediante fotografías, mientras que el segundo reúne composiciones pertenecientes a la tradición musical montañesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399183030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22ed6dbdc4ddd1f1",
+  "fuente_hash": "e125d239162f9bb1",
   "origen": "chatgpt-web"
 }

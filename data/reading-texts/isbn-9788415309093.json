@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788415309093",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contexto de la animación sociocultural (CFGS ANIMACIÓN SOCIOCULTURAL Y TURÍSTICA) está orientado a lectores interesados en el estudio de la animación sociocultural y turística. Su vinculación con un ciclo formativo de grado superior lo distingue de las lecturas recreativas o de ficción.",
+      "texto": "Se dirige a estudiantes de formación profesional y personas interesadas en el trabajo de los animadores socioculturales. Su orientación hacia la intervención social y sus destinatarios lo diferencia de los libros centrados exclusivamente en actividades recreativas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,22 +12,30 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Contexto de la animación sociocultural (CFGS ANIMACIÓN SOCIOCULTURAL Y TURÍSTICA) tiene una edición en tapa blanda de 140 páginas, publicada por Editorial Altamar. Su extensión permite manejarlo como volumen de consulta física y transportarlo con otros materiales de estudio.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura formativa sobre los fundamentos de la animación sociocultural. Relaciona las funciones del profesional con los grupos sociales a los que atiende y los recursos de intervención, incluidos programas y servicios.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 140 páginas y permite utilizar el manual como material de estudio durante la formación. El soporte impreso facilita las anotaciones y la consulta de los contenidos sobre colectivos, servicios y programas.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Actividades de ocio y tiempo libre (CFGS ENSEÑANZA Y ANIMACIÓN SOCIODEPORTIVA) y Contexto de la animación sociocultural (CFGS ANIMACIÓN SOCIOCULTURAL Y TURÍSTICA) pertenecen a ámbitos formativos relacionados con la animación. P. Figueras figura en ambas autorías, aunque el primer título se centra en actividades de ocio y tiempo libre y el segundo en el contexto sociocultural y turístico.",
+      "texto": "Actividades de ocio y tiempo libre (CFGS ENSEÑANZA Y ANIMACIÓN SOCIODEPORTIVA) comparte la autoría de P. Figueras y la orientación hacia la formación profesional. Mientras ese manual aborda las características del ocio, este volumen estudia el contexto social en el que interviene el animador.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788417872038"
@@ -36,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9ea28683b2dc60d",
+  "fuente_hash": "0efde3841e8bd80a",
   "origen": "chatgpt-web"
 }

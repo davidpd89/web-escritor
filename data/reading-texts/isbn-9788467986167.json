@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blade runner 2019 integral: 1 está dirigido a lectores de ciencia ficción que buscan una edición de 336 páginas en tapa dura. Su orientación de género encaja menos con quienes prefieren historias realistas o textos de divulgación. El título lo identifica como el n.º 1.",
+      "texto": "Encaja con lectores de cómic que disfrutan de las investigaciones policiales ambientadas en sociedades futuristas y los conflictos relacionados con la identidad. Se aleja de quienes buscan ciencia ficción centrada exclusivamente en la exploración espacial o los avances tecnológicos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el misterio policial con la ciencia ficción distópica y los dilemas morales de una investigadora enfrentada a sus propios prejuicios. El volumen reúne completa la primera saga de la trilogía protagonizada por Ash, con una conspiración que cuestiona su relación con los replicantes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Blade runner 2019 integral: 1 se presenta en tapa dura, con 336 páginas en castellano. Esta edición de Norma Editorial reúne el contenido en un volumen de cubierta rígida, apropiado para conservarlo en una estantería y consultarlo sin depender de dispositivos electrónicos.",
+      "texto": "La edición en tapa dura reúne las 336 páginas de la saga en un único volumen. La cubierta rígida favorece la conservación del cómic durante sucesivas relecturas y su almacenamiento en una colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna en la cueva: Anna Dédalus detective: 4 comparte el protagonismo de una investigadora y la resolución de un misterio. Mientras aquella historia sitúa la investigación en Etiopía, Blade runner 2019 integral: 1 desarrolla su conflicto en una sociedad futurista marcada por la existencia de replicantes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419605528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0ac9e22c947c7c0",
+  "fuente_hash": "858a6c4c8310d167",
   "origen": "chatgpt-web"
 }

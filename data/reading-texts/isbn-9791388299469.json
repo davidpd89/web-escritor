@@ -1,31 +1,54 @@
 {
   "id": "isbn-9791388299469",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Criptofanía (Eria) se dirige a lectores que buscan poesía contemporánea en castellano. Con 66 páginas, presenta una extensión breve frente a los volúmenes de poesía más amplios; no corresponde a la búsqueda de una novela narrativa.",
+      "texto": "Criptofanía (Eria) se dirige a lectores adultos interesados en la poesía que explora las relaciones afectivas mediante imágenes corporales y asociaciones lingüísticas. Su planteamiento lírico se aleja de quienes buscan una historia desarrollada mediante personajes, acontecimientos y una trama narrativa convencional.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una propuesta poética centrada en la intimidad y la unión entre dos cuerpos. Jorge Fernández Gonzalo construye su expresión mediante imágenes relacionadas con el lenguaje, las caricias y la disolución de los límites individuales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Criptofanía (Eria) se ofrece en tapa blanda, con 66 páginas en castellano. La edición de Eolas Ediciones permite leer y volver a consultar los textos en papel, con una extensión que facilita transportar el volumen.",
+      "texto": "La tapa blanda reúne sus 66 páginas en un ejemplar físico de extensión breve. Es la opción disponible para quienes prefieren leer poesía en papel y conservar el poemario como parte de su biblioteca.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "«Topografía marina: XVI Premio Iberoamericano de Poesía Hermanos Machado (VANDALIA)», de Jorge Fernández Gonzalo, comparte autoría con Criptofanía (Eria) y permite comparar dos títulos poéticos del mismo escritor. «100 poemas para matar el tiempo», de Manuel Vivanco, ofrece otra referencia de poesía dentro del catálogo, con un título que presenta una propuesta distinta.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132871",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1513912a2322145b",
+  "fuente_hash": "236747edddd22dd8",
   "origen": "chatgpt-web"
 }

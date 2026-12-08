@@ -4,25 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gokurakugai nº 06: 6 (Manga Shonen) se dirige a lectores de manga juvenil que buscan una entrega identificada dentro de una serie. Su clasificación como cómic y novela gráfica lo aleja de quienes prefieren narrativa exclusivamente en prosa, y el título lo identifica como el n.º 06.",
+      "texto": "Gokurakugai nº 06: 6 (Manga Shonen), de Yuto Sano, se dirige a lectores juveniles interesados en el manga de fantasía, las amenazas sobrenaturales y los conflictos entre personajes. La historia incluye violencia, deseos de venganza y recuerdos dolorosos, por lo que su planteamiento se aleja de las aventuras infantiles de tono ligero.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Gokurakugai nº 06: 6 (Manga Shonen), de Yuto Sano, desarrolla un conflicto marcado por la venganza, los recuerdos traumáticos y la protección de los compañeros. La amenaza de Shizuka y la intervención de un misterioso aliado relacionado con Yomi amplían una trama de enfrentamientos sobrenaturales en el Saragi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gokurakugai nº 06: 6 (Manga Shonen) puede leerse en tapa blanda o Kindle. La edición impresa tiene 208 páginas y permite conservar el volumen en papel, mientras que Kindle facilita llevar esta entrega del manga en un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne sus 208 páginas en un tomo físico, adecuado para conservar la colección de manga y leer sus páginas en papel. Kindle ofrece una alternativa digital para llevar el volumen en un dispositivo electrónico y acceder a su contenido sin transportar el ejemplar.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gokurakugai nº 06: 6 (Manga Shonen), de Yuto Sano, puede compararse con After God 7 (Shônen), de Sumi Eno, por su pertenencia al manga shonen. El primero desarrolla conflictos sobrenaturales relacionados con la venganza y la protección de los compañeros, mientras que el segundo aparece como otra entrega de manga shonen dentro del catálogo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab92171b4dd77910",
+  "fuente_hash": "f02543c1d69b7abd",
   "origen": "chatgpt-web"
 }

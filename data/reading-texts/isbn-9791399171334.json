@@ -1,32 +1,48 @@
 {
   "id": "isbn-9791399171334",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ser (y) la letra, de Ruben Carmine Fasolino, se dirige a lectores interesados en el ensayo y la psicología. Con 240 páginas, pertenece al ámbito de la no ficción y se distancia de las novelas de aventuras o de las lecturas centradas en una trama narrativa.",
+      "texto": "Se dirige a lectores interesados en profundizar en la teoría psicoanalítica y sus relaciones con el lenguaje y la interpretación. Su vocabulario conceptual encaja menos con quienes buscan ejercicios de bienestar emocional o soluciones psicológicas de aplicación cotidiana.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura teórica del pensamiento de Lacan en relación con las aportaciones de Sigmund Freud. Examina conceptos como el estadio del espejo, la estructura del deseo y los discursos psicoanalíticos desde una perspectiva que incorpora la lingüística y la hermenéutica.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ser (y) la letra cuenta con una edición en tapa blanda de 240 páginas, publicada por Materia Oscura. El formato reúne el ensayo en un volumen físico en castellano, apropiado para consultar fragmentos, señalar páginas y conservar anotaciones de lectura.",
+      "texto": "La edición en tapa blanda consta de 240 páginas en castellano. El soporte físico permite subrayar definiciones, anotar relaciones entre conceptos psicoanalíticos y regresar a los pasajes teóricos durante el estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) aborda también cuestiones vinculadas a la psicología, pero desde la intervención terapéutica con adolescentes. Ruben Carmine Fasolino desarrolla, en cambio, los fundamentos conceptuales del psicoanálisis y sus conexiones con otras disciplinas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b29427b767b20172",
+  "fuente_hash": "b464d8510fbf81c1",
   "origen": "chatgpt-web"
 }

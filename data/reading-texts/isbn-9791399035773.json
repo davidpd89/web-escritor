@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Púgil en reposo, de Tom Jones, pertenece a la narrativa contemporánea y se dirige a lectores interesados en obras de ficción literaria. Tiene 264 páginas en castellano, una extensión intermedia; no responde a quien busca un ensayo informativo o una guía de consulta.",
+      "texto": "Encaja con lectores de narrativa breve interesados en personajes marcados por la violencia, las adicciones y el desgaste emocional. Se aleja de las historias optimistas en las que los protagonistas encuentran consuelo o redención.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Púgil en reposo reúne relatos centrados en la resistencia humana ante la adversidad. Los escenarios deportivos, militares y universitarios sirven para explorar la dificultad de aceptar el fracaso y las consecuencias del agotamiento personal.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Púgil en reposo cuenta con una edición en tapa blanda de 264 páginas, publicada por Malas Tierras Editorial. Este formato permite llevar la obra en una mochila o leerla en papel sin utilizar una pantalla. Su extensión también permite repartir la lectura en varias sesiones.",
+      "texto": "La edición en tapa blanda reúne 264 páginas. La estructura de relatos permite distribuir la lectura en distintas sesiones y el formato facilita llevar el ejemplar durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la narrativa breve con 24 historias para enamorarte en navidad: Relatos navideños y 40 microrrelatos covidianos: Cuarentena de microrrelatos. Frente a las historias de temática navideña y los textos breves sobre la cuarentena, Púgil en reposo aborda la violencia, las adicciones y la resistencia ante la derrota.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9781304312587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5b3706b3ac911cd",
+  "fuente_hash": "aa515200b9b564fe",
   "origen": "chatgpt-web"
 }

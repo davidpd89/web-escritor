@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos que buscan novelas de crimen y misterio y siguen la serie César Giralt, de Pedro Martí. Su planteamiento se aleja de la fantasía y de las historias centradas en el romance; el título lo identifica como el n.º 2 de la serie.",
+      "texto": "Donde lloran los demonios encaja con lectores adultos que buscan investigaciones policiales, asesinos en serie y secretos ligados al pasado. Su trama aborda secuestros, asesinatos y venganza, por lo que no se dirige a quienes prefieren misterios ligeros o historias sin violencia criminal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Donde lloran los demonios desarrolla un thriller policial centrado en la posibilidad de que una investigación anterior terminara con la muerte de un hombre inocente. César Giralt vuelve a enfrentarse al caso que marcó su vida cuando aparecen nuevas víctimas y señales vinculadas al asesino de su hermana Eva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 528 páginas en una edición de bolsillo de Booket, pensada para leer en papel y transportar con facilidad. Kindle permite llevar la misma obra en un lector electrónico o dispositivo compatible, sin cargar con el volumen físico.",
+      "texto": "La tapa blanda reúne sus 528 páginas en una edición de bolsillo de Booket, adecuada para quien prefiere leer en papel. Kindle permite llevar la novela en un dispositivo electrónico sin ocupar espacio físico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formato_edicion",
         "edicion",
-        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La pieza invisible (Serie César Giralt, 1) (Crimen y misterio) comparte autor, protagonista de serie y género con esta novela, pero su título la identifica como el n.º 1. Frente a 1001 Maneras de matarte, de Lourdes Tello, Donde lloran los demonios (Serie César Giralt, 2) (Crimen y misterio) pertenece a una serie identificada por el nombre César Giralt.",
+      "texto": "La pieza invisible (Serie César Giralt, 1) (Crimen y misterio), de Pedro Martí, comparte protagonista y universo criminal con esta novela, pero corresponde al comienzo de la serie. Donde lloran los demonios retoma la investigación seis años después de los acontecimientos relacionados con el Encerrador.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423370870",
-        "isbn-9791399038118"
+        "isbn-9788423370870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f2a0eed5feeda8f",
+  "fuente_hash": "94a8f8b23810dc6e",
   "origen": "chatgpt-web"
 }

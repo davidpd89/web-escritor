@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pau Riba en 20 canciones (Sílex Música) se dirige a lectores adultos interesados en la música y en el estudio de la obra de Pau Riba a través de sus canciones. Su planteamiento temático se aparta de las novelas musicales y de las guías prácticas para aprender a tocar un instrumento.",
+      "texto": "Pau Riba en 20 canciones (Sílex Música) está dirigido a lectores adultos interesados en la música, la canción de autor y la trayectoria de los artistas. También aborda la relación entre creación musical, poesía y contracultura, por lo que su enfoque se distancia de los libros dedicados exclusivamente al análisis técnico de canciones o instrumentos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pau Riba en 20 canciones (Sílex Música) combina semblanza biográfica, conversaciones y análisis de veinte composiciones escogidas por personas cercanas al cantautor. El recorrido permite conocer sus distintas facetas creativas y la evolución de su trabajo, desde sus comienzos en el folk hasta su exploración del rock y la cultura underground.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pau Riba en 20 canciones (Sílex Música) está disponible en tapa blanda, con 192 páginas publicadas por Sílex Ediciones. El volumen impreso permite avanzar por las canciones y volver a consultar sus apartados sin depender de una pantalla.",
+      "texto": "La tapa blanda reúne sus 192 páginas en un volumen físico, apropiado para consultar los distintos apartados y conservarlo junto a otros libros de música. Es el único formato disponible de esta edición de Ramon Moreno.",
       "evidencias": [
         "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 también toma la música como objeto de estudio, aunque se ocupa de zarzuelas y de un periodo histórico delimitado. Pau Riba en 20 canciones (Sílex Música), de Ramon Moreno, concentra su enfoque en las canciones de un músico concreto.",
+      "texto": "124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958, de Juan Antonio Prieto, comparte con Pau Riba en 20 canciones (Sílex Música) el interés por la historia de la creación musical. El primero se centra en composiciones de zarzuela de un periodo histórico concreto, mientras que el segundo reconstruye la trayectoria de un cantautor a través de sus canciones y conversaciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399183030"
@@ -36,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cd025f8709c894f",
+  "fuente_hash": "d6d73c2bc6a7988a",
   "origen": "chatgpt-web"
 }

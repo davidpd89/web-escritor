@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "cuando en las mañanas y el verde musgo, yo.: Entro por la ventana (DIALOGOS) encaja con lectores que buscan ensayo en castellano. La obra de Friederike Mayröcker tiene 240 páginas y se aleja de las búsquedas centradas específicamente en novelas de ficción.",
+      "texto": "Encaja con lectores interesados en la poesía experimental y las formas literarias que mezclan recuerdos, sueños y percepciones cotidianas. Se aleja de las preferencias de quienes buscan una narración lineal o un ensayo argumentativo convencional.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La memoria, el deseo y la percepción sensorial constituyen los principales asuntos del libro. Friederike Mayröcker emplea el collage literario para relacionar experiencias cotidianas con imágenes, sonidos y recuerdos mediante asociaciones que combinan poesía y prosa.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "cuando en las mañanas y el verde musgo, yo.: Entro por la ventana (DIALOGOS) cuenta con una edición en tapa blanda de 240 páginas. Comisura publica este volumen en castellano, con una encuadernación flexible que facilita llevarlo en el bolso o la mochila y leerlo en papel.",
+      "texto": "La edición en tapa blanda reúne 240 páginas en castellano. El soporte impreso permite marcar fragmentos, volver sobre las asociaciones poéticas y alternar la lectura con anotaciones personales.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor y dolor en el Cancionero de Petrarca: 269 (Los Cuatro Vientos), de Francisco Martínez Cuadrado, comparte el interés por la expresión literaria de las emociones. Frente a su atención al Cancionero de Petrarca, Friederike Mayröcker desarrolla una escritura propia que incorpora experiencias cotidianas mediante el collage.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387939700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b31399a3be946bf4",
+  "fuente_hash": "513021ad0ef9d112",
   "origen": "chatgpt-web"
 }

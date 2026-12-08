@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Akira color 05 (Nuevo pvp): 5 está orientado a lectores de cómic que buscan un volumen concreto de la obra de Katsuhiro Otomo. El título lo identifica como el n.º 5 y sus 416 páginas suponen una lectura extensa; resulta menos adecuado para quien busca narrativa exclusivamente textual.",
+      "texto": "Está dirigido a lectores de manga de ciencia ficción que siguen conflictos prolongados entre personajes unidos por vínculos afectivos y enfrentamientos. Por su posición avanzada dentro de la serie, encaja menos con quienes buscan una historia independiente o un primer contacto con sus protagonistas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ciencia ficción combina aquí el misterio alrededor del poder de Akira con la relación conflictiva entre Kaneda y Tetsuo. La narración se aproxima al desenlace de la serie, por lo que adquieren especial importancia los vínculos establecidos durante las entregas anteriores.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 416 páginas se presentan en tapa blanda, una encuadernación flexible para leer y consultar las ilustraciones en papel. Akira color 05 (Nuevo pvp): 5 mantiene así un formato físico que puede colocarse junto a otros volúmenes de la misma colección.",
+      "texto": "La tapa blanda contiene 416 páginas de manga en color. Su extensión permite repartir la lectura en varias sesiones, mientras que la edición impresa conserva el componente cromático de las viñetas. También permite incorporar este tomo a una colección física de la serie.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Akira color 04 (Nuevo pvp): 4 y Akira color 06 (Nuevo pvp): 6 son las comparaciones más directas con Akira color 05 (Nuevo pvp): 5. Los tres títulos pertenecen a la colección de Katsuhiro Otomo, pero sus números los distinguen: el título del libro consultado lo identifica como el n.º 5, frente al 4 y el 6 de los otros volúmenes.",
+      "texto": "Akira color 04 (Nuevo pvp): 4 y Akira color 06 (Nuevo pvp): 6 pertenecen a la misma serie de Katsuhiro Otomo. El primero desarrolla las aventuras de Kaneda y Tetsuo, mientras que el segundo contiene el desenlace. Este volumen ocupa el tramo intermedio entre ambos y mantiene abierto el misterio de Akira.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467968279",
@@ -38,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b6e8686e049f171",
+  "fuente_hash": "e8005f4b4014fe6b",
   "origen": "chatgpt-web"
 }

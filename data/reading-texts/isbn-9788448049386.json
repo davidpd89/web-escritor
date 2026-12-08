@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michael Douglas: Toda una aventura: La biografía (Biografías y memorias) está dirigida a lectores adultos interesados en relatos biográficos sobre personas reales. Su extensión de 496 páginas y su enfoque en una vida concreta la diferencian de las novelas de ficción y de las obras breves de consejos personales.",
+      "texto": "Está dirigido a lectores interesados en las memorias de actores y en el funcionamiento de la industria cinematográfica desde dentro. Su tratamiento de las adicciones, la enfermedad y los conflictos familiares lo aleja de una lectura centrada exclusivamente en la filmografía o las anécdotas de rodaje.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Michael Douglas reconstruye su trayectoria profesional y personal desde una perspectiva autobiográfica. Aborda la influencia de Kirk Douglas, su transición de la televisión al cine y su trabajo como productor. También examina las consecuencias familiares de las adicciones, su experiencia con el cáncer y su matrimonio con Catherine Zeta-Jones.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Michael Douglas: Toda una aventura: La biografía (Biografías y memorias) presenta sus 496 páginas en una edición física de Libros Cúpula. Kindle permite leer la biografía en formato digital, una opción para quienes prefieren llevar libros extensos en el móvil o en un lector electrónico.",
+      "texto": "La tapa blanda reúne 496 páginas de recuerdos personales y profesionales, una extensión apropiada para repartir la lectura en varias sesiones. Kindle permite llevar las memorias completas en un dispositivo móvil sin añadir el peso del volumen impreso, especialmente durante viajes o desplazamientos cotidianos.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), de Dick Van Dyke, comparte con Michael Douglas: Toda una aventura: La biografía (Biografías y memorias) el vínculo con una figura real. Sin embargo, el primero se presenta como un libro de consejos sobre longevidad, mientras que el segundo está planteado como una biografía de 496 páginas.",
+      "texto": "10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano e Inge Kloepfer, comparte el interés por la experiencia vital y la reflexión personal. Frente al planteamiento organizado alrededor de lecciones de vida, las memorias de Michael Douglas reconstruyen una carrera cinematográfica junto con sus conflictos familiares y problemas de salud.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387852290"
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89bf90e13aa0a358",
+  "fuente_hash": "5bd74310f9a7dc8a",
   "origen": "chatgpt-web"
 }

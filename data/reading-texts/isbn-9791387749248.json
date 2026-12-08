@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enlazados (Umbriel narrativa), de H.M. Long, se dirige a lectores que buscan fantasía combinada con aventuras y elementos de novela histórica. Sus 336 páginas corresponden a una obra narrativa que reúne esos géneros, por lo que se distancia de la ficción estrictamente realista y de los libros de divulgación histórica.",
+      "texto": "Encaja con lectores de fantasía interesados en la persecución de personajes con poderes mágicos, las lealtades familiares y la búsqueda de reliquias. La violencia urbana y los conflictos entre hermanas lo alejan de las aventuras fantásticas infantiles de tono ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Abre una bilogía de fantasía que combina investigación, magia y enfrentamientos entre intereses familiares e institucionales. La búsqueda de una reliquia robada sirve de eje a un conflicto sobre la libertad individual y el control ejercido por el Gremio de Magos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Enlazados (Umbriel narrativa) puede leerse en tapa blanda o en Kindle. La edición impresa de Umbriel reúne 336 páginas y permite conservar el volumen en papel; Kindle ofrece la misma opción de lectura digital sin transportar el libro físico, especialmente útil para alternar dispositivos o leer durante los desplazamientos.",
+      "texto": "La edición en tapa blanda reúne 336 páginas y permite regresar a los pasajes relacionados con los personajes y sus alianzas. Kindle ofrece una alternativa para leer fuera de casa, ajustar la letra y localizar referencias a nombres o elementos mágicos mediante el buscador.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la combinación de magia y aventuras con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas. La diferencia está en el público y el tratamiento del conflicto: la serie de Mar Benegas se orienta hacia lectores infantiles, mientras esta bilogía incorpora persecución institucional, violencia y dilemas familiares.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "643d6bebc822aa79",
+  "fuente_hash": "6ea827c10269d27a",
   "origen": "chatgpt-web"
 }

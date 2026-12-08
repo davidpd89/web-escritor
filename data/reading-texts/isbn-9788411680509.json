@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre arte, ciencia y filosofía desde una perspectiva de divulgación. Tránsitos: Caminos desde el arte, la ciencia y la filosofía: 201 (Colección de Estudios), de Adrián Santamaría y Carmen Madorrán, tiene 214 páginas. Por su enfoque, se aleja de los manuales técnicos centrados en una sola disciplina.",
+      "texto": "Encaja con lectores interesados en las implicaciones filosóficas, científicas y culturales de la crisis ecológica. Su carácter colectivo y su vinculación con las humanidades ecológicas lo distinguen de los manuales de sostenibilidad centrados en ofrecer instrucciones prácticas para modificar hábitos domésticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la crisis ecosocial y las alternativas para reducir la presión de las sociedades industriales sobre el medio natural. Reúne aportaciones vinculadas a un congreso de humanidades ecológicas celebrado en 2023, donde confluyen el pensamiento filosófico, la investigación científica, la creación artística y la reflexión política.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de UAM Ediciones se presenta en tapa blanda y reúne 214 páginas en castellano. Este formato permite consultar y releer en papel los contenidos relacionados con el arte, la ciencia y la filosofía. Su extensión también facilita organizar la lectura en varias sesiones.",
+      "texto": "La edición en tapa blanda de UAM Ediciones reúne 214 páginas de reflexiones interdisciplinares. Su extensión permite alternar la lectura continuada con la consulta de contribuciones concretas, mientras que el soporte impreso facilita subrayar argumentos y relacionar las perspectivas de las distintas disciplinas.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Ciencia, tecnología y política en la era de la posnormalidad: Una mirada filosófica: 578 (Investigación y Debate) la reflexión sobre problemas colectivos que requieren relacionar conocimiento científico y pensamiento filosófico. Ese título aborda la incertidumbre y los conflictos de valores en la toma de decisiones, mientras que Tránsitos: Caminos desde el arte, la ciencia y la filosofía: 201 (Colección de Estudios) centra el debate en la crisis ecosocial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410677555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "430983c5449ded83",
+  "fuente_hash": "a5ab6ae708479929",
   "origen": "chatgpt-web"
 }

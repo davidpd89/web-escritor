@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No le dejes entrar (Ficción) se dirige a lectores de misterio y thriller que también buscan narrativa contemporánea. Por su orientación hacia el suspense, encaja menos con quienes prefieren historias centradas exclusivamente en el romance o la poesía.",
+      "texto": "Encaja con lectores de suspense interesados en la desconfianza dentro de las relaciones de pareja y los comportamientos difíciles de explicar. Se aleja de las historias románticas ligeras al convertir la incertidumbre sentimental en el centro del conflicto.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un thriller de ámbito íntimo en el que una relación aparentemente satisfactoria se convierte en motivo de sospecha. La tensión nace del contraste entre la cercanía sentimental y el comportamiento inexplicable de un hombre que desaparece durante días.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 416 páginas de No le dejes entrar (Ficción) en una edición física de Crossbooks. Kindle facilita llevar el texto en un dispositivo de lectura o móvil, mientras que el audiolibro permite escucharlo sin necesidad de seguir las páginas impresas.",
+      "texto": "Con 416 páginas en tapa blanda, la edición impresa permite abordar la novela en varias sesiones de lectura. Kindle evita transportar el volumen físico, mientras que el audiolibro permite seguir la trama durante desplazamientos o actividades cotidianas.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Podría haber sido ella (Ficción) comparte autoría y género con esta novela de Lisa Jewell. No le dejes entrar (Ficción) presenta un conflicto específico basado en las dudas que despierta la conducta de una pareja, con la confianza sentimental como punto de partida del suspense.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408325611",
+        "isbn-9788408327998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "588060a56b50242f",
+  "fuente_hash": "b37a71a2e4091161",
   "origen": "chatgpt-web"
 }

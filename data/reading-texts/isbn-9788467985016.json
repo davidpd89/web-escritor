@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de manga interesados en los secretos del pasado, las relaciones familiares y los conflictos de identidad. El peso de la pérdida y las revelaciones dolorosas lo aleja de las historias gráficas centradas exclusivamente en el humor o el entretenimiento ligero.",
+      "texto": "Black Butler 35 está dirigido a lectores juveniles que siguen el manga de fantasía y las historias centradas en personajes con vínculos complejos. Su trama aborda las consecuencias de una tragedia y el cuestionamiento de la propia existencia; no es una lectura de aventuras realistas ni una novela en prosa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Black Butler 35 plantea un conflicto emocional relacionado con la pertenencia y las consecuencias de conocer una verdad dolorosa. La crisis personal de Snake nace de una revelación vinculada al circo del Arca de Noé y a la mansión Phantomhive. El deseo de encontrar una familia aporta una dimensión íntima al conflicto.",
+      "texto": "Black Butler 35 desarrolla un conflicto marcado por el descubrimiento de una verdad dolorosa y sus consecuencias personales. La incertidumbre de Snake sobre su propia vida y el destino de un niño que ha perdido su proyecto familiar introducen un componente dramático dentro de la fantasía.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -21,31 +23,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Norma Editorial presenta 174 páginas de manga en castellano y tapa blanda. Su extensión contenida facilita transportar el volumen y leerlo en sesiones breves, manteniendo la disposición gráfica de las páginas en papel.",
+      "texto": "La tapa blanda reúne sus 174 páginas en un tomo físico, un formato que permite conservarlo junto a las demás entregas de la colección. Es el formato disponible de esta edición de Norma Editorial, publicada en castellano.",
       "evidencias": [
-        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Twisted Wonderland Octavinelle nº 01: 1 (Disney Manga) comparte con Black Butler 35 la autoría de Yana Toboso. El primero se identifica en su título como una entrega inicial, mientras que el segundo presenta una numeración avanzada y desarrolla las consecuencias emocionales de acontecimientos anteriores. La elección distingue entre comenzar otra obra de la autora y continuar una historia ya desarrollada.",
+      "texto": "Twisted Wonderland Octavinelle nº 01: 1 (Disney Manga) y Twisted Wonderland Savanaclaw nº 01: 1 (Disney Manga) comparten con Black Butler 35 la autoría de Yana Toboso. Los tres títulos permiten comparar distintas obras de la misma autora, aunque los dos primeros pertenecen a colecciones diferentes y llevan su propia numeración.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387921521"
+        "isbn-9791387921521",
+        "isbn-9791387919146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7586d32b69699737",
+  "fuente_hash": "cd83d3acb755f6a3",
   "origen": "chatgpt-web"
 }

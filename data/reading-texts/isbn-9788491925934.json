@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788491925934",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El proverbio sefardí desde la Edad Media hasta nuestros días: estudios de paremiología en honor a Paloma Díaz-Mas se dirige a lectores adultos interesados en la lengua, la historia y la tradición sefardí. Su planteamiento como estudios de paremiología encaja menos con quienes buscan una narración histórica de ficción o una introducción general a la Edad Media.",
+      "texto": "Se dirige a lectores interesados en la historia cultural sefardí, los refranes y la evolución del judeoespañol. Su planteamiento investigador encaja menos con quienes buscan una introducción devocional al judaísmo o una narración histórica de ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un estudio histórico y lingüístico de la tradición proverbial sefardí. Examina su desarrollo desde la convivencia medieval de distintas comunidades religiosas en la península ibérica hasta la producción de refranes en las comunidades sefardíes establecidas en territorios otomanos y norteafricanos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar las 295 páginas de esta obra durante la lectura y la consulta de sus estudios. Al tratarse de un libro sobre proverbios sefardíes, el ejemplar impreso facilita volver a pasajes concretos y trabajar con anotaciones o referencias en papel.",
+      "texto": "La edición en tapa blanda contiene 295 páginas dedicadas al estudio de la paremiología sefardí. El soporte impreso permite realizar anotaciones, señalar ejemplos lingüísticos y recuperar pasajes concretos durante una consulta académica o una relectura temática.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por contextualizar históricamente las tradiciones religiosas con Asia Menor en tiempos de Pablo, Lucas y Juan: Aspectos sociales y económicos para la comprensión del Nuevo Testamento (Colección el Almendro). La diferencia reside en el objeto de estudio: el contexto del cristianismo primitivo frente a la evolución lingüística y cultural de los proverbios sefardíes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425455346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d1afa7510928fe7",
+  "fuente_hash": "9b05940d5b11179c",
   "origen": "chatgpt-web"
 }

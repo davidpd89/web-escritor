@@ -4,28 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estrofas rotas: Poesía reunida (Poesía Ilustrado) está destinada a lectores interesados en la obra poética de Safo y en los volúmenes de poesía reunida. Sus 344 páginas corresponden a una publicación poética, no a una novela de trama continua ni a una recopilación de narrativa en prosa.",
+      "texto": "Se dirige a lectores de poesía interesados en el enamoramiento, la amistad entre mujeres y la nostalgia. Su composición fragmentaria encaja menos con quienes buscan una narración continua o una historia amorosa desarrollada mediante personajes y acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se organiza alrededor de poemas conservados, estrofas incompletas y versos aislados. Esta estructura permite detenerse en imágenes y emociones concretas sin depender de una trama, con especial presencia del afecto, la distancia y la añoranza.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alba Editorial reúne en 344 páginas casi todos los fragmentos conservados de Safo. El volumen ilustrado incorpora la traducción y edición de Dalia Alonso, además de un prólogo escrito por Luna Miguel.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estrofas rotas: Poesía reunida (Poesía Ilustrado) se ofrece en tapa dura y Kindle. La edición física de Alba Editorial reúne 344 páginas en un volumen encuadernado; la versión Kindle permite consultar los poemas en formato digital y prescindir del libro impreso durante los desplazamientos.",
+      "texto": "La tapa dura permite apreciar las ilustraciones y consultar los poemas dentro de un volumen físico de 344 páginas. Kindle facilita la lectura de fragmentos breves en dispositivos electrónicos y permite alternar sesiones de lectura sin transportar el ejemplar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte con Estrofas rotas: Poesía reunida (Poesía Ilustrado) el interés por la lectura poética. Frente al volumen de Manuel Vivanco, el de Safo se distingue por recuperar textos fragmentarios conservados durante siglos y acompañarlos de una nueva traducción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ae113620d0543df",
+  "fuente_hash": "d21273ce964bfd26",
   "origen": "chatgpt-web"
 }

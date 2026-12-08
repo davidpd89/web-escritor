@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bungou stray dogs 11 (Nuevo pvp) encaja con quienes siguen la colección de cómic de Kafka Asagiri y Sango Harukawa. El título lo identifica como el n.º 11, por lo que no es la opción más directa para quien busca comenzar una colección desde su primera entrega.",
+      "texto": "Está orientado a lectores juveniles que disfrutan de las investigaciones con encargos enigmáticos y personajes que interfieren en su resolución. Encaja menos con quienes prefieren relatos detectivescos estrictamente realistas, debido a su combinación de misterio y fantasía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura combina una investigación detectivesca con las relaciones entre los integrantes de una agencia. El nuevo cometido de Kyôka permite abordar su incorporación al grupo desde la responsabilidad profesional y los obstáculos que surgen durante el encargo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bungou stray dogs 11 (Nuevo pvp) se presenta en tapa blanda, con 180 páginas en castellano. Esta edición de Norma Editorial permite incorporarlo a una colección física y manejarlo sin el peso habitual de un volumen de mayor extensión.",
+      "texto": "Sus 180 páginas en castellano se presentan en una edición de tapa blanda publicada por Norma Editorial. El ejemplar ofrece una encuadernación flexible para llevarlo fuera de casa o incorporarlo a una colección física de Kafka Asagiri y Sango Harukawa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bungou stray dogs 10 (Nuevo pvp) y Bungou stray dogs 12 (Nuevo pvp) comparten autoría con Bungou stray dogs 11 (Nuevo pvp): Kafka Asagiri y Sango Harukawa. Los tres pertenecen a la misma colección de cómic, pero sus títulos identifican entregas distintas, lo que permite diferenciarlos al completar la serie.",
+      "texto": "Bungou stray dogs 02 (Nuevo pvp): 2 comparte autores y personajes vinculados a una agencia de detectives, pero aborda las consecuencias de un enfrentamiento mortal. Bungou stray dogs 04 (Nuevo pvp): 4 amplía el conflicto hacia organizaciones enfrentadas, frente al encargo individual que recibe Kyôka en este volumen.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467984675",
-        "isbn-9788467984699"
+        "isbn-9788467984620",
+        "isbn-9788467984644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6374930a7026ff59",
+  "fuente_hash": "0dc0f9f78d568b51",
   "origen": "chatgpt-web"
 }

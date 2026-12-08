@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Devorar al casuario encaja con lectores que buscan narrativa gráfica en castellano y tienen interés por el dibujo como parte de la lectura. Sus 196 páginas en tapa blanda se alejan de una novela convencional en prosa o de un manual dedicado exclusivamente a enseñar técnicas artísticas.",
+      "texto": "Se orienta a lectores de terror que disfrutan de los misterios familiares y las investigaciones relacionadas con sucesos paranormales. La presencia de desapariciones, tumbas profanadas y obsesiones vinculadas a la muerte lo aleja de quienes prefieren relatos de suspense sin elementos sobrenaturales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Devorar al casuario está disponible en tapa blanda, con 196 páginas publicadas por Milky Way Ediciones. Esta presentación permite conservar la obra en papel y consultar sus páginas ilustradas directamente, sin depender de un dispositivo de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "El relato plantea un misterio sobrenatural en el que los acontecimientos presentes guardan relación con documentos familiares del pasado. La intervención de un investigador especializado introduce una búsqueda de explicaciones que convive con la incertidumbre propia del terror.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Devorar al casuario puede compararse con Afterimage slow motion, vol 2 por su vinculación con la narrativa gráfica. Hiya Kuraichi firma el primero y JYANOME el segundo; además, el título de Afterimage slow motion, vol 2 lo identifica como el n.º 2, mientras que Devorar al casuario no lleva numeración en su título.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda concentra las 196 páginas en un volumen fácil de transportar. Su extensión permite avanzar en la investigación durante varias sesiones o mantener una lectura continuada para seguir las conexiones entre los acontecimientos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Caminando con la muerte 4 (Seinen) la presencia de secretos relacionados con la muerte dentro de una narración gráfica. Mientras la obra de ryoko plantea la resolución de las incógnitas que rodean a Tokiko, Hiya Kuraichi desarrolla una investigación paranormal vinculada al pasado familiar.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388495366"
+        "isbn-9788410305830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19b67e03c03e6e33",
+  "fuente_hash": "5804f8ffef142bcb",
   "origen": "chatgpt-web"
 }

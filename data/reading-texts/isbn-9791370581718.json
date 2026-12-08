@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cyberpunk 2077. chrome encaja con lectores adultos que buscan cómics ambientados en universos de ciencia ficción y relatos con situaciones de peligro. La historia parte de una salida fotográfica de cuatro amigos a un vertedero, por lo que también interesa a quienes prefieren conflictos vinculados a objetos y descubrimientos inquietantes.",
+      "texto": "Encaja con lectores adultos interesados en la ciencia ficción, el terror y las historias de cómic ambientadas en universos tecnológicos. La trama parte de una salida de cuatro amigos para realizar fotografías y deriva hacia una situación mortal; no está planteada como una aventura infantil ni como una historia de superhéroes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cyberpunk 2077. chrome reúne una historia de ciencia ficción y terror construida alrededor de una sesión fotográfica en un vertedero. La aparición de una imagen vinculada a un peligro mortal convierte la excursión de cuatro amigos en el núcleo de un conflicto de supervivencia.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,40 +20,32 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La lectura combina una expedición a un entorno de desechos industriales con un descubrimiento que convierte una fotografía en el centro del conflicto. Cyberpunk 2077. chrome reúne cuatro entregas en una historia donde la curiosidad de los protagonistas acaba teniendo consecuencias peligrosas.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 104 páginas en un volumen físico compacto, con encuadernación rígida para conservarlo y consultarlo después. Es el único formato disponible para esta edición de Panini Comics en castellano.",
+      "texto": "La tapa dura presenta sus 104 páginas en un volumen físico de encuadernación rígida, adecuado para conservar y consultar la novela gráfica. Es el único formato disponible de esta edición de Panini Comics.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con *** the legend OF zelda perfect edition Box (Sin derecho a devolu, de Akira Himekawa, porque ambos cómics parten de universos reconocibles vinculados a videojuegos. La diferencia está en el enfoque: Cyberpunk 2077. chrome plantea un descubrimiento peligroso entre desechos industriales, mientras que el otro título adapta una franquicia de aventuras y fantasía.",
+      "texto": "«In Utero: Una novela gráfica de ciencia ficción y horror sobre monstruos, amistad y supervivencia. (Cómic)», de Chris Grooch, comparte la combinación de ciencia ficción, terror y supervivencia, aunque su planteamiento gira alrededor de monstruos y amistad. «Hellstar Remina (Novela gráfica)», de Junji Ito, también cruza ciencia ficción y horror, pero parte de la aparición de un planeta misterioso.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467980028"
+        "isbn-9791388545719",
+        "isbn-9788418266379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7e9e6ac579ec8c2",
+  "fuente_hash": "a076efa12a6a9487",
   "origen": "chatgpt-web"
 }

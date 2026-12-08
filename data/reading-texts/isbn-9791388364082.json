@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El peso del aire (Hispánica) encaja con lectores de narrativa contemporánea que buscan conflictos relacionados con el poder, la política y el misterio. Su combinación de temas se aleja de las lecturas centradas exclusivamente en relaciones sentimentales o aventuras fantásticas.",
+      "texto": "Encaja con lectores de novelas de intriga política interesados en la corrupción institucional y los dilemas éticos del periodismo. Se distancia del misterio centrado exclusivamente en resolver un delito, ya que examina también las consecuencias familiares y sociales del abuso de poder.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una intriga política de personajes entrelazados, ambientada durante el régimen fujimorista de los años noventa. La tensión surge del conflicto entre la integridad profesional de los periodistas y las presiones de un entorno dominado por intereses políticos y personales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El peso del aire (Hispánica), publicada por Alfaguara, contiene 448 páginas y permite conservar el libro en papel. Kindle ofrece una alternativa digital para leerlo en dispositivos compatibles, especialmente cuando se prefiere no transportar un volumen de esa extensión.",
+      "texto": "La tapa blanda reúne 448 páginas y permite seguir la trama en papel, con la posibilidad de consultar pasajes anteriores. Kindle evita transportar un volumen de esa extensión y facilita ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El peso del aire (Hispánica) puede compararse con El vuelo de los gansos por su interés en los conflictos relacionados con el poder. La obra de Raúl Tola combina narrativa contemporánea, política y misterio, mientras que El vuelo de los gansos presenta el enfrentamiento al poder como una cuestión de principios.",
+      "texto": "Comparte con El persa (Novela (Best Seller)) el interés por las intrigas vinculadas al poder político. David McCloskey sitúa su conflicto en la confrontación encubierta entre Irán e Israel, mientras que Raúl Tola aborda la corrupción interna de un régimen y sus efectos sobre el periodismo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788425375040"
+        "isbn-9791387928612"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fea13acf97df672",
+  "fuente_hash": "5dbd7f7dac1ff113",
   "origen": "chatgpt-web"
 }

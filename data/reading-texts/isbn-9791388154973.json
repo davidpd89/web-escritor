@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por culpa de una flor. Edición de coleccionista. se orienta a lectores de cómic y novela gráfica interesados en una edición identificada expresamente para coleccionistas. María Medem firma este volumen de 336 páginas, cuya clasificación editorial lo diferencia de una novela convencional en prosa.",
+      "texto": "Encaja con lectores de cómic interesados en historias introspectivas sobre la soledad, la pérdida y la recuperación de la esperanza. Su conflicto, centrado en preservar una flor y recuperar el vínculo con la vida, se distancia de las aventuras gráficas dominadas por enfrentamientos físicos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela gráfica de carácter introspectivo que utiliza la supervivencia de una flor como eje del conflicto emocional. El entorno rural abandonado refuerza los temas de la ausencia y la memoria, mientras el cuidado de la naturaleza acompaña la transformación personal de la protagonista.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Por culpa de una flor. Edición de coleccionista. se ofrece en tapa dura, con 336 páginas en castellano. La edición de Blackie Books combina la encuadernación rígida con su identificación como edición de coleccionista, dos aspectos relevantes para conservarla o regalarla en formato físico.",
+      "texto": "La edición de coleccionista presenta 336 páginas en tapa dura con encuadernación en tela. Incorpora un fanzine exclusivo y una lámina numerada, elementos que amplían el interés del volumen para quienes coleccionan obra gráfica o desean regalar una edición con materiales adicionales.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1 el uso de la narrativa gráfica y de un entorno rural como marco de la historia. La obra de Crystal S Chan parte de una adopción vinculada a la vida en una granja, mientras María Medem explora la soledad y la reconstrucción emocional en una aldea abandonada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467983074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "681b09d21845a19b",
+  "fuente_hash": "59cce556ef88c894",
   "origen": "chatgpt-web"
 }

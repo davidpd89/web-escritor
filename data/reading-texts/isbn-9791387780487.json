@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orgullo y prejuicio (Novela gráfica) se dirige a lectores interesados en la narrativa histórica presentada mediante viñetas. La obra de Ana Oncina Tortosa combina el formato de novela gráfica con una clasificación histórica, por lo que se distancia de quienes buscan una edición narrativa tradicional compuesta principalmente por texto.",
+      "texto": "Encaja con lectores adultos interesados en las historias de amor, las relaciones sociales y las novelas gráficas ambientadas en otras épocas. La trama aborda las relaciones sentimentales y las decisiones matrimoniales de varias jóvenes en la Inglaterra del siglo XVIII; no es una propuesta de romance contemporáneo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela gráfica romántica ambientada en la Inglaterra del siglo XVIII. La historia aborda las relaciones sentimentales de las hermanas Bennet, los encuentros entre familias y el peso que tenían las decisiones matrimoniales en la vida de las mujeres. Ana Oncina Tortosa desarrolla el relato mediante su trabajo de dibujo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Orgullo y prejuicio (Novela gráfica) puede elegirse en tapa dura o Kindle, según se prefiera leer en papel o en formato digital. La edición física de Planeta Cómic contiene 312 páginas, una extensión que permite dedicar varias sesiones a recorrer sus viñetas. Kindle facilita la lectura en dispositivos compatibles, mientras que la tapa dura permite conservar el volumen en una biblioteca.",
+      "texto": "La tapa dura reúne las 312 páginas en una edición física de Planeta Cómic, adecuada para conservar como parte de una colección. Kindle permite acceder a la novela gráfica desde un dispositivo compatible y llevarla sin ocupar espacio físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Orgullo y prejuicio (Novela gráfica) tiene como comparación directa Orgullo y prejuicio (Novela gráfica) Edición especial, también de Ana Oncina Tortosa. Ambas comparten título principal, autoría y presentación como novela gráfica. La diferencia explícita está en la denominación Edición especial de la segunda, frente a la edición de tapa dura de 312 páginas publicada por Planeta Cómic.",
+      "texto": "«Orgullo y prejuicio (Novela gráfica) Edición especial», de Ana Oncina Tortosa, comparte título, autoría y planteamiento gráfico, por lo que ambas ediciones remiten a la misma obra. La diferencia identificable está en la edición: esta ficha corresponde a la publicación en tapa dura de 312 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
         "numero_paginas",
-        "editorial",
+        "formato_edicion",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -40,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd3aa8d5eaad38ed",
+  "fuente_hash": "8d9f8c711d18b0f4",
   "origen": "chatgpt-web"
 }

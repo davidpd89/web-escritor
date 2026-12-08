@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788427734340",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a docentes y lectores interesados en la continuidad educativa de adolescentes que padecen enfermedades. Su atención a la enseñanza domiciliaria lo diferencia de los libros generales sobre adolescencia y de los manuales centrados exclusivamente en tratamientos médicos.",
+      "texto": "Está dirigido a docentes interesados en atender a adolescentes cuya enfermedad dificulta la asistencia al centro educativo. Su orientación pedagógica lo diferencia de los libros destinados a pacientes que buscan información sobre tratamientos médicos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina formación pedagógica y propuestas de intervención en la enseñanza domiciliaria. Los autores utilizan situaciones ficticias inspiradas en experiencias reales para abordar la adaptación de contenidos, el bienestar emocional y la coordinación entre profesionales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Narcea Ediciones se presenta en tapa blanda, con 145 páginas en castellano. Su extensión permite manejarla como material físico de consulta sobre atención educativa domiciliaria, con posibilidad de señalar apartados y volver a ellos durante el trabajo docente.",
+      "texto": "La edición en tapa blanda contiene 145 páginas y permite consultar las propuestas educativas en papel. Su extensión facilita alternar la lectura completa con la revisión de pasajes concretos durante la preparación del trabajo docente.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital la orientación hacia el desarrollo de competencias profesionales. La diferencia está en su ámbito de aplicación: la atención educativa domiciliaria frente a la gestión del talento y la transformación digital.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f1f33175a04b9de",
+  "fuente_hash": "66b46a7c1c3a892b",
   "origen": "chatgpt-web"
 }

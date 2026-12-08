@@ -1,31 +1,58 @@
 {
   "id": "isbn-9788419510983",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magia lunar práctica: Guía empoderadora para alinearte con la luna., de Katie Huang, se dirige a lectores interesados en el desarrollo personal vinculado a la luna. Por su planteamiento de guía y sus 160 páginas, se diferencia de una novela de ficción y de los manuales centrados exclusivamente en cuestiones técnicas.",
+      "texto": "Esta guía se dirige a personas interesadas en incorporar las fases lunares a sus prácticas de espiritualidad y reflexión personal. Su perspectiva es mística y está vinculada a la astrología, por lo que responde a intereses distintos de los de un manual científico de astronomía.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura práctica de espiritualidad organizada alrededor del ciclo lunar. Cada fase sirve como referencia para reflexionar sobre los deseos personales, formular intenciones y orientar las metas que el lector desea alcanzar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Arkano Books publica esta guía de Katie Huang en castellano, con 160 páginas e ilustraciones de Amirah Sheikh. La encuadernación en tapa dura acompaña una obra concebida para iniciarse en las prácticas de magia lunar.",
+      "evidencias": [
+        "editorial",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Magia lunar práctica: Guía empoderadora para alinearte con la luna. se ofrece en tapa dura y tiene 160 páginas. La encuadernación rígida resulta útil para conservar el volumen en una estantería, regalarlo o volver a consultarlo; esta edición en castellano está publicada por Arkano Books.",
+      "texto": "La tapa dura se adapta al uso recurrente de una guía que puede consultarse conforme avanzan las fases lunares. El soporte físico permite apreciar las ilustraciones y conservar el volumen como referencia para sucesivas prácticas de reflexión personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2027: Cielo y Tierra: Anuario de Ciclos comparte el interés por los ciclos como referencia temporal. Mientras ese título adopta la estructura de un anuario, Katie Huang organiza su guía alrededor de las fases lunares y su aplicación a las intenciones personales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399255539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f76874a6003c8882",
+  "fuente_hash": "4430394add0713b8",
   "origen": "chatgpt-web"
 }

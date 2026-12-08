@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comiendo con miedo (Nuevo pvp) está dirigido a quienes buscan una obra de cómic o novela gráfica en castellano, firmada por Elisabeth Karin Pavón Rymer-Rythén. Sus 176 páginas y su edición en tapa dura encajan con la lectura de un volumen físico; no responde a quien busque específicamente una novela escrita solo en prosa.",
+      "texto": "Está dirigido a lectores juveniles interesados en historias sobre salud mental, imagen corporal y dificultades durante la adolescencia. El tratamiento de las restricciones alimentarias y la hospitalización puede resultar delicado para personas sensibles a los trastornos de la conducta alimentaria.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela gráfica contemporánea que representa el control alimentario mediante la figura de Nore. El conflicto aborda la dependencia emocional asociada a las restricciones de comida, sus consecuencias físicas y la presión social relacionada con el aspecto corporal.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Comiendo con miedo (Nuevo pvp) cuenta con una edición de tapa dura de 176 páginas, publicada por Norma Editorial. La encuadernación rígida ofrece mayor protección para conservarlo en una biblioteca personal o entregarlo como regalo, mientras que su extensión permite leerlo en varias sesiones sin manejar un tomo especialmente largo.",
+      "texto": "La edición en tapa dura reúne 176 páginas en castellano bajo el sello de Norma Editorial. La cubierta rígida proporciona protección adicional al ejemplar durante las consultas repetidas y permite conservar la narración gráfica en una biblioteca personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cadenas invisibles Núm. 02: 2 comparte con esta obra el conflicto entre las expectativas personales y las relaciones que condicionan las decisiones de sus protagonistas. Mientras aquel título aborda la ruptura de un compromiso sentimental y la búsqueda de pertenencia, Comiendo con miedo (Nuevo pvp) se centra en la conducta alimentaria y la percepción del propio cuerpo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370520243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe6e3ef281dc4ceb",
+  "fuente_hash": "88f47500d2236d99",
   "origen": "chatgpt-web"
 }

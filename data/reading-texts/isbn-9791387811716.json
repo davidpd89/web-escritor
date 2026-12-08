@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maricatólica: Yo no pedí ser trending topic (Conrad), de Israel Pintor, está orientada a lectores de narrativa contemporánea interesados en una obra cuyo título alude a la exposición pública y las tendencias digitales. Sus 184 páginas ofrecen una extensión relativamente breve, alejada de quienes buscan una saga extensa de fantasía o un ensayo académico.",
+      "texto": "Encaja con lectores adultos interesados en historias que confrontan la identidad homosexual, las expectativas sentimentales y las creencias religiosas mediante el humor. La presencia de conflictos emocionales, excesos nocturnos y referencias a la cultura popular lo distancia tanto de la comedia ligera como de la literatura devocional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de conflicto interior en la que una experiencia religiosa inesperada obliga al protagonista a reconsiderar su vida afectiva. El humor surge del contraste entre sus aspiraciones sentimentales, sus experiencias nocturnas y una espiritualidad que irrumpe en su existencia sin resolver sus contradicciones.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maricatólica: Yo no pedí ser trending topic (Conrad) se presenta en tapa blanda, con 184 páginas en castellano y edición de Editorial Berenice. Es un volumen físico de extensión contenida que puede transportarse para leer fuera de casa y conservarse en papel, sin necesidad de un dispositivo electrónico.",
+      "texto": "La tapa blanda ofrece una edición de 184 páginas que facilita llevar la novela durante desplazamientos o leerla en sesiones breves. Su extensión contenida permite seguir el conflicto sentimental y espiritual del protagonista sin manejar un ejemplar voluminoso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 50 sombras de mami: Ser mujer, amiga, amante... y la madre que los parió (Guías ilustradas) el interés por las relaciones afectivas y las distintas facetas de la identidad personal. Israel Pintor desarrolla estas cuestiones mediante una novela sobre homosexualidad y religión, frente al planteamiento de guía ilustrada de Mamen Jiménez centrado en la maternidad.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417858001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77dc3580ddd95d74",
+  "fuente_hash": "6d301dd597ae2303",
   "origen": "chatgpt-web"
 }

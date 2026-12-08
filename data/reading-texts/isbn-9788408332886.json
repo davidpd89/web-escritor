@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y aventuras que siguen historias desarrolladas a lo largo de varios volúmenes. Al ser el tercer libro de Los misterios de Eversand, su lectura responde especialmente a quienes quieren continuar la saga; no es la opción más adecuada para quien busca una novela autoconclusiva.",
+      "texto": "Está dirigido a lectores de misterio que disfrutan siguiendo historias desarrolladas en varias entregas y ambientadas en lugares enigmáticos. Al tratarse del tercer volumen de una saga, encaja menos con quienes prefieren comenzar una serie desde su primera entrega o leer únicamente novelas independientes.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura combina una estructura de misterio con elementos de aventura y una trama construida alrededor de un escenario donde las apariencias generan incertidumbre. Como tercer volumen de Los misterios de Eversand, amplía una historia concebida para desarrollarse en varios libros y mantiene la continuidad de su universo narrativo.",
+      "texto": "Propone una lectura de misterio en la que el propio escenario genera incertidumbre y la dificultad para abandonarlo introduce una amenaza. La condición de tercer volumen sitúa la novela dentro de una historia más extensa, desarrollada mediante sucesivas entregas.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 448 páginas y concentra la lectura en un volumen físico. Es la única edición incluida en los formatos disponibles de este título, por lo que la elección no plantea alternativas digitales o de audio dentro de esta ficha.",
+      "texto": "La edición en tapa blanda de Editorial Planeta contiene 448 páginas. Su encuadernación flexible facilita llevar el volumen durante desplazamientos y continuar en papel la lectura de la saga.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agencia Perdido 1: Los últimos recuperadores, de Victor Dixen, permite comparar otra serie del mismo autor con Los misterios de Eversand 3. La esposa (Planeta Internacional). En cambio, Los misterios de Eversand 4. La hereje (Planeta Internacional), también de Victor Dixen, pertenece a la misma colección y corresponde a su cuarta entrega.",
+      "texto": "Los misterios de Eversand 2. La prometida (Planeta Internacional) precede a esta novela dentro de la misma saga de Victor Dixen. Los misterios de Eversand 4. La hereje (Planeta Internacional) continúa la historia y constituye su cierre, por lo que la diferencia entre ambos títulos reside en su posición dentro del recorrido narrativo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408332909",
-        "isbn-9791399214000"
+        "isbn-9788408332862",
+        "isbn-9788408332909"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "76259232b6dbf0e2",
+  "fuente_hash": "1c166628b8bc16fd",
   "origen": "chatgpt-web"
 }

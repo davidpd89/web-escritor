@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nacido de mujer: Intrahistoria de María (Caminos) se dirige a lectores interesados en la religión, la espiritualidad y la figura de María. Por su enfoque religioso, queda fuera de las preferencias de quienes buscan una novela de fantasía o un manual técnico ajeno a cuestiones de fe.",
+      "texto": "Se orienta a lectores interesados en la espiritualidad mariana, la maternidad y el significado de la fe ante el sufrimiento. Su interpretación religiosa de los acontecimientos encaja menos con quienes buscan una investigación exclusivamente histórica sobre los orígenes del cristianismo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el recorrido por la vida de María con una reflexión sobre el significado de los dogmas marianos. María Dolores López Guzmán vincula los episodios de la gestación, la crucifixión y la resurrección de Jesús con cuestiones personales como la incertidumbre, el cuidado y la confianza religiosa.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nacido de mujer: Intrahistoria de María (Caminos) tiene una edición en tapa blanda de 174 páginas, publicada por Editorial San Pablo. El formato impreso permite consultar pasajes sobre María y conservar el ejemplar como lectura de temática religiosa.",
+      "texto": "La edición en tapa blanda consta de 174 páginas en castellano. Su extensión permite distribuir la lectura en sesiones de reflexión personal dedicadas a los diferentes episodios de la vida de María y a su interpretación espiritual.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en su temática mariana con A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014), de Federico Pradas Ibáñez. Mientras este último se centra en una cofradía concreta, María Dolores López Guzmán aborda la experiencia personal de María y su significado dentro de la fe cristiana.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788484654629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cab8277a2778c284",
+  "fuente_hash": "6e36af050dba7754",
   "origen": "chatgpt-web"
 }

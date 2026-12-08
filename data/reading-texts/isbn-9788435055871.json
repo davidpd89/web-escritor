@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La estocada de Nevers: El jorobado (Zenda-Edhasa) encaja con lectores de aventuras históricas que disfrutan de narraciones extensas. Sus 704 páginas y su ambientación histórica la alejan de las preferencias de quienes buscan relatos breves o ficción centrada en la actualidad.",
+      "texto": "Encaja con aficionados a las novelas de capa y espada que disfrutan de las intrigas cortesanas y los conflictos de honor. Se distancia de la novela histórica centrada principalmente en explicar acontecimientos políticos o sociales documentados.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura de ambientación histórica construida alrededor de una deuda de honor. El enfrentamiento entre personajes se desarrolla mediante engaños, disputas sucesorias y combates, con la identidad secreta como recurso de intriga.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 704 páginas en castellano. La encuadernación flexible facilita manejar el ejemplar durante la lectura, aunque su extensión supone un volumen considerable para transportar habitualmente.",
+      "texto": "La edición en tapa blanda contiene 704 páginas, una extensión propia de una lectura prolongada. La cubierta flexible reduce la rigidez del volumen y facilita su manejo durante las sesiones de lectura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Africanus (Trilogía Africanus 1) (edición conmemorativa 20.º aniversario) (Histórica), de Santiago Posteguillo, comparte la orientación hacia la ficción histórica. Mientras que su título lo identifica como el n.º 1 de una trilogía, La estocada de Nevers: El jorobado (Zenda-Edhasa), de Paul Féval, presenta una propuesta vinculada también a la literatura de aventuras.",
+      "texto": "Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, comparte con esta obra la ambientación en épocas alejadas del presente. Mientras aquella novela sitúa su relato en la prehistoria, La estocada de Nevers: El jorobado (Zenda-Edhasa) desarrolla una aventura de espadachines e intrigas palaciegas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466681902"
+        "isbn-9788423370849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b40f58cce8c7f67d",
+  "fuente_hash": "5f441bb74af11a61",
   "origen": "chatgpt-web"
 }

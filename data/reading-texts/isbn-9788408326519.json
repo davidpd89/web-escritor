@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mensajes en tazas de café (Ficción) se dirige a lectores de romance y narrativa contemporánea. Sus 472 páginas corresponden a una novela extensa, por lo que se aleja de los relatos breves y de las historias centradas en mundos fantásticos.",
+      "texto": "Mensajes en tazas de café (Ficción) encaja con lectores adultos interesados en historias románticas atravesadas por el duelo, los encuentros inesperados y los secretos personales. La relación entre Joel y Anna parte de una pérdida familiar y de una búsqueda que vuelve a unir sus caminos; no es una historia centrada en la fantasía ni en la aventura.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mensajes en tazas de café (Ficción) propone una historia romántica en la que el duelo y la necesidad de cerrar una etapa condicionan la relación entre sus protagonistas. Joel vuelve a encontrarse con Anna, la mujer que ayudó a su familia tras un accidente, mientras las diferencias entre ambos y un secreto amenazan con separarlos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mensajes en tazas de café (Ficción) está disponible en tapa blanda y Kindle. La edición física de Crossbooks reúne sus 472 páginas en un volumen de papel, mientras que Kindle permite leer la misma obra en un dispositivo electrónico sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda reúne sus 472 páginas en un volumen físico, adecuado para quien prefiere leer la historia en papel y conservarla en su biblioteca. Kindle permite acceder a Mensajes en tazas de café (Ficción) en formato digital, sin depender del espacio que ocupa un libro impreso.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
+        "edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando no queden más estrellas que contar. Edición especial con cantos decorados comparte con Mensajes en tazas de café (Ficción) la autoría de María Martínez. La primera se identifica expresamente como edición especial con cantos decorados, mientras que Mensajes en tazas de café (Ficción) se presenta como una novela de romance contemporáneo disponible en tapa blanda y Kindle.",
+      "texto": "Yo, tú y un quizás: Serie tú y yo, 2 (Novela), de María Martínez, comparte con Mensajes en tazas de café (Ficción) la autoría y el formato de novela. También figura entre las lecturas de la misma autora Cuando no queden más estrellas que contar. Este libro se distingue por centrar su conflicto romántico en el duelo de Joel, la búsqueda de Anna y el secreto que los separa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408327042"
+        "isbn-9788408278672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f795e3930fe8c36",
+  "fuente_hash": "8c1472f2489dc914",
   "origen": "chatgpt-web"
 }

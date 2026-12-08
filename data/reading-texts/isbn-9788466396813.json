@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en la resistencia civil, los vínculos familiares y las consecuencias personales de la guerra. Quienes prefieran relatos bélicos centrados en operaciones militares encontrarán aquí mayor atención a la supervivencia cotidiana y las decisiones individuales.",
+      "texto": "Encaja con lectores de novela histórica interesados en la experiencia de las mujeres durante la Segunda Guerra Mundial y en los conflictos familiares bajo la ocupación militar. Se aleja de las lecturas ligeras por la presencia de violencia bélica, privaciones y decisiones que comprometen la supervivencia.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura combina ficción histórica y drama familiar desde dos experiencias femeninas de la ocupación de Francia. El conflicto contrapone la protección del entorno doméstico con la participación activa en la Resistencia, dos formas de afrontar el peligro y la responsabilidad hacia los demás.",
+      "texto": "Es una novela histórica que aborda la guerra desde la experiencia civil y la resistencia organizada. El contraste entre las dos hermanas permite explorar distintas respuestas ante la ocupación: preservar la seguridad familiar o participar activamente en la lucha contra el invasor.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,40 +20,41 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta una edición especial identificada en el título por su relación con la película. El volumen contiene 592 páginas en castellano y pertenece al formato de libro de bolsillo.",
+      "texto": "Esta edición especial película conmemora el décimo aniversario de la publicación de la novela de Kristin Hannah. Penguin Bolsillo la presenta en castellano, con 592 páginas y encuadernación de tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
         "idioma",
-        "edicion"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer la novela en papel y conservar un ejemplar físico. Kindle facilita transportar una narración de 592 páginas sin cargar con el volumen y permite ajustar el tamaño de letra durante sesiones de lectura prolongadas.",
+      "texto": "La tapa blanda de bolsillo permite disponer de las 592 páginas en una edición física de encuadernación flexible. Kindle evita transportar un volumen de esa extensión y permite ajustar el tamaño de letra durante la lectura en dispositivos compatibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Regreso a Summer Island (Best Seller | Ficción), también de Kristin Hannah, comparte el interés por los afectos y las relaciones familiares, aunque orienta su conflicto hacia el perdón en lugar de la supervivencia durante una guerra. El Ruiseñor (edición limitada · Verano) (Campaña | Ahora por menos) ofrece otra presentación editorial de la misma novela.",
+      "texto": "Regreso a Summer Island (Best Seller | Ficción) comparte con esta novela el interés de Kristin Hannah por los vínculos familiares y amorosos. Su diferencia está en el conflicto central: aquella obra aborda el perdón y el primer amor, mientras que aquí las relaciones personales están condicionadas por la guerra y la ocupación.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466376457",
         "isbn-9788466392839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0895c9e7931961c",
+  "fuente_hash": "d00f104ae47422b0",
   "origen": "chatgpt-web"
 }

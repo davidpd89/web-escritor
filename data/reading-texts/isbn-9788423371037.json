@@ -4,42 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un señor de Barcelona (Contemporánea) encaja con lectores interesados en los retratos biográficos, la historia y la escritura de Josep Pla. Su carácter biográfico lo distancia de las preferencias de quienes buscan personajes ficticios y conflictos propios de una novela de aventuras.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial publica esta obra de Josep Pla en tapa blanda, con 336 páginas en castellano. El formato permite marcar pasajes, incorporar anotaciones durante la lectura y conservar el ejemplar junto a otros textos biográficos del autor.",
-      "evidencias": [
-        "editorial",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Rusiñol y su tiempo (Contemporánea) comparte con Un señor de Barcelona (Contemporánea) la autoría de Josep Pla y el interés por las figuras individuales. Israel en 1957: Un reportaje (Destino Clásicos), del mismo autor, se distingue por su planteamiento periodístico centrado en un territorio y un momento histórico concretos.",
+      "texto": "Un señor de Barcelona encaja con lectores adultos interesados en biografías, testimonios personales e historia social catalana. Su enfoque combina la trayectoria de Rafael Puget i Munt con acontecimientos y personajes de la Cataluña de finales del siglo XIX y principios del XX.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Un señor de Barcelona aborda la memoria personal y la transformación social de Cataluña a través de la conversación biográfica. Rafael Puget i Munt relata su vida y su entorno familiar, empresarial e histórico, mientras Josep Pla incorpora episodios de las guerras carlistas y retratos de figuras de su época.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda presenta las 336 páginas de Un señor de Barcelona en un volumen físico manejable para la lectura. Es el formato disponible de esta edición de Austral Editorial, escrita por Josep Pla y publicada en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rusiñol y su tiempo (Contemporánea), de Josep Pla, comparte autor con Un señor de Barcelona. También figura Gaudí, Maillol, Dalí (Contemporánea), del mismo escritor; ambos títulos permiten establecer una comparación desde la autoría, aunque Un señor de Barcelona centra su contenido en la autobiografía de Rafael Puget i Munt y la historia social catalana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423368877",
-        "isbn-9788423368907"
+        "isbn-9788423366132",
+        "isbn-9788423368877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc574e9c99f97e80",
+  "fuente_hash": "4ff1d073dec3bb22",
   "origen": "chatgpt-web"
 }

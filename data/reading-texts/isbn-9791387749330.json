@@ -1,31 +1,60 @@
 {
   "id": "isbn-9791387749330",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Placeres mortales -edición especial, de Belen Martinez, se dirige a lectores de fantasía que buscan una obra extensa. Con 624 páginas, requiere más tiempo de lectura que un volumen breve y se distancia de las preferencias por historias realistas o libros de pocas páginas.",
+      "texto": "Se dirige a lectores de fantasía interesados en las intrigas cortesanas, la venganza y las protagonistas enfrentadas a decisiones moralmente comprometidas. La violencia, la instrumentalización del cuerpo y la ambición política la alejan de las historias románticas centradas en relaciones amables.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía de intriga palaciega en la que el poder sobrenatural convive con las disputas por la autoridad imperial. El conflicto de Cixi nace de su posición subordinada y evoluciona hacia una búsqueda de venganza que amenaza con alterar el equilibrio político de su entorno.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Umbriel publica Placeres mortales -edición especial en un volumen de 624 páginas con cubierta rígida. La edición está fechada en noviembre de 2026 y contiene el texto en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Placeres mortales -edición especial se ofrece en tapa dura y Kindle. La tapa dura reúne sus 624 páginas en un volumen físico publicado por Umbriel, adecuado para conservar en la biblioteca; Kindle permite leer una obra de esa extensión en formato digital, también desde un móvil compatible.",
+      "texto": "La tapa dura aporta rigidez a la encuadernación de una novela extensa, de 624 páginas, y permite conservar su edición especial en papel. Kindle reduce la carga física durante los desplazamientos y facilita distribuir la lectura en sesiones con un tamaño de letra ajustable.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al oeste de la maldad (DARK ROMANCE) pertenece a una línea romántica de orientación oscura, próxima al tratamiento del deseo y la violencia presente en la novela de Belen Martinez. Esta última incorpora además una sucesión imperial, poderes prohibidos y una venganza personal con consecuencias políticas.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a5cc40103c66d9f",
+  "fuente_hash": "dc9dd242791e44b7",
   "origen": "chatgpt-web"
 }

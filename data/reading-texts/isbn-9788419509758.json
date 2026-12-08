@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de la selva: Walt Disney. La creación de una obra maestra. (NeoPerson Club) está dirigido a quienes se interesan por el arte, el diseño y la creación de obras vinculadas a Walt Disney. Por su planteamiento, encaja menos con lectores que busquen una novela de aventuras o una narración literaria de la historia de la selva.",
+      "texto": "Encaja con aficionados al cine de animación interesados en los procesos de creación artística y los materiales originales de producción. Quienes busquen una lectura de ficción encontrarán, en cambio, una recopilación documental de fotografías, bocetos y dibujos acompañados de textos explicativos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura visual sobre el proceso creativo de la película estrenada en 1967. Los textos de Andreas Deja acompañan materiales de producción que permiten observar la evolución del trabajo artístico, desde los bocetos hasta los fotogramas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de la selva: Walt Disney. La creación de una obra maestra. (NeoPerson Club) se publica en tapa dura, con 192 páginas en castellano. Esta encuadernación ofrece una presentación rígida para conservar y consultar el volumen, además de resultar adecuada para regalar un libro dedicado al arte y al diseño.",
+      "texto": "La edición en tapa dura reúne 192 páginas y resulta adecuada para consultar repetidamente los materiales gráficos. La encuadernación rígida también favorece su conservación como libro de colección o regalo relacionado con el cine de animación.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de la selva: Walt Disney. La creación de una obra maestra. (NeoPerson Club) y 720 retrats se relacionan con el ámbito artístico, aunque sus títulos señalan objetos de estudio diferentes. Andreas Deja se centra en la creación de una obra vinculada a Walt Disney, mientras que Xavier Mollà i Revert presenta un trabajo identificado por sus retratos.",
+      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por las imágenes como documentos visuales. Mientras ese volumen reúne fotografías de la historia contemporánea, Andreas Deja centra su trabajo en los materiales creativos de una película de animación.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412678802"
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d23e7fa9af72346c",
+  "fuente_hash": "a0d8699f498328c1",
   "origen": "chatgpt-web"
 }

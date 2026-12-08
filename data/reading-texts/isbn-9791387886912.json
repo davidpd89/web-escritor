@@ -4,49 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a quienes estudian traducción del alemán al español y buscan trabajar destrezas básicas mediante aprendizaje activo. Su planteamiento formativo lo diferencia de los libros de lectura en alemán y de las obras dedicadas exclusivamente a la gramática de una lengua.",
+      "texto": "Encaja con estudiantes de traducción y personas que desean desarrollar estas competencias mediante ejercicios prácticos. También contempla el aprendizaje autónomo con ayuda de un volumen complementario, frente a quienes buscan únicamente explicaciones teóricas sobre los idiomas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un aprendizaje basado en la realización de actividades vinculadas a objetivos formativos concretos. El trabajo práctico está orientado a adquirir las habilidades fundamentales para traducir del alemán al español.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El título identifica esta obra como cuarta edición y la vincula al número 2 de la colección Universitas. Publicacions de la Universitat Jaume I la edita en castellano, con 301 páginas y encuadernación en tapa blanda, bajo la autoría de Silvia Gamero Pérez.",
+      "texto": "La cuarta edición del manual consta de 301 páginas y dispone de una guía didáctica complementaria publicada en otro volumen. Esta organización permite trabajar los ejercicios y consultar por separado las orientaciones para desarrollarlos.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y tiene 301 páginas, por lo que reúne el material de aprendizaje en un volumen físico de cierta extensión. Este formato permite consultar y revisar las destrezas básicas de traducción alemán-español a lo largo del estudio.",
+      "texto": "La edición en tapa blanda permite utilizar sus 301 páginas como material habitual de estudio. El soporte impreso facilita realizar anotaciones junto a las actividades y consultar distintos ejercicios durante las sesiones de aprendizaje.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Traducción alemán-español. Aprendizaje activo de destrezas básicas (4ª ed.). Guía didáctica: 2 (Universitas) comparte autora y materia con este volumen de 301 páginas. Ambos materiales se distinguen por la finalidad didáctica expresa de la guía.",
+      "texto": "(ADGD349PO) Programa avanzado en transformación digital coincide con este manual en su finalidad formativa. La diferencia reside en las competencias abordadas: mientras aquel se ocupa de la transformación digital, Silvia Gamero Pérez plantea ejercicios para desarrollar habilidades de traducción.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387886929"
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "328dbaee758c6b92",
+  "fuente_hash": "c483ca4fe57bea17",
   "origen": "chatgpt-web"
 }

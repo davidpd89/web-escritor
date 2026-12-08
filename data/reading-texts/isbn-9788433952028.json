@@ -1,69 +1,58 @@
 {
   "id": "isbn-9788433952028",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Puede interesar a lectores adultos que quieran conocer cómo Ricardo Piglia interpreta a escritores como Faulkner, Hemingway, Fitzgerald o Capote. También se dirige a quienes sienten curiosidad por el cuento policial y prefieren acercarse a la literatura mediante textos breves de análisis, en lugar de leer una novela.",
+      "texto": "Se dirige a lectores interesados en los narradores estadounidenses del siglo XX y en las particularidades del cuento policial. Los textos breves y el enfoque alejado del ámbito académico permiten acercarse al análisis literario, aunque el volumen no responde a quienes buscan una colección de relatos de ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Reúne retratos y reflexiones críticas sobre narradores estadounidenses del siglo XX, junto con un ensayo dedicado al cuento policial. Ricardo Piglia aborda a distintos escritores desde la lectura literaria, con textos originalmente concebidos como prólogos y un enfoque alejado del análisis académico convencional.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Anagrama forma parte de Nuevos cuadernos Anagrama y reúne los textos de Ricardo Piglia en un volumen de 128 páginas. Se publica en castellano y tapa blanda, con los retratos literarios y el ensayo sobre cuentos policiales en un mismo libro.",
+      "texto": "Editorial Anagrama reúne en 128 páginas los textos que Ricardo Piglia preparó originalmente para presentar una colección de narrativa breve. El volumen incorpora además el ensayo «Cuentos policiales norteamericanos» y se publica en castellano con encuadernación en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "formato_edicion",
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ricardo Piglia examina la narrativa estadounidense a través de escritores como Faulkner, Hemingway, Fitzgerald y Capote. Los retratos ofrecen interpretaciones literarias alejadas del discurso académico, mientras que el ensayo dedicado al relato policial aborda las claves de ese género.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra sus 128 páginas en un volumen físico de extensión reducida, pensado para quien prefiere leer y consultar los ensayos en papel. Es el formato disponible para esta edición de Editorial Anagrama, que reúne los distintos textos críticos de Ricardo Piglia.",
+      "texto": "La tapa blanda contiene 128 páginas de ensayos y retratos literarios en un volumen de extensión reducida. Su organización en textos breves permite alternar la lectura continuada con consultas independientes sobre los escritores estudiados.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984. La novela gráfica: La Novela Gráfica/ Graphic Novel (Best Seller | Ficción), de George Orwell, permite comparar dos acercamientos distintos a la literatura y sus géneros. Escritores norteamericanos analiza obras y narradores mediante ensayos, incluido un texto sobre el cuento policial; 1984 presenta una historia de ficción distópica adaptada al lenguaje de la novela gráfica.",
+      "texto": "Comparte con 1927: La revolución de la cultura (Historia), de José-Carlos Mainer, el interés por la cultura del siglo XX. Frente al marco histórico y cultural anunciado por ese título, Ricardo Piglia concentra sus reflexiones en narradores estadounidenses y en las particularidades del cuento policial.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466352062"
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f9a16954094112e",
+  "fuente_hash": "c059ca0584cf0d0d",
   "origen": "chatgpt-web"
 }

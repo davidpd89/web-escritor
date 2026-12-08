@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brujas y dragones 2: La bruja mala del oeste está dirigido al público infantil y juvenil interesado en la fantasía y las aventuras. Sus 288 páginas lo sitúan entre las lecturas de mayor extensión para este público; quienes buscan misterio criminal o narrativa realista encontrarán una propuesta de género diferente.",
+      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía, los combates y las aventuras en las que pueden intervenir mediante sus decisiones. Se aleja de la lectura convencional con un recorrido fijo, puesto que las elecciones determinan el desenlace.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se juega eligiendo rutas, resolviendo desafíos y participando en combates que condicionan el desarrollo de la historia. Las modalidades disponibles son espada, magia y nigromancia, esta última permite utilizar criaturas vencidas como aliadas. Sus más de 50 finales permiten repetir la aventura con decisiones distintas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 288 páginas en un ejemplar físico, apropiado para leer en papel y conservar junto a otros libros de la colección. También permite consultar directamente sus páginas durante la lectura, sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 288 páginas y permite alternar la lectura con las decisiones propias del juego. El formato físico facilita regresar a elecciones anteriores cuando se quiere explorar otro recorrido.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Zodiakids 3. El Gran Torneo de Zooikos, de Ledicia Costas, Guille Rancel, comparte con Brujas y dragones 2: La bruja mala del oeste la autoría de Ledicia Costas y su orientación hacia el público infantil. La diferencia está en los títulos y sus planteamientos identificables: Brujas y dragones 2: La bruja mala del oeste se encuadra en fantasía y aventuras, mientras Zodiakids 3. El Gran Torneo de Zooikos sitúa su propuesta alrededor de un torneo.",
+      "texto": "Comparte la autoría de Ledicia Costas y la orientación infantil con Zodiakids 3. El Gran Torneo de Zooikos. La diferencia está en la colaboración con Luis Miguel Pérez en lugar de Guille Rancel y en su propuesta de juego mediante decisiones que modifican el desenlace.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408331162"
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0505de4d658be3c5",
+  "fuente_hash": "7b9f288ab934cb15",
   "origen": "chatgpt-web"
 }

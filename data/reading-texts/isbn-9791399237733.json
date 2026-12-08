@@ -4,28 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noche de panteras: 25 (Narrativa), de Encarna Castillo, encaja con lectores que buscan narrativa contemporánea en castellano y libros breves. Con 119 páginas, responde mejor a una preferencia por extensiones reducidas que a la búsqueda de una novela larga.",
+      "texto": "Noche de panteras: 25 (Narrativa) encaja con lectores adultos que prefieren relatos contemporáneos sobre la memoria, el azar y las contradicciones personales. Reúne conflictos cotidianos con elementos de misterio, pérdidas y secretos, por lo que no responde al formato de una novela única con una trama continuada ni al de relatos infantiles.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Noche de panteras: 25 (Narrativa) reúne relatos contemporáneos que parten de situaciones cotidianas para explorar conflictos personales y colectivos. Sus historias incluyen una muerte violenta que altera la vida de un pueblo, unas vacaciones entre amigas, el hallazgo de una agenda robada y una mujer enfrentada al olvido de una vida compartida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Noche de panteras: 25 (Narrativa) está disponible en tapa blanda, con una extensión de 119 páginas. La edición de Carpe Noctem ofrece un volumen físico breve, cómodo para transportar y para leer en sesiones cortas, sin necesidad de un dispositivo electrónico.",
+      "texto": "La tapa blanda concentra sus 119 páginas en un volumen físico de extensión breve. Es el formato disponible de Noche de panteras: 25 (Narrativa), publicado por Carpe Noctem en castellano, y reúne los relatos en una sola edición impresa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte con Noche de panteras: 25 (Narrativa) el formato de relatos reunidos en un mismo libro. La diferencia está en el enfoque que anuncian sus títulos: Patricia Bonet sitúa las historias en el ámbito romántico navideño, mientras Encarna Castillo aborda la memoria, el trauma y los conflictos de la vida cotidiana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc7050bf7a78066a",
+  "fuente_hash": "744d940a74fa1a53",
   "origen": "chatgpt-web"
 }

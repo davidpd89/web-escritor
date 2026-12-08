@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El retorno de Orfeo. El cerebro de Beaubourg: 30 (MínimaTeatro) se orienta a lectores interesados en textos teatrales y publicaciones sobre artes escénicas. Sus 120 páginas corresponden a un volumen breve, distinto de una novela extensa o de un manual general de historia del arte.",
+      "texto": "Se dirige a lectores de teatro interesados en los conflictos personales que acompañan a la creación artística. Su combinación de figuras históricas y situaciones imaginadas encaja menos con quienes buscan una biografía estrictamente documental.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura dramática que utiliza el humor y la ficción histórica para examinar las contradicciones del artista. Las dos piezas plantean conflictos relacionados con la ambición creativa, el reconocimiento profesional y las limitaciones impuestas por las instituciones.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El retorno de Orfeo. El cerebro de Beaubourg: 30 (MínimaTeatro) se publica en tapa blanda, con 120 páginas en castellano. La extensión facilita transportar el ejemplar y consultar el texto en papel, tanto para lectura individual como para trabajar con una edición física.",
+      "texto": "La tapa blanda contiene 120 páginas, una extensión manejable para transportar el volumen o leer cada pieza por separado. Su formato físico permite señalar pasajes y realizar anotaciones durante el estudio de los textos teatrales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adolescentes. Antología de obras breves teatrales comparte la presentación de varios textos dramáticos en un volumen, aunque reúne aportaciones de distintos autores. El libro de Tadeusz Słobodzianek mantiene una autoría individual y concentra sus conflictos en el mundo de la creación escénica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e47df1ecb16f5ce",
+  "fuente_hash": "a3d53f18039fa9eb",
   "origen": "chatgpt-web"
 }

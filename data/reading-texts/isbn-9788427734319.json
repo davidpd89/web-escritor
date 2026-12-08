@@ -1,31 +1,47 @@
 {
   "id": "isbn-9788427734319",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La prisión como entorno educativo: 78 (Sociocultural) se dirige a lectores adultos interesados en la educación dentro del ámbito penitenciario y sus conexiones con la psicología y el derecho. Por su temática y sus 208 páginas, se orienta al estudio de estas cuestiones, no a la lectura de ficción carcelaria.",
+      "texto": "Se dirige a estudiantes y profesionales interesados en la educación dentro de instituciones penitenciarias. Su contenido responde a necesidades de formación e investigación, más que a la búsqueda de testimonios personales sobre la vida carcelaria.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica que combina investigación y experiencia profesional para estudiar la función educativa de las prisiones. Examina tanto la enseñanza reglada como las posibilidades formativas de la convivencia, el deporte y la reinserción social.",
+      "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La prisión como entorno educativo: 78 (Sociocultural) está disponible en tapa blanda, con 208 páginas en castellano. Esta presentación permite consultar el volumen en papel, marcar pasajes y utilizarlo como referencia durante el estudio de las cuestiones educativas y penitenciarias.",
+      "texto": "La edición en tapa blanda reúne 208 páginas de contenido especializado. El soporte físico permite incorporar anotaciones y señalar capítulos para consultas durante la formación académica o el ejercicio profesional.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1782. Prevención de riesgos laborales. Imagen y sonido la orientación hacia la formación especializada en contextos profesionales. Mientras ese manual aborda la seguridad laboral y su normativa, esta obra estudia las posibilidades educativas de las instituciones penitenciarias.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370275020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d62145e6dabd332",
+  "fuente_hash": "cd877c282704d6b2",
   "origen": "chatgpt-web"
 }

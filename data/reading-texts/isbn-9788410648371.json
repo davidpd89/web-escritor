@@ -4,42 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ingenioso hidalgo don Quijote de la Mancha se dirige a lectores de clásicos que buscan una obra extensa de Miguel de Cervantes. Sus 896 páginas requieren una lectura prolongada y pueden resultar menos adecuadas para quien prefiera libros breves o narrativa contemporánea de menor extensión.",
+      "texto": "Se dirige tanto a quienes desean leer por primera vez la novela de Miguel de Cervantes como a quienes buscan releerla desde una perspectiva literaria actual. Sus 896 páginas y la conservación del texto original encajan menos con lectores que prefieren obras breves escritas en lenguaje contemporáneo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de la novela clásica que combina el acceso al texto original con una aproximación crítica contemporánea. El prólogo sitúa la obra en relación con cuestiones actuales, mientras que el cuerpo de la novela conserva la redacción cervantina.",
+      "evidencias": [
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Harpercollins reúne 896 páginas en tapa dura, con cantos teñidos y una presentación de colección. Recupera la edición preparada por Francisco Rodríguez Marín e incorpora un prólogo inédito firmado por Jesús G. Maestro.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Harpercollins de El ingenioso hidalgo don Quijote de la Mancha ofrece 896 páginas en tapa dura, una presentación apropiada para conservar el volumen y regalarlo. Kindle permite llevar la lectura en un dispositivo sin cargar con el libro físico, mientras que el audiolibro ofrece la alternativa de escucharlo.",
+      "texto": "La tapa dura permite conservar o regalar un volumen de 896 páginas con cantos teñidos. Kindle facilita la lectura de una obra extensa sin transportar el ejemplar físico, mientras que el audiolibro permite distribuir la escucha en sesiones sucesivas.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Quijote de la Mancha (Clásicos ilustrados) es la comparación más directa con El ingenioso hidalgo don Quijote de la Mancha, ya que ambas ediciones corresponden a Miguel de Cervantes. La primera se identifica como una edición ilustrada; la segunda, publicada por Harpercollins, reúne 896 páginas en tapa dura y ofrece también opciones de lectura digital y escucha.",
+      "texto": "Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello (Contemporánea) ofrece otra aproximación a la misma novela. La diferencia está en el tratamiento del lenguaje: aquella versión emplea castellano actual, mientras que esta edición mantiene la redacción original.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387752385"
+        "isbn-9788423355235",
+        "isbn-9791387752385",
+        "isbn-9788408270881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78686c08c2dfc902",
+  "fuente_hash": "71c19de37370b13a",
   "origen": "chatgpt-web"
 }

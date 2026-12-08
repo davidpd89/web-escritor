@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788491597780",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los estudios literarios y en la representación de la guerra en la obra de Vicente Blasco Ibáñez. Su atención a Francia desde una perspectiva literaria lo distingue de las novelas históricas y de los relatos de aventuras bélicas.",
+      "texto": "Se dirige a lectores interesados en los estudios literarios, la propaganda bélica y la construcción de identidades nacionales. Su perspectiva investigadora lo aleja de quienes buscan una novela de aventuras ambientada en la Primera Guerra Mundial o una narración cronológica del conflicto.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica de las novelas bélicas de Vicente Blasco Ibáñez desde la imagología literaria. Examina cómo los estereotipos nacionales y las estrategias narrativas contribuyen a construir representaciones contrapuestas de Francia y Alemania durante la guerra.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de UJA Editorial contiene las 254 páginas de El aliado y el enemigo: Francia en el imaginario bélico de Vicente Blasco Ibáñez: 21 (Estudios literarios. 'El niño de la noche'). Es una edición física en castellano que permite consultar pasajes, marcar páginas y trabajar con el volumen durante el estudio literario.",
+      "texto": "La edición en tapa blanda de UJA Editorial contiene 254 páginas en castellano. Su extensión permite abordar el estudio de manera continuada o distribuir la lectura en sesiones de trabajo académico, con posibilidad de incorporar anotaciones directamente sobre el ejemplar.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte su carácter especializado con (ADGD349PO) Programa avanzado en transformación digital, aunque ambos títulos pertenecen a disciplinas diferentes. Mientras este último se centra en la transformación digital, Teresa de Jesús Ángeles Galiano investiga la representación de las identidades nacionales en la literatura bélica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9903c55c9d76f469",
+  "fuente_hash": "c391bb644827b348",
   "origen": "chatgpt-web"
 }

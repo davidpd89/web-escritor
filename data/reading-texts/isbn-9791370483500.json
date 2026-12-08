@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791370483500",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "JoJo’s Bizarre Adventure | Colección Mundo Manganime: XXX se dirige a lectores de cómic y novela gráfica interesados en las aventuras. Por su clasificación editorial, encaja menos con quienes buscan un ensayo histórico o una guía de consulta.",
+      "texto": "Está dirigido a aficionados al manga y al anime interesados en comprender la evolución de una saga, sus personajes y sus referencias culturales. No responde a la búsqueda de un tomo narrativo del manga original, puesto que su contenido se centra en el análisis de la obra.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen estudia la evolución narrativa y estética de JoJo’s Bizarre Adventure desde una perspectiva especializada. Examina sus protagonistas, los distintos arcos argumentales y la incorporación de referencias musicales, artísticas y culturales al estilo de Hirohiko Araki.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "JoJo’s Bizarre Adventure | Colección Mundo Manganime: XXX está disponible en tapa dura, con 144 páginas en castellano. Esta edición permite conservar el volumen en una colección física y consultarlo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa dura contiene 144 páginas y está concebida como volumen de referencia para coleccionistas. Su encuadernación favorece la conservación y el uso recurrente para consultar personajes, etapas narrativas e influencias creativas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spy x Family | Colección Mundo Manganime: XXIX pertenece a la misma colección editorial y comparte su orientación hacia los aficionados al manganime. Ambos volúmenes se distinguen por la serie que estudian, mientras que este se centra especialmente en la sucesión generacional de protagonistas y las influencias creativas de Hirohiko Araki.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370484750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b7b1d857923f6b7",
+  "fuente_hash": "b305e27faac29081",
   "origen": "chatgpt-web"
 }

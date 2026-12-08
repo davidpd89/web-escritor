@@ -4,30 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazón de una bridgerton (Titania época), de Julia Quinn, encaja con lectores que buscan romance ambientado en un contexto histórico. Sus 352 páginas corresponden a una novela de esta combinación de géneros; no se orienta a quienes prefieren ensayos históricos o relatos sin componente romántico.",
+      "texto": "Corazón de una bridgerton (Titania época) encaja con lectores adultos de romance histórico interesados en relaciones marcadas por el duelo, los sentimientos no correspondidos y las segundas oportunidades. El conflicto gira alrededor de una viuda y del hombre que lleva años enamorado de ella; no es una historia de aventuras ni una novela centrada en la investigación criminal.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela plantea un romance condicionado por la pérdida de un familiar y la lealtad hacia el fallecido. Michael debe afrontar sus sentimientos por Francesca, viuda de su primo John, mientras ella se enfrenta a la posibilidad de rehacer su vida sentimental. El conflicto combina atracción, culpa y vínculos familiares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Corazón de una bridgerton (Titania época) está disponible en tapa blanda, con 352 páginas en castellano. La edición de Titania permite leer la novela en papel y conservarla junto a otros títulos de Julia Quinn de la misma línea editorial.",
+      "texto": "La tapa blanda reúne sus 352 páginas en una edición física que permite conservar el ejemplar y leerlo sin dispositivos electrónicos. Es el formato disponible para este título, por lo que no figura una edición Kindle o un audiolibro entre las alternativas registradas.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bridgerton: Felices para siempre (Titania época), de Julia Quinn, comparte autora y referencia familiar con Corazón de una bridgerton (Titania época). El vizconde que me amó (Bridgerton 2) (Titania época), también de Julia Quinn, permite comparar otro título identificado con la familia Bridgerton; aquí el conflicto sentimental se centra en Francesca, su viudez y los sentimientos de Michael hacia ella.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410391710",
+        "isbn-9788410391642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e76fdbf5cd464481",
+  "fuente_hash": "d77182f18f36895e",
   "origen": "chatgpt-web"
 }

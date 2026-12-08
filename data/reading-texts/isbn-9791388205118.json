@@ -1,10 +1,18 @@
 {
   "id": "isbn-9791388205118",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la relación entre el cine y las transformaciones sociales en Canarias durante el último cuarto del siglo XX. Su delimitación geográfica y temporal responde a intereses de historia cultural, más que a la búsqueda de una panorámica general del cine.",
+      "texto": "Se dirige a estudiantes, investigadores y lectores interesados en la historia del cine y su relación con la sociedad canaria. Su delimitación geográfica y temporal lo distancia de una introducción general al lenguaje cinematográfico o de una guía práctica de realización audiovisual.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Estudia la relación entre el cine y los cambios experimentados por la sociedad de Canarias durante la etapa final del siglo XX. El planteamiento combina la dimensión histórica de la actividad cinematográfica con su contexto social dentro de un territorio concreto.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,30 +20,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Sílex Ediciones se presenta en tapa blanda y reúne 406 páginas en castellano. Este formato permite consultar y releer el estudio en papel, especialmente al trabajar con sus referencias al cine y a las transformaciones sociales.",
+      "texto": "La edición universitaria en tapa blanda contiene 406 páginas dedicadas al estudio cinematográfico. El soporte físico permite incorporar notas de trabajo, señalar pasajes y consultar apartados concretos durante el estudio de la historia cultural.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "21 Westerns del siglo XXI (Sílex Cine/Claqueta) comparte el interés por el cine, pero centra su atención en un género cinematográfico y en otro periodo. Cine en Canarias: Actividad fílmica y transformaciones sociales en el último cuarto del siglo XX (Sílex Universidad) delimita su estudio por territorio y contexto social, con Domingo Sola Antequera como autor.",
+      "texto": "Comparte con Al hollywood parisino la produccion hispana de paramount en, de Santiago Aguilar y Felipe Cabrerizo, el interés por la actividad cinematográfica en un contexto geográfico determinado. Este último se centra en la producción hispana, mientras que Domingo Sola Antequera relaciona el cine desarrollado en Canarias con las transformaciones de su sociedad.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388205842"
+        "isbn-9788486877590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abb9bb92553fb648",
+  "fuente_hash": "7a174fb5f5e9acb7",
   "origen": "chatgpt-web"
 }

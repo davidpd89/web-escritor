@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "World Trigger 5 (Shônen) encaja con lectores de manga interesados en las aventuras y la ciencia ficción. Su clasificación shônen y su pertenencia al cómic y la novela gráfica lo sitúan en el terreno de la narrativa ilustrada, no en el de la novela convencional.",
+      "texto": "Encaja con lectores juveniles interesados en el manga de ciencia ficción, los enfrentamientos entre combatientes y las habilidades especiales. Es menos apropiado para quienes buscan una historia autoconclusiva, ya que continúa los acontecimientos de una serie.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El quinto tomo propone una lectura de acción y ciencia ficción centrada en enfrentamientos simultáneos. Mientras se desarrolla un combate dentro de una base, otro personaje intenta alcanzar el cuartel general transportando a una compañera transformada en cubo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 376 páginas de World Trigger 5 (Shônen) en una edición física de Distrito Manga. Es la opción disponible para quienes prefieren leer el manga en papel y conservarlo junto a otros volúmenes.",
+      "texto": "La edición en tapa blanda contiene 376 páginas de manga en castellano. Su extensión permite repartir la lectura en varias sesiones y el formato físico facilita conservar el volumen junto a las demás entregas de la serie.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "World Trigger 6 (Shônen), también de Daisuke Ashihara, continúa la misma serie y mantiene el componente competitivo de los enfrentamientos. World Trigger 5 (Shônen) desarrolla una amenaza dentro de la base, mientras que el siguiente tomo introduce la competición por alcanzar el rango A.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "668514672c96c659",
+  "fuente_hash": "248262141816c5dc",
   "origen": "chatgpt-web"
 }

@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hogar de la brisa y el dragón, vol. 3 se dirige a lectores de cómic interesados en colecciones de varios tomos. El título lo identifica como el n.º 3, por lo que resulta menos adecuado para quien desea comenzar con una obra independiente.",
+      "texto": "Se dirige a lectores juveniles de manga que disfrutan del romance fantástico y los secretos familiares. La atracción entre personajes de especies distintas y los rumores sobre el hermanastro de Tenshin tienen mayor peso que los conflictos propios de las aventuras de acción.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El tercer tomo combina romance fantástico y misterio familiar dentro del manga shojo. El acercamiento sentimental entre Mizuka y Tenshin avanza en paralelo a las incógnitas relacionadas con el hermanastro de este y a una salida que ambos podrían compartir a solas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El hogar de la brisa y el dragón, vol. 3 tiene 168 páginas y se ofrece en tapa blanda. La edición en castellano permite incorporarlo a una colección física y leerlo sin pantalla, con una extensión menor que la de otros tomos más voluminosos.",
+      "texto": "La edición en tapa blanda consta de 168 páginas y permite continuar la colección en castellano. La tirada inicial incorpora una postal de obsequio, un elemento adicional para quienes coleccionan los volúmenes físicos y sus complementos editoriales.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Afterimage slow motion, vol 2 comparte con El hogar de la brisa y el dragón, vol. 3 su presentación como cómic numerado, aunque pertenece a otra obra y está firmado por JYANOME. Arzak. El pequeño panteón moebius constituye otra referencia de cómic, diferenciada por su título y su vinculación con Moebius Production.",
+      "texto": "Comparte con Reviviendo mis días en la Academia de magia vol7 la combinación de romance fantástico y relaciones familiares. En aquella obra, Vincent busca la aprobación paterna de su relación con Oriana, mientras que el acercamiento entre Mizuka y Tenshin está acompañado por rumores inquietantes sobre un familiar.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388495366",
-        "isbn-9788467979763"
+        "isbn-9791388495243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a42d992fc718326",
+  "fuente_hash": "b14cd4db077bfc07",
   "origen": "chatgpt-web"
 }

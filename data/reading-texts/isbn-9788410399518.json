@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición LEGACY Muerte a la oscuridad- Black Bird Academy: Black Bird Academy: 1 (Inlov Romantasy) encaja con lectores de fantasía juvenil que también buscan romance y aventuras. Sus 528 páginas requieren más tiempo que una novela corta; resulta menos afín a quienes prefieren historias realistas sin elementos fantásticos.",
+      "texto": "Está orientado a lectores juveniles interesados en las academias sobrenaturales, los demonios y las relaciones románticas dentro de mundos fantásticos. Los episodios de posesión, violencia física y entrenamiento para el combate lo alejan de las historias románticas ambientadas en entornos cotidianos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela inaugura la saga Black Bird Academy y reúne fantasía sobrenatural y romance en un entorno académico. Su conflicto nace de la contradicción entre el aprendizaje del exorcismo y la presencia de un demonio dentro de Leaf Young. La recuperación de su libertad depende de su formación.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición LEGACY de Black Bird Academy se presenta en tapa dura y contiene 528 páginas en castellano. Publicada por Inlov, esta presentación permite conservar la novela en una encuadernación rígida y regalarla como edición física; por su extensión, exige más espacio que un libro breve de bolsillo.",
+      "texto": "La edición LEGACY de Inlov se presenta en tapa dura y contiene 528 páginas. La cubierta rígida protege el bloque de páginas durante sucesivas lecturas y permite conservar el ejemplar físico como inicio de la colección Black Bird Academy.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ever and after 2. La boda oscura: Edición con cantos tintados (Inlov Romantasy) comparte autora y la combinación de elementos románticos y sobrenaturales. Mientras ese título transforma el motivo del beso de amor verdadero en una amenaza, la historia de Black Bird Academy desarrolla su conflicto mediante la posesión demoníaca y el aprendizaje del exorcismo.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410399426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55faf08e92e10ef5",
+  "fuente_hash": "2504f7b00631bdb3",
   "origen": "chatgpt-web"
 }

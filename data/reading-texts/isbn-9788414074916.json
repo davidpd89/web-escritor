@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lazos (Laude), de Elda Moreno Villanueva, pertenece a la narrativa juvenil y contemporánea, por lo que se dirige a lectores interesados en ficción de ese ámbito. Sus 79 páginas ofrecen una extensión breve frente a novelas más largas; en cambio, no responde a la búsqueda de un tratado técnico o una obra jurídica especializada.",
+      "texto": "Encaja con lectores juveniles interesados en aventuras fantásticas que plantean problemas medioambientales y sociales. Se aleja de las historias centradas exclusivamente en la magia o los enfrentamientos entre personajes, pues la supervivencia colectiva ocupa un lugar central.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura fantástica de trasfondo ecológico en la que las decisiones políticas tienen consecuencias sobre la población. La responsabilidad de gobernar, la acogida de refugiados y la pérdida de biodiversidad articulan el conflicto de Aremi.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lazos (Laude) cuenta con una edición en tapa dura de 79 páginas, publicada en castellano por Editorial Luis Vives (edelvives). Su cubierta rígida permite conservar el ejemplar como libro físico y su extensión facilita una lectura concentrada en pocas sesiones. También puede entregarse como regalo sin necesidad de elegir una edición digital.",
+      "texto": "La edición en tapa dura reúne 79 páginas en un volumen breve y resistente. Su extensión permite distribuir la lectura en sesiones cortas, mientras que la encuadernación favorece su conservación y el uso compartido.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Agencia Perdido 1: Los últimos recuperadores el planteamiento de una aventura que nace de una situación de pérdida. Mientras aquella historia parte de una desaparición familiar, Lazos (Laude) sitúa el conflicto en una crisis ambiental que amenaza a comunidades enteras.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399214000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a7d3ba5616a1b65",
+  "fuente_hash": "e56c0891e5e476ed",
   "origen": "chatgpt-web"
 }

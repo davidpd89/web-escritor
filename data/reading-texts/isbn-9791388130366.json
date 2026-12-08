@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791388130366",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mas alla del ebitda se orienta a lectores interesados en economía, empresa y conceptos relacionados con los resultados empresariales. Su enfoque temático se distancia de quienes buscan narrativa de ficción o una introducción al arte y diseño.",
+      "texto": "Está dirigido a profesionales financieros, empresarios y emprendedores que necesitan interpretar la situación económica de una compañía antes de tomar decisiones. Encaja menos con lectores que buscan orientación sobre ahorro doméstico o gestión de las finanzas personales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura de formación financiera basada en la interpretación conjunta de los estados contables de una empresa. El desarrollo de un caso empresarial, acompañado de otros ejemplos reales, permite examinar la relación entre rentabilidad, liquidez, endeudamiento y crecimiento.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mas alla del ebitda cuenta con una edición en tapa blanda de 204 páginas. El volumen de LID Editorial está publicado en castellano y permite mantener una copia física para consultar y releer sus contenidos.",
+      "texto": "La edición en tapa blanda reúne 204 páginas de formación financiera aplicada. El formato impreso permite alternar la lectura con anotaciones y volver a los ejemplos empresariales durante el análisis de una compañía.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa el interés por la actividad empresarial desde una perspectiva especializada. Mario Jimenez centra su trabajo en el diagnóstico financiero y la generación de liquidez, frente al ámbito de la transformación digital abordado por María José Rivas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a13d79e786013c0d",
+  "fuente_hash": "76583aeeda3101f7",
   "origen": "chatgpt-web"
 }

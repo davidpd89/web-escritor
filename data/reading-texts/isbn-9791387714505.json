@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Cartago debe ser destruida! (Istoría) encaja con lectores de novela histórica que buscan una narración de aventuras. Su combinación de historia y ficción lo aleja de los ensayos históricos y de las novelas centradas exclusivamente en situaciones contemporáneas.",
+      "texto": "Está dirigida a lectores adultos interesados en novelas ambientadas en sociedades antiguas, enfrentamientos entre potencias y conflictos por el poder. Quienes disfrutan de las intrigas políticas, las decisiones militares y los dilemas entre lealtad y supervivencia encontrarán esos elementos en el centro de la narración.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "¡Cartago debe ser destruida! combina reconstrucción histórica, conflictos políticos y enfrentamientos militares alrededor de una ciudad amenazada. Gabriel Castelló presenta las divisiones internas de sus dirigentes y las tensiones con sus adversarios, junto con personajes históricos que representan intereses contrapuestos. La trama también aborda las decisiones individuales ante la posibilidad de perder la patria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Cartago debe ser destruida! (Istoría) cuenta con 544 páginas y puede leerse en tapa dura o Kindle. El volumen físico permite conservar una novela extensa en la biblioteca, mientras que Kindle evita transportar esas páginas impresas y facilita continuar la lectura desde distintos dispositivos compatibles.",
+      "texto": "La tapa dura reúne sus 544 páginas en una edición física apropiada para quienes prefieren conservar novelas históricas extensas en papel. Kindle ofrece una alternativa para leer el mismo título en dispositivos electrónicos, sin depender del espacio que ocupa el volumen.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, comparte con ¡Cartago debe ser destruida! la ambientación en un pasado histórico remoto. Se diferencian en el escenario y el tipo de conflicto: la novela de Gabriel Castelló aborda enfrentamientos políticos y militares entre pueblos, mientras que la obra de Arsuaga se desarrolla en la prehistoria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423370849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdf254c4903a7e39",
+  "fuente_hash": "9ecc0198124742d8",
   "origen": "chatgpt-web"
 }

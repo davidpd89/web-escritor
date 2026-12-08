@@ -4,51 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última octava (EDICIÓN ESPECIAL LIMITADA) (SIREN ROMANCE) se orienta a lectores adultos que buscan una novela romántica de largo recorrido. Sus 716 páginas la distinguen de los relatos breves y de las lecturas que pueden completarse en pocas sesiones.",
+      "texto": "Encaja con lectores de romance que buscan reencuentros sentimentales, resentimientos acumulados y conflictos vinculados al éxito profesional. Se aleja de las historias amorosas sin grandes enfrentamientos, pues la protagonista afronta la convivencia con alguien que la abandonó en el pasado.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un romance de reencuentro ambientado en el mundo de la música. La convivencia durante una gira de ocho semanas obliga a los protagonistas a enfrentarse a su pasado sentimental, mientras el deseo de revancha condiciona la relación entre ambos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de La última octava (EDICIÓN ESPECIAL LIMITADA) (SIREN ROMANCE) se identifica expresamente como especial limitada en el título. Siren Books la publica en castellano, en tapa blanda y con 716 páginas, una combinación que permite distinguir esta presentación editorial por sus datos bibliográficos.",
+      "texto": "Siren Books publica una edición identificada en el título como especial limitada, con 716 páginas en castellano y tapa blanda. La extensión corresponde a una novela romántica de largo recorrido que desarrolla el reencuentro de sus protagonistas en el contexto de una gira musical.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 716 páginas de La última octava (EDICIÓN ESPECIAL LIMITADA) (SIREN ROMANCE) en la edición física identificada como especial limitada. Kindle permite leer esta novela extensa en un dispositivo electrónico o en el móvil, sin cargar con el volumen impreso.",
+      "texto": "La tapa blanda permite conservar el ejemplar físico identificado como edición especial limitada. Kindle facilita la lectura de las 716 páginas sin transportar un volumen grueso y permite ajustar el tamaño de letra durante sesiones prolongadas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte la temática romántica con La última octava (EDICIÓN ESPECIAL LIMITADA) (SIREN ROMANCE), de Ashley Jade. La primera reúne relatos ambientados en Navidad, mientras que la segunda ofrece una lectura romántica de 716 páginas, pensada para dedicarle varias sesiones.",
+      "texto": "9 de noviembre (Bestseller), de Colleen Hoover, comparte la conexión entre una relación sentimental y el ámbito creativo. Mientras esa historia vincula a un escritor con su musa, Ashley Jade sitúa el conflicto amoroso en una gira musical marcada por el resentimiento y una ruptura anterior.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2abb4a902dc791e5",
+  "fuente_hash": "16093456b7da06a3",
   "origen": "chatgpt-web"
 }

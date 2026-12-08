@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan resolviendo casos de misterio y participando activamente en actividades de investigación. Su planteamiento se aleja de las novelas policíacas convencionales, pues invita al lector a resolver el último caso para participar en un sorteo.",
+      "texto": "El libro de Daniel Vergel está dirigido a quienes disfrutan de los acertijos, los juegos de palabras y la investigación de crímenes mediante pistas. Sus actividades requieren participación activa, por lo que encaja menos con lectores que prefieren novelas policíacas de lectura convencional.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta combina pasatiempos lingüísticos con una ambientación de investigación criminal. Sus 80 casos plantean búsquedas de palabras, anagramas, mensajes ocultos y diferentes sopas de letras, organizados en cuatro niveles de dificultad hasta llegar al expediente final.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda consta de 208 páginas. El soporte impreso permite anotar posibles soluciones, consultar páginas anteriores y revisar detalles durante la resolución de los casos.",
+      "texto": "La tapa blanda reúne sus 208 páginas en un ejemplar físico, especialmente adecuado para completar los pasatiempos directamente sobre el papel. Es el único formato disponible y permite resolver los casos sin depender de una pantalla.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) comparte el planteamiento de resolver misterios, con desafíos breves dirigidos al público joven. El libro de Daniel Vergel se distingue por incorporar un sorteo con destino a Roma vinculado a la resolución del último caso.",
+      "texto": "101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), de Varios autores, comparte con la obra de Daniel Vergel el planteamiento de resolver crímenes mediante enigmas y deducción. La diferencia está en las pruebas: Sopicidios utiliza sopas de letras, anagramas y mensajes ocultos, mientras que el otro título reúne investigaciones breves dirigidas a jóvenes lectores.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419982919"
@@ -35,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c56bf54ed0523ebf",
+  "fuente_hash": "f6e53135c43f7c97",
   "origen": "chatgpt-web"
 }

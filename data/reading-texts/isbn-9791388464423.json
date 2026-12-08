@@ -1,40 +1,49 @@
 {
   "id": "isbn-9791388464423",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el apoyo educativo al alumnado con necesidades específicas. Su contenido se centra en la intervención socioeducativa, por lo que responde a una finalidad formativa y no a la búsqueda de una lectura narrativa sobre la vida escolar.",
+      "texto": "Está orientado al alumnado y al profesorado de formación profesional vinculada al apoyo educativo, especialmente al Certificado de Competencia SSC_B_0341. Su contenido responde a objetivos de capacitación específicos, en lugar de ofrecer una introducción general a la educación dirigida a las familias.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 170 páginas en castellano, publicadas por Tutor Formación. Este formato permite consultar apartados concretos, colocar marcadores y realizar anotaciones durante el estudio de los contenidos relacionados con la intervención educativa.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un aprendizaje profesional que abarca la planificación, ejecución y evaluación del apoyo educativo. Incluye actividades y una prueba final cuyas soluciones pueden solicitarse gratuitamente, lo que permite combinar el estudio de contenidos con la comprobación de los conocimientos adquiridos.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El manual de Tutor Formación contiene 170 páginas en tapa blanda y está escrito en castellano. El formato impreso permite anotar los contenidos relacionados con cada competencia y mantener localizadas las actividades durante la preparación del examen final.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Didáctica de la formación para la seguridad vial. SSC_B_1658. (Certificado de Aptitud de profesor de formación vial) comparte con esta obra la autoría de Miguel Ángel Ladrón Jiménez y su orientación educativa. Ambos títulos se diferencian por su ámbito de aplicación: la formación vial frente al apoyo socioeducativo del alumnado con necesidades específicas.",
+      "texto": "Inserción sociolaboral. SSC_B_0338. (Inserción sociolaboral de colectivos en riesgo de exclusión) comparte autoría y orientación hacia la adquisición de competencias profesionales. Aquel manual aborda la incorporación sociolaboral de colectivos vulnerables, mientras que este se centra en organizar actividades de apoyo educativo y supervisar su desarrollo.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388464386"
+        "isbn-9791388464461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9f011184d3412d9",
+  "fuente_hash": "a428987734d8a21b",
   "origen": "chatgpt-web"
 }

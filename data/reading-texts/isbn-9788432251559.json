@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juego de espejos (Biblioteca Breve), de Cristina Peri Rossi, se dirige a lectores de narrativa contemporánea que buscan una obra extensa. Con 576 páginas, se aleja de las lecturas breves y no responde a quien busca específicamente un manual práctico o un ensayo histórico.",
+      "texto": "Se dirige a lectores adultos interesados en las relaciones sentimentales desde una perspectiva psicológica y literaria. Su atención al erotismo, la diferencia generacional y las contradicciones del deseo lo distancia de las historias amorosas centradas exclusivamente en el desarrollo de una relación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela de exploración íntima a partir de la relación entre una escritora reconocida y una poeta joven. La dimensión sentimental convive con reflexiones sobre el envejecimiento, los celos y la identidad, además de referencias literarias y cinematográficas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juego de espejos (Biblioteca Breve) está disponible en tapa blanda y Kindle. La edición física de Seix Barral tiene 576 páginas y permite conservar el libro en papel; la digital facilita leer una obra de esa extensión desde un dispositivo compatible sin cargar con el volumen.",
+      "texto": "En tapa blanda, las 576 páginas permiten conservar anotaciones junto a los pasajes narrativos y las reflexiones filosóficas. La versión Kindle reúne la misma extensión narrativa en un soporte digital que permite ajustar el tamaño de letra y guardar fragmentos.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas escogidos (1971-2023): 61 (Colección Averso) permite comparar dos formas de expresión literaria de Cristina Peri Rossi. Frente a la selección poética, esta novela desarrolla una relación sentimental mediante personajes, diálogos y reflexiones sobre el deseo y la memoria.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388327360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "610b335e7b637b61",
+  "fuente_hash": "e3fd60380204fef9",
   "origen": "chatgpt-web"
 }

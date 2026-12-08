@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agnès y la felicidad (Planeta) se sitúa en la narrativa contemporánea y se dirige a lectores que buscan ficción de ese ámbito. Sus 296 páginas permiten distinguirlo de los libros breves, mientras que quienes prefieren manuales prácticos encontrarán aquí otro tipo de lectura.",
+      "texto": "Encaja con lectores de romances centrados en las segundas oportunidades sentimentales y la recuperación tras una ruptura. El entorno de un pueblo francés y las consecuencias de un secreto personal tienen más peso que la aventura física o la acción.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura romántica en la que la posibilidad de empezar una relación depende de resolver conflictos personales anteriores. La tensión combina el temor a perder una nueva oportunidad amorosa con las consecuencias inesperadas de un fenómeno viral.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Agnès y la felicidad (Planeta) puede leerse en tapa dura o Kindle. La edición física de Editorial Planeta reúne 296 páginas y permite conservar el volumen en papel o regalarlo; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "texto": "La tapa dura ofrece una edición de 296 páginas para conservar en la biblioteca personal o regalar. Kindle permite leer la novela desde un dispositivo compatible sin transportar el ejemplar físico, con la posibilidad de ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tanto 9 de noviembre (Bestseller), de Colleen Hoover, como la novela de Tom Liberty presentan una historia de amor vinculada a un escritor. La primera incorpora la figura de una musa, mientras que la segunda aborda la recuperación sentimental tras una ruptura y las consecuencias de ocultar un secreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eabb24856f605c00",
+  "fuente_hash": "4a5196bd6c9f6557",
   "origen": "chatgpt-web"
 }

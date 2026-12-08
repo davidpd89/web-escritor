@@ -4,29 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna en una noche de lluvia 1 (Yuri): Universo Manga, de Kuzushiro, se orienta a lectores interesados en el romance y el manga yuri de ambientación contemporánea. Sus 176 páginas corresponden a una narración gráfica; resulta menos afín a quien busque fantasía épica o una novela convencional sin ilustraciones.",
+      "texto": "La luna en una noche de lluvia 1 (Yuri): Universo Manga, de Kuzushiro, se dirige a lectores juveniles interesados en el romance y las relaciones entre personajes con experiencias diferentes. La historia aborda el acercamiento entre dos jóvenes estudiantes y no se centra en la acción o la aventura, sino en la confianza y la comunicación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El título lo identifica como el n.º 1 y abre una historia romántica protagonizada por dos estudiantes que empiezan a conocerse en el entorno escolar. La sordera de una de ellas condiciona su relación con los demás, mientras la otra intenta encontrar una forma de acercarse y establecer confianza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luna en una noche de lluvia 1 (Yuri): Universo Manga está disponible en tapa blanda, con 176 páginas en castellano publicadas por Distrito Manga. El volumen físico permite leer las viñetas sobre papel y colocarlo junto a otros tomos de una colección. Por su extensión, también resulta manejable para llevarlo fuera de casa.",
+      "texto": "La tapa blanda contiene las 176 páginas de La luna en una noche de lluvia 1 (Yuri): Universo Manga en un volumen físico. Este formato permite conservar el tomo y leer sus páginas sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La luna en una noche de lluvia 9 (Yuri), de Kuzushiro, continúa la historia de Saki y Kanon y permite contrastar el comienzo de su relación con un volumen posterior. La esposa de mi hermano nº 08: 8 (Manga Seinen), también de Kuzushiro, ofrece otra lectura de la misma autora, aunque este primer tomo se centra en el romance entre dos estudiantes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419686305",
+        "isbn-9791388100321"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a89c614ad7603c13",
+  "fuente_hash": "d7a966f286f40861",
   "origen": "chatgpt-web"
 }

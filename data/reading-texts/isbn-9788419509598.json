@@ -1,27 +1,67 @@
 {
   "id": "isbn-9788419509598",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la relación entre música y criminalidad a través de canciones que tratan el mal humano. Su planteamiento sobre composiciones musicales se diferencia de una novela policíaca construida alrededor de una investigación ficticia.",
+      "texto": "Baladas criminales: 50 canciones sobre el mal que nos habita. (NeoPerson Sounds) se dirige a lectores adultos interesados en la música, las historias criminales y las conexiones entre arte y violencia. Reúne canciones de distintas épocas y tradiciones, con especial atención a su presencia en la música rock.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Neo Person presenta 216 páginas en tapa dura y reúne 50 canciones ilustradas, traducidas y comentadas. El volumen está firmado por Bosco Gil de Gárate, Fernando Ruibal Piai y Susana R. Barcia, y se publica bajo el sello NeoPerson Sounds.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo estudia cómo distintas tradiciones musicales han convertido los relatos de crímenes y muertes violentas en composiciones artísticas. Sus autores abordan la evolución de estas canciones desde la tradición oral hasta el rock, e incorporan ejemplos de intérpretes como Bob Dylan, Nick Cave y Tom Waits.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 216 páginas sobre 50 canciones relacionadas con el mal y la criminalidad. La encuadernación rígida permite conservar el volumen como libro de consulta musical y presentarlo como regalo para personas interesadas en ese tema.",
+      "texto": "La tapa dura reúne las 216 páginas en un volumen físico de encuadernación rígida, con las 50 canciones ilustradas, traducidas y comentadas. Es el formato disponible para esta edición de Neo Person, publicada en castellano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial, de Daniel Sedcontra, permite establecer una comparación desde la música y sus expresiones culturales. Baladas criminales: 50 canciones sobre el mal que nos habita. (NeoPerson Sounds) se centra en canciones sobre la muerte violenta y su recorrido por distintas tradiciones musicales, mientras que el otro título sitúa su atención en la música industrial.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410045538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8077522ebbc3d5a4",
+  "fuente_hash": "abdb6b1636fdd78c",
   "origen": "chatgpt-web"
 }

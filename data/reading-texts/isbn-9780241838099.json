@@ -1,30 +1,49 @@
 {
   "id": "isbn-9780241838099",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dungeons & Dragons. El libro de los dragones, de Michael Witwer, se dirige a lectores interesados en Dungeons & Dragons y sus dragones. Por su temática y su clasificación dentro del ocio y las aficiones, se diferencia de los libros de pasatiempos matemáticos y de las guías de actividades manuales.",
+      "texto": "Está dirigido a jugadores de Dungeons & Dragons interesados en ampliar sus conocimientos sobre los dragones, independientemente de su experiencia previa. Encaja menos con quienes buscan una novela fantástica, pues su finalidad principal es explicar la mitología de estas criaturas y aportar ideas para las campañas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la mitología, la evolución histórica y las diferentes clases de dragones presentes en Dungeons & Dragons. La exposición adopta los puntos de vista de Tiamat y Bahamut, dos divinidades vinculadas a estas criaturas. Las ilustraciones acompañan un contenido concebido tanto para ampliar conocimientos como para preparar campañas de rol.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dungeons & Dragons. El libro de los dragones se ofrece en tapa dura, en una edición de 224 páginas publicada por DK. La encuadernación rígida permite conservar el volumen como libro de consulta y protege sus cubiertas frente al uso habitual.",
+      "texto": "La edición en tapa dura reúne 224 páginas ilustradas y cuenta con una cubierta cuya textura imita las escamas de dragón. La encuadernación favorece su conservación como pieza de colección y protege el volumen durante las consultas habituales al preparar campañas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clave para identificar anfibios comparte con Dungeons & Dragons. El libro de los dragones el interés por distinguir diferentes tipos de criaturas mediante una obra de consulta. La diferencia fundamental reside en su objeto de estudio: los anfibios reales frente a los dragones de un universo fantástico cuya mitología puede servir de inspiración para partidas de rol.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410192416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f013085842a84142",
+  "fuente_hash": "8cc77ab454bdcb24",
   "origen": "chatgpt-web"
 }

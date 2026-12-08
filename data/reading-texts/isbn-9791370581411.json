@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kamisama kiss 09 encaja con lectores de cómic que siguen colecciones por entregas y buscan una edición extensa en papel. El título lo identifica como el n.º 09, por lo que resulta menos adecuado para quien desea comenzar con un volumen inicial o leer una historia independiente.",
+      "texto": "Está dirigido a lectores juveniles que disfrutan del manga de fantasía con componentes románticos y relaciones entre personajes. Su combinación de romance y elementos sobrenaturales encaja con quienes siguen historias de romantasy en formato de cómic, pero no con quienes buscan una narración realista o exclusivamente de acción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Julietta Suzuki desarrolla una historia de fantasía romántica en la que los vínculos entre los personajes están condicionados por acontecimientos del pasado. Los desplazamientos temporales de Nanami permiten abordar el destino de Tomoe y Yukiji desde una perspectiva que conecta distintas épocas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kamisama kiss 09 está disponible en tapa blanda de tipo bunko, con 384 páginas en castellano publicadas por Panini Comics. Su extensión permite reunir una cantidad considerable de lectura en un volumen físico, pensado para quienes prefieren conservar los ejemplares de una colección.",
+      "texto": "La tapa blanda (Bunko) contiene 384 páginas y ofrece la historia en un único volumen físico. Es la edición disponible para quienes prefieren leer el manga en papel y conservarlo junto a los demás tomos de la colección.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kamisama kiss 09 y #drcl midnight children, vol.7 pertenecen al ámbito del cómic y presentan títulos numerados. La diferencia está en la autoría, con Julietta Suzuki en el primero y Sakamoto Shin'ichi en el segundo, además de su distinta posición indicada dentro de cada colección.",
+      "texto": "Castillos en el mar, volumen 2 (Hachette COMICS - JUVENIL - Romantasy), de Wendy Martin, comparte con Kamisama kiss 09 la combinación de fantasía, romance y público juvenil en formato de cómic. Ambos se sitúan en el ámbito de la romantasy, aunque pertenecen a obras y autorías diferentes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,12 +42,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388495007"
+        "isbn-9791388034633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "770c98274c2b3404",
+  "fuente_hash": "e58a3f180ea29f39",
   "origen": "chatgpt-web"
 }

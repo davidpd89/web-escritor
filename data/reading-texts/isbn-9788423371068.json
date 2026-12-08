@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche La ciudad de las luces muertas (Áncora & Delfín) se dirige a lectores interesados en la narrativa contemporánea y en las obras de David Uclés. La edición reúne 88 páginas y se presenta como un estuche, por lo que responde a una búsqueda de una presentación editorial concreta. No está orientado específicamente a quienes buscan manuales prácticos o divulgación técnica.",
+      "texto": "Encaja con lectores interesados en la fantasía de ambientación histórica y en las relaciones entre literatura, arte y memoria urbana. La alteración sobrenatural del tiempo lo aleja de las novelas que buscan reproducir el pasado desde un planteamiento estrictamente realista.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta combina ficción fantástica y reflexión cultural a partir de una Barcelona donde coinciden distintas épocas. El estuche añade a la novela un volumen con diez textos de David Uclés sobre sus experiencias y descubrimientos en la ciudad, lo que permite explorar también el proceso creativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche La ciudad de las luces muertas (Áncora & Delfín) figura en tapa dura, publicado por Ediciones Destino. La edición tiene 88 páginas y su denominación de estuche la distingue de una presentación identificada únicamente como novela. Es una opción física para conservar o regalar, con una encuadernación rígida.",
+      "texto": "El estuche en tapa dura está orientado a quienes desean conservar juntos la novela y el volumen complementario. La presentación permite regalar la obra acompañada de los textos personales del autor sobre la ciudad que inspira la ficción.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche La ciudad de las luces muertas (Áncora & Delfín) se relaciona con La península de las casas vacías: 529 (Nuevos Tiempos) por compartir autor, David Uclés. Ambos títulos pueden consultarse dentro de la obra del mismo escritor, aunque corresponden a publicaciones con nombres y colecciones diferentes. El primero se presenta como estuche de Ediciones Destino y tiene 88 páginas.",
+      "texto": "La península de las casas vacías: 529 (Nuevos Tiempos) comparte autoría con la novela incluida en este estuche. La particularidad de esta edición de David Uclés es que permite complementar la lectura de ficción con diez escritos personales sobre Barcelona y el origen creativo de la obra.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419942319"
+        "isbn-9788419942319",
+        "isbn-9788466379816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "661c2904c5be606a",
+  "fuente_hash": "92a22b3eb48e5578",
   "origen": "chatgpt-web"
 }

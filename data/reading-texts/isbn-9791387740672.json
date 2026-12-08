@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los enigmas visuales, las investigaciones y los misterios construidos alrededor de objetos extraños. Puede interesar menos a quienes buscan una novela de acción directa o una historia centrada en relaciones sentimentales, porque el punto de partida es la interpretación de un mapa vinculado a una muerte.",
+      "texto": "Encaja con lectores de misterio que disfrutan formulando hipótesis a partir de objetos y símbolos enigmáticos. Resulta menos afín a quienes prefieren historias cotidianas sin muertes sospechosas ni elementos asociados al terror.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El misterio se articula alrededor de un mapa antiguo cuya representación plantea preguntas sobre la muerte de una mujer. La investigación parte de siete figuras monstruosas dibujadas en ese documento y de la necesidad de averiguar qué relación guardan con las circunstancias de su fallecimiento.",
+      "texto": "La lectura se plantea como un enigma que invita a relacionar una muerte con el contenido de un mapa antiguo. Las figuras monstruosas representadas en ese objeto introducen una dimensión inquietante dentro de una investigación de origen familiar.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -21,31 +20,29 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Reservoir Books publica esta edición en tapa blanda, con 416 páginas en castellano. Pertenece a la colección Roja y negra y reúne la novela Strange maps (Strange Books), de Uketsu, en un volumen físico.",
+      "texto": "Reservoir Books publica esta edición en castellano, con encuadernación en tapa blanda y 416 páginas. Su ISBN 9791387740672 permite identificar esta presentación concreta de la obra de Uketsu.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "idioma",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 416 páginas en un volumen físico de Reservoir Books. Es el formato disponible para quien prefiera una edición en papel manejable durante la lectura y fácil de transportar frente a un volumen de tapa dura.",
+      "texto": "La tapa blanda ofrece una presentación orientada a la lectura habitual y al transporte del libro. Sus 416 páginas permiten disponer de la historia completa en papel y volver físicamente a los pasajes que contienen pistas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Strange houses (edición limitada) (Strange Books) comparte autor y el interés por los espacios y elementos que esconden un misterio. La diferencia está en el objeto central: Strange maps parte de un mapa antiguo con siete figuras monstruosas, mientras que Strange houses plantea el enigma alrededor de una habitación oculta.",
+      "texto": "Strange houses (edición limitada) (Strange Books) (Campaña | Ahora por menos) comparte autoría con esta obra y parte igualmente de un elemento físico inquietante. Allí el misterio se relaciona con una habitación escondida, mientras que aquí las preguntas surgen de un mapa vinculado a una muerte.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo",
         "sinopsis_editorial"
@@ -57,6 +54,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05023abd4555d5ed",
+  "fuente_hash": "7e0b64440f906a1b",
   "origen": "chatgpt-web"
 }

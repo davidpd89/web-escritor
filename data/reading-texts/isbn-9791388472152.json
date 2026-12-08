@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El doble se dirige a lectores de narrativa que buscan una obra de Fiódor Dostoyevski en una edición breve. Sus 164 páginas en castellano permiten distinguirla de lecturas más extensas, aunque no responde a quien busca un ensayo o un libro práctico.",
+      "texto": "El doble encaja con lectores interesados en la identidad personal, la inseguridad y las dificultades para desenvolverse en sociedad. Su conflicto psicológico se aparta de las historias centradas en aventuras físicas o relaciones sentimentales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de conflicto psicológico que utiliza la figura del doble para explorar la fragilidad de la identidad. La convivencia laboral con alguien físicamente idéntico al protagonista convierte el reconocimiento social y la confianza en la propia percepción en elementos centrales de la lectura.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El doble está disponible en tapa blanda, en una edición de Verita Ediciones de 164 páginas. Es una opción física para llevar en el bolso, leer sin dispositivo y conservar en la estantería, con una extensión relativamente breve.",
+      "texto": "La edición en tapa blanda de Verita Ediciones reúne 164 páginas en castellano y permite realizar anotaciones directamente sobre el papel. El formato Kindle facilita la lectura en dispositivos compatibles, con ajustes de tamaño de letra y sin necesidad de transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El doble puede compararse con Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos), ya que ambos son títulos de Fiódor Dostoyevski. La diferencia editorial es que El doble se presenta en tapa blanda con 164 páginas, mientras que el título afín se identifica como una edición especial con cantos tintados.",
+      "texto": "El pequeño héroe comparte con El doble la autoría de Fiódor Dostoyevski y el interés por la experiencia individual dentro de un entorno social. El primero sigue las vivencias de un niño en una propiedad aristocrática, mientras que El doble examina la inseguridad de un funcionario ante una amenaza contra su identidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370093303"
+        "isbn-9791388472176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67835918f2419cfa",
+  "fuente_hash": "ac1764ee9e858da1",
   "origen": "chatgpt-web"
 }

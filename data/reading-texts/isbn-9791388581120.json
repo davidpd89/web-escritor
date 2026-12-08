@@ -4,28 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No somos ni Romeo ni Julieta: 070 (VdB Teatro S.XX), de Alfonso Paso, se orienta a quienes buscan una publicación vinculada al teatro y al ámbito artístico. Su extensión de 172 páginas encaja con una lectura de longitud moderada, pero no con quien prefiera obras especialmente extensas.",
+      "texto": "No somos ni Romeo ni Julieta: 070 (VdB Teatro S.XX) encaja con lectores que buscan comedias teatrales centradas en las relaciones amorosas y los enfrentamientos familiares. No es una novela romántica convencional: la historia se articula alrededor de dos jóvenes y de las rivalidades que dificultan su relación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "No somos ni Romeo ni Julieta: 070 (VdB Teatro S.XX) plantea una comedia de amor enfrentada a los conflictos entre dos familias. Roberto Negresco y Julita Caporeto protagonizan una relación que debe superar las rivalidades de quienes los rodean, con humor, ternura e ironía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No somos ni Romeo ni Julieta: 070 (VdB Teatro S.XX) se presenta en tapa blanda, con 172 páginas en castellano. La edición de Uvedebe permite leer y consultar el texto en papel, sin depender de dispositivos electrónicos.",
+      "texto": "La tapa blanda reúne las 172 páginas de No somos ni Romeo ni Julieta: 070 (VdB Teatro S.XX) en una edición física de Uvedebe. Es el formato disponible para quien prefiere leer la obra teatral en papel y conservarla en su biblioteca.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No somos ni Romeo ni Julieta: 070 (VdB Teatro S.XX) comparte con El sueño de una noche de verano: Edición con prólogo y notas su pertenencia al teatro y su relación con el universo de las parejas. Se diferencia por su conflicto familiar contemporáneo y su enfoque humorístico, mientras que la edición de William Shakespeare y Adela Cifuentes Ordóñez incorpora prólogo y notas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57311e34ab474d0b",
+  "fuente_hash": "f99c3663e068b94f",
   "origen": "chatgpt-web"
 }

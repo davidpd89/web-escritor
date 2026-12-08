@@ -4,28 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Raúl Durán Sánchez se dirige a lectores interesados en la Cábala y su relación con el desarrollo personal. Sus 288 páginas abordan esta tradición desde el ámbito de la autoayuda, por lo que encaja menos con quienes buscan una novela de ficción o una narración protagonizada por personajes.",
+      "texto": "Este libro se dirige a lectores adultos interesados en la espiritualidad y en aplicar conceptos cabalísticos a sus experiencias cotidianas. Raúl Durán Sánchez relaciona las decisiones, los vínculos, los sueños y las emociones con una interpretación simbólica de la vida, dentro del ámbito del desarrollo personal.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La obra de Raúl Durán Sánchez está disponible en tapa blanda y Kindle. La edición física de Vergara reúne 288 páginas en castellano y permite consultar el contenido sobre papel; Kindle ofrece una alternativa digital para leer en dispositivos compatibles sin transportar el volumen impreso.",
+      "modulo": "esta_edicion",
+      "texto": "La edición de Vergara reúne 288 páginas dedicadas a interpretar la tradición cabalística mediante la metáfora de un videojuego. Raúl Durán Sánchez aborda conceptos como el Árbol de la Vida, las letras hebreas, los sueños y la reencarnación, junto con historias personales y herramientas para interpretar experiencias cotidianas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite consultar en papel las 288 páginas y volver a sus explicaciones y conceptos durante la lectura. Kindle ofrece una alternativa digital para llevar el contenido en un dispositivo electrónico y avanzar por sus capítulos sin transportar el ejemplar físico.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A ti que rompes el ciclo: Sabiduría y magia práctica para recuperar la salvaje y divina naturaleza femenina, de Dusah Wiseman, el interés por la espiritualidad aplicada a la experiencia personal. Se centra en conceptos de la tradición cabalística y utiliza una metáfora de videojuego; Anatomía de la Inconsciencia Cautiva: Los mecanismos invisibles que nos gobiernan, de Josep María Soldevila Miró, aborda desde otro enfoque la comprensión de los mecanismos que influyen en la persona.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387974411",
+        "isbn-9788410929999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "611f10d89aa01858",
+  "fuente_hash": "0ecf10fcbcd988f0",
   "origen": "chatgpt-web"
 }

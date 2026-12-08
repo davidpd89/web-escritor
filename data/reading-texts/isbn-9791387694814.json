@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vidas por oficio: Y otras indagaciones históricas (Sílex Magnum Historia) se dirige a lectores interesados en la investigación histórica y en los oficios como asunto de estudio. Sus 266 páginas corresponden a una obra de historia, no a una novela de ficción ni a un manual técnico dedicado a aprender una profesión.",
+      "texto": "Vidas por oficio: Y otras indagaciones históricas (Sílex Magnum Historia) se dirige a lectores adultos interesados en la historia social y en las experiencias de personas alejadas de las grandes figuras históricas. Sus investigaciones recorren distintos oficios y formas de vida; no es una obra de ficción ni una biografía centrada en un único personaje.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro examina cómo los oficios y las condiciones sociales marcaron distintas experiencias de vida a lo largo de varias épocas. Sus investigaciones incluyen actividades artesanales, trabajos relacionados con la crianza, el ejército y la escritura, además de situaciones de abuso, pobreza y supervivencia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vidas por oficio: Y otras indagaciones históricas (Sílex Magnum Historia) está disponible en tapa blanda y contiene 266 páginas en castellano. La edición física permite consultar distintos pasajes y conservar el volumen junto a otros estudios históricos, sin necesidad de un dispositivo de lectura.",
+      "texto": "Vidas por oficio: Y otras indagaciones históricas (Sílex Magnum Historia) se publica en tapa blanda y tiene 266 páginas. Es una edición física de extensión contenida, adecuada para consultar sus investigaciones en papel y conservar el volumen como parte de una biblioteca de historia.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aguas subterráneas en España y Portugal durante la segunda mitad del siglo XX (Sociedad y Ciencias Sociales), de Lucía Alvaredo, también aborda procesos históricos desde una investigación especializada. La diferencia está en el objeto de estudio: aquel se centra en la explotación de acuíferos durante dos dictaduras, mientras Vidas por oficio: Y otras indagaciones históricas (Sílex Magnum Historia) reúne experiencias vinculadas a distintos trabajos y formas de vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491597582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "832b25394c1efa4c",
+  "fuente_hash": "2e29601d7d39ff76",
   "origen": "chatgpt-web"
 }

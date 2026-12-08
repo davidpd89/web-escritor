@@ -4,28 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brujas, Reyes y locos: Una introducción a William Shakespeare se dirige a quienes desean acercarse a William Shakespeare mediante un ensayo introductorio. Las 368 páginas de Pablo Bujalance corresponden a una obra de no ficción, por lo que no responde a la búsqueda de una novela o de una pieza teatral del propio dramaturgo.",
+      "texto": "Se dirige a lectores interesados en la historia literaria, el teatro y la interpretación actual de los clásicos. Su planteamiento se aleja de quienes buscan leer directamente las piezas teatrales originales o acceder únicamente a una biografía del dramaturgo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Editorial Contraseña reúne 368 páginas en castellano y se publica en tapa blanda. Pablo Bujalance reúne en un mismo volumen el contexto biográfico de William Shakespeare, su producción teatral y sus escritos destinados a la imprenta. También dedica atención a las traducciones a las lenguas españolas y relaciona su legado literario con debates actuales sobre la identidad, el ejercicio del poder y las relaciones afectivas.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la producción literaria de William Shakespeare desde su contexto histórico y su relación con la sociedad contemporánea. Combina aspectos biográficos, análisis de sus escritos y atención a las traducciones, vinculando ese legado con cuestiones de identidad, poder y relaciones humanas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Brujas, Reyes y locos: Una introducción a William Shakespeare está editado en tapa blanda y tiene 368 páginas en castellano. La edición de Editorial Contraseña ofrece un volumen físico que permite marcar el progreso de lectura y consultar de nuevo los apartados dedicados al autor.",
+      "texto": "La tapa blanda permite manejar un ensayo de 368 páginas durante sesiones de lectura o consulta. Su soporte físico facilita incorporar anotaciones personales y marcar pasajes para volver a ellos durante el estudio de las obras comentadas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1927: La revolución de la cultura (Historia) el interés por la cultura y su dimensión histórica. Frente al marco temporal anunciado en aquel título, este ensayo organiza su contenido alrededor de un dramaturgo, su producción literaria y las interpretaciones actuales de su legado.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef47ff369b3bfb42",
+  "fuente_hash": "ec2f649bf39d02ad",
   "origen": "chatgpt-web"
 }

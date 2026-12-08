@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788432175930",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo puede cambiar con Cristo: Historia y futuro del mensaje de san Josemaría Escrivá (Libros sobre el Opus Dei) se dirige a lectores adultos interesados en la historia y la difusión del pensamiento cristiano. Su planteamiento aborda la presencia de la fe en distintos ámbitos de la vida cotidiana, no el desarrollo de una trama de ficción.",
+      "texto": "Todo puede cambiar con Cristo: Historia y futuro del mensaje de san Josemaría Escrivá (Libros sobre el Opus Dei) está dirigido a lectores adultos interesados en la historia del pensamiento cristiano y en la proyección de la fe sobre la vida cotidiana. Su contenido aborda la relación entre religión, trabajo, familia y sociedad, por lo que no es una biografía general ni un estudio histórico desvinculado de la espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,8 +13,8 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es una aproximación histórica y religiosa al mensaje de san Josemaría Escrivá y a su proyección en el siglo XXI. Luis Cano examina el origen de una propuesta cristiana que sitúa la fe dentro del trabajo, la familia, la política y otros espacios de la vida ordinaria, y plantea su continuidad evangelizadora.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Luis Cano examina el origen y la evolución del mensaje de san Josemaría Escrivá, así como su posible proyección en el siglo XXI. El libro plantea cómo integrar la fe cristiana en ámbitos cotidianos como el trabajo, la familia, la política y la investigación científica, relacionando la historia de una idea religiosa con su aplicación social.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,29 +23,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 278 páginas en una edición física para leer y consultar. Kindle permite acceder al contenido en formato digital, una alternativa para quienes prefieren llevar el libro en el móvil o en un lector electrónico.",
+      "texto": "La tapa blanda reúne sus 278 páginas en un volumen físico para leer y consultar sus reflexiones históricas y religiosas. Kindle permite acceder a Todo puede cambiar con Cristo: Historia y futuro del mensaje de san Josemaría Escrivá (Libros sobre el Opus Dei) en formato digital, sin transportar el ejemplar.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion comparte con Todo puede cambiar con Cristo: Historia y futuro del mensaje de san Josemaría Escrivá (Libros sobre el Opus Dei) el interés por la evangelización cristiana. El primero se centra en los obstáculos a esa labor, mientras que el libro de Luis Cano recorre el origen y la proyección de un mensaje religioso en la vida cotidiana.",
+      "texto": "Asia Menor en tiempos de Pablo, Lucas y Juan: Aspectos sociales y económicos para la comprensión del Nuevo Testamento (Colección el Almendro), de Eduardo Arens, comparte el interés por el contexto histórico del cristianismo, aunque se centra en el escenario social y económico del Nuevo Testamento. Biblia contada para escepticos, la (Especial), de Juan Eslava Galán, también aborda la tradición bíblica, pero desde una perspectiva de exposición general, frente al estudio de Luis Cano sobre la historia y el futuro de un mensaje religioso concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798988975045"
+        "isbn-9788425455346",
+        "isbn-9788408326793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "deda0c1106dd3b39",
+  "fuente_hash": "b1d81c445f0f2d04",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Qué dijo?: Diccionario mexicano - español, de Soledad Burgaleta, se dirige a quienes desean consultar vocabulario y diferencias lingüísticas entre variedades del español. Por su planteamiento como diccionario y su clasificación entre las obras de referencia, encaja con una búsqueda de consulta lingüística, pero no con quien espera una novela o una narración de ficción.",
+      "texto": "Encaja con lectores españoles que preparan una estancia en México, mantienen conversaciones con hablantes mexicanos o sienten curiosidad por las diferencias del castellano. Su atención a los dobles sentidos y los malentendidos responde a necesidades comunicativas más que al aprendizaje inicial del idioma.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Universo de Letras publica este diccionario en castellano, en tapa blanda y con 234 páginas. Reúne más de 500 términos, dichos y expresiones acompañados de explicaciones, ejemplos de uso y anécdotas que ayudan a interpretar su significado.",
+      "evidencias": [
+        "editorial",
+        "idioma",
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Soledad Burgaleta examina las diferencias de significado entre el castellano peninsular y el mexicano mediante el humor y las situaciones cotidianas. El diccionario recoge más de 500 palabras y expresiones, con ejemplos que permiten distinguir su significado literal de la intención del hablante.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Qué dijo?: Diccionario mexicano - español se publica en tapa blanda, con 234 páginas en castellano. El formato físico permite tenerlo a mano para consultas de vocabulario y revisar distintas entradas durante la lectura o el estudio de expresiones mexicanas.",
+      "texto": "La tapa blanda permite utilizar sus 234 páginas como material de consulta durante una estancia en México o como lectura ocasional en casa. El formato físico facilita marcar las expresiones que generan confusión y volver a sus ejemplos cuando surge una duda.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) su función como material de consulta especializado. La diferencia reside en aquello que permite reconocer: la miniguía se ocupa de las flores de montaña, mientras Soledad Burgaleta explica los significados y particularidades de las expresiones mexicanas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418735967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7895e5301ca4fcb6",
+  "fuente_hash": "0aafdb7ae8c91117",
   "origen": "chatgpt-web"
 }

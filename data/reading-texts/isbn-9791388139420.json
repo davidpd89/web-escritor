@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791388139420",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La biblia del football americano: Historia, equipos y secretos de la NFL (No ficción) está dirigida a lectores interesados en la historia y los equipos del fútbol americano. Carlos Báidez aborda esta materia en una obra de no ficción de 288 páginas. No responde a quien busca una novela deportiva con personajes y una trama inventada.",
+      "texto": "Está dirigido tanto a quienes empiezan a seguir el football americano como a aficionados interesados en comprender mejor la competición. Su alcance histórico, organizativo y estratégico lo diferencia de los manuales dedicados exclusivamente al entrenamiento deportivo.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Carlos Báidez explica la estructura de la competición, las posiciones de juego y los mecanismos de selección de jugadores. El contenido abarca las 32 franquicias de la NFL e incorpora información sobre rivalidades, récords, palmarés y referencias bibliográficas.",
+      "evidencias": [
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La biblia del football americano: Historia, equipos y secretos de la NFL (No ficción) puede leerse en tapa blanda o en Kindle. La edición impresa reúne sus 288 páginas en un volumen físico, útil para consultar apartados sobre historia y equipos; Kindle permite llevar la lectura en un dispositivo compatible sin cargar con el libro. Ambos formatos ofrecen alternativas para distintos hábitos de consulta.",
+      "texto": "La edición en tapa blanda contiene 288 páginas y permite consultar físicamente la información sobre equipos, estrategias y estadísticas. Kindle facilita llevar el contenido en un dispositivo compatible y acceder a él durante desplazamientos o mientras se sigue la competición.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el enfoque de consulta deportiva con Atlas mundial de los estadios de fútbol: 1000 campos emblemáticos y sus historias | Guía ilustrada de los estadios más icónicos del mundo | Viajes ... y cultura del fútbol (CONOCIMIENTO). El atlas se centra en los recintos deportivos y su dimensión cultural, mientras que Carlos Báidez explica el funcionamiento, la historia y las franquicias del football americano.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419043849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "942079e85c1de8e4",
+  "fuente_hash": "5592acec7369d222",
   "origen": "chatgpt-web"
 }

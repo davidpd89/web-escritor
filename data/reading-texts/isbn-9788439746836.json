@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi año en París con Gertrude Stein (Random House) se dirige a lectores de narrativa contemporánea interesados en obras vinculadas a figuras culturales y lugares concretos. Por su género y sus 168 páginas, encaja menos con quienes buscan una novela histórica extensa o un estudio académico especializado.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Mi año en París con Gertrude Stein (Random House) está disponible en tapa blanda y Kindle. Sus 168 páginas permiten leer la edición física sin manejar un volumen extenso; la versión Kindle facilita continuar la lectura en el móvil o en un lector electrónico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Mi año en París con Gertrude Stein (Random House) puede compararse con Una casa propia, otra obra de Deborah Levy. Ambas comparten autoría, pero la primera se vincula desde su título con París y Gertrude Stein, mientras que la segunda remite a la idea de disponer de una vivienda propia. La comparación permite elegir entre dos obras de la misma escritora con referencias temáticas diferentes.",
+      "texto": "Mi año en París con Gertrude Stein (Random House), de Deborah Levy, se dirige a lectores adultos interesados en las relaciones personales, la amistad, el deseo y la búsqueda de autonomía. Su planteamiento combina conversaciones entre mujeres, reflexiones sobre el arte y una investigación literaria; no es una novela de aventuras ni una biografía convencional.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura híbrida entre novela, ensayo y biografía, articulada alrededor de una estancia en París y una investigación sobre Gertrude Stein. Las relaciones entre tres mujeres sirven de punto de partida para explorar la amistad, los vínculos familiares, el deseo y las posibilidades de construir una vida propia a través del lenguaje y el arte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 168 páginas en una edición física de Random House, manejable para quien prefiere leer en papel. Kindle ofrece la alternativa digital para llevar el libro en el móvil o leerlo en otros dispositivos compatibles sin transportar el ejemplar.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una casa propia (Best Seller | Ficción), de Deborah Levy, comparte autora con Mi año en París con Gertrude Stein (Random House) y se relaciona con la construcción de una identidad y un espacio vital propios. La diferencia está en el planteamiento: el primero cierra una autobiografía en construcción, mientras el segundo combina novela, ensayo y biografía alrededor de París, el arte y las relaciones entre mujeres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8270d25782e5a5ee",
+  "fuente_hash": "d721b1a58d8950f0",
   "origen": "chatgpt-web"
 }

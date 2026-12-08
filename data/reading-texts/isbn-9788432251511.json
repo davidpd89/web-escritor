@@ -4,28 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vive en mí una joven que no quiere morir (Los Tres Mundos) se orienta a lectores interesados en la poesía y en obras vinculadas a la narrativa contemporánea. Tove Ditlevsen firma este volumen de 160 páginas. Por su clasificación editorial, queda fuera de una búsqueda centrada específicamente en manuales prácticos o narrativa de aventuras.",
+      "texto": "Encaja con lectores de poesía interesados en la evolución de una voz literaria a lo largo del tiempo. También permite acercarse a Tove Ditlevsen desde el verso, aunque responde menos a quienes buscan una narración con personajes y argumento continuado.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética que permite observar los cambios en la sensibilidad de Tove Ditlevsen durante su trayectoria creativa. La selección reúne composiciones correspondientes a distintas etapas de su escritura, lo que favorece una lectura comparada de su evolución expresiva.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Seix Barral publica esta selección poética en castellano, con 160 páginas y encuadernación en tapa blanda. Incluye un prólogo firmado por Pilar Adón que acompaña el acercamiento a la producción en verso de Tove Ditlevsen.",
+      "evidencias": [
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Vive en mí una joven que no quiere morir (Los Tres Mundos) contiene 160 páginas y está publicada por Seix Barral. Permite conservar el volumen físico y consultar pasajes en papel, una opción pertinente para la poesía. Kindle facilita llevar el texto en un lector electrónico o en el móvil y acceder a él sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda permite subrayar versos, incorporar anotaciones y regresar a poemas concretos dentro de sus 160 páginas. La versión Kindle facilita alternar lecturas breves en dispositivos electrónicos y ajustar el tamaño de la letra.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la lectura en verso con 100 poemas para matar el tiempo, de Manuel Vivanco. La diferencia está en el planteamiento: el volumen de Tove Ditlevsen reúne una selección representativa de distintas etapas de su escritura, mientras que el otro título presenta una colección de cien poemas.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f58af038d33b123c",
+  "fuente_hash": "a69d5d668b0efdf6",
   "origen": "chatgpt-web"
 }

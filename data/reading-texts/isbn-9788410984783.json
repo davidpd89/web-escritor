@@ -4,26 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alma Vampires: Icarus University 1 (Lit - New Adult), de Elena Armas, se dirige a lectores interesados en el romance y la narrativa New Adult. Su extensión de 560 páginas corresponde a una novela extensa; queda fuera de las preferencias de quienes buscan lecturas breves o géneros alejados del romance.",
+      "texto": "Alma Vampires: Icarus University 1 está dirigido a lectores adultos interesados en la fantasía romántica, los vampiros y las historias ambientadas en universidades. La trama combina una herencia extraordinaria, secretos familiares, rivalidades por el poder y una relación marcada por la desconfianza y la atracción; no se limita al romance contemporáneo universitario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alma Vampires: Icarus University 1 combina fantasía sobrenatural y tensión romántica dentro de un entorno universitario. La herencia de Valle Cepeda, el control de una firma de moda, una deuda de sangre y la amenaza que la persigue articulan una trama en la que Hadrian Cruz mantiene una relación decisiva con su pasado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un ejemplar físico de 560 páginas, con una encuadernación más rígida. La tapa blanda mantiene la misma extensión en un volumen flexible, mientras que Kindle permite leer la novela en formato digital desde un dispositivo electrónico.",
+      "texto": "La tapa dura ofrece un ejemplar físico de 560 páginas, mientras que la tapa blanda reúne la misma obra en una edición física alternativa. Kindle permite llevar la novela en un dispositivo electrónico y leerla sin transportar el volumen, una diferencia práctica en una obra de esta extensión.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, comparte con Alma Vampires: Icarus University 1 el marco de la fantasía. Elena Armas incorpora vampiros, una ambientación universitaria y una relación romántica atravesada por secretos y una antigua deuda de sangre, mientras que el título de Lidia Castillo identifica su obra con la fantasía de sirenas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0abbd2c376927bf",
+  "fuente_hash": "790e3a9f7fa8bb4d",
   "origen": "chatgpt-web"
 }

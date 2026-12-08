@@ -4,44 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela negra interesados en investigaciones criminales que exploran los secretos familiares. Se aleja del misterio ligero al incorporar conflictos relacionados con la violencia sexual, las obsesiones y las relaciones de poder.",
+      "texto": "Está dirigida a lectores adultos interesados en novela negra, investigaciones policiales y conflictos familiares relacionados con secretos y relaciones de poder. El asesinato, la violencia y los elementos sexuales alejan la obra de la novela juvenil, aunque su trama incluya una protagonista de diecinueve años.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una investigación policial ambientada en Gran Canaria que combina la resolución de un asesinato con los conflictos personales del investigador. La reconstrucción del pasado de Sira permite examinar la distancia entre la imagen familiar de una persona y su comportamiento privado. La novela pertenece a la serie policial de Sergio Mira Jordán.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 290 páginas y permite alternar la lectura en casa con los desplazamientos cotidianos. Su extensión admite repartir la investigación criminal entre varias sesiones de lectura y conservar el volumen junto a otras entregas de la serie policial.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por los delitos y su esclarecimiento con Al colgar la toga: 240 (Narrativa), de Guillermo J. Malo. Mientras este título vincula los crímenes con la jubilación en el ámbito judicial, Sergio Mira Jordán sitúa el conflicto en una investigación policial que cuestiona el conocimiento mutuo dentro de las familias.",
+      "modulo": "encaje_documentado",
+      "texto": "Lo que ocultan los hijos: 215 (Narrativa) plantea una investigación criminal en la que las relaciones personales y los secretos condicionan el trabajo policial. David Juárez e Itahisa Calderín intentan esclarecer un asesinato, mientras la vida sentimental del subinspector introduce un conflicto paralelo que conecta la investigación con su propia intimidad.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne las 290 páginas de Lo que ocultan los hijos: 215 (Narrativa) en un volumen físico para leer y conservar en papel. Su edición permite seguir la investigación policial y los distintos conflictos de la trama en un único libro.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad comparte con Lo que ocultan los hijos: 215 (Narrativa) su pertenencia al thriller, aunque el primero se presenta como un thriller de adviento y el segundo desarrolla una investigación policial. 1001 Maneras de matarte permite otra comparación dentro del ámbito del misterio y la muerte, mientras que la novela de Sergio Mira Jordán añade una trama protagonizada por un subinspector y ambientada en Gran Canaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388263989"
+        "isbn-9791399038118",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0e2dbf32332643b",
+  "fuente_hash": "adacf5b7e4c80b3e",
   "origen": "chatgpt-web"
 }

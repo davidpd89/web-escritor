@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca superman 18 se dirige a lectores de cómic interesados en Superman y en las publicaciones de Panini DC. El título lo identifica como el n.º 18, de modo que se distingue de una obra presentada como volumen independiente sin numeración.",
+      "texto": "Biblioteca superman 18 está dirigida a lectores de Superman interesados en las etapas clásicas del personaje y en la continuidad post-Crisis. Su contenido corresponde al desenlace de una saga anterior, por lo que se relaciona especialmente con quienes siguen la evolución de estas historias y sus personajes.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Biblioteca superman 18 recoge una historia de Superman ambientada en Mundo Guerra, donde el Hombre de Acero participa en combates como gladiador. El volumen contiene números de Superman, Adventures of Superman y Action Comics, y presenta el final de la saga del exilio dentro de la continuidad post-Crisis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Biblioteca superman 18 está disponible en tapa blanda, con encuadernación bunko y 176 páginas en castellano. Esta edición de Panini DC permite incorporar el ejemplar físico a una colección numerada y facilita su transporte frente a un volumen de mayor extensión.",
+      "texto": "La tapa blanda (Bunko) reúne 176 páginas en castellano en una edición de Panini DC. Su encuadernación flexible permite manejar el volumen durante la lectura y mantenerlo junto a otras entregas de esta colección de Superman.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "editorial"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca superman 18 y Biblioteca superman 19 comparten personaje, colección y varios nombres de autoría, entre ellos Dan Jurgens, Kerry Gammill y Jerry Ordway. El título identifica al primero como el n.º 18 y al segundo como el n.º 19, una diferencia relevante para ordenar los ejemplares.",
+      "texto": "Biblioteca superman 19 continúa la colección con historias de Superman y reúne números de Action Comics, Superman y The Adventures of Superman. Ambos volúmenes comparten personaje y cabeceras, aunque Biblioteca superman 18 recoge el desenlace de la saga del exilio y el siguiente amplía la selección de números de la colección.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c36a28f0d2a30d35",
+  "fuente_hash": "0bf4a5154167f3bf",
   "origen": "chatgpt-web"
 }

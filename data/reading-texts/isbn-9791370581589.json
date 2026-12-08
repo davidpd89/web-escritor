@@ -4,40 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel premiere. el increible hulk de philip kennedy johnson 02. demonios de guerra se orienta a lectores de cómics interesados en Hulk y en seguir entregas numeradas. El título lo identifica como el n.º 02, por lo que encaja menos con quien busca una obra independiente o una primera entrega.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Marvel premiere. el increible hulk de philip kennedy johnson 02. demonios de guerra cuenta con una edición de 152 páginas en tapa blanda de tipo bunko. Panini Marvel la publica en castellano, en un volumen físico que puede guardarse junto a otros números de la colección.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Marvel premiere. el increible hulk de philip kennedy johnson 02. demonios de guerra y #drcl midnight children, vol.7 son títulos de cómic identificados mediante numeración. Se distinguen por su autoría y protagonista: el primero se presenta alrededor de Hulk, con Nic Klein entre sus autores, mientras el segundo figura como obra de Sakamoto Shin'ichi.",
+      "texto": "Está dirigido a lectores adultos de cómic de terror que disfrutan de monstruos, amenazas sobrenaturales y protagonistas de fuerza extraordinaria. No encaja con quien busca una aventura de superhéroes de tono ligero o una lectura infantil, ya que el conflicto incorpora criaturas monstruosas y elementos de terror.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El volumen combina terror sobrenatural y acción a través de la historia de Bruce y Charlie en un pueblo de Texas amenazado por criaturas monstruosas. La aparición de un Motorista Fantasma zombi introduce elementos de horror dentro de una aventura protagonizada por Hulk.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda (Bunko) contiene 152 páginas y recopila los números 6-11 de The Incredible Hulk junto con material de War is Hell. Es la edición disponible para reunir estas entregas en un volumen físico de extensión contenida.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "After God 7 (Shônen), de Sumi Eno, comparte con este volumen la presencia de amenazas sobrenaturales y un escenario de supervivencia frente a criaturas peligrosas. La diferencia está en el planteamiento: After God desarrolla una distopía apocalíptica en Tokio, mientras que la historia de Hulk sitúa el conflicto en un pueblo de Texas y lo articula alrededor de Bruce y Charlie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388495007"
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe0e8097cf16bb79",
+  "fuente_hash": "0b112321302796b3",
   "origen": "chatgpt-web"
 }

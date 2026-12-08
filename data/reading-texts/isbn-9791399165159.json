@@ -4,25 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cinco robos extraordinarios (La quinta historia) se orienta a lectores interesados en historia, biografías y relatos clasificados también como juveniles. Sus 240 páginas se alejan de una propuesta centrada exclusivamente en fantasía o ciencia ficción, al pertenecer a un ámbito histórico y biográfico.",
+      "texto": "Encaja con lectores adultos interesados en historia, robos históricos y episodios reales relacionados con el patrimonio, el arte y las instituciones. Recorre casos separados por siglos y continentes, desde el Egipto faraónico hasta Estados Unidos en el siglo XX; no es una novela policiaca de ficción ni un manual sobre técnicas de investigación criminal.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cinco robos extraordinarios (La quinta historia) examina cinco casos históricos para mostrar cómo el robo refleja las contradicciones de cada sociedad. Antón Casariego aborda el saqueo de una tumba faraónica, la sustracción de reliquias religiosas, una estafa piramidal, el robo de esculturas ibéricas y la extracción del cerebro de Albert Einstein, relacionando episodios de épocas y contextos diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cinco robos extraordinarios (La quinta historia) ofrece dos opciones: tapa blanda y Kindle. La edición en papel de 240 páginas permite conservar el ejemplar físico, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "texto": "La tapa blanda reúne sus 240 páginas en un volumen físico para recorrer los cinco casos en una misma lectura. Kindle permite acceder a la obra en formato digital desde dispositivos compatibles, sin necesidad de transportar el libro impreso; ambos formatos están disponibles en esta edición de Ladera Norte.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, comparte el interés por presentar episodios históricos reales, aunque se dirige al público infantil y organiza su recorrido alrededor de distintos momentos de la historia. Cinco robos extraordinarios (La quinta historia), de Antón Casariego, concentra su enfoque en cinco delitos concretos y sus circunstancias políticas, religiosas, económicas y culturales.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72f3c3ab28a0e97f",
+  "fuente_hash": "7cb4c2916196ea97",
   "origen": "chatgpt-web"
 }

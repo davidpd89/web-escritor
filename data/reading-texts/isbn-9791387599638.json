@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa del jazmín: 117 (Los Versos de Cordelia), de Ramiro Gairín Muñoz, encaja con quienes buscan poesía contemporánea en castellano y prefieren un volumen de extensión moderada. Con 112 páginas, se orienta a la lectura poética y no a quienes desean una novela de ficción desarrollada mediante capítulos narrativos.",
+      "texto": "Encaja con lectores de poesía contemplativa interesados en el paisaje rural, los animales y los cambios estacionales. Se distancia de quienes buscan una trama narrativa o una reflexión filosófica desarrollada mediante argumentos teóricos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética basada en la observación directa del entorno natural. La fauna, la niebla, la escarcha y las labores agrícolas sirven de materia para una escritura meditativa que prescinde de las disquisiciones metafísicas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa del jazmín: 117 (Los Versos de Cordelia) está disponible en tapa blanda, en una edición de Reino de Cordelia S.l. Sus 112 páginas permiten transportarlo y consultar distintos poemas en papel; el formato físico también facilita conservarlo junto a otros títulos de poesía.",
+      "texto": "La edición en tapa blanda contiene 112 páginas de poesía. El soporte impreso permite marcar poemas concretos, realizar anotaciones y retomar la lectura desde distintos puntos del volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con La casa del jazmín: 117 (Los Versos de Cordelia) la expresión literaria mediante poemas. El rasgo distintivo de la obra de Ramiro Gairín Muñoz es su concentración temática en la naturaleza, la fauna y las transformaciones del paisaje rural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba5f673d6a5c1e55",
+  "fuente_hash": "69f4e6f00da3c6ea",
   "origen": "chatgpt-web"
 }

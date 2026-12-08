@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La esfera de lo divino: 3 (Tema Local) se dirige a lectores de novela histórica y narrativa contemporánea que prefieren obras de cierta extensión. Sus 400 páginas permiten una lectura prolongada; no responde a la búsqueda de un ensayo histórico documental ni de una colección de relatos breves.",
+      "texto": "Encaja con lectores de novela histórica interesados en investigaciones criminales, conflictos judiciales y dilemas de conciencia. El tratamiento de la crueldad humana y la injusticia puede resultar incómodo para quienes prefieren relatos históricos centrados en aventuras ligeras o relaciones sentimentales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela histórica incorpora elementos de investigación criminal y conflicto político a partir de un delito cometido en 1774. La revisión de documentos judiciales enfrenta a Francisco de Vargas con sus obligaciones profesionales y sus principios personales, dentro de una sociedad dividida entre los privilegios tradicionales y las nuevas ideas de igualdad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La esfera de lo divino: 3 (Tema Local) está editada en tapa blanda, con 400 páginas en castellano. La edición de Ulises permite leer la novela en papel y transportarla sin la rigidez de una cubierta dura. Su extensión también permite distribuir la lectura en varias sesiones.",
+      "texto": "La edición en tapa blanda reúne 400 páginas de narrativa histórica e investigación criminal. Su encuadernación flexible facilita el manejo de un volumen de esta extensión durante lecturas prolongadas y permite utilizar marcadores para recuperar episodios relacionados con las pesquisas del protagonista.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo), de Xavier Dorison y Thimothee Montaigne, comparte el interés por acontecimientos trágicos situados en el pasado. Frente al naufragio presentado mediante el cómic, María Regla Prieto desarrolla en prosa una investigación criminal marcada por los conflictos judiciales y morales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c202b515384448c1",
+  "fuente_hash": "63ad4749bb8fa8ad",
   "origen": "chatgpt-web"
 }

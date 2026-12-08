@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los caídos del Valle está dirigido a lectores interesados en la historia y en obras de extensión considerable. Con 650 páginas, requiere más tiempo de lectura que un volumen breve; no responde a la búsqueda de una novela de ficción o de una guía práctica de consulta rápida.",
+      "texto": "Se dirige a lectores adultos interesados en la identificación de víctimas de guerra y la investigación mediante documentos históricos. Su atención a los registros de enterramiento lo distancia de las lecturas centradas en estrategias militares o arquitectura monumental.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El estudio examina la identidad y procedencia de los 33.847 fallecidos enterrados en el Valle. Recurre a registros civiles, archivos religiosos y documentos funerarios para reconstruir los traslados de restos, la composición de los grupos enterrados y la elaboración de los listados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Los caídos del Valle, publicada por Bibliotheca Homo Legens, reúne 650 páginas en papel y permite conservar el volumen para posteriores consultas. Kindle ofrece una alternativa digital para transportar y leer una obra de esta extensión sin cargar con el ejemplar físico.",
+      "texto": "La tapa blanda ofrece una edición física de 650 páginas que permite consultar y señalar pasajes durante la investigación. Kindle facilita el transporte de una obra extensa y permite buscar términos concretos dentro del texto digital.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad) comparte con Los caídos del Valle el interés por estudiar colectivos históricos concretos. Mientras aquel aborda la actividad diplomática medieval, Los caídos del Valle investiga la identidad y los enterramientos de víctimas de guerra.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbb8650372751176",
+  "fuente_hash": "401c27048a8004c5",
   "origen": "chatgpt-web"
 }

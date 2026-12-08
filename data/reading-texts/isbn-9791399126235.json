@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tecnomusas: Utopías y distopías de mujeres conectadas: 1 encaja con lectores de ciencia ficción interesados en relatos sobre tecnología, mujeres y futuros utópicos o distópicos. Su clasificación como obra de relatos la diferencia de una novela concebida como una única narración extensa.",
+      "texto": "Encaja con lectores interesados en la ciencia ficción protagonizada por mujeres y en las consecuencias sociales del desarrollo tecnológico. Quienes prefieran seguir una única historia extensa encontrarán aquí una colección de relatos con distintas protagonistas y situaciones profesionales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La antología combina escenarios utópicos y distópicos con conflictos relacionados con la discriminación profesional. La inteligencia artificial y la robótica intervienen en historias que examinan la posición de las mujeres en entornos científicos y tecnológicos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,32 +21,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tecnomusas: Utopías y distopías de mujeres conectadas: 1 se publica en tapa blanda, con 180 páginas en castellano. La edición de Apache Libros reúne los relatos en un solo volumen de papel, adecuado para leerlos por separado y regresar a ellos sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne los relatos en 180 páginas. Su encuadernación flexible facilita el transporte, mientras que la estructura de antología permite distribuir la lectura en sesiones dedicadas a historias diferentes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tecnomusas: Utopías y distopías de mujeres conectadas: 1 puede compararse con Arde Talía: Una pieza teatral sobre el infierno de la creación artística, de Alba Quintas Garciandia, Ana Saiz, Talita Isla, Carmen Romero Lorenzo e Inés Galiano. Ambas obras comparten la participación de Ana Saiz, pero Tecnomusas: Utopías y distopías de mujeres conectadas: 1 reúne ciencia ficción y relatos, mientras que Arde Talía: Una pieza teatral sobre el infierno de la creación artística se presenta como una pieza teatral centrada en la creación artística.",
+      "texto": "Intermnemosis comparte la autoría de Celia Corral-Vázquez, aunque se presenta como una obra individual frente al carácter colectivo de esta antología. La ceguera de Zyra ofrece otra coincidencia de autores, Alejandro Marín y Carlos Calleja, dentro de una composición autoral diferente.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399289510"
+        "isbn-9788412661729",
+        "isbn-9788412639087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9a2d3f18b1bb412",
+  "fuente_hash": "d84a6bb1be123d4e",
   "origen": "chatgpt-web"
 }

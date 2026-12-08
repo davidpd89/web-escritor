@@ -4,40 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ficciones (Hispánica), de Jorge Luis Borges, se dirige a lectores interesados en la narrativa contemporánea y los relatos. Su formato de cuentos lo distingue de quienes buscan novelas extensas o libros prácticos centrados en conocimientos y actividades.",
+      "texto": "Ficciones (Hispánica), de Jorge Luis Borges, está dirigido a lectores adultos interesados en cuentos que combinan lo policial, lo fantástico y lo imaginario. Sus dieciséis relatos ofrecen formas distintas de aproximarse a la ficción, por lo que no corresponde a quien busca una novela de argumento continuo o una historia desarrollada en un único universo narrativo.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ficciones (Hispánica), de Jorge Luis Borges, reúne dieciséis cuentos que exploran distintas posibilidades de la narrativa breve. El volumen alterna planteamientos policiales, situaciones fantásticas y escenarios imaginarios, e incorpora los textos procedentes de El jardín de senderos que se bifurcan y Artificios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne los 208 páginas de Ficciones (Hispánica), de Jorge Luis Borges, en una edición física. Kindle ofrece una alternativa digital para leer el libro en dispositivos electrónicos, mientras que el audiolibro permite acceder a sus relatos mediante la escucha.",
+      "texto": "La tapa blanda reúne las 208 páginas de Ficciones (Hispánica), de Jorge Luis Borges, en un volumen físico manejable para leer los cuentos de forma independiente. Kindle permite llevar la colección en un dispositivo digital y el audiolibro ofrece una alternativa para escuchar sus dieciséis relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos completos (edición especial en tapa dura), de Jorge Luis Borges, permite comparar Ficciones (Hispánica), de Jorge Luis Borges, con el conjunto de la narrativa breve del mismo autor. Ambos títulos están vinculados a sus cuentos, pero el primero es una obra concreta de relatos y el segundo reúne todos los cuentos de Borges.",
+      "texto": "El Aleph (Hispánica), de Jorge Luis Borges, comparte con Ficciones (Hispánica) la autoría y el formato de narrativa breve del mismo escritor. Ambos títulos permiten acercarse a la producción cuentística de Borges, aunque Ficciones reúne dieciséis relatos procedentes de dos libros anteriores, mientras que El Aleph constituye otro volumen del catálogo dedicado a su obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466392297"
+        "isbn-9791387846114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c4f9d6f0edcbffa",
+  "fuente_hash": "9dc73252cf20dbb0",
   "origen": "chatgpt-web"
 }

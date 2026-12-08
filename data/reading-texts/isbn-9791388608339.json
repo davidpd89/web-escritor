@@ -1,50 +1,49 @@
 {
   "id": "isbn-9791388608339",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos con interés en la atención sanitaria de heridas y en la comparación de tratamientos para úlceras vasculares. Su temática clínica específica se aparta de las guías generales de autocuidado y de los libros de salud destinados a explicar numerosas enfermedades.",
+      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en el tratamiento de lesiones vasculares. Su especialización en úlceras arteriales y venosas la aleja de las lecturas sobre remedios domésticos o bienestar general.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una publicación científica centrada en la comparación de alternativas terapéuticas. Examina la efectividad de la miel frente a las curas convencionales de lesiones ulcerosas de origen vascular, dentro de un contexto hospitalario.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Estudia la efectividad del uso de miel en la cura de heridas frente a tratamientos convencionales para úlceras vasculares arteriales y venosas. El título sitúa la comparación en pacientes y la vincula al Hospital Clínico Universitario Lozano Blesa, con un enfoque centrado en una intervención sanitaria concreta.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda concentra el contenido especializado en 48 páginas. Su extensión permite dedicar sesiones breves al estudio del tratamiento de úlceras vasculares y conservar el ejemplar físico para consultas posteriores.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Palmito Books, S.l. consta de 48 páginas en castellano y se presenta en tapa blanda. Su extensión permite manejarla como una publicación física breve y consultar directamente el tema clínico que aborda.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Eficacia de la motivación, las terapias conductuales y los factores relacionados en la deshabituación tabáquica. comparte autoras y el interés por evaluar intervenciones sanitarias, pero aborda el abandono del tabaco en lugar del tratamiento de heridas. Inhibidores de PARP en el cáncer de ovario también pertenece al ámbito clínico y comparte autoría, aunque se centra en un tratamiento oncológico distinto.",
+      "texto": "Comparte equipo de autoría e interés por los procedimientos sanitarios con Intervenciones de enfermería en técnicas de aplicación de plasma rico en plaquetas (PRP). Mientras aquella publicación aborda la aplicación de plasma, esta se centra en comparar tratamientos de heridas vasculares mediante miel y métodos convencionales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388608377",
-        "isbn-9791388608360"
+        "isbn-9791388608353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e05376f2d582012a",
+  "fuente_hash": "737d16b809e29216",
   "origen": "chatgpt-web"
 }

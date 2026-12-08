@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388032752",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dilo como Jane Austen: 348 (Las Tres Edades) se sitúa en la narrativa juvenil y puede interesar a lectores que buscan obras de ese ámbito con referencias literarias en el título. Sus 80 páginas ofrecen una extensión breve frente a novelas juveniles más largas. No responde a una búsqueda centrada específicamente en ensayo o divulgación científica.",
+      "texto": "Encaja con lectores jóvenes interesados en acercarse a Jane Austen mediante fragmentos literarios y reflexiones sobre distintos temas. También admite relecturas por parte de quienes conocen su obra, aunque no sustituye la lectura íntegra de sus novelas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina el pensamiento literario de Jane Austen mediante una selección temática de pasajes de sus libros. El enfoque permite apreciar su ironía y su humor, además de consultar citas relacionadas con distintas situaciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dilo como Jane Austen: 348 (Las Tres Edades) se publica en tapa dura por Ediciones Siruela. Con 80 páginas, es un volumen breve que puede leerse en papel sin manejar un libro extenso. La encuadernación rígida permite conservarlo en una biblioteca personal o entregarlo como regalo.",
+      "texto": "La tapa dura y sus 80 páginas favorecen una lectura breve que admite consultas frecuentes. El formato también resulta adecuado para conservar el volumen como regalo literario y volver a determinados fragmentos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 1000 seeds of wisdom, de Joel Gorrera López, en el interés por transmitir ideas mediante textos breves. La diferencia es que Chiara Codecà reúne pasajes procedentes de la producción literaria de Jane Austen y presta especial atención a su ironía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388445699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b413077f8d38c93c",
+  "fuente_hash": "00f404a05bf056b7",
   "origen": "chatgpt-web"
 }

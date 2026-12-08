@@ -4,28 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ebanista del Cristo Negro se dirige a lectores que buscan una obra de misterio. Su título introduce la figura de un ebanista y una referencia religiosa, aunque el encuadre editorial es el de misterio y thriller. Se aleja de quienes prefieren libros centrados exclusivamente en técnicas de carpintería o artesanía.",
+      "texto": "Está dirigida a lectores adultos que buscan investigaciones criminales vinculadas con la historia, las creencias religiosas y los secretos familiares. Su trama combina un robo en un espacio religioso, una muerte y una familia sometida a una sucesión de desgracias, por lo que encaja menos con quien busca un misterio ligero o una investigación sin elementos de violencia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El ebanista del Cristo Negro plantea una investigación criminal alrededor de una imagen religiosa desaparecida y los secretos de una familia. La detective Flora Tortosa debe reconstruir las pistas mientras las leyendas asociadas al Cristo Negro y una antigua historia familiar amplían el alcance del caso. La proximidad de la Semana Santa añade presión a una investigación en la que confluyen misterio, religión y tragedia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ebanista del Cristo Negro está disponible en tapa blanda, con 304 páginas en castellano. Esta edición de Editorial Sargantana ofrece una lectura en papel con cubierta flexible, adecuada para transportarla y continuarla en distintas sesiones. Su extensión permite repartir el misterio a lo largo de varios días de lectura.",
+      "texto": "La tapa blanda reúne las 304 páginas de esta novela en un volumen físico manejable. Es la opción disponible para quien prefiere leer en papel, conservar el libro o incorporarlo a su biblioteca; también permite avanzar por la investigación sin depender de una pantalla.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad comparte con El ebanista del Cristo Negro la orientación hacia el thriller y la construcción de una lectura alrededor del misterio. Se diferencia por su planteamiento de thriller de adviento, frente a la investigación de un robo religioso y los conflictos familiares que articulan la novela de Loli Galeano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caf61ef852e58698",
+  "fuente_hash": "d6d466f8aeede4b7",
   "origen": "chatgpt-web"
 }

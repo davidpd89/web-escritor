@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sudokus Originales Nikoli Nivel 1 (Sudokus Nikoli) está dirigido a quienes buscan pasatiempos de lógica y prefieren comenzar por el nivel identificado como 1. Su propuesta se centra en resolver sudokus, por lo que no responde a la búsqueda de una novela, un libro de conocimientos generales o actividades de manualidades.",
+      "texto": "Está orientado a quienes comienzan a resolver sudokus o prefieren practicar con ejercicios del nivel inicial. Encaja menos con aficionados que buscan problemas de dificultad avanzada o pasatiempos basados en operaciones aritméticas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una actividad de entretenimiento basada en la deducción y la observación, en lugar del cálculo matemático. Los ejercicios se complementan con explicaciones estratégicas y contenidos culturales que permiten alternar la resolución de pasatiempos con la lectura.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El volumen de Editorial Alma contiene 100 sudokus de nivel 1 elaborados manualmente, distribuidos en una edición de 160 páginas. Incorpora una introducción histórica al pasatiempo, orientaciones para resolverlo y una cubierta ilustrada por Kazuhisa Uragami.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa blanda tiene 160 páginas y permite resolver los sudokus directamente sobre papel. Este formato resulta práctico para llevar los ejercicios a distintos lugares, escribir las respuestas y retomar los pasatiempos sin utilizar dispositivos electrónicos.",
+      "texto": "La tapa blanda ofrece un cuaderno físico de 160 páginas sobre el que se pueden completar las cuadrículas a lápiz. Este soporte permite realizar anotaciones auxiliares, borrar posibles soluciones y retomar los ejercicios en diferentes sesiones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sudokus Originales Nikoli Nivel 4 (Sudokus Nikoli) y Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli) pertenecen a la misma colección y comparten la autoría de NIKOLI. Frente al Nivel 1, sus títulos identifican niveles 4 y 8, respectivamente, lo que permite distinguir las entregas según la numeración de dificultad. Los tres se centran en sudokus como actividad de ocio.",
+      "texto": "Sudokus Originales Nikoli Nivel 4 (Sudokus Nikoli) y Sudokus Originales Nikoli Nivel 8 (Sudokus Nikoli) pertenecen a la misma colección de NIKOLI. La diferencia es la dificultad: este volumen ocupa el nivel 1 de una colección organizada en 10 niveles, mientras que los otros corresponden a escalones superiores.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387752767",
@@ -36,6 +53,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "779eee869162b20a",
+  "fuente_hash": "f65686ec89e788c9",
   "origen": "chatgpt-web"
 }

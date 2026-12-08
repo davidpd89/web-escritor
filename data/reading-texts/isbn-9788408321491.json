@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Descifrando Washington (Ciudades contadas) se dirige a lectores interesados en los libros de viajes y el ensayo sobre ciudades. Por su enfoque temático, se aleja de la narrativa de ficción y de las guías centradas exclusivamente en itinerarios prácticos.",
+      "texto": "Encaja con viajeros y lectores interesados en comprender la relación entre una ciudad, sus instituciones políticas y su historia. Se distancia de las lecturas orientadas exclusivamente a organizar desplazamientos, alojamiento o visitas turísticas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina Washington desde la perspectiva de una corresponsal, relacionando sus espacios urbanos con el ejercicio del poder político. Sara Canals Serra combina observaciones personales, referencias históricas y escenarios culturales para explicar la identidad de la capital estadounidense.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Descifrando Washington (Ciudades contadas) reúne 192 páginas en una edición física de Geoplaneta, adecuada para consultar durante un viaje. Kindle permite llevar el mismo título en un lector electrónico o en el móvil, sin transportar el volumen impreso.",
+      "texto": "Con 192 páginas, la edición en tapa blanda resulta manejable para leer antes de una estancia en la ciudad o durante los desplazamientos. Kindle permite consultar la crónica desde el móvil sin añadir otro volumen al equipaje.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Volga Blues: Viaje al corazón de Rusia (Feltrinelli) la combinación de geografía, historia y observación política. La diferencia reside en la escala del retrato: Sara Canals Serra se concentra en una capital, mientras el otro libro examina un país siguiendo el curso de un río.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388111228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d6c9764f16a3e8e",
+  "fuente_hash": "aeeeae5f197d8ffb",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alhambra Negra (Poe), de César Girón, se dirige a lectores interesados en biografías y memorias. Sus 144 páginas ofrecen una extensión relativamente breve; no responde a la búsqueda de una novela de ficción o de un estudio histórico extenso.",
+      "texto": "Alhambra Negra (Poe) se dirige a lectores adultos interesados en la historia de la Alhambra, los sucesos criminales y la investigación documental. Encaja con quienes buscan episodios históricos reconstruidos mediante técnicas del true crime, pero no con quienes esperan una guía arquitectónica o una descripción artística del monumento.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro examina la historia criminal de la Alhambra a través de sucesos ocurridos en distintas épocas. César Girón combina documentación jurídica y reconstrucción narrativa para distinguir los acontecimientos respaldados históricamente de los elementos que pertenecen a la leyenda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alhambra Negra (Poe) está disponible en tapa blanda, con una edición en castellano de 144 páginas publicada por Editorial Berenice. Es una opción física de extensión breve, manejable para llevar y consultar sin el volumen de un libro más largo.",
+      "texto": "La tapa blanda reúne sus 144 páginas en un volumen físico de extensión contenida. Es el formato disponible para quienes prefieren consultar la reconstrucción de los episodios históricos en papel y conservarla en su biblioteca.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) comparte con Alhambra Negra (Poe) el interés por presentar acontecimientos históricos. La diferencia está en el enfoque y el público: César Girón se concentra en los sucesos criminales vinculados a un monumento concreto, mientras que el otro título se identifica como una obra de no ficción infantil sobre momentos históricos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fec9a970efc9dfd6",
+  "fuente_hash": "e9e1690c2c8cdfee",
   "origen": "chatgpt-web"
 }

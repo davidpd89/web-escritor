@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Somos como dioses: Un manual de supervivencia para la era de la abundancia (Deusto) se orienta a lectores de ensayo y divulgación científica interesados en reflexionar sobre la abundancia. Su enfoque de no ficción encaja menos con quienes buscan una novela o una narración centrada en personajes ficticios.",
+      "texto": "Se dirige a lectores adultos interesados en la inteligencia artificial, la biotecnología y las consecuencias personales del progreso tecnológico. Encaja con quienes buscan entender la incertidumbre ante estos avances, más que con quienes necesitan instrucciones técnicas para desarrollar nuevas herramientas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el desfase entre las posibilidades de las nuevas tecnologías y la capacidad humana para asimilarlas. Peter Diamandis y Steven Kotler utilizan ejemplos de inteligencia artificial, biotecnología y automatización para examinar cuestiones como la sobrecarga informativa, la incertidumbre y la cooperación ante el cambio.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Somos como dioses: Un manual de supervivencia para la era de la abundancia (Deusto) tiene 352 páginas y permite consultar el contenido en papel. La versión Kindle ofrece una alternativa digital para leerlo en dispositivos compatibles, sin llevar el libro físico.",
+      "texto": "La tapa blanda de 352 páginas permite subrayar y anotar los ejemplos sobre inteligencia artificial, biotecnología y robótica. Kindle facilita la lectura en dispositivos móviles y la consulta de pasajes concretos mediante búsquedas de texto, sin necesidad de transportar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuantificación y Determinación del Impacto Económico en los Negocios, Originado por el Sistema de Transporte Publico comparte el interés por las consecuencias económicas y sociales de los sistemas que transforman la actividad humana. Peter Diamandis y Steven Kotler adoptan una perspectiva más amplia, centrada en la innovación tecnológica y en las respuestas psicológicas ante sus efectos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781304009401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22fc9e6f5dae1bbf",
+  "fuente_hash": "18aeca2fe64c01d6",
   "origen": "chatgpt-web"
 }

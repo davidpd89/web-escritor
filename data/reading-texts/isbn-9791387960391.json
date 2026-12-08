@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chema Madoz.: Manual de un distraído. (Libros de Autor.) se dirige a lectores interesados en arte y diseño, con una clasificación editorial que también abarca la narrativa juvenil. La participación de Chema Madoz, Irene Vallejo, Nazareth Castellanos y Borja Casani lo distingue de un libro firmado por un único autor; no responde a quien busque exclusivamente una novela de autoría individual.",
+      "texto": "Encaja con lectores interesados en la fotografía artística, las metáforas visuales y las posibilidades expresivas de los objetos cotidianos. Su planteamiento se aleja de lo que busca quien prefiere una historia con personajes y argumento.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura visual basada en asociaciones inesperadas entre objetos reconocibles. Las fotografías de Chema Madoz conviven con aportaciones escritas de Irene Vallejo, Nazareth Castellanos y Borja Casani, lo que permite alternar la contemplación de las imágenes con la lectura.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Chema Madoz.: Manual de un distraído. (Libros de Autor.) está disponible en tapa dura, con 312 páginas en castellano. Esta edición de La Fábrica permite conservar el volumen en una encuadernación rígida, tanto para consulta como para regalo; es una elección física frente a la lectura en pantalla.",
+      "texto": "La edición en tapa dura reúne 312 páginas y responde al uso habitual de un libro de fotografía destinado a consultas y relecturas. La encuadernación rígida también favorece su conservación como volumen de colección o regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con El cerebro en danza: 39 (ensayo), por la participación de Nazareth Castellanos. Mientras este último aborda el cerebro desde el ensayo, el volumen de Chema Madoz sitúa la fotografía y las asociaciones visuales en el centro de la lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418657887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8992e2645ea26239",
+  "fuente_hash": "e666b4618820cc1a",
   "origen": "chatgpt-web"
 }

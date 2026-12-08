@@ -4,29 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve historia de la literatura taiwanesa (Ediciones Especiales), de Luisa Shu-Ying Chang y Luisa Cheng-Fan Chen, se dirige a lectores interesados en la historia de la literatura y el ensayo. Sus 224 páginas en castellano permiten abordar ese ámbito desde una obra de extensión delimitada, mientras que su carácter ensayístico la aleja de quienes buscan una novela de ficción.",
+      "texto": "Encaja con lectores interesados en la literatura comparada, las identidades culturales y la influencia de los procesos coloniales sobre la escritura. Su enfoque histórico e interpretativo responde a una curiosidad intelectual distinta de la búsqueda de cuentos, novelas o poemas taiwaneses para leer directamente.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Visor Libros publica este ensayo en castellano, con 224 páginas en tapa blanda. La edición forma parte de una iniciativa de difusión de las letras taiwanesas desarrollada entre 2023 y 2026, que también comprende recopilaciones de narrativa breve y poesía.",
+      "evidencias": [
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo las tradiciones indígenas, los periodos coloniales y las influencias extranjeras han configurado la literatura taiwanesa. El análisis relaciona los cambios lingüísticos con la construcción de una identidad cultural propia y estudia el papel de la migración en la proyección internacional de sus escritores.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Breve historia de la literatura taiwanesa (Ediciones Especiales) se publica en tapa blanda, con 224 páginas en castellano. La cubierta flexible facilita trasladar el ensayo entre lugares de lectura, mientras que la edición impresa permite consultar pasajes y hacer anotaciones durante el estudio de la historia literaria.",
+      "texto": "La tapa blanda ofrece un volumen de 224 páginas manejable para la lectura individual y la consulta durante estudios literarios. Su contenido histórico permite utilizar el ejemplar físico para tomar notas, señalar etapas culturales y recuperar referencias durante otras lecturas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de cuentos taiwaneses contemporáneos (Ediciones Especiales) comparte autoría y ámbito cultural, pero permite acercarse directamente a la narrativa breve. Antología de la poesía taiwanesa contemporánea (Ediciones Especiales) ofrece ese contacto con la creación lírica, mientras que este ensayo proporciona el contexto histórico y cultural de ambas manifestaciones literarias.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387745622",
+        "isbn-9791387745615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5805f5c227250823",
+  "fuente_hash": "92550dc57734ff99",
   "origen": "chatgpt-web"
 }

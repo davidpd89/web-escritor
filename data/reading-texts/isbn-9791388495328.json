@@ -4,42 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Make 09 the exorcist Fall IN love se dirige a lectores de cómic que siguen la obra de Aruma Arima y buscan una entrega identificada con el número 09. Su presentación en 192 páginas de narrativa gráfica lo aleja de quienes prefieren novelas escritas en prosa o manuales de dibujo.",
+      "texto": "Se dirige a lectores juveniles de manga shonen que disfrutan de los enfrentamientos sobrenaturales y los dilemas personales. Encaja menos con quienes buscan una historia romántica cotidiana, alejada de los conflictos religiosos y la magia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de fantasía sobrenatural en la que confluyen el enfrentamiento religioso y la lucha interior del protagonista. Los sueños introducen una dimensión de misterio que acompaña al conflicto entre las brujas y la Iglesia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Make 09 the exorcist Fall IN love se presenta en tapa blanda, con 192 páginas en castellano. Es una opción física para leer y conservar junto a otros volúmenes de Aruma Arima, con una encuadernación flexible que facilita su transporte.",
+      "texto": "Sus 192 páginas se presentan en tapa blanda, un formato manejable para alternar la lectura en casa y fuera de ella. La edición física permite conservar el volumen junto a las entregas anteriores.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Make 08 the exorcist Fall IN love es la comparación más directa: comparte autoría con Make 09 the exorcist Fall IN love, pero el título identifica una numeración anterior. Afterimage slow motion, vol 2 también pertenece al ámbito del cómic, aunque está firmado por JYANOME y corresponde a otra obra. La primera comparación permite seguir la misma línea editorial de Aruma Arima; la segunda sirve para contrastar autores.",
+      "texto": "Make 08 the exorcist Fall IN love comparte autoría y pertenece a la misma serie, aunque corresponde a una entrega anterior. Reviviendo mis días en la Academia de magia vol7 también combina fantasía y relaciones sentimentales, pero concede espacio a la aprobación familiar frente al enfrentamiento religioso de este volumen.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388495045",
-        "isbn-9791388495366"
+        "isbn-9791388495243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5187363b58d7097",
+  "fuente_hash": "6dbe3d95f20d8aab",
   "origen": "chatgpt-web"
 }

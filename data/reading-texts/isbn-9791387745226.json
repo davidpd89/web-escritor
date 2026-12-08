@@ -4,29 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadernos de Vorónezh: 1322 (Visor de Poesía) se dirige a lectores que buscan poesía en castellano y obras de Ósip Mandelstam. Por su clasificación literaria, se distancia de quienes prefieren una novela narrativa convencional o un manual de escritura.",
+      "texto": "Cuadernos de Vorónezh: 1322 (Visor de Poesía) se dirige a lectores adultos interesados en la poesía rusa y en la relación entre literatura, historia y poder político. Su propuesta se aleja de quien busca versos ligeros o una narración convencional, pues se centra en la escritura poética y en la experiencia del destierro.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cuadernos de Vorónezh: 1322 (Visor de Poesía) reúne una etapa de creación poética marcada por el destierro de Ósip Mandelstam. Los poemas trabajan con la memoria histórica, la dimensión sonora de las palabras y la relación entre creación artística y violencia política, dentro de una concepción del tiempo que conecta pasado y presente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuadernos de Vorónezh: 1322 (Visor de Poesía) se presenta en tapa blanda, con 246 páginas en castellano. La edición física de Visor Libros permite alternar la lectura continua con la consulta de páginas concretas y conservar el volumen en una biblioteca de poesía.",
+      "texto": "La tapa blanda reúne sus 246 páginas en una edición de Visor Libros. Es una opción física para leer los poemas en papel y volver sobre ellos, especialmente cuando se quiere detener la lectura en determinados versos o consultar distintos pasajes.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuadernos de Vorónezh: 1322 (Visor de Poesía) puede compararse con (B)andadas por su carácter poético. La diferencia está en la autoría y el contexto: el primero recoge la obra de Ósip Mandelstam, marcada por el destierro y la violencia política, mientras que el segundo pertenece a David Rejas Plazas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388532122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a8acc162fac53aa",
+  "fuente_hash": "74eb858eaa3582c7",
   "origen": "chatgpt-web"
 }

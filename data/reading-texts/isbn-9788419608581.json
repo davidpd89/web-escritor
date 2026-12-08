@@ -4,41 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ubi sunt? Pisha (Edición 25 aniversario): El libro del bizco Durán, de José Rodríguez Plocia, se encuadra en el humor. Sus 140 páginas lo presentan en una edición de extensión contenida, mientras que los lectores que busquen narrativa romántica, fantástica o histórica encontrarán una propuesta de otro género.",
+      "texto": "Encaja con lectores aficionados al humor costumbrista, las caricaturas de personajes populares y las particularidades de la cultura gaditana. Quien prefiera una representación sobria y realista de la vida cotidiana encontrará aquí una comicidad basada en la exageración.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se inscribe en el humor costumbrista de carácter local. José Rodríguez Plocia utiliza la figura del bizco Durán y los personajes de su entorno para llevar los tipos populares gaditanos hacia situaciones propias de la astracanada.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Se trata de una edición conmemorativa del 25 aniversario de la primera obra de José Rodríguez Plocia. Publicada por Q-book Cultura Integral, S.l., consta de 140 páginas e incorpora un prólogo firmado por Juan Bouza.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 140 páginas y permite disponer del libro en formato físico flexible. Es la única edición disponible de Ubi sunt? Pisha (Edición 25 aniversario): El libro del bizco Durán, de José Rodríguez Plocia.",
+      "texto": "La tapa blanda reúne las 140 páginas en un ejemplar de extensión reducida. Su formato permite transportarlo con facilidad y conservar en papel esta edición conmemorativa del 25 aniversario.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "titulo",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), de Francisco Ibáñez, comparte con Ubi sunt? Pisha (Edición 25 aniversario): El libro del bizco Durán, de José Rodríguez Plocia, la vinculación con el humor. La diferencia está en la presentación: el título de Francisco Ibáñez se identifica como Súper Humor Mortadelo, mientras que el de José Rodríguez Plocia se presenta como el libro del bizco Durán.",
+      "texto": "100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, comparte con esta obra la intención humorística. El título de José Rodríguez Plocia se distingue por su retrato costumbrista gaditano, frente a las historias infantiles concebidas para lecturas breves del otro libro.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788402431790"
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "169a43dc566f29c9",
+  "fuente_hash": "e46ea4a98cd1615d",
   "origen": "chatgpt-web"
 }

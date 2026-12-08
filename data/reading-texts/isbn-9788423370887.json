@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la fantasía, la narrativa contemporánea y la ciencia ficción, especialmente quienes buscan historias relacionadas con los libros y la memoria. Su extensión de 232 páginas también permite acercarse a una novela de menor longitud que los volúmenes extensos de fantasía.",
+      "texto": "Encaja con lectores de fantasía intimista interesados en el duelo, la memoria y la posibilidad de reconciliarse con decisiones pasadas. Su conflicto emocional se distancia de la fantasía épica centrada en batallas, exploración de territorios o enfrentamientos entre poderes sobrenaturales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía de carácter introspectivo en la que una librería sobrenatural permite recuperar experiencias personales. El elemento mágico sirve para examinar las pérdidas, los vínculos afectivos y las consecuencias de las decisiones que Jiwon desearía modificar.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece sus 232 páginas en un volumen físico para leer y conservar. Kindle permite llevar la novela en el móvil o en un lector electrónico, mientras que el audiolibro ofrece la posibilidad de escucharla sin tener que leer en pantalla o papel.",
+      "texto": "La tapa blanda de 232 páginas ofrece un volumen de extensión moderada para llevar durante los desplazamientos. Kindle permite ajustar el tamaño de letra y continuar la lectura en el móvil, mientras que el audiolibro ofrece una alternativa para seguir la historia sin utilizar una pantalla.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, comparte la presencia de elementos mágicos en su planteamiento. Mientras ese título vincula la magia con la danza, Song Yu-jeong utiliza una librería sobrenatural para explorar la memoria, el duelo y las segundas oportunidades.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410558595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32f847b7def634bf",
+  "fuente_hash": "32f3bbd1183ba132",
   "origen": "chatgpt-web"
 }

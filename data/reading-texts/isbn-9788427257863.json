@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Time Keeper. La saga completa (Time Keeper): El eco del destino, El imperio del caos y La muerte del tiempo (Ficción crossover) reúne una historia encuadrada en la fantasía y el romance. Encaja con lectores que buscan narrativa crossover con esos componentes, mientras que quienes prefieren historias ajenas a la fantasía o al romance encontrarán aquí otros intereses narrativos.",
+      "texto": "Encaja con lectores juveniles que buscan sagas de fantasía donde los vínculos sentimentales condicionan el ejercicio de la magia. Quienes prefieran romances realistas o historias independientes encontrarán una propuesta más extensa, marcada por los conflictos sobrenaturales y las obligaciones religiosas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía romántica construida alrededor de las consecuencias de alterar el tiempo. Nathan Tabiz debe conciliar sus obligaciones como custodio de un objeto mágico con sus sentimientos hacia alguien cuya muerte es inminente. El conflicto enfrenta la responsabilidad colectiva con el deseo de proteger a una persona querida.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne los tres títulos en un estuche de 1888 páginas, una edición física para leer la saga completa y conservar sus volúmenes juntos. Kindle ofrece la alternativa digital para acceder a la lectura desde un dispositivo compatible, sin transportar el conjunto impreso.",
+      "texto": "El estuche en tapa blanda permite reunir físicamente la saga completa, cuya extensión alcanza las 1888 páginas. Resulta adecuado como regalo o para conservar los libros juntos en una colección. El formato Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos (SIREN FANTASY) comparte el marco fantástico, mientras que A siete años de ti (Chi) (Titania fresh) ofrece otro punto de comparación por la presencia del tiempo en su planteamiento titular. El estuche de Iria G. Parente y Selene M. Pascual reúne una saga completa cuyo conflicto vincula el amor con el coste colectivo de intervenir sobre el tiempo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789566402756",
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73c0bbed18746b9d",
+  "fuente_hash": "8ed87d8261d7555f",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La hija del cometa (Mascarón ficción) se dirige a quienes buscan narrativa contemporánea en castellano. Sus 366 páginas corresponden a una obra de Begoña Ameztoy, por lo que queda fuera de las búsquedas centradas en manuales de consulta, divulgación técnica o guías prácticas.",
+      "texto": "Se dirige a lectores interesados en los enigmas genéticos, las sociedades secretas y las posibilidades futuras de la evolución humana. Se aparta del misterio estrictamente realista al introducir una protagonista cuyas características biológicas cuestionan los límites de la especie.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una historia de ciencia ficción con elementos de misterio y esoterismo, ambientada en Madrid en noviembre de 2030. La narración utiliza los diálogos directos y el descubrimiento progresivo de secretos para desarrollar un conflicto relacionado con la identidad genética.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La hija del cometa (Mascarón ficción) puede leerse en tapa blanda o Kindle. La edición física reúne 366 páginas y permite conservar o regalar el libro en papel, mientras que Kindle ofrece una alternativa digital para leerlo en el móvil o en un lector electrónico.",
+      "texto": "La tapa blanda ofrece las 366 páginas en un ejemplar físico que permite alternar sesiones de lectura en distintos lugares. La edición Kindle facilita llevar la novela en un dispositivo compatible y ajustar el tamaño de la letra según las preferencias del lector.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hija del cometa (Mascarón ficción) y Anna en la cueva: Anna Dédalus detective: 4 presentan protagonistas femeninas vinculadas a situaciones de misterio. La obra de Begoña Ameztoy introduce incógnitas sobre la evolución genética, mientras que la de Miguel Ángel Giner Bou incorpora una investigación relacionada con una detective.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419605528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "760324bd6c92b565",
+  "fuente_hash": "ad7d8fdddebb4944",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Norma Jeane Baker de Troya (2 edición) (TEATRO) se dirige a lectores interesados en textos teatrales y en la obra de Anne Carson. Su identificación con el teatro lo diferencia de una novela convencional, por lo que encaja menos con quienes buscan una narración en prosa ajena a la escritura dramática.",
+      "texto": "Se dirige a lectores adultos interesados en las reinterpretaciones de la mitología clásica y la experimentación literaria. Por su atención a la etimología y a las consecuencias de la violencia, encaja menos con quienes buscan una recreación convencional de la Guerra de Troya.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Anne Carson plantea una parodia teatral que examina la guerra desde el lenguaje y sus implicaciones morales. La figura de Helena de Troya permite relacionar la tradición clásica con cuestiones como el abandono, la violencia y la pérdida del amor.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Norma Jeane Baker de Troya (2 edición) (TEATRO) está disponible en tapa blanda, con 112 páginas en castellano. La edición física de Vaso Roto Ediciones permite anotar el texto teatral y consultar sus pasajes durante una lectura individual o un trabajo sobre la obra.",
+      "texto": "La edición en tapa blanda reúne 112 páginas de texto teatral en castellano. Su extensión facilita una lectura completa en pocas sesiones y el formato impreso permite marcar los pasajes dedicados al significado y al origen de las palabras.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la escritura dramática con 1936: 278 (Teatro) y Adolescentes. Antología de obras breves teatrales. Frente a la autoría colectiva del primero y al formato de antología del segundo, Anne Carson desarrolla una parodia centrada en la tradición mitológica y el lenguaje de la guerra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410060739",
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ca67d84570d8339",
+  "fuente_hash": "f2cf2cc5fe422c68",
   "origen": "chatgpt-web"
 }

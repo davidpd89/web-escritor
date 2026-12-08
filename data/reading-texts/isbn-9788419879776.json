@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para nadar hay que mojarse. Segunda ola: 29 (Erótica | Romántica) está dirigido a lectores de romance interesados en la narrativa romántica y erótica. No se identifica como fantasía ni como novela histórica; su clasificación editorial es romance.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 350 páginas de Para nadar hay que mojarse. Segunda ola: 29 (Erótica | Romántica) en una edición física de LES Editorial. Es el formato disponible para este título de Jackie Valand.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Para nadar hay que mojarse. Primera ola: 28 (Erótica | Romántica), de Jackie Valand, comparte autoría y denominación con Para nadar hay que mojarse. Segunda ola: 29 (Erótica | Romántica). Ambos títulos se sitúan en el romance y la temática erótica; sus nombres los distinguen como Primera ola y Segunda ola, respectivamente.",
+      "texto": "Para nadar hay que mojarse. Segunda ola: 29 (Erótica | Romántica), de Jackie Valand, está dirigido a lectores adultos interesados en historias de amor con conflictos sentimentales y relaciones que obligan a replantearse decisiones personales. La trama aborda una conexión afectiva complicada por una relación previa y planes de futuro compartidos, por lo que no se dirige a quien busca una historia juvenil o una aventura sin componente romántico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Para nadar hay que mojarse. Segunda ola: 29 (Erótica | Romántica), de Jackie Valand, propone una lectura romántica centrada en los sentimientos, los vínculos anteriores y las decisiones que acompañan a una nueva relación. La recuperación de Aylén tras siete años en coma altera la vida de Danna y plantea un conflicto entre la conexión que surge y la historia que esta ya comparte con Sara.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece las 350 páginas de Para nadar hay que mojarse. Segunda ola: 29 (Erótica | Romántica), de Jackie Valand, en una edición física para leer y conservar. Es el formato disponible, por lo que quien prefiera leer en papel tiene una única presentación entre la que elegir.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Para nadar hay que mojarse. Primera ola: 28 (Erótica | Romántica), de Jackie Valand, es la comparación más directa con Para nadar hay que mojarse. Segunda ola: 29 (Erótica | Romántica), de Jackie Valand: comparten autoría y el vínculo entre las dos protagonistas tiene su origen en una llegada a Urgencias. La segunda obra presenta la vida de Danna y Aylén después del coma y añade el conflicto de una relación previa y sus planes de futuro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a8c76ed181706f7",
+  "fuente_hash": "9821524f1dfb865c",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De la Tierra a la Luna | Julio Verne | Colección Maestros del Fantástico se dirige a lectores de clásicos que buscan una edición en castellano de RBA Coleccionables. Sus 296 páginas y su encuadre en narrativa contemporánea la alejan de quien prefiere lecturas infantiles breves.",
+      "texto": "Encaja con lectores de ciencia ficción clásica que disfrutan de la exploración espacial, los desafíos de ingeniería y el humor asociado a la aventura científica. Se distancia de quienes buscan tecnología futurista basada en los conocimientos espaciales actuales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina anticipación científica y aventura mediante un proyecto de exploración espacial concebido con los recursos técnicos de su época. Publicada originalmente en 1865, convierte los problemas de ingeniería y la ambición exploradora en elementos centrales del conflicto narrativo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de De la Tierra a la Luna | Julio Verne | Colección Maestros del Fantástico está disponible en tapa dura. Sus 296 páginas, publicadas por RBA Coleccionables en castellano, forman un volumen físico que puede guardarse en una colección o entregarse como regalo.",
+      "texto": "La tapa dura reúne 296 páginas en una edición ilustrada con detalles ornamentales. Sus acabados y encuadernación responden a un uso orientado a la conservación en biblioteca personal, el coleccionismo y el regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El talón de hierro | Jack London | Colección Maestros del Fantástico comparte la pertenencia a una colección de clásicos y el componente de anticipación. La diferencia está en el objeto de esa anticipación: los conflictos sociales y el poder en aquel título, frente a la exploración espacial y el desarrollo tecnológico en este.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411490818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce144321b01f8ec9",
+  "fuente_hash": "e18db012ff631328",
   "origen": "chatgpt-web"
 }

@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Obras completas Miguel de Cervantes (Biblioteca clásica básica RAE) se dirige a quienes buscan reunir la obra de Miguel de Cervantes en una edición de clásicos en castellano. Por su extensión de 4592 páginas, encaja menos con quien prefiere una lectura breve o un único título independiente.",
+      "texto": "Se dirige a lectores interesados en estudiar, consultar o reunir la producción literaria de Miguel de Cervantes en una misma colección. Su alcance excede las necesidades de quien únicamente busca leer una novela concreta, pues también incorpora textos dramáticos y poéticos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche propone una lectura de conjunto de la producción cervantina mediante siete volúmenes. Incluye Don Quijote de la Mancha, Novelas ejemplares, La Galatea, Los trabajos de Persiles y Sigismunda, Comedias y tragedias, Los Entremeses y Viaje del Parnaso y poesías sueltas. Reúne así distintas formas narrativas, dramáticas y poéticas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Editorial Espasa y presentada como estuche. Sus 4592 páginas permiten reunir una lectura extensa en formato físico, aunque el volumen total exige más espacio para guardarlo y transportarlo que un libro breve.",
+      "texto": "El estuche contiene siete volúmenes en tapa blanda que suman 4592 páginas. La distribución en tomos independientes permite consultar cada obra por separado, alternar entre géneros literarios y conservar la colección completa reunida en un mismo estuche.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Quijote de la Mancha (Clásicos ilustrados) y El ingenioso hidalgo don Quijote de la Mancha comparten autor con este estuche: Miguel de Cervantes. La diferencia está en el alcance indicado por los títulos: ambos se centran en Don Quijote de la Mancha, mientras Estuche Obras completas Miguel de Cervantes (Biblioteca clásica básica RAE) reúne sus obras completas.",
+      "texto": "Entremeses: Edición y guía de lectura de Jacobo Sanz Hermida (Clásica) ofrece por separado la producción teatral breve incluida en el estuche. Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello (Contemporánea) se concentra en una sola novela y presenta su texto en castellano actual, frente al carácter recopilatorio de las obras completas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387752385",
-        "isbn-9788410648371"
+        "isbn-9788467028461",
+        "isbn-9788423355235",
+        "isbn-9791387752385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3dfeb0ef3dff8be0",
+  "fuente_hash": "e783d89e85b27e2f",
   "origen": "chatgpt-web"
 }

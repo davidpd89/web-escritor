@@ -4,42 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pizzería Vesubio (Novela) se orienta a lectores adultos de narrativa contemporánea interesados en obras relacionadas con el ámbito familiar. Sus 336 páginas corresponden a una novela de extensión media, distinta de los manuales prácticos de psicología o desarrollo personal del mismo autor.",
+      "texto": "Pizzería Vesubio (Novela) encaja con lectores adultos interesados en las relaciones familiares, la identidad y las raíces culturales. La historia sigue a una familia napolitana instalada en América y aborda el conflicto de pertenecer a distintos lugares, por lo que se aleja de quienes buscan una trama centrada en la acción o el suspense.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pizzería Vesubio (Novela) plantea una historia familiar narrada en primera persona, con la identidad y la pertenencia como ejes centrales. Walter Riso sitúa el recorrido de Andrea entre Buenos Aires, Nápoles y Barcelona, y utiliza el entorno familiar y la pizzería del barrio de infancia como referencias de sus raíces.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Pizzería Vesubio (Novela) es de tapa blanda y contiene 336 páginas en formato de bolsillo. Esta presentación de Booket facilita su transporte y permite conservar la novela en papel, con una encuadernación más flexible que la tapa dura.",
+      "texto": "La tapa blanda reúne las 336 páginas de Pizzería Vesubio (Novela) en una edición de bolsillo. Es el único formato disponible en esta ficha y concentra la lectura en un volumen físico manejable, adecuado para llevarlo fuera de casa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
         "edicion",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ama y no sufras y Pizzería Vesubio (Novela) comparten autor, Walter Riso, y una relación temática con los vínculos personales. Ama y no sufras aborda la vida en pareja desde una perspectiva práctica, mientras que Pizzería Vesubio (Novela) pertenece a la narrativa contemporánea y está vinculada al ámbito familiar.",
+      "texto": "Pizzería Vesubio (Novela) comparte autor con Ama y no sufras y La afectividad masculina, pero cambia el enfoque: pasa de las relaciones y la reflexión personal a una historia familiar de ficción. Quien conozca esos ensayos de Walter Riso encontrará aquí una narración en primera persona sobre identidad, familia y pertenencia cultural.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325239"
+        "isbn-9788408325239",
+        "isbn-9788408325246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "520c152c23a6c4b1",
+  "fuente_hash": "f718dc50e041ca02",
   "origen": "chatgpt-web"
 }

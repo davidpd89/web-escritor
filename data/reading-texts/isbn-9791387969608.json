@@ -1,31 +1,54 @@
 {
   "id": "isbn-9791387969608",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Jordi Barrachina se dirige a lectores interesados en la rumba catalana y su vinculación con Barcelona. Su clasificación en arte y diseño y sus 306 páginas la sitúan fuera de la narrativa de ficción y de los manuales de aprendizaje instrumental.",
+      "texto": "Esta obra se dirige a lectores interesados en la historia de la música, la cultura popular y la evolución artística de Barcelona. Su contenido se centra en la rumba catalana y sus conexiones sociales y musicales, no en la ficción ni en el aprendizaje práctico de instrumentos.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Jordi Barrachina está disponible en tapa blanda y contiene 306 páginas en castellano. Este formato permite consultar el contenido musical y cultural en papel, conservar el ejemplar en una biblioteca personal o entregarlo como regalo físico.",
+      "texto": "La tapa blanda contiene 306 páginas y permite consultar en papel el recorrido histórico dedicado a la rumba catalana. Es la edición disponible para quienes prefieren leer un libro de historia musical en formato físico y conservarlo como parte de su biblioteca.",
       "evidencias": [
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "formato_edicion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al hollywood parisino la produccion hispana de paramount en comparte con esta obra el interés por reconstruir la historia de una expresión artística. El primero aborda la producción cinematográfica hispana, mientras que el libro de Jordi Barrachina estudia la rumba catalana, sus conexiones musicales y su relación con Barcelona.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788486877590"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro examina los orígenes y la evolución de la rumba catalana, sus conexiones con otras tradiciones musicales y su relación con la ciudad de Barcelona. También aborda los encuentros de las comunidades gitana y paya y la transformación del género desde los primeros discos de Peret hasta las fusiones de artistas contemporáneos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: módulo no permitido"
+  ],
   "version": 3,
-  "fuente_hash": "f9adec1dfdd7ec43",
+  "fuente_hash": "8589d30641a0dc63",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aunque el cielo se desmorone (Tríada 3) se orienta a lectores de romance y narrativa contemporánea que buscan una novela extensa. Tiene 512 páginas y su título la identifica como el n.º 3 de Tríada; por temática, encaja menos con quienes prefieren aventuras fantásticas o relatos centrados en el misterio.",
+      "texto": "Encaja con lectores de romance que disfrutan de las relaciones condicionadas por las obligaciones familiares, las diferencias de intereses y la reputación social. Se distancia de las historias centradas en el primer amor adolescente o en relaciones ajenas a las responsabilidades adultas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un romance en el que el matrimonio adquiere una función social y familiar antes que sentimental. El conflicto nace de la oposición entre la independencia que desea Atlas Blackstorm y la estabilidad que Kathleen Davis necesita para proteger a su hija. El título lo identifica como el n.º 3 de Tríada.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Kiwi está publicada en tapa blanda y reúne 512 páginas en castellano. Es un volumen físico de extensión considerable, apropiado para mantener en una biblioteca personal o leer por sesiones, aunque su grosor lo hace menos compacto que una novela corta.",
+      "texto": "La edición en tapa blanda contiene 512 páginas y ofrece una encuadernación flexible para una novela de extensión considerable. Es un formato físico que permite incorporar el volumen a una colección personal de la saga y utilizar marcadores durante la lectura.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 9 de noviembre (Bestseller), de Colleen Hoover, el protagonismo de una relación amorosa. Mientras ese libro vincula el romance con la figura de un escritor y su musa, Carol S. Brown desarrolla el acercamiento sentimental alrededor de una herencia nobiliaria, la presión social y la protección familiar.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cc1b2e25dce31a6",
+  "fuente_hash": "660bd66f2f6c34ef",
   "origen": "chatgpt-web"
 }

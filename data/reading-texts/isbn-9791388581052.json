@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Gato en las alcantarillas: 078 (Vdb Nuevo Teatro), de Adelardo Méndez Moya, se dirige a lectores interesados en publicaciones de arte y diseño. Sus 142 páginas en castellano ofrecen una extensión contenida; no responde a la búsqueda de un manual jurídico o de economía.",
+      "texto": "Encaja con lectores adultos de teatro interesados en la marginalidad, la violencia y los conflictos derivados de la exclusión social. Su tratamiento de la crueldad y la supervivencia resulta menos adecuado para quienes buscan comedia o conflictos dramáticos ligeros.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra dramática de contenido social organizada en siete escenas que enfrentan a Román Peláez con situaciones potencialmente mortales. La supervivencia del personaje sirve para examinar un entorno dominado por la delincuencia y la desigualdad entre quienes lo habitan.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Gato en las alcantarillas: 078 (Vdb Nuevo Teatro) está disponible en tapa blanda, con 142 páginas en castellano. Esta edición de Vdb permite llevar el volumen en papel y consultarlo sin dispositivos electrónicos; es la opción para quien prefiere una copia física.",
+      "texto": "La tapa blanda contiene 142 páginas y permite trabajar directamente sobre el texto durante una lectura dramatizada. La división en escenas facilita marcar fragmentos y distribuir la lectura en distintas sesiones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adolescentes. Antología de obras breves teatrales el interés por la lectura de textos dramáticos divididos en unidades de extensión limitada. Mientras aquella reúne distintas piezas, Adelardo Méndez Moya construye una sola obra alrededor de los sucesivos peligros que afronta Román Peláez.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c611c193c780d91",
+  "fuente_hash": "a4bac65c6f1a151a",
   "origen": "chatgpt-web"
 }

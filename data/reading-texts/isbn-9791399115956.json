@@ -1,30 +1,53 @@
 {
   "id": "isbn-9791399115956",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Galápagos: El fin del mundo (Clásicos de la naturaleza) se dirige a lectores interesados en la naturaleza y en obras de temática naturalista. Sus 516 páginas lo sitúan entre los volúmenes extensos, por lo que no responde al formato breve de un cuento infantil ni al de un cómic de lectura rápida.",
+      "texto": "Galápagos: El fin del mundo (Clásicos de la naturaleza), de William Beebe, se dirige a lectores adultos interesados en la naturaleza, la observación de animales y los relatos de exploración científica. El contenido gira alrededor de un territorio insular y sus formas de vida, por lo que no corresponde a una guía turística convencional centrada en itinerarios y servicios.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las características naturales de las islas Galápagos y la observación de su fauna vertebran el libro de William Beebe. El recorrido combina descripción de paisajes volcánicos, iguanas marinas, aves y tortugas gigantes con una perspectiva científica relacionada con la evolución y la influencia de estas islas en Charles Darwin.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra las 516 páginas de Galápagos: El fin del mundo (Clásicos de la naturaleza) en un único volumen impreso. Es la opción disponible para quien prefiera leer en papel y conservar el libro físicamente; su extensión permite tener presente que se trata de una lectura de considerable volumen.",
+      "texto": "La tapa blanda contiene sus 516 páginas en un volumen físico que reúne el recorrido naturalista por las islas Galápagos. Es el formato disponible de Galápagos: El fin del mundo (Clásicos de la naturaleza), de William Beebe, y concentra la lectura completa en una edición impresa.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario Del Viaje De Un Naturalista Alrededor Del Mundo En El Navió De S.m., \"beagle\"...., de Juan Mateos, comparte con Galápagos: El fin del mundo (Clásicos de la naturaleza), de William Beebe, la relación entre exploración y observación naturalista. La diferencia está en el alcance geográfico: el título de Beebe concentra su temática en las islas Galápagos, mientras que el otro sitúa el recorrido alrededor del mundo.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021291332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35e5b80ba4cb6815",
+  "fuente_hash": "fb00427f64bcd223",
   "origen": "chatgpt-web"
 }

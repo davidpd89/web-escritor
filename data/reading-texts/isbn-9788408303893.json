@@ -1,33 +1,48 @@
 {
   "id": "isbn-9788408303893",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Osito Tito. Mi primer libro de memoria. Estaciones está dirigido a lectores infantiles que comienzan a trabajar la memoria mediante un libro protagonizado por Osito Tito. Su planteamiento se aleja de las lecturas juveniles extensas y de los libros destinados a lectores adultos.",
+      "texto": "Pensado para pequeños desde los 2 años, combina el reconocimiento de imágenes con ejercicios de memoria y aprendizaje de palabras relacionadas con las estaciones. Se aleja de los cuentos tradicionales destinados a practicar la lectura autónoma, pues requiere participar mediante la manipulación de solapas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Timun Mas Infantil publica un libro de cartón de gran tamaño con 8 páginas y solapas deslizables. Los juegos están integrados en el propio volumen, por lo que pueden utilizarse sin manejar cartas independientes.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El niño debe desplazar las solapas, observar los elementos ocultos y recordar dónde aparece cada imagen para localizar su pareja. Cuando las imágenes no coinciden, puede repetir el intento y nombrar los objetos relacionados con cada estación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta sus 8 páginas en formato de libro de cartón, con una estructura física adaptada a la manipulación de los pequeños lectores. Es una edición breve de Timun Mas Infantil, concebida como libro físico y no como lectura digital.",
+      "texto": "La presentación en cartón rígido permite apoyar el libro sobre una mesa y manipular las solapas durante el juego. Sus 8 páginas reúnen las actividades en un soporte físico que evita tener que guardar cartas sueltas después de cada partida.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El gran libro de los colores de Osito Tito, de Benji Davies, comparte protagonista y autoría, aunque se centra en los colores en lugar de la memoria y las estaciones. Osito Tito: Diversión En La Granja, de Benji Davies, mantiene también el personaje y la autoría, con la granja como referencia temática en su título.",
+      "texto": "El gran libro de los colores de Osito Tito y Osito Tito: Diversión En La Granja comparten personaje y autoría con este volumen de Benji Davies. Mientras aquellos títulos se orientan hacia los colores y la granja, este trabaja el reconocimiento de las estaciones mediante juegos de memoria.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408318163",
@@ -37,6 +52,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c9630364acb5f3b",
+  "fuente_hash": "62311e3d90f5b224",
   "origen": "chatgpt-web"
 }

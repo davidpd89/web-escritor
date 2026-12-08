@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obras completas III: Ensayo. Narrativa. Poesía: 285 (Biblioteca Castro) se dirige a lectores interesados en reunir ensayo, narrativa y poesía de Antonio Buero Vallejo en un mismo volumen. Sus 1880 páginas lo sitúan lejos de las lecturas breves y de quienes buscan una única obra independiente.",
+      "texto": "Se dirige a lectores de Antonio Buero Vallejo interesados en conocer su pensamiento artístico más allá de su producción teatral. La amplitud de la recopilación y el predominio de los ensayos responden a intereses literarios especializados, distintos de los de quien busca leer exclusivamente sus piezas dramáticas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El núcleo del volumen estudia la creación dramática, la escritura teatral y las relaciones entre arte y pensamiento moral. La organización temática realizada por Javier Huerta permite relacionar las reflexiones literarias y pictóricas con las experiencias biográficas y las inquietudes filosóficas de Antonio Buero Vallejo.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obras completas III: Ensayo. Narrativa. Poesía: 285 (Biblioteca Castro) se presenta en tapa dura, con encuadernación descrita como libro de tela. Sus 1880 páginas favorecen un uso de consulta y lectura en casa, mientras que el tamaño de la recopilación puede resultar menos práctico para transportarla diariamente.",
+      "texto": "La edición en tapa dura, con encuadernación en tela, reúne 1880 páginas y más de quinientos textos. Sus características físicas favorecen la conservación en una biblioteca personal y la consulta sobre una mesa, especialmente cuando se utiliza para estudiar escritos concretos en lugar de realizar una lectura consecutiva.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clasicos rimas y leyendas, de Gustavo Adolfo Bécquer, comparte con este volumen la presencia de poesía y creación narrativa. La diferencia está en el peso que adquiere el pensamiento ensayístico en la recopilación de Antonio Buero Vallejo, especialmente sus reflexiones sobre el teatro, la estética y la responsabilidad del artista.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788420468792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "560dc4cb9456ca62",
+  "fuente_hash": "c7f3b741a8222ddc",
   "origen": "chatgpt-web"
 }

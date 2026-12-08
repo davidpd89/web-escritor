@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El corazón revolucionario del mundo: XXI Premio Tusquets Editores de Novela 2025 (MAXI) se dirige a lectores de narrativa contemporánea interesados en el poder y la política. Francisco Serrano firma una obra de 224 páginas que se aleja de las lecturas centradas en la fantasía o el romance como géneros principales.",
+      "texto": "Encaja con lectores de ficción histórica interesados en la militancia política clandestina y las relaciones de poder dentro de grupos revolucionarios. Su conflicto gira alrededor de la autonomía individual y la obediencia ideológica, más que de una reconstrucción histórica de carácter divulgativo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de ficción histórica con un conflicto psicológico y político situado en los años setenta. La preparación de una operación clandestina sirve para examinar las renuncias personales, la dependencia respecto al liderazgo del grupo y el nacimiento de la desconfianza.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 224 páginas de El corazón revolucionario del mundo: XXI Premio Tusquets Editores de Novela 2025 (MAXI) en una edición de bolsillo de Maxi-tusquets, adecuada para transportar y prestar. Kindle permite leer el mismo título en un dispositivo compatible, mientras que el audiolibro ofrece la opción de escucharlo sin necesidad de mantener el libro abierto.",
+      "texto": "La tapa blanda corresponde a una edición de bolsillo de 224 páginas, adecuada para transportar durante los desplazamientos. Kindle permite ajustar la presentación del texto en pantalla. El audiolibro ofrece la posibilidad de seguir la narración mediante la escucha mientras se realizan otras actividades.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inverness, California (Andanzas) comparte con esta novela de Francisco Serrano la ambientación en los años setenta. La diferencia está en el foco narrativo: la búsqueda de un director de cine en Estados Unidos frente a las dudas de una mujer integrada en una organización revolucionaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411078672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd746efa646cca6d",
+  "fuente_hash": "0722d2021b985efa",
   "origen": "chatgpt-web"
 }

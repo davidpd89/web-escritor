@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Sistema: 7 (Catálogo a ciegas) encaja con lectores de narrativa contemporánea que prefieren obras de extensión breve. Sus 128 páginas y su publicación bajo la autoría de Anónimo lo distinguen de los libros prácticos y de los ensayos firmados por un autor identificado.",
+      "texto": "El Sistema: 7 (Catálogo a ciegas) encaja con lectores adultos interesados en historias sobre migración, identidad, duelo y precariedad. Su humor agridulce y su atención a los mecanismos que condicionan la vida cotidiana lo alejan de quienes buscan una trama de acción constante o un desenlace claramente definido.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El Sistema: 7 (Catálogo a ciegas) es una novela contemporánea que aborda el duelo, la migración, la identidad y la precariedad mediante un humor agridulce. La historia sigue a Lucía después de la muerte de su madre, cuando comienza una nueva etapa en Roma marcada por el azar, la incertidumbre y las dificultades para construir una vida propia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Sistema: 7 (Catálogo a ciegas) se publica en tapa blanda, con 128 páginas en castellano. Es una edición física de extensión reducida que permite leer y conservar la obra en papel, sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda concentra sus 128 páginas en un volumen breve y fácil de transportar. Es el formato disponible para quienes prefieren la lectura en papel y quieren llevar el libro consigo sin ocupar demasiado espacio.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cervante yo soi guapa: 8 (Catálogo a ciegas) comparte con El Sistema: 7 (Catálogo a ciegas) la pertenencia al mismo proyecto editorial y la autoría anónima. La propuesta de El Sistema se articula alrededor del duelo, la migración y la identidad, mientras que el otro título forma parte del cierre de ese proyecto.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418690853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd38155c009f47da",
+  "fuente_hash": "c3c11040e63ef2c5",
   "origen": "chatgpt-web"
 }

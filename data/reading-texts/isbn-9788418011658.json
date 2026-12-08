@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de la victoria: el campeón más joven de la historia: Lecciones del Campeonato del Mundo de Ajedrez 2024 (Ajedrez para todos) se dirige a lectores interesados en el ajedrez competitivo y en aprender a partir de un campeonato mundial. Su enfoque temático lo separa de los libros de pasatiempos generales y de los manuales sobre juegos sin relación con el tablero.",
+      "texto": "Está dirigido a aficionados al ajedrez que conocen sus reglas y quieren comprender las decisiones de los jugadores profesionales. El estudio de aperturas y posiciones críticas responde a intereses distintos de los de quien busca aprender desde cero el movimiento de las piezas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 224 páginas dedicadas al ajedrez y al campeonato mencionado en el título. El ejemplar impreso permite alternar la lectura con la observación de un tablero físico y regresar a los pasajes durante el estudio.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone estudiar una competición ajedrecística desde dos perspectivas complementarias: la estrategia sobre el tablero y la psicología competitiva. La final celebrada en Singapur en 2024 sirve para examinar las aperturas, las decisiones determinantes y los cambios de confianza de ambos jugadores a lo largo del campeonato.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 224 páginas de análisis ajedrecístico y psicológico. El formato físico permite mantener el libro junto al tablero mientras se reproducen las jugadas, consultar los comentarios sobre las aperturas y regresar a posiciones concretas durante el estudio.",
+      "evidencias": [
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 motivos para que te guste el rugby: 38 (Cien x 100) comparte el interés por las disciplinas competitivas, aunque aborda la afición al rugby en lugar del análisis de partidas de ajedrez. 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena también estudia el juego, pero desde la cooperación y las relaciones personales, frente a la estrategia competitiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418735837",
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "740a6b34021d69d7",
+  "fuente_hash": "ec6277723f89ab72",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kabuki (Novela Gráfica) se dirige a lectores de cómic y narrativa juvenil que prefieren historias contadas mediante el lenguaje de la novela gráfica. Su clasificación juvenil y su presentación como obra gráfica lo separan de una novela convencional construida únicamente con prosa.",
+      "texto": "Se dirige a lectores interesados en novelas gráficas sobre la identidad personal y la discriminación de las personas trans. La presencia de experiencias traumáticas, violencia y consumo de opiáceos la aleja de quienes buscan una lectura gráfica ligera.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un conflicto de identidad y autoaceptación mediante una narración gráfica de carácter poético. El teatro tradicional japonés proporciona el marco de una historia donde la máscara representa la renuncia a la propia identidad frente a la intolerancia.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kabuki (Novela Gráfica) está disponible en tapa dura, con 152 páginas en castellano. La encuadernación rígida permite conservar el volumen en una colección de novelas gráficas y consultar sus páginas en papel, sin depender de una pantalla para seguir la lectura.",
+      "texto": "La edición en tapa dura reúne 152 páginas de narrativa gráfica. La rigidez de las cubiertas protege el volumen durante su conservación y favorece su uso como ejemplar de biblioteca personal o regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1 comparte con Kabuki (Novela Gráfica) el medio de la narración gráfica. La obra de Crystal S Chan parte de una adopción en un entorno agrícola, mientras que Tiago Minamisawa sitúa la búsqueda de identidad de una mujer trans en el contexto del teatro japonés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467983074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f2e564f7f4e4dc2",
+  "fuente_hash": "e033b2b71bfdadb1",
   "origen": "chatgpt-web"
 }

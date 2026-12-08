@@ -4,50 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro infantil de cartón para acercarse a la música clásica de Navidad mediante sonidos. Sus 14 páginas y 7 melodías permiten combinar la observación del libro con la escucha; no está planteado como una novela infantil ni como una guía teórica de música.",
+      "texto": "Está dirigido a niños a partir de 1 año que empiezan a explorar libros mediante imágenes, sonidos y acciones sencillas. Su propuesta musical y manipulativa responde a una etapa anterior a la lectura autónoma de cuentos escritos.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición ampliada reúne 7 melodías en 14 páginas de cartón, con pistas musicales cuya duración se ha duplicado. Incorpora pilas AAA, regulación del volumen con 2 opciones de escucha y una actividad adicional de observación.",
+      "evidencias": [
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro propone una experiencia de lectura y escucha alrededor de 7 melodías clásicas de Navidad. Se utiliza como un libro con sonido: las 14 páginas de cartón acompañan la exploración musical y permiten alternar la atención a las páginas con la reproducción de las melodías.",
+      "texto": "El niño puede pulsar los botones para activar las piezas musicales mientras observa las escenas ilustradas. También puede buscar un pequeño ratón verde entre los dibujos, alternando la escucha con una actividad de atención visual.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación disponible es un libro físico de cartón, identificado como tapa dura, con 14 páginas y 7 melodías. Este soporte reúne las páginas y el componente sonoro en un mismo objeto, pensado para manipularlo durante la actividad musical y volver a escuchar sus piezas.",
+      "texto": "La presentación física en cartón permite que las manos pequeñas manipulen las páginas y accionen los controles musicales. Su construcción reforzada y las pilas reemplazables favorecen el uso repetido durante las sesiones de juego.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "formato_edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi primer Beethoven. Con 7 melodías (Libros con sonido), de Séverine Cordier, comparte autoría, formato sonoro y número de melodías, pero centra su propuesta en Beethoven. Mi primer Carnaval de los animales. Con 7 melodías (Libros con sonido), también de Séverine Cordier, cambia el tema musical, mientras que Mis melodías clásicas de Navidad se dedica a la Navidad.",
+      "texto": "Comparte con Mi primer Beethoven. Con 7 melodías (Libros con sonido) la autoría de Séverine Cordier y la exploración musical mediante un soporte sonoro. El criterio de elección es el repertorio: composiciones asociadas a la Navidad frente a una introducción centrada en Beethoven.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408317654",
-        "isbn-9788408320524"
+        "isbn-9788408317654"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b215d464b63f8a4f",
+  "fuente_hash": "fa3291c33bc68231",
   "origen": "chatgpt-web"
 }

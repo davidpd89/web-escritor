@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pistons & Dragons: WARGASMER se orienta a quienes buscan ciencia ficción dentro del cómic y la novela gráfica. Con 176 páginas en castellano, ofrece una extensión menor que la de muchas novelas largas; no corresponde a una lectura de narrativa contemporánea ajena a estos géneros.",
+      "texto": "Pistons & Dragons: WARGASMER encaja con lectores juveniles que buscan fantasía en formato cómic, con humor y enfrentamientos entre distintas razas. Su ambientación reúne aeronaves, clanes y criaturas fantásticas; no es una lectura de fantasía realista ni una historia centrada en el romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Pistons & Dragons: WARGASMER combina fantasía de ambientación posapocalíptica, humor y enfrentamientos entre grupos enfrentados. La trama incorpora una competición llamada Wargasmer en la que está en juego la libertad de sus participantes, con una propuesta que mezcla aventura fantástica y comedia.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pistons & Dragons: WARGASMER se presenta en tapa blanda, con 176 páginas. Su extensión y encuadernación facilitan llevarlo en una mochila y leerlo en papel sin cargar con un volumen de tapa rígida; la edición está publicada en castellano.",
+      "texto": "La tapa blanda reúne las 176 páginas de Pistons & Dragons: WARGASMER en un volumen físico. Es la edición disponible para quienes prefieren leer el cómic en papel y conservar sus páginas para futuras consultas o relecturas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Fall returns comparte con Pistons & Dragons: WARGASMER la autoría de Nacho Fernández y su presencia en el catálogo de cómic. La diferencia está en los colaboradores acreditados: Dragon Fall returns también cuenta con Enrique Vegas, Ricardo Peregrina y Norberto Fernández, mientras que Pistons & Dragons: WARGASMER figura firmado por Nacho Fernández.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387689476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dc81bac2d5bc353",
+  "fuente_hash": "ae44b07942df2b8e",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788490964828",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Velázquez: el arte alusiva: 16 (Essais de la Casa de Velázquez) se dirige a lectores interesados en el ensayo y el estudio del arte. La obra de Mercedes Blanco encaja menos con quienes buscan una novela de ficción o un manual de actividades artísticas.",
+      "texto": "Encaja con lectores interesados en interpretar la pintura mediante sus relaciones con la literatura y la cultura clásica. Su enfoque analítico responde menos a las necesidades de quien busca ejercicios prácticos para aprender técnicas pictóricas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Velázquez: el arte alusiva: 16 (Essais de la Casa de Velázquez) está disponible en tapa blanda. Sus 260 páginas permiten consultar el ensayo en papel y volver a distintos pasajes sin depender de un dispositivo electrónico.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura ensayística centrada en las referencias culturales presentes en la pintura mitológica. Mercedes Blanco estudia cuatro lienzos y relaciona sus alusiones con la tradición literaria de Homero y Ovidio y con el contexto cultural del barroco.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 260 páginas y facilita el transporte durante las jornadas de estudio. Es un formato manejable para alternar la lectura del ensayo con la consulta de las pinturas analizadas.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 77 preguntas sobre el espacio arquitectónico el interés por examinar aspectos de la creación artística. El libro de Andrea Deplazes se ocupa del espacio arquitectónico, mientras Mercedes Blanco estudia las referencias literarias y culturales presentes en la pintura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425236518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecffb570e48542b5",
+  "fuente_hash": "bccb1eb810c7d076",
   "origen": "chatgpt-web"
 }

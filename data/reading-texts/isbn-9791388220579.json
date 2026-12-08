@@ -4,56 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia cultural, las mujeres artistas y la recuperación de figuras relegadas de la memoria colectiva. Su combinación de biografía e ilustración responde menos a quienes buscan un manual de técnicas pictóricas.",
+      "texto": "Encaja con lectores interesados en la historia cultural, la ilustración y el reconocimiento de las mujeres artistas. Su perspectiva colectiva, articulada alrededor de Maruja Mallo, se aleja tanto de una biografía individual convencional como de un manual de técnicas pictóricas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial incorpora 4 láminas exclusivas de regalo que complementan el contenido ilustrado del libro. Lunwerg Editores presenta la obra en tapa dura, con 144 páginas en castellano.",
+      "texto": "Esta edición especial de Lunwerg Editores incluye 4 láminas exclusivas que acompañan al libro ilustrado. El volumen tiene 144 páginas en castellano y se presenta en tapa dura, con ilustraciones de Giselfust.",
       "evidencias": [
-        "sinopsis_editorial",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra examina la participación femenina en la renovación artística e intelectual de la generación del 27. La perspectiva de Maruja Mallo permite abordar el reconocimiento desigual de aquellas creadoras mediante un relato acompañado por las ilustraciones de Giselfust.",
-      "evidencias": [
         "sinopsis_editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite apreciar las ilustraciones sobre papel y conservar las 144 páginas como volumen de consulta o colección. Kindle facilita la lectura del contenido digital desde dispositivos compatibles sin transportar el ejemplar físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro recupera la presencia de las creadoras vinculadas a la generación del 27 y su participación en la renovación artística de la época. Maruja Mallo funciona como figura conductora de un relato colectivo que utiliza la ilustración para devolver visibilidad a estas mujeres.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición física en tapa dura permite apreciar las ilustraciones sobre papel y conservar las 4 láminas que acompañan al volumen. Kindle facilita la lectura del contenido en dispositivos electrónicos, aunque el tamaño y las características de la pantalla condicionan la apreciación de las imágenes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "formato_edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Antoni Gaudí (Contemporánea | Ensayo) comparte el interés por figuras vinculadas a la creación artística, aunque centra su atención en un creador individual. Los Objetos olvidados (SIN COLECCION) comparte la participación de Giselfust, pero incorpora también la autoría de Anna Gasol y Teresa Blanch.",
+      "texto": "Los Objetos olvidados (SIN COLECCION) comparte la participación creativa de Giselfust, aunque en ese título figura junto a Anna Gasol y Teresa Blanch. En cambio, este libro ilustrado lleva únicamente la firma de Giselfust y centra su contenido en la recuperación de las artistas de la generación del 27.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467940893",
-        "isbn-9788466388306"
+        "isbn-9788467940893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8d3aa54c8ef77e9",
+  "fuente_hash": "15ed415c4d59d679",
   "origen": "chatgpt-web"
 }

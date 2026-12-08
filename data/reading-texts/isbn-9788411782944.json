@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un libro por Navidad (Alba Clásica) se orienta a lectores de clásicos y narrativa literaria interesados en obras de Selma Lagerlöf. Por su clasificación editorial, se distingue de las lecturas que buscan principalmente thriller, ciencia ficción o fantasía de aventuras.",
+      "texto": "Encaja con quienes disfrutan de los cuentos clásicos navideños y las historias sobre la convivencia, el arrepentimiento y la reconciliación. No responde tanto a las expectativas de quien busca una novela con una trama continua o una comedia festiva.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una recopilación de doce cuentos publicados entre 1894 y 1945 que permite alternar historias independientes. Combina situaciones cotidianas, episodios sobrenaturales y motivos religiosos para explorar los vínculos humanos asociados a la celebración navideña.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Un libro por Navidad (Alba Clásica) contiene 280 páginas y permite conservar la obra de Selma Lagerlöf en formato físico o regalarla. Kindle ofrece una alternativa digital para leerla en el móvil y prescindir del volumen impreso durante los desplazamientos.",
+      "texto": "La tapa dura de 280 páginas permite conservar la recopilación como volumen de lectura estacional o entregarla como regalo. La edición Kindle facilita leer los cuentos por separado en un dispositivo electrónico durante las fiestas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un libro por Navidad (Alba Clásica) tiene como lectura afín El cochero, también de Selma Lagerlöf. Ambos títulos permiten leer obras de una misma autora, aunque El cochero aborda expresamente cuestiones de fe y moralidad. Un libro por Navidad (Alba Clásica) figura entre los clásicos y cuenta con una edición de 280 páginas.",
+      "texto": "El cochero, de Selma Lagerlöf, comparte con esta recopilación el interés por las cuestiones morales, aunque desarrolla su contenido mediante una novela. Por su parte, 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, coincide en la ambientación festiva, pero presenta una orientación romántica frente al énfasis en la reconciliación de los cuentos de Selma Lagerlöf.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388306389"
+        "isbn-9791388306389",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b364aa7a4dc500f0",
+  "fuente_hash": "13f9f5ee9b717ffe",
   "origen": "chatgpt-web"
 }

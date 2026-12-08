@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de fantasía y romantasy que buscan una narración con aventuras y elementos románticos. Quienes prefieran una historia realista, sin componentes fantásticos, encontrarán aquí un planteamiento de género diferente; el título identifica la obra como Steelborn 1.",
+      "texto": "Encaja con lectores de fantasía romántica que buscan relaciones entre adversarios, magia prohibida y alianzas motivadas por intereses personales. Se aleja del romance cotidiano y de las historias fantásticas ligeras por la presencia de asesinatos, tiranía y amenazas de guerra.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina fantasía de aventuras con una relación romántica de desarrollo gradual entre personajes enfrentados. La alianza entre Reya Connery y Caelan Halcyon vincula sus respectivos intentos de liberación con la supervivencia de los inmortales, dentro de una sociedad que condena el uso de la magia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Alfaguara contiene 544 páginas y permite conservar la novela en formato físico, también para regalar. Kindle ofrece una alternativa para llevar una lectura de esta extensión en el móvil o en un lector electrónico.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar las 544 páginas del volumen como parte de una colección. Kindle permite afrontar la misma lectura extensa desde un dispositivo compatible, sin transportar el peso del ejemplar físico.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, ofrece otro punto de referencia dentro de la fantasía. La propuesta de Taylor J. LaRue se distingue por combinar una alianza entre adversarios, una misión peligrosa y la persecución de quienes poseen poderes mágicos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a640024e263b4ed0",
+  "fuente_hash": "a5aff8261c105181",
   "origen": "chatgpt-web"
 }

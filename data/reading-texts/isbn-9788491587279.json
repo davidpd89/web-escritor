@@ -1,20 +1,10 @@
 {
   "id": "isbn-9788491587279",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Europa en tren: Guía práctica para viajeros ferroviarios (Guías Singulares), de Alfonso Marco, está dirigida a quienes preparan viajes por Europa en ferrocarril y a lectores interesados en la historia de los trenes. Su contenido también aborda infraestructuras y patrimonio ferroviario, por lo que no se limita a ofrecer destinos turísticos convencionales.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La guía explica cómo funcionan los sistemas ferroviarios europeos, qué operadores prestan servicio y qué tipos de trenes conectan ciudades y regiones. También aborda estaciones, túneles, viaductos, puentes y pasos de montaña desde perspectivas históricas, geográficas y de ingeniería.",
+      "texto": "Se dirige a viajeros que desean organizar desplazamientos ferroviarios por Europa y a aficionados interesados en la infraestructura del tren. Resulta menos ajustado a quienes buscan una guía turística convencional centrada en restaurantes, alojamientos o actividades dentro de una única ciudad.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
@@ -22,33 +12,39 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 192 páginas en un volumen físico fácil de transportar durante los desplazamientos. Kindle permite consultar la guía desde el móvil u otro dispositivo electrónico, sin añadir un libro al equipaje; ambos formatos ofrecen acceso a esta obra en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Es una guía de viajes que combina información práctica sobre el transporte ferroviario con contenidos de historia e ingeniería. Alfonso Marco explica las redes nacionales, sus operadores y las distintas modalidades de tren. También identifica elementos del patrimonio ferroviario, desde estaciones y puentes hasta infraestructuras de montaña con interés turístico.",
       "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de Anaya Touring contiene 192 páginas y permite consultar físicamente la información sobre redes y servicios ferroviarios durante la preparación de un itinerario. Kindle facilita llevar la guía durante los desplazamientos y recuperar información desde un dispositivo electrónico sin añadir otro libro al equipaje.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Mirada de Islandia (AMARANTE NARRATIVA), de David Rabadà Vives, comparte el interés por un destino europeo, aunque Europa en tren se centra en los sistemas ferroviarios y la planificación de desplazamientos. Anatomía de un naufragio: Shackleton, el Endurance y la fuerza del hielo, de Jukka Tuhkuri, cambia el foco hacia una expedición vinculada al hielo y al naufragio.",
+      "texto": "Comparte con Adónde y cuándo - Senderismo (Viaje y aventura) el planteamiento de organizar escapadas alrededor de una actividad concreta. Mientras aquella guía se orienta a los desplazamientos a pie, Alfonso Marco centra su propuesta en las conexiones ferroviarias y en el patrimonio histórico y técnico asociado al tren.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412637373",
-        "isbn-9791387873141"
+        "isbn-9788408310594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d249bf41649615e",
+  "fuente_hash": "8b33cfe72939418a",
   "origen": "chatgpt-web"
 }

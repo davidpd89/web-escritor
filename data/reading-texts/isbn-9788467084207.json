@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el poder, la política y el desarrollo personal. Su organización alrededor de leyes sobre el poder responde a una búsqueda de ideas y planteamientos sobre ese asunto, no a la de una narración biográfica centrada en una sola trayectoria vital.",
+      "texto": "Se dirige a lectores interesados en comprender las estrategias de influencia, las jerarquías y los mecanismos de dominación. Su perspectiva competitiva se distancia de los libros de crecimiento personal centrados en el bienestar emocional o la cooperación.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Espasa se distingue por los cantos dorados anunciados en el título y su encuadernación en tapa dura. Reúne 536 páginas en castellano y pertenece a la colección Espasa Crecimiento personal, por lo que combina una presentación física diferenciada con el contenido de Robert Greene y Joost Elffers.",
+      "texto": "Esta edición de Editorial Espasa se distingue por los cantos dorados y la encuadernación en tapa dura. Contiene 536 páginas y presenta en castellano las 48 leyes formuladas por Robert Greene y Joost Elffers.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 536 páginas y añade los cantos dorados de esta edición, una característica relevante para quien desea conservar el volumen o regalarlo. El audiolibro permite acceder al contenido mediante escucha, sin necesidad de transportar el ejemplar físico.",
+      "texto": "La tapa dura con cantos dorados permite conservar el volumen físico de 536 páginas y consultar sus leyes por separado. El audiolibro facilita recorrer los principios y ejemplos históricos durante desplazamientos o actividades que permiten escuchar sin tener el libro delante.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los rostros ocultos del miedo: Cómo identificar, comprender y sanar las emociones que te bloquean para recuperar tu poder personal, de Gema Aguilar, comparte el interés por la capacidad de actuar sobre las propias circunstancias. Mientras este título aborda los bloqueos emocionales, Robert Greene y Joost Elffers estudian las estrategias de influencia y dominación en las relaciones humanas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798241364326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5be0b127a371350e",
+  "fuente_hash": "408473635991f763",
   "origen": "chatgpt-web"
 }

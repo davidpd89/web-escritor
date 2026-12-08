@@ -4,26 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cacahuete, el elfo pedorrete (Libros ilustrados), de Rafael Ordóñez, se dirige al público infantil que busca fantasía y poesía. Sus 48 páginas permiten abordar una lectura breve; quien prefiera una novela juvenil extensa encontrará aquí una propuesta de menor longitud.",
+      "texto": "Encaja con niños que disfrutan de los personajes revoltosos, las situaciones disparatadas y los cuentos navideños. Las rimas y los chistes visuales favorecen la lectura compartida, mientras que su planteamiento se aleja de las historias navideñas solemnes o contemplativas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Penguin Kids presenta un álbum ilustrado de 48 páginas en castellano y tapa dura. El texto rimado de Rafael Ordóñez se acompaña de imágenes a color realizadas por Ariadna Reyes, cuyos detalles incorporan situaciones cómicas que complementan la narración.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 48 páginas de Cacahuete, el elfo pedorrete (Libros ilustrados) en un volumen físico, adecuado para conservarlo o regalarlo. La edición Kindle permite leer el mismo título en un dispositivo compatible sin transportar el ejemplar impreso.",
+      "texto": "La tapa dura permite compartir las 48 páginas durante la lectura familiar y observar juntos los chistes presentes en las ilustraciones. Kindle facilita llevar el cuento en un dispositivo electrónico, especialmente si dispone de una pantalla en color que permita apreciar el trabajo gráfico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids) comparte la orientación hacia el humor infantil, con una propuesta de historias breves. Cacahuete, el elfo pedorrete (Libros ilustrados) desarrolla una aventura navideña mediante versos e ilustraciones a color.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0679d1b7f372521f",
+  "fuente_hash": "3d26c75adf4bb929",
   "origen": "chatgpt-web"
 }

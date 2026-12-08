@@ -4,27 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El depravado. Edición de lujo: 1 está dirigido a lectores que buscan terror en una edición física de 340 páginas. Su clasificación lo diferencia de las historias infantiles y de las lecturas centradas en el humor o el romance.",
+      "texto": "El depravado. Edición de lujo: 1 está dirigido a lectores adultos de terror gráfico y suspense criminal. La violencia contra menores, el asesino en serie y la amenaza que reaparece durante la Navidad lo alejan de quienes buscan cómics de aventuras o historias de tono ligero.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El depravado. Edición de lujo: 1 combina terror navideño y misterio alrededor de un asesino que mantiene su inocencia desde prisión. La investigación de un joven guionista de cómics conecta unos crímenes del pasado con una nueva amenaza, mientras la historia alterna el interrogatorio y las consecuencias de aquellos sucesos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El depravado. Edición de lujo: 1 se publica en tapa dura, con 340 páginas en castellano. La encuadernación rígida ofrece mayor protección exterior para conservar el volumen, mientras que su denominación de edición de lujo procede del propio título.",
+      "texto": "La tapa dura presenta las 340 páginas de El depravado. Edición de lujo: 1 en un volumen físico de gran extensión para el formato de cómic. Esta edición de Norma Editorial reúne la obra en castellano y permite conservarla en papel para futuras consultas o relecturas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cadáveres exquisitos 03: 3, de James Tynion Iv, Che Grayson, Adam Gorham, Michael Walsh y Jordie Bellaire, comparte con El depravado. Edición de lujo: 1 la participación de James Tynion Iv. La obra de El depravado se centra en el terror criminal y una amenaza vinculada a la Navidad, con una trama construida alrededor de un asesino y su pasado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467982923"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d12654b049e3f784",
+  "fuente_hash": "07f47ffe3288ffb7",
   "origen": "chatgpt-web"
 }

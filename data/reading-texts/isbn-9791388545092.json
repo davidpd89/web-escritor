@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan del manga deportivo, las rivalidades individuales y las competiciones eliminatorias. Encaja menos con quienes buscan una historia independiente o un relato futbolístico centrado exclusivamente en los partidos.",
+      "texto": "Encaja con lectores juveniles de manga deportivo interesados en el fútbol, la rivalidad individual y los procesos de selección competitiva. Su argumento parte de los resultados de una competición anterior, por lo que se dirige a quienes conocen la historia y no a quienes buscan una aventura independiente.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura combina competición futbolística y presión por conseguir un puesto entre los jugadores seleccionados. Las ofertas salariales y las eliminaciones introducen consecuencias profesionales que amplían el conflicto más allá del terreno de juego.",
+      "texto": "Es un manga deportivo centrado en las consecuencias de una competición y en la selección de futbolistas. La clasificación salarial y las eliminaciones trasladan el conflicto desde el resultado de los partidos hasta la continuidad profesional de los jugadores ante una nueva competición internacional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 192 páginas en tapa blanda permiten continuar la colección en formato físico sin recurrir a una encuadernación rígida. Este formato facilita tanto la lectura de las viñetas como el almacenamiento de sucesivos volúmenes.",
+      "texto": "La edición en tapa blanda contiene 192 páginas de manga en castellano. El formato físico permite incorporar este volumen a una colección y conservarlo junto a las entregas anteriores.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blue Lock nº 33 (Manga Shonen) pertenece a la misma serie y comparte autoría con este volumen. La diferencia está en el momento de la competición: esta entrega aborda el cierre de la liga y la selección de jugadores para el siguiente desafío internacional.",
+      "texto": "Blue Lock nº 33 (Manga Shonen) comparte autores y competición futbolística con este volumen, pero se centra en el encuentro decisivo contra Francia. En esta entrega, el conflicto pasa a las consecuencias de la competición, las ofertas económicas y la selección de jugadores.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -45,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b519e10978c0fef0",
+  "fuente_hash": "1b65da3b79ca3b91",
   "origen": "chatgpt-web"
 }

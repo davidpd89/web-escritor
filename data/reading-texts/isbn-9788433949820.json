@@ -4,28 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trilogia Nova, la (Compendium), de William S. Burroughs, se dirige a lectores de ciencia ficción y narrativa contemporánea. Con 592 páginas, plantea una lectura extensa dentro de estos géneros. No responde a la búsqueda de una novela breve ni de un manual práctico.",
+      "texto": "Se dirige a lectores adultos interesados en la ciencia ficción experimental, la manipulación del lenguaje y los mecanismos de control social. Los cambios de estilo dentro de una misma oración y la convivencia de realidades contradictorias pueden dificultar la lectura a quienes prefieren argumentos lineales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura fragmentaria en la que la experimentación formal tiene tanto peso como el conflicto narrativo. William S. Burroughs emplea la técnica del cut-up para introducir el azar en la escritura y cuestionar el poder del lenguaje, mientras desarrolla una confrontación por el dominio del planeta.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Anagrama reúne en un único volumen de 592 páginas las tres novelas de la trilogía. La edición incorpora el trabajo de restauración textual de Oliver Harris, una introducción firmada por James Grauerholz y la versión castellana de Rodrigo Olavarría. Se presenta en tapa blanda.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trilogia Nova, la (Compendium) se ofrece en tapa blanda, en una edición de Editorial Anagrama. Sus 592 páginas forman un volumen extenso para leer y conservar en papel. El formato permite tener reunida esta edición en castellano sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne las tres novelas en un volumen de 592 páginas que permite consultar pasajes anteriores y establecer conexiones entre textos. Su encuadernación flexible facilita alternar la lectura con anotaciones y consultas de fragmentos concretos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1984 (edición especial limitada con cantos tintados), de George Orwell, el interés por los mecanismos de dominación colectiva. Mientras aquella novela presenta una sociedad vigilada por la Policía del Pensamiento, William S. Burroughs convierte la alteración del propio lenguaje narrativo en parte de su cuestionamiento del poder.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94f708f934f02be1",
+  "fuente_hash": "ae83689a06fea69e",
   "origen": "chatgpt-web"
 }

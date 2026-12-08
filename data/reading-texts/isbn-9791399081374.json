@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La madre de la novia se orienta a lectores de narrativa contemporánea con interés por obras relacionadas también con la novela histórica y los clásicos. Su clasificación literaria la aleja de quienes buscan manuales prácticos o libros de divulgación, y sus 152 páginas ofrecen una extensión relativamente breve.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La madre de la novia está disponible en tapa dura y Kindle. La edición física de Lava reúne 152 páginas en una encuadernación rígida, apropiada para conservar el ejemplar o regalarlo; Kindle permite leerlo en un dispositivo compatible sin ocupar espacio en la estantería.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La madre de la novia puede compararse con Arde Talía: Una pieza teatral sobre el infierno de la creación artística por la participación de Alba Quintas Garciandia en ambas obras. La diferencia principal está en la propuesta editorial: La madre de la novia figura como narrativa contemporánea e histórica, mientras que Arde Talía se presenta expresamente como una pieza teatral sobre la creación artística.",
+      "texto": "Encaja con lectores adultos interesados en las relecturas de clásicos, los conflictos familiares y las historias centradas en las voces femeninas. Su relación con Bodas de sangre permite acercarse a una tragedia conocida desde otro personaje, mientras que la violencia heredada y el silenciamiento de las mujeres alejan la propuesta de quien busca una narración ligera o una historia romántica convencional.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La madre de la novia recupera el universo de Bodas de sangre desde una perspectiva narrativa contemporánea. Alba Quintas Garciandia da voz a la madre de la novia, un personaje ausente en la tragedia original, y sitúa en primer plano la memoria familiar, la violencia entre generaciones y la posición de las mujeres en una sociedad dominada por los hombres. La obra dialoga con un clásico sin limitarse a reproducir su perspectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura reúne sus 152 páginas en una edición física compacta, apropiada para conservar o regalar. Kindle permite leer la misma obra en dispositivos electrónicos y llevarla en el móvil o el lector digital sin transportar el volumen.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arde Talía: Una pieza teatral sobre el infierno de la creación artística comparte con La madre de la novia la autoría de Alba Quintas Garciandia. La diferencia está en la propuesta: esta novela recupera la voz de un personaje de Bodas de sangre y aborda la violencia heredada, mientras que Arde Talía se presenta como una pieza teatral centrada en la creación artística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e35f976c0f822a0",
+  "fuente_hash": "a720c6acf43af535",
   "origen": "chatgpt-web"
 }

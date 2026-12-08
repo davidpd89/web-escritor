@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan recursos psicológicos para gestionar dificultades cotidianas, desde la procrastinación hasta las rupturas sentimentales. Su orientación práctica encaja menos con quienes buscan un tratado académico de psicología.",
+      "texto": "Se dirige a lectores adultos que buscan recursos psicológicos para afrontar dificultades cotidianas, desde la procrastinación hasta el miedo al fracaso. Su orientación hacia el autoconocimiento y la aplicación práctica encaja menos con quienes buscan un tratado académico de psicología.",
       "evidencias": [
         "sinopsis_editorial",
         "categorias"
@@ -12,28 +12,30 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada pertenece a la colección de bolsillo de Penguin Bolsillo y tiene 224 páginas. Se publica en castellano y tapa blanda, con fecha de lanzamiento del 14 de enero de 2027.",
+      "texto": "Penguin Bolsillo publica esta edición limitada en castellano, con 224 páginas y encuadernación flexible. Su presentación de bolsillo permite transportar el libro y consultar las herramientas psicológicas en distintos momentos del día.",
       "evidencias": [
         "titulo",
+        "editorial",
         "edicion",
-        "numero_paginas",
         "idioma",
+        "numero_paginas",
         "formato_edicion",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 224 páginas permite transportar el libro y consultar sus herramientas psicológicas en distintos momentos del día. El soporte físico facilita marcar los apartados sobre autoestima, límites personales o gestión de la incertidumbre.",
+      "texto": "La tapa blanda de bolsillo permite consultar sus 224 páginas tanto en casa como durante los desplazamientos. El carácter práctico del contenido facilita alternar la lectura con anotaciones personales sobre autoestima, comunicación y gestión emocional.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y orientación psicológica práctica con Tiempo para vivir: 100 herramientas psicológicas para optimizar tu tiempo de ocio, trabajo y descanso (GROU). Mientras este último se centra en la gestión del tiempo, la presente obra aborda dificultades emocionales más variadas, entre ellas el miedo al fracaso y la autoestima.",
+      "texto": "Comparte autoría y orientación psicológica práctica con Tiempo para vivir: 100 herramientas psicológicas para optimizar tu tiempo de ocio, trabajo y descanso (GROU), de Ana Pérez (nacídramática). Mientras aquel se concentra en la organización del tiempo, este volumen amplía el foco hacia la autoestima, los límites personales y el afrontamiento del fracaso.",
       "evidencias": [
         "autores",
         "afines_catalogo",
@@ -46,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc4717ceb5abdbd0",
+  "fuente_hash": "8c2cfe9ade9f4b6b",
   "origen": "chatgpt-web"
 }

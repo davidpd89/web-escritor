@@ -1,28 +1,47 @@
 {
   "id": "isbn-9780241829011",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a quienes buscan estudiar los mitos grecorromanos desde su representación artística, con interés por la historia y las creencias religiosas. Su enfoque de enciclopedia visual se distancia de una novela protagonizada por personajes mitológicos o de una narración de aventuras.",
+      "texto": "Encaja con lectores interesados en la mitología clásica y en aprender a interpretar escenas pictóricas. Resulta menos afín a quienes buscan una novela mitológica o una recopilación de relatos antiguos sin comentarios artísticos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura divulgativa y visual que relaciona los relatos mitológicos con su representación artística. Combina explicaciones de cuadros, referencias literarias, apartados sobre figuras mitológicas y resúmenes de epopeyas clásicas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mitologías: Los mitos grecorromanos a través del arte (Enciclopedia visual) se publica en tapa dura y tiene 360 páginas en castellano. La encuadernación permite conservarlo como volumen de consulta sobre mitología y arte, además de ofrecer una presentación física para regalar.",
+      "texto": "La tapa dura reúne 360 páginas de contenido ilustrado y explicaciones artísticas. Su cubierta rígida facilita la conservación de un volumen destinado tanto a la lectura continuada como a la consulta recurrente de imágenes y temas mitológicos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas comparte el interés por las manifestaciones artísticas vinculadas a las tradiciones religiosas. La diferencia reside en el ámbito cultural: las celebraciones cristianas frente a la representación pictórica de la mitología grecorromana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788484654650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "824a72c23d6580bd",
+  "fuente_hash": "cbf212d48012f13d",
   "origen": "chatgpt-web"
 }

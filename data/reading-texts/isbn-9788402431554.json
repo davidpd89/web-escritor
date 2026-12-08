@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida según Ibáñez (Bruguera Clásica) se dirige a lectores de cómic interesados en la obra de Francisco Ibáñez. Su edición de 168 páginas se sitúa en la lectura gráfica y el entretenimiento, por lo que no responde a quien busca una novela exclusivamente en prosa.",
+      "texto": "Encaja con lectores aficionados al humor gráfico de Francisco Ibáñez y a las situaciones absurdas de la vida cotidiana. Su estructura de recopilación responde menos a quienes buscan una aventura completa protagonizada por los personajes del autor.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura fragmentaria de humor gráfico, organizada alrededor de asuntos cotidianos como el trabajo, la amistad o las relaciones familiares. Combina viñetas de Mortadelo y Filemón con material de otras historietas, entre ellas Rompetechos y El botones Sacarino, lo que permite alternar personajes y situaciones cómicas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida según Ibáñez (Bruguera Clásica) cuenta con una edición en tapa dura de 168 páginas publicada por Bruguera, apropiada para conservar el volumen físico. La versión Kindle permite leerlo en formato digital y prescindir del espacio que ocupa el ejemplar impreso.",
+      "texto": "La tapa dura reúne 168 páginas y resulta práctica para conservar la recopilación, regalarla o consultar sus viñetas de forma ocasional. Kindle permite llevar el volumen en un dispositivo electrónico, aunque una pantalla amplia facilita la lectura de los detalles gráficos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vida según Ibáñez (Bruguera Clásica) y Mortadeluxe comparten autor, Francisco Ibáñez, y pertenecen al ámbito del cómic. Mortadeluxe presenta a Mortadelo y Filemón en un contexto festivo y navideño, mientras que La vida según Ibáñez (Bruguera Clásica) propone desde su título una perspectiva más amplia sobre la vida. También puede compararse con 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), otra obra del mismo autor vinculada a la colección Bruguera Clásica.",
+      "texto": "Mortadeluxe comparte autor y personajes, pero incorpora situaciones relacionadas con las celebraciones navideñas. La vida según Ibáñez (Bruguera Clásica) amplía el repertorio de personajes y distribuye el material humorístico según distintos aspectos de la vida cotidiana.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788402432063",
-        "isbn-9788402431790"
+        "isbn-9788402432063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "393fd5b4bbd226df",
+  "fuente_hash": "856ba00570e105c6",
   "origen": "chatgpt-web"
 }

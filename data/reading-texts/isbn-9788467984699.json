@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bungou stray dogs 12 (Nuevo pvp) encaja con lectores de cómic y novela gráfica que buscan obras firmadas por Kafka Asagiri y Sango Harukawa. El título lo identifica como el n.º 12, de modo que no es la elección correspondiente a quien busca un volumen identificado como el primero.",
+      "texto": "Está dirigido a lectores juveniles que disfrutan de las investigaciones sobrenaturales, los enfrentamientos entre organizaciones y las amenazas con límite temporal. Se distancia de quienes prefieren misterios cotidianos sin combates ni peligro de muerte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de suspense fantástico construida alrededor de una cuenta atrás. El plazo de 48 horas impuesto por un virus enfrenta a dos organizaciones cuyos integrantes deben defender la supervivencia de sus dirigentes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bungou stray dogs 12 (Nuevo pvp) cuenta con una edición en tapa blanda de 200 páginas. Norma Editorial la publica en castellano, en un volumen físico que puede leerse y conservarse junto a los demás ejemplares de la colección.",
+      "texto": "Norma Editorial presenta este volumen de 200 páginas en tapa blanda y en castellano. El formato físico permite seguir las secuencias gráficas sobre papel y mantener el ejemplar junto al resto de la colección.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bungou stray dogs 10 (Nuevo pvp) y Bungou stray dogs 12 (Nuevo pvp) comparten la firma de Kafka Asagiri y Sango Harukawa, aunque sus títulos los identifican como los números 10 y 12. Bungou stray dogs 11 (Nuevo pvp) ofrece otra referencia de los mismos autores, identificada como el n.º 11.",
+      "texto": "Bungou stray dogs 11 (Nuevo pvp) comparte con este volumen la investigación de un encargo recibido por Kyôka. Bungou stray dogs 12 (Nuevo pvp) incorpora además un conflicto entre organizaciones condicionado por un virus y un plazo de supervivencia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467984675",
         "isbn-9788467984682"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aeafe8ee074d4bdd",
+  "fuente_hash": "ff5de22a37e4ebc1",
   "origen": "chatgpt-web"
 }

@@ -1,31 +1,53 @@
 {
   "id": "isbn-9788467985665",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "200 de psa se orienta a lectores de cómic y novela gráfica que prefieren una obra de extensión relativamente breve. Sus 124 páginas, firmadas por Javier Marquina y Vicente Benavent, lo diferencian de una novela extensa en prosa, tanto por su clasificación editorial como por su presentación.",
+      "texto": "200 de psa encaja con lectores interesados en testimonios autobiográficos sobre la enfermedad y las relaciones familiares. Aborda el deterioro de un padre y las emociones que atraviesan quienes conviven con esa situación, por lo que se dirige a un público adulto más interesado en experiencias personales que en ficción de entretenimiento.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "200 de psa aborda el impacto familiar de un cáncer de próstata y las emociones que acompañan a una enfermedad prolongada. Javier Marquina y Vicente Benavent plantean el relato desde la experiencia personal, con atención a la culpa, la rabia, la frustración y las palabras que quedan sin expresar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "200 de psa se presenta en tapa dura, con 124 páginas y edición de Norma Editorial. La encuadernación rígida facilita conservar el ejemplar como volumen físico, y su extensión permite valorar cuánto espacio ocupará frente a publicaciones gráficas más largas.",
+      "texto": "La tapa dura reúne sus 124 páginas en un volumen físico de Norma Editorial. Es el formato disponible para quienes prefieren conservar el libro en papel y consultar sus páginas ilustradas sin depender de una pantalla.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama, de JESS, David Güell, comparte con 200 de psa el acercamiento al cáncer desde una perspectiva personal. La diferencia está en la enfermedad que centra cada título: uno aborda el cáncer de próstata y el otro sitúa el cáncer de mama en el propio título y lo presenta como un manual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467986006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "884eb7c8112919f7",
+  "fuente_hash": "511e89bcf8c925ef",
   "origen": "chatgpt-web"
 }

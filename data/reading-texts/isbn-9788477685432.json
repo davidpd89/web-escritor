@@ -1,29 +1,49 @@
 {
   "id": "isbn-9788477685432",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zeniza (Creativa) se dirige a lectores interesados en la poesía y en textos relacionados con el desarrollo personal. Por su clasificación poética y sus 112 páginas, encaja menos con quien busca un manual técnico extenso o una novela de trama continuada.",
+      "texto": "Encaja con lectores de poesía interesados en la libertad, la ansiedad y las consecuencias del progreso tecnológico sobre las personas. Su planteamiento como manifiesto poético se distancia de las lecturas orientadas al entretenimiento narrativo o al aprendizaje mediante ejercicios prácticos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Adopta la forma de un manifiesto poético que cuestiona las prioridades de la sociedad contemporánea. Ecequiel Barricart utiliza la expresión literaria para reflexionar sobre la pérdida de autonomía personal y reivindicar la dimensión humana frente a las presiones económicas y tecnológicas.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Zeniza (Creativa) está disponible en tapa blanda y Kindle, con una edición impresa de 112 páginas. El papel permite conservar el volumen y volver a sus textos, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro físico.",
+      "texto": "La edición en tapa blanda reúne 112 páginas y permite marcar fragmentos para volver a ellos durante la relectura. Kindle ofrece una alternativa digital para consultar los textos en distintos momentos y guardar anotaciones sin escribir sobre el ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la lectura poética puede compararse con 100 poemas para matar el tiempo, de Manuel Vivanco. Frente a la colección de poemas anunciada por ese título, Ecequiel Barricart plantea su obra como un manifiesto de resistencia ante los problemas de la sociedad actual.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7c734a3d4b67c2c",
+  "fuente_hash": "b8d9368cfba29ad0",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791370520243",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cadenas invisibles Núm. 02: 2 se orienta a lectores interesados en el cómic, la novela gráfica y las publicaciones juveniles. La clasificación también incluye ensayo, por lo que quien busque exclusivamente narrativa contemporánea en prosa deberá tener en cuenta esa combinación de géneros.",
+      "texto": "Está orientado a lectores de narrativa gráfica interesados en la identidad personal, las relaciones afectivas y la independencia femenina. Encaja menos con quienes buscan aventuras de acción constante, porque el conflicto nace de decisiones sentimentales, laborales y familiares.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cadenas invisibles Núm. 02: 2 se presenta en tapa blanda y reúne 318 páginas. Esta edición de Devir permite consultar y recorrer físicamente sus páginas, una característica práctica para lectores que prefieren el papel al dispositivo electrónico.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un drama cotidiano centrado en la recuperación de la autonomía personal. Las experiencias de Keito y Aya permiten abordar distintas formas de afrontar una ruptura sentimental y reorganizar las responsabilidades de la vida adulta.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 318 páginas se presentan en tapa blanda. Este formato facilita una lectura repartida en varias sesiones y ofrece una cubierta flexible para manejar el volumen durante los desplazamientos.",
+      "evidencias": [
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1 el interés por los vínculos familiares y las circunstancias personales. La diferencia está en la etapa vital abordada: la adopción de un menor frente a la búsqueda de independencia de mujeres adultas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467983074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4648dc9b6275baa1",
+  "fuente_hash": "117395d1189d5dc5",
   "origen": "chatgpt-web"
 }

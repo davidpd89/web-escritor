@@ -4,42 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en la obra de Federico García Lorca y en ediciones literarias con una dimensión visual. Por su condición de poemario ilustrado, se distancia de las novelas de argumento continuo y de los libros concebidos principalmente como manuales de arte.",
+      "texto": "Encaja con lectores de poesía que disfrutan interpretando símbolos y explorando cuestiones sociales a través del lenguaje literario. Se aleja de quienes buscan una narración lineal o una lectura centrada exclusivamente en la contemplación estética de las ilustraciones.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética donde la angustia individual convive con el cuestionamiento del progreso industrial. Las ilustraciones de Ricardo Cavolo establecen un diálogo visual con los poemas de Federico García Lorca mediante el color y la representación simbólica.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de Poeta en Nueva York se distingue por sus cantos tintados y su pertenencia a la colección Literatura ilustrada. Lunwerg Editores la publica en tapa dura, con 256 páginas en castellano y la participación de Federico García Lorca y Ricardo Cavolo.",
+      "texto": "Lunwerg Editores presenta una edición especial de 256 páginas en tapa dura y con los cantos tintados. La intervención gráfica de Ricardo Cavolo aporta una interpretación visual propia del poemario, además de distinguir físicamente el volumen.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "formato_edicion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 256 páginas. Su presentación con cantos tintados y carácter ilustrado da importancia al objeto físico, tanto para conservarlo en una biblioteca como para regalarlo a lectores de poesía.",
+      "texto": "La tapa dura favorece la conservación del volumen como objeto ilustrado y su consulta en sucesivas lecturas. Sus 256 páginas y los cantos tintados también permiten plantearlo como regalo para lectores interesados tanto en poesía como en ilustración.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romancero gitano (edición especial con cantos tintados) (Literatura ilustrada) comparte la autoría de Federico García Lorca y Ricardo Cavolo, además del tratamiento editorial ilustrado. La diferencia para el lector está en la obra poética elegida: aquí se presenta Poeta en Nueva York, mientras que el otro volumen recoge Romancero gitano.",
+      "texto": "Comparte autoría literaria y gráfica con Romancero gitano (edición especial con cantos tintados) (Literatura ilustrada). Ambos volúmenes combinan poesía e ilustración contemporánea, mientras que el presente poemario dirige su atención hacia el desasosiego personal y las contradicciones del progreso industrial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388220265"
@@ -48,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de9132671c25d7bb",
+  "fuente_hash": "3f8af7fcf65f9eb4",
   "origen": "chatgpt-web"
 }
