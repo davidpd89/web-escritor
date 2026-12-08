@@ -179,10 +179,22 @@ def surname_occurrence(text: str, m: re.Match) -> bool:
 
     Los nombres de autor se publican como vienen: señalarlos no los corrige. Origen (29 y 30/11): isbn-9781021184856
     costó a dos cargas una vuelta de montaje de ~80 min y ambas se cancelaron por tiempo. Va aquí y no en
-    `technical_occurrence` a propósito: la reparación de títulos («Diccionario Español Aleman») sigue actuando."""
-    return (m.group().lower() in SURNAMES and m.group()[0].isupper() and not m.group().isupper()
-            and re.match(r"\s*(?:$|[,;·&—]|y\s)", text[m.end():]) is not None
+    `technical_occurrence` a propósito: la reparación de títulos («Diccionario Español Aleman») sigue actuando.
+
+    También un nombre de pila en mayúscula a mitad de frase, tras una palabra en minúscula: «su esposa Frances en
+    Richmond» (biografía de Poe, #1980, 08/12). En español el gentilicio nunca va en mayúscula a mitad de frase."""
+    if not (m.group().lower() in SURNAMES and m.group()[0].isupper() and not m.group().isupper()):
+        return False
+    before = MID_SENTENCE_BEFORE.search(text[:m.start()])
+    if before and before.group(1).lower() not in FUNCTION_WORDS:
+        return True  # «esposa Frances»; «Curso de Aleman» o «Aprende en Frances» siguen siendo idiomas
+    return (re.match(r"\s*(?:$|[,;·&—]|y\s)", text[m.end():]) is not None
             and NAME_BEFORE.search(text[:m.start()]) is not None)
+
+
+MID_SENTENCE_BEFORE = re.compile(r"\b([a-zß-öø-ÿ][\w'’-]*)\s+$")
+FUNCTION_WORDS = {"a", "al", "de", "del", "en", "para", "por", "sobre", "con", "sin", "desde", "hacia", "y", "e", "o",
+                  "u", "el", "la", "los", "las", "un", "una", "lo", "su", "sus", "que", "es", "como", "entre"}
 
 
 def technical_occurrence(text: str, m: re.Match) -> bool:
