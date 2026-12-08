@@ -221,7 +221,7 @@ const readingOffers = (() => {
     for (const k of FACETS) for (const x of v[k]) hash.append(k, x);
     return hash;
   }
-  const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : f.value])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
+  const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : f.value.trim()])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
   const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
   // Caché por versión de mercado (renderMarket la invalida): recalcular en cada clic disparaba el INP.
   let memo = new Map();
@@ -458,7 +458,7 @@ const readingOffers = (() => {
   function activeFilters(v) {
     const out = [];
     for (const f of fields) {
-      const k = f.dataset.filter, value = f.value;
+      const k = f.dataset.filter, value = f.value.trim();
       if (!value || f.disabled || k === 'orden') continue;
       // El formato del precio solo acota junto a un mínimo o un máximo: solo, no filtra nada.
       if (k === 'precio_formato' && !v.precio_min && !v.precio_max) continue;
