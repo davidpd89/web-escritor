@@ -68,7 +68,9 @@ def nuevo(nombre: str, rama: str, desde: str) -> Path:
     return path
 
 
-RESTOS = Path(__file__).with_name('restos.txt')
+# Junto a los worktrees del repo principal, no junto al script: si el script corre desde un worktree que
+# esta misma limpieza borra, su carpeta scripts/ desaparece antes de anotar los restos (08/12).
+RESTOS = BASE / 'restos.txt'
 INACTIVO_HORAS = float(os.environ.get('WORKTREE_INACTIVO_HORAS', 12))
 
 
@@ -189,6 +191,7 @@ def limpiar_restos(nuevos: list[Path], borrar: bool, procesos: str | None) -> No
         if not rmtree(path):
             quedan.append(path)
     if quedan:
+        RESTOS.parent.mkdir(parents=True, exist_ok=True)
         RESTOS.write_text('\n'.join(map(str, quedan)) + '\n', encoding='utf-8')
         print(f'{len(quedan)} resto(s) pendiente(s) en {RESTOS.name}')
     elif RESTOS.is_file():
