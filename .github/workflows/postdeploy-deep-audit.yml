@@ -112,7 +112,6 @@ on:
   workflow_dispatch:
 
 permissions:
-  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read
 
 concurrency:
@@ -133,6 +132,9 @@ env:
 
 jobs:
   static-regression:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     if: github.event_name == 'pull_request' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
@@ -268,6 +270,9 @@ jobs:
           retention-days: 14
 
   production-focus-contract:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     # Este contrato se corre tambien en la propia PR, y contra un servidor local
     # de la rama, no contra produccion: a diferencia del resto de este workflow
     # comprueba comportamiento que la PR acaba de cambiar, y produccion todavia
@@ -347,6 +352,9 @@ jobs:
         run: node qa/production-focus-restoration.mjs
 
   production-parity:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     if: >-
       github.event_name == 'schedule' ||
       github.event_name == 'workflow_dispatch' ||

@@ -11,7 +11,6 @@ concurrency:
 
 # R5-8: el token por defecto del repo es de escritura; en pull_request basta con leer.
 permissions:
-  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read
 
 jobs:
@@ -40,6 +39,9 @@ jobs:
         run: echo "La PR no cambia nada que lean los chequeos de ${{ matrix.grupo }} (plan de CI, suite indices)."
 
   grupo:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     name: content-indexes (${{ matrix.grupo }})
     needs: plan
     if: ${{ !cancelled() }}

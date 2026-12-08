@@ -23,7 +23,6 @@ on:
     - cron: '17 3 * * *'
 
 permissions:
-  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read
 
 concurrency:
@@ -69,6 +68,9 @@ jobs:
         run: python3 scripts/ci_reflow_rotation.py
 
   reflow-shard:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     name: reflow shard ${{ matrix.shard }}/${{ needs.plan.outputs.total || 8 }}
     needs: [plan, rotation]
     # Saltado a nivel de job (sin runner) si el plan dice que no aplica; plan caído = auditoría completa.

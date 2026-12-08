@@ -20,7 +20,6 @@ on:
   workflow_dispatch:
 
 permissions:
-  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read
 
 concurrency:
@@ -36,6 +35,9 @@ jobs:
       suite: pa11y
 
   pa11y-shard:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     name: pa11y shard ${{ matrix.shard }}/${{ needs.plan.outputs.total || 4 }}
     needs: plan
     # Saltado a nivel de job (sin runner) si el plan dice que no aplica; plan caído = auditoría completa.

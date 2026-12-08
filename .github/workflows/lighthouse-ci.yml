@@ -40,7 +40,6 @@ on:
   workflow_dispatch:
 
 permissions:
-  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read
 
 concurrency:
@@ -57,6 +56,9 @@ jobs:
       suite: lighthouse
 
   lighthouse:
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     needs: plan
     if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}
     runs-on: ubuntu-24.04

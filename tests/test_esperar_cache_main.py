@@ -127,9 +127,15 @@ class Accion(unittest.TestCase):
             wf = yaml.safe_load(texto)
             if 'push' not in (wf.get(True) or {}):
                 continue
-            with self.subTest(ruta.name):
-                # write incluye read (atlas-directory-sync despacha workflows).
-                self.assertIn((wf.get('permissions') or {}).get('actions'), ('read', 'write'))
+            # Permiso efectivo de cada job que materializa: el suyo si declara permissions, si no el del workflow.
+            # Con varios jobs va en el job (Sonar S8264: mínimo privilegio por job).
+            for nombre, job in (wf.get('jobs') or {}).items():
+                if not any(u in yaml.safe_dump(job) for u in ('actions/materializar', 'construir-como-despliegue')):
+                    continue
+                efectivo = job['permissions'] if 'permissions' in job else wf.get('permissions')
+                with self.subTest(f'{ruta.name}:{nombre}'):
+                    # write incluye read (atlas-directory-sync despacha workflows).
+                    self.assertIn((efectivo or {}).get('actions'), ('read', 'write'))
 
 
 if __name__ == '__main__':
