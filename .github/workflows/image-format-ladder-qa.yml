@@ -34,6 +34,11 @@ concurrency:
 jobs:
   ladder-qa:
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-3' || format('qa-{0}-ladder-qa', github.run_id) }}
+      queue: max
     timeout-minutes: 15
     steps:
       - name: Checkout
@@ -58,6 +63,10 @@ jobs:
 
       - name: Check every eligible source has a fresh AVIF derivative
         run: python scripts/build-image-format-ladder.py --check
+
+      # arbol_publicado.listar materializa sin caché (~8 min) si falta lo generado: antes, la acción (con caché).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
 
       - name: Check the format ladder HTML contract
         run: python scripts/check-image-format-ladder.py --check

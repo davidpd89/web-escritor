@@ -43,6 +43,11 @@ jobs:
             /*
             !/assets/no usadas/
 
+      # Seguridad lista el árbol publicado (arbol_publicado.listar): sin la acción lo construiría sin caché (~8 min).
+      - name: Materializar generados
+        if: github.event.schedule == '47 5 * * 0' || inputs.rol == 'seguridad'
+        uses: ./.github/actions/materializar
+
       - id: rol
         env:
           ROL: ${{ github.event.schedule == '47 5 * * 0' && 'seguridad' || inputs.rol }}

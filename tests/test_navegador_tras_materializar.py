@@ -113,3 +113,37 @@ def test_arbol_publicado_no_materializa_antes_que_la_accion():
                         fallos.append(f'{f.name}:{nombre}: «{p.get("name", "")}» ({m.group(1)}) lista el árbol '
                                       'publicado antes de actions/materializar')
     assert not fallos, '\n'.join(fallos)
+
+
+# Listan el árbol solo donde materializar sin caché no frena a nadie (ni PR ni push a main).
+SIN_ACCION = {
+    'small-ui-audit.yml:audit': 'en la PR audita solo lo cambiado (--base, sin listar); el semanal materializa a propósito',
+}
+
+
+def test_quien_lista_el_arbol_publicado_lleva_la_accion():
+    """La otra mitad de la clase (#1962, 08/12): editorial-facts listaba el árbol sin actions/materializar.
+
+    arbol_publicado.listar lo construía entero sin caché (~8 min) y el job de 10 min caía por tiempo: 13 de sus 15
+    últimos runs, cancelados. Igual en broken-links, image-format-ladder y third-party-integrations. Todo job que
+    ejecute un script que use arbol_publicado lleva la acción (con caché) en el job, o una excepción con motivo.
+    """
+    fallos, usados = set(), set()
+    for f in sorted((ROOT / '.github/workflows').glob('*.yml')):
+        wf = yaml.safe_load(f.read_text(encoding='utf-8')) or {}
+        for nombre, job in (wf.get('jobs') or {}).items():
+            pasos = job.get('steps') or []
+            if any(u in str(p.get('uses', '')) for p in pasos for u in ('actions/materializar', 'construir-como-despliegue')):
+                continue
+            clave = f'{f.name}:{nombre}'
+            for p in pasos:
+                for m in PY_SCRIPT.finditer(str(p.get('run', ''))):
+                    if not _usa_arbol_publicado(ROOT / m.group(1)):
+                        continue
+                    if clave in SIN_ACCION:
+                        usados.add(clave)
+                    else:
+                        fallos.add(f'{clave}: «{p.get("name", "")}» ({m.group(1)}) lista el árbol publicado sin '
+                                   './.github/actions/materializar en el job')
+    assert not fallos, '\n'.join(sorted(fallos))
+    assert set(SIN_ACCION) == usados, f'excepciones muertas: {set(SIN_ACCION) - usados}'
