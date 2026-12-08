@@ -14,6 +14,7 @@ import argparse
 import json
 import re
 import subprocess
+import sys
 import time
 import unicodedata
 import urllib.parse
@@ -22,6 +23,9 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
+
 AUTHORS = ROOT / 'data' / 'reading-authors.json'
 CATALOGUE = ROOT / 'data' / 'reading-catalogue.json'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36'
@@ -83,7 +87,7 @@ def main() -> None:
     parser.add_argument('--pausa', type=float, default=1.5)
     args = parser.parse_args()
     data = json.loads(AUTHORS.read_text(encoding='utf-8'))
-    books = json.loads(CATALOGUE.read_text(encoding='utf-8'))
+    books = catalogue_store.load(CATALOGUE)
     books = books['libros'] if isinstance(books, dict) else books
     by_author: dict[str, list[str]] = {}
     for b in books:

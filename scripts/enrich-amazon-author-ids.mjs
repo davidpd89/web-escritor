@@ -7,6 +7,7 @@ import path from 'node:path';
 import os from 'node:os';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import { readCatalogue } from '../qa/lib/reading-catalogue.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(process.env.NODE_MODULES_FROM || path.join(root, 'package.json'));
@@ -18,8 +19,8 @@ const pause = Number(arg('pausa', 1500));
 
 const authorsPath = path.join(root, 'data/reading-authors.json');
 const data = JSON.parse(fs.readFileSync(authorsPath, 'utf8'));
-let books = JSON.parse(fs.readFileSync(path.join(root, 'data/reading-catalogue.json'), 'utf8'));
-books = books.libros || books;
+const catalogue = readCatalogue(root);
+const books = catalogue.libros || catalogue;
 const norm = (s) => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const isbn10 = (i) => {
   if (!/^978\d{10}$/.test(i || '')) return null;
