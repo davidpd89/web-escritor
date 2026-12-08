@@ -143,6 +143,12 @@ for name in EXCLUDED:
         falla(f"{name}: sin pull_request")
         continue
     block = m.group(1)
+    propias = re.findall(r"^      - '([^'!][^']*)'", block, re.M)
+    if "paths:" in block and not re.search(r"^      - '!", block, re.M) and "*" not in "".join(propias):
+        # Solo sus propios ficheros (ADR 0003): un PR de contenido no puede dispararlo.
+        if any(g.match(p) for p in propias for g in GLOBS):
+            falla(f"{name}: dispara con contenido generado")
+        continue
     if "paths-ignore:" in block:
         lista = re.findall(r"^      - '([^'!][^']*)'", block, re.M)
     else:
