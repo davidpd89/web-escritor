@@ -255,6 +255,27 @@ class ReadingTextsTest(unittest.TestCase):
             self.assertEqual(waits[-1], expected)
         self.assertEqual(state, {})
 
+    def test_failed_batch_logs_the_error_message_not_only_its_type(self):
+        """08/12: Groq devolvía 413 (lote demasiado grande) y el log solo decía «RuntimeError»."""
+        import io
+        from contextlib import redirect_stdout
+        from types import SimpleNamespace
+        from unittest import mock
+        out = io.StringIO()
+        with mock.patch.object(texts, 'converse', side_effect=RuntimeError('groq HTTP 413: Request too large')), \
+                mock.patch.object(texts.time, 'sleep', lambda _s: None), redirect_stdout(out):
+            self.assertIsNone(texts.consult_batch([self.payload], {}, SimpleNamespace(port=0, wait_min=1)))
+        self.assertIn('HTTP 413: Request too large', out.getvalue())
+
+    def test_bad_key_or_model_stops_the_loop_instead_of_parking_batches(self):
+        """08/12: un modelo retirado de Groq daba 404 y el bucle apartaba un lote por minuto toda la noche."""
+        from types import SimpleNamespace
+        from unittest import mock
+        ErrorConfiguracion = type('ErrorConfiguracion', (RuntimeError,), {})
+        with mock.patch.object(texts, 'converse', side_effect=ErrorConfiguracion('groq HTTP 404: model_not_found')), \
+                mock.patch.object(texts.time, 'sleep', lambda _s: None), self.assertRaises(ErrorConfiguracion):
+            texts.consult_batch([self.payload], {}, SimpleNamespace(port=0, wait_min=1))
+
     def test_login_required_waits_without_parking_the_batch(self):
         """03/12: sin sesión de ChatGPT se apartaron todos los lotes de la noche; ahora se espera y no se aparta."""
         from types import SimpleNamespace

@@ -34,6 +34,11 @@ class SinCupo(RuntimeError):
         self.segundos = segundos
 
 
+class ErrorConfiguracion(RuntimeError):
+    """Clave inválida, sin permiso o modelo inexistente (401/403/404): ningún lote saldrá; el bucle debe parar.
+    08/12: «llama-3.3-70b-versatile» ya no existía en Groq y el bucle reintentaba y apartaba lotes cada minuto."""
+
+
 def checkout_principal(raiz=ROOT):
     """Carpeta del checkout principal, también desde un worktree fuera de .worktrees/ (C:/GIT/wt-textos-bucle).
 
@@ -82,6 +87,8 @@ def completar(proveedor, mensajes, modelo=None, plazo=300):
             return cuerpo['choices'][0]['message'].get('content') or ''
         except urllib.error.HTTPError as exc:
             texto = exc.read().decode('utf-8', 'replace')
+            if exc.code in (401, 403, 404):
+                raise ErrorConfiguracion(f'{proveedor} HTTP {exc.code}: {texto[:300]}') from exc
             if exc.code not in (429, 500, 502, 503, 504):
                 raise RuntimeError(f'{proveedor} HTTP {exc.code}: {texto[:300]}') from exc
             espera = espera_de(exc, texto)
