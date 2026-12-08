@@ -69,6 +69,7 @@ CONTENT_GLOBS = (
     'data/reading-classification-verdicts.json',
     'data/reading-pinterest-state.json',
     'data/reading-quarantine.json',
+    'data/reading-works.json',
     'data/reading-texts/*.json',
     'data/reading-author-texts/*.json',
     'data/reading-publisher-texts/*.json',
