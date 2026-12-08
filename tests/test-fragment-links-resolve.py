@@ -38,6 +38,9 @@ EXCLUDED_PREFIXES = ("lab/", "tests/", "data/", "qa/")
 HREF_RE = re.compile(r'href="([^"]+)"')
 ID_RE = re.compile(r'\bid="([^"]+)"')
 NAME_RE = re.compile(r'<a\b[^>]*\bname="([^"]+)"')
+# Estado en el hash (`#estado=todos&desde=...`, `#genero=...`): lo lee el JS del catálogo, no es un id.
+# Se comprueba que exista la página destino, no un id con ese nombre (#1990, 09/12).
+STATE_FRAGMENT_RE = re.compile(r"^[a-z][a-z0-9_-]*=")
 
 
 def load_html_files() -> list[str]:
@@ -98,7 +101,7 @@ for rel in html_files:
         if href.startswith("#"):
             same_page_checked += 1
             frag = href[1:]
-            if frag == "":
+            if frag == "" or STATE_FRAGMENT_RE.match(frag):
                 continue
             if frag not in page_ids:
                 failures.append(f"{rel}: href=\"#{frag}\" has no matching id/name on the same page")
@@ -110,7 +113,7 @@ for rel in html_files:
         ids = ids_for(parsed.path)
         if ids is None:
             failures.append(f"{rel}: href=\"{href}\" -> target page {parsed.path!r} not found locally")
-        elif parsed.fragment not in ids:
+        elif parsed.fragment not in ids and not STATE_FRAGMENT_RE.match(parsed.fragment):
             failures.append(f"{rel}: href=\"{href}\" -> #{parsed.fragment} has no matching id on {parsed.path}")
 
 print(f"tests/test-fragment-links-resolve: checked {same_page_checked} same-page + {cross_page_checked} cross-page fragment link(s) across {len(html_files)} page(s)")

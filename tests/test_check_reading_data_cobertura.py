@@ -21,6 +21,8 @@ spec.loader.exec_module(puerta)
 CODIGO = {
     # Render de 5 fichas de autor (recuento bajo el h1): prueba de plantilla, no un contrato de datos por libro.
     'test_reading_author_count.AuthorCountTest.test_recuento_bajo_el_h1_igual_que_la_lista',
+    # Página de la semana: comprueba el armado (lunes-domingo, ItemList, recuento), no un dato de un libro.
+    'test_reading_week_page.WeekPageTest.test_week_runs_monday_to_sunday_and_lists_only_exact_days',
     'test_carga_conserva_publicados.Restaurar.test_devuelve_solo_los_desaparecidos_publicados',
     'test_carga_conserva_publicados.ConservarEnLaCarga.test_la_carga_devuelve_lo_que_la_ingesta_pierde',
     'test_biseccion_carga.SondaSobreElCatalogoTest.test_cada_sonda_deja_el_catalogo_como_estaba',
