@@ -70,6 +70,11 @@ jobs:
       contents: read
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-3' || format('qa-{0}-data-and-browser', github.run_id) }}
+      queue: max
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
@@ -150,6 +155,11 @@ jobs:
     # «lighthouse» a secas es un check obligatorio del ruleset (lighthouse-ci.yml): nombre propio (r23, 02/12)
     name: lighthouse-pro-resources
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-4' || format('qa-{0}-lighthouse', github.run_id) }}
+      queue: max
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7

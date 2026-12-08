@@ -137,6 +137,11 @@ jobs:
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     if: github.event_name == 'pull_request' || github.event_name == 'push' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-1' || format('qa-{0}-static-regression', github.run_id) }}
+      queue: max
     timeout-minutes: 60
     steps:
       - name: Checkout
@@ -284,6 +289,11 @@ jobs:
       github.event_name == 'workflow_dispatch' ||
       (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-production-focus-contract', github.run_id) }}
+      queue: max
     timeout-minutes: 25
     env:
       SITE_BASE_URL: ${{ github.event_name == 'pull_request' && 'http://127.0.0.1:4173' || 'https://davidportodiaz.com' }}
@@ -360,6 +370,11 @@ jobs:
       github.event_name == 'workflow_dispatch' ||
       (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-3' || format('qa-{0}-production-parity', github.run_id) }}
+      queue: max
     # 30: el carril lento de production-fetch puede añadir minutos cuando GitHub Pages limita (429);
     # +15: reconstruir como el despliegue (~4-8 min).
     timeout-minutes: 45
