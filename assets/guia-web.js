@@ -182,6 +182,39 @@
       if (accion === 'nunca') { guardar({ todo: 'no' }); cerrarAviso(); }
     });
     document.body.append(aviso);
+    apartarDelFoco();
+  }
+
+  // WCAG 2.4.11: el aviso fijo no tapa lo que tiene el foco; se aparta fuera de la pantalla (transform, no
+  // visibility, para que siga en el orden de tabulación). Mismo patrón que analytics-consent-banner.js.
+  let apartando = false;
+  function recolocarAviso() {
+    if (!aviso) return;
+    const activo = document.activeElement;
+    const sumidero = activo && activo.tagName === 'MAIN' && activo.tabIndex === -1;
+    if (!activo || activo === document.body || aviso.contains(activo) || sumidero) {
+      aviso.style.transform = '';
+      return;
+    }
+    // offset*: posición de reposo, sin el transform aplicado.
+    const caja = { left: aviso.offsetLeft, top: aviso.offsetTop, right: aviso.offsetLeft + aviso.offsetWidth, bottom: aviso.offsetTop + aviso.offsetHeight };
+    const r = activo.getBoundingClientRect();
+    const tapa = r.width > 0 && r.height > 0 && r.right > caja.left && r.left < caja.right && r.bottom > caja.top && r.top < caja.bottom;
+    aviso.style.transform = tapa ? `translateY(${window.innerHeight - caja.top + 24}px)` : '';
+  }
+  let pendiente = false;
+  const programar = () => {
+    if (pendiente) return;
+    pendiente = true;
+    setTimeout(() => { pendiente = false; recolocarAviso(); }, 30); // tras el scroll al foco
+  };
+  function apartarDelFoco() {
+    if (apartando) return;
+    apartando = true;
+    document.addEventListener('focusin', programar);
+    document.addEventListener('focusout', () => setTimeout(programar, 0));
+    window.addEventListener('scroll', programar, { passive: true });
+    programar();
   }
 
   // Otro aviso en pantalla (banner de analítica, popup de newsletter, asistente abierto): la guía espera.
