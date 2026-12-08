@@ -55,11 +55,12 @@ export function filtrar(libros, consulta, ctx = {}) {
     };
   };
   const rangeOf = b => { const pages = Number(b.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
-  const query = searchQuery(v.q || '');
+  // Cada palabra por separado: «allende isabel» encuentra a Isabel Allende.
+  const terms = searchQuery(v.q || '').split(' ');
   const searchOf = b => normalize(b.search || `${b.title} ${b.author} ${b.isbn || ''}`);
   const baseMatch = b => {
     const {lower, upper} = bounds(b);
-    return searchOf(b).includes(query) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'proximos' ? !released(lower) : released(lower))) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
+    return terms.every(term => searchOf(b).includes(term)) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'proximos' ? !released(lower) : released(lower))) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
   };
   const facetValues = (b, k) => k === 'formato' ? formatsOf(b) : new Set(k === 'grupo' ? [b.group] : cats(b));
   const facetMatch = (b, k) => {

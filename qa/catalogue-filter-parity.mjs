@@ -115,6 +115,8 @@ try {
     () => pickOne(palabras).slice(0, 4).toUpperCase(),
     () => { const b = pickOne(libros); return b.isbn ? (chance(0.5) ? b.isbn : 'ISBN: ' + b.isbn.replace(/^(\d{3})(\d)(\d{4})/, '$1-$2-$3-')) : b.title; },
     () => 'zzzz-sin-resultado',
+    // Palabras en otro orden («allende isabel»): cada palabra cuenta por separado.
+    () => (pickOne(libros).author || pickOne(palabras)).split(/\s+/).reverse().join(' '),
   ])();
   const extra = () => {
     const xs = [];
