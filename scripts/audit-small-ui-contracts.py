@@ -5,10 +5,10 @@ from __future__ import annotations
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+import git_estado  # noqa: E402
 import argparse
 import json
 import posixpath
-import subprocess
 from decimal import Decimal, InvalidOperation
 from dataclasses import dataclass, field
 from html.parser import HTMLParser
@@ -187,17 +187,33 @@ def audit_html(source, page, files, counts=None):
     return findings
 
 
+class _EnDisco:
+    """Destinos de descarga en modo PR: existe si está en el checkout (las descargas apuntan a fuentes, no a lo
+    generado). En Linux (CI) el sistema de ficheros distingue mayúsculas, como producción."""
+
+    def __contains__(self, path: str) -> bool:
+        return bool(path) and (ROOT / path).is_file()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, default=ROOT / '.ci/small-ui-audit')
+    parser.add_argument('--base', help='En una PR: audita solo lo que cambió desde este commit. Listar el árbol '
+                        'publicado materializa todo el sitio (~8 min) y el job, de 5 min, se cancelaba siempre (08/12); '
+                        'el árbol entero lo audita la ejecución semanal.')
     args = parser.parse_args()
-    files = set(arbol_publicado.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode('utf-8').split('\0')) - {''}
-    pages = sorted(p for p in files if p.endswith('.html') and not p.startswith(('tests/', 'qa/', 'lab/', 'data/')))
+    if args.base:
+        candidatos = set(git_estado.nombres(ROOT, 'diff', '--name-only', '--diff-filter=AM', f'{args.base}...HEAD'))
+        files = _EnDisco()
+    else:
+        files = set(arbol_publicado.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode('utf-8').split('\0')) - {''}
+        candidatos = files
+    pages = sorted(p for p in candidatos if p.endswith('.html') and not p.startswith(('tests/', 'qa/', 'lab/', 'data/')))
     findings = []
     counts = dict(disclosures=0, selects=0, suggestion_lists=0, downloads=0, numeric_inputs=0, form_references=0)
     for page in pages:
         findings.extend(audit_html((ROOT/page).read_text(encoding='utf-8'), page, files, counts))
-    json_files = sorted(p for p in files if p.startswith(('assets/', 'data/')) and p.endswith('.json'))
+    json_files = sorted(p for p in candidatos if p.startswith(('assets/', 'data/')) and p.endswith('.json'))
     counts['json_sources'] = len(json_files)
     for page in json_files:
         findings.extend(audit_json((ROOT/page).read_text(encoding='utf-8'), page))

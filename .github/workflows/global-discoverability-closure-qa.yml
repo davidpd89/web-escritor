@@ -80,13 +80,15 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Global public-route and shell contract
-        run: python scripts/check-global-discoverability.py
-
       - name: Materializar generados
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'  # --check-contents exige pagefind/pagefind-ui.js (ya no versionado)
+
+      # Después de materializar: lista el árbol publicado y, sin lo generado, lo construiría sin caché
+      # (tests/test_navegador_tras_materializar.py).
+      - name: Global public-route and shell contract
+        run: python scripts/check-global-discoverability.py
 
       - name: Staging/gated publication gate (real dist + fixture regression)
         run: |

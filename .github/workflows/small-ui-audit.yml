@@ -75,11 +75,13 @@ jobs:
   audit:
     name: Small UI source findings (advisory)
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    # PR: solo lo cambiado, segundos. Semanal: materializa y audita ~24 000 páginas.
+    timeout-minutes: ${{ github.event_name == 'pull_request' && 5 || 45 }}
     steps:
       - uses: actions/checkout@v7
         with:
           filter: blob:none
+          fetch-depth: 0  # git diff base...HEAD en la PR
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
@@ -89,8 +91,16 @@ jobs:
           python-version: '3.12'
       - name: Validate the audit with independent fixtures
         run: python tests/test-small-ui-audit.py
+      # En la PR solo lo cambiado (segundos). Fuera de la PR el script genera solo el árbol publicado
+      # (arbol_publicado, ~8 min) y lo audita entero; antes la PR también lo generaba y el job de 5 min
+      # se cancelaba siempre (08/12).
+      - name: Install shared Python dependencies
+        if: github.event_name != 'pull_request'
+        run: "python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt"
       - name: Audit tracked HTML and JSON sources
-        run: python scripts/audit-small-ui-contracts.py
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || '' }}  # vacío fuera de la PR: auditoría completa
+        run: python scripts/audit-small-ui-contracts.py ${BASE_SHA:+--base "$BASE_SHA"}
       - name: Publish findings in run summary
         if: always()
         run: |
