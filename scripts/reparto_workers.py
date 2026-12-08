@@ -32,6 +32,9 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from rutas_publicas import CON_EXTENSION  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 PLAN = ROOT / 'config' / 'workers-reparto.json'
 API = 'https://api.cloudflare.com/client/v4'
@@ -45,27 +48,34 @@ NO_SUBIR = {'_headers', '_redirects', '_worker.js', '.assetsignore'}  # wrangler
 # puede dar 1027 por diseño. Todo lo que hacía el script lo hace ahora la plataforma:
 # - html_handling «auto-trailing-slash»: /d/ sirve d/index.html, /d -> 307 /d/ (conserva la query) y /d/index.html -> 307 /d/.
 # - not_found_handling «404-page»: lo inexistente da la página 404 (con su noindex) y estado 404.
-# - `_redirects` (se aplica antes que los assets): las canónicas del sitio son /x.html, que auto-trailing-slash mandaría
-#   a /x con 307 (postdeploy-deep-audit rojo el 05/12). Por cada x.html que no es índice: `/x.html /x 200` (proxy: la
-#   canónica responde 200 sin redirigir) y `/x /x.html 301` (la forma sin extensión vuelve a la canónica, sin bucle).
+# - `_redirects` (se aplica antes que los assets): desde #1936 la canónica de x.html es /x (scripts/rutas_publicas.py),
+#   que auto-trailing-slash ya sirve con 200; `/x.html /x 301` la hace permanente. Solo las páginas con extensión
+#   (offline, embed, 404) conservan el proxy `/x.html /x 200` y `/x /x.html 301`. Ver reglas_redirects.
 # Probado con wrangler dev el 07/12 (matriz en docs/workers-cupo-protocolo.md). tests/test_reparto_workers.py falla si
 # un wrangler.jsonc vuelve a llevar `main`.
 MAX_REGLAS_ESTATICAS = 2000  # límite de `_redirects` de Workers Static Assets
-CABECERA_REDIRECTS = '# Generado por scripts/reparto_workers.py: canonicas /x.html sin 307 y /x -> /x.html.\n'
+CABECERA_REDIRECTS = '# Generado por scripts/reparto_workers.py: canonicas /x (rutas_publicas) y /x.html -> /x 301.\n'
 
 
 def reglas_redirects(rels, todos):
-    """Reglas `_redirects` del Worker: proxy 200 de cada /x.html y 301 de /x a /x.html. Si existe x/index.html (en
-    cualquier Worker) /x pertenece al directorio y se deja a auto-trailing-slash."""
+    """Reglas `_redirects` del Worker, con la URL pública de scripts/rutas_publicas.py como única verdad.
+
+    - Página indexable x.html (canónica /x desde #1936): /x la sirve auto-trailing-slash con 200 y `/x.html /x 301`
+      (permanente, no el 307 por defecto). Antes era al revés (/x -> 301 /x.html) y la canónica redirigía (08/12).
+    - Páginas con extensión (rutas_publicas.CON_EXTENSION): `/x.html /x 200` (sin 30x) y `/x /x.html 301`.
+    - Si existe x/index.html (en cualquier Worker), /x pertenece al directorio: solo el proxy 200 de /x.html."""
     todos = set(todos)
     reglas = []
     for rel in rels:
         if not rel.endswith('.html') or rel == 'index.html' or rel.endswith('/index.html'):
             continue
         x = rel[:-len('.html')]
-        reglas.append(f'/{x}.html /{x} 200')
-        if f'{x}/index.html' not in todos:
-            reglas.append(f'/{x} /{x}.html 301')
+        if f'{x}/index.html' in todos:
+            reglas.append(f'/{x}.html /{x} 200')
+        elif x in CON_EXTENSION:
+            reglas += [f'/{x}.html /{x} 200', f'/{x} /{x}.html 301']
+        else:
+            reglas.append(f'/{x}.html /{x} 301')
     return reglas
 
 

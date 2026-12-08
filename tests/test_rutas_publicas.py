@@ -17,9 +17,9 @@ import rutas_publicas as rp  # noqa: E402
 CON_HTML = re.compile(r'(?:https://davidportodiaz\.com|(?<![\w.-]))/((?:[\w-]+/)*(?!index)[\w-]+)\.html(?=["\'#?)\s<,`]|$)')
 EXCLUIDAS = ('docs/', '.ci/', 'tests/', 'pagefind/', 'recomendaciones/', 'editoriales/', 'assets/no usadas/', 'lab/',
              'qa/', 'scripts/templates/')
-# No son páginas indexables: el service worker precarga /offline.html (y quita la marca de redirección, #1855) y el
-# widget carga /asistente/embed.html en un iframe noindex.
-PERMITIDAS = {'offline', 'asistente/embed', '404'}
+# No son páginas indexables (offline, embed del asistente, 404): lista única en rutas_publicas, la usa también el
+# reparto de Workers para no redirigirlas.
+PERMITIDAS = rp.CON_EXTENSION
 
 
 class RutasTest(unittest.TestCase):

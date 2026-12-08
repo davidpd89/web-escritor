@@ -131,10 +131,10 @@ class Repartir(unittest.TestCase):
             reglas = [r for r in (out / 'core/dist/_redirects').read_text(encoding='utf-8').splitlines()
                       if r and not r.startswith('#')]
             self.assertEqual(sorted(reglas), sorted([
-                '/autor.html /autor 200', '/autor /autor.html 301',
-                '/prensa.html /prensa 200', '/prensa /prensa.html 301',
+                '/autor.html /autor 301',
+                '/prensa.html /prensa 301',
                 '/404.html /404 200', '/404 /404.html 301',
-                '/lab/x/v.html /lab/x/v 200', '/lab/x/v /lab/x/v.html 301']))
+                '/lab/x/v.html /lab/x/v 301']))
             frag = (out / 'frag-01/dist/_redirects').read_text(encoding='utf-8')
             self.assertNotIn('/viejo', frag)
 
@@ -143,11 +143,25 @@ class Repartir(unittest.TestCase):
         reglas = rw.reglas_redirects(['x.html'], ['x.html', 'x/index.html'])
         self.assertEqual(reglas, ['/x.html /x 200'])
 
+    def test_canonical_without_extension_never_redirects(self):
+        # 08/12: la canónica /privacidad (rutas_publicas, #1936) respondía 301 a /privacidad.html.
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import rutas_publicas as rp
+        rels = ['privacidad.html', 'offline.html', 'asistente/embed.html']
+        reglas = rw.reglas_redirects(rels, rels)
+        origenes = {r.split()[0] for r in reglas if r.split()[2].startswith('30')}
+        for rel in rels:
+            x = rel[:-len('.html')]
+            canonica = f'/{rel}' if x in rp.CON_EXTENSION else rp.ruta_de_fichero(rel)
+            self.assertNotIn(canonica, origenes, f'{canonica} es canónica y redirige')
+        self.assertIn('/privacidad.html /privacidad 301', reglas)
+        self.assertIn('/offline.html /offline 200', reglas)
+
     def test_too_many_rules_is_an_error_not_a_silent_truncation(self):
         plan = dict(BASE, maximo_ficheros=5000, umbral_ficheros=5000)
         with tempfile.TemporaryDirectory() as tmp:
             dist, out = Path(tmp) / 'dist', Path(tmp) / 'out'
-            for rel in sitio([], extra=[f'p{i}.html' for i in range(rw.MAX_REGLAS_ESTATICAS // 2 + 1)]):
+            for rel in sitio([], extra=[f'p{i}.html' for i in range(rw.MAX_REGLAS_ESTATICAS + 1)]):
                 (dist / rel).parent.mkdir(parents=True, exist_ok=True)
                 (dist / rel).write_text(rel, encoding='utf-8')
             _, errores, _ = rw.repartir(dist, out, plan)
