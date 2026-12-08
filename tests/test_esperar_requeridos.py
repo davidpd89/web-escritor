@@ -36,6 +36,12 @@ def test_relanzado_en_verde_gana_al_rojo_viejo(monkeypatch):
                 {'name': 'Required merge gate', 'bucket': 'pass'}], monkeypatch) == ([], [])
 
 
+def test_cancelado_por_concurrencia_es_pendiente_no_rojo(monkeypatch):
+    """08/12: un push nuevo cancela el run viejo; el vigilante no debe darlo por rojo."""
+    assert con([{'name': 'Required merge gate', 'bucket': 'cancel'}, {'name': 'lighthouse', 'bucket': 'pass'}],
+               monkeypatch) == ([], ['Required merge gate'])
+
+
 def test_puerta_previa_avisa_de_lo_generado_y_lo_lento():
     texto = (ROOT / 'scripts/puerta_previa.py').read_text(encoding='utf-8')
     assert "rc == 124" in texto and 'LEE_GENERADO.search(salida)' in texto
