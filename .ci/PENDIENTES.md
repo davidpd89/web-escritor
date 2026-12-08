@@ -13,6 +13,24 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - Fusionar no espera a la carga (#1934): auto-merge siempre y `python scripts/esperar_requeridos.py <PR>` (#1935).
   update-branch de una PR a la vez.
 
+## Encargo 08/12 tarde (David: «encárgate de todo, déjalo hecho, rondas con GPT, sin parches ni bandazos»)
+
+Sesiones web en Edge 9265 (sin extensiones): Meta AI, Perplexity y Gemini logeados (memoria edge-9265-meta-perplexity-gemini).
+1. [~] Carga robusta: tandas nocturnas encadenadas con cuarentena, bisección, punto de control y reintento ya
+   existen; anoche 7/9 verdes y las 2 rojas (autores) resueltas por #1945, todo verde desde entonces. Ronda GPT 1
+   sobre huecos (latido, tandas diurnas pequeñas, medir atraso) → decidir con ADR si algo cambia. Las fichas
+   (textos/fotos/clasificación) ya son asíncronas y no bloquean la carga.
+2. [~] Textos más rápidos y en paralelo: #1976 (driver Meta web + reservas por libro compartidas entre bucles).
+   Al fusionar: reiniciar desde un worktree de main los bucles GPT, Groq x2 y un bucle Meta
+   (`--proveedor meta --out C:/GIT/wt-textos-bucle/.local/reading-texts/out --refresh-data`) sin --parte/--desde-final.
+   Después: drivers Perplexity y Gemini web en 9265 con el mismo contrato que meta_web.
+3. [ ] Contenido 100 % automático (libro nuevo → texto → foto → clasificación, asíncrono, se incorpora poco a poco).
+4. [ ] Fotos de autores: ejecución real con READING_COVERS_STORE_DIR + PR de datos (recuento en fotos_contar.log).
+5. [~] SEO: work_id (rama feat/seo-work-id, obra anidada en exampleOfWork) → PR; luego A/B/C y piloto noindex pequeño.
+6. [ ] Portada y UX con propuestas GPT: prototipo para David sin publicar; lo 100 % seguro se incorpora (formato junto
+   al precio en autor/género, chips de filtros activos). Decisiones de David: título → enlace Amazon, ocultar formatos.
+7. [ ] Comprobar la publicación de las 21 h (publish.log) y las revisiones CodeRabbit/Codex de #1969.
+
 ## Encargo de la noche 07→08/12 (David, autónomo hasta que se levante; no parar mientras corre una CI)
 
 Mientras una CI corre: preparar la siguiente PR en otro worktree y probarla en local, investigar con GPT (Edge 9263,
