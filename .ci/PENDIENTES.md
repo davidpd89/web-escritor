@@ -111,8 +111,12 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   - observar 7 noches: rutas, sitemap, RSS de Pinterest, Telegram, radar.
   filter-repo solo después, en una copia y con decisión aparte.
 - [ ] Construir una vez por PR y compartir el artefacto entre jobs (hoy cada job con caché fría reconstruye).
-- [~] `cola_fusiones.py` sin espera a la carga: en #1935. Luego limpiar código muerto previo al corte
-  (congelar_main, carga_en_curso en inicio.py, etiqueta congelada-con-auto-merge).
+- [~] `cola_fusiones.py` sin espera a la carga: en #1935. Limpieza de carga_en_curso (script, tests, guarda.py,
+  inicio.py, skills; lección en `prohibido_en_instrucciones`) en la rama `chore/quitar-carga-en-curso`, sin PR:
+  abrirla cuando haya hueco. Lleva también `lote_union.py` con aviso de `?v=` desfasado (lote del 08/12: atlas en
+  css v=46 con 47 declarado, content-indexes rojo).
+- [ ] Scripts huérfanos (08/12): 15 candidatos sin referencias, todos herramientas manuales (assets de manecillas,
+  audio, radar, openai, instaladores de tareas). No se borra nada sin decidir uno a uno.
 - [x] Paridad de filtros en páginas profundas: causa = refresh (pageshow/60 s) entre location.hash y hashchange reescribía la página; arreglo restoredHash + regresión en la QA (rama fix/catalogo-hash-carrera, 08/12; lote #1942).
 - [ ] Build incremental / capas inmutables («congelar lo viejo, entra lo nuevo»).
 
@@ -141,6 +145,17 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
 ## SEO, IA y monetización
 
 - [ ] Hubs y enlazado (r13/r27), puerta de indexación por puntos, «libros parecidos», órdenes de sagas.
+- [ ] GSC 08/11-05/12 (run 47874538142): 7 149 clics, 349 805 impresiones, CTR 2 %, posición 8,5.
+  - Reset (Carlos Roca): 38 337 impresiones, CTR 0,67 %, posición 8,3. Meta actual «RESET: … (GROU), de Carlos Roca:
+    tapa blanda, 256 páginas. Antes de elegirlo: para quién es y qué formato elegir.»: repite el título y la cola es
+    genérica. Cambiar `_own_meta` (build-reading-catalogue.py) afecta a 24 000 fichas y a sus contratos de longitud y
+    unicidad: ronda GPT y A/B en una muestra antes. Lo que más pesa es la posición, no el snippet.
+  - Mapa del sitio: 23 981 impresiones con CTR 0,23 %. «alice walker» 2 393 con 0,13 %.
+  - Indexación de 46 URL: 37 indexadas, 7 «Google no reconoce esta URL» (sobre todo autores: mijail-bulgakov,
+    elizabeth-strout, lewis-spence, martin-ortega), 2 «Descubierta: sin indexar». Todas en el sitemap, 200 e
+    index,follow: es descubrimiento o presupuesto de rastreo. 2 527 de 3 106 autores tienen lastmod 07/12 (máxima
+    fecha_actualizacion de sus libros, que se mueve con precios): valorar que el lastmod del autor siga solo a
+    cambios de su lista de libros o de su ficha.
 - [ ] Afiliados: plan en `.ci/estado-2026-12-04.md` (medir clics primero; solo tiendas que cubran lo que Amazon no).
 - [ ] Portada por bloques (hoja v0.7/v0.8 en `.ci/portada-v07/`): SOLO INSPECCIÓN; informe A/B para David. #1892 no.
 - [ ] README y docs públicas: decidir qué texto sobra (repo privado descartado: 2.000 min/mes de Actions).
