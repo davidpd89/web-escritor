@@ -5,6 +5,12 @@ Solo se acepta si el artículo se llama igual que el autor (tras redirecciones, 
 escritor/ilustrador/etc. y el fichero está en Wikimedia Commons con licencia libre (la misma comprobación y el mismo
 guardado que `enrich-reading-authors.py`: 320 px en WebP, en el almacén externo, con crédito y licencia en la ficha).
 
+Solo mira autores que Wikidata ya buscó sin casar (entrada sin `qid` en `data/reading-authors-wikidata.json`): los
+casados ya prueban P18 y la cabecera de su Wikipedia en `enrich-reading-authors.py`. El intento se anota en esa misma
+entrada (`wikipedia_foto`: fecha) y se repite pasados RECHECK_DAYS, como la búsqueda en Wikidata; nunca en la ficha
+del autor, cuyo contrato no admite campos de proceso (08/12: `foto_wikipedia_probada` tumbaba el builder).
+La carga nocturna lo llama tras la pasada de Wikidata, con el mismo plazo (`run(stop=...)`).
+
 Uso: python scripts/enrich-author-photos.py [--contar] [--limite N] [--solo slug,slug]
   --contar  solo informa de cuántos tendrían foto; no descarga ni escribe (no necesita el almacén).
 Requiere READING_COVERS_STORE_DIR (copia local de web-escritor-portadas) salvo con --contar.
@@ -12,6 +18,7 @@ Requiere READING_COVERS_STORE_DIR (copia local de web-escritor-portadas) salvo c
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import importlib.util
 import json
 import re
@@ -55,48 +62,66 @@ def candidate(name: str) -> str | None:
     return None
 
 
+def due(author: dict, entry: dict | None, today: dt.date) -> bool:
+    """Autor sin foto que Wikidata buscó sin casar y cuya búsqueda en Wikipedia falta o caducó."""
+    if author.get('foto') or author['nombre'] in base.COLLECTIVE or not entry or entry.get('qid'):
+        return False
+    return entry.get('wikipedia_foto', '') < (today - dt.timedelta(days=base.RECHECK_DAYS)).isoformat()
+
+
+def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = frozenset(), count: bool = False,
+        stop=lambda: False, today: dt.date | None = None, log=print) -> dict:
+    """Una pasada. `stop()` se consulta antes de cada autor; lo hecho se guarda cada 25 autores y al final."""
+    today = today or dt.date.today()
+    stats = {'pendientes': 0, 'probados': 0, 'fotos': 0, 'errores': 0}
+    if not count and base.cover_store.store_dir() is None:
+        log('Fotos por Wikipedia: sin almacén de portadas, no se descarga nada')
+        return stats
+    authors_path, report_path = root / base.AUTHORS.relative_to(ROOT), root / base.REPORT.relative_to(ROOT)
+    data = json.loads(authors_path.read_text(encoding='utf-8'))
+    report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.is_file() else {}
+    todo = [a for a in data['autores'] if (a['slug'] in only if only else due(a, report.get(a['slug']), today))]
+    stats['pendientes'] = len(todo := todo[:limit] if limit else todo)
+    for a in todo:
+        if stop():
+            log(f"Fotos por Wikipedia: plazo agotado tras {stats['probados']}/{len(todo)}; el resto, en la próxima pasada")
+            break
+        stats['probados'] += 1
+        try:
+            file = candidate(a['nombre'])
+            if file and count:
+                log(f"candidata {a['nombre']} {file}")
+                stats['fotos'] += 1
+            elif file:
+                entity = {'claims': {'P18': [{'mainsnak': {'snaktype': 'value', 'datavalue': {'value': file}}}]}}
+                if found := base.photo(entity, a['slug'], root):
+                    a['foto'] = found
+                    stats['fotos'] += 1
+            if not count and a['slug'] in report:
+                report[a['slug']]['wikipedia_foto'] = today.isoformat()
+        except Exception as exc:  # un fallo de red no anota el intento: se repite en la próxima pasada
+            stats['errores'] += 1
+            log(f"Fotos por Wikipedia: error {a['nombre']}: {type(exc).__name__}: {exc}")
+            time.sleep(5)
+        if not count and stats['probados'] % 25 == 0:
+            base.save(data, report, root)
+            log(f"Fotos por Wikipedia: {stats['probados']}/{len(todo)}, con foto {stats['fotos']}")
+    if not count and stats['probados']:
+        base.save(data, report, root)
+    return stats
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument('--contar', action='store_true')
     parser.add_argument('--limite', type=int, default=0)
     parser.add_argument('--solo', default='')
     args = parser.parse_args()
-    data = json.loads(base.AUTHORS.read_text(encoding='utf-8'))
-    only = set(filter(None, args.solo.split(',')))
-    todo = [a for a in data['autores'] if not a.get('foto') and a['nombre'] not in base.COLLECTIVE and not a.get('foto_wikipedia_probada')
-            and (not only or a['slug'] in only)]
-    if args.limite:
-        todo = todo[:args.limite]
     if not args.contar and base.cover_store.store_dir() is None:
         sys.exit(f'Falta {base.cover_store.STORE_DIR_ENV} (copia local de web-escritor-portadas).')
-    hits = tried = 0
-    for a in todo:
-        tried += 1
-        try:
-            file = candidate(a['nombre'])
-            if file:
-                if args.contar:
-                    hits += 1
-                    print('candidata', a['nombre'], file, flush=True)
-                else:
-                    entity = {'claims': {'P18': [{'mainsnak': {'snaktype': 'value', 'datavalue': {'value': file}}}]}}
-                    found = base.photo(entity, a['slug'], ROOT)
-                    if found:
-                        a['foto'] = found
-                        hits += 1
-                    else:
-                        a['foto_wikipedia_probada'] = True
-            elif not args.contar:
-                a['foto_wikipedia_probada'] = True
-        except Exception as exc:
-            print('error', a['nombre'], exc, flush=True)
-            time.sleep(5)
-        if not args.contar and tried % 25 == 0:
-            base.AUTHORS.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
-            print(f'{tried}/{len(todo)} con foto: {hits}', flush=True)
-    if not args.contar:
-        base.AUTHORS.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
-    print(f'Hecho: {tried} probados, {hits} con foto.')
+    stats = run(limit=args.limite, only=set(filter(None, args.solo.split(','))), count=args.contar,
+                log=lambda m: print(m, flush=True))
+    print('Hecho: ' + json.dumps(stats, ensure_ascii=True))
 
 
 if __name__ == '__main__':

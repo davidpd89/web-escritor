@@ -40,6 +40,9 @@ spec.loader.exec_module(publisher)
 spec = importlib.util.spec_from_file_location('reading_authors_enrich', ROOT / 'scripts/enrich-reading-authors.py')
 authors_enrich = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(authors_enrich)
+spec = importlib.util.spec_from_file_location('reading_author_photos', ROOT / 'scripts/enrich-author-photos.py')
+author_photos = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(author_photos)
 
 
 # Lo que la ingesta consulta fuera (fichas, pendientes, valoraciones, precios, portadas, audio). Todo lo demás
@@ -778,8 +781,12 @@ def autores_refresh():
     paths = [ROOT / p for p in AUTORES_DATOS]
     before = [p.read_bytes() if p.exists() else None for p in paths]
     limite = publisher.publication.limite_del_job()
-    stats = authors_enrich.run(ROOT, stop=lambda: limite is not None and limite - time.monotonic() < RESERVA_PUBLICAR,
-                               log=lambda m: print(m, flush=True))
+    plazo = lambda: limite is not None and limite - time.monotonic() < RESERVA_PUBLICAR  # noqa: E731
+    stats = authors_enrich.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
+    try:  # los que Wikidata no casó: foto de cabecera de su Wikipedia, con el mismo plazo
+        stats['fotos_wikipedia'] = author_photos.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
+    except Exception as exc:  # Wikipedia caída no deshace lo casado en Wikidata
+        print(f'::warning::Fotos por Wikipedia fallidas: {type(exc).__name__}: {exc}', flush=True)
     print('Autores: ' + json.dumps(stats, ensure_ascii=True), flush=True)
     write_if_changed(ROOT / '.ci/reading-intake/autores-report.json', stats)
     try:

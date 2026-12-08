@@ -1,5 +1,7 @@
 """Fotos de autores desde Wikipedia: solo retratos, nunca la firma o el logo que a veces encabeza el artículo."""
 import importlib.util
+import json
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -30,6 +32,70 @@ class AuthorPhotoCandidateTest(unittest.TestCase):
     def test_otro_articulo_o_no_escritor_rechazados(self):
         self.assertIsNone(self.candidate(page('Ana.jpg', title='Ana Huang (futbolista)')))
         self.assertIsNone(self.candidate(page('Ana.jpg', description='futbolista china')))
+
+
+class AuthorPhotoRunTest(unittest.TestCase):
+    """La pasada anota el intento en el informe de Wikidata, nunca en la ficha (su contrato no admite campos de proceso)."""
+    HOY = photos.dt.date(2026, 12, 8)
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        (self.root / 'data').mkdir()
+        autores = [{'slug': s, 'nombre': n, 'descripcion': 'x', 'fuentes': [], 'fecha_verificacion': '2026-12-01', 'nacimiento': ''}
+                   for s, n in (('ana', 'Ana Huang'), ('casado', 'Casado'), ('nuevo', 'Nuevo'), ('reciente', 'Reciente'),
+                                ('viejo', 'Viejo'), ('varios', 'Varios autores'))]
+        autores[1]['foto'] = {'src': 'x'}
+        self.write('reading-authors.json', {'schema_version': 1, 'autores': autores})
+        self.write('reading-authors-wikidata.json', {
+            'ana': {'qid': None, 'fecha': '2026-12-01'}, 'casado': {'qid': 'Q1'}, 'reciente': {'qid': None, 'wikipedia_foto': '2026-12-01'},
+            'viejo': {'qid': None, 'wikipedia_foto': '2026-01-01'}, 'varios': {'qid': None}})
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def write(self, name, data):
+        (self.root / 'data' / name).write_text(json.dumps(data), encoding='utf-8')
+
+    def read(self, name):
+        return json.loads((self.root / 'data' / name).read_text(encoding='utf-8'))
+
+    def run_pass(self, candidate, stop=lambda: False):
+        with mock.patch.object(photos.base.cover_store, 'store_dir', return_value=self.root), \
+                mock.patch.object(photos, 'candidate', side_effect=candidate), \
+                mock.patch.object(photos.base, 'photo', return_value={'src': 'autor-ana.webp'}), \
+                mock.patch.object(photos.time, 'sleep'):
+            return photos.run(self.root, stop=stop, today=self.HOY, log=lambda m: None)
+
+    def test_solo_no_casados_sin_foto_y_con_intento_caducado(self):
+        vistos = []
+        self.run_pass(lambda name: vistos.append(name))
+        self.assertEqual(vistos, ['Ana Huang', 'Viejo'])
+
+    def test_marca_en_el_informe_y_la_ficha_cumple_el_contrato(self):
+        stats = self.run_pass(lambda name: 'Ana_Huang_2023.jpg' if name == 'Ana Huang' else None)
+        self.assertEqual((stats['probados'], stats['fotos']), (2, 1))
+        informe, autores = self.read('reading-authors-wikidata.json'), self.read('reading-authors.json')['autores']
+        self.assertEqual((informe['ana']['wikipedia_foto'], informe['viejo']['wikipedia_foto']), ('2026-12-08', '2026-12-08'))
+        self.assertEqual(autores[0]['foto'], {'src': 'autor-ana.webp'})
+        self.assertTrue(all(set(a) <= {'slug', 'nombre', 'descripcion', 'fuentes', 'fecha_verificacion', 'nacimiento', 'foto'}
+                            for a in autores))
+
+    def test_un_error_de_red_no_anota_el_intento(self):
+        def falla(name):
+            raise OSError('red')
+        stats = self.run_pass(falla)
+        self.assertEqual(stats['errores'], 2)
+        self.assertNotIn('wikipedia_foto', self.read('reading-authors-wikidata.json')['ana'])
+
+    def test_plazo_agotado_para_antes_de_mirar(self):
+        stats = self.run_pass(lambda name: self.fail('no debía consultar'), stop=lambda: True)
+        self.assertEqual(stats['probados'], 0)
+
+    def test_sin_almacen_no_lee_ni_escribe(self):
+        with mock.patch.object(photos.base.cover_store, 'store_dir', return_value=None):
+            stats = photos.run(Path(self.tmp.name) / 'no-existe', log=lambda m: None)
+        self.assertEqual(stats['probados'], 0)
 
 
 if __name__ == '__main__':
