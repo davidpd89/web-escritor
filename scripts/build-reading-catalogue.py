@@ -2273,7 +2273,7 @@ def author_role(text):
 
 def _short_title(t, limit=40):
     """Título para un snippet: sin «(ed. actualizada)» y, si es largo, hasta el subtítulo."""
-    t = re.sub(r'\s*\((?:ed\.|edición|edicion)[^)]*\)', '', t).strip()
+    t = ' '.join(re.sub(r'\((?:ed\.|edición|edicion)[^)]*\)', '', t).split())
     if len(t) > limit:
         for sep in (':', '. ', ' (', ' - ', ' / '):
             if sep in t and 3 <= t.index(sep) <= limit:

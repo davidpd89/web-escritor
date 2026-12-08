@@ -5,7 +5,7 @@ Lee `authorName` de /stores/author/<ID> y lo compara, sin tildes ni mayúsculas,
 lo lista para revisarlo a mano (seudónimos como Sarah Lark = Christiane Gohl), con --quitar sí lo quita: el enlace cae a la ficha de su libro más reciente, que sí es suyo. Las páginas
 bloqueadas o sin nombre no cambian nada y se anotan para repetir.
 
-Uso: python scripts/verify-amazon-author-ids.py [--pausa 1.5] [--informe ruta.json]
+Uso: python scripts/verify-amazon-author-ids.py [--pausa 1.5] [--json]  (--json: informe completo por stdout)
 """
 from __future__ import annotations
 
@@ -41,7 +41,7 @@ def same(a: str, b: str) -> bool:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('--pausa', type=float, default=1.5)
-    ap.add_argument('--informe', default='')
+    ap.add_argument('--json', action='store_true', help='informe completo en JSON por stdout')
     ap.add_argument('--quitar', action='store_true')
     args = ap.parse_args()
     data = json.loads(ids.AUTHORS.read_text(encoding='utf-8'))
@@ -70,8 +70,8 @@ def main() -> int:
     print(f"ok={len(report['ok'])} distinto={len(report['distinto'])} sin_nombre={len(report['sin_nombre'])}")
     for row in report['distinto']:
         print('  distinto', *row)
-    if args.informe:
-        Path(args.informe).write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding='utf-8')
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=1))
     return 0
 
 

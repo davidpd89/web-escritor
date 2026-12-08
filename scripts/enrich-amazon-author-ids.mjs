@@ -31,7 +31,7 @@ const isbn10 = (i) => {
 const byAuthor = new Map();
 for (const b of books) for (const n of b.autores || []) if (/^97[89]\d{10}$/.test(b.isbn13 || '')) (byAuthor.get(n) || byAuthor.set(n, []).get(n)).push(b.isbn13);
 const save = () => fs.writeFileSync(authorsPath, JSON.stringify(data, null, 2) + '\n');
-const sortKeys = (o) => Array.isArray(o) ? o.map(sortKeys) : o && typeof o === 'object' ? Object.fromEntries(Object.keys(o).sort().map((k) => [k, sortKeys(o[k])])) : o;
+const sortKeys = (o) => Array.isArray(o) ? o.map(sortKeys) : o && typeof o === 'object' ? Object.fromEntries(Object.keys(o).sort((a, b) => (a < b ? -1 : Number(a > b))).map((k) => [k, sortKeys(o[k])])) : o;
 const saveSorted = () => { const sorted = sortKeys(data); fs.writeFileSync(authorsPath, JSON.stringify(sorted, null, 2) + '\n'); };
 
 // Edge propio en el puerto 9263 con perfil temporal (no toca los Edge de ChatGPT ni de RRSS); puppeteer.launch falla
