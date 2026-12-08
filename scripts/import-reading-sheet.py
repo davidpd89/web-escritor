@@ -34,7 +34,7 @@ def rows(values):
 
 def read_live(spreadsheet, token):
     from urllib.parse import urlencode
-    query = urlencode([('ranges', f"'{tab}'!A1:Z1000") for tab in TABS] + [('valueRenderOption', 'UNFORMATTED_VALUE')])
+    query = urlencode([('ranges', f"'{tab}'!A:Z") for tab in TABS] + [('valueRenderOption', 'UNFORMATTED_VALUE')])
     url = f'https://sheets.googleapis.com/v4/spreadsheets/{spreadsheet}/values:batchGet?{query}'
     request = urllib.request.Request(url, headers={'Authorization': 'Bearer ' + token})
     with urllib.request.urlopen(request, timeout=30) as response:
@@ -95,11 +95,8 @@ def convert(snapshot, review, existing, root):
     sources = rows(sheets['05_FUENTES'])
     seen = set()
     report = []
-    for row in rows(sheets['01_LIBROS']):
-        source_id = row['id']
-        if source_id in seen:
-            raise ValueError('ID repetido en la hoja: ' + source_id)
-        seen.add(source_id)
+    def build(row, source_id):
+        cats = []
         approved = review.get('reviews', {}).get(source_id, {})
         source = next((s for s in sources if s['libro_id'] == source_id and s.get('url')), {})
         book = {'id': source_id.lower(), 'slug': row['slug'], 'titulo': row['titulo'], 'autores': [a.strip() for a in row.get('autores', row.get('autor', '')).split('|') if a.strip()], 'estado': approved.get('estado', 'borrador')}
@@ -138,9 +135,31 @@ def convert(snapshot, review, existing, root):
             book['fragmento_url'] = fragment['url']
         for cat in row.get('categorias[]', '').split('|'):
             if cat.strip():
-                data['libro_categorias'].append({'libro_id': book['id'], 'categoria_id': cat.strip()})
+                cats.append(cat.strip())
+        return book, cats
+
+    for row in rows(sheets['01_LIBROS']):
+        source_id = row['id']
+        if source_id in seen:
+            raise ValueError('ID repetido en la hoja: ' + source_id)
+        seen.add(source_id)
+        previous = next((b for b in existing["libros"] if b["id"] == source_id.lower()), None)
+        try:
+            book, cats = build(row, source_id)
+        except Exception as exc:  # un libro defectuoso va a cuarentena, nunca tumba el lote
+            if previous is None:
+                report.append({'id': source_id, 'estado': 'borrador', 'url': '', 'needs_review': True, 'error': f'{type(exc).__name__}: {exc}'})
+                continue
+            book, cats = previous, []  # conserva su versión válida; sus relaciones las recupera el bloque de manuales
+            report_error = f'{type(exc).__name__}: {exc}'
+        else:
+            report_error = None
+        data['libro_categorias'] += [{'libro_id': book['id'], 'categoria_id': c} for c in cats]
         data['libros'].append(book)
-        report.append({'id': source_id, 'estado': book['estado'], 'url': builder.url(book), 'needs_review': book['estado'] == 'borrador'})
+        entry = {'id': source_id, 'estado': book['estado'], 'url': builder.url(book), 'needs_review': book['estado'] == 'borrador'}
+        if report_error:
+            entry.update(needs_review=True, error=report_error)
+        report.append(entry)
     # Sheets owns its reviewed entries; the editorial pipeline owns ISBN entries.
     # Importing a sheet must never erase independently validated public books.
     state_path = root / 'data/reading-intake-state.json'
