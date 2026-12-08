@@ -25,9 +25,16 @@ ASIN_RE = re.compile(r"/(?:[^/]+/)?(?:dp|gp/product)/([A-Z0-9]{10})(?:/|$)", re.
 
 
 def html_paths(root: Path) -> list[Path]:
+    # Fuera de un repositorio se lee el disco. Dentro, un fallo al materializar lo generado se propaga: tragarlo
+    # auditaba un inventario parcial (sin fichas de libro) y salía limpio (Codex #1969).
     try:
+        in_repo = subprocess.run(["git", "rev-parse", "--is-inside-work-tree"], cwd=root,
+                                 capture_output=True).returncode == 0
+    except OSError:
+        in_repo = False
+    if in_repo:
         paths = [root / rel for rel in arbol_publicado.listar(root, "*.html")]
-    except (OSError, subprocess.CalledProcessError):
+    else:
         paths = list(root.rglob("*.html"))
     return sorted(p for p in paths if p.is_file()
                   and not (set(p.relative_to(root).parts) & EXCLUDED))

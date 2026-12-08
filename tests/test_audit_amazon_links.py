@@ -103,6 +103,23 @@ class AuditAmazonLinksTest(unittest.TestCase):
             self.assertEqual(len(result["errors"]), 1)
             self.assertEqual(result["errors"][0]["type"], "missing_or_wrong_tag")
 
+    def test_un_fallo_al_materializar_no_da_un_inventario_parcial_limpio(self):
+        """Codex #1969: dentro de un repo, si materializar falla, el auditor no cae al disco en silencio."""
+        import subprocess
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            subprocess.run(["git", "init", "-q", str(root)], check=True)
+            (root / "index.html").write_text("<a href='/'>x</a>", encoding="utf-8")
+            boom = subprocess.CalledProcessError(1, ["materializar_generados.py"])
+            with mock.patch.object(audit_module.arbol_publicado, "listar", side_effect=boom):
+                with self.assertRaises(subprocess.CalledProcessError):
+                    audit_module.html_paths(root)
+            # Fuera de un repositorio sigue leyendo el disco.
+            with tempfile.TemporaryDirectory() as plain:
+                (Path(plain) / "a.html").write_text("x", encoding="utf-8")
+                self.assertEqual([p.name for p in audit_module.html_paths(Path(plain))], ["a.html"])
+
 
 if __name__ == "__main__":
     unittest.main()

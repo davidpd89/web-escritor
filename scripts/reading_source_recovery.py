@@ -43,15 +43,23 @@ def merge3(base, ours, theirs):
     return merged if merged != theirs else None
 
 
+def _texts(value):
+    return isinstance(value, list) and all(isinstance(x, str) for x in value)
+
+
+def book_is_sound(book):
+    """Forma mínima de un libro que la recuperación lee (id, ISBN, autores, editorial). Un libro del origen sin ella
+    se aparta y no tumba el resto del lote (Codex #1969: `autores: null` rompía el cálculo de dependencias)."""
+    return (isinstance(book, dict) and isinstance(book.get('id'), str) and bool(book['id'])
+            and isinstance(book.get('isbn13', ''), str) and _texts(book.get('autores', []))
+            and isinstance(book.get('editorial_catalogo_slug'), (str, type(None))))
+
+
 def held_is_sound(entry):
     """La cuarentena guarda el libro tal cual llegó: un apartado sin la forma que usan la recuperación y la
     reincorporación no viaja, y no tumba el resto del lote (CodeRabbit #1663)."""
-    def texts(value):
-        return isinstance(value, list) and all(isinstance(x, str) for x in value)
     book = entry.get('libro') if isinstance(entry, dict) else None
-    return (isinstance(book, dict) and isinstance(book.get('id'), str) and bool(book['id'])
-            and isinstance(book.get('isbn13', ''), str) and texts(book.get('autores', []))
-            and isinstance(book.get('editorial_catalogo_slug'), (str, type(None))) and texts(entry.get('categorias'))
+    return (book_is_sound(book) and _texts(entry.get('categorias'))
             and isinstance(entry.get('motivo'), str) and isinstance(entry.get('desde'), str))
 
 
@@ -64,6 +72,10 @@ def recover(root, source, base, latest, skipped=None):
     original = document(root, base, path, None)
     if not all(isinstance(d, dict) and isinstance(d.get('libros'), list) for d in (current, previous, original)):
         raise ValueError('No se puede recuperar un catálogo sin sus tres versiones fuente')
+    # Libros del origen sin la forma mínima: se apartan (su alta no viaja y su versión no sustituye a la de main).
+    unsound = [b['id'] if isinstance(b, dict) and isinstance(b.get('id'), str) and b['id'] else 'libro-sin-id'
+               for b in previous['libros'] if not book_is_sound(b)]
+    previous['libros'] = [b for b in previous['libros'] if book_is_sound(b)]
     held = document(root, latest, 'data/reading-quarantine.json', {'libros': []})
     known = {b['id'] for b in current['libros']} | {b['id'] for b in original['libros']}
     known |= {h['libro']['id'] for h in held.get('libros', [])}
@@ -74,7 +86,7 @@ def recover(root, source, base, latest, skipped=None):
     held_file = 'data/reading-quarantine.json'
     settled = known | {b['id'] for b in previous['libros']}
     settled |= {h['libro']['id'] for h in document(root, base, held_file, {'libros': []}).get('libros', [])}
-    moved_held, unsound = [], []
+    moved_held = []
     for entry in document(root, source, held_file, {'libros': []}).get('libros', []):
         book = entry.get('libro') if isinstance(entry, dict) else None
         book_id = book.get('id') if isinstance(book, dict) else None
@@ -147,18 +159,39 @@ def recover(root, source, base, latest, skipped=None):
     def row(r):
         return json.dumps(r, sort_keys=True)
     seen = {row(r) for r in original.get('libro_categorias', []) + current.get('libro_categorias', [])}
-    relations = [r for r in previous.get('libro_categorias', []) if r['libro_id'] in untouched and row(r) not in seen]
-    required = {r['categoria_id'] for r in relations} | {c for h in moved_held for c in h.get('categorias', [])}
+
+    def by_book(doc):
+        out = {}
+        for r in doc.get('libro_categorias', []):
+            out.setdefault(r.get('libro_id'), {})[row(r)] = r
+        return out
+    # Relaciones de un libro existente que main no tocó: fusión a tres bandas. Si main las dejó como en la base, las
+    # del origen sustituyen a las suyas, también las bajas (Codex #1969: una baja de categoría se perdía y un punto
+    # de guardado con solo esa baja devolvía None). Si main también las cambió, solo se añaden las altas del origen.
+    base_rel, source_rel, main_rel = by_book(original), by_book(previous), by_book(current)
+    replaced = {}
+    for book_id in untouched & set(base_books):
+        was, mine = base_rel.get(book_id, {}), source_rel.get(book_id, {})
+        if mine.keys() != was.keys() and main_rel.get(book_id, {}).keys() == was.keys():
+            replaced[book_id] = mine
+    if replaced:
+        current['libro_categorias'] = [r for r in current.get('libro_categorias', []) if r.get('libro_id') not in replaced]
+        current['libro_categorias'] += [r for rows in replaced.values() for r in rows.values()]
+        seen = {row(r) for r in original.get('libro_categorias', []) + current['libro_categorias']}
+    relations = [r for r in previous.get('libro_categorias', []) if r.get('libro_id') in untouched
+                 and r.get('libro_id') not in replaced and row(r) not in seen]
+    required_rows = relations + [r for b, rows in replaced.items() for k, r in rows.items() if k not in base_rel.get(b, {})]
+    required = {r['categoria_id'] for r in required_rows} | {c for h in moved_held for c in h.get('categorias', [])}
     new_categories = False
     if required:
         existing = {c['id'] for c in current.get('categorias', [])}
         new_categories = not required <= existing
         current.setdefault('categorias', []).extend(c for c in previous.get('categorias', []) if c['id'] in required and c['id'] not in existing)
-        if not {r['categoria_id'] for r in relations} <= {c['id'] for c in current['categorias']}:
+        if not {r['categoria_id'] for r in required_rows} <= {c['id'] for c in current['categorias']}:
             raise ValueError('La recuperación carece de categorías fuente')
     if relations:
         current.setdefault('libro_categorias', []).extend(relations)
-    if additions or updated or relations or new_categories:
+    if additions or updated or relations or replaced or new_categories:
         changed[path] = current
     if moved_held:
         held['libros'] = held.get('libros', []) + moved_held
