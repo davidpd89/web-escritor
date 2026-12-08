@@ -43,6 +43,11 @@ jobs:
     # Saltado a nivel de job (sin runner) si el plan dice que no aplica; plan caído = auditoría completa.
     if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1d: en push a main el environment hace esperar al job sin ocupar runner (wait timer), y el
+    # productor «Generados en main» arranca primero. En PR y a mano, un environment sin reglas.
+    environment:
+      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      deployment: false
     # El sitemap completo (~1140 URL) tardaba 33 min en un solo job y con 5.160 URL (14/11) cada uno de los 4 shards
     # agotaba los 30 min. La vía completa audita las páginas sueltas y una muestra rotatoria de cada plantilla.
     timeout-minutes: 40

@@ -84,6 +84,15 @@ mezclar varias piezas en un mismo cambio.
   `PRODUCTOR=required-merge-gate.yml` y `REF=refs/pull/N/merge`, los hace esperar. Solo quien pide
   `esperar-en-pr: 'true'`: si esperasen los ~45 QA a la vez ocuparían los 20 runners del cupo y `construir` no
   arrancaría hasta que venciera el plazo. El test exige que lo pidan exactamente los cuatro obligatorios.
+- **Fase 1d (08/12): en main no se espera con el runner ocupado.** Pasó en main lo que 2a evitaba en la PR: tras
+  una fusión, los ~45 QA llenaban los 20 runners esperando al productor, y este (40 s de trabajo) pasaba 22-27 min
+  en cola. Cada QA agotaba el plazo y construía (runs 47999875008 y 47992328804). Ahora cada job que materializa
+  declara el environment `espera-generados` en push a main (`ci-sin-espera`, sin reglas, en PR y a mano), con
+  `deployment: false`. Su wait timer (5 min) hace esperar al job **sin ocupar runner**, el productor arranca
+  primero y, al llegar los QA, ya están la caché o el productor trabajando. Descartado que el QA se cancele a sí
+  mismo y el productor lo relance: pide `actions: write` en workflows de `pull_request`, y
+  `tests/test_workflow_secret_boundaries.py` lo prohíbe con razón. `tests/test_esperar_cache_main.py` exige el
+  environment en cada job que materializa en main, salvo el productor y el despliegue.
 - **Fase 2.** Productor único de los generados (artifact) + shards de lo obligatorio + gate `always()`, en
   cuarentena junto a lo actual hasta demostrar paridad.
 

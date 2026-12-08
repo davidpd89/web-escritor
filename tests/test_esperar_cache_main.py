@@ -80,6 +80,40 @@ class Esperar(unittest.TestCase):
         self.assertTrue(self.correr(api).startswith('error'))
 
 
+class EsperaSinRunner(unittest.TestCase):
+    """Fase 1d (08/12): los ~45 QA de una fusión llenaban los 20 runners esperando al productor y este pasaba 22-27
+    min en cola. En push a main esperan en el environment `espera-generados` (wait timer: sin runner)."""
+
+    FUERA = {'generados-main.yml', 'deploy-pages.yml'}
+
+    def test_quien_materializa_en_main_espera_en_el_environment(self):
+        import yaml
+        vistos = 0
+        for ruta in sorted((RAIZ / '.github/workflows').glob('*.yml')):
+            texto = ruta.read_text(encoding='utf-8')
+            if ruta.name in self.FUERA or ('actions/materializar' not in texto
+                                           and 'construir-como-despliegue' not in texto):
+                continue
+            wf = yaml.safe_load(texto)
+            if 'push' not in (wf.get(True) or {}):
+                continue
+            for nombre, job in (wf.get('jobs') or {}).items():
+                if not any(u in yaml.safe_dump(job) for u in ('actions/materializar', 'construir-como-despliegue')):
+                    continue
+                vistos += 1
+                with self.subTest(f'{ruta.name}:{nombre}'):
+                    env = job.get('environment') or {}
+                    self.assertIn("'espera-generados'", str(env.get('name')))
+                    self.assertIn("github.event_name == 'push'", str(env.get('name')))
+                    # Sin registro de despliegue por cada job de QA.
+                    self.assertIs(env.get('deployment'), False)
+        self.assertGreater(vistos, 30)
+
+    def test_el_productor_no_espera(self):
+        texto = (RAIZ / '.github/workflows/generados-main.yml').read_text(encoding='utf-8')
+        self.assertNotIn('espera-generados', texto)
+
+
 class Accion(unittest.TestCase):
     def test_materializar_espera_solo_en_push_y_fuera_del_productor(self):
         texto = (RAIZ / '.github/actions/materializar/action.yml').read_text(encoding='utf-8')

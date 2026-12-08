@@ -90,6 +90,11 @@ jobs:
   journeys:
     name: Navigation history journeys (advisory)
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1d: en push a main el environment hace esperar al job sin ocupar runner (wait timer), y el
+    # productor «Generados en main» arranca primero. En PR y a mano, un environment sin reglas.
+    environment:
+      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      deployment: false
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7

@@ -53,6 +53,11 @@ jobs:
       contents: read
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1d: en push a main el environment hace esperar al job sin ocupar runner (wait timer), y el
+    # productor «Generados en main» arranca primero. En PR y a mano, un environment sin reglas.
+    environment:
+      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      deployment: false
     timeout-minutes: 25
     steps:
       - name: Checkout full history for authoritative tracked inventory
@@ -137,6 +142,11 @@ jobs:
     needs: contracts   # r23: sin contrato verde no se gasta navegador
     if: ${{ !cancelled() && needs.contracts.result == 'success' }}
     runs-on: ubuntu-24.04
+    # ADR 0003 fase 1d: en push a main el environment hace esperar al job sin ocupar runner (wait timer), y el
+    # productor «Generados en main» arranca primero. En PR y a mano, un environment sin reglas.
+    environment:
+      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      deployment: false
     timeout-minutes: 85
     steps:
       - name: Checkout
