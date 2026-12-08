@@ -13,6 +13,25 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - Fusionar no espera a la carga (#1934): auto-merge siempre y `python scripts/esperar_requeridos.py <PR>` (#1935).
   update-branch de una PR a la vez.
 
+## Encargo de la noche 08→09/12 (David duerme; autónomo; alarmas 3:00 y 8:00)
+
+Meta: al levantarse, todo hecho, la web 100 % funcionando y nada pendiente. Si se acaba el trabajo, más rondas GPT.
+1. [~] Todas las PR pendientes. #1982 (fotos en la carga) fusionada. En vigilancia: #1981 (datos fotos),
+   #1983 (tildes: nombre de pila a mitad de frase), #1984 (fecha de cifras de autor.html estable; causa de que
+   cayera la publicación de #1980), y #1980 (update-branch tras #1983).
+2. [~] Lista de pendientes hecha, desplegada y probada.
+3. [~] Carga nocturna vigilada en paralelo (reading-catalogue-sync: 3 verdes el 08/12).
+4. [~] Arreglos de fondo, sin parches (#1983 y #1984 cubren clases de fallo).
+5. [ ] Catálogo de libros cerrado (diseño, SEO, posicionamiento, CTA, UX, filtros) con rondas GPT; mejorar lo existente.
+6. [ ] Lo mismo para autores.
+7. [ ] Lo mismo para géneros.
+8. [ ] Menús guía: que se activen siempre al entrar y que haya un botón para volver a abrirlos.
+9. [ ] Textos con Meta/Gemini/Perplexity para acelerar: bucle Meta en 9265; drivers Perplexity y Gemini.
+10. [ ] Diseño atractivo y puntero: buscar repo público de referencia e incorporar matices.
+11. [ ] ¿Nos recomendarán las IA cuando alguien busque un libro? Seguir mejorando (llms.txt, datos estructurados).
+12. [ ] Bots de Telegram/Discord sin duplicar libros: un libro solo en el grupo de su primera etiqueta.
+13. [ ] Botón redondo de Telegram con icono y más CTA/UX visual («la gente no lee, solo ve colores»).
+
 ## Encargo 08/12 tarde (David: «encárgate de todo, déjalo hecho, rondas con GPT, sin parches ni bandazos»)
 
 Sesiones web en Edge 9265 (sin extensiones): Meta AI, Perplexity y Gemini logeados (memoria edge-9265-meta-perplexity-gemini).
@@ -25,10 +44,16 @@ Sesiones web en Edge 9265 (sin extensiones): Meta AI, Perplexity y Gemini logead
    (`--proveedor meta --out C:/GIT/wt-textos-bucle/.local/reading-texts/out --refresh-data`) sin --parte/--desde-final.
    Después: drivers Perplexity y Gemini web en 9265 con el mismo contrato que meta_web.
 3. [ ] Contenido 100 % automático (libro nuevo → texto → foto → clasificación, asíncrono, se incorpora poco a poco).
-4. [ ] Fotos de autores: ejecución real con READING_COVERS_STORE_DIR + PR de datos (recuento en fotos_contar.log).
-5. [~] SEO: work_id (rama feat/seo-work-id, obra anidada en exampleOfWork) → PR; luego A/B/C y piloto noindex pequeño.
-6. [ ] Portada y UX con propuestas GPT: prototipo para David sin publicar; lo 100 % seguro se incorpora (formato junto
-   al precio en autor/género, chips de filtros activos). Decisiones de David: título → enlace Amazon, ocultar formatos.
+4. [~] Fotos de autores: ejecución real en curso (almacén activo portadas-2: READING_COVERS_STORE_DIR=
+   C:/GIT/_repos/portadas-store-2; 225/2576 a las 20:40 Madrid; lenta). Al acabar: flush del almacén + PR de datos
+   con identidad bot desde .worktrees/fotos-autores.
+   Atraso medido 08/12: mediana 0 días, p90 0, máximo 32; 634 libros en pendiente_datos.
+5. [~] SEO: work_id #1978 (hallazgos de Codex arreglados en 954d0a2; w_000046 «La granja» en probable; CI en
+   curso; CodeRabbit sin cupo). Después: niveles A/B/C y un piloto noindex pequeño. #1977 y #1979 fusionadas.
+6. [~] Portada y UX con GPT: prototipo para David SIN publicar en la web:
+   https://claude.ai/artifact/R98phGeQZaNkB8tKUgHswe (10 secciones, datos reales del 08/12). Ronda 2 de GPT
+   (crítica) en gpt_ux_r2_resp.md. Los chips de filtros activos ya existían. Falta: David elige; decisiones suyas:
+   título → enlace Amazon, ocultar formatos; formato junto al precio en autor/género.
 7. [ ] Comprobar la publicación de las 21 h (publish.log) y las revisiones CodeRabbit/Codex de #1969.
 
 ## Encargo de la noche 07→08/12 (David, autónomo hasta que se levante; no parar mientras corre una CI)
