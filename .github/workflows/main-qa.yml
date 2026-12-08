@@ -22,6 +22,8 @@ concurrency:
 jobs:
   seleccionar:
     name: Selección de QA (sombra)
+    # Un dispatch desde otra rama no debe dejar runs verdes en el historial del orquestador.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
