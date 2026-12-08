@@ -118,7 +118,8 @@ try {
     const expected=(groups=[],seasons=[],query='')=>records.filter(r=>
       (!groups.length||groups.includes(r.group))&&
       (!seasons.length||seasons.some(s=>r.cats.includes(s)))&&
-      r.search.toLocaleLowerCase('es').includes(query.toLocaleLowerCase('es'))
+      // Cada palabra por separado, en cualquier orden (#1942: «Prueba técnica 000» casa también con el 000 en el ISBN).
+      query.toLocaleLowerCase('es').split(/\s+/).filter(Boolean).every(t=>r.search.toLocaleLowerCase('es').includes(t))
     ).map(r=>r.id);
     const verify=async (groups=[],seasons=[],query='')=>{
       const wanted=expected(groups,seasons,query);
