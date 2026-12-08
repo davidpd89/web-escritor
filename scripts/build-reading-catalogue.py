@@ -1928,6 +1928,21 @@ def related_pool(data):
     return pool
 
 
+def related_reason(data, candidate, authors, weight, mine):
+    """Por qué se recomienda, visible para el lector (SEO P1, 08/12): mismo autor o la categoría compartida más rara.
+
+    Sale de los mismos datos que ordenan la lista; sin IA ni frases inventadas. None si no hay un motivo claro.
+    """
+    if not authors.isdisjoint(candidate['autores']):
+        return 'Del mismo autor'
+    theirs = {c['id'] for c in categories(data, candidate)}
+    shared = [c for c in mine if c['id'] in weight and c['id'] in theirs]
+    if not shared:
+        return None
+    best = max(shared, key=lambda c: (round(weight[c['id']], 9), c['id']))
+    return f"Comparte «{best['nombre']}»"
+
+
 def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     # Cada categoría compartida pesa por lo rara que es («Hockey» dice más que «Romance») y no se cruzan públicos.
     mine=categories(data,book)
@@ -1980,13 +1995,13 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         if w in seen:
             continue
         seen.append(w)
-        picked.append((None,None,candidate))
+        picked.append((None,related_reason(data,candidate,authors,weight,mine),candidate))
         if len(picked)==6:
             break
     ranked=picked
     if not ranked:
         return ''
-    return '<section class="catalogue-related" aria-labelledby="related-books"><h2 id="related-books">También te puede interesar</h2><ul>'+''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p></li>' for _,_,candidate in ranked[:6])+'</ul></section>'
+    return '<section class="catalogue-related" aria-labelledby="related-books"><h2 id="related-books">También te puede interesar</h2><ul>'+''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for _,why,candidate in ranked[:6])+'</ul></section>'
 
 
 def render_detail_page(template,main,canonical,title,description,schema,b=None):

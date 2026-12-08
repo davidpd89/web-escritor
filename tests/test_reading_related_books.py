@@ -105,6 +105,29 @@ class RelatedBooksTest(unittest.TestCase):
             builder.categories = original
         self.assertLess(html.index('Zeta sobre hielo'), html.index('A romance 0'))
 
+    def test_cada_recomendacion_dice_por_que(self):
+        """Motivo visible y en texto (no enlace): mismo autor o la categoría compartida más rara (SEO P1, 08/12)."""
+        data = {'categorias': [{'id': 'romance', 'nombre': 'Romance', 'tipo': 'genero', 'orden': 1},
+                               {'id': 'hockey', 'nombre': 'Hockey', 'tipo': 'tematica', 'orden': 2}], 'libros': []}
+        template = self.books[0]
+
+        def book(i, titulo, autor, cats):
+            return {**template, 'id': i, 'slug': i, 'titulo': titulo, 'autores': [autor], 'categorias': cats}
+        data['libros'] = [book('a', 'Origen', 'Ana', ['romance', 'hockey']), book('b', 'Hielo', 'Bea', ['hockey']),
+                          book('c', 'Segunda', 'Ana', ['romance']),
+                          *[book(f'r{n}', f'Romance {n}', f'Autora {n}', ['romance']) for n in range(4)]]
+        original = builder.categories
+        builder.categories = lambda d, b, index=None: [c for c in d['categorias'] if c['id'] in b['categorias']]
+        try:
+            html = builder.related_books(data, data['libros'][0])
+        finally:
+            builder.categories = original
+        motivos = dict(re.findall(r'<a href="[^"]+">.*?([^>]+)</a>.*?catalogue-related__why">([^<]+)</p>', html))
+        self.assertEqual(motivos.get('Segunda'), 'Del mismo autor')
+        self.assertEqual(motivos.get('Hielo'), 'Comparte «Hockey»')
+        self.assertEqual(motivos.get('Romance 0'), 'Comparte «Romance»')
+        self.assertNotIn('<a', ''.join(re.findall(r'catalogue-related__why">(.*?)</p>', html)))
+
 
 if __name__ == '__main__':
     unittest.main()
