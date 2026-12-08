@@ -1104,11 +1104,11 @@ def parte_arg(texto):
 
 
 def de_mi_parte(cola, parte):
-    """Reparto estable por id (sha1, no hash(), que cambia entre procesos): cada libro cae siempre en la misma parte."""
+    """Reparto estable por id (sha256, no hash(), que cambia entre procesos): cada libro cae siempre en la misma parte."""
     if not parte:
         return cola
     k, n = parte
-    return [b for b in cola if int(hashlib.sha1(str(b['id']).encode('utf-8')).hexdigest(), 16) % n == k]
+    return [b for b in cola if int(hashlib.sha256(str(b['id']).encode('utf-8')).hexdigest(), 16) % n == k]
 
 
 def publish_now(args, now, last, ready, retry_at, clock):
