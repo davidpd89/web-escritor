@@ -154,8 +154,8 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   - Indexación de 46 URL: 37 indexadas, 7 «Google no reconoce esta URL» (sobre todo autores: mijail-bulgakov,
     elizabeth-strout, lewis-spence, martin-ortega), 2 «Descubierta: sin indexar». Todas en el sitemap, 200 e
     index,follow: es descubrimiento o presupuesto de rastreo. 2 527 de 3 106 autores tienen lastmod 07/12 (máxima
-    fecha_actualizacion de sus libros, que se mueve con precios): valorar que el lastmod del autor siga solo a
-    cambios de su lista de libros o de su ficha.
+    fecha_actualizacion de sus libros). Comprobado 08/12: no es ruido; los 5 561 libros ya existentes con fecha
+    07/12 cambiaron de categorías (reclasificación) y ninguno solo de precio. El lastmod es honesto: no se toca.
 - [ ] Afiliados: plan en `.ci/estado-2026-12-04.md` (medir clics primero; solo tiendas que cubran lo que Amazon no).
 - [ ] Portada por bloques (hoja v0.7/v0.8 en `.ci/portada-v07/`): SOLO INSPECCIÓN; informe A/B para David. #1892 no.
 - [ ] README y docs públicas: decidir qué texto sobra (repo privado descartado: 2.000 min/mes de Actions).
