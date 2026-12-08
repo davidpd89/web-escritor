@@ -250,6 +250,19 @@ def git_tracked_js():
         yield ROOT / rel
 
 
+# Documentan incidentes con versiones viejas a propósito; sync_refs no los reescribe.
+BUILDERS_EXENTOS = {"scripts/check-asset-versions.py", "scripts/bump-asset-version.py"}
+
+
+def builder_sources():
+    """Builders y plantillas: una subida a mano en assets/ los dejaba atrás (08/12, #1987: siete builders en
+    v1-shell.js?v=42 con 43 declarado) y cada regeneración reescribía las páginas con la versión vieja."""
+    for patron in ("scripts/*.py", "scripts/templates/*.tmpl"):
+        for rel in arbol_publicado.listar(ROOT, patron):
+            if rel and rel not in BUILDERS_EXENTOS:
+                yield ROOT / rel
+
+
 def sha256_of(path: Path) -> str:
     # Normalize line endings before hashing: this repo's local checkouts use
     # core.autocrlf=true (CRLF on disk on Windows), while GitHub Actions
@@ -352,13 +365,13 @@ def sync_refs() -> int:
         inicio = m.group(0)[: m.start(2) - m.start(0)]
         return f"{inicio}?v={canonical}{quote}"
 
-    for path in [*git_tracked_html(), *git_tracked_js()]:
+    for path in [*git_tracked_html(), *git_tracked_js(), *builder_sources()]:
         try:
             with path.open(encoding="utf-8", newline="") as fh:  # conserva los finales de línea
                 text = fh.read()
         except (UnicodeDecodeError, FileNotFoundError):
             continue
-        regex = REF_RE if path.suffix == ".html" else JS_REF_RE
+        regex = JS_REF_RE if path.suffix == ".js" else REF_RE
         nuevo = regex.sub(nueva, text)
         if nuevo != text:
             with path.open("w", encoding="utf-8", newline="") as fh:
