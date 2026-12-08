@@ -6,10 +6,12 @@ Contrato de referencia: .github/plans/ingesta-automatica-libros-editoriales-2026
 """
 from __future__ import annotations
 
+import json
 import re
 import html
 import unicodedata
 from datetime import date
+from pathlib import Path
 from urllib.parse import urlencode
 
 _ISBN13 = re.compile(r"97[89]\d{10}\Z")
@@ -158,6 +160,47 @@ def split_authors(names) -> list[str]:
                     if name and _fold(name) not in {_fold(n) for n in out}:
                         out.append(name)
     return out
+
+
+_AUTHOR_INDEX: dict = {}
+
+
+def canonical_authors(names, index=None) -> list[str]:
+    """Cada firma con la grafía de su ficha de autor cuando solo una ficha tiene su misma clave plegada.
+
+    Las fuentes escriben a la misma persona de varias formas («H.P. Lovecraft», «Wayne W Dyer», «Clamp»,
+    «Miguel De Cervantes»); con la grafía distinta el libro no enlazaba la ficha ni salía en ella (08/12/2026:
+    106 firmas, 164 libros publicados). La clave es la de `split_authors` (`_fold`: sin tildes, mayúsculas,
+    espacios ni signos). Con dos fichas de la misma clave no se elige: la firma se queda como viene.
+    Sin `index` usa data/reading-authors.json (se relee si cambia). Idempotente."""
+    if index is None:
+        index = author_index()
+    out: list[str] = []
+    for name in names or []:
+        hits = index.get(_fold(name), ())
+        name = next(iter(hits)) if len(hits) == 1 else name
+        if name not in out:
+            out.append(name)
+    return out
+
+
+def author_index(names=None) -> dict:
+    """Clave plegada -> nombres de ficha. Sin `names`, los del registro de autores del repositorio."""
+    if names is not None:
+        index: dict = {}
+        for n in names:
+            index.setdefault(_fold(n), set()).add(n)
+        return index
+    path = Path(__file__).resolve().parents[1] / "data/reading-authors.json"
+    if not path.exists():
+        return {}
+    stat = path.stat()
+    key = (stat.st_mtime_ns, stat.st_size)
+    if _AUTHOR_INDEX.get("key") != key:
+        records = json.loads(path.read_text(encoding="utf-8"))
+        records = records.get("autores", []) if isinstance(records, dict) else records
+        _AUTHOR_INDEX.update(key=key, index=author_index(a["nombre"] for a in records))
+    return _AUTHOR_INDEX["index"]
 
 
 _SHOUT_WORD = re.compile(r"^[^\w]*(?:\d+|[^\W\d_]*[^\W\d_a-zà-ÿ]+)[^\w]*$")

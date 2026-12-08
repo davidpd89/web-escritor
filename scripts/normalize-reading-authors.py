@@ -23,7 +23,7 @@ RETIREMENTS = ROOT / 'data/reading-author-retirements.json'
 AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from reading_intake_core import split_authors  # noqa: E402
+from reading_intake_core import canonical_authors, split_authors  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import update_authors  # noqa: E402
 from reading_ratings_refresh import write_changed  # noqa: E402
@@ -78,7 +78,7 @@ def main():
     catalogue, authors = catalogue_store.load(cat_path), read(auth_path)
     changed = []
     for book in catalogue['libros']:
-        fixed = split_authors(book['autores'])
+        fixed = canonical_authors(split_authors(book['autores']))
         if fixed != book['autores']:
             changed.append((book['id'], book['autores'], fixed))
             book['autores'] = fixed

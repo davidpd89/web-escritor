@@ -1332,8 +1332,9 @@ def to_record(entry, day, proper=None):
         authors = [person(c['name']) for c in contributors if isinstance(c.get('name'), str)][:3]
     # Mismo contrato que el control (normalize-reading-authors.py --check): una persona por elemento,
     # sin usuarios de redes («Lorena Gascón @lapsicologajaputa») ni parejas en una sola cadena.
-    from reading_intake_core import split_authors
-    authors = split_authors(a for a in authors if a)
+    # Y con la grafía de la ficha de autor que ya existe («H.P. Lovecraft» -> «H. P. Lovecraft»).
+    from reading_intake_core import canonical_authors, split_authors
+    authors = canonical_authors(split_authors(a for a in authors if a))
     if not authors:
         raise Rejected('sin autoría')
     publisher = publisher_name(byline.get('manufacturer')) or publisher_name(byline.get('brand'))
