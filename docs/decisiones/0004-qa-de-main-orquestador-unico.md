@@ -63,6 +63,17 @@ final. Comparar contra el último SHA validado evita perder cobertura: si se sus
     - el grupo `main-qa`;
     - `max-parallel: 4`;
     - que no haya `push` a main en los workflows migrados.
+  - **P1a, sombra (08/12).** `main-qa.yml` corre en cada push con un solo job de segundos y no lanza ninguna QA.
+    `scripts/main_qa_seleccion.py` toma el inventario de los `on.push.paths` de los workflows en carril (la misma
+    fuente que usa GitHub: no hay una lista aparte que se desincronice), aplica la semántica de filtros de GitHub
+    (`*` no cruza `/`, `**` sí, decide el último patrón que casa) y compara, para el diff `before..sha`, su
+    selección con los runs que GitHub creó para ese SHA. Paridad = ninguna QA lanzada por GitHub que la selección no
+    lance. Aviso en el run si no hay paridad y JSON como artefacto (30 días). Contrato:
+    `tests/test_main_qa_seleccion.py`.
+  - **P1b, corte**, en otra PR y solo tras varios días de paridad con datos reales. Se decide entonces, con esos
+    datos, cómo ejecuta las suites: matriz de grupos (esta ADR) o workflows reutilizables (`workflow_call`), que no
+    admiten matriz (`uses` no acepta expresiones), tienen un límite de 50 llamadas por run y heredan
+    `github.workflow`/`github.event_name` del llamador.
 - **P2: medir y congelar.** 14 días o 150 fusiones sin tocar parámetros salvo fallo funcional:
 
   | Indicador | Objetivo |
