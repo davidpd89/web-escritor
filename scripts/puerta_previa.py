@@ -12,7 +12,10 @@ Qué elige, a partir del diff con origin/main (más lo no confirmado):
   2. los contratos que nombran un fichero tocado: su ruta, su nombre o, si es un módulo Python, su nombre de módulo;
   3. una vuelta más: los contratos que importan un script de scripts/ que a su vez nombra lo tocado. Así un workflow
      nuevo alcanza a test_empleados_registro a través de empleados_latido.py, que recorre .github/workflows;
-  4. si cambia un workflow, también los contratos que recorren la carpeta de workflows.
+  4. si cambia un workflow, también los contratos que recorren la carpeta de workflows;
+  5. los verificadores de todo el repo que, por el ADR 0003, la PR ya no corre y solo se comprueban tras fusionar
+     (VERIFICADORES_TRAS_FUSIONAR). Si no se corren aquí, el fallo se ve en main o en la PR siguiente que toque su
+     workflow: un evento de analítica nuevo sin registrar rompió así la carcasa de #1996 (09/12).
 
 Corre cada uno igual que scripts/run-python-contracts.sh (guion con python, subrayado con
 run-unittest-contract.py, que usa pytest para los de estilo pytest), sin red y en paralelo.
@@ -49,6 +52,14 @@ RECORRE_WORKFLOWS = re.compile(r"\.github/workflows|['\"]workflows['\"]")
 # Un fichero nuevo en scripts/ o tests/ lo ven los contratos que recorren la carpeta entera (registros, imports).
 RECORRE_CARPETA = {c: re.compile(rf"['\"/]{c}['\"]?\s*\)?\s*\.(?:r?glob|iterdir|walk)\(|{c}/\*|{c}/\*\*")
                    for c in ('scripts', 'tests')}
+# Verificador (orden con sus argumentos) -> ficheros que lo pueden romper. Son los pasos de
+# carcasa-publica-qa.yml que leen todo el repo y que en la PR solo corren si cambia su propio workflow.
+_JS_PUBLICO = r'assets/[^/]+\.js|script\.js'
+VERIFICADORES_TRAS_FUSIONAR = {
+    'scripts/check-analytics-taxonomy.py --check --solo-versionados': re.compile(
+        rf'^(?:{_JS_PUBLICO}|data/analytics-events\.json|scripts/check-analytics-taxonomy\.py)$'),
+    'scripts/check-runtime-scoping.py': re.compile(rf'^(?:{_JS_PUBLICO}|scripts/check-runtime-scoping\.py)$'),
+}
 PIDE_RECOMENDACIONES = re.compile(r'No such file or directory: .{0,200}recomendaciones')
 # Tras el corte (ADR 0002) lo generado local (recomendaciones/, editoriales/, pagefind/) puede ir por detrás de
 # main: un contrato que falla sobre ello avisa y lo decide la CI, que materializa lo de main (07/12: Pagefind
@@ -111,6 +122,8 @@ def _nombra(texto: str, clave: str) -> bool:
 def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) -> dict[str, str]:
     """{contrato: motivo} de los contratos que pueden romperse con estos cambios (`nuevos`: los ficheros añadidos)."""
     nuevos_en = sorted({n.split('/', 1)[0] for n in nuevos} & set(RECORRE_CARPETA))
+    # Los trinquetes barren toda la carpeta: un .py modificado también puede romperlos (#2000, `git ls-files` suelto).
+    py_en = sorted({r.split('/', 1)[0] for r in rutas if r.endswith('.py')} & set(RECORRE_CARPETA) - set(nuevos_en))
     contratos = {f'tests/{f.name}': f.read_text(encoding='utf-8', errors='replace')
                  for f in sorted((raiz / 'tests').glob('test[-_]*.py'))}
     scripts = {f'scripts/{f.name}': f.read_text(encoding='utf-8', errors='replace')
@@ -149,9 +162,16 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
             motivo = next((f'recorre {c}/ y hay ficheros nuevos' for c in nuevos_en
                            if RECORRE_CARPETA[c].search(texto)), None)
         if motivo is None:
+            motivo = next((f'recorre {c}/ y cambia un .py suyo' for c in py_en
+                           if RECORRE_CARPETA[c].search(texto)), None)
+        if motivo is None:
             motivo = next((f'importa {m}' for s, m in intermedios.items() if _nombra(texto, s)), None)
         if motivo:
             elegidos[ruta_t] = motivo
+    for orden, patron in VERIFICADORES_TRAS_FUSIONAR.items():
+        origen = next((r for r in rutas if patron.match(r)), None)
+        if origen:
+            elegidos[orden] = f'verificador tras fusionar (ADR 0003), toca {origen}'
     return dict(sorted(elegidos.items()))
 
 
@@ -184,8 +204,12 @@ def correr_uno(contrato: str, raiz: Path, temporal: Path) -> tuple[str, int, flo
     # cp1252 y un rojo local que la CI nunca ve (test_regenerar_pr, 07/12).
     entorno['PYTHONUTF8'] = '1'
     entorno['PYTHONIOENCODING'] = 'utf-8'
-    orden = ([sys.executable, contrato] if Path(contrato).name.startswith('test-')
-             else [sys.executable, 'scripts/run-unittest-contract.py', contrato])
+    if contrato in VERIFICADORES_TRAS_FUSIONAR:
+        orden = [sys.executable, *contrato.split()]
+    elif Path(contrato).name.startswith('test-'):
+        orden = [sys.executable, contrato]
+    else:
+        orden = [sys.executable, 'scripts/run-unittest-contract.py', contrato]
     t = time.monotonic()
     try:
         r = subprocess.run(orden, cwd=raiz, env=entorno, capture_output=True, text=True, encoding='utf-8',

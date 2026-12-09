@@ -33,7 +33,6 @@ import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado e
 import argparse
 import json
 import re
-import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -53,7 +52,11 @@ INLINE_EVENT_RE = re.compile(r'event:\s*[\'"]([a-zA-Z0-9_-]+)[\'"]')
 KNOWN_DYNAMIC_PREFIXES = {"newsletter-", "article-"}
 
 
-def tracked_js(root: Path) -> list[Path]:
+def tracked_js(root: Path, solo_versionados: bool = False) -> list[Path]:
+    # solo_versionados: solo el JS en git, donde se emiten los eventos; la puerta
+    # previa local lo usa porque el árbol publicado entero tarda ~15 min.
+    if solo_versionados:
+        return [root / rel for rel in arbol_publicado.versionados(root, "*.js")]
     out = arbol_publicado.run(
         ["git", "ls-files", "-z", "*.js"], cwd=root, capture_output=True, text=True, check=True,
     ).stdout
@@ -116,6 +119,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--root", default=str(ROOT))
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--solo-versionados", action="store_true",
+                    help="solo JS versionado en git (rápido; para la puerta previa local)")
     args = ap.parse_args()
     root = Path(args.root).resolve()
 
@@ -123,7 +128,7 @@ def main() -> int:
     registered_names = {e["name"] for e in registry["events"]}
     names_by_module = registry.get("article_bridge", {}).get("names_by_module", {})
 
-    files = tracked_js(root)
+    files = tracked_js(root, args.solo_versionados)
     errors: list[str] = []
     errors += check_gc_events(files, root, registered_names)
     errors += check_article_bridge(files, root, names_by_module)
