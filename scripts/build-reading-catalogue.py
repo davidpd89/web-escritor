@@ -2626,11 +2626,14 @@ def _newest_first(books):
     return sorted(books, key=lambda b: (b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial') or str(b.get('anio_publicacion', '')), b['titulo']), reverse=True)
 
 
-def _book_items(selected):
+def _book_items(selected, notes=None):
+    """Lista de libros; notes ({id: texto}) añade una línea editorial bajo los datos de la edición."""
     items = ''
     for b in selected:
         metadata = ' · '.join(str(v) for v in (publication_date_label(b), b.get('editorial'), (str(b['numero_paginas']) + ' páginas') if b.get('numero_paginas') else '') if v)
-        items += '<li><a href="' + url(b) + '" target="_blank" rel="noopener noreferrer">' + image(b, True) + '<span>' + esc(b['titulo']) + '</span>' + NEW_TAB + '</a><p>' + esc(metadata) + '</p></li>'
+        note = (notes or {}).get(b['id'])
+        items += ('<li><a href="' + url(b) + '" target="_blank" rel="noopener noreferrer">' + image(b, True) + '<span>' + esc(b['titulo']) + '</span>' + NEW_TAB + '</a><p>' + esc(metadata) + '</p>'
+                  + ('<p class="genre-pick-why">' + esc(note) + '</p>' if note else '') + '</li>')
     return items
 
 
@@ -2716,6 +2719,8 @@ GENRE_HUB_LIST = 24      # «Más recientes» además de próximos y novedades: 
 GENRE_HUB_UPCOMING = 12
 GENRES_BASE = '/recomendaciones/generos/'
 GENRE_INTROS = {}
+GENRE_PICKS = {}
+GENRE_PICKS_MIN = 4     # con menos libros vivos de la selección, la sección no se muestra
 
 
 def load_genre_intros(root):
@@ -2727,6 +2732,33 @@ def load_genre_intros(root):
     for key, text in payload['generos'].items():
         require(SLUG.fullmatch(key) and isinstance(text, str) and 80 <= len(text) <= 600, f'Introducción de género inválida: {key}')
     return payload['generos']
+
+
+def load_genre_picks(root):
+    """Selección editorial permanente «Por dónde empezar» por género (GPT UX r4, P0 n.º 3): {slug: [(id, motivo)]}.
+    Es un fichero a mano; un id que ya no está publicado se salta al pintar, no tumba la generación."""
+    path = root / 'data/reading-genre-picks.json'
+    if not path.exists():
+        return {}
+    payload = json.loads(path.read_text(encoding='utf-8'))
+    require(payload.get('schema_version') == 1 and isinstance(payload.get('generos'), dict), 'Contrato de selección por género inválido')
+    picks = {}
+    for key, items in payload['generos'].items():
+        require(SLUG.fullmatch(key) and isinstance(items, list) and 1 <= len(items) <= 10, f'Selección de género inválida: {key}')
+        seen = set()
+        for item in items:
+            require(isinstance(item, dict) and isinstance(item.get('id'), str) and item['id'] not in seen
+                    and isinstance(item.get('motivo'), str) and 20 <= len(item['motivo']) <= 160, f'Libro de selección inválido en {key}')
+            seen.add(item['id'])
+        picks[key] = [(item['id'], item['motivo']) for item in items]
+    return picks
+
+
+def genre_picks(c, selected):
+    """Libros de la selección que siguen en el género, en el orden editorial, y sus motivos."""
+    by_id = {b['id']: b for b in selected}
+    chosen = [(by_id[i], why) for i, why in GENRE_PICKS.get(c['slug'], ()) if i in by_id]
+    return ([b for b, _ in chosen], {b['id']: why for b, why in chosen}) if len(chosen) >= GENRE_PICKS_MIN else ([], {})
 
 
 def genre_url(c):
@@ -2800,7 +2832,8 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
     recent = [b for b in released if badge(b, anchor) == 'novedad']
     shown_upcoming = upcoming[:GENRE_HUB_UPCOMING]
     shown_recent = recent[:GENRE_HUB_UPCOMING]
-    seen = {b['id'] for b in shown_upcoming + shown_recent}
+    picks, pick_notes = genre_picks(c, selected)
+    seen = {b['id'] for b in shown_upcoming + shown_recent + picks}
     latest = [b for b in released if b['id'] not in seen][:GENRE_HUB_LIST]
     count = len(selected)
     profiles = {a['nombre']: a for a in authors}
@@ -2824,9 +2857,9 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
                 near[other['id']] = near.get(other['id'], 0) + 1
     near_genres = [hub_by_id[i] for i, _ in sorted(near.items(), key=lambda kv: (-kv[1], kv[0]))[:6]]
 
-    def section(key, title, intro, items):
+    def section(key, title, intro, items, notes=None):
         return ('<section aria-labelledby="genre-' + key + '"><h2 id="genre-' + key + '">' + esc(title) + '</h2><p>' + esc(intro)
-                + '</p><ul class="catalogue-author-books">' + _book_items(items) + '</ul></section>') if items else ''
+                + '</p><ul class="catalogue-author-books">' + _book_items(items, notes) + '</ul></section>') if items else ''
 
     summary = (c['nombre'] + ': ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo'
                + (' (' + str(len(released)) + ' ya publicados y ' + str(len(upcoming)) + (' próximo lanzamiento' if len(upcoming) == 1 else ' próximos lanzamientos') + ')' if upcoming else '')
@@ -2854,31 +2887,35 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
         context += '<p>Géneros cercanos: ' + ', '.join('<a href="' + genre_url(g) + '">' + esc(g['nombre']) + '</a>' for g in near_genres) + '.</p>'
     context += '<p><a href="/recomendaciones/#genero=' + esc(c['id']) + '">Ver los ' + str(count) + ' libros de ' + esc(label) + ' con filtros de formato, edad y precio</a>.</p></section>'
     # Accesos directos bajo el H1 (GPT UX r3 G3): solo a secciones que existen, más el catálogo filtrado.
-    actions = ([('#genre-recent', 'Ver novedades')] if shown_recent else []) + ([('#genre-upcoming', 'Próximos lanzamientos')] if shown_upcoming else [])
+    actions = ([('#genre-start', 'Por dónde empezar')] if picks else []) + ([('#genre-recent', 'Ver novedades')] if shown_recent else []) + ([('#genre-upcoming', 'Próximos lanzamientos')] if shown_upcoming else [])
     actions.append(('/recomendaciones/#genero=' + esc(c['id']), 'Todos los libros'))
     genre_actions = '<nav class="genre-actions" aria-label="Explorar ' + esc(label) + '">' + ''.join('<a href="' + h + '">' + esc(t) + '</a>' for h, t in actions) + '</nav>'
+    # Intención de búsqueda (GPT UX r4 P1): con selección editorial la página responde también a «libros de X recomendados».
+    heading = ('Libros de ' + label + ' recomendados: por dónde empezar, novedades y próximos lanzamientos' if picks
+               else 'Libros de ' + label + ': novedades y próximos lanzamientos')
     faq_html = '<section aria-labelledby="genre-faq"><h2 id="genre-faq">Preguntas frecuentes sobre ' + esc(label) + '</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + GENRES_BASE + '">Géneros</a></li><li aria-current="page">' + esc(c['nombre']) + '</li></ol></nav>'
-            '<header class="catalogue-author-hero"' + genre_attr([c]) + '><p class="eyebrow">Géneros · Libros recomendados</p><h1>Libros de ' + esc(label) + ': novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p>'
+            '<header class="catalogue-author-hero"' + genre_attr([c]) + '><p class="eyebrow">Géneros · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p>'
             + genre_actions + '</header>'
+            + section('start', 'Por dónde empezar con ' + label, 'Una selección fija para entrar en el género, con el motivo de cada libro.', picks, pick_notes)
             + section('recent', 'Novedades de ' + label, 'Publicados en los últimos ' + str(NOVELTY_DAYS) + ' días.', shown_recent)
             + section('upcoming', 'Próximos lanzamientos de ' + label, 'Por fecha de salida prevista, de la más cercana a la más lejana.', shown_upcoming)
             + section('latest', 'Más libros recientes de ' + label, 'Ediciones ordenadas de la más reciente a la más antigua.', latest)
             + context
             + faq_html
             + '<div class="catalogue-end"><a class="text-action" href="' + GENRES_BASE + '">Todos los géneros</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
-    listed = shown_upcoming + shown_recent + latest
+    listed = picks + shown_recent + shown_upcoming + latest
     item_list = {'@type': 'ItemList', '@id': canonical + '#lista', 'name': 'Libros de ' + label, 'numberOfItems': len(listed),
                  'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(listed)]}
     schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros de ' + label + ': novedades y próximos lanzamientos', 'description': summary,
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': heading, 'description': summary,
          'inLanguage': 'es', 'about': {'@type': 'Thing', 'name': c['nombre']}, 'dateModified': genre_modified(selected, anchor),
          'mainEntity': {'@id': canonical + '#lista'}, 'isPartOf': {'@id': SITE + GENRES_BASE}},
         item_list,
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Géneros', GENRES_BASE), (c['nombre'], genre_url(c))])]}
-    title = 'Libros de ' + label + ': novedades y próximos | David Porto Díaz'
+    title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos') + ' | David Porto Díaz'
     if len(title) > 75:
-        title = 'Libros de ' + label + ': novedades y próximos'
+        title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos')
     page = render_detail_page(template, main, canonical, title, summary, schema, (listed or selected)[0])
     feed = '<link rel="alternate" type="application/rss+xml" title="Novedades de ' + esc(label) + '" href="' + genre_url(c) + 'feed.xml">'
     return page.replace('</head>', feed + '\n</head>', 1)
@@ -3501,6 +3538,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     PUBLISHER_TEXTS.update(load_publisher_texts(root))
     GENRE_INTROS.clear()
     GENRE_INTROS.update(load_genre_intros(root))
+    GENRE_PICKS.clear()
+    GENRE_PICKS.update(load_genre_picks(root))
     WORK_EDITIONS.clear()
     WORK_OF.clear()
     editions, work_of = load_works(root, books)
