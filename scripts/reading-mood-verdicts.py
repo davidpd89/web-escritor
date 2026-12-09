@@ -39,6 +39,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 _spec = importlib.util.spec_from_file_location('reading_classification_verdicts',
                                                ROOT / 'scripts/reading-classification-verdicts.py')
 cv = importlib.util.module_from_spec(_spec)
+from reading_moods import (MAX_SINOPSIS, TIPOS_REALES, categorias_por_libro, huella_con,  # noqa: E402,F401
+                           publico, sinopsis, tiene_sinopsis)
 _spec.loader.exec_module(cv)  # mismo conductor de ChatGPT, escritura atómica, orden barajado y ventana
 
 CONFIG = ROOT / 'config/reading-moods.json'
@@ -49,8 +51,6 @@ SALIDA = 'data/reading-mood-verdicts.json'
 FASES = ('r2', 'r3')
 LOTE = 50
 MAX_EMOCIONES = 3
-MAX_SINOPSIS = 700
-TIPOS_REALES = {'extracto_editorial', 'resumen_propio'}
 PUBLICO_TXT = {'i': 'infantil', 'j': 'juvenil', 'a': 'adultos', None: 'desconocido'}
 
 
@@ -59,36 +59,6 @@ def config(path: Path = CONFIG) -> dict:
 
 
 # ---------------------------------------------------------------- ficha
-
-def sinopsis(b: dict) -> str:
-    """La sinopsis real tal como se le enseña a GPT ('' si el libro solo tiene la descripción de plantilla)."""
-    if b.get('sinopsis_tipo') not in TIPOS_REALES:
-        return ''
-    t = b.get('sinopsis_completa') or b.get('sinopsis_breve') or ''
-    return re.sub(r'\s+', ' ', t).strip()[:MAX_SINOPSIS]
-
-
-def tiene_sinopsis(b: dict) -> bool:
-    return bool(sinopsis(b))
-
-
-def categorias_por_libro(data: dict) -> dict[str, set]:
-    out: dict[str, set] = {}
-    for r in data['libro_categorias']:
-        out.setdefault(r['libro_id'], set()).add(r['categoria_id'])
-    return out
-
-
-def publico(cats: set | None):
-    """'i', 'j', 'a' o None si no hay ningún dato de público (sin categorías: nunca se da por adulto)."""
-    if not cats:
-        return None
-    if 'infantil' in cats:
-        return 'i'
-    if 'juvenil' in cats or 'narrativa-juvenil' in cats:
-        return 'j'
-    return 'a'
-
 
 def version_prompt(cfg: dict) -> str:
     return hashlib.sha256((PROMPT + json.dumps(cfg.get('emociones'), ensure_ascii=False, sort_keys=True))
@@ -101,8 +71,7 @@ def version_reglas(cfg: dict) -> str:
 
 def huella(b: dict, cats: set | None, cfg: dict) -> str:
     """Lo que decide las emociones de un libro. Si cambia algo, sus lecturas dejan de valer."""
-    campos = (sinopsis(b), sorted(cats or ()), publico(cats), version_prompt(cfg), version_reglas(cfg))
-    return hashlib.sha256(json.dumps(campos, ensure_ascii=False).encode()).hexdigest()[:12]
+    return huella_con(b, cats, version_prompt(cfg), version_reglas(cfg))
 
 
 # ---------------------------------------------------------------- prompt y validación

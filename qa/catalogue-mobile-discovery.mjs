@@ -138,6 +138,31 @@ try {
     await context.close();
   }
 
+  // «¿Qué te apetece sentir?» (D5): la faceta de emoción filtra como las demás casillas; el recuento de la casilla
+  // es el de «Ver N» y cada ficha visible lleva esa emoción en sus datos. Sin veredictos publicados no hay faceta.
+  {
+    const { context, page } = await open(390);
+    const group = page.locator('[data-facet-group="emocion"]');
+    if (await group.count()) {
+      await page.locator('[data-catalogue-refine-toggle]').click();
+      await group.evaluate(e => { e.open = true; });
+      assert.match(await group.locator('summary').innerText(), /apetece sentir/i);
+      const box = group.locator('input[data-facet="emocion"]').first();
+      const value = await box.getAttribute('value');
+      assert.match(value, /^emocion-[a-z]+$/);
+      const badge = Number((await box.locator('xpath=..').locator('[data-facet-count]').innerText()).replace(/\D/g, ''));
+      assert.ok(badge > 0, `${value}: la casilla sale sin libros`);
+      await box.check();
+      assert.equal(Number((await page.locator('[data-catalogue-refine-apply]').innerText()).replace(/\D/g, '')), badge, `${value}: «Ver N» no coincide con la casilla`);
+      await page.locator('[data-catalogue-refine-apply]').click();
+      assert.match(page.url(), new RegExp('emocion=' + value));
+      const cats = await page.locator('[data-catalogue-book]:visible').evaluateAll(cards => cards.map(c => c.dataset.categories.split(' ')));
+      assert.ok(cats.length > 0 && cats.every(c => c.includes(value)), `${value}: hay fichas visibles sin esa emoción`);
+      console.log(`emoción ${value}: ${badge} libros`);
+    } else console.log('sin faceta de emoción (no hay veredictos publicados)');
+    await context.close();
+  }
+
   // URL compartida con filtros: el panel sigue plegado pero el resumen los cuenta.
   {
     const { context, page } = await open(390, { hash: '#formato=tapa-blanda&paginas=media' });
