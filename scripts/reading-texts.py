@@ -114,6 +114,20 @@ def load_module(name, rel, root=None):
 
 
 catalogue = load_module('reading_catalogue', 'scripts/build-reading-catalogue.py')
+tildes = load_module('check_copy_tildes', 'scripts/check-copy-tildes.py')
+
+
+def restore_accents_outside(text, spans):
+    """Pone las tildes que exige check-copy-tildes («version digital» → «versión digital») sin tocar los títulos
+    citados: «L'ultimo giorno di Roma» o «Biografia del foc» se escriben así. Fuera de la puerta, GPT a veces
+    devuelve prosa sin tildes y la CI de la PR de datos fallaba (#2038); arreglarlo al guardar cubre la clase."""
+    spans = [*spans, *((m.start(), m.end()) for m in re.finditer(r'«[^»]*»|"[^"]*"|“[^”]*”', text))]
+
+    def fix(m):
+        if any(a <= m.start() and m.end() <= b for a, b in spans) or tildes.technical_occurrence(text, m):
+            return m.group()
+        return tildes._cased(m.group(), tildes.ACCENTED_FORM[m.group().lower()])
+    return tildes.WORD_RE.sub(fix, text)
 
 
 def read_json(path, default=None):
@@ -490,7 +504,8 @@ def validate_text(p, t):
         if problems:
             errors.append(f"{x.get('modulo') if isinstance(x, dict) else '?'}: " + '; '.join(problems))
             continue
-        accepted.append({'modulo': x['modulo'], 'texto': x['texto'].strip(), 'evidencias': x['evidencias'],
+        texto = restore_accents_outside(x['texto'].strip(), title_spans(p, x['texto'].strip()))
+        accepted.append({'modulo': x['modulo'], 'texto': texto, 'evidencias': x['evidencias'],
                          **({'enlaces': linked(p, x['texto'])} if x['modulo'] == 'lecturas_afines' else {})})
     missing = sorted({m['modulo'] for m in p['modulos_permitidos']} - {x['modulo'] for x in accepted})
     if missing:
