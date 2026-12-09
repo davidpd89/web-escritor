@@ -394,6 +394,36 @@ class Desplegar(unittest.TestCase):
             self.assertNotIn('DELETE r9', eventos)  # las rutas viejas siguen: el núcleo anterior manda
 
 
+class AsegurarHttps(unittest.TestCase):
+    """http:// solo sube a https con el ajuste de zona: cada despliegue lo enciende si está apagado."""
+
+    @staticmethod
+    def _api(valor, llamadas, error=None):
+        def api(metodo, ruta, token, cuerpo=None):
+            llamadas.append((metodo, ruta, cuerpo))
+            if ruta.startswith('/zones?'):
+                return [{'id': 'Z'}]
+            if error:
+                raise error
+            return {'id': 'always_use_https', 'value': valor} if metodo == 'GET' else {}
+        return api
+
+    def test_turns_on_when_off_and_leaves_alone_when_on(self):
+        resumen = {'zona': 'example.com'}
+        llamadas = []
+        self.assertIn('encendido', rw.asegurar_https(resumen, 't', api=self._api('off', llamadas)))
+        self.assertIn(('PATCH', '/zones/Z/settings/always_use_https', {'value': 'on'}), llamadas)
+        llamadas = []
+        self.assertEqual(rw.asegurar_https(resumen, 't', api=self._api('on', llamadas)), 'always_use_https: on')
+        self.assertFalse([m for m, _, _ in llamadas if m != 'GET'])
+
+    def test_missing_permission_warns_without_failing(self):
+        error = rw.urllib.error.HTTPError('u', 403, 'Forbidden', {}, None)
+        aviso = rw.asegurar_https({'zona': 'example.com'}, 't', api=self._api('off', [], error=error))
+        self.assertTrue(aviso.startswith('::warning::'))
+        self.assertIn('403', aviso)
+
+
 class Huerfanos(unittest.TestCase):
     def test_deletes_only_old_fragments_without_routes(self):
         borrados = []
