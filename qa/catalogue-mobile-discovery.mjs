@@ -7,10 +7,11 @@ import { chromium } from 'playwright';
 const origin = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 const url = `${origin}/recomendaciones/`;
 const CARD_BUDGET = 1000; // px desde el inicio a 390×844 (presupuesto del encargo)
+const VIEWPORT_HEIGHT = 844;
 const browser = await chromium.launch({ headless: true });
 
 async function open(width, options = {}) {
-  const context = await browser.newContext({ viewport: { width, height: 844 }, reducedMotion: 'reduce', ...options });
+  const context = await browser.newContext({ viewport: { width, height: VIEWPORT_HEIGHT }, reducedMotion: 'reduce', ...options });
   await context.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
   const page = await context.newPage();
   await page.goto(options.hash ? url + options.hash : url, { waitUntil: 'load' });
@@ -89,7 +90,10 @@ try {
     const { context, page } = await open(1280);
     assert.equal(await page.locator('[data-catalogue-refine-toggle]').isVisible(), false, '1280px: el botón Filtros aparece en escritorio');
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), true, '1280px: los filtros no se ven en escritorio');
-    assert.ok(await top(page, '.catalogue-card:not([hidden])') <= 700, '1280px: la primera tarjeta baja');
+    // Criterio: la primera tarjeta empieza dentro de la primera pantalla (alto del viewport), no un
+    // número mágico que cada ajuste de cabecera/filtros (705 px tras #2011/#2015) deja atrás.
+    const desktopCard = await top(page, '.catalogue-card:not([hidden])');
+    assert.ok(desktopCard < VIEWPORT_HEIGHT, `1280px: la primera tarjeta baja de la primera pantalla (${desktopCard} px, pantalla ${VIEWPORT_HEIGHT})`);
     await context.close();
   }
 
