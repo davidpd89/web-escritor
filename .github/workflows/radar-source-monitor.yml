@@ -3,6 +3,8 @@ name: Radar source monitor
 # Vigila las fuentes oficiales de los concursos del radar (data/radar-opportunities.json).
 # No publica ni cambia datos: deja un informe y mantiene UN solo issue abierto con lo que
 # necesita revisión humana (caída persistente, cambio sustancial, año nuevo en la fuente).
+# Además descubre convocatorias que el radar aún no tiene (Convoca CC BY 4.0 y BDNS) y las
+# deja en otro issue único para revisarlas: nunca las publica solas.
 
 on:
   schedule:
@@ -43,7 +45,9 @@ jobs:
           key: radar-monitor-state-${{ github.run_id }}
           restore-keys: radar-monitor-state-
       - name: Run offline tests
-        run: python tests/test_radar_source_monitor.py
+        run: |
+          python tests/test_radar_source_monitor.py
+          python tests/test_radar_discovery.py
       - name: Check sources
         env:
           MAX_SOURCES: ${{ github.event.inputs.max_sources || '40' }}
@@ -77,3 +81,26 @@ jobs:
             fi
           fi
           cat .ci/radar-monitor/report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Discover new calls
+        # Cada fuente falla por separado y queda en el informe; el paso no se cae por una.
+        run: python scripts/radar_discovery.py --out .ci/radar-discovery
+      - uses: actions/upload-artifact@v7
+        with:
+          name: radar-discovery
+          path: .ci/radar-discovery/
+      - name: Keep the new-calls issue up to date
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          count=$(python -c "import json;print(len(json.load(open('.ci/radar-discovery/candidates.json'))['candidates']))")
+          title="Radar de concursos: convocatorias nuevas"
+          number=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ "$count" -gt 0 ]; then
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --body-file .ci/radar-discovery/report.md
+            else
+              gh issue create --title "$title" --body-file .ci/radar-discovery/report.md
+            fi
+          fi
+          cat .ci/radar-discovery/report.md >> "$GITHUB_STEP_SUMMARY"
