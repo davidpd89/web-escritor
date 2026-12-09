@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import fnmatch
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -47,14 +48,50 @@ SAFE_IGNORE = (
 )
 
 
-def classify(files: list[str]) -> tuple[bool, str]:
+ROOT = Path(__file__).resolve().parents[1]
+WORKFLOW = ".github/workflows/sitewide-reflow-qa.yml"
+_QA_REF = re.compile(r"qa/[A-Za-z0-9_./-]+\.mjs")
+_IMPORT = re.compile(r"""(?:from|import)\s*\(?\s*['"](\.{1,2}/[^'"]+)['"]""")
+
+
+def reflow_qa_closure(root: Path = ROOT) -> set[str] | None:
+    """Scripts qa/*.mjs que el workflow de reflow ejecuta y todo lo que importan (relativo, transitivo).
+    None si no se puede leer el workflow o un import: entonces todo qa/ cuenta como relevante (fail-closed)."""
+    try:
+        pending = set(_QA_REF.findall((root / WORKFLOW).read_text(encoding="utf-8")))
+    except OSError:
+        return None
+    if not pending:
+        return None
+    seen: set[str] = set()
+    while pending:
+        rel = pending.pop()
+        if rel in seen:
+            continue
+        seen.add(rel)
+        try:
+            text = (root / rel).read_text(encoding="utf-8")
+        except OSError:
+            return None
+        for spec in _IMPORT.findall(text):
+            target = os.path.normpath(os.path.join(os.path.dirname(rel), spec)).replace("\\", "/")
+            if target.startswith("qa/") and target not in seen:
+                pending.add(target)
+    return seen
+
+
+def classify(files: list[str], closure: set[str] | None = ...) -> tuple[bool, str]:
     if not files:
         return True, "sin lista de archivos: se ejecuta por seguridad"
+    if closure is ...:
+        closure = reflow_qa_closure()
     relevant = []
     for f in files:
         f = f.replace("\\", "/")
         if any(fnmatch.fnmatchcase(f, p) for p in ALWAYS_RELEVANT):
             relevant.append(f)
+        elif closure is not None and f.startswith("qa/") and f.endswith(".mjs") and f not in closure:
+            continue  # QA de otra suite: ni lo ejecuta ni lo importa el reflow
         elif not any(fnmatch.fnmatchcase(f, p) for p in SAFE_IGNORE):
             relevant.append(f)
     if relevant:
