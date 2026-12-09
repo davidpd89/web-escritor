@@ -49,9 +49,9 @@ RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py',
            'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/reading_author_links.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
-           'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
+           'scripts/reading_intake_core.py', 'scripts/reading_moods.py', 'scripts/reading_publisher_links.py',
            'scripts/reading_series.py', 'scripts/reading_taxonomy.py', 'scripts/reading_titles.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',
-           'scripts/templates/**',
+           'scripts/templates/**', 'config/reading-moods.json',
            '**/*.html.tmpl', '**/*.html')
 TESTIGO = 'assets/page-order.generated.js'   # si está versionado, lo generado sigue en git (antes del corte)
 HUELLA = Path('.local') / 'materializado.huella'

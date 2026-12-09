@@ -14,6 +14,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 spec = importlib.util.spec_from_file_location('mood_verdicts', ROOT / 'scripts/reading-mood-verdicts.py')
 mv = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mv)
+import reading_moods as rm  # noqa: E402
 
 CFG = mv.config()
 TAGS = set(CFG['emociones'])
@@ -198,6 +199,29 @@ class Decision(unittest.TestCase):
             mv.escribir_publicacion(p, mv.publicacion(self.estado, self.ctx, CFG))
             self.assertEqual(primero, p.read_bytes())
             self.assertEqual(json.loads(primero)['meta']['habilitadas'], ['enamorarte', 'reir'])
+
+    def test_la_web_ensena_lo_publicado_y_apaga_lo_caducado(self):
+        """scripts/reading_moods.publicadas (lo que lee build-reading-catalogue.py) da las mismas emociones que la
+        publicación mientras la ficha no cambie; con otra sinopsis, otra lista de habilitadas o sin fichero, no."""
+        self.lecturas()
+        data, emociones = catalogo(), CFG['emociones']
+        pub = json.loads(json.dumps(mv.publicacion(self.estado, self.ctx, CFG)))
+        self.assertEqual(rm.publicadas(data, pub, emociones), {i: v['moods'] for i, v in pub['libros'].items()})
+        cambiado = data['libros'][0]['id']
+        data['libros'][0]['sinopsis_breve'] = 'Otra sinopsis que GPT no ha leído todavía.'
+        self.assertNotIn(cambiado, rm.publicadas(data, pub, emociones))
+        pub['meta']['habilitadas'] = ['reir']
+        self.assertEqual({m for ms in rm.publicadas(data, pub, emociones).values() for m in ms}, {'reir'})
+        self.assertEqual(rm.publicadas(data, None, emociones), {})
+        self.assertEqual(rm.publicadas(data, {'meta': {}, 'libros': pub['libros']}, emociones), {})
+
+    def test_la_web_nunca_ensena_miedo_fuera_de_adultos(self):
+        data = catalogo()
+        cats = rm.categorias_por_libro(data)
+        xj = next(b for b in data['libros'] if b['id'] == 'xj')
+        pub = {'meta': {'prompt': 'p', 'reglas_v': 'r', 'habilitadas': ['miedo']},
+               'libros': {'xj': {'moods': ['miedo'], 'h': rm.huella_con(xj, cats['xj'], 'p', 'r')}}}
+        self.assertEqual(rm.publicadas(data, pub, CFG['emociones']), {})
 
     def test_sin_lecturas_no_publica_nada(self):
         with tempfile.TemporaryDirectory() as d:
