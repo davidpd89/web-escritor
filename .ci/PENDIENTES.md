@@ -13,6 +13,28 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - Fusionar no espera a la carga (#1934): auto-merge siempre y `python scripts/esperar_requeridos.py <PR>` (#1935).
   update-branch de una PR a la vez.
 
+## Encargo nocturno 09→10/12 (David duerme; «no parar»; alarmas 22:05, 03:10, 08:15)
+
+Orden de David. Por tarea: 2 rondas GPT como mínimo (9263, High, chat nuevo), con referencias top revisables y repos
+públicos para clonar y adaptar. Tope: 2 PR de producto y 1 de datos abiertas. Si no queda nada: testear y pedir a GPT
+casos de prueba y code review.
+- [ ] N1 Nueva portada (frontal) con botones de elegir (en una PR nueva; #1892 sigue sin fusionarse).
+- [ ] N2 Menús nuevos.
+- [ ] N3 Guías por página que vayan saltando (guia-web.js; incluye el texto de #related-books).
+- [ ] N4 Catálogo: géneros (rama fix/grupo-ficcion en .worktrees/grupos lista: ficción ya no cae en Ensayo; teatro
+  con la poesía) y pestaña nueva «Novedades» solo de los últimos 7 días.
+- [ ] N5 Autores: lo que falte (mismo componente que libros).
+- [ ] N6 Editoriales (prioridad última de las fichas): formato homogéneo con libros y autores; quitar «acepta
+  manuscritos» y similares; enlazar con Amazon y mostrar su información.
+- [ ] N7 Atlas: adaptar al formato. N8 Concursos: mismo formato y alimentarlos de forma automática.
+- [ ] N9 Mejorar los menús en general. N10 Enlazar bien Telegram y Discord.
+- [~] En curso esta tarde: #2029 (reflow, regex de grupo), #2030, cero (`.worktrees/cero`: 5a56ae6 recuento por
+  bloques y anunciado + 273ec41 #novedad=N enorme ya no bloquea el catálogo; falta subir JS v=65 y CSS v=63 y abrir PR),
+  despliegue de 9dcbedea4 (producción aún en css v=60/js v=62 a las 18:50 UTC; build en curso).
+- Probado esta tarde (exploratorio): hashes manipulados (solo fallaba #novedad enorme, arreglado), teclado en las
+  sugerencias (4/4 ok; 38 Tab en escritorio hasta llegar: valorar «Ir a resultados»), medianoche de Madrid con el
+  navegador en Los Ángeles (los próximos bajan justo en los libros del día).
+
 ## Encargo 09/12 mañana: diseño por referencias (David aprobó; en paralelo con lo demás)
 
 Norma: web homogénea. Cada cambio va a un componente compartido (si autor y libros comparten un filtro, cambian
@@ -20,14 +42,24 @@ los dos), sin parches por página. Con GPT poco a poco: cambios controlados, tes
 `decisiones-diseno-referencias-2026-12-09`.
 - [x] D1 (#2011, fusionada) Filtros y estética de Casa del Libro (facetas con recuento) con nuestra paleta. SIN tiempo de lectura:
   basta el número de páginas.
-- [ ] D2 (rama feat/ficha-libro-d2, tras D3) Ficha de libro al estilo Penguin UK: formatos, tiendas y relacionados.
-- [ ] D3 (#2014, auto-merge) Sagas en orden (Bookshop.org): desde el tomo 7, llegar al 1 fácilmente.
-- [ ] D4 (#2015, auto-merge) Claridad y jerarquía de Impedimenta en la entrada, adaptadas a nuestro estilo.
-- [ ] D5 Catálogo interactivo por secciones: géneros, 7 días, test → recomendaciones. Sección por emociones
-  (Whichbook) y pasos guiados (BookTrust) para el test.
-  PR1 datos en `feat/d5-moods-datos` (local, espera hueco); pasada GPT R2/R3 en marcha (9263). Luego `informe`
-  → `publicar` → PR2 test, PR3 faceta compartida, PR4 landings. Plan: sesion-2026-12-09-manana.md.
-- [ ] D6 Itinerarios de «dónde empezar» por autor (Penguin).
+- [x] D2 (#2017), D3 (#2014), D4 (#2015) y D6 (#2021): fusionadas 09/12.
+- [~] D5 Catálogo por emociones (Whichbook) y test guiado (BookTrust). Datos fusionados (#2019, #2024: 3.400
+  libros, 5 emociones). PR3 faceta compartida #2027 fusionada. PR4 páginas /recomendaciones/emociones/<clave>/
+  #2028 (vigilante con --fusionar). PR2 paso de emoción en el test: hecho en `.worktrees/quiz`
+  (feat/d5-test-emocion, sin commit), tras el género, «¿Qué te apetece sentir al leer?», sale si ≥20 % de lo que
+  queda está clasificado y hay ≥2 emociones con ≥5 libros, recuento en cada opción y nota «Al elegir, se excluyen
+  los libros sin emoción clasificada.» (GPT r1+r2). Probado contra el hub publicado: sale en Novela (Tensión · 954),
+  se salta en Ensayo (8 %). Falta: subir JS v=64 y CSS v=62 tras fusionar #2026 y abrir la PR.
+- [~] Cajón móvil ronda 2: #2026; arreglos de CI subidos: 9fdd0ef (atlas v=61, libro de prueba con 320 páginas),
+  936e975 (la matriz de filtros y el fuzz leen las facetas de la página: la faceta emoción daba falsos rojos; mismo
+  commit en #2028) y ac8c307 (presupuesto catalogue-runtime recapturado a 130 KiB: las rondas D de hoy dejaron el
+  margen en −674 B).
+- [ ] CI: rama `ci/reflow-qa-ajeno` lista (un qa/*.mjs de otra suite ya no lanza el reflow, ~36 min de runner por
+  PR; y check-asset-versions deja de repetirse en content-indexes en PR). Abrir PR cuando haya hueco.
+- [ ] Guía de la ficha (`assets/guia-web.js`, paso `#related-books`): dice «Más lecturas del mismo autor o del mismo
+  género», pero desde D2 el bloque solo trae otros autores con «Comparte «X»». Texto nuevo: «Lecturas de otros
+  autores con algo en común; cada una dice qué comparte con esta.» Subir guia-web.js a v=6 arrastra v1-shell.js a
+  v=44 en 95 páginas: hacerlo junto al próximo cambio que ya toque v1-shell.
 - No: tarjetas de solo portada en el catálogo (la tarjeta lleva información). No: paleta ni tipografía nuevas.
 
 ## Encargo de la noche 08→09/12 (David duerme; autónomo; alarmas 3:00 y 8:00)
