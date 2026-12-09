@@ -1823,14 +1823,22 @@ BOOK_GROUPS = (
     ('comic', 'Cómic y novela gráfica', {'comic-y-novela-grafica'}),
     ('cocina', 'Cocina y alimentación', {'cocina', 'nutricion-y-bienestar'}),
     ('crecimiento', 'Crecimiento personal', {'desarrollo-personal', 'familia-y-crianza', 'tema-ocio-y-tiempo-libre', 'psicologia', 'mindfulness', 'motivacion'}),
-    ('poesia', 'Poesía', {'poesia'}),
+    # Teatro (09/12): sin grupo caía en «Ensayo» por omisión (151 obras, de Molière a Valle-Inclán).
+    ('poesia', 'Poesía y teatro', {'poesia', 'teatro'}),
     ('infantil', 'Infantil y juvenil', {'infantil', 'narrativa-juvenil', 'juvenil', 'fantasia-juvenil'}),
     ('viajes', 'Viajes', {'tema-viajes'}),
     ('ensayo', 'Ensayo, historia y memorias', {'biografias-y-memorias', 'historia', 'ensayo', 'divulgacion-cientifica', 'psicologia', 'filosofia',
                                                'tema-cronica', 'tema-memoria', 'tema-religion-y-espiritualidad', 'tema-poder-y-politica', 'tema-economia-y-empresa',
                                                'tema-economia-politica-sociedad-y-actualidad'}),
-    ('novela', 'Novela', {'fantasia', 'fantasia-juvenil', 'fantasia-oscura', 'romantasy', 'romance', 'portales', 'magia-con-coste', 'terror', 'mundos-paralelos', 'misterio', 'misterio-y-thriller', 'novela-historica', 'narrativa', 'aventuras', 'ciencia-ficcion', 'clasicos', 'humor', 'tema-amor-y-pareja'}),
+    ('novela', 'Novela', {'fantasia', 'fantasia-juvenil', 'fantasia-oscura', 'romantasy', 'romance', 'portales', 'magia-con-coste', 'terror', 'mundos-paralelos', 'misterio', 'misterio-y-thriller', 'novela-historica', 'narrativa', 'relatos', 'aventuras', 'ciencia-ficcion', 'clasicos', 'humor', 'tema-amor-y-pareja'}),
 )
+# Ficción que «Ensayo» se quedaba por ir antes en la prioridad (09/12): un tema (política, crónica, historia) no hace
+# ensayo una novela («Patria», «El cuento de la criada», «Langley, séptimo piso (Novela)»: ~360 libros). Gana la ficción
+# salvo que el libro tenga también un género de no ficción explícito; humor y aventuras no cuentan («Las leyes
+# fundamentales de la estupidez humana», «Operación expolio»).
+FICTION_GENRES = {'narrativa', 'relatos', 'novela-historica', 'misterio-y-thriller', 'ciencia-ficcion', 'fantasia', 'fantasia-oscura', 'romantasy', 'romance', 'terror'}
+NONFICTION_GENRES = {'ensayo', 'biografias-y-memorias', 'divulgacion-cientifica', 'filosofia', 'manuales-y-formacion', 'guias-y-referencia', 'derecho',
+                     'economia-y-empresa', 'politica-y-actualidad', 'arte-y-diseno', 'religion-y-espiritualidad'}
 
 
 # «Nutrición y bienestar» sale de palabras clave editoriales como «salud», que también aparecen en cuentos
@@ -1864,7 +1872,10 @@ def book_group(cats, book=None):
         if other in OVER_WEAK_COOKING:
             return other
     # Sin cajón «Otros»: lo que no encaja en ningún tipo es no ficción (crónica, actualidad, religión…).
-    return next((gid for gid, _label, members in BOOK_GROUPS if ids & members), 'ensayo')
+    group = next((gid for gid, _label, members in BOOK_GROUPS if ids & members), 'ensayo')
+    if group == 'ensayo' and ids & FICTION_GENRES and not ids & NONFICTION_GENRES:
+        return 'novela'
+    return group
 
 
 def group_options(groups):

@@ -146,6 +146,12 @@ with tempfile.TemporaryDirectory() as tmp:
     assert m.book_group([{'id': 'poesia'}]) == 'poesia' and m.book_group([{'id': 'tema-viajes'}]) == 'viajes'
     assert m.book_group([{'id': 'biografias-y-memorias'}]) == 'ensayo' and m.book_group([{'id': 'tema-amor-y-pareja'}]) == 'novela'
     # Cómic: grupo propio y con prioridad (antes caía en «Ensayo»); también por título si la fuente no lo etiquetó.
+    # Ficción con un tema de no ficción es novela; relatos es novela y teatro va con la poesía (09/12).
+    assert m.book_group([{'id': 'narrativa'}, {'id': 'tema-poder-y-politica'}]) == 'novela'
+    assert m.book_group([{'id': 'ciencia-ficcion'}, {'id': 'historia'}]) == 'novela'
+    assert m.book_group([{'id': 'relatos'}]) == 'novela' and m.book_group([{'id': 'teatro'}]) == 'poesia'
+    assert m.book_group([{'id': 'narrativa'}, {'id': 'biografias-y-memorias'}]) == 'ensayo'
+    assert m.book_group([{'id': 'humor'}, {'id': 'ensayo'}]) == 'ensayo'
     assert m.book_group([{'id': 'comic-y-novela-grafica'}, {'id': 'historia'}]) == 'comic'
     assert m.book_group([{'id': 'comic-y-novela-grafica'}, {'id': 'infantil'}]) == 'comic'
     assert m.book_group([{'id': 'ciencia-ficcion'}], {'titulo': 'Star Wars Thrawn 01 (manga)'}) == 'comic'
