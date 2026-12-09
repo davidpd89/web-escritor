@@ -83,6 +83,15 @@ def _materializar_si_falta(root: Path) -> None:
         raise RuntimeError(f'materializar_generados.py --asegurar no dejó {TESTIGO}: el árbol publicado estaría incompleto')
 
 
+def versionados(root: Path, *patrones: str) -> list[str]:
+    """Solo el código fuente versionado (`git ls-files -- patrones`), sin lo generado ni materializar.
+
+    Para comprobaciones de código fuente en local (puerta previa), donde materializar tardaría minutos.
+    """
+    salida = subprocess.run(['git', 'ls-files', '-z', '--', *patrones], cwd=root, capture_output=True, check=True)   # argv-acotado: patrones, no rutas
+    return [p for p in salida.stdout.decode('utf-8', 'surrogateescape').split('\0') if p]
+
+
 def listar(root: Path, *patrones: str) -> list[str]:
     """`git ls-files -- patrones` ∪ lo generado en disco que casa con ellos. Ordenado como git, sin repetidos."""
     _materializar_si_falta(Path(root))

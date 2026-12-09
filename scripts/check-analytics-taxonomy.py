@@ -33,7 +33,6 @@ import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado e
 import argparse
 import json
 import re
-import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -56,8 +55,9 @@ KNOWN_DYNAMIC_PREFIXES = {"newsletter-", "article-"}
 def tracked_js(root: Path, solo_versionados: bool = False) -> list[Path]:
     # solo_versionados: solo el JS en git, donde se emiten los eventos; la puerta
     # previa local lo usa porque el árbol publicado entero tarda ~15 min.
-    ejecutar = subprocess.run if solo_versionados else arbol_publicado.run
-    out = ejecutar(
+    if solo_versionados:
+        return [root / rel for rel in arbol_publicado.versionados(root, "*.js")]
+    out = arbol_publicado.run(
         ["git", "ls-files", "-z", "*.js"], cwd=root, capture_output=True, text=True, check=True,
     ).stdout
     return [root / rel for rel in out.split("\0") if rel]
