@@ -336,6 +336,9 @@ def build_cards(atlas: Atlas) -> list[dict]:
 def facet_group(key: str, title: str, options: list[tuple[str, str]], opened: bool = False) -> str:
     if not options:
         return ""
+    # Una casilla por valor: un valor repetido repite el id del input (mismo arreglo que el catálogo, #2042).
+    seen: set[str] = set()
+    options = [(v, label) for v, label in options if not (v in seen or seen.add(v))]
     boxes = "".join(
         f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}">'
         f'<span>{esc(label)}</span><small data-facet-count></small></label>'

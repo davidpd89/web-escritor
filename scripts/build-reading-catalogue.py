@@ -1793,6 +1793,10 @@ PRICE_QUICK = ('<div class="catalogue-price-range__quick" role="group" aria-labe
 def facet_group(key, label, options, opened=False, counts=None):
     def badge(v):
         return f'({counts.get((key, v), 0)})' if counts is not None else ''
+    # Dos nombres pueden dar el mismo valor («Grupo Anaya» y una variante): una casilla por valor, la primera,
+    # o el id del input se repite (pa11y, #2042) y el filtro marca dos casillas a la vez.
+    seen = set()
+    options = [(v, t) for v, t in options if not (v in seen or seen.add(v))]
     boxes = ''.join(f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>' for v, t in options)
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
