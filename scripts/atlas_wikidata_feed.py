@@ -45,6 +45,28 @@ def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", plain).strip("-")
 
 
+# Idioma propio de cada país: si Wikidata no tiene etiqueta en español, el nombre sale en el idioma del
+# lugar (Dichter- und Stadtmuseum) y no en inglés (poets and city museum). La descripción solo se publica en
+# español: una descripción inglesa de Wikidata en una página en español es peor que ninguna (09/12).
+NATIVE_LANGUAGE = {
+    "ES": "es", "FR": "fr", "GB": "en", "IE": "en", "PT": "pt", "IT": "it", "DE": "de", "US": "en",
+    "AR": "es", "MX": "es", "CO": "es", "CL": "es", "PE": "es", "AT": "de", "NL": "nl", "CZ": "cs",
+    "PL": "pl", "SE": "sv", "RU": "ru", "JP": "ja", "CH": "de", "BE": "fr", "DK": "da", "NO": "nb", "EG": "ar",
+}
+
+
+def label_languages(isos: list[str]) -> str:
+    """es, mul y los idiomas propios del lote, con inglés solo al final (escrituras no latinas incluidas)."""
+    langs = ["es", "mul"]
+    for iso in isos:
+        lang = NATIVE_LANGUAGE.get(iso)
+        if lang and lang not in langs and lang not in ("ru", "ja", "ar"):
+            langs.append(lang)
+    if "en" not in langs:
+        langs.append("en")
+    return ",".join(langs)
+
+
 def sparql(kind_qid: str, isos: list[str], min_sitelinks: int, limit: int) -> str:
     values = " ".join(f'"{iso}"' for iso in isos)
     return f"""
@@ -55,7 +77,7 @@ SELECT ?item ?itemLabel ?itemDescription ?cityLabel ?coord ?website ?sitelinks ?
         wikibase:sitelinks ?sitelinks .
   FILTER(?sitelinks >= {min_sitelinks})
   OPTIONAL {{ ?item wdt:P131 ?city . }}
-  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "es,en,mul". }}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "{label_languages(isos)}". }}
 }}
 ORDER BY DESC(?sitelinks)
 LIMIT {limit}
@@ -121,6 +143,8 @@ def parse_row(row: dict, place_type: str, iso2: str, min_sitelinks: int) -> dict
             or not valid_website(website) or coord is None or links < min_sitelinks):
         return None
     description = val("itemDescription").strip()
+    if (row.get("itemDescription") or {}).get("xml:lang", "es") != "es":
+        description = ""
     return {
         "qid": qid, "name": label, "city": city, "country_iso2": iso2, "place_type": place_type,
         "official_url": website, "latitude": round(coord[0], 5), "longitude": round(coord[1], 5),

@@ -44,6 +44,20 @@ class FeedTest(unittest.TestCase):
         ):
             self.assertIsNone(feed.parse_row(bad, "bookshop", "ES", 3), bad)
 
+    def test_description_only_in_spanish(self) -> None:
+        spanish = row(desc="librería de Madrid")
+        spanish["itemDescription"]["xml:lang"] = "es"
+        english = row(desc="museum in Liestal, Switzerland")
+        english["itemDescription"]["xml:lang"] = "en"
+        self.assertEqual(feed.parse_row(spanish, "bookshop", "ES", 3)["description"], "librería de Madrid")
+        self.assertEqual(feed.parse_row(english, "museum", "CH", 3)["description"], "")
+
+    def test_label_falls_back_to_local_language_before_english(self) -> None:
+        self.assertEqual(feed.label_languages(["CH"]), "es,mul,de,en")
+        self.assertEqual(feed.label_languages(["JP"]), "es,mul,en")
+        self.assertEqual(feed.label_languages(["GB"]), "es,mul,en")
+        self.assertIn('wikibase:language "es,mul,de,en"', feed.sparql("Q33506", ["DE"], 3, 10))
+
     def test_collect_survives_failed_queries_and_dedupes(self) -> None:
         calls = []
 
