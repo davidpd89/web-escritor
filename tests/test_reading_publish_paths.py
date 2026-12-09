@@ -27,6 +27,12 @@ class PublishPathsTest(unittest.TestCase):
         self.assertTrue(written)
         self.assertEqual([p for p in written if not publisher.allowed_path(p)], [])
 
+    def test_human_site_stats_outputs_are_publishable(self):
+        """Las cifras de autor cambian con el catálogo: la PR regenerada en Actions (#1980, 08/12) las llevaba."""
+        for path in ('autor.html', 'data/site-human-stats.generated.html', 'data/site-human-stats.generated.json'):
+            self.assertTrue(publisher.allowed_path(path), path)
+        self.assertFalse(publisher.allowed_path('prensa.html'))
+
 
 if __name__ == '__main__':
     unittest.main()

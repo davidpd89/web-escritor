@@ -19,6 +19,9 @@ spec.loader.exec_module(publication)
 EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/reading-catalogue.json', 'data/reading-classification-gpt.json', 'data/reading-classification-verdicts.json', 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-covers-store.json', 'data/reading-author-links.json', 'data/reading-amazon-audit.json', 'data/reading-pinterest-state.json', 'data/reading-quarantine.json', 'data/reading-works.json',
          'data/content-registry.json', 'recomendaciones/index.html', 'recomendaciones/autores/index.html',
          'recomendaciones/editoriales/index.html', 'recomendaciones/generos/index.html', 'recomendaciones/novedades.xml', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/llms.txt', 'mapa-del-sitio/index.html',
+         # Cifras de autor (build-human-site-stats.py): cambian con el catálogo, así que toda carga que añade fichas las
+         # reescribe (#1980, 08/12: la regeneración las subió y la publicación de textos fallaba por «fuera de la política»).
+         'autor.html', 'data/site-human-stats.generated.html', 'data/site-human-stats.generated.json',
          'sitemap.xml', 'editoriales-sitemap.xml', 'editoriales/index.html', 'editoriales/editoriales-data.json', 'metodologia-editorial/index.html'}
 
 
