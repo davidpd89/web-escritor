@@ -122,6 +122,8 @@ def _nombra(texto: str, clave: str) -> bool:
 def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) -> dict[str, str]:
     """{contrato: motivo} de los contratos que pueden romperse con estos cambios (`nuevos`: los ficheros añadidos)."""
     nuevos_en = sorted({n.split('/', 1)[0] for n in nuevos} & set(RECORRE_CARPETA))
+    # Los trinquetes barren toda la carpeta: un .py modificado también puede romperlos (#2000, `git ls-files` suelto).
+    py_en = sorted({r.split('/', 1)[0] for r in rutas if r.endswith('.py')} & set(RECORRE_CARPETA) - set(nuevos_en))
     contratos = {f'tests/{f.name}': f.read_text(encoding='utf-8', errors='replace')
                  for f in sorted((raiz / 'tests').glob('test[-_]*.py'))}
     scripts = {f'scripts/{f.name}': f.read_text(encoding='utf-8', errors='replace')
@@ -158,6 +160,9 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
             motivo = 'recorre los workflows'
         if motivo is None:
             motivo = next((f'recorre {c}/ y hay ficheros nuevos' for c in nuevos_en
+                           if RECORRE_CARPETA[c].search(texto)), None)
+        if motivo is None:
+            motivo = next((f'recorre {c}/ y cambia un .py suyo' for c in py_en
                            if RECORRE_CARPETA[c].search(texto)), None)
         if motivo is None:
             motivo = next((f'importa {m}' for s, m in intermedios.items() if _nombra(texto, s)), None)
