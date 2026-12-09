@@ -1798,7 +1798,10 @@ def render_filters(data, type_options, counts=None, quick=()):
 # detrás al momento; «Ver» confirma y cerrar, Escape o Atrás devuelven lo que había al abrir. El <dialog>
 # solo existe abierto en móvil: en escritorio nunca se muestra un diálogo cerrado. Sin JS no se abre.
 REFINE_OPEN = '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine>'
-REFINE_APPLY = '<button type="button" class="catalogue-refine-apply" data-catalogue-refine-apply>Ver resultados</button>'
+REFINE_APPLY = ('<button type="button" class="catalogue-refine-apply" data-catalogue-refine-apply>Ver resultados</button>'
+                # Cero resultados en el cajón (GPT r2 09/12): «Ver» se desactiva y se dice cómo salir; el recuento se anuncia.
+                '<p class="catalogue-refine-none" data-catalogue-refine-none hidden>Ningún resultado con estos filtros. Quita alguno o pulsa Restablecer.</p>'
+                '<span class="catalogue-refine-status" role="status" aria-atomic="true" data-catalogue-refine-status></span>')
 REFINE_DIALOG = ('<dialog class="catalogue-refine-dialog" data-catalogue-refine-dialog aria-labelledby="catalogue-refine-title">'
                  '<div class="catalogue-refine-head"><p class="catalogue-refine-title" id="catalogue-refine-title">Filtros</p>'
                  '<button type="button" class="catalogue-refine-close" data-catalogue-refine-close aria-label="Cerrar filtros">×</button></div></dialog>')
