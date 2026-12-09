@@ -22,6 +22,7 @@ from urllib.parse import urlsplit
 
 from reading_editorial_sources import SourceError, editorial_excerpt, editorial_synopsis
 from reading_generic_source import _euros, _format, _text
+from reading_catalogue_publishers import clean_group
 from reading_intake_core import clean_title, edition_date, isbn13, normalize_text
 
 HOST = 'www.todostuslibros.com'
@@ -194,7 +195,7 @@ def ttl_edition(document: str, url: str) -> dict:
                   and str(o.get('priceCurrency', 'EUR')).upper() == 'EUR' and (o.get('Price') or o.get('price'))), None)
     count = re.sub(r'\D', '', str(edition.get('numberOfPages') or _dd(document, 'Nº páginas')))
     return {'isbn13': isbn, 'titulo': title, 'autores': authors, 'editorial': publisher,
-            'grupo_editorial': group if 2 <= len(group) <= 80 else publisher,
+            'grupo_editorial': clean_group(group) or publisher,
             'fecha_publicacion_edicion': published, 'precision_fecha': precision,
             'idioma': 'es', 'formato_edicion': format_id,
             'encuadernacion': 'Tapa dura' if format_id == 'tapa-dura' else 'Tapa blanda',

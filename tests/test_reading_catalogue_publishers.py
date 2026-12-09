@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-from reading_catalogue_publishers import PublisherError, catalogue_publisher, display_name, slugify
+from reading_catalogue_publishers import PublisherError, catalogue_publisher, clean_group, display_name, slugify
 
 SOURCE = 'https://www.penguinlibros.com/es/libros/1-libro-x-9780140328721'
 DIRECTORY = {'alfaguara', 'grijalbo'}
@@ -52,6 +52,19 @@ class CataloguePublisherTests(unittest.TestCase):
             with self.subTest(group=group), self.assertRaises(PublisherError):
                 make('SELLO NUEVO', source=ttl, group=group)
         self.assertEqual(make('DEBATE', group='Otro')[0]['grupo'], make('DEBATE')[0]['grupo'])
+
+    def test_group_is_cleaned_before_it_is_stored(self):
+        ttl = 'https://www.todostuslibros.com/libros/obra_978-84-00-00001-1'
+        with self.assertRaises(PublisherError):  # quien llama pone el sello si el fabricante no es un nombre
+            make('SELLO NUEVO', source=ttl, group="document.documentElement.className = 'js';")
+        for raw, want in (('﻿EDICIONES OBELISCO', 'EDICIONES OBELISCO'),
+                          ('Nombre de la empresa: GRUPO ANAYA.', 'GRUPO ANAYA')):
+            with self.subTest(raw=raw):
+                self.assertEqual(make('SELLO NUEVO', source=ttl, group=raw)[0]['grupo'], want)
+        self.assertEqual(clean_group('Publicacions de la Universitat de València'), 'Publicacions de la Universitat de València')
+        for bad in ('<b>X</b>', 'a = b;', '_x', 'x' * 90):
+            with self.subTest(bad=bad):
+                self.assertEqual(clean_group(bad), '')
 
     def test_slug_collision_with_directory_is_refused(self):
         with self.assertRaises(PublisherError):
