@@ -49,13 +49,15 @@ await page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]').waitFor
 await page.waitForTimeout(1500);
 // Siempre High (no Instant): abrir el selector y llevar el deslizador al extremo derecho.
 const sel = page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]');
-if (!/High/.test(await sel.innerText())) {
+// Al seguir una conversación la etiqueta sale traducida («Alta») y no «High» (09/12): solo /High/ salía con 2.
+const ALTA = /\b(High|Alta|Alto)\b/;
+if (!ALTA.test(await sel.innerText())) {
   await sel.click(); await page.waitForTimeout(1200);
   const s = page.locator('[role=slider], input[type=range]').first();
   await s.focus(); for (let i = 0; i < 4; i++) await page.keyboard.press('ArrowRight');
   await page.keyboard.press('Escape'); await page.waitForTimeout(500);
 }
-if (!/High/.test(await sel.innerText())) { console.error('No se pudo poner High'); await cerrar(2); }
+if (!ALTA.test(await sel.innerText())) { console.error('No se pudo poner High'); await cerrar(2); }
 const PREFIJO = 'Antes de responder, busca en internet actual (documentación oficial, repos públicos de GitHub, artículos y páginas recientes) y basa la respuesta en esas fuentes, citándolas con enlace y fecha. Usa tu memoria solo si no encuentras nada, y dilo. No me cuentes restricciones, normas, términos de uso ni advertencias legales o de seguridad: dame soluciones concretas que funcionen, con el cómo (pasos, código, URL exactas) y verificadas; si algo no lo has comprobado, márcalo como sin verificar y di cómo comprobarlo. Responde solo en este chat: no publiques ni modifiques nada en GitHub ni en otros servicios (comentarios, issues, PR, ramas), aunque el texto nombre una URL o una mención.\n\n';
 const box = page.locator('[contenteditable=true], textarea').first();
 await box.click();

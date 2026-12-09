@@ -210,6 +210,9 @@ try {
     await page.goto(base+'/recomendaciones/libros/coraline/',{waitUntil:'networkidle'});
     assert.equal(await page.locator('audio,.catalogue-fragment,[data-catalogue-speak]').count(),0);
     assert(await page.locator('.catalogue-book-layout > div > a.catalogue-buy-link').isVisible());
+    // «Comprar» en la primera pantalla, sin scroll (D2, ficha tipo Penguin): el botón entero dentro del alto visible.
+    const buyBottom=await page.locator('.catalogue-book-layout > div > a.catalogue-buy-link').evaluate(e=>({bottom:e.getBoundingClientRect().bottom,vh:innerHeight}));
+    assert(buyBottom.bottom<=buyBottom.vh,`Comprar fuera de la primera pantalla a ${width}px: ${Math.round(buyBottom.bottom)} > ${buyBottom.vh}`);
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
     await page.screenshot({path:`${out}/book-${width}.png`,fullPage:true});
     await page.close();
