@@ -52,7 +52,7 @@ class PagerJumps(unittest.TestCase):
 
     def test_html_links_are_crawlable_and_outside_the_numbered_window(self):
         html = builder.catalogue_pager(1, 30)
-        ranges = re.search(r'<span class="catalogue-pagination__ranges">(.*?)</span>', html).group(1)
+        ranges = re.search(r'<details class="catalogue-pagination__ranges"><summary>Ir a otra página</summary><span>(.*?)</span></details>', html).group(1)
         self.assertIn('href="/recomendaciones/pagina/10/"', ranges)
         self.assertIn('href="/recomendaciones/pagina/20/"', ranges)
         self.assertNotIn('data-catalogue-page', ranges)  # el JS no los cuenta como páginas del paginador

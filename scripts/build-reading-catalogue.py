@@ -1897,9 +1897,11 @@ def catalogue_pager(number, pages, base='/recomendaciones/'):
             f'<input type="number" name="pagina" min="1" max="{pages}" value="{number}" inputmode="numeric" required></label> '
             '<button type="submit">Ir</button></form>')
     jumps = pager_jumps(number, pages)
-    ranges = ('<span class="catalogue-pagination__ranges">Saltar a la página '
+    # D4 (09/12): los saltos van plegados en «Ir a otra página» (siguen en el HTML, rastreables y sin JS); a la vista
+    # quedan Anterior · ventana · Siguiente, también en móvil (la ventana es pulsable y accesible).
+    ranges = ('<details class="catalogue-pagination__ranges"><summary>Ir a otra página</summary><span>'
               + ' '.join(f'<a href="{catalogue_page_url(page, base)}" target="_self" aria-label="Página {page}">{page}</a>'
-                         for page in jumps) + '</span>') if jumps else ''
+                         for page in jumps) + '</span></details>') if jumps else ''
     return (f'<nav class="catalogue-pagination catalogue-static-pagination" data-catalogue-static-pagination data-catalogue-page-count="{pages}" aria-label="Páginas del catálogo">'
             + prev + '<span class="catalogue-pagination__pages">' + numbers + '</span>' + nxt
             + f'<span class="catalogue-pagination__position">Página {number} de {pages}</span>' + ranges + jump + '</nav>')
