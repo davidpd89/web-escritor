@@ -1,0 +1,74 @@
+"""Página «Libros que salen esta semana» (/recomendaciones/novedades-de-la-semana/): la pregunta que hacen a los
+asistentes de IA («qué libros salen esta semana en España») necesita una URL estable con la respuesta en el HTML."""
+import importlib.util
+import json
+import re
+import sys
+import unittest
+from datetime import date, timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import reading_catalogue_store as catalogue_store  # noqa: E402
+spec = importlib.util.spec_from_file_location('catalogue_builder_week', ROOT / 'scripts/build-reading-catalogue.py')
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+
+
+class WeekPageTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        cls.books = builder.published_books(cls.data)  # sin validate: no exige portadas locales
+        cls.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+        cls.hubs = builder.genre_hubs(cls.data, cls.books)
+
+    def render(self, day):
+        builder.HOY = day
+        try:
+            return builder.render_week_page(self.books, self.data, self.template, self.hubs)
+        finally:
+            builder.HOY = None
+
+    def test_week_runs_monday_to_sunday_and_lists_only_exact_days(self):
+        anchor = builder.data_anchor(self.books)
+        today = date.fromisoformat(anchor)
+        monday = today - timedelta(days=today.weekday())
+        html = self.render(anchor)
+        week = [b for b in self.books if b.get('fecha_publicacion') and monday.isoformat() <= b['fecha_publicacion'] <= (monday + timedelta(days=6)).isoformat()]
+        self.assertIn(builder.week_range_label(monday), html)
+        nodes = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])['@graph']
+        self.assertEqual([n['@type'] for n in nodes], ['CollectionPage', 'ItemList', 'BreadcrumbList'])
+        self.assertEqual(nodes[0]['temporalCoverage'], monday.isoformat() + '/' + (monday + timedelta(days=6)).isoformat())
+        listed = {i['url'].removeprefix(builder.SITE) for i in nodes[1]['itemListElement']}
+        self.assertLessEqual(listed, {builder.url(b) for b in week})
+        self.assertEqual(nodes[1]['numberOfItems'], len(nodes[1]['itemListElement']))
+        self.assertIn('<link rel="canonical" href="' + builder.SITE + builder.WEEK_URL + '">', html)
+        if week:
+            self.assertIn(str(len(week)) + (' libro sale' if len(week) == 1 else ' libros salen'), html)
+
+    def test_each_day_shows_at_most_the_limit_and_links_the_rest(self):
+        html = self.render(builder.data_anchor(self.books))
+        for section in re.findall(r'<section aria-labelledby="week-\d{4}-\d\d-\d\d">.*?</section>', html, re.S):
+            self.assertLessEqual(section.count('<li>'), builder.WEEK_DAY_LIMIT)
+            total = int(re.search(r' · (\d+) libros?</h2>', section)[1])
+            if total > builder.WEEK_DAY_LIMIT:
+                self.assertIn('#estado=todos&amp;desde=', section)
+
+    def test_range_label_crosses_month_and_year(self):
+        self.assertEqual(builder.week_range_label(date(2026, 12, 7)), '7 al 13 de diciembre de 2026')
+        self.assertEqual(builder.week_range_label(date(2026, 11, 30)), '30 de noviembre al 6 de diciembre de 2026')
+        self.assertEqual(builder.week_range_label(date(2026, 12, 28)), '28 de diciembre de 2026 al 3 de enero de 2027')
+
+    def test_empty_week_still_renders_with_message(self):
+        html = self.render('1990-01-03')
+        self.assertIn('no hay libros con día de salida', html)
+
+    def test_discoverable_from_llms_and_genres_index(self):
+        self.assertIn(builder.WEEK_URL, builder.render_llms_index(self.data, self.books, [], []))
+        self.assertIn(builder.WEEK_URL, builder.render_genres_index(self.hubs, self.books, self.template))
+
+
+if __name__ == '__main__':
+    unittest.main()

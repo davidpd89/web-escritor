@@ -87,6 +87,7 @@ CONTENT_GLOBS = (
     'recomendaciones/generos/*/index.html',
     'recomendaciones/generos/*/feed.xml',
     'recomendaciones/novedades.xml',
+    'recomendaciones/novedades-de-la-semana/index.html',
     'recomendaciones/proximos-lanzamientos.ics',
     'recomendaciones/llms.txt',
     'recomendaciones/ofertas.json',
