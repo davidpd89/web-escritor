@@ -2286,8 +2286,8 @@ def related_section(anchor, heading, cards, after=''):
 ABOUT_AUTHOR_WORDS = 60
 
 
-_SENTENCE_END = re.compile(r'[.!?…]+[»”"\')]*(?=\s+[«“"¿¡(]?[A-ZÁÉÍÓÚÜÑ]|[A-ZÁÉÍÓÚÜÑ][a-záéíóúüñ]|\s*$)')  # «UNED.Ha»: fuente sin espacio
-_NOT_SENTENCE_END = re.compile(r'(?:\b[A-ZÁÉÍÓÚÑa-záéíóúñ]|\b(?:Sr|Sra|Dr|Dra|St|Sto|Sta|Mr|Mrs|Ms|Jr|Vol|Ed|Ed[s]?|pág|núm|aprox|etc|ca|vs|Av|Prof|Lic|Ing|Fr|Mons))$')
+_SENTENCE_END = re.compile(r'[.!?…]+[»”"\')]*(?=\s+[«“"¿¡(]?[A-ZÁÉÍÓÚÜÑ]|[A-ZÁÉÍÓÚÜÑ][a-záéíóúüñ]|(?:\s*$))')  # «UNED.Ha»: fuente sin espacio
+_NOT_SENTENCE_END = re.compile(r'(?:\b[A-ZÁÉÍÓÚÑa-záéíóúñ]|\b(?:Sr|Sra|Dr|Dra|St|Sto|Sta|Mr|Mrs|Ms|Jr|Vol|Eds?|pág|núm|aprox|etc|ca|vs|Av|Prof|Lic|Ing|Fr|Mons))$')
 
 
 def sentences_within(text, limit=ABOUT_AUTHOR_WORDS):
