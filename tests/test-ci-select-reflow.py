@@ -18,6 +18,9 @@ CASOS = [
     (["scripts/build-sitemap.py"], True),
     (["scripts/site_shell.py"], True),
     (["qa/sitewide-reflow-browser.mjs"], True),
+    (["qa/target-size-audit.mjs"], True),  # importado por el recorrido
+    (["qa/reading-catalogue-v2-browser.mjs", "scripts/gpt-consulta.mjs"], False),  # PR #2025: QA de otra suite
+    (["qa/cspell.json"], True),  # no .mjs: sigue contando
     (["package-lock.json"], True),
     (["scripts/reading_planeta_source.py", "assets/styles.css"], True),  # mixto
     (["archivo-desconocido.bin"], True),
@@ -31,6 +34,16 @@ for files, esperado in CASOS:
     if run != esperado:
         fallos += 1
         print(f"FALLA {files}: run={run} esperado={esperado} ({why})")
+
+# Fail-closed: sin cierre (workflow ilegible) un qa/*.mjs cualquiera vuelve a lanzar el reflow.
+if not sel.classify(["qa/reading-catalogue-v2-browser.mjs"], closure=None)[0]:
+    fallos += 1
+    print("FALLA: sin cierre un qa/*.mjs debe ejecutar el reflow")
+cierre = sel.reflow_qa_closure()
+for imprescindible in ("qa/sitewide-reflow-browser.mjs", "qa/arbol-publicado.mjs", "qa/target-size-audit.mjs"):
+    if not cierre or imprescindible not in cierre:
+        fallos += 1
+        print(f"FALLA: {imprescindible} fuera del cierre del reflow")
 ALCANCE = [
     (["libros/x/index.html"], ["/", "/libros/x/"]),
     (["privacidad.html", "libros/x/index.html"], ["/", "/libros/x/", "/privacidad.html"]),

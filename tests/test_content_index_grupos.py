@@ -19,7 +19,8 @@ WF = ROOT / '.github' / 'workflows' / 'content-index-check.yml'
 # Preparación que necesitan todos los grupos; cualquier otro paso es un chequeo y va en un único grupo.
 COMUNES = {'actions/checkout@v7', 'actions/setup-python@v7', 'Install shared Python dependencies',
            'Materializar generados'}
-SI_GRUPO = re.compile(r"^matrix\.grupo == '([a-z]+)'$")
+# El grupo va primero; después puede haber condiciones extra (p. ej. «&& github.event_name != 'pull_request'»).
+SI_GRUPO = re.compile(r"^matrix\.grupo == '([a-z]+)'(?: && .+)?$")
 
 
 class Grupos(unittest.TestCase):
