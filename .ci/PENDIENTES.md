@@ -20,7 +20,10 @@ Meta: al levantarse, todo hecho, la web 100 % funcionando y nada pendiente. Si s
    Telegram; 01:20 token de fuente canónico, v1-recommendations v5, conflicto de versiones del atlas con main
    resuelto), #1990 (semana; 01:00 ruta de la semana en las exclusiones del carril de contenido). #1892 vetada.
 2. [~] Lista de pendientes hecha, desplegada y probada.
-3. [~] Carga nocturna vigilada (intake 08/12: 3 verdes; la de esta noche en curso desde 00:21 UTC).
+   05:40: fusionadas también #1992, #1993, #1995. Abiertas: #1996 (publicación textos; taxonomía registrada),
+   #1997 (títulos de vendedor + tildes), #1999 (chips de género, reflow F.2; desbloquea la carga).
+3. [~] Carga nocturna vigilada: PR de datos 09/12 #1994 → sustituida por #1998 (main avanzó). #1994 cayó en reflow
+   F.2 por el chip «Narrativa contemporánea»; lo arregla #1999. Si #1998 cae igual: update-branch tras #1999.
 4. [~] Arreglos de fondo: --sync-refs alcanza builders y plantillas; #clave=valor no es un id; publicador admite la semana.
 5. [~] Catálogo: #1989 (familias de color) y #1990 (semana). Ronda GPT r3 completa en la rama local
    feat/ux-r3-p1 (.worktrees/ux-r3; css v52, js v60): buscador dominante, 5 géneros rápidos con su color,
@@ -30,6 +33,12 @@ Meta: al levantarse, todo hecho, la web 100 % funcionando y nada pendiente. Si s
 7. [~] Géneros: color por familia y próximos en #1989.
 8. [~] Menús guía siempre + botón «?»: #1987.
 9. [~] Textos: bucles Meta y Perplexity (9265), Gemini (429, espera cupo), GPT y Groq x2 activos.
+   Perplexity apartaba lotes por el límite gratuito: rama `fix/perplexity-sin-cupo` (.worktrees/pplx-cupo, 5d73c32,
+   sin PR por el tope) detecta el aviso, duerme 3 h sin apartar y cierra cookies; probado en real. Corre desde
+   C:/GIT/wt-textos-meta (cherry-pick b835acb). Abrir PR cuando haya hueco de producto.
+   Arreglo de fondo: `fix/puerta-verificadores-post` (.worktrees/puerta-post): la puerta previa corre los
+   verificadores que el ADR 0003 dejó solo tras fusionar (taxonomía de analítica, runtime scoping). Hecho y con push
+   (0e685c9): `check-analytics-taxonomy.py --solo-versionados` tarda 0,2 s (antes 868 s); tests OK. Abrir PR con hueco.
 10. [~] Diseño: familias de color y botón Telegram redondo; repo público de referencia pendiente.
 11. [~] ¿Nos recomiendan las IA? Medido con Perplexity: 0/3 preguntas genéricas de lector nos citan; sí al nombrar el
     dominio. Causa probable: el robots.txt GESTIONADO de Cloudflare tapa el del repo; bloquea GPTBot, ClaudeBot,

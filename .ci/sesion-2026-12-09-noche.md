@@ -1,0 +1,56 @@
+# Sesión noche 08→09/12/2026 (autónoma)
+
+Encargo: 13 prioridades de David (PR, pendientes, carga, arreglos de fondo, catálogo/autores/géneros, guía, textos,
+diseño, IA, bots, Telegram). Estado por punto en `.ci/PENDIENTES.md`, sección «Encargo de la noche 08→09/12».
+
+## Fusionadas esta noche
+#1978, #1980-#1990, #1992 (UX r3: buscador dominante, géneros rápidos con color, «Empieza aquí», «Próximamente» en azul).
+
+## Actualización 05:30 Madrid
+- #1993 y #1995 fusionadas. La carga sustituyó #1994 (main avanzó) por #1998, en CI.
+- #1994 cayó en reflow F.2: el chip «Narrativa contemporánea» desborda 2 px a 320 px con texto al 200 %.
+  Arreglo CSS en `fix/chips-genero-reflow` (.worktrees/genero-chip; css v53).
+- #1996: `telegram_fab_click` sin registrar en la taxonomía de analítica (venía del botón de Telegram). Registrado.
+- El bucle de Perplexity apartaba lotes por el límite gratuito. Arreglo `fix/perplexity-sin-cupo` (5d73c32):
+  detecta el aviso, duerme 3 h y no aparta el lote; cierra el aviso de cookies. Probado en real:
+  «SinCupo… espera 180 min».
+
+## Actualización 06:00 Madrid
+- #1998 (datos -r2) entró en conflicto con main solo en `mapa-del-sitio/index.html` (una línea generada). La
+  versión de la rama ya contenía el único cambio de main (enlace «Libros que salen esta semana»): fusión en árbol
+  con `merge-tree -X ours` y commit de bot (25654ca), sin checkout ni regenerar a mano. Auto-merge (squash).
+  Si su CI cae, relanzar la carga en vez de parchear.
+- `fix/puerta-verificadores-post` (0e685c9, con push, sin PR por el tope): la puerta previa corre en local
+  `check-analytics-taxonomy.py --check --solo-versionados` (0,2 s; detecta el `telegram_fab_click` sin registrar
+  que arregla #1996) y `check-runtime-scoping.py` (18 s) cuando la rama toca JS público.
+- Carga: run 48205084645 con intake en curso desde las 04:58 Madrid; 4 dispatches más en cola.
+
+## Abiertas al cierre de este borrador (03:40 Madrid)
+- #1993 medir zona de clic hacia Amazon en la tarjeta (8 eventos `comprar-amazon-recomendaciones-{zona}`, script.js
+  launch-36). Cayó «Comprobaciones del artefacto»: las pruebas del listener aíslan funciones por comentarios vecinos
+  y la función nueva quedaba dentro del recorte; movida al tramo que ejecutan (1cf67e5). Sirve para decidir P0 n.º 2
+  (¿el título de la tarjeta va a la ficha?) con datos.
+- #1995 saltos rastreables cada 10 páginas en el paginador del catálogo y autores (máx. 25 saltos).
+- #1994 PR de datos de la carga del 09/12 (971 ediciones). Cayó `check-copy-tildes` por «novela historica» en
+  recomendaciones/pagina/131 (isbn de Emma Pei Yin). Dato corregido en su rama con identidad bot (27ccc11).
+
+## Causa raíz del fallo de #1994 y arreglo de fondo
+`restore_accents_as_published` heredaba de `is_technical_use` la excepción «las dos grafías en la misma línea»
+(pensada para código con términos de búsqueda). La descripción decía «(NOVELA HISTORICA Y AVENTURAS) … novela
+histórica» → no se reparaba; la tarjeta recorta la descripción y publica solo la mitad sin tilde. Arreglo en rama
+`fix/titulos-basura-vendedor` (7b1abc7) con su test; va en la misma PR que la limpieza de títulos de vendedor.
+
+## Ramas listas sin PR (tope de 2 PR de producto)
+- `feat/genero-por-donde-empezar` (.worktrees/empezar, 9fa1d4f): «Por dónde empezar con X» en cada género
+  (35 géneros, 264 libros), css v53. Cuerpo: scratchpad body_empezar.md.
+- `fix/titulos-basura-vendedor` (.worktrees/titulos, 7b1abc7): limpieza de títulos de vendedor (29/20.640 cambian)
+  + reparación de tildes anterior. Toca la carga → revisar-carga.
+
+## Verificado
+- Tests locales de lo tocado en verde (outbound 12/12, genre_picks, week_page, títulos ×5, quarantine: mismos
+  fallos de entorno con y sin cambio, el nuevo pasa).
+- Pendiente: CI de #1993, #1994, #1995.
+
+## Backlog razonado
+llms.txt por géneros (12,8 MB; cambio de arquitectura), CTA móvil, modo sync de exclusiones, bump sin hub del atlas,
+Content Signals (decisión de David: ai-input / ai-train).
