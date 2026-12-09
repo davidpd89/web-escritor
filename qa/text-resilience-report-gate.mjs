@@ -25,6 +25,14 @@ export function classifyIntentionalVisualHiding(entry) {
     return 'masthead-logo-text-fallback';
   }
 
+  // Catalogue cards show the first three lines of the synopsis or biography
+  // (line-clamp, wrapping text); the card links to the book or author page,
+  // which carries the full text, so enlarging text loses no content. Only the
+  // multi-line clamp qualifies: a nowrap/ellipsis truncation still fails.
+  if (selector.includes('.catalogue-card__description') && entry?.whiteSpace !== 'nowrap') {
+    return 'catalogue-card-teaser-clamp';
+  }
+
   return null;
 }
 
