@@ -1,0 +1,266 @@
+{
+ "schema_version": 1,
+ "nota": "D5 PR4 (09/12): selección de GPT; cada libro guarda la cita literal de su sinopsis en que se apoya. El build la comprueba y salta el libro si deja de ser literal.",
+ "emociones": {
+  "tension": [
+   {
+    "id": "lib-0001",
+    "motivo": "Una versión aparentemente ideal del hogar se convierte en una amenaza de la que Coraline necesita escapar.",
+    "cita": "descubre que sus otros padres no piensan dejarla marchar."
+   },
+   {
+    "id": "isbn-9791387574598",
+    "motivo": "Un asesinato reciente obliga a revisar un crimen familiar y convierte a los habitantes de un pueblo en posibles sospechosos.",
+    "cita": "un nuevo asesinato arroja una luz inquietante sobre la muerte de su hermano"
+   },
+   {
+    "id": "isbn-9788466685016",
+    "motivo": "El robo de una joya desencadena una investigación histórica que podría revelar secretos mortales de la familia real.",
+    "cita": "la joya desaparecida puede estar relacionada con algunas muertes en la familia real."
+   },
+   {
+    "id": "isbn-9791388042409",
+    "motivo": "Un cadáver y un tatuaje inexplicable convierten unas vacaciones en una investigación protagonizada por jóvenes detectives.",
+    "cita": "¿qué es ese extraño tatuaje con forma de salamandra?"
+   },
+   {
+    "id": "isbn-9791399213232",
+    "motivo": "Los conflictos laborales, familiares y sentimentales de Carolina acumulan presión hasta amenazar con desbordarla.",
+    "cita": "La tensión acabará disparándose hacia el estallido fi nal"
+   },
+   {
+    "id": "isbn-9788427256194",
+    "motivo": "Los ataques inexplicables y la persecución de una criatura sobrenatural sostienen una amenaza constante.",
+    "cita": "una cacería desesperada contra una presencia y fuerza antigua que acecha en la noche."
+   },
+   {
+    "id": "isbn-9788496837553",
+    "motivo": "La aparición de un pasaporte años después de una desaparición abre una búsqueda llena de interrogantes.",
+    "cita": "Años después su pasaporte aparece en una ciudad llamada Livingston, en Escocia."
+   },
+   {
+    "id": "isbn-9791387846794",
+    "motivo": "Una relación sentimental sitúa a una joven en un entorno marcado por la violencia y los intereses de la mafia.",
+    "cita": "la familia de Francesco está vinculada a un poderoso clan de la mafia."
+   },
+   {
+    "id": "isbn-9788410466470",
+    "motivo": "La supervivencia dentro de un concurso galáctico depende de afrontar pruebas cada vez más peligrosas.",
+    "cita": "las reglas se han vuelto peligrosamente creativas."
+   },
+   {
+    "id": "isbn-9791387640439",
+    "motivo": "La desaparición de una familia y su colección artística introduce un misterio bajo la amenaza de la ocupación alemana.",
+    "cita": "su inestimable colección de arte, que parece haberse desvanecido sin dejar rastro."
+   }
+  ],
+  "pensar": [
+   {
+    "id": "isbn-9791388177040",
+    "motivo": "Acerca los principios del estoicismo a la vida cotidiana y permite reconsiderar cómo afrontamos las dificultades.",
+    "cita": "una filosofía práctica que invita a vivir con más serenidad, fortaleza y claridad."
+   },
+   {
+    "id": "isbn-9791387922825",
+    "motivo": "Parte de la escritura de Virginia Woolf para examinar la relación entre las mujeres, la literatura y el espacio propio.",
+    "cita": "¿Qué tiene que ver eso con una habitación propia?"
+   },
+   {
+    "id": "isbn-9791387922474",
+    "motivo": "La experiencia del servicio militar sirve para examinar los mecanismos del miedo y las injusticias sociales.",
+    "cita": "para explorar la justicia social y la psicología del miedo."
+   },
+   {
+    "id": "isbn-9791388202902",
+    "motivo": "La perspectiva de Lucifer permite reconsiderar las contradicciones entre la creatividad humana y su capacidad destructiva.",
+    "cita": "le muestran la capacidad y la belleza de crear, pero también los horrores"
+   },
+   {
+    "id": "isbn-9788484598251",
+    "motivo": "Los orígenes africanos de nuestra especie ayudan a replantear la relación entre evolución, progreso y naturaleza.",
+    "cita": "hemos perdido de vista la naturaleza y la observamos con distancia y cierta indiferencia."
+   },
+   {
+    "id": "isbn-9788413643632",
+    "motivo": "Examina los argumentos que justifican los conflictos armados y las posibilidades de construir alternativas pacíficas.",
+    "cita": "las diferentes estrategias de justificación de la guerra"
+   },
+   {
+    "id": "isbn-9788402431646",
+    "motivo": "La evolución de los ideales estéticos permite cuestionar los prejuicios sociales que condicionan nuestra percepción corporal.",
+    "cita": "hay deseo, control, género, raza, clase"
+   },
+   {
+    "id": "isbn-9788430629077",
+    "motivo": "Cuestiona las ideas preconcebidas sobre la pobreza mediante preguntas acerca de las decisiones económicas cotidianas.",
+    "cita": "Nuestra tendencia a reducir a los pobres a un conjunto de clichés"
+   },
+   {
+    "id": "isbn-9791388306389",
+    "motivo": "Combina elementos sobrenaturales y folclóricos con preguntas sobre la responsabilidad moral y el crecimiento personal.",
+    "cita": "la intersección entre la fe, la moralidad y el crecimiento personal"
+   },
+   {
+    "id": "isbn-9788476357392",
+    "motivo": "Propone interpretar las decisiones militares a través de los condicionantes geográficos de un territorio estratégico.",
+    "cita": "la morfología litoral y la historia política se funden"
+   }
+  ],
+  "emocionarte": [
+   {
+    "id": "isbn-9791388042225",
+    "motivo": "Las confidencias de quienes visitan un cementerio acompañan la reconstrucción personal de una mujer.",
+    "cita": "compartir confidencias y reconfortarse con el café que ella les ofrece"
+   },
+   {
+    "id": "isbn-9791387922962",
+    "motivo": "La supervivencia de una niña inuit y su posterior deseo de explorar el mundo nacen de una infancia marcada por el hambre.",
+    "cita": "Pero en el último momento, su hermano interviene."
+   },
+   {
+    "id": "isbn-9791388042027",
+    "motivo": "Dos gatas huérfanas buscan protección y pertenencia mientras sus caminos empiezan a separarse.",
+    "cita": "las gatas huérfanas Luna y Sauce intentan sobrevivir en una ciudad hostil"
+   },
+   {
+    "id": "isbn-9788401039928",
+    "motivo": "El recuerdo de una infancia compartida convierte estas memorias en un testimonio íntimo sobre la pérdida de una hermana.",
+    "cita": "Durante su infancia, Charles y Diana, los menores de los Spencer, fueron inseparables"
+   },
+   {
+    "id": "isbn-9791387745462",
+    "motivo": "La poesía aborda las heridas de la infancia, las ausencias y la posibilidad de encontrar consuelo mediante las palabras.",
+    "cita": "la infancia, el daño, el amor, la pérdida, las heridas primarias que buscan reparación"
+   },
+   {
+    "id": "isbn-9788408327011",
+    "motivo": "Dos amigos de la infancia afrontan la dificultad de conservar su vínculo cuando sus proyectos vitales apuntan en direcciones distintas.",
+    "cita": "Él sueña con crear un hogar. Ella, con escapar del suyo."
+   },
+   {
+    "id": "isbn-9788403526808",
+    "motivo": "Acompaña el duelo por un animal querido y aborda la conservación de sus recuerdos desde el afecto.",
+    "cita": "quienes han tenido que separarse de un animal querido"
+   },
+   {
+    "id": "isbn-9791399223569",
+    "motivo": "El terror sirve para explorar la persistencia del dolor y la dificultad de convivir con una ausencia.",
+    "cita": "qué rituales inventamos para soportar la ausencia de quienes hemos perdido."
+   },
+   {
+    "id": "isbn-9788427226074",
+    "motivo": "Una adolescente debe afrontar una pérdida familiar y encontrar su lugar entre unos hermanos a los que apenas conoce.",
+    "cita": "pierde a las dos personas que más quería: su madre y su abuela."
+   },
+   {
+    "id": "isbn-9791388495090",
+    "motivo": "El descubrimiento de otro deporte ofrece a un joven apartado del patinaje la posibilidad de reconstruir su futuro.",
+    "cita": "¡Su portentosa técnica de patinaje le ofrece una nueva oportunidad!"
+   }
+  ],
+  "enamorarte": [
+   {
+    "id": "isbn-9788466380096",
+    "motivo": "Un médico que desconfía del amor y una editora romántica deben colaborar pese a sus diferencias sentimentales.",
+    "cita": "Ella vive por los «sí, quiero» de las historias de amor"
+   },
+   {
+    "id": "isbn-9788427055605",
+    "motivo": "Una maldición y la posibilidad de atravesar dimensiones convierten la relación amorosa en una aventura sobrenatural.",
+    "cita": "el amor es capaz de cruzar dimensiones y desafiar a las sombras."
+   },
+   {
+    "id": "isbn-9788427055483",
+    "motivo": "Los universos paralelos ofrecen distintas posibilidades para explorar los encuentros sentimentales y sus consecuencias.",
+    "cita": "Dos novelas de amor en el multiverso."
+   },
+   {
+    "id": "isbn-9788408326960",
+    "motivo": "Una gira musical por carretera enmarca el desarrollo de una relación sentimental que permanece oculta.",
+    "cita": "Una banda de rock, un viaje por la Ruta 66 y un amor que va creciendo a escondidas."
+   },
+   {
+    "id": "isbn-9791388408014",
+    "motivo": "Una madre divorciada reconsidera su renuncia al amor cuando sus hijos intervienen en su vida sentimental.",
+    "cita": "¿Dejarías que tus hijos eligieran tus próximas siete citas?"
+   },
+   {
+    "id": "isbn-9791388017537",
+    "motivo": "Los sentimientos de una joven jornalera chocan con las convenciones familiares y las diferencias de clase.",
+    "cita": "El amor entre ellos dura lo que tardan las familias en decidir por ella"
+   },
+   {
+    "id": "isbn-9791387749019",
+    "motivo": "El amor entre un legionario y la hija de una magistrada debe abrirse paso en una ciudad al borde de la rebelión.",
+    "cita": "su amor pondrá en jaque el destino de la ciudad y la voluntad de los dioses."
+   },
+   {
+    "id": "isbn-9788467984583",
+    "motivo": "La escritura permite a una estudiante reconocer sus sentimientos hacia otra chica y afrontar sus dudas.",
+    "cita": "dos chicas que empiezan a cultivar una relación especial"
+   },
+   {
+    "id": "isbn-9791388222245",
+    "motivo": "Los primeros vínculos románticos acompañan a Emma mientras aprende a gestionar sus inseguridades adolescentes.",
+    "cita": "amistad, emociones y primeros amores con una protagonista inolvidable."
+   },
+   {
+    "id": "isbn-9791388581120",
+    "motivo": "Dos jóvenes enamorados desafían las rivalidades absurdas de sus familias en una comedia teatral.",
+    "cita": "nace entre ellos un sentimiento tan sincero como inesperado."
+   }
+  ],
+  "reir": [
+   {
+    "id": "isbn-9788448873547",
+    "motivo": "Una pandilla de palomas convierte las investigaciones detectivescas en aventuras absurdas protagonizadas por aves.",
+    "cita": "TRES misterios igual de divertidos, absurdos y fascinantes"
+   },
+   {
+    "id": "isbn-9788448873479",
+    "motivo": "Un futuro gobernado por robots que prohíben los dónuts transforma los viajes temporales en una aventura disparatada.",
+    "cita": "han tomado el control del mundo y han declarado ilegales los dónuts."
+   },
+   {
+    "id": "isbn-9788402431967",
+    "motivo": "Representa la ansiedad mediante un parque de atracciones imaginario, combinando experiencias personales y humor gráfico.",
+    "cita": "el País de la Ansiedad, un mundo tan oscuro como absurdo"
+   },
+   {
+    "id": "isbn-9788433950987",
+    "motivo": "El enfrentamiento entre dos personajes extravagantes alimenta una comedia literaria cercana al esperpento.",
+    "cita": "la imprevisible Marietta Karapetiz y el estulto licenciado Dante C. de la Estrella"
+   },
+   {
+    "id": "isbn-9788427151802",
+    "motivo": "Las costumbres cotidianas de los tiempos bíblicos se presentan mediante ilustraciones cómicas y curiosidades infantiles.",
+    "cita": "Un libro repleto de humor, ilustraciones desternillantes y datos curiosos"
+   },
+   {
+    "id": "isbn-9788410944107",
+    "motivo": "Explica la historia del arte recurriendo a escándalos, comparaciones contemporáneas y personajes históricos poco solemnes.",
+    "cita": "obras maestras que esconden escándalos dignos de un reality show"
+   },
+   {
+    "id": "isbn-9791399280722",
+    "motivo": "La vanidad intelectual, los títulos pomposos y las imposturas académicas se convierten en blancos de la sátira.",
+    "cita": "una sátira mordaz de la vanidad y la pedantería"
+   },
+   {
+    "id": "isbn-9788419831774",
+    "motivo": "Los enamoramientos secretos y las rivalidades entre vecinos propician enredos sentimentales en un ambiente universitario.",
+    "cita": "Kate se da cuenta demasiado tarde, así que idea un plan para olvidarse de Hugo"
+   },
+   {
+    "id": "isbn-9788409955442",
+    "motivo": "Utiliza la ironía y las anécdotas reconocibles para poner en evidencia hábitos masculinos de la convivencia diaria.",
+    "cita": "discutes con el GPS antes que preguntar una dirección"
+   },
+   {
+    "id": "isbn-9788402431646",
+    "motivo": "Aborda los cánones estéticos del trasero mediante un ensayo gráfico que combina historia, crítica social e ironía.",
+    "cita": "Con rigor histórico, ironía y mucho humor"
+   }
+  ]
+ }
+}
