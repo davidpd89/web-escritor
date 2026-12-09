@@ -47,6 +47,17 @@ def test_tocado_y_modulo_por_import(tmp_path: Path) -> None:
     assert 'tests/test_palabra.py' not in elegidos
 
 
+def test_js_publico_corre_los_verificadores_que_la_pr_ya_no_corre(tmp_path: Path) -> None:
+    """#1996 (09/12): un evento de analítica nuevo en v1-shell.js sin registrar solo lo vio la carcasa tras fusionar."""
+    raiz = _repo(tmp_path, {'tests/test_ajeno.py': 'import json\n'})
+    elegidos = puerta_previa.elegir(['assets/v1-shell.js'], raiz)
+    assert 'scripts/check-analytics-taxonomy.py --check --solo-versionados' in elegidos, elegidos
+    assert 'scripts/check-runtime-scoping.py' in elegidos
+    registro = puerta_previa.elegir(['data/analytics-events.json'], raiz)
+    assert list(registro) == ['scripts/check-analytics-taxonomy.py --check --solo-versionados'], registro
+    assert not puerta_previa.elegir(['assets/reading-catalogue.css', 'assets/sub/x.js'], raiz)
+
+
 def test_claves_de_un_modulo_de_paquete() -> None:
     assert puerta_previa.claves('scripts/agente/guarda.py') == [
         'scripts/agente/guarda.py', 'agente.guarda', 'from agente import guarda']
@@ -55,7 +66,8 @@ def test_claves_de_un_modulo_de_paquete() -> None:
 
 if __name__ == '__main__':
     import tempfile
-    for prueba in (test_workflow_nuevo_alcanza_registro_y_transversales, test_tocado_y_modulo_por_import):
+    for prueba in (test_workflow_nuevo_alcanza_registro_y_transversales, test_tocado_y_modulo_por_import,
+                   test_js_publico_corre_los_verificadores_que_la_pr_ya_no_corre):
         with tempfile.TemporaryDirectory() as d:
             prueba(Path(d))
     test_claves_de_un_modulo_de_paquete()
