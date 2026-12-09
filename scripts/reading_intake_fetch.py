@@ -163,7 +163,14 @@ def discover(config: dict, *, fixture: dict | None, api_key: str,
                     if not isinstance(item, dict):
                         stats["ignored"] += 1
                         continue
-                    book = google_books_candidate(item, allowed)
+                    try:
+                        book = google_books_candidate(item, allowed)
+                    except Exception as exc:  # noqa: BLE001 - un volumen defectuoso no tumba la tanda
+                        stats["ignored"] += 1
+                        stats["errors"].append({"publisher": slug, "page": page,
+                                                "volume": str(item.get("id", ""))[:60],
+                                                "error": f"{type(exc).__name__}: {exc}"[:250]})
+                        continue
                     if book is None:
                         stats["ignored"] += 1
                         continue
