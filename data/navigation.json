@@ -184,6 +184,18 @@
         "targetId": "recommendations-hub"
       },
       {
+        "label": "Novedades de la semana",
+        "targetId": "reading-index-novedades-semana"
+      },
+      {
+        "label": "Géneros",
+        "targetId": "reading-index-generos"
+      },
+      {
+        "label": "Por emociones",
+        "targetId": "reading-index-emociones"
+      },
+      {
         "label": "Autores",
         "targetId": "reading-index-autores"
       },
@@ -194,16 +206,16 @@
       {
         "label": "Atlas literario",
         "targetId": "atlas-hub"
-      },
-      {
-        "label": "Concursos",
-        "targetId": "opportunities"
       }
     ],
     "tools-hub": [
       {
         "label": "Todas las herramientas",
         "targetId": "tools-hub"
+      },
+      {
+        "label": "Concursos y convocatorias",
+        "targetId": "opportunities"
       },
       {
         "label": "Analizador de manuscrito",
@@ -220,6 +232,10 @@
       {
         "label": "Preparar publicación o promoción",
         "targetId": "tool-book-metadata"
+      },
+      {
+        "label": "Lectores beta para tu manuscrito",
+        "targetId": "lectores-beta-enviar-manuscrito"
       }
     ],
     "press": [
