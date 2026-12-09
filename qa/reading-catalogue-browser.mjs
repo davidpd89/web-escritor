@@ -323,7 +323,11 @@ try {
   assert.equal(await page.locator('[data-catalogue-active]').isVisible(), false);
   assert.equal(await page.locator('[data-catalogue-clear]').isVisible(), false);
   await openFilters(page);
-  await page.locator('[data-filter="paginas"]').selectOption({ index: 1 });
+  // «Ver 0 libros» no confirma (la salida está en el cajón): el tramo elegido tiene que dejar libros.
+  for (let i = 1, n = await page.locator('[data-filter="paginas"] option').count(); i < n; i++) {
+    await page.locator('[data-filter="paginas"]').selectOption({ index: i });
+    if (await page.locator('[data-catalogue-refine-apply]').isEnabled()) break;
+  }
   await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('a');
   assert.equal(await page.locator('.catalogue-chip').count(), 2);
