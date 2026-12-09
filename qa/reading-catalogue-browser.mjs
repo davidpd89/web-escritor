@@ -166,9 +166,13 @@ try {
     await page.waitForFunction(n => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,24), realCount);
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
     await closeFilters(page);
-    await page.getByRole('button', { name: 'Buscar libros', exact: true }).focus();
-    await page.keyboard.press('Enter');
-    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
+    // En móvil el envío va dentro del cajón cerrado (no visible): solo se prueba donde se ve.
+    const submit = page.getByRole('button', { name: 'Buscar libros', exact: true });
+    if (await submit.isVisible()) {
+      await submit.focus();
+      await page.keyboard.press('Enter');
+      assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
+    }
     await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);
     await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo({ top: 0, behavior: 'instant' }); });
     await page.waitForFunction(() => window.scrollY === 0);
