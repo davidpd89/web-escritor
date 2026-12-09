@@ -104,6 +104,15 @@ html.v1 .catalogue-results-controls select{width:100%;overflow:hidden;text-overf
 @media(max-width:450px){html.v1 .catalogue-results-head{gap:.6rem;padding-bottom:.75rem;} html.v1 .catalogue-results-controls{gap:.5rem;font-size:.85rem;} html.v1 .catalogue-results-controls label{gap:.2rem;}}
 html.v1 .catalogue-upcoming-link{grid-column:1/-1;justify-self:start;color:var(--catalogue-blue);font:600 .9rem/1.5 var(--font-ui);text-decoration-color:var(--catalogue-gold);}
 html.v1 .catalogue-upcoming-link[hidden]{display:none;}
+/* Vistas del catálogo: enlaces tipo pestaña; en móvil se desplazan en horizontal sin desbordar la página. */
+html.v1 .catalogue-views{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;min-width:0;font:600 .85rem/1.3 var(--font-ui);}
+html.v1 .catalogue-views:not([data-ready]){visibility:hidden;}
+html.v1 .catalogue-views a{flex:none;display:inline-flex;align-items:center;min-height:2.75rem;padding:0 .85rem;border:1px solid #d9d2c6;border-radius:999px;color:var(--catalogue-deep);text-decoration:none;background:#fff;}
+html.v1 .catalogue-views a:hover{border-color:var(--catalogue-blue);}
+html.v1 .catalogue-views a:focus-visible{outline:3px solid var(--catalogue-gold);outline-offset:2px;}
+html.v1 .catalogue-views a[aria-current]{background:var(--catalogue-blue);border-color:var(--catalogue-blue);color:#fff;font-weight:800;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em;}
+html.v1 .catalogue-views .catalogue-views__week{border:0;background:none;color:var(--catalogue-blue);text-decoration:underline;text-decoration-color:var(--catalogue-gold);}
+@media(forced-colors:active){html.v1 .catalogue-views a[aria-current]{border-width:3px;border-color:Highlight;}}
 html.v1 .catalogue-layout{display:grid;grid-template-columns:minmax(15rem,18.5rem) minmax(0,1fr);gap:0 2rem;align-items:start;}
 html.v1 .catalogue-sidebar{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;min-width:0;}
 html.v1 .catalogue-sidebar .catalogue-filters{margin:1rem 0;padding:1rem;}

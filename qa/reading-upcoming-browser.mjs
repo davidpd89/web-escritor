@@ -1,5 +1,5 @@
 // «Ver los próximos lanzamientos» (bug de David, 07/11: «va fatal y no pagina»). Con el catálogo real generado:
-// el enlace lleva a los próximos en menos de un límite, ordenados del más cercano al más lejano, sin libros ya
+// la pestaña «Próximos» lleva a los próximos en menos de un límite, ordenados del más cercano al más lejano, sin libros ya
 // publicados, y la paginación avanza, retrocede y sobrevive a recargar la página.
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
@@ -24,7 +24,8 @@ try {
     const page = await context.newPage(), errors = [];
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(base + '/recomendaciones/', {waitUntil: 'domcontentloaded'});
-    const link = page.locator('[data-catalogue-upcoming]');
+    // El antiguo enlace «Ver los próximos lanzamientos» es ahora la pestaña «Próximos» (N4, 09/12).
+    const link = page.locator('[data-catalogue-view="proximos"]');
     await link.waitFor({state: 'visible'});
     const started = Date.now();
     await link.click();
