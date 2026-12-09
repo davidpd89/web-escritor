@@ -44,11 +44,18 @@ class Caja:
 
 
 class Rol:
-    def __init__(self, n):
-        self.n = n
+    def __init__(self, n, pagina=None, nombre=''):
+        self.n, self.pagina, self.nombre = n, pagina, nombre
+
+    @property
+    def first(self):
+        return self
 
     def count(self):
         return self.n
+
+    def click(self, timeout=None):
+        self.pagina.pulsados.append(self.nombre)
 
 
 class Pagina:
@@ -59,6 +66,7 @@ class Pagina:
         self.mensajes, self.escrito, self.visibles = [], '', []
         self.cerrada = False
         self.keyboard = types.SimpleNamespace(insert_text=self._escribir)
+        self.cuerpo, self.botones, self.pulsados = '', set(), []
 
     def goto(self, url, timeout):
         self.url = url
@@ -66,7 +74,12 @@ class Pagina:
     def locator(self, sel):
         return Caja(self)
 
+    def inner_text(self, sel, timeout=None):
+        return self.cuerpo
+
     def get_by_role(self, rol, name):
+        if name in self.botones:
+            return Rol(1, self, name)
         return Rol(0 if self.con_sesion else int(name == 'Iniciar sesión'))
 
     def _escribir(self, texto):
@@ -165,6 +178,36 @@ class MetaWeb(unittest.TestCase):
         self.assertEqual(pagina.url, 'https://www.perplexity.ai/')
         self.assertEqual(set(selectores), {'div.prose'})
         self.assertTrue(pagina.cerrada)
+
+    def test_limite_gratuito_al_abrir_pide_dormir_y_cierra(self):
+        """09/12: Perplexity sin cupo gratuito; cada lote esperaba 20 min y se apartaba sin culpa del libro."""
+        reloj = Reloj()
+        pagina = Pagina(reloj, [])
+        pagina.cuerpo = 'Has alcanzado tu límite de búsquedas gratuitas. Tu acceso se restablecerá en unas horas.'
+        with self.assertRaises(meta.SinCupo) as ctx:
+            self.correr(pagina, reloj, lambda r, n: None)
+        self.assertEqual(ctx.exception.segundos, meta.SIN_CUPO_ESPERA_S)
+        self.assertTrue(pagina.cerrada)
+        self.assertEqual(pagina.mensajes, [])
+
+    def test_limite_que_aparece_tras_enviar_se_nombra_como_cupo(self):
+        reloj = Reloj()
+        pagina = Pagina(reloj, [''])  # sin respuesta: agota el plazo
+
+        def enviar():
+            pagina.cuerpo = 'You have reached your limit of free searches'
+            raise TimeoutError('clic')
+        pagina.enviar = enviar
+        with self.assertRaises(meta.SinCupo):
+            self.correr(pagina, reloj, lambda r, n: None)
+        self.assertTrue(pagina.cerrada)
+
+    def test_aviso_de_cookies_se_cierra_con_solo_las_necesarias(self):
+        reloj = Reloj()
+        pagina = Pagina(reloj, ['ok'])
+        pagina.botones = {'Solo las necesarias'}
+        self.correr(pagina, reloj, lambda r, n: None)
+        self.assertEqual(pagina.pulsados, ['Solo las necesarias'])
 
     def test_el_cli_acepta_meta_y_perplexity(self):
         texto = (RAIZ / 'scripts/reading-texts.py').read_text(encoding='utf-8')

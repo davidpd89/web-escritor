@@ -802,7 +802,7 @@ LOGIN_ERRORS = {'ChatGPTLoginRequired', 'SinSesion'}  # SinSesion: scripts/meta_
 
 def consult_batch(payloads, state, args):
     """Respuesta del lote, None si falló la consulta (un fallo de infraestructura no gasta intentos de los libros) o
-    SIN_SESION si ChatGPT pide iniciar sesión: entonces el lote tampoco cuenta como atascado."""
+    SIN_SESION si el chat pide iniciar sesión o se agotó el cupo: entonces el lote tampoco cuenta como atascado."""
     ids = [p['id'] for p in payloads]
     try:
         if getattr(args, 'send', None):
@@ -815,7 +815,9 @@ def consult_batch(payloads, state, args):
         # El mensaje, no solo el tipo: «RuntimeError» no distingue un 413 (lote demasiado grande) de un 401.
         print(f'Lote {ids[0]}…: {type(exc).__name__}: {str(exc)[:300]}; espera {wait // 60:.0f} min', flush=True)
         time.sleep(wait)
-        return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS else None
+        # Sin sesión o sin cupo, ningún lote podía salir: no es culpa de estos libros y no cuenta para apartarlos
+        # (09/12: Perplexity sin cupo apartó lote tras lote toda la noche).
+        return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS | {'SinCupo'} else None
 
 
 STUCK_AFTER = 2  # fallos seguidos del mismo lote antes de apartarlo hasta el final de la sesión

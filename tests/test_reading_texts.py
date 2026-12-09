@@ -287,6 +287,19 @@ class ReadingTextsTest(unittest.TestCase):
             self.assertIs(texts.consult_batch([self.payload], state, args), texts.SIN_SESION)
         self.assertEqual((waits, state), ([texts.LOGIN_WAIT], {}))
 
+    def test_quota_exhausted_sleeps_what_the_service_says_without_parking_the_batch(self):
+        """09/12: Perplexity sin cupo gratuito apartó lote tras lote; el cupo no es culpa de los libros."""
+        from types import SimpleNamespace
+        from unittest import mock
+        SinCupo = type('SinCupo', (RuntimeError,), {'__init__': lambda self, s, m: (RuntimeError.__init__(self, m),
+                                                                                    setattr(self, 'segundos', s))[0]})
+        state, waits = {}, []
+        with mock.patch.object(texts, 'converse', side_effect=SinCupo(10800, 'límite')), \
+                mock.patch.object(texts.time, 'sleep', waits.append):
+            self.assertIs(texts.consult_batch([self.payload], state, SimpleNamespace(port=0, wait_min=1)),
+                          texts.SIN_SESION)
+        self.assertEqual((waits, state), ([10800], {}))
+
     def test_web_texts_run_through_the_night_unlike_social_networks(self):
         from types import SimpleNamespace
         from unittest import mock
