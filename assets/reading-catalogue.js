@@ -210,6 +210,8 @@ const readingOffers = (() => {
       const fresh = isNew(label.dataset.releaseLabel, '30'),  // contrato: «Novedad» un mes (NOVELTY_DAYS)
       upcoming = !fresh && isNew(label.dataset.releaseLabel, 'proximamente');
       const text = fresh ? 'Novedad' : upcoming ? 'Pr\u00f3ximamente' : '';
+      const estado = fresh ? 'novedad' : upcoming ? 'proximo' : '';  // color propio para lo que a\u00fan no ha salido
+      if (label.dataset.estado !== estado) label.dataset.estado = estado;
       if (label.dataset.releaseFallback !== undefined) {
         const shown = text || label.dataset.releaseFallback;
         if (label.textContent !== shown) label.textContent = shown;

@@ -2312,7 +2312,8 @@ def author_text_sections(a, t, selected, related_by_name):
     link = lambda title: author_title_link(title, a, by_key)
     nav = [('empezar', 'Por dónde empezar'), ('obras', 'Libros en orden'), ('author-books', 'Ediciones en España')]
     before = ('<section class="catalogue-author-text" aria-labelledby="empezar"><h2 id="empezar">Por dónde empezar a leer a ' + esc(name) + '</h2><ol class="catalogue-author-start">'
-              + ''.join('<li><strong>' + link(x['titulo']) + '</strong><p>' + esc(x['motivo']) + '</p></li>' for x in t['por_donde_empezar']) + '</ol></section>')
+              + ''.join('<li>' + ('<span class="catalogue-start-badge">Empieza aquí</span>' if i == 0 else '') + '<strong>' + link(x['titulo']) + '</strong><p>' + esc(x['motivo']) + '</p></li>'
+                        for i, x in enumerate(t['por_donde_empezar'])) + '</ol></section>')
     before += ('<section class="catalogue-author-text" aria-labelledby="obras"><h2 id="obras">Libros de ' + esc(name) + ' en orden de publicación</h2>'
                '<p>Año de la primera edición original.</p><ol class="catalogue-author-works">'
                + ''.join('<li><span class="catalogue-author-works__year">' + str(w['anio']) + '</span> ' + link(w['titulo'])

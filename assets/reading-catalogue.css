@@ -287,6 +287,9 @@ html.v1 .reading-catalogue :is(li,p,dd,dt,strong,small,h2,h3,h4)>a{max-width:100
 html.v1 .catalogue-author-start{padding-left:1.25rem;}
 html.v1 .catalogue-author-start li{margin:0 0 .9rem;}
 html.v1 .catalogue-author-start p{margin:.25rem 0 0;}
+html.v1 ol.catalogue-author-start>li:first-child{list-style:none;margin-left:-1.25rem;padding:.9rem 1rem;border-inline-start:4px solid var(--catalogue-blue);border-radius:6px;background:var(--catalogue-pale);}
+html.v1 .catalogue-start-badge{display:block;width:fit-content;margin:0 0 .4rem;padding:.15rem .6rem;border-radius:999px;background:var(--catalogue-blue);color:#fff;font:700 .75rem/1.4 var(--font-ui);text-transform:uppercase;letter-spacing:.04em;}
+html.v1 .reading-catalogue .catalogue-novelty[data-estado="proximo"]{color:var(--catalogue-blue);}
 html.v1 .catalogue-author-works{columns:2 18rem;column-gap:2rem;padding-left:0;list-style:none;}
 html.v1 .catalogue-author-works li{break-inside:avoid;margin:0 0 .4rem;overflow-wrap:anywhere;}
 html.v1 .catalogue-author-works__year{display:inline-block;min-width:3.2em;font-variant-numeric:tabular-nums;}
