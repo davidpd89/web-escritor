@@ -10,6 +10,14 @@ assert.equal(
   classifyIntentionalVisualHiding({ selector: 'h1.masthead__name.has-logo-image > a > span.masthead__name-text:nth-of-type(2)' }),
   'masthead-logo-text-fallback',
 );
+assert.equal(
+  classifyIntentionalVisualHiding({ selector: 'li.catalogue-card > div > p.catalogue-card__description', whiteSpace: 'normal' }),
+  'catalogue-card-teaser-clamp',
+);
+assert.equal(
+  classifyIntentionalVisualHiding({ selector: 'li.catalogue-card > div > p.catalogue-card__description', whiteSpace: 'nowrap' }),
+  null,
+);
 assert.equal(classifyIntentionalVisualHiding({ selector: 'div.card > p' }), null);
 
 const reconciled = reconcileTextResilience({
