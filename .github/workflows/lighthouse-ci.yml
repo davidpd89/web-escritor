@@ -62,7 +62,9 @@ jobs:
     needs: plan
     if: ${{ !cancelled() && needs.plan.outputs.run != 'false' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # Espera a la caché de la puerta (hasta 15 min, scripts/esperar_cache_main.py) + construir si vence + medir
+    # (~7 min). Con 15 se cancelaba a mitad de la medición (#2039, #2040): tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 35
 
     steps:
       - name: Checkout

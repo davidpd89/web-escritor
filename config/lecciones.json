@@ -137,6 +137,13 @@
       "control": ["qa/lib/audit-scope.mjs", "tests/test_auditoria_ambito.py"],
       "adr": "docs/decisiones/0003-qa-no-obligatoria-tras-fusion.md",
       "estado": "automatica"
+    },
+    {
+      "id": "timeout-cubre-espera-cache",
+      "clase": "ci",
+      "invariante": "Un job que espera la caché de generados de la puerta (esperar-en-pr) tiene un timeout que cubre el plazo entero de la espera más construir y su trabajo: Lighthouse, con 15 min frente a un plazo de 15, se canceló a mitad de la medición en #2039 y #2040 (09/12).",
+      "control": ["tests/test_timeout_cubre_espera_cache.py"],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
