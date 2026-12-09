@@ -52,6 +52,11 @@ with tempfile.TemporaryDirectory(prefix='reading-scale-') as directory:
         if i%10==9:
             cats+=['clasicos']
         data['libro_categorias'] += [{'libro_id':book['id'],'categoria_id':c} for c in cats]
+    # D5: emociones fijadas a mano (las reales llevan la huella de cada sinopsis): el terror (i%4==0) se reparte entre
+    # tensión y pensar para que el test guiado pregunte la emoción tras el género.
+    builder.MOODS.clear()
+    builder.MOODS.update({'qa-book-'+str(i):['tension' if i%8==0 else 'pensar'] for i in range(200) if i%4!=3})
+    builder.MOOD_OPTIONS[:]=[('emocion-tension','Tensión'),('emocion-pensar','Pensar')]
     for count in [100,200]:
         selected=copy.deepcopy(data)
         selected['libros']=selected['libros'][:count]
