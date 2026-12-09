@@ -1898,7 +1898,7 @@ def catalogue_pager(number, pages, base='/recomendaciones/'):
             '<button type="submit">Ir</button></form>')
     jumps = pager_jumps(number, pages)
     # D4 (09/12): los saltos van plegados en «Ir a otra página» (siguen en el HTML, rastreables y sin JS); a la vista
-    # quedan Anterior · ventana · Siguiente, y en móvil solo Anterior · «Página n de N» · Siguiente.
+    # quedan Anterior · ventana · Siguiente, también en móvil (la ventana es pulsable y accesible).
     ranges = ('<details class="catalogue-pagination__ranges"><summary>Ir a otra página</summary><span>'
               + ' '.join(f'<a href="{catalogue_page_url(page, base)}" target="_self" aria-label="Página {page}">{page}</a>'
                          for page in jumps) + '</span></details>') if jumps else ''
