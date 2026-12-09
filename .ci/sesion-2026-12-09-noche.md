@@ -89,3 +89,9 @@ histórica» → no se reparaba; la tarjeta recorta la descripción y publica so
 ## Backlog razonado
 llms.txt por géneros (12,8 MB; cambio de arquitectura), CTA móvil, modo sync de exclusiones, bump sin hub del atlas,
 Content Signals (decisión de David: ai-input / ai-train).
+
+## Cierre 07:01 Madrid
+
+- #2005 (autorreparación de la ingesta, issue #1371) fusionada con la CI verde; el Minor de CodeRabbit va al backlog.
+- La carga de reintento 48246540388 sigue en curso (espera los contratos de main). Pendiente: el carry de #2002, su PR de datos y el delta de fotos.
+- Norma de David: el robots.txt de Cloudflare lo decide él; lo demás, Claude y GPT.

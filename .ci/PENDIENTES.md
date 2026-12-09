@@ -15,6 +15,14 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 
 ## Encargo de la noche 08→09/12 (David duerme; autónomo; alarmas 3:00 y 8:00)
 
+**Cierre 07:01 Madrid (comprobado):** fusionadas esta noche #1980-#1990, #1992, #1993, #1995-#1997, #1999-#2001,
+#2003, #2004 y #2005 (autorreparación de la ingesta). Abiertas: #2002 (datos 09/12, la sustituye el carry de la carga
+de reintento 48246540388, que a las 07:01 seguía esperando los contratos de main), #1714 (informe), #1892 (vetada),
+#1969 (no se fusiona nunca). **Pendiente:** revisar la PR de datos que abra el carry y que se fusione; aplicar el
+delta de fotos de autores (scratchpad `delta_fotos.py aplicar <wt>`, worktree `fotos-autores`).
+**Norma de David (09/12):** lo del robots.txt / Content Signals de Cloudflare lo decide solo David; todo lo demás lo
+decidimos Claude y GPT sin esperar.
+
 Meta: al levantarse, todo hecho, la web 100 % funcionando y nada pendiente. Si se acaba el trabajo, más rondas GPT.
 **06:05 Madrid:** fusionadas también #1996, #1997, #1999 y #2001. Abiertas con auto-merge: #2000 (puerta previa:
 verificadores de carcasa + trinquetes de la carpeta), #2002 (datos de la carga, sustituye a #1998), #2003 («Por
@@ -197,6 +205,8 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
 - [ ] Cargas pequeñas y frecuentes en vez de una de 3 h (lotes que fallan aislados).
 - [ ] Un mes estable sin intervención: inyección de fallos y contrato de estabilidad diario.
 - [ ] Backlog r25: borrados de rutas enteras fuera del checkpoint.
+- [ ] Backlog (#2005, CodeRabbit Minor): ficha generic/Planeta aplazada que al releerse trae otro ISBN conserva
+  el `isbn13` viejo en estado y ruta de portada (`reading_intake_pipeline.py` ~726). Improbable.
 - [ ] (09/12) QA navegador del catálogo solo corre tras fusionar (ADR 0003): #1992 rompió
   `catalogue-mobile-discovery` a 320 px y main/carga estuvieron rojos 02:00-06:45 (#2002 cayó, reintento
   48246540388). Propuesta: que un cambio en `assets/reading-catalogue.*` o en la plantilla del catálogo corra en
