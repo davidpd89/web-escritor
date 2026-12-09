@@ -13,6 +13,21 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - Fusionar no espera a la carga (#1934): auto-merge siempre y `python scripts/esperar_requeridos.py <PR>` (#1935).
   update-branch de una PR a la vez.
 
+## Encargo 09/12 mañana: diseño por referencias (David aprobó; en paralelo con lo demás)
+
+Norma: web homogénea. Cada cambio va a un componente compartido (si autor y libros comparten un filtro, cambian
+los dos), sin parches por página. Con GPT poco a poco: cambios controlados, testeados y desplegados. Memoria
+`decisiones-diseno-referencias-2026-12-09`.
+- [x] D1 (#2011, fusionada) Filtros y estética de Casa del Libro (facetas con recuento) con nuestra paleta. SIN tiempo de lectura:
+  basta el número de páginas.
+- [ ] D2 (rama feat/ficha-libro-d2, tras D3) Ficha de libro al estilo Penguin UK: formatos, tiendas y relacionados.
+- [ ] D3 (#2014, auto-merge) Sagas en orden (Bookshop.org): desde el tomo 7, llegar al 1 fácilmente.
+- [ ] D4 (#2015, auto-merge) Claridad y jerarquía de Impedimenta en la entrada, adaptadas a nuestro estilo.
+- [ ] D5 Catálogo interactivo por secciones: géneros, 7 días, test → recomendaciones. Sección por emociones
+  (Whichbook) y pasos guiados (BookTrust) para el test.
+- [ ] D6 Itinerarios de «dónde empezar» por autor (Penguin).
+- No: tarjetas de solo portada en el catálogo (la tarjeta lleva información). No: paleta ni tipografía nuevas.
+
 ## Encargo de la noche 08→09/12 (David duerme; autónomo; alarmas 3:00 y 8:00)
 
 **Cierre 07:01 Madrid (comprobado):** fusionadas esta noche #1980-#1990, #1992, #1993, #1995-#1997, #1999-#2001,
