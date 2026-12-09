@@ -17,7 +17,7 @@ async function check(page,label){
     const root=document.querySelector('[data-reading-catalogue]');
     const hash=new URLSearchParams(location.hash.slice(1));
     const boxes=[...root.querySelectorAll('input[data-facet]')].filter(b=>b.checked).map(b=>`${b.dataset.facet}=${b.value}`).sort();
-    const fromHash=[...hash.entries()].filter(([k])=>['grupo','genero','edad','formato'].includes(k)).map(([k,v])=>`${k}=${v}`).sort();
+    const fromHash=[...hash.entries()].filter(([k])=>root.querySelector(`input[data-facet="${CSS.escape(k)}"]`)).map(([k,v])=>`${k}=${v}`).sort();
     const cards=[...root.querySelectorAll('.catalogue-card')].filter(c=>!c.hidden&&c.offsetParent!==null).length;
     const text=root.querySelector('[data-catalogue-count]').textContent;
     const total=Number((text.match(/^([\d.]+)/)||[])[1]?.replace(/\./g,'')||0), pg=text.match(/página (\d+) de (\d+)/);
