@@ -16,6 +16,7 @@ import math
 import os
 import re
 import unicodedata
+import zlib
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -2032,7 +2033,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     anchor=cached(data,'anchor',lambda:data_anchor(published_books(data)))
     offer=main_offer(b, anchor)
     buy_label=amazon_action_label(b)+buy_suffix(b, anchor)
-    buy=format_box(b, anchor=anchor)+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')
+    # D2 (09/12): el botón va antes que «Formatos y precios»; en 360x740 quedaba bajo la primera pantalla.
+    buy=(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')+format_box(b, anchor=anchor)
     cover=image(b, sizes='(max-width: 700px) 32vw, 400px')
     amazon_href = amazon_destination(b)
     if amazon_href:
@@ -2046,7 +2048,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
-    main+=details+extra+'</div></article>'+series_block(data,b)+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    main+=details+extra+'</div></article>'+about_author(b)+series_block(data,b)+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
     work_props=work_schema(b)
     schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/editoriales/'+b['editorial_slug']+'/'} if b.get('editorial_slug') else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]}
@@ -2102,8 +2104,13 @@ def related_pool(data):
             by_cat.setdefault(c, []).append(n)
         for name in x['autores']:
             by_author.setdefault(name, []).append(n)
-    # Desempate (título sin mayúsculas, id) calculado una vez por libro y no en cada comparación de cada ficha.
-    pool.update(by_cat=by_cat, by_author=by_author, ties=[(x['titulo'].casefold(), x['id']) for x in books])
+    # Desempate: posición de cada libro en el orden (título sin mayúsculas, id) multiplicada por una constante impar
+    # módulo 2**32 (Knuth), una vez por catálogo. Cada ficha la mezcla con su crc32 (ver related_books).
+    order = sorted(range(len(books)), key=lambda n: (books[n]['titulo'].casefold(), books[n]['id']))
+    ties = [0] * len(books)
+    for pos, n in enumerate(order):
+        ties[n] = (pos * 2654435761) & 0xFFFFFFFF
+    pool.update(by_cat=by_cat, by_author=by_author, ties=ties)
     if indexed:
         _RELATED_POOL.clear()
         _RELATED_POOL.update(pool, index=CATEGORY_INDEX)
@@ -2128,17 +2135,23 @@ def related_reason(data, candidate, authors, weight, mine):
 _SERIES = {}
 
 
-def series_block(data, book):
-    """«Serie en orden»: las entregas de la saga que hay en el catálogo, una edición por número (reading_series)."""
+def book_series(data, book):
+    """(serie, [(n, libro)]) de la saga del libro, o (None, []): lo usan «Serie en orden» y las exclusiones de los demás bloques."""
     if _SERIES.get('libros') is not data['libros']:
         _SERIES.clear()
         _SERIES.update(libros=data['libros'], index=reading_series.build_index(
             [x for x in data['libros'] if x['estado'] == 'publicado']))
     serie = _SERIES['index'].get(book['id'])
+    return (serie, reading_series.ordered(serie, book)) if serie else (None, [])
+
+
+def series_block(data, book):
+    """«Serie en orden»: las entregas de la saga que hay en el catálogo, una edición por número (reading_series)."""
+    serie, entries = book_series(data, book)
     if not serie:
         return ''
     items = []
-    for n, x in reading_series.ordered(serie, book):
+    for n, x in entries:
         name = esc(reading_series.work(display_title(x['titulo'])))  # la obra, sin la serie ni la edición
         if x['id'] == book['id']:
             items.append(f'<li value="{n}" aria-current="page"><span class="catalogue-series__title">{name}</span> <span class="catalogue-series__here">(este libro)</span></li>')
@@ -2176,6 +2189,10 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         near.update(pool['by_author'].get(name,()))
     ranked=[]
     books_,publics,ages,ties=pool['books'],pool['publics'],pool['ages'],pool['ties']
+    # D2 (09/12): a igual puntuación el orden alfabético ponía en todas las fichas los mismos «A siete años de ti»,
+    # «Academia…», y rotar el alfabeto solo movía el tramo («Danza…», «De princesa…»). Clave = ties XOR crc32 del id:
+    # biyección entera distinta en cada ficha, determinista entre Windows y Linux, una operación por candidato.
+    shift=zlib.crc32(book['id'].encode('utf-8'))
     for n in near:
         candidate=books_[n]
         if candidate['id']==book['id']:
@@ -2183,31 +2200,131 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         same_author=not authors.isdisjoint(candidate['autores'])
         if not same_author:
             other,other_age=publics[candidate['id']],ages[candidate['id']]
-            if (own_public and other and own_public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
+            # D2 (GPT r3): público explícito y el mismo; sin el dato en uno de los dos, no se cruza.
+            if own_public!=other or (age is not None and other_age is not None and abs(age-other_age)>4):
                 continue
-        # Clave de orden ya montada: (autor propio primero, más puntuación, título, id), como la key de antes.
-        ranked.append((-same_author,-round(score.get(n,0),9),ties[n],n))
+        # Clave de orden ya montada: (autor propio primero, más puntuación, desempate por ficha, posición).
+        ranked.append((-same_author,-round(score.get(n,0),9),ties[n]^shift,n))
     # r30 (02/12): otra edición de la misma obra no es una recomendación (347 fichas se recomendaban a sí mismas
     # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
     # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
     # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
     def work(b):
         return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
-    seen=[work(book)]
-    picked=[]
-    for row in heapq.nsmallest(6*4,ranked):
-        candidate=books_[row[3]]
+    # D2 (09/12, revisado con GPT): exclusión global en orden libro → serie → mismo autor → parecidos. Las entregas
+    # de «Serie en orden» no se repiten abajo; «Más libros de» no lleva motivo (es obvio) y «Libros parecidos» solo
+    # trae otros autores, con su motivo y como mucho 2 por autor para que un autor prolífico no llene el bloque.
+    seen=[work(book)]+[work(x) for _,x in book_series(data,book)[1]]
+    own_rows=[r for r in ranked if r[0]]
+    other_rows=[r for r in ranked if not r[0]]
+    mine_picked=[]
+
+    def take_mine(candidate):
         w=work(candidate)
         if w in seen:
-            continue
+            return
         seen.append(w)
-        picked.append((None,related_reason(data,candidate,authors,weight,mine),candidate))
-        if len(picked)==6:
+        mine_picked.append(candidate)
+    pick_ranked(own_rows,books_,take_mine,lambda:len(mine_picked)>=RELATED_PER_BLOCK)
+    similar=[]
+    per_author={}
+
+    def take_similar(candidate):
+        w=work(candidate)
+        people=[a for a in candidate['autores'] if a not in COLLECTIVE_AUTHORS]
+        # Tope de 2 por autor contando a todos los coautores, no solo al primero (GPT r3).
+        if w in seen or any(per_author.get(a,0)>=2 for a in people):
+            return
+        seen.append(w)
+        for a in people:
+            per_author[a]=per_author.get(a,0)+1
+        similar.append((related_reason(data,candidate,authors,weight,mine),candidate))
+    pick_ranked(other_rows,books_,take_similar,lambda:len(similar)>=RELATED_PER_BLOCK)
+    out=''
+    if mine_picked:
+        names=[a for a in book['autores'] if a not in COLLECTIVE_AUTHORS]
+        record=author_index(author_records()).get(names[0]) if len(names)==1 else None
+        # Con varios autores, «sus autores»: «Más libros de A y B» sugeriría que todas las obras son conjuntas.
+        heading='Más libros de '+(names[0] if len(names)==1 else 'sus autores')
+        more=('<p class="catalogue-related__more"><a class="text-action" href="'+esc(author_url(record))+'">Ver todos los libros de '+esc(names[0])+'</a></p>') if record else ''
+        out+=related_section('author-books',heading,[(None,c) for c in mine_picked],more)
+    if similar:
+        out+=related_section('related-books','Libros parecidos',similar)
+    return out
+
+
+RELATED_PER_BLOCK = 4
+
+
+def pick_ranked(rows, books, take, full):
+    """Recorre `rows` de mejor a peor dando cada libro a `take` hasta que `full()`. Mira primero los mejores 24 y amplía
+    a 96 y al total solo si faltan (ediciones repetidas, entregas de la serie o el tope por autor vacían los primeros)."""
+    done=0
+    for limit in (RELATED_PER_BLOCK*6,RELATED_PER_BLOCK*24,len(rows)):
+        best=heapq.nsmallest(limit,rows)
+        for row in best[done:]:
+            take(books[row[3]])
+            if full():
+                return
+        done=len(best)
+        if done>=len(rows):
+            return
+
+
+def related_card(candidate, why=None):
+    """Tarjeta de libro recomendado, la misma en todos los bloques de la ficha; el motivo es opcional."""
+    href=url(candidate)
+    return ('<li><a class="catalogue-related__cover" href="'+href+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+href+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'
+            +(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>')
+
+
+def related_section(anchor, heading, cards, after=''):
+    return ('<section class="catalogue-related" aria-labelledby="'+anchor+'"><h2 id="'+anchor+'">'+esc(heading)+'</h2><ul>'
+            +''.join(related_card(c,why) for why,c in cards)+'</ul>'+after+'</section>')
+
+
+ABOUT_AUTHOR_WORDS = 60
+
+
+_SENTENCE_END = re.compile(r'[.!?…]+[»”"\')]*(?=\s+[«“"¿¡(]?[A-ZÁÉÍÓÚÜÑ]|[A-ZÁÉÍÓÚÜÑ][a-záéíóúüñ]|\s*$)')  # «UNED.Ha»: fuente sin espacio
+_NOT_SENTENCE_END = re.compile(r'(?:\b[A-ZÁÉÍÓÚÑa-záéíóúñ]|\b(?:Sr|Sra|Dr|Dra|St|Sto|Sta|Mr|Mrs|Ms|Jr|Vol|Ed|Ed[s]?|pág|núm|aprox|etc|ca|vs|Av|Prof|Lic|Ing|Fr|Mons))$')
+
+
+def sentences_within(text, limit=ABOUT_AUTHOR_WORDS):
+    """El principio del texto hasta la última frase completa que cabe en `limit` palabras, sin tocar el original;
+    '' si ni la primera cabe. Fin de frase = puntuación seguida de mayúscula o del final: «3.000», «J. K. Rowling»
+    o «Sr. Pérez» no cortan (GPT r3)."""
+    text=text.strip()
+    cut=''
+    for m in _SENTENCE_END.finditer(text):
+        head=text[:m.start()]
+        if m.group().startswith('.') and _NOT_SENTENCE_END.search(head) and m.end()<len(text):
+            continue
+        piece=text[:m.end()]
+        if len(piece.split())>limit:
             break
-    ranked=picked
-    if not ranked:
+        cut=piece
+    return cut
+
+
+def about_author(book, authors=None):
+    """«Sobre [Autor]» (D2): solo con un único autor persona y nota biográfica verificada con fuente; si no, nada."""
+    names=book.get('autores') or []
+    if len(names)!=1 or names[0] in COLLECTIVE_AUTHORS:
         return ''
-    return '<section class="catalogue-related" aria-labelledby="related-books"><h2 id="related-books">También te puede interesar</h2><ul>'+''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for _,why,candidate in ranked[:6])+'</ul></section>'
+    a=author_index(author_records() if authors is None else authors).get(names[0])
+    if not a or a.get('entidad')=='organizacion' or not a.get('biografia_breve') or not a.get('biografia_fuente_url'):
+        return ''
+    text=sentences_within(a['biografia_breve'])
+    if not text:
+        return ''
+    source=a.get('biografia_fuente_nombre') or 'Fuente biográfica'  # sin nombre no consta que sea una editorial
+    revised=a.get('biografia_fecha_revision') or ''
+    note=('Nota biográfica: <a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">'+esc(source)+' ↗'+NEW_TAB+'</a>'
+          +(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if source=='Wikipedia' else '')
+          +(' · Revisada el '+esc('/'.join(reversed(revised.split('-'))))+'.' if re.fullmatch(r'\d{4}-\d{2}-\d{2}', revised) else ''))
+    return ('<section class="catalogue-about-author" aria-labelledby="about-author"><h2 id="about-author">Sobre '+esc(a['nombre'])+'</h2><p>'+esc(text)+'</p>'
+            '<p class="catalogue-source">'+note+'</p><p><a class="text-action" href="'+esc(author_url(a))+'">Biografía y libros de '+esc(a['nombre'])+'</a></p></section>')
 
 
 def render_detail_page(template,main,canonical,title,description,schema,b=None):
@@ -2582,7 +2699,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     if own:
         bio=own['intro']
         has_bio=True
-    biography_source='' if own else ('<p class="catalogue-source"><a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'editorial')+' ↗'+NEW_TAB+'</a>'+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
+    biography_source='' if own else ('<p class="catalogue-source"><a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'Fuente biográfica')+' ↗'+NEW_TAB+'</a>'+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
     context='<section aria-labelledby="author-context"><h2 id="author-context">Su obra en este catálogo</h2><p>'+esc(summary)+'</p>'
     if topics:
         context+='<p>Géneros y temas presentes en sus libros:</p>'+tags(list(topics.values()), hubs=genre_hub_ids(data, books))

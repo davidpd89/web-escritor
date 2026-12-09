@@ -39,6 +39,7 @@ class CatalogueNavigationUX(unittest.TestCase):
             html = builder.render_book(self.data, b, self.template)
             heading_end = html.index('</header>', html.index('catalogue-book-heading'))
             formats, buy = html.index('catalogue-formats', heading_end), html.index('catalogue-buy-link', heading_end)
+            self.assertLess(buy, formats, f'{b["id"]}: el botón de compra va antes que «Formatos y precios» (D2)')
             self.assertLess(max(formats, buy), html.index('catalogue-own-text'), b['id'])
             self.assertLess(max(formats, buy), html.index('data-catalogue-description'), b['id'])
 
