@@ -271,7 +271,8 @@ jobs:
       # everything else in this job, instead of only being catchable by
       # someone remembering to run it by hand.
       - name: Check runtime asset cache-busting versions are current and consistent
-        if: matrix.grupo == 'general'
+        # En la PR ya lo ejecuta Required merge gate (obligatorio, mismo script): aquí solo fuera de PR (09/12).
+        if: matrix.grupo == 'general' && github.event_name != 'pull_request'
         run: python scripts/check-asset-versions.py
 
   # Mismo nombre de check que antes de repartir los grupos.
