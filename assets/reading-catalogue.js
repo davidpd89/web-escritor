@@ -493,16 +493,25 @@ const readingOffers = (() => {
   }
   // Cero resultados (GPT 09/12, patrón Baymard): cuántos saldrían quitando cada filtro, los tres que más abren primero.
   // Solo se proponen salidas con resultados; si ninguna basta, queda «Eliminar todos». Nunca se quita nada solo.
+  // Recontar cuesta un filtrado por filtro activo (≈150 ms con 20 000 libros y CPU 4x): va en una tarea aparte, tras
+  // pintar el recuento, y la anula cualquier apply posterior (escribir en la búsqueda no espera a las sugerencias).
+  let relaxToken = 0;
   function renderRelax(v, visible) {
     const empty = root.querySelector('[data-catalogue-empty]');
     if (!empty) return;
     let holder = empty.querySelector('.catalogue-relax');
     if (!holder) { holder = document.createElement('div'); holder.className = 'catalogue-relax'; empty.querySelector('h2').after(holder); }
     holder.replaceChildren();
-    const active = visible ? [] : activeFilters(v);
+    const token = ++relaxToken;
+    holder.hidden = true;
+    if (visible || !activeFilters(v).length) return;
+    setTimeout(() => { if (token === relaxToken) fillRelax(holder); }, 0);
+  }
+  function fillRelax(holder) {
+    const active = activeFilters(values());
     holder.hidden = !active.length;
     if (!active.length) return;
-    const options = active.map(item => { item.clear(); const n = cards.filter(card => matches(card, values())).length; item.undo(); return {item, n}; })
+    const options = active.map(item => { item.clear(); const without = values(), n = cards.filter(card => matches(card, without)).length; item.undo(); return {item, n}; })
       .filter(o => o.n > 0).sort((a, b) => b.n - a.n).slice(0, 3);
     const lead = document.createElement('p');
     lead.textContent = options.length ? 'Puedes ampliar la búsqueda sin empezar de nuevo:' : 'Ni quitando un solo filtro hay resultados: prueba a eliminarlos todos.';

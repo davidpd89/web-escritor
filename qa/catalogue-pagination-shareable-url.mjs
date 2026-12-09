@@ -63,6 +63,7 @@ try {
   assert.equal(await empty.locator('[data-catalogue-empty]').isVisible(),true,`${route}: sin aviso de catálogo vacío`);
   // Con cero resultados se ofrece qué filtro quitar y cuántos libros saldrían.
   const relax=empty.locator('.catalogue-relax button').first();
+  await relax.waitFor({state:'visible',timeout:10000}).catch(()=>{});
   assert.equal(await relax.count(),1,`${route}: cero resultados sin sugerencia de filtro que quitar`);
   assert.match(await relax.textContent(),/^Quitar «.+» · \d+ \S+$/,`${route}: sugerencia con texto inesperado`);
   await relax.click();
