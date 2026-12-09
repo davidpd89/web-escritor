@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791388424632",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Olas de sangre, de Nerea Castro, se dirige a quienes buscan lecturas de misterio en castellano. Sus 204 páginas permiten elegir una novela de extensión moderada; por su clasificación temática, encaja menos con lectores interesados en relatos de ciencia ficción o manuales prácticos.",
+      "texto": "Encaja con lectores de misterio que disfrutan investigando crímenes en espacios cerrados, donde los sospechosos permanecen cerca unos de otros. La presencia de violencia física y amenazas mortales lo distancia de las historias detectivescas que buscan resolver enigmas sin situaciones de peligro intenso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un misterio criminal de espacio cerrado, ambientado en un crucero que permanece en navegación durante la investigación. La imposibilidad de abandonar el barco convierte la convivencia entre pasajeros en una fuente de tensión, agravada por los secretos familiares y la dificultad de identificar personas fiables.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Olas de sangre está disponible en tapa blanda y Kindle. La edición física de Universo de Letras reúne 204 páginas y permite leer en papel; Kindle ofrece la alternativa digital para llevar el libro en el móvil o en un lector electrónico compatible.",
+      "texto": "La edición en tapa blanda contiene 204 páginas y permite señalar pistas o recuperar conversaciones entre sospechosos durante la investigación. La versión Kindle facilita continuar la lectura en el móvil o en un lector electrónico, con la posibilidad de ajustar el tamaño del texto y consultar nombres mediante el buscador.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el planteamiento de suspense. La diferencia está en el marco de la tensión narrativa: mientras aquel se presenta como un thriller de adviento, Nerea Castro sitúa la investigación de un crimen dentro de un crucero del que los sospechosos no pueden escapar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "009703b221d28d53",
+  "fuente_hash": "710fb7426ea166d1",
   "origen": "chatgpt-web"
 }

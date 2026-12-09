@@ -1,31 +1,47 @@
 {
   "id": "isbn-9788426742704",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asistentes y agentes empresariales con IA se dirige a lectores interesados en la inteligencia artificial aplicada al ámbito empresarial. Su enfoque combina tecnología y empresa, por lo que se aparta de las obras centradas exclusivamente en divulgación científica general o narrativa de ficción.",
+      "texto": "Está dirigido a responsables tecnológicos, directivos, consultores y profesionales que necesitan incorporar inteligencia artificial a la gestión del conocimiento empresarial. Encaja menos con quienes buscan una introducción al uso recreativo de estas herramientas o una reflexión exclusivamente teórica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura formativa centrada en la aplicación empresarial de la inteligencia artificial. Su contenido relaciona la organización documental, los metadatos y la recuperación de información con el desarrollo de asistentes capaces de utilizar el conocimiento interno de una organización.",
+      "evidencias": [
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Asistentes y agentes empresariales con IA está disponible en tapa blanda, con 378 páginas en castellano. La edición de Marcombo permite consultar el contenido en papel y volver a distintos apartados durante el estudio de sus temas empresariales y tecnológicos.",
+      "texto": "La edición en tapa blanda contiene 378 páginas y permite utilizar el manual como material de consulta profesional. El soporte físico facilita marcar apartados y volver a los contenidos sobre documentación, metadatos y diseño de asistentes durante su aplicación práctica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD352PO) Transformación digital de la empresa y (ADGD349PO) Programa avanzado en transformación digital, ambos de María José Rivas, comparten el ámbito de la digitalización empresarial. Iván Rodríguez delimita su propuesta a la recuperación del conocimiento corporativo mediante asistentes y agentes de inteligencia artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334702",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f60f4b0eb69382e",
+  "fuente_hash": "249145ff7b4250d1",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romantasy Quest (Hobbies), de Varios autores, encaja con lectores interesados en la fantasía, el romance y las aventuras. Su extensión de 96 páginas puede atraer a quienes prefieren publicaciones breves, pero se aleja de las búsquedas centradas en el realismo o los ensayos históricos.",
+      "texto": "Romantasy Quest (Hobbies) encaja con aficionados a la fantasía romántica que disfrutan inventando personajes, resolviendo acertijos y tomando decisiones narrativas. Se distancia de las novelas convencionales, pues requiere la participación activa del lector en las actividades.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una experiencia de entretenimiento interactivo ambientada en universos de fantasía romántica. Combina desafíos, ejercicios de escritura creativa, decisiones narrativas y espacios de diario personal relacionados con los personajes.",
+      "evidencias": [
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Romantasy Quest (Hobbies) se publica en tapa blanda y reúne 96 páginas en castellano. Su extensión facilita llevarlo en una bolsa y manejarlo durante desplazamientos, mientras que la edición física permite conservarlo en una colección dedicada a la fantasía y el romance.",
+      "texto": "Sus 96 páginas en tapa blanda funcionan como un cuaderno de actividades que permite escribir y desarrollar ideas directamente sobre el papel. El formato físico facilita alternar los acertijos con los ejercicios creativos y las anotaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrápame si puedes (Libro interactivo) comparte con Romantasy Quest (Hobbies) la participación del lector mediante desafíos. El primero se centra en investigar pistas y encontrar a un culpable, mientras que el segundo combina acertijos fantásticos con la creación de historias románticas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388220500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2a481f63ca60527",
+  "fuente_hash": "b5f7f65db81880d4",
   "origen": "chatgpt-web"
 }

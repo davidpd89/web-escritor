@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al este del Edén. (Edición con cartel de serie): La novela en la que se basa la serie de Netflix (MAXI) se dirige a lectores de narrativa contemporánea interesados en las relaciones familiares. Sus 688 páginas requieren una lectura prolongada y encajan menos con quien busca una novela breve.",
+      "texto": "Encaja con lectores de sagas familiares extensas que disfrutan de los conflictos entre padres e hijos y las referencias bíblicas. Su amplitud generacional y sus dilemas morales se alejan de las preferencias de quien busca una historia breve centrada en la acción.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela familiar de alcance generacional que utiliza la rivalidad entre hermanos para explorar la necesidad de reconocimiento paterno. El contexto histórico y las referencias bíblicas amplían el conflicto doméstico hacia cuestiones relacionadas con la culpa y la conducta moral.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Al este del Edén. (Edición con cartel de serie): La novela en la que se basa la serie de Netflix (MAXI) se presenta en tapa blanda y formato de bolsillo. Sus 688 páginas permiten una lectura extensa en papel, mientras que el tamaño de bolsillo facilita transportarla frente a una edición de mayor formato.",
+      "texto": "La edición de bolsillo en tapa blanda reúne las 688 páginas en un volumen pensado para ocupar menos espacio que una edición convencional. Su extensión hace conveniente utilizar un marcapáginas y repartir la lectura en varias sesiones.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al este del Edén. (Edición con cartel de serie): La novela en la que se basa la serie de Netflix (MAXI) puede compararse con Los hechos del rey Arturo y sus nobles caballeros (Narrativas Históricas) por compartir autor, John Steinbeck. El primero pertenece a la narrativa contemporánea y aborda el ámbito familiar, mientras que el segundo se identifica en su título con la materia artúrica y la narrativa histórica.",
+      "texto": "Los hechos del rey Arturo y sus nobles caballeros (Narrativas Históricas) comparte autoría con esta novela y permite comparar el tratamiento de los conflictos morales. John Steinbeck aborda allí la tradición caballeresca, mientras que aquí sitúa las tensiones éticas dentro de las relaciones familiares.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788435040235"
@@ -39,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea5a8fd20548de2a",
+  "fuente_hash": "f1dceffca142dda0",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "BROKEN RIVAL: Cuando el amor es un acto de rebeldía (Titania fresh) está dirigido a lectores de narrativa romántica interesados en relaciones asociadas al conflicto y la oposición a las normas. Sus 448 páginas y su clasificación dentro del romance lo alejan de quienes buscan una lectura breve o una historia centrada en el misterio.",
+      "texto": "Encaja con lectores de romance que disfrutan de las relaciones entre adversarios, los secretos familiares y los desplazamientos temporales. Se aleja de las historias sentimentales centradas exclusivamente en situaciones cotidianas, pues incorpora violencia institucional y persecución militar.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina una trama romántica con elementos de ciencia ficción y suspense. La tensión sentimental depende tanto de la atracción entre los personajes como de sus intereses enfrentados y del peligro que supone ocultar una identidad perseguida por las autoridades.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "BROKEN RIVAL: Cuando el amor es un acto de rebeldía (Titania fresh) puede leerse en tapa blanda o Kindle. La edición física reúne sus 448 páginas en un volumen que puede prestarse o regalarse, mientras que Kindle permite transportar esta novela romántica sin cargar con el libro impreso.",
+      "texto": "La edición en tapa blanda de 448 páginas permite disfrutar de la lectura en papel sin el peso adicional de una cubierta rígida. Kindle facilita llevar la novela completa en el móvil o en un lector electrónico y ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la temática romántica y la participación de Tessa Bailey con Estuche Bajo el muérdago (Contraluz), aunque este último reúne a varias autoras. Frente a 24 historias para enamorarte en navidad: Relatos navideños, desarrolla su conflicto sentimental dentro de una trama de persecución y desplazamientos temporales, en lugar de distribuirlo entre relatos navideños.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387810078",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "005d9fce771c783d",
+  "fuente_hash": "0ed25a742b0bb739",
   "origen": "chatgpt-web"
 }

@@ -1,32 +1,45 @@
 {
   "id": "isbn-9791387513788",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coexistencia: La nueva era de la IA (Desarrollo personal), de Ethan Mollick, se dirige a adultos interesados en la inteligencia artificial y sus conexiones con la ciencia y la economía. Por su enfoque temático, encaja menos con quienes buscan ficción tecnológica o una guía dedicada exclusivamente al bienestar personal.",
+      "texto": "Se dirige a profesionales, docentes y lectores interesados en incorporar la inteligencia artificial a sus actividades cotidianas sin perder autonomía. Encaja menos con quienes buscan aprender programación o profundizar en la arquitectura técnica de estos sistemas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo colaborar con la inteligencia artificial sin delegar por completo el juicio humano. Su enfoque práctico combina productividad, prevención de errores y dependencia tecnológica con los cambios que estas herramientas introducen en el trabajo y la educación.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Coexistencia: La nueva era de la IA (Desarrollo personal) se presenta en tapa blanda, con 248 páginas en castellano publicadas por Conecta. El volumen físico permite subrayar conceptos y volver a los apartados sobre inteligencia artificial sin utilizar una pantalla.",
+      "texto": "La edición en tapa blanda contiene 248 páginas y resulta manejable para alternar la lectura con la aplicación de sus propuestas. El formato permite transportar el volumen entre el domicilio y el lugar de trabajo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las crónicas de IAG: La carrera por la inteligencia artificial general (Crónica y Periodismo) comparte el interés por la evolución de la inteligencia artificial. Frente al enfoque periodístico de ese título, Ethan Mollick centra su libro en las formas prácticas de colaboración entre personas y sistemas inteligentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388092787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "937d57bb4336764c",
+  "fuente_hash": "97ad41bb239906bc",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cicatriz (Bas-Lag 2) (Nova) se dirige a lectores de fantasía y aventuras que buscan una novela extensa. Con 768 páginas y una numeración de serie visible en el título, se aleja de las lecturas breves y de las historias contemporáneas sin elementos fantásticos.",
+      "texto": "Se dirige a lectores de fantasía adulta que disfrutan de las expediciones marítimas, las sociedades imaginarias y los conflictos relacionados con el poder. La presencia de esclavitud, ejecuciones y transformaciones corporales la distancia de las aventuras fantásticas infantiles y de las historias de tono ligero.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía, aventuras marítimas y elementos de thriller mediante una expedición marcada por la búsqueda de poderes desconocidos. La cicatriz (Bas-Lag 2) (Nova) ocupa el segundo lugar de la trilogía Bas-Lag y desarrolla conflictos relacionados con la supervivencia, el exilio y la ambición.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La cicatriz (Bas-Lag 2) (Nova) está disponible en tapa blanda y Kindle. Sus 768 páginas hacen que Kindle resulte práctico para transportar la novela sin el volumen físico, mientras que la tapa blanda permite leerla y conservarla en papel.",
+      "texto": "Con 768 páginas, la edición en tapa blanda constituye un volumen extenso para leer en casa y conservar junto al resto de la trilogía. Kindle evita transportar ese volumen físico durante los desplazamientos y permite ajustar el tamaño de letra en sesiones prolongadas de lectura.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cicatriz (Bas-Lag 2) (Nova) puede compararse con La estación de la calle Perdido (Bas-Lag 1) (Nova), también de China Miéville. Ambas comparten autoría y la denominación Bas-Lag, pero sus títulos las identifican como los números 2 y 1, respectivamente, de esa serie.",
+      "texto": "La comparación más directa es con La estación de la calle Perdido (Bas-Lag 1) (Nova), también de China Miéville y primera entrega de la trilogía. El segundo volumen orienta la aventura hacia los escenarios marítimos, las comunidades piratas y la búsqueda de una fuente de poder capaz de alterar la realidad.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419260321"
@@ -35,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b934da100521d0cb",
+  "fuente_hash": "4a0f9baebf2af3d8",
   "origen": "chatgpt-web"
 }

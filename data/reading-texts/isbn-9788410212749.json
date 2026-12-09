@@ -1,32 +1,50 @@
 {
   "id": "isbn-9788410212749",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Advenir, de Jose Eceolaza, se dirige a lectores que buscan poesía contemporánea en castellano. Sus 104 páginas permiten abordar un volumen relativamente breve, aunque por su género encaja menos con quienes prefieren novelas de trama continua o manuales de contenido práctico.",
+      "texto": "Encaja con lectores de poesía intimista interesados en la pérdida, los recuerdos familiares y la relación emocional con el paisaje. Su combinación de verso, prosa poética e ilustraciones responde a una búsqueda distinta de la de quienes prefieren historias con una trama narrativa continua.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Advenir propone una lectura poética sobre el duelo y la transformación de los recuerdos. Organizado en seis libros y una coda final, utiliza elementos naturales como el agua, los árboles y la ceniza para expresar la ausencia y explorar las dificultades del lenguaje ante la pérdida.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Advenir está publicado en tapa blanda por La Consentida Editorial y tiene 104 páginas. Su extensión facilita llevar el volumen en papel y regresar a los textos durante distintas sesiones de lectura, una forma de uso habitual en los libros de poesía.",
+      "texto": "La edición en tapa blanda reúne 104 páginas de poesía, fragmentos en prosa e ilustraciones. Su división interna permite alternar la lectura por secciones con la relectura de composiciones individuales, conservando en papel la relación entre los elementos escritos y visuales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Advenir comparte el género poético con 100 poemas para matar el tiempo, de Manuel Vivanco. El libro de Jose Eceolaza se distingue por organizar sus composiciones alrededor del duelo y la memoria familiar, combinando versos, prosa poética e ilustraciones dentro de una estructura dividida en seis libros y una coda final.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a205b3f9d0a51033",
+  "fuente_hash": "868e2139024ff151",
   "origen": "chatgpt-web"
 }

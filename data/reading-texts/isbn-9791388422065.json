@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La isla de los pájaros se dirige a lectores de narrativa juvenil que buscan una historia vinculada al misterio y al thriller. Sus 542 páginas plantean una lectura extensa dentro de esos géneros, menos ajustada a quien prefiera novelas breves o relatos ajenos al suspense.",
+      "texto": "Encaja con lectores de suspense psicológico interesados en personajes cuyas intenciones y percepciones resultan difíciles de interpretar. La ambientación psiquiátrica, la paranoia y la amenaza de consecuencias fatales pueden incomodar a quienes prefieren misterios de tono ligero.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El suspense nace de la confrontación psicológica entre un médico y su paciente dentro de un entorno aislado. La incertidumbre sobre la sinceridad de ambos personajes convierte la percepción de la realidad y el engaño en elementos centrales del conflicto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La isla de los pájaros está disponible en tapa blanda y Kindle, dos opciones para recorrer sus 542 páginas. El papel permite conservar el volumen físico y marcar el avance con un punto de lectura; Kindle evita transportar un libro de esa extensión y permite continuar la lectura en dispositivos compatibles.",
+      "texto": "La edición en tapa blanda reúne 542 páginas y permite señalar pasajes para recuperar detalles durante la lectura del misterio. Kindle evita transportar un volumen de esa extensión y facilita ajustar el tamaño de letra durante las sesiones prolongadas de lectura.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La niebla de ninguna parte comparte con La isla de los pájaros la autoría de David Fox y el interés por la influencia de las instituciones sobre el individuo. La primera aborda la vigilancia y la obediencia desde una perspectiva social, mientras que la segunda concentra la tensión en la relación entre un paciente y su médico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388422072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "517c16ed2bf0664e",
+  "fuente_hash": "0a48bc95ba7556c8",
   "origen": "chatgpt-web"
 }

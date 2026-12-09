@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una tentación de susurros y lobos: La isla mártir #1 (Puck fantasía romántica) se dirige a lectores de fantasía con interés por el componente romántico. Sus 456 páginas corresponden a una lectura extensa, menos ajustada a quien busca narrativa realista o libros breves. El título identifica la obra como el n.º 1 de La isla mártir.",
+      "texto": "Se dirige a lectores juveniles de fantasía romántica interesados en la magia prohibida, las disputas por el poder y las relaciones condicionadas por la supervivencia. Se distancia del romance cotidiano sin elementos sobrenaturales y de las historias sentimentales ajenas a la violencia.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía romántica y conflicto político mediante una competición por la corona de una isla amenazada por la guerra. El vínculo entre Maeve y un dirigente rebelde nace de una deuda relacionada con el uso de magia prohibida, lo que introduce un conflicto entre obediencia y libertad personal.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una tentación de susurros y lobos: La isla mártir #1 (Puck fantasía romántica) puede leerse en tapa blanda o Kindle. La edición física de Puck reúne 456 páginas para quienes prefieren manejar un libro impreso; Kindle permite llevar la lectura en un dispositivo compatible sin transportar ese volumen de papel.",
+      "texto": "La tapa blanda ofrece una edición física de 456 páginas para quienes prefieren conservar el libro en su biblioteca. La versión Kindle permite llevar la novela en un dispositivo electrónico y ajustar el tamaño de letra durante la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el componente fantástico con A una traición de perdernos (SIREN FANTASY), de Lidia Castillo. La propuesta de Amanda Connolly se caracteriza por combinar una competición por el trono con una obligación contraída mediante magia prohibida y una amenaza de guerra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6f5ab0f46746b5b",
+  "fuente_hash": "df0daea0ec96928b",
   "origen": "chatgpt-web"
 }

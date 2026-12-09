@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788426742810",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguridad en la aviación. De la gestión de riesgos al impacto ambiental (Alfaomega) se dirige a lectores adultos interesados en la seguridad aérea y sus implicaciones ambientales. Su orientación técnica lo aleja de quienes buscan relatos de vuelos o aventuras protagonizadas por pilotos.",
+      "texto": "Se dirige a estudiantes y profesionales del sector aeronáutico interesados en la prevención de accidentes y la evaluación de riesgos. Su perspectiva técnica y multidisciplinar lo diferencia de las lecturas recreativas sobre aviones o las historias personales de pilotos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura formativa que estudia la seguridad aérea desde distintas disciplinas profesionales. Relaciona el mantenimiento de aeronaves, los seguros, la fatiga del personal y la aeromedicina con la prevención de incidentes. También considera las consecuencias ambientales de las operaciones aeronáuticas.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 224 páginas en castellano y está publicada por Marcombo. Es una opción física para consultar cuestiones de seguridad aérea y gestión de riesgos, con una extensión delimitada para organizar la lectura por sesiones.",
+      "texto": "La edición en tapa blanda reúne 224 páginas y permite utilizar el libro como material de estudio o consulta profesional. La presentación en papel facilita la anotación de conceptos relacionados con los riesgos operacionales y la prevención de accidentes.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación hacia ámbitos profesionales de (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital. Mientras este título de María José Rivas aborda la gestión del talento y la digitalización, el manual aeronáutico estudia los factores humanos desde su influencia en la seguridad operacional, junto con aspectos médicos y técnicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66a29bd62094014c",
+  "fuente_hash": "80c4a04c01912cc8",
   "origen": "chatgpt-web"
 }

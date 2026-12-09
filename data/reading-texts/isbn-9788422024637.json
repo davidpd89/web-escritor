@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El maestro de Revilla de Camargo encaja con lectores interesados en las biografías y los asuntos religiosos. Por su clasificación temática, se aleja de quienes buscan ficción o manuales prácticos; sus 168 páginas permiten abordar la lectura en una extensión relativamente breve.",
+      "texto": "Está orientado a lectores interesados en la historia de la educación española y en las biografías vinculadas a la fe cristiana. Encaja menos con quienes buscan un manual de pedagogía o una aproximación exclusivamente técnica a la enseñanza.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la relación entre vocación docente, compromiso religioso y participación social a través de una trayectoria personal. Examina también la renovación educativa española y las convicciones que el protagonista mantuvo hasta su asesinato en agosto de 1936.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El maestro de Revilla de Camargo se ofrece en tapa blanda, con 168 páginas en castellano. Esta edición de BAC permite leer en papel, consultar pasajes y conservar el volumen sin ocupar tanto espacio como una obra de mayor extensión.",
+      "texto": "La edición en tapa blanda consta de 168 páginas, una extensión manejable para una lectura biográfica continuada. El soporte impreso permite marcar los pasajes dedicados a la actividad docente y al contexto histórico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benedicto XVI. El Papa de la razón (vol. III): El pontificado, la renuncia y el retiro (2005-2022): 3 (Biblioteca Ratzinger) comparte el interés biográfico por figuras vinculadas al cristianismo. Frente a su atención al pontificado y al retiro, El maestro de Revilla de Camargo estudia la expresión de la fe en la actividad educativa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788428576116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b693818cd71bdc1",
+  "fuente_hash": "e13cd49c5a2a77fd",
   "origen": "chatgpt-web"
 }

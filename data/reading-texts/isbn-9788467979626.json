@@ -1,30 +1,48 @@
 {
   "id": "isbn-9788467979626",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TV anime guardianes de la noche official character book 02: 2 se dirige a lectores interesados en un libro de personajes vinculado a una serie de anime. El título lo identifica como el n.º 2; por su planteamiento de libro de personajes, no es la misma elección que una narración convencional de mayor extensión.",
+      "texto": "Está dirigido a aficionados juveniles al anime Guardianes de la noche que desean ampliar sus conocimientos sobre los personajes y la producción animada. Su función es complementaria, por lo que responde a un interés distinto del de quienes buscan continuar la historia mediante el manga.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro reúne información oficial sobre los personajes del anime Guardianes de la noche y otros aspectos de la serie. Es el segundo volumen dedicado a ampliar los conocimientos de sus aficionados mediante contenidos de consulta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de TV anime guardianes de la noche official character book 02: 2 contiene 56 páginas en castellano. Su extensión permite manejarlo como un volumen breve y guardarlo con otros libros de la colección; Norma Editorial firma esta edición física.",
+      "texto": "La edición en tapa blanda tiene 56 páginas en castellano. Su extensión reducida facilita las consultas puntuales sobre el anime y permite conservar el volumen junto a otras publicaciones dedicadas a la misma obra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artbook anime guardianes de la noche 01: 1 comparte con este volumen la autoría de Koyoharu Gotouge y el interés por el mismo anime. El primero se centra en las ilustraciones, mientras que este libro ofrece información sobre los personajes y otros elementos de la serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467986020"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0bf851bdd036ad2",
+  "fuente_hash": "3b9eeab1b9204f1b",
   "origen": "chatgpt-web"
 }

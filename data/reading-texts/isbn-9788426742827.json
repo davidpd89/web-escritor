@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788426742827",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gestión de proyectos de inteligencia artificial se dirige a lectores interesados en la aplicación de la inteligencia artificial al ámbito empresarial y a la organización de proyectos. Su enfoque temático se aparta de las obras centradas exclusivamente en divulgación científica general o en cuestiones económicas ajenas a la tecnología.",
+      "texto": "Está dirigido a responsables de producto, gestores de proyectos, ingenieros y directivos que participan en iniciativas de inteligencia artificial. Su orientación hacia la coordinación profesional y los objetivos empresariales lo distingue de una introducción divulgativa para lectores interesados únicamente en conocer esta tecnología.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual profesional que aborda la gestión de iniciativas de inteligencia artificial desde su planificación hasta su puesta en funcionamiento. Combina ejemplos reales con procedimientos para organizar equipos, controlar riesgos y adaptar los proyectos a cambios en los requisitos empresariales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Gestión de proyectos de inteligencia artificial, con 300 páginas en castellano. La edición de Marcombo permite consultar apartados en papel y conservar el volumen como material de referencia para lecturas sucesivas.",
+      "texto": "La edición en tapa blanda contiene 300 páginas y permite utilizar el libro como material de consulta durante reuniones o sesiones de planificación. El soporte impreso facilita marcar los procedimientos y ejemplos relacionados con cada fase de un proyecto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inteligencia artificial generativa en Microsoft Azure y Gestión de proyectos de inteligencia artificial comparten el interés por las aplicaciones de la inteligencia artificial. La obra de Adrián González Sánchez, Jaime De Mora y Jorge García se centra en una tecnología generativa vinculada a Microsoft Azure, mientras que el libro de Adrián González Sánchez y Malini Jain Runtasewee aborda la gestión de proyectos.",
+      "texto": "Gestión de proyectos de inteligencia artificial comparte autoría con Inteligencia artificial generativa en Microsoft Azure a través de Adrián González Sánchez. Mientras este último título se centra en una tecnología y una plataforma concretas, el primero aborda la planificación empresarial de proyectos que incorporan inteligencia artificial tradicional o generativa.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788426742841"
@@ -36,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d19b66517417f22c",
+  "fuente_hash": "8a2f7cfc624f76fa",
   "origen": "chatgpt-web"
 }

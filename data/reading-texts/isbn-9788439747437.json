@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tamaño del mundo (Random House) está dirigido a lectores de narrativa contemporánea que prefieren una obra de 264 páginas en castellano. Quien busque cómic o novela gráfica encontrará aquí una propuesta de otro género, firmada por António Lobo Antunes.",
+      "texto": "Encaja con lectores interesados en la memoria, el arrepentimiento y la revisión de las decisiones familiares desde la vejez. Resulta menos afín a quienes prefieren novelas centradas en la acción externa antes que en los recuerdos y la reflexión personal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura introspectiva en la que el pasado adquiere más importancia que los acontecimientos del presente. La soledad del protagonista y el recuerdo de su hija permiten explorar las consecuencias personales de una vida marcada por el éxito profesional y el abandono familiar.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El tamaño del mundo (Random House) puede leerse en tapa blanda o en Kindle. La edición física de Random House reúne 264 páginas para quien prefiera el papel; Kindle permite llevar la obra en un dispositivo compatible sin transportar el volumen impreso.",
+      "texto": "Sus 264 páginas en tapa blanda ofrecen una edición manejable para quienes prefieren leer en papel y volver sobre determinados pasajes. Kindle permite subrayar fragmentos digitalmente y adaptar la presentación del texto a las preferencias del lector.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa, puede compararse por su autoría con 1+1 Clásicos POP, de Varios autores. Frente a esa firma colectiva, António Lobo Antunes construye su novela alrededor de la perspectiva de un anciano que examina su pasado familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "974429c7723284f0",
+  "fuente_hash": "5c2eff0d54cfc3f2",
   "origen": "chatgpt-web"
 }

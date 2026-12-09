@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Del arte de escribir al goce de leer se dirige a lectores interesados en el ensayo y en obras relacionadas con la escritura y la lectura. Carmen S. Caravallo firma un volumen de 256 páginas, alejado por su clasificación editorial de quienes buscan una novela de ficción.",
+      "texto": "Del arte de escribir al goce de leer se dirige a lectores interesados en la reflexión personal y las conexiones entre literatura, música y experiencia vital. Su planteamiento metafórico se aleja de la enseñanza técnica de la escritura mediante ejercicios.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra reflexiona sobre la capacidad de dirigir la propia vida, afrontar circunstancias cambiantes y aceptar la colaboración de otras personas. Su estructura adopta los movimientos de una composición musical para representar distintas etapas vitales y deja abierto el desenlace de ese recorrido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Del arte de escribir al goce de leer se presenta en tapa blanda, con 256 páginas en castellano. Esta edición de Esstudio Ediciones permite consultar y releer el ensayo en papel, además de colocarlo en una estantería sin el volumen habitual de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda consta de 256 páginas. Su organización mediante movimientos musicales permite distribuir la lectura por etapas y volver a los pasajes dedicados a diferentes momentos de la vida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del arte de escribir al goce de leer comparte con 100 historias breves sobre diseño, de Cristóbal Páez, el interés por las manifestaciones creativas. La diferencia reside en el enfoque: el primero utiliza la música para reflexionar sobre la existencia, mientras que el segundo reúne historias breves relacionadas con el diseño.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a77670c34e7b56ae",
+  "fuente_hash": "e7d1daea33c5d6b0",
   "origen": "chatgpt-web"
 }

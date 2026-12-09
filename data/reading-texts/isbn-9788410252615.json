@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Es jarabe! se dirige a la primera infancia y aborda los grandes cambios de esa etapa mediante el humor. Sus 18 páginas y su edición de cartón responden a una lectura infantil breve, no a quien busca una narración extensa para lectores mayores.",
+      "texto": "Está dirigido a niños de primera infancia que empiezan a familiarizarse con los resfriados y la toma de jarabe. Su tratamiento humorístico de situaciones cotidianas responde mejor a esa etapa que a la de lectores autónomos que buscan historias más complejas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede leerse en compañía, recorriendo sus 18 páginas y conversando sobre los cambios que aparecen en la primera infancia. El humor anunciado en el título permite abordar esas situaciones mediante preguntas y comentarios durante la lectura.",
+      "texto": "Se presta a la lectura compartida con un adulto para reconocer síntomas habituales del resfriado. Durante el cuento, el niño puede imitar los sonidos de la tos y los estornudos e identificar situaciones que conoce de su propia experiencia.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa dura, en libro de cartón, con 18 páginas. Su extensión permite completar la lectura en una sesión breve y volver a sus páginas en sucesivas lecturas compartidas.",
+      "texto": "La edición en tapa dura presenta 18 páginas de cartón, adecuadas para la manipulación infantil frecuente. Su extensión permite compartir el cuento en sesiones breves y volver a las escenas relacionadas con el resfriado cuando surjan situaciones similares en casa.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la caza de Papá Noel: 3 comparte autora con este libro, aunque cuenta también con Robert García. Ambos títulos presentan situaciones cercanas al público infantil, pero uno aborda una búsqueda navideña y el otro trata los cambios propios de la primera infancia mediante el humor.",
+      "texto": "Comparte autora con A la caza de Papá Noel: 3, también escrito por Emma S. Varela, en colaboración con Robert García. Mientras aquel título gira alrededor de una figura navideña, este cuento aborda una experiencia cotidiana de la primera infancia: enfermar y tomar jarabe.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419135650"
@@ -46,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae4f36f6df01427b",
+  "fuente_hash": "7a7719667046e49c",
   "origen": "chatgpt-web"
 }

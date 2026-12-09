@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La granja (Pequelaberinto) se dirige al público infantil interesado en los libros sobre la granja. Sus 8 páginas de cartón permiten una lectura breve y manipulable; no responde a la búsqueda de una narración extensa.",
+      "texto": "Está destinado a niños pequeños que disfrutan resolviendo laberintos, buscando elementos y practicando el conteo mediante ilustraciones. Su contenido se basa en actividades de observación y resolución de acertijos, más que en la lectura de un cuento.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La granja (Pequelaberinto) puede utilizarse para explorar el tema de la granja mediante la lectura compartida. El libro de cartón tiene 8 páginas, por lo que permite recorrerlo completo en sesiones breves y volver a sus páginas durante la actividad.",
+      "texto": "El juego comienza con la elección de un personaje para participar en las actividades de la granja. Cada página plantea un nuevo laberinto, acompañado de retos que requieren localizar elementos, observar las ilustraciones y contar.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La granja (Pequelaberinto) está disponible en tapa dura, con páginas de cartón. Sus 8 páginas forman un volumen breve que puede manipularse durante la lectura compartida y guardarse entre otros libros infantiles.",
+      "texto": "El libro de cartón consta de 8 páginas y está concebido para la manipulación infantil. La rigidez de las hojas facilita el paso de una actividad a otra y favorece la conservación del ejemplar durante el uso repetido.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La granja (Pequelaberinto) y Busca y encuentra los dinosaurios son publicaciones infantiles de Susaeta Ediciones. La primera se centra en la granja, mientras que la segunda propone buscar dinosaurios. También puede compararse con En la granja (Dibuja en la pizarra), aunque este último título no figura entre sus lecturas afines.",
+      "texto": "Busca y encuentra los dinosaurios comparte con La granja (Pequelaberinto) la autoría de Susaeta Ediciones y el formato de cartón. Ambos se orientan a la participación infantil, aunque el primero propone búsquedas relacionadas con dinosaurios y el segundo incorpora laberintos y ejercicios de conteo ambientados en una granja.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "edicion",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -49,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8e58355f69d694c",
+  "fuente_hash": "aa5d2861e1a59ce6",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marina y Doña Margarita, de Juan Antonio Hernández Mayor, se dirige a lectores de narrativa juvenil y contemporánea. Sus 228 páginas ofrecen una extensión intermedia para quienes buscan una novela en lugar de una lectura muy breve; no está clasificada como ciencia ficción ni como fantasía.",
+      "texto": "Marina y Doña Margarita se dirige a lectores interesados en las relaciones familiares, el envejecimiento y las responsabilidades asociadas al cuidado de una persona enferma. Su conflicto doméstico se distancia de las historias de aventuras o evasión.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela contemporánea de temática familiar que aborda la pérdida progresiva de autonomía. El conflicto plantea cuestiones sobre los límites de los cuidados, la capacidad de decisión personal y las obligaciones que surgen entre familiares ante una enfermedad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marina y Doña Margarita, de Juan Antonio Hernández Mayor, está publicada en tapa blanda y tiene 228 páginas. La edición física permite leerla en papel y guardarla en la biblioteca personal, con una extensión intermedia que no exige manejar un volumen especialmente largo.",
+      "texto": "La edición en tapa blanda de Marina y Doña Margarita reúne 228 páginas y permite distribuir la lectura en varias sesiones. Su presentación en papel facilita la lectura doméstica y el transporte habitual del ejemplar.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marina y Doña Margarita comparte espacio en la narrativa contemporánea del catálogo con 25 últimos veranos (Memorias). La obra de Juan Antonio Hernández Mayor aborda la enfermedad y los cuidados familiares desde la ficción, mientras que el título de Stephan Schäfer incorpora la denominación Memorias.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54f57a4949ad0651",
+  "fuente_hash": "3d566448308ddbfc",
   "origen": "chatgpt-web"
 }

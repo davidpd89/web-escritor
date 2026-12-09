@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tu propia linterna: Una guía de escritura para encontrar tu voz en la oscuridad, de Elisa Victoria, está orientado a quienes se interesan por la escritura y la búsqueda de una voz propia. Se presenta como una guía dentro del ensayo, no como una novela de ficción, y cuenta con 192 páginas.",
+      "texto": "Está pensado para personas que desean empezar a escribir o que ya mantienen una práctica literaria y encuentran dificultades creativas. Su planteamiento reflexivo se distancia de los manuales que enseñan a construir historias mediante fórmulas narrativas rígidas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Elisa Victoria aborda el origen de las ideas, el bloqueo creativo y la búsqueda de una voz literaria propia. Recurre a experiencias personales y referencias a otras lecturas para cuestionar las creencias que generan inseguridad durante el proceso de escritura.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tu propia linterna: Una guía de escritura para encontrar tu voz en la oscuridad se publica en tapa dura. Sus 192 páginas permiten tener una guía física de extensión moderada, mientras que la encuadernación rígida resulta útil para conservarla y volver a consultarla. La edición pertenece a Blackie Books.",
+      "texto": "La edición en tapa dura reúne 192 páginas y ofrece una encuadernación resistente para conservar el libro como material de consulta. Su extensión permite alternar las reflexiones sobre creatividad con sesiones personales de escritura y recuperar determinados pasajes durante el proceso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cinco Duros: La historia del videojuego en españa para todos vol. 1 (Games) ofrece otro acercamiento a una actividad cultural desde la no ficción. La diferencia temática es concreta: Diego Vargas aborda la historia del videojuego, mientras que Elisa Victoria reflexiona sobre la experiencia individual de escribir y desarrollar una voz propia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410031463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5ace25e7d6ce932",
+  "fuente_hash": "f0cb820347b6645b",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Moriarty el patriota 19 encaja con lectores interesados en el misterio narrado mediante cómic y novela gráfica. Con 192 páginas, se orienta a quienes prefieren una narración visual; resulta menos afín a quienes buscan exclusivamente novelas de investigación en prosa.",
+      "texto": "Encaja con lectores juveniles interesados en los cómics de misterio donde la inteligencia y la planificación condicionan los enfrentamientos. Se aleja de las historias detectivescas centradas exclusivamente en resolver enigmas, pues incorpora amenazas armadas y conflictos relacionados con la redención personal.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Moriarty el patriota 19 combina la ficción criminal con enfrentamientos que requieren coordinación entre personajes. La defensa de una población amenazada comparte protagonismo con las obligaciones morales y los vínculos personales de quienes intervienen en el conflicto.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Moriarty el patriota 19 es de tapa blanda y reúne 192 páginas en castellano. El volumen publicado por Norma Editorial permite leer y conservar la obra en papel, sin necesidad de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 192 páginas de narrativa gráfica. Su encuadernación flexible facilita el manejo del ejemplar durante la lectura y permite incorporarlo a una colección física de la serie.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Moriarty el patriota 19 comparte con American Caper nº 01: 1 (Thriller) su pertenencia a la ficción criminal, aunque sitúa el conflicto en la resistencia de una población frente a un grupo armado. También guarda una relación de autoría con Tecnicas de dibujo manga 05: 5 (Como dibujar manga), que aborda las técnicas de ilustración en lugar de desarrollar una historia de ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467948400",
+        "isbn-9788491738107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f636136cf682460f",
+  "fuente_hash": "7745ca38a0d1f52e",
   "origen": "chatgpt-web"
 }

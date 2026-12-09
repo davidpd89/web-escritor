@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de comedia romántica que buscan relaciones sentimentales tratadas con humor. ¿De verdad vas a salir con él?: Una comedia romántica, divertida y entrañable de la autora superventas del New York Times (Chic Editorial) se orienta menos a quienes prefieren historias sin componente amoroso o de tono exclusivamente dramático.",
+      "texto": "Encaja con lectores de comedia romántica interesados en las relaciones sentimentales después del divorcio y los conflictos familiares y laborales. Se aleja del romance adolescente centrado en las primeras experiencias amorosas, pues su protagonista afronta la maternidad y la estabilidad profesional.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una comedia romántica contemporánea en la que los problemas profesionales condicionan la vida sentimental de la protagonista. El humor surge de los encuentros amorosos organizados por sus hijos, mientras que el conflicto emocional gira alrededor de la posibilidad de establecer una nueva relación tras el divorcio.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 384 páginas en papel y conservar el volumen en una estantería. La edición Kindle ofrece una alternativa digital para llevar la comedia romántica de Sophie Cousens en un lector electrónico o dispositivo compatible, sin transportar el ejemplar físico.",
+      "texto": "La tapa blanda ofrece una novela de 384 páginas para quienes prefieren la lectura en papel. La edición Kindle permite llevar la historia completa en un dispositivo compatible y ajustar el tamaño de letra durante la lectura.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la combinación de humor y relaciones sentimentales con Aliada del villano (Romantasy), de Hannah Nicole Maehrer. Sophie Cousens sitúa los conflictos amorosos en un entorno familiar y profesional contemporáneo, frente a la ambientación fantástica de la otra comedia romántica.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387739645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea9ea6d88b4c9513",
+  "fuente_hash": "cb465d9f8d49a42e",
   "origen": "chatgpt-web"
 }

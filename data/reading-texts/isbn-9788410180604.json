@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las almas muertas, de Nikolái Gógol, se dirige a lectores interesados en los clásicos literarios publicados en castellano. Sus 368 páginas ofrecen una extensión intermedia; por su clasificación editorial, queda fuera de una búsqueda centrada exclusivamente en novedades de narrativa contemporánea.",
+      "texto": "Encaja con lectores de clásicos literarios que disfrutan del humor satírico y de los personajes movidos por intereses económicos. Su componente de crítica social y moral lo distingue de las novelas humorísticas concebidas principalmente como entretenimiento ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela satírica que utiliza una operación comercial absurda para examinar el funcionamiento de una sociedad. Los encuentros del protagonista con distintos propietarios rurales permiten abordar la corrupción y el egoísmo mediante situaciones cómicas y comportamientos grotescos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las almas muertas está disponible en tapa dura y Kindle. La edición física de Navona Editorial reúne 368 páginas en una encuadernación rígida, mientras que Kindle permite llevar el texto en un dispositivo de lectura compatible sin transportar el volumen.",
+      "texto": "La tapa dura reúne las 368 páginas en una edición física con cubierta rígida, apropiada para conservar el ejemplar o regalarlo. Kindle permite ajustar la presentación del texto y retomar la lectura desde dispositivos electrónicos durante los desplazamientos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos completos: 386 (Voces / Literatura) comparte con Las almas muertas la autoría de Nikolái Gógol, pero ofrece una estructura basada en narraciones breves. Las almas muertas desarrolla su crítica social mediante una trama novelesca continuada, articulada alrededor de las operaciones comerciales del protagonista.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788483933824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cecb7662565ead4e",
+  "fuente_hash": "991093570af011aa",
   "origen": "chatgpt-web"
 }

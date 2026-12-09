@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En mi Era Pistacho: Juliette's version, de Emily Collins, encaja con lectores que buscan romance y narrativa contemporánea. Quien prefiera historia, ensayo, poesía o libros centrados en otros géneros encontrará una propuesta diferente a la de esta novela.",
+      "texto": "Encaja con lectores de romance contemporáneo que disfrutan de las relaciones nacidas de la rivalidad, los cambios de vida y las ambientaciones rurales. Se aleja de las historias de amor trágicas o centradas en conflictos familiares graves al construir la tensión sentimental alrededor de una competición profesional.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela desarrolla una comedia romántica en la que la atracción surge entre dos personas enfrentadas por sus intereses profesionales. El cultivo de pistachos, la producción de aceite de oliva y la defensa de las tradiciones locales convierten la rivalidad agrícola en el motor del conflicto sentimental.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 400 páginas de En mi Era Pistacho: Juliette's version en una edición física, mientras que Kindle permite leerlo desde el móvil o un lector electrónico. Ambos formatos están disponibles para esta obra.",
+      "texto": "La tapa blanda contiene 400 páginas y ofrece un ejemplar físico para conservar o regalar. La versión Kindle permite llevar la novela completa en el móvil o lector electrónico, ajustar el tamaño de letra y retomar la historia durante desplazamientos o sesiones breves.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 9 de noviembre (Bestseller), de Colleen Hoover, el protagonismo de una relación sentimental vinculada a las ocupaciones de sus personajes. Mientras aquella historia reúne a un escritor y su musa, Emily Collins construye el romance mediante la competencia entre productores agrícolas y sus diferencias respecto a las tradiciones locales.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94b9adb6346474ea",
+  "fuente_hash": "7875eced96ef3ccb",
   "origen": "chatgpt-web"
 }

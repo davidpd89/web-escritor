@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermanas, de Anna Dee, se dirige a lectores de narrativa juvenil y contemporánea. Sus 62 páginas corresponden a una obra breve, adecuada para quienes buscan una lectura de extensión reducida; no se presenta como un libro de aventuras o ciencia ficción.",
+      "texto": "Hermanas encaja con lectores interesados en la narrativa psicológica, el duelo y las consecuencias emocionales de las pérdidas familiares. Se aleja de las preferencias de quienes buscan historias ligeras o conflictos centrados en la acción exterior.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra de Anna Dee pertenece a la narrativa contemporánea de carácter psicológico. La identidad, los recuerdos de infancia y la creación literaria articulan una historia centrada en los mecanismos con los que una persona afronta el sufrimiento.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hermanas, de Anna Dee, está disponible en tapa blanda y tiene 62 páginas. Su extensión permite llevar el ejemplar físico con facilidad y leerlo en papel sin manejar un volumen voluminoso.",
+      "texto": "Hermanas se presenta en tapa blanda y tiene 62 páginas, una extensión que permite concentrar la lectura en pocas sesiones. El formato facilita su transporte y ocupa poco espacio en una biblioteca personal.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hermanas puede compararse con (A)típicas dentro de la narrativa contemporánea del catálogo. La obra de Anna Dee tiene una autoría individual y aborda el sufrimiento psicológico, mientras que (A)típicas está firmada conjuntamente por Laura Távora de la Riva y Paula Domínguez Domínguez.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86397013b66ec166",
+  "fuente_hash": "417b398a64d29404",
   "origen": "chatgpt-web"
 }

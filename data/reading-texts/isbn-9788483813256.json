@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788483813256",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El que pueda hacer que haga: Crónica documental del zafarrancho aquel de Las Vulpes (Episodios Nacionales), de Eduardo Bravo, se dirige a lectores interesados en la narrativa contemporánea y las crónicas documentales. Por su planteamiento documental, se aleja de las lecturas que buscan una historia de fantasía o una novela de gran extensión.",
+      "texto": "Se dirige a lectores interesados en la historia reciente de España, la libertad de expresión y la influencia política de los medios de comunicación. Su carácter documental lo distancia de las biografías musicales centradas en la trayectoria artística de una banda.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Eduardo Bravo examina los límites de la libertad de expresión en la España de 1983 a partir de una controversia televisiva. La reconstrucción utiliza artículos periodísticos, editoriales y correspondencia publicada para estudiar las relaciones entre opinión pública, poder político y justicia.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El que pueda hacer que haga: Crónica documental del zafarrancho aquel de Las Vulpes (Episodios Nacionales) se presenta en tapa blanda. Sus 144 páginas permiten llevar el volumen en papel sin cargar con una obra extensa; la edición en castellano está publicada por Episodios Nacionales.",
+      "texto": "La edición en tapa blanda contiene 144 páginas. El formato impreso permite alternar la lectura de la crónica con la consulta de los materiales periodísticos que sustentan la reconstrucción histórica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1927: La revolución de la cultura (Historia) el interés por la historia cultural. El trabajo de Eduardo Bravo delimita su investigación a una controversia de 1983 y estudia sus repercusiones periodísticas, políticas y judiciales.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08e437d2159b987c",
+  "fuente_hash": "c89b7fb19d2d6d64",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guerras de poder: Parte 1. Cisma se dirige a lectores de fantasía y aventuras interesados en conflictos relacionados con el poder. Quienes busquen narrativa realista o libros de divulgación encontrarán aquí una propuesta de género diferente, identificada en el título como Parte 1.",
+      "texto": "Encaja con lectores de fantasía que disfrutan de ambientaciones históricas, poderes sobrenaturales y disputas entre reinos. La amenaza de muerte, la presencia de un burdel y los conflictos bélicos lo alejan de las aventuras fantásticas infantiles.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de fantasía con ambientación en el Japón Meiji, donde los elementos sobrenaturales intervienen en las disputas de poder. El vínculo contractual entre sus protagonistas introduce un conflicto personal dentro de una historia marcada por la guerra y las traiciones. El título lo identifica como el n.º 1.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra de Rosario Jiménez Roque está disponible en tapa blanda y Kindle, con 312 páginas en su edición impresa. El papel permite conservar el volumen en la estantería, mientras que Kindle facilita continuar la lectura desde un dispositivo electrónico durante los desplazamientos.",
+      "texto": "La edición en tapa blanda tiene 312 páginas y ofrece una opción física para conservar la novela. Kindle permite ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles sin transportar el ejemplar.",
       "evidencias": [
-        "autores",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guerras de poder: Parte 1. Cisma y El secreto del bosque de los sueños comparten autoría: ambos son de Rosario Jiménez Roque. El primero se presenta como una historia de fantasía y aventuras vinculada a un cisma y a luchas de poder, mientras que el segundo sitúa un bosque y sus secretos en el centro de su título.",
+      "texto": "El secreto del bosque de los sueños comparte autora y elementos de fantasía relacionados con guerreros, magia e identidades ocultas. La diferencia está en que Guerras de poder: Parte 1. Cisma sitúa su conflicto en el Japón Meiji y concede especial importancia a un contrato que vincula a sus protagonistas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388445613"
@@ -35,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dd6bd03cf830f6d",
+  "fuente_hash": "a02b9d608afa34ce",
   "origen": "chatgpt-web"
 }

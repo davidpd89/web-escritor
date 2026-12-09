@@ -1,33 +1,38 @@
 {
   "id": "isbn-9788413055473",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve Historia de la alquimia: Desde el fuego sagrado a la ciencia moderna se dirige a lectores interesados en la alquimia, su dimensión espiritual y su relación histórica con la ciencia. Por su enfoque temático y sus 356 páginas, encaja menos con quien busca una novela de ficción o una introducción muy breve.",
+      "texto": "Se dirige a lectores interesados en la historia de la ciencia y las relaciones entre experimentación material y pensamiento espiritual. Su perspectiva histórica se diferencia de la de los manuales de química experimental y los libros dedicados a la práctica esotérica.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la evolución de la alquimia durante dos mil años desde una perspectiva histórica, científica y cultural. Relaciona las aportaciones de figuras como María la Judía, Newton y Paracelso con el desarrollo de técnicas de laboratorio y las aspiraciones de transformación espiritual asociadas a esta disciplina.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Breve Historia de la alquimia: Desde el fuego sagrado a la ciencia moderna está disponible en tapa blanda, con 356 páginas en castellano. Este formato permite consultar distintos pasajes en papel y conservar el volumen en una biblioteca dedicada a la historia de las ideas y las tradiciones espirituales.",
+      "texto": "La edición en tapa blanda contiene 356 páginas y permite alternar la lectura continuada con la consulta de pasajes dedicados a distintos personajes históricos. El soporte físico facilita señalar referencias y tomar notas sobre la evolución de los conceptos científicos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ormuz. Historia militar de un estrecho comparte con Breve Historia de la alquimia: Desde el fuego sagrado a la ciencia moderna la autoría de Luis Claret y el interés por asuntos históricos. El primero aborda un enclave geográfico y su importancia estratégica, mientras que el segundo se centra en la alquimia y su evolución hacia la ciencia moderna.",
+      "texto": "Comparte autoría y perspectiva histórica con Ormuz. Historia militar de un estrecho, también de Luis Claret, aunque sus objetos de estudio son diferentes. Mientras aquel libro aborda la dimensión militar de un enclave geográfico, este examina la evolución del pensamiento alquímico y su contribución al nacimiento de la química.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ae2f212a8e5707f",
+  "fuente_hash": "0ba2cdbcd66da071",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un cadáver por Navidad: 3 (Crimen y misterio) se dirige a lectores que buscan una combinación de novela histórica e intriga criminal. Edward Marston firma una obra de 384 páginas cuyo título sitúa el crimen en un contexto navideño; encaja menos con quienes prefieren historias sin investigaciones ni elementos de misterio.",
+      "texto": "Se dirige a lectores de misterio clásico que disfrutan examinando sospechosos, posibles móviles y rivalidades personales dentro de una ambientación histórica. Aunque la acción transcurre durante las fechas navideñas, el asesinato y su investigación predominan sobre los elementos festivos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de investigación criminal ambientada en 1860, dentro de la sociedad victoriana y el entorno profesional del ferrocarril. La reconstrucción del crimen depende de los testimonios y las relaciones de la víctima con los sospechosos. Pertenece a la serie The Railway Detective y el título lo identifica como el n.º 3.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un cadáver por Navidad: 3 (Crimen y misterio) se presenta en tapa blanda, con 384 páginas en castellano. Es una edición física para quienes prefieren seguir una novela de misterio en papel, conservar el ejemplar o prestarlo después de leerlo.",
+      "texto": "Editorial Alma presenta esta novela en tapa blanda, con 384 páginas en castellano. El formato físico permite retroceder a los interrogatorios anteriores y revisar los detalles de la investigación cuando aparecen nuevas pistas o cambian las sospechas.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinatos en el Harem Imperial 04 comparte con la novela de Edward Marston el crimen como elemento central y su pertenencia a una serie. Frente al entorno imperial anunciado por aquel título, Un cadáver por Navidad: 3 (Crimen y misterio) sitúa la investigación en el ámbito ferroviario de la sociedad victoriana.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388487347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78548af981916643",
+  "fuente_hash": "f678a24597281164",
   "origen": "chatgpt-web"
 }

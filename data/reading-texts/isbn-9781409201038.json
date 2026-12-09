@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9781409201038",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a lectores que buscan testimonios personales publicados por Lulu Press, entidad especializada en impresión bajo demanda. No está orientado a obras de entretenimiento literario ni a públicos infantiles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 124 páginas, un tamaño manejable para leer en uno o dos tiempos. La versión Kindle permite llevar el contenido en dispositivos electrónicos sin peso físico adicional.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el sello de autoría con «De todo un Paco presenta... ¿Por qué Spiderman es pobre? (y otras movidas con capa): Manual de bolsillo para superhéroes (No ficción juvenil)», también de Paco Hernández. Difiere de «'Saben que lo sé todo': Mi vida en 'Françafrique'», de Robert Bourgi y Frédéric Lejeal, al no centrarse en la alta diplomacia sino en una memoria personal publicada por Lulu Press.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427238145"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "b16f983d3b8ba8e8",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

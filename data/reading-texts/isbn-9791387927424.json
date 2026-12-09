@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791387927424",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lengua materna (Sillón Orejero) se orienta a lectores de cómic y novela gráfica que buscan una obra extensa en castellano. Sus 368 páginas la alejan de las lecturas gráficas especialmente breves, por lo que encaja menos con quien prefiera un volumen de pocas páginas.",
+      "texto": "Se dirige a lectores de novela gráfica interesados en la memoria familiar, la emigración y las relaciones entre madres e hijas. Su atención a las consecuencias emocionales del desarraigo y a la vocación artística lo aleja del cómic centrado en la acción y las aventuras.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo la emigración española a Argentina durante el siglo XX condiciona la identidad y los vínculos familiares de generaciones posteriores. Lauri Fernández utiliza correspondencia, fotografías, diarios y testimonios familiares para abordar también las tensiones entre la creación artística y la maternidad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lengua materna (Sillón Orejero) está editado en tapa dura por Astiberri Ediciones, con 368 páginas. La encuadernación rígida resulta práctica para conservar un volumen gráfico de esta extensión y consultarlo repetidamente, aunque ocupa más espacio que una edición flexible.",
+      "texto": "La edición en tapa dura reúne 368 páginas de narrativa gráfica. Su encuadernación protege un volumen de considerable extensión y permite conservarlo para futuras relecturas, tanto de las secuencias visuales como del texto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El Dorado: El delirio de Lope de Aguirre (Sillón Orejero) la conexión entre narrativa gráfica e historia. Frente al protagonismo de una figura histórica en la obra de Alberto Breccia y Carlos Albiac, Lauri Fernández construye un relato colectivo centrado en la memoria de su familia y las consecuencias de la emigración.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387927127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d883327f4b8cd7f4",
+  "fuente_hash": "a07e19187ee646d0",
   "origen": "chatgpt-web"
 }

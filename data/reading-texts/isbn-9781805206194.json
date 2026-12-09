@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piedra, Papel, Tijera se dirige a lectores de misterio y thriller que buscan una trama policíaca británica con un giro argumental. Sus 354 páginas pertenecen a una obra cuyo título la identifica como el n.º 6 de La Inspectora Stephanie Broadbent; no encaja con quien prefiere historias románticas o ajenas a las investigaciones criminales.",
+      "texto": "Se dirige a lectores adultos que buscan investigaciones policiales donde los antecedentes de la víctima condicionan la resolución del caso. La aparición de un cadáver y el trasfondo delictivo lo alejan de los misterios de tono ligero.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela plantea un misterio policial centrado en reconstruir el pasado de una víctima y revisar las primeras hipótesis de la investigación. Pertenece a una serie protagonizada por la inspectora Stephanie Broadbent y el título lo identifica como el n.º 6.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Piedra, Papel, Tijera está disponible en tapa blanda y Kindle, dos formas de leer sus 354 páginas. La edición en papel permite conservar el volumen junto a otros títulos de La Inspectora Stephanie Broadbent, mientras que Kindle facilita continuar la lectura desde un móvil o lector electrónico.",
+      "texto": "En tapa blanda, sus 354 páginas permiten incorporar la novela a una colección física de la serie. La versión Kindle facilita continuar la investigación desde el móvil o un lector electrónico sin transportar el ejemplar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Palos y Piedras comparte con Piedra, Papel, Tijera la autoría de Jack Probyn, el género policíaco británico y la serie protagonizada por la inspectora Stephanie Broadbent. Sus títulos los identifican como las entregas 5 y 6, respectivamente. Tres en Raya pertenece a la misma serie y lleva el número 4, por lo que se diferencia de Piedra, Papel, Tijera por su posición dentro de la colección.",
+      "texto": "Comparte con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja la presencia de acontecimientos vinculados a la muerte. La diferencia reside en el conflicto central: la novela de Jack Probyn desarrolla una investigación policial, mientras que el otro título gira alrededor de un naufragio.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781805206224",
-        "isbn-9781805203902"
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90d0fd3d5f7240d7",
+  "fuente_hash": "c7223594321a2142",
   "origen": "chatgpt-web"
 }

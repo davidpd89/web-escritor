@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lolo y la Escuela del Alma: Una novela juvenil de aventuras sobre la amistad, el duelo y la búsqueda de identidad, de Fernando Flores Fernández, se dirige a lectores de ficción juvenil interesados en aventuras y relaciones personales. El tratamiento del duelo puede resultar menos adecuado para quienes buscan exclusivamente humor o aventuras sin conflictos emocionales.",
+      "texto": "Encaja con lectores jóvenes que buscan aventuras vinculadas al crecimiento personal, la amistad y la construcción de la identidad. El peso emocional del duelo lo distancia de las historias centradas exclusivamente en la acción y el entretenimiento ligero.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la aventura juvenil con una historia de aprendizaje emocional. El conflicto de Lolo gira alrededor de la pérdida, la superación del miedo y la necesidad de construir su propia identidad sin renunciar a sus orígenes.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lolo y la Escuela del Alma está disponible en tapa blanda, con 158 páginas en castellano. La edición de Editorial Musa ofrece una lectura juvenil en papel, de extensión contenida, que puede transportarse y prestarse sin necesidad de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda tiene 158 páginas, una extensión que permite distribuir la lectura en sesiones breves. El formato físico resulta manejable para llevar la novela durante desplazamientos o leerla fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Capitanes intrépidos (Zenda-Edhasa), de Rudyard Kipling, su orientación hacia la aventura. La novela de Fernando Flores Fernández distingue su propuesta mediante el protagonismo del duelo, los vínculos de amistad y la búsqueda de identidad.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435055840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f897559c9d0ca1ee",
+  "fuente_hash": "3eff9d7a989e3e4c",
   "origen": "chatgpt-web"
 }

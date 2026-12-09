@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga interesados en la convivencia familiar, las preocupaciones académicas y los cambios que afectan a las relaciones cotidianas. Su conflicto gira alrededor de expectativas personales y secretos domésticos, lejos de las historias que buscan mantener la tensión mediante grandes batallas.",
+      "texto": "Encaja con lectores de cómic humorístico interesados en la convivencia familiar y las preocupaciones académicas. Su atención a las relaciones personales y los pequeños acontecimientos cotidianos lo distancia de las aventuras gráficas centradas en grandes enfrentamientos.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,14 +12,17 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una lectura de carácter cotidiano que utiliza el cambio de estación para acompañar la evolución de sus personajes. La incertidumbre académica de Suguru y el comportamiento reservado de Kujima sostienen la tensión emocional de este volumen, que cierra la historia.",
+      "texto": "Kujima: Siempre dando el trino 05: 5 combina humor cotidiano, incertidumbre académica y relaciones familiares. Akira Konno sitúa los acontecimientos alrededor de un examen universitario y del comportamiento reservado de Kujima. Este volumen cierra la serie con los últimos días de convivencia antes del cambio de estación.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 144 páginas en castellano. Su extensión moderada y la flexibilidad de la cubierta permiten manejar el volumen durante desplazamientos o completar el desenlace en pocas sesiones de lectura.",
+      "texto": "La edición en tapa blanda reúne 144 páginas en castellano y corresponde al volumen final de la serie. Su extensión facilita la lectura durante los desplazamientos, mientras que el formato físico permite conservarlo junto a las entregas anteriores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -29,12 +32,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kujima: Siempre dando el trino 04: 4 comparte autoría con este volumen de Akira Konno y pertenece a la misma secuencia narrativa. La diferencia más relevante para el lector es que este tomo constituye el cierre de la historia, con especial atención al futuro académico y a la convivencia familiar.",
+      "texto": "Kujima: Siempre dando el trino 04: 4 es la referencia más directa para comparar este volumen, pues ambos pertenecen a la misma serie de Akira Konno. La diferencia está en su posición: aquel título se identifica como el n.º 4, mientras que Kujima: Siempre dando el trino 05: 5 constituye el cierre de la historia familiar.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467980943"
@@ -43,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2595944e48ba12d",
+  "fuente_hash": "8bce5d0fd8e22960",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colecciones de cuentos, de Leopoldo Lugones, se dirige a lectores de relatos vinculados al terror, la fantasía y la ciencia ficción. Su condición de colección de cuentos la distingue de las novelas concebidas como una única narración extensa, por lo que encaja menos con quienes buscan ese formato narrativo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Colecciones de cuentos, de Leopoldo Lugones, comparte con Krabat (Alma Juvenil), de Otfried Preussler, su vinculación con la fantasía. La diferencia está en la presentación: el primero reúne cuentos y también se clasifica dentro del terror y la ciencia ficción, mientras que el segundo se identifica como una obra juvenil.",
+      "texto": "Este libro encaja con lectores que buscan cuentos breves que combinan misterio, ciencia ficción y atmósferas inquietantes; la edición en tapa blanda facilita la lectura portátil. No suele gustar a quienes prefieren novelas extensas o universos de alta fantasía, ya que su formato de relatos cortos y su tono clásico pueden resultar poco atrayente.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo, Colecciones de cuentos comparte con Abrazando la revolución, de Carla Bataller Estruch, la forma de colección de relatos y la disponibilidad en tapa blanda; ambos provienen de autores diferentes, Lugones y Bataller Estruch. A diferencia de nuestro libro, catalogado bajo misterio, ciencia ficción y relatos, el título de Bataller Estruch sugiere un enfoque distinto, lo que brinda al lector una alternativa temática.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387752453"
+        "isbn-9788412354393"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4302264c2e23503b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "80c0c19ad80e6ba4",
+  "origen": "groq-api:openai/gpt-oss-120b"
 }

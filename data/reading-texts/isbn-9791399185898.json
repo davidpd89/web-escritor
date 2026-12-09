@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La primera casa (GATOPARDO), de Avni Doshi, encaja con lectores de narrativa contemporánea interesados en las relaciones personales y el romance. Su clasificación también la vincula con la familia y la crianza, por lo que se aleja de quienes buscan principalmente fantasía o aventuras.",
+      "texto": "Se dirige a lectores de narrativa psicológica interesados en las rupturas matrimoniales, la dependencia familiar y las contradicciones de la maternidad. Su tratamiento del deterioro emocional y las relaciones domésticas conflictivas encaja menos con quienes buscan una historia romántica reconfortante.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se articula alrededor de una crisis matrimonial examinada desde la experiencia emocional de la protagonista. Los recuerdos infantiles, las interpretaciones astrológicas y las referencias mitológicas intervienen en su revisión del pasado, con especial atención a las relaciones de poder dentro del hogar.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La primera casa (GATOPARDO) puede leerse en tapa blanda o en Kindle. La edición impresa de Gatopardo Ediciones tiene 272 páginas y permite conservar el ejemplar físico; Kindle facilita llevar la lectura en el móvil o en un dispositivo compatible sin transportar el libro.",
+      "texto": "La edición en tapa blanda tiene 272 páginas y permite marcar pasajes relacionados con los recuerdos familiares y las referencias mitológicas para volver a ellos. Kindle facilita la lectura fuera de casa, el ajuste del tamaño de letra y la recuperación de fragmentos mediante marcadores digitales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 últimos veranos (Memorias) ofrece un punto de comparación por su referencia a la memoria y al transcurso del tiempo. La primera casa (GATOPARDO) concreta esa mirada retrospectiva en una ruptura matrimonial, utilizando los recuerdos de infancia y convivencia para examinar los conflictos familiares de su protagonista.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "593ebe6c0ebe9e98",
+  "fuente_hash": "a96f109e7209bf30",
   "origen": "chatgpt-web"
 }

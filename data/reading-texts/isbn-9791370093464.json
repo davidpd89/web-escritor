@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Real Madrid: 125 años de historia blanca (Alianza Pop), de Antonio Romero, se dirige a lectores interesados en la historia del Real Madrid y en libros de carácter biográfico. Sus 408 páginas corresponden a una obra de no ficción; encaja menos con quienes buscan relatos deportivos novelados.",
+      "texto": "Se dirige a aficionados al fútbol interesados en la evolución histórica del Real Madrid y sus protagonistas. Encaja menos con quienes buscan un manual de entrenamiento o un análisis técnico de las tácticas deportivas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La trayectoria del club se organiza en cinco etapas y 125 capítulos de carácter anual. Antonio Romero combina acontecimientos deportivos, anécdotas y perfiles de protagonistas con material gráfico y una perspectiva periodística especialmente cercana a la historia reciente del equipo.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Real Madrid: 125 años de historia blanca (Alianza Pop) está disponible en tapa dura y Kindle. La edición física de Alianza Editorial tiene 408 páginas y una encuadernación rígida apropiada para conservar o regalar; Kindle permite consultar el contenido desde un dispositivo compatible sin cargar con el volumen.",
+      "texto": "La tapa dura ofrece una presentación física de 408 páginas adecuada para conservar en una biblioteca deportiva o entregar como regalo. Kindle facilita la consulta de los capítulos desde dispositivos electrónicos sin transportar el volumen impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la memoria deportiva con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, aunque cada obra se centra en un club diferente. Frente a 366 historias del fútbol mundial que deberías conocer (Divulgación), de Alfredo Relaño, presenta una perspectiva concentrada en la trayectoria madridista.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418735479",
+        "isbn-9788467076899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c880d2fb08af49b9",
+  "fuente_hash": "e77f81be8bce337f",
   "origen": "chatgpt-web"
 }

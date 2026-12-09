@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788410794702",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la inclusión educativa y la cultura de paz. Prácticas de inclusión educativa desde la cultura de paz (Horizontes Universidad) aborda estas cuestiones desde el ámbito de la educación, por lo que se aleja de la narrativa de ficción y de las lecturas infantiles.",
+      "texto": "Se dirige a docentes, responsables universitarios y estudiantes interesados en mejorar la convivencia dentro de las instituciones educativas. Su orientación hacia la educación superior lo aleja de quienes buscan actividades de inclusión destinadas específicamente a las aulas infantiles.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina formación educativa, reflexión institucional y análisis de experiencias universitarias. Sus nueve capítulos relacionan la resolución pacífica de conflictos con cuestiones como la discapacidad, la interculturalidad, las masculinidades y la implicación del alumnado.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas en castellano. Publicada por Editorial Octaedro, S.l., permite consultar el contenido en papel y volver a los apartados de interés durante el estudio de las prácticas de inclusión educativa.",
+      "texto": "La edición en tapa blanda contiene 240 páginas. El soporte físico permite subrayar conceptos, incorporar anotaciones y recuperar las estrategias educativas durante reuniones de trabajo o sesiones de formación.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital el interés por el desarrollo de capacidades dentro de las organizaciones. Mientras este último aborda la gestión del talento y la digitalización, la obra de Yessica Martínez Soto, Salvador Ponce Ceballos y Paul Yitzen Ruelas Mexía se concentra en la convivencia universitaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "292ab3b6c43ee3f3",
+  "fuente_hash": "b017ee4359dae932",
   "origen": "chatgpt-web"
 }

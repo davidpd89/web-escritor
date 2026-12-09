@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes está dirigido a niños de 2 a 5 años interesados en hacer preguntas sobre el mundo que les rodea. Sus 82 páginas y su enfoque en preguntas y respuestas lo distinguen de las historias infantiles centradas en personajes y aventuras.",
+      "texto": "Está pensado para pequeños de entre 2 y 5 años que sienten curiosidad por su entorno y comparten momentos de lectura con adultos. Su orientación preescolar lo diferencia de los libros científicos destinados a escolares con conocimientos más avanzados.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El adulto puede leer las preguntas en voz alta, comentar las ilustraciones y relacionar las respuestas con situaciones cotidianas. El contenido distribuye 112 preguntas en 14 capítulos temáticos e incorpora actividades para acompañar el aprendizaje.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 82 páginas en papel para compartir las preguntas y respuestas durante la lectura acompañada. Kindle permite acceder al libro desde un dispositivo digital, una alternativa para consultar sus contenidos sin llevar el ejemplar físico.",
+      "texto": "La tapa blanda contiene 82 páginas y permite compartir la lectura física entre el adulto y el pequeño. La edición Kindle ofrece una alternativa digital para consultar las preguntas desde un dispositivo compatible durante desplazamientos o fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de animales con solapas (Atlas con solapas) comparte con el libro de Spaulding C Crystal el interés por explorar el entorno natural. El atlas se concentra en los animales e incorpora solapas, mientras que el libro de preguntas amplía los contenidos al cuerpo humano, las emociones y los fenómenos cotidianos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410693111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a236aad2e92a40e9",
+  "fuente_hash": "bae4d42840c42d9d",
   "origen": "chatgpt-web"
 }

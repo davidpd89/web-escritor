@@ -1,27 +1,49 @@
 {
   "id": "isbn-9788417872342",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes estudian dirección de cocina o necesitan abordar la gestión de personal y equipos en restauración. Su enfoque en recursos humanos encaja menos con lectores que buscan exclusivamente recetas o técnicas para preparar platos.",
+      "texto": "Está dirigido a estudiantes de dirección de cocina y profesionales interesados en gestionar plantillas de restauración. Su enfoque empresarial responde a necesidades de organización laboral, más que al aprendizaje de recetas o técnicas culinarias.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Recursos humanos y dirección de equipos en restauración (CFGS DIRECCIÓN DE COCINA) se presenta en tapa blanda, con 144 páginas. El volumen físico permite consultar contenidos de gestión de equipos durante el estudio o el trabajo en restauración.",
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual de formación profesional centrado en la dimensión humana de los negocios de restauración. Aborda la definición de perfiles laborales, la selección de trabajadores y los mecanismos para desarrollar sus competencias y dirigirlos.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 144 páginas de contenido formativo. Su extensión permite llevar el manual a clase, subrayar conceptos y consultar cuestiones relacionadas con la gestión de personal durante el estudio.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la gestión de personas con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. Mientras este último incorpora la transformación digital, el manual de restauración se concentra en la organización de plantillas y la dirección de trabajadores del sector hostelero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c260ad4550f9b6e5",
+  "fuente_hash": "21d8b3b5df8f0b95",
   "origen": "chatgpt-web"
 }

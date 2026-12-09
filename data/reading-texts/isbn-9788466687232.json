@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan novelas de misterio familiar, secretos heredados e historias con trasfondo histórico. Su combinación de investigación, referencias artísticas y acontecimientos del siglo XVIII puede interesar menos a quienes prefieren una narración centrada exclusivamente en la acción contemporánea.",
+      "texto": "Se dirige a lectores de novela histórica interesados en las leyendas familiares, el arte y las creencias relacionadas con la magia. Encaja menos con quienes buscan una reconstrucción exclusivamente documental, puesto que la investigación combina acontecimientos históricos con elementos de ficción.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina una investigación familiar con una trama histórica situada en el siglo XVIII. El relato relaciona una antigua maldición, la historia de la IX Duquesa de Osuna y el jardín de El Capricho, incorporando también la figura de Goya y sus pinturas.",
+      "texto": "Combina la investigación familiar con la recreación histórica del siglo XVIII. El jardín de El Capricho y los cuadros encargados a Goya funcionan como elementos de una búsqueda que relaciona el patrimonio artístico, las creencias de la duquesa y una supuesta maldición hereditaria.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece sus 384 páginas en un volumen físico para leer de principio a fin y conservar en la biblioteca. Es el único formato incluido en esta edición, por lo que la elección se limita al libro impreso.",
+      "texto": "La edición en tapa blanda ofrece 384 páginas en castellano. Su extensión permite alternar sesiones dedicadas a la investigación familiar con otras centradas en los acontecimientos históricos, mientras la encuadernación flexible facilita transportar el volumen.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jardín de las brujas (Best Seller | Ficción) comparte título, autora y universo narrativo, por lo que constituye una referencia directa para reconocer la obra de Clara Tahoces. Estuche Lo esencial de grafología y Sueños (PRÁCTICA), también de Clara Tahoces, se identifica por sus temas de grafología y sueños, frente al misterio familiar y el trasfondo histórico de esta novela.",
+      "texto": "El jardín de las brujas (Best Seller | Ficción) presenta la misma obra de Clara Tahoces bajo otra denominación editorial. Para explorar una faceta diferente de la autora, Estuche Lo esencial de grafología y Sueños (PRÁCTICA) aborda la interpretación de la escritura y los sueños desde una perspectiva práctica, frente al planteamiento narrativo e histórico de la novela.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466396905",
@@ -45,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23eda51ff775e77e",
+  "fuente_hash": "bd747f9da91a1884",
   "origen": "chatgpt-web"
 }

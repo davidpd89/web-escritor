@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luciérnagas en la guarida: Relatos breves de misterio, suspenso y drama humano está dirigido a lectores de relatos que buscan misterio, tensión y conflictos humanos. Su estructura de narraciones breves encaja menos con quienes prefieren una única historia extensa desarrollada a lo largo de toda una novela.",
+      "texto": "Encaja con lectores que alternan historias breves de misterio con ficciones centradas en los conflictos humanos y la superación de la adversidad. Se aleja de quienes buscan una novela extensa con una única trama de suspense desarrollada de principio a fin.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura fragmentada en relatos que combinan la incertidumbre propia del misterio con situaciones de dificultad personal. La dimensión humana de los conflictos y la resistencia ante circunstancias adversas constituyen el hilo temático de la colección.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Luciérnagas en la guarida: Relatos breves de misterio, suspenso y drama humano cuenta con una edición en tapa blanda de 176 páginas. El formato en papel permite alternar los relatos y retomar la lectura entre sesiones, sin necesidad de seguir una novela de gran extensión.",
+      "texto": "La edición en tapa blanda reúne 176 páginas y permite alternar los relatos en sesiones de lectura independientes. Kindle facilita llevar la colección completa en el móvil o en un lector electrónico y ajustar el tamaño de la letra.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas) la estructura de relatos breves y el recurso al suspense. Mientras Edgar Allan Poe incorpora el terror y los fenómenos sobrenaturales, E. P. Lemaster sitúa la resistencia humana ante la adversidad en el centro de su colección.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e89bdb3b55acab3",
+  "fuente_hash": "23ce0fa31ccde906",
   "origen": "chatgpt-web"
 }

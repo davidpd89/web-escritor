@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788410929166",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quienes desean regalar a su madrina un espacio dedicado a conservar y compartir recuerdos personales. Su propuesta se orienta a la memoria familiar y al intercambio de experiencias, no a la lectura de una biografía terminada sobre una figura pública.",
+      "texto": "Está pensado para madrinas y ahijados interesados en conservar su historia familiar mediante recuerdos escritos y fotografías. Su finalidad es participativa, por lo que se aparta de las biografías convencionales que se leen de principio a fin.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una actividad de escritura autobiográfica guiada mediante preguntas sobre distintas etapas vitales. Combina el registro de experiencias personales con espacios destinados a fotografías, recetas y correspondencia entre la madrina y su ahijado o ahijada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 100 páginas y está concebida como un libro de recuerdos para regalar a una madrina. Su presentación física permite conservarlo como objeto familiar y volver a él para compartir la historia personal que constituye su tema central.",
+      "texto": "La edición en tapa blanda dispone de 100 páginas y está concebida para completarse físicamente. El papel permite incorporar respuestas manuscritas, fotografías familiares y cartas, tanto durante encuentros compartidos como en momentos de escritura individual.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 historias de un Rayo centenario: 36 (Cien x 100) el interés por conservar historias vinculadas a una identidad compartida. La diferencia está en su ámbito: la memoria familiar de una madrina frente a la historia relacionada con el Rayo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cc2bf176d09157d",
+  "fuente_hash": "eebae258c5e3d3ae",
   "origen": "chatgpt-web"
 }

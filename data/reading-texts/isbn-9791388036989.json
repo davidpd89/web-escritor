@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mamá, ya no quiero ver a Taylor Swift, de Lucía Sánchez Muñoz, se dirige a lectores de narrativa contemporánea que buscan una obra breve. Sus 94 páginas la distinguen de las novelas de mayor extensión; no corresponde a quien prefiera un ensayo o un libro práctico.",
+      "texto": "Está dirigida a lectores jóvenes que disfrutan de las historias familiares, la música y las relaciones entre abuelas y nietas. Quienes busquen una biografía musical encontrarán, en cambio, una novela sobre la memoria y los afectos entre generaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela juvenil de carácter familiar que utiliza la afición musical para conectar generaciones. Un recorte de periódico de 1965 sirve de punto de partida para abordar la memoria, la injusticia y las experiencias que pueden compartir personas de distintas edades.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Mamá, ya no quiero ver a Taylor Swift contiene 94 páginas en castellano. Su extensión permite llevar el volumen en el bolso y leerlo por partes sin manejar un libro grueso; Cuatro Hojas publica esta presentación física.",
+      "texto": "La edición en tapa blanda tiene 94 páginas, una extensión que permite distribuir la lectura en pocas sesiones. Su formato físico resulta práctico para llevar el libro en una mochila o compartirlo entre familiares.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) comparte con Mamá, ya no quiero ver a Taylor Swift el interés por el crecimiento personal durante la juventud. La novela de Lucía Sánchez Muñoz aborda ese proceso desde la relación entre abuela y nieta, con la música como vínculo generacional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408246176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a1a8b1f632b390c",
+  "fuente_hash": "8d142c48924e10eb",
   "origen": "chatgpt-web"
 }

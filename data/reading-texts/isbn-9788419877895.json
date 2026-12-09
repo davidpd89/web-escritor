@@ -1,31 +1,49 @@
 {
   "id": "isbn-9788419877895",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LIBRES!!!: Cabaret anarcosicalíptico: 20 (El teatro moderno) encaja con lectores interesados en el teatro, la expresión artística y las cuestiones políticas. La obra de Esther F Carrodeguas tiene 160 páginas y se aparta de las lecturas centradas exclusivamente en la narrativa convencional o en los manuales prácticos.",
+      "texto": "Encaja con lectores interesados en el teatro político, la historia de las mujeres anarquistas y las tradiciones musicales del cabaret. Se aparta de las biografías convencionales y de los estudios históricos organizados como textos académicos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra teatral que recupera figuras femeninas del anarquismo mediante recursos propios del cabaret y el cuplé. Su tratamiento de la historia adopta una forma escénica en la que confluyen la expresión musical, el humor y las cuestiones políticas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "LIBRES!!!: Cabaret anarcosicalíptico: 20 (El teatro moderno) cuenta con una edición en tapa blanda de 160 páginas. El volumen físico permite consultar el texto y volver a pasajes concretos durante su lectura o estudio. Ediciones Espuela de Plata lo publica en castellano.",
+      "texto": "La edición en tapa blanda contiene 160 páginas de texto teatral. El soporte impreso permite realizar anotaciones durante la lectura, señalar intervenciones y consultar fragmentos en actividades relacionadas con la interpretación escénica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El manual de la buena esposa: 142 (VdB Teatro S.XXI) el formato de publicación teatral. Frente a la autoría colectiva de ese título, Esther F Carrodeguas firma una obra centrada en recuperar figuras del anarquismo femenino mediante el cabaret.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387644901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b1add1922152375",
+  "fuente_hash": "0f07703394a5d95a",
   "origen": "chatgpt-web"
 }

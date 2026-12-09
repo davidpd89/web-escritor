@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788413686585",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en el significado religioso del belén y su relación con el cristianismo. Descifrando el Belén: Una Biblia en miniatura (Mundo Cristiano), de Gonzalo Barbed Martín, se sitúa en el ensayo religioso; no responde a quien busque una novela de ficción.",
+      "texto": "Se dirige a personas interesadas en el significado cristiano del belén y en las tradiciones religiosas navideñas. Su propósito va más allá de la decoración doméstica, por lo que responde a inquietudes espirituales además de prácticas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina orientaciones para montar un belén con una interpretación religiosa de sus figuras. El planteamiento vincula la tradición artística del nacimiento con la enseñanza del mensaje evangélico y la contemplación cristiana.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 224 páginas en castellano. Es un volumen físico de extensión moderada, que permite consultar distintos pasajes y volver a ellos durante la lectura.",
+      "texto": "La edición en tapa blanda reúne 224 páginas que pueden consultarse durante la preparación del nacimiento. El formato físico permite marcar las explicaciones sobre las figuras y recuperar esos pasajes en sucesivas celebraciones navideñas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por las manifestaciones de la fe cristiana con A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014). La diferencia está en la tradición abordada: una cofradía religiosa frente al significado espiritual y la preparación del belén navideño.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788484654629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2728de16f2fbb6a1",
+  "fuente_hash": "e00c84d6d8745f6b",
   "origen": "chatgpt-web"
 }

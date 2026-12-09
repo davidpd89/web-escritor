@@ -1,30 +1,47 @@
 {
   "id": "isbn-9791388454257",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Freddie Mercury. Una vida en verso se dirige a lectores interesados en publicaciones sobre figuras culturales desde el ámbito del arte y el diseño. Mary Austin firma un volumen de 320 páginas, menos orientado a quienes buscan una novela de ficción.",
+      "texto": "Encaja con lectores interesados en Freddie Mercury, la composición musical y las circunstancias personales que influyen en la creación de canciones. Su perspectiva biográfica y documental se aleja de los manuales de técnica musical y de las recopilaciones exclusivamente discográficas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la relación entre la vida personal de Freddie Mercury y su actividad como compositor y letrista. Mary Austin recurre a sus recuerdos y al archivo que recibió en 1991, formado por manuscritos de canciones, fotografías, dibujos y otros documentos relacionados con el trabajo creativo del músico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Freddie Mercury. Una vida en verso está disponible en tapa dura, con 320 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca personal y utilizarlo como regalo físico.",
+      "texto": "La edición en tapa dura tiene 320 páginas y reúne contenido biográfico vinculado al archivo personal de Freddie Mercury. La encuadernación rígida favorece su conservación y la consulta repetida de los materiales relacionados con sus canciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Alfredo Kraus: El hombre que cantaba por amor: 13 (Nuestro ilustres canarios) el interés biográfico por figuras de la música. Mientras Santiago Gil aborda la figura de un tenor lírico, Mary Austin reconstruye la faceta creativa de Freddie Mercury mediante recuerdos personales y documentos vinculados a la composición de sus canciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494723797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c47c929335ce2933",
+  "fuente_hash": "a7e7cfa384b6c96c",
   "origen": "chatgpt-web"
 }

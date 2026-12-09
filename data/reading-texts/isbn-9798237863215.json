@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sensaciones Antes De Asesinar se sitúa en el ámbito de las aventuras y la novela histórica, con una extensión de 64 páginas. Por su clasificación, se dirige a lectores interesados en esos géneros y no a quienes buscan un ensayo o un manual de consulta; el título introduce además una referencia explícita al asesinato.",
+      "texto": "Sensaciones Antes De Asesinar se dirige a lectores interesados en la criminología y los mecanismos psicológicos de la conducta homicida. Su planteamiento analítico se aleja de las novelas policiacas y de los relatos criminales centrados en resolver un misterio.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Se trata de un estudio de psicología forense que combina distintas perspectivas para examinar el comportamiento de los asesinos en serie. Su interés reside en los procesos mentales asociados a la violencia, abordados desde un enfoque criminológico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Sensaciones Antes De Asesinar es de tapa blanda y contiene 64 páginas. Su extensión permite llevar el volumen en papel sin el tamaño habitual de una novela larga, y facilita localizar pasajes concretos durante una segunda lectura.",
+      "texto": "La edición en tapa blanda reúne el estudio en 64 páginas. Su extensión permite realizar una lectura concentrada o consultar el contenido en sesiones breves, con la posibilidad de incorporar anotaciones en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Caída De Los Fantasmas comparte con Sensaciones Antes De Asesinar la autoría de Edgar Sehuincho Mamani y el interés por la dimensión psicológica de la conducta. Mientras la primera desarrolla estos asuntos mediante una ficción de suspense, la segunda adopta una perspectiva criminológica y forense.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798235701908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7119a37fa838408f",
+  "fuente_hash": "ee67e7962dbbedc1",
   "origen": "chatgpt-web"
 }

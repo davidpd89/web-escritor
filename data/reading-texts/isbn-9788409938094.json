@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788409938094",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La virtud olvidada: Pensamiento crítico y humanidad en tiempos de miedo y odio, de E. M. Gimeno, se dirige a lectores interesados en el pensamiento crítico, la filosofía y el desarrollo personal. Su planteamiento también se relaciona con la psicología, por lo que queda fuera del ámbito de quienes buscan principalmente ficción o narrativa de entretenimiento.",
+      "texto": "Se dirige a lectores interesados en comprender cómo los prejuicios, el miedo y la presión social condicionan sus opiniones. Su enfoque accesible, apoyado en relatos y referencias cinematográficas, se distancia de los tratados especializados de filosofía o psicología.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina los sesgos cognitivos, las falacias, la polarización social y la influencia de los medios de comunicación. Organiza estas cuestiones en 21 capítulos introducidos mediante relatos e incorpora referencias a 65 películas. Las notas y fuentes finales permiten ampliar la lectura y contrastar los datos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 360 páginas en un volumen físico, pensado para quien prefiere leer y consultar el contenido en papel. Kindle permite acceder a la edición digital desde un dispositivo electrónico y prescindir del ejemplar físico.",
+      "texto": "La tapa blanda permite trabajar sobre sus 360 páginas, marcar pasajes y consultar las notas finales durante la lectura. Kindle ofrece una alternativa para leer en dispositivos electrónicos y conservar anotaciones digitales sobre los temas tratados.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almas sin cuerpo, cuerpos sin alma: Obra ganadora de la X Edición del Premio Diderot de Ensayo 2026, de Eduardo Abril Acero, comparte el interés por cuestionar los mecanismos de la razón. Mientras ese ensayo plantea la relación entre razón y locura, E. M. Gimeno examina los prejuicios, el miedo colectivo y la formación del criterio personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399308396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "127af7a1c014519f",
+  "fuente_hash": "f19d430f03cbe129",
   "origen": "chatgpt-web"
 }

@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MP1782 Prevención de riesgos laborales se dirige a lectores interesados en la prevención de riesgos laborales desde el ámbito del derecho. Por su materia, no responde a la búsqueda de una novela ni de una lectura de ficción.",
+      "texto": "Está destinado a estudiantes de formación profesional que necesitan comprender los contenidos del módulo MP1782. Su finalidad académica encaja menos con quienes buscan una lectura divulgativa sobre el mundo laboral o un tratamiento exclusivamente jurídico de la prevención de riesgos.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual de apoyo al estudio de la prevención de riesgos laborales dentro de la formación profesional. Su enfoque responde a un módulo compartido por distintos certificados de profesionalidad, por lo que su finalidad formativa trasciende una única especialidad laboral.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "MP1782 Prevención de riesgos laborales está disponible en tapa blanda, con 116 páginas en castellano. Esta edición física permite consultar y volver a localizar contenidos sobre prevención de riesgos laborales sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda consta de 116 páginas y está orientada al estudio de contenidos profesionales. El soporte impreso permite subrayar conceptos, incorporar anotaciones durante las clases y consultar apartados concretos durante el repaso del módulo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "MP1782 Prevención de riesgos laborales comparte tema con 1782. Prevención de riesgos laborales. Imagen y sonido, de Vicente García Segura y Roberto Pérez Huguet. La obra de Laura Cano García aborda la prevención laboral sin identificar un sector en su título, mientras que la otra señala expresamente el ámbito de imagen y sonido.",
+      "texto": "Aborda la misma materia formativa que 1782. Prevención de riesgos laborales. Artes gráficas. Este último se orienta hacia un sector profesional concreto, mientras que el manual de Laura Cano García aborda un módulo común a distintos certificados de profesionalidad.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370275020"
+        "isbn-9791370275211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72ad8a4f202fb745",
+  "fuente_hash": "f4e914a19075332a",
   "origen": "chatgpt-web"
 }

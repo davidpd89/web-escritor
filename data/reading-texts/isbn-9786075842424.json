@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veo veo, ¿qué ves? (Palabras para jugar) se dirige al público infantil y plantea el juego con palabras desde su propio título. Sus 36 páginas ofrecen una extensión breve para quienes buscan un libro infantil de lectura corta, frente a quienes prefieren historias largas o novelas juveniles.",
+      "texto": "Está dirigido a pequeños lectores que disfrutan jugando con las palabras y buscando significados imaginarios en la naturaleza. Encaja menos con quienes prefieren historias de aventuras con una trama definida.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Las preguntas del libro permiten jugar a imaginar qué esconden los elementos de la naturaleza. Durante la lectura compartida, cada participante puede proponer sus propias respuestas y explorar las posibilidades expresivas de las palabras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Veo veo, ¿qué ves? (Palabras para jugar) está disponible en tapa dura, con 36 páginas en castellano. Es una edición física de Océano Travesía que puede guardarse en una biblioteca infantil o entregarse como regalo; su extensión permite recorrer el libro en sesiones breves.",
+      "texto": "La edición en tapa dura tiene 36 páginas y resulta manejable durante las sesiones de lectura compartida. La cubierta rígida aporta resistencia cuando los niños consultan el libro repetidamente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) el componente lúdico de la lectura infantil. Mientras ese título plantea casos que deben resolverse, el libro de María Cristina Ramos explora la imaginación mediante el lenguaje poético.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419982919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f875d764fe2a0de8",
+  "fuente_hash": "eee448c496194f1a",
   "origen": "chatgpt-web"
 }

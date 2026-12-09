@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Berlín: 7 (¡Buen viaje!), de Norman Ohler, se dirige a lectores interesados en los viajes y en conocer destinos a través de libros dedicados a lugares concretos. Su enfoque se sitúa en el ámbito de los viajes, por lo que no responde a quien busca una novela de ficción o un relato de otro género.",
+      "texto": "Se dirige a lectores interesados en conocer Berlín a través de su historia, sus cambios sociales y sus expresiones culturales. Su enfoque narrativo encaja menos con quienes necesitan una guía turística centrada en organizar visitas y desplazamientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina literatura de viajes y reflexión histórica mediante una exploración personal de Berlín. La reunificación, la inmigración y la cultura techno sirven para examinar cómo ha cambiado la identidad de la ciudad y qué papel desempeña la libertad individual.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite llevar sus 124 páginas en un volumen físico de lectura manejable. Es el formato disponible de esta edición de La Línea del Horizonte Ediciones, una opción para quien prefiere consultar el libro en papel durante la preparación o el desarrollo de un viaje.",
+      "texto": "La tapa blanda y sus 124 páginas permiten llevar el volumen durante una estancia en Berlín sin añadir demasiado peso al equipaje. También admite una lectura previa al desplazamiento, centrada en comprender el contexto histórico y cultural de la ciudad.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "33 islas: Un periplo mediterráneo. De Marettimo a Venecia. comparte con Berlín: 7 (¡Buen viaje!) una aproximación al territorio que se aparta de la guía turística convencional. Lucio Bellomo se ocupa del Mediterráneo insular, mientras que Norman Ohler examina la identidad histórica y cultural de una capital europea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387873127",
+        "isbn-9791387873103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73594e46e520da08",
+  "fuente_hash": "21b4e9000437dba2",
   "origen": "chatgpt-web"
 }

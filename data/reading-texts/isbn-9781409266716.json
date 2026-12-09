@@ -1,30 +1,45 @@
 {
   "id": "isbn-9781409266716",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en programas de intervención relacionados con la deficiencia auditiva, especialmente desde una perspectiva educativa o de formación. Por su asunto específico y su extensión breve, se aleja de las obras generales sobre salud y de las lecturas narrativas.",
+      "texto": "El libro Programa de intervención: Deficiencia auditiva está firmado por María Teresa Castiñeira Chouza y cinco coautoras y consta de 42 páginas en castellano, con enfoque de Manuales y formación sobre deficiencia auditiva. No encaja con quien busca novela o ensayo literario sin base práctica de intervención.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Lulu.com tiene 42 páginas y está escrita en castellano. Su extensión permite manejar el documento impreso durante la lectura, señalar apartados y conservarlo como material de consulta sobre intervención en deficiencia auditiva.",
+      "texto": "Solo aparece en Tapa blanda en formatos_disponibles, con 42 páginas en edición Tapa blanda · Lulu.com de Lulu.com. Esa tapa blanda de 42 páginas resulta práctica para llevar a sesiones y hacer anotaciones rápidas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La intervención educativa en alumnos con discapacidad psíquica, de María Teresa Castiñeira Chouza, que trata discapacidad psíquica, este título se centra en deficiencia auditiva y reúne a seis autoras. Ambos comparten editorial Lulu.com, idioma castellano y extensión breve para contexto educativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
-        "titulo"
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9781409274407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ecb872e39b390d7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "55e66670233d3746",
+  "origen": "meta-web"
 }

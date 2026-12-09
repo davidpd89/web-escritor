@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jacky: 378 (Libros del Asteroide), de Anthony Passeron, se dirige a quienes buscan narrativa contemporánea en una extensión relativamente breve. Sus 184 páginas permiten abordar la lectura sin comprometerse con una novela de gran volumen; no responde a una búsqueda específica de divulgación o ensayo.",
+      "texto": "Encaja con lectores de historias autobiográficas sobre la infancia, los vínculos familiares y el lugar que ocupan los videojuegos en la memoria personal. Quienes busquen aventuras ambientadas dentro de mundos virtuales o instrucciones sobre videojuegos encontrarán, en cambio, una narración centrada en el abandono paterno y los recuerdos familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una narración de carácter autobiográfico que entrecruza los recuerdos familiares con la historia de los videojuegos. Las referencias a Space Invaders, Zelda, Atari y Nintendo sirven para situar las experiencias de los hermanos y mostrar el contraste entre el progreso tecnológico y las dificultades de su entorno familiar.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jacky: 378 (Libros del Asteroide) está editado en tapa blanda por Libros del Asteroide, con 184 páginas en castellano. Su extensión facilita transportarlo y leerlo en sesiones repartidas, mientras que la encuadernación flexible permite manejarlo sin la rigidez de una tapa dura.",
+      "texto": "La edición en tapa blanda tiene 184 páginas, una extensión manejable para una narración que combina recuerdos de infancia e historia tecnológica. El formato permite repartir la lectura en varias sesiones y señalar las referencias a videojuegos que acompañan la reconstrucción de la relación paterna.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, ofrece un punto de comparación por su vinculación con la literatura de recuerdos. La particularidad de la obra de Anthony Passeron reside en reconstruir una infancia atravesada por el abandono paterno mediante referencias a la evolución de los videojuegos y su presencia en la vida familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62f43588b6bfb221",
+  "fuente_hash": "d4a0911be32dba7c",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791387955472",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se rueda: El ciclismo y las bicicletas en el cine, de Jordi Rodríguez Ruiz, se dirige a lectores interesados en la relación entre el deporte y su representación cinematográfica. Su enfoque cultural lo diferencia de los manuales destinados principalmente a mejorar la técnica ciclista o planificar entrenamientos.",
+      "texto": "Encaja con aficionados al ciclismo que también disfrutan del cine y con espectadores interesados en la representación cinematográfica del deporte. Se aleja de los manuales de entrenamiento, pues estudia la presencia de las bicicletas en películas y documentales.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se rueda: El ciclismo y las bicicletas en el cine se presenta en tapa blanda, con 368 páginas publicadas por Libros de Ruta. El soporte impreso permite consultar pasajes sobre ciclismo y cine y regresar a ellos durante una lectura dedicada a ambos ámbitos.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura temática sobre la relación entre el cine y el ciclismo a lo largo de más de un siglo. Organiza las producciones cinematográficas por países y géneros, e incorpora un calendario que relaciona las principales carreras ciclistas con películas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda de 368 páginas permite utilizar el libro tanto para leer sobre historia cinematográfica como para preparar sesiones de cine temáticas. La organización por países y géneros facilita localizar películas y documentales sin seguir necesariamente el orden de lectura. El formato físico también permite marcar las producciones pendientes de ver y consultar el calendario que vincula las principales carreras ciclistas de la temporada con distintas películas.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Camisetas de fútbol: La historia del fútbol a través de las camisetas más icónicas | Edición oficial de Classic Football Shirts | Coleccionismo, ... de Classic Football Shi (CONOCIMIENTO) el interés por la cultura que rodea al deporte. Jordi Rodríguez Ruiz aborda el ciclismo desde el cine, mientras que el otro título examina la historia futbolística mediante sus camisetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419043917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b051b2be1af2872",
+  "fuente_hash": "ac6b6f3a612243ac",
   "origen": "chatgpt-web"
 }

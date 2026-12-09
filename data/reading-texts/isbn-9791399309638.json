@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rusia y Ucrania en guerra está dirigido a lectores interesados en conflictos internacionales y política contemporánea. Su asunto central es la guerra entre ambos países, por lo que se aleja de los libros sobre política exclusivamente española o de los manuales generales de teoría económica.",
+      "texto": "Se dirige a lectores interesados en las relaciones internacionales, la seguridad europea y las repercusiones económicas de los conflictos armados. Su enfoque político se aleja de quienes buscan una narración de ficción bélica o testimonios personales del frente.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura de análisis político centrada en los antecedentes y posibles consecuencias de la guerra. Luis Fraga plantea cuestiones sobre la escalada nuclear, el papel de las potencias europeas, las perspectivas económicas y los posibles desenlaces del conflicto.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rusia y Ucrania en guerra se presenta en tapa blanda, con 172 páginas en castellano. Esta encuadernación flexible permite transportar el volumen y consultar sus páginas en papel, tanto para una lectura continuada como para regresar a determinados pasajes.",
+      "texto": "La edición en tapa blanda contiene 172 páginas dedicadas al análisis del conflicto y sus repercusiones internacionales. La cubierta flexible facilita transportar el volumen y alternar su lectura con la consulta de otros textos sobre actualidad política.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A la sombra del Estado comparte con Rusia y Ucrania en guerra el interés por el poder y los conflictos, aunque aborda específicamente el espionaje, las operaciones encubiertas y la guerra híbrida. Brainwashing: Populismo en la era del like desplaza la atención hacia el populismo y la comunicación política, frente al conflicto internacional que identifica el título de Luis Fraga.",
+      "texto": "Comparte con A la sombra del imperio: Rusia, Occidente y el camino hacia el abismo, de Ricardo Marquina, el interés por las relaciones internacionales de Rusia. Ricardo Marquina aborda las aspiraciones imperiales rusas, mientras Luis Fraga centra sus preguntas en las causas de la guerra y sus posibles consecuencias militares y económicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788434441057",
-        "isbn-9791399271379"
+        "isbn-9788410648043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7408f9ee926049a",
+  "fuente_hash": "639a581a616eb811",
   "origen": "chatgpt-web"
 }

@@ -1,32 +1,51 @@
 {
   "id": "isbn-9788412991840",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inventario de ferocidades está dirigido a lectores de poesía en castellano que prefieren un volumen de extensión contenida. Sus 88 páginas lo distinguen de una novela larga o de una obra de consulta; tampoco responde a quien busca específicamente narrativa en prosa.",
+      "texto": "Inventario de ferocidades se dirige a lectores de poesía interesados en la identidad femenina, el erotismo y el simbolismo alquímico. Su planteamiento se distancia de quienes buscan una narración convencional o una explicación práctica sobre la sexualidad.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un poemario de exploración del erotismo femenino y de las tensiones entre placer y dolor. Jade Sal organiza la obra siguiendo las etapas de la alquimia e incorpora referencias al patrimonio literario y artístico creado por mujeres.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Inventario de ferocidades se presenta en tapa blanda, con 88 páginas publicadas por Edicions Tremendes. El ejemplar físico permite recorrer el poemario y volver a sus páginas sin depender de una pantalla, en un volumen relativamente breve.",
+      "texto": "La tapa blanda contiene las 88 páginas del poemario en una edición física de extensión reducida. Permite alternar la lectura de poemas individuales con la revisión de las distintas partes de su estructura alquímica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inventario de ferocidades comparte el género poético con 100 poemas para matar el tiempo. Frente a la colección de Manuel Vivanco, Jade Sal articula su poemario alrededor del erotismo femenino y de una estructura inspirada en la alquimia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f62f3b72f1dbe4ad",
+  "fuente_hash": "37d6144b3c378411",
   "origen": "chatgpt-web"
 }

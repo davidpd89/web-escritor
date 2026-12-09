@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sophie: Al borde del abismo, de Karina Quinn, está dirigido a lectores de romance que buscan una novela de cierta extensión. Sus 346 páginas sitúan la lectura en un formato más largo que un relato breve; por género, queda fuera de las preferencias centradas exclusivamente en el ensayo o la divulgación histórica.",
+      "texto": "Encaja con lectores de romance centrado en las crisis personales, las relaciones conflictivas y las decisiones sentimentales difíciles. Se aleja de la comedia romántica ligera por el peso que tienen la desesperación y la vulnerabilidad emocional de la protagonista.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sophie: Al borde del abismo plantea un romance de conflicto emocional e introspección, donde las relaciones sentimentales condicionan la búsqueda de identidad de la protagonista. Constituye la primera entrega del Sophieverso.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sophie: Al borde del abismo se presenta en tapa blanda, con 346 páginas en castellano. Esta edición de Hola Publishing Internacional permite leer y conservar la novela en papel, con una encuadernación flexible que facilita transportarla y guardarla en una estantería.",
+      "texto": "La novela ocupa 346 páginas en tapa blanda, un formato que permite distribuir la lectura en varias sesiones. La edición física también puede conservarse junto a otras entregas del Sophieverso conforme se incorporen a la colección personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sophie: Al borde del abismo comparte con 9 de noviembre (Bestseller), de Colleen Hoover, el protagonismo de las relaciones sentimentales. La novela de Karina Quinn se distingue por la crisis personal de su protagonista y su conflicto entre distintas relaciones, frente al vínculo entre un escritor y su musa del otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "689dbc2c92efec64",
+  "fuente_hash": "d420d4062047bde7",
   "origen": "chatgpt-web"
 }

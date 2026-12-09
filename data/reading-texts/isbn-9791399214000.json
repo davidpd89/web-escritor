@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agencia Perdido 1: Los últimos recuperadores se dirige a lectores de fantasía y aventuras que buscan una historia extensa. Sus 480 páginas encajan con quienes prefieren dedicar tiempo a una misma lectura, más que con quienes buscan un relato breve.",
+      "texto": "Está dirigido a lectores juveniles que disfrutan de las aventuras sobrenaturales, las criaturas monstruosas y los poderes extraordinarios. Encaja menos con quienes prefieren historias realistas, ya que la búsqueda familiar de la protagonista depende de sus capacidades sobrenaturales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía juvenil y aventura de investigación mediante una búsqueda que atraviesa espacios habitados por criaturas sobrenaturales. El conflicto reúne una motivación familiar y una amenaza colectiva, con la desaparición de los recuperadores como elemento central del peligro.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la edición de Agencia Perdido 1: Los últimos recuperadores disponible en castellano. Sus 480 páginas forman un volumen físico de extensión considerable, adecuado para conservar en una estantería o regalar a quien colecciona libros de fantasía y aventuras.",
+      "texto": "La edición en tapa dura reúne 480 páginas y ofrece una encuadernación rígida para una lectura prolongada. Es un formato orientado a la conservación en estantería y a la relectura, aunque resulta menos manejable durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Agencia Perdido 1: Los últimos recuperadores comparte autor con Los misterios de Eversand 1. La doncella, ambos de Victor Dixen. La diferencia está en la serie a la que pertenece cada título: Agencia Perdido se presenta como una obra de fantasía y aventuras de 480 páginas, mientras que Los misterios de Eversand plantea una historia ambientada en un lugar donde las apariencias resultan engañosas.",
+      "texto": "Los misterios de Eversand 1. La doncella comparte autoría con Agencia Perdido 1: Los últimos recuperadores y plantea un entorno dominado por las apariencias engañosas. En la historia de los recuperadores, Victor Dixen articula el misterio mediante una búsqueda familiar, poderes sobrenaturales y criaturas procedentes de otro mundo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408331506"
@@ -39,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1502712ee8001cd",
+  "fuente_hash": "c1b5601a578bcce1",
   "origen": "chatgpt-web"
 }

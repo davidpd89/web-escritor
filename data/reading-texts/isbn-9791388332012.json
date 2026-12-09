@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Goya, claves para comprender a un genio se orienta, por su título, a lectores interesados en conocer mejor a Goya. Sus 154 páginas ofrecen una extensión relativamente breve, mientras que su enfoque anunciado sobre una figura concreta lo aleja de quienes buscan una obra centrada en mundos imaginarios.",
+      "texto": "Se dirige a lectores interesados en el arte y en comprender la figura de Goya mediante una lectura divulgativa. Su planteamiento se distancia del de quienes buscan entretenimiento basado en una historia de ficción.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una aproximación divulgativa a la figura de Goya. Pertenece a una colección que apuesta por textos firmados por sus autores y por ampliar los conocimientos del lector mediante otras lecturas relacionadas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Goya, claves para comprender a un genio está disponible en tapa blanda, con 154 páginas en castellano. El volumen publicado por Comuniter S.l., Editorial permite consultar y releer en papel los apartados que interesen, además de conservarlo como ejemplar físico.",
+      "texto": "Sus 154 páginas se presentan en tapa blanda, un formato manejable para la lectura habitual. La edición física permite incorporar anotaciones personales y conservar el volumen como parte de una biblioteca de arte.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 fotografías que remueven la conciencia comparte con este libro el interés por la cultura visual. Mientras aquel centra su atención en fotografías históricas, Felíx Teira Cubel dedica su volumen a comprender la figura de Goya.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca2569dfda2d3400",
+  "fuente_hash": "1049698fdde4cc01",
   "origen": "chatgpt-web"
 }

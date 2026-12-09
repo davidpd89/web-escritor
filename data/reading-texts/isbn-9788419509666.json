@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pan: Elaboración intuitiva con masa madre. (NeoPerson Cook) se dirige a quienes quieren dedicar tiempo a la elaboración de pan con masa madre. Es un libro de cocina de Richard Hart, no una lectura centrada en recetas de otros tipos de platos.",
+      "texto": "Encaja con aficionados a la panadería que desean experimentar con la masa madre y ampliar su repertorio de recetas. Su especialización en la elaboración del pan responde a necesidades distintas de las de quien busca un recetario general para preparar comidas completas.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 304 páginas de Pan: Elaboración intuitiva con masa madre. (NeoPerson Cook) en un volumen físico. Esta encuadernación permite conservarlo como libro de consulta en la cocina y volver a sus páginas durante la elaboración del pan.",
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne más de 60 recetas de panadería basadas en la experiencia profesional de Richard Hart. El contenido permite explorar la elaboración intuitiva con masa madre y conocer propuestas desarrolladas a partir de su trayectoria como panadero en distintos países.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura contiene 304 páginas y ofrece una encuadernación rígida para un recetario de consulta frecuente. Puede conservarse como volumen de referencia en la cocina o entregarse como regalo a personas interesadas en elaborar pan con masa madre.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación práctica de 101 recetas de pasta (SABORES) y 101 platos de pescado y marisco (SABORES), ambos de Jeni Wright. Frente a estos recetarios especializados en pasta y productos del mar, Richard Hart concentra su propuesta en la panadería y la elaboración con masa madre.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425342295",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99377d4fb59ae8bd",
+  "fuente_hash": "17b7e0e18460e526",
   "origen": "chatgpt-web"
 }

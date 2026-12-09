@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9781105710711",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de poesía breve en castellano que quieren un volumen de 62 páginas de Pedro Juan Rivera. No encaja con quien busca una novela larga o un manual con desarrollo extenso.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo existe en tapa blanda, con 62 páginas que hacen de Colindancias un cuaderno ligero, fácil de llevar y de releer marcando versos. Al no haber otras presentaciones, la decisión se reduce a ese formato en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el género de poesía con Colindancias, pero con otra autoría y otro recuento de poemas. (B)andadas, de David Rejas Plazas, también es poesía en castellano, y se diferencia por autor y por ser un título distinto de las 62 páginas de Pedro Juan Rivera.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "497d6187893c7f7d",
+  "origen": "meta-web"
+}

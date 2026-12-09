@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todas las veces que se te acelera el corazón (Romántica), de Carmen Arteaga, se dirige a lectores de romance y narrativa juvenil. Con 424 páginas, ofrece una lectura de cierta extensión y se aparta de las preferencias por la novela policiaca, el ensayo o las historias románticas especialmente breves.",
+      "texto": "Encaja con lectores de romance juvenil interesados en las primeras experiencias sentimentales y la reconstrucción de los proyectos personales. La presencia del deseo sexual y la pérdida de la virginidad la aleja de las historias románticas destinadas al público infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela romántica en la que el conflicto sentimental convive con la necesidad de recuperar la ilusión tras una decepción profesional. La lista de experiencias pendientes de Mini articula sus decisiones y su acercamiento a Alex. El libro incluye también un relato exclusivo y una ilustración secreta.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todas las veces que se te acelera el corazón (Romántica) está disponible en tapa blanda y Kindle. La edición física de Fandom Books tiene 424 páginas y permite conservar el ejemplar en papel; Kindle ofrece una alternativa para leer esa misma obra en dispositivos electrónicos y llevarla sin añadir peso al equipaje.",
+      "texto": "La tapa blanda permite incorporar a la biblioteca personal una novela de 424 páginas. Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra sin transportar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todas las veces que se te acelera el corazón (Romántica) puede compararse con La última historia de Abby Bloom (Romántica), también de Carmen Arteaga. Ambas comparten autoría y orientación romántica, pero son títulos distintos; la primera se presenta además dentro de la narrativa juvenil y cuenta con 424 páginas.",
+      "texto": "Comparte autora con La última historia de Abby Bloom (Romántica), de Carmen Arteaga. Mientras aquella novela parte de una muerte conocida públicamente, esta desarrolla una historia romántica alrededor de las experiencias pendientes de Mini y su acercamiento a Alex tras abandonar su aspiración de convertirse en bailarina profesional.",
       "evidencias": [
-        "titulo",
         "autores",
+        "afines_catalogo",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388365041"
@@ -39,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa27a6d1ac1c9cdc",
+  "fuente_hash": "ec30746c34e97fd3",
   "origen": "chatgpt-web"
 }

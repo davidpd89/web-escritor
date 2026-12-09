@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La revolución de la lectura (Tendencias), de Susana Vallejo, se dirige a quienes buscan un ensayo relacionado con la lectura. Sus 192 páginas corresponden a una obra de no ficción, por lo que no encaja con quien espera una novela o una historia protagonizada por personajes ficticios.",
+      "texto": "Se dirige a lectores interesados en recuperar la concentración, comprender sus hábitos de lectura o mejorar la retención de lo leído. Su planteamiento divulgativo y práctico se aleja del estudio académico especializado sobre el funcionamiento cerebral.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la relación entre la lectura, la atención y el bienestar cognitivo en una sociedad marcada por las distracciones digitales. Susana Vallejo combina explicaciones divulgativas con orientaciones para recuperar la costumbre de leer y aborda cuestiones relacionadas con el descanso, la memoria y los soportes de lectura.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La revolución de la lectura (Tendencias) está disponible en tapa blanda, Kindle y audiolibro. La edición física tiene 192 páginas y permite consultar el texto en papel; Kindle facilita la lectura digital y el audiolibro ofrece la posibilidad de escucharlo sin mantener la vista en una pantalla.",
+      "texto": "La tapa blanda reúne 192 páginas y facilita el subrayado de conceptos y consejos. Kindle permite consultar el contenido desde un dispositivo electrónico, mientras que el audiolibro ofrece la posibilidad de escuchar las explicaciones durante desplazamientos o actividades cotidianas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Madre de dragones (Biblioteca No Ficción), también de Susana Vallejo. Ambos títulos pertenecen al ámbito de la no ficción, aunque La revolución de la lectura (Tendencias) presenta un enfoque expresamente centrado en los hábitos lectores y sus efectos cognitivos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445016824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dcfb69ecff596dc",
+  "fuente_hash": "f034acffe32ef496",
   "origen": "chatgpt-web"
 }

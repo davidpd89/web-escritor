@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MAD 03: 3 se dirige a lectores de ciencia ficción interesados en el cómic y la novela gráfica. El título lo identifica como el n.º 3, por lo que quienes busquen comenzar una serie desde su primera entrega pueden preferir una lectura inicial distinta. Tampoco responde a la búsqueda de una novela exclusivamente en prosa.",
+      "texto": "Se dirige a lectores juveniles interesados en la ciencia ficción con amenazas extraterrestres y situaciones de supervivencia. Puede resultar incómodo para quienes son sensibles a las deformaciones corporales o prefieren aventuras sin componentes de terror.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de ciencia ficción en la que el terror nace tanto de la transformación física como del peligro exterior. Alterna el deterioro corporal de John con una operación de reconocimiento destinada a esclarecer información sobre los alienígenas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "MAD 03: 3 está disponible en tapa blanda, con 200 páginas en castellano. El volumen físico permite seguir la narración gráfica sobre papel y conservarlo junto a otros ejemplares de la serie. La edición corresponde a Norma Editorial.",
+      "texto": "Sus 200 páginas en tapa blanda permiten repartir la lectura en sesiones relativamente breves. El formato impreso conserva la disposición de las viñetas y facilita volver a las escenas relacionadas con la transformación del protagonista.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hellstar Remina (Novela gráfica) comparte con MAD 03: 3 la combinación de ciencia ficción y amenazas inquietantes. La primera incorpora sátira social y un fenómeno astronómico, mientras que MAD 03: 3 centra el peligro en la metamorfosis corporal y las operaciones de reconocimiento.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388545719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "024a3525f1080eea",
+  "fuente_hash": "c29371e510fc0e71",
   "origen": "chatgpt-web"
 }

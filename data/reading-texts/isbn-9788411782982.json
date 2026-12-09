@@ -4,30 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las costumbres nacionales: 123 (Minus), de Edith Wharton, se dirige a lectores interesados en los clásicos literarios y la narrativa en castellano. Sus 560 páginas requieren una lectura más extensa que la de una novela breve, por lo que encaja menos con quienes buscan libros cortos.",
+      "texto": "Encaja con lectores de clásicos literarios interesados en la ambición, las convenciones sociales y la independencia económica femenina. Se distancia del romance centrado en la búsqueda del amor, pues las relaciones matrimoniales funcionan aquí como instrumentos de ascenso social.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Publicada originalmente en 1913, la novela plantea un conflicto social y moral alrededor de las aspiraciones de Undine. La protagonista debe negociar entre prestigio, riqueza y autonomía dentro de una sociedad que ofrece oportunidades económicas diferentes a hombres y mujeres.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las costumbres nacionales: 123 (Minus) se presenta en tapa blanda, con 560 páginas en castellano. Esta edición de Alba Editorial permite leer el volumen completo en papel y resulta una alternativa para quienes prefieren una cubierta flexible frente a una rígida.",
+      "texto": "La edición en tapa blanda de Alba Editorial contiene 560 páginas en castellano. Por su extensión y el peso de los conflictos sociales en la trama, el ejemplar físico permite distribuir la lectura en varias sesiones y señalar pasajes para analizar las decisiones de los personajes.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La edad de la inocencia (Andanzas) permite continuar la lectura de la narrativa de Edith Wharton a través de otra obra de la misma autora. Las costumbres nacionales: 123 (Minus) ofrece un punto de entrada centrado específicamente en la búsqueda de prestigio económico y social mediante el matrimonio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411078122",
+        "isbn-9788411075824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e60c80ad862b9be",
+  "fuente_hash": "4fafd67e35df64c7",
   "origen": "chatgpt-web"
 }

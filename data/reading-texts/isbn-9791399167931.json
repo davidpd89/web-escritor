@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi nombre es Teodor (Ficción), de Camelia Cavadia, se dirige a lectores de narrativa contemporánea en castellano. Sus 344 páginas plantean una lectura de extensión media; quienes busquen poesía, ensayo o un libro breve encontrarán aquí una propuesta de otro género y longitud.",
+      "texto": "Encaja con lectores de narrativa contemporánea interesados en las relaciones familiares y las consecuencias emocionales de la violencia. El secuestro y la explotación infantil pueden resultar difíciles para quienes prefieren historias alejadas del sufrimiento de menores.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de carácter psicológico y social construida alrededor de una desaparición infantil. Contrapone la incertidumbre de quienes buscan al menor con la percepción de un niño que ha crecido entre sus secuestradores y desconoce otra realidad familiar.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi nombre es Teodor (Ficción) está disponible en tapa blanda, con 344 páginas en castellano. Esta edición de Omen Ediciones permite leer en papel y retomar la lectura mediante un punto de libro, sin depender de un dispositivo electrónico.",
+      "texto": "La edición de Omen Ediciones reúne 344 páginas en tapa blanda. Su encuadernación flexible favorece una lectura prolongada fuera de casa y permite abordar por etapas una novela centrada en experiencias emocionalmente difíciles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, ofrece otro punto de entrada a la narrativa centrada en experiencias personales. Camelia Cavadia aborda desde la ficción la pérdida familiar y la infancia marcada por el secuestro, frente al planteamiento memorialístico anunciado en el título de la otra obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e6badefcf6be71b",
+  "fuente_hash": "a5bf6b36502eccd4",
   "origen": "chatgpt-web"
 }

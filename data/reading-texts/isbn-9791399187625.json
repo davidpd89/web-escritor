@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pan de semillas y una oración: 40 (Mirto), de Pepi Bobis, está dirigido a lectores de poesía en castellano que prefieren libros de extensión contenida. Sus 80 páginas permiten abordar el volumen en sesiones cortas; no corresponde a quien busca una novela extensa o un ensayo desarrollado en prosa.",
+      "texto": "Se dirige a lectores de poesía interesados en la memoria personal y el significado de los acontecimientos cotidianos. Su construcción fragmentaria se aleja de lo que busca quien prefiere una narración lineal con una trama claramente definida.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta combina escritura poética y evocación fragmentaria de experiencias personales. Los recuerdos imprecisos, las acciones cotidianas y las imágenes visuales sirven para explorar aquello que suele pasar inadvertido en la vida diaria.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pan de semillas y una oración: 40 (Mirto) está editado en tapa blanda y tiene 80 páginas. El formato físico facilita señalar páginas y regresar a ellas durante la lectura de poesía; esta edición de Maclein y Parker resulta manejable por su extensión reducida.",
+      "texto": "Sus 80 páginas en tapa blanda permiten una lectura breve o repartida en varias sesiones. La composición fragmentaria también favorece volver a determinados pasajes sin necesidad de retomar el conjunto desde el principio.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con la obra de Pepi Bobis su orientación poética. Mientras aquel título anuncia una colección de poemas, Pan de semillas y una oración: 40 (Mirto) plantea una historia fragmentaria vinculada a los recuerdos y las experiencias cotidianas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee38fc2eee98a6fb",
+  "fuente_hash": "075ef40ea1d0b6c9",
   "origen": "chatgpt-web"
 }

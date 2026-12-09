@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rainer Maria Rilke o La vida abierta: Una biografía (Tiempo Recobrado) se dirige a lectores interesados en la vida de figuras literarias y en la relación entre biografía y poesía. Al tratarse de una obra biográfica de 492 páginas, no responde a quien busca exclusivamente un poemario o una narración de ficción.",
+      "texto": "Se dirige a lectores interesados en la biografía literaria y en las relaciones entre la trayectoria personal de un escritor y su producción artística. Su orientación documental encaja menos con quienes buscan una antología poética o una introducción breve a la literatura.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Rainer Maria Rilke o La vida abierta: Una biografía (Tiempo Recobrado) está disponible en tapa blanda, con 492 páginas en castellano. Este formato permite consultar pasajes y avanzar por la biografía en papel, con una cubierta flexible y sin depender de un dispositivo electrónico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Sandra Richter estudia la relación de Rainer Maria Rilke con el entorno cultural e intelectual de los siglos XIX y XX. Recurre a cartas, testimonios y materiales documentales inéditos para cuestionar la imagen del poeta aislado de la sociedad y examinar su personalidad más allá de la representación que construyó de sí mismo.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda de Editorial Trotta contiene 492 páginas de investigación biográfica. Su encuadernación permite manejar el volumen durante sesiones prolongadas de lectura y utilizar marcadores para recuperar pasajes relacionados con la trayectoria personal y literaria del poeta.",
+      "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por las trayectorias personales con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano e Inge Kloepfer. Frente al planteamiento de experiencias y aprendizajes vitales de este título, Sandra Richter reconstruye la vida de un poeta mediante correspondencia e investigación documental.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d28cf637162d4ed",
+  "fuente_hash": "c21706f41e67ec08",
   "origen": "chatgpt-web"
 }

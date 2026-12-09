@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brigada Felina 2 - El secreto de Zarpafilada está dirigido a lectores desde los 7 años que disfrutan de las aventuras con animales, poderes y humor. Sus viñetas y textos accesibles acompañan a quienes empiezan a leer de forma autónoma. Puede encajar menos con niños que prefieran historias realistas sin enfrentamientos ni situaciones de peligro.",
+      "texto": "Encaja con lectores a partir de 7 años que disfrutan de los animales con poderes, las misiones de rescate y el humor. Su combinación de viñetas y narración resulta menos adecuada para quienes prefieren novelas infantiles compuestas principalmente por texto.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Brigada Felina 2 - El secreto de Zarpafilada está recomendado a partir de 7 años y tiene 80 páginas. Es un cómic infantil con viñetas, textos adaptados a primeros lectores y una sección narrativa al final. El título lo identifica como el n.º 2, y su edición impresa de Beascoa es de tapa dura.",
+      "texto": "Está pensado para primeros lectores a partir de 7 años y tiene 80 páginas en tapa dura. Las viñetas y los textos accesibles acompañan el aprendizaje de la lectura autónoma, mientras que la sección narrativa final introduce una modalidad de lectura diferente.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial",
         "edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Brigada Felina 2 - El secreto de Zarpafilada se ofrece en tapa dura y Kindle. El volumen físico de Beascoa tiene 80 páginas y permite seguir las viñetas sobre papel, además de conservarlo para posteriores lecturas. Kindle permite llevar el cómic en un dispositivo electrónico, aunque la comodidad de las viñetas dependerá del tamaño de la pantalla.",
+      "texto": "La tapa dura protege las 80 páginas durante el manejo habitual y permite recorrer las viñetas sobre papel. La edición Kindle evita transportar el volumen físico, aunque una pantalla amplia puede facilitar la lectura de los bocadillos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magic Animals 1. El poder del amuleto comparte con Brigada Felina 2 - El secreto de Zarpafilada la autoría de Susanna Isern y la presencia de elementos extraordinarios vinculados a los animales. El primero sitúa un amuleto en el centro de su título, mientras que la Brigada Felina afronta una misión de rescate mediante una historia contada en viñetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408271833"
       ]
     }
   ],

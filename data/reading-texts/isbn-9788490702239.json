@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788490702239",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de Biografías y memorias interesados en Lorca y en el enfoque de Ian Gibson que da título al libro. No encaja con quien busca una lectura breve de ensayo, porque son 624 páginas de investigación biográfica en libro de bolsillo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura como Tapa blanda en formatos_disponibles, con 624 páginas editadas por Penguin Bolsillo. El volumen único concentra el texto extenso y requiere lectura en mesa más que en trayectos cortos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona directamente con No me encontraron: La fosa de Lorca: crónica de un olvido (Divulgación), de Ian Gibson, con el que comparte autor y figura estudiada, aunque este aborda el mundo gay y aquel la fosa. Frente a Cuatro poetas en guerra (novela gráfica) (Austral Cómic), de Ian Gibson, Quique Palomo, cambia el formato de libro de bolsillo a novela gráfica y amplía el foco a cuatro poetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788403526631",
+        "isbn-9788411615310"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "bbe4a0760efade54",
+  "origen": "meta-web"
+}

@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 9 años interesados en investigar robos, buscar sospechosos y resolver acertijos. La participación del lector determina qué capítulo se abre después, por lo que se aleja de las historias que se leen de principio a fin sin tomar decisiones.",
+      "texto": "Encaja con lectores a partir de 9 años que disfrutan resolviendo acertijos, buscando pistas y participando en investigaciones detectivescas. Se distancia de las preferencias de quienes buscan una narración lineal, ya que resolver los enigmas determina cómo continuar la lectura.",
       "evidencias": [
         "edad_recomendada",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Abre el misterio 1 - El robo de las croquetas está dirigido a partir de 9 años y tiene 200 páginas. La edición de Molino está publicada en castellano y en tapa blanda. Su estructura incorpora capítulos sellados y enigmas que condicionan el recorrido por la historia.",
+      "texto": "Está destinado a lectores a partir de 9 años y cuenta con 200 páginas en tapa blanda. La lectura incorpora capítulos sellados y enigmas que requieren la participación del lector, por lo que combina la comprensión narrativa con la resolución de problemas.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "numero_paginas",
-        "editorial",
         "edicion",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 200 páginas de la investigación en un ejemplar físico, con capítulos sellados que forman parte de la experiencia. Kindle permite llevar la lectura en un dispositivo electrónico, aunque la manipulación de los capítulos sellados pertenece a la propuesta del libro impreso.",
+      "texto": "La edición en tapa blanda de 200 páginas permite participar físicamente en la apertura de los capítulos sellados y desplazarse entre las distintas partes de la investigación. Kindle permite acceder al libro desde un dispositivo electrónico, aunque prescinde del componente manipulativo propio del papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abre el misterio 2 - ¡Esto huele a trampa!: Con páginas selladas (Ficción Kids) comparte con este libro la autoría de Carlos G. Gurpegui y el uso de páginas selladas. Los casos son diferentes: aquí se investiga la desaparición de unas croquetas, mientras que el otro título sitúa su conflicto durante las Patiolimpiadas.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427257283"
       ]
     }
   ],

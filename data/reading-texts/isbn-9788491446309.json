@@ -1,33 +1,42 @@
 {
   "id": "isbn-9788491446309",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mindfulness en la actividad física y el deporte. se dirige a lectores interesados en relacionar la atención consciente con el ejercicio y la práctica deportiva. Por su temática de desarrollo personal, se aparta de los manuales dedicados exclusivamente a reglas deportivas, equipamiento o resultados de competición.",
+      "texto": "Se dirige a deportistas y lectores interesados en incorporar la atención plena a la práctica física. Su enfoque psicológico responde mejor a quienes desean trabajar la concentración y el bienestar durante el ejercicio que a quienes buscan instrucciones sobre preparación física.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de psicología aplicada al deporte, centrada en la meditación y la aceptación. Relaciona la atención prestada a las sensaciones corporales y a la ejecución de los movimientos con la mejora del rendimiento y el bienestar personal.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mindfulness en la actividad física y el deporte. está editado en tapa blanda, con 189 páginas en castellano. El ejemplar físico permite leerlo fuera de pantalla y conservarlo para consultas posteriores sobre la relación entre mindfulness y actividad física.",
+      "texto": "La edición en tapa blanda de Universitat Lleida tiene 189 páginas. Su extensión permite organizar la lectura en sesiones breves y recuperar conceptos sobre concentración y atención plena entre jornadas de entrenamiento.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Empoderar a las personas en las organizaciones y Mindfulness en la actividad física y el deporte. comparten la autoría colectiva de Varios autores y una orientación hacia cuestiones relacionadas con las personas. El primero sitúa su tema en las organizaciones, mientras que el segundo relaciona mindfulness, ejercicio y deporte.",
+      "texto": "Comparte con Empoderar a las personas en las organizaciones el interés por las capacidades personales y la autoría colectiva. Mientras aquel título sitúa su temática en el entorno organizativo, Mindfulness en la actividad física y el deporte. aborda la concentración y el bienestar durante la práctica deportiva.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788497991872"
@@ -36,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae9c92f89a0f4704",
+  "fuente_hash": "6e5bc392628ce2f9",
   "origen": "chatgpt-web"
 }

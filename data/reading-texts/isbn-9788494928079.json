@@ -1,32 +1,31 @@
 {
   "id": "isbn-9788494928079",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores interesados en propuestas creativas dentro del ámbito del arte y el ocio formativo. Resultará ajeno para quien busque ficción de género o manuales técnicos avanzados alejados de proyectos educativos.",
+      "texto": "Encaja con lectores infantiles interesados en actividades creativas y artísticas, ya que el libro está clasificado bajo Infantil y juvenil, Ocio y tiempo libre y Arte y diseño; el tono sencillo lo hace apropiado para niños que disfrutan de manualidades. No será la mejor opción para adolescentes o adultos que buscan tramas narrativas complejas o temáticas de otro género.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del trabajo de Elizabeth Lopez Caballero, este volumen comparte autoría con Caricias que no me diste,las (Sin coleccion), distanciándose al integrarse en la serie Educa. En comparación con Acuarela Silvestre: Motivos naturales paso a paso, de Jenny Boidol, que enseña pintura paso a paso centrada en la naturaleza, el libro de Elizabeth Lopez Caballero plantea una propuesta enfocada a la formación creativa general.",
+      "texto": "Se asemeja a Caricias que no me diste,las (Sin coleccion) de Elizabeth Lopez Caballero porque ambos pertenecen al mismo autor y combinan arte con propuestas prácticas para niños; sin embargo, el primero se centra en expresiones emocionales mientras que Ni?A de la luna,la (Educa) se enfoca en actividades manuales. También guarda relación con Escribir de Murray McCain, ya que los dos fomentan la creatividad, aunque Escribir aborda la escritura como disciplina y el presente libro propone proyectos artísticos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788417890599",
-        "isbn-9788425236679"
+        "isbn-9791399205510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f381e0938872fe9f",
-  "origen": "gemini-api:gemini-flash-latest"
+  "fuente_hash": "8d9e8182c87679dd",
+  "origen": "groq-api:openai/gpt-oss-120b"
 }

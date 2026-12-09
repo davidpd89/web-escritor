@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último verano de Melanie (Novela de intriga), de Marta Zurera, encaja con lectores interesados en el misterio y el thriller. Sus 320 páginas sitúan la obra en una extensión mayor que la de una novela breve; por su clasificación, se aparta de quienes buscan principalmente narrativa contemporánea ajena a la intriga.",
+      "texto": "Encaja con lectores de misterio que disfrutan reconstruyendo desapariciones antiguas mediante indicios y testimonios contradictorios. Se aleja de las novelas de acción continua y aborda un asunto que puede resultar incómodo para quienes prefieren evitar historias sobre menores desaparecidos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un misterio retrospectivo en el que una investigación del pasado adquiere relevancia para una nueva ocupante de la vivienda familiar. El conflicto gira alrededor de las contradicciones entre testimonios, el significado de un objeto encontrado y la posibilidad de que alguien haya ocultado información sobre la desaparición.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El último verano de Melanie (Novela de intriga) puede leerse en tapa blanda o Kindle. La edición impresa de Grijalbo tiene 320 páginas y permite conservar o prestar el libro; Kindle facilita llevar la novela en un dispositivo compatible y continuar la lectura sin cargar con el volumen físico.",
+      "texto": "La edición en tapa blanda consta de 320 páginas y permite volver físicamente a los pasajes donde aparecen pistas o declaraciones relevantes. Kindle facilita la búsqueda de nombres y términos, una función útil para recuperar detalles de la investigación durante la lectura.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad el género de intriga, aunque el libro de Per Jacobsen adopta el planteamiento de un thriller de adviento. Marta Zurera construye su misterio alrededor de una desaparición infantil del pasado y de los indicios que permiten reconsiderar las versiones iniciales del caso.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75f21fa20a122c2e",
+  "fuente_hash": "f2b8781e89fd348b",
   "origen": "chatgpt-web"
 }

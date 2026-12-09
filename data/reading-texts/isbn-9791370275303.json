@@ -1,41 +1,38 @@
 {
   "id": "isbn-9791370275303",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas que necesitan aprender procedimientos de envasado y conservación de alimentos en el ámbito de la cocina. Se centra en métodos, equipos, espacios y normas de seguridad durante las operaciones, por lo que no es un recetario ni un libro de cocina doméstica.",
+      "texto": "Está orientado a estudiantes de cocina y profesionales que necesitan aprender a conservar y envasar alimentos correctamente. Su contenido técnico responde a necesidades de formación laboral, no a la búsqueda de recetas o propuestas de menús.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda cómo seleccionar y aplicar métodos de envasado y conservación según las necesidades de los alimentos. Explica los equipos asociados, los espacios adecuados de almacenamiento y los procedimientos de ejecución, incorporando la normativa higiénico-sanitaria y la prevención de riesgos laborales.",
+      "modulo": "contenido_y_uso",
+      "texto": "El manual organiza el aprendizaje desde la selección de métodos y equipos hasta la ejecución segura de las operaciones. Incluye criterios para almacenar alimentos según sus necesidades de conservación y aplicar las obligaciones sanitarias y preventivas durante el trabajo.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra sus 72 páginas en un volumen físico de consulta para la formación. Su extensión permite reunir los métodos de conservación, los equipos asociados y los procedimientos de aplicación segura en un mismo ejemplar.",
+      "texto": "La edición en tapa blanda reúne 72 páginas, una extensión adecuada para estudiar contenidos concretos en sesiones breves. El papel permite señalar los procedimientos de conservación y las indicaciones sanitarias para repasarlos posteriormente.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "HOT_A_3036_01. Limpieza y desinfección de utillaje, equipos e instalaciones. HOT_C_002_3B comparte con este título de Beatriz Coronado García el ámbito de las operaciones profesionales de cocina y el trabajo con equipos. La diferencia está en el procedimiento estudiado: aquel se ocupa de la limpieza y desinfección, mientras este desarrolla el envasado y la conservación de alimentos.",
+      "texto": "Comparte autoría y ámbito formativo con HOT_A_3036_01. Limpieza y desinfección de utillaje, equipos e instalaciones. HOT_C_002_3B. Mientras ese manual aborda la higiene del equipamiento y las instalaciones, este desarrolla los procedimientos para envasar y conservar alimentos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370274061"
@@ -44,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a57ad682cf79f38",
+  "fuente_hash": "fdce10b8c678d359",
   "origen": "chatgpt-web"
 }

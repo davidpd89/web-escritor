@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al cómic de aventuras que disfrutan de los conflictos propios de la ciencia ficción clásica y sienten curiosidad por la evolución del género. Se aleja de quienes prefieren historias realistas o centradas en relaciones sentimentales, ya que el enfrentamiento con los Skorpi constituye uno de sus principales atractivos narrativos.",
+      "texto": "Se orienta a aficionados al cómic clásico de ciencia ficción y a las aventuras basadas en enfrentamientos con adversarios extraordinarios. Su planteamiento se aleja de la ciencia ficción centrada exclusivamente en la especulación científica o tecnológica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Ofrece una recopilación de aventuras gráficas con interés para conocer la evolución de la ciencia ficción. El enfrentamiento entre Flash Gordon y los Skorpi forma parte de una selección de historias vinculadas a los antecedentes del género durante los años sesenta.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa dura reúne 320 páginas de cómic en castellano. Por su extensión y encuadernación rígida, responde tanto a un uso de colección como a la lectura pausada de las aventuras en papel.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Flash gordon 1973-1974 comparte protagonista y la participación de Dan Barry. Frente a las nuevas aventuras que interrumpen el descanso del personaje en ese título, Pack - flash gordon destaca por el enfrentamiento con los Skorpi y reúne también trabajos de Mac Raboy y Harry Harrison.",
+      "modulo": "encaje_documentado",
+      "texto": "Reúne historietas de aventuras y ciencia ficción protagonizadas por Flash Gordon. Entre sus conflictos figura la lucha contra los Skorpi, dentro de una tradición narrativa que anticipó algunos rasgos del género durante la década de los sesenta.",
       "evidencias": [
-        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 320 páginas se presentan en tapa dura, una encuadernación que protege el volumen durante la manipulación y las relecturas. Por su extensión y formato, resulta más apropiado para conservar en una biblioteca de cómics que para priorizar la ligereza del equipaje.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flash gordon 1973-1974 comparte protagonista y la participación de Dan Barry con Pack - flash gordon. La diferencia está en la composición autoral, pues el pack incorpora también trabajos de Mac Raboy y Harry Harrison.",
+      "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388441134"
@@ -45,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a868bf9bdbb182d",
+  "fuente_hash": "821a1f1774bc0abf",
   "origen": "chatgpt-web"
 }

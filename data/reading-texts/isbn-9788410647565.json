@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El candidato perfecto: No todos los monstruos viven en la oscuridad. Algunos buscan tu voto., de Félix Jiménez Velando, se dirige a lectores de misterio y thriller interesados en conflictos relacionados con la política electoral. Sus 432 páginas corresponden a una lectura extensa; no encaja con quien busca una novela romántica o una historia alejada del suspense.",
+      "texto": "Se dirige a lectores de suspense psicológico interesados en la manipulación interpersonal y los abusos de poder. Encaja menos con quienes prefieren misterios amables o investigaciones policiales convencionales, pues la violencia y la desconfianza dentro de las relaciones personales ocupan un lugar central.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el thriller psicológico con el suspense político. La incertidumbre nace del contraste entre la imagen pública de los personajes y sus intereses privados, mientras una periodista debe reconsiderar sus vínculos personales y profesionales. La campaña electoral introduce una dimensión colectiva en el conflicto relacionado con la manipulación y el poder.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El candidato perfecto: No todos los monstruos viven en la oscuridad. Algunos buscan tu voto. puede leerse en tapa blanda o Kindle. La edición física de Harpercollins tiene 432 páginas y permite conservar el libro en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen.",
+      "texto": "La edición en tapa blanda tiene 432 páginas y permite conservar la novela como ejemplar físico. Kindle evita transportar ese volumen durante los desplazamientos y permite ajustar la presentación del texto, además de recuperar pasajes anteriores para revisar detalles de la trama.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad su pertenencia al thriller y el uso de la incertidumbre como recurso narrativo. Frente al planteamiento de suspense vinculado al calendario de adviento de aquella obra, Félix Jiménez Velando sitúa el conflicto en las relaciones personales, el ejercicio del poder y una campaña electoral.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de43106840812e87",
+  "fuente_hash": "4becab8076c4fc45",
   "origen": "chatgpt-web"
 }

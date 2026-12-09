@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9781300349679",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Bocan, de Osvaldo Torres Santiago, encaja con quien busca romance en castellano y una lectura muy corta de 94 páginas según numero_paginas, publicada por Lulu Press. No encaja con quien busca otro género distinto a romance o una obra extensa de otro autor y otra editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Bocan está en Tapa blanda dentro de formatos_disponibles, con 94 páginas según numero_paginas, en edición de Lulu Press de 2012-10-28. Esa brevedad en tapa blanda permite llevarlo en el bolso, leerlo en una tarde y guardarlo sin ocupar estante.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ana Cecilia, de Osvaldo Torres Santiago, Bocan comparte autor e idioma, pero mantiene título y contenido propios dentro de romance. Respecto a Cancionero Boricua, de Osvaldo Torres Santiago, ambos son obras breves de Osvaldo Torres Santiago en castellano, aunque Bocan se incluye en romance y el otro en cancionero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780557047512",
+        "isbn-9781105626098"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "94d10a4dcc79c373",
+  "origen": "meta-web"
+}

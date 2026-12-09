@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9781365636226",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a lectores que buscan títulos de extensión contenida publicados por ediciones independientes. No es una obra de ficción fantástica ni juvenil, dado que el autor Ricardo Méndez Aranguren centra su obra en temas más alegóricos o históricos como se ve en sus otros títulos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La única opción vigente es la edición en tapa blanda de Lulu Press con 80 páginas. Al ser un libro breve, este formato resulta práctico para llevarlo en la mochila o leerlo en sesiones cortas de ocio, sin necesidad de buscar versión digital que no consta.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con «El Eco de las Sombras» y «Ángeles Caídos» de Ricardo Méndez Aranguren, manteniendo la misma prosa y enfoque temático. Se diferencia de obras como «1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION)» de Foro De Opinión El Caballo Español por no tratar temas técnicos o de deportes ecuestres.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781365522147",
+        "isbn-9781365794612",
+        "isbn-9788493189631"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2a8886fb427790d8",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

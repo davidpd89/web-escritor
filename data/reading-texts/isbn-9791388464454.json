@@ -1,40 +1,47 @@
 {
   "id": "isbn-9791388464454",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a docentes y profesionales que preparan o coordinan acciones formativas del Sistema de Formación Profesional en los grados A, B y C. Su orientación normativa y metodológica no corresponde a una lectura general sobre educación, sino a una herramienta de trabajo para la programación didáctica.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El manual aborda el diseño y la organización de programaciones didácticas para acciones formativas de los grados A, B y C. Incluye el análisis de requisitos y acreditaciones, los procedimientos de evaluación, la coordinación entre profesionales y la secuenciación temporal de contenidos y actividades.",
+      "texto": "Está dirigido a quienes necesitan adquirir competencias docentes dentro de la formación profesional. Su contenido responde a necesidades de capacitación laboral, no a las de quienes buscan una introducción general a la pedagogía.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 208 páginas en un volumen de consulta para acompañar la preparación de programaciones didácticas y actividades formativas. Es la edición disponible de Tutor Formación, en castellano.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura técnica orientada a la planificación de la enseñanza profesional. Combina el estudio de la normativa con el diseño de programas formativos, la organización temporal de las actividades y la evaluación de competencias.",
       "evidencias": [
-        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 208 páginas de contenido formativo. El soporte impreso permite tomar anotaciones durante el estudio, consultar los procedimientos y trabajar sobre las actividades del manual.",
+      "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y finalidad docente con Didáctica de la formación para la seguridad vial. SSC_B_1658. (Certificado de Aptitud de profesor de formación vial). Ambos manuales abordan competencias educativas, aunque este se centra en la programación didáctica de la formación profesional y el otro en la enseñanza de la seguridad vial.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388464386"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "d5df7536db5b66a1",
+  "fuente_hash": "24a768e731c75cb4",
   "origen": "chatgpt-web"
 }

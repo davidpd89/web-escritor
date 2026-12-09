@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una coca cola contigo (El origen del mundo), de Beñat Sarasola, encaja con lectores que buscan narrativa contemporánea en castellano. Sus 336 páginas corresponden a una lectura de extensión media; quien prefiera textos muy breves o libros de carácter divulgativo encontrará aquí una propuesta distinta.",
+      "texto": "Encaja con lectores adultos interesados en la literatura, las artes plásticas y las relaciones sentimentales dentro de ambientes intelectuales. Se aleja de quienes buscan una trama de acción constante, pues concede especial importancia a los vínculos personales y al contexto político.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela coral ambientada en los círculos artísticos de mediados del siglo XX. La preparación de una exposición en 1960 permite entrelazar las relaciones afectivas de Frank O’Hara con los conflictos derivados del uso político del arte durante el franquismo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una coca cola contigo (El origen del mundo) se publica en tapa blanda, en una edición de Consonni de 336 páginas. El formato permite llevar la novela en papel y avanzar por capítulos o sesiones de lectura, con una encuadernación flexible para su manejo cotidiano.",
+      "texto": "La edición en tapa blanda de Consonni contiene 336 páginas y permite alternar la lectura doméstica con los desplazamientos. El formato físico también facilita marcar pasajes relacionados con los artistas y acontecimientos culturales que aparecen en la novela.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una coca cola contigo (El origen del mundo) y 25 últimos veranos (Memorias), de Stephan Schäfer, permiten explorar propuestas narrativas de distinta autoría. Beñat Sarasola sitúa su novela en ambientes artísticos de 1960 y construye una historia coral alrededor de figuras culturales.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9eb09ad93a495039",
+  "fuente_hash": "841ea22a6f6e122e",
   "origen": "chatgpt-web"
 }

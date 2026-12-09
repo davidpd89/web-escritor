@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sácale partido a tu horno (Gastronomía y cocina) está orientado a quienes buscan contenidos de cocina centrados en el uso del horno. Por su temática y sus 120 páginas, se aparta de los libros dedicados a otras aficiones y de los tratados gastronómicos extensos.",
+      "texto": "Está dirigido a quienes cocinan en casa y quieren ampliar los usos habituales del horno, desde los platos principales hasta los postres. Su especialización en técnicas de horneado encaja menos con quienes buscan un recetario general centrado en otros métodos de cocción.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Incluye 50 recetas y explicaciones sobre el asado a temperaturas bajas, la combinación de métodos de cocción y las técnicas básicas de horneado. Las preparaciones abarcan pescados, verduras, guarniciones y postres elaborados con fruta, con aplicaciones para organizar los menús diarios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite mantener las 120 páginas de Sácale partido a tu horno (Gastronomía y cocina) como libro de consulta en la cocina. Kindle facilita acceder al contenido desde un móvil o lector electrónico compatible, sin ocupar espacio físico entre los utensilios.",
+      "texto": "La edición en tapa blanda reúne 120 páginas que pueden consultarse en la cocina mientras se preparan las recetas. El formato Kindle permite revisar los ingredientes y las técnicas desde un móvil, una tableta u otro dispositivo compatible, también durante la compra de alimentos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dulces caseros (Gastronomía y cocina) comparte con Sácale partido a tu horno (Gastronomía y cocina) la orientación culinaria y la autoría colectiva de Varios autores. Platos de cuchara (Gastronomía y cocina) se concentra en un tipo de plato, mientras que el libro sobre el horno organiza su propuesta alrededor de un aparato de cocina.",
+      "texto": "Dulces caseros (Gastronomía y cocina) comparte con este recetario el interés por las preparaciones domésticas y los postres. La diferencia es su alcance culinario: aquí el horno sirve también para preparar pescados, verduras y acompañamientos, además de elaboraciones dulces con fruta asada o caramelizada.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370310547",
-        "isbn-9791370310554"
+        "isbn-9791370310547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5642374c5e0d9196",
+  "fuente_hash": "c6bc35eaebabae09",
   "origen": "chatgpt-web"
 }

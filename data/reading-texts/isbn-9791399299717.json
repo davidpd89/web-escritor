@@ -1,33 +1,38 @@
 {
   "id": "isbn-9791399299717",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grandes misterios del mar se dirige a lectores interesados en los misterios relacionados con el entorno marino. Por su título y temática, se aparta de las lecturas centradas en consejos de nutrición, hábitos saludables o bienestar personal.",
+      "texto": "Encaja con lectores interesados en las desapariciones marítimas, las civilizaciones perdidas y los fenómenos de difícil explicación. Su combinación de acontecimientos históricos y leyendas se distancia de una introducción estrictamente científica a la oceanografía.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina enigmas marítimos desde una perspectiva que combina acontecimientos históricos, tradiciones legendarias y fenómenos inexplicados. Entre los asuntos tratados figuran la Atlántida, las formaciones de Yonaguni, las desapariciones de embarcaciones y los avistamientos de objetos desconocidos bajo el agua.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grandes misterios del mar está disponible en tapa blanda, con 246 páginas en castellano. Esta edición de Editorial Niebla permite consultar el contenido en papel y transportarlo sin el peso habitual de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda contiene 246 páginas. Su encuadernación flexible facilita llevar el libro durante los desplazamientos y leerlo en distintos lugares sin el volumen adicional de una cubierta rígida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Grandes misterios del mar y Guia misteriosa de triana (Enigma) comparten autor, José Manuel García Bautista, y una orientación hacia los misterios. El primero sitúa su interés en el mar, mientras que el segundo lo vincula a Triana. La elección depende de si se prefiere una temática marina o un ámbito geográfico concreto.",
+      "texto": "Guia misteriosa de triana (Enigma) comparte autor y temática de misterio con Grandes misterios del mar. José Manuel García Bautista cambia el ámbito geográfico: frente al entorno urbano de la guía, el ensayo marítimo reúne enigmas relacionados con los océanos y las costas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370205393"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6fc13c9f22819ed",
+  "fuente_hash": "266c88c1e075998a",
   "origen": "chatgpt-web"
 }

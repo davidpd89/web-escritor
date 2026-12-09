@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788410164567",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores interesados en el horóscopo chino y las tradiciones astrológicas vinculadas a la espiritualidad. Por su temática, encaja menos con quien busca astronomía científica, narrativa de ficción o un manual de astrología occidental centrado exclusivamente en los signos zodiacales habituales.",
+      "texto": "Está dirigido a lectores interesados en la astrología china que desean interpretar su horóscopo más allá del animal asociado a su nacimiento. Encaja menos con quienes buscan una explicación científica de la personalidad o un estudio histórico del zodiaco, pues su finalidad es la interpretación astrológica individual.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Explica cómo interpretar el horóscopo chino mediante el ascendente, los elementos y las circunstancias temporales del nacimiento. También incorpora el signo occidental y la estación del año a la interpretación astrológica. Dedica atención a las compatibilidades entre signos y a las previsiones para años posteriores.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual del horóscopo chino (KITSUNE BOOKS) se presenta en tapa blanda, con 552 páginas en castellano. El formato físico permite consultar diferentes apartados, señalar páginas y mantener el libro a mano para lecturas posteriores.",
+      "texto": "Sus 552 páginas en tapa blanda permiten utilizar el libro como obra de consulta recurrente, además de leerlo de principio a fin. El formato físico facilita marcar las secciones correspondientes al signo propio, anotar interpretaciones y volver a los apartados dedicados a las relaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Atlas de la mitología ilustrado el interés por los sistemas simbólicos y las tradiciones culturales. La diferencia está en la finalidad de la lectura: el atlas aborda la mitología mediante un planteamiento ilustrado, mientras que el manual de astrología se orienta hacia la interpretación del horóscopo personal y las afinidades entre signos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388220104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77a0755887ad5479",
+  "fuente_hash": "e2d27e527dbb80c9",
   "origen": "chatgpt-web"
 }

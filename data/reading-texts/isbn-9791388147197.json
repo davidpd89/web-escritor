@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Tierra + El regalo (Best Seller | Ficción) se dirige a lectores de narrativa contemporánea y misterio que quieran reunir dos títulos de Eloy Moreno. Con 992 páginas en conjunto, responde a una búsqueda de lectura extensa más que a la de una novela corta o un ensayo.",
+      "texto": "Encaja con lectores de narrativa contemporánea que disfrutan de las incógnitas y las reflexiones sobre la experiencia personal. Al reunir novelas distintas, responde menos a quien busca una historia única o una lectura breve.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El estuche se comercializa en tapa blanda, dentro de la edición de bolsillo de Penguin Bolsillo. Estuche Tierra + El regalo (Best Seller | Ficción) reúne 992 páginas, por lo que conviene considerar su extensión conjunta al elegirlo para transportar, guardar o regalar.",
+      "modulo": "encaje_documentado",
+      "texto": "Reúne narrativa contemporánea con elementos de misterio en un mismo estuche. Tierra plantea las consecuencias de conocer una verdad incómoda, mientras que El regalo introduce una dimensión introspectiva vinculada a los recuerdos y la experiencia vital.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El estuche contiene 992 páginas en total, repartidas entre las novelas en formato de bolsillo y tapa blanda. Esta presentación permite transportar cada volumen por separado y conservar ambos reunidos, también cuando se adquieren como regalo.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Tierra + El regalo (Best Seller | Ficción) y Estuche Eloy Moreno: (Contiene: El bolígrafo de gel verde | Tierra | El regalo | Cuando era divertido |Lo que encontré bajo el sofá) (Best Seller | Ficción) comparten autor y dos títulos incluidos. La diferencia está en la selección: el primero reúne dos obras y el segundo, cinco. Tierra (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) ofrece otra presentación de uno de esos títulos.",
+      "texto": "Comparte contenido con Tierra (edición limitada cantos tintados) (Campaña | Edición con cantos tintados), de Eloy Moreno, puesto que ambos incluyen la misma novela. La diferencia está en la presentación y el contenido: el estuche incorpora también El regalo, mientras que la edición individual se distingue por sus cantos tintados.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9791388147203",
         "isbn-9791388147623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5de8c848dcb1925",
+  "fuente_hash": "e002961f0c6bb312",
   "origen": "chatgpt-web"
 }

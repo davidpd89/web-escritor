@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grecia con gracia. VOL.3: 081 (Vdb Nuevo Teatro) se dirige a lectores interesados en publicaciones de arte y diseño, especialmente en la colección de Florián Recio. Por su clasificación editorial, se aleja de las novelas de aventuras y de quienes buscan narrativa romántica.",
+      "texto": "Encaja con lectores de teatro que disfrutan del sarcasmo y de las reinterpretaciones contemporáneas de la mitología griega. Se aparta de las recreaciones solemnes de los mitos, pues emplea situaciones cómicas para abordar conflictos personales y familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura teatral que combina humor y reinterpretación mitológica. NOCHES DE GLORIA aborda las dudas sobre la identidad personal, mientras que ZEUS & CÍA examina la pérdida de autoridad y las dificultades para aceptar el cambio.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grecia con gracia. VOL.3: 081 (Vdb Nuevo Teatro) está disponible en tapa blanda, con 206 páginas en castellano. Esta edición de Vdb permite conservar el volumen en papel y consultarlo junto a otros títulos de la colección, sin depender de un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda contiene 206 páginas de texto teatral. El soporte físico resulta práctico para señalar intervenciones, anotar pasajes y consultar fragmentos durante una lectura compartida o un ensayo.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Grecia con gracia. VOL.3: 081 (Vdb Nuevo Teatro) se relaciona directamente con Grecia con gracia. VOL.2: 080 (Vdb Nuevo Teatro), también de Florián Recio. Ambas obras comparten colección y autoría, pero sus títulos las identifican como los volúmenes 3 y 2, respectivamente, una diferencia útil para distinguir las entregas.",
+      "texto": "Grecia con gracia. VOL.1: 079 (Vdb Nuevo Teatro) y Grecia con gracia. VOL.2: 080 (Vdb Nuevo Teatro) pertenecen a la misma colección teatral de Florián Recio. Frente a los enredos sentimentales del primer volumen, el tercero aborda cuestiones de identidad y autoridad mediante conflictos personales y mitológicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388581076",
         "isbn-9791388581083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56012f2294b6c94d",
+  "fuente_hash": "3fd62c6d33080dc3",
   "origen": "chatgpt-web"
 }

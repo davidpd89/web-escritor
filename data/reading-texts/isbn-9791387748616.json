@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791387748616",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A ver si esto lo aguantas (Blackie Books), de María Corazón Gallardo, se dirige a lectores de narrativa contemporánea en castellano. Con 192 páginas, ofrece una extensión más reducida que una novela larga y encaja menos con quienes buscan específicamente ensayo histórico o literatura infantil.",
+      "texto": "Se dirige a lectores adultos interesados en los testimonios personales sobre profesiones relacionadas con la muerte. Las referencias explícitas a cadáveres y lesiones físicas pueden resultar incómodas para quienes prefieren evitar estas descripciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el contacto profesional con la muerte desde la experiencia personal de una fotógrafa de cadáveres. El formato de diario sitúa el foco en las vivencias de quien desempeña ese trabajo, en lugar de adoptar un enfoque de formación técnica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A ver si esto lo aguantas (Blackie Books) está editado en tapa blanda y tiene 192 páginas. Esta presentación de Blackie Books facilita llevar el ejemplar en una bolsa y leerlo en papel sin el volumen de una obra mucho más extensa.",
+      "texto": "La edición en tapa blanda contiene 192 páginas. Su extensión permite distribuir la lectura en sesiones breves y retomar las anotaciones del diario sin manejar un volumen de gran tamaño.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) en el tratamiento de experiencias personales. Mientras ese título plantea una reflexión organizada en lecciones vitales, el diario de María Corazón Gallardo se concentra en una etapa laboral vinculada a la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82eb19fc69385904",
+  "fuente_hash": "1161c1df6105e2cb",
   "origen": "chatgpt-web"
 }

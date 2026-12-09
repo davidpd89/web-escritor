@@ -1,35 +1,40 @@
 {
   "id": "isbn-9791370275167",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta guía de Miguel Ángel Sánchez Maza está dirigida a docentes que trabajan contenidos de igualdad de género y participación social de las mujeres. Su orientación didáctica, indicada en el título, la distingue de los ensayos destinados a una lectura general sobre estas cuestiones.",
+      "texto": "Se dirige al profesorado encargado de impartir formación profesional sobre igualdad de género e intervención comunitaria. Su función es facilitar la preparación de clases y la evaluación del alumnado, por lo que responde a necesidades distintas de las de un ensayo general sobre igualdad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una guía metodológica que incorpora 28 solucionarios de actividades formativas. Combina orientaciones para planificar la enseñanza y evaluar el aprendizaje con ejercicios resueltos sobre participación comunitaria, discriminación, empleo y empoderamiento de las mujeres.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de IC Editorial se presenta en tapa blanda y contiene 450 páginas en castellano. El soporte impreso permite trabajar con la guía y consultar sus solucionarios directamente sobre el volumen. Su extensión corresponde a un material docente de consulta prolongada.",
+      "texto": "La edición en tapa blanda concentra en 450 páginas las orientaciones didácticas y los solucionarios. El soporte impreso permite marcar ejercicios concretos, preparar sesiones de formación y consultar las respuestas durante la corrección de actividades.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Actividades auxiliares de almacenaje. COM_C_001_3B - Guía para el docente y solucionarios comparte autor y tipo de material con esta obra. Ambas están concebidas como guías docentes con solucionarios, pero una aborda tareas de almacenaje y la otra se ocupa de igualdad de género y participación social de las mujeres.",
+      "texto": "Actividades auxiliares de almacenaje. COM_C_001_3B - Guía para el docente y solucionarios comparte autor y planteamiento didáctico con este volumen. Ambos están orientados al profesorado, aunque pertenecen a ámbitos profesionales diferentes: las operaciones de almacenaje y la intervención comunitaria en materia de igualdad.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370274597"
@@ -38,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5888a9b23495533",
+  "fuente_hash": "b13f4925c563c9b1",
   "origen": "chatgpt-web"
 }

@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en los derechos fundamentales dentro de la Iglesia y en su relación con el derecho constitucional civil. Por su enfoque jurídico y religioso, se aleja de las historias de ficción juvenil, aunque también figure en ese ámbito editorial.",
+      "texto": "Está orientado a lectores interesados en el estudio especializado del derecho canónico y su relación con los derechos fundamentales. La perspectiva jurídica y constitucional lo diferencia de las lecturas destinadas a la práctica devocional o a la reflexión religiosa cotidiana.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un estudio jurídico que examina los derechos fundamentales dentro de la organización eclesial mediante su contraste con el constitucionalismo civil. Su planteamiento distingue las dimensiones jurídicas, morales y políticas para delimitar el papel de la justicia en la Iglesia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 430 páginas en castellano, publicadas por Ediciones Universidad de Navarra, S.a. Es un formato físico que permite consultar distintos apartados, marcar páginas y conservar anotaciones durante el estudio.",
+      "texto": "La edición en tapa blanda contiene 430 páginas de análisis jurídico especializado. El soporte impreso permite marcar argumentos, anotar distinciones conceptuales y recuperar pasajes durante el estudio comparado del constitucionalismo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el estudio jurídico de la Iglesia con La formación histórica del proceso en la Iglesia: proceso, procedimientos y garantías jurídicas. Desde los inicios hasta la primera codificación canónica, de Jorge Armando Castro Maestre. Este último examina la evolución histórica de los procedimientos eclesiásticos, mientras que Jorge Castro Trapote aborda la fundamentación jurídica de los derechos fundamentales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788431341794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "903bf017afcd35c5",
+  "fuente_hash": "fca43bb29301718c",
   "origen": "chatgpt-web"
 }

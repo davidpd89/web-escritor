@@ -4,34 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciudad y sus muros inciertos (MAXI), de Haruki Murakami, se dirige a lectores de narrativa contemporánea que buscan una lectura extensa. Sus 560 páginas requieren más tiempo que una obra breve y se alejan de las opciones pensadas para quien prefiere libros de pocas páginas.",
+      "texto": "Se ajusta a lectores que disfrutan de las novelas introspectivas donde los sentimientos conviven con acontecimientos inexplicables. La presencia de una ciudad vinculada a otra realidad puede resultar menos afín a quienes prefieren historias sentimentales estrictamente realistas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura situada entre la narrativa intimista y lo fantástico, con la identidad personal como cuestión central. La desaparición de una joven y la existencia de una ciudad aparentemente imposible introducen una incertidumbre que afecta tanto al conflicto sentimental como a la percepción de la realidad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ciudad y sus muros inciertos (MAXI) se presenta en tapa blanda, en una edición de bolsillo de Maxi-tusquets. Reúne 560 páginas en un formato físico pensado para transportar y guardar con mayor facilidad que una edición de gran tamaño. Es una opción en papel para leer una obra extensa.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 560 páginas, por lo que combina una extensión considerable con un formato pensado para el transporte. Permite llevar la novela durante desplazamientos y distribuir su lectura en sesiones sin recurrir a una edición de mayor tamaño.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ciudad y sus muros inciertos (MAXI) puede compararse directamente con La Ciudad Y Sus Muros Inciertos (Novela). Edición Tapa Dura / The City and Its Uncertain Walls (a Novel), también de Haruki Murakami. La diferencia identificable está en la presentación: la primera es una edición de bolsillo de 560 páginas y la segunda se anuncia como tapa dura.",
+      "texto": "La Ciudad Y Sus Muros Inciertos (Novela). Edición Tapa Dura / The City and Its Uncertain Walls (a Novel) corresponde a la misma obra de Haruki Murakami en otra presentación física. La diferencia entre ambas opciones reside en la encuadernación: tapa dura frente a esta edición de bolsillo en tapa blanda.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles"
       ],
       "enlaces": [
         "isbn-9786073946520"
@@ -40,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77da965fde22c69b",
+  "fuente_hash": "f440977b447970be",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La semilla de Anu. Volumen III: Nibiru encaja con lectores de ciencia ficción que también buscan obras vinculadas al relato. David Robles Asunción presenta un libro de 192 páginas cuyo título lo identifica como el volumen III. Quienes prefieran narrativa realista, ajena a los elementos propios de la ciencia ficción, encontrarán aquí otro género.",
+      "texto": "Encaja con lectores de ciencia ficción interesados en los orígenes de las civilizaciones, las entidades divinas y los conflictos entre especies. Su relación con entregas anteriores lo aleja de quienes prefieren historias completamente desvinculadas de una saga.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La semilla de Anu. Volumen III: Nibiru es el tercer volumen de una saga de ciencia ficción y desarrolla una historia paralela a las entregas anteriores. Su función dentro del conjunto consiste en ampliar los antecedentes del universo narrativo y resolver interrogantes relacionados con sus orígenes.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La semilla de Anu. Volumen III: Nibiru cuenta con una edición en tapa blanda de 192 páginas. El formato permite leer en papel y conservar el volumen físicamente, algo pertinente para quien reúna libros identificados por entregas. Exlibric publica esta edición en castellano.",
+      "texto": "La edición en tapa blanda tiene 192 páginas, una extensión que facilita distribuir la lectura en sesiones breves. El ejemplar físico también permite incorporar esta entrega a una colección de los volúmenes anteriores.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La semilla de Anu. Volumen III: Nibiru comparte con 1984 (edición especial limitada con cantos tintados) el interés por las estructuras de poder dentro de mundos imaginados. George Orwell aborda el control de la población, mientras que David Robles Asunción desarrolla conflictos entre razas dominantes y cuestiones sobre el origen de su universo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3dd9534473bfe214",
+  "fuente_hash": "b55bb6d9ca32a4d2",
   "origen": "chatgpt-web"
 }

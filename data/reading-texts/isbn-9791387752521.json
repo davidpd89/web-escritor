@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crucigramas para pensar y disfrutar (XL) (Cuadrados XL) se dirige a quienes prefieren resolver crucigramas durante su tiempo libre. Es un libro de pasatiempos de Miquel Sesé, no una novela ni una colección de relatos; sus 144 páginas están dedicadas a una propuesta de ocio basada en palabras.",
+      "texto": "Está destinado a aficionados a los crucigramas que disfrutan poniendo a prueba su vocabulario, sus conocimientos culturales y su agilidad mental. Su propuesta se basa en resolver cuadrículas de palabras, por lo que encaja menos con quienes prefieren los pasatiempos exclusivamente visuales o numéricos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un cuaderno de actividades que permite dedicar sesiones independientes a resolver crucigramas. Las cuadrículas XL combinan el ejercicio mental con preguntas de cultura general, dentro de una propuesta de entretenimiento que puede abordarse sin prisa.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crucigramas para pensar y disfrutar (XL) (Cuadrados XL) está disponible en tapa blanda, con 144 páginas. La edición física permite escribir las respuestas directamente sobre el papel y volver a los crucigramas pendientes sin utilizar una pantalla.",
+      "texto": "La edición en tapa blanda reúne 144 páginas de pasatiempos para resolver directamente sobre el papel. El planteamiento XL de las cuadrículas permite trabajar con espacios de escritura amplios, mientras que la encuadernación facilita transportar el cuaderno y utilizarlo en distintos momentos del día.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crucigramas para sudar tinta (Cuadrados de diversión) comparte autoría y tipo de pasatiempo, mientras que este volumen presenta cuadrículas XL. Sopas de letras con sabor a reto (Cuadrados de diversión), también de Miquel Sesé, cambia la resolución de definiciones por la búsqueda de palabras dentro de una cuadrícula.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387752460",
+        "isbn-9791387752484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8c370696ad4f180",
+  "fuente_hash": "9d8f994df23b74ea",
   "origen": "chatgpt-web"
 }

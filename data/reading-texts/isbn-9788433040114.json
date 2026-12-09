@@ -1,34 +1,39 @@
 {
   "id": "isbn-9788433040114",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan herramientas para evaluar e intervenir sobre las habilidades ejecutivas de niños y adolescentes. Su enfoque práctico y psicológico encaja con profesionales y adultos interesados en estas capacidades, pero menos con lectores que prefieren un ensayo general sobre desarrollo personal sin procedimientos de evaluación.",
+      "texto": "Está dirigido a docentes y profesionales de la psicología escolar que necesitan trabajar las dificultades de organización, atención y regulación emocional de sus alumnos. Su orientación profesional lo aleja de los libros de actividades destinados a la lectura autónoma infantil.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual de intervención educativa que combina procedimientos de evaluación con estrategias aplicables dentro del aula. La tercera edición amplía el tratamiento del TDAH y del espectro autista e incorpora cerca de cuarenta materiales que pueden reproducirse e imprimirse.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Desclée de Brouwer contiene 448 páginas en castellano. Es una edición física adecuada para consultar procedimientos de evaluación e intervención, marcar apartados y trabajar con el manual sobre una mesa, especialmente cuando se necesita regresar a distintas secciones.",
+      "texto": "La edición en tapa blanda reúne 448 páginas de contenido especializado. El formato impreso permite marcar procedimientos, añadir anotaciones y consultar las estrategias durante la preparación de intervenciones educativas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Despierto pero disperso comparte con esta guía la autoría de Peg Dawson y Richard Guare y el interés por las habilidades ejecutivas infantiles. Aquel libro se dirige a padres y profesores de niños de entre cuatro y trece años; Habilidades ejecutivas en niños y adolescentes. Guía práctica para la evaluación y la intervención: 0 (AMAE) amplía el foco declarado a la adolescencia y destaca expresamente la evaluación y la intervención.",
+      "texto": "Comparte con Despierto pero disperso el interés por desarrollar las habilidades ejecutivas durante la infancia y la autoría de Peg Dawson y Richard Guare. Mientras aquel se dirige a familias y docentes, este manual profundiza en los procedimientos profesionales de evaluación e intervención.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788449345999"
@@ -37,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2683ca783b792d25",
+  "fuente_hash": "a8428a1bf60d1e46",
   "origen": "chatgpt-web"
 }

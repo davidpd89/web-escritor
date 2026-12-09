@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Asha Thanki se dirige a lectores de narrativa contemporánea en castellano. Con 416 páginas, corresponde a quienes buscan una novela de extensión considerable; por su clasificación editorial, no está orientada a lectores que prefieren manuales prácticos, divulgación científica o relatos breves.",
+      "texto": "Encaja con lectores de fantasía que prefieren los conflictos familiares, la memoria heredada y las relaciones entre distintas generaciones de mujeres. Se aleja de la fantasía centrada en batallas o aventuras épicas, pues el elemento sobrenatural está ligado a las consecuencias emocionales de conservar el pasado.",
       "evidencias": [
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de fantasía con trasfondo histórico y una estructura familiar intergeneracional. La magia del tapiz permite explorar la relación entre los recuerdos, los deseos y las decisiones de sus protagonistas. Los desplazamientos familiares, las diferencias sociales y la militancia estudiantil aportan una dimensión histórica al conflicto sobrenatural.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La novela de Asha Thanki está disponible en tapa dura y Kindle, dos opciones para leer el mismo título en castellano. La edición física reúne 416 páginas en un volumen de cubierta rígida, que puede conservarse o regalarse; Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el ejemplar impreso.",
+      "texto": "La tapa dura reúne 416 páginas en una edición física resistente para conservar en la biblioteca personal o regalar. Kindle permite llevar la novela en un dispositivo electrónico sin cargar con el volumen impreso, ajustar la tipografía y retomar la lectura durante los desplazamientos.",
       "evidencias": [
-        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosamala comparte con esta novela la combinación de acontecimientos históricos y elementos sobrenaturales vinculados a experiencias femeninas. La obra de Asha Thanki gira alrededor de la memoria familiar y un legado mágico transmitido entre generaciones, mientras que Cosamala parte de un crimen histórico y adopta un planteamiento gótico relacionado con la brujería.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788432251436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2cca4603e57fde1",
+  "fuente_hash": "d623c53c4c1a03e9",
   "origen": "chatgpt-web"
 }

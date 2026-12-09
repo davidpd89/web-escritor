@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388130151",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marketing 7.0; guía para líderes y marketers en la nueva era de la IA (Acción Empresarial) se dirige a lectores interesados en marketing, dirección empresarial e inteligencia artificial. Por su orientación económica y sus 164 páginas, encaja menos con quienes buscan una explicación general de la tecnología sin relación con la empresa.",
+      "texto": "Se dirige a responsables de marketing, líderes empresariales y profesionales interesados en comprender el comportamiento del consumidor mediante la inteligencia artificial. Encaja menos con quienes buscan aprender programación o desarrollar sistemas de inteligencia artificial desde una perspectiva informática.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura empresarial que relaciona la psicología del consumidor con las nuevas herramientas tecnológicas. Combina modelos de comunicación de marca, estrategias para generar confianza y aplicaciones de los sesgos cognitivos al diseño de propuestas comerciales. También aborda el emprendimiento social y la economía circular.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marketing 7.0; guía para líderes y marketers en la nueva era de la IA (Acción Empresarial) está editado en tapa blanda por LID Editorial y consta de 164 páginas. Su extensión permite transportarlo para leerlo o consultarlo en contextos de trabajo y formación relacionados con la empresa.",
+      "texto": "Sus 164 páginas en tapa blanda permiten abordar los modelos de marketing en un volumen manejable. La edición impresa facilita subrayar conceptos sobre comportamiento del consumidor y recuperar estrategias concretas durante la planificación de campañas o reuniones de trabajo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa el interés por incorporar la tecnología al ámbito empresarial. La diferencia está en el alcance: este libro concentra su atención en el marketing, las decisiones de compra y la relación entre consumidores y marcas, frente al enfoque empresarial más amplio del otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0102ea26dc390e4e",
+  "fuente_hash": "24aaed22c3da353c",
   "origen": "chatgpt-web"
 }

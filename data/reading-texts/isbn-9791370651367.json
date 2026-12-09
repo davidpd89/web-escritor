@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fiscalidad de los premios. Paso a paso: Todas las claves para disfrutar de un premio sin sorpresas fiscales está dirigido a lectores interesados en las obligaciones tributarias relacionadas con los premios. Su enfoque jurídico y fiscal lo distingue de los libros sobre gestión económica personal sin un asunto tributario concreto.",
+      "texto": "Se dirige a quienes necesitan conocer las consecuencias tributarias de recibir un premio individual o compartido. Su contenido fiscal no responde a las necesidades de quienes buscan estrategias para ganar concursos, loterías o apuestas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura jurídica de consulta práctica sobre la tributación de los premios. Distingue cuestiones relacionadas con el IRPF, los gravámenes específicos, el reparto de premios y las obligaciones aplicables a personas no residentes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 134 páginas de Fiscalidad de los premios. Paso a paso: Todas las claves para disfrutar de un premio sin sorpresas fiscales en papel. Su extensión permite manejar un volumen físico dedicado a una cuestión tributaria específica y consultar sus páginas cuando sea necesario.",
+      "texto": "La edición en tapa blanda contiene 134 páginas y permite manejar el volumen durante consultas puntuales. El formato impreso facilita marcar los apartados relacionados con las circunstancias fiscales de cada premio.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fiscalidad de los premios comparte autoría y enfoque tributario con Casos prácticos sobre la fiscalidad de las «holding» y sus grupos (monografico). Ambas obras son del Departamento de Documentación Iberley, pero la primera aborda los impuestos relacionados con los premios y la segunda se centra en la fiscalidad de las sociedades holding y sus grupos.",
+      "texto": "Casos prácticos sobre la fiscalidad de las «holding» y sus grupos (monografico) comparte con este volumen la autoría del Departamento de Documentación Iberley y el interés por la tributación. Su ámbito es empresarial, mientras que este libro aborda las obligaciones fiscales asociadas a premios.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370650186"
@@ -35,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "102a82ff756b7684",
+  "fuente_hash": "466418f1e6e10e07",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aguilas de Roma 03, de Enrico Marini, está dirigido a quienes leen cómics y novelas gráficas, especialmente si buscan una obra cuyo título remite a Roma. El título lo identifica como el n.º 03; sus 60 páginas lo distinguen de una novela extensa en prosa y lo alejan de quien busque ese tipo de lectura.",
+      "texto": "Está orientado a lectores de cómic histórico interesados en los conflictos políticos y personales del mundo romano. Al tratarse de una tercera entrega, encaja menos con quienes buscan comenzar una historia desde su planteamiento inicial.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las aguilas de Roma 03 es la tercera entrega de una serie de aventuras históricas en formato de cómic. El conflicto enfrenta la fidelidad al imperio con los vínculos personales de sus protagonistas en Germania, una región cuya relación con Roma se vuelve problemática.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las aguilas de Roma 03 se publica en tapa dura, con 60 páginas en castellano. La encuadernación rígida resulta práctica para conservar el volumen en una colección de cómics y mantenerlo en la estantería. Esta edición corresponde a Norma Editorial.",
+      "texto": "La edición en tapa dura contiene 60 páginas, una extensión que permite abordar el volumen en pocas sesiones de lectura. La cubierta rígida resulta práctica para conservar esta entrega junto al resto de la serie.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las aguilas de Roma 4 comparte autoría con este volumen, aunque presenta una numeración distinta dentro de la serie. Johnny Red. El Hurricane (One Shot) ofrece también un conflicto de ambientación histórica, pero traslada la acción a los combates aéreos de la Segunda Guerra Mundial frente al escenario romano de esta obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467984958",
+        "isbn-9791388003738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f622e15b1770aeee",
+  "fuente_hash": "35a5b35aea63053c",
   "origen": "chatgpt-web"
 }

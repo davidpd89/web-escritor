@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hecha de estrellas (Romántica), de Fátima Sánchez, se dirige a lectores de romance juvenil que buscan una novela de 416 páginas. Por su clasificación editorial, queda fuera de las búsquedas centradas en narrativa adulta ajena al romance o en libros infantiles.",
+      "texto": "Se dirige a lectores juveniles interesados en las relaciones sentimentales que nacen de la rivalidad y las parejas fingidas. Encaja menos con quienes buscan una historia romántica alejada de los conflictos escolares y las relaciones con antiguas parejas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela romántica juvenil que combina la convivencia escolar con el fingimiento sentimental. La tensión surge del contraste entre el deseo de venganza de los protagonistas y la posibilidad de desarrollar sentimientos que contradigan su acuerdo inicial.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hecha de estrellas (Romántica) está disponible en tapa blanda y Kindle. La edición impresa reúne sus 416 páginas en un volumen físico que puede prestarse o regalarse; Kindle permite llevar la misma obra en un dispositivo de lectura compatible, sin transportar el ejemplar de papel.",
+      "texto": "La tapa blanda permite disfrutar de sus 416 páginas en papel y conservar el ejemplar en una colección de narrativa juvenil. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por el enamoramiento con 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain. Frente a la correspondencia que anuncia ese título, Fátima Sánchez sitúa el conflicto sentimental en una relación fingida dentro del instituto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "665d745572bbdba4",
+  "fuente_hash": "41147fb029e3fbd9",
   "origen": "chatgpt-web"
 }

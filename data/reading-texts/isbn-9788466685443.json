@@ -4,10 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El diablo viste de Helvetica está dirigido a adultos interesados en el diseño gráfico y su influencia sobre las decisiones cotidianas. Elena López utiliza anécdotas sobre objetos, señales y tipografías para explicar sus efectos prácticos. No está planteado como un manual de programas de diseño ni como un curso de técnicas de ilustración.",
+      "texto": "Está dirigido a lectores adultos interesados en la cultura visual y en cómo el diseño condiciona las decisiones cotidianas. Encaja menos con quienes buscan un manual profesional de diseño gráfico, pues su enfoque parte de anécdotas y curiosidades.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -15,23 +13,32 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El diablo viste de Helvetica es un libro divulgativo sobre diseño gráfico, construido alrededor de casos cotidianos y curiosidades históricas. Elena López examina cómo las decisiones visuales afectan a la lectura, la señalización y la interpretación de mensajes. Su enfoque es explicativo y anecdótico, más cercano a la cultura visual que a la enseñanza técnica.",
+      "texto": "Propone una lectura divulgativa sobre la influencia del diseño gráfico fuera del ámbito artístico. Examina cuestiones relacionadas con la señalización vial, la legibilidad tipográfica, los envases y las consecuencias políticas de determinadas decisiones visuales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El diablo viste de Helvetica puede leerse en tapa blanda o Kindle. La edición de Ediciones B reúne 216 páginas con solapas, apropiadas para conservar el libro físico y volver a consultar sus ejemplos. Kindle facilita la lectura en el móvil o en un lector electrónico, especialmente durante desplazamientos.",
+      "texto": "La edición en tapa blanda con solapas reúne 216 páginas y permite conservar el libro como referencia física. El formato Kindle facilita la lectura durante desplazamientos y evita llevar otro volumen en el bolso o la mochila.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 fotografías que remueven la conciencia comparte con El diablo viste de Helvetica el interés por la dimensión social de la comunicación visual. Mientras el primero se centra en fotografías de relevancia histórica, Elena López examina la influencia del diseño gráfico en situaciones cotidianas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],

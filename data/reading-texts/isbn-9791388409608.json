@@ -1,37 +1,40 @@
 {
   "id": "isbn-9791388409608",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores con interés académico o profesional en las relaciones entre tecnología, justicia y derechos fundamentales. Su perspectiva jurídica encaja menos con quienes buscan aprender a utilizar aplicaciones de inteligencia artificial o estudiar cuestiones energéticas desde un enfoque exclusivamente técnico.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda cuestiones jurídicas contemporáneas vinculadas a la inteligencia artificial, el funcionamiento de la justicia y los problemas energéticos de alcance mundial. La protección de los derechos fundamentales constituye otro eje temático de una obra colectiva que reúne estas materias dentro del ámbito del derecho.",
+      "texto": "Encaja con profesionales del derecho, estudiantes universitarios y lectores interesados en las implicaciones jurídicas de la inteligencia artificial y la crisis energética. Su orientación legal se distancia de los manuales de programación y de las guías prácticas sobre herramientas digitales.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra colectiva de contenido jurídico que reúne cuestiones tecnológicas, energéticas y relacionadas con la protección de derechos. Su planteamiento permite abordar problemas contemporáneos desde la perspectiva de la justicia y las instituciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 306 páginas de contenido jurídico sobre cuestiones tecnológicas, energéticas y de justicia. El formato físico permite organizar la lectura por materias, incorporar anotaciones y recuperar pasajes durante sesiones de estudio o consulta profesional.",
+      "texto": "La edición en tapa blanda de J.m. Bosch Editor reúne 306 páginas en castellano. El soporte impreso permite marcar pasajes de interés jurídico y consultar apartados concretos durante el estudio o la preparación de trabajos académicos.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Disertación contra la violencia feminicida: Justicia, derechos de las mujeres y prevención, de Ernesto Millán Juárez, el interés por la justicia y la protección jurídica de los derechos. La obra colectiva incorpora cuestiones tecnológicas y energéticas, mientras que Ernesto Millán Juárez centra su atención en los mecanismos legales e institucionales contra la violencia feminicida.",
+      "texto": "Asalto final a la justicia: Crónica de un juez en las trincheras comparte el interés por el funcionamiento de la justicia. Frente a la perspectiva judicial de esa crónica, esta obra colectiva incorpora cuestiones relacionadas con la tecnología, la energía y la protección de derechos fundamentales.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -39,12 +42,12 @@
         "categorias"
       ],
       "enlaces": [
-        "isbn-9781971710785"
+        "isbn-9788410944688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "007d74422d38d89d",
+  "fuente_hash": "ab08d363a1383e79",
   "origen": "chatgpt-web"
 }

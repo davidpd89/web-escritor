@@ -1,30 +1,49 @@
 {
   "id": "isbn-9788408326618",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro de J. J. Benítez se dirige a lectores interesados en los ovnis y en las preguntas sobre lo que los militares conocen de estos fenómenos. Con 992 páginas, exige tiempo para una lectura extensa y se aleja de quienes buscan una obra breve de consejos prácticos sobre bienestar.",
+      "texto": "Se dirige a lectores interesados en la ufología, las investigaciones periodísticas y los testimonios relacionados con avistamientos. Su perspectiva se centra en cuestionar la actuación de las autoridades militares, por lo que responde a intereses distintos de los de quien busca una introducción a la astronomía.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina el fenómeno ovni desde la perspectiva del supuesto ocultamiento de información por parte de las autoridades militares. J. J. Benítez construye su argumentación mediante investigaciones propias, declaraciones de testigos, entrevistas a responsables militares y documentación gráfica.",
+      "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 992 páginas en una edición de bolsillo de Booket, mientras que la tapa dura ofrece una encuadernación rígida para conservar el volumen. Kindle permite llevar una obra de esta extensión en un dispositivo electrónico y ajustar la visualización del texto. La elección depende de si se prefiere un ejemplar físico o la lectura digital.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar el volumen y consultar sus investigaciones. La edición de bolsillo en tapa blanda reúne 992 páginas. Kindle permite acceder a los casos desde un dispositivo electrónico sin transportar un ejemplar físico de esa extensión.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Dios es azul: La muerte solo es abrir una puerta (PRACTICA), aunque sus temas son distintos. Mientras aquel aborda la muerte desde una perspectiva espiritual, este ensayo examina el fenómeno ovni mediante testimonios, entrevistas a militares e investigaciones periodísticas.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387667467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a088b84d7597ef98",
+  "fuente_hash": "96a8c2a564e6de05",
   "origen": "chatgpt-web"
 }

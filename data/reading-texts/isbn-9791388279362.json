@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quienes disfrutan resolviendo misterios, acertijos y juegos de lógica en papel. Estuche Murdoku: vol. 1+ vol. 2: Incluye: Murdoku + Murdoku: Viaje al pasado (Voces de hoy) se orienta al entretenimiento interactivo, por lo que encaja menos con lectores que buscan una novela detectivesca convencional.",
+      "texto": "Encaja con aficionados a los rompecabezas, la investigación detectivesca y los desafíos de razonamiento. Quienes prefieran una novela policiaca convencional encontrarán una propuesta diferente, en la que deben intervenir activamente para resolver los casos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura interactiva basada en la resolución de crímenes mediante el razonamiento lógico. El estuche contiene 162 acertijos, una libreta para registrar las deducciones y casos adicionales que amplían el contenido de los volúmenes reunidos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar directamente sobre las páginas de los juegos y acertijos. Sus 432 páginas se presentan en una edición física de Temas de Hoy, apropiada para resolver ejercicios con lápiz y volver a consultar las respuestas durante las sesiones de juego.",
+      "texto": "La edición en tapa blanda consta de 432 páginas y se presenta en un estuche con una libreta de deducciones. El soporte físico permite consultar los ejercicios mientras se anotan hipótesis y se comprueban las posibles soluciones, además de reunir los volúmenes en un mismo regalo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Murdoku (edición especial SORTEO) y Murdoku 2 (edición especial SORTEO) comparten con este estuche la autoría de Manuel Garand y los desafíos de lógica detectivesca. La diferencia es que el estuche agrupa Murdoku y Murdoku: Viaje al pasado, mientras que los títulos comparados se presentan como libros individuales.",
+      "texto": "Murdoku (edición especial SORTEO) y Murdoku: Vuelta al mundo comparten autoría y combinan investigación criminal con ejercicios de lógica. El estuche reúne los primeros volúmenes con material complementario, mientras que el último título corresponde a la tercera entrega y sitúa sus desafíos en distintos lugares del planeta.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388279386",
-        "isbn-9791388279409"
+        "isbn-9791388279720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09a07e945f921763",
+  "fuente_hash": "f8db3e3f0dfcf623",
   "origen": "chatgpt-web"
 }

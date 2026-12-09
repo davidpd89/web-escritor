@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nada es negro (El Pasaje de los Panoramas), de Deirdre Madden, se encuadra en la narrativa contemporánea para lectores de ficción en castellano. Sus 184 páginas lo diferencian de las novelas de gran extensión y de las obras clasificadas como cómic o novela gráfica.",
+      "texto": "Encaja con lectores de novelas intimistas sobre la independencia personal, la maternidad y las relaciones entre mujeres adultas. El interés recae en los conflictos emocionales y familiares, por lo que se distancia de las lecturas centradas en la acción constante o el suspense.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura introspectiva en la que las relaciones personales tienen más peso que la acción externa. Las experiencias de Claire, Nuala y Anna permiten examinar distintas formas de afrontar la soledad, las responsabilidades familiares y la necesidad de construir una identidad propia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nada es negro (El Pasaje de los Panoramas) cuenta con una edición en tapa blanda de 184 páginas. El volumen de Errata naturae combina una extensión relativamente breve con cubierta flexible, una opción física que ocupa menos espacio que una novela de varios centenares de páginas.",
+      "texto": "La edición en tapa blanda consta de 184 páginas, una extensión que permite distribuir la lectura en pocas sesiones. Su tamaño contenido facilita llevar consigo una novela centrada en los personajes y sus relaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre las lecturas de narrativa del catálogo figura también 25 últimos veranos (Memorias), de Stephan Schäfer. La diferencia de enfoque identificable es que Deirdre Madden construye su novela alrededor de tres mujeres y sus conflictos afectivos, mientras que el otro título se presenta bajo la denominación de memorias.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f1ca6d1c53ddeea",
+  "fuente_hash": "1a9f980dfef720c7",
   "origen": "chatgpt-web"
 }

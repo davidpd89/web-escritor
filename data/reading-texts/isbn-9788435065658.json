@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sitio de Calais: 3 (Narrativas Históricas), de Bernard Cornwell, se orienta a quienes leen novela histórica y buscan una narración extensa, de 456 páginas. Por su género, queda fuera de las preferencias de quienes buscan principalmente romance contemporáneo o ciencia ficción.",
+      "texto": "Se dirige a lectores de novela histórica interesados en las campañas militares medievales y las búsquedas de reliquias religiosas. Los enfrentamientos armados y la persecución por herejía tienen más peso que los conflictos propios de una novela sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina aventuras militares ambientadas en la guerra de los Cien Años con una búsqueda de carácter religioso. La acción transcurre durante el sitio de Calais (1346-1347) y la novela cierra la trilogía Arqueros del rey, por lo que su lectura continúa los acontecimientos de las entregas anteriores.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para El sitio de Calais: 3 (Narrativas Históricas). El volumen reúne 456 páginas en castellano, publicadas por Editora y Distribuidora Hispano Americana, S.a.; su cubierta flexible permite manejarlo durante la lectura y conservarlo en una biblioteca personal.",
+      "texto": "La edición en tapa blanda contiene 456 páginas. Se trata de un volumen de extensión considerable cuya cubierta flexible facilita su manejo durante sesiones prolongadas de lectura en papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La batalla del grial (II): 2 (Narrativas Históricas) pertenece a la misma trilogía de Bernard Cornwell y precede a esta novela. Ambas forman parte de la búsqueda del Santo Grial, pero la presente entrega desarrolla el conflicto durante el sitio de Calais y pone fin a la trilogía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788435065603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a96e0a8b9b7a84a",
+  "fuente_hash": "45f5263cfc2a5e1f",
   "origen": "chatgpt-web"
 }

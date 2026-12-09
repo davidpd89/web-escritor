@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de la vida: 101 relatos cortos con moraleja se dirige a lectores que prefieren historias breves con una enseñanza o reflexión final. Por su planteamiento de 101 relatos y su vinculación con la espiritualidad, se aleja de las novelas de argumento continuo y de los libros centrados únicamente en la acción.",
+      "texto": "Se dirige a adultos interesados en la reflexión cotidiana y las enseñanzas de la tradición oriental mediante narraciones breves. Su estructura de cuentos independientes con moraleja se aleja tanto de la novela de argumento continuo como del tratado filosófico.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura fragmentaria de 101 relatos independientes sobre el desapego, la paciencia, el perdón y otras cuestiones personales. Cada narración ocupa un máximo de dos páginas, incorpora una moraleja y dispone de una ilustración en blanco y negro con acceso a una versión animada y narrada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne los 101 relatos de Bruno Brisa en un volumen de 214 páginas, adecuado para leer una historia y retomar otra más adelante. Kindle permite alternar esos textos breves desde el móvil o un lector electrónico, sin llevar el ejemplar en papel.",
+      "texto": "La edición en tapa blanda reúne 214 páginas y permite consultar los relatos junto a sus ilustraciones y acceder con la cámara del móvil a las versiones animadas. Kindle ofrece una alternativa para incorporar la lectura de cuentos breves a la rutina diaria desde un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Credo: 232 (Narrativa) el empleo del relato breve para abordar cuestiones relacionadas con las creencias y la reflexión personal. Francisco Rodríguez Pastoriza parte de la tradición cristiana para tratar asuntos contemporáneos, mientras que Bruno Brisa reúne enseñanzas procedentes de la tradición oriental.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388263910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cf7fd8d2c71751b",
+  "fuente_hash": "f9734f1635a0486c",
   "origen": "chatgpt-web"
 }

@@ -1,31 +1,49 @@
 {
   "id": "isbn-9788467980967",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Splatoon tintelia 01: 1 encaja con lectores de cómic y novela gráfica interesados en obras de Sankichi Hinodeya en castellano. El título lo identifica como el n.º 1 y sus 160 páginas ofrecen una extensión contenida, aunque resulta menos adecuado para quienes prefieren novelas escritas en prosa.",
+      "texto": "Está pensado para lectores infantiles aficionados a los videojuegos, las aventuras de equipo y el humor en viñetas. Su propuesta encaja menos con quienes buscan relatos realistas o un manual para aprender a jugar a Splatoon 3.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como un cómic de lectura, siguiendo las aventuras y los enfrentamientos del equipo azul mediante las viñetas. La actividad consiste en recorrer una historia ambientada en el universo de Splatoon 3, en lugar de participar directamente en las partidas del videojuego.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Splatoon tintelia 01: 1 tiene una edición en tapa blanda de 160 páginas, publicada por Norma Editorial. Su extensión facilita llevar el ejemplar físico para leer fuera de casa, sin necesidad de utilizar un móvil o un lector electrónico.",
+      "texto": "La edición en tapa blanda contiene 160 páginas de cómic en castellano. El ejemplar físico permite alternar sesiones de lectura autónoma con relecturas de los combates y las aventuras de los personajes procedentes del universo del videojuego.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto) su orientación hacia lectores jóvenes y las situaciones de aventura. La obra de Maddie Frost adopta la forma de un diario personal, mientras que Splatoon tintelia 01: 1 desarrolla enfrentamientos colectivos mediante viñetas ambientadas en un videojuego.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388222757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16c720a42b00c98b",
+  "fuente_hash": "aae27f54cc6c1d4e",
   "origen": "chatgpt-web"
 }

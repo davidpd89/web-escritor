@@ -1,52 +1,47 @@
 {
   "id": "isbn-9788429176100",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para estudiantes de entre 16 y 20 años, especialmente quienes cursan estudios de Química o Farmacia. También se dirige a alumnos de bachillerato y ciclos formativos que necesitan aprender las bases de la nomenclatura química; no es una obra de divulgación general para lectores sin interés académico en la materia.",
+      "texto": "Está dirigido a estudiantes de entre 16 y 20 años que necesitan aprender nomenclatura química durante su formación académica. También responde a las necesidades de alumnos universitarios de Química y Farmacia, aunque su carácter técnico lo aleja de la divulgación científica recreativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El manual enseña la nomenclatura de las sustancias químicas mediante dos niveles de profundidad. El contenido introductorio se dirige a estudiantes universitarios de primer curso, mientras que los apartados más especializados amplían el aprendizaje para cursos avanzados de Química y Farmacia.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone un aprendizaje de la nomenclatura química organizado por niveles de dificultad. El tamaño de la letra distingue las explicaciones introductorias de los contenidos especializados, lo que permite adaptar el estudio a la preparación académica del estudiante.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 380 páginas en un ejemplar físico adecuado para estudiar, consultar tablas y trabajar con los contenidos. Kindle ofrece una alternativa electrónica para acceder al manual desde dispositivos compatibles y llevarlo junto con otros materiales de estudio.",
+      "texto": "La edición en tapa blanda contiene 380 páginas y permite alternar la consulta de conceptos introductorios y especializados durante el estudio. El formato Kindle facilita llevar el manual a clase en un dispositivo electrónico sin añadir peso a los materiales académicos.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "HOT_A_3036_05. Recogida de los residuos y selección. HOT_C_002_3B también tiene un enfoque formativo y técnico, aunque se ocupa de la gestión y clasificación de residuos, no de la terminología química. Nomenclatura de las sustancias químicas se centra en el aprendizaje progresivo de los nombres y la clasificación de las sustancias.",
+      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital su orientación hacia la adquisición de conocimientos especializados. Mientras este último aborda la transformación digital, el manual de W. R. Peterson se centra en la nomenclatura química y diferencia los contenidos según la preparación del estudiante.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370275280"
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8197deda9d849d83",
+  "fuente_hash": "e6df1114454c5216",
   "origen": "chatgpt-web"
 }

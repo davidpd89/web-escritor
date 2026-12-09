@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peinados y recogidos (CFGM PELUQUERÍA Y COSMETICA CAPILAR) se dirige a quienes buscan contenidos relacionados con la formación en peluquería y cosmética capilar. Su temática profesional lo diferencia de las novelas juveniles centradas en relaciones sentimentales, aventuras o conflictos ficticios.",
+      "texto": "Está destinado a estudiantes de peluquería y personas que buscan formación técnica sobre peinados y recogidos. Su enfoque profesional, que incluye la preparación del cabello y la gestión de herramientas, se aleja de una lectura centrada exclusivamente en tendencias estéticas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una lectura académica orientada al aprendizaje de procedimientos de peluquería. Los contenidos abarcan desde la evaluación y preparación del cabello hasta las técnicas de recogido, las modificaciones temporales de su forma y el trabajo con pelucas y extensiones.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Altamar tiene 184 páginas en castellano. Su presentación física permite consultar los contenidos de peinados y recogidos durante el estudio, con una extensión que facilita repartir la lectura entre distintas sesiones.",
+      "texto": "La edición en tapa blanda reúne 184 páginas en un volumen que puede utilizarse durante las clases. El papel permite incorporar anotaciones personales sobre los procedimientos capilares y señalar los contenidos que requieren repaso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte con este manual su orientación hacia el aprendizaje de competencias profesionales. La diferencia reside en la especialidad: aquel aborda la gestión del talento y la digitalización, mientras que este desarrolla procedimientos técnicos de peluquería.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2a7990bea615147",
+  "fuente_hash": "4a23e7a993aa6433",
   "origen": "chatgpt-web"
 }

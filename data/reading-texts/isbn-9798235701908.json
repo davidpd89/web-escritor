@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Caída De Los Fantasmas se dirige a lectores de aventuras y novela histórica que buscan una obra de extensión breve. Sus 46 páginas la distinguen de las novelas históricas de mayor recorrido, mientras que su clasificación temática la aleja de los manuales y la no ficción práctica.",
+      "texto": "Encaja con lectores de suspense psicológico interesados en las consecuencias de las decisiones humanas y la responsabilidad individual. Se aleja de las historias de misterio centradas exclusivamente en resolver un enigma.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Caída De Los Fantasmas plantea una ficción psicológica construida alrededor de la fatalidad. La relación entre los errores humanos y sus consecuencias determina el desarrollo narrativo, con especial atención a la causalidad.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Caída De Los Fantasmas cuenta con una edición en tapa blanda de 46 páginas, publicada en castellano. Su extensión permite abordar el libro en una sesión de lectura relativamente corta y conservarlo como un volumen físico de dimensiones reducidas en número de páginas.",
+      "texto": "La edición en tapa blanda contiene 46 páginas, una extensión que permite concentrar la lectura en pocas sesiones. Su formato físico facilita el transporte y ocupa poco espacio en la estantería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sensaciones Antes De Asesinar comparte con La Caída De Los Fantasmas la autoría de Edgar Sehuincho Mamani y el interés por la conducta humana. La primera obra aborda la criminología y la psicología forense, mientras que la segunda desarrolla estos intereses mediante una ficción sobre la fatalidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798237863215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1d910f701059815",
+  "fuente_hash": "d87de30220c9f478",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un ensayo breve en castellano, dentro del ámbito de la divulgación científica. Las cosas que dejamos de hacer, de Bill Hardy, tiene 88 páginas y responde mejor a una búsqueda de no ficción concisa que a la de una novela extensa o un manual especializado.",
+      "texto": "Encaja con lectores interesados en los cambios sociales que ha provocado la modernización de las costumbres cotidianas. Queda fuera de las expectativas de quien busca un manual tecnológico o una defensa incondicional de las formas de vida del pasado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Bill Hardy examina cómo las comodidades modernas han transformado la relación de las personas con la memoria, el tiempo y la intimidad. Recurre a ejemplos cotidianos, desde memorizar teléfonos hasta esperar el revelado de fotografías, para reflexionar con humor sobre las renuncias asociadas al progreso.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las cosas que dejamos de hacer puede leerse en tapa blanda o Kindle, dos opciones para sus 88 páginas. La edición impresa permite conservar y consultar el ensayo en papel, mientras que Kindle facilita llevarlo en un lector electrónico o en una aplicación compatible.",
+      "texto": "Con 88 páginas en tapa blanda, la edición impresa permite abordar el ensayo en pocas sesiones y anotar las reflexiones sobre los hábitos cotidianos. Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 100 historias breves sobre diseño, de Cristóbal Páez, por su atención a aspectos concretos del entorno cotidiano. Mientras ese título centra su interés en el diseño, Bill Hardy examina las consecuencias sociales y personales de abandonar determinadas costumbres.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab9872caf79dbc75",
+  "fuente_hash": "bd288fbfc131e4e3",
   "origen": "chatgpt-web"
 }

@@ -1,32 +1,48 @@
 {
   "id": "isbn-9788467985139",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unholy Blood 01: 1 encaja con lectores interesados en cómic y novela gráfica que quieran leer a Lim Lina en castellano. El título lo identifica como el n.º 1, mientras que sus 304 páginas pueden resultar menos adecuadas para quien busca una lectura gráfica breve.",
+      "texto": "Encaja con lectores juveniles que buscan fantasía sobrenatural, vampiros y enfrentamientos con un componente sentimental secundario. Resulta menos afín a quienes prefieren romances tranquilos o desean evitar historias con violencia y conflictos sangrientos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una historia de acción sobrenatural que aborda la identidad y la convivencia entre humanos y vampiros. La supervivencia de estos últimos depende de conseguir sangre de ejemplares puros, circunstancia que convierte la naturaleza de la protagonista en una fuente de conflicto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Unholy Blood 01: 1 se presenta en tapa blanda y reúne 304 páginas. Es un volumen físico publicado por Norma Editorial, pensado para la lectura en papel y para conservarlo en una estantería junto a otros cómics.",
+      "texto": "La edición en tapa blanda contiene 304 páginas de narrativa gráfica en castellano. El ejemplar impreso permite consultar las ilustraciones y volver a las escenas de enfrentamientos entre humanos y vampiros durante la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dios de la muerte no puede matar (BL) comparte con Unholy Blood 01: 1 la presencia de elementos sobrenaturales y románticos. El primero plantea una relación sentimental entre la Muerte y su víctima, mientras que el segundo centra el conflicto en la supervivencia de los vampiros.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77fb41898e847e9a",
+  "fuente_hash": "e305e22e81df883f",
   "origen": "chatgpt-web"
 }

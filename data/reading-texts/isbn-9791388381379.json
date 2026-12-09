@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los límites del sueño: Relatos: 277 (Los Cuatro Vientos), de José Cereijo, se dirige a lectores de cuentos que combinan narrativa contemporánea y fantasía. Sus 268 páginas y su estructura anunciada de relatos encajan menos con quienes buscan una única trama novelesca extensa.",
+      "texto": "Encaja con lectores de narrativa breve interesados en la ambigüedad entre realidad e imaginación y en una escritura próxima a la poesía. Se distancia de la fantasía centrada en grandes aventuras, sistemas mágicos o explicaciones detalladas de los acontecimientos.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una colección de relatos breves de carácter reflexivo, donde lo imaginario sirve para interrogar la experiencia humana. José Cereijo concede importancia a la concisión expresiva y evita resolver mediante explicaciones todas las situaciones que presenta.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los límites del sueño: Relatos: 277 (Los Cuatro Vientos) se publica en tapa blanda y tiene 268 páginas. El formato físico permite alternar sus relatos con otras lecturas y retomar el volumen en distintos momentos sin depender de un dispositivo electrónico.",
+      "texto": "Editorial Renacimiento presenta esta recopilación en tapa blanda con 268 páginas. La brevedad de las piezas permite leer el volumen de manera fragmentada, reservar tiempo para cada relato y volver a determinados pasajes sin recorrer una narración extensa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados), de Brandon Sanderson, el uso de narraciones breves y elementos imaginarios. La diferencia reside en que José Cereijo explora los límites de la percepción y la realidad, mientras que la antología de Brandon Sanderson reúne historias pertenecientes a un universo fantástico común.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466397049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ceb8a0262fb7400b",
+  "fuente_hash": "64bfb49d58e7183e",
   "origen": "chatgpt-web"
 }

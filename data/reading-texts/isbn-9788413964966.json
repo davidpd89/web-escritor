@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788413964966",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la actividad físico-deportiva desde los estudios sobre diversidad sexual y de género. Su perspectiva académica lo diferencia de los manuales de entrenamiento y de las biografías de deportistas.",
+      "texto": "Se dirige a profesionales del deporte, docentes de Educación Física y lectores interesados en la inclusión y la diversidad sexual. Su enfoque académico y social se aparta de los manuales centrados exclusivamente en mejorar el rendimiento físico.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica sobre las relaciones entre deporte, género y sexualidad. Combina conocimiento científico y propuestas de transformación de los entornos deportivos, desde la práctica recreativa hasta la competición y la enseñanza escolar.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda comprende 260 páginas en castellano, publicadas por Editorial Universitat Politècnica de València. El volumen físico permite subrayar y consultar por separado los estudios relacionados con deporte, diversidad e igualdad de género.",
+      "texto": "Las 260 páginas en tapa blanda permiten utilizar el volumen como material de estudio y consulta. La edición física facilita el subrayado y la anotación durante la preparación de actividades formativas relacionadas con el deporte.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital su orientación hacia la formación y la gestión de entornos profesionales. Mientras el libro de María José Rivas se centra en el talento y las metodologías de trabajo, este volumen estudia la inclusión en las actividades deportivas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78ca940e69df6d3d",
+  "fuente_hash": "698299348fb7c2b1",
   "origen": "chatgpt-web"
 }

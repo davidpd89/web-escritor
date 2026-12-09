@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ALQUIMIA: El sorprendente poder de las ideas que no tienen ningún sentido se dirige a lectores interesados en economía, empresa y el papel de las ideas poco convencionales. Sus 368 páginas encajan menos con quien busca un manual técnico breve o una novela de ficción.",
+      "texto": "Se dirige a lectores interesados en el comportamiento del consumidor, la creatividad empresarial y los mecanismos psicológicos que intervienen en las decisiones. Encaja menos con quienes buscan un manual de contabilidad, técnicas de inversión o procedimientos financieros, porque cuestiona la racionalidad como explicación suficiente de la conducta humana.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de economía y psicología aplicada que cuestiona los modelos de decisión basados exclusivamente en la lógica. Recurre a ejemplos cotidianos, desde el diseño de los dentífricos hasta la presentación de los perfumes, para examinar el papel de los deseos inconscientes y la percepción en las preferencias humanas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ALQUIMIA: El sorprendente poder de las ideas que no tienen ningún sentido cuenta con una edición en tapa blanda de 368 páginas. El papel permite subrayar y consultar pasajes durante la lectura, mientras que la encuadernación flexible facilita manejar un volumen de esta extensión.",
+      "texto": "La edición en tapa blanda contiene 368 páginas dedicadas al comportamiento humano y la toma de decisiones. El soporte físico permite señalar los ejemplos comerciales, anotar las reflexiones que puedan trasladarse al ámbito profesional y recuperar argumentos durante consultas posteriores.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con GANANDO EL JUEGO \" El Libro Que Te Libra \" el interés por los mecanismos de influencia sobre las decisiones ajenas. El libro de Rory Sutherland examina los límites de la racionalidad y su relación con el comportamiento del consumidor, mientras que la otra obra aborda ámbitos prácticos como la persuasión, las ventas y la negociación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798234208057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73a61e482aa18a7a",
+  "fuente_hash": "7b9341cd72c131c7",
   "origen": "chatgpt-web"
 }

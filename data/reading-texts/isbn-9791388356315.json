@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Galería del desencuentro: 629 (Colección Valparaíso de Poesía), de Carlota Viejo, está dirigido a quienes buscan poesía escrita en castellano. Su clasificación como obra poética lo diferencia de las lecturas centradas en una trama novelesca y una sucesión de acontecimientos.",
+      "texto": "Encaja con lectores de poesía interesados en las consecuencias de una ruptura, la recuperación de la identidad y la incertidumbre afectiva. Su tratamiento introspectivo de las relaciones personales se aleja de la lectura orientada al entretenimiento ligero o de los manuales con pautas prácticas de superación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética centrada en la huella emocional que dejan las relaciones destructivas. Las imágenes de la naturaleza acompañan la reflexión sobre el olvido y la transformación de la identidad. La aparición de un nuevo amor introduce la posibilidad de establecer otros vínculos sin eliminar la incertidumbre.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Galería del desencuentro: 629 (Colección Valparaíso de Poesía) es de tapa blanda y contiene 180 páginas. El volumen publicado por Valparaíso Ediciones permite leer en papel y regresar a fragmentos concretos durante sucesivas sesiones.",
+      "texto": "El poemario se presenta en tapa blanda y tiene 180 páginas. El formato físico permite una lectura pausada, marcar los pasajes relacionados con la pérdida o la reconstrucción personal y regresar a ellos sin necesidad de seguir una lectura continuada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte la posibilidad de abordar la lectura mediante sesiones breves de poesía. La diferencia que orienta la elección es el propósito temático: Carlota Viejo articula su poemario alrededor del daño afectivo, la pérdida de identidad y la transformación personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc6ee2ce94592ed0",
+  "fuente_hash": "b3c6255680f5b182",
   "origen": "chatgpt-web"
 }

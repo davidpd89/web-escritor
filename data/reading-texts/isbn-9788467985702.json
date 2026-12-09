@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La blancanieves pelirroja 21 se dirige a lectores de cómic y novela gráfica que buscan historias de romance. Su planteamiento editorial se aleja de la narrativa exclusivamente textual y de las lecturas centradas en géneros ajenos a las relaciones sentimentales.",
+      "texto": "Está dirigido a lectores juveniles de fantasía romántica interesados en las relaciones personales, las responsabilidades profesionales y los compromisos sentimentales. Encaja menos con quienes buscan una aventura fantástica centrada exclusivamente en batallas o enfrentamientos sobrenaturales.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina romance y fantasía mediante conflictos personales vinculados al matrimonio, los destinos profesionales y la investigación de nuevas especies. Las decisiones sentimentales conviven con obligaciones que pueden modificar el futuro de los personajes y sus relaciones.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial publica La blancanieves pelirroja 21 en tapa blanda, con 192 páginas en castellano. Esta edición física permite leer sus páginas ilustradas y conservar el volumen en una colección de cómics, sin depender de una pantalla.",
+      "texto": "La edición de Norma Editorial presenta 192 páginas en tapa blanda y en castellano. Su formato permite leer en papel las distintas líneas argumentales y conservar el ejemplar junto a otros volúmenes de la historia.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con El dios de la muerte no puede matar (BL) en la combinación de elementos fantásticos y vínculos sentimentales. La blancanieves pelirroja 21 aborda compromisos matrimoniales y responsabilidades profesionales, mientras que la obra de Mikka Mita plantea una relación amorosa entre la Muerte y su víctima.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387962470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a1d8a1c3c7a71ba",
+  "fuente_hash": "d81143bce23baca8",
   "origen": "chatgpt-web"
 }

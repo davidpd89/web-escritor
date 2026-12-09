@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nuestro hogar nos abraza (Infantil Ilustrado), de Cindy Wume, se dirige al público infantil y a quienes buscan libros ilustrados en castellano. Sus 40 páginas ofrecen una extensión breve; por su clasificación editorial, no está orientado a lectores que busquen narrativa adulta.",
+      "texto": "Encaja con niños que disfrutan explorando libros interactivos y compartiendo la lectura con adultos. Su interés está en los afectos y la seguridad emocional, más que en las aventuras o la resolución de enigmas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se explora levantando solapas y observando las formas que revelan las páginas troqueladas. Cada representación del hogar permite conversar en familia sobre los espacios y las personas que proporcionan seguridad y afecto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Nuestro hogar nos abraza (Infantil Ilustrado) se presenta en tapa dura, con 40 páginas publicadas por Alba Editorial. Esta encuadernación permite conservar el volumen en una biblioteca infantil y utilizarlo en lecturas compartidas, sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa dura reúne 40 páginas con elementos interactivos. La encuadernación rígida facilita el manejo durante la lectura compartida y protege el interior entre sesiones de juego.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el público infantil con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil). Mientras este último se centra en acontecimientos históricos, el álbum de Cindy Wume explora el significado emocional del hogar mediante elementos manipulables.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99f20b876f46893d",
+  "fuente_hash": "4fd62db4ac7c243e",
   "origen": "chatgpt-web"
 }

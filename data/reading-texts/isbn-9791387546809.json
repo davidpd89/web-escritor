@@ -1,28 +1,48 @@
 {
   "id": "isbn-9791387546809",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a docentes de Educación Física y lectores interesados en la relación entre naturaleza y enseñanza escolar. Su atención a las prácticas docentes, la historia y las políticas educativas lo aleja de los manuales de actividades recreativas o de las narraciones de aventuras al aire libre.",
+      "texto": "Se dirige principalmente a docentes de Educación Física y lectores interesados en la formación pedagógica vinculada al entorno natural. Su planteamiento histórico e institucional se distingue de los libros recreativos centrados en actividades al aire libre.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La obra propone una lectura especializada sobre la incorporación del entorno natural a la enseñanza de la Educación Física. Relaciona la evolución de los modelos pedagógicos con el ejercicio profesional del profesorado, su actualización formativa y las decisiones de política educativa.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 168 páginas en castellano y permite consultar el contenido en papel. Es una opción para trabajar con anotaciones, señalar apartados sobre prácticas docentes y conservar referencias sobre historia y políticas educativas.",
+      "texto": "La edición en tapa blanda contiene 168 páginas organizadas en capítulos y apartados temáticos. El formato físico permite subrayar conceptos y añadir anotaciones durante el estudio de los contenidos pedagógicos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, el interés por la actualización profesional. Leila Giselle Karavaitis estudia la práctica docente y sus fundamentos pedagógicos, mientras que María José Rivas se ocupa de la gestión del talento y la transformación digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d351b193191faa70",
+  "fuente_hash": "2f2447741148516c",
   "origen": "chatgpt-web"
 }

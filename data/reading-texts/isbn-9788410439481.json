@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El peso de la niebla (Plata), de Isaias Fanlo, encaja con lectores de narrativa contemporánea que buscan una novela de extensión media-larga. Con 384 páginas, se aleja de las lecturas breves y de quienes prefieren específicamente la fantasía o el ensayo.",
+      "texto": "Encaja con lectores interesados en el despertar afectivo durante la adolescencia, los secretos familiares y las historias donde lo sobrenatural altera la percepción de la realidad. Se aleja de quienes prefieren relatos estrictamente realistas o misterios centrados exclusivamente en una investigación policial.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela contemporánea en la que conviven el descubrimiento de la identidad y los elementos sobrenaturales. La desaparición de un padre introduce una incertidumbre familiar que se entrelaza con las preguntas de León sobre sus propios deseos y con la presencia amenazante de la Sibeca.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El peso de la niebla (Plata) puede leerse en tapa blanda o en Kindle. La edición física de Plata reúne 384 páginas y permite leer en papel; Kindle facilita llevar el texto en un dispositivo compatible sin transportar el volumen impreso.",
+      "texto": "La tapa blanda contiene 384 páginas y permite volver físicamente a los pasajes donde se cruzan los recuerdos y los acontecimientos presentes. Kindle facilita la lectura durante desplazamientos y permite buscar nombres de personajes o ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 25 últimos veranos (Memorias), de Stephan Schäfer, por el interés literario que suscita el recuerdo. La particularidad de la novela de Isaias Fanlo reside en combinar la memoria familiar con el descubrimiento del deseo adolescente y una amenaza de carácter sobrenatural.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f6d13970e9e2fd9",
+  "fuente_hash": "2f76f9b8035c5c7c",
   "origen": "chatgpt-web"
 }

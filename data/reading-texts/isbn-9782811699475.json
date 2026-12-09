@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Galaxias, 1 (Shônen - Galaxias), de Ao Hatesaka, encaja con lectores de cómic y novela gráfica interesados en las aventuras. Su clasificación lo diferencia de una novela exclusivamente en prosa o de un ensayo, y el título lo identifica como el n.º 1 de Galaxias.",
+      "texto": "Se dirige a lectores juveniles interesados en el manga de aventuras, los poderes sobrenaturales y las criaturas fantásticas. Se aleja de las historias realistas y de las lecturas centradas en conflictos cotidianos, pues sus protagonistas afrontan una persecución en un mundo habitado por descendientes de dragones.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra combina fantasía de aventuras y misterio alrededor de un supuesto regicidio. Geo y Nereid deben compaginar la búsqueda de un explorador con su huida de las autoridades, dentro de una sociedad marcada por la existencia de poderes sobrenaturales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Galaxias, 1 (Shônen - Galaxias) se publica en tapa dura, con 192 páginas en castellano. Esta edición de Pika Ediciones ofrece una cubierta rígida para conservar el volumen y consultarlo en papel, tanto en una colección de cómics como durante su lectura habitual.",
+      "texto": "La edición en tapa dura reúne 192 páginas en castellano. La encuadernación rígida favorece la conservación del cómic durante las relecturas y su almacenamiento en una colección de volúmenes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Galaxias, 1 (Shônen - Galaxias) y Albus cambia el mundo, vol. 4 comparten su presentación como entregas numeradas de una serie. Se diferencian en la autoría y en la posición indicada por sus respectivos títulos: la obra de Ao Hatesaka lleva el número inicial y la de Akihisa Maki corresponde al cuarto volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f37c5b98058205d7",
+  "fuente_hash": "63c2c0808d6a9d24",
   "origen": "chatgpt-web"
 }

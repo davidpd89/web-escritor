@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roma Caput Mundi. La saga completa: El último pretoriano · El último césar · La última batalla (Superinsuperables) se dirige a lectores de novela histórica interesados en relatos ambientados en el mundo romano. Andrea Frediani reúne una saga de 1376 páginas, una extensión considerable para quien busque una lectura breve o una novela independiente de pocas páginas.",
+      "texto": "Encaja con lectores de novela histórica interesados en las disputas imperiales, las guerras civiles y las rivalidades dinásticas. Sus 1376 páginas y la presencia de conflictos militares y políticos favorecen una lectura prolongada frente a la búsqueda de una historia breve o centrada en la vida cotidiana.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una saga histórica completa que combina conflictos militares con intrigas políticas y familiares. El conjunto sigue las transformaciones del poder imperial durante el ascenso de Constantino y las disputas sucesorias, incorporando personajes vinculados a los distintos intereses enfrentados.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Roma Caput Mundi. La saga completa: El último pretoriano · El último césar · La última batalla (Superinsuperables) está disponible en tapa blanda. Sus 1376 páginas reúnen los tres títulos mencionados en la cubierta, por lo que el volumen permite mantener la saga junta en una biblioteca. Por su extensión, conviene tener en cuenta el tamaño de la lectura en papel.",
+      "texto": "La edición en tapa blanda reúne 3 novelas en un volumen de 1376 páginas. Permite continuar la saga sin cambiar de ejemplar, aunque su considerable extensión favorece la lectura en casa frente al transporte cotidiano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La última batalla: Roma Caput Mundi (KING) pertenece a la misma saga de Andrea Frediani y permite leer por separado su tramo final. La edición completa incorpora también las novelas anteriores, proporcionando el contexto narrativo de las disputas imperiales y los conflictos sucesorios.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b331356c9ae0cd3",
+  "fuente_hash": "7912df51d64c6134",
   "origen": "chatgpt-web"
 }

@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grecia con gracia. VOL.1: 079 (Vdb Nuevo Teatro) se orienta a lectores interesados en publicaciones relacionadas con el arte y el teatro. Su clasificación artística y su pertenencia a la colección Vdb Nuevo Teatro lo distancian de quienes buscan específicamente una novela de fantasía o un manual práctico de cocina.",
+      "texto": "Se orienta a lectores de comedia teatral que disfrutan de los enredos matrimoniales y la intervención de personajes mitológicos en conflictos humanos. Por sus disputas relacionadas con el deseo sexual, se distancia de las lecturas infantiles sobre mitología.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la comedia de enredo con la intervención de divinidades en los asuntos humanos. Los intereses matrimoniales enfrentados sostienen el conflicto dramático, mientras la participación divina introduce una disputa sobre la autonomía de los mortales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grecia con gracia. VOL.1: 079 (Vdb Nuevo Teatro) se publica en tapa blanda y tiene 118 páginas. Esta edición en castellano de Vdb ofrece un volumen físico de extensión breve dentro de la colección Vdb Nuevo Teatro, apropiado para consultar y conservar junto a otros títulos de la misma colección.",
+      "texto": "La tapa blanda contiene 118 páginas en castellano. La extensión del volumen permite utilizarlo tanto para una lectura individual como para trabajar el texto dramático mediante lecturas compartidas y anotaciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Grecia con gracia, de Florián Recio, comparte autor y colección teatral con los títulos Grecia con gracia. VOL.2: 080 (Vdb Nuevo Teatro) y Grecia con gracia. VOL.3: 081 (Vdb Nuevo Teatro). El título del libro principal lo identifica como el volumen inicial, mientras que los otros dos corresponden a entregas posteriores de la misma serie.",
+      "texto": "Grecia con gracia. VOL.2: 080 (Vdb Nuevo Teatro) pertenece a la misma colección y comparte la autoría de Florián Recio. El volumen presente desarrolla un conflicto matrimonial con intervención mitológica, un punto de partida concreto para acercarse a su producción teatral.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388581083",
-        "isbn-9791388581090"
+        "isbn-9791388581083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24e0935ebec244f5",
+  "fuente_hash": "cd51fae9b0bd98db",
   "origen": "chatgpt-web"
 }

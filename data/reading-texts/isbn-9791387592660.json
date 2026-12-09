@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte en la parroquia: 124 (Ático de los Libros), de Richard Coles, se dirige a lectores de misterio y thriller que buscan una novela en castellano. Sus 336 páginas permiten abordar una lectura de extensión intermedia; por género, se aleja de quienes prefieren narrativa contemporánea sin componente de misterio.",
+      "texto": "Encaja con lectores de misterios criminales ambientados en comunidades pequeñas, donde las relaciones vecinales y los secretos personales intervienen en la investigación. Su protagonista es un reverendo, por lo que ofrece una perspectiva distinta de las novelas centradas en procedimientos policiales profesionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un misterio de ambiente parroquial en el que la investigación criminal se cruza con conflictos familiares y eclesiásticos. El conocimiento que Daniel Clement tiene de sus feligreses adquiere importancia para interpretar las rivalidades, los silencios y las posibles motivaciones del asesinato.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Muerte en la parroquia: 124 (Ático de los Libros) está disponible en tapa blanda, con 336 páginas en castellano. La edición de Atico de los Libros permite leerlo en papel y conservarlo en una estantería sin recurrir a un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 336 páginas y permite seguir la investigación en varias sesiones de lectura. El formato físico facilita regresar a pasajes anteriores para revisar las relaciones entre los personajes, sus secretos y las sospechas que aparecen durante el misterio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el componente de suspense. La diferencia está en el planteamiento: Richard Coles sitúa una investigación criminal en una comunidad parroquial inglesa, mientras que Per Jacobsen presenta su obra como un thriller de adviento.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac4981dee1a48e86",
+  "fuente_hash": "3880092d8fee4d04",
   "origen": "chatgpt-web"
 }

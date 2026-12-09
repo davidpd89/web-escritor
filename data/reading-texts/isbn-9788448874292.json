@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños pequeños que disfrutan jugando con personajes de Bluey y manipulando figuras de cartón. Sus 12 páginas y sus piezas extraíbles responden a una actividad de juego, no a una lectura narrativa extensa.",
+      "texto": "Está pensado para niños pequeños que disfrutan representando situaciones cotidianas mediante el juego simbólico. Su combinación de lectura y manipulación de figuras encaja menos con quienes buscan un cuento convencional para leer sin actividades adicionales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro permite jugar a representar situaciones de hospital mediante figuras extraíbles. Sus 12 páginas de cartón sirven de soporte para una actividad manipulativa en la que las piezas forman parte del juego.",
+      "texto": "Las figuras se extraen del cartón y se colocan sobre las escenas del hospital para representar la historia. Los niños pueden reproducir las acciones de Bluey y Bingo o inventar nuevas situaciones relacionadas con el cuidado de los pacientes.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Beascoa es un libro de cartón de tapa dura con 12 páginas y figuras extraíbles. Su formato físico permite manipular las piezas durante el juego y utilizar el libro como objeto de actividad infantil.",
+      "texto": "La edición física consta de 12 páginas de cartón resistente con piezas extraíbles. Su formato permite combinar la lectura compartida con la manipulación de los personajes y repetir las escenas del hospital durante el juego.",
       "evidencias": [
-        "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bluey. Un cuento con solapas - Fiesta de pijamas (Cuentos infantiles), de Bluey, también incorpora elementos manipulables, pero utiliza solapas en lugar de figuras extraíbles. Bluey. Un cuento - La noche antes de Navidad (Cuentos infantiles), de Bluey, se presenta como cuento, mientras que Hospital propone jugar con piezas de cartón.",
+      "texto": "Comparte con Bluey. Un cuento con solapas - Fiesta de pijamas (Cuentos infantiles) los personajes y la participación activa durante la lectura. La diferencia reside en el mecanismo de interacción: las solapas de ese cuento frente a las figuras extraíbles que permiten representar escenas del hospital.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788448874858",
@@ -49,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29e88e524650d9ff",
+  "fuente_hash": "ae896332594ab2f4",
   "origen": "chatgpt-web"
 }

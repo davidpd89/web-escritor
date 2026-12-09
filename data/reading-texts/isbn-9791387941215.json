@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los microbios de leonardo y otras historias de la microbiología (Divulgación Científica) se dirige a lectores interesados en la microbiología y la divulgación científica. Sus 256 páginas se centran en una materia científica, por lo que no responde a quien busca una novela de ficción o una guía de ejercicios prácticos.",
+      "texto": "Se dirige a lectores interesados en la ciencia que disfrutan relacionando los descubrimientos microbiológicos con acontecimientos históricos. Su enfoque basado en enfermedades, obras artísticas y episodios del pasado encaja menos con quienes buscan un manual académico de microbiología.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la influencia de los microorganismos sobre la historia humana mediante catorce capítulos dedicados a episodios concretos. Relaciona la actividad microbiana con el deterioro de obras pictóricas, las crisis agrícolas, la propagación de enfermedades y las campañas de vacunación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Los microbios de leonardo y otras historias de la microbiología (Divulgación Científica) está disponible en tapa blanda. Sus 256 páginas en castellano permiten consultar el contenido en papel y retomar la lectura por secciones, sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne 256 páginas distribuidas en catorce capítulos con diferentes episodios históricos. Esta organización facilita repartir la lectura en sesiones dedicadas a cada caso y conservar anotaciones sobre las conexiones entre microbiología e historia.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por los mecanismos biológicos de la enfermedad con 10 Preguntas Clave en Psiquiatría Clínica: Genética en psiquiatría: depresión y ansiedad. Sin embargo, Raul Rivas Gonzalez relaciona los microorganismos con acontecimientos históricos, mientras la otra obra aborda la genética vinculada a determinadas afecciones psiquiátricas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388501135",
+        "isbn-9791388501142",
+        "isbn-9791388501159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cac0971f43a163f8",
+  "fuente_hash": "9fbd180fabb43fb2",
   "origen": "chatgpt-web"
 }

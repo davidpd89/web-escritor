@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791388010385",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hishiryo, de Marcos Juan Fricke, se sitúa en el ámbito de la salud y el bienestar. Encaja con lectores que buscan publicaciones de esa materia, pero no con quienes necesitan un recetario o una guía específicamente dedicada a la alimentación.",
+      "texto": "Se dirige a practicantes de meditación y lectores interesados en comprender los procesos mentales asociados a la práctica budista. Su planteamiento académico lo aleja de los libros de bienestar centrados únicamente en ejercicios sencillos de relajación.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Hishiryo estudia la conciencia meditativa mediante el diálogo entre la tradición budista, la psicología y la neurociencia. Examina el paso de la atención plena a la atención pura, la reducción de las estructuras del ego y el desarrollo de una concentración estable.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hishiryo se presenta en tapa blanda, con 274 páginas en castellano y edición de Universo de Letras. El formato impreso permite consultar el volumen y señalar páginas de interés sin utilizar una pantalla.",
+      "texto": "La tapa blanda contiene 274 páginas dedicadas al estudio de la conciencia y la meditación. El ejemplar físico permite subrayar conceptos y recuperar pasajes teóricos durante las sesiones de estudio vinculadas a la práctica meditativa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hishiryo comparte con Afectividad y cristianismo. Fenomenología de la religión el interés por estudiar la experiencia religiosa. La diferencia reside en la tradición abordada: el primero examina la meditación budista desde perspectivas psicológicas y neurocientíficas, mientras que el segundo vincula la afectividad con el cristianismo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399254525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13675cf54c916319",
+  "fuente_hash": "e90279ba90e0aee4",
   "origen": "chatgpt-web"
 }

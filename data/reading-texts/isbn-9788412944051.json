@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788412944051",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siegfried, de Jordi Peidro, se dirige a lectores interesados en el cómic y la novela gráfica como formas de narración. Sus 217 páginas ofrecen una obra de extensión intermedia dentro de ese formato, distinta de un ensayo o una novela presentada únicamente como texto narrativo.",
+      "texto": "Encaja con lectores interesados en la memoria histórica y las biografías contadas mediante viñetas. La temática del exterminio nazi y la experiencia infantil en los campos de concentración lo alejan de quienes buscan una lectura gráfica de entretenimiento ligero.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Siegfried aborda la persecución nazi desde la experiencia personal de Siegfried Meier. El lenguaje del cómic permite acercarse a la dimensión familiar del exterminio y al papel que desempeñaron los prisioneros españoles en la protección del protagonista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Siegfried se publica en tapa blanda, con 217 páginas editadas por Desfiladero Ediciones. El formato físico permite recorrer las páginas del cómic y conservar el volumen en una colección de novelas gráficas, además de ofrecer un ejemplar tangible para regalar.",
+      "texto": "La edición en tapa blanda reúne 217 páginas de narrativa gráfica. El soporte impreso permite apreciar la composición de las viñetas y detenerse en sus detalles visuales durante la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Siegfried comparte la autoría de Jordi Peidro con El abrazo del cactus: 247 (Narrativa). Mientras este último aborda una convivencia matrimonial difícil detrás de una apariencia de normalidad, Siegfried reconstruye una experiencia familiar bajo la persecución nazi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388497421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81da9bd6d311e0dd",
+  "fuente_hash": "acd780dca4c34e20",
   "origen": "chatgpt-web"
 }

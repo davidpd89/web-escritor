@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Píldoras culturales (edición ampliada): Un universo de cultura en 212 pequeñas dosis (DIVULGACIÓN) se dirige a lectores adultos interesados en ampliar conocimientos culturales mediante contenidos breves. Su estructura anunciada por dosis se diferencia de los estudios monográficos que desarrollan una única materia de principio a fin.",
+      "texto": "Encaja con lectores interesados en ampliar su cultura general mediante curiosidades de distintas disciplinas. Su estructura de pequeñas dosis responde menos a quienes buscan profundizar de manera sistemática en una materia concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Martín Escolar plantea una aproximación divulgativa a la cultura mediante 212 pequeñas dosis de contenido. La edición ampliada reúne 320 páginas y se sitúa en un ámbito cultural general, relacionado con las obras de consulta y el arte, sin limitarse en el título a una sola disciplina.",
+      "texto": "Aborda cuestiones de historia, ciencia, mitología, geografía, psicología, arte y cine mediante 212 curiosidades relacionadas entre sí. Las ilustraciones y la clasificación por colores organizan los contenidos, mientras que un cuestionario final permite comprobar los conocimientos adquiridos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ediciones Península contiene 320 páginas y permite conservar el volumen como libro de consulta física. La versión Kindle facilita acceder a las distintas dosis culturales desde un lector electrónico o un dispositivo compatible.",
+      "texto": "La edición en tapa blanda reúne 320 páginas y permite consultar físicamente las ilustraciones y los contenidos organizados por colores. Kindle facilita la lectura de pequeñas dosis culturales desde un dispositivo electrónico sin transportar el volumen.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Combinaciones De Color: Un manual con más de 2.500 ejemplos de esquemas cromáticos el interés por contenidos relacionados con el arte y el color. Martín Escolar utiliza los colores para organizar curiosidades de distintas disciplinas, mientras que Naomi Kuno centra su manual en las combinaciones cromáticas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425236754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f9f8cf71a6bc15b",
+  "fuente_hash": "bcfe939a50b1dc02",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La roca en que bailamos: 11 (Poesía), de Alfonso Trallero, se dirige a lectores de poesía en castellano. Sus 132 páginas ofrecen una extensión contenida; quienes busquen una novela de aventuras o una narración extensa encontrarán aquí otro género literario.",
+      "texto": "Encaja con lectores de poesía reflexiva interesados en la relación entre los lugares, los recuerdos y las emociones. Se aleja de las preferencias de quienes buscan una narración lineal sostenida por personajes y acontecimientos.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Alfonso Trallero propone una lectura poética centrada en los espacios que condicionan la experiencia humana. Los poemas exploran lugares físicos e imaginarios vinculados a la memoria, los afectos y la manera en que la percepción transforma el entorno.",
+      "evidencias": [
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La roca en que bailamos: 11 (Poesía) está disponible en tapa blanda, con 132 páginas. Esta edición física de Erato Ediciones permite leer y consultar los poemas en papel, además de ocupar menos espacio que un volumen de mayor extensión.",
+      "texto": "La edición en tapa blanda de Erato Ediciones contiene 132 páginas. Su extensión permite alternar sesiones breves de lectura con relecturas de poemas concretos, además de incorporar anotaciones o señalar versos en el ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 100 poemas para matar el tiempo, de Manuel Vivanco, por su composición en poemas. El título de esta última obra alude al tiempo, mientras que Alfonso Trallero sitúa el espacio y su dimensión emocional en el centro de su propuesta poética.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98df447607158a84",
+  "fuente_hash": "4ac1652240c89a9e",
   "origen": "chatgpt-web"
 }

@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788425433924",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca un ensayo de filosofía contemporánea de Byung-Chul Han sobre el arte de demorarse, incluido en la colección Pensamiento Herder. No encaja con quien espera narrativa o manual práctico, porque se mueve en ensayo y filosofía y desarrolla su tesis en 168 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, que es la edición de Herder Editorial con 168 páginas y resulta manejable para subrayar y releer. Al no haber 【entity-Kindle¦canonical_name=Kindle】 ni audiolibro en formatos_disponibles, la elección es esa edición en papel.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Sin respeto: Una crisis social (Contextos), del mismo Byung-Chul Han, comparte autor y enfoque ensayístico pero cambia el objeto: aquí el tiempo, allí el respeto. Con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, coincide en la etiqueta de ensayo filosófico, aunque cambia la voz autoral y el tema central.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788449345845",
+        "isbn-9786076393321",
+        "isbn-9791399263213"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2456ce200e10fde5",
+  "origen": "meta-web"
+}

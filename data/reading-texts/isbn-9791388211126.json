@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La educación de Harriet Hatfield, de May Sarton, se encuadra en la narrativa contemporánea para lectores que buscan ficción en castellano. Con 368 páginas, responde a una búsqueda de novelas de extensión intermedia, no a la de un cómic o una recopilación de relatos clásicos.",
+      "texto": "Encaja con lectores interesados en la independencia femenina, las relaciones afectivas y la reconstrucción personal después de una pérdida. Quienes busquen una novela centrada en el enamoramiento encontrarán aquí un conflicto diferente, marcado por el duelo y la defensa de la propia identidad.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de narrativa contemporánea en la que el conflicto íntimo adquiere una dimensión social. La apertura de una librería permite explorar la autonomía económica, la amistad entre mujeres y las consecuencias de enfrentarse públicamente a los prejuicios.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La educación de Harriet Hatfield puede leerse en tapa blanda o Kindle. La edición de Navona Editorial tiene 368 páginas y cubierta flexible; Kindle permite consultar el mismo título desde un dispositivo compatible, sin necesidad de llevar el ejemplar físico.",
+      "texto": "La tapa blanda permite leer las 368 páginas de la novela en papel y conservar el ejemplar en la biblioteca personal. Kindle facilita alternar sesiones de lectura en casa y durante los desplazamientos sin transportar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autorretrato: 111 (Narrativas) comparte la autoría de May Sarton y permite ampliar la lectura de su producción literaria. Frente al carácter autorreferencial que anuncia ese título, esta novela desarrolla la experiencia de una mujer que busca recuperar su autonomía mediante la creación de una librería.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419168993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c53a5921e2d15b8",
+  "fuente_hash": "ba9235b453c40691",
   "origen": "chatgpt-web"
 }

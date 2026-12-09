@@ -1,42 +1,50 @@
 {
   "id": "isbn-9788410197374",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de José Carlos González-Hurtado se dirige a lectores interesados en la religión, la espiritualidad y la cuestión de la divinidad de Jesús. Con 368 páginas, desarrolla una lectura de no ficción centrada en una cuestión religiosa, por lo que no encaja con quienes buscan una novela o una historia de aventuras.",
+      "texto": "Se orienta a lectores interesados en las relaciones entre las creencias religiosas, la historia y la investigación científica. Encaja menos con quienes buscan una exposición neutral de las distintas interpretaciones sobre la figura de Jesús, pues desarrolla una tesis favorable a su divinidad.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La cuestión central es la identidad divina de Jesús, examinada mediante argumentos históricos, científicos y arqueológicos. José Carlos González-Hurtado contrapone distintas explicaciones sobre sus afirmaciones y construye una defensa de su interpretación religiosa.",
       "evidencias": [
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 368 páginas y permite llevar el libro en papel para leerlo o consultarlo. La versión Kindle facilita la lectura digital desde dispositivos compatibles, mientras que el audiolibro permite escuchar el contenido durante desplazamientos o actividades cotidianas.",
+      "texto": "La edición de bolsillo en tapa blanda reúne 368 páginas y permite subrayar los argumentos durante la lectura. Kindle facilita el transporte y la consulta digital del texto, mientras que el audiolibro permite seguir el razonamiento durante desplazamientos o actividades cotidianas.",
       "evidencias": [
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Este libro de José Carlos González-Hurtado comparte interés por la fe con Los genios creen en Dios y Nuevas evidencias científicas de la existencia de Dios, del mismo autor. Mientras el primero aborda la divinidad de Jesús, los otros dos se relacionan con el debate entre ciencia y religión y con la creencia en Dios. La diferencia principal está en la cuestión religiosa que plantea cada título.",
+      "texto": "Nuevas evidencias científicas de la existencia de Dios y Los genios creen en Dios, ambos de José Carlos González-Hurtado, comparten el interés por la relación entre conocimiento científico y creencias religiosas. En esta ocasión, el autor concentra su argumentación en la identidad divina de Jesús, en lugar de abordar la existencia de Dios desde una perspectiva más general.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410096547",
-        "isbn-9788466393829"
+        "isbn-9788466393829",
+        "isbn-9788410197053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfd177d8940a69b6",
+  "fuente_hash": "887805f3bd7fc8c6",
   "origen": "chatgpt-web"
 }

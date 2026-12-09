@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buzón de las impuras, el coleccionista TD (Chi) (Narrativa general) se dirige a lectores de novela histórica que buscan una obra extensa en castellano. Sus 640 páginas y su edición en tapa dura responden a una lectura de largo recorrido; por género, se aleja de quienes prefieren manuales técnicos o narrativa centrada en el presente.",
+      "texto": "Encaja con lectores de novela histórica interesados en la situación social de las mujeres y las relaciones entre las instituciones religiosas y el poder civil. Se aleja de la lectura de evasión por su tratamiento de la muerte colectiva, los abusos y la subordinación femenina.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una reconstrucción narrativa de una tragedia ocurrida en Santiago de Chile en 1863. El conflicto combina las consecuencias de un incendio, la protección jurídica del clero y los testimonios íntimos de mujeres vinculadas a una cofradía religiosa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Buzón de las impuras, el coleccionista TD (Chi) (Narrativa general) está disponible en tapa dura, con 640 páginas. Es un volumen físico pensado para conservar en la estantería y consultar o releer sin depender de dispositivos electrónicos; su encuadernación rígida también permite regalarlo como libro impreso.",
+      "texto": "La edición de Stefano Books presenta 640 páginas en tapa dura. La cubierta rígida protege un volumen extenso durante las sucesivas sesiones de lectura y facilita su conservación como ejemplar de biblioteca personal.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A bordo del Destino: 347 (HQN) la presencia de experiencias femeninas como centro narrativo. Maia Clark plantea una historia marcada por las expectativas amorosas de su protagonista, mientras Francisca Solar aborda una tragedia colectiva y la violencia ejercida contra las mujeres.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d22c0b7c4f886a38",
+  "fuente_hash": "36941151bcdd9cec",
   "origen": "chatgpt-web"
 }

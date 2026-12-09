@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Música de canicas: 2 (Jana Lee), de Diego J. Madrox, encaja con lectores que buscan narrativa de ciencia ficción. Su extensión de 448 páginas exige una lectura más prolongada que la de un relato breve; no responde a la búsqueda de memorias, ensayos o libros prácticos.",
+      "texto": "Encaja con lectores de ciencia ficción que disfrutan de las alteraciones temporales y las investigaciones protagonizadas por adolescentes. Se aleja de las historias de misterio estrictamente realistas al introducir fenómenos que cuestionan la naturaleza del tiempo y los recuerdos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina una aventura de ciencia ficción con una investigación colectiva y un conflicto relacionado con la memoria. El título lo identifica como el n.º 2, y la acción retoma las consecuencias de una misión anterior que dejó a Jana atrapada fuera de su tiempo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Música de canicas: 2 (Jana Lee) se presenta en tapa blanda y contiene 448 páginas. Es una opción en papel para leer por sesiones y guardar junto a otros volúmenes; el título la identifica como el n.º 2 de Jana Lee.",
+      "texto": "La edición en tapa blanda reúne 448 páginas de narrativa de ciencia ficción. Su encuadernación flexible permite alternar sesiones de lectura en casa con otras fuera de ella, aunque su extensión supone transportar un volumen considerable.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1984 (edición especial limitada con cantos tintados) la presencia de una sociedad urbana en una historia de ciencia ficción. La obra de George Orwell aborda el control de la población, mientras que la de Diego J. Madrox desarrolla una investigación vinculada a las anomalías temporales y los recuerdos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af5b714a5b2eaf96",
+  "fuente_hash": "0664b1fcb60a76ed",
   "origen": "chatgpt-web"
 }

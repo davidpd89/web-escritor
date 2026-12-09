@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La biblioteca desaparecida: 150 (Biblioteca de Ensayo / Serie mayor) se dirige a lectores interesados en la historia y el ensayo. Sus 192 páginas corresponden a una obra de Luciano Canfora; no está orientada a quien busca una novela de ficción o una narración fantástica.",
+      "texto": "Se dirige a lectores interesados en el mundo antiguo, la conservación del patrimonio literario y los enigmas históricos. Encaja menos con quienes buscan una novela de misterio, pues emplea recursos del relato detectivesco para investigar la desaparición de una biblioteca real.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la formación de la Biblioteca de Alejandría, los procedimientos empleados para reunir y reproducir manuscritos y las hipótesis sobre su destrucción. Luciano Canfora combina la investigación histórica con una estructura detectivesca para examinar las versiones enfrentadas sobre su desaparición.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La biblioteca desaparecida: 150 (Biblioteca de Ensayo / Serie mayor) puede leerse en tapa blanda o Kindle. La edición física de Ediciones Siruela tiene 192 páginas y permite consultar el texto en papel; Kindle ofrece la misma elección de título para leer en un dispositivo electrónico sin transportar el volumen.",
+      "texto": "Con 192 páginas, la edición en tapa blanda permite una lectura física de extensión contenida y facilita la anotación manual. Kindle ofrece la posibilidad de localizar nombres, acontecimientos y pasajes mediante el buscador del dispositivo.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La naturaleza del poder: 34 (Tascabili) comparte autor con La biblioteca desaparecida: 150 (Biblioteca de Ensayo / Serie mayor): ambos son de Luciano Canfora. El primero se presenta alrededor del poder y el segundo alrededor de una biblioteca, por lo que permiten acercarse a asuntos distintos desde una misma autoría.",
+      "texto": "La naturaleza del poder: 34 (Tascabili) comparte autoría con esta investigación histórica de Luciano Canfora. Mientras aquel libro plantea quién ejerce el poder en las sociedades, este examina la conservación del conocimiento y las distintas hipótesis sobre la destrucción de la Biblioteca de Alejandría.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2c2e294a1a08e9c",
+  "fuente_hash": "db7e42a28bb5658e",
   "origen": "chatgpt-web"
 }

@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obras completas IX/1, de Joseph Ratzinger, se dirige a lectores interesados en religión y espiritualidad que buscan una obra extensa en castellano. Sus 736 páginas responden a una lectura de largo recorrido, menos adecuada para quien prefiere libros breves o busca una novela de ficción.",
+      "texto": "Se dirige a lectores interesados en los fundamentos intelectuales de la fe cristiana y en el estudio especializado de la teología. Su orientación teórica se aleja de las lecturas devocionales centradas en la oración cotidiana.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Obras completas IX/1 reúne reflexiones sobre los principios que sustentan el conocimiento teológico. Joseph Ratzinger examina la relación entre la revelación divina, la respuesta creyente y la transmisión de la fe mediante la Escritura y la tradición.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obras completas IX/1 se presenta en tapa blanda, con 736 páginas publicadas por BAC. Es una edición física que permite consultar distintos pasajes y utilizar marcadores durante la lectura; por su extensión, requiere más espacio de transporte que un libro breve.",
+      "texto": "La edición en tapa blanda contiene 736 páginas y permite trabajar directamente sobre el texto mediante anotaciones y subrayados. Por su extensión y contenido teórico, admite una lectura pausada y consultas durante el estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obras completas IX/1 comparte el ámbito religioso con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez. La diferencia está en el enfoque anunciado: Joseph Ratzinger firma una entrega de obras completas, mientras que el otro título delimita su estudio a la teología de la adopción.",
+      "texto": "Comparte el interés por la teología cristiana con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción. Mientras este último aborda la adopción desde una perspectiva bíblica y pastoral, Joseph Ratzinger estudia los fundamentos generales del conocimiento teológico.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387625535"
@@ -39,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49aced830ef74236",
+  "fuente_hash": "c663eb11094dee3c",
   "origen": "chatgpt-web"
 }

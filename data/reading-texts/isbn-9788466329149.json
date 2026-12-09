@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788466329149",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de Aventuras que quieran iniciar Las aventuras del capitán Alatriste con 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】 y Carlota Pérez-Reverte. No encaja con quien evita el inicio de serie en libro de bolsillo, porque el título lo identifica como el n.º 1 y tiene 240 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece como Tapa blanda en formatos_disponibles, en libro de bolsillo de Penguin Bolsillo con 240 páginas. Ese tamaño cabe en mochila y permite llevarlo entero para lecturas cortas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y tono de aventuras históricas con Sidi (Hispánica), de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】, aunque aquel es una novela independiente y este abre serie. Frente a Territorio comanche (Best Seller | Ficción), de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】, este título se sitúa en otro periodo y como primer volumen de Las aventuras del capitán Alatriste.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420435473",
+        "isbn-9788484502630"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3e9ef665d8e77fea",
+  "origen": "meta-web"
+}

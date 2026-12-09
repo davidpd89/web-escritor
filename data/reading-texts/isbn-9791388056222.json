@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo de Juan Lobón: 377 (Libros del Asteroide), de Luis Berenguer, se dirige a lectores de narrativa contemporánea en castellano. Sus 384 páginas plantean una lectura de extensión media; por su clasificación editorial, no está orientado a quien busca específicamente cómic o ensayo.",
+      "texto": "Se ajusta a lectores interesados en la literatura rural española, la caza y las relaciones entre las personas y su entorno natural. El peso de la desigualdad social y del lenguaje popular ofrece una experiencia distinta de la novela de aventuras centrada exclusivamente en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina el retrato de la vida rural con la observación de las desigualdades sociales. Publicada originalmente en 1967, construye su perspectiva narrativa alrededor de un cazador inspirado en una persona que conoció el escritor, con especial atención al lenguaje popular y a la desaparición de formas tradicionales de vida.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mundo de Juan Lobón: 377 (Libros del Asteroide) puede leerse en tapa blanda o Kindle. La edición física de Libros del Asteroide reúne 384 páginas y permite conservar el volumen en papel; Kindle ofrece la alternativa digital para llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "texto": "La edición en tapa blanda contiene 384 páginas y facilita las anotaciones sobre el vocabulario rural y los pasajes dedicados a la naturaleza. La versión Kindle permite ajustar el tamaño de letra y localizar palabras concretas mediante búsquedas dentro del texto, además de facilitar la lectura durante desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, ofrece otro punto de comparación desde la literatura vinculada al recuerdo y al paso del tiempo. La obra de Luis Berenguer se distingue por construir una ficción inspirada en un cazador real y abordar la transformación del medio rural desde la experiencia de su protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc9bb3eac6ba9086",
+  "fuente_hash": "17eeeb6489d1aea3",
   "origen": "chatgpt-web"
 }

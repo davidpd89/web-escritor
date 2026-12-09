@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando el fuego escucha, de Edgar Astruells Adsuar, encaja con lectores que buscan terror en castellano y prefieren una extensión breve. Sus 112 páginas lo distinguen de las novelas largas; por su clasificación, no está dirigido específicamente a quienes desean romance o narrativa de desarrollo personal.",
+      "texto": "Se ajusta a lectores de terror que disfrutan de las amenazas inexplicables y los secretos compartidos entre amigos. Quienes prefieren historias tranquilas sobre la amistad encontrarán aquí una convivencia marcada por el miedo y la desconfianza.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de terror construida mediante historias que los personajes se cuentan entre sí. La tensión surge de la conexión entre esos relatos, los recuerdos del grupo y una presencia desconocida, dentro de una acción concentrada en una sola noche.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuando el fuego escucha se publica en tapa blanda y reúne 112 páginas en castellano. Su extensión permite llevar el ejemplar en un bolso y leerlo en varias sesiones cortas; la encuadernación flexible también ocupa menos espacio que una cubierta rígida equivalente.",
+      "texto": "La tapa blanda contiene 112 páginas, una extensión que permite concentrar la lectura en pocas sesiones. El formato físico facilita continuar la historia sin depender de dispositivos electrónicos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad comparte el interés por generar inquietud dentro de un marco temporal reconocible. Frente al thriller de adviento de Per Jacobsen, Cuando el fuego escucha concentra la amenaza en una noche alrededor de una hoguera, donde los relatos de los amigos alimentan el miedo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df8e97722d968dbf",
+  "fuente_hash": "722c4ebaf63a450e",
   "origen": "chatgpt-web"
 }

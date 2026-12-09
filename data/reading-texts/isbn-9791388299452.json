@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rumor de los ríos de octubre: 32 (Aura), de Antonia Álvarez Álvarez, pertenece a la poesía y se dirige a lectores que buscan ese género literario. Encaja menos con quienes prefieren una novela de argumento continuo o una obra de divulgación.",
+      "texto": "Encaja con lectores de poesía que buscan imágenes simbólicas y una escritura vinculada a la tradición literaria. Su interés reside en la expresión mediante el verso, más que en el desarrollo de una historia con personajes y acontecimientos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética de carácter reflexivo, vinculada a los recursos formales de la tradición clásica. La construcción de imágenes, el simbolismo y el trabajo con la musicalidad del verso forman parte de su planteamiento literario.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El rumor de los ríos de octubre: 32 (Aura) está publicado en tapa blanda y tiene 149 páginas. Esta extensión facilita conservar el poemario en un volumen físico manejable y volver a sus páginas durante lecturas sucesivas.",
+      "texto": "La edición en tapa blanda contiene 149 páginas. El formato impreso permite alternar la lectura continuada con la consulta de poemas concretos, señalar versos y regresar a ellos en distintas sesiones.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, pertenece también al ámbito de la poesía. La obra de Antonia Álvarez Álvarez se distingue por su relación con la tradición poética y por el tratamiento reflexivo y simbólico del lenguaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c1c2a4c6c17197d",
+  "fuente_hash": "59b35d62f22489ef",
   "origen": "chatgpt-web"
 }

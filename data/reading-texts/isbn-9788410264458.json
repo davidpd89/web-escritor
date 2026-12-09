@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788410264458",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos personas: Dos personas (NOVELA GRAFICA), de Teresa Ferreiro, se dirige a lectores de cómic y novela gráfica que prefieren una obra de 160 páginas. Su formato narrativo la distingue de las novelas construidas únicamente mediante prosa, por lo que no responde a la búsqueda de ese tipo de lectura.",
+      "texto": "Se dirige a lectores adultos interesados en las biografías familiares y la memoria social contadas mediante el cómic. Su atención a las experiencias cotidianas y las relaciones familiares la aleja de quienes buscan aventuras de ficción o acción constante.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La memoria familiar, las aspiraciones personales y los cambios sociales constituyen los principales asuntos de la obra. Teresa Ferreiro reconstruye las experiencias de sus padres mediante sus testimonios, relacionando las decisiones individuales con las circunstancias históricas que marcaron sus vidas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dos personas: Dos personas (NOVELA GRAFICA) cuenta con una edición en tapa blanda de 160 páginas, publicada por Ediciones la Cúpula, S.l. El formato físico permite recorrer sus páginas impresas y consultar directamente las secuencias gráficas, sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda reúne 160 páginas de narrativa gráfica. Su extensión permite distribuir la lectura en varias sesiones y regresar a las viñetas para observar cómo se relacionan las imágenes con los testimonios familiares.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 200 de psa el interés por reconstruir la experiencia vital de los padres desde la perspectiva de sus hijos. Mientras aquel libro se centra en el deterioro provocado por una enfermedad, Teresa Ferreiro examina dos trayectorias familiares dentro de un contexto de transformación social.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467985665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9f35cbe854170ec",
+  "fuente_hash": "6009ebbc619ad059",
   "origen": "chatgpt-web"
 }
