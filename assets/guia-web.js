@@ -1,7 +1,9 @@
 /* Guía de la web por zonas con Driver.js 1.14 (MIT, https://github.com/kamranahmedse/driver.js),
    la misma librería que automatizasinhumo. La carga v1-shell.js en todas las páginas.
-   - Primera visita a una zona: aviso discreto «¿Te enseño esta página?». La elección se guarda por zona
-     en localStorage (CLAVE); «No volver a ofrecer» la apaga en toda la web.
+   - Al entrar en una zona se ofrece la guía con un aviso discreto «¿Te enseño esta página?» hasta que se
+     ve entera (se guarda por zona en localStorage, CLAVE). «Ahora no» solo vale para esta sesión
+     (sessionStorage); «No volver a ofrecer» la apaga en toda la web.
+   - Botón redondo «?» fijo abajo a la izquierda en las zonas con guía propia: la abre cuando se quiera.
    - El enlace «Guía de esta página» que se añade al pie (#guia-de-esta-pagina) la abre siempre.
    - Driver.js (47 KB) y su CSS solo se descargan al empezar la guía.
    - Un paso cuyo bloque no está visible se salta; una zona con menos de dos pasos visibles no ofrece guía.
@@ -13,7 +15,7 @@
   const DRIVER_JS = '/assets/vendor/driver/driver.js.iife.js?v=1';
   const DRIVER_CSS = '/assets/vendor/driver/driver.css?v=1';
   // Estilos en fichero aparte: el CSP (style-src 'self') bloquea un <style> inyectado.
-  const GUIA_CSS = '/assets/guia-web.css?v=1';
+  const GUIA_CSS = '/assets/guia-web.css?v=2';
   // Promesa que se cumple cuando la hoja ya se aplica (o falla): quien mide posiciones espera a tener estilos.
   const enlazarCss = (href) => {
     let link = document.querySelector(`link[href="${href}"]`);
@@ -65,6 +67,26 @@
       ],
     },
     {
+      id: 'generos',
+      ruta: /^\/recomendaciones\/generos\/?$/,
+      pasos: [
+        ['header.catalogue-author-hero', 'Libros por género', 'Cada género tiene su página con novedades y próximos lanzamientos.'],
+        ['section[aria-labelledby="genres-list"]', 'Elige un género', 'Toca uno para ver sus libros; debajo de cada uno verás cuántos hay y cuántos están por salir.'],
+        ['.catalogue-end', '¿Prefieres filtrar?', 'En el buscador de libros combinas género, edad, formato y precio.'],
+      ],
+    },
+    {
+      id: 'genero',
+      ruta: /^\/recomendaciones\/generos\/[^/]+\/?$/,
+      pasos: [
+        ['header.catalogue-author-hero', 'Este género', 'Cuántos libros hay y de qué va el género en el catálogo.'],
+        ['section[aria-labelledby="genre-upcoming"]', 'Próximos lanzamientos', 'Lo que está por salir, del más cercano al más lejano.'],
+        ['section[aria-labelledby="genre-recent"]', 'Novedades', 'Lo publicado en las últimas semanas.'],
+        ['section[aria-labelledby="genre-latest"]', 'Más libros', 'El resto de ediciones recientes del género.'],
+        ['section[aria-labelledby="genre-faq"]', 'Preguntas frecuentes', 'Respuestas rápidas sobre el género.'],
+      ],
+    },
+    {
       id: 'autor',
       ruta: /^\/recomendaciones\/autores\/[^/]+\/?$/,
       pasos: [
@@ -107,6 +129,27 @@
     }
   };
 
+  const SESION = `${CLAVE}:ahora-no`;
+  const aplazadaEnSesion = () => {
+    try {
+      return sessionStorage.getItem(SESION) === zona.id || sessionStorage.getItem(SESION) === '*';
+    } catch {
+      return false;
+    }
+  };
+  const aplazarEnSesion = () => {
+    try {
+      sessionStorage.setItem(SESION, zona.id);
+    } catch {
+      /* sin almacenamiento: se volverá a ofrecer en la siguiente página */
+    }
+  };
+  // Ya no hay que ofrecerla: vista en esta zona, apagada en toda la web o aplazada en esta sesión.
+  const noOfrecer = () => {
+    const estado = leer();
+    return estado.todo === 'no' || estado[zona.id] === 'visto' || aplazadaEnSesion();
+  };
+
   const visible = (el) => el instanceof HTMLElement && el.getClientRects().length > 0
     && getComputedStyle(el).visibility !== 'hidden';
   const pasosVisibles = () => zona.pasos.flatMap(([selector, title, description]) => {
@@ -131,9 +174,11 @@
   };
 
   let aviso = null;
+  let boton = null;
   const cerrarAviso = () => {
     aviso?.remove();
     aviso = null;
+    if (boton) boton.hidden = false;
   };
 
   // Quien la abre no espera a la promesa: un fallo inesperado no debe quedar como rechazo sin atender.
@@ -191,32 +236,52 @@
     aviso.addEventListener('click', (e) => {
       const accion = e.target.closest?.('[data-guia]')?.getAttribute('data-guia');
       if (accion === 'empezar') lanzar();
-      if (accion === 'ahora-no') { guardar({ [zona.id]: 'no' }); cerrarAviso(); }
+      if (accion === 'ahora-no') { aplazarEnSesion(); cerrarAviso(); }
       if (accion === 'nunca') { guardar({ todo: 'no' }); cerrarAviso(); }
     });
+    if (boton) boton.hidden = true; // el aviso ocupa su sitio
     document.body.append(aviso);
     // Si cambia su caja (fuente cargada, zoom, texto), se vuelve a comprobar el foco.
-    if (typeof ResizeObserver === 'function') new ResizeObserver(() => recolocarAviso()).observe(aviso);
+    if (typeof ResizeObserver === 'function') new ResizeObserver(() => recolocar(aviso)).observe(aviso);
+    apartarDelFoco();
+  }
+
+  // Botón «?» para abrir la guía cuando se quiera. Solo en zonas con guía propia: la genérica cubre páginas
+  // con barras fijas abajo (fragmentos) y ahí basta el enlace del pie.
+  async function ponerBoton() {
+    if (boton || zona.id === 'general' || pasosVisibles().length < 2) return;
+    await enlazarCss(GUIA_CSS); // sin su CSS no es fijo
+    if (boton) return;
+    boton = document.createElement('button');
+    boton.type = 'button';
+    boton.className = 'dp-guia-boton';
+    boton.setAttribute('aria-label', 'Guía de esta página');
+    boton.title = 'Guía de esta página';
+    boton.innerHTML = '<span aria-hidden="true">?</span>';
+    boton.hidden = Boolean(aviso);
+    boton.addEventListener('click', lanzar);
+    document.body.append(boton);
     apartarDelFoco();
   }
 
   // WCAG 2.4.11: el aviso fijo no tapa lo que tiene el foco; se aparta fuera de la pantalla (transform, no
   // visibility, para que siga en el orden de tabulación).
   let apartando = false;
-  function recolocarAviso() {
-    if (!aviso) return;
+  function recolocar(fijo) {
+    if (!fijo || !fijo.isConnected) return;
     const activo = document.activeElement;
     const sumidero = activo && activo.tagName === 'MAIN' && activo.tabIndex === -1;
-    if (!activo || activo === document.body || aviso.contains(activo) || sumidero) {
-      aviso.style.transform = '';
+    if (!activo || activo === document.body || fijo.contains(activo) || sumidero) {
+      fijo.style.transform = '';
       return;
     }
     // offset*: posición de reposo, sin el transform aplicado.
-    const caja = { left: aviso.offsetLeft, top: aviso.offsetTop, right: aviso.offsetLeft + aviso.offsetWidth, bottom: aviso.offsetTop + aviso.offsetHeight };
+    const caja = { left: fijo.offsetLeft, top: fijo.offsetTop, right: fijo.offsetLeft + fijo.offsetWidth, bottom: fijo.offsetTop + fijo.offsetHeight };
     const r = activo.getBoundingClientRect();
     const tapa = r.width > 0 && r.height > 0 && r.right > caja.left && r.left < caja.right && r.bottom > caja.top && r.top < caja.bottom;
-    aviso.style.transform = tapa ? `translateY(${window.innerHeight - caja.top + 24}px)` : '';
+    fijo.style.transform = tapa ? `translateY(${window.innerHeight - caja.top + 24}px)` : '';
   }
+  const recolocarAviso = () => { recolocar(aviso); recolocar(boton); };
   let pendiente = false;
   const programar = () => {
     recolocarAviso(); // en el acto, y otra vez cuando acabe el scroll al foco
@@ -269,14 +334,15 @@
       lanzar();
       return;
     }
-    const estado = leer();
-    if (estado.todo === 'no' || estado[zona.id]) return;
-    // Primero el contenido y los avisos propios de la página; la guía, después y sin estorbar.
-    let intentos = 0;
+    // El botón no estorba: se pone en cuanto la página está cargada.
+    if (leer().todo !== 'no') setTimeout(() => { void ponerBoton(); }, 1500);
+    if (noOfrecer()) return;
+    // Primero el contenido y los avisos propios de la página; la guía, después y sin estorbar. Sin tope de
+    // espera: si el banner de analítica sigue abierto, se ofrece en cuanto se cierre.
     const probar = () => {
-      if (leer()[zona.id] || leer().todo === 'no') return;
+      if (noOfrecer()) return;
       if (hayOtroAviso()) {
-        if (++intentos < 30) setTimeout(probar, 2000);
+        setTimeout(probar, 2000);
         return;
       }
       void ofrecer();
