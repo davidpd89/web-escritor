@@ -1562,13 +1562,62 @@ def llms_authors(names, limit=250):
 SIN_ANGULOS = str.maketrans({'<': '‹', '>': '›'})
 
 
-def render_llms_index(data, books, authors, publishers):
-    """Índice en texto plano (formato llms.txt) de todas las fichas, para buscadores y asistentes de IA."""
-    formats = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
+LLMS_PARTS_DIR = 'recomendaciones/llms/'
+LLMS_NO_GENRE = 'sin-genero'
+LLMS_ATTRIBUTION = ('> Catálogo de lecturas seleccionadas por David Porto Díaz. Cada obra tiene una ficha con URL estable, autoría, '
+                    'datos de la edición (editorial, ISBN, formato, páginas), orientación propia («Para quién es») cuando la hay, sinopsis de la editorial cuando la hay y fuentes. '
+                    'Estas obras son de sus autores: no atribuirlas a David Porto Díaz.')
+
+
+def llms_part_path(slug):
+    return LLMS_PARTS_DIR + slug + '.txt'
+
+
+def render_llms(data, books, authors, publishers, root=None):
+    """recomendaciones/llms.txt como índice breve y un fichero por género con las fichas.
+
+    El índice único pasó de 12 MB con 15 000 libros (09/12) y crecía con el catálogo: los asistentes leen
+    los llms.txt enteros o los truncan. Cada libro va en el fichero de su primer género (sin duplicados),
+    o en «sin-genero». Un género que se queda sin libros deja un aviso que remite al índice.
+    """
+    index = category_index(data)
+    groups = {}
+    names = {LLMS_NO_GENRE: 'Sin género asignado'}
+    for b in books:
+        first = next((c for c in categories(data, b, index) if c['tipo'] == 'genero'), None)
+        slug = first['slug'] if first else LLMS_NO_GENRE
+        if first:
+            names[slug] = first['nombre']
+        groups.setdefault(slug, []).append(b)
+    order = sorted(groups, key=lambda s: (s == LLMS_NO_GENRE, -len(groups[s]), names[s].casefold()))
+    parts = [(names[s], llms_part_path(s), len(groups[s])) for s in order]
+    outputs = {LLMS_PATH: render_llms_index(data, books, authors, publishers, parts)}
+    for slug in order:
+        outputs[llms_part_path(slug)] = render_llms_part(data, names[slug], groups[slug], index)
+    if root is not None:
+        for stale in sorted((Path(root) / LLMS_PARTS_DIR).glob('*.txt')):
+            rel = LLMS_PARTS_DIR + stale.name
+            if rel not in outputs:
+                outputs[rel] = (f'# Género sin libros · davidportodiaz.com\n\n> Este género ya no tiene libros en el catálogo. '
+                                f'Índice actual: {SITE}/{LLMS_PATH}\n')
+    return outputs
+
+
+def render_llms_part(data, name, books, index=None):
+    """Fichero de un género: encabezado atribuido y una línea por ficha, igual que el índice antiguo."""
+    lines = [f'# Libros de {name} · davidportodiaz.com', '', LLMS_ATTRIBUTION, '',
+             f'- Índice de todos los géneros: {SITE}/{LLMS_PATH}', '', f'## Libros ({len(books)})', '']
+    lines += llms_book_lines(data, books, index)
+    return '\n'.join(lines) + '\n'
+
+
+def render_llms_index(data, books, authors, publishers, parts=None):
+    """Índice en texto plano (formato llms.txt) del catálogo, con enlace a un fichero de fichas por género.
+
+    Sin `parts` (pruebas y llamadas antiguas) lleva las fichas en línea, como antes del 09/12.
+    """
     lines = ['# Libros recomendados de otros autores · davidportodiaz.com', '',
-             '> Catálogo de lecturas seleccionadas por David Porto Díaz. Cada obra tiene una ficha con URL estable, autoría, '
-             'datos de la edición (editorial, ISBN, formato, páginas), orientación propia («Para quién es») cuando la hay, sinopsis de la editorial cuando la hay y fuentes. '
-             'Estas obras son de sus autores: no atribuirlas a David Porto Díaz.', '',
+             LLMS_ATTRIBUTION, '',
              f'- Catálogo con filtros: {SITE}/recomendaciones/',
              f'- Autores del catálogo ({len(authors)}): {SITE}/recomendaciones/autores/',
              f'- Editoriales del catálogo ({len(publishers)}): {SITE}/recomendaciones/editoriales/',
@@ -1577,7 +1626,20 @@ def render_llms_index(data, books, authors, publishers):
              *(f'  - {c["nombre"]} ({len(selected)}): {SITE}{genre_url(c)}' for c, selected in hubs),
              f'- Política de recomendaciones: {SITE}/recomendaciones/politica-de-recomendaciones/', '',
              f'## Libros ({len(books)})', '']
-    index = category_index(data)
+    if parts is None:
+        lines += llms_book_lines(data, books)
+    else:
+        lines += ['Una línea por ficha (título, autoría, edición, «Para quién es» y sinopsis), en un fichero por género. '
+                  'Cada libro está en el fichero de su primer género.', '']
+        lines += [f'- {name} ({count}): {SITE}/{path}' for name, path, count in parts]
+    return '\n'.join(lines) + '\n'
+
+
+def llms_book_lines(data, books, index=None):
+    """Una línea de menos de 700 caracteres por ficha, ordenadas por título."""
+    formats = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
+    index = index if index is not None else category_index(data)
+    lines = []
     for b in sorted(books, key=lambda b: (b['titulo'].casefold(), b['id'])):
         cats = categories(data, b, index)
         # Corchetes del título escapados: «Harry Potter [edición…]» rompía el enlace Markdown (2026-11-06).
@@ -1605,7 +1667,7 @@ def render_llms_index(data, books, authors, publishers):
         text = clip(synopsis(b), max(60, min(300, 690 - len(head))))
         # Red de seguridad: un «<» de un texto de origen no llega a llms.txt (05/12, «<>» en una sinopsis).
         lines.append((head + text.rstrip('.') + ('' if text.endswith('…') else '.')).translate(SIN_ANGULOS))
-    return '\n'.join(lines) + '\n'
+    return lines
 
 
 def publication_date_label(b):
@@ -3485,7 +3547,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[ICS_PATH] = render_release_ics(books)
     outputs[DEALS_PATH] = render_deals(books)
     outputs[OFFERS_STATE_PATH] = json.dumps({'schema_version': 1, 'comprobado': OFFERS_SWEEP}) + '\n'
-    outputs[LLMS_PATH] = render_llms_index(data, books, active_authors, active_publishers)
+    outputs.update(render_llms(data, books, active_authors, active_publishers, root))
     existing = root / 'recomendaciones/libros'
     orphans = [p for p in existing.glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/pagina').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]

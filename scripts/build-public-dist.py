@@ -327,6 +327,7 @@ def classify_public_artifact(rel_path: str) -> str:
         rel_path.startswith("press-kit/")
         or sitemap_urls.is_sitemap_file(rel_path)
         or rel_path in {"robots.txt", "sitemap.xml", "editoriales-sitemap.xml", "humans.txt", "llms.txt", "llms-full.txt", "recomendaciones/llms.txt"}
+        or (rel_path.startswith("recomendaciones/llms/") and rel_path.endswith(".txt"))
     ):
         return "machine-readable"
     if rel_path.endswith(".html"):

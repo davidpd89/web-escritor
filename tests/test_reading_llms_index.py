@@ -1,8 +1,10 @@
-"""El índice recomendaciones/llms.txt cubre todas las fichas publicadas con sus datos y lo enlazan los llms.txt raíz."""
+"""recomendaciones/llms.txt es un índice breve que enlaza un fichero por género; entre todos cubren cada ficha publicada
+una sola vez con sus datos, y los llms.txt raíz enlazan el índice."""
 import importlib.util
 import json
 import sys
 import re
+import tempfile
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
@@ -21,7 +23,10 @@ spec.loader.exec_module(brc)
 
 class ReadingLlmsIndexTest(unittest.TestCase):
     def setUp(self):
-        self.text = INDEX.read_text(encoding='utf-8')
+        self.index_text = INDEX.read_text(encoding='utf-8')
+        part_links = re.findall(r'^- .+ \(\d+\): (' + re.escape(SITE) + r'/recomendaciones/llms/[a-z0-9-]+\.txt)$', self.index_text, re.M)
+        self.parts = {link: (ROOT / link.removeprefix(SITE + '/')).read_text(encoding='utf-8') for link in part_links}
+        self.text = self.index_text + ''.join(self.parts.values())
         self.data = data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         self.books = [b for b in data['libros'] if b['estado'] == 'publicado']
         self.entries = dict(re.findall(r'^- \[(?:\\.|[^\]\\])+\]\((' + re.escape(SITE) + r'/recomendaciones/libros/[^)]+/)\): (.+)$', self.text, re.M))
@@ -45,7 +50,20 @@ class ReadingLlmsIndexTest(unittest.TestCase):
         incumplen('entrada del índice llms con los datos de la edición', fallos)
         # Después de nombrar los libros sin entrada: aquí solo quedan las entradas de más y el total del encabezado.
         self.assertEqual(len(self.entries), len(self.books))
-        self.assertIn(f'## Libros ({len(self.books)})', self.text)
+        self.assertIn(f'## Libros ({len(self.books)})', self.index_text)
+        # Sin duplicados: cada ficha aparece en un único fichero de género.
+        urls = re.findall(r'^- \[(?:\\.|[^\]\\])+\]\(([^)]+)\): ', self.text, re.M)
+        self.assertEqual(len(urls), len(set(urls)))
+
+    def test_index_stays_small_and_links_every_genre_file(self):
+        # 09/12: el índice único pesaba 12,8 MB con 15 000 libros y crecía con el catálogo.
+        self.assertLess(len(self.index_text.encode('utf-8')), 64 * 1024)
+        self.assertTrue(self.parts)
+        for link, text in self.parts.items():
+            count = int(re.search(r'^## Libros \((\d+)\)$', text, re.M).group(1))
+            self.assertIn(f'({count}): {link}', self.index_text)
+            self.assertIn(SITE + '/recomendaciones/llms.txt', text)
+            self.assertIn('no atribuirlas a David Porto Díaz', text)
 
     def test_index_is_plain_attributed_text_without_tracking_links(self):
         self.assertTrue(self.text.startswith('# '))
@@ -69,7 +87,7 @@ class ReadingLlmsIndexTest(unittest.TestCase):
         base = dict(self.books[0])
         huge = dict(base, id='x-extremo', slug='x-extremo', titulo='Título ' * 60, autores=['Autora Número ' + str(i) for i in range(40)],
                     editorial='Editorial ' * 20, edad_recomendada='De 8 a 12 años ' * 10)
-        text = brc.render_llms_index(self.data, [huge], [], [])
+        text = '\n'.join(brc.llms_book_lines(self.data, [huge]))
         line = next(line for line in text.splitlines() if 'x-extremo' in line)
         self.assertLess(len(line), 700)
         self.assertIn('Autora Número 0', line)
@@ -79,6 +97,19 @@ class ReadingLlmsIndexTest(unittest.TestCase):
         for name in ('llms.txt', 'llms-full.txt'):
             self.assertIn(SITE + '/recomendaciones/llms.txt', (ROOT / name).read_text(encoding='utf-8'), name)
         self.assertIn("'recomendaciones/llms.txt'", (ROOT / 'scripts/publish-reading-refresh.py').read_text(encoding='utf-8'))
+        spec = importlib.util.spec_from_file_location('publish_reading_refresh', ROOT / 'scripts/publish-reading-refresh.py')
+        publisher = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(publisher)
+        self.assertTrue(publisher.allowed_path('recomendaciones/llms/fantasia.txt'))
+        self.assertFalse(publisher.allowed_path('recomendaciones/llms/../x.txt'))
+
+    def test_a_genre_left_without_books_leaves_a_notice_not_a_stale_list(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / 'recomendaciones/llms').mkdir(parents=True)
+            (Path(tmp) / 'recomendaciones/llms/genero-viejo.txt').write_text('- [Libro viejo](x): datos\n', encoding='utf-8')
+            outputs = brc.render_llms(self.data, self.books[:3], [], [], tmp)
+        self.assertIn('ya no tiene libros', outputs['recomendaciones/llms/genero-viejo.txt'])
+        self.assertIn(brc.LLMS_PATH, outputs)
 
 
 if __name__ == '__main__':
