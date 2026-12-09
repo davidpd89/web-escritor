@@ -447,7 +447,7 @@ const readingOffers = (() => {
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos';
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + shownPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
-      renderActive(v);
+      renderActive(v); renderRelax(v, visible);
       const seeButton = root.querySelector('[data-catalogue-refine-apply]'); if (seeButton) { seeButton.textContent = 'Ver ' + noun(visible); seeButton.disabled = visible === 0; }
       const refineNone = root.querySelector('[data-catalogue-refine-none]'); if (refineNone) refineNone.hidden = visible !== 0;
       // Lector de pantalla: el recuento del cajón se anuncia una vez parado (300 ms), no en cada casilla.
@@ -486,10 +486,70 @@ const readingOffers = (() => {
       else if (f.type === 'date') text = name + ' ' + dateText(value);
       else if (f.tagName === 'SELECT') text = textOf(f.selectedOptions[0]);
       else text = name + ': ' + value;
-      out.push({text, clear: () => { f.value = ''; }});
+      // without: el mismo estado sin este filtro, sin tocar el formulario (las sugerencias de cero resultados recuentan así).
+      out.push({text, clear: () => { f.value = ''; }, without: s => ({...s, [k]: ''})});
     }
-    for (const box of boxes) if (box.checked) out.push({text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }});
+    // Mismo criterio que values(): una casilla marcada cuenta en su faceta.
+    for (const box of boxes) if (box.checked) { const k = box.dataset.facet; out.push({text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, without: s => ({...s, [k]: (s[k] || []).filter(x => x !== box.value)})}); }
     return out;
+  }
+  // Cero resultados (GPT 09/12, patrón Baymard): cuántos saldrían quitando cada filtro, los tres que más abren primero.
+  // Solo se proponen salidas con resultados; si ninguna basta, queda «Eliminar todos». Nunca se quita nada solo.
+  // Recontar cuesta un filtrado por filtro activo (≈150 ms con 20 000 libros y CPU 4x): se calcula sobre copias del
+  // estado (el formulario no se toca), en bloques de ~10 ms que ceden el hilo, y lo anula el apply siguiente: cada
+  // tecla, casilla, fecha o hashchange llama a apply en el acto (no hay debounce), así que nada más hace falta.
+  // Un escuchador de change aparte llegaba después del apply y mataba el cálculo recién lanzado (medido 09/12).
+  let relaxToken = 0;
+  function renderRelax(v, visible) {
+    const empty = root.querySelector('[data-catalogue-empty]');
+    if (!empty) return;
+    let holder = empty.querySelector('.catalogue-relax');
+    if (!holder) { holder = document.createElement('div'); holder.className = 'catalogue-relax'; const title = empty.querySelector('h2'); if (title) title.after(holder); else empty.prepend(holder); }
+    // Si el foco estaba en una sugerencia que se va a borrar (otro apply con el botón enfocado), pasa al encabezado.
+    if (holder.contains(document.activeElement)) { const heading = root.querySelector('.catalogue-results-head h2'); if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); } }
+    holder.replaceChildren();
+    const token = ++relaxToken;
+    holder.hidden = true;
+    const active = visible ? [] : activeFilters(v);
+    if (!active.length) return;
+    const counts = active.map(() => 0), states = active.map(item => item.without(v));
+    // Bloque de ~200 evaluaciones sea cual sea el número de filtros: el reloj solo se mira entre bloques.
+    let at = 0; const batch = Math.max(1, Math.floor(200 / states.length));
+    const step = () => {
+      if (token !== relaxToken) return;
+      const until = performance.now() + 10;
+      while (at < cards.length && performance.now() < until) {
+        const end = Math.min(cards.length, at + batch);
+        for (; at < end; at++) for (let i = 0; i < states.length; i++) if (matches(cards[at], states[i])) counts[i]++;
+      }
+      if (at < cards.length) setTimeout(step, 0);
+      else fillRelax(holder, active.map((item, i) => ({item, n: counts[i]})));
+    };
+    setTimeout(step, 0);
+  }
+  function fillRelax(holder, all) {
+    const options = all.filter(o => o.n > 0).sort((a, b) => b.n - a.n).slice(0, 3);
+    holder.hidden = false;
+    const lead = document.createElement('p');
+    lead.textContent = options.length ? 'Amplía tu búsqueda quitando un filtro:' : 'Quitar un solo filtro no es suficiente. Prueba a combinar menos filtros.';
+    holder.append(lead);
+    // Se anuncia por el recuento (ya es role=status): apply lo reescribe y borra el añadido.
+    const count = root.querySelector('[data-catalogue-count]');
+    if (count) { const said = document.createElement('span'); said.className = 'sr-only'; said.textContent = options.length ? '. ' + (options.length === 1 ? 'Hay una opción' : 'Hay ' + options.length + ' opciones') + ' para ampliar la búsqueda' : '. Quitar un solo filtro no es suficiente'; count.append(said); }
+    if (!options.length) return;
+    const list = document.createElement('ul'); list.className = 'catalogue-relax__list';
+    for (const {item, n} of options) {
+      const li = document.createElement('li'), button = document.createElement('button');
+      button.type = 'button'; button.className = 'catalogue-chip';
+      button.textContent = 'Quitar ' + (item.text.startsWith('«') ? item.text : '«' + item.text + '»') + ' · ' + noun(n);
+      button.addEventListener('click', () => {
+        item.clear(); currentPage = 1; apply();
+        const heading = root.querySelector('.catalogue-results-head h2');
+        if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'nearest'}); }
+      });
+      li.append(button); list.append(li);
+    }
+    holder.append(list);
   }
   function renderActive(v) {
     const holder = root.querySelector('[data-catalogue-active]'), link = root.querySelector('[data-catalogue-clear]');
@@ -525,8 +585,10 @@ const readingOffers = (() => {
     for (const f of fields) { const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); f.value = f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v; }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
     // Enlaces antiguos con #novedad=N: el filtro se quitó (09/11) y equivale a «Publicado desde» hace N días.
-    const legacy = Number.parseInt(params.get('novedad'), 10), since = form?.querySelector('[data-filter="desde"]');
-    if (legacy > 0 && since && !since.value) since.value = new Date(Date.now() - legacy * 86400000).toISOString().slice(0, 10);
+    const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
+    // Solo enteros (7basura o 1e3 no cuentan) y acotado: un N enorme daba una fecha inválida y el RangeError dejaba
+    // el catálogo sin arrancar. Se restan días del calendario de Madrid, no tandas de 24 h (fallaba en el cambio de hora).
+    if (legacy > 0 && since && !since.value) { const [y, m, d] = madridDate.format(new Date()).split('-').map(Number); since.value = new Date(Date.UTC(y, m - 1, d - legacy)).toISOString().slice(0, 10); }
     apply(false);
   }
   function renderPagination(pages) {
@@ -789,8 +851,7 @@ const readingOffers = (() => {
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
     }));
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
-    form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); }); form.addEventListener('reset', () => setTimeout(() => { currentPage = 1; apply(); }, 0)); window.addEventListener('hashchange', restore);
-    if (touched && !location.hash.slice(1)) { currentPage = 1; apply(); } else restore();
+    form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); }); form.addEventListener('reset', () => setTimeout(() => { currentPage = 1; apply(); }, 0)); window.addEventListener('hashchange', restore);    if (touched && !location.hash.slice(1)) { currentPage = 1; apply(); } else restore();
   }
   setupQuiz();
   // El test pudo abrirse antes de terminar la descarga: se pinta ahora.

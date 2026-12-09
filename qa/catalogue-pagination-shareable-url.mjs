@@ -61,7 +61,32 @@ try {
   assert.equal(es.pagina,null,`${route}: cero resultados con pagina=${es.pagina}`);
   assert.equal(new URLSearchParams(es.hash.slice(1)).get('q'),'zzqxjw-sin-resultados',`${route}: se perdió la búsqueda (${es.hash})`);
   assert.equal(await empty.locator('[data-catalogue-empty]').isVisible(),true,`${route}: sin aviso de catálogo vacío`);
+  // Con cero resultados se ofrece qué filtro quitar y cuántos libros saldrían.
+  const relax=empty.locator('.catalogue-relax button').first();
+  await relax.waitFor({state:'visible',timeout:10000}).catch(()=>{});
+  assert.equal(await relax.count(),1,`${route}: cero resultados sin sugerencia de filtro que quitar`);
+  assert.match(await relax.textContent(),/^Quitar «.+» · \d+ \S+$/,`${route}: sugerencia con texto inesperado`);
+  // El lector de pantalla se entera por el recuento (role=status), no solo por los botones.
+  assert.match(await empty.locator('[data-catalogue-count]').textContent(),/para ampliar la búsqueda$/,`${route}: las sugerencias no se anuncian`);
+  await relax.click();
+  await empty.waitForFunction(()=>document.querySelector('[data-catalogue-empty]')?.hidden!==false);
+  assert.equal(new URLSearchParams((await state(empty)).hash.slice(1)).get('q'),null,`${route}: quitar la búsqueda no la borró de la URL`);
   await empty.close();
+
+  // Hash heredado con un N enorme (#novedad=N): antes daba una fecha inválida y el catálogo no llegaba a arrancar.
+  const legacyErrors=[];
+  const legacyPage=await context.newPage();
+  legacyPage.on('pageerror',e=>legacyErrors.push(e.message));
+  await legacyPage.goto(BASE+route+'#novedad=999999999',{waitUntil:'domcontentloaded'});
+  await legacyPage.waitForFunction(()=>document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady,null,{timeout:20000}).catch(()=>{});
+  assert.deepEqual(legacyErrors,[],`${route}#novedad=999999999: errores de página`);
+  assert.match(await legacyPage.locator('[data-catalogue-count]').textContent(),/\d+ libros?/,`${route}#novedad=999999999: el catálogo no arrancó`);
+  // Solo enteros: «1e3» no es mil días (parseInt lo leía como 1).
+  await legacyPage.goto(BASE+route+'#novedad=1e3',{waitUntil:'domcontentloaded'});
+  await legacyPage.reload({waitUntil:'domcontentloaded'});
+  await legacyPage.waitForFunction(()=>document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady,null,{timeout:20000}).catch(()=>{});
+  if(await legacyPage.locator('[data-filter="desde"]').count()) assert.equal(await legacyPage.locator('[data-filter="desde"]').inputValue(),'',`${route}#novedad=1e3 no debe fijar «desde»`);
+  await legacyPage.close();
 
   // Hash cambiado en la misma página: una sola entrada de historial, sin bucles, y Atrás vuelve.
   const nav=await open('');
