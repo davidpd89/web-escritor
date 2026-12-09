@@ -265,6 +265,14 @@ try {
         await page.evaluate(() => document.fonts.ready);
         const overflow = await page.locator('main *').evaluateAll(nodes => nodes.flatMap(node => {
           const r = node.getBoundingClientRect(), s = getComputedStyle(node);
+          // Un carrusel (contenedor con scroll horizontal propio que sí cabe) deja su
+          // contenido alcanzable: lo que vigila esta prueba es que se salga de él.
+          for (let a = node.parentElement; a && a !== document.body; a = a.parentElement) {
+            if (/auto|scroll/.test(getComputedStyle(a).overflowX)) {
+              const ar = a.getBoundingClientRect();
+              if (ar.right <= innerWidth + 1 && ar.left >= -1) return [];
+            }
+          }
           return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && (r.right > innerWidth + 1 || r.left < -1) ? [{ tag: node.tagName, class: node.className, right: r.right, left: r.left }] : [];
         }));
         assert.deepEqual(overflow, [], `${route} @ ${width}: ${css}`);
