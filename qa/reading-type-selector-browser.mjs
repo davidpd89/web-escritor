@@ -5,6 +5,9 @@ import { chromium } from 'playwright';
 const base = process.env.RECOMMENDATIONS_BASE_URL || process.env.QA_BASE_URL || 'http://127.0.0.1:4173';
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
 const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
+// En móvil el cajón es modal y la URL se fija al pulsar «Ver N libros»: confirmar, leer el hash y reabrir.
+const closeFilters = async page => { if (await page.evaluate(() => document.querySelector('[data-catalogue-refine-dialog]')?.open)) await page.locator('[data-catalogue-refine-apply]').click(); };
+const committedHash = async page => { await closeFilters(page); const hash = await page.evaluate(() => location.hash); await openFilters(page); return hash; };
 const browser = await chromium.launch(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {});
 try {
   for (const viewport of [{ width: 1280, height: 900 }, { width: 390, height: 844 }]) {
@@ -43,7 +46,7 @@ try {
       await page.waitForFunction(() => !document.querySelector('[data-facets-pending]'));
       const groups = await visibleBooks().evaluateAll(cards => cards.map(c => c.dataset.group));
       assert.ok(groups.length > 0 && groups.every(group => group === option.value), `Filtrar por ${option.value} solo muestra ese tipo`);
-      assert.match(await page.evaluate(() => location.hash), new RegExp(`grupo=${option.value}`));
+      assert.match(await committedHash(page), new RegExp(`grupo=${option.value}`));
       await box('grupo', option.value).uncheck();
       await page.waitForFunction(() => !document.querySelector('[data-facets-pending]'));
     }
@@ -59,7 +62,7 @@ try {
     assert.ok(either >= fantasy, 'Fantasía O Terror muestra al menos los de Fantasía');
     const eitherIds = await visibleBooks().evaluateAll(cards => cards.map(c => c.dataset.categories.split(' ').some(x => x === 'fantasia' || x === 'terror')));
     assert.ok(eitherIds.every(Boolean), 'Cada libro visible tiene Fantasía o Terror');
-    assert.match(await page.evaluate(() => location.hash), /genero=fantasia.*genero=terror|genero=terror.*genero=fantasia/);
+    assert.match(await committedHash(page), /genero=fantasia.*genero=terror|genero=terror.*genero=fantasia/);
     await page.goto(`${base}/recomendaciones/#genero=fantasia&genero=terror`, { waitUntil: 'load' });
     await page.waitForFunction(() => document.querySelector('input[data-facet="genero"][value="terror"]')?.checked);
     assert.equal(await visibleBooks().count(), Math.min(either, 24), 'Recuperar la URL restaura la selección múltiple');
@@ -73,6 +76,7 @@ try {
     assert.equal(await page.locator('.catalogue-extra-tags').count(), 0, 'Sin desplegable de «Más categorías» en las tarjetas');
 
     // Filtros dependientes: con un tipo elegido, las opciones sin libros compatibles quedan desactivadas y vuelven al quitarlo.
+    await openFilters(page);
     await page.locator('[type="reset"]').first().click();
     await page.waitForFunction(() => document.querySelectorAll('input[data-facet]:checked').length === 0);
     await page.locator('details[data-facet-group="grupo"]').evaluate(el => { el.open = true; });
