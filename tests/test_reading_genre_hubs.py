@@ -47,6 +47,10 @@ class GenreHubsTest(unittest.TestCase):
         for slug in ('romantasy', 'fantasia'):
             path = ROOT / 'recomendaciones/generos' / slug / 'index.html'
             html, nodes = graph(path)
+            # D6: la selección «Por dónde empezar» añade su propio ItemList (#por-donde-empezar), aparte del listado.
+            route = [n for n in nodes if str(n.get('@id', '')).endswith('#por-donde-empezar')]
+            self.assertLessEqual(len(route), 1)
+            nodes = [n for n in nodes if n not in route]
             types = [n['@type'] for n in nodes]
             self.assertEqual(types, ['CollectionPage', 'ItemList', 'BreadcrumbList'])
             page, items = nodes[0], nodes[1]
