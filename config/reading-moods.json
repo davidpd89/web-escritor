@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "nota": "D5 (09/12, dos rondas con GPT): emociones del catálogo. Una emoción solo se publica si las dos pasadas a ciegas (R2, R3) coinciden lo bastante (umbrales); una regla de categoría solo vale para libros sin sinopsis si las pasadas la corroboran en libros con sinopsis. Lo calcula scripts/reading-mood-verdicts.py; aquí no se habilita nada a mano.",
+ "emociones": {
+  "reir": {"nombre": "Reír", "definicion": "el humor es una experiencia central de la lectura (no un toque aislado)"},
+  "emocionarte": {"nombre": "Emocionarte", "definicion": "el libro busca conmover: pérdidas, vínculos o superación contados para emocionar"},
+  "miedo": {"nombre": "Pasar miedo", "definicion": "el miedo, la angustia o la amenaza (sobrenatural o psicológica) es el eje; SOLO libros para adultos"},
+  "pensar": {"nombre": "Pensar", "definicion": "su propósito central es hacer reflexionar sobre ideas, la sociedad o el ser humano"},
+  "reconfortar": {"nombre": "Reconfortarte", "definicion": "tono amable, cálido u optimista; una lectura acogedora que deja buen cuerpo"},
+  "enamorarte": {"nombre": "Enamorarte", "definicion": "una historia de amor es el eje del libro"},
+  "tension": {"nombre": "Tensión", "definicion": "intriga, suspense o ritmo trepidante que empuja a seguir leyendo"}
+ },
+ "umbrales": {
+  "jaccard": 0.8,
+  "jaccard_por_emocion": {"miedo": 0.85},
+  "min_positivos": 50,
+  "regla_min_libros": 30,
+  "regla_min_corroboracion": 0.9
+ },
+ "reglas": [
+  {"emocion": "reir", "categorias": ["humor"], "publicos": ["i", "j", "a"]},
+  {"emocion": "miedo", "categorias": ["terror"], "publicos": ["a"]},
+  {"emocion": "enamorarte", "categorias": ["romance"], "publicos": ["j", "a"]},
+  {"emocion": "tension", "categorias": ["misterio-y-thriller"], "publicos": ["i", "j", "a"]}
+ ]
+}
