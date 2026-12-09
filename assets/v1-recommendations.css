@@ -80,3 +80,37 @@ html.v1 [data-family="recomendaciones"] .rec-disclosures{border-left-color:var(-
   html.v1 .recommendations-page .rec-book-title a{display:inline!important;color:inherit!important;text-decoration:none!important}
   html.v1 .recommendations-page .rec-disclosures,html.v1 .recommendations-page .affiliate-disclosure{display:block!important}
 }
+
+/* --- Botón de Telegram (v1-shell.js addTelegramFab) ---------------------
+   Redondo, azul Telegram y con icono: se reconoce sin leer. Ocupa la esquina del asistente (apagado); si el
+   asistente vuelve, sube por encima de «volver arriba». El texto aparece al pasar el ratón o con el foco. */
+html.v1 .dp-telegram-fab{
+  position:fixed;
+  right:max(1rem,env(safe-area-inset-right));
+  bottom:max(1rem,env(safe-area-inset-bottom));
+  z-index:calc(var(--z-sticky) + 4);
+  display:flex;align-items:center;gap:.5rem;
+  min-width:3.25rem;height:3.25rem;padding:0 .9rem;
+  border-radius:999px;
+  background:#017db8;color:#fff;
+  font:600 .95rem/1 var(--font-ui);
+  text-decoration:none;
+  box-shadow:0 6px 20px rgba(34,158,217,.35),0 2px 6px rgba(23,20,18,.18);
+  transition:background var(--motion-state,.2s) ease,transform var(--motion-state,.2s) ease;
+}
+html.v1 .dp-telegram-fab svg{width:1.5rem;height:1.5rem;fill:currentColor;flex:none}
+html.v1 .dp-telegram-fab__label{display:none;white-space:nowrap}
+html.v1 .dp-telegram-fab:hover,html.v1 .dp-telegram-fab:focus-visible{background:#136b94;color:#fff;transform:translateY(-2px)}
+html.v1 .dp-telegram-fab:hover .dp-telegram-fab__label,html.v1 .dp-telegram-fab:focus-visible .dp-telegram-fab__label{display:inline}
+html.v1 .dp-telegram-fab:focus-visible{outline:3px solid var(--focus-color,#4D372C);outline-offset:3px}
+html.v1 body:has(.assistant-widget__launcher) .dp-telegram-fab{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 124px)}
+@media (min-width:1024px){
+  /* En escritorio sobra sitio: el texto se ve siempre. */
+  html.v1 .dp-telegram-fab__label{display:inline}
+}
+@media (max-width:699px){
+  /* El aviso de la guía ocupa casi todo el ancho abajo: mientras está abierto, el botón espera. */
+  html.v1 body:has(.dp-guia-aviso) .dp-telegram-fab{visibility:hidden}
+}
+@media (prefers-reduced-motion:reduce){html.v1 .dp-telegram-fab{transition:none}html.v1 .dp-telegram-fab:hover{transform:none}}
+@media print{html.v1 .dp-telegram-fab{display:none!important}}
