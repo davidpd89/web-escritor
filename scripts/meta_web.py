@@ -28,8 +28,13 @@ LEER = '''(sel) => {
 GENERANDO = 'button[aria-label*="Detener" i], button[aria-label*="Stop" i], [data-testid*="stop" i]'
 ESTABLE_S = 6       # la respuesta no cambia durante este tiempo y no hay botón de detener: terminada
 SIN_SESION = ('Iniciar sesión', 'Log in')
-
-
+# Plan gratuito agotado (Perplexity, 09/12: «Has alcanzado tu límite de búsquedas gratuitas. Tu acceso se
+# restablecerá en unas horas»). El aviso no impide escribir pero no responde: cada lote moría tras 20 min y se
+# apartaba sin culpa del libro. «Unas horas» es todo lo que dice el servicio: se duerme ese plazo y se vuelve a mirar.
+SIN_CUPO = ('alcanzado tu límite', 'alcanzado el límite', 'reached your limit', 'reached the limit')
+SIN_CUPO_ESPERA_S = 3 * 3600
+# Aviso de cookies que tapa el compositor la primera vez (o cuando caduca la elección).
+COOKIES = ('Solo las necesarias', 'Only necessary', 'Rechazar todo', 'Reject all')
 
 
 @dataclass(frozen=True)
@@ -51,6 +56,36 @@ SITIOS = {
 
 class SinSesion(RuntimeError):
     """El chat pide iniciar sesión: ningún lote saldrá hasta que alguien entre en el Edge."""
+
+
+class SinCupo(RuntimeError):
+    """Cupo gratuito agotado. Mismo contrato que llm_api.SinCupo: reading-texts duerme `segundos` sin apartar
+    el lote."""
+
+    def __init__(self, segundos, motivo):
+        super().__init__(motivo)
+        self.segundos = segundos
+
+
+def _comprobar_cupo(page, sitio):
+    try:
+        texto = page.inner_text('body', timeout=5000).lower()
+    except Exception:  # noqa: BLE001 - pestaña cerrada o sin cuerpo: no se sabe, no se presume agotado
+        return
+    if any(m.lower() in texto for m in SIN_CUPO):
+        raise SinCupo(SIN_CUPO_ESPERA_S, f'{sitio.nombre}: límite gratuito agotado; se reintenta en '
+                                         f'{SIN_CUPO_ESPERA_S // 3600} h')
+
+
+def _cerrar_cookies(page):
+    for nombre in COOKIES:
+        try:
+            boton = page.get_by_role('button', name=nombre)
+            if boton.count():
+                boton.first.click(timeout=3000)
+                return
+        except Exception:  # noqa: BLE001 - el aviso es opcional: si no se deja cerrar, se sigue igual
+            return
 
 
 def _esperar_respuesta(page, previas, plazo_s, sitio=SITIOS['meta']):
@@ -84,6 +119,11 @@ def _abrir(contexto, sitio=SITIOS['meta']):
     try:
         page.goto(sitio.url, timeout=60000)
         page.locator(sitio.compositor).first.wait_for(timeout=30000)
+        _cerrar_cookies(page)
+        _comprobar_cupo(page, sitio)
+    except SinCupo:
+        page.close()
+        raise
     except Exception:
         sin_sesion = any(page.get_by_role('button', name=n).count() or page.get_by_role('link', name=n).count()
                          for n in SIN_SESION)
@@ -116,7 +156,7 @@ def make_send(puerto=None, sitio='meta'):
         plazo = max(120, wait_min * 60)
         try:
             page = _abrir(contexto(), sitio)
-        except SinSesion:
+        except (SinSesion, SinCupo):
             raise
         except Exception:
             # Edge reiniciado o conexión CDP caída: se reconecta en el siguiente lote.
@@ -128,8 +168,13 @@ def make_send(puerto=None, sitio='meta'):
             message, n = question, 0
             while message:
                 previas = page.evaluate(LEER, sitio.respuesta)['n']
-                _enviar(page, message, sitio)
-                answer = _esperar_respuesta(page, previas, plazo, sitio)
+                try:
+                    _enviar(page, message, sitio)
+                    answer = _esperar_respuesta(page, previas, plazo, sitio)
+                except Exception:
+                    # Clic que no entra o respuesta que no llega: si el motivo es el cupo, que se diga así.
+                    _comprobar_cupo(page, sitio)
+                    raise
                 n += 1
                 if n == 1 and not answer:
                     raise RuntimeError(f'respuesta vacía de {sitio.nombre}')
