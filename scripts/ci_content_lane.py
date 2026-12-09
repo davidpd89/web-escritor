@@ -90,6 +90,7 @@ CONTENT_GLOBS = (
     'recomendaciones/novedades-de-la-semana/index.html',
     'recomendaciones/proximos-lanzamientos.ics',
     'recomendaciones/llms.txt',
+    'recomendaciones/llms/*.txt',
     'recomendaciones/ofertas.json',
     'recomendaciones/ofertas-estado.json',
     'editoriales/*/index.html',

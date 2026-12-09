@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # Salidas de los builders. Los datos (data/**, assets/reading-covers/**) NO están aquí: un conflicto en ellos es real.
 GENERADOS = (
     'pagefind/*', 'recomendaciones/*.html', 'editoriales/*.html', 'editoriales-sitemap.xml', 'sitemap*.xml',
-    'assets/page-order.generated.js', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt',
+    'assets/page-order.generated.js', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt', 'recomendaciones/llms/*',
     'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
 )
 # Hasta aquí se crean rutas nuevas; los siguientes leen `git ls-files` y necesitan verlas registradas.
