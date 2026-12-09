@@ -38,7 +38,9 @@ Meta: al levantarse, todo hecho, la web 100 % funcionando y nada pendiente. Si s
    C:/GIT/wt-textos-meta (cherry-pick b835acb). Abrir PR cuando haya hueco de producto.
    Arreglo de fondo: `fix/puerta-verificadores-post` (.worktrees/puerta-post): la puerta previa corre los
    verificadores que el ADR 0003 dejó solo tras fusionar (taxonomía de analítica, runtime scoping). Hecho y con push
-   (0e685c9): `check-analytics-taxonomy.py --solo-versionados` tarda 0,2 s (antes 868 s); tests OK. Abrir PR con hueco.
+   (0e685c9): `check-analytics-taxonomy.py --solo-versionados` tarda 0,2 s (antes 868 s); tests OK. PR #2000.
+   Hueco nuevo (09/12): la puerta previa no elige los trinquetes que barren todo el repo (p. ej.
+   `tests/test_arbol_publicado.py`, `git ls-files` suelto): #2000 cayó en CI por eso. Elegirlos siempre si son baratos.
 10. [~] Diseño: familias de color y botón Telegram redondo; repo público de referencia pendiente.
 11. [~] ¿Nos recomiendan las IA? Medido con Perplexity: 0/3 preguntas genéricas de lector nos citan; sí al nombrar el
     dominio. Causa probable: el robots.txt GESTIONADO de Cloudflare tapa el del repo; bloquea GPTBot, ClaudeBot,

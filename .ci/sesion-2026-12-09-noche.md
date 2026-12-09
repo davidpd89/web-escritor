@@ -25,6 +25,21 @@ diseño, IA, bots, Telegram). Estado por punto en `.ci/PENDIENTES.md`, sección 
   que arregla #1996) y `check-runtime-scoping.py` (18 s) cuando la rama toca JS público.
 - Carga: run 48205084645 con intake en curso desde las 04:58 Madrid; 4 dispatches más en cola.
 
+## Actualización 06:05 Madrid
+- Fusionadas: #1996, #1999 (chips a 320 px), #2001 (Perplexity sin cupo: el bucle ya duerme 3 h, verificado en su log).
+- #1998 la cerró la carga nueva y la sustituyó por **#2002** (datos, auto-merge, CI en curso).
+- **#2000** puerta previa: además de los verificadores de carcasa, un `.py` modificado en `scripts/`/`tests/`
+  elige los trinquetes que barren esa carpeta (`test_arbol_publicado` y otros 18). #2000 cayó en CI por un
+  `git ls-files` suelto que la puerta no eligió; arreglado con `arbol_publicado.versionados` (87a12ec) y la
+  clase cubierta en la puerta (17b57d5, test nuevo). 15 tests locales en verde.
+  La puerta local tarda >10 min cuando se toca `arbol_publicado.py` (lo importan los contratos del sitio publicado,
+  que materializan en worktree ligero): es por imports, no por el cambio; la CI lo cubre.
+- **#2003** «Por dónde empezar» en géneros (rama `empezar`), auto-merge, revisiones pedidas.
+- Fotos de autores (ejecución del 08/12, parcial: 255 autores probados, 7 fotos nuevas, almacén portadas-2 ya
+  subido en db642b1): el worktree salió de un main antiguo → delta guardado en scratchpad `delta_fotos.json`
+  (script `delta_fotos.py aplicar <wt>`). Se aplica sobre main en una PR de datos cuando entre #2002.
+- Bucles de textos: Meta reintentando; Perplexity espera 3 h por cupo; Gemini espera ~10 h por 429.
+
 ## Abiertas al cierre de este borrador (03:40 Madrid)
 - #1993 medir zona de clic hacia Amazon en la tarjeta (8 eventos `comprar-amazon-recomendaciones-{zona}`, script.js
   launch-36). Cayó «Comprobaciones del artefacto»: las pruebas del listener aíslan funciones por comentarios vecinos
