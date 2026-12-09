@@ -211,11 +211,19 @@
     return estado.todo === 'no' || estado[zona.id] === 'visto' || aplazadaEnSesion();
   };
 
-  const visible = (el) => el instanceof HTMLElement && el.getClientRects().length > 0
-    && getComputedStyle(el).visibility !== 'hidden';
+  // Visible de verdad: con caja, sin visibility:hidden y sin opacidad 0 (propia o heredada si el navegador lo sabe).
+  const visible = (el) => {
+    if (!(el instanceof HTMLElement) || !el.getClientRects().length) return false;
+    if (typeof el.checkVisibility === 'function') {
+      return el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
+    }
+    const css = getComputedStyle(el);
+    return css.visibility !== 'hidden' && Number(css.opacity) > 0;
+  };
+  // Un selector puede casar con una copia oculta (móvil/escritorio): se usa la primera que se ve.
   const pasosVisibles = () => zona.pasos.flatMap(([selector, title, description]) => {
-    const el = document.querySelector(selector);
-    return visible(el) ? [{ element: el, popover: { title, description } }] : [];
+    const el = [...document.querySelectorAll(selector)].find(visible);
+    return el ? [{ element: el, popover: { title, description } }] : [];
   });
 
   let carga = null;
@@ -245,10 +253,28 @@
   // Quien la abre no espera a la promesa: un fallo inesperado no debe quedar como rechazo sin atender.
   const lanzar = () => { empezar().catch(() => {}); };
 
+  // Una sola guía a la vez; si la página cruza el corte móvil/escritorio los pasos cambian de bloque,
+  // así que la guía abierta se cierra (sin marcarla vista: onDestroyed solo la aplaza).
+  let activa = null;
+  let abriendo = false;
+  const corte = matchMedia('(max-width: 900px)');
+  const alCruzarCorte = () => { activa?.destroy(); };
+  if (typeof corte.addEventListener === 'function') corte.addEventListener('change', alCruzarCorte);
+
   async function empezar() {
+    if (activa || abriendo) return;
     cerrarAviso();
     const pasos = pasosVisibles();
     if (!pasos.length) return;
+    abriendo = true;
+    try {
+      await abrir(pasos);
+    } finally {
+      abriendo = false;
+    }
+  }
+
+  async function abrir(pasos) {
     void enlazarCss(GUIA_CSS);
     const previo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     let driver;
@@ -259,7 +285,7 @@
     }
     const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let completa = false;
-    driver({
+    activa = driver({
       steps: pasos,
       showProgress: pasos.length > 1,
       progressText: '{{current}} de {{total}}',
@@ -271,14 +297,18 @@
       animate: !quieto,
       smoothScroll: !quieto,
       allowKeyboardControl: true,
+      // El bloque resaltado no recibe clics: un toque para pasar de paso no debe seguir un enlace.
+      disableActiveInteraction: true,
       // Solo cuenta como vista si se llegó al último paso; cerrarla antes (Escape, ×) solo la aplaza en la sesión.
       onHighlighted: (_el, _paso, { driver: d }) => { completa = completa || d.isLastStep(); },
       onDestroyed: () => {
+        activa = null;
         if (completa) guardar({ [zona.id]: 'visto' });
         else aplazarEnSesion();
         (previo && previo.isConnected ? previo : document.querySelector('main'))?.focus?.({ preventScroll: true });
       },
-    }).drive();
+    });
+    activa.drive();
   }
 
   let ofreciendo = false;

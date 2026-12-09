@@ -194,7 +194,41 @@ async function probar(ruta, zona, viewport) {
   }
 }
 
+// Robustez en el catálogo (sus pasos cambian de bloque entre móvil y escritorio): dos clics seguidos abren una
+// sola guía; pasar de 1280 a 390 px con la guía abierta la cierra sin restos y sin darla por vista.
+async function probarRobustez() {
+  const ruta = '/recomendaciones/', zona = 'catalogo', etiqueta = `robustez ${ruta}`;
+  const context = await nuevoContexto({width: 1280, height: 900});
+  const page = await context.newPage(), errores = [];
+  page.on('pageerror', e => errores.push(e.message));
+  try {
+    await page.goto(base + ruta, {waitUntil: 'domcontentloaded'});
+    const boton = page.locator('.dp-guia-boton');
+    await boton.waitFor({state: 'attached', timeout: 20000});
+    if (await boton.isHidden()) await page.locator('.dp-guia-aviso [data-guia="ahora-no"]').click();
+    await page.evaluate(() => { const b = document.querySelector('.dp-guia-boton'); b.click(); b.click(); });
+    await page.locator('.driver-popover-progress-text').waitFor({timeout: 15000});
+    await page.waitForTimeout(500);
+    assert.equal(await page.locator('.driver-popover').count(), 1, `${etiqueta}: doble clic abre más de una guía`);
+    await page.setViewportSize({width: 390, height: 844});
+    await page.locator('.driver-popover').waitFor({state: 'detached', timeout: 5000});
+    assert.equal(await page.locator('.driver-overlay, .driver-active-element').count(), 0, `${etiqueta}: al cruzar el corte quedan restos`);
+    assert.notEqual(await estadoZona(page, zona), 'visto', `${etiqueta}: cruzar el corte da la guía por vista`);
+    await boton.click();
+    await page.locator('.driver-popover-progress-text').waitFor({timeout: 15000});
+    assert.ok((await page.evaluate(pasoActual)).visible, `${etiqueta}: tras cruzar el corte, la guía reabierta apunta a un bloque oculto`);
+    assert.deepEqual(errores, [], `${etiqueta}: errores de página`);
+    console.log(`ok ${etiqueta}`);
+  } catch (e) {
+    fallos.push(e.message);
+    console.error(`FALLO ${e.message}`);
+  } finally {
+    await context.close();
+  }
+}
+
 try {
+  if (!filtro.length || filtro.includes('/recomendaciones/')) await probarRobustez();
   const fichasPedidas = filtro.length ? filtro.filter(r => FICHAS[r]) : Object.keys(FICHAS);
   const todas = {...ZONAS, ...await resolverFichas(fichasPedidas)};
   const rutas = Object.entries(todas).filter(([r, z]) => !filtro.length || filtro.includes(r) || (FICHAS[z] && filtro.includes(z)));
