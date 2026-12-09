@@ -1796,6 +1796,20 @@ def pager_window(number, pages):
     return out
 
 
+PAGER_MAX_JUMPS = 25
+
+
+def pager_jumps(number, pages):
+    """Saltos rastreables cada 10 páginas (o el múltiplo de 10 que deje como mucho PAGER_MAX_JUMPS), sin repetir las
+    que ya enseña la ventana. Con Anterior/Siguiente, la página 150 de 215 quedaba a ~75 clics de la portada del
+    catálogo; con saltos queda a 2 (ronda GPT UX r4, P1 «paginación por rangos», 09/12/2026)."""
+    step = 10
+    while pages // step > PAGER_MAX_JUMPS:
+        step += 10
+    shown = {page for page in pager_window(number, pages) if page}
+    return [page for page in range(step, pages, step) if page not in shown]
+
+
 def catalogue_pager(number, pages, base='/recomendaciones/'):
     """Paginador estático: Anterior · 1 … n-1 [n] n+1 … N · Siguiente, y caja «Ir a la página» (se activa con JS).
     Sin JS se recorre todo con Anterior/Siguiente; el JS sabe cuántas páginas hay por data-catalogue-page-count."""
@@ -1812,9 +1826,13 @@ def catalogue_pager(number, pages, base='/recomendaciones/'):
     jump = (f'<form class="catalogue-pagination__jump" data-catalogue-jump hidden><label>Ir a la página '
             f'<input type="number" name="pagina" min="1" max="{pages}" value="{number}" inputmode="numeric" required></label> '
             '<button type="submit">Ir</button></form>')
+    jumps = pager_jumps(number, pages)
+    ranges = ('<span class="catalogue-pagination__ranges">Saltar a la página '
+              + ' '.join(f'<a href="{catalogue_page_url(page, base)}" target="_self" aria-label="Página {page}">{page}</a>'
+                         for page in jumps) + '</span>') if jumps else ''
     return (f'<nav class="catalogue-pagination catalogue-static-pagination" data-catalogue-static-pagination data-catalogue-page-count="{pages}" aria-label="Páginas del catálogo">'
             + prev + '<span class="catalogue-pagination__pages">' + numbers + '</span>' + nxt
-            + f'<span class="catalogue-pagination__position">Página {number} de {pages}</span>' + jump + '</nav>')
+            + f'<span class="catalogue-pagination__position">Página {number} de {pages}</span>' + ranges + jump + '</nav>')
 
 
 def hub_context(data, books):
