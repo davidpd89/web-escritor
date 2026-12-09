@@ -1,7 +1,7 @@
 /* Guía de la web por zonas con Driver.js 1.14 (MIT, https://github.com/kamranahmedse/driver.js),
    la misma librería que automatizasinhumo. La carga v1-shell.js en todas las páginas.
    - Al entrar en una zona se ofrece la guía con un aviso discreto «¿Te enseño esta página?» hasta que se
-     ve entera (se guarda por zona en localStorage, CLAVE). «Ahora no» solo vale para esta sesión
+     ve entera hasta el último paso (se guarda por zona en localStorage, CLAVE); cerrarla antes la aplaza. «Ahora no» solo vale para esta sesión
      (sessionStorage); «No volver a ofrecer» la apaga en toda la web.
    - Botón redondo «?» fijo abajo a la izquierda en las zonas con guía propia: la abre cuando se quiera.
    - El enlace «Guía de esta página» que se añade al pie (#guia-de-esta-pagina) la abre siempre.
@@ -38,6 +38,7 @@
       ruta: /^\/(index\.html)?$/,
       pasos: [
         ['nav.masthead-nav', 'Todo empieza aquí', 'Desde este menú llegas a cada parte de la web: obras, autor, libros recomendados, herramientas, prensa y lectores beta.'],
+        ['nav.home-paths', 'Elige por dónde empezar', 'Cada botón lleva a una parte: leer las obras, buscar tu próximo libro, escribir o unirte a la comunidad.'],
         ['section.yale-home-issue', 'La obra actual', 'El libro más reciente: de qué va, dónde comprarlo y cómo leer el principio.'],
         ['section.yale-home-section--tools', 'Herramientas gratuitas', 'Utilidades para escribir y revisar un manuscrito, sin registro.'],
         ['section.home-events', 'Agenda', 'Presentaciones, firmas y encuentros, con fecha y lugar.'],
@@ -50,7 +51,10 @@
       pasos: [
         ['[data-filter="q"]', 'Busca lo que quieras', 'Título, autor o ISBN. Las palabras valen en cualquier orden: «allende isabel» encuentra a Isabel Allende.'],
         ['#catalogue-refine', 'Afina la búsqueda', 'Tipo de libro, género, edad y formato. Los filtros se combinan entre sí.'],
+        // En móvil los filtros van plegados en un cajón: el paso señala el botón que lo abre (en escritorio no se ve y se salta).
+        ['[data-catalogue-refine-toggle]', 'Filtros', 'Abre el cajón de filtros: tipo de libro, género, edad, formato y precio. Se combinan entre sí.'],
         ['[data-filter="precio_formato"]', 'Precio y formato', 'Elige tapa dura, tapa blanda, Kindle o audiolibro y pon un precio mínimo o máximo.'],
+        ['[data-catalogue-views]', 'Cambia de vista', 'Ya publicados, novedades de los últimos 7 días, próximos lanzamientos o todo junto.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos libros cumplen tus filtros. La dirección de la página guarda la búsqueda: puedes compartirla.'],
         ['nav.section-context', 'Otras formas de explorar', 'Por géneros, autores, editoriales o el atlas literario.'],
       ],
@@ -63,7 +67,7 @@
         ['.catalogue-formats', 'Formatos y precios', 'Las ediciones disponibles, con su precio actual.'],
         ['.catalogue-buy-link', 'Dónde comprarlo', 'El enlace lleva a la tienda. Si compras, esta web recibe una pequeña comisión sin coste para ti.'],
         ['.catalogue-synopsis', 'Sinopsis', 'El texto de la editorial, para decidir si es tu próxima lectura.'],
-        ['#related-books', 'Libros parecidos', 'Más lecturas del mismo autor o del mismo género.'],
+        ['#related-books', 'Libros parecidos', 'Lecturas de otros autores con algo en común; cada una dice qué comparte con esta.'],
       ],
     },
     {
@@ -96,6 +100,63 @@
         ['#sagas', 'Sagas', 'El orden de lectura de cada serie.'],
         ['#author-books', 'Todos sus libros', 'Las ediciones disponibles, de la más reciente a la más antigua.'],
         ['#parecidos', 'Si te gusta', 'Otros autores que suelen gustar a sus lectores.'],
+      ],
+    },
+    {
+      id: 'autores',
+      ruta: /^\/recomendaciones\/autores\/?$/,
+      pasos: [
+        ['header.catalogue-hero', 'Los autores', 'Todos los autores con libros en el catálogo, cada uno con su página.'],
+        ['[data-filter="q"]', 'Busca un autor', 'Por nombre o apellido, en cualquier orden.'],
+        ['[data-filter="estado"]', 'Con libros o por salir', 'Muestra los que tienen libros publicados, los que tienen próximos lanzamientos o todos.'],
+        ['[data-filter="orden"]', 'Ordena la lista', 'Por su último libro, por nombre o por año de nacimiento.'],
+        ['[data-catalogue-count]', 'Resultados', 'Cuántos autores cumplen tus filtros.'],
+      ],
+    },
+    {
+      id: 'sellos',
+      ruta: /^\/recomendaciones\/editoriales\/?$/,
+      pasos: [
+        ['header.catalogue-author-hero', 'Las editoriales', 'Los sellos con libros en el catálogo.'],
+        ['form[data-index-filters]', 'Encuentra un sello', 'Escribe parte del nombre para filtrar la lista.'],
+        ['section[aria-labelledby="publishers-list"]', 'Elige uno', 'Cada sello tiene su página con sus novedades y próximos lanzamientos.'],
+      ],
+    },
+    {
+      id: 'sello',
+      ruta: /^\/recomendaciones\/editoriales\/[^/]+\/?$/,
+      pasos: [
+        ['header.catalogue-author-hero', 'Esta editorial', 'Qué publica y cuántos libros suyos hay en el catálogo.'],
+        ['section[aria-labelledby="publisher-context"]', 'Sobre el sello', 'Grupo, línea editorial y enlaces útiles.'],
+        ['section[aria-labelledby="publisher-books"]', 'Sus libros', 'Las ediciones del sello, de la más reciente a la más antigua.'],
+      ],
+    },
+    {
+      id: 'atlas',
+      ruta: /^\/atlas-literario\/?$/,
+      pasos: [
+        ['header.catalogue-hero', 'El atlas literario', 'Destinos literarios y los libros que ocurren en ellos.'],
+        ['#atlas-search-form', 'Busca un lugar', 'Escribe un lugar, una ciudad, una obra o un autor, o filtra por país.'],
+        ['ul.atlas-grid', 'Los lugares', 'Cada destino tiene su página: los libros que ocurren allí y qué es real y qué es ficción.'],
+      ],
+    },
+    {
+      id: 'convocatorias',
+      ruta: /^\/convocatorias-escritores\/?$/,
+      pasos: [
+        ['header.tool-hero', 'Concursos y convocatorias', 'Premios y convocatorias abiertas para escritores, con su fecha de cierre.'],
+        ['section.tool-finder', 'Filtra', 'Busca por nombre o filtra por tipo, género y situación.'],
+        ['section[data-radar-section="active"]', 'Abiertas', 'Las que aún admiten obras, de la que cierra antes a la que cierra después.'],
+        ['section[data-radar-section="expired"]', 'Cerradas', 'Las que ya cerraron, para tenerlas en cuenta en la próxima edición.'],
+      ],
+    },
+    {
+      id: 'editoriales',
+      ruta: /^\/editoriales\/?$/,
+      pasos: [
+        ['header.tool-hero', 'Guía de editoriales', 'Editoriales en español, con lo que publican.'],
+        ['section.tool-finder', 'Filtra', 'Busca por nombre o filtra por género.'],
+        ['.id-cards', 'Las editoriales', 'Cada ficha resume qué publica la editorial, con sus fuentes.'],
       ],
     },
     {
@@ -150,11 +211,19 @@
     return estado.todo === 'no' || estado[zona.id] === 'visto' || aplazadaEnSesion();
   };
 
-  const visible = (el) => el instanceof HTMLElement && el.getClientRects().length > 0
-    && getComputedStyle(el).visibility !== 'hidden';
+  // Visible de verdad: con caja, sin visibility:hidden y sin opacidad 0 (propia o heredada si el navegador lo sabe).
+  const visible = (el) => {
+    if (!(el instanceof HTMLElement) || !el.getClientRects().length) return false;
+    if (typeof el.checkVisibility === 'function') {
+      return el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
+    }
+    const css = getComputedStyle(el);
+    return css.visibility !== 'hidden' && Number(css.opacity) > 0;
+  };
+  // Un selector puede casar con una copia oculta (móvil/escritorio): se usa la primera que se ve.
   const pasosVisibles = () => zona.pasos.flatMap(([selector, title, description]) => {
-    const el = document.querySelector(selector);
-    return visible(el) ? [{ element: el, popover: { title, description } }] : [];
+    const el = [...document.querySelectorAll(selector)].find(visible);
+    return el ? [{ element: el, popover: { title, description } }] : [];
   });
 
   let carga = null;
@@ -184,10 +253,28 @@
   // Quien la abre no espera a la promesa: un fallo inesperado no debe quedar como rechazo sin atender.
   const lanzar = () => { empezar().catch(() => {}); };
 
+  // Una sola guía a la vez; si la página cruza el corte móvil/escritorio los pasos cambian de bloque,
+  // así que la guía abierta se cierra (sin marcarla vista: onDestroyed solo la aplaza).
+  let activa = null;
+  let abriendo = false;
+  const corte = matchMedia('(max-width: 900px)');
+  const alCruzarCorte = () => { activa?.destroy(); };
+  if (typeof corte.addEventListener === 'function') corte.addEventListener('change', alCruzarCorte);
+
   async function empezar() {
+    if (activa || abriendo) return;
     cerrarAviso();
     const pasos = pasosVisibles();
     if (!pasos.length) return;
+    abriendo = true;
+    try {
+      await abrir(pasos);
+    } finally {
+      abriendo = false;
+    }
+  }
+
+  async function abrir(pasos) {
     void enlazarCss(GUIA_CSS);
     const previo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     let driver;
@@ -197,7 +284,8 @@
       return; // sin red o bloqueado: la página sigue igual
     }
     const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    driver({
+    let completa = false;
+    activa = driver({
       steps: pasos,
       showProgress: pasos.length > 1,
       progressText: '{{current}} de {{total}}',
@@ -209,11 +297,18 @@
       animate: !quieto,
       smoothScroll: !quieto,
       allowKeyboardControl: true,
+      // El bloque resaltado no recibe clics: un toque para pasar de paso no debe seguir un enlace.
+      disableActiveInteraction: true,
+      // Solo cuenta como vista si se llegó al último paso; cerrarla antes (Escape, ×) solo la aplaza en la sesión.
+      onHighlighted: (_el, _paso, { driver: d }) => { completa = completa || d.isLastStep(); },
       onDestroyed: () => {
-        guardar({ [zona.id]: 'visto' });
+        activa = null;
+        if (completa) guardar({ [zona.id]: 'visto' });
+        else aplazarEnSesion();
         (previo && previo.isConnected ? previo : document.querySelector('main'))?.focus?.({ preventScroll: true });
       },
-    }).drive();
+    });
+    activa.drive();
   }
 
   let ofreciendo = false;
