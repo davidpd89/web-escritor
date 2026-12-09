@@ -193,6 +193,27 @@ def test_senales_de_texto_sin_falsos_positivos_obvios():
     assert clean['vanity'] == [] and not clean['restricted']
 
 
+def test_regresion_lenteja_gratis_pero_cesion_de_derechos_va_a_revisar():
+    """Caso real 2026: bases gratuitas, premios de 300/200/100 € y condiciones amplias de derechos en la p. 4."""
+    text = ('La participación es gratuita. Se otorgarán tres premios de 300, 200 y 100 euros. '
+            'Los autores de las obras ganadoras y finalistas ceden a la organización los derechos de reproducción '
+            'y publicación de sus obras sin contraprestación.')
+    signals = rd.text_signals(text)
+    assert signals['fee'] == 'gratis' and signals['rights'] and signals['vanity'] == []
+    assert rd.text_signals('El autor conserva los derechos de su obra.')['rights'] is False
+    cand = {'official_url': 'https://ayto.example.es/bases.pdf', 'deadline': '2026-12-17', 'fee': 'gratis',
+            'restricted': False, 'rights': True}
+    assert rd.tier(cand) == ('revisar', ['cesión de derechos: leer alcance'])
+
+
+def test_regresion_gerald_brenan_cuota_no_consta_no_es_lista():
+    """Caso real 2026: Convoca enlaza el PDF oficial y el plazo, pero no dice nada de cuota."""
+    convoca = [contest(1, 'XXIII Premio de Relato «Gerald Brenan»', deadline='2026-12-18', fee={'free': False},
+                       sources=[{'url': 'https://alhauringr.example/BASES-XXIII-PREMIO-GERALD-BRENAN.pdf'}])]
+    cand = rd.discover({}, fake_get(convoca), TODAY)['candidates'][0]
+    assert cand['fee'] == 'no consta' and cand['tier'] == 'revisar' and cand['flags'] == ['gratuidad sin acreditar']
+
+
 def test_misma_entidad_otro_genero_no_es_el_mismo_premio():
     known = {'items': [{'id': 'ateneo-micro', 'title': 'I Certamen de Microrrelatos «Ateneo de Mairena del Aljarafe» 2026',
                         'deadline': '2026-06-01', 'source_url': 'https://ateneo.example/micro'}], 'watchlist': []}

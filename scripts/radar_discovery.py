@@ -159,6 +159,8 @@ def tier(cand: dict) -> tuple[str, list[str]]:
         flags.append('requisitos de residencia/edad')
     if cand.get('vanity'):
         flags.append('posible vanity: ' + '; '.join(cand['vanity']))
+    if cand.get('rights'):
+        flags.append('cesión de derechos: leer alcance')
     return ('lista' if not flags else 'revisar'), flags
 
 
@@ -225,6 +227,12 @@ RESTRICTED = re.compile(r'empadronad|residentes? en|nacid[oa]s? en|natural(?:es)
 VANITY = re.compile(r'compr(?:a|ar|ometerse a comprar) (?:de )?(?:\w+ )?ejemplares|adquirir (?:\w+ )?ejemplares|coedici[oó]n|'
                     r'aportaci[oó]n (?:econ[oó]mica )?del autor|cesi[oó]n (?:en )?exclusiva|cesi[oó]n (?:de (?:los )?derechos )?(?:a perpetuidad|perpetua|por tiempo indefinido)|'
                     r'todos los derechos de explotaci[oó]n', re.I)
+# Cesión de derechos de ganadoras o finalistas: no es vanity, pero obliga a leer el alcance (caso Lenteja de
+# Tierra de Campos 2026: bases gratuitas con condiciones amplias de derechos en la cuarta página).
+RIGHTS = re.compile(r'ced(?:er|en|erán|erá) (?:\w+ ){0,4}derechos|cesi[oó]n de (?:los )?derechos|'
+                    r'derechos (?:de|sobre) (?:\w+ ){0,3}(?:reproducci[oó]n|explotaci[oó]n|edici[oó]n|publicaci[oó]n)|'
+                    r'(?:pasar[aá]n|quedar[aá]n) (?:a ser )?(?:en )?(?:propiedad|poder) de|'
+                    r'se reserva el derecho (?:de|a) (?:publicar|editar|reproducir|difundir)', re.I)
 
 
 def text_signals(text: str) -> dict:
@@ -232,7 +240,8 @@ def text_signals(text: str) -> dict:
     plain = ' '.join(re.sub(r'<[^>]+>', ' ', text or '').split())
     return {'fee': 'de pago' if FEE_PAID.search(plain) else ('gratis' if FEE_FREE.search(plain) else ''),
             'restricted': bool(RESTRICTED.search(plain)),
-            'vanity': sorted({m.group(0).lower() for m in VANITY.finditer(plain)})}
+            'vanity': sorted({m.group(0).lower() for m in VANITY.finditer(plain)}),
+            'rights': bool(RIGHTS.search(plain))}
 
 
 def enrich_bdns(cands: list[dict], get, today: date, min_days: int) -> list[dict]:
@@ -266,6 +275,8 @@ def enrich_bdns(cands: list[dict], get, today: date, min_days: int) -> list[dict
         cand['restricted'] = cand['restricted'] or signals['restricted']
         if signals['vanity']:
             cand['vanity'] = signals['vanity']
+        if signals['rights']:
+            cand['rights'] = True
         out.append(cand)
     return out
 
