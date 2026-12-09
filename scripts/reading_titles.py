@@ -146,6 +146,20 @@ def fix_mojibake(text):
     return text
 
 
+# Lo que el vendedor añade al título y no es del libro (Amazon, 08/12): asteriscos de destacado delante, la nota
+# «(Sin derecho a devolución)» —a menudo cortada— y un paréntesis que la fuente dejó sin cerrar. Salió en la
+# página de fantasía, en su introducción y en sus preguntas frecuentes: «*** the legend OF zelda perfect edition
+# Box (Sin derecho a devolu».
+SELLER_MARKS = re.compile(r'^[*•·~=_]+\s*')
+# Sin \s* suelto delante ni dos \s* seguidos: desde cada espacio recorrían el tramo entero, cuadrático (Sonar
+# S8786). Los espacios que quedan los recorta rstrip.
+SELLER_NOTE = re.compile(r'(?:[(\[]\s*)?\bsin derecho a devol\w*[\s)\]]*$', re.I)
+OPEN_TAIL = re.compile(r'\([^()]*$')
+# Inicial en minúscula seguida de minúscula: la norma pide mayúscula. «iPhone», «eBook» (segunda en mayúscula) se
+# respetan, y la inicial caída de un título gritado («hISTORIA») la resuelve antes is_shouting.
+LOWER_START = re.compile(r'^([a-záéíóúñü])(?![A-ZÁÉÍÓÚÑÜ])')
+
+
 def tidy_title(title, proper=None):
     """Título entero (o casi) en mayúsculas → mayúscula inicial (norma del español), con los nombres propios
     que el catálogo ya conoce y los numerales romanos; el artículo pospuesto de catálogo («MUNDO, EL») vuelve
@@ -153,6 +167,7 @@ def tidy_title(title, proper=None):
     proper = proper or {}
     names = getattr(proper, 'names', set())
     title = fix_mojibake(title).lstrip(' .,;:')  # un punto delante no es parte del título: la tarjeta lo recorta
+    title = OPEN_TAIL.sub('', SELLER_NOTE.sub('', SELLER_MARKS.sub('', title)).rstrip()).rstrip() or title
     if is_shouting(title):
         words = []
         parts = title.split(' ')
@@ -182,4 +197,4 @@ def tidy_title(title, proper=None):
         if key(rest.split(' ')[0]) not in proper:
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
-    return title
+    return LOWER_START.sub(lambda m: m.group(1).upper(), title)

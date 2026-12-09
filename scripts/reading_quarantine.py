@@ -371,9 +371,15 @@ def restore_accents_as_published(text):
     La página publica el texto sin gritos (strip_shouting) y entonces «historica» sale en minúscula y sin nombre propio
     al lado; en el dato, «(NOVELA HISTORICA Y AVENTURAS)» sigue en mayúsculas y `restore_accents` lo tomaba por un nombre
     («HISTORICA Y» = apellido seguido de mayúscula) y no lo reparaba. Origen: isbn-9791399183504 (21/11) quedó en
-    cuarentena por «historica». Toda palabra que la página señalaría se repara también en el dato."""
+    cuarentena por «historica». Toda palabra que la página señalaría se repara también en el dato.
+
+    Sin la excepción de «las dos grafías en la misma línea» de `is_technical_use`: la tarjeta recorta la descripción y
+    publica un trozo en el que la otra grafía ya no está. Origen (09/12, #1994): «(NOVELA HISTORICA Y AVENTURAS) …
+    novela histórica» no se reparaba y la página 131 publicó «novela historica» recortado."""
     from reading_intake_core import strip_shouting
-    shown = set(tildes.flagged_words(*(strip_shouting(text),) * 2))
+    page = strip_shouting(text)
+    shown = {m.group().lower() for m in tildes.WORD_RE.finditer(page)
+             if not tildes.technical_occurrence(page, m) and not tildes.surname_occurrence(page, m)}
 
     def fix(m):
         low = m.group().lower()
