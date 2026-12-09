@@ -327,3 +327,6 @@ html.v1 .genre-upcoming{display:block;width:fit-content;max-width:100%;margin-to
 html.v1 .author-book-count{margin:.3rem 0;color:#475569;font-size:.8125rem;}
 html.v1 .author-book-count strong{color:#1e293b;font-size:1.25rem;font-variant-numeric:tabular-nums;}
 html.v1 .catalogue-card[data-genero] .catalogue-author-photo--initials{background:var(--genre-bg);color:var(--genre-ink);border:2px solid var(--genre-accent);}
+/* «Por dónde empezar» en géneros (GPT UX r4 P0-3): borde dorado y motivo en cursiva para distinguirla de las listas por fecha. */
+html.v1 #genre-start+p+.catalogue-author-books li{border-top-color:var(--catalogue-gold);}
+html.v1 .reading-catalogue .catalogue-author-books .genre-pick-why{font-style:italic;color:var(--catalogue-deep);}
