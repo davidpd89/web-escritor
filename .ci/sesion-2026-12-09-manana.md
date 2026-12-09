@@ -50,7 +50,7 @@
     - La altura por libro pasa de 820 (cada fila de 2) a 352.
   - A 1440 px no cambia (y=716).
   - El objetivo de y≤680 no se alcanza: la cabecera del sitio y el subnav (que es un arreglo WCAG) ocupan unos 200 px.
-- #2016 (datos): delta de fotos de 255 autores, con auto-merge. Si main ya tiene otra foto, se queda la de main.
+- #2016 (datos): CERRADA sin fusionar. Las fotos del delta ya habían entrado en main con #2013; lo único que añadía era el campo de proceso `foto_wikipedia_probada` en 248 fichas, que el contrato de autor rechaza («Campos de autor inválidos» en Construir generados). main guarda los intentos en `data/reading-authors-wikidata.json` (`wikipedia_foto`): 168 de los 248 ya constan y los 80 restantes se reintentan solos en la próxima pasada.
 - Quitados los worktrees ya fusionados: diseno, qa-carrusel, qa-gate-catalogo y zona-https.
 
 ## D5 emociones: plan con GPT (2 rondas) y PR 1 en local
@@ -79,7 +79,7 @@
 
 - #2014 → al fusionarse: rebase de #2015 sobre main (conservar v=57 y `--update-hashes`). Después D2 (worktree
   `ficha`): rebase, CSS v=58, PR. Nunca más de 2 PR de producto a la vez.
-- #2016 → al fusionarse: quitar `.worktrees/fotos-autores` y `.worktrees/fotos2`.
+- Hecho: quitados `.worktrees/fotos-autores` y `.worktrees/fotos2`, y sus ramas locales.
 - D5: subir PR1 cuando haya hueco; al acabar la pasada, `informe` y `publicar`. D6 (itinerarios «por dónde empezar»), cajón de filtros en móvil.
 - Backlog D2: guia-web.js describe aún «Libros parecidos» como «mismo autor o género» (cambiarlo obliga a subir
   v1-shell.js en 18 plantillas: va con la próxima subida de v1-shell); un solo enlace por tarjeta relacionada;
