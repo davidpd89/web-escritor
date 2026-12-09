@@ -27,12 +27,12 @@ class GenrePicksTest(unittest.TestCase):
         builder.GENRE_PICKS.clear()
         builder.GENRE_PICKS.update(builder.load_genre_picks(ROOT))
 
-    def test_committed_picks_follow_the_contract_and_exist(self):
+    def test_committed_picks_follow_the_contract(self):
+        # Sin cruzar con el catálogo vivo: la carga retira libros y el builder ya los salta (test de abajo);
+        # exigir que existan tumbaría cada PR tras una retirada y obligaría a meterlo en la puerta de datos.
         picks = builder.load_genre_picks(ROOT)
-        known = {b['id'] for b in self.data['libros']}
-        for slug, items in picks.items():
-            for book_id, _ in items:
-                self.assertIn(book_id, known, f'{slug}: {book_id} no está en el catálogo')
+        self.assertGreaterEqual(len(picks), 1)
+        self.assertTrue(all(items for items in picks.values()), 'género con la lista de elegidos vacía')
 
     def test_section_renders_first_with_reasons_and_skips_retired_ids(self):
         c, selected = self.hubs[0]
