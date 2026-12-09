@@ -512,6 +512,16 @@ def discover_links(source, document, index):
 
 
 def read_edition(source, document, url):
+    """Límite común de los lectores: un fallo inesperado de una ficha es un SourceError con su URL y su tipo."""
+    try:
+        return _read_edition(source, document, url)
+    except (OSError, ValueError, KeyError, TypeError, TimeoutError):
+        raise
+    except Exception as exc:  # noqa: BLE001 - AttributeError, IndexError…: la ficha defectuosa no tumba la tanda
+        raise SourceError(f'Lector de {url}: {type(exc).__name__}: {exc}'[:220]) from exc
+
+
+def _read_edition(source, document, url):
     if source['provider'] == 'todostuslibros':
         return ttl_edition(document, url)
     if source['provider'] == 'generic':
@@ -539,6 +549,9 @@ def newer_pending(current, cached):
     los huecos de reintento en cada carga y los demás pendientes no llegaban nunca."""
     if not current:
         return True
+    if current.get('estado_ingesta') == 'publicado' and cached.get('estado_ingesta') == 'publicado':
+        # Revisión fallida de un libro publicado: solo cuenta el aplazamiento; Git sigue siendo la autoridad de los datos.
+        return (cached.get('retry_after') or '') > (current.get('retry_after') or '')
     if current.get('estado_ingesta') != 'pendiente_datos' or cached.get('estado_ingesta') != 'pendiente_datos':
         return False
     return (cached.get('retry_after') or '', int(cached.get('intentos') or 0)) > (current.get('retry_after') or '', int(current.get('intentos') or 0))
@@ -580,7 +593,7 @@ def retry_pending(state, queue, today):
     due = sorted((v.get('retry_after', ''), v['fuente']) for v in state['items'].values()
                  if v.get('estado_ingesta') == 'pendiente_datos' and v.get('fuente', '').startswith('https://')
                  and v.get('retry_after', '') <= today and v['fuente'] not in queue
-                 and not any(r in v.get('motivo', '').lower() for r in FINAL_REASONS))
+                 and (v.get('aplazado') or not any(r in v.get('motivo', '').lower() for r in FINAL_REASONS)))
     return [url for _, url in due[:RETRY_PENDING]] + [url for _, url in stale[:STALE_RETRY]]
 
 
@@ -701,7 +714,16 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
     # Pending attempts survive in Actions cache; only published content is Git authority.
     for key, value in cached_state['items'].items():
         if newer_pending(state['items'].get(key), value):
-            state['items'][key] = value
+            current = state['items'].get(key)
+            if current and current.get('estado_ingesta') == 'publicado':
+                state['items'][key] = {**current, **{k: value[k] for k in ('retry_after', 'ultima_revision_error', 'intentos') if k in value}}
+            else:
+                state['items'][key] = value
+    # Identidades ya resueltas (Planeta, generic: el ISBN sale de la ficha): sin esto `waiting` buscaba `url:` y
+    # no encontraba el aplazamiento guardado como `isbn13:`.
+    for item in state['items'].values():
+        if item.get('fuente', '').startswith('https://') and item.get('isbn13'):
+            known_urls.setdefault(item['fuente'], item['isbn13'])
     stats = {'discovered': 0, 'examined': 0, 'accepted': 0, 'updated': 0, 'already_published': 0, 'pending': 0, 'publishers': {}, 'errors': []}
     queue = {}
     # Revisit at most two older automatic entries per run; manual books stay pinned.
@@ -793,6 +815,9 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                     refresh = bool(old_book and url in refresh_urls)
                     if isbn in existing and not refresh:
                         stats['already_published'] += 1
+                        stats['examined'] -= 1
+                        continue
+                    if waiting(previous, today):
                         stats['examined'] -= 1
                         continue
                 if any(name in normalize_text(record.get('editorial', '')) for name in SELF_PUBLISHING):
@@ -916,7 +941,7 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                 elif isinstance(exc, DeferredError) or any(r in reason.lower() for r in LASTING_REASONS):
                     until = exc.until if isinstance(exc, DeferredError) else (day + timedelta(days=LASTING_DAYS)).isoformat()
                     # Sin la ficha guardada: con miles de altas por carga, el estado crecería sin aportar nada.
-                    state['items'][key] = {'isbn13': isbn, 'estado_ingesta': 'pendiente_datos', 'primera_deteccion': previous.get('primera_deteccion', today), 'retry_after': until, 'motivo': reason, 'fuente': url, 'intentos': attempts, 'lectura': READER_REVISION}
+                    state['items'][key] = {'isbn13': isbn, 'estado_ingesta': 'pendiente_datos', 'primera_deteccion': previous.get('primera_deteccion', today), 'retry_after': until, 'motivo': reason, 'fuente': url, 'intentos': attempts, 'lectura': READER_REVISION, **({'aplazado': True} if isinstance(exc, DeferredError) else {})}
                 else:
                     state['items'][key] = {'isbn13': isbn, 'estado_ingesta': 'pendiente_datos', 'primera_deteccion': previous.get('primera_deteccion', today), 'retry_after': (day + timedelta(days=3)).isoformat(), 'motivo': reason, 'fuente': url, 'intentos': attempts, **({'datos': record} if record else {})}
                 stats['pending'] += 1
