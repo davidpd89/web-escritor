@@ -16,15 +16,17 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 ## Encargo de la noche 08→09/12 (David duerme; autónomo; alarmas 3:00 y 8:00)
 
 Meta: al levantarse, todo hecho, la web 100 % funcionando y nada pendiente. Si se acaba el trabajo, más rondas GPT.
-1. [~] Todas las PR pendientes. Fusionadas: #1980, #1981, #1982, #1983, #1984, #1985, #1986, #1988. Abiertas con
-   auto-merge: #1987 (guía + Telegram; 09/12 00:50 contraste #017db8 y prueba sync_refs), #1989 (color por familia
-   de género; v50 + cuadrícula a 320 px), #1990 (semana; publicador/carril/hash de estado). #1892 vetada.
+1. [~] Todas las PR pendientes. Fusionadas: #1980-#1986, #1988, #1989. Abiertas con auto-merge: #1987 (guía +
+   Telegram; 01:20 token de fuente canónico, v1-recommendations v5, conflicto de versiones del atlas con main
+   resuelto), #1990 (semana; 01:00 ruta de la semana en las exclusiones del carril de contenido). #1892 vetada.
 2. [~] Lista de pendientes hecha, desplegada y probada.
-3. [~] Carga nocturna vigilada (intake 08/12: 3 verdes; la de esta noche aún no había arrancado a las 00:50).
+3. [~] Carga nocturna vigilada (intake 08/12: 3 verdes; la de esta noche en curso desde 00:21 UTC).
 4. [~] Arreglos de fondo: --sync-refs alcanza builders y plantillas; #clave=valor no es un id; publicador admite la semana.
-5. [~] Catálogo: #1989 (familias de color) y #1990 (semana). Ronda GPT r3: P1 pendientes tras fusionar (géneros
-   rápidos+búsqueda, chips activos, cabecera móvil más baja, respuesta directa bajo el H1, data-estado).
-6. [~] Autores: color por familia en #1989; «empieza por aquí» del autor pendiente (r3 P1).
+5. [~] Catálogo: #1989 (familias de color) y #1990 (semana). Ronda GPT r3 completa en la rama local
+   feat/ux-r3-p1 (.worktrees/ux-r3; css v52, js v60): buscador dominante, 5 géneros rápidos con su color,
+   recuento visible, cabecera móvil baja, «Próximamente» en azul. Se abre como PR al fusionarse #1987 o #1990
+   (tope 2 PR de producto).
+6. [~] Autores: color por familia e iniciales en #1989; «Empieza aquí» en la primera lectura, en feat/ux-r3-p1.
 7. [~] Géneros: color por familia y próximos en #1989.
 8. [~] Menús guía siempre + botón «?»: #1987.
 9. [~] Textos: bucles Meta y Perplexity (9265), Gemini (429, espera cupo), GPT y Groq x2 activos.
