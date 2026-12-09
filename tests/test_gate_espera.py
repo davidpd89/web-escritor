@@ -33,7 +33,10 @@ class GateEsperaTests(unittest.TestCase):
     def test_la_puerta_no_puede_quedar_saltada(self):
         self.assertNotIn('if', JOBS['previa'])
         puerta = JOBS['required-merge-gate']
-        self.assertEqual(puerta['needs'], ['previa', 'construir', *TRABAJOS])
+        self.assertEqual(puerta['needs'], ['previa', 'construir', *TRABAJOS, 'catalogo-humo'])
+        # El humo del catálogo sí lleva if (solo corre si la PR toca el catálogo): la puerta exige su resultado
+        # según el modo de la previa, y saltado solo vale con modo none (ADR 0003).
+        self.assertIn('catalogue_mode', JOBS['catalogo-humo']['if'])
         # #1939: los generados se construyen una vez (job construir) y los jobs que los usan esperan a ese job.
         self.assertEqual(JOBS['construir']['needs'], 'previa')
         self.assertNotIn('if', JOBS['construir'])
@@ -75,7 +78,7 @@ class GateEsperaTests(unittest.TestCase):
     def test_la_puerta_solo_agrega_y_las_comprobaciones_van_en_paralelo(self):
         """Con la batería dentro de la puerta, duraba contratos + resto (51 + 25 min), no el más lento."""
         puerta = JOBS['required-merge-gate']
-        self.assertEqual([s['run'].split()[0] for s in puerta['steps']], ['test', 'test'])
+        self.assertEqual([s['run'].split()[0] for s in puerta['steps']], ['test', 'test', 'test'])
         self.assertLessEqual(puerta['timeout-minutes'], 10)
         nombres = [s.get('name') for s in JOBS['comprobaciones']['steps']]
         self.assertIn('Reject CI-skip markers', nombres)

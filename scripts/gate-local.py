@@ -74,6 +74,8 @@ def local_values():
             **{f'needs.{job}.result': 'success' for job in _needs_puerta()},
             # En local no hay etiquetas de PR: las puertas que se saltan con una etiqueta se ejecutan enteras.
             'pull_request.labels': '',
+            # En local se da el catálogo por tocado entero: la puerta exige entonces el humo en success.
+            'needs.previa.outputs.catalogue_mode': 'full',
             # En local no corre content-index-check: release-readiness no omite nada (sin --omitir-cubiertos).
             'github.event_name': ''}
 
