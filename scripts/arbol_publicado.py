@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from materializar_generados import GENERADOS, TESTIGO  # noqa: E402  (una sola lista de lo generado)
+from materializar_generados import GENERADOS, REGENERADOS_VERSIONADOS, TESTIGO  # noqa: E402  (una sola lista de lo generado)
 
 
 def _coincide(ruta: str, patron: str) -> bool:
@@ -78,7 +78,14 @@ def _materializar_si_falta(root: Path) -> None:
         with open(resumen, 'a', encoding='utf-8', newline='\n') as f:
             f.write(f'> ⚠️ `{os.environ.get("GITHUB_WORKFLOW", "?")}` / `{os.environ.get("GITHUB_JOB", "?")}`: '
                     'lista el árbol sin haber materializado; añade `./.github/actions/materializar` al job.\n')
+    # Listar es leer: los builders reescriben en parte ficheros versionados (registro, mapa del sitio) y un job que solo
+    # quería el listado acababa con ellos modificados. 09/12: la poda de .lycheeignore del radar materializó aquí y su
+    # lista de cambios permitidos rechazó data/content-registry.json. Lo que estaba limpio vuelve como estaba.
+    limpios = [p for p in REGENERADOS_VERSIONADOS
+               if (root / p).exists() and subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--', p], cwd=root).returncode == 0]
     subprocess.run([sys.executable, str(script), '--asegurar'], cwd=root, stdout=sys.stderr, check=True)
+    if limpios:
+        subprocess.run(['git', 'checkout', 'HEAD', '--', *limpios], cwd=root, check=True)
     if not (root / TESTIGO).exists():
         raise RuntimeError(f'materializar_generados.py --asegurar no dejó {TESTIGO}: el árbol publicado estaría incompleto')
 
