@@ -16,6 +16,11 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 ## Encargo de la noche 08→09/12 (David duerme; autónomo; alarmas 3:00 y 8:00)
 
 Meta: al levantarse, todo hecho, la web 100 % funcionando y nada pendiente. Si se acaba el trabajo, más rondas GPT.
+**06:05 Madrid:** fusionadas también #1996, #1997, #1999 y #2001. Abiertas con auto-merge: #2000 (puerta previa:
+verificadores de carcasa + trinquetes de la carpeta), #2002 (datos de la carga, sustituye a #1998), #2003 («Por
+dónde empezar» en géneros). Pendiente tras #2002: PR de datos de fotos de autores con el delta guardado
+(scratchpad `delta_fotos.py aplicar <wt>`; 255 autores, 7 fotos; worktree `fotos-autores` conservado hasta entonces).
+Sin PR por el tope: `feat/llms-por-genero` (.worktrees/llms; cambio de arquitectura, revisar antes).
 1. [~] Todas las PR pendientes. Fusionadas: #1980-#1986, #1988, #1989. Abiertas con auto-merge: #1987 (guía +
    Telegram; 01:20 token de fuente canónico, v1-recommendations v5, conflicto de versiones del atlas con main
    resuelto), #1990 (semana; 01:00 ruta de la semana en las exclusiones del carril de contenido). #1892 vetada.
