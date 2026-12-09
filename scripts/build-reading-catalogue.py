@@ -1683,7 +1683,7 @@ def facet_group(key, label, options, opened=False, counts=None):
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
-def render_filters(data, type_options, counts=None):
+def render_filters(data, type_options, counts=None, quick=()):
     def select(key, label, options, extra=''):
         return f'<label>{label}<select name="{key}" data-filter="{key}" {extra}>' + ''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options) + '</select></label>'
     search = '<label class="catalogue-search">Buscar por título, autor o ISBN<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="¿Qué te apetece leer?"></label>'
@@ -1712,7 +1712,11 @@ def render_filters(data, type_options, counts=None):
     # «Filtros» para que los libros aparezcan en la primera pantalla. En escritorio el panel
     # siempre está abierto y el botón no se muestra (lo decide el CSS: sin salto al cargar).
     toggle = '<button type="button" class="catalogue-refine-toggle" aria-expanded="false" aria-controls="catalogue-refine" data-catalogue-refine-toggle>Filtros <span class="catalogue-refine-count" data-catalogue-refine-count></span><span aria-hidden="true">＋</span></button>'
-    return ('<aside class="catalogue-sidebar"><form class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend>Encuentra tu próxima lectura</legend>' + search + toggle
+    # Accesos rápidos (GPT UX r3, C3): enlaces HTML a las páginas de género más grandes, con su color; funcionan
+    # aunque el buscador aún no haya arrancado y no crean URLs combinatorias nuevas.
+    quick_links = ('<nav class="quick-genres" aria-label="Géneros más leídos">' + ''.join(
+        f'<a href="{genre_url(c)}"{genre_attr([c])}>{esc(c["nombre"])}</a>' for c in quick) + '</nav>') if quick else ''
+    return ('<aside class="catalogue-sidebar"><form class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend>Encuentra tu próxima lectura</legend>' + search + quick_links + toggle
             + '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine><div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
             '<div class="catalogue-filter-actions"><button type="submit">Buscar libros</button><button type="reset" disabled>Restablecer</button></div></div></fieldset></form></aside>')
 
@@ -1878,7 +1882,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     upcoming = ('<div class="catalogue-shortcuts"><a class="catalogue-upcoming-link" href="#estado=proximos" data-catalogue-upcoming>Ver los próximos lanzamientos →</a>'
                 + community_cta() + '</div>')
     # Los filtros solo van en la página 1: facet_counts recorre todo el catálogo y no se calcula para las demás.
-    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor)).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
+    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor), [c for c, _ in genre_hubs(data, books)[:5]]).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if page_number > 1:
         show = sort = upcoming = ''
     static_count = f'Mostrando {offset + 1}–{offset + len(visible_books)} de {len(books)} libros' if books else '0 libros'
