@@ -39,6 +39,17 @@ class SellerMarks(unittest.TestCase):
             once = tidy_title(raw)
             self.assertEqual(tidy_title(once), once)
 
+    def test_seller_regexes_stay_linear_on_long_blank_runs(self):
+        # Un \s* suelto delante de un texto anclado a $ retrocede en cuadrático (Sonar S8786): 20 000 espacios
+        # tardaban 8 s solo en SELLER_NOTE.
+        import time
+        import reading_titles
+        text = 'a' + ' ' * 20000 + 'x(' + ' ' * 20000
+        for name in ('SELLER_MARKS', 'SELLER_NOTE', 'OPEN_TAIL'):
+            start = time.perf_counter()
+            getattr(reading_titles, name).sub('', text)
+            self.assertLess(time.perf_counter() - start, 0.5, name)
+
 
 if __name__ == '__main__':
     unittest.main()

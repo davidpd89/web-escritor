@@ -151,8 +151,10 @@ def fix_mojibake(text):
 # página de fantasía, en su introducción y en sus preguntas frecuentes: «*** the legend OF zelda perfect edition
 # Box (Sin derecho a devolu».
 SELLER_MARKS = re.compile(r'^[*•·~=_]+\s*')
-SELLER_NOTE = re.compile(r'\s*[(\[]?\s*sin derecho a devol\w*\s*[)\]]?\s*$', re.I)
-OPEN_TAIL = re.compile(r'\s*\([^()]*$')
+# Sin \s* suelto delante ni dos \s* seguidos: desde cada espacio recorrían el tramo entero, cuadrático (Sonar
+# S8786). Los espacios que quedan los recorta rstrip.
+SELLER_NOTE = re.compile(r'(?:[(\[]\s*)?\bsin derecho a devol\w*[\s)\]]*$', re.I)
+OPEN_TAIL = re.compile(r'\([^()]*$')
 # Inicial en minúscula seguida de minúscula: la norma pide mayúscula. «iPhone», «eBook» (segunda en mayúscula) se
 # respetan, y la inicial caída de un título gritado («hISTORIA») la resuelve antes is_shouting.
 LOWER_START = re.compile(r'^([a-záéíóúñü])(?![A-ZÁÉÍÓÚÑÜ])')
@@ -165,7 +167,7 @@ def tidy_title(title, proper=None):
     proper = proper or {}
     names = getattr(proper, 'names', set())
     title = fix_mojibake(title).lstrip(' .,;:')  # un punto delante no es parte del título: la tarjeta lo recorta
-    title = OPEN_TAIL.sub('', SELLER_NOTE.sub('', SELLER_MARKS.sub('', title))) or title
+    title = OPEN_TAIL.sub('', SELLER_NOTE.sub('', SELLER_MARKS.sub('', title)).rstrip()).rstrip() or title
     if is_shouting(title):
         words = []
         parts = title.split(' ')
