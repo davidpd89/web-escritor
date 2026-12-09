@@ -591,6 +591,9 @@ const readingOffers = (() => {
         {label: 'Sí, de los últimos 30 días', values: {desde: new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10)}},
         {label: 'Un próximo lanzamiento', values: {estado: 'proximos'}}]},
       {key: 'genero', question: '¿Qué género te apetece?', options: () => optionsFrom('genero')},
+      // Emoción (GPT r1-r2 09/12): solo cubre los libros con sinopsis clasificada, así que sale cuando al menos el 20 %
+      // de lo que queda lo está y hay dos emociones con 5 libros o más; cada opción dice cuántos deja.
+      {key: 'emocion', question: '¿Qué te apetece sentir al leer?', note: 'Al elegir, se excluyen los libros sin emoción clasificada.', coverage: 0.2, min: 5, counts: true, options: () => optionsFrom('emocion')},
       {key: 'edad', question: '¿Para quién buscas el libro?', options: () => optionsFrom('edad')},
       {key: 'epoca', question: '¿De qué época?', options: () => optionsFrom('epoca')},
       {key: 'paginas', question: '¿Cuánto te apetece leer?', options: () => optionsFrom('paginas')},
@@ -600,8 +603,10 @@ const readingOffers = (() => {
     ];
     // Adaptativo: solo opciones que acotan lo que queda; una pregunta que no cambia nada se salta.
     const usable = step => {
-      const left = cards.filter(card => matches(card, criteria)).length;
-      return step.options().filter(o => { const n = cards.filter(card => matches(card, {...criteria, ...o.values})).length; return n > 0 && n < left; });
+      const rest = cards.filter(card => matches(card, criteria)), left = rest.length;
+      if (step.coverage && rest.filter(card => cardCategories(card).some(c => c.startsWith(step.key + '-'))).length < step.coverage * left) return [];
+      const found = step.options().map(o => ({...o, n: cards.filter(card => matches(card, {...criteria, ...o.values})).length})).filter(o => o.n >= (step.min || 1) && o.n < left);
+      return step.min && found.length < 2 ? [] : found;
     };
     const button = (label, action) => {
       const element = document.createElement('button'); element.type = 'button'; element.textContent = label;
@@ -622,6 +627,7 @@ const readingOffers = (() => {
       while (index < steps.length && !usable(steps[index]).length) index++;
       const status = document.createElement('p'); status.className = 'catalogue-quiz__progress'; status.setAttribute('role', 'status');
       const heading = document.createElement('h2'); heading.tabIndex = -1;
+      const note = document.createElement('p'); note.className = 'catalogue-quiz__note'; note.hidden = true;
       const choices = document.createElement('div'); choices.className = 'catalogue-quiz__choices';
       if (done) {
         // El test sigue abierto con los resultados aplicados.
@@ -631,8 +637,9 @@ const readingOffers = (() => {
       } else if (index < steps.length) {
         const question = steps[index].question;
         heading.textContent = typeof question === 'function' ? question() : question;
+        if (steps[index].note) { note.textContent = steps[index].note; note.hidden = false; }
         for (const option of [...usable(steps[index]), {label: 'Me da igual, continuar', values: {}}]) {
-          choices.append(button(option.label, () => {
+          choices.append(button(steps[index].counts && option.n ? option.label + ' · ' + option.n.toLocaleString('es') : option.label, () => {
             history.push({index, criteria: {...criteria}}); criteria = {...criteria, ...option.values}; index++; render();
           }));
         }
@@ -647,7 +654,7 @@ const readingOffers = (() => {
       if (history.length) actions.append(button('← Volver', () => { const previous = history.pop(); done = false; index = previous.index; criteria = previous.criteria; render(); }));
       actions.append(button('Empezar de nuevo', reset));
       status.hidden = !status.textContent;
-      panel.append(status, heading, choices, actions); heading.focus({preventScroll: true});
+      panel.append(status, heading, note, choices, actions); heading.focus({preventScroll: true});
     }
     quiz.addEventListener('toggle', () => { if (quiz.open && !started) { started = true; render(); } });
   }
