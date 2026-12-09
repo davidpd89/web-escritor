@@ -505,18 +505,21 @@ const readingOffers = (() => {
     if (!empty) return;
     let holder = empty.querySelector('.catalogue-relax');
     if (!holder) { holder = document.createElement('div'); holder.className = 'catalogue-relax'; const title = empty.querySelector('h2'); if (title) title.after(holder); else empty.prepend(holder); }
+    // Si el foco estaba en una sugerencia que se va a borrar (otro apply con el botón enfocado), pasa al encabezado.
+    if (holder.contains(document.activeElement)) { const heading = root.querySelector('.catalogue-results-head h2'); if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); } }
     holder.replaceChildren();
     const token = ++relaxToken;
     holder.hidden = true;
     const active = visible ? [] : activeFilters(v);
     if (!active.length) return;
     const counts = active.map(() => 0), states = active.map(item => item.without(v));
-    let at = 0;
+    // Bloque de ~200 evaluaciones sea cual sea el número de filtros: el reloj solo se mira entre bloques.
+    let at = 0; const batch = Math.max(1, Math.floor(200 / states.length));
     const step = () => {
       if (token !== relaxToken) return;
       const until = performance.now() + 10;
       while (at < cards.length && performance.now() < until) {
-        const end = Math.min(cards.length, at + 200);
+        const end = Math.min(cards.length, at + batch);
         for (; at < end; at++) for (let i = 0; i < states.length; i++) if (matches(cards[at], states[i])) counts[i]++;
       }
       if (at < cards.length) setTimeout(step, 0);
@@ -532,7 +535,7 @@ const readingOffers = (() => {
     holder.append(lead);
     // Se anuncia por el recuento (ya es role=status): apply lo reescribe y borra el añadido.
     const count = root.querySelector('[data-catalogue-count]');
-    if (count && options.length) { const said = document.createElement('span'); said.className = 'sr-only'; said.textContent = '. ' + (options.length === 1 ? 'Hay una opción' : 'Hay ' + options.length + ' opciones') + ' para ampliar la búsqueda'; count.append(said); }
+    if (count) { const said = document.createElement('span'); said.className = 'sr-only'; said.textContent = options.length ? '. ' + (options.length === 1 ? 'Hay una opción' : 'Hay ' + options.length + ' opciones') + ' para ampliar la búsqueda' : '. Quitar un solo filtro no es suficiente'; count.append(said); }
     if (!options.length) return;
     const list = document.createElement('ul'); list.className = 'catalogue-relax__list';
     for (const {item, n} of options) {
@@ -582,9 +585,10 @@ const readingOffers = (() => {
     for (const f of fields) { const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); f.value = f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v; }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
     // Enlaces antiguos con #novedad=N: el filtro se quitó (09/11) y equivale a «Publicado desde» hace N días.
-    const legacy = Number.parseInt(params.get('novedad'), 10), since = form?.querySelector('[data-filter="desde"]');
-    // Acotado: un N enorme daba una fecha inválida y el RangeError dejaba el catálogo sin arrancar. Día de Madrid, como el resto.
-    if (legacy > 0 && since && !since.value) since.value = madridDate.format(new Date(Date.now() - Math.min(legacy, 36500) * 86400000));
+    const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
+    // Solo enteros (7basura o 1e3 no cuentan) y acotado: un N enorme daba una fecha inválida y el RangeError dejaba
+    // el catálogo sin arrancar. Se restan días del calendario de Madrid, no tandas de 24 h (fallaba en el cambio de hora).
+    if (legacy > 0 && since && !since.value) { const [y, m, d] = madridDate.format(new Date()).split('-').map(Number); since.value = new Date(Date.UTC(y, m - 1, d - legacy)).toISOString().slice(0, 10); }
     apply(false);
   }
   function renderPagination(pages) {

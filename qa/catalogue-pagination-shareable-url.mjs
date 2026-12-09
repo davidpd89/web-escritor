@@ -81,6 +81,11 @@ try {
   await legacyPage.waitForFunction(()=>document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady,null,{timeout:20000}).catch(()=>{});
   assert.deepEqual(legacyErrors,[],`${route}#novedad=999999999: errores de página`);
   assert.match(await legacyPage.locator('[data-catalogue-count]').textContent(),/\d+ libros?/,`${route}#novedad=999999999: el catálogo no arrancó`);
+  // Solo enteros: «1e3» no es mil días (parseInt lo leía como 1).
+  await legacyPage.goto(BASE+route+'#novedad=1e3',{waitUntil:'domcontentloaded'});
+  await legacyPage.reload({waitUntil:'domcontentloaded'});
+  await legacyPage.waitForFunction(()=>document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady,null,{timeout:20000}).catch(()=>{});
+  if(await legacyPage.locator('[data-filter="desde"]').count()) assert.equal(await legacyPage.locator('[data-filter="desde"]').inputValue(),'',`${route}#novedad=1e3 no debe fijar «desde»`);
   await legacyPage.close();
 
   // Hash cambiado en la misma página: una sola entrada de historial, sin bucles, y Atrás vuelve.
