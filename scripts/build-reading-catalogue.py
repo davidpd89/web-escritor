@@ -64,6 +64,57 @@ def community_cta() -> str:
         '<p class="catalogue-community__note">Gratis. Si un día no hay libros nuevos, no se publica nada. Puedes silenciar o abandonar cualquier canal cuando quieras.</p>'
         '</div></details>'
     )
+
+
+COMMUNITY_CSS = '<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=3">'
+
+
+def _community_config():
+    if not hasattr(_community_config, 'cache'):
+        _community_config.cache = json.loads(COMMUNITIES.read_text(encoding="utf-8"))
+    return _community_config.cache
+
+
+def genre_channel(cats, config=None):
+    """Canal temático de Telegram que corresponde a un libro o a un género (GPT Telegram r1: uno por página,
+    determinista). Recorre las categorías en su orden (género antes que temática), y para cada una el primer grupo
+    «temas» activo con invitación que la incluya, en el orden de data/communities.json. Sin coincidencia, None."""
+    config = config or _community_config()
+    groups = [g for g in config.get("groups", ())
+              if g.get("section") == "temas" and g.get("status") == "active"
+              and str(g.get("invite") or "").startswith("https://t.me/")]
+    ordered = sorted(cats, key=lambda c: (0 if c.get("tipo") == "genero" else 1))
+    for c in ordered:
+        for g in groups:
+            if c["id"] in g.get("categories", ()):
+                return g
+    return None
+
+
+def genre_channel_cta(group, label, config=None):
+    """Bloque único «Novedades de X en Telegram» para fichas y páginas de género. Mismas clases que el desplegable
+    del hub (assets/v1-catalogue-community.css); fuera del índice de búsqueda."""
+    if not group:
+        return ""
+    config = config or _community_config()
+    discord = config["platforms"]["discord"]["invite"]
+    title_id = "genre-channel-" + group["id"]
+    return (
+        f'<aside class="catalogue-community__panel catalogue-genre-channel" aria-labelledby="{title_id}" data-pagefind-ignore="all">'
+        f'<h2 id="{title_id}">No te pierdas las novedades de {html.escape(label)}</h2>'
+        f'<p>Canal de Telegram «{html.escape(group["name"])}»: avisos de los libros que salen a la venta, {html.escape(group.get("cadence", "").lower() or "cada día")}. Gratis y de solo lectura.</p>'
+        '<p class="catalogue-community__actions">'
+        f'<a class="catalogue-community__join catalogue-community__join--telegram" href="{html.escape(group["invite"])}" rel="noopener">Unirme al canal de {html.escape(group["name"])}</a>'
+        f'<a class="text-action" href="{html.escape(discord)}" rel="noopener">Comentar en Discord</a>'
+        '<a class="text-action" href="/comunidad/">Todos los canales</a></p>'
+        '</aside>'
+    )
+
+
+def with_community_css(page):
+    if 'catalogue-genre-channel' in page and COMMUNITY_CSS not in page:
+        page = page.replace('</head>', COMMUNITY_CSS + '</head>', 1)
+    return page
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 TYPES = {"genero": "Género", "tematica": "Temática", "edad": "Edad", "contenido": "Contenido", "epoca": "Época"}
 # Lo único que se enseña y se filtra: género (materias de Amazon y de la editorial) y edad (la declarada).
@@ -2019,7 +2070,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     if page_number == 1:
         # Sin fijar la ?v= de reading-catalogue.css: al subirla, un replace literal dejaba de inyectar en silencio.
         page = re.sub(r'(<link rel="stylesheet" href="/assets/reading-catalogue\.css\?v=\d+">)',
-                      r'\1<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=2">', page, count=1)
+                      r'\1<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=3">', page, count=1)
     page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-version="{version}" data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
@@ -2082,14 +2133,15 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
-    main+=details+extra+'</div></article>'+about_author(b)+series_block(data,b)+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    channel=genre_channel(cats)
+    main+=details+extra+'</div></article>'+genre_channel_cta(channel,channel['name'] if channel else '')+about_author(b)+series_block(data,b)+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
     work_props=work_schema(b)
     schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/editoriales/'+b['editorial_slug']+'/'} if b.get('editorial_slug') else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]}
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
-    return render_detail_page(template,main,canonical,title,description,schema,b)
+    return with_community_css(render_detail_page(template,main,canonical,title,description,schema,b))
 
 
 AUDIENCES=(('infantil',{'infantil'}),('juvenil',{'juvenil','fantasia-juvenil'}),('adultos',{'adultos'}))
@@ -3223,6 +3275,7 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
             + section('recent', 'Novedades de ' + label, 'Publicados en los últimos ' + str(NOVELTY_DAYS) + ' días.', shown_recent)
             + section('upcoming', 'Próximos lanzamientos de ' + label, 'Por fecha de salida prevista, de la más cercana a la más lejana.', shown_upcoming)
             + section('latest', 'Más libros recientes de ' + label, 'Ediciones ordenadas de la más reciente a la más antigua.', latest)
+            + genre_channel_cta(genre_channel([c]), label)
             + context
             + faq_html
             + '<div class="catalogue-end"><a class="text-action" href="' + GENRES_BASE + '">Todos los géneros</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
@@ -3242,7 +3295,7 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
         title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos')
     page = render_detail_page(template, main, canonical, title, summary, schema, (listed or selected)[0])
     feed = '<link rel="alternate" type="application/rss+xml" title="Novedades de ' + esc(label) + '" href="' + genre_url(c) + 'feed.xml">'
-    return page.replace('</head>', feed + '\n</head>', 1)
+    return with_community_css(page.replace('</head>', feed + '\n</head>', 1))
 
 
 GENRE_FEED_ITEMS = 30

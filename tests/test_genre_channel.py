@@ -1,0 +1,115 @@
+"""Canal de Telegram por género en fichas y páginas de género (GPT Telegram r1, P0).
+
+Un solo bloque por página, elegido de forma determinista desde data/communities.json: el género del libro manda
+sobre la temática, el orden del JSON desempata y un canal inactivo o sin invitación válida no aparece."""
+from __future__ import annotations
+
+import html.parser
+import importlib.util
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+_spec = importlib.util.spec_from_file_location("build_reading_catalogue_gc", ROOT / "scripts" / "build-reading-catalogue.py")
+B = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(B)
+
+CONFIG = json.loads((ROOT / "data" / "communities.json").read_text(encoding="utf-8"))
+
+
+def cat(cid, tipo="genero"):
+    return {"id": cid, "tipo": tipo, "nombre": cid, "orden": 0}
+
+
+def test_genre_beats_theme():
+    # La temática «novela negra» va antes en la lista, pero el género (fantasía) manda.
+    got = B.genre_channel([cat("tema-novela-negra", "tematica"), cat("fantasia")], CONFIG)
+    assert got["id"] == "fantasia"
+
+
+def test_order_of_genres_decides_and_is_stable():
+    a = B.genre_channel([cat("romance"), cat("fantasia")], CONFIG)
+    assert a["id"] == "romantica"
+    # Reordenar el JSON no cambia el resultado para un género que solo está en un canal.
+    shuffled = dict(CONFIG, groups=list(reversed(CONFIG["groups"])))
+    assert B.genre_channel([cat("misterio-y-thriller")], shuffled)["id"] == "thriller"
+
+
+def test_shared_category_resolves_by_json_order():
+    # romantasy está en romántica y en fantasía: gana la primera del JSON, siempre la misma.
+    first = next(g["id"] for g in CONFIG["groups"] if g.get("section") == "temas" and "romantasy" in g.get("categories", ()))
+    assert B.genre_channel([cat("romantasy")], CONFIG)["id"] == first
+
+
+def test_empty_and_unknown():
+    assert B.genre_channel([], CONFIG) is None
+    assert B.genre_channel([cat("no-existe")], CONFIG) is None
+    assert B.genre_channel_cta(None, "x", CONFIG) == ""
+
+
+def test_inactive_or_bad_invite_is_skipped():
+    groups = []
+    for g in CONFIG["groups"]:
+        if g["id"] == "thriller":
+            groups.append(dict(g, status="planned"))
+        elif g["id"] == "romantica":
+            groups.append(dict(g, invite="https://ejemplo.com/x"))
+        else:
+            groups.append(g)
+    cfg = dict(CONFIG, groups=groups)
+    assert B.genre_channel([cat("misterio-y-thriller")], cfg) is None
+    assert B.genre_channel([cat("romance")], cfg) is None
+
+
+def test_only_daily_digest_never_chosen():
+    for g in CONFIG["groups"]:
+        if g.get("section") != "temas":
+            for c in g.get("categories", ()):
+                got = B.genre_channel([cat(c)], CONFIG)
+                assert got is None or got.get("section") == "temas"
+
+
+class _Links(html.parser.HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links, self.asides, self.h2 = [], [], 0
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "a":
+            self.links.append(a)
+        if tag == "aside":
+            self.asides.append(a)
+        if tag == "h2":
+            self.h2 += 1
+
+
+def test_cta_markup():
+    group = B.genre_channel([cat("fantasia")], CONFIG)
+    out = B.genre_channel_cta(group, "Fantasía", CONFIG)
+    p = _Links()
+    p.feed(out)
+    assert len(p.asides) == 1 and p.asides[0]["data-pagefind-ignore"] == "all"
+    assert p.h2 == 1
+    hrefs = [a["href"] for a in p.links]
+    assert hrefs[0] == group["invite"] and hrefs[0].startswith("https://t.me/")
+    assert CONFIG["platforms"]["discord"]["invite"] in hrefs and "/comunidad/" in hrefs
+    assert all("target" not in a for a in p.links)
+    assert "tg://" not in out and "ejemplo" not in out.lower() and "TODO" not in out
+
+
+def test_css_injected_once():
+    page = "<html><head></head><body>" + B.genre_channel_cta(B.genre_channel([cat("terror")], CONFIG), "Terror", CONFIG) + "</body></html>"
+    once = B.with_community_css(page)
+    assert once.count(B.COMMUNITY_CSS) == 1
+    assert B.with_community_css(once).count(B.COMMUNITY_CSS) == 1
+    assert B.with_community_css("<html><head></head></html>") == "<html><head></head></html>"
+
+
+def test_every_theme_channel_reachable():
+    # Cada canal temático activo responde al menos a una de sus categorías (si no, nadie lo vería).
+    for g in CONFIG["groups"]:
+        if g.get("section") == "temas" and g.get("status") == "active" and g.get("invite"):
+            assert any(B.genre_channel([cat(c)], CONFIG)["id"] == g["id"] for c in g["categories"]), g["id"]
