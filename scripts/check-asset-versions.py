@@ -107,7 +107,7 @@ TRACKED_ASSETS = {
     "editoriales.css": "4",
     "v1-identity.css": "4",
     "v1-tools-publishing.css": "1",
-    "v1-recommendations.css": "4",
+    "v1-recommendations.css": "5",
     "v1-findability.css": "4",
     "v1-book.css": "4",
     "v1-editoriales-detail.css": "1",
