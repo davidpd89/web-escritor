@@ -5,6 +5,184 @@
     "contract": "data/navigation.json + CI parity",
     "exploreAssistant": "progressive-enhancement injected by assets/v1-shell.js"
   },
+  "territories": [
+    {
+      "id": "libros",
+      "label": "Libros",
+      "targetId": "recommendations-hub",
+      "groups": [
+        {
+          "id": "libros-descubrir",
+          "label": "Descubre lecturas",
+          "items": [
+            {
+              "label": "Catálogo de libros",
+              "targetId": "recommendations-hub"
+            },
+            {
+              "label": "Novedades de la semana",
+              "targetId": "reading-index-novedades-semana"
+            },
+            {
+              "label": "Géneros",
+              "targetId": "reading-index-generos"
+            },
+            {
+              "label": "Por emociones",
+              "targetId": "reading-index-emociones"
+            }
+          ]
+        },
+        {
+          "id": "libros-explorar",
+          "label": "Explora el catálogo",
+          "items": [
+            {
+              "label": "Autores",
+              "targetId": "reading-index-autores"
+            },
+            {
+              "label": "Editoriales",
+              "targetId": "editorials-hub"
+            },
+            {
+              "label": "Atlas literario",
+              "targetId": "atlas-hub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "escritores",
+      "label": "Escritores",
+      "targetId": "tools-hub",
+      "groups": [
+        {
+          "id": "escritores-recursos",
+          "label": "Recursos para escribir",
+          "items": [
+            {
+              "label": "Todas las herramientas",
+              "targetId": "tools-hub"
+            },
+            {
+              "label": "Analizador de manuscrito",
+              "targetId": "tool-manuscript"
+            },
+            {
+              "label": "Medidor de diálogo",
+              "targetId": "tool-dialogue"
+            },
+            {
+              "label": "Detector de repeticiones",
+              "targetId": "tool-repetitions"
+            },
+            {
+              "label": "Preparar publicación o promoción",
+              "targetId": "tool-book-metadata"
+            }
+          ]
+        },
+        {
+          "id": "escritores-oportunidades",
+          "label": "Oportunidades",
+          "items": [
+            {
+              "label": "Concursos y convocatorias",
+              "targetId": "opportunities"
+            },
+            {
+              "label": "Lectores beta para tu manuscrito",
+              "targetId": "lectores-beta-enviar-manuscrito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autor",
+      "label": "El autor",
+      "targetId": "author",
+      "groups": [
+        {
+          "id": "autor-obra",
+          "label": "Obra",
+          "items": [
+            {
+              "label": "Mis libros",
+              "targetId": "works-hub"
+            },
+            {
+              "label": "Las manecillas del recuerdo",
+              "targetId": "work-manecillas"
+            },
+            {
+              "label": "Samuel entre mundos",
+              "targetId": "work-samuel"
+            }
+          ]
+        },
+        {
+          "id": "autor-trayectoria",
+          "label": "Conoce al escritor",
+          "items": [
+            {
+              "label": "Sobre David Porto Díaz",
+              "targetId": "author"
+            },
+            {
+              "label": "Premios y reconocimientos",
+              "targetId": "awards"
+            },
+            {
+              "label": "Eventos y firmas",
+              "targetId": "events"
+            },
+            {
+              "label": "Cuaderno",
+              "targetId": "notebook-hub"
+            },
+            {
+              "label": "Prensa y materiales",
+              "targetId": "press"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comunidad",
+      "label": "Comunidad",
+      "targetId": "community",
+      "groups": [
+        {
+          "id": "comunidad-participar",
+          "label": "Participa",
+          "items": [
+            {
+              "label": "Telegram y Discord",
+              "targetId": "community"
+            },
+            {
+              "label": "Quiero ser lector beta",
+              "targetId": "lectores-beta"
+            },
+            {
+              "label": "Redes sociales",
+              "targetId": "site-social-stats"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "globalUtilities": [
+    {
+      "label": "Apoyar",
+      "targetId": "support-project"
+    }
+  ],
   "header": [
     "works-hub",
     "recommendations-hub",
@@ -184,6 +362,18 @@
         "targetId": "recommendations-hub"
       },
       {
+        "label": "Novedades de la semana",
+        "targetId": "reading-index-novedades-semana"
+      },
+      {
+        "label": "Géneros",
+        "targetId": "reading-index-generos"
+      },
+      {
+        "label": "Por emociones",
+        "targetId": "reading-index-emociones"
+      },
+      {
         "label": "Autores",
         "targetId": "reading-index-autores"
       },
@@ -194,16 +384,16 @@
       {
         "label": "Atlas literario",
         "targetId": "atlas-hub"
-      },
-      {
-        "label": "Concursos",
-        "targetId": "opportunities"
       }
     ],
     "tools-hub": [
       {
         "label": "Todas las herramientas",
         "targetId": "tools-hub"
+      },
+      {
+        "label": "Concursos y convocatorias",
+        "targetId": "opportunities"
       },
       {
         "label": "Analizador de manuscrito",
@@ -220,6 +410,10 @@
       {
         "label": "Preparar publicación o promoción",
         "targetId": "tool-book-metadata"
+      },
+      {
+        "label": "Lectores beta para tu manuscrito",
+        "targetId": "lectores-beta-enviar-manuscrito"
       }
     ],
     "press": [
