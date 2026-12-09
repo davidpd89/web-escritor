@@ -1,7 +1,7 @@
 /* Guía de la web por zonas con Driver.js 1.14 (MIT, https://github.com/kamranahmedse/driver.js),
    la misma librería que automatizasinhumo. La carga v1-shell.js en todas las páginas.
    - Al entrar en una zona se ofrece la guía con un aviso discreto «¿Te enseño esta página?» hasta que se
-     ve entera (se guarda por zona en localStorage, CLAVE). «Ahora no» solo vale para esta sesión
+     ve entera hasta el último paso (se guarda por zona en localStorage, CLAVE); cerrarla antes la aplaza. «Ahora no» solo vale para esta sesión
      (sessionStorage); «No volver a ofrecer» la apaga en toda la web.
    - Botón redondo «?» fijo abajo a la izquierda en las zonas con guía propia: la abre cuando se quiera.
    - El enlace «Guía de esta página» que se añade al pie (#guia-de-esta-pagina) la abre siempre.
@@ -258,6 +258,7 @@
       return; // sin red o bloqueado: la página sigue igual
     }
     const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let completa = false;
     driver({
       steps: pasos,
       showProgress: pasos.length > 1,
@@ -270,8 +271,11 @@
       animate: !quieto,
       smoothScroll: !quieto,
       allowKeyboardControl: true,
+      // Solo cuenta como vista si se llegó al último paso; cerrarla antes (Escape, ×) solo la aplaza en la sesión.
+      onHighlighted: (_el, _paso, { driver: d }) => { completa = completa || d.isLastStep(); },
       onDestroyed: () => {
-        guardar({ [zona.id]: 'visto' });
+        if (completa) guardar({ [zona.id]: 'visto' });
+        else aplazarEnSesion();
         (previo && previo.isConnected ? previo : document.querySelector('main'))?.focus?.({ preventScroll: true });
       },
     }).drive();
