@@ -1,28 +1,48 @@
 {
   "id": "isbn-9791370274962",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "HOT_A_3036_03. Aplicación de buenas prácticas de manipulación de los alimentos. HOT_C_002_3B se dirige a lectores que buscan contenidos formativos sobre higiene y manipulación alimentaria. Por su enfoque de divulgación científica y su temática concreta, no está orientado a quienes buscan narrativa o divulgación general sin aplicación al ámbito de los alimentos.",
+      "texto": "Está dirigido a personas que necesitan formarse en manipulación segura de alimentos y prevención de riesgos sanitarios. Su contenido responde a necesidades de capacitación profesional, no a la búsqueda de recetas o técnicas culinarias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual formativo que combina fundamentos de higiene alimentaria con procedimientos de prevención y actuación. Incluye contenidos sobre conservación, contaminación cruzada, identificación de alérgenos y respuesta ante alertas, con resúmenes al término de las unidades.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 70 páginas, por lo que ofrece un volumen físico breve y manejable. Es una opción para consultar en papel y conservar junto al material de estudio o trabajo relacionado con la manipulación de alimentos.",
+      "texto": "La edición en tapa blanda contiene 70 páginas y permite utilizar el manual como material de estudio o consulta durante la formación. Su extensión facilita el repaso de las unidades y la incorporación de anotaciones junto a los procedimientos descritos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y orientación formativa con Comunicación y colaboración con herramientas digitales. Nivel intermedio-FCOI019, de Beatriz Coronado García. Mientras ese manual aborda competencias digitales, este desarrolla conocimientos sobre higiene, conservación y seguridad en la manipulación alimentaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388586491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "870c0f27995d27eb",
+  "fuente_hash": "fdbcdbba6fd319a5",
   "origen": "chatgpt-web"
 }

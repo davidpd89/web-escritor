@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un cómic infantil para lectores que prefieren historias narradas mediante viñetas y personajes gráficos. Su pertenencia a Primeros cómics lo sitúa en el ámbito de las lecturas infantiles; encaja menos con quien busca una novela extensa escrita únicamente en prosa.",
+      "texto": "Está dirigido a primeros lectores que disfrutan del humor absurdo, las ilustraciones y las historias de amistad. Su atención a las situaciones cotidianas lo diferencia de los cómics infantiles centrados en grandes conflictos o aventuras de peligro.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee siguiendo las ilustraciones en acuarela y las situaciones humorísticas que protagonizan los personajes. Las escenas cotidianas permiten compartir la lectura con un adulto y conversar sobre la amistad, la compañía y el disfrute de los momentos de soledad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Andana Gráfica tiene 100 páginas en tapa dura, un formato físico que protege el volumen durante su manejo y conservación. Al tratarse de un cómic infantil, permite consultar las páginas ilustradas directamente en papel y resulta adecuado para compartir la lectura.",
+      "texto": "La edición en tapa dura reúne 100 páginas de cómic ilustrado en acuarela. La encuadernación rígida protege el volumen durante la manipulación infantil, las lecturas compartidas y las sucesivas relecturas.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por las situaciones humorísticas con Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto), de Maddie Frost. La diferencia está en el público y la presentación: Scott Campbel recurre al cómic en acuarela para primeros lectores, mientras que la otra obra adopta el formato de diario para lectores infantiles más avanzados.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388222757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f364675b29c5862",
+  "fuente_hash": "c1beedc80f346a51",
   "origen": "chatgpt-web"
 }

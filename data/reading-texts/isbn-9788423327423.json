@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9788423327423",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca una obra de Carmen Martín Gaite en libro de bolsillo de 424 páginas de Booket. La editorial la incluye en clásicos y narrativa contemporánea, por lo que se dirige a lectura de ficción con trayectoria, no a guía breve ni a manual de ocio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura tapa blanda en formatos_disponibles, en libro de bolsillo de Booket con 424 páginas. Resulta manejable para transportar y anotar, y ocupa poco en la estantería frente a una edición cartoné. Para relectura continuada conserva la portabilidad sin añadir volumen.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El cuarto de atrás (edición limitada) (Best Seller | Ficción), de Carmen Martín Gaite, comparte autora y difiere en que el título lo identifica como edición limitada. Respecto a Entre visillos (Best Seller | Ficción), de Carmen Martín Gaite, mantiene la misma autora y cambia de obra dentro del catálogo de la misma autora, con otro título y otra colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466381819",
+        "isbn-9788418245886",
+        "isbn-9788466381802"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "b575a185da094920",
+  "origen": "meta-web"
+}

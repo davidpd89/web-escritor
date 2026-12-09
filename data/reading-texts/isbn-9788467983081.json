@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en el manga romántico, las diferencias económicas y las convenciones matrimoniales. Encaja menos con quienes buscan historias sentimentales centradas en la convivencia escolar, pues aquí el conflicto nace de las expectativas sociales y los prejuicios entre personajes.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura romántica en formato manga donde el matrimonio está condicionado por la posición económica y las convenciones sociales. El enfrentamiento entre Elizabeth Bennet y Fitzwilliam Darcy introduce cuestiones relacionadas con el orgullo, las primeras impresiones y la independencia de criterio.",
+      "texto": "Se dirige a lectores juveniles interesados en el romance, los clásicos literarios adaptados al manga y las relaciones condicionadas por las convenciones sociales. Encaja menos con quienes prefieren leer la obra original en prosa o buscan historias centradas en la aventura física.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -20,11 +12,18 @@
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura romántica en formato manga centrada en los prejuicios personales y las convenciones matrimoniales. El contraste entre la posición económica de Fitzwilliam Darcy y el rechazo de Elizabeth Bennet hacia su arrogancia sitúa las diferencias de carácter por encima de la riqueza.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Norma Editorial reúne 368 páginas de manga en castellano. La cubierta flexible permite transportar el volumen durante los desplazamientos, mientras su extensión facilita repartir la lectura en varias sesiones.",
+      "texto": "La edición en tapa blanda contiene 368 páginas de manga en castellano. Su extensión permite repartir la lectura en varias sesiones, mientras que el formato impreso facilita apreciar las ilustraciones y volver a consultar escenas anteriores.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
         "idioma",
         "sinopsis_editorial"
@@ -32,15 +31,15 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alya a veces me susurra en ruso 9 (Shônen - Alya) comparte con este libro el tratamiento del romance mediante el manga. Sin embargo, sus enredos sentimentales transcurren en un entorno estudiantil, mientras Orgullo y prejuicio (Clasicos manga) (Nuevo pvp): 1 aborda el matrimonio, la posición económica y los prejuicios sociales.",
+      "texto": "Comparte el formato de narrativa gráfica asiática con A Business Proposal nº 10 (Manhwa). La diferencia está en su planteamiento literario: este volumen adapta un clásico sobre las expectativas matrimoniales y los prejuicios sociales, mientras que el otro pertenece a una colección de manhwa de distinta autoría.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791043309670"
+        "isbn-9791387918552"
       ]
     }
   ],

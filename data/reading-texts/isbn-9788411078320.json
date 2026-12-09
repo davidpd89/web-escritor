@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mesopotamia (MAXI), de Olivier Guez, se dirige a lectores de novela histórica y narrativa contemporánea. Con 352 páginas, ofrece una extensión intermedia para quienes buscan ficción vinculada a la historia, frente a quienes prefieren fantasía o relatos muy breves.",
+      "texto": "Mesopotamia (MAXI) encaja con lectores de novela histórica interesados en la formación de fronteras, el colonialismo y las figuras femeninas que participaron en acontecimientos políticos. Su atención a los conflictos internacionales la distancia de las aventuras centradas exclusivamente en la exploración.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica que combina la recreación biográfica con los conflictos del colonialismo británico. Olivier Guez utiliza la trayectoria de Gertrude Bell para explorar las rivalidades entre potencias europeas, los intereses petrolíferos y las disputas fronterizas en Oriente Medio.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mesopotamia (MAXI) se presenta en tapa blanda, concretamente en una edición de bolsillo de Maxi-tusquets. Sus 352 páginas en castellano permiten llevar la novela en papel durante los desplazamientos y conservarla para posteriores lecturas.",
+      "texto": "La edición de bolsillo contiene 352 páginas en tapa blanda. Su presentación facilita transportar una novela de esta extensión durante desplazamientos y alternar la lectura en casa con sesiones fuera de ella.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A bordo del Destino: 347 (HQN) comparte con Mesopotamia (MAXI) el protagonismo femenino y los desplazamientos geográficos como elementos narrativos. La obra de Maia Clark parte de una aspiración sentimental, mientras que la de Olivier Guez concede mayor espacio a las disputas territoriales y los intereses coloniales.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56d36d41eb8f058b",
+  "fuente_hash": "8c594be5a1f6ba73",
   "origen": "chatgpt-web"
 }

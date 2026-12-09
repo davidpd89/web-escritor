@@ -4,29 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Solo leveling 06 novela: 6 encaja con lectores de fantasía interesados en continuar una serie de CHUGONG. El título identifica esta entrega como el n.º 6, por lo que resulta menos adecuado para quien busca una lectura independiente o quiere comenzar por el inicio de una colección. La edición reúne 290 páginas en castellano.",
+      "texto": "Encaja con lectores juveniles de fantasía que disfrutan de las aventuras protagonizadas por cazadores, las rivalidades entre gremios y las amenazas sobrenaturales. Su conflicto se aleja de las historias realistas centradas en situaciones cotidianas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Solo leveling 06 novela: 6 plantea una aventura fantástica en la que Sung Jinwoo debe afrontar nuevas amenazas vinculadas a una reunión internacional de gremios. La intriga surge de los intereses ocultos de quienes participan en el encuentro. El título lo identifica como el n.º 6.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo leveling 06 novela: 6 está disponible en tapa blanda, con 290 páginas en castellano. Es una edición física que permite conservar esta entrega junto a otros volúmenes de la colección y consultar sus páginas sin utilizar dispositivos electrónicos. Norma Editorial publica esta versión en papel.",
+      "texto": "La edición en tapa blanda ofrece 290 páginas de narrativa fantástica en formato novela. Es un volumen que puede transportarse para leer fuera de casa o conservarse junto a otras entregas de la serie en una colección física.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Solo leveling 04 novela: 4 y Solo leveling 05 novela: 5 pertenecen a la misma serie de novelas de CHUGONG. Los títulos permiten distinguir su numeración, mientras que el presente volumen sitúa el conflicto de Sung Jinwoo en Estados Unidos, alrededor de un encuentro internacional de gremios.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467958911",
+        "isbn-9788467958928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11e79d0bad2bc0a1",
+  "fuente_hash": "7284babbf32afc6b",
   "origen": "chatgpt-web"
 }

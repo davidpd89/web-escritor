@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores de narrativa romántica interesados en conflictos relacionados con el deseo y la culpa. Por su género y sus 160 páginas, se diferencia de las novelas centradas en la aventura o de las historias románticas de mayor extensión.",
+      "texto": "Encaja con lectores de romance adulto interesados en las relaciones laborales que evolucionan hacia la intimidad y los conflictos sentimentales vinculados al duelo. Su tratamiento de la pérdida familiar lo distancia de las comedias románticas centradas en situaciones desenfadadas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina una atracción romántica inicialmente prohibida con un conflicto de culpa del superviviente. Las celebraciones navideñas funcionan como elemento de contraste entre el aislamiento emocional del protagonista y los intentos de recuperar sus vínculos afectivos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 160 páginas, fácil de llevar y guardar junto a otros títulos románticos. Kindle permite leer la misma obra en formato digital desde un lector electrónico o una aplicación compatible.",
+      "texto": "Con 160 páginas, la edición en tapa blanda ofrece una novela de extensión reducida que resulta fácil de transportar. La versión Kindle permite leerla desde un dispositivo compatible y ajustar el tamaño de letra durante la lectura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte con Entre el deseo y la culpa: 3256 (Bianca) el interés por las relaciones amorosas, pero reúne relatos ambientados en Navidad. La obra de Lorraine Hall pertenece a la narrativa romántica y tiene 160 páginas, frente al formato de relatos anunciado en el título de Patricia Bonet.",
+      "texto": "Comparte la ambientación festiva y el componente romántico de 24 historias para enamorarte en navidad: Relatos navideños. A diferencia de la colección de Patricia Bonet, Lorraine Hall concentra la narración en una relación marcada por la atracción, el duelo y la recuperación de las tradiciones familiares.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788409929177"
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4399c3a66e13892c",
+  "fuente_hash": "3b0059ac4128f13c",
   "origen": "chatgpt-web"
 }

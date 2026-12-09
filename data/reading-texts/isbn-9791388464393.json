@@ -1,41 +1,47 @@
 {
   "id": "isbn-9791388464393",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en el análisis sensorial de productos de sumillería y en el diseño de ofertas de enoturismo. Por su enfoque especializado, se aleja de los libros de cocina centrados en la preparación de recetas y de las lecturas de ocio general.",
+      "texto": "Está dirigido a estudiantes y profesionales de la sumillería y la restauración que necesitan desarrollar competencias de cata y planificación comercial. Su orientación formativa se aparta de las lecturas gastronómicas recreativas y de los recetarios domésticos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 242 páginas en castellano, publicadas por Tutor Formación. Es una opción física para consultar los contenidos sobre análisis sensorial y diseño de ofertas de sumillería, con posibilidad de volver a distintos apartados durante el estudio.",
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual profesional vinculado al Certificado de Competencia HOT_B_1738. Trabaja la identificación de propiedades sensoriales, los procedimientos de cata y la elaboración de propuestas gastronómicas con sus correspondientes precios. Incluye actividades y un examen final cuyas soluciones pueden solicitarse gratuitamente.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 242 páginas en tapa blanda permiten utilizar el manual durante las sesiones formativas y realizar anotaciones junto a los ejercicios. El soporte físico facilita alternar el estudio de los procedimientos con la preparación del examen final.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Didáctica de la formación para la seguridad vial. SSC_B_1658. (Certificado de Aptitud de profesor de formación vial), también de Miguel Ángel Ladrón Jiménez. Ambos títulos abordan materias especializadas, pero el primero se centra en la sumillería y el enoturismo, mientras que el segundo trata la formación para la seguridad vial.",
+      "texto": "Experiencias enoturísticas. HOT_B_1737. (Enoturismo) comparte autoría con este manual y también desarrolla competencias profesionales relacionadas con el enoturismo. Miguel Ángel Ladrón Jiménez dedica el presente volumen al análisis sensorial, la cata y la planificación de ofertas gastronómicas, frente al enfoque centrado en las experiencias enoturísticas del otro título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388464386"
+        "isbn-9791388464409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbb04e658e2300be",
+  "fuente_hash": "50841688f321d997",
   "origen": "chatgpt-web"
 }

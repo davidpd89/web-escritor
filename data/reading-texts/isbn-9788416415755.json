@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Electrotecnia (CFGM INSTALACIONES ELECTRICAS Y AUTOMATICAS) se orienta a lectores interesados en la formación técnica sobre electricidad e instalaciones automáticas. Sus 286 páginas y su planteamiento formativo lo diferencian de las novelas juveniles centradas en personajes y conflictos narrativos.",
+      "texto": "Está dirigido a estudiantes de instalaciones eléctricas y automáticas que necesitan adquirir conocimientos de electrotecnia. Su orientación curricular lo diferencia de las lecturas divulgativas sobre electricidad destinadas al público general.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una formación técnica que parte de los fundamentos eléctricos y avanza hacia el estudio de sistemas de mayor complejidad. Incluye circuitos de continua, electromagnetismo y sistemas monofásicos y trifásicos de corriente alterna. Los transformadores y las máquinas rotativas completan el temario.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Electrotecnia (CFGM INSTALACIONES ELECTRICAS Y AUTOMATICAS) está disponible en tapa blanda, con 286 páginas en castellano. La edición física de Editorial Altamar permite estudiar sobre papel, consultar apartados y volver a contenidos anteriores durante el aprendizaje.",
+      "texto": "Las 286 páginas de la edición en tapa blanda permiten utilizar el volumen como material de estudio durante el ciclo formativo. El soporte impreso facilita volver a los conceptos fundamentales de electricidad mientras se estudian materias posteriores, como los transformadores o las máquinas rotativas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "FOL para personal sanitario y sociosanitario (MODULOS TRANSVERSALES - SANIDAD) comparte con este volumen la orientación hacia la formación profesional. La diferencia reside en la especialización: uno pertenece al ámbito formativo sanitario y el otro desarrolla conocimientos eléctricos aplicados a las instalaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416415717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4a16b8a0ca67544",
+  "fuente_hash": "bd7d2d1d2c410232",
   "origen": "chatgpt-web"
 }

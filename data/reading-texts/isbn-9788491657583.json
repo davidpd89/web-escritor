@@ -4,24 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en figuras religiosas y en la trayectoria de miembros de la jerarquía eclesiástica. Su temática biográfica y espiritual lo separa de las novelas históricas y de los libros de práctica religiosa cotidiana.",
+      "texto": "Se orienta a lectores interesados en las biografías de figuras religiosas y en sus responsabilidades eclesiásticas. Sus 36 páginas encajan menos con quienes buscan una biografía extensa o un estudio general de la espiritualidad.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La figura religiosa mencionada en el título constituye el asunto central de esta obra de Josep Serrano Daura. Su identificación como obispo y vicario apostólico sitúa el enfoque en el ámbito eclesiástico, dentro de una publicación clasificada como biográfica y religiosa.",
+      "texto": "El contenido se sitúa en el ámbito de la biografía religiosa, con atención a una figura identificada por su condición episcopal. La extensión de 36 páginas delimita el alcance de una publicación centrada en una persona concreta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 36 páginas, una extensión que permite leer el volumen en sesiones breves. Su presentación física también facilita conservarlo junto a otras publicaciones biográficas y religiosas.",
+      "texto": "La edición en tapa blanda tiene 36 páginas, una extensión que facilita completar la lectura en pocas sesiones. Su reducido volumen permite transportarla y conservarla junto a otras publicaciones biográficas de temática religiosa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -30,11 +31,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Benedicto XVI. El Papa de la razón (vol. III): El pontificado, la renuncia y el retiro (2005-2022): 3 (Biblioteca Ratzinger), de Pablo Blanco Sarto. Ambos se ocupan de figuras eclesiásticas, aunque Josep Serrano Daura trata a un obispo y vicario apostólico, mientras que Pablo Blanco Sarto aborda un pontificado y su etapa posterior.",
+      "texto": "Comparte el interés por las figuras eclesiásticas con Benedicto XVI. El Papa de la razón (vol. III): El pontificado, la renuncia y el retiro (2005-2022): 3 (Biblioteca Ratzinger). Frente al estudio de una etapa concreta del pontificado y la retirada de un papa, esta publicación aborda una figura episcopal en apenas 36 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788428576116"
@@ -43,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c27557df6a97f323",
+  "fuente_hash": "25c52c2dbe521fbe",
   "origen": "chatgpt-web"
 }

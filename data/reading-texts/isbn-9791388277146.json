@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores a partir de 9 años interesados en aventuras fantásticas con misterios, amistad y enfrentamientos con espadas. El peligro de quedar atrapados en otro mundo puede resultar inquietante para quienes prefieren historias cotidianas sin amenazas ni combates.",
+      "texto": "Está dirigido a lectores a partir de 9 años interesados en mundos fantásticos, aventuras entre hermanos y enfrentamientos con caballeros. La presencia de combates con espadas y el peligro de quedar atrapados lejos de casa lo alejan de las historias infantiles centradas en situaciones cotidianas.",
       "evidencias": [
         "edad_recomendada",
         "categorias",
@@ -13,25 +13,38 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada comienza a los 9 años. El volumen ilustrado cuenta con 216 páginas y Alfaguara lo publica en castellano con encuadernación rígida. La historia combina aventuras fantásticas, misterios y combates con espadas.",
+      "texto": "La edad recomendada comienza en los 9 años y la edición en tapa dura contiene 216 páginas. Incluye ilustraciones que acompañan la narración y el título lo identifica como el n.º 4 de la serie de aventuras de Emilio Aragón.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "formato_edicion",
-        "sinopsis_editorial",
-        "categorias"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 216 páginas de Telmo Lobo 4 - El desafío de los caballeros en un volumen físico con ilustraciones, adecuado para conservar en una colección infantil. Kindle permite llevar la misma obra en un dispositivo de lectura o en el móvil, sin transportar el libro impreso.",
+      "texto": "La edición en tapa dura protege las 216 páginas de esta aventura ilustrada durante su uso y conservación, también cuando forma parte de una colección infantil. Kindle permite llevar el libro en un dispositivo electrónico y ajustar el tamaño del texto, con una visualización de las ilustraciones que depende de la pantalla utilizada.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "edicion",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Onin 1 - Onin y la isla del tesoro, de Ibon Martín, comparte con Telmo Lobo 4 - El desafío de los caballeros la combinación de aventuras, misterio y elementos mágicos. La historia de Onin gira alrededor de un grupo de amigos, mientras que Emilio Aragón sitúa a varios hermanos ante el peligro de quedar atrapados en un mundo de caballeros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387994549"
       ]
     }
   ],

@@ -1,43 +1,47 @@
 {
   "id": "isbn-9791370077907",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marine Serre | Colección Leyendas de la Moda | Libro LIX se orienta a lectores interesados en moda, arte y diseño desde una perspectiva de ensayo. Sus 128 páginas ofrecen una extensión contenida; no responde a la búsqueda de una novela de ficción o una historia de aventuras.",
+      "texto": "Se dirige a lectores interesados en el diseño de moda, la reutilización de materiales textiles y la evolución del lujo contemporáneo. Su enfoque histórico y creativo encaja menos con quienes buscan instrucciones prácticas de confección o patronaje.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura documental sobre la evolución profesional de Marine Serre y la identidad estética de su firma. Examina el aprovechamiento de tejidos recuperados, las siluetas de inspiración deportiva y el motivo de la luna creciente como elementos distintivos de sus diseños.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Marine Serre | Colección Leyendas de la Moda | Libro LIX es en tapa dura y tiene 128 páginas. El volumen de RBA Coleccionables puede incorporarse a una colección física de libros sobre moda o regalarse como ejemplar de la serie.",
+      "texto": "La edición en tapa dura reúne 128 páginas y está orientada al coleccionismo de moda. La encuadernación rígida favorece su conservación como volumen de consulta y permite incorporarlo a una biblioteca dedicada al diseño y la historia de las firmas de moda.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marine Serre | Colección Leyendas de la Moda | Libro LIX comparte colección y autoría editorial con Donna Karan | Colección Leyendas de la Moda | Libro LX. Ambos se centran en nombres distintos de la moda, lo que permite elegir según la figura de interés. También guarda esa relación con Alberta Ferretti | Colección Leyendas de la Moda | Libro LXII, otro volumen de RBA Coleccionables España.",
+      "texto": "Junya Watanabe | Colección Leyendas de la Moda | Libro LXVII comparte el interés por la experimentación técnica, mientras que Marine Serre centra su propuesta en la reutilización textil y la responsabilidad medioambiental. Donna Karan | Colección Leyendas de la Moda | Libro LX ofrece otra perspectiva, vinculada a la funcionalidad de las prendas femeninas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370079321",
-        "isbn-9791370077914"
+        "isbn-9791370077914",
+        "isbn-9791370079376"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1521f5fd44abc794",
+  "fuente_hash": "be7cfa25026620eb",
   "origen": "chatgpt-web"
 }

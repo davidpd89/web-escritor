@@ -1,43 +1,48 @@
 {
   "id": "isbn-9791370205591",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el patrimonio, el arte y los viajes vinculados a lugares históricos. Italica (Versión en inglés) (Arte y patrimonio), de Rosa García Perea, se centra en un lugar concreto, por lo que encaja menos con quienes buscan una guía general de varios destinos o un libro dedicado a técnicas artísticas.",
+      "texto": "Se orienta a lectores interesados en la historia urbana, el patrimonio arqueológico y las costumbres de las civilizaciones antiguas. Encaja menos con viajeros que buscan principalmente información práctica sobre alojamiento, transporte o restauración, puesto que su atención se concentra en la interpretación de los restos históricos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la organización de Itálica a través de su arquitectura y de las actividades que acogían sus espacios públicos y privados. Explica la función de las termas, el significado de los mosaicos y la actividad del anfiteatro. Relaciona estos elementos con el comercio, la política y las costumbres de sus habitantes.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Italica (Versión en inglés) (Arte y patrimonio) tiene 120 páginas y está publicada por Almuzara. Su extensión y encuadernación flexible facilitan llevarla durante desplazamientos o consultarla fuera de casa. La ficha editorial identifica el idioma como castellano, aunque el título incorpora la indicación Versión en inglés.",
+      "texto": "La edición en tapa blanda consta de 120 páginas, una extensión manejable para preparar una visita arqueológica o llevar el volumen durante el recorrido. El título identifica esta edición como versión en inglés, un aspecto relevante al elegirla para lectores que desean consultar contenidos históricos en ese idioma.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Itálica (Arte y patrimonio), también de Rosa García Perea, es la comparación más directa: ambos títulos tratan el mismo lugar, pero uno incorpora la indicación Versión en inglés. Frente a Egipto (GUIARAMA COMPACT), de Galo Martín Aparicio, comparte el interés por los destinos y el patrimonio, aunque cambia el ámbito geográfico.",
+      "texto": "Su comparación más directa es Itálica (Arte y patrimonio), también de Rosa García Perea. Ambos títulos abordan el patrimonio de la misma ciudad antigua mediante sus edificios y espacios urbanos. La distinción editorial relevante es que el título de esta edición la identifica expresamente como versión en inglés.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370205577",
-        "isbn-9791387915094"
+        "isbn-9791370205577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "649c8c66364f5d2f",
+  "fuente_hash": "3576d3a92b02cd42",
   "origen": "chatgpt-web"
 }

@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9781365935640",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca guías y referencia en castellano y quiere un volumen manejable de consulta. No encaja con quien busca narrativa o libro infantil, porque La sombra de las ideas de Fuenzalida, Nieves y Miro se incluye en guías y referencia y consta de 346 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La sombra de las ideas de Fuenzalida, Nieves y Miro solo está en Tapa blanda dentro de formatos_disponibles, edición de Lulu.com en castellano con 346 páginas. En tapa blanda admite anotaciones al margen, marca de páginas y consulta repetida sin batería. Con 346 páginas, tiene cuerpo para tener a mano como referencia y guardar en estantería.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados), comparte voluntad de referencia, pero aquel es de historia y este es de guías y referencia. Frente a 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo), ambos son guías, pero este aborda ideas y aquel botánica de campo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418735967",
+        "isbn-9788408324775"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "6416271961528a87",
+  "origen": "meta-web"
+}

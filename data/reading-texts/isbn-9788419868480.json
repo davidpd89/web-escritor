@@ -4,10 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La principita está dirigida a lectores a partir de 7 años interesados en aventuras fantásticas y personajes que cuestionan los papeles tradicionales de las princesas. Lyona utiliza una historia gráfica para tratar la autonomía personal y las expectativas impuestas a las niñas. Su planteamiento se aparta de los cuentos que presentan el matrimonio con un príncipe como destino de la protagonista.",
+      "texto": "Encaja con lectores a partir de 7 años interesados en las aventuras de fantasía contadas mediante viñetas y en personajes femeninos que cuestionan las expectativas sociales. Se distancia de los cuentos tradicionales que presentan el matrimonio con un príncipe como desenlace necesario para alcanzar la felicidad.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -15,25 +13,36 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La principita está indicada a partir de 7 años y tiene 128 páginas en su edición de tapa dura. Es una novela gráfica de Lyona que combina una aventura de fantasía con una revisión de los modelos tradicionales de princesa. La extensión y el formato permiten identificarla como una lectura visual con desarrollo narrativo, más allá de un cuento breve.",
+      "texto": "La principita está indicada a partir de 7 años y cuenta con 128 páginas en su edición de tapa dura. Su estructura de novela gráfica permite seguir la narración mediante la combinación de imágenes y texto, tanto en lectura individual como acompañada.",
       "evidencias": [
         "titulo",
-        "autores",
         "edad_recomendada",
         "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de La principita reúne sus 128 páginas en un volumen físico que permite recorrer las viñetas y conservar el libro en una biblioteca infantil. La edición Kindle ofrece una alternativa digital para leerlo en un dispositivo compatible, con una experiencia de visualización condicionada por el tamaño de la pantalla. En una novela gráfica, este aspecto influye especialmente en la lectura de las imágenes.",
+      "texto": "La tapa dura ofrece un soporte físico resistente para consultar y releer las 128 páginas de esta novela gráfica. Kindle permite llevar la obra en un dispositivo compatible, aunque una pantalla amplia facilita la lectura de las viñetas y sus diálogos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La principita comparte la participación de Lyona con Pecadoras capitales (Random Cómics). La diferencia reside en la autoría y el planteamiento: Pecadoras capitales (Random Cómics) reúne a varias autoras, mientras que La principita presenta una reinterpretación feminista de una fábula clásica dirigida a lectores desde los 7 años.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "sinopsis_editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ],
+      "enlaces": [
+        "isbn-9788417247645"
       ]
     }
   ],

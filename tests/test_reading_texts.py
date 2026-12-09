@@ -155,6 +155,17 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertEqual([x['modulo'] for x in blocks], ['encaje_documentado', 'para_quien', 'que_formato_elegir', 'lecturas_afines'])
         self.assertEqual(blocks[-1]['enlaces'], [self.payload['afines_ids'][self.affine]])
 
+    def test_accepted_prose_gets_accents_but_titles_stay(self):
+        others = copy.deepcopy(self.others)
+        others[1]['texto'] = others[1]['texto'].replace('versión digital', 'version digital')
+        blocks, errors = texts.validate_text(self.payload, {**self.good, 'bloques': [self.block, *others]})
+        self.assertEqual(errors, [])
+        self.assertIn('versión digital', blocks[2]['texto'])
+        self.assertEqual(texts.restore_accents_outside('Como «Biografia del foc», la version breve.', []),
+                         'Como «Biografia del foc», la versión breve.')
+        self.assertEqual(texts.restore_accents_outside('Recuerda a Biografia del foc.', [(11, 28)]),
+                         'Recuerda a Biografia del foc.')
+
     def test_absorb_keeps_the_second_opinion_across_repair_turns(self):
         opinion = {'genero': 'Fantasía', 'publico': 'juvenil', 'motivo': ''}
         by_id, fichas = {self.book['id']: self.payload}, {}

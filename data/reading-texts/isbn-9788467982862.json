@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Akame GA kill! Edición coleccionista 02: 2, de TAKAHIRO y Tetsuya Tashiro, está orientado a lectores de cómic y novela gráfica con interés por la fantasía. Sus 692 páginas pueden resultar excesivas para quien busca una lectura gráfica breve; el título lo identifica como el n.º 2.",
+      "texto": "Se orienta a lectores juveniles que disfrutan del manga de fantasía con rebeliones, enfrentamientos armados y conflictos contra poderes autoritarios. Encaja menos con quienes buscan aventuras ligeras o prefieren evitar historias en las que la muerte de personajes y sus consecuencias tienen peso narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía de combate con una historia de resistencia frente al poder imperial. La acción alterna la reorganización de los rebeldes tras sufrir pérdidas con los desafíos individuales de un combatiente que debe demostrar su capacidad para manejar un arma heredada. La competición funciona como escenario de ese conflicto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Akame GA kill! Edición coleccionista 02: 2 se presenta en tapa blanda, con 692 páginas en castellano. La extensión de esta edición de Norma Editorial permite reunir una cantidad considerable de lectura gráfica en un volumen físico, tanto para conservarlo como para consultarlo de nuevo.",
+      "texto": "La edición coleccionista en tapa blanda reúne 692 páginas de narrativa gráfica en castellano. Su extensión favorece la lectura repartida en varias sesiones y el formato impreso permite revisar los combates y recuperar escenas anteriores. Por su elevado número de páginas, está más orientada a la lectura reposada que al transporte cotidiano.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con After God 7 (Shônen) el protagonismo de la lucha frente a fuerzas amenazantes. La diferencia reside en el conflicto central: After God 7 (Shônen) plantea la supervivencia humana en un escenario apocalíptico, mientras que Akame GA kill! Edición coleccionista 02: 2 desarrolla una rebelión contra un imperio y sus cuerpos de combate.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03d6c7251298a17a",
+  "fuente_hash": "518aec980e579ee4",
   "origen": "chatgpt-web"
 }

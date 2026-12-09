@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "With These Eyes, de Fernando Sacristan Laguna, corresponde al ensayo y se dirige a lectores interesados en ese género. No responde a la búsqueda de una novela romántica o de un thriller, ya que su clasificación editorial es distinta.",
+      "texto": "Encaja con quien busca Misterio y thriller en novela breve de 140 páginas. No encaja con quien quiere ensayo académico, aunque la editorial la incluye en ensayo. With These Eyes, de Fernando Sacristan Laguna, apunta a lector que prefiere intriga contenida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "With These Eyes tiene una edición en tapa blanda de 140 páginas, publicada por Letra Clara. Su extensión facilita llevar el ejemplar en papel y consultar pasajes sin utilizar un lector electrónico.",
+      "texto": "Está disponible en Tapa blanda según formatos_disponibles. Con 140 páginas es manejable para leer seguido y guardar en estantería. La edición es Tapa blanda · Letra Clara de Letra Clara.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, que se presenta como thriller de adviento, With These Eyes comparte el marco de Misterio y thriller pero sin estructura de calendario. Frente a 4 mentiras, ambos trabajan el suspense en formato breve, mientras el título de Fernando Sacristan Laguna se mueve en 140 páginas en tapa blanda y con autoría de Letra Clara.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063",
+        "isbn-9788419074409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db0d07b313423f63",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8386327ac7016790",
+  "origen": "meta-web"
 }

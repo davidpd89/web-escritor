@@ -1,29 +1,50 @@
 {
   "id": "isbn-9786125170514",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Producción de bioabonos orgánicos - Nutribiol se dirige a lectores adultos interesados en la elaboración de fertilizantes de origen orgánico. Su orientación hacia la producción agrícola lo diferencia de las lecturas generales sobre naturaleza y de los libros dedicados a otros sectores científicos.",
+      "texto": "Está orientado a lectores interesados en la agricultura sostenible, el aprovechamiento de residuos y la fertilización orgánica. Su ámbito es la formación agrícola especializada, en lugar de la narrativa o el entretenimiento literario.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura formativa centrada en la elaboración de bioabonos orgánicos a partir de residuos agrícolas. Relaciona el aprovechamiento de estos materiales con la conservación del suelo y la sostenibilidad de los sistemas de producción.",
+      "evidencias": [
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Caduceus se presenta en tapa blanda y reúne 212 páginas sobre producción de bioabonos orgánicos. El ejemplar físico permite conservar el contenido como referencia de estudio y consultar distintos apartados sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda consta de 212 páginas. El soporte impreso permite incorporar anotaciones y marcar apartados relacionados con la producción de bioabonos para su consulta posterior.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa especializada con (ADGD352PO) Transformación digital de la empresa. Sus ámbitos de aplicación son distintos: uno aborda la producción agrícola mediante bioabonos orgánicos y el otro se centra en la transformación digital empresarial.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
         "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cba5308c586286c2",
+  "fuente_hash": "4090a49ab7fd7723",
   "origen": "chatgpt-web"
 }

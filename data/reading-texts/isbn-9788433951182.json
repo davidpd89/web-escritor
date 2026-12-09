@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los perplejos se dirige a lectores adultos interesados en narraciones que mezclan viajes, reflexión filosófica, religión y memoria personal. La búsqueda de la narradora conecta el pensamiento medieval con los desplazamientos y las fronteras actuales. No responde a una novela de acción lineal ni a un relato de viajes limitado a describir destinos.",
+      "texto": "Se dirige a lectores adultos que disfrutan de las novelas donde la reflexión filosófica tiene tanto peso como los acontecimientos narrados. Encaja menos con quienes buscan una trama lineal o una guía turística organizada alrededor de destinos y monumentos.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los perplejos combina novela, crónica, diario de viaje y ensayo alrededor de una investigación personal sobre Maimónides. La narradora recorre distintos territorios europeos mientras relaciona lecturas filosóficas, recuerdos y dificultades para cruzar fronteras. La incertidumbre del recorrido forma parte de su manera de examinar la religión y el conocimiento.",
+      "texto": "Los perplejos combina ficción, escritura de viajes y reflexión ensayística alrededor del pensamiento de Maimónides. Los obstáculos fronterizos alteran el itinerario de la narradora y convierten el desplazamiento geográfico en una investigación sobre la convivencia religiosa y la incertidumbre.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -21,13 +20,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los perplejos se publica en tapa blanda de 216 páginas bajo el sello Editorial Anagrama, una opción para leer y consultar sus pasajes en papel. Kindle ofrece la misma obra en formato digital para lectores electrónicos y móviles. El texto está editado en castellano.",
+      "texto": "La tapa blanda contiene 216 páginas y facilita una lectura en papel con anotaciones al margen de los pasajes filosóficos. Kindle permite subrayar fragmentos, recuperarlos mediante búsquedas y adaptar la presentación del texto a las preferencias de lectura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los perplejos y 1+1 Clásicos POP permiten contrastar distintas propuestas literarias desde la autoría. Frente a la participación de Varios autores en el segundo título, Cynthia Rimsky desarrolla una obra individual que incorpora pensamiento filosófico, desplazamientos geográficos y reflexión religiosa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "idioma"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],

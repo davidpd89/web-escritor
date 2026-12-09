@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Si una noche de invierno un viajero: Se una notte d inverno un viaggiatore: 9 (Biblioteca Italo Calvino), de Italo Calvino, se dirige a lectores interesados en la narrativa contemporánea. Sus 272 páginas ofrecen una extensión intermedia para quien busca una novela de este ámbito. Por su clasificación, no es la elección más ajustada para quien busca específicamente ensayo o divulgación.",
+      "texto": "Encaja con lectores adultos interesados en la experimentación literaria, los cambios de registro y las novelas que reflexionan sobre la propia lectura. Se aparta de las preferencias de quienes buscan una trama lineal, pues las interrupciones de las historias forman parte de su estructura.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela metaficcional en la que el acto de leer constituye el conflicto narrativo. Italo Calvino construye comienzos de historias atribuidas a escritores ficticios y utiliza sus interrupciones para explorar distintas maneras de narrar y las expectativas de quien lee.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Ediciones Siruela se presenta en tapa blanda y tiene 272 páginas. Su encuadernación flexible permite transportarla y leerla sin el volumen rígido de una tapa dura. El ejemplar pertenece a Biblioteca Italo Calvino, identificada en el título con el número 9, y está publicado en castellano.",
+      "texto": "La edición en tapa blanda de Ediciones Siruela tiene 272 páginas. Su encuadernación flexible facilita el transporte y permite volver físicamente a los distintos comienzos narrativos para observar sus conexiones y contrastes durante la lectura.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El vizconde demediado: 4 (Biblioteca Italo Calvino) comparte autor y colección editorial con esta novela. La particularidad de este volumen de Italo Calvino reside en convertir al lector en protagonista y organizar la narración mediante sucesivos comienzos de novelas interrumpidas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419942357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3af119c680f5751",
+  "fuente_hash": "ff5ed5c31d2c0cec",
   "origen": "chatgpt-web"
 }

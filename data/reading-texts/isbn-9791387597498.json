@@ -1,32 +1,47 @@
 {
   "id": "isbn-9791387597498",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hija del Norte (Los pequeños salvajes), de Edith Pattou, se orienta al público infantil y juvenil interesado en la fantasía. Por su género, resulta menos afín a lectores que buscan relatos realistas o libros informativos, y sus 448 páginas suponen una lectura extensa.",
+      "texto": "Encaja con lectores juveniles interesados en la fantasía de inspiración tradicional, las aventuras protagonizadas por jóvenes y los conflictos relacionados con el destino. La presencia de encantamientos y peligros sobrenaturales lo aleja de las historias románticas exclusivamente realistas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina una aventura fantástica con elementos propios de los cuentos tradicionales y del romance. El conflicto nace de una decisión familiar que obliga a Rose a abandonar su hogar, mientras las creencias sobre su nacimiento y un encantamiento condicionan sus posibilidades de actuar.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hija del Norte (Los pequeños salvajes) está disponible en tapa blanda, con 448 páginas en castellano publicadas por Errata naturae. Es una edición física para leer en papel, prestar o regalar, con una extensión que conviene tener presente al elegirla para lectores jóvenes.",
+      "texto": "La edición en tapa blanda contiene 448 páginas y permite distribuir la aventura en numerosas sesiones de lectura. Este formato resulta manejable para transportar una novela extensa y permite recuperar pasajes anteriores cuando cobran importancia las creencias y los encantamientos de la historia.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Barbie dreamscape, de Alex Aster, el interés por la relación entre el destino y las decisiones de una protagonista. Edith Pattou desarrolla ese conflicto mediante creencias antiguas, obligaciones familiares y elementos sobrenaturales, mientras que el otro título plantea la excepcionalidad de un futuro que permanece abierto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388277481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c82d6d1f1230e551",
+  "fuente_hash": "d49dc820ef855b6a",
   "origen": "chatgpt-web"
 }

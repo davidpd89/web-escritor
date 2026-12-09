@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388130304",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra se dirige a lectores adultos interesados en el marketing educativo y en la relación entre los centros de enseñanza y las familias. Su asunto central es la recomendación como herramienta de comunicación empresarial, por lo que se aparta de los manuales de contenidos escolares y de la narrativa juvenil.",
+      "texto": "Está dirigido a responsables de centros educativos y profesionales que participan en la captación y fidelización de familias. Su contenido responde a necesidades de gestión institucional, más que a las de quienes buscan orientaciones sobre crianza o aprendizaje infantil.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un aprendizaje profesional centrado en convertir las recomendaciones familiares en una estrategia de marketing educativo. Aborda la definición de objetivos, la evaluación de resultados, la participación del personal y la gestión de las experiencias insatisfactorias de las familias.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de LID Editorial está publicada en tapa blanda y contiene 164 páginas en castellano. El formato físico permite conservar el libro para consultas sobre marketing educativo y trasladarlo sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "La edición en tapa blanda consta de 164 páginas. El soporte físico facilita anotar objetivos, señalar procedimientos y volver a consultar las orientaciones durante la planificación de acciones de marketing educativo.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital en su orientación hacia la gestión profesional. El libro de Miquel Rossy se centra en la captación y fidelización de familias en centros educativos, mientras que el de María José Rivas aborda la gestión del talento y la digitalización.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3b6106269336ecb",
+  "fuente_hash": "9b6f765193fb47b4",
   "origen": "chatgpt-web"
 }

@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791388424526",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La leyenda invisible, de José María Aznar Miralles, pertenece a la novela histórica y se dirige a lectores interesados en ficción vinculada al pasado. Con 210 páginas, ofrece una extensión menor que la de muchas novelas extensas; por su clasificación, no corresponde a quien busca un ensayo histórico o una obra de divulgación documental.",
+      "texto": "Se dirige a lectores interesados en la historia de España, la propaganda política y la construcción de la memoria colectiva. Su enfoque argumentativo encaja menos con quienes buscan una narración de ficción ambientada en el pasado o una exposición exclusivamente cronológica.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La leyenda invisible examina la formación de la leyenda negra y su influencia en la percepción del pasado español. José María Aznar Miralles compara acontecimientos de distintas potencias y defiende una revisión del reconocimiento concedido a las contribuciones culturales y jurídicas de España.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La leyenda invisible puede leerse en tapa blanda o Kindle, dos opciones para sus 210 páginas. La edición física de Universo de Letras permite conservar el volumen o regalarlo, mientras que Kindle facilita llevar la novela en un dispositivo electrónico o leerla desde el móvil sin cargar con el ejemplar impreso.",
+      "texto": "La edición en tapa blanda ofrece 210 páginas para una lectura física que permite subrayar argumentos y marcar episodios históricos. La versión Kindle facilita la consulta desde dispositivos compatibles y la búsqueda de términos relacionados con los debates que plantea el autor.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La leyenda invisible comparte con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, el interés por los relatos construidos alrededor del pasado. La diferencia reside en el ámbito geográfico y en la atención específica que José María Aznar Miralles dedica a la propaganda contra el Imperio español.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fcf1e160a328e98d",
+  "fuente_hash": "718745d2d0e9f0f7",
   "origen": "chatgpt-web"
 }

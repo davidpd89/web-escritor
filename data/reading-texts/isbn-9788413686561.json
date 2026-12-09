@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nada fue casualidad (Astor Nova) está dirigido a quienes buscan narrativa juvenil contemporánea en castellano. Sus 192 páginas ofrecen una extensión más breve que la de muchas novelas largas; no responde, por su clasificación editorial, a una búsqueda específica de fantasía o ensayo.",
+      "texto": "Está dirigido a lectores juveniles que buscan historias sentimentales en las que la atracción convive con secretos personales. Se distancia del misterio policial y del romance centrado únicamente en el enamoramiento, porque comprender el pasado de los protagonistas forma parte del conflicto amoroso.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El componente romántico se desarrolla mediante una intriga relacionada con la identidad y el pasado personal. La atracción de Nacho por Inés está ligada a preguntas sobre su propia historia, de modo que el acercamiento sentimental y la búsqueda de respuestas avanzan juntos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nada fue casualidad (Astor Nova) se presenta en tapa blanda, con 192 páginas y edición de Ediciones Palabra, S.a. Es un volumen físico de extensión contenida que puede transportarse y prestarse sin depender de un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda tiene 192 páginas, una extensión que permite llevar la novela en la mochila sin cargar con un volumen grueso. Su encuadernación flexible resulta práctica para alternar la lectura en casa con los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor Eterno nº 03: 3 (Thriller) comparte con Nada fue casualidad (Astor Nova) la presencia del amor dentro de una historia de intriga. La diferencia está en el planteamiento: la obra de Tom King y Elsa Charretier continúa una serie protagonizada por Joan Peterson, mientras Luis Fernández Vaciero desarrolla el vínculo entre Inés y Nacho a partir de un encuentro inesperado.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388103483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c54d6adeaeb75e1b",
+  "fuente_hash": "0c24d451614a410d",
   "origen": "chatgpt-web"
 }

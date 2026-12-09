@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La recopilación de Anna Stuart se dirige a lectores de novela histórica interesados en relatos relacionados con Auschwitz y personajes femeninos. Sus 1152 páginas reúnen tres historias, por lo que se aleja de quienes buscan una novela breve o una narración de ambientación contemporánea.",
+      "texto": "Encaja con lectores de novela histórica interesados en la supervivencia durante la guerra y las consecuencias de la separación familiar. Los conflictos relacionados con la pérdida de hijos y la violencia de los campos de concentración pueden resultar difíciles para quienes prefieren historias menos dolorosas.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne tres novelas históricas de Anna Stuart centradas en la maternidad y la supervivencia. Los conflictos abarcan tanto la protección de menores durante el internamiento como la búsqueda de familiares después de la guerra, con especial atención a las decisiones personales ante situaciones extremas.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La recopilación de Anna Stuart está disponible en tapa blanda y contiene tres historias en un volumen de 1152 páginas. Esta edición de Newton Compton Editores permite conservar los tres títulos juntos, aunque su extensión puede resultar menos cómoda para llevarla a diario que la de un libro más corto.",
+      "texto": "La edición en tapa blanda reúne las tres novelas en un volumen de 1152 páginas. Su extensión favorece la lectura en casa y permite conservar las historias juntas, aunque resulta menos manejable para los desplazamientos que adquirir cada novela por separado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La huérfana de Auschwitz (KING), de Anna Stuart, permite leer por separado una de las novelas incluidas en esta recopilación. El volumen conjunto amplía la perspectiva sobre la separación familiar durante la guerra mediante otras protagonistas que afrontan conflictos relacionados con la maternidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf2370a2d4a36847",
+  "fuente_hash": "40a19ad1d2d527e9",
   "origen": "chatgpt-web"
 }

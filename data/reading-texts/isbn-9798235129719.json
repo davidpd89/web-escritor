@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo El Halo de Venus: 2 (La Memoria de la Ceniza) reúne romance, novela histórica y narrativa contemporánea, por lo que se orienta a lectores interesados en esos ámbitos narrativos. Sus 102 páginas ofrecen una extensión breve frente a novelas más largas, y el título lo identifica como el n.º 2 de La Memoria de la Ceniza.",
+      "texto": "Encaja con lectores adultos de romance histórico interesados en sociedades antiguas, conflictos de poder y relaciones condicionadas por las obligaciones políticas. La presencia de cautiverio, hambre y sacrificios humanos lo aleja de las historias sentimentales de tono ligero.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina romance histórico y conflicto político en una sociedad amenazada por la escasez de agua. La tensión nace del enfrentamiento entre las observaciones astronómicas de una mujer y las exigencias rituales de quienes gobiernan Tikal, con un príncipe cautivo en el centro del conflicto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bajo El Halo de Venus: 2 (La Memoria de la Ceniza) tiene una edición en tapa blanda de 102 páginas. Este formato permite conservar el volumen en papel y transportarlo sin depender de un lector electrónico, con una extensión física reducida para una obra vinculada a una serie.",
+      "texto": "La edición en tapa blanda tiene 102 páginas, una extensión reducida para una narración de ambientación histórica. Su formato físico permite completar la lectura en pocas sesiones y facilita conservar el volumen junto a otras entregas de la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Antes de ser tuya: Novela romántica histórica en Escocia la combinación de ficción sentimental y ambientación histórica. La obra de Jaren Vossler traslada el conflicto al Petén del periodo Clásico, donde la sequía, las creencias religiosas y las rivalidades políticas condicionan las relaciones personales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399339819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d5d50198b7cbffd",
+  "fuente_hash": "e9ac3715fa27d983",
   "origen": "chatgpt-web"
 }

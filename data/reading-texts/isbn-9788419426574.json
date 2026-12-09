@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El poder de las ideas: Palabras de FE y sabiduria, de Jonathan Sacks, se dirige a lectores interesados en el ensayo, la filosofía y la reflexión religiosa. Sus 408 páginas corresponden a una lectura extensa sobre estas materias; no responde a la búsqueda de una novela de aventuras o de ficción romántica.",
+      "texto": "Se dirige a lectores interesados en las relaciones entre las convicciones religiosas, la responsabilidad moral y los problemas de la sociedad contemporánea. Su composición a partir de intervenciones públicas y artículos responde mejor a una búsqueda de reflexión ética que a la de un manual de práctica religiosa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la relación entre las creencias religiosas y las decisiones morales desde el pensamiento de Jonathan Sacks, nombrado gran rabino en 1991. Combina textos periodísticos, intervenciones radiofónicas y conferencias para abordar cuestiones éticas que trascienden el ámbito de la comunidad judía.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El poder de las ideas: Palabras de FE y sabiduria se ofrece en tapa blanda, con 408 páginas en castellano. Esta edición de Nagrela Editores permite leer el ensayo en papel, volver a pasajes anteriores y conservar el volumen para futuras consultas sobre filosofía y espiritualidad.",
+      "texto": "La edición en tapa blanda reúne 408 páginas de textos procedentes de distintos medios y actos públicos. La naturaleza recopilatoria del volumen permite distribuir la lectura en sesiones independientes y utilizar el ejemplar para subrayar argumentos o recuperar reflexiones concretas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El perdón: Una sabiduría silenciosa (ENSAYO) comparte el interés por la reflexión moral, aunque concentra su atención en el perdón. Jonathan Sacks aborda un campo temático más amplio, que comprende las relaciones entre religión, ética y sociedad mediante textos de distinta procedencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410943896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd4763cd3d20a3c9",
+  "fuente_hash": "7acb47181ed18315",
   "origen": "chatgpt-web"
 }

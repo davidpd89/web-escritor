@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magdalena, de Emilia Batista, se dirige a lectores interesados en el romance y la narrativa histórica, con una clasificación que también incluye el cómic y la novela gráfica. Su extensión de 78 páginas la distingue de las novelas históricas extensas; no responde a la búsqueda de un ensayo o una obra de divulgación.",
+      "texto": "Encaja con lectores que buscan novelas breves sobre las expectativas personales y las dificultades de la vida matrimonial. Su interés se concentra en las consecuencias de una decisión vital, frente a las historias románticas centradas en el cortejo y la conquista amorosa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela corta de carácter sentimental centrada en la distancia entre las aspiraciones personales y la realidad matrimonial. El matrimonio funciona como punto de partida de nuevos conflictos, en lugar de representar la resolución definitiva de los deseos de la protagonista.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Magdalena se publica en tapa blanda, en una edición de Bod - Books On Demand. Sus 78 páginas permiten una lectura en papel de extensión breve y facilitan transportar el ejemplar sin el volumen propio de una novela larga.",
+      "texto": "La edición en tapa blanda tiene 78 páginas, una extensión que permite abordar la novela en pocas sesiones. Su reducido volumen facilita transportarla y alternar su lectura con obras de mayor extensión.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magdalena y (A)típicas comparten su adscripción a la narrativa contemporánea, aunque presentan propuestas de autoría diferentes. Emilia Batista firma una novela corta sobre las expectativas matrimoniales, mientras (A)típicas reúne la autoría de Laura Távora de la Riva y Paula Domínguez Domínguez.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ace40e6377c3438d",
+  "fuente_hash": "5fa219c25930f122",
   "origen": "chatgpt-web"
 }

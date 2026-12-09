@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peces en la niebla: 627 (Colección Valparaíso de Poesía), de Lucía Rojo, se dirige a lectores que buscan poesía en volúmenes de extensión reducida. Sus 60 páginas lo convierten en el libro más breve de los cinco aquí reunidos; no está orientado a quien prefiera novelas extensas.",
+      "texto": "Encaja con lectores de poesía interesados en la violencia social, la vulnerabilidad del cuerpo y las formas de resistencia individual. Sus referencias al miedo, las fosas y la destrucción pueden resultar incómodas para quienes buscan una lectura de evasión.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una propuesta de poesía social e introspectiva que relaciona la experiencia corporal con los conflictos colectivos. La memoria, la culpa y la ansiedad sirven para examinar las consecuencias íntimas de la violencia y la dificultad de resistir ante ella.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra sus 60 páginas en un volumen especialmente breve y manejable. Es el formato disponible de Peces en la niebla: 627 (Colección Valparaíso de Poesía), de Lucía Rojo, editado por Valparaíso Ediciones en castellano.",
+      "texto": "La edición en tapa blanda contiene 60 páginas, una extensión que permite abordar el poemario en pocas sesiones. El soporte físico facilita señalar versos y volver a las composiciones dedicadas a la violencia, la memoria o la resistencia.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con esta obra su pertenencia al género poético. El elemento distintivo del libro de Lucía Rojo es su unidad temática alrededor de la violencia, la fragilidad corporal y las conexiones entre la experiencia personal y los conflictos políticos.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "editorial",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63e119c4d7f5aa38",
+  "fuente_hash": "42a0a0d42e94bca1",
   "origen": "chatgpt-web"
 }

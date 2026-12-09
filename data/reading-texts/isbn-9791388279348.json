@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este estuche de G. T. Karber encaja con quienes buscan resolver crímenes y dedicar tiempo libre a los misterios. Reúne tres volúmenes de Murdle, por lo que resulta menos adecuado para quien prefiera una única historia breve en lugar de una colección de desafíos.",
+      "texto": "Encaja con aficionados a los pasatiempos de lógica y las investigaciones criminales que desean participar en la resolución de los casos. Se aleja de las preferencias de quienes buscan una novela policiaca convencional para leer de principio a fin.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche propone una lectura participativa basada en la deducción de crímenes ficticios. Reúne tres entregas en las que el lector asume un papel activo en las investigaciones del Detective Lógico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche se presenta en tapa blanda y reúne 1160 páginas repartidas entre tres volúmenes de Murdle. Esta edición permite tener juntos los tres libros para resolver sus misterios en papel, alternar entre ellos o regalar la colección completa.",
+      "texto": "El estuche en tapa blanda reúne un total de 1160 páginas distribuidas entre los tres volúmenes. La separación en libros permite utilizar cada entrega por separado durante las sesiones de resolución de misterios.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Merry Murdle comparte con el estuche la autoría de G. T. Karber y la resolución de asesinatos, pero ambienta sus casos durante unas fiestas. El estuche reúne tres libros de misterios del mismo autor y suma 1160 páginas, frente a la propuesta centrada en los crímenes festivos de Merry Murdle.",
+      "texto": "Merry Murdle comparte autoría, protagonista y temática criminal con este estuche. La diferencia está en la ambientación festiva de sus investigaciones, mientras que el estuche reúne tres volúmenes de juegos de deducción.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388279324"
@@ -38,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a648a55138bad51e",
+  "fuente_hash": "0d1165af5cdb7274",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788410944091",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El poder de las reliquias: Los objetos sagrados que cambiaron la historia se dirige a lectores interesados en la religión, la espiritualidad y el papel histórico de los objetos sagrados. La obra de Margarita Torres aborda una materia distinta de la narrativa de ficción y cuenta con 472 páginas.",
+      "texto": "Encaja con lectores adultos interesados en la historia religiosa, la procedencia de los objetos sagrados y su influencia sobre el poder político. Su método documental lo diferencia de los libros devocionales centrados en la oración o en la defensa de creencias religiosas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La investigación aborda el valor religioso, económico y político de las reliquias a través de su conservación, comercio, falsificación y traslado. Margarita Torres contrasta documentos y testimonios sobre objetos como la Sábana Santa de Turín y el Sudario de Oviedo, distinguiendo entre tradición y reconstrucción histórica.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y consultar las 472 páginas de El poder de las reliquias: Los objetos sagrados que cambiaron la historia en un volumen físico. La edición Kindle ofrece una alternativa digital para llevar la obra en un lector electrónico o en el móvil, sin transportar el libro impreso.",
+      "texto": "La edición en tapa blanda reúne 472 páginas y permite conservar en papel una obra de consulta sobre distintos objetos sagrados. Kindle facilita el transporte del volumen completo y la localización de referencias concretas a reliquias, personajes y lugares mediante la búsqueda de texto.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas comparte el interés por las manifestaciones materiales de la tradición religiosa. Frente al estudio de las celebraciones y las cofradías, Margarita Torres centra su investigación en la procedencia, circulación y significado histórico de las reliquias.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788484654650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac944890eeee231f",
+  "fuente_hash": "379b179d384e5bf4",
   "origen": "chatgpt-web"
 }

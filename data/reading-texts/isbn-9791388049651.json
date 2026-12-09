@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791388049651",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juntos hasta el final se sitúa en el ámbito de la familia y la crianza, por lo que encaja con lectores que buscan obras relacionadas con los vínculos familiares. Quien prefiera contenidos centrados en cuestiones profesionales o técnicas encontrará aquí una orientación temática distinta.",
+      "texto": "Encaja con lectores interesados en las relaciones familiares, el acompañamiento durante una enfermedad grave y la gestión emocional de la incertidumbre. Puede resultar una lectura difícil para quienes atraviesan una situación similar o prefieren historias alejadas del sufrimiento familiar y las despedidas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura intimista centrada en las consecuencias familiares y personales de una enfermedad oncológica. El conflicto se construye alrededor de los cambios en la rutina de Alejandra, sus relaciones de apoyo y la necesidad de mantener sus propios proyectos ante la incertidumbre.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juntos hasta el final está disponible en tapa blanda, con 302 páginas en castellano. Esta edición de Samarcanda permite leer sin dispositivos electrónicos, conservar el ejemplar en una biblioteca doméstica o prestarlo; su extensión conviene tenerla en cuenta si se transporta a diario.",
+      "texto": "La edición en tapa blanda reúne 302 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones, mientras que la encuadernación flexible facilita el manejo del ejemplar tanto en casa como durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Dime, niña bonita (Narrativa) la perspectiva de una hija cuya vida cambia por una crisis familiar. Mientras la obra de Laura Galve aborda el abandono materno y el alcoholismo del padre, Juntos hasta el final centra su atención en el cáncer paterno y las relaciones de apoyo durante la enfermedad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387605964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f124919d28c67130",
+  "fuente_hash": "d22103fd4e5ec7dc",
   "origen": "chatgpt-web"
 }

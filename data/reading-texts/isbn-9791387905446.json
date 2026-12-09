@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Expediente 411 se dirige a lectores adultos que buscan una investigación de suspense ambientada en un futuro de vigilancia tecnológica y asistencia robótica. Su combinación de desapariciones familiares, control digital y dudas sobre la realidad social encaja menos con quienes prefieren investigaciones policiales de ambientación contemporánea y sin especulación científica.",
+      "texto": "Expediente 411 encaja con lectores adultos interesados en investigaciones criminales ambientadas en sociedades tecnológicamente avanzadas. Se aleja de las preferencias de quienes buscan ciencia ficción centrada en la exploración espacial, pues su conflicto gira alrededor de una desaparición familiar y la desconfianza hacia el sistema.",
       "evidencias": [
         "titulo",
         "edad_recomendada",
@@ -14,7 +14,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela mezcla thriller de investigación y ciencia ficción en una sociedad donde los dispositivos digitales condicionan la vida cotidiana. La búsqueda de una familiar desaparecida conduce a cuestionar la fiabilidad de las imágenes, las instituciones y el sistema tecnológico que organiza ese mundo.",
+      "texto": "Combina una investigación de misterio con elementos de ciencia ficción en la Nova Barcelona de 2097. La búsqueda de respuestas personales transcurre en una sociedad marcada por la vigilancia tecnológica y la dependencia de los robots, donde la fiabilidad de las pruebas forma parte del conflicto.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -22,14 +22,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Expediente 411 tiene una edición en tapa blanda con solapas de 448 páginas publicada por Roca Editorial, destinada a quienes prefieren leer en papel. Kindle permite llevar esta historia de ciencia ficción y misterio en formato digital, sin cargar con un volumen de esa extensión.",
+      "texto": "La edición en tapa blanda con solapas contiene 448 páginas y permite conservar la novela en formato físico. La versión Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra sin transportar un volumen de esa extensión.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Expediente 411: Extraños en la ciudad muerta y Expediente 411: El juego de la revolución (Novela) comparten autora y denominación principal con Expediente 411. El rasgo distintivo de esta novela de Anna C. Jaquet es una investigación familiar desarrollada en una sociedad futura sometida a vigilancia tecnológica.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798265718488",
+        "isbn-9791387905460"
       ]
     }
   ],

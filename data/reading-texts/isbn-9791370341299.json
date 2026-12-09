@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las máquinas de Leonardo (Atlas Ilustrado) se orienta a lectores interesados en la historia de la tecnología y la divulgación científica. Su clasificación combina historia, ciencia y público juvenil, por lo que se aparta de las novelas de ficción y de los libros centrados exclusivamente en aventuras narrativas.",
+      "texto": "Encaja con lectores interesados en la historia de la tecnología, los inventos y la representación de mecanismos mediante herramientas digitales. Se orienta menos a quienes buscan una biografía centrada en la vida personal del inventor.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro estudia los proyectos de máquinas conservados en los códices de Leonardo. Su enfoque combina el análisis de los dibujos históricos con la reconstrucción digital en tres dimensiones de los mecanismos concebidos por el inventor.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las máquinas de Leonardo (Atlas Ilustrado) cuenta con una edición en tapa dura de 240 páginas, publicada en castellano. El formato rígido permite conservar el volumen para consultas posteriores y facilita su uso como libro de referencia en una biblioteca doméstica o como regalo relacionado con la historia de las máquinas.",
+      "texto": "La tapa dura contiene 240 páginas dedicadas al estudio y la representación de las máquinas. Es una encuadernación orientada a conservar el volumen y volver a consultar las reconstrucciones de los inventos durante sucesivas lecturas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve Historia de la alquimia: Desde el fuego sagrado a la ciencia moderna comparte con esta obra el estudio histórico del conocimiento científico y técnico. Mientras el libro de Luis Claret examina los antecedentes de la química moderna, Las máquinas de Leonardo (Atlas Ilustrado) se concentra en los inventos y su reconstrucción tridimensional.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413055473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c36e54751ac63958",
+  "fuente_hash": "3eb97026b3ee247a",
   "origen": "chatgpt-web"
 }

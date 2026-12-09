@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cocido madrileño: 213 (Narrativa), de José Francisco Alonso, se dirige a lectores de misterio y thriller en castellano. Sus 340 páginas lo sitúan en una extensión de novela, frente a quienes buscan una lectura breve o un libro de otro género.",
+      "texto": "Se dirige a lectores de misterio que disfrutan de las conspiraciones políticas, las investigaciones criminales y el humor satírico. El protagonismo de los intereses empresariales y las instituciones públicas lo aleja de las novelas policiacas centradas exclusivamente en resolver un crimen.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina una investigación criminal con la sátira política y social. El investigador es Loizaga, un profesor de filosofía que debe desenvolverse entre figuras influyentes para esclarecer unos asesinatos y averiguar qué intereses económicos se esconden detrás de la polarización social.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cocido madrileño: 213 (Narrativa) está disponible en tapa blanda y Kindle. La edición impresa de Editorial Alreves, S.l reúne 340 páginas en un volumen físico; Kindle permite llevar la misma obra en un dispositivo de lectura digital sin transportar el ejemplar.",
+      "texto": "La tapa blanda ofrece una edición física de 340 páginas para seguir la investigación y conservar el ejemplar. Kindle permite llevar la novela completa en un dispositivo compatible y ajustar el tamaño de letra durante las sesiones de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad comparte con la novela de José Francisco Alonso el planteamiento de suspense. La diferencia está en la estructura temática: el primero se presenta como un thriller de adviento, mientras que José Francisco Alonso combina los asesinatos políticos con la sátira sobre los intereses económicos y la convivencia social.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af13dc32b292380d",
+  "fuente_hash": "88a5354264157cec",
   "origen": "chatgpt-web"
 }

@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788433040138",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Otto Kernberg. Una introducción contemporánea a su obra y legado: 307 (Biblioteca de Psicología) se dirige a lectores interesados en la historia y las figuras de la psicología. Su enfoque biográfico y ensayístico encaja menos con quienes buscan ejercicios de autoayuda o un manual centrado en técnicas de intervención.",
+      "texto": "Se dirige a estudiantes de psicología, investigadores y terapeutas interesados en incorporar conceptos psicoanalíticos a su formación o práctica clínica. Por su enfoque especializado, queda fuera de las lecturas de autoayuda centradas en resolver dificultades personales cotidianas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una introducción especializada al pensamiento clínico de Otto Kernberg y sus aplicaciones terapéuticas. Examina sus aportaciones al estudio del narcisismo patológico, la agresividad y los trastornos de personalidad, relacionando los fundamentos teóricos con la investigación clínica.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa blanda reúne 192 páginas en castellano, una extensión manejable para consultar el volumen durante el estudio. El formato físico permite conservarlo junto a otras obras de psicología y revisar sus apartados sin depender de una pantalla.",
+      "texto": "La tapa blanda contiene 192 páginas dedicadas a las aportaciones teóricas y clínicas de Otto Kernberg. Su extensión permite utilizar el ejemplar impreso como material de estudio, subrayar conceptos y recuperar pasajes durante la formación profesional.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital la orientación hacia la formación profesional. La diferencia reside en el ámbito de aplicación: este volumen estudia conceptos psicoanalíticos y procedimientos terapéuticos, mientras que el otro aborda la gestión del talento y la transformación digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "069eda3268e5f36b",
+  "fuente_hash": "5fe11e0b5d0171a2",
   "origen": "chatgpt-web"
 }

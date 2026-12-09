@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El monstruo en el castillo: Un romance gótico encaja con lectores que buscan una combinación de fantasía y romance con una orientación gótica. Por su planteamiento de género, se aleja de las lecturas centradas en el realismo cotidiano o en las relaciones sin elementos fantásticos.",
+      "texto": "Encaja con lectores de romance fantástico que disfrutan de las atmósferas góticas, las amenazas sobrenaturales y las relaciones marcadas por la desconfianza. Se distancia del romance cotidiano y ligero, pues incorpora agresiones, rechazo social y situaciones inquietantes.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina romance gótico y fantasía mediante una historia en la que el peligro sobrenatural condiciona las relaciones personales. La tensión nace tanto de la amenaza física como de la dificultad de Sara para distinguir entre quienes representan un peligro y quienes merecen su confianza.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 228 páginas en papel y conservar el volumen en una estantería. La edición Kindle ofrece el mismo título en formato digital, con la comodidad de llevar la lectura en un móvil o lector electrónico sin transportar el ejemplar físico.",
+      "texto": "La tapa blanda ofrece una edición física de 228 páginas, manejable para llevar fuera de casa o incorporar a una colección personal. La versión Kindle permite leer la novela desde dispositivos compatibles y ajustar el tamaño de la letra.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte terreno con A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, por su vinculación con la fantasía y con Al oeste de la maldad (DARK ROMANCE), de Nikki St. Crowe, por su proximidad al romance oscuro. Lau Alma distingue su propuesta mediante la ambientación gótica, las leyendas sobre un castillo y el conflicto entre el miedo y la confianza.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387864293",
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb17421490862dbd",
+  "fuente_hash": "f8da38b1fafd1d7b",
   "origen": "chatgpt-web"
 }

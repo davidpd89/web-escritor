@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La víctima. (Intriga fiscal): 6 (Creaciones literarias) se orienta a lectores de misterio y thriller que buscan una narración relacionada con la intriga fiscal. Sus 407 páginas y su clasificación dentro de la narrativa contemporánea la alejan de las lecturas breves y de los ensayos exclusivamente técnicos sobre fiscalidad.",
+      "texto": "Encaja con lectores de novela negra interesados en los delitos económicos y las investigaciones policiales. Su componente didáctico sobre fiscalidad puede resultar menos adecuado para quienes prefieren una intriga centrada exclusivamente en resolver un crimen.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela negra que combina la investigación de un asesinato con el aprendizaje de conceptos tributarios. Las diferencias entre los métodos de trabajo de las investigadoras acompañan una trama que aborda el blanqueo de capitales y el funcionamiento de una asesoría fiscal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La víctima. (Intriga fiscal): 6 (Creaciones literarias) tiene una edición en tapa blanda de 407 páginas, publicada por Publicaciones Universidad de León. Es una opción física para una lectura prolongada, con la posibilidad de marcar páginas y retomar distintos pasajes durante el desarrollo de la intriga.",
+      "texto": "La edición en tapa blanda reúne 407 páginas y permite repartir la lectura de la investigación entre distintas sesiones. El soporte impreso también facilita marcar los pasajes dedicados a explicar conceptos fiscales para consultarlos posteriormente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad el género de intriga, pero presenta un enfoque temático diferente. Mientras el primero plantea un thriller de adviento, la novela de Javier Castaño combina la investigación de un asesinato con explicaciones sobre fiscalidad y delitos económicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7e780f8035a5980",
+  "fuente_hash": "314f3288f955786d",
   "origen": "chatgpt-web"
 }

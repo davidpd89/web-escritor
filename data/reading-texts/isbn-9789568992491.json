@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9789568992491",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores de misterio en castellano que siguen a Mario Valdivia y quieren una novela de extensión media. El canal del ministro tiene 256 páginas y entra en Misterio y thriller, por lo que no encaja con quien busca poesía o manual técnico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda y Kindle según formatos_disponibles. En tapa blanda sus 256 páginas se prestan a lectura seguida y préstamo; en Kindle se lleva completo en el móvil y permite buscar nombres y pistas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Muerte de un peluquero, de Mario Valdivia, ambos encuadrados en misterio, aunque son títulos distintos. Frente a Nada más que mercados y leyes: La pobreza de un liberalismo extremo, de Mario Valdivia, coincide la autoría de Mario Valdivia, pero aquel se sitúa fuera del misterio y este es El canal del ministro con 256 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789568992743",
+        "isbn-9789569946172"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "0ee55ab8523b702f",
+  "origen": "meta-web"
+}

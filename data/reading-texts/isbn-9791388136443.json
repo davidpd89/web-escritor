@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte bajo el muérdago: Un misterio para Jane Wunderly (MAEVA noir) se dirige a lectores de misterio y thriller. Su planteamiento gira alrededor de un misterio protagonizado por Jane Wunderly; no está orientado a quien busque narrativa de otros géneros.",
+      "texto": "Encaja con lectores de cozy crime que buscan investigaciones criminales acompañadas de humor, romance y ambientación navideña. El planteamiento basado en sospechas familiares y pistas engañosas se distancia del suspense centrado en la acción física o las persecuciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un misterio de ambientación histórica situado en Inglaterra en 1926. La investigación combina sospechas de envenenamiento, secretos familiares y una posible viuda negra. Las pistas falsas forman parte de una estructura que invita al lector a elaborar sus propias hipótesis.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 176 páginas de Muerte bajo el muérdago: Un misterio para Jane Wunderly (MAEVA noir) en una edición física manejable. Kindle ofrece la alternativa digital para leerlo en un dispositivo compatible, sin llevar el ejemplar en papel.",
+      "texto": "La tapa blanda contiene 176 páginas, una extensión reducida para transportar el ejemplar durante las vacaciones. Kindle permite acceder a la novela desde el móvil o un lector electrónico sin llevar el volumen impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte protagonista y autora con Intriga en Estambul: Un misterio para Jane Wunderly: 3 (Cozy crime), de Erica Ruth Neubauer. Ambas pertenecen al ámbito del cozy crime, pero la investigación del muérdago transcurre durante unas fiestas navideñas en una residencia familiar inglesa, frente al escenario anunciado en el título de la otra novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387664961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dacdb0507b8cb35",
+  "fuente_hash": "6172afc5667d1068",
   "origen": "chatgpt-web"
 }

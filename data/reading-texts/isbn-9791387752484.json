@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sopas de letras con sabor a reto (Cuadrados de diversión) está pensado para quienes prefieren resolver pasatiempos de palabras durante sus ratos libres. Su propuesta se aleja de la lectura narrativa y encaja menos con lectores que buscan una historia con personajes y argumento.",
+      "texto": "Está pensado para aficionados a las sopas de letras que buscan ejercicios más exigentes que los habituales. Su planteamiento se dirige a personas familiarizadas con esta actividad, antes que a quienes desean iniciarse con pasatiempos sencillos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una actividad recreativa basada en localizar palabras y resolver desafíos de dificultad elevada. La participación activa del lector, la concentración y el razonamiento tienen más peso que la lectura continuada de textos.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sopas de letras con sabor a reto (Cuadrados de diversión) se ofrece en tapa blanda, con 320 páginas destinadas a una actividad de ocio basada en letras. El soporte en papel permite resolver los ejercicios directamente sobre el libro y avanzar por ellos en distintas sesiones.",
+      "texto": "La edición en tapa blanda dispone de 320 páginas de pasatiempos. El soporte impreso permite señalar directamente las palabras encontradas y resolver los ejercicios en sesiones independientes, sin necesidad de utilizar una pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sopas de letras con sabor a reto (Cuadrados de diversión) comparte autor y orientación hacia los pasatiempos con Crucigramas para pensar y disfrutar (XL) (Cuadrados XL). Ambos son de Miquel Sesé, pero el primero se centra en buscar palabras entre letras y el segundo propone resolver crucigramas, una actividad basada en completar respuestas a partir de pistas.",
+      "texto": "Comparte autoría con Crucigramas para pensar y disfrutar (XL) (Cuadrados XL) y Crucigramas para sudar tinta (Cuadrados de diversión), ambos de Miquel Sesé. La diferencia reside en la mecánica: localizar palabras entre letras frente a completar casillas mediante la resolución de pistas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387752521"
+        "isbn-9791387752521",
+        "isbn-9791387752460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9aa192c854bdc45f",
+  "fuente_hash": "b3433f2f8c4c523c",
   "origen": "chatgpt-web"
 }

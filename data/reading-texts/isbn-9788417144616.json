@@ -1,29 +1,48 @@
 {
   "id": "isbn-9788417144616",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elaboraciones de pastelería y repostería en cocina (CFGS DIRECCIÓN DE COCINA) se dirige a quienes estudian o consultan contenidos de pastelería y repostería dentro del ámbito de la dirección de cocina. Por su orientación formativa y sus 216 páginas, encaja menos con quien busca exclusivamente un recetario doméstico de platos salados.",
+      "texto": "Está dirigido a estudiantes de formación profesional y personas interesadas en adquirir conocimientos técnicos de pastelería y repostería. Su atención a la organización productiva y las materias primas lo distingue de los recetarios destinados exclusivamente a preparar dulces en casa.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual formativo que abarca desde la preparación del espacio de trabajo hasta la presentación final de los postres. Incluye el estudio de masas, rellenos, elaboraciones heladas y técnicas de acabado, además de aspectos relacionados con la organización de la producción.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elaboraciones de pastelería y repostería en cocina (CFGS DIRECCIÓN DE COCINA) está disponible en tapa blanda, con 216 páginas en castellano. El formato físico permite mantener el volumen abierto durante el estudio y consultar sus contenidos de pastelería y repostería sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 216 páginas y permite alternar el estudio en el aula con la consulta individual. El soporte impreso facilita añadir anotaciones y señalar los apartados técnicos que se necesiten repasar.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación hacia la formación profesional con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital. Ambos abordan competencias laborales, aunque el manual de pastelería se centra en la producción culinaria y el otro título en la gestión del talento y la digitalización.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7166f83da8e56ab",
+  "fuente_hash": "b991fa2f1f5f1fdf",
   "origen": "chatgpt-web"
 }

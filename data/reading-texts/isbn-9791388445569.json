@@ -1,30 +1,54 @@
 {
   "id": "isbn-9791388445569",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tinta y sangre, de Cristina Mas Orell, se encuadra en el romance y se dirige a quienes buscan lecturas de ese género. Su clasificación lo diferencia de los libros de desarrollo personal o de los manuales prácticos, por lo que no responde a esas búsquedas.",
+      "texto": "Encaja con lectores de fantasía romántica que disfrutan de los encuentros enigmáticos y los fenómenos sobrenaturales. Se aleja de las historias sentimentales realistas y de las relaciones amorosas ajenas al misterio.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tinta y sangre combina fantasía romántica con elementos de suspense sobrenatural. El conflicto gira alrededor de una conexión entre desconocidos, mensajes anónimos y sucesos que ponen en cuestión la naturaleza de la realidad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tinta y sangre se presenta en tapa blanda y reúne 292 páginas en castellano. El ejemplar de Exlibric ofrece una lectura íntegra en papel, con una extensión que permite repartirla entre varias sesiones y conservar el libro en una biblioteca personal.",
+      "texto": "Tinta y sangre se presenta en tapa blanda, con 292 páginas en castellano, en la edición de Exlibric. Su extensión y encuadernación favorecen la lectura durante los desplazamientos frente al uso de volúmenes más gruesos y rígidos. El formato físico también permite marcar las pistas, los mensajes anónimos y las referencias temporales para recuperar detalles del misterio conforme avanza la novela.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tinta y sangre puede compararse con A una traición de perdernos (SIREN FANTASY) y Al oeste de la maldad (DARK ROMANCE) por su proximidad a la fantasía y al romance de ambientación oscura. La particularidad de la novela de Cristina Mas Orell reside en los fenómenos sobrenaturales asociados al tiempo y los reflejos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387864293",
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6533c8ebe46839b",
+  "fuente_hash": "bd1f52f3af28ec28",
   "origen": "chatgpt-web"
 }

@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788410920071",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que estudian o trabajan con problemas de ingeniería química y necesitan ejercicios resueltos mediante MATLAB. Su contenido especializado en transporte, cinética, reactores y separación lo diferencia de los libros de ciencia divulgativa destinados a lectores sin formación técnica.",
+      "texto": "Está destinado a estudiantes, docentes y profesionales que necesitan aplicar conocimientos de ingeniería química mediante la resolución de problemas. Su contenido matemático y computacional se aparta de las introducciones divulgativas dirigidas a lectores sin formación técnica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura técnica basada en problemas resueltos mediante MATLAB y GNU Octave. Los ejercicios abarcan la transferencia de materia, las velocidades de reacción, el diseño de reactores y procedimientos industriales como la destilación o la extracción.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 634 páginas de problemas y contenidos de ingeniería química. El papel permite consultar los enunciados y las resoluciones mientras se trabaja por separado con MATLAB, una combinación apropiada para el estudio y la práctica técnica.",
+      "texto": "La edición en tapa blanda reúne 634 páginas de contenido técnico y problemas resueltos. El formato impreso permite mantener los ejercicios a la vista junto al ordenador mientras se reproducen los cálculos y se comprueban los modelos mediante MATLAB.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD349PO) Programa avanzado en transformación digital comparte con el manual de Pablo Barroso Rodríguez su orientación hacia la formación especializada en ámbitos tecnológicos. María José Rivas aborda la transformación digital, mientras que el manual de ingeniería se concentra en la aplicación de métodos matemáticos y computacionales a procesos químicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4beb45abf6aed0db",
+  "fuente_hash": "ebb0e5a858be03f7",
   "origen": "chatgpt-web"
 }

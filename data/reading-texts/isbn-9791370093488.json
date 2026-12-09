@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al despertar, rompe el cascarón (Runas), de Becky Chambers, se dirige a lectores interesados en la ciencia ficción y los relatos. Con 496 páginas, responde a la búsqueda de una lectura extensa dentro de esos géneros, pero no a la de una novela realista ajena a los elementos de ciencia ficción.",
+      "texto": "Encaja con lectores de ciencia ficción interesados en la supervivencia de comunidades aisladas, los dilemas éticos y las relaciones afectivas. Se distancia del romance convencional al vincular el desarrollo sentimental con restricciones sociales y amenazas ambientales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina ciencia ficción de colonización planetaria con un conflicto sentimental condicionado por las normas de una comunidad. La enfermedad de Cora plantea una decisión que enfrenta el bienestar individual con la seguridad colectiva. La relación con Signy adquiere importancia dentro de ese dilema.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Al despertar, rompe el cascarón (Runas) está disponible en tapa blanda y Kindle. La edición física de Alianza Editorial tiene 496 páginas y permite conservar y consultar el volumen en papel; la versión Kindle facilita transportar esa extensión en formato digital y leerla en dispositivos compatibles.",
+      "texto": "La tapa blanda ofrece una edición física de 496 páginas para quienes prefieren avanzar mediante sesiones prolongadas de lectura. Kindle permite llevar el texto completo en un dispositivo compatible, ajustar el tamaño de letra y continuar la lectura durante los desplazamientos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Aunque se acabe el mundo, de Clara Duarte, el interés por la supervivencia humana ante circunstancias extraordinarias. Mientras esa obra parte de una transformación que afecta a la humanidad, la novela de Becky Chambers sitúa el conflicto en una colonia extraterrestre y lo vincula con una relación sentimental.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427255968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb66ba58596c7f97",
+  "fuente_hash": "25322f14f9fb6120",
   "origen": "chatgpt-web"
 }

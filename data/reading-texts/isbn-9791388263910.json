@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Credo: 232 (Narrativa) se dirige a lectores interesados en la narrativa contemporánea y juvenil con presencia de asuntos religiosos o espirituales. Su orientación temática lo distancia de las novelas de aventuras fantásticas y de las historias centradas únicamente en el romance.",
+      "texto": "Encaja con lectores interesados en la narrativa breve que utiliza referencias religiosas para examinar problemas sociales. Se aleja de las lecturas destinadas exclusivamente a la oración o a la enseñanza doctrinal.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una colección de relatos que relaciona las creencias expresadas en una oración cristiana con situaciones de la sociedad actual. Su tratamiento literario oscila entre la ironía y las interpretaciones de carácter apocalíptico.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Credo: 232 (Narrativa) tiene 104 páginas y se publica en tapa blanda, una combinación que facilita llevarlo en el bolso o leerlo en varias sesiones breves. La edición de Loto Azul está escrita en castellano y ofrece un volumen físico de extensión reducida.",
+      "texto": "La edición en tapa blanda tiene 104 páginas, una extensión reducida para una colección de relatos. El formato físico permite alternar la lectura de las piezas con pausas para reflexionar sobre sus referencias religiosas y sociales.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de la vida: 101 relatos cortos con moraleja, de Bruno Brisa, comparte el uso de narraciones breves para abordar cuestiones que invitan a la reflexión. Frente a sus fábulas y parábolas de intención didáctica, Francisco Rodríguez Pastoriza emplea referencias cristianas para interpretar la sociedad desde la ironía y el apocalipsis.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409939701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c038ad51cd7418e",
+  "fuente_hash": "b401ff298b5f6fb4",
   "origen": "chatgpt-web"
 }

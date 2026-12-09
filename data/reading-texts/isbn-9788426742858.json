@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788426742858",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Symphony. El arte de RossDraws (ARTBOOKS), de Ross Tran, se orienta a lectores interesados en el arte y el diseño. Por su identificación como libro de arte, encaja menos con quienes buscan una novela de ficción o una guía centrada exclusivamente en técnicas científicas.",
+      "texto": "Se dirige a lectores interesados en la ilustración digital, el diseño de personajes y la representación visual de las emociones. Encaja menos con quienes buscan una novela fantástica o un manual de dibujo organizado mediante ejercicios técnicos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Symphony. El arte de RossDraws (ARTBOOKS) está disponible en tapa dura y tapa blanda, ambas opciones para una obra de 360 páginas. La tapa dura proporciona una cubierta rígida para conservar el volumen y regalarlo; la blanda ofrece una encuadernación flexible para manejarlo durante la consulta.",
+      "modulo": "encaje_documentado",
+      "texto": "Es un libro de arte que combina ilustraciones terminadas, bocetos y explicaciones sobre el trabajo creativo de Ross Tran. Su estructura gira alrededor de ocho guardianes que simbolizan distintas experiencias personales y estados emocionales.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece una cubierta rígida para conservar y consultar un volumen dedicado principalmente a la ilustración. La edición en tapa blanda tiene 360 páginas y proporciona mayor flexibilidad al hojear las imágenes y los bocetos.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 fotografías que remueven la conciencia el protagonismo de la imagen como vehículo de expresión. Mientras ese volumen reúne fotografías de la historia contemporánea, Ross Tran trabaja con ilustraciones digitales, personajes imaginarios y experiencias emocionales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2b135158f9eadd1",
+  "fuente_hash": "3e043b161f813188",
   "origen": "chatgpt-web"
 }

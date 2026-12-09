@@ -1,0 +1,48 @@
+{
+  "id": "isbn-9789563172836",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de poesía en castellano que buscan un libro breve de 160 páginas. El valle de la permanencia, de Darío Lemos, editado por Mago Editores, entra en poesía y no en narrativa o ensayo. No encaja con quien busca novela o cuento chileno extenso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El valle de la permanencia está en Tapa blanda y en Kindle según formatos_disponibles, en edición Tapa blanda · Mago Editores de Mago Editores. La Tapa blanda conserva las 160 páginas en tapa-blanda para relectura y regalo; en Kindle se lleva completo en el móvil y permite ajustar tamaño de letra y buscar versos.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en género poético, pero El valle de la permanencia es obra de un solo autor, Darío Lemos. Frente a 12 sones para 12 poetas, de Anthony Geist, Paco Díez, ambos son poesía, aunque el segundo reúne varias voces.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3144f76720fbba99",
+  "origen": "meta-web"
+}

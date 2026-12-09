@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Endemoniada (Faeris Editorial) encaja con lectores que buscan fantasía combinada con romance, dentro del ámbito de la romantasy. Sus 568 páginas corresponden a una novela extensa y se alejan de las preferencias por relatos breves o historias exclusivamente realistas.",
+      "texto": "Encaja con lectores de fantasía romántica que disfrutan de las relaciones marcadas por juramentos mágicos y conflictos sobrenaturales. Resulta menos adecuado para quienes buscan un romance realista o una historia independiente, puesto que cierra la saga Hechizada.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de fantasía romántica en la que el vínculo sentimental está condicionado por obligaciones mágicas y amenazas demoníacas. Es la tercera y última entrega de Hechizada, con conflictos que afectan tanto a la pareja protagonista como a su aquelarre.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Endemoniada (Faeris Editorial) puede leerse en tapa blanda o Kindle, con una edición impresa de 568 páginas. El papel permite conservarla físicamente en la biblioteca, mientras que Kindle facilita transportar una novela de esta extensión en un lector electrónico o dispositivo compatible.",
+      "texto": "La tapa blanda permite incorporar sus 568 páginas a una colección física de la saga. La edición Kindle reduce el peso durante los desplazamientos y permite ajustar el tamaño de letra en sesiones prolongadas de lectura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Embrujada: Hechizada Libro Dos (Romantasy) pertenece a la misma saga de fantasía romántica escrita por Laura Thalassa. La diferencia está en su posición dentro de la historia: Embrujada corresponde a la entrega anterior, mientras que Endemoniada (Faeris Editorial) constituye el cierre de la saga.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387739393"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "200529d131aabb2f",
+  "fuente_hash": "c0a4b466a8166145",
   "origen": "chatgpt-web"
 }

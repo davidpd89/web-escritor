@@ -4,28 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuento de invierno (Clásica), de William Shakespeare, se dirige a lectores interesados en obras clásicas y en la literatura de este autor. Sus 208 páginas ofrecen una extensión contenida, aunque su clasificación como clásico lo distingue de las búsquedas centradas exclusivamente en novedades narrativas actuales.",
+      "texto": "Encaja con lectores de teatro clásico que disfrutan de los conflictos familiares y la combinación de registros dramáticos. Se aleja de las preferencias de quienes buscan una tragedia estrictamente realista, pues incorpora acontecimientos sobrenaturales y situaciones cómicas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una tragicomedia que aborda la ruptura y la reconstrucción de los vínculos familiares. William Shakespeare combina situaciones cortesanas y rurales con sucesos extraordinarios, dentro de una estructura que separa distintas etapas de la vida de los personajes.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cuento de invierno (Clásica) cuenta con una edición en tapa blanda de Austral Editorial, con 208 páginas en castellano. Esta presentación facilita llevar el libro y consultar pasajes en papel, tanto para una lectura continuada como para volver a fragmentos concretos.",
+      "texto": "La edición de Austral Editorial presenta esta tragicomedia de William Shakespeare en tapa blanda y con 208 páginas. El ejemplar físico permite subrayar intervenciones de los personajes y marcar escenas durante el estudio o la lectura dramatizada. También facilita retroceder para relacionar los acontecimientos que transcurren en Sicilia y Bohemia, separados por un intervalo de dieciséis años.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sueño de una noche de verano: Edición con prólogo y notas comparte autoría con esta tragicomedia. La diferencia de enfoque lector está entre una edición que incorpora materiales de contextualización y una obra cuyo interés dramático reside en los conflictos familiares y la intervención de lo sobrenatural.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467080117",
+        "isbn-9788410908109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eafdba82385d1aae",
+  "fuente_hash": "ef8b82ada26ef174",
   "origen": "chatgpt-web"
 }

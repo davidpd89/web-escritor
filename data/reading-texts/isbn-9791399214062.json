@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enigmas. Detectives a domilicio 10.: DISPARATES Y DRAGONES se orienta al público infantil y juvenil interesado en enigmas y aventuras. Sus 64 páginas ofrecen una extensión corta, distinta de las novelas largas para lectores que buscan tramas de mayor recorrido.",
+      "texto": "Está dirigido a niños a partir de 8 años que disfrutan resolviendo acertijos, buscando pistas y jugando con las palabras. Su estructura de enigmas independientes responde menos a los intereses de quienes prefieren seguir una historia continua.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Cada enigma requiere examinar los detalles de un escenario desplegable, interpretar las pistas y deducir una respuesta. Los juegos de palabras y las situaciones humorísticas también intervienen en la resolución de los misterios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta entrega de 64 páginas, publicada por Bayard Kids. Su encuadernación rígida resulta práctica para conservar el libro y utilizarlo en lecturas repetidas, mientras que la extensión permite organizar sesiones breves.",
+      "texto": "La edición en tapa dura reúne 64 páginas con escenarios desplegables. Su presentación física permite extender las ilustraciones sobre una mesa y examinar los detalles durante las sesiones de juego.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids) el humor dirigido al público infantil. La diferencia está en la participación del lector: aquí debe interpretar pistas y resolver enigmas, mientras que el otro título reúne historias breves.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdc41b464baab0c2",
+  "fuente_hash": "d8ce83636d4e0a16",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,52 @@
 {
   "id": "isbn-9791399221848",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en Marilyn Monroe y en obras de ensayo relacionadas con figuras de la cultura. Su extensión y enfoque editorial lo alejan de una novela de ficción o de una introducción breve destinada al público infantil.",
+      "texto": "Se dirige a lectores interesados en Marilyn Monroe como figura cultural y en las publicaciones de carácter ensayístico. Encaja menos con quienes buscan una novela de ficción o una introducción breve firmada por una sola persona.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Providence Ediciones se presenta en tapa blanda y contiene 454 páginas en castellano. Por su extensión, es un volumen pensado para una lectura prolongada o para consultar distintos pasajes en papel, sin necesidad de dispositivos electrónicos.",
+      "modulo": "encaje_documentado",
+      "texto": "Se trata de una publicación colectiva de carácter ensayístico dedicada a Marilyn Monroe. Su autoría compartida y sus 454 páginas la sitúan dentro de las obras culturales de extensión considerable, frente a los textos breves de autor individual.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 454 páginas y está publicada en castellano. Por su extensión, el formato físico permite organizar la lectura en varias sesiones y señalar pasajes mediante marcadores o anotaciones.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 fotografías que remueven la conciencia comparte con MARILYN MONROE: Luminaria en tiempos confusos/ A Beacon in Confusing Times el carácter colectivo y el interés cultural. La diferencia reside en el objeto de estudio: una selección de fotografías históricas frente a una publicación ensayística dedicada a una figura concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "681c6657adbfe838",
+  "fuente_hash": "e821be83527e6034",
   "origen": "chatgpt-web"
 }

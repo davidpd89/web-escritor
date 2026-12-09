@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Jack Probyn se dirige a lectores de misterio y narrativa policial británica. Pertenece a la serie La Inspectora Stephanie Broadbent y el título la identifica como el n.º 5, por lo que se relaciona con las investigaciones de una protagonista recurrente y no con la narrativa romántica o fantástica.",
+      "texto": "Encaja con lectores de novela policial británica que disfrutan de investigaciones criminales vinculadas al folclore y a sucesos inquietantes. La presencia de mutilaciones y el duelo dentro del equipo investigador lo alejan de los misterios ligeros destinados a quienes prefieren evitar la violencia.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina una investigación criminal en Surrey con elementos de folclore y tensión psicológica dentro del equipo policial. El título lo identifica como el n.º 5 de la serie protagonizada por Stephanie Broadbent, cuya situación profesional está condicionada por la muerte de un compañero.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta entrega de la serie La Inspectora Stephanie Broadbent se presenta en tapa blanda, con 350 páginas en castellano. La edición de Cliff Edge Press Limited permite leerla en papel y conservarla junto a otros volúmenes de la misma serie, sin necesidad de utilizar un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 350 páginas y permite distribuir la investigación policial en varias sesiones de lectura. El ejemplar físico facilita volver a pasajes anteriores para contrastar pistas, revisar los acontecimientos del bosque y seguir las relaciones entre los investigadores.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esta entrega de La Inspectora Stephanie Broadbent comparte protagonista, autor y género con Tres en Raya, de Jack Probyn. El título de esta última la identifica como el n.º 4 de la serie, mientras que la obra aquí tratada aparece como el n.º 5; ambas pertenecen al ámbito del misterio policial británico.",
+      "texto": "Comparte con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja el interés por situaciones de peligro e incertidumbre. Jack Probyn construye su novela alrededor de una investigación policial y sucesos relacionados con el folclore, mientras que Xavier Dorison y Thimothee Montaigne sitúan el conflicto en el contexto de un naufragio.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781805203902"
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5507dbb0f90b8b1",
+  "fuente_hash": "11422763d4929669",
   "origen": "chatgpt-web"
 }

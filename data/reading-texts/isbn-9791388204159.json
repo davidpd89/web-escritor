@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último contrato de Isako (FICCIÓN), de Fonda Lee, se dirige a lectores de fantasía y aventuras. Sus 528 páginas plantean una lectura extensa, menos ajustada a quienes prefieren libros breves o buscan narrativa realista.",
+      "texto": "Encaja con lectores de ciencia ficción que buscan espionaje corporativo, conflictos de lealtad y dilemas sobre el valor de la vida humana. Se aleja de las historias futuristas centradas en la exploración espacial, pues su conflicto nace del poder económico y los intereses empresariales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina ciencia ficción y thriller empresarial alrededor de una asesina profesional próxima a retirarse. El conflicto enfrenta las obligaciones adquiridas durante su carrera con las decisiones personales que debe tomar en una sociedad donde la supervivencia depende del poder económico.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El último contrato de Isako (FICCIÓN) está disponible en tapa dura, con 528 páginas en castellano. Esta edición de Editorial Hidra permite conservar el volumen en una biblioteca física y utilizarlo como regalo, aunque requiere transportar un libro de esa extensión.",
+      "texto": "La edición en tapa dura reúne 528 páginas en una encuadernación rígida que protege el volumen durante su conservación y relectura. Es un formato físico orientado a quienes desean mantener la novela en su biblioteca o entregarla como regalo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tallador de jade de Yanlún: 30 (Insólita) y Esquirlas de jade: 31 (Insólita) comparten la autoría de Fonda Lee con esta novela. El elemento distintivo de El último contrato de Isako (FICCIÓN) es su ambientación futurista, donde una asesina a sueldo se enfrenta a los intereses de las grandes empresas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412682090",
+        "isbn-9791399063400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8951259ddc16400b",
+  "fuente_hash": "d2d3c21df50fae56",
   "origen": "chatgpt-web"
 }

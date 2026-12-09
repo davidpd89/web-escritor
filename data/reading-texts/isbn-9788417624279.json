@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último barco: 3 (Nuevos Tiempos / Policiaca) se orienta a lectores de misterio, thriller y aventuras que buscan una novela extensa. Sus 712 páginas y su identificación como policiaca lo alejan de quienes prefieren relatos breves o narraciones centradas en el romance.",
+      "texto": "Se dirige a lectores de novela policiaca interesados en las desapariciones, la investigación de la vida cotidiana y los ambientes costeros. Su atención al entorno social de la víctima lo acerca más al misterio de investigación que a las aventuras centradas exclusivamente en persecuciones y enfrentamientos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una investigación policial en la que las alteraciones de una rutina aparentemente normal constituyen las primeras pistas. La ambientación en la ría de Vigo concede importancia a los hábitos de sus habitantes y al contraste entre la tranquilidad del entorno y las circunstancias de la desaparición.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El último barco: 3 (Nuevos Tiempos / Policiaca) puede leerse en tapa blanda, Kindle o escucharse como audiolibro. La edición impresa de 712 páginas permite conservarlo en papel; Kindle facilita transportarlo y el audiolibro ofrece una alternativa para escuchar la narración.",
+      "texto": "La tapa blanda contiene 712 páginas y permite volver físicamente a los pasajes donde aparecen pistas o personajes. Kindle reduce el espacio necesario para transportar una novela de esta extensión. El audiolibro ofrece la posibilidad de seguir la investigación durante paseos, desplazamientos o tareas domésticas.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último barco: 3 (Nuevos Tiempos / Policiaca) y La playa de los ahogados: 2 (Nuevos Tiempos / Policiaca) comparten autor, Domingo Villar, y la identificación policiaca. Sus títulos señalan números distintos, mientras que El último barco también está clasificado entre las aventuras.",
+      "texto": "La playa de los ahogados: 2 (Nuevos Tiempos / Policiaca), también de Domingo Villar, comparte la ambientación costera gallega y el componente de investigación criminal. Mientras aquella novela parte del hallazgo del cadáver de un marinero, El último barco: 3 (Nuevos Tiempos / Policiaca) comienza con la desaparición de una profesora de cerámica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788417624262"
@@ -36,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "586961ca7237223e",
+  "fuente_hash": "10ea02708cdf1040",
   "origen": "chatgpt-web"
 }

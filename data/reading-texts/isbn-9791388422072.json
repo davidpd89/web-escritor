@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791388422072",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La niebla de ninguna parte, de David Fox, se dirige a lectores de misterio que buscan una obra de extensión media. Sus 322 páginas ofrecen más recorrido que una lectura breve, por lo que encaja menos con quienes prefieren libros de pocas páginas o géneros alejados del suspense.",
+      "texto": "Encaja con lectores de suspense psicológico interesados en la paranoia, la vigilancia institucional y la pérdida de libertad individual. Se aleja del misterio detectivesco convencional al concentrar la amenaza en el entorno cotidiano y en el deterioro de la autonomía personal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela de suspense psicológico con elementos distópicos y una amenaza que aumenta de manera gradual. Las trayectorias de Joe y Jeff permiten explorar distintas formas de vulnerabilidad personal frente a un entorno dominado por la vigilancia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La niebla de ninguna parte se publica en tapa blanda y reúne 322 páginas en un único volumen. Este formato permite leerlo en papel, marcar el punto de lectura con un separador y conservar el ejemplar físico para posteriores consultas o relecturas.",
+      "texto": "La tapa blanda reúne 322 páginas en un volumen que puede alternarse entre la lectura doméstica y los desplazamientos. El formato físico permite señalar pasajes y recuperar detalles de las distintas trayectorias narrativas.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La isla de los pájaros comparte autoría con La niebla de ninguna parte y desarrolla también el suspense psicológico. Mientras la primera sitúa la tensión dentro de una institución psiquiátrica, la segunda extiende la sensación de amenaza a los espacios domésticos, laborales y sociales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388422065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4c7ad98eb268d76",
+  "fuente_hash": "bf3f0c42c5330a55",
   "origen": "chatgpt-web"
 }

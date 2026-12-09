@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El marinero de la Media luna: 3 (Los bregonautas), de Borja Cabada, está orientado al público lector de narrativa juvenil. Sus 352 páginas corresponden a una novela de extensión media dentro de ese ámbito; por su clasificación, se aleja de las lecturas dirigidas específicamente al público adulto.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las expediciones fantásticas, los objetos legendarios y las amenazas sobrenaturales. La búsqueda de un arma mágica y los enfrentamientos con monstruos tienen mayor presencia en su planteamiento que los conflictos propios de una novela realista.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura fantástica de búsqueda contrarreloj, con desplazamientos marítimos y obstáculos sobrenaturales. La necesidad de reconstruir un arma legendaria establece el objetivo de los protagonistas y la urgencia del conflicto. Dentro de Los bregonautas, el título lo identifica como el n.º 3.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El marinero de la Media luna: 3 (Los bregonautas) se ofrece en tapa dura, con 352 páginas en castellano. Es una edición física con cubierta rígida, adecuada para conservar en una colección o entregar como regalo; la lectura se realiza en papel.",
+      "texto": "La edición en tapa dura reúne 352 páginas de fantasía juvenil. La encuadernación rígida ofrece mayor protección exterior para conservar el volumen, incorporarlo a una colección de la serie o regalarlo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Criaturas imposibles: Gran fenómeno internacional: 1 (La isla del tiempo), de Katherine Rundell, el interés por las criaturas fantásticas. La obra de Borja Cabada centra su conflicto en una expedición marítima para reconstruir un arma legendaria, con la urgencia de detener una amenaza contra la magia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408286974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5d838adf50966d2",
+  "fuente_hash": "65074b44a78e1445",
   "origen": "chatgpt-web"
 }

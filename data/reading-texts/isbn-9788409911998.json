@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre Líneas y la Ciudad Oculta (Saga Entre Líneas) se orienta a lectores de misterio que buscan una novela extensa vinculada a una saga. Con 508 páginas, exige más tiempo de lectura que un relato breve y queda fuera de las preferencias de quienes buscan principalmente romance o ensayo.",
+      "texto": "Se dirige a lectores interesados en los enigmas relacionados con civilizaciones olvidadas, espacios subterráneos y códigos simbólicos. Su planteamiento se distancia del misterio policial convencional, pues la investigación gira alrededor del origen y el funcionamiento de una ciudad escondida.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela de misterio basada en la interpretación de símbolos y la exploración de espacios desconocidos. La investigación continúa una historia anterior y relaciona las experiencias de Michael y Emma con los interrogantes que plantea la existencia de la ciudad.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre Líneas y la Ciudad Oculta (Saga Entre Líneas) se publica en tapa blanda y Kindle, dos opciones para abordar sus 508 páginas. La primera permite conservar y prestar el ejemplar físico de TVF Ediciones; Kindle facilita leer esta novela de misterio en dispositivos electrónicos durante los desplazamientos.",
+      "texto": "Con 508 páginas, la edición en tapa blanda permite colocar marcadores físicos para recuperar pistas durante la lectura. Kindle reduce el volumen que debe transportarse y facilita la búsqueda de términos o nombres mencionados anteriormente.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el género de misterio y suspense con 25 días hasta Navidad, de Per Jacobsen. Mientras este título plantea un thriller de adviento, la novela de Teo Viedma desarrolla una investigación centrada en el origen de una ciudad escondida y el significado de sus símbolos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa204dc470badd32",
+  "fuente_hash": "77ffc0a39b41fdcf",
   "origen": "chatgpt-web"
 }

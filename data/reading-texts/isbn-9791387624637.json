@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este volumen de José Sanchis Sinisterra se dirige a lectores interesados en el teatro y las artes escénicas. Reúne Ñaque, ¡Ay, Carmela!, El retablo de Eldorado, Lope de Aguirre, traidor y Los figurantes en 432 páginas, por lo que no responde a la búsqueda de una novela breve con una única trama.",
+      "texto": "Se dirige a lectores de literatura dramática y personas interesadas en la escritura y la representación teatral. Su combinación de piezas escénicas y reflexiones del dramaturgo responde menos a quienes buscan una novela convencional con una trama continua.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura teatral que combina creación dramática y reflexión sobre el oficio. El volumen reúne cinco obras precedidas por conversaciones con José Sanchis Sinisterra acerca de su trayectoria, sus influencias literarias y sus métodos de escritura. Las piezas permiten examinar cuestiones como la memoria histórica, el poder y la función del personaje teatral.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Punto de Vista Editores ofrece 432 páginas en tapa blanda. Este formato permite consultar en papel las obras reunidas de José Sanchis Sinisterra y conservarlas juntas para su lectura o estudio.",
+      "texto": "La edición en tapa blanda concentra 432 páginas de textos dramáticos y conversaciones con el autor. La reunión de varias piezas independientes permite alternar la lectura de las obras con la consulta de las reflexiones sobre dramaturgia, sin necesidad de seguir todo el volumen de principio a fin.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adolescentes. Antología de obras breves teatrales la posibilidad de leer distintas piezas dramáticas dentro de un mismo volumen. La diferencia reside en la autoría: José Sanchis Sinisterra reúne aquí parte de su propia producción teatral y la acompaña de conversaciones sobre su trayectoria, frente al carácter colectivo de aquella antología.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "682e17603b9ffb58",
+  "fuente_hash": "40a778d691eb1b89",
   "origen": "chatgpt-web"
 }

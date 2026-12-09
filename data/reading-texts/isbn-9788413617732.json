@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil interesado en conocer los relatos bíblicos mediante historias y actividades. Reúne contenidos del Antiguo y del Nuevo Testamento, por lo que responde a un interés religioso más que a la búsqueda de aventuras de ficción ajenas a esa tradición.",
+      "texto": "Está dirigido a niños que empiezan a conocer las historias de la Biblia mediante textos ilustrados, vídeos y juegos. Su enfoque infantil responde a una primera toma de contacto con los relatos bíblicos, más que a las necesidades de quienes buscan un estudio teológico especializado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro combina la lectura de historias bíblicas con juegos y actividades adicionales. Permite alternar los relatos del Antiguo y del Nuevo Testamento con las propuestas de participación, de modo que la lectura no se limita a seguir el texto de principio a fin.",
+      "texto": "La lectura de los episodios bíblicos se combina con actividades accesibles mediante códigos QR. Estos permiten acceder a versiones animadas de los cuentos, resolver pasatiempos y completar ejercicios o cuestionarios, de forma individual o con acompañamiento adulto.",
       "evidencias": [
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 128 páginas en un volumen físico que puede utilizarse durante las actividades y conservarse en una biblioteca infantil. Kindle permite llevar la misma obra en un dispositivo de lectura, aunque los juegos pueden resultar más cómodos de consultar en papel.",
+      "texto": "La tapa dura reúne 128 páginas ilustradas y facilita la lectura compartida entre adultos y niños, además de las consultas repetidas. La edición Kindle permite llevar los relatos en un dispositivo electrónico sin transportar el ejemplar físico.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento) la aproximación infantil a la tradición cristiana. Mientras el título de Papa Francisco se centra en su mensaje dirigido a los pequeños, Javier Alonso López adapta episodios bíblicos e incorpora recursos audiovisuales y actividades.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408204299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9be07c86c428b598",
+  "fuente_hash": "b8cc8501caa3f4a7",
   "origen": "chatgpt-web"
 }

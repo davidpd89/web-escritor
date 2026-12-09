@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Old knight, new post: la nueva espada de la reina vol.01 se dirige a lectores de cómic y novela gráfica en castellano. El título lo identifica como el volumen 01, por lo que resulta menos adecuado para quien busca expresamente una obra presentada como volumen único.",
+      "texto": "Se orienta a lectores juveniles interesados en la fantasía presentada mediante narrativa gráfica. Su formato responde a preferencias distintas de las de quienes buscan novelas fantásticas escritas íntegramente en prosa.",
       "evidencias": [
-        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de fantasía juvenil en formato de cómic, con la narración visual como parte de la experiencia. El título lo identifica como el n.º 01, dentro de una edición que consta de 190 páginas.",
+      "evidencias": [
         "categorias",
-        "idioma"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Old knight, new post: la nueva espada de la reina vol.01 se publica en tapa blanda, en edición bunko de Ediciones Babylon. Sus 190 páginas forman un volumen físico de cubierta flexible, pensado para conservarlo en papel y transportarlo sin el peso añadido de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda consta de 190 páginas y se presenta en formato Bunko. Su encuadernación flexible permite transportar el volumen y disfrutar de la narración gráfica en papel durante sesiones de lectura fuera de casa.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con After God 7 (Shônen) por su orientación hacia la narrativa gráfica juvenil. El título de Sumi Eno plantea una distopía centrada en la supervivencia humana, mientras que Old knight, new post: la nueva espada de la reina vol.01 se presenta dentro de la fantasía y lleva una numeración inicial.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "067e67b52a4ed912",
+  "fuente_hash": "3ec81298decee49e",
   "origen": "chatgpt-web"
 }

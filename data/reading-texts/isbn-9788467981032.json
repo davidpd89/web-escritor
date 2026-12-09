@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dorohedoro 03. Integral: 3, de Q-HAYASHIDA, está dirigido a lectores de cómic y novela gráfica que buscan una entrega identificada como parte de una colección. El título lo identifica como el n.º 3, por lo que resulta menos adecuado para quien quiera comenzar con una obra presentada como volumen independiente.",
+      "texto": "Encaja con lectores de cómic fantástico que disfrutan de los misterios de identidad y las rivalidades entre hechiceros. La violencia y las traiciones tienen demasiado peso para quienes prefieren historias de magia amables.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía oscura, investigación personal y conflictos entre personajes con intereses enfrentados. La búsqueda de respuestas sobre el pasado de Caimán coincide con una celebración durante la cual los hechiceros intentan establecer alianzas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dorohedoro 03. Integral: 3 se publica en tapa blanda, con 346 páginas en castellano y edición de Norma Editorial. El formato físico permite consultar sus páginas ilustradas directamente y conservar este volumen junto a otros ejemplares de la colección.",
+      "texto": "La edición en tapa blanda reúne 346 páginas de narrativa gráfica en castellano. Su encuadernación facilita la lectura continuada y permite consultar de nuevo las viñetas para recuperar detalles de la investigación.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dai Dark 02: 2 comparte autoría con Dorohedoro 03. Integral: 3 y presenta también elementos oscuros y situaciones de acción. Mientras el primero incorpora el humor entre sus rasgos distintivos, el segundo desarrolla una investigación sobre el pasado entre rivalidades mágicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467981148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1c40842eaeef65e",
+  "fuente_hash": "b42e6309daaafb91",
   "origen": "chatgpt-web"
 }

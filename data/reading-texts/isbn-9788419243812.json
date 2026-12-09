@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estar (Rhēma) encaja con lectores que buscan poesía y relatos en una obra de extensión breve. Sus 122 páginas y su clasificación literaria lo diferencian de una novela larga o de un ensayo especializado.",
+      "texto": "Encaja con lectores de poesía y relatos interesados en la experiencia personal, las emociones y las distintas maneras de habitar el mundo. Su planteamiento reflexivo se aleja de las lecturas buscadas principalmente por su acción argumental.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura literaria centrada en el significado del verbo estar y su relación con la experiencia humana. Es el segundo volumen de la Colección Rhēma y desplaza hacia las circunstancias vitales la reflexión sobre la identidad iniciada en SER.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estar (Rhēma) se ofrece en tapa blanda, en una edición de Tres Hermanas de 122 páginas en castellano. Su extensión facilita llevar el volumen en papel y regresar a textos concretos durante la lectura de poesía y relatos.",
+      "texto": "La edición en tapa blanda contiene 122 páginas de poesía y relatos. Su extensión facilita llevar el volumen durante los desplazamientos y alternar la lectura de sus textos con pausas para la reflexión.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estar (Rhēma) comparte la participación de Emily Roberts con La voz alzada: Palabras por Palestina: 5 (Off). Ambos son volúmenes de autoría colectiva, aunque el primero aborda la experiencia de estar en el mundo y el segundo orienta su temática hacia Palestina.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399022223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "672d60b1a928f5ef",
+  "fuente_hash": "aa331495c1128460",
   "origen": "chatgpt-web"
 }

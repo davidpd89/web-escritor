@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lado oscuro de la quinta (Serie Negra) se dirige a lectores de misterio y thriller con interés por la novela histórica y las aventuras. Por su combinación de géneros, encaja menos con quienes buscan narrativa contemporánea centrada en conflictos cotidianos y alejada del suspense.",
+      "texto": "Encaja con lectores de novela negra que disfrutan reconstruyendo acontecimientos históricos mediante investigaciones criminales. Se aleja de las historias de detectives centradas exclusivamente en resolver delitos recientes, pues los secretos familiares tienen un peso decisivo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una investigación criminal en la que el pasado histórico condiciona el peligro presente. La búsqueda de respuestas sobre una muerte familiar conecta con la desaparición de un submarino alemán y con acontecimientos de 1944.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El lado oscuro de la quinta (Serie Negra) está disponible en tapa blanda, con 352 páginas en castellano. Esta edición de RBA Libros permite leer la obra en papel y transportarla sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "La edición en tapa blanda de 352 páginas permite distribuir la lectura en varias sesiones. Su formato flexible facilita llevar la novela durante desplazamientos y retomarla fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el género del thriller. Mientras este último vincula su propuesta de suspense al calendario de adviento, Manfred Grebe construye la tensión alrededor de una investigación criminal con antecedentes históricos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a41e6d632779d6db",
+  "fuente_hash": "b59cf34a8c80ac81",
   "origen": "chatgpt-web"
 }

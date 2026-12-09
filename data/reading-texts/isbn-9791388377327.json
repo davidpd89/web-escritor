@@ -1,26 +1,47 @@
 {
   "id": "isbn-9791388377327",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta guía se dirige a lectores adultos interesados en analizar las consecuencias económicas de las decisiones políticas mediante modelos cuantitativos. Su orientación técnica la aleja de quienes buscan una introducción general a la actualidad económica o un relato histórico.",
+      "texto": "Se dirige a estudiantes de economía y profesionales interesados en analizar las consecuencias de las decisiones de política económica mediante modelos matemáticos. Encaja menos con quienes buscan una introducción divulgativa a la economía sin ejercicios de modelización ni programación.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 270 páginas de la guía en un volumen físico que permite consultar los contenidos durante el trabajo o el estudio. La edición Kindle facilita llevar el texto en un dispositivo de lectura o en el móvil, especialmente para consultas fuera del escritorio.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura técnica orientada a la construcción y resolución de modelos de equilibrio general aplicado. El enfoque combina programación y análisis de escenarios para estudiar cómo interactúan las variables económicas ante una determinada medida política.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda, con 270 páginas, permite consultar el procedimiento de modelización junto al ordenador mientras se trabaja con las herramientas de programación. Kindle facilita llevar el manual en un dispositivo electrónico y consultar su contenido durante las sesiones de estudio.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital la orientación formativa hacia el uso de herramientas tecnológicas. Mientras este título aborda la transformación digital, el manual de Alberto Bañón Serrano se centra en la programación de modelos económicos para estudiar los efectos de las decisiones políticas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7aedcd096be5dd92",
+  "fuente_hash": "ca112d59727b1f83",
   "origen": "chatgpt-web"
 }

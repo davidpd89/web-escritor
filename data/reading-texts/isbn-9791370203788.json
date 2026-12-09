@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La lluvia en el Nilo: XI Premio Albert Jovell (Novela) se dirige a lectores de novela histórica y narrativa contemporánea. Por su clasificación, encaja menos con quienes buscan fantasía o una lectura práctica; sus 528 páginas también suponen una extensión considerable.",
+      "texto": "Encaja con lectores de novela histórica interesados en las relaciones familiares y las tensiones sociales del Egipto colonial. Su estilo clásico y minucioso se distancia de las preferencias de quienes buscan una narración centrada exclusivamente en la acción.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la reconstrucción de una sociedad colonial con una intriga de carácter familiar. La violencia que presencia Nicholas Denver sirve de punto de partida para explorar interrogantes personales dentro de un contexto marcado por la convivencia entre británicos y egipcios.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La lluvia en el Nilo: XI Premio Albert Jovell (Novela) está disponible en tapa blanda, con 528 páginas en castellano. Es una edición física que permite avanzar por una novela extensa y consultar páginas anteriores sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 528 páginas. Ofrece un formato físico de extensión considerable para distribuir la lectura en varias sesiones o conservar la novela en una biblioteca personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja el interés por escenarios del pasado. Juan Castilla Brazales centra su novela en las relaciones familiares y sociales del Egipto colonial, frente al protagonismo del naufragio en el otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8efbb076e0126b88",
+  "fuente_hash": "78224672dfbd2c0a",
   "origen": "chatgpt-web"
 }

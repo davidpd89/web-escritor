@@ -1,10 +1,18 @@
 {
   "id": "isbn-9791370275280",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de formación profesional y trabajadores del sector alimentario interesados en gestionar los residuos derivados de la producción. Su orientación técnica y normativa lo diferencia de los libros de divulgación ambiental destinados al público general.",
+      "texto": "Está dirigido a estudiantes y profesionales que necesitan aprender a gestionar los residuos derivados de la producción alimentaria. Su orientación sectorial encaja menos con lectores interesados exclusivamente en el reciclaje doméstico o la divulgación medioambiental general.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual formativo centrado en la gestión ambiental de la industria alimentaria. Organiza el aprendizaje desde la identificación y separación de residuos hasta el seguimiento de emisiones, la prevención de impactos y la corrección de incumplimientos.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,24 +20,18 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La publicación de IC Editorial del 18 de noviembre de 2026 organiza sus 70 páginas en dos unidades didácticas con introducciones y resúmenes. La primera estudia los residuos industriales alimentarios y la segunda desarrolla los procedimientos de control y corrección ambiental.",
+      "texto": "La edición de IC Editorial contiene 70 páginas en castellano y está encuadernada en tapa blanda. El contenido se distribuye en 2 unidades formativas que incorporan resúmenes y separan la gestión básica de residuos del control ambiental.",
       "evidencias": [
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El manual estudia cómo identificar los residuos alimentarios, clasificarlos y determinar el tratamiento que requieren. También aborda la normativa ambiental, los indicadores de contaminación, la prioridad de las medidas preventivas y la corrección de incumplimientos durante la producción.",
-      "evidencias": [
+        "idioma",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite utilizar el manual como material de estudio y consulta durante la formación. Sus 70 páginas ofrecen un volumen manejable para repasar los procedimientos de clasificación de residuos y localizar contenidos relacionados con incidencias ambientales.",
+      "texto": "La tapa blanda de 70 páginas resulta manejable para llevar el manual a sesiones de formación y realizar anotaciones durante el estudio. La división por unidades permite consultar por separado los procedimientos de clasificación y las medidas de protección ambiental.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -38,19 +40,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "HOT_A_3036_06. Envasado y conservación de géneros crudos, semielaborados y elaborados. HOT_C_002_3B comparte autora y ámbito formativo con este manual. Ambos estudian procedimientos del sector alimentario, aunque aquel se ocupa de conservar los productos y sus equipos asociados, mientras que este desarrolla la gestión de residuos y el control ambiental.",
+      "texto": "Comparte autora y orientación formativa con Detección, prevención y gestión del fraude-ADGN132PO, de Beatriz Coronado García. Ambos títulos abordan la identificación de problemas y su gestión, aunque uno se ocupa del fraude y el otro de los residuos industriales y sus consecuencias ambientales.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370275303"
+        "isbn-9791388586521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "858e1dfee39294ef",
+  "fuente_hash": "f6df21effc03e8bf",
   "origen": "chatgpt-web"
 }

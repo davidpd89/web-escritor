@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pesadilla Antes de Navidad Guía Visual Definitiva (Disney Cómics) se dirige a lectores juveniles interesados en las guías visuales, el arte y el diseño. Por su planteamiento visual y sus 176 páginas, se diferencia de una novela juvenil convencional y encaja menos con quien busca una historia narrada exclusivamente mediante prosa.",
+      "texto": "Se dirige a lectores juveniles interesados en el cine de animación, los procesos creativos y la fabricación de personajes mediante stop-motion. Su contenido responde a la curiosidad por la realización cinematográfica, más que a la búsqueda de una novela que reproduzca la historia de la película.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura visual sobre el proceso de creación de una película de animación. Las fotografías del rodaje, los storyboards y otros materiales de producción permiten conocer el trabajo necesario para transformar los movimientos de los títeres en secuencias cinematográficas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pesadilla Antes de Navidad Guía Visual Definitiva (Disney Cómics) se ofrece en tapa dura, con una edición descrita como libro de cartón. Sus 176 páginas en castellano forman un volumen físico de Planeta Cómic pensado para consultar y conservar una guía visual, también como objeto de regalo.",
+      "texto": "La tapa dura reúne 176 páginas cuyo contenido depende en buena medida de las imágenes y los materiales de producción cinematográfica. El ejemplar físico permite detenerse en los storyboards, comparar fotografías y recuperar detalles visuales durante sucesivas consultas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 fotografías que remueven la conciencia el protagonismo de la imagen como medio para conocer acontecimientos y procesos reales. Mientras ese volumen reúne fotografías de la historia contemporánea, Pesadilla Antes de Navidad Guía Visual Definitiva (Disney Cómics) utiliza materiales visuales para explicar la creación de una película de animación.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e388d1493164ab8",
+  "fuente_hash": "7213e61bb23130a1",
   "origen": "chatgpt-web"
 }

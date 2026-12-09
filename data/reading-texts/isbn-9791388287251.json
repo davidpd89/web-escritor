@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrapada en las vacaciones (VeRa), de Christina Lauren, se dirige a quienes leen romance y narrativa contemporánea. Sus 360 páginas corresponden a una novela de extensión media; quienes busquen misterio como género principal o una lectura de pocas páginas encontrarán aquí una orientación distinta.",
+      "texto": "Encaja con lectores de romances navideños que disfrutan de las relaciones entre amigos y las oportunidades de rectificar decisiones sentimentales. El bucle temporal que condiciona las vacaciones puede alejar a quienes buscan una historia amorosa estrictamente realista.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una comedia romántica navideña construida alrededor de la repetición temporal. Cada regreso al comienzo de las vacaciones obliga a la protagonista a reconsiderar sus decisiones, mientras el conflicto sentimental avanza junto a sus dudas sobre el rumbo de su vida.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atrapada en las vacaciones (VeRa) se comercializa en tapa blanda y Kindle. La edición en papel de Vera tiene 360 páginas y permite conservar el ejemplar o regalarlo; Kindle ofrece una alternativa digital para leer durante desplazamientos o vacaciones sin llevar el libro físico.",
+      "texto": "La tapa blanda reúne 360 páginas y funciona como edición física para regalar durante las fiestas. Kindle permite llevar la novela completa en un dispositivo compatible y continuar la lectura durante los desplazamientos navideños.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la ambientación festiva y el interés romántico de 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. La diferencia está en la estructura: Christina Lauren desarrolla una historia continuada mediante un bucle temporal, frente a la propuesta de relatos navideños.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed6f9450307ea11c",
+  "fuente_hash": "dad2610d673bd481",
   "origen": "chatgpt-web"
 }

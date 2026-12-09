@@ -1,30 +1,48 @@
 {
   "id": "isbn-9788429333299",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ética y duelo: Vivir y acompañar sanamente el duelo: 507 (El Pozo de Siquén), de José Carlos Bermejo, se orienta a personas interesadas en afrontar una pérdida o acompañar a quienes atraviesan ese proceso. El enfoque ético y de acompañamiento lo distingue de las lecturas religiosas centradas en cuestiones doctrinales sin relación directa con el duelo.",
+      "texto": "Encaja con adultos que atraviesan una pérdida o desean comprender cómo acompañar emocionalmente a otra persona. Su perspectiva moral y humanista responde a una búsqueda distinta de la de quienes necesitan un protocolo clínico de intervención psicológica.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina el duelo desde la responsabilidad ética hacia uno mismo y hacia las personas que sufren una pérdida. José Carlos Bermejo aborda situaciones como la viudez y las despedidas digitales, cuestionando la tendencia social a ocultar o apresurar el sufrimiento.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 184 páginas se presentan en tapa blanda, en una edición en castellano de Editorial SAL Terrae. El formato físico permite conservar anotaciones y localizar pasajes relacionados con el acompañamiento del duelo, tanto durante la primera lectura como en consultas posteriores.",
+      "texto": "Sus 184 páginas en tapa blanda permiten abordar las reflexiones sobre la pérdida mediante sesiones de lectura de extensión variable. El soporte físico facilita subrayar pasajes y recuperar cuestiones relacionadas con el acompañamiento emocional.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de la nostalgia: Una disertación médica (fuera de colección) comparte el interés por experiencias humanas relacionadas con el malestar emocional. Johannes Hofer aborda la nostalgia desde una perspectiva médica, mientras José Carlos Bermejo examina la pérdida desde la ética y el cuidado de los vínculos personales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425453281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41f00675009d3890",
+  "fuente_hash": "743bef8cea61c753",
   "origen": "chatgpt-web"
 }

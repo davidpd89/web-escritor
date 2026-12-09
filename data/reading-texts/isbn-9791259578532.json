@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791259578532",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Godzilla. La guía oficial del rey de los monstruos (NO FICCIÓN) está orientado a lectores interesados en Godzilla y en obras de consulta vinculadas al terror y al arte. Su planteamiento de no ficción lo diferencia de las novelas que desarrollan una historia mediante personajes y una trama narrativa.",
+      "texto": "Encaja con aficionados al cine de monstruos interesados en la evolución cinematográfica de Godzilla y en los materiales gráficos de sus películas. Quienes busquen una novela de terror encontrarán una obra documental en lugar de una historia de ficción.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Godzilla. La guía oficial del rey de los monstruos (NO FICCIÓN) se publica en tapa dura, con 272 páginas en castellano. Es una edición física que permite conservar el volumen en una colección o regalarlo a alguien interesado en el personaje, además de consultarlo sin depender de un dispositivo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Graham Skipper aborda la evolución de Godzilla a lo largo de más de 70 años de cine, incluyendo producciones japonesas y versiones occidentales. El recorrido incorpora Godzilla Minus One y combina información cinematográfica con imágenes de las películas, dibujos y fotografías de producción.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece un soporte resistente para las 272 páginas de documentación cinematográfica y material gráfico. Es un formato pensado para conservar el volumen, consultar sus imágenes en papel o regalarlo a un aficionado al cine de monstruos.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beyoncé: La historia detrás de sus 381 canciones comparte con este volumen el interés por documentar la trayectoria de un referente de la cultura popular a través de sus obras. Mientras aquel libro se ocupa de un repertorio musical, Graham Skipper estudia una franquicia cinematográfica mediante información e imágenes.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388023828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90654b8e2ba2771e",
+  "fuente_hash": "c1d0cbf70d682775",
   "origen": "chatgpt-web"
 }

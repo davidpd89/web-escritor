@@ -1,32 +1,52 @@
 {
   "id": "isbn-9791388051128",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía completa, de E. E. Cummings, se dirige a quienes buscan una recopilación extensa de poesía en castellano. Sus 1216 páginas responden a una lectura prolongada o de consulta, más que a la búsqueda de un poemario breve.",
+      "texto": "Está dirigido a lectores de poesía moderna interesados en la experimentación con la gramática, la tipografía y las posibilidades expresivas del lenguaje. Su extensión y sus alteraciones de las convenciones poéticas encajan menos con quienes buscan una antología breve de versos de estructura tradicional.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Poesía completa reúne en castellano toda la producción poética de E. E. Cummings, con más de novecientos poemas. La disposición de las palabras sobre la página, las modificaciones gramaticales y las rupturas sintácticas forman parte del significado de los textos, por lo que su lectura requiere atención tanto al contenido como a la composición visual.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Poesía completa reúne 1216 páginas en tapa blanda, publicadas en castellano por Poesía. Su extensión permite abordar la recopilación por partes, aunque supone un volumen físico considerable para transportarlo durante los desplazamientos.",
+      "texto": "La edición en tapa blanda reúne 1216 páginas, una extensión que favorece su uso como volumen de consulta y lectura pausada en casa. El soporte impreso permite examinar la distribución tipográfica de los poemas, comparar composiciones y señalar pasajes sin depender de los ajustes de visualización de una pantalla.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con Poesía completa el género poético. La diferencia está en el alcance de ambas publicaciones: frente al conjunto delimitado por el título de Manuel Vivanco, la obra de E. E. Cummings reúne más de novecientos poemas y permite recorrer la totalidad de su producción poética.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "331f2ccfa4fa3e6a",
+  "fuente_hash": "9f0eaad2a53a6bf9",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estética y fragilidad, de Ílber Alexánder Salcedo Velásquez, está orientado a lectores de ensayo y filosofía interesados en cuestiones estéticas. Con 158 páginas, se sitúa en el terreno de la reflexión filosófica y no en el de la ficción narrativa o los manuales de actividades.",
+      "texto": "Se dirige a lectores interesados en la filosofía del arte, la vulnerabilidad humana y las posibilidades terapéuticas de la creatividad. Su enfoque conceptual se distancia de los manuales destinados exclusivamente a enseñar técnicas artísticas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la fragilidad como fundamento de la belleza y de la creación artística. Reúne perspectivas filosóficas de Séneca, Duns Escoto, Leibniz y Trías con ejemplos procedentes de las artes visuales y la literatura. También estudia el potencial de la actividad creativa como forma de acompañamiento y cuidado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estética y fragilidad se publica en tapa blanda, con 158 páginas en castellano y edición de Ápeiron Ediciones. Su extensión permite manejarlo como un volumen físico relativamente breve, consultar pasajes anteriores y conservar las referencias de lectura en papel.",
+      "texto": "La edición en tapa blanda concentra en 158 páginas el análisis filosófico, los ejemplos artísticos y la dimensión práctica del ensayo. Su extensión permite distribuir la lectura en sesiones dedicadas a cada enfoque y volver a los pasajes conceptuales durante el estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde) comparte con Estética y fragilidad el estudio filosófico de la experiencia humana. El primero relaciona la fenomenología con las ciencias cognitivas y el budismo, mientras el segundo examina la vulnerabilidad desde la belleza, la expresión artística y el cuidado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425454851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "598f4209bc3a8e81",
+  "fuente_hash": "2da49c4a10518a85",
   "origen": "chatgpt-web"
 }

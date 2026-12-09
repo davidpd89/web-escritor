@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los afectos: 36 (Barlovento), de Patricia Capdevila, se encuadra en la narrativa contemporánea y corresponde a lectores que buscan ficción de este ámbito. No pertenece al ensayo ni a la divulgación histórica; su edición de 152 páginas ofrece una extensión delimitada para quien selecciona lecturas por número de páginas.",
+      "texto": "Encaja con lectores de novelas centradas en los secretos familiares y las consecuencias psicológicas de la convivencia. Se aleja de quienes buscan conflictos ligeros o historias familiares de tono reconfortante, pues aborda la tristeza y las relaciones deterioradas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela propone una exploración psicológica de la identidad mediante la reconstrucción del pasado familiar. Las diferencias económicas entre parientes y el descubrimiento de una intimidad desconocida articulan el conflicto emocional de la narradora.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los afectos: 36 (Barlovento) está editado en tapa blanda por Altamarea Ediciones y tiene 152 páginas. El formato físico permite leerlo sin pantalla, dejarlo en una biblioteca personal o prestarlo; la extensión de esta edición facilita identificar cuánto ocupa el libro antes de adquirirlo.",
+      "texto": "Sus 152 páginas en tapa blanda permiten llevar la novela en desplazamientos cotidianos sin cargar con un volumen extenso. La edición física también facilita marcar pasajes relacionados con los recuerdos y las relaciones familiares.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse por su pertenencia a la narrativa con 13 Elefantes Rosados, de Gaba Agudo Adriani. La propuesta de Patricia Capdevila se distingue por situar la investigación del pasado familiar y la herencia emocional en el centro del relato.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789801883333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "397a7cf6d922b998",
+  "fuente_hash": "49b4eed73a615df1",
   "origen": "chatgpt-web"
 }

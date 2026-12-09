@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791399221510",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sala de descanso encaja con lectores interesados en el misterio que prefieren libros de poca extensión. Con 96 páginas, se aparta de las novelas largas y de las lecturas centradas en géneros distintos del suspense y la intriga.",
+      "texto": "Encaja con lectores de suspense psicológico interesados en las rivalidades laborales y los juegos de engaño. Se aleja de los misterios centrados en investigaciones policiales, pues la tensión nace de la convivencia entre concursantes que desconfían unos de otros.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un misterio de convivencia en el que las relaciones personales importan tanto como la identidad del impostor. La competición televisiva permite explorar el resentimiento laboral, la formación de alianzas y el comportamiento individual ante la posibilidad de obtener una recompensa.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Sala de descanso es de tapa blanda y reúne 96 páginas en castellano. Su extensión facilita llevar el ejemplar en el bolso o la mochila y leerlo en sesiones breves, sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda contiene 96 páginas, una extensión manejable para sesiones de lectura breves. Su tamaño reducido en número de páginas facilita transportarla y terminarla sin dedicarle muchas jornadas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad el género del thriller y la presencia de una referencia temporal en su planteamiento. Mientras este último se presenta como un thriller de adviento, Sala de descanso concentra el conflicto en una competición televisiva marcada por la hostilidad laboral.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a869943717c7f80a",
+  "fuente_hash": "596b9591660ac7a9",
   "origen": "chatgpt-web"
 }

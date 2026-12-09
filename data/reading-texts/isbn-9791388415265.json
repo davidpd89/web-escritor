@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "UMBRA NOVA: El ladrón de sombras se dirige a lectores de fantasía que prefieren el lenguaje del cómic y la novela gráfica. Sus 80 páginas ofrecen una extensión reducida frente a las novelas largas, aunque no responde a quien busca narrativa exclusivamente en prosa.",
+      "texto": "Encaja con lectores de cómic fantástico interesados en mundos donde la magia está prohibida y los enfrentamientos tienen consecuencias sobrenaturales. El peligro que amenaza al protagonista lo distancia de las historias de fantasía centradas en la convivencia cotidiana o el humor.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un cómic de fantasía oscura que combina una persecución urbana con un conflicto sobrenatural. Odel Dragulson debe enfrentarse a un adversario vinculado con las sombras dentro de una sociedad que prohíbe la magia, con su propia alma en juego.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de UMBRA NOVA: El ladrón de sombras, publicado por Serendipia Editorial con 80 páginas. La encuadernación rígida resulta apropiada para conservar un cómic en una estantería o entregarlo como regalo, mientras que su extensión permite leerlo en pocas sesiones.",
+      "texto": "La edición en tapa dura reúne 80 páginas de narrativa gráfica. Su encuadernación rígida protege el volumen durante las consultas y relecturas, mientras que su extensión permite abordar la obra en sesiones más breves que las de una novela larga.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn) el tratamiento de la magia y sus consecuencias en la narrativa gráfica; se distingue por situar el conflicto en una sociedad que prohíbe las prácticas mágicas, donde el protagonista puede perder su propia alma.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468382968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a8d3bd04a39bf1b",
+  "fuente_hash": "b4243f740b67255c",
   "origen": "chatgpt-web"
 }

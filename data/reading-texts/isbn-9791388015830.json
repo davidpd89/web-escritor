@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La catedral de los muertos (HISTÓRICA) encaja con lectores que buscan ficción histórica combinada con misterio y elementos de thriller. Sus 416 páginas corresponden a una novela de extensión considerable; quienes prefieran relatos breves o historias alejadas de las intrigas encontrarán aquí otro tipo de lectura.",
+      "texto": "Se dirige a lectores adultos interesados en investigaciones criminales vinculadas con documentos antiguos, instituciones religiosas y acontecimientos históricos. Las descripciones de asesinatos rituales y la ambientación marcada por la peste y la persecución religiosa pueden resultar incómodas para quienes prefieren misterios sin violencia explícita.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el thriller policial con el misterio histórico mediante investigaciones situadas en 1497 y 2023. El manuscrito prohibido, la simbología religiosa y una profecía establecen conexiones entre ambas épocas, de modo que interpretar el pasado resulta fundamental para comprender los crímenes contemporáneos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La catedral de los muertos (HISTÓRICA) ofrece sus 416 páginas en tapa dura para conservar el ejemplar físico y en Kindle para leerlo en un dispositivo compatible sin transportar el volumen. El audiolibro permite seguir la historia mediante escucha, una alternativa para desplazamientos o momentos sin lectura en pantalla.",
+      "texto": "La tapa dura ofrece una edición física de 416 páginas para conservar en la biblioteca o regalar. Kindle facilita la consulta de pasajes anteriores al seguir las conexiones entre épocas, mientras que el audiolibro permite continuar la investigación durante desplazamientos o actividades cotidianas.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alarcón y el caso protestante ofrece otro punto de comparación por la asociación entre investigación y temática religiosa. La obra de Carlos Luna distingue su planteamiento mediante dos investigaciones separadas temporalmente, conectadas por un manuscrito prohibido y una amenaza que alcanza el presente.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f54d2bd1828b6d2",
+  "fuente_hash": "2d70e52cdb11bd99",
   "origen": "chatgpt-web"
 }

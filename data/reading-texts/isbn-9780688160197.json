@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9780688160197",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a lectores infantiles que disfrutan de la poesía rimada y del aprendizaje lingüístico bilingüe. No es para quien busca largas narrativas continuas, ya que se trata de una colección de canciones tradicionales en formato versificado.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La única opción disponible es la edición en tapa dura de Harpercollins Espanol. Sus 64 páginas en este formato resisten bien el manejo frecuente propio de la primera infancia y son aptas para regalar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con «Todo es canción: antología poética», de Alma Flor Ada, aunque esta obra se centra en rimas tradicionales bilingües. También dialoga con «Un reino perfecto», de Alma Flor Ada, manteniendo el registro poético infantil pero con diferente temática.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781631139581",
+        "isbn-9781543323382"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "995170bcefe5f35f",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caja de alegria. Federico Garcia Lorca en la huerta de san Vicente 2026 se dirige a lectores interesados en Federico García Lorca, su entorno familiar y los lugares vinculados a su trayectoria. También aborda cuestiones de memoria histórica y patrimonio cultural, por lo que su temática se aleja de quienes buscan principalmente análisis de sus textos literarios.",
+      "texto": "Encaja con lectores interesados en la historia literaria, la memoria cultural y las circunstancias en las que Federico García Lorca desarrolló parte de su obra. No responde a la búsqueda de una antología poética, pues su atención recae sobre la residencia familiar y su evolución histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La Huerta de San Vicente constituye el eje del estudio de Jesus Ortega, que examina su relación con la vida y la obra de Federico García Lorca. El recorrido sigue la transformación de la casa familiar desde su uso como residencia de verano hasta su reconocimiento como espacio de memoria y patrimonio cultural.",
+      "texto": "Jesus Ortega aborda la historia de la Huerta de San Vicente mediante su relación con la creación literaria y la intimidad familiar. El estudio conecta la adquisición de la propiedad en 1925 con su posterior reconocimiento como espacio de memoria, incluyendo los acontecimientos de 1936.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 200 páginas de Caja de alegria. Federico Garcia Lorca en la huerta de san Vicente 2026 en un volumen físico publicado por Comares. Es el formato disponible para consultar el estudio sobre la historia de la Huerta de San Vicente y su relación con Federico García Lorca.",
+      "texto": "La edición en tapa blanda tiene 200 páginas, una extensión manejable para alternar la lectura en casa con los desplazamientos. Su encuadernación flexible facilita también el uso como libro de consulta sobre historia literaria.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agustín penón y Federico García Lorca comparte el interés por las circunstancias biográficas del poeta. Mientras ese libro aborda la figura de un investigador dedicado a esclarecer su vida y muerte, Jesus Ortega reconstruye la trayectoria histórica de la residencia familiar y su significado cultural.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418567933"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "69f88cd816b118d5",
+  "fuente_hash": "5cecfb1a8cfeead7",
   "origen": "chatgpt-web"
 }

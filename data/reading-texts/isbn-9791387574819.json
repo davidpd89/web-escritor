@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Murciélagos de la República (EDICIÓN LUJO) se dirige a lectores de narrativa contemporánea que buscan una obra de Zachary Thomas Dodson en castellano. Sus 448 páginas corresponden a una edición en tapa dura, por lo que se aleja de las lecturas breves y de quienes prefieren el cómic o el ensayo.",
+      "texto": "Encaja con lectores de ciencia ficción que disfrutan reconstruyendo acontecimientos mediante documentos, conexiones temporales y conflictos políticos. Su combinación de materiales gráficos y líneas narrativas resulta menos adecuada para quienes buscan una aventura lineal que pueda seguirse únicamente a través de la prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de misterio especulativo que relaciona acontecimientos históricos con una sociedad posterior al colapso de la civilización. Las cartas, los mapas y las ilustraciones acompañan una estructura narrativa en la que las decisiones individuales tienen consecuencias familiares y políticas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Murciélagos de la República (EDICIÓN LUJO) se presenta en tapa dura, con 448 páginas encuadernadas en un volumen físico. Esta edición de Duomo Ediciones permite conservar el libro en una biblioteca o entregarlo como regalo, aunque su extensión requiere tener en cuenta el espacio y el peso al transportarlo.",
+      "texto": "La edición en tapa dura reúne 448 páginas, encuadernación con acabado textil y un estuche sellado. Su presentación física tiene especial relevancia porque incorpora ilustraciones en color, mapas trazados a mano, cartas y recursos tipográficos que forman parte de la experiencia de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoine y su aventura en el tiempo: Libro 2 comparte el interés narrativo por la dimensión temporal. La particularidad de la obra de Zachary Thomas Dodson reside en combinar épocas históricas y futuras mediante una trama política acompañada de cartas, mapas y materiales gráficos.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399267556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e79d72af1fcfa79e",
+  "fuente_hash": "fdff970e338cab1b",
   "origen": "chatgpt-web"
 }

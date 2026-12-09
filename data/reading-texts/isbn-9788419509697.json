@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No eres cool: Memorias. (NeoPerson Club), de Cameron Crowe, se dirige a quienes leen memorias personales y libros relacionados con el arte y el diseño. Sus 320 páginas en castellano encajan con una lectura de no ficción; por su clasificación editorial, queda fuera de las opciones de novela y relato imaginario.",
+      "texto": "Encaja con lectores adultos interesados en las memorias personales, el periodismo musical y las experiencias de juventud de Cameron Crowe. Su perspectiva autobiográfica se aleja de las preferencias de quienes buscan una novela de ficción o una historia general de la música.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la maduración personal de Cameron Crowe a través de sus experiencias relacionadas con el periodismo y la música. El relato autobiográfico también permite conocer los acontecimientos reales que sirvieron de punto de partida para Casi famosos, estableciendo una conexión entre memoria personal y ficción cinematográfica.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 320 páginas de No eres cool: Memorias. (NeoPerson Club) en una edición física de Neo Person, que también puede guardarse en una estantería o regalarse. Kindle ofrece la alternativa digital para llevar el libro en un lector electrónico o consultarlo desde el móvil sin transportar el volumen impreso.",
+      "texto": "La tapa blanda presenta estas memorias en un volumen de 320 páginas, con una encuadernación flexible para alternar la lectura en casa y fuera de ella. Kindle permite llevar el relato completo en un dispositivo electrónico y ajustar el tamaño de letra durante sesiones prolongadas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción) comparte el interés por las experiencias humanas vinculadas a la música. Fernando Navarro centra su relato en una historia colectiva de amistad, mientras que Cameron Crowe adopta una perspectiva autobiográfica relacionada también con el cine.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "119350deb4fe5960",
+  "fuente_hash": "8164d759cd77e8f1",
   "origen": "chatgpt-web"
 }

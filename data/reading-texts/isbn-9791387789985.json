@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el pensamiento de Platón, el lenguaje y el análisis filosófico. Por su orientación ensayística y sus 1072 páginas, se aleja de las lecturas breves de divulgación y de quienes buscan una introducción rápida a la filosofía.",
+      "texto": "Se dirige a lectores adultos interesados en profundizar en el pensamiento de Platón mediante el estudio de sus diálogos. Su análisis argumentativo resulta menos adecuado para quienes buscan una introducción elemental a la filosofía o una exposición breve de sus doctrinas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Felipe Ledesma Pascal examina las dificultades filosóficas y los razonamientos presentes en los diálogos de Platón. Su método parte de la lectura directa de los textos y considera distintas tradiciones interpretativas, sin reducir el pensamiento platónico a un conjunto de doctrinas cerradas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 1072 páginas de este ensayo filosófico en un volumen físico. Su extensión favorece la consulta en una mesa y la lectura por apartados, aunque supone un libro voluminoso para transportar habitualmente.",
+      "texto": "La edición en tapa blanda reúne 1072 páginas y permite trabajar directamente sobre el texto impreso. Por su extensión, favorece un uso de escritorio, con consultas sucesivas y anotaciones durante el estudio filosófico.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Arendt y la antropología de la condición plural en doble movimiento el estudio del pensamiento de una figura filosófica concreta. Mientras esta última obra examina la dimensión antropológica de Hannah Arendt, Felipe Ledesma Pascal centra su investigación en la argumentación de los diálogos de Platón.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399308358"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42a1af9c15cc0d7f",
+  "fuente_hash": "3e9e6ed9bf0b7978",
   "origen": "chatgpt-web"
 }

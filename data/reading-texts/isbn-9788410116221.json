@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blanco de niebla y locura (TBR), de Lisette Marshall, se dirige a quienes buscan fantasía con romance y aventuras. Su combinación de géneros encaja menos con lectores interesados exclusivamente en narrativa realista o historias románticas sin elementos fantásticos.",
+      "texto": "Encaja con lectores juveniles que buscan fantasía romántica con guerras entre seres fae, alianzas inciertas y conflictos sentimentales. Se aleja de las historias románticas ligeras en las que la relación amorosa apenas depende de amenazas externas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de fantasía romántica en la que la supervivencia y la confianza entre los protagonistas tienen un peso similar. La necesidad de conseguir aliados introduce conflictos de lealtad, mientras que las experiencias pasadas de Emelin y Creon condicionan su relación.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Blanco de niebla y locura (TBR) puede leerse en tapa dura o en Kindle. La edición física reúne 736 páginas y permite conservar el volumen en papel o regalarlo; Kindle facilita llevar esa misma extensión en un dispositivo electrónico sin cargar con el libro.",
+      "texto": "La edición en tapa dura reúne 736 páginas en un volumen pensado para conservar en la biblioteca personal. Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra sin cargar con un libro de semejante extensión.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blanco de niebla y locura (TBR) admite una comparación temática con A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, por la presencia de la traición como elemento de conflicto. En la obra de Lisette Marshall, esa amenaza se desarrolla alrededor de una guerra fae y pone en peligro la relación entre sus protagonistas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2032f7fbe0977f5",
+  "fuente_hash": "47deda5741e15163",
   "origen": "chatgpt-web"
 }

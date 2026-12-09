@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791388343070",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miniburundi. Opuestos está dirigido al público infantil y aborda los opuestos, según indica su título. Con 10 páginas, plantea una lectura breve, distinta de los relatos juveniles extensos o de las novelas con tramas desarrolladas.",
+      "texto": "Está pensado para niños pequeños que empiezan a reconocer conceptos contrarios y a incorporar palabras a su vocabulario. Su contenido introductorio encaja menos con lectores que ya dominan estas nociones y buscan cuentos con personajes, conflictos y una trama desarrollada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se puede utilizar como un juego de reconocimiento de conceptos opuestos, acompañado de preguntas sencillas y ejemplos cotidianos. Las palabras impresas en mayúsculas permiten relacionar lo que el niño observa con su representación escrita, mientras las páginas de cartoné favorecen la manipulación autónoma.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Miniburundi. Opuestos se presenta en tapa dura, con 10 páginas dedicadas a una propuesta infantil sobre los opuestos. La edición de Catapulta Editores permite manejar el libro físicamente y recorrer sus páginas en sesiones breves de lectura o exploración compartida.",
+      "texto": "La edición en tapa dura tiene 10 páginas de cartoné, un soporte pensado para las primeras experiencias lectoras. Las hojas rígidas facilitan el paso de página con manos pequeñas y soportan mejor la manipulación frecuente que las hojas de papel fino. Su extensión permite repetir la actividad en sesiones cortas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diario del capitán Arsenio / Diary of Captain Arsenio comparte autoría con Miniburundi. Opuestos: ambos son obra de Pablo Bernasconi. Mientras el primero se presenta como el diario de un personaje, el segundo se centra en el aprendizaje temprano de conceptos contrarios mediante el juego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073862462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7710212892dfb9ed",
+  "fuente_hash": "8c4f4d3bdb6cfefa",
   "origen": "chatgpt-web"
 }

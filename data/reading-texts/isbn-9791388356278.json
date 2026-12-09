@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las hambres: 625 (Colección Valparaíso de Poesía), de Camilo Jaramillo, está dirigido a lectores de poesía en castellano que buscan un volumen de extensión contenida. Sus 100 páginas y su pertenencia a una colección poética lo diferencian de una novela extensa o de un libro de narrativa en prosa.",
+      "texto": "Está dirigido a lectores adultos interesados en la poesía corporal, el deseo homoerótico y la exploración de los tabúes sexuales. Las imágenes de violencia física y las referencias a prácticas BDSM lo alejan de quienes buscan una poesía amorosa de expresión contenida.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética en la que el hambre funciona como representación del deseo y de los impulsos corporales. El lenguaje alterna imágenes de violencia física con referencias a la experiencia mística, la intimidad y la transgresión.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las hambres: 625 (Colección Valparaíso de Poesía) se publica en tapa blanda, con 100 páginas en castellano. Su extensión permite transportarlo en un bolso o mochila y alternar la lectura con otros libros; la encuadernación flexible ocupa menos espacio que un volumen de tapa dura de dimensiones similares.",
+      "texto": "La edición en tapa blanda reúne 100 páginas y permite abordar el poemario en sesiones breves. El formato físico facilita detenerse en las imágenes corporales, releer determinados versos y anotar interpretaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la expresión poética como forma literaria con 100 poemas para matar el tiempo, de Manuel Vivanco. La particularidad del libro de Camilo Jaramillo reside en su exploración del hambre como metáfora del deseo, la corporalidad y la experiencia erótica.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aed642a6c5d2d2cf",
+  "fuente_hash": "fb0756c308446eeb",
   "origen": "chatgpt-web"
 }

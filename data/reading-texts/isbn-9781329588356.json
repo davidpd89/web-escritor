@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9781329588356",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue la poesía breve de Luis Bejines en castellano y busca un cuaderno de 46 páginas para leer en una tarde. Compilaciones Mentales I, editado por Lulu.com en tapa blanda, queda lejos de quien espera novela, ensayo o manual extenso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Consta solo en tapa blanda según formatos_disponibles, con 46 páginas editadas por Lulu.com. El formato impreso permite leer los poemas seguidos y llevar el cuaderno a cualquier parte.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Te juro que son tuyos y para ti y Veinte sonetos metódicos y dos reflectivas reflecciones tranquilamente escritas comparten autor con Compilaciones Mentales I, Luis Bejines. Los tres pertenecen a poesía, con distinta estructura: sonetos en uno, compilación en este.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781467580908",
+        "isbn-9781467580915"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "51cbf1db2773fce1",
+  "origen": "meta-web"
+}

@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los reconocimientos (NARRATIVA SEXTO PISO), de William Gaddis, se dirige a lectores de narrativa contemporánea que buscan una obra extensa. Sus 1376 páginas requieren una lectura prolongada, por lo que encaja menos con quienes prefieren libros breves.",
+      "texto": "Encaja con lectores interesados en la narrativa literaria extensa y las reflexiones sobre la autenticidad artística. Sus 1376 páginas y el conflicto intelectual del protagonista se ajustan menos a quienes buscan una novela breve centrada en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura literaria centrada en la tensión entre originalidad, imitación y tradición artística. La incapacidad de Wyatt Gwyon para producir obras propias sirve para examinar el lugar del arte en la cultura del siglo XX.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los reconocimientos (NARRATIVA SEXTO PISO) está disponible en tapa blanda, con 1376 páginas en castellano. Por su extensión, conviene tener en cuenta el volumen físico al transportarlo y buscar un lugar donde apoyar el libro durante las sesiones de lectura.",
+      "texto": "La tapa blanda contiene 1376 páginas en castellano, una extensión que condiciona la comodidad de transporte y lectura. El formato físico se presta a una lectura prolongada, repartida en sesiones y con posibilidad de marcar pasajes para volver a ellos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1+1 Clásicos POP ofrece otro punto de entrada a la narrativa contemporánea del catálogo, con una diferencia comprobable en la autoría. Figura bajo Varios autores, mientras que la novela de William Gaddis desarrolla su reflexión artística alrededor de un pintor enfrentado a sus limitaciones creativas.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "069f39960cfe966a",
+  "fuente_hash": "62c97e0cbf354d10",
   "origen": "chatgpt-web"
 }

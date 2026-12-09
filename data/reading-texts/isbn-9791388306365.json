@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dibujos (Ilsutrados) se sitúa entre la narrativa contemporánea y la juvenil, con una extensión de 88 páginas. Su título apunta al dibujo como elemento central, por lo que responde a un interés distinto del de quien busca expresamente una novela extensa.",
+      "texto": "Encaja con lectores interesados en la ilustración a tinta, los documentos personales de escritores y las relaciones entre creación literaria y artística. No responde a la búsqueda de una novela convencional, puesto que reúne materiales gráficos y escritos vinculados a experiencias personales de la autora.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una lectura visual y documental que combina ilustraciones realizadas con pluma y tinta, correspondencia y anotaciones personales. Los materiales escritos permiten relacionar los dibujos con las experiencias de la autora durante sus desplazamientos por distintos países. El conjunto incorpora una introducción de Frieda Hughes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Nórdica Libros se presenta en tapa dura y contiene 88 páginas en castellano. Su extensión permite recorrer el volumen en pocas sesiones, mientras que la encuadernación rígida resulta práctica para conservarlo y consultarlo en una estantería.",
+      "texto": "La edición en tapa dura reúne 88 páginas de dibujos y documentos escritos. La encuadernación rígida resulta adecuada para conservar una recopilación artística destinada a consultas sucesivas, observar las ilustraciones con detenimiento o entregar el volumen como regalo.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 fotografías que remueven la conciencia comparte con Dibujos (Ilsutrados) el protagonismo de las imágenes como forma de observar el mundo. El primero reúne fotografías destacadas de la historia contemporánea, mientras que Silvia Plath aporta dibujos a tinta acompañados de documentos personales que contextualizan su creación artística.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2cad2caa949dad4",
+  "fuente_hash": "aec8b779f16aa02a",
   "origen": "chatgpt-web"
 }

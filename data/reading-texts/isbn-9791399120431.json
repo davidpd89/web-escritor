@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La princesa de la calle 72 (Narrativa), de Elaine Kraf, se dirige a lectores de narrativa contemporánea y juvenil. Sus 176 páginas pueden interesar a quienes buscan una obra de extensión contenida, mientras que su clasificación no la sitúa entre los libros de divulgación científica o los manuales técnicos.",
+      "texto": "Se dirige a lectores interesados en la salud mental, la autonomía femenina y los mecanismos de control social. Encaja menos con quienes buscan una historia romántica convencional o una aventura fantástica, pues el conflicto gira alrededor de las experiencias psiquiátricas de una pintora.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de exploración psicológica que contrapone la percepción individual de la realidad y las convenciones sociales. Ambientada en el Nueva York de los años setenta, aborda el trato desigual hacia hombres y mujeres que experimentan episodios maníacos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La princesa de la calle 72 (Narrativa) se ofrece en tapa blanda, con 176 páginas en castellano. La edición de Gólem permite llevar el libro en papel y releerlo sin depender de un dispositivo electrónico; su extensión es menor que la de un volumen de varios centenares de páginas.",
+      "texto": "Sus 176 páginas en tapa blanda forman un volumen de extensión reducida, fácil de transportar. El soporte impreso permite marcar pasajes relacionados con la identidad, la percepción de la realidad y el control ejercido sobre la protagonista para retomarlos después.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La princesa de la calle 72 (Narrativa) comparte el ámbito de la narrativa contemporánea con 13 Elefantes Rosados, de Gaba Agudo Adriani. La elección del libro de Elaine Kraf responde a un interés específico por la experiencia femenina de los episodios maníacos y el poder de las instituciones psiquiátricas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789801883333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6dfcc87f3d67a01",
+  "fuente_hash": "42b1ebb36c8f6ebd",
   "origen": "chatgpt-web"
 }

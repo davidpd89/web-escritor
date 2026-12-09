@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Lluvia De Camille (FONDO), de Esther Bengoechea, se dirige a lectores de narrativa juvenil interesados en la novela histórica. Por su clasificación, resulta menos afín a quienes buscan exclusivamente fantasía, ciencia ficción o relatos ambientados en el futuro.",
+      "texto": "Encaja con lectores interesados en novelas históricas sobre mujeres artistas, desigualdad social y relaciones sentimentales conflictivas. El aborto, el deterioro psicológico y el internamiento psiquiátrico pueden alejarla de quienes buscan una historia romántica ligera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica centrada en la trayectoria artística y personal de Camille Claudel (1864-1943). El conflicto contrapone su reconocimiento como escultora a las dificultades familiares, la dependencia sentimental y los obstáculos sociales que condicionan su autonomía.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Lluvia De Camille (FONDO) se ofrece en tapa blanda, con 136 páginas en castellano. Su extensión permite llevar el volumen en una mochila o bolso y leerlo en papel durante desplazamientos o sesiones breves.",
+      "texto": "La edición en tapa blanda contiene 136 páginas, una extensión reducida para una novela de ambientación histórica. Su formato facilita transportarla y abordar en pocas sesiones la recreación literaria de la vida de Camille Claudel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A bordo del Destino: 347 (HQN) comparte con esta novela el protagonismo femenino y la importancia de los vínculos amorosos. La obra de Maia Clark parte de un desplazamiento motivado por el amor, mientras Esther Bengoechea explora las consecuencias personales y profesionales de una relación sentimental en la vida de una escultora.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2cd9c94592970ba1",
+  "fuente_hash": "091324fc7edfcb6f",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La lista de Epstein (Mi expediente favorito) se dirige a lectores de ensayo y biografías interesados en asuntos relacionados con Epstein. Por su planteamiento documental y su extensión de 320 páginas, se distancia de las novelas de ficción y de los manuales de desarrollo personal.",
+      "texto": "Se dirige a lectores adultos interesados en investigaciones criminales reales, corrupción institucional y relaciones entre poder económico y político. Su tratamiento de la explotación sexual y de los mecanismos de captación de víctimas lo aleja de las lecturas de entretenimiento basadas en misterios ficticios.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina el caso Jeffrey Epstein desde sus dimensiones criminal, económica e institucional. Concha Calleja utiliza documentación judicial, testimonios y archivos para estudiar la estructura de la red y los fallos de las instituciones encargadas de investigarla. El planteamiento diferencia los vínculos acreditados de las responsabilidades penales y las cuestiones todavía abiertas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La lista de Epstein (Mi expediente favorito) está disponible en tapa blanda, con 320 páginas en castellano. La edición de Sekotia permite leer el volumen en papel, marcar páginas y consultar distintos apartados sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda concentra la investigación en 320 páginas. El soporte físico permite marcar pasajes y regresar a las conexiones entre personas, instituciones y procedimientos judiciales, una posibilidad útil cuando se alterna la lectura continuada con la consulta de acontecimientos concretos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción) el interés por la relación entre criminalidad y estructuras institucionales. Brais Cedeira aborda un caso de corrupción policial vinculado al narcotráfico, mientras Concha Calleja examina una red de explotación sexual y sus conexiones económicas, políticas y judiciales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408319054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fac0831c4a7fd47d",
+  "fuente_hash": "60e2d7c9b666fa78",
   "origen": "chatgpt-web"
 }

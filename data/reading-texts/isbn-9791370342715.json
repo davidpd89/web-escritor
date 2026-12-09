@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791370342715",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aston Martin (Atlas Ilustrado), de Yomikoko, se orienta a lectores interesados en los automóviles y en títulos de la colección Atlas Ilustrado. Figura en el ámbito de la narrativa juvenil, por lo que su clasificación editorial lo diferencia de los libros infantiles de primeras lecturas y de las obras dirigidas exclusivamente al público adulto.",
+      "texto": "Se dirige a aficionados a los automóviles británicos, la ingeniería y las competiciones de motor. Su atención a la trayectoria de una marca concreta encaja menos con lectores que buscan una panorámica de toda la industria automovilística.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen examina la evolución de Aston Martin desde 1913 a través de sus vehículos y su actividad deportiva. Relaciona los acontecimientos que definieron la marca con el desarrollo de su ingeniería, sus prestaciones y su identidad estética.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aston Martin (Atlas Ilustrado) está editado en tapa dura, con 256 páginas en castellano. Esta presentación ofrece una cubierta rígida para conservarlo en una colección física, consultarlo en distintas ocasiones o regalarlo; por su extensión, admite una lectura distribuida en varias sesiones.",
+      "texto": "Las 256 páginas se presentan en tapa dura, una encuadernación que favorece la conservación del libro. El formato permite incorporarlo a una colección de automovilismo y consultar en distintas ocasiones los modelos y acontecimientos que recoge.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "95 Temporadas del Real Betis Balompié en la Liga, de Carlos Bellver Barrios, comparte con esta obra el interés por la trayectoria histórica de una entidad vinculada al deporte. El primero se centra en la competición futbolística, mientras que el libro de Yomikoko aborda el automovilismo desde la evolución de una marca y sus vehículos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388049668",
+        "isbn-9791388049583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ec3b309c40c7abd",
+  "fuente_hash": "47e2ea728a6af554",
   "origen": "chatgpt-web"
 }

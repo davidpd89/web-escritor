@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El banquetista: Crónica de un parásito se sitúa entre la narrativa contemporánea y el romance, por lo que encaja con lectores interesados en esas líneas de ficción. No responde a quien busque un manual práctico o un estudio jurídico, ya que su clasificación corresponde a la narrativa literaria.",
+      "texto": "Encaja con lectores interesados en el humor social, las diferencias económicas y los equívocos de identidad. El conflicto de un trabajador con dificultades económicas al que toman por periodista se aleja de las historias centradas en aventuras fantásticas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una historia de equívocos con un trasfondo de desigualdad económica. La distancia entre la situación laboral de Dong Dan y las oportunidades asociadas a su supuesta condición de periodista permite abordar las diferencias de posición social mediante el humor.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El banquetista: Crónica de un parásito está disponible en tapa blanda, con 300 páginas en castellano. Esta edición de Editorial Más Al Este permite leer la obra en papel, conservarla en una biblioteca personal y consultar sus páginas sin utilizar dispositivos electrónicos.",
+      "texto": "La edición en tapa blanda tiene 300 páginas y ofrece una extensión propia de una lectura continuada en varias sesiones. Su encuadernación flexible resulta práctica para llevar el libro durante desplazamientos y retomar la historia de Dong Dan en distintos momentos del día.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El componente humorístico permite compararlo con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio. La diferencia reside en el público y la estructura: este último plantea historias infantiles breves, mientras que Geling Yan desarrolla un conflicto social alrededor de la identidad profesional y la precariedad económica.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d56e6762fe207a4f",
+  "fuente_hash": "2448cba0fb3d0c03",
   "origen": "chatgpt-web"
 }

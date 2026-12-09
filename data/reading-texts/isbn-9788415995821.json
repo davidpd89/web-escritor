@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a educadores interesados en la coeducación afectivo-sexual desde un ámbito relacionado con la religión y la espiritualidad. Es una guía de 70 páginas de Elena Alonso Galindo, por lo que responde a una búsqueda formativa más que a la de una novela o una lectura de ficción.",
+      "texto": "Está dirigido a educadores que trabajan la formación afectiva y sexual desde una perspectiva pedagógica cristiana. Por su destinatario profesional y su orientación pastoral, se diferencia de los libros de educación sexual escritos directamente para niños o adolescentes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura formativa que relaciona la educación afectivo-sexual con el acompañamiento pedagógico y pastoral. El consentimiento, el autocuidado y la diversidad familiar forman parte de un planteamiento educativo que abarca desde la infancia hasta la enseñanza secundaria.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Coeducación afectivo-sexual: Guía para educadores (Expresiones) se presenta en tapa blanda, con 70 páginas en castellano. Su extensión permite manejarla como material de consulta impreso y transportarla sin el volumen de un manual de mayor tamaño.",
+      "texto": "La tapa blanda contiene 70 páginas, una extensión que permite abordar la guía en sesiones de lectura breves. El formato impreso facilita su consulta durante la preparación de actividades educativas y reuniones de trabajo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción por su relación con cuestiones educativas, personales y religiosas. El libro de Sofía Noemy Quintanilla Ramírez aborda la adopción desde la teología, mientras que el de Elena Alonso Galindo se centra en la coeducación afectivo-sexual dirigida a educadores.",
+      "texto": "Comparte la perspectiva pastoral con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez. Mientras este último aborda la adopción desde la teología bíblica, Elena Alonso Galindo desarrolla una propuesta educativa centrada en la afectividad y la sexualidad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e3ca563e3ab4d3c",
+  "fuente_hash": "688dce6c1695e7a3",
   "origen": "chatgpt-web"
 }

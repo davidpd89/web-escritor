@@ -4,25 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teatro fantasma: Novela gráfica sobrenatural ambientada en un teatro embrujado. (Cómic) se dirige a lectores de fantasía y aventuras que prefieren historias contadas mediante viñetas. Su escenario sobrenatural lo aleja de quienes buscan relatos realistas o novelas escritas únicamente en prosa.",
+      "texto": "Encaja con lectores de novela gráfica interesados en los misterios sobrenaturales, los secretos familiares y las amenazas ocultas. Se aleja de las historias realistas y cotidianas al introducir una fuerza desconocida que condiciona el destino de sus protagonistas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina narrativa gráfica de misterio con elementos de fantasía sobrenatural. La música funciona como vínculo entre los protagonistas y como punto de partida para investigar acontecimientos del pasado, dentro de una historia marcada por la pérdida familiar y los conflictos personales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Teatro fantasma: Novela gráfica sobrenatural ambientada en un teatro embrujado. (Cómic) se presenta en tapa blanda y reúne 384 páginas. El volumen publicado por Dibbuks permite leer la historia gráfica en papel, con una extensión considerable para una obra ambientada en un teatro embrujado.",
+      "texto": "La edición en tapa blanda reúne 384 páginas de narrativa gráfica en un único volumen. El formato físico permite recorrer las secuencias visuales a su tamaño de impresión y volver a escenas anteriores para revisar las conexiones del misterio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Bungou stray dogs 04 (Nuevo pvp): 4 la combinación de narrativa gráfica, misterio y elementos extraordinarios. Mientras ese volumen presenta conflictos entre organizaciones y personajes con habilidades especiales, la obra de Thiago Souto relaciona el misterio sobrenatural con la música y los secretos familiares.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467984644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dcb4010a6290870",
+  "fuente_hash": "eae72b8c792b8190",
   "origen": "chatgpt-web"
 }

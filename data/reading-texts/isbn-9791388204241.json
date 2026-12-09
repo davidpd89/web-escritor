@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Incandescente (Kraken) encaja con lectores que buscan fantasía y aventuras en una obra de cierta extensión. Sus 432 páginas se ajustan menos a quien prefiere lecturas breves o libros centrados en cuestiones prácticas y documentales.",
+      "texto": "Encaja con lectores de fantasía escolar que prefieren conocer el funcionamiento de las instituciones mágicas desde la perspectiva de sus profesores y responsables. La defensa del alumnado frente a amenazas demoníacas desplaza el interés habitual por el aprendizaje adolescente hacia las obligaciones profesionales de los adultos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Incandescente (Kraken) plantea una fantasía de ambientación académica en la que enseñar magia implica también gestionar riesgos sobrenaturales. El conflicto combina la protección de una comunidad educativa con la responsabilidad de ejercer un poder que puede convertirse en una amenaza para quienes dependen de él.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Incandescente (Kraken) se presenta en tapa dura, con 432 páginas y edición de Editorial Hidra. Es una opción física para conservar en la estantería, regalar o releer, aunque su extensión y encuadernación resultan menos cómodas para llevarla a diario que las de un libro corto de bolsillo.",
+      "texto": "La edición en tapa dura contiene 432 páginas y ofrece una cubierta rígida que protege el volumen durante su conservación y relectura. Por su extensión y encuadernación, resulta más apropiada para mantener en una biblioteca personal o entregar como regalo que para llevar a diario en un bolso pequeño.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, comparte con Incandescente (Kraken) la referencia a la enseñanza de la magia. La particularidad de la novela de Emily Tesh reside en situar el conflicto en las responsabilidades del personal adulto y en la protección del alumnado frente a entidades demoníacas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3dcefb4367346ff8",
+  "fuente_hash": "8c40ee9d28acb874",
   "origen": "chatgpt-web"
 }

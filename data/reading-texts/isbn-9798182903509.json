@@ -1,29 +1,47 @@
 {
   "id": "isbn-9798182903509",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caminando a través de la sombra se dirige a lectores que buscan desarrollo personal vinculado con cuestiones religiosas y espirituales. La obra de Calvin Amandus se sitúa fuera de la narrativa de ficción y no responde al planteamiento de un manual técnico sobre una actividad profesional.",
+      "texto": "Encaja con lectores adultos que desean reflexionar sobre la pérdida y el sufrimiento desde la fe cristiana. Su perspectiva teológica se distancia de las necesidades de quienes buscan un tratamiento exclusivamente psicológico o secular del duelo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de reflexión teológica sobre el dolor, la esperanza y el significado religioso de la pérdida. Sus 40 capítulos examinan el consuelo cristiano y el papel del lamento como expresión de la fe ante el sufrimiento.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Caminando a través de la sombra es de tapa blanda y tiene 146 páginas en castellano. Su extensión permite llevar el volumen en papel sin el tamaño de una obra extensa, mientras que la cubierta flexible facilita guardarlo y transportarlo.",
+      "texto": "La edición en tapa blanda reúne 146 páginas distribuidas en 40 capítulos, una estructura que permite avanzar mediante sesiones breves. El formato físico facilita regresar a determinados pasajes durante la reflexión personal y realizar anotaciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la perspectiva cristiana del sufrimiento emocional con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte. Frente al planteamiento devocional de esta obra, Calvin Amandus desarrolla una interpretación teológica del duelo y la pérdida.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ae877368e244034",
+  "fuente_hash": "0a99f6ce2b94d3b2",
   "origen": "chatgpt-web"
 }

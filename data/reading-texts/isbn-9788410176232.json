@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788410176232",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las diversidades LGTBIQ+, la comunicación digital y las consecuencias políticas de los algoritmos. Su perspectiva analítica se aleja de la ficción romántica y de los manuales técnicos de programación.",
+      "texto": "Se dirige a lectores interesados en la comunicación digital, la diversidad sexual y la influencia social de los algoritmos. Su perspectiva investigadora se aleja de los manuales prácticos destinados a aprender a utilizar plataformas digitales.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de análisis social centrada en cómo las plataformas condicionan la representación de las identidades LGTBIQ+. Examina los hábitos informativos, la exposición pública de las opiniones políticas y los modelos de género presentes en la publicidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 170 páginas y permite subrayar conceptos o consultar fragmentos durante el estudio. Esta edición de Comunicación Social Ediciones y Publicaciones presenta el ensayo en castellano y en un volumen impreso de extensión moderada.",
+      "texto": "La edición en tapa blanda reúne 170 páginas en un volumen físico de extensión moderada. Permite subrayar conceptos y añadir anotaciones durante la lectura o la consulta académica.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa, de María José Rivas, el interés por los cambios asociados a la digitalización. Mientras este título aborda el ámbito empresarial, Amparo Huertas Bailén y Celina Navarro Bosch estudian sus implicaciones sociales para los colectivos LGTBIQ+.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91441981e50111ce",
+  "fuente_hash": "98b392a060316324",
   "origen": "chatgpt-web"
 }

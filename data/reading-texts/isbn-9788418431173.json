@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa del sacrificio: La gloria nunca muere (OZ EDITORIAL) se dirige a lectores de fantasía que también buscan aventuras y elementos de novela histórica. Sus 576 páginas plantean una lectura extensa, menos ajustada a quien prefiera libros breves o alejados de esos géneros.",
+      "texto": "Encaja con lectores de fantasía oscura interesados en las consecuencias de la conquista, la degradación del poder y los conflictos morales. Se aleja de la aventura fantástica ligera y del heroísmo convencional, pues la violencia militar y sus repercusiones personales ocupan un lugar central.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía oscura centrada en lo que sucede después de una gran victoria militar. El conflicto nace de la incapacidad de Marith Altrersyr para gobernar sin recurrir a la guerra, mientras el embarazo de Thalia introduce una dimensión íntima en las consecuencias de esa violencia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa del sacrificio: La gloria nunca muere (OZ EDITORIAL) está disponible en tapa blanda, con 576 páginas en castellano. Esta edición de Oz Editorial permite leer una obra extensa en papel y resulta más flexible de manejar que una encuadernación rígida.",
+      "texto": "La edición en tapa blanda ofrece 576 páginas de narrativa fantástica en castellano. La cubierta flexible permite manejar un volumen extenso con mayor comodidad que una encuadernación rígida equivalente, especialmente durante sesiones prolongadas de lectura en casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con La corte de los cuchillos rotos: El deslumbrante debut de una de las voces más poderosas y originales del grimdark (OZ NEBULA), vinculada también a la fantasía oscura. Frente al carácter de debut de aquella obra, esta novela de Anna Smith Spark sitúa su conflicto en las consecuencias de una conquista consumada y en la dificultad de mantener el poder sin continuar la guerra.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418431135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4701044490338e60",
+  "fuente_hash": "2ee82085e91119be",
   "origen": "chatgpt-web"
 }

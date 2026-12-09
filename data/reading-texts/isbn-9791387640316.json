@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigida a lectores adultos de fantasía sobrenatural con interés por los vínculos familiares, el duelo y las tradiciones culinarias. La presencia de espíritus y asuntos pendientes tras la muerte la aleja de quienes buscan una historia estrictamente realista o un misterio centrado en delitos.",
+      "texto": "Se dirige a lectores adultos interesados en la fantasía sobrenatural vinculada al duelo, los recuerdos familiares y las oportunidades de reconciliación. Su conflicto se desarrolla alrededor de los vínculos emocionales y los asuntos pendientes de los difuntos, en lugar de las batallas o las amenazas de alcance épico.",
       "evidencias": [
         "edad_recomendada",
         "categorias",
@@ -13,22 +13,36 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La misteriosa pastelería de medianoche combina fantasía sobrenatural y secretos familiares en torno a un negocio heredado. Los encuentros nocturnos con espíritus relacionan la preparación de dulces tradicionales con los recuerdos de los difuntos, mientras la protagonista investiga el pasado de su abuela.",
+      "texto": "Combina fantasía sobrenatural y misterio familiar dentro de un entorno cotidiano dedicado a la elaboración de dulces tradicionales. Los sabores funcionan como vínculos entre los espíritus y sus recuerdos, mientras la protagonista reconstruye su relación con la abuela fallecida a través del negocio heredado.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas reúne las 240 páginas de La misteriosa pastelería de medianoche en una edición física de Salamandra. Kindle permite leer la misma obra en un dispositivo electrónico o móvil, mientras que el audiolibro ofrece la alternativa de escucharla durante desplazamientos o actividades cotidianas.",
+      "texto": "La edición en tapa blanda con solapas de Salamandra reúne 240 páginas en un volumen físico que permite marcar los encuentros con los distintos espíritus y las revelaciones familiares. Kindle facilita alternar la lectura entre dispositivos electrónicos. El audiolibro permite seguir esas historias durante actividades cotidianas sin utilizar una pantalla.",
       "evidencias": [
-        "titulo",
         "edicion",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La misteriosa pastelería de medianoche admite una comparación con Bestias extrañas por el interés lector en lo insólito y con Casa Negra (El Talismán 2) (Éxitos) por la presencia de espacios asociados al misterio. La particularidad de Lee Onhwa reside en vincular los encuentros sobrenaturales con la memoria gustativa, la pérdida familiar y la reencarnación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399274523",
+        "isbn-9788401040290"
       ]
     }
   ],

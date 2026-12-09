@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sirena y el jubilado (Hispánica) se dirige a lectores de misterio, thriller y narrativa contemporánea. La novela de Élmer Mendoza tiene 296 páginas y combina esas clasificaciones literarias; por género, se aparta de quienes buscan exclusivamente fantasía épica o divulgación científica.",
+      "texto": "Encaja con lectores adultos interesados en la novela negra que examina problemas sociales mediante conflictos políticos y criminales. Se aleja del misterio ligero por su tratamiento de los feminicidios, la violencia institucional y la corrupción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un thriller político en el que la investigación criminal comparte protagonismo con la denuncia social. La tensión nace de la incertidumbre sobre quién amenaza a una candidata independiente y de las conexiones entre el poder político y las organizaciones criminales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sirena y el jubilado (Hispánica) ofrece tapa blanda, Kindle y audiolibro, tres maneras de acceder a la obra de Élmer Mendoza. La edición impresa reúne 296 páginas para leer y conservar; Kindle permite llevarla en el móvil y el audiolibro ofrece una alternativa de escucha durante los desplazamientos o las tareas cotidianas.",
+      "texto": "La tapa blanda contiene 296 páginas y permite alternar la lectura doméstica con los desplazamientos. Kindle facilita continuar desde el móvil o un lector electrónico, mientras que el audiolibro permite seguir la trama durante actividades que dejan las manos ocupadas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balas de plata / Silver Bullets y La prueba del ácido / The Acid Test permiten continuar leyendo obras de Élmer Mendoza. El rasgo particular de La sirena y el jubilado (Hispánica) es su atención a los feminicidios y a los riesgos de ejercer la oposición política.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073861656",
+        "isbn-9786073861663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f4a61bd13b069bd",
+  "fuente_hash": "3ffa155ab0adda43",
   "origen": "chatgpt-web"
 }

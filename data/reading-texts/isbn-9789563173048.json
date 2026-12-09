@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9789563173048",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Está orientado a lectores que buscan poesía contemporánea breve, ya que reúne sus textos en 62 páginas. Quienes prefieran obras en prosa o narrativas extensas encontrarán una propuesta distinta de sus intereses habituales.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La obra se publica en tapa blanda, una encuadernación manejable y ligera para sus 62 páginas de extensión. Resulta adecuada para llevarla fuera de casa y leerla con comodidad en soporte físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en la temática lírica con 100 poemas para matar el tiempo, de Manuel Vivanco, y con (B)andadas, de David Rejas Plazas. Frente a estas otras obras poéticas, el libro de Marcelo Novoa se concreta en un volumen breve de 62 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "8d1a5c0fafd441ca",
+  "origen": "gemini-api:gemini-flash-latest"
+}

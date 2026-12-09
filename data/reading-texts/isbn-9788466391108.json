@@ -4,40 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bolaño infinito (contiene: Estrella distante | Los detectives salvajes | 2666) (Contemporánea | Narrativa) está dirigido a lectores de narrativa contemporánea que quieran reunir varias obras de Roberto Bolaño. Sus 2104 páginas suponen una lectura extensa, menos ajustada a quien busque un único libro breve.",
+      "texto": "El estuche se dirige a lectores de narrativa contemporánea interesados en la creación literaria, las búsquedas personales y la relación entre arte y violencia. Encaja menos con quienes prefieren historias breves, conflictos ligeros o novelas centradas exclusivamente en resolver un crimen.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne tres novelas que incorporan elementos de misterio dentro de una propuesta de narrativa contemporánea. La búsqueda de escritores, las conexiones entre creación artística y poder, y la presencia de crímenes permiten explorar distintos aspectos de la literatura y la violencia.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Bolaño infinito (contiene: Estrella distante | Los detectives salvajes | 2666) (Contemporánea | Narrativa) es de tapa blanda, en formato de bolsillo. Penguin Bolsillo reúne 2104 páginas con tres obras identificadas en el título, una opción física para conservarlas juntas y consultarlas por separado.",
+      "texto": "La edición de Penguin Bolsillo reúne 2104 páginas en un estuche de libros en tapa blanda. La presentación permite transportar cada novela por separado y conservar el conjunto como colección física de obras de Roberto Bolaño.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bolaño infinito (contiene: Estrella distante | Los detectives salvajes | 2666) (Contemporánea | Narrativa) comparte autor con Los Sinsabores del Verdadero Policia / Woes of the True Policeman. La diferencia está en la composición: el primero reúne tres obras identificadas en su título, mientras que el segundo se presenta como un título independiente de Roberto Bolaño.",
+      "texto": "Comparte autoría con Poesía reunida (Contemporánea | Narrativa) y A la intemperie: Colaboraciones periodísticas, intervenciones públicas y ensayos (Contemporánea | Narrativa). El estuche recoge la producción novelística de Roberto Bolaño mediante una selección de obras, mientras que los otros títulos permiten acercarse a su poesía y a sus textos periodísticos y ensayísticos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786287880603"
+        "isbn-9788466337922",
+        "isbn-9788466375825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ce1c809bdf28fbd",
+  "fuente_hash": "6791ff99df1573e3",
   "origen": "chatgpt-web"
 }

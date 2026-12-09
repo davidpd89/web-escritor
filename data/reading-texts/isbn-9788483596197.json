@@ -1,44 +1,49 @@
 {
   "id": "isbn-9788483596197",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tótem y tabú: 21 (Clásicos) se orienta a lectores interesados en la psicología y el ensayo, especialmente en los textos de Sigmund Freud. Su planteamiento ensayístico encaja menos con quien busca ejercicios de desarrollo personal o una narración de ficción.",
+      "texto": "Tótem y tabú: 21 (Clásicos) se dirige a lectores interesados en el psicoanálisis y sus interpretaciones sobre el origen de las instituciones sociales. Se distancia de los manuales de psicología aplicada y de las explicaciones orientadas al bienestar emocional cotidiano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra examina las prohibiciones sociales, las creencias religiosas y la formación de la moral desde una perspectiva psicoanalítica. Publicada originalmente en 1913, reúne cuatro ensayos que relacionan fenómenos culturales como el animismo y el totemismo con procesos psicológicos inconscientes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tótem y tabú: 21 (Clásicos) se presenta en tapa blanda y reúne 250 páginas en castellano. El volumen físico permite subrayar conceptos y volver a pasajes concretos durante el estudio, una forma de uso relacionada con su carácter de ensayo psicológico.",
+      "texto": "La edición en tapa blanda reúne los cuatro ensayos en 250 páginas. El formato físico permite tomar anotaciones y regresar a los argumentos sobre religión, moral y psicoanálisis durante una lectura de estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tótem y tabú: 21 (Clásicos) puede compararse con Inhibición, síntoma y angustia (Bilingüe) y Dos casos clínicos, ambos de Sigmund Freud. Los tres pertenecen a la obra del mismo autor, pero Inhibición, síntoma y angustia (Bilingüe) aborda la elaboración de la angustia y Dos casos clínicos reúne estudios de pacientes, frente al enfoque anunciado por Tótem y tabú: 21 (Clásicos).",
+      "texto": "Tótem y tabú: 21 (Clásicos) comparte autoría y perspectiva psicoanalítica con Tres ensayos sobre la teoría sexual e Inhibición, síntoma y angustia (Bilingüe). El primero de estos títulos afines estudia el desarrollo de la sexualidad y el segundo aborda la angustia, mientras que Tótem y tabú: 21 (Clásicos) aplica el psicoanálisis a las creencias y normas colectivas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399156607",
-        "isbn-9791388306259"
+        "isbn-9791399280098",
+        "isbn-9791399156607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9c2e2df36ffc6b9",
+  "fuente_hash": "fafea9fe236aaa72",
   "origen": "chatgpt-web"
 }

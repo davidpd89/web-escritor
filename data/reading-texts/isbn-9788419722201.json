@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Érase una vez un armario se dirige a lectores de narrativa contemporánea que buscan una obra de Patti Callahan Charles en castellano. Sus 320 páginas permiten distinguirla de lecturas más breves; no está orientada a quien busca específicamente un manual o un ensayo.",
+      "texto": "Encaja con lectores de ficción histórica interesados en la creación literaria, los vínculos familiares y la relación entre imaginación y conocimiento científico. Quien busque una aventura fantástica ambientada directamente en Narnia encontrará una historia centrada en las personas que se preguntan por su origen.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela combina ficción histórica y reflexión sobre el poder de las historias ante la enfermedad y la pérdida. El contraste entre la formación científica de Megs Devonshire y su acercamiento al universo imaginario de Narnia sostiene el conflicto emocional.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 320 páginas de Érase una vez un armario en una edición física de Catedral. Kindle ofrece la alternativa digital para llevar la lectura en el móvil o en un lector electrónico, sin transportar el volumen impreso.",
+      "texto": "La edición en tapa blanda contiene 320 páginas y permite conservar la novela como ejemplar físico. La versión Kindle facilita continuar la lectura desde un dispositivo compatible sin transportar el volumen y ajustar el tamaño de la letra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A bordo del Destino: 347 (HQN) y Érase una vez un armario presentan protagonistas femeninas cuyas decisiones están ligadas a sus afectos. En la obra de Maia Clark, el desplazamiento de Olivia Alwood responde a una expectativa amorosa; en la de Patti Callahan Charles, la búsqueda de respuestas nace del vínculo entre hermanos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cc62bea9e1fe255",
+  "fuente_hash": "93f068971e335a22",
   "origen": "chatgpt-web"
 }

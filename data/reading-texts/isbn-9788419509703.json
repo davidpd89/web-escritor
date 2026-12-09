@@ -1,37 +1,36 @@
 {
   "id": "isbn-9788419509703",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la mitología celta, el folclore europeo y la representación artística de criaturas fantásticas. Quienes busquen una novela de fantasía con protagonistas y una trama continua encontrarán, en cambio, un estudio ilustrado de seres legendarios.",
+      "texto": "Encaja con lectores interesados en la mitología celta, el folclore y la representación artística de criaturas sobrenaturales. Su estructura combina ilustraciones y explicaciones sobre seres fantásticos, por lo que responde menos a quienes buscan una novela de fantasía con protagonistas y una trama continua.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La edición de aniversario incorpora dos textos introductorios escritos expresamente por sus autores, Alan Lee y Brian Froud. Neo Person presenta la obra en castellano, con 208 páginas encuadernadas en tapa dura.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro estudia la representación de las hadas mediante la combinación de investigación folclórica e ilustración fantástica. Recurre a tradiciones celtas, poemas y leyendas para examinar las costumbres, los poderes y el entorno natural de criaturas como los elfos, los duendes y los espíritus arbóreos.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura ilustrada que combina investigación folclórica e interpretación artística. Las tradiciones orales y literarias sirven para explicar la naturaleza, las costumbres y los poderes atribuidos a diferentes criaturas, desde los elfos hasta los espíritus vinculados a los árboles.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La edición aniversario de Neo Person incorpora dos introducciones inéditas escritas por Alan Lee y Brian Froud para esta publicación. Sus 208 páginas en castellano reúnen representaciones de más de doscientos seres fantásticos.",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de un volumen ilustrado destinado tanto a la lectura como a la consulta ocasional. Sus 208 páginas permiten reunir en un ejemplar físico las representaciones de criaturas fantásticas y los textos dedicados a sus tradiciones.",
+      "texto": "La edición en tapa dura favorece la conservación de las ilustraciones y el uso del volumen como libro de consulta. Sus 208 páginas permiten alternar la observación de los dibujos con la lectura de los textos sobre mitología y folclore, tanto en sesiones breves como prolongadas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -40,19 +39,18 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte ilustrador con El hobbit. Ilustrado por Alan Lee (NE revisada) (Biblioteca J. R. R. Tolkien); frente a la ficción narrativa, este volumen aborda las criaturas fantásticas desde la investigación folclórica y las tradiciones celtas",
+      "texto": "Comparte con El Hobbit Cuaderno de bocetos (Biblioteca J. R. R. Tolkien) el interés por la representación visual de la fantasía, aunque aquel se centra en los bocetos de una obra literaria concreta y este explora criaturas sobrenaturales vinculadas al folclore y las tradiciones celtas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445017289"
+        "isbn-9788445008997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "852e0dccae06588e",
+  "fuente_hash": "5e4bdbd83073acc2",
   "origen": "chatgpt-web"
 }

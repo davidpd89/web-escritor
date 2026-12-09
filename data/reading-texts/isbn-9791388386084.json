@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trilogía de los 80 está dirigida a lectores que buscan narrativa contemporánea. Sus 610 páginas configuran una edición extensa en papel, mientras que su clasificación literaria la distingue de los libros de formación o consulta profesional.",
+      "texto": "Encaja con lectores de novela negra interesados en la historia reciente de España y en los conflictos personales de los investigadores. Se distancia del misterio centrado exclusivamente en resolver un delito, pues concede espacio a la incertidumbre política y a los problemas familiares.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Trilogía de los 80 combina ficción policial, reconstrucción histórica e introspección personal. Las investigaciones de Luis Mainar permiten abordar las tensiones sociales y políticas de una época marcada por la violencia y la consolidación de la democracia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 610 páginas de Trilogía de los 80 en un único volumen físico. Es el formato disponible de esta edición de Miguel Mena, una opción para quien prefiere conservar una obra extensa en papel.",
+      "texto": "La tapa blanda concentra en un volumen de 610 páginas las tres novelas protagonizadas por Luis Mainar. Esta presentación permite seguir las distintas investigaciones sin adquirir cada obra por separado y conservar la trilogía completa en un único ejemplar.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trilogía de los 80 comparte con 25 días hasta Navidad su pertenencia a la narrativa de suspense. La diferencia está en el planteamiento: una trilogía de investigaciones policiales con trasfondo histórico frente a un thriller vinculado al calendario de adviento.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ba7789e5cb1f22b",
+  "fuente_hash": "9dd96822b94748c3",
   "origen": "chatgpt-web"
 }

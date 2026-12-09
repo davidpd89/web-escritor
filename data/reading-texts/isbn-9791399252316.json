@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romeo y Julieta: 3 (Shakespeare en el Mediterráneo) se dirige a lectores interesados en la obra de William Shakespeare y en las ediciones de clásicos vinculadas al arte y el diseño. Su propuesta editorial encaja menos con quienes buscan narrativa contemporánea de nueva creación.",
+      "texto": "Encaja con lectores de teatro que buscan conflictos amorosos condicionados por la violencia familiar y social. Se aleja de las historias románticas ligeras por la presencia de amenazas, enfrentamientos y expresiones sexuales explícitas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura dramática en la que el conflicto amoroso resulta inseparable de las divisiones sociales. Los equívocos verbales, las amenazas y la hostilidad entre ciudadanos convierten el lenguaje en otro instrumento de confrontación.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Romeo y Julieta: 3 (Shakespeare en el Mediterráneo) está disponible en tapa blanda y tiene 196 páginas. Este formato permite llevar el volumen en el bolso o la mochila y consultar pasajes concretos sin cargar con un libro de gran extensión.",
+      "texto": "La edición en tapa blanda reúne 196 páginas en castellano. Su extensión facilita llevar el ejemplar a clase, consultar pasajes concretos y realizar anotaciones durante el análisis del texto teatral.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Romeo y Julieta (Clásicos románticos) ofrece otra edición de la misma obra de William Shakespeare. Frente a Colección de William Shakespeare, este volumen permite concentrar la lectura en una tragedia concreta y en sus conflictos familiares y sociales.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370311384",
+        "isbn-9789361909184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44aaddb938501c12",
+  "fuente_hash": "aac76337a0d5b614",
   "origen": "chatgpt-web"
 }

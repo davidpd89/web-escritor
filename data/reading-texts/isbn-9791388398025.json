@@ -4,43 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Canción de Navidad (Clasicos), de Charles Dickens, se dirige a lectores de clásicos literarios que buscan una obra vinculada a la Navidad. Sus 112 páginas permiten abordar una lectura relativamente breve; encaja menos con quienes prefieren novelas contemporáneas extensas o historias alejadas de la temática navideña.",
+      "texto": "Encaja con lectores jóvenes y adultos interesados en los relatos navideños con elementos sobrenaturales y conflictos morales. Quienes busquen una historia exclusivamente festiva encontrarán también episodios inquietantes relacionados con la muerte y el arrepentimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un clásico fantástico que utiliza las apariciones sobrenaturales para explorar la transformación personal. El conflicto gira alrededor de la conducta de un hombre de negocios enfrentado a distintas perspectivas temporales de su existencia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Canción de Navidad (Clasicos) está disponible en tapa blanda y Kindle, con una edición física de 112 páginas publicada por Gribaudo. La tapa blanda permite conservarlo o regalarlo como volumen independiente; Kindle facilita llevar la lectura en un dispositivo compatible y retomarla sin transportar el libro físico.",
+      "texto": "La tapa blanda presenta una edición de 112 páginas que permite completar el relato en pocas sesiones y conservarlo para futuras lecturas navideñas. Kindle facilita leerlo en el móvil o en un lector electrónico sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canción de Navidad (Clasicos) puede compararse con Cuento de Navidad: 46 (Pequeños Placeres) y Cuentos de Navidad: Edición especial con cantos tintados (Alianza Clásicos), ambos de Charles Dickens. Los tres títulos comparten autor y temática navideña, pero se presentan en colecciones editoriales distintas. La edición de Gribaudo tiene 112 páginas y ofrece tapa blanda y Kindle, mientras que la de Alianza Clásicos destaca en su título los cantos tintados.",
+      "texto": "Canción de Navidad (Austral Mínima) y Cuento de Navidad: 46 (Pequeños Placeres) son otras ediciones del relato navideño de Charles Dickens. La comparación se establece entre presentaciones editoriales de una misma historia, frente a la edición de Gribaudo, que tiene 112 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399221107",
-        "isbn-9791370093457"
+        "isbn-9788408292074",
+        "isbn-9789361909955",
+        "isbn-9791370192709",
+        "isbn-9791399221107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f46121b35514e147",
+  "fuente_hash": "7d9284eed10dcbcd",
   "origen": "chatgpt-web"
 }

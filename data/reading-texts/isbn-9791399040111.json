@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tienda de los suicidas, de Jean Teule, se dirige a lectores de narrativa contemporánea y cómic o novela gráfica que acepten referencias al suicidio. Por ese tema explícito en el título, puede no encajar con quienes prefieren evitar contenidos relacionados con la muerte o buscan lecturas infantiles de tono ligero.",
+      "texto": "Dirigido a adultos que disfrutan del humor gráfico o las narrativas cortas con un tono corrosivo. No encaja con lectores infantiles ni con quienes buscan ficción tradicional en prosa, dado su formato de cómic y su temática.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tienda de los suicidas puede situarse junto a After God 8 (Shônen) por su presencia en el ámbito del cómic y la narrativa gráfica. La primera obra está firmada por Jean Teule y se clasifica también como narrativa contemporánea; la segunda pertenece a la línea Shônen indicada en su título y está firmada por Sumi Eno.",
+      "texto": "Se recuerda a «100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids)», de María Rubio, por la brevedad de sus relatos, aunque aquella obra destina su humor a niños y esta juega con la autoexclusión. También comparte el tono cómico con «50 sombras de Luisi (Biblioteca Ángel Sanchidrián)», de Ángel Sanchidrián, si bien la novela de Teule recurre a la viñeta y no al texto narrativo largo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387962647"
+        "isbn-9788427256774",
+        "isbn-9788445019191",
+        "isbn-9788445022139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ea754386cc6afe7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3f2f362c4e775b09",
+  "origen": "groq-api:qwen/qwen3.8-27b"
 }

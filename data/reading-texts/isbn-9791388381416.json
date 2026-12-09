@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectora amiga: Primeras crónicas (1926-1927): 29 (Biblioteca Elena Fortún) se dirige a lectores interesados en las crónicas históricas y los textos de Elena Fortún. Su vinculación con la historia, las memorias y el ensayo lo aleja de quienes buscan una novela de ficción contemporánea.",
+      "texto": "Se dirige a lectores interesados en la historia del feminismo, el periodismo y los comienzos literarios de Elena Fortún. Aunque permite reconocer preocupaciones presentes después en sus obras infantiles, no responde a la búsqueda de una narración protagonizada por Celia.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne crónicas periodísticas de 1926 y 1927 sobre la posición de las mujeres en la sociedad española. Elena Fortún aborda cuestiones laborales, educativas y domésticas, además del feminismo y la situación de colectivos vulnerables, desde la perspectiva de su época.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lectora amiga: Primeras crónicas (1926-1927): 29 (Biblioteca Elena Fortún) está disponible en tapa blanda, con 176 páginas en castellano. Esta edición de Editorial Renacimiento permite conservar las crónicas en papel, marcar pasajes y volver a consultarlos sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda reúne 176 páginas de textos periodísticos. La naturaleza de las crónicas permite distribuir la lectura en sesiones independientes y utilizar marcadores físicos para recuperar artículos sobre cuestiones sociales concretas.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 preguntas sobre el amor: La Revolución Amorosa para jóvenes: 946 (Mayor) comparte con la obra de Elena Fortún el interés por cuestiones que afectan a la vida personal y social. Coral Herrera centra su propuesta en el amor y el público joven, mientras que Elena Fortún aborda los derechos de las mujeres mediante crónicas históricas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413527352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a872744eff2cdb9",
+  "fuente_hash": "0d87fdda420ea9bd",
   "origen": "chatgpt-web"
 }

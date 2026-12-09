@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los nombres de agosto (Doble orilla narrativa) encaja con lectores que buscan narrativa contemporánea de extensión moderada. La obra de Francisco Javier Olivas González consta de 172 páginas y se aleja de la lectura de manuales técnicos o de libros de consulta especializados.",
+      "texto": "Se dirige a lectores adultos interesados en el deseo entre hombres, la soledad y el miedo al compromiso afectivo. El monólogo interior y la exploración psicológica de las relaciones lo distancian de las novelas románticas centradas en los acontecimientos externos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela aborda el deseo y el miedo a la intimidad desde una perspectiva psicológica. El monólogo interior, las imágenes sensoriales del verano y la presencia de los sueños construyen una narración centrada en los conflictos emocionales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 172 páginas de Los nombres de agosto (Doble orilla narrativa) forman un volumen físico de Cántico que puede guardarse o prestarse. La edición Kindle permite llevar la obra en el móvil o en un lector electrónico y continuar la lectura sin transportar el libro.",
+      "texto": "Con 172 páginas, la edición en tapa blanda permite una lectura relativamente breve y facilita volver sobre los pasajes introspectivos. Kindle ofrece una alternativa para leer en desplazamientos, ajustar el tamaño de letra y guardar fragmentos destacados.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 9 de noviembre (Bestseller) el interés por los vínculos amorosos entre sus protagonistas. Frente a la relación entre un escritor y su musa que plantea ese título, Los nombres de agosto (Doble orilla narrativa) examina el deseo entre hombres y las dificultades para asumir un compromiso afectivo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbe1eaacc3257482",
+  "fuente_hash": "3c475722e2a27d98",
   "origen": "chatgpt-web"
 }

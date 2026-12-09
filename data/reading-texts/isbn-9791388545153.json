@@ -1,42 +1,52 @@
 {
   "id": "isbn-9791388545153",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Boruto: Two Blue Vortex nº 07: 7 (Manga Shonen) se dirige a lectores juveniles de manga shonen que siguen publicaciones numeradas. El título lo identifica como el n.º 7, por lo que su planteamiento como entrega de una serie lo diferencia de un cómic independiente.",
+      "texto": "Se dirige a lectores juveniles de manga que disfrutan de las aventuras ninja, las rivalidades y los conflictos de lealtad. La presencia de enfrentamientos anteriores y relaciones ya establecidas entre los personajes lo aleja de quienes buscan una historia independiente.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una entrega de manga fantástico que combina acción ninja, persecución y conflictos entre aliados; el título lo identifica como el n.º 07. La tensión narrativa depende tanto de las misiones de los personajes como de sus decisiones ante las sospechas que se extienden por la Villa de la Hoja.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Boruto: Two Blue Vortex nº 07: 7 (Manga Shonen) se publica en tapa blanda, con 176 páginas en castellano. Este formato permite incorporarlo físicamente a una colección de manga y manejarlo sin el peso de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda ofrece 176 páginas de manga en castellano. Su extensión facilita transportarla y leerla en distintas sesiones, mientras que el formato físico permite incorporarla a una colección de volúmenes numerados.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Boruto: Two Blue Vortex nº 07: 7 (Manga Shonen) puede compararse con Boruto: Two Blue Vortex nº 06: 6 (Manga Shonen), también de Masashi Kishimoto. Ambos pertenecen a la misma serie identificada en sus títulos, pero uno figura como el n.º 7 y el otro como el n.º 6; la diferencia es su posición indicada dentro de la colección.",
+      "texto": "Boruto: Two Blue Vortex nº 06: 6 (Manga Shonen) pertenece a la misma serie numerada y comparte autoría con esta entrega. También guarda relación con Naruto Jump Remix nº 17/24 (Manga Shonen), aunque aquel volumen aborda la amenaza de una organización criminal y este se centra en la persecución de los aliados de Boruto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788411614627",
         "isbn-9791388101892"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aadcab734ac4a92e",
+  "fuente_hash": "196f9fbf965b51dc",
   "origen": "chatgpt-web"
 }

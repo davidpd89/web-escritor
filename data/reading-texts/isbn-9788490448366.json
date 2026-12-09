@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788490448366",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de Anatomía Humana. Libro de Trabajo: 35 (MANUALES DOCENTES) se dirige a quienes estudian anatomía humana y buscan un material de trabajo dentro del ámbito científico. Su orientación docente lo distingue de la divulgación general y de las lecturas narrativas destinadas al entretenimiento.",
+      "texto": "Está destinado principalmente a estudiantes de Grado en Enfermería que necesitan consolidar sus conocimientos anatómicos mediante ejercicios. Su orientación académica y práctica lo diferencia de los libros de divulgación sobre el cuerpo humano destinados al público general.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un aprendizaje activo de la anatomía mediante actividades de coloreado, asociación de conceptos, esquemas y láminas sin rotular. Incorpora casos clínicos sencillos para relacionar los conocimientos anatómicos con situaciones vinculadas a la formación sanitaria.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manual de Anatomía Humana. Libro de Trabajo: 35 (MANUALES DOCENTES) se presenta en tapa blanda y contiene 136 páginas. El formato físico permite tener el material a mano durante el estudio y consultar sus contenidos sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda contiene 136 páginas destinadas al trabajo académico. El formato impreso permite completar directamente las láminas anatómicas, colorear estructuras, establecer relaciones entre conceptos y revisar los ejercicios realizados durante el estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa con (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, aunque pertenecen a disciplinas distintas. El libro de Diana Patricia Pozuelo Carrascosa está especializado en anatomía para estudiantes de enfermería y utiliza ejercicios de identificación y representación de estructuras corporales.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fa9ed71736d8e61",
+  "fuente_hash": "06e761fdb55b1dfb",
   "origen": "chatgpt-web"
 }

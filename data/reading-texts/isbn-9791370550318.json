@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Criminología cultural: 14 encaja con lectores interesados en criminología, derecho penal y análisis de la cultura popular. También aborda cómo el cine, la música, la literatura y los medios influyen en la percepción del delito; no es una novela policíaca ni un manual de investigación criminal.",
+      "texto": "Se dirige a estudiantes de criminología y lectores interesados en la influencia de la cultura popular sobre nuestra percepción de la delincuencia. Su enfoque académico se aleja tanto de las novelas policiacas como de las crónicas centradas en resolver casos criminales.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un estudio de criminología que amplía el análisis del delito a sus representaciones culturales. Carlos J. López Gobernado aborda la relación entre cultura, control social y delincuencia mediante referencias al cine, el cómic, la televisión, la música y otras manifestaciones artísticas. El enfoque también examina las emociones y los significados asociados a la figura del criminal y al castigo.",
+      "texto": "Propone una lectura especializada que relaciona la criminología con las manifestaciones culturales. Examina cómo la música, el cine y otros medios contribuyen a construir determinadas imágenes de los delincuentes y condicionan la aceptación o el rechazo de la violencia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne sus 288 páginas en un volumen físico manejable para estudiar, consultar y anotar. Es el único formato disponible en esta edición, por lo que la elección depende de si se prefiere trabajar con un libro impreso o leer habitualmente en papel.",
+      "texto": "La edición en tapa blanda contiene 288 páginas en castellano. El formato permite trabajar directamente sobre el texto, subrayar conceptos criminológicos y añadir anotaciones durante las sesiones de estudio.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1782. Prevención de riesgos laborales. Artes gráficas, de Vicente García Segura y Roberto Pérez Huguet, comparte con Criminología cultural: 14 el carácter de obra especializada vinculada al ámbito profesional. La diferencia está en la materia: el primero aborda la prevención de riesgos y la seguridad laboral, mientras que Criminología cultural: 14 estudia la relación entre delito, control social y cultura popular.",
+      "texto": "1782. Prevención de riesgos laborales. Artes gráficas comparte con este libro su orientación hacia la formación especializada. Mientras aquel aborda la seguridad laboral y su regulación, la obra de criminología estudia la construcción cultural de las conductas delictivas y su percepción social.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370275211"
@@ -46,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a1a917e7f1cfbe7",
+  "fuente_hash": "f6667fc872644fdf",
   "origen": "chatgpt-web"
 }

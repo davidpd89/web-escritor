@@ -1,28 +1,51 @@
 {
   "id": "isbn-9791370594633",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tópicos de Populismo Contemporáneo. Diálogo entre Europa y América Latina (Programa de Estudios Europeos -Chile-) se dirige a lectores adultos interesados en el análisis político y el populismo. Su perspectiva comparativa entre regiones lo diferencia de una novela política o de una guía de participación electoral.",
+      "texto": "Se dirige a lectores interesados en el populismo contemporáneo y en el estudio de los fenómenos políticos desde una perspectiva internacional. Su planteamiento colectivo y su delimitación geográfica encajan menos con quienes buscan una biografía política o una introducción general a las ideologías.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen sitúa el populismo contemporáneo en el contexto de las relaciones intelectuales y políticas entre Europa y América Latina. La participación de numerosos autores configura una obra colectiva vinculada al estudio del poder y de los fenómenos políticos actuales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tópicos de Populismo Contemporáneo. Diálogo entre Europa y América Latina (Programa de Estudios Europeos -Chile-) se ofrece en tapa blanda, con 260 páginas. El formato impreso permite señalar argumentos y consultar apartados durante el estudio de las cuestiones políticas tratadas.",
+      "texto": "La edición en tapa blanda reúne las 260 páginas de esta obra colectiva en un volumen físico. El soporte permite anotar argumentos, señalar pasajes de interés y recuperar las aportaciones de los distintos autores durante el estudio del populismo contemporáneo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "América Latina y las luchas sociales comparte con este volumen el interés por los fenómenos sociopolíticos de esa región. Mientras el libro de Julio Antonio Mella se centra en las luchas sociales, la obra colectiva aborda específicamente el populismo contemporáneo y establece un diálogo con Europa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781921438172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d818949fc78eb743",
+  "fuente_hash": "d951eef34d8c04d3",
   "origen": "chatgpt-web"
 }

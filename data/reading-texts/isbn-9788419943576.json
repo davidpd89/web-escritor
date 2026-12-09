@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Río en blanco: 70 (ποίησις [poíesis]) se dirige a lectores que buscan poesía contemporánea en castellano. Con 96 páginas y autoría de Adalber Salas Hernández, responde a una preferencia por el género poético y no a la búsqueda de una novela extensa o de un libro de divulgación.",
+      "texto": "Encaja con lectores de poesía que buscan una aproximación introspectiva a la mortalidad y al deterioro del vínculo con la existencia. La atención a las sensaciones corporales y al pensamiento del protagonista lo aleja de las historias centradas en la acción o el entretenimiento ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética con un hilo narrativo situado en París en 1970. La posible identificación del protagonista con Paul Celan introduce una dimensión literaria, mientras el insomnio, la percepción del cuerpo y la conciencia de la muerte articulan la experiencia del personaje.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Río en blanco: 70 (ποίησις [poíesis]) se publica en tapa blanda y tiene 96 páginas. La edición de Libros de la Resistencia reúne la obra de Adalber Salas Hernández en un volumen físico manejable para transportar y consultar durante la lectura.",
+      "texto": "La edición en tapa blanda contiene 96 páginas, una extensión que permite abordar el texto en pocas sesiones o distribuirlo en lecturas pausadas. El ejemplar físico facilita volver a determinados pasajes y realizar anotaciones durante la relectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "autores"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito poético con 100 poemas para matar el tiempo, de Manuel Vivanco. Frente a la colección de composiciones que anuncia ese título, Adalber Salas Hernández desarrolla un hilo narrativo centrado en la conciencia de un personaje que afronta la proximidad de su muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec3a9ac8a3127dfb",
+  "fuente_hash": "861aadd40e706d9a",
   "origen": "chatgpt-web"
 }

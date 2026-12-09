@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Naufragios (Historia y Biografías) se dirige a lectores interesados en las biografías, las memorias y los relatos vinculados a la historia. La obra de Álvar Núñez Cabeza de Vaca tiene 198 páginas y no responde a la búsqueda de una novela de ficción contemporánea.",
+      "texto": "Se dirige a lectores interesados en testimonios históricos de exploración, supervivencia y contacto entre culturas. Los episodios de cautiverio, enfermedad y privaciones lo distancian de los relatos de aventuras ligeros y de las guías turísticas convencionales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Álvar Núñez Cabeza de Vaca aborda la supervivencia y las relaciones entre culturas desde su experiencia personal. El paso de los expedicionarios por situaciones de cautiverio, intercambio comercial y curación permite observar cómo cambiaron sus funciones durante el recorrido.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Naufragios (Historia y Biografías) está disponible en tapa blanda, con 198 páginas en castellano. La edición de Ediciones Rialp S.a. permite conservar el libro en papel, consultarlo y retomarlo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 198 páginas de relato autobiográfico e histórico. Su extensión permite alternar la lectura continuada con la consulta de episodios concretos de la expedición y realizar anotaciones sobre el recorrido.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al andar: Vivencias del Camino de Santiago comparte con Naufragios (Historia y Biografías) la atención a las experiencias humanas durante un desplazamiento. Carlos Díaz Ballesta se ocupa de los encuentros y recuerdos del peregrinaje, mientras que Álvar Núñez Cabeza de Vaca relata una experiencia de supervivencia marcada por el fracaso de una expedición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388099496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5092291be6d8b09d",
+  "fuente_hash": "19648918e01cb6fd",
   "origen": "chatgpt-web"
 }

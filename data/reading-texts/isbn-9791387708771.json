@@ -1,30 +1,51 @@
 {
   "id": "isbn-9791387708771",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mini enigmas encaja con lectores interesados en los pasatiempos y los retos de ingenio como actividad de ocio. Sus 50 páginas ofrecen un volumen breve, alejado de las novelas extensas y de las lecturas centradas en una trama de ficción.",
+      "texto": "Encaja con quienes disfrutan resolviendo acertijos en compañía y compitiendo por encontrar las respuestas correctas. Su dinámica de juego por turnos se aleja de lo que busca un lector interesado en una novela de misterio.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Mini enigmas convierte la resolución de acertijos en un juego colectivo de deducción para compartir con amigos. Cada participante extrae una carta, lee el misterio en voz alta y los demás intentan encontrar la solución; al terminar, gana quien haya resuelto correctamente más enigmas. La dinámica permite organizar partidas por turnos, tanto entre dos personas como en grupo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mini enigmas se publica en tapa dura y contiene 50 páginas en castellano. Su extensión permite manejarlo como un libro físico breve para dedicar ratos de ocio a los enigmas, mientras que la encuadernación rígida favorece su conservación.",
+      "texto": "La edición en tapa dura de 50 páginas permite conservar el contenido en formato físico para sucesivas sesiones de juego. Su presentación favorece el uso compartido durante reuniones con amigos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mini enigmas comparte con ¡GUAU! ¡GUAUUU! Escucha a las mascotas (Imagina) la autoría de ImageBooks y el componente interactivo. Mientras el primero plantea acertijos competitivos, el segundo incorpora pestañas y sonidos relacionados con las mascotas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399150261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e0f7839d23bcd39",
+  "fuente_hash": "5a2a74951d0cf5f6",
   "origen": "chatgpt-web"
 }

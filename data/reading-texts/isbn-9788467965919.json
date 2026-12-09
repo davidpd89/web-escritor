@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hikaru no GO 13 encaja con lectores que siguen narraciones gráficas publicadas en volúmenes numerados. El título identifica esta entrega con el número 13, de modo que se diferencia de un cómic presentado como historia independiente.",
+      "texto": "Está dirigido a lectores juveniles interesados en la competición intelectual, el aprendizaje y la superación mediante la práctica. Encaja menos con quienes prefieren enfrentamientos físicos, ya que el desafío principal se desarrolla alrededor de un tablero de go.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una historia de competición estratégica en la que la experiencia y el talento juvenil entran en conflicto. El go sirve para explorar la disciplina, la ambición y el esfuerzo necesario para enfrentarse a jugadores experimentados.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hikaru no GO 13 se publica en tapa blanda con 252 páginas, una extensión que permite leer el volumen como unidad física. Este formato facilita conservarlo junto a otros tomos y volver a consultar sus páginas sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda ofrece 252 páginas de narrativa gráfica centrada en la competición de go. El soporte impreso permite detenerse en las viñetas y retroceder durante la lectura para revisar el desarrollo de los enfrentamientos estratégicos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hikaru no GO 13 puede compararse con Bakuman. Edición coleccionista 01: 1 por la participación de Takeshi Obata en ambas obras. La primera está firmada junto a Yumi Hotta y su título indica el volumen 13; la segunda reúne a Tsugumi Ohba y Takeshi Obata y se presenta como edición coleccionista 01.",
+      "texto": "Bakuman. Edición coleccionista 01: 1 comparte la participación de Takeshi Obata y el interés por alcanzar una meta exigente. Mientras aquella obra plantea la creación de manga en equipo, Hikaru no GO 13 sitúa el esfuerzo y la rivalidad en la competición de go.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467982732"
@@ -35,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "010285834db9befd",
+  "fuente_hash": "87343946f97fb2e0",
   "origen": "chatgpt-web"
 }

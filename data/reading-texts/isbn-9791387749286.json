@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reina velada (Umbriel narrativa) encaja con lectores de fantasía que buscan también romance y aventuras. Su combinación de géneros se aleja de la narrativa realista y de quienes prefieren historias sin elementos fantásticos; la edición tiene 480 páginas.",
+      "texto": "Encaja con lectores de fantasía romántica que buscan conflictos dinásticos, identidades suplantadas y poderes vinculados a divinidades. Las situaciones de esclavitud, cautiverio y violencia pueden alejarla de quienes prefieren historias románticas ligeras o aventuras fantásticas con amenazas menos severas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía de intriga palaciega y elementos románticos dentro de una historia marcada por la disputa del poder. La suplantación de una princesa y la búsqueda de capacidades divinas articulan conflictos diferentes pero relacionados, en los que la confianza y los secretos personales condicionan la supervivencia de las protagonistas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La reina velada (Umbriel narrativa) puede leerse en tapa blanda o Kindle. La edición física de Umbriel reúne 480 páginas y permite conservar el libro en papel; Kindle resulta más cómodo para transportar una novela de esta extensión y leerla en el móvil.",
+      "texto": "La tapa blanda contiene 480 páginas y permite disponer de un ejemplar físico al que regresar para revisar las relaciones entre personajes y los conflictos de poder. Kindle resulta más manejable para repartir la lectura de una novela de esta extensión entre distintos desplazamientos.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, ofrece un punto de comparación por la presencia de la fantasía y la traición. La propuesta de Ashley Tropea se distingue por combinar una identidad real suplantada, el cautiverio de una protagonista y la búsqueda de poderes de origen divino.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "309886d4fa051149",
+  "fuente_hash": "661588e279a945ad",
   "origen": "chatgpt-web"
 }

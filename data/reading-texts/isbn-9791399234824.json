@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La visita: Una novela de Jack Reacher se dirige a lectores de misterio, thriller y narrativa contemporánea. La novela de Lee Child tiene 512 páginas y pertenece a una línea de ficción identificada con Jack Reacher; resulta menos adecuada para quien prefiere ensayos o relatos breves alejados del suspense.",
+      "texto": "Encaja con lectores adultos que buscan investigaciones criminales centradas en la deducción y el comportamiento del asesino. Los homicidios y los antecedentes de abuso militar la alejan de las historias de misterio ligeras.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un thriller criminal en el que el investigador también figura entre los sospechosos. La ausencia de pruebas físicas concluyentes y la posibilidad de nuevos asesinatos convierten la deducción y la prevención de otros crímenes en los ejes de la investigación.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La visita: Una novela de Jack Reacher está disponible en tapa blanda, Kindle y audiolibro. La edición impresa de Blatt & Ríos reúne 512 páginas y permite leerla sin pantalla; Kindle evita transportar ese volumen y el audiolibro ofrece la posibilidad de escucharla. La elección depende de si se prefiere lectura física, digital o narración sonora.",
+      "texto": "La tapa blanda permite leer sus 512 páginas en papel y consultar los detalles de la investigación. Kindle facilita llevar la novela completa en un dispositivo electrónico, mientras que el audiolibro permite seguirla durante desplazamientos o tareas cotidianas.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, comparte con esta novela su pertenencia al thriller, aunque adopta una propuesta vinculada al calendario de adviento. Lee Child centra su historia en una investigación criminal relacionada con antiguas integrantes del Ejército.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b99ce4eb5d742298",
+  "fuente_hash": "fe0c7f218d234091",
   "origen": "chatgpt-web"
 }

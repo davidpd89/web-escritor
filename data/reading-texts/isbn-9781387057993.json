@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9781387057993",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para quien busca Poesía en castellano de Pedro Vasquez en una lectura corta. Noches De Nostalgia tiene 126 páginas en tapa blanda; no encaja si se espera novela o ensayo histórico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible únicamente en Tapa blanda según formatos_disponibles, con 126 páginas. Esa encuadernación de Lulu.com facilita llevarlo y anotar, sin alternativa en tapa dura, Kindle o audiolibro en esta ficha.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Cuando el amor llega, también de Pedro Vasquez, por compartir autor y registro poético en castellano. Frente a (B)andadas, de David Rejas Plazas, que es otra propuesta poética del catálogo, Noches De Nostalgia mantiene el foco en el mismo autor con 126 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781365426162",
+        "isbn-9791388532122"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7785faa7518c7ed4",
+  "origen": "meta-web"
+}

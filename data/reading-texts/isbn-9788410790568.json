@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788410790568",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la intervención socioeducativa, la participación juvenil y las situaciones de marginación social. Su carácter de ensayo centrado en propuestas de trabajo lo distancia de quienes buscan una historia de ficción protagonizada por adolescentes.",
+      "texto": "Está orientado a profesionales de la educación y personas interesadas en la intervención social con jóvenes expuestos a situaciones de exclusión. Su perspectiva investigadora y socioeducativa se distingue de la de los libros de autoayuda destinados directamente al público adolescente.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne investigación social y propuestas aplicadas al ámbito educativo. Examina los obstáculos que dificultan la integración de los jóvenes en entornos urbanos desfavorecidos y plantea recursos para fomentar su participación, su capacidad de afrontar dificultades y la colaboración con profesionales educativos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 144 páginas en castellano y facilita llevar el libro a sesiones de estudio o trabajo. Su extensión permite consultar en papel las propuestas socioeducativas y volver a los apartados relacionados con participación social y resiliencia.",
+      "texto": "La edición en tapa blanda tiene 144 páginas y puede utilizarse como material de consulta durante la preparación de intervenciones educativas. El formato físico permite marcar propuestas de trabajo y añadir anotaciones relacionadas con su aplicación profesional.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. La diferencia está en el ámbito de aplicación: la obra de José Manuel de Oña Cots aborda la inclusión juvenil y la intervención educativa, mientras que el otro título se ocupa de la gestión del talento y la transformación digital.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e96710f189779b40",
+  "fuente_hash": "776c75801c027693",
   "origen": "chatgpt-web"
 }

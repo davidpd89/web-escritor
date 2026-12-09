@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791388377273",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ruralidades queer: Sexo, vida y muerte en el rural español se dirige a lectores interesados en un ensayo sobre las experiencias queer y su relación con la vida en entornos rurales. No encaja con quienes buscan una novela de ficción, una historia romántica o una guía práctica sobre actividades agrícolas.",
+      "texto": "Se dirige a lectores interesados en la diversidad sexual, las desigualdades territoriales y el estudio sociológico del medio rural. Su planteamiento teórico lo aleja de las novelas de temática queer y de los manuales prácticos sobre convivencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Abel P. Pazos desarrolla un ensayo que cuestiona la asociación automática entre ruralidad y mayor violencia hacia las personas LGTBIAQ+. Examina cómo la organización territorial y las características demográficas pueden dar lugar a distintas manifestaciones de la opresión.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 322 páginas de Ruralidades queer: Sexo, vida y muerte en el rural español, de Abel P. Pazos, en una edición física. El papel permite subrayar y recuperar pasajes para estudiar o revisar los temas tratados.",
+      "texto": "La edición en tapa blanda ofrece 322 páginas que pueden trabajarse mediante subrayados y notas al margen. Kindle permite trasladar la lectura del ensayo a dispositivos compatibles y utilizar herramientas digitales de anotación.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El parentesco con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital se limita al interés por las condiciones en las que las personas desarrollan sus capacidades. María José Rivas aborda la gestión del talento y la digitalización, mientras que Abel P. Pazos examina la diversidad sexual y las desigualdades vinculadas al territorio rural.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "011ac4ac52b7a6dc",
+  "fuente_hash": "e80d6e7d90a89dc6",
   "origen": "chatgpt-web"
 }

@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quienes necesitan estudiar la delimitación de fincas y los conflictos jurídicos sobre sus linderos. Su contenido se centra en problemas de propiedad y deslinde, no en técnicas de construcción, decoración de terrenos o proyectos de jardinería.",
+      "texto": "Está destinado a propietarios y profesionales que necesitan resolver discrepancias sobre los límites de una finca. Su contenido jurídico y procedimental encaja menos con quienes buscan conocimientos generales sobre topografía o gestión agrícola.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura de consulta jurídica centrada en la delimitación de propiedades. Abarca los requisitos del deslinde, los medios de prueba y la tramitación de expedientes, con formularios y supuestos prácticos que complementan el estudio del procedimiento judicial.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 134 páginas de la obra en una edición física de Colex. Permite consultar en papel las cuestiones relativas a la delimitación de fincas y revisar los apartados relacionados con controversias sobre linderos.",
+      "texto": "El volumen en tapa blanda reúne 134 páginas sobre conflictos de delimitación de fincas. Su formato permite consultar los formularios en papel, marcar los requisitos de cada procedimiento y realizar anotaciones junto a los casos prácticos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y tratamiento práctico de cuestiones jurídicas con Casos prácticos sobre el despido (Supuestos prácticos). La diferencia reside en el conflicto analizado: la delimitación de propiedades y sus procedimientos frente a los requisitos y consecuencias del despido laboral.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370651749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f160686f526b0dab",
+  "fuente_hash": "24c0712e7f11ea05",
   "origen": "chatgpt-web"
 }

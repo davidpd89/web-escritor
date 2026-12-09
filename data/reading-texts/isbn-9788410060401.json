@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los duelistas / El duelo: 290 (Teatro) está dirigido a lectores interesados en la obra de Joseph Conrad y en las publicaciones teatrales. Sus 202 páginas permiten una lectura de extensión moderada; encaja menos con quien busca narrativa contemporánea o manuales de arte y diseño.",
+      "texto": "Se dirige a lectores de teatro interesados en los conflictos personales, el honor militar y las consecuencias de la violencia. Su atención a la rivalidad entre los protagonistas lo distingue de las obras centradas en describir campañas militares o acontecimientos históricos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura dramática sobre la transformación de una disputa menor en una enemistad persistente. El contexto militar napoleónico sirve de marco para examinar las consecuencias individuales y colectivas del orgullo y la obsesión.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 202 páginas y permite utilizar el ejemplar tanto para la lectura individual como para el análisis teatral. El soporte físico facilita señalar pasajes y añadir anotaciones sobre los conflictos de los personajes.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los duelistas / El duelo: 290 (Teatro) se publica en tapa blanda, un formato manejable para leer y transportar. Sus 202 páginas forman un volumen relativamente breve, adecuado para quien prefiere una edición física sin demasiada extensión.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con El corazón de las tinieblas (Literaturas) y Amy Foster: 22 (Serie menor). Las tres obras permiten acercarse a Joseph Conrad desde títulos diferentes, aunque esta edición pertenece específicamente al ámbito teatral y gira alrededor de una rivalidad entre militares.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410171756",
+        "isbn-9788420477312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fa58b8889251b72",
+  "fuente_hash": "d994fb6423f0dd5e",
   "origen": "chatgpt-web"
 }

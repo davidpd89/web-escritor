@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las fiestas de María (Neblí) se dirige a lectores interesados en la religión y la espiritualidad, especialmente en obras centradas en María. El libro de Alfonso María de Ligorio tiene 322 páginas y no está orientado a quienes buscan una novela contemporánea de temática ajena a la religión.",
+      "texto": "Encaja con lectores interesados en la espiritualidad mariana y el significado religioso de sus festividades. Su perspectiva devocional se distingue de una aproximación exclusivamente histórica al origen de las celebraciones religiosas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura de reflexión religiosa organizada alrededor de las festividades y virtudes marianas. Recoge la segunda parte de Las glorias de María y continúa la obra cuya primera parte estaba dedicada a la oración Salve, Regina.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 322 páginas de Las fiestas de María (Neblí) en una edición física de Ediciones Rialp S.a., apropiada para conservar y consultar en papel. Kindle permite acceder al mismo título en formato digital y leerlo desde un dispositivo compatible sin llevar el volumen impreso.",
+      "texto": "La tapa blanda ofrece un volumen de 322 páginas que permite señalar pasajes y conservar anotaciones personales. La edición Kindle facilita la consulta de los comentarios religiosos desde un dispositivo electrónico durante distintos momentos del calendario litúrgico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y temática mariana con Visitas Al Santmo. Sacramento Y A Maria Santisima Para Todas Los Dias Del Mes .... Mientras ese título plantea una práctica devocional diaria, Las fiestas de María (Neblí) centra sus reflexiones en las celebraciones litúrgicas y las virtudes marianas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781021300256"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3e16e971354d536",
+  "fuente_hash": "34a960c06188c7db",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Solo déjate llevar (Novela) encaja con lectores de narrativa juvenil que buscan historias vinculadas al romance. También figura en el ámbito del arte y el diseño, mientras que resulta menos afín a quienes prefieren una lectura ajena a las relaciones románticas. La edición cuenta con 400 páginas.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las relaciones románticas vinculadas a la música, la amistad y la búsqueda de independencia. Se aleja de quienes prefieren historias sentimentales con escenarios cotidianos y sin desplazamientos constantes.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina romance juvenil y aventura en carretera dentro del ambiente de una formación musical. El conflicto sentimental comparte espacio con las decisiones profesionales y personales que surgen al abandonar una rutina conocida.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo déjate llevar (Novela) se publica en tapa blanda, dentro de la colección de bolsillo de Booket. Sus 400 páginas ofrecen una lectura de extensión media en un volumen físico transportable, pensado para quienes prefieren leer en papel y conservar el ejemplar en su biblioteca.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 400 páginas y permite transportar la novela en un formato compacto. Resulta práctica para repartir la lectura entre desplazamientos y momentos de descanso sin recurrir a un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A cinco segundos de ti comparte autoría con esta novela y plantea la perfección personal como punto de partida. En Solo déjate llevar (Novela), Sandra Miró sitúa el conflicto en una gira musical y en las decisiones que implica buscar una mayor independencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd7a69b1489e8ac2",
+  "fuente_hash": "1f666778d8f39d46",
   "origen": "chatgpt-web"
 }

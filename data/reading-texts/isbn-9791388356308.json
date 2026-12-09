@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fuerzas de marea: 628 (Colección Valparaíso de Poesía) encaja con lectores interesados en poesía contemporánea publicada en castellano. Sus 134 páginas se presentan en una edición de tapa blanda; por su clasificación editorial, se aleja de quienes buscan una novela narrativa o un libro de divulgación.",
+      "texto": "Se orienta a lectores de poesía experimental interesados en las relaciones entre lenguaje, fenómenos naturales y pensamiento científico. La alteración de la métrica, la creación de palabras y la supresión de comas pueden distanciarlo de quienes prefieren una poesía de sintaxis convencional.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El poemario explora cómo los fenómenos físicos y biológicos pueden determinar la construcción de un verso. En Conjetura de Siracusa, la extensión métrica responde a un patrón algorítmico, mientras que Peces en vuelo trabaja con composiciones breves. La forma poética participa así en la representación del movimiento natural.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Fuerzas de marea: 628 (Colección Valparaíso de Poesía) es de tapa blanda y reúne 134 páginas. Valparaíso Ediciones la publica en castellano, en un volumen físico que permite alternar la lectura seguida con la consulta de páginas concretas.",
+      "texto": "La edición en tapa blanda contiene 134 páginas de poesía. El soporte impreso permite detenerse en la distribución de los versos, comparar sus diferentes extensiones y regresar a las composiciones donde los cambios métricos y sintácticos intervienen en el significado.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 100 poemas para matar el tiempo, de Manuel Vivanco, por su pertenencia al género poético. La propuesta de Dancizo Toro-Rivadeneira se distingue por organizar sus composiciones alrededor de fenómenos naturales y experimentar con la métrica mediante procedimientos algorítmicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58a2826b9fc475fc",
+  "fuente_hash": "e750c53d791e537c",
   "origen": "chatgpt-web"
 }

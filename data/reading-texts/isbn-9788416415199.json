@@ -1,33 +1,39 @@
 {
   "id": "isbn-9788416415199",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Control del aprovisionamiento de materias primas (MODULOS TRANSVERSALES - COCINA) se dirige a lectores interesados en la gestión de materias primas dentro del ámbito de la cocina. Su enfoque técnico y sus 176 páginas lo alejan de los recetarios destinados a preparar platos en casa.",
+      "texto": "Se dirige a estudiantes de cocina y profesionales de la restauración interesados en gestionar el aprovisionamiento de alimentos. Su enfoque administrativo y técnico se aleja de los recetarios destinados a aficionados a la cocina doméstica.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual formativo centrado en la gestión de alimentos dentro de un establecimiento de restauración. Abarca desde la identificación de productos y la interpretación del etiquetado hasta su recepción, almacenamiento y gestión de inventarios. También aborda la evaluación de alimentos mediante la cata.",
+      "evidencias": [
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 176 páginas de Control del aprovisionamiento de materias primas (MODULOS TRANSVERSALES - COCINA) en papel. Esta edición de Editorial Altamar resulta manejable para estudiar y revisar contenidos relacionados con el aprovisionamiento de materias primas.",
+      "texto": "La edición en tapa blanda contiene 176 páginas y permite consultar los distintos procedimientos de aprovisionamiento durante las sesiones de estudio. Su extensión facilita organizar la lectura por operaciones, desde la recepción de mercancías hasta el seguimiento de las existencias.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Procesos de preelaboración y conservación en cocina (CFGS DIRECCIÓN DE COCINA) comparte con Control del aprovisionamiento de materias primas (MODULOS TRANSVERSALES - COCINA) la autoría de G. Bartra D. Infantes y el ámbito profesional de la cocina. El primero se centra en la preelaboración y conservación, mientras que el segundo aborda el control del aprovisionamiento de materias primas.",
+      "texto": "Comparte autoría y orientación profesional con Procesos de preelaboración y conservación en cocina (CFGS DIRECCIÓN DE COCINA). Mientras este último aborda los espacios y equipos de trabajo, el manual de aprovisionamiento se concentra en la entrada, clasificación y almacenamiento de los alimentos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788416415205"
@@ -36,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9209dc39e5e0935d",
+  "fuente_hash": "9302eb04e8fea1c9",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Vivo (Impedimenta), de Anna Starobinets, encaja con lectores que buscan ciencia ficción dentro de la narrativa contemporánea. Su combinación de géneros lo aleja de quienes prefieren una lectura centrada exclusivamente en el realismo cotidiano.",
+      "texto": "Se dirige a lectores de ciencia ficción interesados en la vigilancia colectiva, la identidad personal y el control reproductivo. Su estructura fragmentaria, compuesta por documentos de distinta naturaleza, encaja menos con quienes prefieren una narración lineal de aventuras futuristas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una distopía social que examina el conflicto entre la autonomía individual y la estabilidad colectiva. La narración alterna testimonios personales, registros institucionales e interrogatorios para presentar una sociedad que administra los nacimientos, las muertes y la continuidad de los recuerdos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Vivo (Impedimenta) puede leerse en tapa blanda o en Kindle. La edición física de Impedimenta reúne 384 páginas y permite conservar el volumen en papel; Kindle ofrece la alternativa digital para leerlo en el móvil o en un dispositivo compatible.",
+      "texto": "La tapa blanda reúne 384 páginas y permite consultar físicamente los distintos documentos que componen la narración. La edición Kindle facilita llevar la novela en un dispositivo compatible y ajustar el tamaño de letra durante la lectura.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (edición especial limitada con cantos tintados) comparte la preocupación por la pérdida de autonomía bajo un sistema de vigilancia. George Orwell aborda el control del pensamiento mediante una institución policial, mientras que Anna Starobinets explora una conciencia colectiva que regula la población y la continuidad de la memoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a15bad82e25eee1c",
+  "fuente_hash": "9d4ab580a0b55a2b",
   "origen": "chatgpt-web"
 }

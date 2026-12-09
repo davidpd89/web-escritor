@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La biblioteca de los márgenes (Plata) se encuadra en la narrativa contemporánea y se dirige a lectores interesados en ese género. Sus 256 páginas ofrecen una extensión intermedia, distinta de las novelas especialmente largas. Por su clasificación, no responde a una búsqueda centrada específicamente en fantasía o literatura histórica.",
+      "texto": "Encaja con lectores interesados en las relaciones familiares, las ausencias y las historias personales que confluyen en espacios cotidianos. Su planteamiento se aleja de las novelas de aventuras centradas en la acción física, pues concede protagonismo a los recuerdos y los vínculos afectivos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela contemporánea de carácter intimista que utiliza una biblioteca como punto de encuentro entre distintas experiencias personales. Los libros anotados, los objetos abandonados y las marcas que registran el paso del tiempo funcionan como elementos vinculados a la memoria y la ausencia.",
+      "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La biblioteca de los márgenes (Plata) está disponible en tapa blanda y Kindle. La edición impresa de Plata tiene 256 páginas y permite leerla en papel; Kindle ofrece la alternativa digital para continuar la lectura desde un móvil o lector electrónico compatible, sin llevar el ejemplar físico.",
+      "texto": "La edición en tapa blanda consta de 256 páginas y permite señalar pasajes relacionados con los recuerdos y las relaciones entre personajes. En Kindle, la novela puede leerse desde un dispositivo compatible y retomarse sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse por su atención al paso del tiempo con 25 últimos veranos (Memorias), de Stephan Schäfer. José Luis Romero sitúa ese interés por el tiempo y los recuerdos en una biblioteca donde confluyen experiencias familiares y relaciones personales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e99a2dcf6443ba70",
+  "fuente_hash": "0bcb3a239be52d7f",
   "origen": "chatgpt-web"
 }

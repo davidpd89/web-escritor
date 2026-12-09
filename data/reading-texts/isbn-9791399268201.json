@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amante de la flor del ciruelo, de OKU, encaja con quienes buscan fantasía en formato de cómic o novela gráfica. Sus 164 páginas ofrecen una extensión contenida; quien prefiera una novela extensa de narrativa convencional encontrará aquí otro tipo de lectura.",
+      "texto": "Encaja con lectores juveniles y adultos interesados en el manga fantástico, las leyendas japonesas y los romances sobrenaturales. Su estructura de cuentos independientes se ajusta menos a quienes buscan una única aventura desarrollada a lo largo de todo el volumen.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El amante de la flor del ciruelo propone una lectura episódica de fantasía basada en la tradición narrativa japonesa. Reúne historias en las que las relaciones sentimentales, los seres sobrenaturales y los espacios extraordinarios adquieren forma mediante el lenguaje visual del manga.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El amante de la flor del ciruelo está disponible en tapa blanda, con 164 páginas en castellano. Esta edición física de Kibook Ediciones permite leer y conservar el volumen en papel, con una extensión relativamente breve para transportarlo.",
+      "texto": "La edición en tapa blanda reúne 164 páginas de manga a todo color. El soporte físico permite apreciar la composición de las viñetas y distribuir la lectura según los distintos cuentos que integran la recopilación.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Blancanieves y otros cuentos (Austral Intrépida) el interés por los cuentos tradicionales y la fantasía. El amante de la flor del ciruelo se distingue por reunir relatos de origen japonés presentados mediante el manga en color.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408299837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "905561b39dc4a773",
+  "fuente_hash": "025ab59e73286df8",
   "origen": "chatgpt-web"
 }

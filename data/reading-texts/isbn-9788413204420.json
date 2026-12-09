@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores interesados en el derecho penal, el Tribunal del Jurado y el estudio de veredictos en casos de homicidio y asesinato. La obra de María Ángeles Gutiérrez Gutiérrez delimita su análisis a Castilla y León entre 1995 y 2025, por lo que se aparta de los manuales generales de derecho y de las narraciones de crímenes.",
+      "texto": "Se dirige a estudiantes de Derecho, investigadores y profesionales jurídicos interesados en los delitos contra la vida y el funcionamiento del jurado. Su tratamiento legislativo y estadístico lo distingue de los libros de crónica criminal destinados a lectores que buscan reconstrucciones narrativas de casos reales.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 260 páginas dedicadas al análisis de veredictos del Tribunal del Jurado. Publicada por Ediciones Universidad de Valladolid, permite consultar el estudio en papel y volver a sus apartados durante el trabajo académico o jurídico. Su encuadernación flexible facilita trasladar el volumen entre lugares de estudio.",
+      "modulo": "encaje_documentado",
+      "texto": "Es un estudio jurídico y estadístico de las resoluciones relacionadas con homicidios y asesinatos juzgados mediante jurado en Castilla y León entre 1995 y 2025. Combina antecedentes históricos, comparación legislativa y examen de sentencias. Considera tanto las resoluciones provinciales como las correspondientes a los procedimientos de apelación y casación.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 260 páginas de investigación jurídica. El formato impreso facilita marcar los apartados legislativos, consultar los análisis estadísticos y recuperar referencias a resoluciones judiciales durante la elaboración de trabajos académicos o estudios especializados sobre el jurado.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal, de Víctor Rodríguez Alonso, por su atención al derecho penal. El primero examina veredictos de homicidio y asesinato en Castilla y León, mientras que el segundo se concentra en una disposición penal relativa a la agresión sexual.",
+      "texto": "Comparte con Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal la especialización en derecho penal y el enfoque comparado. Se diferencia por estudiar los delitos de homicidio y asesinato desde la perspectiva del jurado e incorporar un análisis estadístico de las resoluciones judiciales.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370475949"
@@ -35,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bda389bc38469024",
+  "fuente_hash": "4a5b75f19b54be9d",
   "origen": "chatgpt-web"
 }

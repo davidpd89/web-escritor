@@ -1,30 +1,47 @@
 {
   "id": "isbn-9791388236013",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No puedes quedarte aquí eternamente (Narrativa), de Edurne Portela, encaja con lectores de narrativa contemporánea interesados en asuntos de poder y política. Sus 184 páginas corresponden a una obra de extensión contenida, distinta de las lecturas orientadas a la fantasía o la aventura.",
+      "texto": "Encaja con lectores interesados en las biografías históricas, la memoria familiar y las consecuencias personales de la persecución política. La atención al trauma posterior a la deportación lo distingue de las narraciones centradas en las operaciones militares o las estrategias de guerra.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Edurne Portela investiga las consecuencias de la deportación en la vida de Marie-Jeanne Echeverria y en la memoria de sus descendientes. El enfoque combina testimonios de supervivientes, recuerdos familiares y reconstrucción imaginativa de experiencias reales sin convertirlas en ficción.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No puedes quedarte aquí eternamente (Narrativa) está disponible en tapa blanda. La edición de Galaxia Gutenberg tiene 184 páginas, una extensión que permite llevar el ejemplar en papel sin el volumen de una novela larga. Es la presentación física recogida para este título.",
+      "texto": "La edición en tapa blanda contiene 184 páginas y resulta manejable para una lectura distribuida en varias sesiones. El formato físico permite señalar testimonios y volver sobre las reflexiones acerca de la supervivencia y la transmisión de los recuerdos familiares.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Diario de Ana Frank. Edición Tapa Dura (Memorias) / The Diary of Anne Frank (a Memoir) comparte con este libro la dimensión personal de la persecución nazi. La diferencia reside en la perspectiva narrativa: el diario recoge una experiencia propia, mientras que Edurne Portela reconstruye retrospectivamente una vida y sus consecuencias familiares.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073942447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cda6ede237d11037",
+  "fuente_hash": "856892185986fdf3",
   "origen": "chatgpt-web"
 }

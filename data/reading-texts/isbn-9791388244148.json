@@ -1,34 +1,41 @@
 {
   "id": "isbn-9791388244148",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dentro del genocidio: Informes sobre la actuación del Estado de Israel en Palestina (GENERAL) se dirige a lectores interesados en política, historia y derecho, especialmente en el análisis de la actuación estatal en Palestina. Su planteamiento mediante informes lo diferencia de una novela histórica o de una obra de ficción sobre conflictos internacionales.",
+      "texto": "Encaja con lectores interesados en los derechos humanos, el derecho internacional y la situación política de Palestina. Su naturaleza documental lo aleja de quienes buscan una novela ambientada en el conflicto o una introducción histórica de carácter general.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una recopilación documental que permite conocer el análisis de Francesca Albanese sobre la situación palestina desde su función como relatora especial de la ONU. Los informes examinan la ocupación, la violencia contra la población y las actuaciones estatales desde la perspectiva del derecho internacional.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dentro del genocidio: Informes sobre la actuación del Estado de Israel en Palestina (GENERAL) está disponible en tapa blanda, con 262 páginas en castellano. La edición de Radical Books permite consultar físicamente los informes y conservar el volumen como material de lectura sobre política, historia y derecho.",
+      "texto": "La edición en tapa blanda contiene 262 páginas y permite trabajar directamente sobre los informes reunidos. El soporte impreso facilita el subrayado, las anotaciones y la consulta posterior de argumentos relacionados con el derecho internacional.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del genocidio: Informes sobre la actuación del Estado de Israel en Palestina (GENERAL) puede compararse con La luz del despertar, también de Francesca Albanese. Ambos títulos se relacionan con Palestina y la autora, presentada en La luz del despertar como relatora especial de la ONU sobre los derechos humanos en los territorios palestinos ocupados. El primero se identifica expresamente como una recopilación de informes sobre la actuación estatal.",
+      "texto": "La luz del despertar comparte autora y atención a los derechos humanos en los territorios palestinos ocupados. Dentro del genocidio: Informes sobre la actuación del Estado de Israel en Palestina (GENERAL) se distingue por reunir informes elaborados durante el ejercicio de su función institucional.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388236280"
@@ -37,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b40d474f3322af0",
+  "fuente_hash": "5bf6565e4190facc",
   "origen": "chatgpt-web"
 }

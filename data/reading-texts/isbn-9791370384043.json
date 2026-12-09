@@ -1,54 +1,49 @@
 {
   "id": "isbn-9791370384043",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 252 páginas de Facetas y experiencias de innovación y desarrollo local II (Plural -México-). Es el formato disponible para quienes prefieren consultar y conservar en papel una obra colectiva sobre innovación y desarrollo local.",
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores interesados en la innovación territorial, el desarrollo local y sus dimensiones políticas y económicas. Su carácter de ensayo colectivo lo distancia de las lecturas narrativas y de los libros centrados en el crecimiento personal.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra aborda distintas dimensiones de la innovación y las experiencias vinculadas al desarrollo local. La participación de varios autores configura un enfoque colectivo sobre cuestiones relacionadas con la economía y la política.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 252 páginas en tapa blanda permiten alternar la lectura continuada con sesiones de consulta. El formato impreso facilita las anotaciones y la recuperación de pasajes durante el estudio de cuestiones territoriales.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Facetas y experiencias de innovación y desarrollo local II (Plural -México-) puede compararse con «A la sombra del Estado», de Luis de la Corte Ibáñez, por su relación con el poder y las estructuras políticas. La diferencia está en el enfoque: el primero aborda la innovación y el desarrollo local, mientras que el segundo trata el espionaje, las operaciones encubiertas, la desinformación y el poder clandestino.",
+      "texto": "Comparte el interés por las cuestiones económicas con Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global (PRINCIPAL DE LOS LIBROS). La diferencia reside en la escala de análisis: el desarrollo local frente al funcionamiento de la economía mundial y la explotación de recursos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434441057"
-      ]
-    },
-    {
-      "modulo": "para_quien",
-      "texto": "Facetas y experiencias de innovación y desarrollo local II (Plural -México-) está dirigido a lectores adultos interesados en las políticas públicas, la innovación y el desarrollo de los territorios. Su planteamiento corresponde al ámbito de los estudios políticos y sociales, por lo que se diferencia de las novelas y de los libros de innovación centrados exclusivamente en empresas o productos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Facetas y experiencias de innovación y desarrollo local II (Plural -México-) aborda la innovación y el desarrollo desde una perspectiva centrada en el ámbito local. Su planteamiento se sitúa en el cruce entre las experiencias de desarrollo territorial y las cuestiones relacionadas con el poder y la política.",
-      "evidencias": [
-        "titulo",
-        "categorias"
+        "isbn-9788410424647"
       ]
     }
   ],
-  "descartados": [
-    "para_quien: copia 8 palabras seguidas de la sinopsis",
-    "encaje_documentado: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: encaje_documentado, para_quien"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "7bd9e03011ac1d41",
+  "fuente_hash": "f077d23abb128fed",
   "origen": "chatgpt-web"
 }

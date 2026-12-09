@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al otro lado de las cosas: 62 (Colección Perversa) está dirigido a quienes buscan poesía contemporánea en castellano. Sus 84 páginas y su clasificación poética lo distinguen de una novela extensa o de un ensayo argumentativo.",
+      "texto": "Se dirige a lectores de poesía interesados en las rupturas sentimentales, la nostalgia y la recuperación emocional. Quienes busquen una historia romántica desarrollada mediante personajes y acontecimientos encontrarán aquí una propuesta en verso.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ignacio Expósito Moral construye un poemario alrededor de las huellas emocionales que deja una relación terminada. Los espacios cotidianos sirven para evocar recuerdos, mientras que la escritura actúa como instrumento para conservar las experiencias y recuperar la esperanza.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Al otro lado de las cosas: 62 (Colección Perversa) se publica en tapa blanda y reúne 84 páginas. Su extensión permite llevar el volumen en papel y distribuir la lectura en sesiones breves, con posibilidad de regresar a los textos.",
+      "texto": "Sus 84 páginas en tapa blanda permiten alternar la lectura completa con sesiones dedicadas a poemas individuales. La edición física facilita señalar versos y regresar a ellos en posteriores relecturas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte con el libro de Ignacio Expósito Moral la expresión literaria mediante el verso. El título de Manuel Vivanco presenta una colección de poemas vinculada al entretenimiento, mientras que Ignacio Expósito Moral desarrolla una reflexión sobre la ausencia amorosa y los recuerdos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "126df4380dae5636",
+  "fuente_hash": "69b22730c4bb138e",
   "origen": "chatgpt-web"
 }

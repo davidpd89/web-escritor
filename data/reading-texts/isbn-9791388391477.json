@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vuela, extraña alma, de Emilio Arnaiz López, se sitúa entre la poesía y la literatura juvenil. Puede encajar con lectores que buscan textos poéticos vinculados al ámbito juvenil, pero menos con quienes prefieren exclusivamente novelas de intriga o manuales prácticos.",
+      "texto": "Encaja con lectores de poesía y narrativa breve interesados en las relaciones afectivas, la esperanza y la espiritualidad. Su estructura de textos agrupados por cuestiones vitales se aleja de la experiencia de lectura de una novela con personajes recurrentes y una trama continua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina poemas y relatos breves distribuidos en seis capítulos temáticos, con diez textos en cada uno. La organización responde a contrastes vitales relacionados con el nacimiento, el amor, el desapego y la música. Los capítulos finales incorporan la naturaleza y la dimensión espiritual de la existencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vuela, extraña alma se presenta en tapa blanda, con 118 páginas en castellano. Su extensión permite alternar sesiones cortas de lectura y relectura; el ejemplar físico resulta cómodo para consultar pasajes concretos y conservarlo en una biblioteca personal.",
+      "texto": "La edición en tapa blanda reúne 118 páginas de poesía y narrativa breve. La extensión y la distribución temática permiten alternar la lectura continuada con sesiones dedicadas a textos concretos, además de señalar pasajes para releerlos o compartirlos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Antología Mundial de poesía y narrativa: 2026 la convivencia de expresión poética y narrativa en un mismo volumen. Vuela, extraña alma se diferencia por reunir textos de Emilio Arnaiz López bajo una estructura temática centrada en experiencias vitales, frente al planteamiento antológico de alcance mundial del otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399134087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83458e23a04690d3",
+  "fuente_hash": "31abf9d8fa1456a1",
   "origen": "chatgpt-web"
 }

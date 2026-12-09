@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de poesía en castellano interesados en los textos de Rafael Cadenas. Sus 116 páginas y su presentación como textos inéditos lo sitúan en una lectura poética breve, alejada de quienes buscan una novela con una trama narrativa.",
+      "texto": "Encaja con lectores interesados en la escritura fragmentaria, las reflexiones literarias y el pensamiento personal de Rafael Cadenas. Se aparta de las expectativas de quienes buscan un poemario convencional o unas memorias organizadas cronológicamente.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura fragmentaria que admite distintos órdenes y permite detenerse en anotaciones independientes. Los textos proceden de conversaciones, apuntes personales y reflexiones literarias, con asuntos que abarcan desde la política hasta los recuerdos afectivos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nuevos dichos: Textos inéditos (2026): 1324 (Visor de Poesía) está disponible en tapa blanda, con 116 páginas en castellano. La edición de Visor Libros permite llevar el volumen en papel y consultar sus textos sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 116 páginas y resulta manejable para sesiones breves de lectura. La estructura fragmentaria permite alternar la lectura continuada con consultas puntuales y anotaciones sobre determinados pasajes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Florecemos en un abismo: Poemas (Biblioteca Premios Cervantes) comparte autoría con Nuevos dichos: Textos inéditos (2026): 1324 (Visor de Poesía). La diferencia reside en la forma literaria: Rafael Cadenas reúne en este último anotaciones y reflexiones personales que no concibe como poemas ni aforismos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788437508283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c699dc8d91968cc",
+  "fuente_hash": "0ae0d4fd1d8b1df0",
   "origen": "chatgpt-web"
 }

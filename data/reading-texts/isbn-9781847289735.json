@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9781847289735",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a lectores adultos que buscan un texto de ensayo de extensión contenida, con 138 páginas. No ofrece elementos de ficción ni espacios para lectura juvenil, por lo que no encaja con quien busque narrativa de entretenimiento o contentos infantiles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El único formato disponible es la tapa blanda, editada por Lulu Press. Es la opción para leer las 138 páginas en un libro físico convencional, sin alternativas digitales o en audio en este catálogo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con «100 historias breves sobre diseño», de Cristóbal Páez, el formato de textos discontinuos, aunque este último se centra en diseño y no en la estrategia expandida aquí. Diffiere de «100 preguntas sobre el amor: La Revolución Amorosa para jóvenes: 946 (Mayor)», de Coral Herrera, por su tono más técnico y la ausencia de una orientación específica hacia la juventud.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601",
+        "isbn-9788413527352"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7f3aaad8e88b3ea6",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}
