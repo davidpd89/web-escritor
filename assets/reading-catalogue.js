@@ -169,6 +169,7 @@ const readingOffers = (() => {
   const pick = x => Array.isArray(x) ? x : x ? [x] : [];
   let market = { offers: [], ratings: [], sales_ranks: [] };
   let currentPage = 1;
+  let refineFrozen = false;  // cajón móvil abierto: la URL no cambia hasta confirmar («Ver») o cancelar
   let pushNext = false;  // paginar crea entrada de historial (Atrás vuelve a la página anterior); filtrar la reemplaza
   const pageSize = 24;
   let offersIndex = new Map(), ratingsIndex = new Map(), ranksIndex = new Map();
@@ -446,9 +447,10 @@ const readingOffers = (() => {
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + shownPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       renderActive(v);
+      const seeButton = root.querySelector('[data-catalogue-refine-apply]'); if (seeButton) seeButton.textContent = 'Ver ' + noun(visible);
       // Tramos: pulsado solo si los campos coinciden exactamente (edición a mano, reset, hash y atrás pasan por aquí).
       for (const b of priceChips) b.setAttribute('aria-pressed', String((v.precio_min || '') === b.dataset.min && (v.precio_max || '') === b.dataset.max));
-      if (save) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
+      if (save && !refineFrozen) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
       else if (!held && location.hash === restoredHash) {
         // #pagina fuera de rango: se corrige sin historial ni hashchange. Solo si el hash es el que se restauró: un
         // refresh (pageshow, intervalo de 60 s) entre `location.hash = X` y su hashchange reescribía la página del
@@ -717,11 +719,48 @@ const readingOffers = (() => {
   if (form) {
     enableControls(true);
     const refineToggle = form.querySelector('[data-catalogue-refine-toggle]'), refine = form.querySelector('[data-catalogue-refine]');
-    if (refineToggle && refine) {
-      const setRefine = open => { refine.toggleAttribute('data-open', open); refineToggle.setAttribute('aria-expanded', String(open)); };
-      refineToggle.addEventListener('click', () => setRefine(!refine.hasAttribute('data-open')));
-      // Escape cierra el panel móvil y devuelve el foco.
-      refine.addEventListener('keydown', event => { if (event.key === 'Escape' && getComputedStyle(refineToggle).display !== 'none') { event.preventDefault(); setRefine(false); refineToggle.focus(); } });
+    const refineDialog = form.querySelector('[data-catalogue-refine-dialog]'), mobile = matchMedia('(max-width: 900px)');
+    if (refineToggle && refine && refineDialog?.showModal) {
+      // Cajón móvil (GPT r2): el mismo panel pasa al <dialog> (mismo <form>: reset, submit y listeners intactos).
+      // Abrir apila una entrada con la misma URL y congela el hash; los filtros se aplican detrás al momento.
+      // «Ver N» confirma: vuelve a esa entrada y escribe ahí el hash final. Cerrar, Escape y Atrás cancelan:
+      // vuelven y restauran el hash del momento de abrir (que no cambió) con la página que había.
+      const home = refine.parentNode, anchor = refine.nextSibling;
+      let closing = '';
+      const finish = mode => {
+        refineFrozen = false;
+        if (refineDialog.open) refineDialog.close();
+        home.insertBefore(refine, anchor);
+        refineToggle.setAttribute('aria-expanded', 'false');
+        if (mode === 'confirm') apply(); else restore();
+        refineToggle.focus();
+      };
+      const close = mode => {
+        if (!refineFrozen || closing) return;
+        closing = mode;
+        if (history.state?.catalogueRefine) history.back(); else { closing = ''; finish(mode); }
+      };
+      const open = () => {
+        if (refineFrozen || !mobile.matches) return;
+        history.pushState({ ...(history.state || {}), catalogueRefine: true }, '', location.href);
+        refineFrozen = true;
+        refineDialog.append(refine);
+        refineDialog.showModal();
+        refineToggle.setAttribute('aria-expanded', 'true');
+      };
+      window.addEventListener('popstate', event => {
+        if (refineFrozen) { const mode = closing || 'cancel'; closing = ''; finish(mode); return; }
+        // Adelante hasta la entrada del cajón ya cerrado: se vuelve atrás sin reabrirlo.
+        if (event.state?.catalogueRefine) history.back();
+      });
+      refineToggle.addEventListener('click', open);
+      refineDialog.querySelector('[data-catalogue-refine-close]')?.addEventListener('click', () => close('cancel'));
+      refine.querySelector('[data-catalogue-refine-apply]')?.addEventListener('click', () => close('confirm'));
+      refineDialog.addEventListener('cancel', event => { event.preventDefault(); close('cancel'); });
+      // Si el navegador cierra el diálogo por su cuenta (Escape repetido sin activación), cuenta como cancelar.
+      refineDialog.addEventListener('close', () => close('cancel'));
+      // Pasar a escritorio con el cajón abierto: se queda lo elegido y el panel vuelve a su sitio.
+      mobile.addEventListener('change', () => { if (!mobile.matches) close('confirm'); });
     }
     // Fechas al confirmar (change); «hasta» nunca antes de «desde».
     const from = form.querySelector('[data-filter="desde"]'), to = form.querySelector('[data-filter="hasta"]');

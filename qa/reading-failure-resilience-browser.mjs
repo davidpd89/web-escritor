@@ -19,6 +19,8 @@ const results=[];
 const visible=page=>page.locator('[data-catalogue-book]:visible').evaluateAll(es=>es.map(e=>e.dataset.bookId));
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
 const openFilters=async page=>{const toggle=page.locator('[data-catalogue-refine-toggle]');if(await toggle.isVisible()&&await toggle.getAttribute('aria-expanded')==='false')await toggle.click();};
+// Cajón móvil modal: «Ver N libros» lo cierra y aplica (URL incluida), como haría el lector.
+const closeFilters=async page=>{if(await page.evaluate(()=>document.querySelector('[data-catalogue-refine-dialog]')?.open))await page.locator('[data-catalogue-refine-apply]').click();};
 
 async function runCase(width,mode){
   const context=await browser.newContext({viewport:{width,height:900},reducedMotion:'reduce'});
@@ -98,6 +100,7 @@ async function runCase(width,mode){
         await page.locator('[data-filter="precio_max"]').fill('0.01');
         assert.deepEqual(await visible(page),[],'Price filtering excludes editions above the limit');
         await page.locator('[data-filter="precio_max"]').fill('');
+        await closeFilters(page);
       }
       // Reload with the generated hash: the failure must not break shared links.
       await page.reload({waitUntil:'networkidle'});
@@ -120,6 +123,7 @@ async function runCase(width,mode){
     if(mode==='connection-failure'){
       await openFilters(page);
       await page.getByRole('button',{name:'Restablecer',exact:true}).click();
+      await closeFilters(page);
       await page.waitForFunction(n=>document.querySelectorAll('[data-catalogue-book]:not([hidden])').length===Math.min(24,n),books.length);
       assert.equal(new URL(page.url()).hash,'','Reset remains available after transport failure');
       if(books.length>24){
