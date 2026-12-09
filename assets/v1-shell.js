@@ -583,7 +583,7 @@
   // content changes.
   const HOME_EDITORIAL_SRC = '/assets/v1-home-editorial-v3.js?v=14';
   const EDITORIAL_INTERIOR_SRC = '/assets/v1-editorial-interior-v4.js?v=15';
-  const GUIA_WEB_SRC = '/assets/guia-web.js?v=4';
+  const GUIA_WEB_SRC = '/assets/guia-web.js?v=5';
   const root = document.documentElement;
   const houseSvg = `
     <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
@@ -825,7 +825,26 @@
     }, 5000);
   }
 
+  // Botón redondo de Telegram en las páginas de libros (/recomendaciones/): «la gente no lee, ve colores»
+  // (David, 08/12). Abajo a la derecha, en el hueco del asistente (apagado); «volver arriba» va 62 px encima.
+  // Enlace al canal diario «todos» de data/communities.json (1 mensaje al día), el mismo del catálogo;
+  // tests/test_telegram_fab.py comprueba que coinciden.
+  const TELEGRAM_FAB_URL = 'https://t.me/todos_libros_dp';
+  function addTelegramFab() {
+    if (!/^\/recomendaciones(\/|$)/.test(location.pathname) || document.querySelector('.dp-telegram-fab')) return;
+    const link = document.createElement('a');
+    link.className = 'dp-telegram-fab';
+    link.href = TELEGRAM_FAB_URL;
+    link.rel = 'noopener';
+    link.setAttribute('aria-label', 'Novedades de libros en Telegram: 1 mensaje al día');
+    link.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.4 3.6 2.9 10.8c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.8-1.4-1.5zM9.6 14.4l-.4 4.1-1.4-4.6 10.4-6.6-8.6 7.1z"/></svg>'
+      + '<span class="dp-telegram-fab__label" aria-hidden="true">Novedades en Telegram</span>';
+    link.addEventListener('click', () => emit('telegram_fab_click', { path: location.pathname }));
+    document.body.append(link);
+  }
+
   function initLrbHeaderV2() {
+    addTelegramFab();
     enhanceUtilityHeader();
     enhanceHomeMasthead();
     loadScript(EDITORIAL_INTERIOR_SRC, 'editorialInteriorV4');

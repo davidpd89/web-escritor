@@ -92,7 +92,7 @@ TRACKED_ASSETS = {
     "v1-reflow-hardening-v7.css": "1",
     "v1-text-resilience-v8.css": "1",
     "v1-shell.css": "21",
-    "v1-shell.js": "42",
+    "v1-shell.js": "43",
     "v1-components.css": "3",
     "v1-families.css": "2",
     "newsletter-general.js": "6",
@@ -107,7 +107,7 @@ TRACKED_ASSETS = {
     "editoriales.css": "4",
     "v1-identity.css": "4",
     "v1-tools-publishing.css": "1",
-    "v1-recommendations.css": "2",
+    "v1-recommendations.css": "5",
     "v1-findability.css": "4",
     "v1-book.css": "4",
     "v1-editoriales-detail.css": "1",
@@ -185,8 +185,8 @@ TRACKED_ASSETS = {
     "manecillas-book.js": "1",
     "v1-editorial-interior-v4.js": "15",
     # Guía por zonas: la carga v1-shell.js (GUIA_WEB_SRC) y ella carga Driver.js (DRIVER_JS/DRIVER_CSS).
-    "guia-web.js": "4",
-    "guia-web.css": "1",
+    "guia-web.js": "5",
+    "guia-web.css": "2",
     "vendor/driver/driver.js.iife.js": "1",
     "vendor/driver/driver.css": "1",
     "reading-list.css": "2",
@@ -248,6 +248,19 @@ def git_tracked_html():
 def git_tracked_js():
     for rel in arbol_publicado.listar(ROOT, "*.js"):
         yield ROOT / rel
+
+
+# Documentan incidentes con versiones viejas a propósito; sync_refs no los reescribe.
+BUILDERS_EXENTOS = {"scripts/check-asset-versions.py", "scripts/bump-asset-version.py"}
+
+
+def builder_sources():
+    """Builders y plantillas: una subida a mano en assets/ los dejaba atrás (08/12, #1987: siete builders en
+    v1-shell.js?v=42 con 43 declarado) y cada regeneración reescribía las páginas con la versión vieja."""
+    for patron in ("scripts/*.py", "scripts/templates/*.tmpl"):
+        for rel in arbol_publicado.listar(ROOT, patron):
+            if rel and rel not in BUILDERS_EXENTOS:
+                yield ROOT / rel
 
 
 def sha256_of(path: Path) -> str:
@@ -352,13 +365,13 @@ def sync_refs() -> int:
         inicio = m.group(0)[: m.start(2) - m.start(0)]
         return f"{inicio}?v={canonical}{quote}"
 
-    for path in [*git_tracked_html(), *git_tracked_js()]:
+    for path in [*git_tracked_html(), *git_tracked_js(), *builder_sources()]:
         try:
             with path.open(encoding="utf-8", newline="") as fh:  # conserva los finales de línea
                 text = fh.read()
         except (UnicodeDecodeError, FileNotFoundError):
             continue
-        regex = REF_RE if path.suffix == ".html" else JS_REF_RE
+        regex = JS_REF_RE if path.suffix == ".js" else REF_RE
         nuevo = regex.sub(nueva, text)
         if nuevo != text:
             with path.open("w", encoding="utf-8", newline="") as fh:
