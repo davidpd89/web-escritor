@@ -338,6 +338,5 @@ html.v1 .quick-genres a:hover{text-decoration:underline;}
 html.v1 .quick-genres a:focus-visible{outline:3px solid var(--genre-accent,var(--catalogue-blue));outline-offset:2px;}
 html.v1 .reading-catalogue [data-catalogue-count]{font-weight:700;font-variant-numeric:tabular-nums;}
 @media (max-width:600px){html.v1 .catalogue-hero{padding:.9rem 0 1rem;}html.v1 .catalogue-hero h1{margin:.2rem 0 .5rem;font-size:2rem;line-height:1.08;}html.v1 .catalogue-hero>p:last-child{font-size:.9rem;line-height:1.45;}html.v1 .catalogue-quiz{margin-block:.5rem;}}
-/* «Por dónde empezar» en géneros (GPT UX r4 P0-3): borde dorado y motivo en cursiva para distinguirla de las listas por fecha. */
 html.v1 #genre-start+p+.catalogue-author-books li{border-top-color:var(--catalogue-gold);}
 html.v1 .reading-catalogue .catalogue-author-books .genre-pick-why{font-style:italic;color:var(--catalogue-deep);}
