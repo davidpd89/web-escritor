@@ -160,6 +160,84 @@
       ],
     },
     {
+      id: 'novedades-semana',
+      ruta: /^\/recomendaciones\/novedades-de-la-semana\/?$/,
+      pasos: [
+        ['header.catalogue-author-hero', 'Novedades de la semana', 'Los libros que salen esta semana, día a día, de lunes a domingo.'],
+        ['section[aria-labelledby="week-genres"]', 'Géneros de la semana', 'Toca un género para ir a su página con todas sus novedades.'],
+        ['section[aria-labelledby^="week-20"]', 'Día a día', 'Cada día con los libros que salen ese día y cuántos son.'],
+        ['section[aria-labelledby="week-ahead"]', 'Lo que viene', 'Las próximas semanas, para adelantarte a los lanzamientos.'],
+      ],
+    },
+    {
+      id: 'emociones',
+      ruta: /^\/recomendaciones\/emociones\/?$/,
+      pasos: [
+        ['header.catalogue-author-hero', 'Libros por emoción', 'Elige según lo que te apetece sentir al leer, no por género.'],
+        ['section[aria-labelledby="moods-list"]', '¿Qué te apetece sentir?', 'Cada emoción tiene su página con libros para empezar y novedades.'],
+        ['section[aria-labelledby="mood-method"]', 'Cómo los elegimos', 'De dónde sale la clasificación y qué libros quedan fuera.'],
+      ],
+    },
+    {
+      id: 'emocion',
+      ruta: /^\/recomendaciones\/emociones\/[^/]+\/?$/,
+      pasos: [
+        ['header.catalogue-author-hero', 'Esta emoción', 'Cuántos libros hay y qué tienen en común.'],
+        ['section[aria-labelledby="mood-start"]', 'Por dónde empezar', 'Una selección corta para no perderte entre cientos de libros.'],
+        ['section[aria-labelledby="mood-recent"]', 'Novedades', 'Lo publicado en las últimas semanas que encaja con esta emoción.'],
+        ['section[aria-labelledby="mood-genres"]', 'Géneros relacionados', 'Los géneros donde más aparece esta emoción.'],
+        ['section[aria-labelledby="mood-authors"]', 'Autores', 'Quién tiene más libros que dan esta sensación.'],
+      ],
+    },
+    {
+      id: 'herramientas',
+      ruta: /^\/herramientas\/?$/,
+      pasos: [
+        ['header.v1-masthead', 'Herramientas para escribir', 'Utilidades gratuitas para revisar, preparar y promocionar un libro.'],
+        ['section.tool-finder', '¿Qué necesitas hacer?', 'Filtra por tarea: revisar el texto, personajes y estructura, publicar, investigar o lectura.'],
+        ['section[data-tool-section]', 'Las herramientas', 'Cada tarjeta dice si funciona solo en tu navegador: lo que pegas no sale de tu ordenador.'],
+      ],
+    },
+    {
+      id: 'herramienta',
+      ruta: /^\/herramientas\/[^/]+\/?$/,
+      pasos: [
+        ['header.tool-hero', 'Esta herramienta', 'Qué mide y para qué sirve.'],
+        ['section.tool-panel:not(.tool-caveat)', 'Úsala aquí', 'Pega tu texto o rellena los campos; el resultado sale al momento.'],
+        ['section.tool-caveat', 'Ten en cuenta', 'Lo que la herramienta no puede saber: úsala como pista, no como juicio.'],
+      ],
+    },
+    {
+      id: 'obras',
+      ruta: /^\/libros\/?$/,
+      pasos: [
+        ['header.v1-masthead', 'Las obras', 'Los libros de David Porto Díaz, del más reciente al primero.'],
+        ['#las-manecillas-del-recuerdo', 'La obra actual', 'Sinopsis, datos de la edición y dónde comprarla.'],
+        ['#obra-publicada', 'La primera novela', 'Samuel entre mundos, con su sinopsis y dónde conseguirla.'],
+        ['.books-stage-anthology', 'Antologías', 'Libros colectivos en los que hay relatos suyos.'],
+        ['#recursos', 'Para lectores y prensa', 'Material para clubes de lectura, una guía imprimible y el kit de prensa.'],
+      ],
+    },
+    {
+      id: 'comunidad',
+      ruta: /^\/comunidad\/?$/,
+      pasos: [
+        ['section.community-hero', 'La comunidad lectora', 'Grupos gratuitos para hablar de libros y enterarte de novedades.'],
+        ['#telegram', 'Telegram', 'Canales de avisos de solo lectura: nadie ve tu número. Con la carpeta te unes a todos de una vez.'],
+        ['#discord', 'Discord', 'Los mismos avisos en canales que silencias uno a uno, foros para pedir recomendaciones y un club de lectura.'],
+        ['section.community-how', 'Cómo funciona', 'Gratis, con avisos automáticos del catálogo, y tú decides el ritmo: sales cuando quieras.'],
+        ['section.community-other', 'Otras formas de seguir', 'El catálogo de libros, las redes sociales y el perfil de autor en Amazon.'],
+      ],
+    },
+    {
+      id: 'lectores-beta',
+      ruta: /^\/lectores-beta\/?$/,
+      pasos: [
+        ['header.article-header', 'Lectores beta', 'Lee textos antes de que se publiquen y ayuda a mejorarlos con tu opinión.'],
+        ['#lectores-beta-form', 'Apúntate', 'Deja tu email: te escribiremos con material sin publicar para pedirte tu opinión. Es una lista aparte de la newsletter.'],
+      ],
+    },
+    {
       id: 'general',
       ruta: /./,
       pasos: [

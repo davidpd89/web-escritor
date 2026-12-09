@@ -16,9 +16,9 @@ const grabar = process.env.GUIA_GRABAR === '1';
 // es el recorrido completo; en las de ficha (autor, libro, género, sello) y en la portada depende de los datos o
 // del diseño responsive, y solo se exige que los obligatorios salgan en este orden.
 const OBLIGATORIOS = {
-  // «Elige por dónde empezar» (nav.home-paths) y «Cambia de vista» ([data-catalogue-views]) llegan con la portada
-  // nueva y la vista de novedades de 7 días: cuando estén en main, se añaden aquí como obligatorios.
-  inicio: {exacto: false, escritorio: ['La obra actual', 'Herramientas gratuitas', 'Novedades por email']},
+  // «Cambia de vista» ([data-catalogue-views]) llega con la vista de novedades de 7 días: cuando esté en main, se
+  // añade aquí como obligatorio.
+  inicio: {exacto: false, escritorio: ['Elige por dónde empezar', 'La obra actual', 'Herramientas gratuitas', 'Novedades por email']},
   catalogo: {
     exacto: false,
     escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Precio y formato', 'Resultados', 'Otras formas de explorar'],
@@ -35,23 +35,40 @@ const OBLIGATORIOS = {
   // «Cerradas» solo sale si hay convocatorias cerradas a la vista.
   convocatorias: {exacto: false, escritorio: ['Concursos y convocatorias', 'Filtra', 'Abiertas']},
   editoriales: {exacto: true, escritorio: ['Guía de editoriales', 'Filtra', 'Las editoriales']},
+  // Los días y los géneros de la semana dependen de lo que salga esa semana.
+  'novedades-semana': {exacto: false, escritorio: ['Novedades de la semana', 'Día a día', 'Lo que viene']},
+  emociones: {exacto: true, escritorio: ['Libros por emoción', '¿Qué te apetece sentir?', 'Cómo los elegimos']},
+  emocion: {exacto: false, escritorio: ['Esta emoción', 'Por dónde empezar']},
+  herramientas: {exacto: true, escritorio: ['Herramientas para escribir', '¿Qué necesitas hacer?', 'Las herramientas']},
+  herramienta: {exacto: true, escritorio: ['Esta herramienta', 'Úsala aquí', 'Ten en cuenta']},
+  obras: {exacto: true, escritorio: ['Las obras', 'La obra actual', 'La primera novela', 'Antologías', 'Para lectores y prensa']},
+  comunidad: {exacto: true, escritorio: ['La comunidad lectora', 'Telegram', 'Discord', 'Cómo funciona', 'Otras formas de seguir']},
+  'lectores-beta': {exacto: true, escritorio: ['Lectores beta', 'Apúntate']},
 };
 // Ruta → zona. Las fichas se buscan en su índice (el catálogo cambia cada noche; un slug fijo se quedaría viejo).
 const ZONAS = {
   '/': 'inicio',
   '/atlas-literario/': 'atlas',
   '/convocatorias-escritores/': 'convocatorias',
+  '/comunidad/': 'comunidad',
   '/editoriales/': 'editoriales',
+  '/herramientas/': 'herramientas',
+  '/herramientas/manuscrito/': 'herramienta',
+  '/lectores-beta/': 'lectores-beta',
+  '/libros/': 'obras',
   '/recomendaciones/': 'catalogo',
   '/recomendaciones/autores/': 'autores',
   '/recomendaciones/editoriales/': 'sellos',
+  '/recomendaciones/emociones/': 'emociones',
   '/recomendaciones/generos/': 'generos',
+  '/recomendaciones/novedades-de-la-semana/': 'novedades-semana',
 };
 const FICHAS = {
   ficha: ['/recomendaciones/', /^\/recomendaciones\/libros\/[^/]+\/$/],
   autor: ['/recomendaciones/autores/', /^\/recomendaciones\/autores\/[^/]+\/$/],
   genero: ['/recomendaciones/generos/', /^\/recomendaciones\/generos\/[^/]+\/$/],
   sello: ['/recomendaciones/editoriales/', /^\/recomendaciones\/editoriales\/[^/]+\/$/],
+  emocion: ['/recomendaciones/emociones/', /^\/recomendaciones\/emociones\/[^/]+\/$/],
 };
 const filtro = (process.env.GUIA_PAGINAS || '').split(',').map(s => s.trim()).filter(Boolean);
 for (const r of filtro) {
