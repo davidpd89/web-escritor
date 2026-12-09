@@ -2055,7 +2055,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(shown)+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(shown)+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+itinerary_mention(data,b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
@@ -2550,6 +2550,109 @@ def author_title_link(title, a, by_key):
             + ' <span aria-hidden="true">↗</span>' + NEW_TAB + '</a>')
 
 
+ITINERARY_LABELS = ('Empieza aquí', 'Continúa con', 'Para ir más lejos')
+ITINERARY_NOTE = 'Una ruta de lectura recomendada, no un orden obligatorio.'
+
+
+def render_reading_itinerary(heading_id, title, steps, ordered=True, intro=None):
+    """«Por dónde empezar» (D6, 09/12): un solo componente para autor y género, con dos variantes (GPT r2).
+    ordered: ruta de un autor, numerada y con etiquetas de progresión si hay más de un paso.
+    Sin ordered: selección de género, lista sin orden ni etiquetas (no hay una prioridad editorial validada).
+    steps = [(libro del catálogo o None, título, autoría a mostrar o '', motivo, enlace externo o None)].
+    Vertical y sin JS: portada decorativa, título como único enlace y motivo; sin precio ni compra."""
+    if not steps:
+        return ''
+    numbered = ordered and len(steps) > 1
+    items = ''
+    for i, (b, title_text, authors, why, external) in enumerate(steps):
+        label = ((str(i + 1) + ' · ' if numbered else '') + ITINERARY_LABELS[min(i, len(ITINERARY_LABELS) - 1)]) if ordered else ''
+        cover = (image(b, True, sizes='80px', cls='reading-itinerary__img', alt='') if b and b.get('portada_local') and b.get('portada_ancho')
+                 else '<span class="reading-itinerary__placeholder"></span>')
+        if b:
+            heading = '<a href="' + url(b) + '">' + esc(title_text) + '</a>'
+        elif external:
+            heading = ('<a href="' + esc(external) + '" target="_blank" rel="sponsored nofollow noopener noreferrer">' + esc(title_text)
+                       + ' <span aria-hidden="true">↗</span>' + NEW_TAB + '</a>')
+        else:
+            heading = esc(title_text)
+        aside = '<p class="reading-itinerary__aside">Sin ficha en nuestro catálogo: búsqueda en Amazon.</p>' if not b and external else ''
+        items += ('<li class="reading-itinerary__step"><div class="reading-itinerary__cover" aria-hidden="true">' + cover + '</div><div class="reading-itinerary__body">'
+                  + ('<p class="reading-itinerary__label">' + esc(label) + '</p>' if label else '')
+                  + '<h3 class="reading-itinerary__title">' + heading + '</h3>'
+                  + ('<p class="reading-itinerary__author">' + esc(authors) + '</p>' if authors else '')
+                  + ('<p class="reading-itinerary__why">' + esc(why) + '</p>' if why else '')
+                  + aside + '</div></li>')
+    note = intro if intro is not None else (ITINERARY_NOTE if numbered else '')
+    tag = 'ol' if numbered else 'ul'
+    return ('<section class="reading-itinerary" aria-labelledby="' + heading_id + '"><h2 id="' + heading_id + '">' + esc(title) + '</h2>'
+            + ('<p class="reading-itinerary__note">' + esc(note) + '</p>' if note else '')
+            + '<' + tag + ' class="reading-itinerary__steps">' + items + '</' + tag + '></section>')
+
+
+def itinerary_schema(page_url, fragment, title, steps, ordered=True):
+    """ItemList con los mismos libros y el mismo orden que el HTML (solo los que tienen ficha).
+    Ruta de autor: ascendente con posición; selección de género: sin orden y sin posición (GPT r2)."""
+    listed = [st[0] for st in steps if st[0]]
+    if not listed:
+        return None
+    item = lambda b: {'@id': SITE + url(b) + '#book', 'name': display_title(b['titulo']), 'url': SITE + url(b)}
+    return {'@type': 'ItemList', '@id': page_url + '#' + fragment, 'name': title,
+            'itemListOrder': 'https://schema.org/ItemListOrderAscending' if ordered else 'https://schema.org/ItemListUnordered',
+            'numberOfItems': len(listed),
+            'itemListElement': [{'@type': 'ListItem', **({'position': i + 1} if ordered else {}), 'item': item(b)} for i, b in enumerate(listed)]}
+
+
+def author_itinerary_steps(a, t, selected):
+    """Pasos del itinerario de un autor: su libro del catálogo si está; si no, búsqueda de Amazon con el tag."""
+    by_key = {}
+    for b in selected:
+        by_key.setdefault(edition_key(b['titulo']), b)
+    steps = []
+    for x in t.get('por_donde_empezar') or ():
+        b = by_key.get(edition_key(x['titulo']))
+        external = None if b else amazon_es('https://www.amazon.es/s?k=' + quote(x['titulo'] + ' ' + a['nombre']) + '&i=stripbooks&tag=' + AUTHOR_TAG)
+        # La autoría solo se repite si no es exactamente la de la página (coautorías).
+        shown = ', '.join(b['autores']) if b and b.get('autores') and b['autores'] != [a['nombre']] else ''
+        steps.append((b, x['titulo'], shown, x.get('motivo', ''), external))
+    return steps
+
+
+def genre_pick_index(data):
+    """{id de libro: [géneros]} de las selecciones «Por dónde empezar» que se publican (las mismas reglas que la página)."""
+    def build():
+        index = {}
+        for c, selected in genre_hubs(data, published_books(data)):
+            for b in genre_picks(c, selected)[0]:
+                index.setdefault(b['id'], []).append(c)
+        return index
+    return cached(data, 'genre_pick_index', build)
+
+
+def itinerary_mention(data, b, authors=None):
+    """Enlace inverso (D6, GPT r2): una nota bajo la compra si el libro está en un «Por dónde empezar» de su autor o de un género.
+    Agrupa las dos recomendaciones en una frase, sin duplicar; cada enlace va al ancla de la sección."""
+    parts = []
+    key = edition_key(b['titulo'])
+    people = author_index(author_records() if authors is None else authors)
+    for name in b.get('autores') or ():
+        a = people.get(name)
+        if not a or name in COLLECTIVE_AUTHORS or a.get('entidad') == 'organizacion':
+            continue
+        route = (AUTHOR_TEXTS.get(a.get('slug')) or {}).get('por_donde_empezar') or ()
+        at = next((i for i, x in enumerate(route) if edition_key(x['titulo']) == key), None)
+        if at is None:
+            continue
+        link = '<a href="' + esc(author_url(a)) + '#empezar">' + esc(a['nombre']) + '</a>'
+        parts.append(('nuestra recomendación para empezar a leer a ' if len(route) == 1 else 'nuestra primera recomendación para empezar a leer a ' if at == 0
+                      else 'el paso ' + str(at + 1) + ' de nuestra ruta para leer a ') + link)
+    genres = genre_pick_index(data).get(b['id'], [])
+    if genres:
+        parts.append('una de nuestras elecciones para empezar con ' + ' y '.join('<a href="' + genre_url(c) + '#genre-start">' + esc(_genre_label(c)) + '</a>' for c in genres))
+    if not parts:
+        return ''
+    return ('<p class="reading-itinerary-mention"><strong>Por dónde empezar:</strong> es ' + (', '.join(parts[:-1]) + ' y ' + parts[-1] if len(parts) > 1 else parts[0]) + '.</p>')
+
+
 def author_text_sections(a, t, selected, related_by_name):
     """Secciones del texto propio: (índice de la página, antes de las ediciones, después de las ediciones)."""
     name = a['nombre']
@@ -2558,9 +2661,7 @@ def author_text_sections(a, t, selected, related_by_name):
         by_key.setdefault(edition_key(b['titulo']), b)
     link = lambda title: author_title_link(title, a, by_key)
     nav = [('empezar', 'Por dónde empezar'), ('obras', 'Libros en orden'), ('author-books', 'Ediciones en España')]
-    before = ('<section class="catalogue-author-text" aria-labelledby="empezar"><h2 id="empezar">Por dónde empezar a leer a ' + esc(name) + '</h2><ol class="catalogue-author-start">'
-              + ''.join('<li>' + ('<span class="catalogue-start-badge">Empieza aquí</span>' if i == 0 else '') + '<strong>' + link(x['titulo']) + '</strong><p>' + esc(x['motivo']) + '</p></li>'
-                        for i, x in enumerate(t['por_donde_empezar'])) + '</ol></section>')
+    before = render_reading_itinerary('empezar', 'Por dónde empezar a leer a ' + name, author_itinerary_steps(a, t, selected))
     before += ('<section class="catalogue-author-text" aria-labelledby="obras"><h2 id="obras">Libros de ' + esc(name) + ' en orden de publicación</h2>'
                '<p>Año de la primera edición original.</p><ol class="catalogue-author-works">'
                + ''.join('<li><span class="catalogue-author-works__year">' + str(w['anio']) + '</span> ' + link(w['titulo'])
@@ -2776,6 +2877,8 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     if own:
         graph.append({'@type':'ItemList','@id':canonical+'#obras','name':'Libros de '+a['nombre']+' en orden de publicación','itemListOrder':'https://schema.org/ItemListOrderAscending',
                       'itemListElement':[{'@type':'ListItem','position':i,'item':{'@type':'Book','name':w['titulo'],**({'datePublished':str(w['anio'])} if str(w['anio'])<=(anchor or data_anchor(books))[:4] else {}),'author':{'@id':canonical+'#person'}}} for i,w in enumerate(own['obras'],1)]})
+        if (route:=itinerary_schema(canonical,'por-donde-empezar','Por dónde empezar a leer a '+a['nombre'],author_itinerary_steps(a,own,selected))):
+            graph.append(route)
     elif selected and person_like:
         graph.append({'@type':'ItemList','@id':canonical+'#libros','name':'Libros de '+a['nombre'],'numberOfItems':len(selected),
                       'itemListElement':[{'@type':'ListItem','position':i,'url':SITE+url(b)} for i,b in enumerate(selected,1)]})
@@ -2789,14 +2892,12 @@ def _newest_first(books):
     return sorted(books, key=lambda b: (b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial') or str(b.get('anio_publicacion', '')), b['titulo']), reverse=True)
 
 
-def _book_items(selected, notes=None):
-    """Lista de libros; notes ({id: texto}) añade una línea editorial bajo los datos de la edición."""
+def _book_items(selected):
+    """Lista de libros con los datos de la edición."""
     items = ''
     for b in selected:
         metadata = ' · '.join(str(v) for v in (publication_date_label(b), b.get('editorial'), (str(b['numero_paginas']) + ' páginas') if b.get('numero_paginas') else '') if v)
-        note = (notes or {}).get(b['id'])
-        items += ('<li><a href="' + url(b) + '" target="_blank" rel="noopener noreferrer">' + image(b, True) + '<span>' + esc(b['titulo']) + '</span>' + NEW_TAB + '</a><p>' + esc(metadata) + '</p>'
-                  + ('<p class="genre-pick-why">' + esc(note) + '</p>' if note else '') + '</li>')
+        items += ('<li><a href="' + url(b) + '" target="_blank" rel="noopener noreferrer">' + image(b, True) + '<span>' + esc(b['titulo']) + '</span>' + NEW_TAB + '</a><p>' + esc(metadata) + '</p></li>')
     return items
 
 
@@ -3020,9 +3121,11 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
                 near[other['id']] = near.get(other['id'], 0) + 1
     near_genres = [hub_by_id[i] for i, _ in sorted(near.items(), key=lambda kv: (-kv[1], kv[0]))[:6]]
 
-    def section(key, title, intro, items, notes=None):
+    def section(key, title, intro, items):
         return ('<section aria-labelledby="genre-' + key + '"><h2 id="genre-' + key + '">' + esc(title) + '</h2><p>' + esc(intro)
-                + '</p><ul class="catalogue-author-books">' + _book_items(items, notes) + '</ul></section>') if items else ''
+                + '</p><ul class="catalogue-author-books">' + _book_items(items) + '</ul></section>') if items else ''
+
+    genre_steps = [(b, b['titulo'], ', '.join(b['autores']), pick_notes.get(b['id'], ''), None) for b in picks]
 
     summary = (c['nombre'] + ': ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo'
                + (' (' + str(len(released)) + ' ya publicados y ' + str(len(upcoming)) + (' próximo lanzamiento' if len(upcoming) == 1 else ' próximos lanzamientos') + ')' if upcoming else '')
@@ -3060,7 +3163,7 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + GENRES_BASE + '">Géneros</a></li><li aria-current="page">' + esc(c['nombre']) + '</li></ol></nav>'
             '<header class="catalogue-author-hero"' + genre_attr([c]) + '><p class="eyebrow">Géneros · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p>'
             + genre_actions + '</header>'
-            + section('start', 'Por dónde empezar con ' + label, 'Una selección fija para entrar en el género, con el motivo de cada libro.', picks, pick_notes)
+            + render_reading_itinerary('genre-start', 'Por dónde empezar con ' + label, genre_steps, ordered=False, intro='Una selección de lecturas para adentrarte en el género.')
             + section('recent', 'Novedades de ' + label, 'Publicados en los últimos ' + str(NOVELTY_DAYS) + ' días.', shown_recent)
             + section('upcoming', 'Próximos lanzamientos de ' + label, 'Por fecha de salida prevista, de la más cercana a la más lejana.', shown_upcoming)
             + section('latest', 'Más libros recientes de ' + label, 'Ediciones ordenadas de la más reciente a la más antigua.', latest)
@@ -3068,6 +3171,7 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
             + faq_html
             + '<div class="catalogue-end"><a class="text-action" href="' + GENRES_BASE + '">Todos los géneros</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     listed = picks + shown_recent + shown_upcoming + latest
+    route = itinerary_schema(canonical, 'por-donde-empezar', 'Por dónde empezar con ' + label, genre_steps, ordered=False)
     item_list = {'@type': 'ItemList', '@id': canonical + '#lista', 'name': 'Libros de ' + label, 'numberOfItems': len(listed),
                  'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(listed)]}
     schema = {'@context': 'https://schema.org', '@graph': [
@@ -3075,6 +3179,7 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
          'inLanguage': 'es', 'about': {'@type': 'Thing', 'name': c['nombre']}, 'dateModified': genre_modified(selected, anchor),
          'mainEntity': {'@id': canonical + '#lista'}, 'isPartOf': {'@id': SITE + GENRES_BASE}},
         item_list,
+        *([route] if route else []),
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Géneros', GENRES_BASE), (c['nombre'], genre_url(c))])]}
     title = 'Libros de ' + label + (' recomendados y novedades' if picks else ': novedades y próximos') + ' | David Porto Díaz'
     if len(title) > 75:

@@ -301,8 +301,22 @@ html.v1 .reading-catalogue :is(li,p,dd,dt,strong,small,h2,h3,h4)>a{max-width:100
 html.v1 .catalogue-author-start{padding-left:1.25rem;}
 html.v1 .catalogue-author-start li{margin:0 0 .9rem;}
 html.v1 .catalogue-author-start p{margin:.25rem 0 0;}
-html.v1 ol.catalogue-author-start>li:first-child{list-style:none;margin-left:-1.25rem;padding:.9rem 1rem;border-inline-start:4px solid var(--catalogue-blue);border-radius:6px;background:var(--catalogue-pale);}
-html.v1 .catalogue-start-badge{display:block;width:fit-content;margin:0 0 .4rem;padding:.15rem .6rem;border-radius:999px;background:var(--catalogue-blue);color:#fff;font:700 .75rem/1.4 var(--font-ui);text-transform:uppercase;letter-spacing:.04em;}
+/* D6 (09/12): «Por dónde empezar», un solo componente para autor (ruta numerada) y género (selección sin orden).
+   Vertical en todos los anchos y sin JS; la portada es decorativa y el título es el único enlace de cada paso. */
+html.v1 .reading-itinerary__note{margin:.25rem 0 .9rem;color:var(--catalogue-deep);}
+html.v1 .reading-itinerary__steps{display:grid;gap:.9rem;margin:0;padding:0;list-style:none;}
+html.v1 .reading-itinerary__step{display:grid;grid-template-columns:64px minmax(0,1fr);gap:.9rem;align-items:start;padding:.9rem 1rem;border:1px solid var(--catalogue-rule);border-radius:6px;}
+html.v1 ol.reading-itinerary__steps>.reading-itinerary__step:first-child{border-inline-start:4px solid var(--catalogue-blue);background:var(--catalogue-pale);}
+html.v1 .reading-itinerary__img,html.v1 .reading-itinerary__placeholder{display:block;width:64px;height:96px;object-fit:cover;border-radius:3px;}
+html.v1 .reading-itinerary__placeholder{border:1px solid var(--catalogue-rule);background:var(--catalogue-pale);}
+html.v1 .reading-itinerary__body{min-width:0;}
+html.v1 .reading-itinerary__body>p{margin:.3rem 0 0;}
+html.v1 .reading-itinerary__body>.reading-itinerary__label{margin:0 0 .3rem;color:var(--catalogue-blue);font:700 .75rem/1.4 var(--font-ui);text-transform:uppercase;letter-spacing:.04em;}
+html.v1 .reading-itinerary__title{margin:0;font-size:1.05rem;line-height:1.3;overflow-wrap:anywhere;}
+html.v1 .reading-itinerary__title a{display:inline-block;min-height:24px;}
+html.v1 .reading-itinerary__body>.reading-itinerary__author,html.v1 .reading-itinerary__body>.reading-itinerary__aside{font-size:.9rem;color:var(--catalogue-deep);}
+html.v1 .reading-itinerary-mention{margin:.75rem 0;padding:.6rem .9rem;border-inline-start:3px solid var(--catalogue-gold);background:var(--catalogue-pale);}
+@media (min-width:701px){html.v1 .reading-itinerary__step{grid-template-columns:80px minmax(0,1fr);}html.v1 .reading-itinerary__img,html.v1 .reading-itinerary__placeholder{width:80px;height:120px;}}
 html.v1 .reading-catalogue .catalogue-novelty[data-estado="proximo"]{color:var(--catalogue-blue);}
 html.v1 .catalogue-author-works{columns:2 18rem;column-gap:2rem;padding-left:0;list-style:none;}
 html.v1 .catalogue-author-works li{break-inside:avoid;margin:0 0 .4rem;overflow-wrap:anywhere;}
@@ -352,8 +366,6 @@ html.v1 .quick-genres a:hover{text-decoration:underline;}
 html.v1 .quick-genres a:focus-visible{outline:3px solid var(--genre-accent,var(--catalogue-blue));outline-offset:2px;}
 html.v1 .reading-catalogue [data-catalogue-count]{font-weight:700;font-variant-numeric:tabular-nums;}
 @media (max-width:600px){html.v1 .catalogue-hero{padding:.9rem 0 1rem;}html.v1 .catalogue-hero h1{margin:.2rem 0 .5rem;font-size:2rem;line-height:1.08;}html.v1 .catalogue-hero>p:last-child{font-size:.9rem;line-height:1.45;}html.v1 .catalogue-quiz{margin-block:.5rem;}html.v1 .quick-genres{flex-wrap:nowrap;overflow-x:auto;}html.v1 .quick-genres a{flex:none;white-space:nowrap;}}
-html.v1 #genre-start+p+.catalogue-author-books li{border-top-color:var(--catalogue-gold);}
-html.v1 .reading-catalogue .catalogue-author-books .genre-pick-why{font-style:italic;color:var(--catalogue-deep);}
 /* D1 (09/12): referencias Casa del Libro con nuestros colores. Cabeceras de faceta en caja, tarjeta compacta
    (sinopsis a 3 líneas, sin celdas «Buscar», compra abajo), tramos de precio y «Ocultar filtros» en escritorio. */
 html.v1 .catalogue-facets{gap:.45rem;}
