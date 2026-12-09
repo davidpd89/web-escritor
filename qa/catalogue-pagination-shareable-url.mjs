@@ -61,6 +61,13 @@ try {
   assert.equal(es.pagina,null,`${route}: cero resultados con pagina=${es.pagina}`);
   assert.equal(new URLSearchParams(es.hash.slice(1)).get('q'),'zzqxjw-sin-resultados',`${route}: se perdió la búsqueda (${es.hash})`);
   assert.equal(await empty.locator('[data-catalogue-empty]').isVisible(),true,`${route}: sin aviso de catálogo vacío`);
+  // Con cero resultados se ofrece qué filtro quitar y cuántos libros saldrían.
+  const relax=empty.locator('.catalogue-relax button').first();
+  assert.equal(await relax.count(),1,`${route}: cero resultados sin sugerencia de filtro que quitar`);
+  assert.match(await relax.textContent(),/^Quitar «.+» · \d+ \S+$/,`${route}: sugerencia con texto inesperado`);
+  await relax.click();
+  await empty.waitForFunction(()=>document.querySelector('[data-catalogue-empty]')?.hidden!==false);
+  assert.equal(new URLSearchParams((await state(empty)).hash.slice(1)).get('q'),null,`${route}: quitar la búsqueda no la borró de la URL`);
   await empty.close();
 
   // Hash cambiado en la misma página: una sola entrada de historial, sin bucles, y Atrás vuelve.

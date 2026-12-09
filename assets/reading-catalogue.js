@@ -447,7 +447,7 @@ const readingOffers = (() => {
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos';
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + shownPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
-      renderActive(v);
+      renderActive(v); renderRelax(v, visible);
       const seeButton = root.querySelector('[data-catalogue-refine-apply]'); if (seeButton) { seeButton.textContent = 'Ver ' + noun(visible); seeButton.disabled = visible === 0; }
       const refineNone = root.querySelector('[data-catalogue-refine-none]'); if (refineNone) refineNone.hidden = visible !== 0;
       // Lector de pantalla: el recuento del cajón se anuncia una vez parado (300 ms), no en cada casilla.
@@ -486,10 +486,37 @@ const readingOffers = (() => {
       else if (f.type === 'date') text = name + ' ' + dateText(value);
       else if (f.tagName === 'SELECT') text = textOf(f.selectedOptions[0]);
       else text = name + ': ' + value;
-      out.push({text, clear: () => { f.value = ''; }});
+      out.push({text, clear: () => { f.value = ''; }, undo: (raw => () => { f.value = raw; })(f.value)});
     }
-    for (const box of boxes) if (box.checked) out.push({text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }});
+    for (const box of boxes) if (box.checked) out.push({text: textOf(box.nextElementSibling), clear: () => { box.checked = false; }, undo: () => { box.checked = true; }});
     return out;
+  }
+  // Cero resultados (GPT 09/12, patrón Baymard): cuántos saldrían quitando cada filtro, los tres que más abren primero.
+  // Solo se proponen salidas con resultados; si ninguna basta, queda «Eliminar todos». Nunca se quita nada solo.
+  function renderRelax(v, visible) {
+    const empty = root.querySelector('[data-catalogue-empty]');
+    if (!empty) return;
+    let holder = empty.querySelector('.catalogue-relax');
+    if (!holder) { holder = document.createElement('div'); holder.className = 'catalogue-relax'; empty.querySelector('h2').after(holder); }
+    holder.replaceChildren();
+    const active = visible ? [] : activeFilters(v);
+    holder.hidden = !active.length;
+    if (!active.length) return;
+    const options = active.map(item => { item.clear(); const n = cards.filter(card => matches(card, values())).length; item.undo(); return {item, n}; })
+      .filter(o => o.n > 0).sort((a, b) => b.n - a.n).slice(0, 3);
+    const lead = document.createElement('p');
+    lead.textContent = options.length ? 'Puedes ampliar la búsqueda sin empezar de nuevo:' : 'Ni quitando un solo filtro hay resultados: prueba a eliminarlos todos.';
+    holder.append(lead);
+    if (!options.length) return;
+    const list = document.createElement('ul'); list.className = 'catalogue-relax__list';
+    for (const {item, n} of options) {
+      const li = document.createElement('li'), button = document.createElement('button');
+      button.type = 'button'; button.className = 'catalogue-chip';
+      button.textContent = 'Quitar ' + (item.text.startsWith('«') ? item.text : '«' + item.text + '»') + ' · ' + noun(n);
+      button.addEventListener('click', () => { item.clear(); currentPage = 1; apply(); const heading = root.querySelector('.catalogue-results-head h2'); heading.tabIndex = -1; heading.focus({preventScroll: true}); });
+      li.append(button); list.append(li);
+    }
+    holder.append(list);
   }
   function renderActive(v) {
     const holder = root.querySelector('[data-catalogue-active]'), link = root.querySelector('[data-catalogue-clear]');
