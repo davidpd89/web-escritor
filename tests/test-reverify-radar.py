@@ -23,9 +23,44 @@ check(rr.fecha_en_texto('<p>Plazo hasta el 30 de noviembre de 2026</p>', '2026-1
 check(rr.fecha_en_texto('hasta el 30 noviembre', '2026-11-30'), '«30 noviembre»')
 check(rr.fecha_en_texto('cierre 30/11/2026', '2026-11-30'), 'dd/mm/aaaa')
 check(rr.fecha_en_texto('cierre 2026-11-30', '2026-11-30'), 'ISO')
+check(rr.fecha_en_texto('finaliza el\n05 de marzo de 2027', '2027-03-05'), 'día con cero delante (caso Elcano)')
+check(not rr.fecha_en_texto('el 15 de marzo', '2027-03-05'), '15 no confirma el 5')
 check(not rr.fecha_en_texto('hasta el 130 de noviembre', '2026-11-30'), 'no confunde 130 con 30')
 check(not rr.fecha_en_texto('hasta el 30 de diciembre', '2026-11-30'), 'otro mes no confirma')
 check(not rr.fecha_en_texto('<script>var x="30 de noviembre"</script>nada', '2026-11-30'), 'el script no cuenta')
+# Medianoche del día siguiente (caso Proyecto Mariposa, 10/12): «00:00 horas del 31» = plazo el 30.
+check(rr.fecha_en_texto('abierto hasta las 00:00 horas del 31 de diciembre de 2026', '2026-12-30'), '00:00 del día siguiente')
+check(rr.fecha_en_texto('hasta las 00:00 h. del 1 de enero de 2027', '2026-12-31'), '00:00 del día siguiente, cambio de año')
+check(not rr.fecha_en_texto('hasta las 00:00 horas del 31 de diciembre', '2026-12-29'), '00:00 no confirma dos días antes')
+check(not rr.fecha_en_texto('a las 18:00 del 31 de diciembre', '2026-12-30'), 'otra hora no adelanta el plazo')
+
+# Motivo de «sin confirmar»: dice qué mirar a mano.
+relleno = ' bases del certamen literario de relato corto abierto a todo el mundo' * 6
+check('antibots' in rr.motivo_sin_plazo('<script>window.location.reload()</script>', '2026-12-30'), 'antibots: recarga por JS')
+check('antibots' in rr.motivo_sin_plazo('<p>hola</p>', '2026-12-30'), 'página sin texto = revisar en navegador')
+check('solo da el mes' in rr.motivo_sin_plazo('el plazo finaliza en diciembre de 2026.' + relleno, '2026-12-15'), 'solo el mes')
+check('ya no menciona 2026' in rr.motivo_sin_plazo('propuesta del mes de diciembre (2020)' + relleno, '2026-12-30'), 'otra edición')
+check(rr.motivo_sin_plazo('convocatoria 2026, plazo por anunciar' + relleno, '2026-12-30') == 'la fuente no muestra ya el plazo', 'motivo genérico')
+
+# PDF de bases (caso Elcano, 10/12): se extrae el texto en vez de leer los bytes.
+try:
+    import io
+    from pypdf import PdfWriter
+    from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
+    w = PdfWriter()
+    pag = w.add_blank_page(300, 300)
+    flujo = DecodedStreamObject()
+    flujo.set_data(b'BT /F1 12 Tf 20 150 Td (Plazo hasta el 5 de marzo de 2027) Tj ET')
+    fuente = DictionaryObject({NameObject('/Type'): NameObject('/Font'), NameObject('/Subtype'): NameObject('/Type1'),
+                               NameObject('/BaseFont'): NameObject('/Helvetica')})
+    pag[NameObject('/Resources')] = DictionaryObject({NameObject('/Font'): DictionaryObject({NameObject('/F1'): w._add_object(fuente)})})
+    pag[NameObject('/Contents')] = w._add_object(flujo)
+    buf = io.BytesIO(); w.write(buf)
+    txt = rr.texto_pdf(buf.getvalue())
+    check(rr.fecha_en_texto(txt, '2027-03-05'), 'PDF: el plazo se lee del texto extraído')
+except ImportError:
+    print('skip PDF: pypdf no instalado (lo instala radar-clock-refresh con requirements-radar.txt)')
+check(rr.texto_pdf(b'%PDF-1.4 roto') == '' , 'PDF roto: texto vacío, nunca excepción')
 
 HOY = date(2026, 11, 19)
 base = {'items': [
