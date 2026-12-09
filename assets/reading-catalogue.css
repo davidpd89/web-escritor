@@ -85,7 +85,7 @@ html.v1 .catalogue-end{display:flex;flex-wrap:wrap;justify-content:space-between
 html.v1 .catalogue-end a{color:var(--catalogue-blue);}
 html.v1 .catalogue-author-page section{padding-block:2rem;}
 html.v1 .catalogue-author-page h2{color:var(--catalogue-blue);font:400 clamp(1.8rem,3vw,3rem)/1.15 var(--font-display);overflow-wrap:anywhere;}
-html.v1 .catalogue-author-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1.25rem;list-style:none;padding:0;}
+html.v1 .catalogue-author-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:1.25rem;list-style:none;padding:0;}
 html.v1 .catalogue-author-books li{display:flex;flex-direction:column;gap:.5rem;padding:1rem;border:1px solid var(--catalogue-rule);border-top:2px solid var(--catalogue-blue);}
 html.v1 .catalogue-author-books a{max-width:100%;overflow-wrap:anywhere;color:var(--catalogue-blue);}
 html.v1 .catalogue-author-books li>a:not(.catalogue-buy-link){font-family:var(--font-display);font-weight:400;line-height:1.2;}
@@ -296,3 +296,34 @@ html.v1 .catalogue-author-works__original{font-style:italic;}
 html.v1 .catalogue-own-text h3{margin:1.35rem 0 .4rem;font-size:1.05rem;line-height:1.3;}
 html.v1 .catalogue-own-text p{max-width:65ch;margin:0 0 1rem;line-height:1.65;}
 html.v1 .catalogue-author-count{margin:.25rem 0 .6rem;font-size:.95rem;}
+
+/* Familias de color por género (GPT UX r3, 08/12): mismo color en catálogo, géneros y autores. */
+html.v1 [data-genero="fantasia"]{--genre-accent:#7c3aed;--genre-bg:#ede9fe;--genre-ink:#5b21b6;}
+html.v1 [data-genero="romantasy"]{--genre-accent:#db2777;--genre-bg:#fce7f3;--genre-ink:#9d174d;}
+html.v1 [data-genero="romance"]{--genre-accent:#e11d48;--genre-bg:#ffe4e6;--genre-ink:#9f1239;}
+html.v1 [data-genero="thriller"]{--genre-accent:#475569;--genre-bg:#e2e8f0;--genre-ink:#334155;}
+html.v1 [data-genero="terror"]{--genre-accent:#dc2626;--genre-bg:#fee2e2;--genre-ink:#991b1b;}
+html.v1 [data-genero="cifi"]{--genre-accent:#2563eb;--genre-bg:#dbeafe;--genre-ink:#1e40af;}
+html.v1 [data-genero="historia"]{--genre-accent:#b45309;--genre-bg:#fef3c7;--genre-ink:#78350f;}
+html.v1 [data-genero="infantil"]{--genre-accent:#16a34a;--genre-bg:#dcfce7;--genre-ink:#166534;}
+html.v1 [data-genero="narrativa"]{--genre-accent:#0d9488;--genre-bg:#ccfbf1;--genre-ink:#115e59;}
+html.v1 [data-genero="ensayo"]{--genre-accent:#64748b;--genre-bg:#f1f5f9;--genre-ink:#334155;}
+html.v1 [data-genero="comic"]{--genre-accent:#ea580c;--genre-bg:#ffedd5;--genre-ink:#9a3412;}
+html.v1 [data-genero="poesia"]{--genre-accent:#4f46e5;--genre-bg:#e0e7ff;--genre-ink:#3730a3;}
+html.v1 [data-genero="bienestar"]{--genre-accent:#0891b2;--genre-bg:#cffafe;--genre-ink:#155e75;}
+html.v1 .catalogue-card[data-genero]{border-top:4px solid var(--genre-accent);}
+html.v1 .catalogue-tags a[data-genero]{background:var(--genre-bg);color:var(--genre-ink);border-color:var(--genre-accent);}
+html.v1 .catalogue-card .catalogue-tags--compact a{font-size:.8125rem;}
+html.v1 .catalogue-author-hero[data-genero]{border-top:6px solid var(--genre-accent);padding-top:1rem;}
+html.v1 .genre-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0;}
+html.v1 .genre-actions a{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;border-radius:8px;background:var(--genre-ink,#1e3a8a);color:#fff;font:700 .95rem/1.2 var(--font-ui);text-decoration:none;}
+html.v1 .genre-actions a:hover{text-decoration:underline;}
+html.v1 .genre-actions a:focus-visible{outline:3px solid var(--genre-accent,#1e3a8a);outline-offset:3px;}
+html.v1 #genre-recent,html.v1 #genre-upcoming{scroll-margin-top:100px;}
+html.v1 [aria-labelledby="genres-list"] li[data-genero]{border-top:4px solid var(--genre-accent);border-radius:8px;}
+html.v1 [aria-labelledby="genres-list"] li[data-genero] > a > span{display:block;background:var(--genre-bg);color:var(--genre-ink);padding:.5rem;border-radius:6px;font-weight:700;}
+html.v1 .genre-stats strong{font-size:1.2rem;color:#1e293b;font-variant-numeric:tabular-nums;}
+html.v1 .genre-upcoming{display:block;width:fit-content;max-width:100%;margin-top:.35rem;padding:.15rem .45rem;background:#dbeafe;color:#1e40af;border-radius:5px;font-size:.75rem;font-weight:600;}
+html.v1 .author-book-count{margin:.3rem 0;color:#475569;font-size:.8125rem;}
+html.v1 .author-book-count strong{color:#1e293b;font-size:1.25rem;font-variant-numeric:tabular-nums;}
+html.v1 .catalogue-card[data-genero] .catalogue-author-photo--initials{background:var(--genre-bg);color:var(--genre-ink);border:2px solid var(--genre-accent);}

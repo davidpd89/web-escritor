@@ -527,6 +527,41 @@ CARD_SYNOPSIS_BADGE = 150  # con «Novedad» o «Próximamente» la cabecera ocu
 NOVELTY_DAYS = 30       # «Novedad» desde el día de salida hasta un mes después; antes, «Próximamente»
 
 
+# Familias de color por género (GPT UX r3, 08/12): el color orienta antes de leer. Trece familias, no 37 colores;
+# un género sin familia usa el neutro. El CSS (reading-catalogue.css, [data-genero]) define cada familia.
+GENRE_FAMILIES = {
+    'fantasia': ('fantasia', 'fantasia-juvenil', 'fantasia-oscura'),
+    'romantasy': ('romantasy',),
+    'romance': ('romance',),
+    'thriller': ('misterio-y-thriller',),
+    'terror': ('terror',),
+    'cifi': ('ciencia-ficcion',),
+    'historia': ('novela-historica', 'historia'),
+    'infantil': ('infantil', 'narrativa-juvenil'),
+    'narrativa': ('narrativa', 'relatos', 'aventuras', 'humor', 'teatro'),
+    'ensayo': ('ensayo', 'filosofia', 'divulgacion-cientifica', 'politica-y-actualidad', 'economia-y-empresa', 'derecho',
+               'biografias-y-memorias', 'guias-y-referencia', 'manuales-y-formacion'),
+    'comic': ('comic-y-novela-grafica',),
+    'poesia': ('poesia',),
+    'bienestar': ('desarrollo-personal', 'psicologia', 'familia-y-crianza', 'nutricion-y-bienestar', 'cocina',
+                  'religion-y-espiritualidad', 'ocio-y-aficiones', 'viajes', 'arte-y-diseno'),
+}
+GENRE_FAMILY = {g: fam for fam, members in GENRE_FAMILIES.items() for g in members}
+
+
+def genre_family(cats):
+    """Familia de color del primer género con familia; '' si no hay ninguno (tarjeta neutra)."""
+    for c in cats:
+        if c.get('tipo', 'genero') == 'genero' and c['id'] in GENRE_FAMILY:
+            return GENRE_FAMILY[c['id']]
+    return ''
+
+
+def genre_attr(cats):
+    fam = genre_family(cats)
+    return f' data-genero="{fam}"' if fam else ''
+
+
 def tag_href(c, hubs=()):
     """Un género con página propia enlaza a ella (rastreable); el resto, al filtro del catálogo."""
     if c['tipo'] == 'genero' and c['id'] in hubs:
@@ -538,7 +573,7 @@ def tags(cats, compact=False, limit=None, hubs=()):
     cats = public(cats)
     def group(items):
         # La época ya no es filtro del catálogo: se muestra como etiqueta sin enlace.
-        return '<ul class="catalogue-tags' + (' catalogue-tags--compact' if compact else '') + '">' + ''.join(f'<li><span>{esc(c["nombre"])}</span></li>' if c['tipo'] == 'epoca' else f'<li><a href="{tag_href(c, hubs)}">{esc(c["nombre"])}</a></li>' for c in items) + '</ul>'
+        return '<ul class="catalogue-tags' + (' catalogue-tags--compact' if compact else '') + '">' + ''.join(f'<li><span>{esc(c["nombre"])}</span></li>' if c['tipo'] == 'epoca' else f'<li><a href="{tag_href(c, hubs)}"{genre_attr([c]) if c["tipo"] == "genero" else ""}>{esc(c["nombre"])}</a></li>' for c in items) + '</ul>'
     if compact:
         # La edad ya la sugiere la portada: se queda en filtros y ficha, no en la tarjeta.
         cats = [c for c in cats if c['tipo'] != 'edad']
@@ -1823,6 +1858,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         attrs = f'data-catalogue-book data-group="{group}" data-book-id="{esc(b["id"])}" data-categories="{esc(" ".join(c["id"] for c in facet_categories(cats)))}" data-title="{esc(b["titulo"])}" data-author="{esc(", ".join(b["autores"]))}" data-isbn="{esc(b.get("isbn13", ""))}" data-formats="{formats}" data-published="{esc(published)}" data-published-month="{esc(b.get("fecha_publicacion_parcial", ""))}" data-year="{esc(year)}" data-pages="{esc(b.get("numero_paginas", ""))}" data-format-prices="{format_prices(b)}" data-format-discounts="{format_discounts(b, anchor)}"'
         # Missing optional values have the same runtime meaning as empty ones.
         attrs = re.sub(r' data-(?:isbn|published|published-month|year|pages|format-prices|format-discounts)=""', '', attrs)
+        attrs += genre_attr(public(cats))
         affiliate_link = amazon_destination(b)
         affiliate_cta = ('<a class="catalogue-buy-link catalogue-card__buy" href="' + esc(affiliate_link) + '" target="_blank" aria-label="' + esc(amazon_action_label(b)) + ': ' + esc(b["titulo"]) + ' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">' + esc(amazon_action_label(b)) + ' <span aria-hidden="true">↗</span></a>') if affiliate_link else ''
         # Portada y título llevan directamente a Amazon con la etiqueta de afiliado; «Ver ficha» abre la ficha propia.
@@ -2731,13 +2767,18 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
     if near_genres:
         context += '<p>Géneros cercanos: ' + ', '.join('<a href="' + genre_url(g) + '">' + esc(g['nombre']) + '</a>' for g in near_genres) + '.</p>'
     context += '<p><a href="/recomendaciones/#genero=' + esc(c['id']) + '">Ver los ' + str(count) + ' libros de ' + esc(label) + ' con filtros de formato, edad y precio</a>.</p></section>'
+    # Accesos directos bajo el H1 (GPT UX r3 G3): solo a secciones que existen, más el catálogo filtrado.
+    actions = ([('#genre-recent', 'Ver novedades')] if shown_recent else []) + ([('#genre-upcoming', 'Próximos lanzamientos')] if shown_upcoming else [])
+    actions.append(('/recomendaciones/#genero=' + esc(c['id']), 'Todos los libros'))
+    genre_actions = '<nav class="genre-actions" aria-label="Explorar ' + esc(label) + '">' + ''.join('<a href="' + h + '">' + esc(t) + '</a>' for h, t in actions) + '</nav>'
     faq_html = '<section aria-labelledby="genre-faq"><h2 id="genre-faq">Preguntas frecuentes sobre ' + esc(label) + '</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + GENRES_BASE + '">Géneros</a></li><li aria-current="page">' + esc(c['nombre']) + '</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Géneros · Libros recomendados</p><h1>Libros de ' + esc(label) + ': novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p></header>'
-            + context
-            + section('upcoming', 'Próximos lanzamientos de ' + label, 'Por fecha de salida prevista, de la más cercana a la más lejana.', shown_upcoming)
+            '<header class="catalogue-author-hero"' + genre_attr([c]) + '><p class="eyebrow">Géneros · Libros recomendados</p><h1>Libros de ' + esc(label) + ': novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p>'
+            + genre_actions + '</header>'
             + section('recent', 'Novedades de ' + label, 'Publicados en los últimos ' + str(NOVELTY_DAYS) + ' días.', shown_recent)
+            + section('upcoming', 'Próximos lanzamientos de ' + label, 'Por fecha de salida prevista, de la más cercana a la más lejana.', shown_upcoming)
             + section('latest', 'Más libros recientes de ' + label, 'Ediciones ordenadas de la más reciente a la más antigua.', latest)
+            + context
             + faq_html
             + '<div class="catalogue-end"><a class="text-action" href="' + GENRES_BASE + '">Todos los géneros</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     listed = shown_upcoming + shown_recent + latest
@@ -2798,8 +2839,9 @@ def render_genres_index(hubs, books, template):
         cover = image(released[0], True, '120px', 'catalogue-index__image', '') if released else ''
         # Tarjeta como la de editoriales: enlace grande (portada + nombre); una lista de enlaces sueltos de 22 px no
         # pasaba el tamaño mínimo de objetivo táctil (sitewide-reflow).
-        rows += ('<li><a href="' + genre_url(c) + '">' + cover + '<span>' + esc(c['nombre']) + '</span></a><p>' + str(len(selected)) + ' libros'
-                 + (' · ' + str(upcoming) + ' próximos' if upcoming else '') + '</p></li>')
+        rows += ('<li' + genre_attr([c]) + '><a href="' + genre_url(c) + '">' + cover + '<span>' + esc(c['nombre']) + '</span></a><p class="genre-stats"><strong>'
+                 + f'{len(selected):,}'.replace(',', '.') + '</strong> libros'
+                 + (' <span class="genre-upcoming">' + str(upcoming) + ' próximos</span>' if upcoming else '') + '</p></li>')
     summary = str(len(hubs)) + ' géneros con novedades y próximos lanzamientos de libros en España: fantasía, romance, thriller, novela histórica, cómic, infantil y más.'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Géneros</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Libros por género: novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p></header>'
@@ -3003,7 +3045,7 @@ def author_card(r, lazy=True):
     else:
         when = ''
     genres = r['genres'][:2] if len(r['genres']) <= 2 else []
-    chips = ''.join(f'<li><a href="{AUTHORS_BASE}#genero={esc(c["id"])}">{esc(c["nombre"])}</a></li>' for c in genres) or ('<li><span>Varios géneros</span></li>' if r['genres'] else '')
+    chips = ''.join(f'<li><a href="{AUTHORS_BASE}#genero={esc(c["id"])}"{genre_attr([c])}>{esc(c["nombre"])}</a></li>' for c in genres) or ('<li><span>Varios géneros</span></li>' if r['genres'] else '')
     bio = a.get('biografia_breve')
     if bio:
         description = first_sentence(bio)
@@ -3011,10 +3053,13 @@ def author_card(r, lazy=True):
         names = [g['nombre'].lower() for g in r['genres'][:2]]
         description = (a['nombre'] + (' escribió sobre todo ' if a.get('fallecimiento') else ' escribe sobre todo ') + ' y '.join(names) + '.') if names else ''
     life = life_line(a)
+    if genres:
+        attrs += genre_attr(genres)
     return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{author_photo(a, lazy)}</a>'
             + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
             + f'<h3><a {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{esc(a["nombre"])}</a></h3>'
             + (f'<p class="catalogue-author-life">{esc(life)}</p>' if life else '')
+            + f'<p class="author-book-count"><strong>{len(bs)}</strong> {"libro" if len(bs) == 1 else "libros"} en el catálogo</p>'
             + (f'<p class="catalogue-author">{esc(r["imprint"])}</p>' if r['imprint'] else '')
             + (f'<p class="catalogue-card__description">{esc(description)}</p>' if description else '')
             + f'<a class="text-action catalogue-card__ficha" href="{author_url(a)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(a["nombre"])} (se abre en otra pestaña)">Ver ficha</a>'
