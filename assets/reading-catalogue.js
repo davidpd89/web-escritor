@@ -587,26 +587,29 @@ const readingOffers = (() => {
     const optionsFrom = name => FACETS.includes(name) ? boxes.filter(b => b.dataset.facet === name && !b.value.startsWith('sin-')).map(b => ({label: b.nextElementSibling.textContent, values: {[name]: b.value}})) : [...(fields.find(f => f.dataset.filter === name)?.options || [])].filter(o => o.value && !o.disabled).map(o => ({label: o.textContent, values: {[name]: o.value}}));
     const steps = [
       {key: 'grupo', question: '¿Qué tipo de libro buscas?', options: () => optionsFrom('grupo')},
-      {key: 'novedad', question: '¿Buscas algo recién publicado?', options: () => [
+      {key: 'novedad', question: '¿Buscas algo recién publicado?', single: true, options: () => [
         {label: 'Sí, de los últimos 30 días', values: {desde: new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10)}},
         {label: 'Un próximo lanzamiento', values: {estado: 'proximos'}}]},
       {key: 'genero', question: '¿Qué género te apetece?', options: () => optionsFrom('genero')},
-      // Emoción (GPT r1-r2 09/12): solo cubre los libros con sinopsis clasificada, así que sale cuando al menos el 20 %
-      // de lo que queda lo está y hay dos emociones con 5 libros o más; cada opción dice cuántos deja.
-      {key: 'emocion', question: '¿Qué te apetece sentir al leer?', note: 'Al elegir, se excluyen los libros sin emoción clasificada.', coverage: 0.2, min: 5, counts: true, options: () => optionsFrom('emocion')},
+      // Emoción (GPT r1-r3 09/12): solo cubre los libros con sinopsis clasificada, así que el test la pregunta cuando al
+      // menos la mitad de lo que queda lo está (el filtro voluntario no tiene umbral) y hay dos emociones con 5 libros
+      // o más; cada opción dice cuántos deja.
+      {key: 'emocion', question: '¿Qué te apetece sentir al leer?', note: 'Al elegir, se excluyen los libros sin emoción clasificada.', coverage: 0.5, min: 5, counts: true, options: () => optionsFrom('emocion')},
       {key: 'edad', question: '¿Para quién buscas el libro?', options: () => optionsFrom('edad')},
       {key: 'epoca', question: '¿De qué época?', options: () => optionsFrom('epoca')},
       {key: 'paginas', question: '¿Cuánto te apetece leer?', options: () => optionsFrom('paginas')},
       {key: 'formato', question: '¿Tienes un formato en mente?', options: () => optionsFrom('formato')},
       // El presupuesto se aplica al formato elegido antes (si lo hay), nunca mezclando Kindle y papel en silencio.
-      {key: 'precio_max', question: () => criteria.formato ? '¿Qué presupuesto prefieres en ' + optionsFrom('formato').find(o => o.values.formato === criteria.formato).label.toLocaleLowerCase('es') + '?' : '¿Qué presupuesto prefieres (en cualquier formato)?', options: () => [10, 20, 30].map(price => ({label: 'Hasta ' + price + ' €', values: {precio_max: String(price)}}))}
+      {key: 'precio_max', single: true, question: () => criteria.formato ? '¿Qué presupuesto prefieres en ' + optionsFrom('formato').find(o => o.values.formato === criteria.formato).label.toLocaleLowerCase('es') + '?' : '¿Qué presupuesto prefieres (en cualquier formato)?', options: () => [10, 20, 30].map(price => ({label: 'Hasta ' + price + ' €', values: {precio_max: String(price)}}))}
     ];
-    // Adaptativo: solo opciones que acotan lo que queda; una pregunta que no cambia nada se salta.
+    // Adaptativo: solo opciones que acotan lo que queda. Una faceta con menos de dos opciones reales se salta sin elegir
+    // por el lector (GPT 09/12: «Adultos» + «Me da igual» solo quitaría los libros sin edad, que siguen dentro). Las
+    // preguntas de sí o no (novedad, presupuesto: «single») sí valen con una opción: acotar ya es la decisión.
     const usable = step => {
       const rest = cards.filter(card => matches(card, criteria)), left = rest.length;
       if (step.coverage && rest.filter(card => cardCategories(card).some(c => c.startsWith(step.key + '-'))).length < step.coverage * left) return [];
       const found = step.options().map(o => ({...o, n: cards.filter(card => matches(card, {...criteria, ...o.values})).length})).filter(o => o.n >= (step.min || 1) && o.n < left);
-      return step.min && found.length < 2 ? [] : found;
+      return found.length < (step.single ? 1 : 2) ? [] : found;
     };
     const button = (label, action) => {
       const element = document.createElement('button'); element.type = 'button'; element.textContent = label;
