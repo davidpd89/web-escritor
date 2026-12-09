@@ -48,6 +48,15 @@ class TTLEditionTests(unittest.TestCase):
     def test_group_falls_back_to_imprint_without_maker(self):
         self.assertEqual(ttl_edition(document(maker=''), PAGE)['grupo_editorial'], 'SELLO PRUEBA')
 
+    def test_group_that_is_not_a_name_is_cleaned_or_dropped(self):
+        # Fichas reales (09/12): script de la página dentro de «Datos del fabricante», BOM delante, etiqueta pegada.
+        code = 'document.documentElement.className = &#039;js&#039;;'
+        self.assertEqual(ttl_edition(document(maker=code), PAGE)['grupo_editorial'], 'SELLO PRUEBA')
+        self.assertEqual(ttl_edition(document(maker='﻿EDICIONES OBELISCO'), PAGE)['grupo_editorial'], 'EDICIONES OBELISCO')
+        self.assertEqual(ttl_edition(document(maker='Nombre de la empresa: GRUPO ANAYA.'), PAGE)['grupo_editorial'], 'GRUPO ANAYA')
+        self.assertEqual(ttl_edition(document(maker='Publicacions de la Universitat de València'), PAGE)['grupo_editorial'],
+                         'Publicacions de la Universitat de València')
+
     def test_fails_closed(self):
         cases = {'otro ISBN': (document(), ttl_url('9788433951670')),
                  'canónica ajena': (document(canonical='https://example.com/libros/x_9788400000011'), PAGE),

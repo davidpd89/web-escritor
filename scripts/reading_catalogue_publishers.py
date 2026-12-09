@@ -19,6 +19,22 @@ SOURCE_TITLES = {'www.todostuslibros.com': 'Ficha del libro en todostuslibros.co
                  'www.amazon.es': 'Ficha del libro en Amazon.es (datos del fabricante)'}
 _VALID_NAME = re.compile(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9][A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9 &.,'’·-]{1,58}\Z")
 _GENERIC = {'editorial', 'varios', 'sin editorial', 'desconocida', 'n/a'}
+# Grupo editorial: texto de nombre, no código. La ficha de todostuslibros de Ediciones La Librería traía su propio
+# <script> dentro de «Datos del fabricante» y el grupo llegó a ser «document.documentElement.className = 'js';» (09/12).
+# Otras fichas traen un BOM delante («﻿EDICIONES OBELISCO») o la etiqueta pegada («Nombre de la empresa: …»).
+_VALID_GROUP = re.compile(r"[^\W_][\w &.,'’·()/+-]{1,79}", re.UNICODE)
+_GROUP_LABEL = re.compile(r'(?:nombre(?: de la empresa)?|raz[oó]n social|empresa|fabricante|editorial)\s*:\s*', re.I)
+
+
+def clean_group(text: str) -> str:
+    """El grupo editorial limpio, o '' si no tiene pinta de nombre (letras, cifras y puntuación de razón social)."""
+    text = re.sub(r'[﻿​-‍⁠]', '', text or '').strip()
+    text = _GROUP_LABEL.sub('', text, count=1).strip().rstrip('.').strip() if _GROUP_LABEL.match(text) else text
+    return text if _VALID_GROUP.fullmatch(text) else ''
+
+
+def plausible_group(text: str) -> bool:
+    return bool(text) and clean_group(text) == text
 
 
 def display_name(raw: str) -> str:
@@ -58,6 +74,7 @@ def catalogue_publisher(raw_name: str, store: dict, source_url: str, today: str,
         raise PublisherError('El sello ya existe en el directorio: añadir un alias en la configuración')
     host = urlsplit(source_url).hostname
     group = GROUPS.get(host) or (group if host in SOURCE_TITLES else '')
+    group = clean_group(group)
     if not group or not 2 <= len(group) <= 80:
         raise PublisherError('Fuente de sello no revisada')
     title = SOURCE_TITLES.get(host, 'Ficha oficial de un libro del sello')
