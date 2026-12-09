@@ -27,17 +27,28 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: read
+    outputs:
+      catalogue_mode: ${{ steps.catalogo.outputs.catalogue_mode }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
         with:
           filter: blob:none
+          # El commit de fusión y su primer padre: el diff de la PR sin descargar la historia (toca_catalogo.py).
+          fetch-depth: 2
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/
             /tests/test_requirements_lock.py
             /.github/workflows/
             /.github/dependabot.yml
+
+      # ¿Toca la PR la página del catálogo? none / data / full para el job catalogo-humo (09/12).
+      - name: Modo del humo del catálogo
+        id: catalogo
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: python3 scripts/toca_catalogo.py
 
       # Un lock desfasado (antes Dependabot tocaba el manifiesto y no el lock; desde CI-025 son pares .in/.txt) tumbaba los contratos tras ~25 min de runners
       # (#1882, CI-021). Aquí falla en segundos y sin esos jobs; el segador no lo relanza: mira solo el paso de abajo.
@@ -465,9 +476,102 @@ jobs:
   # Solo agrega, y con `always()`: con `!cancelled()`, cancelar a mano la puerta del commit vigente dejaba este job
   # saltado y GitHub da por aprobado un obligatorio saltado (PR fusionable sin contratos). Sin checkout y con test
   # de cada resultado, en un run cancelado sale rojo en segundos; el runner que ocupa es despreciable.
+  # Humo de navegador del catálogo con los datos reales (09/12, consulta GPT 2 rondas): el QA completo corre tras
+  # fusionar (ADR 0003) y una PR solo de CSS llevó a main un desbordamiento móvil (carrusel de géneros rápidos).
+  # Solo en las PR que tocan el catálogo (previa decide el modo); en paralelo con los contratos, que son la ruta
+  # crítica. Sin reintentos: un desbordamiento o un error de JS a la primera es un fallo.
+  catalogo-humo:
+    name: Humo del catálogo
+    needs: [previa, construir]
+    if: ${{ needs.previa.outputs.catalogue_mode == 'full' || needs.previa.outputs.catalogue_mode == 'data' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
+          npm ci --ignore-scripts
+
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
+      - uses: ./.github/actions/portadas-qa  # portadas del almacén entre runs (sin 429 de Pages)
+
+      - uses: ./.github/actions/navegadores
+        with:
+          browsers: chromium
+
+      - name: Start static server
+        run: |
+          python scripts/qa_static_server.py 4173 --bind 127.0.0.1 > "$RUNNER_TEMP/server.log" 2>&1 &
+          for i in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:4173/recomendaciones/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat "$RUNNER_TEMP/server.log"
+          exit 1
+
+      # En paralelo contra el mismo servidor; se espera cada PID por separado para que un fallo no se pierda.
+      - name: Humo de navegador
+        env:
+          MODO: ${{ needs.previa.outputs.catalogue_mode }}
+          RECOMMENDATIONS_ARTIFACT_DIR: artifacts/catalogo-humo
+        run: |
+          q='QA_ORIGIN=http://127.0.0.1:4173'
+          pasos=('node qa/reading-catalogue-browser.mjs')
+          if [ "$MODO" = full ]; then
+            pasos+=("$q node qa/catalogue-pagination-shareable-url.mjs" 'node qa/reading-catalogue-v2-browser.mjs'
+                    "$q node qa/reading-catalogue-script-failure-smoke.mjs")
+          fi
+          mkdir -p "$RUNNER_TEMP/humo"
+          pids=()
+          for i in "${!pasos[@]}"; do
+            bash -c "${pasos[$i]}" > "$RUNNER_TEMP/humo/$i.log" 2>&1 &
+            pids+=($!)
+          done
+          fallos=0
+          for i in "${!pasos[@]}"; do
+            if wait "${pids[$i]}"; then r=ok; else r=FALLO; fallos=$((fallos + 1)); fi
+            echo "::group::$r ${pasos[$i]}"; cat "$RUNNER_TEMP/humo/$i.log"; echo "::endgroup::"
+            [ "$r" = ok ] || echo "::error::Humo del catálogo: falló ${pasos[$i]}"
+          done
+          exit "$fallos"
+
+      - name: Subir capturas y log
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: catalogo-humo
+          path: |
+            artifacts/catalogo-humo
+            ${{ runner.temp }}/humo
+            ${{ runner.temp }}/server.log
+          if-no-files-found: ignore
+
   required-merge-gate:
     name: Required merge gate
-    needs: [previa, construir, contratos-1, contratos-2, contratos-3, comprobaciones, public-artifact-contract, sonar]
+    needs: [previa, construir, contratos-1, contratos-2, contratos-3, comprobaciones, public-artifact-contract, sonar, catalogo-humo]
     if: ${{ always() }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -488,3 +592,11 @@ jobs:
           ARTEFACTO: ${{ needs.public-artifact-contract.result }}
           SONAR: ${{ needs.sonar.result }}
         run: test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$ARTEFACTO" = success && test "$SONAR" = success
+
+      # Saltado solo si previa dijo none; fallido, cancelado o saltado con otro modo no da la puerta por buena.
+      - name: Exigir el humo del catálogo cuando toca
+        env:
+          MODO: ${{ needs.previa.outputs.catalogue_mode }}
+          HUMO: ${{ needs.catalogo-humo.result }}
+        run: |
+          test "$MODO:$HUMO" = none:skipped || test "$MODO:$HUMO" = data:success || test "$MODO:$HUMO" = full:success || { echo "::error::Humo del catálogo: modo '$MODO' con resultado '$HUMO'"; exit 1; }
