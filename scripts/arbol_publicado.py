@@ -85,7 +85,7 @@ def _materializar_si_falta(root: Path) -> None:
                if (root / p).exists() and subprocess.run(['git', 'diff', '--quiet', 'HEAD', '--', p], cwd=root).returncode == 0]
     subprocess.run([sys.executable, str(script), '--asegurar'], cwd=root, stdout=sys.stderr, check=True)
     if limpios:
-        subprocess.run(['git', 'checkout', 'HEAD', '--', *limpios], cwd=root, check=True)
+        subprocess.run(['git', 'checkout', 'HEAD', '--', *limpios], cwd=root, check=True)  # argv-acotado: subconjunto de REGENERADOS_VERSIONADOS (2 rutas)
     if not (root / TESTIGO).exists():
         raise RuntimeError(f'materializar_generados.py --asegurar no dejó {TESTIGO}: el árbol publicado estaría incompleto')
 
