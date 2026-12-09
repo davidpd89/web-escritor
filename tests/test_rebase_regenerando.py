@@ -327,10 +327,15 @@ class CoberturaBuildersTest(unittest.TestCase):
             sin.write_text('<script src="/assets/v1-shell.js"></script>', encoding='utf-8')
             js = root / 'x.js'
             js.write_text('import("/assets/v1-shell.js?v=0viejo")', encoding='utf-8')
+            # Builder que emite la etiqueta: #1987 dejó siete atrás tras subir v1-shell.js a mano.
+            builder = root / 'build-x.py'
+            builder.write_text('SHELL = \'<script src="/assets/v1-shell.js?v=0viejo"></script>\'\n', encoding='utf-8')
             with patch.object(cav, 'ROOT', root), \
                     patch.object(cav, 'git_tracked_html', lambda: iter([vieja, sin])), \
-                    patch.object(cav, 'git_tracked_js', lambda: iter([js])):
+                    patch.object(cav, 'git_tracked_js', lambda: iter([js])), \
+                    patch.object(cav, 'builder_sources', lambda: iter([builder])):
                 self.assertEqual(cav.sync_refs(), 0)
+            self.assertIn(f'v1-shell.js?v={v}"', builder.read_text(encoding='utf-8'))
             self.assertEqual(vieja.read_bytes(), f'<script src="/assets/v1-shell.js?v={v}"></script>\r\n'.encode())
             self.assertEqual(sin.read_text(encoding='utf-8'), '<script src="/assets/v1-shell.js"></script>')
             self.assertEqual(js.read_text(encoding='utf-8'), f'import("/assets/v1-shell.js?v={v}")')
