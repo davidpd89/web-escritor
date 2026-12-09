@@ -495,6 +495,15 @@ class QuarantineTest(unittest.TestCase):
         self.assertEqual(books[1]['titulo'], 'Una novela de FRANCES BURNEY')  # nombre propio, también gritado
         self.assertEqual(q.repair_title_accents(books, ROOT, '2026-11-21'), 0)
 
+    def test_accent_pair_in_the_same_text_does_not_skip_the_repair(self):
+        """#1994 (09/12): la descripción decía «(NOVELA HISTORICA Y AVENTURAS) … novela histórica»; la otra grafía en
+        el mismo texto la daba por correcta, pero la tarjeta recorta la descripción y publica solo la mitad sin tilde."""
+        books = [{'descripcion_breve': 'Cuando las mujeres dormidas despiertan (NOVELA HISTORICA Y AVENTURAS), de Emma '
+                                       'Pei Yin. La editorial la incluye en aventuras, novela histórica.'}]
+        self.assertEqual(q.repair_title_accents(books, ROOT, '2026-12-09'), 1)
+        self.assertIn('(NOVELA HISTÓRICA Y AVENTURAS)', books[0]['descripcion_breve'])
+        self.assertEqual(q.repair_title_accents(books, ROOT, '2026-12-09'), 0)
+
     def test_checker_reads_entities_as_the_reader_does(self):
         page = '<p>En mi Era Pistacho: Juliette&#x27;s version</p><p>Nueva edicion</p>'
         pieces = [text for _, text, _ in q.tildes.html_visible_text(page)]
