@@ -73,6 +73,16 @@ try {
   assert.equal(new URLSearchParams((await state(empty)).hash.slice(1)).get('q'),null,`${route}: quitar la búsqueda no la borró de la URL`);
   await empty.close();
 
+  // Hash heredado con un N enorme (#novedad=N): antes daba una fecha inválida y el catálogo no llegaba a arrancar.
+  const legacyErrors=[];
+  const legacyPage=await context.newPage();
+  legacyPage.on('pageerror',e=>legacyErrors.push(e.message));
+  await legacyPage.goto(BASE+route+'#novedad=999999999',{waitUntil:'domcontentloaded'});
+  await legacyPage.waitForFunction(()=>document.querySelector('[data-reading-catalogue]')?.dataset.catalogueReady,null,{timeout:20000}).catch(()=>{});
+  assert.deepEqual(legacyErrors,[],`${route}#novedad=999999999: errores de página`);
+  assert.match(await legacyPage.locator('[data-catalogue-count]').textContent(),/\d+ libros?/,`${route}#novedad=999999999: el catálogo no arrancó`);
+  await legacyPage.close();
+
   // Hash cambiado en la misma página: una sola entrada de historial, sin bucles, y Atrás vuelve.
   const nav=await open('');
   const length=(await state(nav)).length;

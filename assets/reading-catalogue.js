@@ -583,7 +583,8 @@ const readingOffers = (() => {
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
     // Enlaces antiguos con #novedad=N: el filtro se quitó (09/11) y equivale a «Publicado desde» hace N días.
     const legacy = Number.parseInt(params.get('novedad'), 10), since = form?.querySelector('[data-filter="desde"]');
-    if (legacy > 0 && since && !since.value) since.value = new Date(Date.now() - legacy * 86400000).toISOString().slice(0, 10);
+    // Acotado: un N enorme daba una fecha inválida y el RangeError dejaba el catálogo sin arrancar. Día de Madrid, como el resto.
+    if (legacy > 0 && since && !since.value) since.value = madridDate.format(new Date(Date.now() - Math.min(legacy, 36500) * 86400000));
     apply(false);
   }
   function renderPagination(pages) {
