@@ -32,6 +32,7 @@ import reading_author_links as third_party_links
 import site_clock
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import reading_series  # noqa: E402
+import reading_moods  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://davidportodiaz.com"
@@ -782,6 +783,9 @@ def load_author_texts(root):
 
 PUBLISHER_TEXTS_DIR = 'data/reading-publisher-texts'
 PUBLISHER_TEXTS = {}
+# Emociones (D5, 09/12): {libro_id: [emoción]} y [(valor de faceta, nombre)] en el orden de config/reading-moods.json.
+MOODS = {}
+MOOD_OPTIONS = []
 PUBLISHER_TEXT_KEYS = ('intro', 'historia', 'faq', 'fuentes')
 # Campos que pinta cada entrada anidada: una entrada incompleta («faq»: [{}]) rompía la construcción con KeyError.
 PUBLISHER_NESTED_KEYS = {'colecciones': ('nombre', 'descripcion'), 'faq': ('pregunta', 'respuesta'), 'fuentes': ('titulo', 'url')}
@@ -1735,6 +1739,7 @@ def facet_counts(data, books, anchor):
         cats = categories(data, b, index)
         keys = [('grupo', book_group(cats, b))] + [(c['tipo'], c['id']) for c in facet_categories(cats)]
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
+        keys += [('emocion', reading_moods.PREFIJO + m) for m in MOODS.get(b['id'], ())]
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
     return counts
@@ -1760,6 +1765,9 @@ def render_filters(data, type_options, counts=None, quick=()):
     search = '<label class="catalogue-search">Buscar por título, autor o ISBN<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="¿Qué te apetece leer?"></label>'
     used = {r['categoria_id'] for r in data['libro_categorias']}
     facets = facet_group('grupo', 'Tipo de libro', type_options, True, counts)
+    # «¿Qué te apetece sentir?» (D5): emociones de las dos pasadas a ciegas de GPT que coinciden; ver load_moods.
+    if MOOD_OPTIONS:
+        facets += facet_group('emocion', '¿Qué te apetece sentir?', MOOD_OPTIONS, counts=counts)
     for kind, label in TYPES.items():
         if kind not in PUBLIC_TYPES:
             continue
@@ -1963,7 +1971,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         formats = ' '.join(sorted(set([o['formato'] for o in purchase_formats(b)] + ([b['formato_edicion']] if b.get('formato_edicion') else []))))
         published = b.get('fecha_publicacion', '')
         year = '' if published or b.get('fecha_publicacion_parcial') else b.get('anio_publicacion', '')
-        attrs = f'data-catalogue-book data-group="{group}" data-book-id="{esc(b["id"])}" data-categories="{esc(" ".join(c["id"] for c in facet_categories(cats)))}" data-title="{esc(b["titulo"])}" data-author="{esc(", ".join(b["autores"]))}" data-isbn="{esc(b.get("isbn13", ""))}" data-formats="{formats}" data-published="{esc(published)}" data-published-month="{esc(b.get("fecha_publicacion_parcial", ""))}" data-year="{esc(year)}" data-pages="{esc(b.get("numero_paginas", ""))}" data-format-prices="{format_prices(b)}" data-format-discounts="{format_discounts(b, anchor)}"'
+        attrs = f'data-catalogue-book data-group="{group}" data-book-id="{esc(b["id"])}" data-categories="{esc(" ".join([c["id"] for c in facet_categories(cats)] + [reading_moods.PREFIJO + m for m in MOODS.get(b["id"], ())]))}" data-title="{esc(b["titulo"])}" data-author="{esc(", ".join(b["autores"]))}" data-isbn="{esc(b.get("isbn13", ""))}" data-formats="{formats}" data-published="{esc(published)}" data-published-month="{esc(b.get("fecha_publicacion_parcial", ""))}" data-year="{esc(year)}" data-pages="{esc(b.get("numero_paginas", ""))}" data-format-prices="{format_prices(b)}" data-format-discounts="{format_discounts(b, anchor)}"'
         # Missing optional values have the same runtime meaning as empty ones.
         attrs = re.sub(r' data-(?:isbn|published|published-month|year|pages|format-prices|format-discounts)=""', '', attrs)
         attrs += genre_attr(public(cats))
@@ -2998,6 +3006,29 @@ def load_genre_intros(root):
     return payload['generos']
 
 
+def apply_moods(root, data):
+    """Fija MOODS y MOOD_OPTIONS antes de pintar: lo llama render_outputs y quien pinte el hub suelto (tests)."""
+    moods, mood_options = load_moods(root, data)
+    MOODS.clear()
+    MOODS.update(moods)
+    MOOD_OPTIONS[:] = mood_options
+
+
+def load_moods(root, data):
+    """Emociones publicables por libro (data/reading-mood-verdicts.json, scripts/reading-mood-verdicts.py): solo las
+    habilitadas y con la huella vigente, así que una sinopsis o unas categorías cambiadas apagan la emoción de ese
+    libro en vez de dejarla desfasada. Sin fichero o sin emociones habilitadas no hay faceta."""
+    cfg_path, path = root / 'config/reading-moods.json', root / 'data/reading-mood-verdicts.json'
+    if not (cfg_path.exists() and path.exists()):
+        return {}, []
+    emociones = json.loads(cfg_path.read_text(encoding='utf-8')).get('emociones') or {}
+    payload = json.loads(path.read_text(encoding='utf-8'))
+    require(isinstance(payload, dict) and isinstance(payload.get('libros'), dict) and isinstance(payload.get('meta'), dict), 'Contrato de emociones inválido')
+    moods = reading_moods.publicadas(data, payload, emociones)
+    used = {m for ms in moods.values() for m in ms}
+    return moods, [(reading_moods.PREFIJO + k, e['nombre']) for k, e in emociones.items() if k in used]
+
+
 def load_genre_picks(root):
     """Selección editorial permanente «Por dónde empezar» por género (GPT UX r4, P0 n.º 3): {slug: [(id, motivo)]}.
     Es un fichero a mano; un id que ya no está publicado se salta al pintar, no tumba la generación."""
@@ -3808,6 +3839,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     GENRE_INTROS.update(load_genre_intros(root))
     GENRE_PICKS.clear()
     GENRE_PICKS.update(load_genre_picks(root))
+    apply_moods(root, data)
     WORK_EDITIONS.clear()
     WORK_OF.clear()
     editions, work_of = load_works(root, books)
