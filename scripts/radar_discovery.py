@@ -41,7 +41,19 @@ AGGREGATORS = ('escritores.org', 'convocaliteraria.com', 'letrasenconcurso.com',
                # Redes sociales: anuncian, pero no son las bases.
                'instagram.com', 'facebook.com', 'x.com', 'twitter.com', 'tiktok.com')
 # En BDNS también salen subvenciones para ORGANIZAR un certamen: no son convocatorias para escritores.
-BDNS_NOT_FOR_WRITERS = re.compile(r'subvenci|nominativ|convenio|organizaci[oó]n de|aportaci[oó]n|transferencia', re.I)
+# «Subvención» a secas no basta para descartar: muchos premios municipales en metálico se tramitan como
+# subvención en concurrencia competitiva (GPT r2, 09/12). Se descarta la financiación del certamen, no el premio.
+BDNS_NOT_FOR_WRITERS = re.compile(r'nominativ|convenio|organizaci[oó]n de|aportaci[oó]n|transferencia|'
+                                  r'subvenci[oó]n (?:directa|para (?:la )?(?:celebraci|realizaci|organizaci))', re.I)
+# BOE: sumario diario por la API de datos abiertos (sin clave). Secciones III (otras disposiciones) y V-B
+# (otros anuncios oficiales), donde salen las convocatorias y sus extractos. Unos días hacia atrás para que
+# un fallo del workflow no deje huecos.
+BOE_SUMARIO = 'https://www.boe.es/datosabiertos/api/boe/sumario/'
+BOE_SECTIONS = ('3', '5B')
+BOE_DAYS = 7
+BOE_CONVOCA = re.compile(r'convoca', re.I)
+BOE_AWARD = re.compile(r'premio|certamen|concurso', re.I)
+BOE_NOT_CALL = re.compile(r'se conceden?|se otorgan?|fallo|concesi[oó]n|se resuelve|jurado|correcci[oó]n de errores', re.I)
 BDNS_LITERARY = re.compile(r'literari|poes[ií]a|poema|novela|relato|cuento|narrativ|ensayo|microrrelat|escritura|teatro|dramat', re.I)
 STOP = {'de', 'del', 'la', 'el', 'los', 'las', 'y', 'en', 'a', 'para', 'por', 'con', 'premio', 'premios',
         'concurso', 'certamen', 'literario', 'literaria', 'internacional', 'nacional', 'edicion', 'convocatoria'}
@@ -68,23 +80,62 @@ def is_aggregator(url: str) -> bool:
     return not h or any(h == a or h.endswith('.' + a) for a in AGGREGATORS)
 
 
-def known_index(data: dict) -> list[tuple[set[str], str]]:
+def known_index(data: dict) -> list[tuple]:
+    """(tokens, url, fecha límite, id) de lo que el radar ya tiene; la fecha distingue una edición cerrada."""
     out = []
     for item in [*data.get('items', []), *data.get('watchlist', [])]:
-        out.append((tokens(item.get('title', '')), (item.get('source_url') or '').rstrip('/')))
+        out.append((tokens(item.get('title', '')), (item.get('source_url') or '').rstrip('/'),
+                    item.get('deadline') or '', item.get('id') or ''))
     return out
 
 
-def already_known(title: str, urls: list[str], index) -> bool:
+def match_known(title: str, urls: list[str], index) -> tuple | None:
     """Mismo premio: misma URL oficial o títulos casi iguales (sin ordinales, años ni palabras vacías)."""
     mine = tokens(title)
     clean = {u.rstrip('/') for u in urls if u}
-    for theirs, url in index:
+    for entry in index:
+        theirs, url = entry[0], entry[1]
         if url and url in clean:
-            return True
+            return entry
         if mine and theirs and len(mine & theirs) / len(mine | theirs) >= 0.6:
-            return True
-    return False
+            return entry
+    return None
+
+
+def already_known(title: str, urls: list[str], index) -> bool:
+    return match_known(title, urls, index) is not None
+
+
+def new_edition_of(entry: tuple | None, cand: dict, today: str) -> str:
+    """Id de la ficha conocida si la candidata es una edición posterior: la conocida ya cerró y la candidata
+    cierra después (o su plazo está en las bases). El título sin ordinales ni años identifica la serie, no la
+    edición: sin esto, la convocatoria de cada año se perdía por parecerse a la del anterior."""
+    if not entry or len(entry) < 4:
+        return ''
+    known_deadline = entry[2]
+    if not known_deadline or known_deadline >= today:
+        return ''
+    if cand['deadline'] and cand['deadline'] <= known_deadline:
+        return ''
+    return entry[3] or 'sin-id'
+
+
+def tier(cand: dict) -> tuple[str, list[str]]:
+    """Nivel de revisión. «lista»: fuente oficial, plazo conocido, gratuidad acreditada y sin requisitos;
+    todo lo demás, «revisar», con el motivo. Nada se publica sin verificar las bases: el nivel ordena el trabajo.
+    La ausencia de cuota en los datos no es gratuidad («no consta» ≠ «gratis»)."""
+    flags = []
+    if not cand['official_url']:
+        flags.append('solo agregador')
+    if not cand['deadline']:
+        flags.append('plazo en las bases')
+    if cand['fee'] == 'de pago':
+        flags.append('cuota de inscripción')
+    elif cand['fee'] != 'gratis':
+        flags.append('gratuidad sin acreditar')
+    if cand['restricted']:
+        flags.append('requisitos de residencia/edad')
+    return ('lista' if not flags else 'revisar'), flags
 
 
 def from_convoca(payload: dict, today: date, min_days: int) -> list[dict]:
@@ -139,6 +190,62 @@ def from_bdns(rows: list[dict], today: date) -> list[dict]:
     return out
 
 
+def _boe_items(node):
+    """Todas las disposiciones de un sumario del BOE: la API anida departamento/epígrafe/item como lista
+    o como objeto suelto según haya una o varias."""
+    if isinstance(node, list):
+        for child in node:
+            yield from _boe_items(child)
+    elif isinstance(node, dict):
+        if node.get('identificador') and node.get('titulo'):
+            yield node
+            return
+        for value in node.values():
+            if isinstance(value, (dict, list)):
+                yield from _boe_items(value)
+
+
+def from_boe(summaries: list[tuple[str, dict]], today: date) -> list[dict]:
+    """Convocatorias de premios literarios en los sumarios del BOE: título con «convoca», premio/certamen y un
+    término literario; fuera concesiones, fallos y correcciones. El BOE no da la fecha límite: va en las bases."""
+    out, seen = [], set()
+    for day, payload in summaries:
+        diario = ((payload or {}).get('data') or {}).get('sumario', {}).get('diario') or []
+        for issue in diario if isinstance(diario, list) else [diario]:
+            sections = issue.get('seccion') or []
+            for section in sections if isinstance(sections, list) else [sections]:
+                if str(section.get('codigo')) not in BOE_SECTIONS:
+                    continue
+                for item in _boe_items(section.get('departamento')):
+                    title = ' '.join(str(item['titulo']).split())
+                    ident = str(item['identificador'])
+                    if ident in seen or not (BOE_CONVOCA.search(title) and BOE_AWARD.search(title)
+                                             and BDNS_LITERARY.search(title)):
+                        continue
+                    if BOE_NOT_CALL.search(title) or BDNS_NOT_FOR_WRITERS.search(title):
+                        continue
+                    seen.add(ident)
+                    url = item.get('url_html') or f'https://www.boe.es/diario_boe/txt.php?id={ident}'
+                    out.append({
+                        'origin': 'boe', 'external_id': f'boe:{ident}', 'title': title[:200], 'organizer': '',
+                        'country': 'España', 'deadline': '', 'official_url': url, 'discovery_url': url,
+                        'fee': 'no consta', 'genres': [], 'restricted': False, 'registered': day,
+                    })
+    return out
+
+
+def fetch_boe(get, today: date, days: int = BOE_DAYS) -> list[tuple[str, dict]]:
+    """Sumarios de los últimos días; un día sin boletín (domingo) o caído no corta los demás."""
+    out = []
+    for back in range(days):
+        day = (today - timedelta(days=back)).isoformat()
+        try:
+            out.append((day, get(BOE_SUMARIO + day.replace('-', ''))))
+        except Exception:  # noqa: BLE001 - 404 en días sin BOE
+            continue
+    return out
+
+
 def get_json(url: str, opener=urlopen):
     with opener(Request(url, headers={'User-Agent': AGENT, 'Accept': 'application/json'}), timeout=30) as response:
         return json.loads(response.read(8_000_000).decode('utf-8'))
@@ -158,7 +265,8 @@ def discover(data: dict, get, today: date, *, min_days: int = 7) -> dict:
     index = known_index(data)
     found, errors = [], {}
     for name, load in (('convoca', lambda: from_convoca(get(CONVOCA_URL), today, min_days)),
-                       ('bdns', lambda: from_bdns(fetch_bdns(get), today))):
+                       ('bdns', lambda: from_bdns(fetch_bdns(get), today)),
+                       ('boe', lambda: from_boe(fetch_boe(get, today), today))):
         try:
             found.extend(load())
         except Exception as exc:  # noqa: BLE001 - cada fuente es independiente
@@ -166,19 +274,27 @@ def discover(data: dict, get, today: date, *, min_days: int = 7) -> dict:
     fresh, seen = [], []
     for cand in found:
         urls = [cand['official_url'], cand['discovery_url']]
-        if already_known(cand['title'], urls, index) or already_known(cand['title'], urls, seen):
+        entry = match_known(cand['title'], urls, index)
+        edition_of = new_edition_of(entry, cand, today.isoformat())
+        if (entry and not edition_of) or already_known(cand['title'], urls, seen):
             continue
         seen.append((tokens(cand['title']), cand['official_url'].rstrip('/')))
+        if edition_of:
+            cand['new_edition_of'] = edition_of
+        cand['tier'], cand['flags'] = tier(cand)
         fresh.append(cand)
-    fresh.sort(key=lambda c: (not c['official_url'], c['restricted'], c['deadline'] or '9999', c['title']))
+    fresh.sort(key=lambda c: (c['tier'] != 'lista', not c['official_url'], c['restricted'],
+                              c['deadline'] or '9999', c['title']))
     return {'today': today.isoformat(), 'candidates': fresh, 'errors': errors,
-            'counts': {o: sum(1 for c in fresh if c['origin'] == o) for o in ('convoca', 'bdns')}}
+            'counts': {o: sum(1 for c in fresh if c['origin'] == o) for o in ('convoca', 'bdns', 'boe')}}
 
 
 def markdown(report: dict, limit: int = 40) -> str:
     cands = report['candidates']
     lines = [f"# Radar de concursos: convocatorias nuevas para revisar ({report['today']})", '',
-             f"{len(cands)} candidatas que el radar no tiene (Convoca {report['counts']['convoca']}, BDNS {report['counts']['bdns']}). "
+             f"{len(cands)} candidatas que el radar no tiene (Convoca {report['counts'].get('convoca', 0)}, "
+             f"BDNS {report['counts'].get('bdns', 0)}, BOE {report['counts'].get('boe', 0)}; "
+             f"{sum(1 for c in cands if c.get('tier') == 'lista')} listas para alta). "
              'Antes de publicar, verificar las bases oficiales.', '']
     if report['errors']:
         lines += ['Fuentes que fallaron: ' + ', '.join(f'{k} ({v})' for k, v in sorted(report['errors'].items())), '']
@@ -188,12 +304,15 @@ def markdown(report: dict, limit: int = 40) -> str:
             bits.append('con requisitos de residencia/edad')
         link = c['official_url'] or c['discovery_url']
         mark = 'fuente oficial' if c['official_url'] else 'solo agregador'
-        lines.append(f"- **{c['title']}** — {' · '.join(b for b in bits if b)} — {mark}: {link}")
+        level = '[lista]' if c.get('tier') == 'lista' else '[revisar: ' + ', '.join(c.get('flags') or ['sin señales']) + ']'
+        edition = f" — nueva edición de `{c['new_edition_of']}`" if c.get('new_edition_of') else ''
+        lines.append(f"- {level} **{c['title']}** — {' · '.join(b for b in bits if b)} — {mark}: {link}{edition}")
     if len(cands) > limit:
         lines.append(f"- … y {len(cands) - limit} más en el artefacto `radar-discovery` (candidates.json).")
     if not cands:
         lines.append('Ninguna convocatoria nueva.')
-    lines += ['', 'Pistas de Convoca (convocaliteraria.com), compilación CC BY 4.0; BDNS, datos públicos del Ministerio de Hacienda.']
+    lines += ['', 'Pistas de Convoca (convocaliteraria.com), compilación CC BY 4.0; BDNS, datos públicos del Ministerio de Hacienda; '
+              'BOE, Agencia Estatal Boletín Oficial del Estado (datos abiertos, reutilización autorizada citando la fuente).']
     return '\n'.join(lines) + '\n'
 
 
