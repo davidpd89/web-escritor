@@ -40,6 +40,13 @@ diseño, IA, bots, Telegram). Estado por punto en `.ci/PENDIENTES.md`, sección 
   (script `delta_fotos.py aplicar <wt>`). Se aplica sobre main en una PR de datos cuando entre #2002.
 - Bucles de textos: Meta reintentando; Perplexity espera 3 h por cupo; Gemini espera ~10 h por 429.
 
+## Actualización 06:45 Madrid
+- **#2003**: conflicto de versión de CSS con main → fusión de main y subida a v54 (859db26). Después cayó
+  «Verify deterministic performance budgets»: `catalogue-runtime` 104450 > 104448 B por un comentario CSS de
+  130 B → quitado y hash v54 corregido (8653ce7, 0fdb605). Local: 104315 B, 0 errores. CI relanzada.
+- **#2004** llms.txt por géneros (rama `llms`), auto-merge y revisiones pedidas.
+- Worktree `puerta-post` quitado (#2000 fusionada).
+
 ## Abiertas al cierre de este borrador (03:40 Madrid)
 - #1993 medir zona de clic hacia Amazon en la tarjeta (8 eventos `comprar-amazon-recomendaciones-{zona}`, script.js
   launch-36). Cayó «Comprobaciones del artefacto»: las pruebas del listener aíslan funciones por comentarios vecinos
