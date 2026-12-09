@@ -581,7 +581,9 @@ def render_site_map(document: str, atlas: Atlas) -> str:
 # --------------------------------------------------------------------- construcción
 
 
-def build(data_path: Path, root: Path, check_only: bool) -> tuple[int, bool]:
+def load_atlas(data_path: Path) -> Atlas:
+    """El Atlas tal como se publica (catálogo + directorio + capa editorial), validado. Lo usan este
+    generador y el del catálogo de libros (enlaces inversos en las fichas de autor)."""
     catalogue = json.loads(data_path.read_text(encoding="utf-8"))
     editorial = json.loads((data_path.parent / "editorial.json").read_text(encoding="utf-8"))
     directory_path = data_path.parent / "directory.json"
@@ -590,7 +592,42 @@ def build(data_path: Path, root: Path, check_only: bool) -> tuple[int, bool]:
         config = json.loads(config_path.read_text(encoding="utf-8")) if config_path.is_file() else {}
         catalogue = merge_directory(catalogue, json.loads(directory_path.read_text(encoding="utf-8")), config)
     validate(catalogue, editorial)
-    atlas = Atlas(catalogue, editorial)
+    return Atlas(catalogue, editorial)
+
+
+def places_for_author(atlas: Atlas, author_name: str) -> list[dict]:
+    """Lugares del Atlas vinculados a un autor por una relación aprobada: con él (vida, homenaje) o con
+    una obra suya (escenario, inspiración). Solo relaciones verificadas: la navegación es de ida y vuelta,
+    pero el significado no se extiende (un lugar de Joyce no lo es de todos sus libros). Cada lugar una vez,
+    con el primer motivo en orden de relaciones; sin página propia ni página madre no se enlaza."""
+    target = norm(author_name)
+    ids = {aid for aid, a in atlas.authors.items() if norm(a["name"]) == target}
+    if not ids:
+        return []
+    out: dict[str, dict] = {}
+    for rel in atlas.rels:
+        if rel["subject_type"] == "author":
+            hit = rel["subject_id"] in ids
+        else:
+            work = atlas.works.get(rel["subject_id"])
+            hit = bool(work) and bool(ids & set(work.get("author_ids", [])))
+        place = atlas.places.get(rel["place_id"])
+        if not hit or not place or place["id"] in out or rel["relationship_type"] not in RELATION_LABELS:
+            continue
+        href = atlas.place_page_url(place) or atlas.parent_page(place)
+        if not href:
+            continue
+        dest = atlas.dest.get(place["destination_id"])
+        reason = RELATION_LABELS[rel["relationship_type"]]
+        if rel["subject_type"] == "work":
+            reason += " · " + atlas.subject_name(rel)
+        out[place["id"]] = {"name": place["name"], "href": href, "reason": reason,
+                            "where": dest["name"] if dest else "", "note": rel.get("evidence_note", "")}
+    return sorted(out.values(), key=lambda x: (norm(x["where"]), norm(x["name"])))
+
+
+def build(data_path: Path, root: Path, check_only: bool) -> tuple[int, bool]:
+    atlas = load_atlas(data_path)
     cards = build_cards(atlas)
 
     outputs = {"atlas-literario/index.html": inject_shell_auto(render_hub(atlas, cards))}
