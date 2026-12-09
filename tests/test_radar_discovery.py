@@ -193,6 +193,16 @@ def test_senales_de_texto_sin_falsos_positivos_obvios():
     assert clean['vanity'] == [] and not clean['restricted']
 
 
+def test_misma_entidad_otro_genero_no_es_el_mismo_premio():
+    known = {'items': [{'id': 'ateneo-micro', 'title': 'I Certamen de Microrrelatos «Ateneo de Mairena del Aljarafe» 2026',
+                        'deadline': '2026-06-01', 'source_url': 'https://ateneo.example/micro'}], 'watchlist': []}
+    convoca = [contest(1, 'I Certamen de Cómic «Ateneo de Mairena del Aljarafe» 2026'),
+               contest(2, 'II Certamen de Microrrelatos «Ateneo de Mairena del Aljarafe» 2027')]
+    cands = {c['title']: c for c in rd.discover(known, fake_get(convoca), TODAY)['candidates']}
+    assert 'new_edition_of' not in cands['I Certamen de Cómic «Ateneo de Mairena del Aljarafe» 2026']
+    assert cands['II Certamen de Microrrelatos «Ateneo de Mairena del Aljarafe» 2027']['new_edition_of'] == 'ateneo-micro'
+
+
 def test_boe_caido_no_tumba_las_demas():
     def get(url):
         if 'boe.es' in url:

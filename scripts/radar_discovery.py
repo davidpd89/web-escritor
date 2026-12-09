@@ -89,6 +89,28 @@ def known_index(data: dict) -> list[tuple]:
     return out
 
 
+GENRE_FAMILIES = {
+    'poesia': {'poesia', 'poemas', 'poema', 'poetico', 'haiku', 'versos'},
+    'relato': {'relato', 'relatos', 'cuento', 'cuentos', 'narrativa', 'microrrelato', 'microrrelatos', 'microcuentos'},
+    'novela': {'novela', 'novelas'},
+    'teatro': {'teatro', 'dramaturgia', 'dramatico', 'teatral'},
+    'ensayo': {'ensayo', 'ensayos'},
+    'comic': {'comic', 'comics', 'historieta', 'ilustracion'},
+    'infantil': {'infantil', 'juvenil'},
+}
+
+
+def genre_set(words: set[str]) -> set[str]:
+    return {family for family, members in GENRE_FAMILIES.items() if words & members}
+
+
+def genres_clash(mine: set[str], theirs: set[str]) -> bool:
+    """Las asociaciones que convocan varias modalidades (Cómic y Microrrelatos del mismo Ateneo) dan títulos casi
+    iguales: si los dos nombran género y no comparten ninguno, son premios distintos."""
+    a, b = genre_set(mine), genre_set(theirs)
+    return bool(a and b and not a & b)
+
+
 def match_known(title: str, urls: list[str], index) -> tuple | None:
     """Mismo premio: misma URL oficial o títulos casi iguales (sin ordinales, años ni palabras vacías)."""
     mine = tokens(title)
@@ -97,7 +119,7 @@ def match_known(title: str, urls: list[str], index) -> tuple | None:
         theirs, url = entry[0], entry[1]
         if url and url in clean:
             return entry
-        if mine and theirs and len(mine & theirs) / len(mine | theirs) >= 0.6:
+        if mine and theirs and len(mine & theirs) / len(mine | theirs) >= 0.6 and not genres_clash(mine, theirs):
             return entry
     return None
 
