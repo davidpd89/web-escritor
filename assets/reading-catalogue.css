@@ -369,3 +369,13 @@ html.v1 .reading-catalogue .catalogue-filters-toggle[hidden]{display:none;}
   html.v1 .catalogue-layout.is-filters-hidden{grid-template-columns:minmax(0,1fr);}
   html.v1 .catalogue-layout.is-filters-hidden>.catalogue-sidebar{display:none;}
 }
+
+/* D3: serie en orden (ficha). */
+html.v1 .catalogue-series{padding-block:2rem;border-top:1px solid var(--catalogue-rule);}
+html.v1 .catalogue-series h2{color:var(--catalogue-blue);font:400 clamp(1.6rem,2.6vw,2.4rem)/1.2 var(--font-display);}
+html.v1 .catalogue-series ol{display:grid;gap:.25rem;margin:1rem 0 0;padding-left:2.2rem;}
+html.v1 .catalogue-series li::marker{color:var(--catalogue-blue);font-weight:600;}
+html.v1 .catalogue-series li{padding-left:.25rem;}
+html.v1 .catalogue-series a{display:inline-flex;align-items:center;min-height:44px;color:var(--catalogue-blue);font:400 1.2rem/1.25 var(--font-display);}
+html.v1 .catalogue-series li[aria-current] .catalogue-series__title{display:inline-flex;align-items:center;min-height:44px;font:600 1.2rem/1.25 var(--font-display);}
+html.v1 .catalogue-series__here,html.v1 .catalogue-series__note{color:#5a5650;font-size:.95rem;}
