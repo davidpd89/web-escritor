@@ -135,6 +135,8 @@ def tier(cand: dict) -> tuple[str, list[str]]:
         flags.append('gratuidad sin acreditar')
     if cand['restricted']:
         flags.append('requisitos de residencia/edad')
+    if cand.get('vanity'):
+        flags.append('posible vanity: ' + '; '.join(cand['vanity']))
     return ('lista' if not flags else 'revisar'), flags
 
 
@@ -187,6 +189,62 @@ def from_bdns(rows: list[dict], today: date) -> list[dict]:
             'official_url': BDNS_PUBLIC + number, 'discovery_url': BDNS_PUBLIC + number, 'fee': 'no consta',
             'genres': [], 'restricted': False, 'registered': received.isoformat(),
         })
+    return out
+
+
+BDNS_DETAIL = 'https://www.infosubvenciones.es/bdnstrans/api/convocatorias?vpd=GE&numConv='
+BDNS_DOCUMENT = 'https://www.infosubvenciones.es/bdnstrans/api/convocatorias/documentos?idDocumento='
+# Señales internas para ordenar la revisión, nunca para publicar ni descartar solas (roadmap GPT r2, P1).
+FEE_PAID = re.compile(r'(?<!sin )(?<!ninguna )(?<!no hay )(?<!exento de )(?:cuota|derechos?|tasa)s? de (?:inscripci|participaci)[oó]n(?! gratuit)|'
+                      r'abon(?:ar|o de) (?:una cantidad|la cantidad|\d)|\d+(?:[.,]\d+)? ?(?:€|euros) (?:en concepto|por (?:obra|participa|inscrip))', re.I)
+FEE_FREE = re.compile(r'(?:participaci[oó]n|inscripci[oó]n) (?:ser[aá] |es )?(?:totalmente )?gratuit|sin (?:coste|cuota) de (?:inscripci|participaci)', re.I)
+RESTRICTED = re.compile(r'empadronad|residentes? en|nacid[oa]s? en|natural(?:es)? de|vecin[oa]s? de|'
+                        r'alumn[oa]s? (?:de|matriculad)|menores de \d|mayores de \d|entre (?:los )?\d+ y \d+ años|hasta (?:los )?\d+ años', re.I)
+VANITY = re.compile(r'compr(?:a|ar|ometerse a comprar) (?:de )?(?:\w+ )?ejemplares|adquirir (?:\w+ )?ejemplares|coedici[oó]n|'
+                    r'aportaci[oó]n (?:econ[oó]mica )?del autor|cesi[oó]n (?:en )?exclusiva|cesi[oó]n (?:de (?:los )?derechos )?(?:a perpetuidad|perpetua|por tiempo indefinido)|'
+                    r'todos los derechos de explotaci[oó]n', re.I)
+
+
+def text_signals(text: str) -> dict:
+    """Cuota, gratuidad explícita, requisitos y posibles cláusulas de vanity en el texto de unas bases."""
+    plain = ' '.join(re.sub(r'<[^>]+>', ' ', text or '').split())
+    return {'fee': 'de pago' if FEE_PAID.search(plain) else ('gratis' if FEE_FREE.search(plain) else ''),
+            'restricted': bool(RESTRICTED.search(plain)),
+            'vanity': sorted({m.group(0).lower() for m in VANITY.finditer(plain)})}
+
+
+def enrich_bdns(cands: list[dict], get, today: date, min_days: int) -> list[dict]:
+    """Ficha de cada convocatoria BDNS: plazo real, bases y señales del anuncio. La búsqueda no trae plazo, así
+    que antes todo salía «plazo en las bases». Una ficha que falla deja la candidata como estaba."""
+    out = []
+    for cand in cands:
+        number = cand['external_id'].split(':', 1)[1]
+        try:
+            detail = get(BDNS_DETAIL + number) or {}
+        except Exception:  # noqa: BLE001 - una ficha caída no tumba la fuente
+            out.append(cand)
+            continue
+        if 'direct' in str(detail.get('tipoConvocatoria') or '').lower():
+            continue  # concesión directa: no hay concurso al que presentarse
+        end = str(detail.get('fechaFinSolicitud') or '')[:10]
+        if end:
+            try:
+                if date.fromisoformat(end) < today + timedelta(days=min_days):
+                    continue
+                cand['deadline'] = end
+            except ValueError:
+                pass
+        docs = [d for d in detail.get('documentos') or [] if isinstance(d, dict) and d.get('id')]
+        if docs:
+            cand['bases_url'] = BDNS_DOCUMENT + str(docs[0]['id'])
+        text = ' '.join(str(a.get('texto') or '') for a in detail.get('anuncios') or [] if isinstance(a, dict))
+        signals = text_signals(text)
+        if signals['fee']:
+            cand['fee'] = signals['fee']
+        cand['restricted'] = cand['restricted'] or signals['restricted']
+        if signals['vanity']:
+            cand['vanity'] = signals['vanity']
+        out.append(cand)
     return out
 
 
@@ -265,7 +323,7 @@ def discover(data: dict, get, today: date, *, min_days: int = 7) -> dict:
     index = known_index(data)
     found, errors = [], {}
     for name, load in (('convoca', lambda: from_convoca(get(CONVOCA_URL), today, min_days)),
-                       ('bdns', lambda: from_bdns(fetch_bdns(get), today)),
+                       ('bdns', lambda: enrich_bdns(from_bdns(fetch_bdns(get), today), get, today, min_days)),
                        ('boe', lambda: from_boe(fetch_boe(get, today), today))):
         try:
             found.extend(load())
@@ -306,6 +364,7 @@ def markdown(report: dict, limit: int = 40) -> str:
         mark = 'fuente oficial' if c['official_url'] else 'solo agregador'
         level = '[lista]' if c.get('tier') == 'lista' else '[revisar: ' + ', '.join(c.get('flags') or ['sin señales']) + ']'
         edition = f" — nueva edición de `{c['new_edition_of']}`" if c.get('new_edition_of') else ''
+        edition += f" — bases: {c['bases_url']}" if c.get('bases_url') else ''
         lines.append(f"- {level} **{c['title']}** — {' · '.join(b for b in bits if b)} — {mark}: {link}{edition}")
     if len(cands) > limit:
         lines.append(f"- … y {len(cands) - limit} más en el artefacto `radar-discovery` (candidates.json).")

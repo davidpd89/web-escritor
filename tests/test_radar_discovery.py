@@ -153,6 +153,46 @@ def test_boe_convocatorias_literarias_sin_fallos_ni_concesiones():
     assert 'BOE 1' in rd.markdown(report)
 
 
+def test_bdns_ficha_da_plazo_bases_y_senales():
+    rows = [{'numeroConvocatoria': str(n), 'descripcion': f'Certamen literario {name}', 'fechaRecepcion': '2026-12-02'}
+            for n, name in ((11, 'Plazo'), (12, 'Directa'), (13, 'Cierra ya'), (14, 'Caída'), (15, 'Vanity'))]
+    details = {
+        '11': {'tipoConvocatoria': 'Concurrencia competitiva - canónica', 'fechaFinSolicitud': '2027-02-28',
+               'documentos': [{'id': 99, 'nombreFic': 'BASES.pdf'}],
+               'anuncios': [{'texto': '<p>La participación es gratuita.</p><p>Podrán participar mayores de 18 años.</p>'}]},
+        '12': {'tipoConvocatoria': 'Concesión directa - instrumental', 'fechaFinSolicitud': '2027-02-28'},
+        '13': {'tipoConvocatoria': 'Concurrencia competitiva - canónica', 'fechaFinSolicitud': '2026-12-12'},
+        '15': {'fechaFinSolicitud': '2027-03-01', 'anuncios': [{'texto': 'Cuota de inscripción de 10 euros. El ganador se compromete a comprar 50 ejemplares y la cesión en exclusiva.'}]},
+    }
+
+    def get(url):
+        if 'numConv=' in url:
+            number = url.rsplit('=', 1)[1]
+            if number == '14':
+                raise TimeoutError
+            return details.get(number, {})
+        return fake_get(bdns=rows)(url)
+
+    report = rd.discover({}, get, TODAY)
+    by_id = {c['external_id']: c for c in report['candidates']}
+    assert sorted(by_id) == ['bdns:11', 'bdns:14', 'bdns:15'] and 'bdns' not in report['errors']
+    ok = by_id['bdns:11']
+    assert ok['deadline'] == '2027-02-28' and ok['fee'] == 'gratis' and ok['restricted']
+    assert ok['bases_url'].endswith('idDocumento=99')
+    assert by_id['bdns:14']['deadline'] == '' and 'plazo en las bases' in by_id['bdns:14']['flags']
+    vanity = by_id['bdns:15']
+    assert vanity['fee'] == 'de pago' and any(f.startswith('posible vanity') for f in vanity['flags'])
+    assert 'bases: https://www.infosubvenciones.es' in rd.markdown(report)
+
+
+def test_senales_de_texto_sin_falsos_positivos_obvios():
+    assert rd.text_signals('La inscripción es gratuita.')['fee'] == 'gratis'
+    assert rd.text_signals('Sin cuota de inscripción')['fee'] == 'gratis'
+    assert rd.text_signals('Se abonará una cuota de inscripción de 5 €')['fee'] == 'de pago'
+    clean = rd.text_signals('El autor conserva los derechos. Se editarán 500 ejemplares para el autor.')
+    assert clean['vanity'] == [] and not clean['restricted']
+
+
 def test_boe_caido_no_tumba_las_demas():
     def get(url):
         if 'boe.es' in url:
