@@ -28,5 +28,28 @@ class PublishPathsTest(unittest.TestCase):
         self.assertEqual([p for p in written if not publisher.allowed_path(p)], [])
 
 
+    def test_posteriores_de_la_regeneracion_son_publicables(self):
+        """Lo que la regeneración de una PR de datos escribe tras materializar (autor.html, cifras) debe publicarse.
+
+        09/12: regenerar-pr.yml reescribía autor.html y data/site-human-stats.generated.* al cambiar las cifras del
+        catálogo y publish_generated rechazaba la PR de textos («path outside the generated-artifact policy»).
+        """
+        spec_rr = importlib.util.spec_from_file_location('rr_paths', ROOT / 'scripts/rebase-regenerando.py')
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        try:
+            rr = importlib.util.module_from_spec(spec_rr)
+            spec_rr.loader.exec_module(rr)
+        finally:
+            sys.path.remove(str(ROOT / 'scripts'))
+        escritos = []
+        for script, *args in rr.POSTERIORES:
+            if script != 'build-human-site-stats.py':
+                continue  # surprise-content depende solo de data/surprise-content.json, no del catálogo
+            for opcion in ('--output', '--json-output', '--inject-into'):
+                escritos.append(args[args.index(opcion) + 1])
+        self.assertIn('autor.html', escritos)
+        self.assertEqual([p for p in escritos if not publisher.allowed_path(p)], [])
+
+
 if __name__ == '__main__':
     unittest.main()
