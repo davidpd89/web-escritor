@@ -19,7 +19,10 @@ spec.loader.exec_module(publication)
 EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/reading-catalogue.json', 'data/reading-classification-gpt.json', 'data/reading-classification-verdicts.json', 'data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-covers-store.json', 'data/reading-author-links.json', 'data/reading-amazon-audit.json', 'data/reading-pinterest-state.json', 'data/reading-quarantine.json', 'data/reading-works.json',
          'data/content-registry.json', 'recomendaciones/index.html', 'recomendaciones/autores/index.html',
          'recomendaciones/editoriales/index.html', 'recomendaciones/generos/index.html', 'recomendaciones/novedades-de-la-semana/index.html', 'recomendaciones/novedades.xml', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/llms.txt', 'mapa-del-sitio/index.html',
-         'sitemap.xml', 'editoriales-sitemap.xml', 'editoriales/index.html', 'editoriales/editoriales-data.json', 'metodologia-editorial/index.html'}
+         'sitemap.xml', 'editoriales-sitemap.xml', 'editoriales/index.html', 'editoriales/editoriales-data.json', 'metodologia-editorial/index.html',
+         # Cifras de la web (nº de libros, autores…): build-human-site-stats.py las deriva del catálogo y las inyecta
+         # en autor.html; cualquier PR que cambie el catálogo cambia estas cifras al regenerarse (#1980).
+         'autor.html', 'data/site-human-stats.generated.html', 'data/site-human-stats.generated.json'}
 
 
 def allowed_path(path):
