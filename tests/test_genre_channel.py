@@ -46,7 +46,7 @@ def test_shared_category_resolves_by_json_order():
 def test_empty_and_unknown():
     assert B.genre_channel([], CONFIG) is None
     assert B.genre_channel([cat("no-existe")], CONFIG) is None
-    assert B.genre_channel_cta(None, "x", CONFIG) == ""
+    assert B.genre_channel_cta(None, "book", CONFIG) == ""
 
 
 def test_inactive_or_bad_invite_is_skipped():
@@ -88,7 +88,7 @@ class _Links(html.parser.HTMLParser):
 
 def test_cta_markup():
     group = B.genre_channel([cat("fantasia")], CONFIG)
-    out = B.genre_channel_cta(group, "Fantasía", CONFIG)
+    out = B.genre_channel_cta(group, "book", CONFIG)
     p = _Links()
     p.feed(out)
     assert len(p.asides) == 1 and p.asides[0]["data-pagefind-ignore"] == "all"
@@ -101,7 +101,7 @@ def test_cta_markup():
 
 
 def test_css_injected_once():
-    page = "<html><head></head><body>" + B.genre_channel_cta(B.genre_channel([cat("terror")], CONFIG), "Terror", CONFIG) + "</body></html>"
+    page = "<html><head></head><body>" + B.genre_channel_cta(B.genre_channel([cat("terror")], CONFIG), "genre", CONFIG) + "</body></html>"
     once = B.with_community_css(page)
     assert once.count(B.COMMUNITY_CSS) == 1
     assert B.with_community_css(once).count(B.COMMUNITY_CSS) == 1
@@ -113,3 +113,53 @@ def test_every_theme_channel_reachable():
     for g in CONFIG["groups"]:
         if g.get("section") == "temas" and g.get("status") == "active" and g.get("invite"):
             assert any(B.genre_channel([cat(c)], CONFIG)["id"] == g["id"] for c in g["categories"]), g["id"]
+
+
+def _group(gid="fantasia"):
+    return next(x for x in CONFIG["groups"] if x["id"] == gid)
+
+
+def test_invite_validation():
+    for ok in ("https://t.me/+AbC_1-x", "https://t.me/joinchat/AbC", "https://t.me/canal_1"):
+        assert B.valid_telegram_invite(ok), ok
+    for bad in ("https://t.me/", "http://t.me/x", "https://t.me/x?start=1", "tg://join?invite=x",
+                "https://t.me/x/../y", "https://t.me.evil.com/x", "", None):
+        assert not B.valid_telegram_invite(bad), bad
+
+
+def test_empty_config_is_respected():
+    # {} no debe caer en la configuración real (config is None, no «or»).
+    assert B.genre_channel([cat("fantasia")], {}) is None
+
+
+def test_incomplete_group_skipped_and_discord_optional():
+    g = _group()
+    assert B.genre_channel([cat("fantasia")], {"groups": [dict(g, name="")]}) is None
+    out = B.genre_channel_cta(g, "book", {"groups": [g]})
+    assert out and "discord" not in out.lower() and "/comunidad/" in out
+
+
+def test_texts_and_cadence():
+    g = _group()
+    out = B.genre_channel_cta(dict(g, cadence="Todos los días 11:30", topic_label="fantasía"), "book", CONFIG)
+    assert "Novedades de fantasía en Telegram" in out
+    assert "cada día a las 11:30" in out and "Unirme en Telegram" in out
+    out2 = B.genre_channel_cta(dict(g, cadence="cuando haya"), "book", CONFIG)
+    assert "Recibe avisos de nuevos libros en Telegram" in out2 and "cuando haya" not in out2
+
+
+def test_invite_by_source_with_fallback():
+    g = _group()
+    g2 = dict(g, invites={"genre": "https://t.me/+genero1", "book": "mala"})
+    assert 'href="https://t.me/+genero1"' in B.genre_channel_cta(g2, "genre", CONFIG)
+    assert 'href="' + g["invite"] + '"' in B.genre_channel_cta(g2, "book", CONFIG)
+
+
+def test_id_is_escaped():
+    out = B.genre_channel_cta(dict(_group(), id='a"b<'), "book", CONFIG)
+    assert 'a"b<' not in out
+
+
+def test_config_cache_clear():
+    B._community_config.cache_clear()
+    assert B._community_config() == CONFIG
