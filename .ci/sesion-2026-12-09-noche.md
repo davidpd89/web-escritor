@@ -47,6 +47,19 @@ diseño, IA, bots, Telegram). Estado por punto en `.ci/PENDIENTES.md`, sección 
 - **#2004** llms.txt por géneros (rama `llms`), auto-merge y revisiones pedidas.
 - Worktree `puerta-post` quitado (#2000 fusionada).
 
+## Actualización 06:50 Madrid
+- **#2004** fusionada (llms.txt por géneros). **#2003** fusionada.
+- **main en rojo desde #1992 (02:00)**: `qa/catalogue-mobile-discovery.mjs`, a 320 px la primera tarjeta caía a
+  1112 px (presupuesto 1000) porque los chips de géneros rápidos ocupaban 4 filas (163 px). Arreglo en #2003
+  (≤600 px: una fila con scroll; 985 px a 320, 943 a 390; Playwright contra producción con CSS inyectado).
+  Lección: #1992 se fusionó con ese QA sin correr en la PR (es workflow_dispatch de la carga) → solo lo vio main.
+- #2003 también: `test_committed_picks_*` cruzaba los elegidos con el catálogo vivo = contrato por libro fuera de la
+  puerta (cobertura en rojo). Ahora solo valida el fichero; los retirados los salta el builder.
+- **#2002** quedó en rojo por ese QA y la carga 48205084645 terminó en fallo. Lanzada la carga real de
+  reintento **48246540388** (motivo=reintento): #2002 está en rojo y detrás de main → `carry` (traslada sus datos a
+  main y regenera con el código nuevo sin volver a consultar fuentes).
+- Worktrees `llms` y `empezar` quitados.
+
 ## Abiertas al cierre de este borrador (03:40 Madrid)
 - #1993 medir zona de clic hacia Amazon en la tarjeta (8 eventos `comprar-amazon-recomendaciones-{zona}`, script.js
   launch-36). Cayó «Comprobaciones del artefacto»: las pruebas del listener aíslan funciones por comentarios vecinos

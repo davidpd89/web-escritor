@@ -197,6 +197,11 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
 - [ ] Cargas pequeñas y frecuentes en vez de una de 3 h (lotes que fallan aislados).
 - [ ] Un mes estable sin intervención: inyección de fallos y contrato de estabilidad diario.
 - [ ] Backlog r25: borrados de rutas enteras fuera del checkpoint.
+- [ ] (09/12) QA navegador del catálogo solo corre tras fusionar (ADR 0003): #1992 rompió
+  `catalogue-mobile-discovery` a 320 px y main/carga estuvieron rojos 02:00-06:45 (#2002 cayó, reintento
+  48246540388). Propuesta: que un cambio en `assets/reading-catalogue.*` o en la plantilla del catálogo corra en
+  la PR solo los QA de presupuesto de maquetación (mobile-discovery), que son baratos; o un aviso ntfy de main
+  en rojo en ese workflow. Toca ADR 0003 → decidir con GPT/David.
 
 ## Contenido
 
