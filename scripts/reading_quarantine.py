@@ -534,8 +534,8 @@ def retired_pages(data, root):
              if b.get('slug') and b['slug'] not in live_books]
     names = {n for b in published for n in b.get('autores') or []}
     pages += [build.author_url(a).lstrip('/') + 'index.html' for a in build.author_records(root) if a['nombre'] not in names]
-    sellos = {b.get('editorial_catalogo_slug') for b in published}
-    pages += [build.publisher_url(p).lstrip('/') + 'index.html' for p in build.publisher_records(root) if p['slug'] not in sellos]
+    sellos = {build.book_publisher_slug(b) for b in published}
+    pages += [build.publisher_url(p).lstrip('/') + 'index.html' for p in build.all_publisher_records(root) if p['slug'] not in sellos]
     last = max(1, -(-len(published) // build.CATALOGUE_PAGE_SIZE))
     pages += [p.relative_to(root).as_posix() for p in (root / 'recomendaciones/pagina').glob('*/index.html')
               if p.parent.name.isdigit() and int(p.parent.name) > last]
@@ -545,7 +545,7 @@ def retired_pages(data, root):
               if p.parent.name.isdigit() and int(p.parent.name) > last_authors]
     # Continuaciones de sello (issue #1828): sobran las que pasan del último número con los libros publicados.
     for p in (root / 'recomendaciones/editoriales').glob('*/pagina/*/index.html'):
-        n = sum(b.get('editorial_catalogo_slug') == p.parents[2].name for b in published)
+        n = sum(build.book_publisher_slug(b) == p.parents[2].name for b in published)
         if p.parent.name.isdigit() and int(p.parent.name) > max(1, -(-n // build.CATALOGUE_PAGE_SIZE)):
             pages.append(p.relative_to(root).as_posix())
     return [p for p in pages if (root / p).exists()]

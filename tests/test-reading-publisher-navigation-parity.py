@@ -29,12 +29,11 @@ checked = 0
 for book in catalogue['libros']:
     if book['estado'] != 'publicado':
         continue
-    if book.get('editorial_slug'):
-        expected = '/editoriales/' + book['editorial_slug'] + '/'
-    elif book.get('editorial_catalogo_slug'):
-        expected = '/recomendaciones/editoriales/' + book['editorial_catalogo_slug'] + '/'
-    else:
+    # 09/12: los sellos del directorio también tienen ficha de catálogo; el del catálogo manda si hay los dos.
+    slug = book.get('editorial_catalogo_slug') or book.get('editorial_slug')
+    if not slug:
         continue
+    expected = '/recomendaciones/editoriales/' + slug + '/'
     relative = Path('recomendaciones/libros') / book['slug'] / 'index.html'
     path = ROOT / relative
     if not path.is_file():

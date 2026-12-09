@@ -146,7 +146,7 @@ CONTEXTS: tuple[Context, ...] = (
             ("/recomendaciones/", "Catálogo"),
             ("/recomendaciones/generos/", "Géneros"),
             ("/recomendaciones/autores/", "Autores"),
-            ("/editoriales/", "Editoriales"),
+            ("/recomendaciones/editoriales/", "Editoriales"),
             ("/atlas-literario/", "Atlas literario"),
             ("/convocatorias-escritores/", "Concursos"),
         ),
@@ -160,8 +160,9 @@ CONTEXTS: tuple[Context, ...] = (
         exacts=(),
         links=(
             ("/recomendaciones/", "Catálogo"),
+            ("/recomendaciones/generos/", "Géneros"),
             ("/recomendaciones/autores/", "Autores"),
-            ("/editoriales/", "Editoriales"),
+            ("/recomendaciones/editoriales/", "Editoriales"),
             ("/atlas-literario/", "Atlas literario"),
             ("/convocatorias-escritores/", "Concursos"),
         ),
@@ -227,9 +228,10 @@ def find_context(current_path: str) -> Context | None:
     return next((c for c in CONTEXTS if c.matches(current_path)), None)
 
 
-# Rutas que pertenecen a la familia de otro enlace: las fichas de sellos del
-# catálogo marcan «Editoriales» aunque el enlace lleve al directorio general.
-FAMILY_ALIASES = {"/editoriales/": ("/recomendaciones/editoriales/",)}
+# Rutas que pertenecen a la familia de otro enlace: desde el 09/12 «Editoriales»
+# lleva a las fichas de sellos del catálogo y el directorio antiguo (/editoriales/)
+# sigue marcándolo.
+FAMILY_ALIASES = {"/recomendaciones/editoriales/": ("/editoriales/",)}
 
 
 def score_links(context: Context, current_path: str) -> tuple[list[dict], dict | None]:
