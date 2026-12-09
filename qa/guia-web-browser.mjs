@@ -39,10 +39,10 @@ const OBLIGATORIOS = {
   'novedades-semana': {exacto: false, escritorio: ['Novedades de la semana', 'Día a día', 'Lo que viene']},
   emociones: {exacto: true, escritorio: ['Libros por emoción', '¿Qué te apetece sentir?', 'Cómo los elegimos']},
   emocion: {exacto: false, escritorio: ['Esta emoción', 'Por dónde empezar']},
-  herramientas: {exacto: true, escritorio: ['Herramientas para escribir', '¿Qué necesitas hacer?', 'Las herramientas']},
-  herramienta: {exacto: true, escritorio: ['Esta herramienta', 'Úsala aquí', 'Ten en cuenta']},
-  obras: {exacto: true, escritorio: ['Las obras', 'La obra actual', 'La primera novela', 'Antologías', 'Para lectores y prensa']},
-  comunidad: {exacto: true, escritorio: ['La comunidad lectora', 'Telegram', 'Discord', 'Cómo funciona', 'Otras formas de seguir']},
+  herramientas: {exacto: true, escritorio: ['Herramientas gratuitas', '¿Qué necesitas hacer?', 'Antes de abrir una']},
+  herramienta: {exacto: true, escritorio: ['Para qué sirve', 'Empieza aquí', 'Cómo leer el resultado']},
+  obras: {exacto: true, escritorio: ['Obras publicadas', 'Las manecillas del recuerdo', 'Samuel entre mundos', 'Antologías', 'Para lectores y prensa']},
+  comunidad: {exacto: true, escritorio: ['La comunidad lectora', 'Telegram', 'Discord', 'Tú eliges los avisos', 'Otras formas de seguir']},
   'lectores-beta': {exacto: true, escritorio: ['Lectores beta', 'Apúntate']},
 };
 // Ruta → zona. Las fichas se buscan en su índice (el catálogo cambia cada noche; un slug fijo se quedaría viejo).
