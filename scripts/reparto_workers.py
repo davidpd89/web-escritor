@@ -463,6 +463,23 @@ def validar_resumen(resumen):
     return resumen
 
 
+def asegurar_https(resumen, token, api=_api):
+    """Workers Static Assets sirve también por http:// sin redirigir (GitHub Pages lo forzaba): tras el corte del apex
+    (#1825) solo el ajuste de zona «Always Use HTTPS» sube http a https. El 08/12 estaba apagado y la auditoría de
+    normalización salía roja. Cada despliegue lo comprueba y lo enciende; sin permiso del token, aviso y sigue."""
+    try:
+        zona = api('GET', f'/zones?name={resumen["zona"]}', token)[0]['id']
+        ruta = f'/zones/{zona}/settings/always_use_https'
+        actual = api('GET', ruta, token)
+        if isinstance(actual, dict) and actual.get('value') == 'on':
+            return 'always_use_https: on'
+        api('PATCH', ruta, token, {'value': 'on'})
+        return 'always_use_https: encendido (estaba apagado)'
+    except urllib.error.HTTPError as e:
+        return (f'::warning::always_use_https sin comprobar (HTTP {e.code}): el token necesita «Zone Settings: Edit» '
+                f'en {resumen["zona"]}; sin él http:// no sube a https')
+
+
 def desplegar(repartido, token, api=_api, wrangler=None):
     repartido = Path(repartido)
     resumen = validar_resumen(json.loads((repartido / 'reparto.json').read_text(encoding='utf-8')))
@@ -487,6 +504,7 @@ def desplegar(repartido, token, api=_api, wrangler=None):
         print(linea)
     for nombre in borrar_huerfanos(resumen, token, os.environ['CLOUDFLARE_ACCOUNT_ID'], api=api):
         print(f'borrar Worker huérfano {nombre}')
+    print(asegurar_https(resumen, token, api=api))
     return resumen
 
 
