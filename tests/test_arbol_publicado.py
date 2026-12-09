@@ -125,6 +125,23 @@ class Repo(unittest.TestCase):
         self.assertIn(b'recomendaciones/a/index.html', cli.stdout.splitlines())
         self.assertNotIn(b'construyendo', cli.stdout)   # la salida del builder no ensucia el listado
 
+    def test_listar_no_deja_modificado_el_registro_versionado(self):
+        """09/12: la poda de .lycheeignore del radar materializó al listar y dejó data/content-registry.json cambiado."""
+        (self.dir / 'data').mkdir()
+        (self.dir / 'data/content-registry.json').write_text('{"v": 1}', encoding='utf-8')
+        _git(self.dir, 'rm', '-q', '--cached', 'assets/page-order.generated.js')
+        (self.dir / 'assets/page-order.generated.js').unlink()
+        _git(self.dir, 'add', '-A')
+        _git(self.dir, '-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-q', '-m', 'base')
+        builder = self.dir / 'scripts' / 'materializar_generados.py'
+        builder.parent.mkdir()
+        builder.write_text("import pathlib\npathlib.Path('assets/page-order.generated.js').write_text('x')\n"
+                           "pathlib.Path('data/content-registry.json').write_text('{\"v\": 2}')\n", encoding='utf-8')
+        subprocess.run([sys.executable, str(ROOT / 'scripts' / 'arbol_publicado.py'), '*.html'], cwd=self.dir,
+                       capture_output=True, check=True)
+        self.assertEqual((self.dir / 'data/content-registry.json').read_text(encoding='utf-8'), '{"v": 1}')
+        self.assertTrue((self.dir / 'assets/page-order.generated.js').exists())
+
     def test_en_ci_avisa_en_el_resumen_del_job(self):
         _git(self.dir, 'rm', '-r', '-q', '--cached', 'assets/page-order.generated.js')
         (self.dir / 'assets/page-order.generated.js').unlink()
