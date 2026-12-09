@@ -483,6 +483,10 @@
             "official_url": {
               "type": "string",
               "pattern": "^https://[^\\s]+$"
+            },
+            "catalogue_slug": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
             }
           }
         }
