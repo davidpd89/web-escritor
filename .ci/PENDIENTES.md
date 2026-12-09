@@ -25,6 +25,8 @@ los dos), sin parches por página. Con GPT poco a poco: cambios controlados, tes
 - [ ] D4 (#2015, auto-merge) Claridad y jerarquía de Impedimenta en la entrada, adaptadas a nuestro estilo.
 - [ ] D5 Catálogo interactivo por secciones: géneros, 7 días, test → recomendaciones. Sección por emociones
   (Whichbook) y pasos guiados (BookTrust) para el test.
+  PR1 datos en `feat/d5-moods-datos` (local, espera hueco); pasada GPT R2/R3 en marcha (9263). Luego `informe`
+  → `publicar` → PR2 test, PR3 faceta compartida, PR4 landings. Plan: sesion-2026-12-09-manana.md.
 - [ ] D6 Itinerarios de «dónde empezar» por autor (Penguin).
 - No: tarjetas de solo portada en el catálogo (la tarjeta lleva información). No: paleta ni tipografía nuevas.
 

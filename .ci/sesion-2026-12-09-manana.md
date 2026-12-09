@@ -53,12 +53,34 @@
 - #2016 (datos): delta de fotos de 255 autores, con auto-merge. Si main ya tiene otra foto, se queda la de main.
 - Quitados los worktrees ya fusionados: diseno, qa-carrusel, qa-gate-catalogo y zona-https.
 
+## D5 emociones: plan con GPT (2 rondas) y PR 1 en local
+
+- Ronda 1: 8 emociones, reglas + LLM, datos primero. Su P0 («el filtro solo cubre la página») era falso: el JS ya
+  baja todas las páginas y filtra las ~21.600 tarjetas.
+- Ronda 2 (plan cerrado): 7 emociones (reir, emocionarte, miedo, pensar, reconfortar, enamorarte, tension; fuera
+  «desconectar»), 0-3 por libro con cita literal de la sinopsis; R2 y R3 a ciegas en chats nuevos y otro orden;
+  solo se publica lo que coincide. Emoción habilitada si Jaccard R2/R3 ≥0,80 (miedo ≥0,85) con ≥50 positivos.
+  Reglas de lista blanca (humor→reir, terror→miedo solo adultos, romance→enamorarte juvenil/adultos,
+  misterio-y-thriller→tension) solo para libros sin sinopsis y si se corroboran (≥30 libros, ≥90 %). Sin R4.
+  Rechazadas: fantasía→desconectar, duelo→emocionarte, ensayo→pensar, autoayuda→reconfortar, infantil→reir…
+- Hecho (comprobado): rama `feat/d5-moods-datos` (worktree `moods`, commit 9f9b1b9 local, sin PR: espera hueco de
+  producto). `config/reading-moods.json`, `scripts/reading-mood-verdicts.py` (reusa el conductor de
+  reading-classification-verdicts.py), `tests/test_reading_mood_verdicts.py` (20 pruebas; con las de veredictos
+  41 en verde). Sin cambios de web.
+- Lote real de prueba (Edge 9263): 50 libros, R2 50/50 y R3 50/50 fichas válidas; 22 emociones en 50 libros
+  (mucha abstención, como se quería). Pasada completa lanzada (4.809 con sinopsis, ~194 consultas, varias horas);
+  estado en `.worktrees/moods/.local/emociones-veredictos/`, se reanuda con `run`.
+- Siguientes PR: PR2 paso del test tras «tipo de libro»; PR3 faceta compartida de filtros (libros y autores a la
+  vez); PR4 landings (≤9 indexables). `publicar` escribe `data/reading-mood-verdicts.json` cuando haya emociones
+  habilitadas.
+- Backlog: gpt-consulta.mjs no pone High al continuar una conversación (exit 2); se usa chat nuevo con contexto.
+
 ## Pendiente
 
 - #2014 → al fusionarse: rebase de #2015 sobre main (conservar v=57 y `--update-hashes`). Después D2 (worktree
   `ficha`): rebase, CSS v=58, PR. Nunca más de 2 PR de producto a la vez.
 - #2016 → al fusionarse: quitar `.worktrees/fotos-autores` y `.worktrees/fotos2`.
-- D5 (emociones en el test, con rondas de GPT), D6 (itinerarios «por dónde empezar»), cajón de filtros en móvil.
+- D5: subir PR1 cuando haya hueco; al acabar la pasada, `informe` y `publicar`. D6 (itinerarios «por dónde empezar»), cajón de filtros en móvil.
 - Backlog D2: guia-web.js describe aún «Libros parecidos» como «mismo autor o género» (cambiarlo obliga a subir
   v1-shell.js en 18 plantillas: va con la próxima subida de v1-shell); un solo enlace por tarjeta relacionada;
   métricas de cobertura y concentración de recomendaciones; Playwright de «compra en la primera pantalla».
